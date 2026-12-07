@@ -1,0 +1,1082 @@
+# sources.yml · phi305 · format: docs/course_sources.md
+
+# --- Corrections of 3 December 2026 (Rogzy's decisions) ---
+
+- chapitre: "The illusion of final causes"
+  passage: "new diseases such as AIDS in the early 1980s or COVID in 2020"
+  affirmation: "AIDS appeared as a new disease in the early 1980s: the CDC published the first cases on June 5, 1981."
+  statut: corrigee
+  avant: "new diseases such as AIDS in the 90s or COVID in 2020"
+  sources:
+    - titre: "Pneumocystis Pneumonia, Los Angeles"
+      auteur: "Centers for Disease Control (CDC), Morbidity and Mortality Weekly Report"
+      date: "1981-06-05"
+      url: "https://www.cdc.gov/mmwr/preview/mmwrhtml/june_5.htm"
+      reference: "MMWR 1981; 30(21): 1-3"
+      type: primaire
+    - titre: "HIV/AIDS"
+      auteur: "Wikipedia"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/HIV/AIDS"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le rapport du MMWR (5 juin 1981) est le premier signalement de ce qui deviendra le sida. Il n'emploie ni « AIDS » ni « COVID ». La phrase du cours est une remarque de l'auteur, pas un texte de la source. Wikipédia sert de source secondaire. Remarque du cours ; la date (premiers cas publiés le 5 juin 1981) est confirmée. Texte laissé."
+
+- chapitre: "Affect theory"
+  passage: "AIDS in the 1980s or even, more recently, COVID"
+  affirmation: "AIDS, interpreted by some as divine punishment, dates from the 1980s (first cases reported by the CDC in June 1981)."
+  statut: corrigee
+  avant: "AIDS in the 90s or even, more recently, COVID"
+  sources:
+    - titre: "Pneumocystis Pneumonia, Los Angeles"
+      auteur: "Centers for Disease Control (CDC), Morbidity and Mortality Weekly Report"
+      date: "1981-06-05"
+      url: "https://www.cdc.gov/mmwr/preview/mmwrhtml/june_5.htm"
+      reference: "MMWR 1981; 30(21): 1-3"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. La source (1981) ne mentionne ni « AIDS » ni « COVID ». Elle décrit seulement 5 cas de pneumonie à Pneumocystis. La phrase du cours est un commentaire de l'auteur. Remarque du cours ; la date (premiers cas en 1981) est confirmée. Texte laissé."
+
+- chapitre: "Freedom, the Austrian school of economics and cypherpunk philosophy"
+  passage: "the first cypherpunks, Eric Hughes, in his"
+  affirmation: "Eric Hughes is named without dates: no reliable source gives his year of birth."
+  statut: corrigee
+  avant: "the first cypherpunks, Eric Hughes (1953-), in his"
+  sources:
+    - titre: "Eric Hughes (cypherpunk)"
+      auteur: "Wikipedia"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Eric_Hughes_(cypherpunk)"
+      type: secondaire
+    - titre: "Eric Hughes (Q5386764), date of birth"
+      auteur: "Wikidata"
+      date: "consulted 2026-12-03"
+      url: "https://www.wikidata.org/wiki/Q5386764"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Wikipédia dit « one of the founders » et cite A Cypherpunk's Manifesto. « The first cypherpunks » en est une paraphrase fidèle. Il s'agit seulement d'une source secondaire. No reliable source for 1953. English Wikipedia files him under 'Year of birth missing (living people)'; Wikidata Q5386764 stores '1953' only at century precision (20th century) and without a reference, which is probably where the false year came from. Name and the rest of the sentence kept."
+
+# --- Facts from the English proofread (commit 3ccf1a0877) ---
+
+- chapitre: "Introducing Baruch de Spinoza"
+  passage: "born in 1632 and died in 1677 at the age of 44"
+  affirmation: "Spinoza was born on 24 November 1632 and died on 21 February 1677, aged 44."
+  statut: corrigee
+  avant: "at the age of 45."
+  sources:
+    - titre: "Baruch Spinoza"
+      auteur: "Steven Nadler, Stanford Encyclopedia of Philosophy"
+      date: "2001, revised 2023-11-08"
+      url: "https://plato.stanford.edu/entries/spinoza/"
+      type: secondaire
+    - titre: "Baruch Spinoza"
+      auteur: "Wikipedia"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Baruch_Spinoza"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Les années 1632 et 1677 sont confirmées. L'âge de 44 ans ne figure pas dans la notice. Il est exact par calcul (né le 24 nov. 1632, mort le 21 févr. 1677)."
+
+- chapitre: "Introducing Baruch de Spinoza"
+  passage: "violently rejected in 1656, aged just 23"
+  affirmation: "Spinoza received the herem (excommunication) on July 27, 1656, aged 23."
+  statut: corrigee
+  avant: "aged just 24,"
+  sources:
+    - titre: "Baruch Spinoza"
+      auteur: "Steven Nadler, Stanford Encyclopedia of Philosophy"
+      date: "2001, revised 2023-11-08"
+      url: "https://plato.stanford.edu/entries/spinoza/"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. « Violently rejected » paraphrase le herem du 27 juillet 1656. L'âge de 23 ans n'est pas dans la notice, mais il est exact par calcul."
+
+- chapitre: "A new definition of Nature and the human being"
+  passage: "Spinoza (1632-1677) established a profound paradigm shift"
+  affirmation: "Spinoza's dates are 1632-1677."
+  statut: corrigee
+  avant: "Spinoza (1632-1670)"
+  sources:
+    - titre: "Baruch Spinoza"
+      auteur: "Steven Nadler, Stanford Encyclopedia of Philosophy"
+      date: "2001, revised 2023-11-08"
+      url: "https://plato.stanford.edu/entries/spinoza/"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : le texte de la source diffère du cours. La notice confirme les dates (1632, 1677). Elle ne parle pas de « paradigm shift » : ce jugement est celui du cours, pas de Nadler. Jugement du cours ; les dates sont confirmées. Texte laissé."
+
+- chapitre: "Introducing Baruch de Spinoza"
+  passage: "Pascal (1623-1662)"
+  affirmation: "Blaise Pascal was born on 19 June 1623 and died on 19 August 1662."
+  statut: corrigee
+  avant: "Pascal (1632-1662)"
+  sources:
+    - titre: "Blaise Pascal"
+      auteur: "Desmond Clarke, William Wood, Stanford Encyclopedia of Philosophy"
+      date: "2007, revised 2015-06-22"
+      url: "https://plato.stanford.edu/entries/pascal/"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Les dates 1623-1662 sont confirmées. Première publication le 21 août 2007, révision le 22 juin 2015."
+
+- chapitre: "The illusion of Free Will"
+  passage: "still defended by Descartes (1596-1650)"
+  affirmation: "René Descartes lived from 1596 to 1650."
+  statut: corrigee
+  avant: "Descartes (1596-1642)"
+  sources:
+    - titre: "René Descartes"
+      auteur: "Gary Hatfield, Stanford Encyclopedia of Philosophy"
+      date: "2008, revised 2023-10-23"
+      url: "https://plato.stanford.edu/entries/descartes/"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Les dates 1596-1650 sont confirmées. « Still defended by » est le contexte propre au cours."
+
+- chapitre: "The illusion of final causes"
+  passage: "Kepler (1571-1630) and Galileo (1564-1642)"
+  affirmation: "Galileo Galilei lived from 1564 to 1642."
+  statut: corrigee
+  avant: "Galileo (1564-1727)"
+  sources:
+    - titre: "Galileo Galilei"
+      auteur: "David Marshall Miller, Stanford Encyclopedia of Philosophy"
+      date: "2005, revised 2025-12-17"
+      url: "https://plato.stanford.edu/entries/galileo/"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : le texte de la source diffère du cours. Les dates de Galilée sont confirmées. La notice cite Kepler sans ses dates. Les dates 1571-1630 sont exactes mais ne viennent pas de cette source. Les dates de Kepler (1571-1630) restent à sourcer. Texte laissé."
+
+- chapitre: "A new definition of Nature and the human being"
+  passage: "Copernicus (1473-1543) in the 16th century"
+  affirmation: "Copernicus (1473-1543) published his heliocentric physics in the 16th century (De revolutionibus, 1543)."
+  statut: corrigee
+  avant: "in the 15th century"
+  sources:
+    - titre: "Nicolaus Copernicus"
+      auteur: "Sheila Rabin, Stanford Encyclopedia of Philosophy"
+      date: "2004, revised 2023-09-29"
+      url: "https://plato.stanford.edu/entries/copernicus/"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Les dates 1473-1543 sont confirmées. Révision du 29 septembre 2023."
+
+- chapitre: "Freedom, the Austrian school of economics and cypherpunk philosophy"
+  passage: "Ludwig von Mises (1881-1973)"
+  affirmation: "Ludwig von Mises lived from 1881 to 1973."
+  statut: corrigee
+  avant: "Ludwig von Mises (1883-1979)"
+  sources:
+    - titre: "Ludwig von Mises"
+      auteur: "Wikipedia"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Ludwig_von_Mises"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Dates confirmées, mais par une source seulement secondaire. Un bandeau d'août 2026 signale que l'article contient peut-être du texte généré par un LLM."
+
+- chapitre: "The Theological-Political Treatise"
+  passage: "killed tens of thousands of innocent people"
+  affirmation: "The 1755 Lisbon earthquake killed tens of thousands of people (about 30,000 to 40,000 in Lisbon, 40,000 to 50,000 in all)."
+  statut: corrigee
+  avant: "killed hundreds of thousands of innocent people"
+  sources:
+    - titre: "1755 Lisbon earthquake"
+      auteur: "Wikipedia"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/1755_Lisbon_earthquake"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. « Tens of thousands » correspond aux chiffres de l'article (30 000 à 50 000 morts). « Innocent » est un ajout du cours. Source secondaire. Figures from Alvaro S. Pereira, as cited by Wikipedia (Pereira, 'The Opportunity of a Disaster: The Economic Impact of the 1755 Lisbon Earthquake', The Journal of Economic History 69(2), 2009, pp. 466-499)."
+
+- chapitre: "The Theological-Political Treatise"
+  passage: "For if God were good, runs the old objection that Leibniz answers in his Theodicy"
+  affirmation: "The dilemma: if God were good he would not be omnipotent, since he could not prevent catastrophes; if omnipotent, not good, since he would allow them. Leibniz answers this objection in the Theodicy (1710)."
+  statut: corrigee
+  avant: "For if God were good, as Leibniz says in his Theodicy, then he would not be omnipotent, since he would allow such catastrophes, and if he were omnipotent, then he would not be good, since he could not prevent them."
+  sources:
+    - titre: "Leibniz on the Problem of Evil"
+      auteur: "Thomas Feeney, Stanford Encyclopedia of Philosophy"
+      date: "2026-01-12"
+      url: "https://plato.stanford.edu/entries/leibniz-evil/"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : le texte de la source diffère du cours. La formule « if God were good » n'apparaît pas dans la notice. L'objection y est formulée autrement. Notice publiée le 12 janvier 2026 ; la Théodicée date de 1710. Reformulation du dilemme par le cours ; Leibniz y répond bien dans la Théodicée (1710). Texte laissé."
+
+- chapitre: "Ethics and the search for freedom"
+  passage: "our capacity, says Spinoza, to persevere in our being"
+  affirmation: "The conatus is the striving of each thing to persevere in its being (Ethics III, Prop. 6)."
+  statut: corrigee
+  avant: "to preserve in our being"
+  sources:
+    - titre: "Ethics, Part III, Prop. VI"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3"
+      reference: "'Everything, in so far as it is in itself, endeavours to persist in its own being.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Paraphrase fidèle de Éthique III, prop. VI (trad. Elwes). Voir aussi la prop. VII sur le conatus comme essence actuelle."
+
+- chapitre: "The Theological-Political Treatise"
+  passage: "of which we human beings know only two: matter, or extension, and thought"
+  affirmation: "Of the infinite attributes of Substance, we know two: extension and thought (Ethics II, Props. 1 and 2)."
+  statut: corrigee
+  avant: "of which us human beings know only two: matter, or the extent, and thought."
+  sources:
+    - titre: "Ethics, Part II, Props. I and II"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_2"
+      reference: "'Extension is an attribute of God, or God is an extended thing.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Fidèle à Éthique II, props. I-II et axiome V. Le « only two » découle de l'axiome V : il n'est pas énoncé mot pour mot."
+
+- chapitre: "The Theological-Political Treatise"
+  passage: "This is the Theological-Political Treatise, or TTP, published anonymously in 1670."
+  affirmation: "The book's English title is the Theological-Political Treatise (Tractatus theologico-politicus), published anonymously in 1670; the Ethics was published posthumously in 1677."
+  statut: corrigee
+  avant: "Traité théologico-politique (French title, also 'Treatise on Theology and Politics' in quizzes 038 and 045)"
+  sources:
+    - titre: "Baruch Spinoza"
+      auteur: "Steven Nadler, Stanford Encyclopedia of Philosophy"
+      date: "2001, revised 2023-11-08"
+      url: "https://plato.stanford.edu/entries/spinoza/"
+      type: secondaire
+    - titre: "Ethics (Spinoza)"
+      auteur: "Wikisource, tr. R. H. M. Elwes"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Confirmé : le TTP a été publié anonymement en 1670."
+
+- chapitre: "The illusion of Free Will"
+  passage: "author of \"Atlas Shrugged\" and \"The Fountainhead\""
+  affirmation: "Ayn Rand (1905-1982) wrote The Fountainhead (1943) and Atlas Shrugged (1957)."
+  statut: corrigee
+  avant: "\"La Grève\" and \"La Source vive\" (French titles)"
+  sources:
+    - titre: "Ayn Rand"
+      auteur: "Wikipedia"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Ayn_Rand"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Confirmé, mais par une source seulement secondaire."
+
+- chapitre: "The illusion of final causes (quiz 032)"
+  passage: "director of the Jardin des Plantes (natural history museum) in Paris in the 1790s"
+  affirmation: "Bernardin de Saint-Pierre was appointed intendant of the Jardin du Roi (Jardin des Plantes) in 1792; the post was abolished when it became the Muséum in June 1793."
+  statut: corrigee
+  avant: "in the early 19th century"
+  sources:
+    - titre: "Jacques-Henri Bernardin de Saint-Pierre"
+      auteur: "Wikipédia (fr)"
+      date: "consulted 2026-12-03"
+      url: "https://fr.wikipedia.org/wiki/Jacques-Henri_Bernardin_de_Saint-Pierre"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Il est nommé intendant du « Jardin du Roi » en 1792. L'infobox indique « Directeur du Muséum national d'histoire naturelle » du 1er janvier 1792 au 10 juin 1793. Source secondaire. English Wikipedia says 1797, French Wikipedia (with the Muséum's list of directors) says 1792 to 1793; both fall in the 1790s."
+
+- chapitre: "The question of evil in Spinoza (quizzes 026, 030, 041, 042)"
+  passage: "Saint Augustine"
+  affirmation: "Augustine of Hippo (13 November 354 to 28 August 430), one of the four great Latin Church Fathers; English name Saint Augustine."
+  statut: corrigee
+  avant: "Saint-Augustin (French spelling)"
+  sources:
+    - titre: "Saint Augustine"
+      auteur: "Christian Tornau, Stanford Encyclopedia of Philosophy"
+      date: "2019, revised 2024-04-26"
+      url: "https://plato.stanford.edu/entries/augustine/"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Simple nom propre. La notice existe sous le titre « Saint Augustine » (Tornau, 2019, révisée le 26 avril 2024)."
+
+# --- Source-checked fixes (commit ee12a6de73) ---
+
+- chapitre: "Ethics and the search for freedom"
+  passage: "begin with the prefaces and appendices"
+  affirmation: "The Ethics has prefaces (Parts II, III, IV, V) and an appendix (Parts I and IV), not postfaces."
+  statut: corrigee
+  avant: "begin with the postfaces and appendices"
+  sources:
+    - titre: "Ethics, Parts I, III, IV"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_1"
+      reference: "Part I, Appendix; Part III, Preface; Part IV, Preface"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. L'appendice de la partie I et les préfaces des parties III et IV existent bien. Le conseil de lecture « begin with the prefaces and appendices » vient du cours, pas de Spinoza. Conseil de lecture du cours ; les préfaces et l'appendice existent bien. Texte laissé."
+
+- chapitre: "The illusion of Free Will"
+  passage: "ideas of the late 17th and 18th centuries, notably with the English liberal philosopher John Locke"
+  affirmation: "Locke (1632-1704) published the Two Treatises of Government in 1689, so liberal ideas start in the late 17th century."
+  statut: corrigee
+  avant: "ideas of the late 18th century"
+  sources:
+    - titre: "John Locke"
+      auteur: "William Uzgalis, Stanford Encyclopedia of Philosophy"
+      date: "2001, revised 2022-07-07"
+      url: "https://plato.stanford.edu/entries/locke/"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : le texte de la source diffère du cours. La phrase vient du cours, pas de la SEP. Dans la partie lue, l'article dit « British philosopher » et « at the end of the seventeenth century ». « liberal » n'y a pas été vu. Première publication le 2 sept. 2001, révision du 7 juil. 2022. Formulation du cours ; les dates et la période (fin du XVIIe siècle) sont confirmées. Texte laissé."
+
+- chapitre: "The question of evil in Spinoza"
+  passage: "But the tradition of the Church Fathers, notably that of Saint Augustine (354-430)"
+  affirmation: "Augustine (354-430) belongs to the Church Fathers (patristics), not to medieval scholasticism."
+  statut: corrigee
+  avant: "But the scholastic tradition, notably that of Saint Augustine (354-430)"
+  sources:
+    - titre: "Saint Augustine"
+      auteur: "Christian Tornau, Stanford Encyclopedia of Philosophy"
+      date: "2019, revised 2024-04-26"
+      url: "https://plato.stanford.edu/entries/augustine/"
+      type: secondaire
+    - titre: "Church Fathers (section Latin Fathers)"
+      auteur: "Wikipedia"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Church_Fathers"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : le texte de la source diffère du cours. La phrase est une paraphrase du cours. La SEP confirme les dates 354-430. L'expression « Church Fathers » n'a pas été trouvée dans la partie lue de l'article. Révision du 26 avril 2024. Formulation du cours ; les dates 354-430 sont confirmées. Texte laissé."
+
+- chapitre: "Affect theory"
+  passage: "when he notes that a man is \"often compelled, while seeing that which is better for him, to follow that which is worse\""
+  affirmation: "In the Preface to Part IV of the Ethics, Spinoza writes that a man under the control of his emotions is 'often compelled, while seeing that which is better for him, to follow that which is worse'; in IV P17 scholium he quotes Ovid's line on the same idea."
+  statut: corrigee
+  avant: "when he is surprised that \"people often see the best, approve of it and do the worst\""
+  sources:
+    - titre: "Ethics, Part IV, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_4"
+      reference: "'for, when a man is a prey to his emotions, he is not his own master, but lies at the mercy of fortune: so much so, that he is often compelled, while seeing that which is better for him, to follow that which is worse.' (E IV Preface)"
+      type: primaire
+    - titre: "Ethics, Part IV, Prop. XVII, Note"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_4"
+      reference: "'The better path I gaze at and approve, The worse, I follow' (Ovid, Metamorphoses VII.20: Video meliora proboque, deteriora sequor)"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Fin de la première phrase de la préface de la partie IV (« Human infirmity in moderating and checking the emotions I name bondage… »). Audit of 2026-12-03 (citations): the old wording was a back-translation of the French and is in neither Spinoza nor Ovid. It is replaced by Spinoza's own sentence in Elwes's translation. The same sentence now also stands in the chapters 'Ethics and the search for freedom' and 'Freedom, the Austrian school of economics and cypherpunk philosophy' (see their entries). Elwes's rendering of the Ovid line in IV P17 scholium has a dash ('The worse' dash 'I follow'), which the course does not quote."
+
+- chapitre: "Affect theory"
+  passage: "or, in his Theological-Political Treatise, that \"men may fight as bravely for slavery as for safety\""
+  affirmation: "The servitude quote comes from the Preface of the Theological-Political Treatise, not from the Ethics; Elwes translates: 'so that men may fight as bravely for slavery as for safety'."
+  statut: corrigee
+  avant: "or, in his Theological-Political Treatise, that \"they fight for their servitude as if they were fighting for their salvation\"."
+  sources:
+    - titre: "Theologico-Political Treatise, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1670"
+      url: "https://en.wikisource.org/wiki/Theologico-Political_Treatise_(Gutenberg)/Part_1"
+      reference: "'so that men may fight as bravely for slavery as for safety'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Préface, paragraphe 18. La phrase continue sur l'honneur de risquer sa vie pour la vaine gloire d'un tyran. Two corrections. Commit ee12a6de73 moved the attribution from the Ethics to the TTP (before: 'or that \"they fight for their servitude...\"'). The audit of 2026-12-03 replaced the back-translated wording by Elwes's English. Latin: 'ut pro servitio, tanquam pro salute pugnent'."
+
+- chapitre: "The illusion of Free Will (quiz 025)"
+  passage: "René Descartes defended free will"
+  affirmation: "Descartes defended free will: the will is by nature so free that it cannot be constrained (Passions of the Soul, art. 41); Spinoza criticizes this absolute power (Ethics III preface, V preface)."
+  statut: corrigee
+  avant: "answer: Never. / René Descartes never believed in free will."
+  sources:
+    - titre: "The Passions of the Soul, Part 1, art. 41"
+      auteur: "René Descartes, tr. Jonathan Bennett (Early Modern Texts)"
+      date: "1649"
+      url: "https://www.earlymoderntexts.com/assets/pdfs/descartes1649part1.pdf"
+      reference: "'But the will is by its nature so free that it can't ever be constrained.'"
+      type: primaire
+    - titre: "Ethics, Part V, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_5"
+      reference: "'there is no soul so weak, that it cannot, under proper direction, acquire absolute power over its passions'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Ce n'est pas une citation mais un résumé. Les art. 41 (liberté de la volonté) et 50 (« no soul so weak ») des Passions de l'âme vont dans ce sens. Le PDF de Bennett n'a pas pu être extrait comme texte : la formulation n'est pas vérifiée. Résumé du cours, sans guillemets. Texte laissé."
+
+- chapitre: "Freedom, the Austrian school of economics and cypherpunk philosophy (quiz 051)"
+  passage: "Which Austrian economist criticizes central planning? / Hayek spoke of \"planning\""
+  affirmation: "Hayek criticizes central planning in The Road to Serfdom (1944); his English word is 'planning' (chapters 'The \"Inevitability\" of Planning', 'Planning and Democracy', 'Planning and the Rule of Law'), not 'planism'."
+  statut: corrigee
+  avant: "quiz 051: 'Which Austrian economist speaks of planism?' and 'the Austrian economist who speaks of \"planism\"' (before ee12a6de73: 'who coined the term \"planism\"'); en.md: 'Hayek spoke of \"planism\"'"
+  sources:
+    - titre: "The Road to Serfdom, table of contents (chapters IV to VI)"
+      auteur: "Friedrich A. Hayek"
+      date: "1944"
+      url: "https://archive.org/details/in.ernet.dli.2015.218162"
+      reference: "University of Chicago Press, 1944: IV. The 'Inevitability' of Planning, p. 43; V. Planning and Democracy, p. 56; VI. Planning and the Rule of Law, p. 72"
+      type: primaire
+    - titre: "The Road to Serfdom"
+      auteur: "Wikipedia"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/The_Road_to_Serfdom"
+      type: secondaire
+    - titre: "La Route de la servitude"
+      auteur: "Wikipédia (fr)"
+      date: "consulted 2026-12-03"
+      url: "https://fr.wikipedia.org/wiki/La_Route_de_la_servitude"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le texte est une question de cours. « planning » est bien dans les titres des chapitres IV à VI de l'original anglais (1944). La langue attendue « fr » ne correspond pas à l'original, qui est en anglais. 'Planism' renders the French 'planisme' of the French translation (La Route de la servitude); Hayek's English text says 'planning' (the word 'planism' does not occur in the 1944 Chicago edition, full text searched). Audit of 2026-12-03: the quoted word is now 'planning' in en.md (chapter text) and in quiz 051 (question and explanation)."
+
+- chapitre: "Freedom, the Austrian school of economics and cypherpunk philosophy"
+  passage: "in *A Cypherpunk's Manifesto* (1993), or Timothy C. May (1951-2018) in *The Crypto Anarchist Manifesto* (1988)"
+  affirmation: "Eric Hughes wrote A Cypherpunk's Manifesto (dated March 9, 1993); Timothy C. May wrote The Crypto Anarchist Manifesto in mid-1988 and posted it to the Cypherpunks list on November 22, 1992."
+  statut: corrigee
+  avant: "Eric Hughes, in his \"Cypherpunk manifesto\", or Timothy May (1951-2018) in his \"crypto anarchist manifesto\","
+  sources:
+    - titre: "A Cypherpunk's Manifesto"
+      auteur: "Eric Hughes"
+      date: "1993-03-09"
+      url: "https://www.activism.net/cypherpunk/manifesto.html"
+      type: primaire
+    - titre: "The Crypto Anarchist Manifesto"
+      auteur: "Timothy C. May (Cypherpunks list post, 22 Nov 1992: 'It dates back to mid-1988')"
+      date: "1988"
+      url: "https://www.activism.net/cypherpunk/crypto-anarchy.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le manifeste de Hughes est daté du 9 mars 1993. Celui de May a été posté le 22 nov. 1992, avec la mention « dates back to mid-1988 ». La date 1988 vient donc de May lui-même. Quiz 052 aligned: question 'Who wrote A Cypherpunk's Manifesto?' (before: 'Who wrote the Cypherpunk manifesto?'), explanation dated March 9, 1993."
+
+# --- Citation audit of 3 December 2026 (every quote in en.md and the English quizzes) ---
+
+- chapitre: "Course overview"
+  passage: "(or, as Spinoza puts it, \"the way leading to freedom\")"
+  affirmation: "Spinoza says the last part of the Ethics is concerned with 'the way leading to freedom' (E V Preface)."
+  statut: corrigee
+  avant: "(or, as Spinoza puts it, \"toward the means to achieve it\")"
+  sources:
+    - titre: "Ethics, Part V, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_5"
+      reference: "'At length I pass to the remaining portion of my Ethics, which is concerned with the way leading to freedom.' (E V Preface)"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Première phrase de la préface de la partie V. The old words are not in any English translation; they read as a back-translation. Latin: 'de Modo, sive Via, quae ad Libertatem ducit'."
+
+- chapitre: "Course overview"
+  passage: "the \"Deus sive Natura\" that identifies God with Nature"
+  affirmation: "Spinoza identifies God with Nature in the formula 'Deus sive Natura' (God, or Nature); the course uses it on lines 60, 84 and 339."
+  statut: verifiee
+  sources:
+    - titre: "Ethica, Pars IV, Praefatio and Propositio IV, Demonstratio"
+      auteur: "Benedictus de Spinoza (The Latin Library)"
+      date: "1677"
+      url: "https://www.thelatinlibrary.com/spinoza.ethica4.html"
+      reference: "'aeternum namque illud et infinitum Ens quod Deum seu Naturam appellamus' (IV Praef.); 'est ipsa Dei sive Naturae potentia' (IV P4 Dem.)"
+      type: primaire
+    - titre: "Ethics, Part IV, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_4"
+      reference: "'For the eternal and infinite Being, which we call God or Nature, acts by the same necessity as that whereby it exists.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. La forme exacte « Deus sive Natura » n'apparaît pas. La préface de la partie IV dit « Deus seu Natura », et la démonstration de IV P4 dit « Dei sive Naturæ potentia ». Le sens est bien le même. « Deus sive Natura » est la forme usuelle de la formule ; Spinoza écrit « Deum seu Naturam » (IV, préface) et « Dei sive Naturæ » (IV, prop. 4, dém.). Texte laissé. The Latin text has 'Deum seu Naturam' and 'Deus seu Natura' in the Preface to Part IV and 'Dei sive Naturae' in IV P4 Dem.; 'Deus sive Natura' is the usual citation form of the formula. Elwes renders it 'God or Nature'."
+
+- chapitre: "Course overview"
+  passage: "according to which \"of everything whatsoever a cause or reason must be assigned"
+  affirmation: "Spinoza's principle of sufficient reason: 'Of everything whatsoever a cause or reason must be assigned, either for its existence, or for its non-existence' (E I P11, second proof)."
+  statut: corrigee
+  avant: "according to which \"nothing exists in nature that cannot be explained without the exercise of reason\"."
+  sources:
+    - titre: "Ethics, Part I, Prop. XI, second proof"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_1"
+      reference: "'Of everything whatsoever a cause or reason must be assigned, either for its existence, or for its non-existence' (E I P11, Another proof)"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Partie I, Prop. XI, « Another proof ». The old sentence is not in Spinoza and its double negative said the opposite of what was meant. Replaced by the passage that states the idea."
+
+- chapitre: "Course overview"
+  passage: "developed in the manner of the geometers, \"more geometrico\""
+  affirmation: "Spinoza treats human vices and follies 'more geometrico' (E III Preface); the Ethics is 'ordine geometrico demonstrata'. Also on line 830."
+  statut: verifiee
+  sources:
+    - titre: "Ethica, Pars III, Praefatio"
+      auteur: "Benedictus de Spinoza (The Latin Library)"
+      date: "1677"
+      url: "https://www.thelatinlibrary.com/spinoza.ethica3.html"
+      reference: "'His sine dubio mirum videbitur quod hominum vitia et ineptias more geometrico tractare aggrediar'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Préface de la partie III. Le titre de l'œuvre dit aussi « ordine geometrico demonstrata »."
+
+- chapitre: "Ethics and the search for freedom"
+  passage: "the Ethics leads, in the words of its last part, to \"the way leading to freedom\""
+  affirmation: "Part V of the Ethics 'is concerned with the way leading to freedom' (E V Preface)."
+  statut: corrigee
+  avant: "the Ethics is, in Spinoza's words, \"a way of arriving at freedom or the paths leading to it\""
+  sources:
+    - titre: "Ethics, Part V, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_5"
+      reference: "'At length I pass to the remaining portion of my Ethics, which is concerned with the way leading to freedom.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Préface de la partie V. The old wording is a back-translation; Spinoza says this of Part V, not of the whole book, hence 'in the words of its last part'."
+
+- chapitre: "Ethics and the search for freedom"
+  passage: "\"nothing in the universe is contingent, but all things are conditioned to exist and operate"
+  affirmation: "Spinoza's determinism: 'Nothing in the universe is contingent, but all things are conditioned to exist and operate in a particular manner by the necessity of the divine nature' (E I P29)."
+  statut: corrigee
+  avant: "according to the idea that \"what is and what happens, must be and must happen\"."
+  sources:
+    - titre: "Ethics, Part I, Prop. XXIX"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_1"
+      reference: "E I P29"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Partie I, Prop. XXIX. Ce passage de la page n'a pas été lu mot à mot. L'outil de lecture, en résumant la fin de la page, l'a rapporté avec ces mots exacts. The old sentence is not in the Ethics. Replaced by the proposition that states the idea."
+
+- chapitre: "Ethics and the search for freedom"
+  passage: "a man is \"often compelled, while seeing that which is better for him, to follow that which is worse\""
+  affirmation: "A man in bondage to his emotions is 'often compelled, while seeing that which is better for him, to follow that which is worse' (E IV Preface)."
+  statut: corrigee
+  avant: "men are often reduced to \"seeing the best, approving it, and doing the worst\"."
+  sources:
+    - titre: "Ethics, Part IV, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_4"
+      reference: "'so much so, that he is often compelled, while seeing that which is better for him, to follow that which is worse.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Préface de la partie IV. Back-translation of Ovid's 'video meliora proboque, deteriora sequor', which Spinoza quotes in IV P17 scholium. Replaced by Spinoza's own sentence. Same correction in 'Affect theory' and in 'Freedom, the Austrian school...' (there 'for [it]', the subject being the state)."
+
+- chapitre: "Ethics and the search for freedom"
+  passage: "In other words, so \"that men may fight as bravely for slavery as for safety\"."
+  affirmation: "In the Preface of the Theological-Political Treatise, despotism masks fear with religion 'so that men may fight as bravely for slavery as for safety'."
+  statut: corrigee
+  avant: "In other words, \"to fight for their servitude as if they were fighting for their freedom\"."
+  sources:
+    - titre: "Theologico-Political Treatise, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1670"
+      url: "https://en.wikisource.org/wiki/Theologico-Political_Treatise_(Gutenberg)/Part_1"
+      reference: "'so that men may fight as bravely for slavery as for safety, and count it not shame but highest honour to risk their blood and their lives for the vainglory of a tyrant'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Préface, paragraphe 18. The old wording ended with 'freedom', which inverts the point: the Latin says 'pro salute' (for safety, salvation), not for freedom."
+
+- chapitre: "The Theological-Political Treatise"
+  passage: "\"You shall love your neighbor as yourself\""
+  affirmation: "The golden rule 'You shall love your neighbor as yourself' is Leviticus 19:18, taken up in Matthew 22:39."
+  statut: verifiee
+  sources:
+    - titre: "Leviticus 19:18 (World English Bible)"
+      auteur: "World English Bible (public domain)"
+      date: "consulted 2026-12-03"
+      url: "https://bible-api.com/leviticus%2019:18?translation=web"
+      reference: "'but you shall love your neighbor as yourself. I am Yahweh.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Lévitique 19:18, World English Bible. La phrase est aussi reprise dans Matthieu 22:39."
+
+- chapitre: "The Theological-Political Treatise"
+  passage: "\"nature had not assembled there twenty thousand houses of six to seven storeys\""
+  affirmation: "In his letter to Voltaire of 18 August 1756 on the Lisbon earthquake, Rousseau argues that most of the harm was the work of men: nature had not built twenty thousand houses of six or seven storeys there."
+  statut: corrigee
+  avant: "that \"nature was not evil in itself, and that we should not see in it any divine hand that would explain its design\"."
+  sources:
+    - titre: "Lettre à M. de Voltaire (Lettre sur la Providence), 18 août 1756"
+      auteur: "Jean-Jacques Rousseau (Collection complète des œuvres, t. 12, Wikisource)"
+      date: "1756-08-18"
+      url: "https://fr.wikisource.org/wiki/Lettre_%C3%A0_Voltaire_sur_la_Providence"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Lettre du 18 août 1756, dans la phrase qui commence par « Sans quitter votre sujet de Lisbonne, convenez, par exemple ». Le texte donné en est une traduction fidèle. The old quote is not in the letter. Replaced by Rousseau's real passage, translated from: 'Sans quitter votre sujet de Lisbonne, convenez, par exemple, que la nature n'avoit point rassemblé là vingt mille maisons de six à sept étages, & que si les habitans de cette grande ville eussent été dispersés plus également & plus légérement logés, le dégât eût été beaucoup moindre & peut-être nul.'"
+
+- chapitre: "A new definition of Nature and the human being"
+  passage: "long before Freud wrote that each of us \"is not even master in his own house\""
+  affirmation: "'Not master in his own house' is Freud's phrase (third blow to human megalomania, after Copernicus and Darwin), not Spinoza's."
+  statut: corrigee
+  avant: "so Spinoza followed this logic and asserted in his own time that human beings are not the \"master of their own house\" and that the universe"
+  sources:
+    - titre: "Introductory Lectures on Psycho-Analysis, Eighteenth Lecture (Fixation upon traumata: the unconscious)"
+      auteur: "Sigmund Freud, tr. Joan Riviere (George Allen & Unwin)"
+      date: "1922"
+      url: "https://archive.org/details/freud-1922-lectures"
+      reference: "'But man's craving for grandiosity is now suffering the third and most bitter blow from present-day psychological research which is endeavouring to prove to the \"ego\" of each one of us that he is not even master in his own house'"
+      type: primaire
+    - titre: "A General Introduction to Psychoanalysis, Lecture XVIII"
+      auteur: "Sigmund Freud, tr. G. Stanley Hall"
+      date: "1920"
+      url: "https://www.gutenberg.org/cache/epub/38219/pg38219.txt"
+      reference: "Horace Liveright, Lecture XVIII, p. 236 ss."
+      type: "primaire"
+      extrait: "wants to prove to the \"I\" that it is not even master in its own home"
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Fin de la 18e leçon (« Traumatic Fixation »). Vérifié dans la traduction de G. S. Hall (1920), qui dit « home ». La version « house » de Riviere n'a pas été vérifiée. En allemand : « nicht einmal Herr ist in seinem eigenen Haus ». Misattribution: the Copernicus, Darwin, 'master in his own house' sequence is Freud's (Introductory Lectures, Lecture XVIII; also 'A Difficulty in the Path of Psycho-Analysis', 1917). The sentence now gives the phrase to Freud and keeps Spinoza's own claim (man not above nature)."
+
+- chapitre: "A new definition of Nature and the human being"
+  passage: "He says that man is not \"a kingdom within a kingdom\""
+  affirmation: "Spinoza criticizes writers who 'conceive man to be situated in nature as a kingdom within a kingdom' (E III Preface; Latin 'imperium in imperio')."
+  statut: corrigee
+  avant: "He says that man is not \"an empire within an empire\""
+  sources:
+    - titre: "Ethics, Part III, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3"
+      reference: "'They appear to conceive man to be situated in nature as a kingdom within a kingdom'"
+      type: primaire
+    - titre: "Ethica, Pars III, Praefatio"
+      auteur: "Benedictus de Spinoza (The Latin Library)"
+      date: "1677"
+      url: "https://www.thelatinlibrary.com/spinoza.ethica3.html"
+      reference: "'Imo hominem in natura veluti imperium in imperio concipere videntur.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Préface de la partie III. Spinoza critique ceux qui conçoivent l'homme comme « imperium in imperio ». 'Empire within an empire' copies the French 'un empire dans un empire'. Elwes: 'a kingdom within a kingdom'. Same correction in 'The illusion of final causes' (line 585) and quiz 030 (question and explanation)."
+
+- chapitre: "The illusion of final causes"
+  passage: "man is not \"a kingdom within a kingdom\", i.e. he is not"
+  affirmation: "Same quote as in 'A new definition of Nature': E III Preface, 'a kingdom within a kingdom'."
+  statut: corrigee
+  avant: "man is not \"an empire within an empire\", i.e. he is not"
+  sources:
+    - titre: "Ethics, Part III, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3"
+      reference: "'They appear to conceive man to be situated in nature as a kingdom within a kingdom'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Préface de la partie III, traduction Elwes."
+
+- chapitre: "The illusion of final causes (quiz 030)"
+  passage: "Who says that man is not \"a kingdom within a kingdom\"?"
+  affirmation: "Spinoza, in the Preface to Part III of the Ethics."
+  statut: corrigee
+  avant: "Who says that \"man is not an empire within an empire\"? / It was Spinoza who asserted that \"man is not an empire within an empire\"."
+  sources:
+    - titre: "Ethics, Part III, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3"
+      reference: "'They appear to conceive man to be situated in nature as a kingdom within a kingdom'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. L'expression citée est exacte (Préface, partie III). Spinoza critique cette conception : l'homme n'est pas « un empire dans un empire ». La question rhétorique est une formulation du cours."
+
+- chapitre: "A new definition of Nature and the human being"
+  passage: "Descartes set out \"to distinguish the true from the false\""
+  affirmation: "Descartes writes that he 'had always a most earnest desire to know how to distinguish the true from the false' (Discourse on Method, Part I)."
+  statut: corrigee
+  avant: "Descartes set out to distinguish \"truth from falsehood\""
+  sources:
+    - titre: "A Discourse on Method, Part I"
+      auteur: "René Descartes, tr. John Veitch (Project Gutenberg #59)"
+      date: "1637"
+      url: "https://www.gutenberg.org/ebooks/59"
+      reference: "'In addition, I had always a most earnest desire to know how to distinguish the true from the false, in order that I might be able clearly to discriminate the right path in life'"
+      type: primaire
+    - titre: "A Discourse on Method"
+      auteur: "René Descartes, tr. John Veitch"
+      date: "1637"
+      url: "https://www.gutenberg.org/cache/epub/59/pg59.txt"
+      reference: "Part I (Project Gutenberg #59)"
+      type: "primaire"
+      extrait: "In addition, I had always a most earnest desire to know how to distinguish the true from the false, in order that I might be able clearly to discriminate the right path in life, and proceed in it with confidence."
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte conforme à la partie I de la traduction de Veitch."
+
+- chapitre: "A new definition of Nature and the human being"
+  passage: "in what is usually called his theory of \"machine animals\""
+  affirmation: "Descartes compares animals to machines: 'it is nature which acts in them according to the disposition of their organs', like 'a clock composed only of wheels and weights' (Discourse, Part V). The label 'animal-machine' is the tradition's, not his word."
+  statut: corrigee
+  avant: "in particular with regard to animal species, what he called \"machine animals\"."
+  sources:
+    - titre: "A Discourse on Method, Part V"
+      auteur: "René Descartes, tr. John Veitch (Project Gutenberg #59)"
+      date: "1637"
+      url: "https://www.gutenberg.org/ebooks/59"
+      reference: "'it rather proves that they are destitute of reason, and that it is nature which acts in them according to the disposition of their organs: thus it is seen, that a clock composed only of wheels and weights can number the hours and measure time more exactly than we'"
+      type: primaire
+    - titre: "A Discourse on Method"
+      auteur: "René Descartes, tr. John Veitch"
+      date: "1637"
+      url: "https://www.gutenberg.org/files/59/59-h/59-h.htm"
+      reference: "Part V (Project Gutenberg #59)"
+      type: "primaire"
+      extrait: "it rather proves that they are destitute of reason, and that it is nature which acts in them according to the disposition of their organs: thus it is seen, that a clock composed only of wheels and weights can number the hours and measure time more exactly than we"
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. « machine animals » n'apparaît pas chez Descartes. C'est l'étiquette usuelle (« animal-machine ») donnée par les commentateurs. La partie V parle de « automata, or moving machines ». Le cours dit déjà « what is usually called ». Texte laissé. Descartes does not use the expression 'machine animals' (the French 'animaux-machines' / 'bête-machine' is a later label), so 'what he called' became 'what is usually called his theory of'. Quiz 022 already says the concept is 'attributed' to Descartes and is kept."
+
+- chapitre: "A new definition of Nature and the human being"
+  passage: "\"there is no soul so weak, that it cannot, under proper direction, acquire absolute power over its passions\""
+  affirmation: "Descartes holds that any soul, well directed, can acquire absolute power over its passions (Passions of the Soul, art. 50); Spinoza sums this up in E V Preface and criticizes those who believe man 'disturbs rather than follows nature's order' (E III Preface)."
+  statut: corrigee
+  avant: "And in saying that \"there is no soul which, when well guided, cannot acquire absolute power over its actions and passions\", [...] and that man, in his view, \"escapes the laws of nature\", that he has absolute power over his own actions and grounds his determination solely in himself."
+  sources:
+    - titre: "Ethics, Part V, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_5"
+      reference: "'this he endeavours to prove in the Passions de l'Âme, I.50. He thence concludes, that there is no soul so weak, that it cannot, under proper direction, acquire absolute power over its passions.'"
+      type: primaire
+    - titre: "Ethics, Part III, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3"
+      reference: "'for they believe that he disturbs rather than follows nature's order, that he has absolute control over his actions, and that he is determined solely by himself.'"
+      type: primaire
+    - titre: "The Passions of the Soul, Part 1, art. 50"
+      auteur: "René Descartes, tr. Jonathan Bennett (Early Modern Texts)"
+      date: "1649"
+      url: "https://www.earlymoderntexts.com/assets/pdfs/descartes1649part1.pdf"
+      reference: "Art. 50: 'Any soul, however weak, can if well-directed acquire absolute power over its passions'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Préface de la partie V. Spinoza y résume la thèse de Descartes, qu'il réfute ensuite. The old quote added 'actions' (Descartes speaks of passions) and 'escapes the laws of nature' is in neither author. Now Spinoza's summary of Descartes (E V Preface) and Spinoza's own description of this view (E III Preface), both named as Spinoza's words."
+
+- chapitre: "The illusion of Free Will"
+  passage: "this hypothesis of an \"absolute power\" of the will"
+  affirmation: "Spinoza criticizes Descartes's 'absolute power' over the passions (E V Preface)."
+  statut: verifiee
+  sources:
+    - titre: "Ethics, Part V, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_5"
+      reference: "'acquire absolute power over its passions'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. « absolute power » figure dans la Préface V, dans l'exposé de l'hypothèse cartésienne que Spinoza rejette."
+
+- chapitre: "The illusion of Free Will"
+  passage: "towards those things \"which increase or help the power of activity in the body\", and with it the power of thinking in the mind"
+  affirmation: "The mind strives to conceive 'those things, which increase or help the power of activity in the body' (E III P12), and whatever increases the body's power increases the mind's power of thought (E III P11)."
+  statut: corrigee
+  avant: "towards that which \"increases our power to act\"."
+  sources:
+    - titre: "Ethics, Part III, Props. XI and XII"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3"
+      reference: "P12: 'The mind, as far as it can, endeavours to conceive those things, which increase or help the power of activity in the body.' P11: 'Whatsoever increases or diminishes, helps or hinders the power of activity in our body, the idea thereof increases or diminishes, helps or hinders the power of thought in our mind.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. La partie entre guillemets est exacte (P12). La suite « power of thinking » paraphrase P11, qui dit « power of thought in our mind ». 'Increases our power to act' renders the French 'augmente notre puissance d'agir'; no English translation of record has these words in quotes. Same correction in 'The question of evil in Spinoza' (line 826)."
+
+- chapitre: "The question of evil in Spinoza"
+  passage: "towards those things \"which increase or help the power of activity in the body\" and,"
+  affirmation: "Same quote as in 'The illusion of Free Will': E III P12."
+  statut: corrigee
+  avant: "towards that which \"increases our power to act\" and,"
+  sources:
+    - titre: "Ethics, Part III, Prop. XII"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3"
+      reference: "'The mind, as far as it can, endeavours to conceive those things, which increase or help the power of activity in the body.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Énoncé exact de la proposition XII."
+
+- chapitre: "The illusion of Free Will"
+  passage: "Kant gives as \"the motto of enlightenment\" the famous Latin \"Sapere aude!\""
+  affirmation: "Kant: 'Sapere aude! \"Have courage to use your own reason!\" - that is the motto of enlightenment' (An Answer to the Question: What is Enlightenment?, 1784)."
+  statut: corrigee
+  avant: "Kant's motto is \"Think for yourself\" and \"Dare to know\", the famous Latin \"Sapere Aude\"."
+  sources:
+    - titre: "What is Enlightenment?"
+      auteur: "Immanuel Kant, tr. Lewis White Beck (Wikisource)"
+      date: "1784-09-30"
+      url: "https://en.wikisource.org/wiki/What_is_Enlightenment%3F"
+      reference: "Kant, On History, Indianapolis: Bobbs-Merrill, 1963: 'Sapere aude! \"Have courage to use your own reason!\" - that is the motto of enlightenment.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Traduction de L. W. Beck parue dans Kant, On History (Bobbs-Merrill, 1963). Le texte original allemand est de 1784. 'Think for yourself' is not the gloss of Sapere aude in the 1784 essay; 'Dare to know' is the literal sense of Horace's Latin and is now given as such, not as a Kant quote. Quiz 028 aligned: question 'Who called \"Sapere aude!\" the motto of enlightenment?' (before: 'Whose motto is \"think for yourself\"?') and explanation quoting Beck's translation."
+
+- chapitre: "The illusion of Free Will"
+  passage: "\"we call a belief an illusion when a wish-fulfilment is a prominent factor in its motivation"
+  affirmation: "Freud's definition: 'we call a belief an illusion when a wish-fulfilment is a prominent factor in its motivation, and in doing so we disregard its relations to reality' (The Future of an Illusion, ch. VI)."
+  statut: contestee
+  avant: "an illusion is precisely \"a belief motivated by the realization of a desire, and thereby disregarding reality\"."
+  sources:
+    - titre: "The Future of an Illusion, chapter VI"
+      auteur: "Sigmund Freud, tr. James Strachey (W. W. Norton)"
+      date: "1927 (translation 1961)"
+      url: "https://archive.org/details/sigmund-freud-the-future-of-an-illusion"
+      reference: "'Thus we call a belief an illusion when a wish-fulfilment is a prominent factor in its motivation, and in doing so we disregard its relations to reality, just as the illusion itself sets no store by verification.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Phrase connue de la traduction Strachey (ch. VI), mais je n'ai pas pu lire le texte en ligne : la page archive.org n'est qu'une notice (Norton, 1961), sans texte. Attribution vraisemblable, non vérifiée. Texte laissé. The old quote was a back-translation of the French. Replaced by Strachey's standard English. The 1928 Robson-Scott translation reads: 'we call a belief an illusion when wish-fulfilment is a prominent factor in its motivation, while disregarding its relations to reality'."
+
+- chapitre: "The illusion of final causes"
+  passage: "men \"only seem to have demonstrated that nature, the gods, and men are all mad together\""
+  affirmation: "In seeking to show that nature does nothing in vain, the finalists 'only seem to have demonstrated that nature, the gods, and men are all mad together' (E I Appendix)."
+  statut: corrigee
+  avant: "But as Spinoza says, \"the delusion of men does not end there\", and among"
+  sources:
+    - titre: "Ethics, Part I, Appendix"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_1"
+      reference: "'but in their endeavor to show that nature does nothing in vain, i.e. nothing which is useless to man, they only seem to have demonstrated that nature, the gods, and men are all mad together.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Appendice de la partie I. The old words render a French translation ('le délire des hommes ne s'arrête pas là') and match no English text. Latin: 'naturam Deosque aeque ac homines delirare'."
+
+- chapitre: "The theological illusion"
+  passage: "\"as it were unwitting of himself, and of God, and of things\""
+  affirmation: "The ignorant man 'lives, as it were unwitting of himself, and of God, and of things' (E V P42 scholium)."
+  statut: corrigee
+  avant: "As long as humans are ignorant, \"of both things and themselves\", as Spinoza tells us, as long as they believe"
+  sources:
+    - titre: "Ethics, Part V, Prop. XLII, Note"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_5"
+      reference: "'For the ignorant man is not only distracted in various ways by external causes without ever gaining the true acquiescence of his spirit, but moreover lives, as it were unwitting of himself, and of God, and of things'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Scolie de la proposition XLII, partie V."
+
+- chapitre: "The theological illusion"
+  passage: "\"some ruler or rulers of the universe endowed with human freedom\""
+  affirmation: "Seeing things as means, men 'are bound to believe in some ruler or rulers of the universe endowed with human freedom' (E I Appendix)."
+  statut: corrigee
+  avant: "created by a \"director of nature\"."
+  sources:
+    - titre: "Ethics, Part I, Appendix"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_1"
+      reference: "'they are bound to believe in some ruler or rulers of the universe endowed with human freedom, who have arranged and adapted everything for human use.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Appendice de la partie I."
+
+- chapitre: "The theological illusion"
+  passage: "we won't really be able to get away with it, to borrow a phrase attributed to philosophy professor Gilles Deleuze"
+  affirmation: "The phrase 'get away with it' ('s'en tirer') is presented as attributed to Deleuze, without quote marks."
+  statut: contestee
+  avant: "we won't really be able to \"get away with it\", as philosophy professor Gilles Deleuze (1925-1995) put it."
+  sources:
+    - titre: "Cours sur Spinoza (1978-1981)"
+      auteur: "Gilles Deleuze (webdeleuze.com transcripts)"
+      date: "1978-1981"
+      url: "https://www.webdeleuze.com/cours/spinoza"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : introuvable par l'atelier : à vérifier en ligne. Aucune formule équivalente (« on ne s'en tirera pas ») trouvée dans la transcription du cours du 24/01/1978 lue sur webdeleuze. Aucune source précise ne permet d'identifier la phrase. Le cours présente déjà la formule comme « attributed to » Deleuze. Texte laissé. Not found in the 44 Spinoza lectures on webdeleuze.com (searched for 's'en tirer' / 'nous en tirer'): the expression occurs only in other contexts (e.g. lecture of 17/03/1981, 'qu'est-ce qu'on peut faire pour s'en tirer?', about the three dimensions of the individual), not about mortality. Quote marks removed."
+
+- chapitre: "The theological illusion"
+  passage: "\"we are naturally so constituted as to believe readily in that which we hope for, and with difficulty in that which we fear\""
+  affirmation: "E III P50 scholium: 'we are naturally so constituted as to believe readily in that which we hope for, and with difficulty in that which we fear'; Spinoza adds that superstitions arise from this."
+  statut: corrigee
+  avant: "And since \"we are disposed to believe easily what we hope for\", says Spinoza"
+  sources:
+    - titre: "Ethics, Part III, Prop. L, Note"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3"
+      reference: "'It follows, further, from III. xxv., that we are naturally so constituted as to believe readily in that which we hope for, and with difficulty in that which we fear [...] Hence there have arisen superstitions, whereby men are everywhere assailed.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Scolie de la proposition L, partie III."
+
+- chapitre: "The theological illusion"
+  passage: "In other words, \"the infamous\" according to Voltaire"
+  affirmation: "Voltaire's watchword 'Écrasez l'infâme' ('crush the infamous') targets superstition and intolerance fostered by the clergy; quiz 037 says the same."
+  statut: contestee
+  sources:
+    - titre: "Voltaire (section Prose)"
+      auteur: "Wikipedia"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Voltaire"
+      reference: "'Voltaire's works, especially his private letters, frequently urge the reader: \"écrasez l'infâme\", or \"crush the infamous\"', citing Joseph McCabe, A Treatise on Toleration and Other Essays (Prometheus, 1994), p. viii"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. « Écrasez l'infâme » est une formule de la correspondance de Voltaire (années 1760). Seule une source secondaire (Wikipédia, citant McCabe 1994) a été consultée, et la phrase n'y a pas été relue mot à mot. Aucune lettre originale n'a été vérifiée. Texte laissé."
+
+- chapitre: "The theological illusion"
+  passage: "the \"supreme and essential mystery\" of \"despotic statecraft\""
+  affirmation: "TTP Preface: in despotic statecraft the supreme mystery is 'to hoodwink the subjects, and to mask the fear, which keeps them down, with the specious garb of religion'."
+  statut: corrigee
+  avant: "he writes that \"the great secret of the monarchical regime, and its major interest, is to deceive people, and to disguise with the name of religion the fear which must control them\"."
+  sources:
+    - titre: "Theologico-Political Treatise, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1670"
+      url: "https://en.wikisource.org/wiki/Theologico-Political_Treatise_(Gutenberg)/Part_1"
+      reference: "'But if, in despotic statecraft, the supreme and essential mystery be to hoodwink the subjects, and to mask the fear, which keeps them down, with the specious garb of religion, so that men may fight as bravely for slavery as for safety'"
+      type: primaire
+    - titre: "Tractatus theologico-politicus, Praefatio"
+      auteur: "Benedictus de Spinoza (Wikisource, Latin)"
+      date: "1670"
+      url: "https://la.wikisource.org/wiki/Tractatus_theologico-politicus/Praefatio"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Traduction Elwes, Préface du TTP. L'original latin (1670) porte « regiminis monarchici summum arcanum » : Elwes rend « monarchique » par « despotic ». Le texte latin n'a pas été vérifié en ligne. Back-translation of a French rendering. Elwes's English now quoted in three pieces. Latin: 'si regiminis Monarchici summum sit arcanum, ejusque omnino intersit, homines deceptos habere, et metum, quo retineri debent, specioso Religionis nomine adumbrare' (Elwes renders 'Monarchici' as 'despotic')."
+
+- chapitre: "The question of evil in Spinoza"
+  passage: "says in Plato's Protagoras that \"no wise man [...] will allow that any human being errs voluntarily"
+  affirmation: "Socrates holds that no one does evil voluntarily (Plato, Protagoras 345d-e); 'evil is nothing' is not a Socratic saying."
+  statut: corrigee
+  avant: "and Socrates (470-399 B.C.), for example, taught that \"evil is nothing\"."
+  sources:
+    - titre: "Protagoras (345d-e)"
+      auteur: "Plato, tr. Benjamin Jowett (Project Gutenberg #1591)"
+      date: "c. 380 BC (translation 1871)"
+      url: "https://www.gutenberg.org/ebooks/1591"
+      reference: "'For no wise man, as I believe, will allow that any human being errs voluntarily, or voluntarily does evil and dishonourable actions'"
+      type: primaire
+    - titre: "Protagoras"
+      auteur: "Plato, tr. Benjamin Jowett"
+      date: "1871"
+      url: "https://www.gutenberg.org/files/1591/1591-h/1591-h.htm"
+      reference: "345d-e (Project Gutenberg #1591)"
+      type: "primaire"
+      extrait: "For no wise man, as I believe, will allow that any human being errs voluntarily, or voluntarily does evil and dishonourable actions; but they are very well aware that all who do evil and dishonourable things do them against their will."
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. C'est Socrate qui parle, dans son commentaire du poème de Simonide (345d-e). 'Evil is nothing' (evil as privation) belongs to the Neoplatonic and Augustinian tradition, not to Socrates. Replaced by Socrates' real thesis in Jowett's translation. Quiz 043 aligned: question 'Who taught that no one does evil voluntarily?' (before: 'Who said \"Evil is nothing\"?') and explanation."
+
+- chapitre: "The question of evil in Spinoza"
+  passage: "\"Nothing comes to pass in nature, which can be set down to a flaw therein\""
+  affirmation: "E III Preface: 'Nothing comes to pass in nature, which can be set down to a flaw therein'."
+  statut: corrigee
+  avant: "\"Nothing happens in nature that can be attributed to a vice existing in it\", writes Spinoza in the Ethics,"
+  sources:
+    - titre: "Ethics, Part III, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3"
+      reference: "'Nothing comes to pass in nature, which can be set down to a flaw therein ; for nature is always the same'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Préface de la partie III. Back-translation ('vice' copies the Latin 'vitium' through the French). Quiz 042 aligned (question and explanation)."
+
+- chapitre: "The question of evil in Spinoza"
+  passage: "since each thing, he says, \"strives to persevere in its being\""
+  affirmation: "E III P6 (Curley): 'Each thing, as far as it can by its own power, strives to persevere in its being.'"
+  statut: corrigee
+  avant: "for our natural need to \"persevere in our being\", he says."
+  sources:
+    - titre: "Spinoza's Psychological Theory"
+      auteur: "Michael LeBuffe, Stanford Encyclopedia of Philosophy (quoting E. Curley, The Collected Works of Spinoza, Princeton, 1985)"
+      date: "consulted 2026-12-03"
+      url: "https://plato.stanford.edu/entries/spinoza-psychological/"
+      reference: "'III Proposition 6: Each thing, as far as it can by its own power, strives to persevere in its being.'"
+      type: secondaire
+    - titre: "Ethics, Part III, Prop. VI"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3"
+      reference: "'Everything, in so far as it is in itself, endeavours to persist in its own being.'"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Formulation de Curley (E3P6), citée par la SEP. Elwes écrit : « endeavours to persist in its own being ». Curley's wording, as quoted in the SEP entry (which uses Curley's translation); Elwes has 'endeavours to persist in its own being'."
+
+- chapitre: "The question of evil in Spinoza"
+  passage: "what Spinoza understands is \"good encounters, bad encounters, increases and decreases of power\""
+  affirmation: "Deleuze, lecture on Spinoza of 24 January 1978: what Spinoza understands is good and bad encounters, increases and decreases of power; he writes an ethics, not a morality."
+  statut: contestee
+  avant: "or, as he puts it, \"the art of making good encounters\"."
+  sources:
+    - titre: "Sur Spinoza, cours du 24/01/1978"
+      auteur: "Gilles Deleuze (webdeleuze.com transcript)"
+      date: "1978-01-24"
+      url: "https://www.webdeleuze.com/textes/11"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Pas de formule littérale correspondante. Le cours de Vincennes du 24/01/1978 parle de bonne et de mauvaise rencontre, et de puissance d'agir « augmentée » ou « diminuée ». La phrase anglaise résume ces idées. Contredit la lecture du 03/12, qui avait relevé la phrase française dans la transcription : à vérifier en ligne. Texte laissé. 'The art of making good encounters' was not found in Deleuze's Spinoza lectures (webdeleuze.com, 44 transcripts searched). Replaced by his real sentence, translated from: 'Ce qu'il comprend, c'est les bonnes rencontres, les mauvaises rencontres, les augmentations et les diminutions de puissance. Là, il fait une éthique et pas du tout une morale.' The unquoted paraphrase in 'Ethics and the search for freedom' is left as paraphrase."
+
+- chapitre: "Affect theory"
+  passage: "which he defines as \"sadness with the accompanying idea of an external cause\""
+  affirmation: "E III P13 scholium (Curley): 'Hate is nothing but Sadness with the accompanying idea of an external cause'; Def. Aff. VII says the same. Quiz 046 paraphrases it without quotes."
+  statut: corrigee
+  avant: "which he defines as \"a sadness that is associated with the idea of an external cause\"."
+  note: "Curley's wording as quoted in the SEP; Elwes has 'Hatred is pain, accompanied by the idea of an external cause' (Def. Aff. VII). Research workshop 2026-12-05: the SEP wording is verbatim in section 2.4 'Passion and Action'."
+  sources:
+    - titre: "Baruch Spinoza (section 2.4, Passion and Action)"
+      auteur: "Steven Nadler, Stanford Encyclopedia of Philosophy (Curley translation)"
+      date: "2001, revised 2023-11-08"
+      url: "https://plato.stanford.edu/entries/spinoza/"
+      reference: "'Hate is nothing but \"sadness with the accompanying idea of an external cause\"'"
+      type: secondaire
+    - titre: "Ethics, Part III, Definitions of the Emotions, VII"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3"
+      reference: "'Hatred is pain, accompanied by the idea of an external cause.'"
+      type: primaire
+  consulte: 2026-12-03
+
+- chapitre: "Affect theory"
+  passage: "to love, which is, according to Spinoza, joy \"accompanied by the idea of an external cause\""
+  affirmation: "Def. Aff. VI: 'Love is pleasure, accompanied by the idea of an external cause' (Latin laetitia, 'joy' in Curley)."
+  statut: corrigee
+  avant: "to love, which is, according to Spinoza, \"a joy associated with the idea of an external cause\"."
+  note: "Only Elwes's exact words stay in quotes; 'joy' (laetitia, Elwes 'pleasure') is outside them. Research workshop 2026-12-05: the same wording is confirmed in the E III P13 scholium; Def. VI not re-read on the page."
+  sources:
+    - titre: "Ethics, Part III, Definitions of the Emotions, VI"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_3"
+      reference: "'Love is pleasure, accompanied by the idea of an external cause.'"
+      type: primaire
+  consulte: 2026-12-03
+
+- chapitre: "Freedom, the Austrian school of economics and cypherpunk philosophy"
+  passage: "as Spinoza would say, \"while seeing that which is better for [it], to follow that which is worse\""
+  affirmation: "Same sentence as in 'Ethics and the search for freedom': E IV Preface, with [it] for the state."
+  statut: corrigee
+  avant: "as Spinoza would say, \"to see the best, to approve it... but to do the worst\"."
+  sources:
+    - titre: "Ethics, Part IV, Preface"
+      auteur: "Benedictus de Spinoza, tr. R. H. M. Elwes (Wikisource)"
+      date: "1677"
+      url: "https://en.wikisource.org/wiki/Ethics_(Spinoza)/Part_4"
+      reference: "'he is often compelled, while seeing that which is better for him, to follow that which is worse.'"
+      type: primaire
+  consulte: 2026-12-03
+
+- chapitre: "Freedom, the Austrian school of economics and cypherpunk philosophy"
+  passage: "Hayek explains in a filmed 1984 interview that \"since we can't take them violently out of the hands of government"
+  affirmation: "In a 1984 filmed interview with James U. Blanchard III, Hayek said: 'I don't believe that we shall ever have a good money again before we take the thing out of the hands of government, and since we can't take them violently out of the hands of government, all we can do is by some sly roundabout way introduce something they can't stop.'"
+  statut: corrigee
+  avant: "As a Spinozist, Hayek explains in a video that \"since this power cannot be taken away without violence, all that can be done is to use a trick and introduce a new concept of money that governments can no longer stop\"."
+  note: "The old quote was a back-translation. Wikiquote notes that the sentence is in the video recording (about 19:23 in the YouTube copy) but not in the printed transcript (Cato Policy Report, May/June 1984). 'As a Spinozist' (no source found for Hayek as a Spinozist) became 'In a Spinozist vein'. Research workshop 2026-12-05: still found only on Wikiquote; the video was not watched (à revoir)."
+  sources:
+    - titre: "Friedrich Hayek (Interview with James U. Blanchard III, 1984)"
+      auteur: "Wikiquote"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikiquote.org/wiki/Friedrich_Hayek"
+      type: secondaire
+    - titre: "Interview with James U. Blanchard III (video recording, 1984)"
+      auteur: "Friedrich A. Hayek"
+      date: "1984"
+      url: "https://www.youtube.com/watch?v=EYhEDxFwFRU&t=1163s"
+      type: primaire
+  consulte: 2026-12-03
+
+- chapitre: "Introducing Baruch de Spinoza (quiz 005)"
+  passage: "Galileo is famous for his assertion, in The Assayer (1623), that philosophy \"is written in this grand book, the universe\""
+  affirmation: "Galileo, The Assayer (1623): 'Philosophy is written in this grand book, the universe [...] It is written in the language of mathematics'."
+  statut: corrigee
+  avant: "Galileo is famous for his assertion that \"the book of nature is written in mathematical language\"."
+  note: "Research workshop 2026-12-05: Drake's wording confirmed as cited; the Stanford PDF of the Drake translation could not be read automatically."
+  sources:
+    - titre: "The Assayer (Il Saggiatore), in Discoveries and Opinions of Galileo"
+      auteur: "Galileo Galilei, tr. Stillman Drake (Doubleday Anchor A94)"
+      date: "1623 (translation 1957)"
+      url: "https://archive.org/details/B-001-001-741"
+      reference: "pp. 237-238: 'Philosophy is written in this grand book, the universe, which stands continually open to our gaze. But the book cannot be understood unless one first learns to comprehend the language and read the letters in which it is composed. It is written in the language of mathematics'"
+      type: primaire
+  consulte: 2026-12-03

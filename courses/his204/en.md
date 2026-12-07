@@ -42,7 +42,9 @@ Long before Adam Smith published the [*Wealth of Nations*](https://planb.academy
 
 **Section 4: The Physiocratic School.** We explore one of the most important moments in French economic thought. We examine the origins, doctrinal foundations, and main achievements of the Physiocrats, focusing on Quesnay and Dupont de Nemours. The idea of laissez-faire becomes a coherent system here, rooted in the concept of a natural order to which the State must submit.
 
-**Section 5: The Enlightenment and Political Economy.** Finally, we see how liberal economic thinking spread within the broader Enlightenment movement. Voltaire, Turgot, Condillac, and Condorcet expanded the laissez-faire tradition, creating a bridge into the revolutionary period and beyond.
+**Section 5: The Enlightenment and Political Economy.** We then see how liberal economic thinking spread within the broader Enlightenment movement. Voltaire, Turgot, Condillac, and Condorcet expanded the laissez-faire tradition, creating a bridge into the revolutionary period and beyond.
+
+**Section 6: The Revolutionary Period and Beyond.** Finally, we follow Dupont de Nemours and the liberal economists through the French Revolution, before looking back on the forgotten foundations of French economic thought and on how they passed the torch to the economists of the 19th century.
 
 Ready to rediscover the French roots of economic liberalism? Let's go!
 
@@ -62,7 +64,7 @@ Ready to rediscover the French roots of economic liberalism? Let's go!
 
 At the dawn of the 18th century, France was in a worrying state. Rural populations were barely producing enough to survive and were heavily taxed.
 
-![Scene of rural life in the 19th century, attributed to Louis-Léopold Boilly](assets/en/001.webp)
+![Painting of a peasant family resting by a hay cart, with pigs and poultry](assets/en/001.webp)
 
 
 Urban artisans, locked into rigid guilds, struggled to innovate or even support one another. Meanwhile, other European nations soon surpassed France on every front, outcompeting its products. The commercial successes of England and Holland were on everyone's mind.
@@ -89,22 +91,22 @@ There were hundreds of such rules, compiled in dedicated volumes for each type o
 Anyone wishing to practice a trade had to first spend several years as an apprentice, then as a journeyman, before attempting to attain the status of master by producing a "masterpiece" and paying a substantial amount to the guild. Competition within each trade was therefore strictly limited.
 
 
-(2) **Trade Is a Zero-Sum Game**. When it comes to commerce, Colbert's disciples shared the same prejudices as the barbarian people of Antiquity. According to Louis XIV's minister, trade is "a perpetual war". Why? The reason is simple: for Colbert and his successors, any increase in wealth for one country meant the impoverishment of another. In their view, the English or the Dutch could not be allowed to grow rich, because that would mean they were stealing France's prosperity.
+(2) **Trade Is a Zero-Sum Game**. When it comes to commerce, Colbert's disciples shared the same prejudices as the barbarian people of Antiquity. According to Louis XIV's minister, trade is "a perpetual and peaceful war of wit and industry". Why? The reason is simple: for Colbert and his successors, any increase in wealth for one country meant the impoverishment of another. In their view, the English or the Dutch could not be allowed to grow rich, because that would mean they were stealing France's prosperity.
 
 ![Port of Bordeaux in the 18th century by Vernet](assets/en/005.webp)
 
 These countries' products, therefore, had to be banned or heavily taxed, without scruples, because trade is a war in which we can only wish for the ruin of our enemies.
 
-> The French can only increase their commerce by crushing the Dutch.
-> *Colbert*
+> If the French cannot increase their commerce save by crushing the Dutch, why should they hesitate to resort to force in order to realize a legitimate ambition?
+> *Raymond Aron, summing up Colbert's reasoning (Peace and War Among Nations, 1962)*
 
-(3) **When the State is short of money, Raise More Taxes**. Colbert and his disciples were far from believing that taxpayers' wealth was a limited resource. In their view, public spending could never be a problem, as long as enough was collected. And if the people revolted, it was merely because the ministers had gone about it poorly, for, as Colbert cynically remarked, "the art of taxation consists in plucking the geese without making them scream too much".
+(3) **When the State is short of money, Raise More Taxes**. Colbert and his disciples were far from believing that taxpayers' wealth was a limited resource. In their view, public spending could never be a problem, as long as enough was collected. And if the people revolted, it was merely because the ministers had gone about it poorly, for, as a cynical saying attributed to Colbert puts it, "the art of taxation consists in plucking the geese without making them scream too much".
 
-![Robin hood of the State - taxes or death](assets/en/006.webp)
+![Cartoon: a masked “Robin of the States” robs a small man, saying “Your taxes or your life!”](assets/en/006.webp)
 
 (4) **Wealth is, above all, gold and silver**. Before the birth of economic science, many writers followed one dominant dogma about the nature of wealth, what came to be known as *mercantilism*. Colbert and his successors continued along this path. In short, mercantilists believed that the true sign of a nation's prosperity was the accumulation of precious metals, silver and gold.
 
-![Uncle Scrooge](assets/en/007.webp)
+![Uncle Scrooge diving into the gold coins of his money bin](assets/en/007.webp)
 
 
 > Only the abundance of money within the state makes the difference to its greatness and power.
@@ -136,11 +138,11 @@ Though we have sadly forgotten it, Vauban was more than a military man; he was a
 
 Vauban arrived at these ideas through curiosity. He was a keen observer, striving to study social life and economic reality rigorously, almost scientifically. He insisted particularly on the need to count, through censuses.
 
-![Population census](assets/en/010.webp)
+![Handwritten page of an 18th-century census register, listing each inhabitant with age and status in columns](assets/en/010.webp)
 
 ### A devastating portrait of French misery
 
-His second great merit was his moving and honest description of the misery endured by the masses. He wrote: "Let us not be deceived; the heart of the kingdom is ruined. Everything suffers, everything endures, everything groans. You only have to look and examine the heart of the provinces, what you'll find is even worse than what I'm saying". Far from exaggeration, Vauban's gloomy observations were an accurate reflection of early 18th-century life. Alexis de Tocqueville was well aware of these ideas, and would later describe Vauban's *Royal Tithe* as "frightening", because it was true.
+His second great merit was his moving and honest description of the misery endured by the masses. He wrote: "Let us not be deceived; the heart of the kingdom is ruined. Everything suffers, everything endures, everything groans. You only have to look and examine the heart of the provinces, what you'll find is even worse than what I'm saying". Far from exaggeration, Vauban's gloomy observations were an accurate reflection of early 18th-century life. Alexis de Tocqueville was well aware of this, and would later speak of the "frightening essay in administrative statistics" that Vauban left behind.
 
 ![Tocqueville, “The Old Regime and the Revolution”, The three orders](assets/en/011.webp)
 
@@ -155,7 +157,7 @@ Across his various political and economic writings, Vauban's overarching ambitio
 
 He understood that oppressive and disincentivizing taxation was overwhelming peasants, a concept he expressed with clear-sightedness, something that we can still observe perfectly in our time:
 
-> The farmer lets the little land he has wither away, working it only half-heartedly, for fear that if it produced what it could with proper manure and cultivation, it would be taxed even more heavily.
+> The farmer lets the little land he has wither away, working it only half-heartedly, for fear that if it yielded what it could yield, well manured and cultivated, this would be taken as an occasion to tax him double in the taille.
 
 Vauban saw the truth: taxation under the Ancien Régime was not only irrational but also cruelly strict. It was this tax system, unjust in its distribution, that he sought to overcome.
 
@@ -206,7 +208,7 @@ First, the people could no longer afford to consume basic necessities due to arb
 
 The second reason for France's misery is that too many obstacles prevented the free trade of goods, especially agricultural ones. There were customs duties at the borders and even within the country, between different regions, which paralyzed all commerce. These restrictions prevented the establishment of an equilibrium price and limited market opportunities. As a result, peasants could not make a living from their production, because they were unable to sell profitably and suffered from unremunerative agricultural prices, a concern that remains highly relevant today and lies at the heart of Boisguilbert's theory. On the matter of trade restrictions, Boisguilbert advocated for clearing the roads, in other words, establishing free trade.
 
-![Gustave Caillebotte - "Upward Path”](assets/en/014.webp)
+![Painting of an empty dirt path climbing between grassy banks](assets/en/014.webp)
 
 ### The first call for laissez-faire
 
@@ -214,7 +216,7 @@ And freedom is indeed his final conclusion. "It is not a matter of acting", he s
 
 This last passage is essential. **Boisguilbert was the first to clearly demand a laissez-faire economic policy**, to make it his credo, and to build a real system around it. According to him, there is a natural order of things, and it should not be corrupted, not destroyed, by untimely public interventions. The State, in his view, must not act in economic matters, but rather, let things act naturally. Otherwise, it will cause misery.
 
-Boisguilbert even criticized the "*good souls*", as he called them, those who meant well but did great harm. They wanted cheap bread for the people, but by forcing down prices, they ruined farmers, who couldn't survive on such margins. These farmers then abandoned their lands, plunging deeper into poverty. As we all know, 'hell is often paved with good intentions'.
+Boisguilbert even criticized the "*charitable people*", those who meant well but did great harm. They wanted cheap bread for the people, but by forcing down prices, they ruined farmers, who couldn't survive on such margins. These farmers then abandoned their lands, plunging deeper into poverty. As we all know, 'hell is often paved with good intentions'.
 
 ## Cantillon
 
@@ -224,7 +226,7 @@ Boisguilbert even criticized the "*good souls*", as he called them, those who me
 
 Author of the "Essay on the Nature of Trade in General" (written around 1730, published in 1755), Richard Cantillon is regarded as one of the pioneers of modern economic science. In his History of Economic Thought, economist Murray Rothbard even refers to Cantillon as the founder of modern economics.
 
-![Murray Rothbard, “An Austrian perspective on the History of Economic Thought”](assets/en/015.webp)
+![Cover of Murray N. Rothbard’s An Austrian Perspective on the History of Economic Thought, volumes I and II](assets/en/015.webp)
 
 Born in Ireland, Richard Cantillon settled in Paris as a young man and acquired French nationality. He worked as a banker and made a fortune during the John Law era.
 
@@ -234,7 +236,7 @@ It was also on this occasion that he began to study economic theory. Around 1730
 
 
 
-This book can be seen as one of the first attempts at creating a general theory of economics. Cantillon is careful to identify what he calls "general laws of the economy", those which are in the nature of things, and not in the particular facts of this or that country. This approach was revolutionary.
+This book can be seen as one of the first attempts at creating a general theory of economics. Cantillon is careful to identify what may be called general laws of the economy, those which are in the nature of things, and not in the particular facts of this or that country. This approach was revolutionary.
 
 ### Five contributions to economic science
 
@@ -251,7 +253,7 @@ In reaction to the John Law experience, Cantillon explains what happens or must 
 
 ![Law's bank bill](assets/en/017.webp)
 
-He sees two main consequences of substituting a currency without real value like paper money for a metallic one. The first consequence is what he calls "popular rejection", which means a growing distrust of worthless money. The second consequence is [inflation](https://planb.academy/resources/glossary/inflation): monetary weakening makes goods more expensive.
+He sees two main consequences of substituting a currency without real value like paper money for a metallic one. The first consequence is rejection: "the inhabitants themselves would reject it when they perceived its little real value", which means a growing distrust of worthless money. The second consequence is [inflation](https://planb.academy/resources/glossary/inflation): monetary weakening makes goods more expensive.
 
 Fourth, in his analysis of **the unequal effects of inflation**, Cantillon went further than his contemporaries. Having observed the collapse of Law's system, Cantillon realized that monetary inflation doesn't affect everyone equally. On the contrary, it enriches some while impoverishing others. He concluded that inflation has redistributive effect: those who receive newly issued money first benefit from increased purchasing power, while those who receive it later become poorer as a result of the new money being issued due to the rise of inflation rates.
 
@@ -301,7 +303,7 @@ The Abbot of Saint-Pierre argued that the reign of Louis XIV, with its luxurious
 
 
 
-"To ruin one's neighbors and one's people at the same time is not greatness", he said. This position deeply offended the Académie Française, which had long been preoccupied with glorifying the king in every literary form possible. As a result, they voted almost unanimously to expel him.
+"Great power alone will never make a great man", he would later write in his *Annales politiques*. This position deeply offended the Académie Française, which had long been preoccupied with glorifying the king in every literary form possible. As a result, they voted almost unanimously to expel him.
 
 ![French Academy](assets/en/022.webp)
 
@@ -313,7 +315,7 @@ Still, the Abbot of Saint-Pierre made some accurate observations about the econo
 
 > When a sale is made between merchants, the seller gains, and so does the buyer; for if there weren't some real or perceived benefit on both sides, neither the seller would sell at such and such a price, nor the buyer, for his part, would buy at such a price.
 
-![18th-century French pamphlet proposing reforms to commerce and finance, reflecting early debates on trade and economic policy.](assets/en/023.webp)
+![First page of “Projet pour perfectionner le commerce de France”, an 18th-century proposal](assets/en/023.webp)
 
 He also emphasized, before Vincent de Gournay did, the value of labor and the importance of keeping it appealing. "All labor is difficult", he wrote. "And when a man sees that his work pays him nothing, or not enough, he becomes idle and won't bother with unnecessary effort". This very argument would later be echoed by the Marquis d'Argenson, Vincent de Gournay, and the Physiocrats as they criticized burdensome regulations and guild systems. They argued that such restrictions discouraged workers, caused needless difficulty, and eventually made idleness seem more appealing than productive effort under such conditions.
 
@@ -336,7 +338,7 @@ René-Louis Voyer, Marquis d'Argenson, was born in 1694. He began his political 
 
 **Thirty years before Adam Smith**, d'Argenson was already defending the benefits of the division of labor and specialization.
 
-![Pin Manufacture, “Encyclopédie” by Diderot and d'Alambert](assets/en/025.webp)
+![Pin manufacture, plate from the “Encyclopédie” of Diderot and d'Alembert](assets/en/025.webp)
 
 He strongly criticized regulations that, as he saw it, tried to change the natural preferences of different regions. For instance, he was baffled that the government wanted to produce fabrics and velvets in Tours, a poor city at the time, to match the quality of those made in prosperous Genoa, which was famed for its luxury goods. He concluded:
 
@@ -353,10 +355,10 @@ Even before Adam Smith, he understood that self-interest leads to general intere
 
 He compared society to a hive of bees where every insect follows its instinct, "From their actions", he said precisely, "resulted a great accumulation for the needs of the small society; but this was not brought about by orders, or by generals, who obliged each individual to follow the views of their leader". This is perhaps the closest expression in French economic thought to Adam Smith's famous concept of the "invisible hand".
 
-The Marquis d'Argenson was always outraged by the ideas of the ministers of his time. The only question they asked was, "Should we regulate this way or that? Should we direct the economy toward this or that?". To which d'Argenson replied: "Shouldn't we first ask whether it's appropriate to direct any of it at all, or whether things should be left to operate on their own?"
+The Marquis d'Argenson was always outraged by the ideas of the ministers of his time. The only question they asked was whether to regulate this way or that, and to steer the economy in this direction or that. To which d'Argenson replied: "Would there not be reason to examine first whether it is fitting to direct all these things with as much care and anxiety as is proposed, or to let them go on by themselves, merely protecting them?"
 
 
-To tell the truth, he was astonished that people found it so hard to understand, or rather, to see, the harmful effects of excessive regulation of all kinds on the economy. In his view, it was enough to simply open one's eyes. "So many things are working reasonably well today", he wrote bitterly, "simply because they've managed to escape the reach of the law".
+To tell the truth, he was astonished that people found it so hard to understand, or rather, to see, the harmful effects of excessive regulation of all kinds on the economy. In his view, it was enough to simply open one's eyes. "How many things still go passably well today", he wrote bitterly, "for the sole reason that they have so far escaped a so-called legislative police".
 Sometimes, he despaired at how little his ideas were understood.
 
 ![Marquis d'Argenson, “Diary and Memoirs”](assets/en/027.webp)
@@ -367,12 +369,12 @@ The ideal of economic policy that he defended was therefore contrary to the tren
 
 This vision of the role of the State in economic activity was naturally illustrated by the study of two major issues that stirred the economists and social thinkers of his time: the regulation of industry and the wheat trade.
 
-The regulations on industry, first of all, aroused all his resentment, because they were privileges for some at the expense of others. "The real cause of the decline of our factories", he wrote, "is the excessive protection given to them". And it was with a no less lively credo that he expressed his criticism of the dirigiste zeal of the statesmen of his time:
+The regulations on industry, first of all, aroused all his resentment, because they were privileges for some at the expense of others. "The real cause of the decline of our factories", he wrote, "is the excessive protection given to them". And it was with a no less lively credo that he expressed his criticism of the dirigiste zeal of the statesmen of his time.
 
 
-> To run the industry against its will is to want its ruin.
+As his biographer André Alem summed it up, for d'Argenson to direct industry against its will was to court its ruin.
 
-On the question of trade in subsistence, d'Argenson had no other answer than freedom. According to him, the wheat shortages came from the monopoly and the excessive precautions taken by the government. All we had to do was let it be, and there would never be a wheat shortage in a country where the ports were open. Foreigners, attracted like all other men by the lure of gain, would provide us with what we need and take away our surplus. "Let it be", he said, "and all will be well".
+On the question of trade in subsistence, d'Argenson had no other answer than freedom. According to him, the wheat shortages came from the monopoly and the excessive precautions taken by the government. All we had to do was let it be, and there would never be a wheat shortage in a country where the ports were open. Foreigners, attracted like all other men by the lure of gain, would provide us with what we need and take away our surplus. "Leave it free", he said, "and all will be well".
 
 ## Vincent de Gournay
 
@@ -392,7 +394,7 @@ What we do have includes:
 
 1. [The remarks](https://archive.org/details/traitessurlecomm0000chil) on a translation of a book by the English economist Josiah Child;
 
-![A treatise on trade Josiah Child, Text dated June 26, 1715, written by M. de Gourgan, merchant, Official report on the Compagnie des Indes](assets/en/029.webp)
+![Cover of Josiah Child's “Traités sur le commerce” with Gournay's remarks, and two pages of Gournay's observations](assets/en/029.webp)
 
 2. "Observations" included in the Examination of the Advantages and Disadvantages of the Prohibition of Printed Fabrics;
 
@@ -406,11 +408,11 @@ What we do have includes:
 
 ### Foreign influence and structuring ideas
 
-These writings demonstrate a clear foreign influence and the presence of some major structuring ideas. The foreign influence, in Gournay, is the recognition of English and Dutch superiority. Gournay was convinced that these two nations understood economics far better than France, and that France must follow their example. "These two nations are the most prosperous", he said, "and they follow a completely different system than we do. We prohibit the entry of foreign goods, we confine economic activity within draconian regulations, while they proceed in the opposite manner. If they are doing better", Gournay concluded, "it is because France is guided by faulty principles".
+These writings demonstrate a clear foreign influence and the presence of some major structuring ideas. The foreign influence, in Gournay, is the recognition of English and Dutch superiority. Gournay was convinced that these two nations understood economics far better than France, and that France must follow their example. These two nations were the most prosperous, he argued, and they followed a completely different system: France prohibited the entry of foreign goods and confined economic activity within draconian regulations, while they did the opposite. If they were doing better, Gournay concluded, it was because France was guided by faulty principles.
 
 His reform proposals centered around several key points.
 
-First, he believed labor needed to be protected and encouraged. At the time, French workers were treated like criminals, constantly monitored, and kept in fear of not having complied with one of the thousands of regulations. This excessive annoyance discouraged people from working, pushing them instead toward idleness. Yet, Gournay argued, "work is noble and the only way to enrich a nation".
+First, he believed labor needed to be protected and encouraged. At the time, French workers were treated like criminals, constantly monitored, and kept in fear of not having complied with one of the thousands of regulations. This excessive annoyance discouraged people from working, pushing them instead toward idleness. Yet, Gournay argued, work is noble and the only way to enrich a nation.
 
 Secondly, he criticized the restrictive system of guilds that confined manufacturers. Participating in a trade was both time-consuming and expensive, and each new worker must then scrupulously follow the routine established by the statutes of his guild. Such a system left no room for excellence, innovation, or progress.
 
@@ -467,7 +469,7 @@ This last book, written around 1730, remained in manuscript after the author's d
 
 The intellectual output of the Gournay circle had a major impact on the history of ideas. In this sense, they can be considered the founders of economic science in France. Christine Théré of INED, who has studied the history of economic publications, found that between 1750 and 1759, no fewer than **349** works on economics were published, compared to only **83** in the entire previous decade (1740–1749). This revolution in the 1750s is largely due to the Gournay circle.
 
-![Study on economic publishing in France, 1566-1789.](assets/en/035.webp)
+![First page of “Economic publishing and authors, 1566-1789”](assets/en/035.webp)
 
 To spread a taste for economic discussions among the French population, Gournay and his friends worked to make them accessible through novels. After the *Memoir on the Trades*, which criticized guilds, Gournay and Cliquot-Blervache helped Gabriel-François Coyer write a short satirical novel called Chinki: [A Cochinchinese Tale Applicable to Other Nations](https://editions.institutcoppet.org/EL/Coyer-Chinki.pdf).
 
@@ -501,9 +503,9 @@ The Marquis de Mirabeau had, in fact, already achieved immense fame even before 
 
 
 
-More than 20 editions were published between 1757 and 1760, which probably makes it the most successful economics book in history. Some readers even thought the book had been written by Montesquieu because of its sharp reasoning. The Dauphin, father King Louis XVI, even claimed to have memorized it. For a time, it was the book everyone at Versailles was reading.
+More than 20 editions were published between 1757 and 1760, which probably makes it the most successful economics book in history. Some readers even thought the book had been written by Montesquieu because of its sharp reasoning. The Dauphin, father of King Louis XVI, even claimed to have memorized it. For a time, it was the book everyone at Versailles was reading.
 
-Today it's a book that's no longer read, but many still reference it. Even by the 19th century, Edmond Roussel said:
+Today it's a book that's no longer read, but many still reference it. Even by the 19th century, Edmond Rousse wrote:
 
 > L'Ami des Hommes is one of those books everyone talks about, that hardly anyone knows about. In every generation, one brave citizen should read it; so that everyone else doesn't have to.
 
@@ -556,7 +558,7 @@ Throughout his life, Mirabeau remained a tireless writer. He authored numerous e
 
 François Quesnay is **one of the most famous French economists**.
 
-![Economic chart by François Quesnay, François Quesnay](assets/en/043.webp)
+![Engraved portrait of François Quesnay beside his “Tableau économique”](assets/en/043.webp)
 
 His name appears in every textbook on economics and the history of economic thought. It is stated that he created the "Tableau Économique" to schematically represent the economy, that he was the leader of the Physiocratic school, and that he was mistaken in believing that only land is productive, and finally, that Adam Smith came to set the record straight. This, more or less, is how textbooks tend to summarize François Quesnay.
 
@@ -583,7 +585,7 @@ Then he published several medical books: Treatise on Suppuration (1749), Treatis
 
 At the age of 60, having been introduced to the economic debates fashionable at the time, he began writing about economics. In 1755, he wrote the articles "Farmers" and "Grain" for the *Encyclopédie*.
 
-![Encyclopedia, Dupont de Nemours,, “Theory of taxation”](assets/en/045.webp)
+![Encyclopédie volume open at d'Alembert's portrait, and the title page of “Theory of taxation”](assets/en/045.webp)
 
 They were published in 1757. That same year, he met the famous Mirabeau and managed to convert him to his economic ideas: the core of Physiocracy was born. Quesnay then created the Tableau Économique, which was printed on the royal presses, reportedly in the presence of the king himself at the Château de Versailles. From that point on, he regularly hosted economists and philosophers in his Versailles apartment, where they engaged in discussions freely. Quesnay also contributed to Mirabeau's Theory of Taxation, published in 1759.
 
@@ -595,7 +597,7 @@ Censorship soon struck. Mirabeau was imprisoned, and Quesnay was reprimanded. Af
 
 He quickly found them: Baudeau, Dupont de Nemours, Le Trosne, Mercier de la Rivière, and others. These were the men who would spread and popularize the thought of Quesnay. However, Quesnay, who needed disciples, was not entirely satisfied with the sectarian aspect of his group. Witness his letters to Mirabeau, in which he tells him:
 
-> Think for yourselves. I've realized that my miserable drafts make you lazy. Now it's your turn to think. You know as much as I do.
+> I have noticed that my miserable drafts were making you lazy. Think in your turn. You know as much as I do.
 
 Still, his disciples were deeply devoted and contributed greatly to Quesnay's popularity. Upon his death, Mirabeau gave his eulogy, saying, "We have lost our father, for we owed him everything". In truth, it was Quesnay who owed them everything, for without them, he would have remained stuck at Versailles, where his thinking, though it had much to seduce or worry, interested few.
 
@@ -642,10 +644,10 @@ By the end of their conversation, Mirabeau agreed with Quesnay's ideas. From the
 
 
 
-Their efforts were not warmly welcomed. At court, the prevailing reaction was indifference. The King acknowledged Quesnay's inclination for theory and affectionately called him "my thinker". But apart from that compliment, their work didn't obtain any result. In fact, their Theory of Taxation offended the tax administrators it criticized, so much so that they demanded and secured Mirabeau's imprisonment. Madame de Pompadour eventually had him released, but he continued living in exile at his estate in Bignon for a few weeks.
+Their efforts were not warmly welcomed. At court, the prevailing reaction was indifference. The King acknowledged Quesnay's inclination for theory and affectionately called him "the Thinker". But apart from that compliment, their work didn't obtain any result. In fact, their Theory of Taxation offended the tax administrators it criticized, so much so that they demanded and secured Mirabeau's imprisonment. Madame de Pompadour eventually had him released, but he continued living in exile at his estate in Bignon for a few weeks.
 
 
-![Marquess de Pompadour](assets/en/049.webp)
+![Portrait of Madame de Pompadour](assets/en/049.webp)
 
 The first half of the 1760s thus passed in relative silence. Due to his position at Versailles, Quesnay was forced to stop writing, or at least to publish nothing under his own name. Mirabeau, already condemned once, was warned and well aware that the king's favorite could not protect him forever.
 
@@ -662,7 +664,7 @@ Between 1765 and 1775, the united group of Physiocrats stood at the peak of thei
 
 However, by 1770, their popularity began to wane. The group experienced its first defections, and their ability to withstand criticism weakened. And the critics were many, Condillac, Mably, Voltaire, Galiani, Linguet, Graslin, and even Adam Smith in Scotland, all challenged their views.
 
-![Enlightenment economists](assets/en/051.webp)
+![Strip of portraits and title pages of the Enlightenment writers who criticised the Physiocrats, Voltaire on the left](assets/en/051.webp)
 
 Their newspaper no longer appeared regularly. This marked the end of the movement's most active period.
 
@@ -736,7 +738,7 @@ Beneficial by nature, trade must be entirely and perfectly free. One of their me
 
 ### Fifth principle: All men are brothers
 
-Fierce opponents of slavery, the Physiocrats were also great pacifists. "Our foreign policy is called peace", Mirabeau simply said. In 1790, at the Constituent Assembly, Dupont de Nemours continued this pacifist stance when he proposed a bill banning offensive wars.
+Fierce opponents of slavery, the Physiocrats were also great pacifists. "Our foreign policy is called peace" is a line attributed to Mirabeau. In 1790, at the Constituent Assembly, Dupont de Nemours continued this pacifist stance when he proposed a bill banning offensive wars.
 
 
 ## The Physiocrats' achievements and influences
@@ -755,7 +757,7 @@ The defense of their ideas, in books, pamphlets, and in their journal *Les Éph�
 
 Abroad, success came very early. In Germany, the Margrave of Baden took an interest in physiocratic ideas and maintained a regular correspondence with Mirabeau and Dupont de Nemours.
 
-![Charles Frederick, “Grand Duke of Baden”](assets/en/058.webp)
+![Portrait of Charles Frederick, Grand Duke of Baden](assets/en/058.webp)
 
 He tasked the economist Johann August Schlettwein, a convinced physiocrat, with implementing a tax reform and liberalize the grain trade. In April 1770, a first trial took place in the small village of Dietlingen. The villagers seemed to have welcomed the measures enthusiastically, but the officials in charge were not very supportive, which delayed the wider implementation.
 
@@ -811,14 +813,14 @@ Sadly, Quesnay died two years before Smith's book was published, and Smith remov
 In the United States, we are familiar with the DuPont company, also known as "E.I. du Pont de Nemours and Company", a multinational firm in the field of chemistry and biology.
 
 
-![Entreprise Dupont, Dupont de Nemours](assets/en/064.webp)
+![DuPont company logo and portrait of Dupont de Nemours](assets/en/064.webp)
 
 Today, it has sales of over $35 billion and employs nearly 65,000 people worldwide. It turns out that this company is closely linked to the destiny of Samuel-Pierre Dupont de Nemours, a French economist of the Physiocratic school.
 
 
 
 
-Born in 1739, Dupont de Nemours approached Physiocrats at the age of 24. At the time, he was still finding his path in life. One day, he came across a short pamphlet titled The Wealth of the State. He found its economic ideas were nonsense and wrote a critical response called Reflections on the Wealth of the State, published in 1763. The piece was well-received, and readers praised it, saying things like, "You must be a disciple of Mirabeau!" Ironically, Dupont didn't even know who Mirabeau was.
+Born in 1739, Dupont de Nemours approached Physiocrats at the age of 24. At the time, he was still finding his path in life. One day, he came across a short pamphlet titled The Wealth of the State. He found its economic ideas were nonsense and wrote a critical response called Reflections on the Wealth of the State, published in 1763. The piece was well-received, and readers reportedly praised it by taking him for a disciple of Mirabeau. Ironically, Dupont didn't even know who Mirabeau was.
 
 
 ![Marquis de Mirabeau, Journal of agriculture, trade and finance](assets/en/065.webp)
@@ -839,7 +841,7 @@ Dupont de Nemours always maintained his high regard for Quesnay.
 
 ![Quesnay, Journal des Physiocrates](assets/en/066.webp)
 
-He would later say, "I was just a boy when Quesnay held out his arms to me; he made me a man." It was Quesnay who made him a major economist on the literary scene of the time.
+He is reported to have said later, "I was just a boy when Quesnay held out his arms to me; he made me a man." It was Quesnay who made him a major economist on the literary scene of the time.
 After the *Journal de l'agriculture, du commerce et des finances*, Dupont was appointed editor of *Les Éphémérides du Citoyen*, which became the official organ of the Physiocrats.
 
 
@@ -859,14 +861,14 @@ At the time of the Revolution, he was elected from the bailiwick of Nemours and 
 
 During the Revolution, in August 1792, he took up arms to defend the King at the Tuileries Palace against the crowd.
 
-![Joseph Schumpeter,” History of economic analysis”, Capture of the Tuileries Palace in 1792](assets/en/068.webp)
+![Joseph Schumpeter, “History of economic analysis”, Capture of the Tuileries Palace in 1792](assets/en/068.webp)
 
 The King said to him: "Monsieur Dupont, we always find you where you are needed!" After miraculously escaping the Terror, condemned and awaiting the guillotine but saved by Robespierre's fall, he was pushed into exile under Napoleon and found happiness in the United States, where one of his sons founded, with his father's assistance, the Dupont company.
 
 
 
 
-Despite this eventful life, during which he published dozens of articles, brochures, and books, he remains relatively little known to this day. Perhaps this was because he remained a staunch Physiocrat when the doctrine had fallen out of fashion. Indeed, as Schumpeter wrote, Dupont de Nemours stayed faithful to Physiocracy "throughout a career during which he had many opportunities to renounce it". **He was a man of conviction**.
+Despite this eventful life, during which he published dozens of articles, brochures, and books, he remains relatively little known to this day. Perhaps this was because he remained a staunch Physiocrat when the doctrine had fallen out of fashion. Indeed, as Schumpeter wrote, Dupont de Nemours retained "loyalty to the physiocrat creed throughout a career that offered every excuse for dropping" it. **He was a man of conviction**.
 
 # The Enlightenment and Political Economy
 
@@ -905,11 +907,11 @@ Diderot's path in economic theory is a curious one. In the Encyclopédie, he was
 
 
 
-This book would become the fiercest attack ever made against Physiocratic ideas, delivering a major blow to the movement. Later, Diderot defended Galiani against Abbot Morellet, a close ally of the Physiocrats, in his *Apology of Galiani*. A few years later, during Turgot's ministry, Diderot was seen applauding the establishment of freedom of labor through the abolition of guilds. At this point, Diderot, an artisan's son, found himself in agreement with the liberal economists and wrote a scathing letter to Galiani, who claimed that freedom of labor would ruin French industry within twenty or thirty years. In light of the Industrial Revolution, history suggests otherwise. Having returned to the liberal economists' side, Diderot no longer enjoyed their trust and remained isolated. A very telling moment is a letter he sent to Dupont de Nemours in 1774, where he writes:
+This book would become the fiercest attack ever made against Physiocratic ideas, delivering a major blow to the movement. Later, Diderot defended Galiani against Abbot Morellet, a close ally of the Physiocrats, in his *Apology of Galiani*. A few years later, during Turgot's ministry, Diderot was seen applauding the establishment of freedom of labor through the abolition of guilds. At this point, Diderot, an artisan's son, found himself in agreement with the liberal economists and wrote a scathing letter to Galiani, who claimed that freedom of labor would ruin French industry within twenty or thirty years. In light of the Industrial Revolution, history suggests otherwise. Having returned to the liberal economists' side, Diderot no longer enjoyed their trust and remained isolated. A very telling moment is a letter to Dupont de Nemours, reportedly of 1774, in which he is said to have written:
 
 > You once had friendship for me; now you no longer do, because you are so busy that you no longer have time to love anyone.
 
-![Voltaire](assets/en/072.webp)
+![Portrait of Voltaire, smiling, in a grey coat with gold braid, holding a book](assets/en/072.webp)
 
 ### Voltaire between praise and satire
 
@@ -961,7 +963,7 @@ In 1767, while an intendant, he composed a compendium of economics under the tit
 
 Division of labor, consumer sovereignty, private property, the role of capital, virtually all the major economic themes are addressed. Many historians, the most recent being historian Anne-Claire Hoyng, have pointed out the similarities between this work by Turgot and Adam Smith's [*The Wealth of Nations*](https://planb.academy/resources/books/the-wealth-of-nations-c3e78eda-cc44-4cae-8460-f962148aa289), published nine years later.
 
-![Turgot, “Letters on the freedom of grain trade”, Turgot and Smith,, ”A strange closeness”](assets/en/076.webp)
+![Turgot, “Letters on the freedom of grain trade”, Turgot and Smith, “A strange closeness”](assets/en/076.webp)
 
 Turgot defended the freedom of the grain trade in letters to Abbot Terray, later communicated to the King, but half of which are now lost. He wrote:
 
@@ -972,14 +974,14 @@ Turgot defended the freedom of the grain trade in letters to Abbot Terray, later
 
 
 
-In 1769, Turgot wrote the article Value and Money for Abbot Morellet's *Dictionnaire de Commerce*, which ultimately was never published. Galiani had already noted that "man is the common measure of all things", anticipating the subjective analysis that Turgot would develop thirty years later in this article, where he expands on and proves this proposition.
+In 1769, Turgot wrote the article Value and Money for Abbot Morellet's *Dictionnaire de Commerce*, which ultimately was never published. Galiani had already noted that "man is the common measure of all values", anticipating the subjective analysis that Turgot would develop some twenty years later in this article, where he expands on and proves this proposition.
 
 In 1770, well before Bentham, Turgot wrote a memorandum advocating for the freedom of interest rates and usury.
 
 
-![Turgot, “Mémoire sur les prêts d'argent”](assets/en/077.webp)
+![Cover of Turgot’s Mémoire sur les prêts d’argent, Institut Coppet edition](assets/en/077.webp)
 
-"It is a mistake to believe that the interest on money in commerce should be fixed by the laws of princes", he says, "It is a current price which regulates itself, like that of all other goods", In defense of this position, he refutes the opposition of Aristotle and the Church Fathers.
+As he had already written in his *Reflections* (§ LXXV), "it is a mistake to believe that the interest on money in commerce should be fixed by the laws of princes: it is a current price, set like that of all other goods". In defense of this position, he refutes the opposition of Aristotle and the Church Fathers.
 
 ### The impossibility of central planning
 
@@ -1004,7 +1006,7 @@ Here we find a very clear statement of the doctrine of laissez-faire, as well as
 As we briefly recalled in the previous chapter, Turgot was the son of a prominent family that had distinguished itself in the upper ranks of the French civil service.
 
 
-![Turgot](assets/en/079.webp)
+![Portrait of Turgot](assets/en/079.webp)
 
 His father had been the provost of the merchants of Paris and his grandfather an intendant. After excelling in his studies, the youngest of the Turgot family aimed to reach at least those same heights. He first served for a time as maître des requêtes, meaning he was a liaison between the intendants and Versailles. It was a prestigious position, one for which he had to obtain a special age exemption, but Turgot aspired to more. The death of his mentor, Gournay, further encouraged him to aim higher, and he requested an appointment as intendant.
 
@@ -1023,11 +1025,11 @@ Because the region was so poor, it was of no interest to the ministers. This gav
 - **The corvée**, a form of tax paid in labor, where peasants were forced to work on road construction. Upon touring the region, Turgot quickly noticed the poor condition of the roads. He replaced the corvée with a monetary tax.
 - **The recruitment of militias**, peasant armies mobilized during times of war.
 
-![The militia draw](assets/en/081.webp)
+![Engraving of a village crowd around a table where young men draw lots for the militia](assets/en/081.webp)
 
 This was done by drawing lots, which led to fear and violence because of runaways; Turgot replaced these mandatory levies with paid volunteers.
 
-These reforms were undeniably successful, and in July 1774, Turgot was appointed minister. Due to his lack of experience, the King first placed him at the Ministry of the Navy. The appointment amused many. Turgot himself admitted, "I know nothing about the Navy", and Voltaire remarked, "I don't think Turgot is any more of a sailor than I am".
+These reforms were undeniably successful, and in July 1774, Turgot was appointed minister. Due to his lack of experience, the King first placed him at the Ministry of the Navy. The appointment amused many. Turgot himself is said to have admitted, "I know nothing about the Navy", and Voltaire wrote, "Between ourselves, I don't think he is any more of a sailor than I am".
 
 
 ### Six edicts to reform France
@@ -1036,7 +1038,7 @@ Just a month later, however, Turgot was appointed Controller-General of Finances
 
 We know the letter in which he outlined his principles to Louis XVI: "No bankruptcy. No tax increases. No new loans". This philosophy, which critics today might label as pointless "rigor", was intended to save the monarchy.
 
-![Grievance book of the baillage of Nemours, Edit du Roy](assets/en/082.webp)
+![Grievance book of the bailliage of Nemours, Edit du Roy](assets/en/082.webp)
 
 Turgot prepared six royal edicts to reform the French economy.
 
@@ -1048,14 +1050,14 @@ It was the first (and one of the very last) times an economic expert was granted
 
 Upon entering the ministry, Turgot knew he would face resistance from the privileged classes. "I will be feared, even hated, by most of the court and by all who seek favors", he told the King. The privileged soon united against him and brought about his dismissal from the office of Controller-General of Finances. Voltaire, who fully supported Turgot's reforms, wrote in his correspondence:
 
-> Ah! What dreadful news I've heard! What will become of us? I am devastated! We will never recover from having witnessed the birth and death of the golden age! This thunderbolt has struck both my mind and my heart.
+> Ah! My God, sir, what dreadful news I hear! France would have been too happy! What will become of us? [...] I am crushed and in despair. *(to Jean de Vaines, 15 May 1776)* [...] I see nothing but death before me since M. Turgot is out of office [...]. This thunderbolt has fallen on my brain and on my heart. *(to La Harpe, 1776)*
 
 ![Voltaire, Louis XVI](assets/en/083.webp)
 
 Since then, many have argued that France is a country impossible to reform. Turgot's failure seemed to confirm it: He had been prepared by half a century of liberal economic thought; he had the backing of Enlightenment philosophers; and the King himself, with absolute power, supported him.
 
 
-In the end, the parlements and the privileged classes won out. All the King could do was privately lament: "I see now that only Monsieur Turgot and I care about the people."
+In the end, the parlements and the privileged classes won out, although during the battle over the edicts the King is reported to have said: "Only Monsieur Turgot and I love the people."
 
 ## Condillac
 
@@ -1065,7 +1067,7 @@ In the end, the parlements and the privileged classes won out. All the King coul
 
 Just like mercantilism, which is its most obvious practical manifestation, Montaigne's sophism took a long time to disappear.
 
-![Michel de Montaigne, Étienne Bonnot de Condillac](assets/en/084.webp)
+![Portraits of Michel de Montaigne in a ruff collar and of Étienne Bonnot de Condillac in an oval engraving](assets/en/084.webp)
 
 That sophism is the idea that trade and exchange are zero-sum games. Whatever one party gains in a transaction is necessarily lost by the other party. Its supporters argue that this holds true both between individuals and between nations.
 
@@ -1137,11 +1139,11 @@ Condorcet gradually embraced ideas of laissez-faire and liberty, initially in ar
 He was thus prepared to defend liberty when his friend Turgot rose to the position of Controller-General of Finances.
 
 
-![Anne Robert Jacques Turgot](assets/en/088.webp)
+![Portrait of Turgot](assets/en/088.webp)
 
 ### Champion of Turgot's reforms
 
-From then on, Condorcet's career took a turn as he entered the economic debate, tirelessly supporting the liberal reforms of the new minister. Favoring competition and freedom of commerce, Condorcet also called for the abolition of corvées (forced labor), guilds, and for fair taxation. He voiced these convictions publicly whenever opportunity arose, doing so with obvious enthusiasm; he wrote extensively and once declared in his writings: "Allow me to speak again of the freedom of commerce; I enjoy engaging with this subject."
+From then on, Condorcet's career took a turn as he entered the economic debate, tirelessly supporting the liberal reforms of the new minister. Favoring competition and freedom of commerce, Condorcet also called for the abolition of corvées (forced labor), guilds, and for fair taxation. He voiced these convictions publicly whenever opportunity arose, doing so with obvious enthusiasm; he wrote extensively and once declared in his writings: "Allow me to speak to you again of this freedom; I enjoy dwelling on this subject."
 
 Between 1774 and 1776, during Turgot's ministry, Condorcet made numerous interventions, all marked by his commitment to laissez-faire. His works include *Letters from a Farmer of Picardy to Mr. Necker*, defending free trade; *Monopolies and Monopolists*, advocating free competition; *Reflections on Corvées*, calling for their abolition; and *Reflections on the Grain Trade*, which again praises free trade and critiques Necker's book on the same subject.
 
@@ -1160,9 +1162,13 @@ Turgot, appreciating Condorcet's loyal defense of his ideas, appointed him Inspe
 
 ### The limits of reform in pre-revolutionary France
 
-Although he devoted all his energy to defending Turgot, Condorcet had no illusions about the outcome of his friend's tenure. Turgot himself admitted late in life that he lived with regret, as he wrote in a letter, "for not having been able to do my nation and humanity a good I believed very easy". Condorcet, more realistic, pointed out the many adversaries Turgot would face: the king's favorites, the parliaments, the clergy, the nobility, the guilds, and so on. These groups expected flattery, not reform. Condorcet told Turgot, "You are by no means a charlatan, and that is a flaw, given how things are in Paris". He was perfectly right, for in 1776, barely two years after his arrival, Turgot was already forced to leave the Controller-Generalship.
+Although he devoted all his energy to defending Turgot, Condorcet had no illusions about the outcome of his friend's tenure. Turgot himself admitted late in life that he lived with regret, as he wrote in a letter, "for not having been able to do my nation and humanity a good I believed very easy". Condorcet, more realistic, pointed out the many adversaries Turgot would face: the king's favorites, the parliaments, the clergy, the nobility, the guilds, and so on. These groups expected flattery, not reform. Condorcet told Turgot, "You are not at all a charlatan, and that is a flaw, given how things are in Paris and at Versailles". He was perfectly right, for in 1776, barely two years after his arrival, Turgot was already forced to leave the Controller-Generalship.
 
 
+
+# The Revolutionary Period and Beyond
+
+<partId>fa0b490e-c292-4796-ad25-ffbc93e76fbd</partId>
 
 ## Liberal common sense under the Revolution
 
@@ -1185,7 +1191,7 @@ As early as November 1789, when there was talk of granting a monopoly to the Cai
 
 ![Dupont de Nemours, “Speech to the National Assembly”, 1789](assets/en/091.webp)
 
-"It would be better", he says, "to leave the banking business to the laws of free trade". And he adds:
+The first amendment he asked for, he said, was "to leave the business of banking to the laws of freedom of commerce". And he added:
 
 > I do not understand what the minister meant when he spoke of granting a privilege to the Caisse d'Escompte. If this privilege includes exclusivity, you must reject it, for you have come here to destroy exclusive privileges, not to create new ones.
 
@@ -1206,14 +1212,14 @@ He signed the pamphlet as "a friend of the people". The piece caused quite a sti
 Once again, his advice was ignored, and the assignats were issued.
 
 
-![Assignat of 100](assets/en/093.webp)
+![Assignat of 100 livres](assets/en/093.webp)
 
 We all know the disaster that followed, the economic ruin and suffering endured by the people, many of whom lost everything when the assignats became worthless and had to be burned.
 ### A prophet without listeners
 
-A few years later, the Assembly turned its attention to the idea of creating an actual Bank of France, one that would be granted a monopoly over the production of money.
+A few years later, under the Directory, the assignats had collapsed and the Council of Elders kept debating new paper-money expedients.
 
-Dupont de Nemours, still firmly opposed to the idea of a public bank, seeing it as nothing more than a monopoly, reminded the Assembly of the assignats' disastrous experience. He told them:
+Dupont de Nemours, now a member of the Council of Elders, reminded his colleagues of the assignats' disastrous experience. He told them:
 
 
 > Do not prepare yourselves for regrets like those that tormented my colleagues in the Constituent Assembly. At the time, my proposal to limit assignats only to the payment for national goods and not to make them a circulating currency was rejected. Today, they say: 'Ah, if only we had listened to Dupont de Nemours!'
@@ -1249,7 +1255,7 @@ Vincent de Gournay asserts that excessive regulation of labor discourages the ef
 The Marquis d'Argenson asserts that no government is capable of foreseeing and measuring everything, and that consequently, one must rely on each individual's self-interest.
 
 
-![Quesnay, Condillac, D'Argenson](assets/en/095.webp)
+![Portraits of d'Argenson, Quesnay and Condillac](assets/en/095.webp)
 
 Quesnay and the Physiocrats assert that private property is the foundation of human societies. Without private property, man loses the motivation to make an effort, to work, since he cannot enjoy the fruits of his labor or accumulate anything.
 
@@ -1263,7 +1269,7 @@ Condillac asserts that exchange is always mutually beneficial and should therefo
 
 All of these ideas would be taken up by the economists of the 19th century. Some, like Jean-Baptiste Say, would give these ideas a scientific expression through a rigorous *Treatise on Political Economy*. Others, on the contrary, would seek to popularize these fundamental maxims by venturing into the realm of tales, novels, and amusing short stories, as Frédéric Bastiat would do so skillfully.
 
-## Biography
+## Bibliography
 
 <chapterId>17cf2865-e53c-5f3b-a5c2-a43560efaf01</chapterId>
 

@@ -20,6 +20,43 @@ By the end of this course, you'll have built a working Lightning application, un
 
 # Theory
 
+<partId>425a3582-3554-4941-a295-57957fa42c92</partId>
+
+## Course overview
+
+<chapterId>d0706cb7-6a8c-4b64-896f-8e4d2306b3db</chapterId>
+
+### Welcome
+
+Welcome to this hands-on workshop on the Breez Nodeless SDK.
+
+The Breez Nodeless SDK enables developers to integrate Lightning Network payments into their applications without the complexity of running and managing a Lightning node. Through a combination of theory, live coding demonstrations, and practical challenges, this workshop will take you from SDK fundamentals to building a complete Lightning-powered application.
+
+This course is for developers who want to add Lightning payments to their applications. You only need basic programming knowledge (in any language), a laptop with Git installed, a text editor or IDE of your choice, and curiosity about Lightning Network development.
+
+### What you will learn
+
+By the end of this course, you will be able to:
+
+- **Place the Nodeless SDK in the Breez ecosystem**: understand Breez's mission, its product suite, its partners, and the role the SDK plays in Lightning adoption.
+- **Use the core methods of the SDK**: initialize and manage a wallet, and know which method fits which use case.
+- **Implement payment flows**: create and handle invoices, and complete payment flows in a real application.
+- **Handle errors properly**: add error handling and follow best practices while avoiding common pitfalls.
+- **Build a working Lightning application**: set up the Bitcoin Wars project, implement its missing SDK methods, and test your implementation.
+- **Keep learning and contribute**: navigate the SDK documentation, join the community channels, and find your way into contributing to the Breez ecosystem.
+
+### Curriculum
+
+The course is organized into two parts:
+
+**Part 1, Theory.** After the practical information for the day, we introduce Breez, its mission, products, and ecosystem, then take a practical tour of the Nodeless SDK through live code examples: core methods, payment flows and invoice handling, wallet initialization and management, error handling, and documentation navigation.
+
+**Part 2, Game & Hands-on.** We set up the environment and clone the Bitcoin Wars repository, explore the architecture of this gamified project, then you complete its missing parts yourself before we review the reference solution together and point you to the resources and community channels to keep going.
+
+By the end of this course, you'll have built a working Lightning application, understand the SDK's core methods, and know how to continue learning and contributing to the Breez ecosystem. Let's get started!
+
+# Theory
+
 <partId>3bc171b7-b4b8-5a68-83f7-52388d96118e</partId>
 
 ## Introduction
@@ -234,6 +271,11 @@ How to stay updated and contribute to the Breez ecosystem.
 <chapterId>60d9f76c-afa7-5c89-b70d-64175f37e8e7</chapterId>
 
 <isCourseReview>true</isCourseReview>
+
+## Final Exam
+<chapterId>3809bca1-ff54-4167-be56-5128429d7785</chapterId>
+
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 

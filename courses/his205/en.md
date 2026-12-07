@@ -14,7 +14,7 @@ objectives:
 # A journey through the history of coinage
 
 
-This captivating course explores the fascinating evolution of money, from the earliest civilizations to our current monetary system. We'll traverse the ages, from Neolithic to modern times, discovering how money has shaped—and been shaped by—the great human civilizations. From Mesopotamian proto-money and Lydian coins, to the Renaissance florin, the advent of central banking, and modern cryptocurrencies—this course offers a comprehensive perspective on one of the fundamental pillars of society.
+This captivating course explores the fascinating evolution of money, from the earliest civilizations to our current monetary system. We'll traverse the ages, from Neolithic to modern times, discovering how money has shaped (and been shaped by) the great human civilizations. From Mesopotamian proto-money and Lydian coins, to the Renaissance florin, the advent of central banking, and modern cryptocurrencies: this course offers a comprehensive perspective on one of the fundamental pillars of society.
 
 
 
@@ -24,11 +24,14 @@ This captivating course explores the fascinating evolution of money, from the ea
 <partId>59878a67-8a1d-5d6b-af41-5b847c14363c</partId>
 
 
-## Introduction to the History of Money
+## Course overview
 
 <chapterId>ca53597e-be9a-5261-a55f-11fac8504a68</chapterId>
 
 :::video id=08ff35ca-8a40-4286-abaf-71283faf6e78:::
+
+
+### Welcome
 
 
 Welcome to this course on the history of money. As the title suggests, we will explore the historical evolution of currencies from the Neolithic era to the present day, by examining the major empires and civilizations of the past.
@@ -37,7 +40,21 @@ Welcome to this course on the history of money. As the title suggests, we will e
 However, this course is not limited to a simple chronology of dates or historical events. Rather, our primary aim is to provide an in-depth understanding of the fundamental concepts involved in the emergence of money and monetary systems.
 
 
-### Fundamental concepts to explore
+### What you will learn
+
+By the end of this course, you will be able to:
+
+- **Trace the origins of exchange**: from the first humans and the Neolithic revolution to the first cities, writing, and the Sumerian tablets.
+- **Describe ancient monetary systems**: the economic organization of Mesopotamia, ancient Egypt, ancient China, and other societies of antiquity, including debt-money and units of account.
+- **Explain the birth of minted money**: the first coins in Lydia, their spread through the Persian empire, and the role of institutions in their issuance.
+- **Compare the theories on the emergence of money**: the classical economists' view, the myth of barter, debt-money, spontaneous emergence, the anthropological view, and the monetary premium.
+- **Define money with precision**: tell money, currency, and means of payment apart, weigh debt-money against commodity-money, and assess Modern Monetary Theory.
+- **Link monetary debasement to the fall of empires**: from Greek coins and Rome to the Middle Ages and the Renaissance.
+- **Understand how the state seized money**: the world's reserve currencies, the emergence of central banks, the road to the fiat system, monetary bubbles, and the links between money and violence.
+
+### Curriculum
+
+**Fundamental concepts to explore**
 
 
 We will examine the emergence of currencies, monetary systems, banks, paper money, central banks, and finally, the current "fiat" monetary system.
@@ -52,10 +69,10 @@ We then move on to the appearance of the first coins in Lydia, a key moment ofte
 From there, we will take the time to reflect on the very definition of money, moving beyond preconceived notions such as "money is always a debt" or "money is always a commodity". In reality, money is both a good and a social convention. We will discuss the concept of the money premium and attempt to unify the various theories that explain the emergence of money.
 
 
-### Key periods and monetary innovations
+**Key periods and monetary innovations**
 
 
-We then turn to a turbulent period marked by monetary instability, which nevertheless saw striking innovations like the English penny—used to bribe Danish invaders—and Charlemagne's pound, the legacy of which still persists today.
+We then turn to a turbulent period marked by monetary instability, which nevertheless saw striking innovations like the English penny (used to bribe Danish invaders) and Charlemagne's pound, the legacy of which still persists today.
 
 
 We'll also explore how the Crusades spurred the development of the first remote money transfer systems. Next, we'll look at the impact of the Florin, the currency that fueled the Renaissance, and the influx of precious metals from the Americas, which had a profound effect on European prices.
@@ -70,7 +87,7 @@ Finally, we'll connect these historical threads to our contemporary monetary sys
 As a bonus, we'll also un the many fascinating etymological links related to money that continue to influence our daily lives and languages.
 
 
-### Course structure
+**Course structure**
 
 
 This course is divided into three major parts.
@@ -81,7 +98,32 @@ This course is divided into three major parts.
 - **Part III** shows how state institutions gradually took control of money, leading to the current fiat system.
 
 
-Thank you, and enjoy the course!
+In detail, the course is organized into nine parts:
+
+**Part 1, The emergence of exchanges.** We go back to the first humans and the transition from hunter-gatherer to farmer, then follow Neolithic trade, the formation of the first cities, the emergence of writing, and the role of the Sumerian tablets.
+
+**Part 2, Economy and money in ancient civilizations.** We study the great civilizations of the Bronze Age and the economic and monetary organization of Mesopotamia, ancient Egypt, ancient China, and antiquity.
+
+**Part 3, The birth of minted money.** We look at the emergence of coins with the Lydians and the Persians, the institutional intervention behind the first coins, and how they were made.
+
+**Part 4, Different theories on the emergence of money.** We compare the views of the classical economists, the myth of barter, and debt-money.
+
+**Part 5, Spontaneous and anthropological views.** We examine the spontaneous emergence of money and the anthropological approach, before attempting to unify them through the monetary premium.
+
+**Part 6, Different definitions of money.** We clarify the vocabulary of money, discuss Saifedean Ammous's definition, means of payment and liberatory value, debt-money versus commodity-money, and Modern Monetary Theory.
+
+**Part 7, The fall and rebirth of money.** We follow money from Greek coins to the Roman Republic and Empire, and the links between debasement and inflation.
+
+**Part 8, The fall of Rome and the Middle Ages.** We cover the fall of Rome, the Dark Ages and the Middle Ages, and the Renaissance.
+
+**Part 9, The seizure of money by the State.** We trace the evolution of the world's reserve currencies, the emergence of central banks, the road to the fiat system, the history of monetary bubbles, money and violence, and a very short history of finance.
+
+
+Thank you, and enjoy the course! Let's begin.
+
+### About the course author
+
+**[David St-Onge](https://planb.academy/professors/david-st-onge)** has been passionate about Bitcoin since 2018 and developed an inclination towards economics and hyperinflation. An expert in hyperinflation, David shares this passion through the ECON204 course on hyperinflation and is the author of the book *Tous sur Bitcoin*.
 
 
 
@@ -133,7 +175,7 @@ Let's begin with an overview of human evolution, tracing our journey from Austra
 - **c. 3,000,000 BC** - Appearance of *Australopithecus* in Africa.
 - **c. 2,000,000 BC** - Hominins begin to leave Africa.
 - **c. 1,600,000 BC** - Hominins reach southern Europe and Asia.
-- **c. 1,000,000 BC** - First evidence of domestic cooking with fire (charred bones and plant remains in Wonderwerk Cave, South Africa).
+- **c. 1,000,000 BC** - Early evidence of the use of fire (charred bones and plant remains in Wonderwerk Cave, South Africa).
 - **c. 400,000 BC** - Neanderthals inhabit Europe and Asia.
 - **c. 300,000 BC** - Appearance of *Homo sapiens* in Africa.
 - **c. 80,000 BC** - *Homo sapiens* begins migrating out of Africa to all parts of the world.
@@ -185,7 +227,7 @@ This section is an extract from the course *Ancient Mesopotamia, Life in the Cra
 Primitive agriculture emerged around 10,500 years ago in the Near East, specifically in what is now northwestern Syria and southern Turkey. Today, modern hunter-gatherer groups are in no hurry to adopt agriculture, and the same was likely true during the Neolithic period.
 
 
-**The first villages were clearly built before the domestication of plants and animals.** People did not settle down because agriculture allowed them to; on the contrary, they settled first and only much later—about 3,000 years later—did they start farming.
+**The first villages were clearly built before the domestication of plants and animals.** People did not settle down because agriculture allowed them to; on the contrary, they settled first and only much later (about 3,000 years later) did they start farming.
 
 
 Hunting and gathering was simply a highly effective strategy, so there was no need to plant seeds to produce food. In fact, contemporary hunter-gatherer societies have more leisure time than the first Neolithic farmers, who worked harder to produce food using rudimentary cultivation technologies.
@@ -200,10 +242,10 @@ In essence, the shift to agriculture, while allowing for larger populations, cam
 ### Theories on the adoption of agriculture
 
 
-Given all these disadvantages, who would have chosen to become a farmer back then? Some popular theories suggest that humans were forced to adopt agriculture and that it wasn't really a choice. Even with wild grains, there was a major problem: large quantities could not be transported easily and had to be stored somewhere. Once the grain was stored, it made sense to stay close by. So, people grew wild grain—which wasn't necessarily agriculture. When grown in large quantities, this grain had to be stored, making transport difficult. This likely contributed to the first phases of sedentarization and may have been the initial reason why people settled in a particular place. If this place provided food all year round, there was no need to follow herds or travel constantly.
+Given all these disadvantages, who would have chosen to become a farmer back then? Some popular theories suggest that humans were forced to adopt agriculture and that it wasn't really a choice. Even with wild grains, there was a major problem: large quantities could not be transported easily and had to be stored somewhere. Once the grain was stored, it made sense to stay close by. So, people grew wild grain, which wasn't necessarily agriculture. When grown in large quantities, this grain had to be stored, making transport difficult. This likely contributed to the first phases of sedentarization and may have been the initial reason why people settled in a particular place. If this place provided food all year round, there was no need to follow herds or travel constantly.
 
 
-In the Natoufian culture, up to a hundred people lived together in villages of round houses. A popular theory explaining the beginnings of agriculture is that this change was stimulated by climate change. Around 11,000 years ago, the climate in the Near East became colder and drier. Plants and animals that had previously been abundant became rarer. Communities would then have begun to cultivate the plants on which they depended or to keep young animals—such as sheep, goats, and cattle, which were well-suited to breeding—to raise for later use. This would have been a very gradual process, so there wasn't a precise moment when they all became farmers who domesticated animals.
+In the Natoufian culture, up to a hundred people lived together in villages of round houses. A popular theory explaining the beginnings of agriculture is that this change was stimulated by climate change. Around 11,000 years ago, the climate in the Near East became colder and drier. Plants and animals that had previously been abundant became rarer. Communities would then have begun to cultivate the plants on which they depended or to keep young animals (such as sheep, goats, and cattle, which were well-suited to breeding) to raise for later use. This would have been a very gradual process, so there wasn't a precise moment when they all became farmers who domesticated animals.
 
 
 Another theory is that the villages themselves created the problem solved by domestication. Intensive hunting and gathering would have destabilized the natural environment. According to one hypothesis, the Natoufians had achieved such demographic success that they had become too numerous for their immediate environment. Thus, the swamps and areas where natural crops grew may not have been productive enough for the village's population. The immediate environment was unable to provide for everyone, compelling them to start cultivating directly on site to increase their food supply.
@@ -228,7 +270,7 @@ Global warming at the end of the Ice Age radically transformed this social organ
 ### The Invention of Work and Property
 
 
-This gradual sedentarization precipitated profound social transformations. **Neolithic agriculture gave rise to the modern concept of work**: attachment to a specific territory meant tending to one's property, storing the fruits of one's labor and planning for future harvests. This new relationship with time—deferring present use for future benefit—revolutionized social organization.
+This gradual sedentarization precipitated profound social transformations. **Neolithic agriculture gave rise to the modern concept of work**: attachment to a specific territory meant tending to one's property, storing the fruits of one's labor and planning for future harvests. This new relationship with time (deferring present use for future benefit) revolutionized social organization.
 
 
 Pottery perfectly illustrates this evolution: initially developed to store cereals and seeds, it is evidence of this new ability to anticipate future needs. Some prehistorians even argue that the Neolithic would not have been possible without these storage systems.
@@ -243,7 +285,7 @@ Pottery perfectly illustrates this evolution: initially developed to store cerea
 Agriculture made it possible to feed larger populations while freeing some individuals from the direct necessity of food production to pursue other productive activities. This emerging specialization - farmers, potters, craftsmen, guards - laid the foundations for the division of labor and social hierarchies.
 
 
-Archaeological remains bear witness to this growing stratification: burials evolved from collective to differentiated individual graves, and housing moved from architectural uniformity to constructions revealing distinct social statuses. The presence of funerary objects—ornaments, specialized tools, pottery—provides material evidence of an emerging concept of wealth and social prestige.
+Archaeological remains bear witness to this growing stratification: burials evolved from collective to differentiated individual graves, and housing moved from architectural uniformity to constructions revealing distinct social statuses. The presence of funerary objects (ornaments, specialized tools, pottery) provides material evidence of an emerging concept of wealth and social prestige.
 
 
 ### The emergence of distance exchanges
@@ -300,7 +342,7 @@ Around 3500 BC, Uruk became the world's largest city, reaching its peak around 2
 ### The invention of cuneiform writing
 
 
-Writing was born in this city around 3000 BC, motivated primarily by economic needs. Faced with the growing complexity of society and its exchanges, temple and palace administrators needed a reliable tool to accurately record economic transactions, such as deliveries of materials, internal transfers and available stocks.
+Writing was born in this city around 3300 BC, motivated primarily by economic needs. Faced with the growing complexity of society and its exchanges, temple and palace administrators needed a reliable tool to accurately record economic transactions, such as deliveries of materials, internal transfers and available stocks.
 
 
 The system developed was called "cuneiform", from the Latin "cuneus" meaning "wedge", in reference to the use of a wedge-shaped stylus to print signs on moist clay tablets.
@@ -309,7 +351,7 @@ The system developed was called "cuneiform", from the Latin "cuneus" meaning "we
 Below is a replica of a tablet featuring cuneiform writing. To create these inscriptions, scribes used a reed stylus to press wedge-shaped marks into wet clay.
 
 
-![image](assets/en/001.webp)
+![Small square clay tablet incised with three rows of cuneiform signs, photographed on a dark cloth](assets/en/001.webp "Replica of a tablet with cuneiform writing")
 
 
 This tablet appears to be a genuine Sumerian artifact, featuring a small cuneiform inscription in the center. The surrounding marks are impressions made by rolling a cylinder seal, an object which will be examined next.
@@ -317,17 +359,17 @@ This tablet appears to be a genuine Sumerian artifact, featuring a small cuneifo
 
 These impressions with small figures served as signatures during a period when literacy was restricted to a skilled class of scribes.
 
-![image](assets/en/002.webp)
+![Fragment of a clay tablet covered with rolled seal impressions showing rows of standing figures, with a line of cuneiform between them](assets/en/002.webp "Sumerian tablet with cuneiform writing and cylinder seal impressions")
 
 
 Pictured below is the cylinder seal mentioned above: a small stone cylinder engraved with specific shapes. It was rolled across wet clay to imprint a signature, thereby identifying the author of a document or indicating the authority under which it was composed.
 
 Scribes of the period used their wedge-shaped stylus to impress signs onto wet tablets.
 
-![image](assets/en/003.webp)
+![Small dark stone cylinder with a carved figure, rolled over wet clay to print a seal](assets/en/003.webp "Cylinder seal")
 
 
-It is important to distinguish between a language and a writing system. Cuneiform is a script—a method for visually representing a spoken language—not a language itself.
+It is important to distinguish between a language and a writing system. Cuneiform is a script (a method for visually representing a spoken language) not a language itself.
 
 ### The evolution and the uses of writing
 
@@ -360,7 +402,7 @@ This form of writing, which was both an economic management tool and a cultural 
 
 In ancient Mesopotamia, economic organization was based on highly sophisticated mechanisms that existed long before the invention of metal coins. From the outset, formal and informal credit systems were already an essential form of money, enabling local populations to carry out many complex economic transactions.
 
-It was precisely to meet administrative and economic needs that cuneiform writing was invented. The famous Mesopotamian clay tablets were mainly used to record various types of contract: private loans, sales, rentals, mortgages, and even marriage agreements. Writing these tablets required specialized scribes, a task so costly in time and effort, **a cost justified only when significant financial or legal interests were at stake.** As a result, personal correspondence—such as love letters or writings about anxieties—was rare, as scribes were almost exclusively used for documents of economic or legal importance.
+It was precisely to meet administrative and economic needs that cuneiform writing was invented. The famous Mesopotamian clay tablets were mainly used to record various types of contract: private loans, sales, rentals, mortgages, and even marriage agreements. Writing these tablets required specialized scribes, a task so costly in time and effort, **a cost justified only when significant financial or legal interests were at stake.** As a result, personal correspondence (such as love letters or writings about anxieties) was rare, as scribes were almost exclusively used for documents of economic or legal importance.
 
 
 It's also worth mentioning that some of these tablets circulated as bearer bonds, changing hands freely.
@@ -470,6 +512,8 @@ This seminal period also reveals the power issues inherent in any monetary innov
 
 :::video id=737e12e8-1033-4210-b1dd-b8a680f68b17:::
 
+### What is a civilization?
+
 The section on the great civilizations of the Bronze Age begins with an extract from Glyn Davies' *A History of Money: From Ancient Times to Present Day*, which provides a useful introduction to the topic.
 
 
@@ -481,8 +525,12 @@ This presents a paradox: the Incas achieved a complex society without money, des
 > The more stratified a society, and the more meticulously efficient its planning system, the less necessary the use of money is for its population. This may explain why the Spanish conquistadors discovered that the Mexicans, whose government was relatively more liberal, regularly used gold powder (kept in transparent tubes) and cocoa beans (kept for large payments in bags of 24,000 units) as currency, while conversely, the Incas, organized according to a much more rigid hierarchy, had no currency at all: an exception confirmed by a strict rule. The origin of money in China was totally independent of other civilizations; however, the relative proximity of the Sumerian, Egyptian and Minoan civilizations raises doubts as to the extent of their respective ignorance of monetary practices, especially in view of the extensive trade established as far back as the earliest times.
 
 
+### The independent origin of money in China
+
 As Davies notes, the origin of money in China was independent. While cast coins developed there, early Chinese monetary practice differed significantly from the West. Silk was a primary medium for foreign trade, and the fundamental principles of its monetary system were distinct. These points will be explored further in the section on China.
 
+
+### The great cities of Mesopotamia
 
 Among the key Sumerian cities was Uruk, an influential center known for its large population and advanced culture, including the development of writing and urban planning. Its legendary ruler, Gilgamesh, a likely historical king from circa 2900 BC, is the subject of the famed *Epic of Gilgamesh*.
 
@@ -630,7 +678,7 @@ In the New Kingdom, the monetary system became more complex, integrating various
 By the Late Period (first millennium BC), silver had become the common metal of exchange throughout the Near East. It circulated in the form of ingots, metal coins or rings, which were weighed and marked in temples to guarantee their weight and purity. Although not minted in the effigy of a sovereign, this system provided a reliable means of exchange.
 
 
-The ancient Egyptians also had a generic term for money, "hedj," which designated any means of payment—metal, grain, cloth, or other goods—serving as consideration in a transaction. Documented examples show that transactions could be settled by combining various products, with their total value expressed in copper units ("deben").
+The ancient Egyptians also had a generic term for money, "hedj," which designated any means of payment (metal, grain, cloth, or other goods), serving as consideration in a transaction. Documented examples show that transactions could be settled by combining various products, with their total value expressed in copper units ("deben").
 
 
 **Temples played a central role in the Egyptian economy: they collected and hoarded considerable treasures of precious metals (gold and silver) intended to honor the gods but also to serve as a monetary reserve that could be reintroduced into the economic circuit as needed**. This practice of accumulating valuable reserves in temples, such as statues to be melted down in the event of war or crisis, is a recurrent theme throughout history.
@@ -696,7 +744,7 @@ Ancient Chinese coinage differs from Western traditions. It was primarily metall
 Chinese currency is also characterized by its fiduciary nature. Initially, bronze imitations of cowries (sea shells) were used as currency, with their value exceeding the intrinsic value of the metal. When shells became scarce, these bronze replicas retained the value of the original item. 
 
 
-Therefore, Chinese currency was not based on the material's value or the rarity of the original item (e.g., the seeshell), but on collective confidence in its function as a medium of exchange—a monetary sign.
+Therefore, Chinese currency was not based on the material's value or the rarity of the original item (e.g., the seeshell), but on collective confidence in its function as a medium of exchange: a monetary sign.
 
 
 ### From cowrie shells to metallic imitations
@@ -738,7 +786,7 @@ So here, instead of saying that the gold coin would have some kind of basic valu
 In China, coins did not necessarily need to be officially marked or guaranteed. Their acceptance depended solely on collective trust, which explains why bronze or copper coins without specific inscriptions were able to circulate freely for a long time.
 
 
-![image](assets/en/004.webp)
+![Round bronze Chinese coin with a square hole, in a cardboard holder with a handwritten label giving Yuanfeng and 1078–85](assets/en/004.webp "Chinese coin from the Middle Ages, Yuanfeng era (1078–1085)")
 
 The one on the image above is a Chinese coin from the Middle Ages. It is a cast coin featuring a square hole in the center. This hole was used to thread a rope through, allowing the coins to be strung together to create bracelets or necklaces. However, these were not primarily for wearing; they were mainly used for accounting purposes. They could be strung together to form units of account in the form of large strings, with the pieces interlocked. There weren't necessarily any specific marks, sometimes they were simply bronze circles.
 
@@ -893,7 +941,7 @@ It is notable that in Egypt, coins continued to be weighed long after the advent
 ### Geographical distribution and regional adaptations
 
 
-![image](assets/en/005.webp)
+![Worn dark coin with a barely legible design, in a cardboard coin holder](assets/en/005.webp "Coin from Bactria, in Central Asia")
 
 
 To illustrate this period, the image above shows a coin from the Bactrian region, located near the western edge of the Indian peninsula and modern-day Afghanistan. Coins from this area were likely inspired by Greek prototypes and feature local royal figures.
@@ -913,7 +961,7 @@ The appearance of coins is inseparable from Lydia and Persia. This region, locat
 
 Below is one of the earliest Lydian coins, featuring a lion with its prey. One might notice a punch mark on the reverse, which some believe was an assay test to verify the metal's purity. While this is an early example, this piece is a replica. Authentic electrum and gold pieces are often represented by reproductions in collections.
 
-![image](assets/en/006.webp)
+![Tiny oval lump of metal stamped with a lion and its prey, in a cardboard coin holder](assets/en/006.webp "Replica of an early Lydian coin")
 
 
 This is what these early pieces looked like: a stamped blob (or lump, in English) of metal.
@@ -931,7 +979,7 @@ However, the anthropological argument that coins were not used for everyday trad
 The origin of coins appears to be directly linked to the actions of states. There are two main hypotheses on this subject: the first, idealistic, draws a parallel between the Greek term 'nomisma' (money) and 'nomos' (law), suggesting that money was linked to the codification of laws, reinforcing the authority and political organization of cities. The second, more realistic hypothesis, widely accepted today, is that money was first and foremost a means for states to exercise economic and social control. By officially guaranteeing the weight and value of the precious metals they contained, states were able to manipulate the circulation and value of these coins, creating confidence and liquidity premiums specific to domestic currencies.
 
 
-Evidence for this practice exists. For instance, in electrum coins, natural electrum is normally around 70% gold and 30% silver. In the first coins, specifically the early Lydian coins, the gold content is approximately 50 to 55% instead of 70. This suggests that even back then, coin issuers were trying to reduce the share of the more precious metal, probably to produce more coins and make them appear to be worth the same as an unmarked blob of natural electrum. This practice became systematic under King Croesus—as in "rich as Croesus"—as it was during his reign that the technology to separate gold and silver was developed.
+Evidence for this practice exists. For instance, in electrum coins, natural electrum is normally around 70% gold and 30% silver. In the first coins, specifically the early Lydian coins, the gold content is approximately 50 to 55% instead of 70. This suggests that even back then, coin issuers were trying to reduce the share of the more precious metal, probably to produce more coins and make them appear to be worth the same as an unmarked blob of natural electrum. This practice became systematic under King Croesus (as in "rich as Croesus") as it was during his reign that the technology to separate gold and silver was developed.
 
 
 Lydian coinage underwent a major evolution during the reign of the famous king Croesus (561-546 BC), renowned for his legendary wealth. During his reign, the Lydians perfected metallurgy to separate gold and silver from electrum, thus introducing the first bimetallic coins, i.e., separate gold and silver coins.
@@ -943,7 +991,7 @@ Lydian coinage underwent a major evolution during the reign of the famous king C
 When they conquered Lydia in 546 BC, the Achaemenid Persians immediately adopted this innovation. Around 500 BC, under the reign of Darius I, the Persians established their own monetary system with gold darics and silver siglois, often bearing the royal effigy in warlike poses. This royal Persian coinage was mainly used in the Hellenized regions of the Persian Empire and gradually spread, although its use remained uneven, with **some regions, such as Egypt, still preferred exchange in weighed metal (bullion).**.
 
 
-![image](assets/en/007.webp)
+![Small oval silver coin with a faint stamped figure and a deep punch mark, in a cardboard holder](assets/en/007.webp "Persian siglos")
 
 
 The image above shows a Persian sigloi (or siglos). The design features a king, although the figure has been slightly worn away. The siglos is a silver coin, in contrast to the daric, which was made of gold. The Persians could distinguish these two metals, and they moved away from electrum coins. They implemented bimetallism, using both gold and silver while maintaining the same concept of coins made from precious metals, often with a hole at the back, for checking the metal content.
@@ -1028,13 +1076,13 @@ This manipulation, evident from the earliest Lydian coins, suggests that monetar
 Following the emergence of coins, manufacturing evolved. As we have seen, it all began with blobs of electrum, proceeding with gold and silver, where both sides were marked with a punch, either with the king's face, or a hole in the back to check purity.
 
 
-![image](assets/en/008.webp)
+![Small oval silver coin with a faint stamped figure and a deep punch mark, in a cardboard holder](assets/en/008.webp "Persian siglos")
 
 Later, as we'll explore in a subsequent section, the Greeks refined this technology by creating round coins that were hammered on both sides. They would take a smooth, flat piece of precious metal, engrave the desired design on one side, and then hammer it by hand to create the finished coin.
 
 The technology of hand minting coins individually likely played a role in controlling inflation during that time, even though the coins were often diluted to increase production. This was particularly evident during the Roman period and, to a lesser extent, during certain wars in the Greek period. While minting coins one at a time limited the authority's capacity for mass production, it effectively contributed to inflation control, despite the significant devaluations that occurred. This marked the evolution from a punched blob of metal to a round, hammered coin.
 
-![image](assets/en/009.webp)
+![Small round silver coin struck with two faces side by side, in a cardboard holder](assets/en/009.webp "Hammered round coin")
 
 
 ### Medieval evolution
@@ -1045,7 +1093,7 @@ In the Middle Ages, there was also a trend of spreading coins out, making them w
 
 A major technological development at the end of the Middle Ages was the introduction of the screw press, often referred to as pendulum striking. It was a kind of screw that was tightened to strike the coins, thus generating coins with this new form of striking. What was special about this development was the ability to engrave a pattern on the surface of the coin to address the issue of clipping. Clipping involved removing a portion of the coin to reclaim precious silver, which could then be used to mint other coins or simply retained as a resource.
 
-This technology helped mitigate clipping. It originated in France, and English mints later hired French engineers to implement the machines. Despite its advantages—higher production volume and enhanced security against counterfeiting—the screw press faced resistance from proponents of traditional hammer minting, which delayed its widespread adoption. Eventually, this new technology prevailed, leading to coins with edge designs, such as reeding or inscriptions, specifically implemented to prevent clipping. These features remain a standard security measure on modern coinage.
+This technology helped mitigate clipping. It originated in France, and English mints later hired French engineers to implement the machines. Despite its advantages (higher production volume and enhanced security against counterfeiting) the screw press faced resistance from proponents of traditional hammer minting, which delayed its widespread adoption. Eventually, this new technology prevailed, leading to coins with edge designs, such as reeding or inscriptions, specifically implemented to prevent clipping. These features remain a standard security measure on modern coinage.
 
 
 # Different theories on the emergence of money
@@ -1060,10 +1108,14 @@ This technology helped mitigate clipping. It originated in France, and English m
 
 :::video id=523c873f-501b-4954-b79f-7e74c0f685a5:::
 
+### Why the question matters
+
 This segment examines the different theories on the emergence of money and its various definitions. The following extract from the book *Aux origines de la monnaie* summarizes the two main theories under examination:
 
 
 > This brief preamble serves no other purpose than to highlight the context of the survey. On the conceptual level, the debate is open between the supporters of K. Polanyi's thesis and those of M. Weber. For the former, gift and redistribution play a central role, with market exchange playing only a marginal role, mainly in international exchanges. For the others, on the contrary, the market is at the heart of the current historical process.
+
+### Credit and barter
 
 For example, in Mesopotamia, one theory of emergence suggests that the temple, as the authority, creates the unit of account or monetary unit, imposes it, and then merchants adopt it for trade. The opposite theory posits that, no, this monetary unit emerges naturally from the market to facilitate trade. There are well-sourced examples of this in Mesopotamia.
 
@@ -1175,7 +1227,7 @@ In this section, the debt-money theory is explored.
 The **debt-money theory**, developed notably by economist Alfred Mitchell-Innes and later expanded by David Graeber, asserts that money did not originate from barter, but rather from debt and credit relationships present from the earliest human societies. According to this theory, money appears when social obligations (debts between individuals or groups) become quantified and transferable. This concept introduces the notion of the quantification of exchanges and transfer. Thus, money is above all a **recognition of debt**, backed by mutual trust and often guaranteed by political or religious authority, rather than a commodity serving merely as an intermediary in exchanges.
 
 
-An even more advanced form of this theory is that all money is a debt. Someone who possesses money has a claim on society in general—a claim on all those who accept that money. And since money, **in this vision, must be accepted in a compulsory way**, otherwise it is not money, because if this money can be refused, the system does not work. In a given group that has identified a currency, all those who possess it are as if they have a credit to all the other members of that society who accept that currency, and those who accept the currency have a form of debt to the person who possesses that monetary unit. This, in essence, is their theory.
+An even more advanced form of this theory is that all money is a debt. Someone who possesses money has a claim on society in general: a claim on all those who accept that money. And since money, **in this vision, must be accepted in a compulsory way**, otherwise it is not money, because if this money can be refused, the system does not work. In a given group that has identified a currency, all those who possess it are as if they have a credit to all the other members of that society who accept that currency, and those who accept the currency have a form of debt to the person who possesses that monetary unit. This, in essence, is their theory.
 
 
 ### Criticism of the compulsory system
@@ -1190,10 +1242,15 @@ I will now offer a critique of this theory. I accept that money is a kind of soc
 For my part, I can easily imagine a system where money is a social consensus where the chosen token is generally accepted as a means of payment, with no formal obligation. I can see a system like that working if people accept it of their own free will. It can work. On the other hand, it often comes with obligations, legal tender, and violence, which we'll see later in a section. But theoretically, I don't have the impression that this system can quite work. I think Bitcoin is an example. Bitcoin has value because it has a monetary premium, because there's demand for it to be put to monetary use, i.e., a store of value, perhaps also a medium of exchange or protection against the fiat system. No one is obliged to accept it, and the more it is accepted as a means of payment, the more it can be used as a means of exchange. We can already use it as a store of value without any problem. There's no doubt about that. What I mean to say is that Bitcoin seems to me to be an example, a kind of currency that is a form of social consensus where we think we'll be able to get our money back if we buy some later, we acquire it to be able to exchange it later, to preserve our purchasing power.
 
 
-This less restrictive view of the theory helps to explain how two distinct societies can trade with a monetary token such as gold, without creating a claim or debt between said societies. To force acceptance in society, I find, doesn't work in trade between two tribes, because the other tribe is not subject to authority. Tribe B is not subject to tribe A's authority. But yet, it accepts the same monetary token—let's say, gold. Now, people might say to me, "Yes, but that's because tribe B has also decided that gold is their currency", so it works. Yes indeed, it works, but there's no debt creation at that point. It's a final transaction. So, when tribe A exchanges a good for gold at tribe B, there is no creation of debt; the transaction is completed. And clearly, the person in tribe B has not acquired this gold coin or nugget in order to be paid later by people in tribe A. He accepts it to be exchanged for gold. He accepts it to be exchanged later, probably within his own tribe. So, in this example, there is no creation of debt, there is no latent claim, it's simply a direct exchange, a direct payment. Proponents of debt currency will tell us that this is barter. And I disagree, because barter is the exchange of a direct good. Direct barter is the exchange of one good for another good, for use. Goods are exchanged to be used, whereas in our case, gold is clearly used as a currency because it's not going to be used to do anything else; it's going to be used later as a means of payment. So, in my opinion, it doesn't fall into the barter category.
+This less restrictive view of the theory helps to explain how two distinct societies can trade with a monetary token such as gold, without creating a claim or debt between said societies. To force acceptance in society, I find, doesn't work in trade between two tribes, because the other tribe is not subject to authority. Tribe B is not subject to tribe A's authority. But yet, it accepts the same monetary token: let's say, gold. Now, people might say to me, "Yes, but that's because tribe B has also decided that gold is their currency", so it works. Yes indeed, it works, but there's no debt creation at that point. It's a final transaction. So, when tribe A exchanges a good for gold at tribe B, there is no creation of debt; the transaction is completed. And clearly, the person in tribe B has not acquired this gold coin or nugget in order to be paid later by people in tribe A. He accepts it to be exchanged for gold. He accepts it to be exchanged later, probably within his own tribe. So, in this example, there is no creation of debt, there is no latent claim, it's simply a direct exchange, a direct payment. Proponents of debt currency will tell us that this is barter. And I disagree, because barter is the exchange of a direct good. Direct barter is the exchange of one good for another good, for use. Goods are exchanged to be used, whereas in our case, gold is clearly used as a currency because it's not going to be used to do anything else; it's going to be used later as a means of payment. So, in my opinion, it doesn't fall into the barter category.
 
 
 Owning a monetary token is not a "claim" on the community, but rather a hope that the token will be accepted at a later date at a comparable value.
+
+
+# Spontaneous and anthropological views
+
+<partId>de4a0b0e-206a-4446-a3db-6e49c402c35e</partId>
 
 
 ## The spontaneous emergence of money
@@ -1202,10 +1259,10 @@ Owning a monetary token is not a "claim" on the community, but rather a hope tha
 
 :::video id=e543995f-d5e2-49d7-9133-e397b46e0833:::
 
-According to the commodity-money theory, championed by the Austrian school of economics and initiated by Carl Menger, money emerges naturally from a barter economy faced with the problem of the double coincidence of wants. In this vision, individuals spontaneously converge on intermediate goods that facilitate exchange—goods not intended for direct consumption but commodities recognized for their capacity to be widely demanded.
+According to the commodity-money theory, championed by the Austrian school of economics and initiated by Carl Menger, money emerges naturally from a barter economy faced with the problem of the double coincidence of wants. In this vision, individuals spontaneously converge on intermediate goods that facilitate exchange: goods not intended for direct consumption but commodities recognized for their capacity to be widely demanded.
 
 
-These monetary goods must possess qualities identified since Aristotle: they must serve as a store of value, a means of exchange, and a unit of account. Economic agents gradually identify, accumulate and save them, thus initiating their emergence as money. This process is entirely spontaneous—money represents a natural market response to the problem of coordinating exchanges, without the conscious intervention of an authority.
+These monetary goods must possess qualities identified since Aristotle: they must serve as a store of value, a means of exchange, and a unit of account. Economic agents gradually identify, accumulate and save them, thus initiating their emergence as money. This process is entirely spontaneous: money represents a natural market response to the problem of coordinating exchanges, without the conscious intervention of an authority.
 
 
 ### The "barter myth" debate
@@ -1214,7 +1271,7 @@ These monetary goods must possess qualities identified since Aristotle: they mus
 Anthropologists such as David Graeber dispute this view, invoking the "barter myth". Their argument: no complex civilization based solely on direct barter has ever been documented. Rather, the primitive societies studied used systems of informal credit and reciprocity. Graeber asserts that debt preceded barter, citing thousands of Mesopotamian tablets documenting credit relationships.
 
 
-However, this criticism is based on a restrictive definition of barter. As Menger pointed out back in 1892, barter goes beyond the simple direct exchange of goods for goods. It also encompasses deferred transfers, services for wages, and exchanges with temporality—what Menger called "unilateral transfers between individuals". This extended form of barter can coexist with credit systems in restricted circles of trust.
+However, this criticism is based on a restrictive definition of barter. As Menger pointed out back in 1892, barter goes beyond the simple direct exchange of goods for goods. It also encompasses deferred transfers, services for wages, and exchanges with temporality: what Menger called "unilateral transfers between individuals". This extended form of barter can coexist with credit systems in restricted circles of trust.
 
 
 The absence of evidence is not evidence of absence. Austrian economists acknowledge that no complex society can sustain itself solely on direct barter, necessitating the emergence of money.
@@ -1223,19 +1280,19 @@ The absence of evidence is not evidence of absence. Austrian economists acknowle
 ### The Mesopotamian case: merchants versus temples
 
 
-The debate is crystallizing around the origin of the Mesopotamian silver shekel. There are two opposing interpretations. The institutional view holds that the temples—true economic and spiritual centers—imposed silver as a currency to structure the economy. The cuneiform tablets, concentrated among the clergy and merchant elites, bear witness to this centralized control.
+The debate is crystallizing around the origin of the Mesopotamian silver shekel. There are two opposing interpretations. The institutional view holds that the temples (true economic and spiritual centers) imposed silver as a currency to structure the economy. The cuneiform tablets, concentrated among the clergy and merchant elites, bear witness to this centralized control.
 
 
-The Austrian interpretation suggests the opposite: it was the merchants who adopted money for long-distance trade. Faced with the challenge of trading with strangers beyond Mesopotamia's borders—from Anatolia to the Persian Gulf—they needed something universally recognizable, durable, and transportable. Silver was a natural choice because of its intrinsic qualities. The temples simply confirmed a practice already established by commercial usage.
+The Austrian interpretation suggests the opposite: it was the merchants who adopted money for long-distance trade. Faced with the challenge of trading with strangers beyond Mesopotamia's borders (from Anatolia to the Persian Gulf) they needed something universally recognizable, durable, and transportable. Silver was a natural choice because of its intrinsic qualities. The temples simply confirmed a practice already established by commercial usage.
 
 
-This thesis is based on documented exchanges between Kanesh in Anatolia and Assur, where merchants exchanged textiles for silver metal—not for its material utility, but as a store of value. These transactions went beyond mere barter, revealing the existence of a genuine commodity currency.
+This thesis is based on documented exchanges between Kanesh in Anatolia and Assur, where merchants exchanged textiles for silver metal: not for its material utility, but as a store of value. These transactions went beyond mere barter, revealing the existence of a genuine commodity currency.
 
 
 ### The modern example of prison camps
 
 
-Economist Richard Radford, a prisoner in Germany during the Second World War, documented a fascinating case of spontaneous monetary emergence. In the camps, cigarettes naturally became the unit of exchange—divisible, standardized, widely accepted. Even non-smokers adopted them, recognizing their universal exchange value.
+Economist Richard Radford, a prisoner in Germany during the Second World War, documented a fascinating case of spontaneous monetary emergence. In the camps, cigarettes naturally became the unit of exchange: divisible, standardized, widely accepted. Even non-smokers adopted them, recognizing their universal exchange value.
 
 
 This microcosm illustrates the Austrian principle: faced with the problem of coordinating exchanges, individuals spontaneously converge on the most "saleable" good. No authority imposed cigarette money; it emerged from the daily practice of prisoners seeking to optimize their exchanges.
@@ -1244,7 +1301,7 @@ This microcosm illustrates the Austrian principle: faced with the problem of coo
 ### The convergence of individual preferences
 
 
-Essentially, money represents the convergence of individual preferences towards an accepted common good. Mesopotamian merchants, like Radford's prisoners, identified the good that minimized the uncertainty of future exchanges. This selection does not await the authorization or imposition of a central authority—it emerges from the practical rationality of economic actors faced with the challenges of exchange.
+Essentially, money represents the convergence of individual preferences towards an accepted common good. Mesopotamian merchants, like Radford's prisoners, identified the good that minimized the uncertainty of future exchanges. This selection does not await the authorization or imposition of a central authority: it emerges from the practical rationality of economic actors faced with the challenges of exchange.
 
 
 The debate between spontaneous emergence and conscious institution remains open, as historical evidence is fragmentary. But the Austrian analysis offers a coherent explanation: money was born out of the practical needs of commerce, with authorities merely institutionalizing practices already established by market usage.
@@ -1277,7 +1334,7 @@ From this anthropological perspective, money is often seen as emerging from auth
 The monumental stones of the island of Yap present a striking example. Some of these stones, despite their immobility or even physical disappearance, continued to function fully as money thanks to a collective agreement, underlining the essentially social and symbolic dimension of money.
 
 
-![image](assets/en/010.webp)
+![Huge stone disc with a hole in its centre, displayed on a stand in a modern glass hall](assets/en/010.webp "Monumental stone from Yap Island")
 
 
 The analysis of the Yap stones is noteworthy. As Saifedean Ammous observes in "The Bitcoin Standard", the system resembles a public ledger, maintaining a collective record of ownership. This illustrates that money can function as a social consensus, independent of physical possession. The famous case of stones lost at sea, which continued to be exchanged based solely on communal acknowledgment of their existence and ownership, demonstrates this principle. The transfer of ownership was a purely mental transaction, a "proof of consensus" that highlights the symbolic nature of money.
@@ -1397,7 +1454,7 @@ The authority governing the register varies. With commodity-money like gold, for
 ### The monetary premium concept
 
 
-As a proposal for unifying monetary theories, consider the concept of the monetary premium. The value of any monetary asset—from clay tablets and precious metal coins to banknotes and bitcoin—is explained by a monetary premium arising from its demand. The monetary premium is simply based on the confidence that someone will exchange this currency in the future for a comparable price.
+As a proposal for unifying monetary theories, consider the concept of the monetary premium. The value of any monetary asset (from clay tablets and precious metal coins to banknotes and bitcoin) is explained by a monetary premium arising from its demand. The monetary premium is simply based on the confidence that someone will exchange this currency in the future for a comparable price.
 
 
  For any monetary asset, including fiat banknotes with no use value or a gold ingot, **it's often the monetary premium that makes up most of its value**. If we take a piece of gold, a certain part of its value is explained by its use value, its use in industry, or to make jewelry. However, much of the demand for jewelry is itself driven by gold's monetary properties, as people use it as a store of value. Therefore, a significant portion of jewelry demand can also be considered part of the monetary premium.
@@ -1409,7 +1466,7 @@ Approximately 10% of gold's demand stems from industrial use, In the value of go
 ### Authority bonus and fiat
 
 
-Comparing a piece of gold to a gold coin reveals an additional layer of value. The gold coin is stamped by an authority, and the gold contained in the piece also enjoys a demand for use, a demand to be consumed in industry. It also enjoys a monetary premium as a store of value. This added value is an "authority premium". A stamped coin often has greater purchasing power than an equivalent piece of gold because its standardization simplifies exchange—it eliminates the need to weigh and assay the metal for every transaction. The authority's guarantee of purity and weight adds utility, and the cost of production is reflected in its higher price.
+Comparing a piece of gold to a gold coin reveals an additional layer of value. The gold coin is stamped by an authority, and the gold contained in the piece also enjoys a demand for use, a demand to be consumed in industry. It also enjoys a monetary premium as a store of value. This added value is an "authority premium". A stamped coin often has greater purchasing power than an equivalent piece of gold because its standardization simplifies exchange: it eliminates the need to weigh and assay the metal for every transaction. The authority's guarantee of purity and weight adds utility, and the cost of production is reflected in its higher price.
 
 
 It's the same principle for fiat, paper money. Paper money doesn't really have any use value, except perhaps to heat a house, and that happened during the Weimar Republic. So there's no real demand for its use value. On the other hand, there's only a premium for authority.
@@ -1430,12 +1487,12 @@ On the other hand, it's certain that **at the level of emergence, according to M
 #### The monetary premium
 
 
-In summary, the value of any monetary asset can be explained by its monetary premium—the value derived from its demand as a medium of exchange or store of value—whether in the form of clay tablets, precious metal coins, banknotes, or bitcoin.
+In summary, the value of any monetary asset can be explained by its monetary premium (the value derived from its demand as a medium of exchange or store of value) whether in the form of clay tablets, precious metal coins, banknotes, or bitcoin.
 
 The monetary premium is simply based on the confidence that someone will exchange this currency later for a comparable price.
 
 
-![image](assets/en/011.webp)
+![Value bars for dollar bills, a Roman gold coin and a gold nugget: the bills are nearly all monetary premium with almost no use value, the coin adds an authority premium](assets/en/011.webp)
 
 
 # Different definitions of money
@@ -1542,7 +1599,7 @@ The author's thesis is that payment is distinct from exchange. While every excha
 
 > Yes, but you get this file closed in exchange.
 
-However, the author's position is that the primary function is liberatory—to extinguish a debt or social liability—rather than transactional. 
+However, the author's position is that the primary function is liberatory (to extinguish a debt or social liability) rather than transactional. 
 
 
 The defining characteristic of these payments is their liberatory power: they fulfill an obligation without resulting in the acquisition of a reciprocal good or service.
@@ -1697,7 +1754,7 @@ True monetary sovereignty requires a country to be able to finance its debt in i
 For example, the economist Stephanie Kelton, author of "The Deficit Myth" and a prominent proponent of MMT, has noted that countries like the United States, Japan, Canada, Australia, and the United Kingdom possess this capacity and therefore cannot run out of money.
 
 
-![image](assets/en/012.webp)
+![Tweet by Stephanie Kelton repeating does not have a debt crisis after the flags of the US, Canada, Australia, the UK, China and Japan](assets/en/012.webp "Tweet by Stephanie Kelton: “does not have a debt crisis”")
 
 
 A primary criticism of MMT is its limited applicability; it is a functional framework only for countries with monetary sovereignty. This creates a two-tiered global system. Sovereign currency issuers can, in theory, create currency with less fear of domestic inflation, effectively exporting that inflation to other nations. This dynamic, often described as an "exorbitant privilege," resembles a form of monetary colonialism, where global demand for a currency allows its issuer to print money with fewer immediate consequences.
@@ -1795,7 +1852,7 @@ Greek philosopher, pupil of Socrates, founder of the Academy, author of *The Rep
 Major conflict between Athens and Sparta, ending in defeat for Athens.
 
 
-**431 BC**: Athens finances the Peloponnesian War by diluting its gold and silver coins to increase the quantity in circulation, causing inflation.
+**431 BC**: Athens finances the Peloponnesian War, first from its treasury and later, from 407 BC, by diluting its gold and silver coins to increase the quantity in circulation, causing inflation.
 
 
 **Xenophon** (c. 430-355 BC)
@@ -1803,7 +1860,7 @@ Major conflict between Athens and Sparta, ending in defeat for Athens.
 Athenian writer, philosopher and general, disciple of Socrates, author of the *Anabasis*.
 
 
-**414 BC**: Athens begins to lose the Peloponnesian War after a disastrous expedition to Sicily.
+**413 BC**: Athens begins to lose the Peloponnesian War after a disastrous expedition to Sicily.
 
 
 **405 BC: Aristophanes**, in his play *The Frogs*, explicitly describes the devaluation of the silver drachma and the appearance of inferior bronze coins in Athens, illustrating the principle known today as "Gresham's Law".
@@ -1817,7 +1874,7 @@ Athenian writer, philosopher and general, disciple of Socrates, author of the *A
 Major Greek philosopher, student of Plato, founder of the Lyceum, known for his work in logic, biology and political philosophy.
 
 
-**327 BC**: Alexander the Great conquers Persepolis and the eastern provinces of the Persian Empire, considerably expanding his empire.
+**330 BC**: Alexander the Great conquers Persepolis and the eastern provinces of the Persian Empire, considerably expanding his empire.
 
 
 **323 BC**: Alexander died in Babylon without a clear heir, sparking wars between his generals (diadochi) to divide up the empire.
@@ -1850,7 +1907,7 @@ The history of coinage in ancient Greece began around 600 BC, when Greek cities 
 The image below shows a Greek drachma from that period with that famous owl and a figure on the back. It's a tetradrachma, which was larger than a simple drachma.
 
 
-![image](assets/en/013.webp)
+![Silver coin showing an owl, an olive sprig and the Greek letters ΑΘΕ, in a cardboard holder](assets/en/013.webp "Athenian tetradrachm, 5th century BC")
 
 
 Each Greek city developed its own relationship with money. In Athens, currency was deeply linked to political and economic power. The famous Athenian decree of the late 5th century BC imposed the exclusive use of Athenian currency in its allied territories, thus reinforcing its economic hegemony. Athens also accumulated large reserves of gold for emergencies, which were kept on the Acropolis, perhaps as a symbol of its economic prudence. By contrast, Sparta, a military city with rigorous values, chose to severely restrict the use of money, forbidding its citizens to possess gold or silver coins. Sparta preferred to use heavy iron bars to discourage foreign trade and maintain social cohesion.
@@ -1980,7 +2037,7 @@ The decisive encounter with the Greeks of southern Italy truly introduced the Ro
 
 In fact, many Roman coins from the Republic period, as displayed below, depict founding myths. For example, coins issued in the name of King Tatius, a legendary Sabine king who ruled jointly with Romulus, depict the myth of the abduction of the Sabine women.
 
-![image](assets/en/014.webp)
+![Silver coin with a bearded head in profile and the inscription SABIN, in a cardboard holder](assets/en/014.webp "Roman Republic coin depicting King Tatius")
 
 
 ### The origin of the word "coin" and the temple of Juno Moneta
@@ -1998,7 +2055,7 @@ Military conflicts had a considerable influence on Roman monetary development. D
 This practice of debasement during crisis was not unique to Rome. For instance, Carthage also experienced currency deterioration during the war. **Carthaginian** coins of the period often featured a palm tree on one side and a horse on the other. On the example shown below, the horse's design is significantly worn due to age.
 
 
-![image](assets/en/015.webp)
+![Small dark coin so worn that its design can barely be made out, in a cardboard holder](assets/en/015.webp "Carthaginian coin, 3rd century BC")
 
 
 As a result, the weight of bronze coins, known as aes, also dropped drastically, losing almost 80% in six years. This severe devaluation of the bronze currency, which was used in everyday trade, was a direct consequence of the financial pressures of war.
@@ -2118,16 +2175,16 @@ In this section on Antiquity, we have now arrived to the Roman Empire. The monet
 After Caesar's assassination in 44 BC, Octavian (Augustus) took control of Rome, establishing the Empire in 27 BC. His reign saw a complete reform of the monetary system, bringing lasting stability to the Roman economy. At the time of Augustus, one gold aureus was equivalent to 25 silver denarii, itself worth 4 bronze sestertii. This monetary stability continued throughout the first century AD, a period often described as an economic golden age for Rome.
 
 
-![image](assets/en/016.webp)
+![Gold coin with a laureate head in profile and the inscription A VITELLIVS GERMAN IMP, in a cardboard holder](assets/en/016.webp "Roman aureus of Vitellius")
 
 
-![image](assets/en/017.webp)
+![Small silver coin with a laureate head in profile, in a cardboard holder](assets/en/017.webp "Roman denarius")
 
 
-![image](assets/en/018.webp)
+![Large worn bronze coin with a head in profile and a cracked edge, in a cardboard holder](assets/en/018.webp "Roman sestertius")
 
 
-![image](assets/en/019.webp)
+![A small silver denarius beside a much larger bronze sestertius, both in cardboard holders](assets/en/019.webp "Size comparison of a Roman denarius and a Roman sestertius")
 
 
 However, from Nero onwards (AD 54-68), Rome began a slow devaluation of its coins, progressively reducing their weight and purity to finance growing imperial expenditure, particularly after the great fire of Rome in AD 64. These devaluations had notable effects: purer coins were withdrawn from circulation through hoarding or export, in accordance with **Gresham's law**, while devalued coins proliferated, causing a gradual rise in prices.
@@ -2136,13 +2193,13 @@ However, from Nero onwards (AD 54-68), Rome began a slow devaluation of its coin
 The third century marks a dramatic turning point, with a spectacular acceleration in devaluations under the emperors Septimius Severus, Caracalla, and Gallienus. The main silver coin, the denarius and then the antoninianus, saw its silver content drop to just 2%. At the same time, the gold weight of the aureus dropped by half. This monetary crisis was accompanied by unprecedented political instability, barbarian invasions and recurrent civil wars.
 
 
-The antoninianus provides a key example of this decay. The original name of this coin is unknown, but it is referred to as an antoninianus today. It was valued at two denarii despite being only 1.5 times larger. Over time, these coins became billon coins—alloys of silver and base, often merely silver-coated—serving as a notable example of monetary decay.
+The antoninianus provides a key example of this decay. The original name of this coin is unknown, but it is referred to as an antoninianus today. It was valued at two denarii despite being only 1.5 times larger. Over time, these coins became billon coins (alloys of silver and base, often merely silver-coated), serving as a notable example of monetary decay.
 
 
-![image](assets/en/020.webp)
+![Worn silver-coloured coin with a head wearing a radiate crown, in a cardboard holder](assets/en/020.webp "Antoninianus")
 
 
-![image](assets/en/021.webp)
+![A silver denarius with a laureate head beside a worn antoninianus with a radiate crown, of similar size](assets/en/021.webp "Size comparison of a Roman denarius and an antoninianus")
 
 
 Faced with this situation, Emperor Aurelian (270-275 AD) attempted to stabilize the system by nominally revaluing currencies, **but this reform actually introduced an inflationary mechanism by artificially fixing the value of existing currencies at a higher level.**
@@ -2151,10 +2208,10 @@ Aurelian's reform marked a significant departure from previous methods of devalu
 
 This extreme devaluation is visually illustrated by the Egyptian tetradrachm. Under Roman occupation in the 3rd century, this coin, which was equivalent to a denarius, was debased to a billon or bronze composition. This stands in stark contrast to the high-purity Greek tetradrachm from centuries prior. The physical decay of the coin mirrors the economic decay, with the price of grain in Egypt increasing a million-fold over this 300-year period.
 
-![image](assets/en/022.webp)
+![Small worn coin whose dull, grainy surface hides almost all of its design, in a cardboard holder](assets/en/022.webp "Egyptian tetradrachm under Roman rule, 3rd century AD")
 
 
-![image](assets/en/023.webp)
+![A dull, worn coin with a laureate head beside a bright silver coin showing an owl and the Greek letters ΑΘΕ](assets/en/023.webp "Egyptian tetradrachm of the 3rd century AD (left) and Athenian tetradrachm (right)")
 
 
 His successor **Diocletian** (284-305 AD) attempted even more radical reforms: he issued new currencies (notably the argenteus, purer but too limited in quantity), imposed drastic price controls (Price Edict of 301 AD) and **established a tax system based on payments in kind**. Despite these efforts, Diocletian's reforms failed to curb rampant inflation.
@@ -2163,7 +2220,7 @@ His successor **Diocletian** (284-305 AD) attempted even more radical reforms: h
 Faced with the refusal of the populace to supply goods and services in exchange for devalued currency, Diocletian instituted **a hereditary caste system** to bind peasants and their descendants to their land.
 
 
-The core of the crisis was a breakdown in trust: peasants refused to deliver their produce for money they knew was worthless. Diocletian's response was radical and coercive. He effectively created **hereditary castes**, decreeing a peasant could not leave his land, nor could his children. The same logic was applied to soldiers, who were now obligated to accept payment in the state's debased currency. To make this more palatable, the state often resorted to paying in kind—with meat, food, and grain—rather than cash. This system was designed to shacklepeople to be attached to their professions, preventing them from abandoning their jobs in protest against the worthless money.
+The core of the crisis was a breakdown in trust: peasants refused to deliver their produce for money they knew was worthless. Diocletian's response was radical and coercive. He effectively created **hereditary castes**, decreeing a peasant could not leave his land, nor could his children. The same logic was applied to soldiers, who were now obligated to accept payment in the state's debased currency. To make this more palatable, the state often resorted to paying in kind (with meat, food, and grain) rather than cash. This system was designed to shacklepeople to be attached to their professions, preventing them from abandoning their jobs in protest against the worthless money.
 
 This policy is described in the book "*Monetary Regime and Inflation*":
 
@@ -2192,6 +2249,8 @@ To conclude, this quote from Glyn Davies' *A History of Money: From Ancient Time
 
 :::video id=3999256d-aafe-4502-9b72-dfa8491a2777:::
 
+### Debasement in the Roman Empire
+
 This section looks at the links between monetary debasement and inflation, from causes to consequences. Monetary debasement is one of the major economic phenomena in Roman monetary history, with direct effects on inflation. From the 1st century AD, there was an initial slow phase of debasement of silver coinage (denarius) from the reign of Nero (54-68 AD) onwards, accelerated by repeated military and financial crises, notably under Septimius Severus (193-211) and Gallienus (253-268).
 
 
@@ -2204,11 +2263,15 @@ A more gradual devaluation of the aureus is also noted. This difference in the r
 
 This phenomenon has recurred throughout history and is evident with all reserve currencies. The reserve unit of value, such as the aureus in Rome, remains stable, while the unit of account used by the general population for trade and everyday transactions is often devalued. As a result, monetary inflation disproportionately affects the common people, while those who can afford gold coins remain largely unaffected.
 
-**This dynamic is also present in modern economies, where currency devaluation can increase the value of financial assets**. As a result, individuals who transact primarily in the currency—often the least wealthy—see their purchasing power decline. Conversely, those with the means to hold assets that appreciate during inflation can protect and even grow their wealth, a process that deepens social inequalities.
+**This dynamic is also present in modern economies, where currency devaluation can increase the value of financial assets**. As a result, individuals who transact primarily in the currency (often the least wealthy), see their purchasing power decline. Conversely, those with the means to hold assets that appreciate during inflation can protect and even grow their wealth, a process that deepens social inequalities.
 
+
+### The Cantillon effect
 
 The mechanism described here is known as the Cantillon effect. Richard Cantillon was an economist who lived in the time of John Law, a subject we will also cover in a subsequent section.
 
+
+### Aurelian's reform
 
 The reform initiated during Aurelian's reign allowed inflation to soar. Inflation in the face value of money was no longer limited by the mints' ability to produce coins by hand. Coins that had already been minted could now be simply marked, and the nominal value of the money supply increased more rapidly.
 
@@ -2231,6 +2294,8 @@ As these quotes illustrate, the devaluation of the currency that served as a uni
 The critical change in Aurelian's reform was the severing of the fixed exchange rate between the denarius and the aureus. Previously, even as the denarius was devalued, it could still be exchanged for aureus at the official rate (25 denarius for 1 aureus). This created an incentive to exchange overvalued silver for undervalued gold. By removing this link, Aurelian prevented this exchange. So people could no longer exchange denarii for silver metal devalued against gold. Those who held gold coins could now protect their wealth, as devalued silver could no longer be traded for pure gold at a favorable state-mandated rate. This marks a pivotal moment in the evolution of currency.
 
 
+### Effects of the reform on prices
+
 A striking example of the effects of this reform by Aurelian is perfectly illustrated by these quotes from the book *Monetary Regimes and Inflation*:
 
 
@@ -2248,6 +2313,11 @@ As mentioned above, this phenomenon is particularly evident from the middle of t
 
 There is a clear link between Roman monetary debasement and inflation, the causes of which are essentially linked to chronic fiscal deficits, incessant military spending, and poor state economic management.
 
+
+
+# The fall of Rome and the Middle Ages
+
+<partId>44ad5de1-8cb7-44ef-a311-e804e6e059e0</partId>
 
 
 ## The fall of the Roman Empire
@@ -2280,7 +2350,7 @@ Archaeological evidence, such as monetary treasures, reveals this economic anxie
 ### Constantine and the dual system
 
 
-Constantine (310-337) attempted to stabilize the empire through radical reform. He created the gold solidus, a currency strictly controlled by the administration. Officials systematically checked weight and purity. Issuance remained limited, linked to the spoils of war. This currency became the exclusive instrument of power: taxes were paid in solidus, and legions received their pay in gold.
+Constantine (306-337) attempted to stabilize the empire through radical reform. He created the gold solidus, a currency strictly controlled by the administration. Officials systematically checked weight and purity. Issuance remained limited, linked to the spoils of war. This currency became the exclusive instrument of power: taxes were paid in solidus, and legions received their pay in gold.
 
 
 At the same time, the people used the bronze nummus, which was constantly devalued. In 445, a solidus was worth 7,000 nummi; in 498, 16,800. This dual system institutionalized the Cantillon effect: those with access to the solidus - the administration, landowners - were protected from inflation. The plebs, confined to the nummus, became inexorably poorer.
@@ -2319,6 +2389,8 @@ This transformation reveals the fragility of complex civilizations. The division
 
 :::video id=86b8da9b-3831-443d-b170-58c2bea3ad54:::
 
+### The Dark Ages
+
 The history and emergence of money in the Middle Ages is marked by periods of regression, innovation, and economic recovery.
 
 
@@ -2333,8 +2405,10 @@ In England, coinage enjoyed a significant revival with the production of the sil
 As reproduction of an English penny from that period is shown below.
 
 
-![image](assets/en/024.webp)
+![Silver penny with a bird with spread wings in the centre and a ring of lettering, in a cardboard holder](assets/en/024.webp "Reproduction of a medieval English penny")
 
+
+### The High Middle Ages
 
 During the High Middle Ages, Europe fell into feudalism following the collapse of the Roman monetary system. The majority of the population used low-value copper or bronze coins, often subject to currency debasement, thus limiting trade over long distances.
 
@@ -2348,6 +2422,8 @@ In England, however, they did something clever. The monetary system was protecte
 However, the temptation to profit through monetary debasement led to crises, as in the reign of Henry I in the 12th century, when the quality of coinage fell dramatically. Severe reforms, sometimes accompanied by violent measures against coiners, temporarily restored confidence in the currency.
 
 
+### Financial innovations and the Crusades
+
 The Middle Ages also saw the emergence of sophisticated financial practices, such as the use of tally sticks in England to circumvent the ban on usury and extend credit. The Church was not very keen on interest-bearing loans, so various techniques were used to circumvent the prohibition on the use of interest.
 
 
@@ -2360,8 +2436,10 @@ The Crusades, meanwhile, stimulated Mediterranean trade, fostering the developme
 To make the link with the Templars, a French medieval coin from this era is shown below, featuring a prominent cross, a common motif on coinage of the time.
 
 
-![image](assets/en/025.webp)
+![Small thin silver coin with a cross in the centre and worn lettering around it, in a cardboard holder](assets/en/025.webp "French medieval coin")
 
+
+### Crises and the end of the Middle Ages
 
 Finally, major crises such as the Black Death (1346-1353) brought about profound economic transformations. The sharp fall in population led to a sharp rise in wages, defying government attempts to maintain previous levels of remuneration.
 
@@ -2391,29 +2469,29 @@ This section covers the period known as the Renaissance, which began against a b
 ### The Florin of Florence
 
 
-The return of gold coinage to Europe during the Renaissance marks a fundamental turning point in monetary history. **It began with the Florin of Florence in 1252, the first major gold coin minted in Europe since the fall of Rome**. With its remarkably constant weight and purity (around 3.5 grams of pure gold), the florin remained unchanged for four centuries and rapidly became an essential pan-European monetary reference.
+The return of gold coinage to Europe during the Renaissance marks a fundamental turning point in monetary history. **It began with the Florin of Florence in 1252, one of the first major gold coins minted in Europe since the fall of Rome**. With its remarkably constant weight and purity (around 3.5 grams of pure gold), the florin remained unchanged for four centuries and rapidly became an essential pan-European monetary reference.
 
 
 Below is a reproduction of a Florin, a pewter coin hand-struck by a French artist using traditional engraving techniques.
 
 
-![image](assets/en/026.webp)
+![Small gold coin showing a standing haloed saint and the inscription S IOHANNES B, in a cardboard holder](assets/en/026.webp "Reproduction of a florin")
 
 
 This return to gold coinage was driven by a specific context: the collapse of the Byzantine solidus and the economic decline of the Muslim world due to the Mongol invasions created a monetary vacuum in international trade.
 
 
-![image](assets/en/027.webp)
+![Worn, irregular dark coin with faint standing figures, in a cardboard holder](assets/en/027.webp "Byzantine coin")
 
 
-![image](assets/en/028.webp)
+![Dark cup-shaped coin covered with figures under arches and towers, in a cardboard holder](assets/en/028.webp "Medieval Hungarian coin")
 
 
 The first image above shows a Byzantine coin, which can be compared with a contemporaneous Hungarian coin shown in the second image. The Hungarian coin is cup-shaped, and its iconography features religious figures. 
 
 It was common practice for nations to copy the coinage from others, particularly when the original coin was widely accepted. As can be seen when comparing them, these two pieces are very similar.
 
-Northern Italy, notably Florence, Venice, and Genoa, took advantage of this context to launch new hard currencies - coins with a stable precious metal content. Venice followed Florence's example by minting the ducat in 1270, a currency that was almost identical to the florin and widely used in Mediterranean trade.
+Northern Italy, notably Florence, Venice, and Genoa, took advantage of this context to launch new hard currencies - coins with a stable precious metal content. Venice followed Florence's example by minting the ducat in 1284, a currency that was almost identical to the florin and widely used in Mediterranean trade.
 
 The florin became the first international reserve currency, adopted in over 150 European cities before the end of the 14th century. With the creation of a large-scale Florentine banking network, led by the Medici, monetary and accounting management was thoroughly modernized, even reducing the need to physically transport gold.
 
@@ -2433,7 +2511,7 @@ It was also during this period that Europe became aware of the existence of pape
 
 This refers to the pendulum striking technique mentioned earlier in the course. This method enabled the production of more uniform coins compared to hammer striking and, importantly, allowed for inscriptions around the edge of the coin. A European thaler from 1793, shown below, clearly demonstrates this technique.
 
-![image](assets/en/029.webp)
+![Large silver coin dated 1793 with three crowns around a crossed emblem and a Latin inscription](assets/en/029.webp "European thaler, 1793")
 
 
 In the 15th century, however, Europe experienced a serious currency crisis, with a general deterioration in the silver content of European currencies, which fell to less than 5% around 1450.
@@ -2487,7 +2565,7 @@ Over the centuries, several empires have succeeded one another as global economi
 In response to Europe's demand for gold and silver, "the constant motivation for the great discoveries was commercial profit, particularly the pursuit of gold and silver." However, the Portuguese Empire, overextended and facing competition from the Dutch, English, and French, began to decline.
 
 
-![image](assets/en/030.webp)
+![Small worn dark coin with a barely visible design, in a cardboard holder](assets/en/030.webp "Portuguese half-real")
 
 
 The image above shows a Portuguese half-Real from the time of these Maritime conquests.
@@ -2500,14 +2578,14 @@ The image above shows a Portuguese half-Real from the time of these Maritime con
 With the conquest of the New World, **Spain** became the dominant player. Its monarch, controlling gigantic silver mines (Potosí in Bolivia, Zacatecas in Mexico), succeeded in minting money in pure silver, thus avoiding depreciating his own currency: the **Spanish Real.**
 
 
-![image](assets/en/031.webp)
+![Silver coin with a crowned Spanish coat of arms between two columns, pierced near the top, in a cardboard holder](assets/en/031.webp "Spanish real, the “piece of eight”, 1814")
 
 
 The Spanish real, also known as the "piece of eight", got its nickname because it was often cut into eighths to create smaller coins. It was also known as the **Spanish dollar**. The coin shown above dates from 1814, making it a slightly more recent example. The very first Spanish dollar coins were hammer-struck and generally less round and crisp.
 
 The Spanish dollar served as the international reserve currency of the time. The Spanish authorities also issued their own local currency, the maravedi, and regularly adjusted the money supply through recalls. For example, a copper or bronze coin initially worth one maravedi might be recalled and stamped with "2," then later with "4," and so on, potentially reaching "8." In the high-resolution photo, the "8" stamped on the coin is clearly visible. This method effectively expanded the money supply, which inevitably led to inflation.
 
-![image](assets/en/032.webp)
+![Irregular, roughly struck dark coin with faint stamped marks, in a cardboard holder](assets/en/032.webp "Maravedí, an Iberian coin")
 
 
 An interesting pattern emerges from the history of reserve currencies: empires did not inflate their currencies as long as they retained their reserve currency status. **They only tended to devalue their currency at the end of their dominance, causing them to lose the privilege, which was then passed to a new empire**.
@@ -2519,7 +2597,7 @@ In Spain, the Spanish dollar dominated world trade for almost 200 years, particu
 To give you an idea of its value, an American dollar was originally a silver coin weighing almost an ounce, or between €30 and €40 in today's money, unlike the paper currency we know today. As for the Spanish dollar, it circulated so widely that it is considered the first true global currency.
 
 
-But—and this is a crucial point—this massive influx of precious metals from the Americas wasn't without consequences. It triggered significant inflation across Europe. Just to give you an idea, during the Price Revolution (c. 1540-1640), the cost of living in England increased sevenfold. In Spain, the abundance of silver had a perverse resource curse effect, hindering the development of solid banking institutions.
+But (and this is a crucial point) this massive influx of precious metals from the Americas wasn't without consequences. It triggered significant inflation across Europe. Just to give you an idea, during the Price Revolution (c. 1540-1640), the cost of living in England increased sevenfold. In Spain, the abundance of silver had a perverse resource curse effect, hindering the development of solid banking institutions.
 
 
 Subsequently, Spain faced numerous military conflicts (Flanders, Netherlands, Thirty Years' War), and its finances gradually collapsed. Instead of devaluing the world-renowned silver coin, successive rulers chose to default on or depreciate the copper coin (vellón) used by the local population. This is what I described earlier with the Maravedis.
@@ -2531,9 +2609,9 @@ Subsequently, Spain faced numerous military conflicts (Flanders, Netherlands, Th
 After the Iberian apogee, **the Netherlands** emerged as a new commercial power in the 17th century. Maritime trade, the VOC (Dutch East India Company), and the founding of the **Amsterdam Stock Exchange** (inspired by the one in Antwerp) established this merchant republic as a hub.
 
 
-![image](assets/en/033.webp)
+![Silver coin dated 1722 showing a standing figure and Latin lettering around the edge, in a cardboard holder](assets/en/033.webp "Gulden, 1722")
 
-![image](assets/en/034.webp)
+![Small copper coin stamped with the VOC monogram, in a cardboard holder](assets/en/034.webp "Coin issued by the VOC (Dutch East India Company)")
 
 
 This first photo above shows a Gulden from 1722, while the second shows a coin issued by the VOC.
@@ -2567,13 +2645,13 @@ When this mistrust finally faded, another French paper fiasco: revolutionary **a
 More restrictive laws sought to impose the assignat, but without success. The government attempted to force its use, even threatening with death those who refused to accept it and compelling shopkeepers to remain open, but these measures ultimately failed.
 
 
-![image](assets/en/035.webp)
+![Uncut sheet of two French notes reading national domains, assignat of fifty sols, payable to bearer, each with two seated figures](assets/en/035.webp "Assignats of fifty sols, law of 23 May 1793")
 
 
 As this paper money replaced all the quality precious metal coinage, aligning with the famous Gresham's Law, a coin shortage ensued. To mint new coins, they used bell metal seized from the clergy. The image below shows a piece of bell metal, crafted from copper recovered by melting down the bells taken from the clergy.
 
 
-![image](assets/en/036.webp)
+![Worn grey coin darkened by corrosion, with a faint design, in a cardboard holder](assets/en/036.webp "Coin made from bell metal")
 
 
 ### British domination (18th - early 20th centuries)
@@ -2596,9 +2674,9 @@ The sovereign was a gold coin originally worth one pound.
 
 Preceding the famous sovereign was the guinea, which operated on the same principle. The guinea was named for the region of Guinea from which its precious metals were sourced.
 
-![image](assets/en/037.webp)
+![Brass disc stamped current weight, 5.2 and sovereign, used to check the weight of a gold coin, in a cardboard holder](assets/en/037.webp "Coin weight used to check a sovereign")
 
-![image](assets/en/038.webp)
+![Small brass piece with a crown between the letters G and R above a shield reading one guinea, in a cardboard holder](assets/en/038.webp "Guinea coin")
 
 
 ## The emergence of central banks
@@ -2619,7 +2697,7 @@ As early as the 13th century, Italians (Florence, Genoa, Venice...) developed do
 Antwerp hosted merchant fairs where traders frequently gathered to settle debts, leading to the invention of new financial instruments. The bill below, dated 1761 and more recent, is a **promissory note**. It features handwritten details, along with inscriptions on the back, making it a magnificent artifact from that period.
 
 
-![image](assets/en/039.webp)
+![Handwritten French bill of exchange dated Bordeaux, 30 December 1761, ordering a payment of 504 livres in Paris](assets/en/039.webp "Bill of exchange, Bordeaux, 1761")
 
 
 This effervescence led to the creation of more sophisticated banking institutions. **Lombard bankers** and later Dutch merchants perfected credit instruments (bills of exchange, promissory bills, etc.). The modern banking system is based on this idea: money can be scriptural money, not just metal.
@@ -2729,26 +2807,26 @@ Then came the panic of 1776. A bank run occurred, and holders of third-layer pri
 
 After the establishment of the Bank of England, developments were also occurring on the other side of the Atlantic. In 1776, America was still a British colony, and the colonies used a paper currency. Below is a Connecticut two-shilling bill from 1776.
 
-![image](assets/en/040.webp)
+![Torn, faded bill of two shillings, to be paid by the treasurer of the Colony of Connecticut, dated Hartford, 1776](assets/en/040.webp "Connecticut two-shilling bill, 1776")
 
 Before declaring war on England and issuing their own currency, the colonies used this paper currency alongside the Spanish dollar for cash transactions. The term "dollar" was retained for the new American currency.
 
 In 1792, a law was passed to authorize official coinage. The image below shows an American dollar from the modern era.
 
-![image](assets/en/041.webp)
+![Silver coin showing Liberty walking towards the rising sun, with the motto In God we trust and the date 2013](assets/en/041.webp "American Silver Eagle one-dollar coin, 2013")
 
 Its face value is one dollar, but as it represents an ounce of silver, its market value fluctuates with the price of silver, typically placing it between $30 and $40. At that time, the US dollar was rooted in this silver value, unlike today's paper dollar, which retains only its face value.
 
 During the American Civil War, the Confederates printed money that experienced hyperinflation. While not included in the official Hanke-Krus list, as it did not consistently exceed a 50% monthly inflation rate, it did experience periods of extreme inflation, indicating substantial currency printing during the war.
 
 
-![image](assets/en/042.webp)
+![Worn, torn note of the Confederate States of America for two dollars, dated Richmond, 1862, with a portrait on the right](assets/en/042.webp "Confederate two-dollar note, Richmond, 1862")
 
 
 The Northern opponents issued their own currency, known as "the greenback" due to the color on the reverse of the notes as shown below.
 
 
-![image](assets/en/043.webp)
+![Back of a large, worn and torn green one-dollar note of the United States, in a plastic sleeve](assets/en/043.webp "“Greenback” dollar from the northern states")
 
 
 Banknotes from that era were larger than the modern ones.
@@ -2759,7 +2837,7 @@ Following the Northern victory, the greenback became the currency of the reunifi
 In the aftermath of the war, banknotes still included the words "redeemable in gold on demand". In 1928, $20 bought almost an ounce of gold, as the price was fixed at $20.67. The bill in the image below could have been exchanged for an ounce of gold in 1928.
 
 
-![image](assets/en/044.webp)
+![$20 note with a portrait of Andrew Jackson, redeemable in gold on demand at the Treasury, sealed in a grading holder](assets/en/044.webp "$20 Federal Reserve note, series of 1928")
 
 
 Today, an ounce of gold is worth approximately $3,000, illustrating the extent of the currency's devaluation. This was the last series of bills to contain the words "redeemable in gold". Shortly thereafter, Executive Order 6102 resulted in the seizure of all privately held gold and gold certificates. 
@@ -2767,19 +2845,19 @@ Today, an ounce of gold is worth approximately $3,000, illustrating the extent o
 Below is an example of a 1928 gold certificate.
 
 
-![image](assets/en/045.webp)
+![$20 gold certificate with a portrait of Andrew Jackson, payable in gold coin to the bearer on demand, in a grading holder](assets/en/045.webp "$20 gold certificate, series of 1928")
 
 
 Not only was it "redeemable in gold" like the 1928 Federal Reserve note, but it was a direct claim on gold coins.  These "gold certificates" were seized under Executive Order 6102, and it remained illegal to own them until 1964. 
 
-Starting from 1964, it became illegal to own gold, until 1974. In the 70s, they allowed people to accumulate gold after the Nixon shock, which we'll describe shortly. In 1933, when they issued "Executive Order 6102", they seized gold and it became illegal to possess it. You received a big prison sentence if you were caught keeping your gold. During those days, every ounce of gold was exchanged for a bill similar to the one below, after 1934. 
+Starting from 1933, it became illegal to own gold, until 1974. In the 70s, they allowed people to accumulate gold after the Nixon shock, which we'll describe shortly. In 1933, when they issued "Executive Order 6102", they seized gold and it became illegal to possess it. You received a big prison sentence if you were caught keeping your gold. During those days, every ounce of gold was exchanged for a bill similar to the one below, after 1934. 
 
 As we said, in 1928, a dollar still had the "redeemable in gold" text on it.
 
 After the issuance of the Executive Order 6102, they seized all the gold and exchanged $20.67 for every ounce of gold. Afterwards, the scam came to light: they issued new bills in 1934 with the printed text "this note is legal tender for all debts".
 
 
-![image](assets/en/046.webp)
+![$20 note with a portrait of Andrew Jackson, declared legal tender for all debts, redeemable in lawful money, in a grading holder](assets/en/046.webp "$20 Federal Reserve note, series of 1934 A: “this note is legal tender for all debts”")
 
 The concept of legal tender emerges here, replacing the promise of redeemability in gold. But here's the real kicker, the part that really shows the nature of this seizure. At the exact same time they confiscated the gold, they devalued the dollar. In 1934, the official price of gold was raised from $20.67 to $35 per ounce. That's a devaluation of approximately 40%, literally overnight.
 
@@ -2825,13 +2903,13 @@ With the creation of central banks in the 18th century, a significant monetary i
 With this system, Law linked paper money to his company's shares. The more banknotes circulated, the higher the value of the shares, and the more solid the bank seemed to be, until speculation outstripped reality. The bubble burst suddenly in 1720, ruining the nobility, the bourgeoisie, and much of Europe, which had come to speculate on rue Quincampoix. The result was a lasting distrust of paper money in France and Europe's first major lesson in speculative bubbles.
 
 
-![image](assets/en/047.webp)
+![Engraving of a packed Paris street where men in wigs trade shares, with a cartouche naming Rue Quincampoix, 1720, and Dutch verses below](assets/en/047.webp "Rue Quincampoix in 1720, engraving by A. Humblot")
 
 
 ### When land becomes "collateral"
 
 
-A century later, the French Revolution broke new ground with **assignats**, a currency backed by seized Church property. While an attractive concept in theory—transforming land into monetary collateral—it proved ineffective in practice, as land is neither liquid nor divisible. The result was hyperinflation, multiple prohibitions on land use, uncontrolled inflation, and severe shortages.
+A century later, the French Revolution broke new ground with **assignats**, a currency backed by seized Church property. While an attractive concept in theory (transforming land into monetary collateral), it proved ineffective in practice, as land is neither liquid nor divisible. The result was hyperinflation, multiple prohibitions on land use, uncontrolled inflation, and severe shortages.
 
 
 In response to this chaos, Napoleon re-established gold and silver as the monetary basis in 1800 with the creation of the Banque de France, thereby guaranteeing the regular pay of his armies. This was a pragmatic measure to restore confidence: payment in hard currency.
@@ -2840,7 +2918,7 @@ In response to this chaos, Napoleon re-established gold and silver as the moneta
 ### The Roaring Twenties and the Great Depression of 1929
 
 
-Moving forward two centuries, after the First World War, governments financed the effort through inflation and the suspension of gold convertibility. Let's look at the Roaring Twenties. The American Fed pursued an overly accommodating monetary policy—why? To support the British pound. The result was a classic recipe for disaster: easy credit, unbridled speculation on Wall Street, widespread share purchases on credit, and the emergence of a real estate and banking bubble.
+Moving forward two centuries, after the First World War, governments financed the effort through inflation and the suspension of gold convertibility. Let's look at the Roaring Twenties. The American Fed pursued an overly accommodating monetary policy: why? To support the British pound. The result was a classic recipe for disaster: easy credit, unbridled speculation on Wall Street, widespread share purchases on credit, and the emergence of a real estate and banking bubble.
 
 
 When this system became unsustainable, the crash of 1929 was inevitable, leading to massive bank failures, record unemployment, and queues at soup kitchens. This period gave rise to the persistent misconception that **all deflation is bad**, whereas it is necessary to distinguish between deflation through growth (healthy) and deflation resulting from debt (devastating).
@@ -2858,7 +2936,7 @@ In the 1990s, the "Asian miracle" had the world dreaming. Exchange rates were pe
 The Internet bubble (2000) was followed by the subprime real estate bubble. Securitization transformed bank loans into "triple-A" financial products that were spread globally. The promise was to eliminate risk by diluting it; the reality was that all risks were, in fact, correlated. When the real estate market collapsed, so did the entire global banking system.
 
 
-The result was massive public bailouts, quantitative easing and zero interest rates. Consequently, a new paradigm emerged: crisis were no longer allowed to purge excesses, but were instead met with ever increasing debt and money printing. And where has all this led us? To the current situation, which I call **the "everything bubble"**. This is where a wide range of assets—and I'm not just talking about stocks and real estate, but art, crypto, and even things like Pokémon cards—inflates artificially, all at once.
+The result was massive public bailouts, quantitative easing and zero interest rates. Consequently, a new paradigm emerged: crisis were no longer allowed to purge excesses, but were instead met with ever increasing debt and money printing. And where has all this led us? To the current situation, which I call **the "everything bubble"**. This is where a wide range of assets (and I'm not just talking about stocks and real estate, but art, crypto, and even things like Pokémon cards) inflates artificially, all at once.
 
 
 ### The eternal return of magic money
@@ -2867,7 +2945,7 @@ The result was massive public bailouts, quantitative easing and zero interest ra
 From one century to the next, one constant emerges:  when a society believes it can create wealth with money instead of producing real goods, speculative bubbles appear. From John Law to 2008, from the rue Quincampoix to Wall Street, the process repeats itself: euphoria, credit, boom, and bust.
 
 
-In the end, when trust in paper currency erodes, people seek alternatives—gold, land, safe havens, or new currencies. Yesterday Napoleon imposed a metallic standard, today some see Bitcoin as a successor.
+In the end, when trust in paper currency erodes, people seek alternatives: gold, land, safe havens, or new currencies. Yesterday Napoleon imposed a metallic standard, today some see Bitcoin as a successor.
 
 
 The history of finance is a recurring cycle: print, speculate, collapse. Until the next bubble.
@@ -2928,7 +3006,7 @@ So, as you can see, these historical facts are not just isolated anecdotes. They
 ### Organized violence and the evolution of the state
 
 
-Historian Frederic C. Lane proposes a revolutionary thesis: the anatomy of the state throughout history is shaped by the technologies used to project violence. Starting from the Weberian principle that the state holds a monopoly on legitimate violence, Lane observes that this monopoly—paradoxically more efficient than competition in this field—evolves according to the relationship between the cost of attack and the cost of defense.
+Historian Frederic C. Lane proposes a revolutionary thesis: the anatomy of the state throughout history is shaped by the technologies used to project violence. Starting from the Weberian principle that the state holds a monopoly on legitimate violence, Lane observes that this monopoly (paradoxically more efficient than competition in this field) evolves according to the relationship between the cost of attack and the cost of defense.
 
 
 This analysis, taken up by the authors of "The Sovereign Individual" (1997), explains the historical mutations in political organization: from the medieval feudal system to the city-states of the Renaissance, then to the industrial nation-states and finally to the modern welfare states. Each transition corresponds to a major technological breakthrough in the exercise of violence, occurring approximately every 400-500 years.
@@ -2937,16 +3015,16 @@ This analysis, taken up by the authors of "The Sovereign Individual" (1997), exp
 ### Medieval balance
 
 
-In the Middle Ages, the agrarian economy was over 90% dominant. The peasant, literally rooted to his land, could not flee from the lord and his knights. Military technology—hand-forged armor, years of sword training—was extremely expensive. This asymmetry massively favored attack over defense.
+In the Middle Ages, the agrarian economy was over 90% dominant. The peasant, literally rooted to his land, could not flee from the lord and his knights. Military technology (hand-forged armor, years of sword training) was extremely expensive. This asymmetry massively favored attack over defense.
 
 
-The immobile agricultural producer became the captive of the local monopolist of violence. His capacity for tax extraction reached new heights—although, paradoxically, medieval taxes remain modest compared to the 78% of compulsory levies in modern times. The lord could tax at will, because the peasant could neither resist nor leave.
+The immobile agricultural producer became the captive of the local monopolist of violence. His capacity for tax extraction reached new heights: although, paradoxically, medieval taxes remain modest compared to the 78% of compulsory levies in modern times. The lord could tax at will, because the peasant could neither resist nor leave.
 
 
 ### The Merchant Renaissance
 
 
-The emergence of Hanseatic trade in the North and Mediterranean trade in the South transformed the situation. Merchants, the main creators of added value, possessed mobile capital—their ships. They needed only light maritime militias, as the seas were difficult to police. Above all, they could easily migrate to a neighboring port if taxation became excessive.
+The emergence of Hanseatic trade in the North and Mediterranean trade in the South transformed the situation. Merchants, the main creators of added value, possessed mobile capital: their ships. They needed only light maritime militias, as the seas were difficult to police. Above all, they could easily migrate to a neighboring port if taxation became excessive.
 
 
 This mobility created tax competition between city-states. Venice, Genoa and Bruges had to offer the most liberal framework possible: reliable contracts, quality currency, insurance, minimal taxation. Princes had to seduce rather than coerce. The symmetry reverses: defense (through flight) becomes easier than attack.
@@ -2976,10 +3054,10 @@ Bitcoin represents the culmination of this logic: a currency freed from the stat
 ### The collapse of the Westphalian model
 
 
-Western welfare states, designed for the industrial age, are becoming obsolete. Value creators—developers, artists, financiers—are migrating to Singapore, Dubai or El Salvador, preferring fewer public services in exchange for minimal taxation. Modern giants like Apple and Tether need neither offices nor physical infrastructure.
+Western welfare states, designed for the industrial age, are becoming obsolete. Value creators (developers, artists, financiers) are migrating to Singapore, Dubai or El Salvador, preferring fewer public services in exchange for minimal taxation. Modern giants like Apple and Tether need neither offices nor physical infrastructure.
 
 
-This brain drain creates a spiral: fewer net contributors, degraded public services, increased taxation on those who stay, and accelerated departures. States must radically downsize or face bankruptcy. Fragmentation into small, competitive jurisdictions—a new model of digital city-states—seems inevitable.
+This brain drain creates a spiral: fewer net contributors, degraded public services, increased taxation on those who stay, and accelerated departures. States must radically downsize or face bankruptcy. Fragmentation into small, competitive jurisdictions (a new model of digital city-states) seems inevitable.
 
 
 History teaches us that these transitions take generations. But Bitcoin's separation of money and state could accelerate the process. Individuals now vote with their feet and their cryptographic wallets, redrawing the map of global power along lines we are only beginning to perceive.
@@ -2999,14 +3077,14 @@ Initially, in Roman times, we had coins. Coins were a financial technology that 
 ### The evolution of financial technologies
 
 
-Financial innovation was limited during the early Middle Ages until the introduction of the Florin, a stable currency. Concurrently, banking developments in Italy and Antwerp introduced the concept of "time value of money"—in other words, discounting. They developed discounting to create a form of paper money: a "promissory note", which is a promise to repay a principal amount, such as $100, plus interest at a future date.
+Financial innovation was limited during the early Middle Ages until the introduction of the Florin, a stable currency. Concurrently, banking developments in Italy and Antwerp introduced the concept of "time value of money": in other words, discounting. They developed discounting to create a form of paper money: a "promissory note", which is a promise to repay a principal amount, such as $100, plus interest at a future date.
 
 This system created a financial technology that allows the holder to sell the note before the end of the term, so if you sell it after 4 months out of a 6-month term, the person will actually pay a premium to compensate for the loss of yield for the remaining 2 months.
 
 
 This financial technology was developed in Antwerp and Amsterdam during that period. Later, we saw the evolution of central banks and the notion of lender of last resort. It can be argued that during the era of the Bank of Amsterdam , the use of coins in international trade was abandoned in favor of scriptural money.
 
-In the 18th century, another key financial technology emerged: insurance. An illustrative anecdote from Neil Ferguson's book "The Ascent of Money", explains The founding of the first modern insurance company, **Scottish Widows**. The clergy in Scotland sought to improve upon a system that provided only one year of support for the wives and children of priests who died unexpectedly. They found this period insufficient. As a result, **they invented actuarial calculations** to literally calculate the number of contributors necessary for the system to cover its costs, depending on the number of priests who died prematurely.
+In the 18th century, another key financial technology emerged: insurance. An illustrative anecdote from Niall Ferguson's book "The Ascent of Money", explains The founding of the first modern insurance company, **Scottish Widows**. The clergy in Scotland sought to improve upon a system that provided only one year of support for the wives and children of priests who died unexpectedly. They found this period insufficient. As a result, **they invented actuarial calculations** to literally calculate the number of contributors necessary for the system to cover its costs, depending on the number of priests who died prematurely.
 
 
 They developed these calculations to create a model where each priest would pay a set amount, and in the event of his death, the insurance would cover the costs of supporting his wife and children until they became self-sufficient. The "Scottish Widows" company popularized and deployed this system.
@@ -3054,7 +3132,7 @@ However, what ultimately emerged was a system of universal bailouts. The "too bi
 Ultimately, the state assumed responsibility for these functions, transforming a financial technology created in Scotland to solve a specific problem into the vast welfare state we know today. It uses actuarial financial principles to provide services to its population; however, it is widely acknowledged that the monopolies arising from this system create significant problems, as seen in countries like Canada and France. Fortunately, alternative models exist, such as the one in Switzerland.
 
 
-Recognizing that the welfare state concept originates in finance allows us to explore avenues other alternatives to state monopolies. This same reasoning could be applied to the concept of central banks as lenders of last resort—but that is a subject for another time.
+Recognizing that the welfare state concept originates in finance allows us to explore avenues other alternatives to state monopolies. This same reasoning could be applied to the concept of central banks as lenders of last resort, but that is a subject for another time.
 
 
 # Final section
@@ -3071,6 +3149,11 @@ Recognizing that the welfare state concept originates in finance allows us to ex
 
 <isCourseReview>true</isCourseReview>
 
+
+## Final Exam
+<chapterId>223c914b-e408-4523-bcab-290fe07e4e35</chapterId>
+
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 

@@ -17,6 +17,54 @@ This is a technical course designed for developers and operators who want to wor
 +++
 
 
+# Introduction
+<partId>657ba643-7bff-4238-b48f-8e7590df59b0</partId>
+
+## Course overview
+<chapterId>2302be3f-e8cd-4cbe-ac44-db2957b49d6c</chapterId>
+
+### Welcome
+
+Welcome to this course on Liquid operational engineering.
+
+In this course, we will take you through the complete journey of becoming a Liquid operational engineer. Starting with the fundamentals of Liquid's architecture and governance, you will progressively build hands-on expertise in running Elements nodes, creating confidential transactions, issuing and managing assets, and ultimately deploying your own Elements-based networks.
+
+This is a technical course designed for developers and operators who want to work with Bitcoin sidechains.
+
+### What you will learn
+
+By the end of this course, you will be able to:
+
+- **Explain Liquid's architecture and governance**: describe how the 15 functionaries produce and sign blocks, how the federation is governed, how Hardware Security Modules protect the keys, and how emergency keys protect the pegged funds.
+- **Understand Strong Federations**: explain the roles of block signers and watchmen, and how the federated two-way peg moves assets between Bitcoin and a sidechain.
+- **Set up and run Elements nodes**: configure nodes and network parameters, and operate them with `elementsd` and `elements-cli`.
+- **Create confidential transactions**: generate confidential addresses, and understand how blinding hides transaction details and how blinding keys unblind them.
+- **Issue and manage assets**: issue, label and send assets, reissue them with reissuance tokens, and destroy amounts.
+- **Produce signed blocks**: configure a sign block script, then create, sign, combine and submit blocks under federated signing.
+- **Deploy your own Elements network**: initialize a sidechain with a federated peg script and perform peg-ins and peg-outs, or run Elements as a standalone blockchain with its own default asset.
+
+### Curriculum
+
+The course is organized into six parts:
+
+**Part 1, Overview to Liquid and Elements.** We start with Liquid's architecture and governance model: the federation and its functionaries, confidential transactions and asset issuance, the security model, block finality and emergency recovery.
+
+**Part 2, Running an Elements Node.** We see how Elements works, from Strong Federations and block signing to the federated two-way peg, then set up and run Elements nodes and perform basic operations from the command line.
+
+**Part 3, Confidential Transactions & Issued Assets.** We create confidential transactions, then issue, label and send assets, reissue them with reissuance tokens and destroy amounts.
+
+**Part 4, Creating an Elements Network.** We configure federated block signing, initialize a new chain as a sidechain with a federated peg script to perform peg-ins and peg-outs, and run Elements as a standalone blockchain with its own default asset and reissuance tokens.
+
+**Part 5, Liquid Network Operations & Security.** We compare Liquid and Elements, and look at what it takes to create a Liquid-like network: configuration parameters, functionary code, peg-in and peg-out, PAK keys, HSM security, disaster recovery and DynaFed.
+
+**Part 6, Liquid Network Applications & Tools.** We present Blockstream Explorer services, the Asset Registry, AMP versus non-AMP assets with a Blockstream AMP 3 tutorial, and Blockstream ECS and custody services.
+
+Let's get started!
+
+### About the course author
+
+**[Pablo Greco](https://planb.academy/professors/pablo-greco)** is a Bitcoin engineer specializing in Liquid, who leads the Liquid department at Blockstream. Pablo Greco is passionate about building innovative solutions within the Blockstream ecosystem. You can follow Pablo Greco on [X](https://x.com/pablosgreco).
+
 # Overview to Liquid and Elements
 <partId>6095b7ca-2339-4f67-8971-2bb9b5db1700</partId>
 
@@ -30,7 +78,7 @@ This is a technical course designed for developers and operators who want to wor
 
 The Liquid Network represents a federated sidechain solution built on top of Bitcoin, designed to extend Bitcoin's capabilities while maintaining a close relationship with its source code and operational principles. Before diving into the technical details, it is essential to understand the relationship between Blockstream and the Liquid Federation, as this is often misunderstood. Blockstream serves as the technical provider for the Liquid Federation, supplying software and hardware, but does not have direct access to or control over the Liquid Network itself. Each operator of the federation maintains their own independent access to their functionality, creating a separation between the technology provider and the network operators.
 
-The Liquid Network runs on Elements, which is essentially Bitcoin Core with specific extensions. The codebases are so closely related that Elements can synchronize a Bitcoin node up until the Taproot activation in November 2021. The slight differences that prevent full synchronization beyond that point stem from Taproot being developed first in Liquid before being ported to Bitcoin, resulting in minor variations like different exact opcodes. Approximately 80 to 90 percent of the Elements code comes directly from Bitcoin Core, making it a true extension rather than a separate implementation. This close relationship serves an important purpose: Liquid acts as a testing ground for new Bitcoin technologies, with both Segwit and Taproot being analyzed within Elements before their Bitcoin deployment.
+The Liquid Network runs on Elements, which is essentially Bitcoin Core with specific extensions. The codebases are so closely related that Elements can synchronize a Bitcoin node up until the Taproot activation in November 2021. The slight differences that prevent full synchronization beyond that point stem from Taproot being activated separately on Liquid, after Bitcoin, resulting in minor variations like different exact opcodes. Approximately 80 percent of the Elements code comes directly from Bitcoin Core, making it a true extension rather than a separate implementation. This close relationship serves an important purpose: Liquid acts as a testing ground for new Bitcoin technologies, with Segwit having been tested within Elements before its Bitcoin deployment.
 
 The federation operates through a consensus mechanism requiring 11 out of 15 signatures for block validity. Block production follows a round-robin system where every minute, one of the 15 functionaries proposes a block, the remaining functionaries validate and sign it, and then everyone combines the signatures to add the block to the chain. If one functionary is unavailable during their turn, that round is simply skipped, and the next functionary continues the process. This built-in redundancy means the network can tolerate temporary outages without significant disruption, as handling such situations is part of the network's designed resilience.
 
@@ -40,7 +88,7 @@ One of the most significant features distinguishing Liquid from Bitcoin is nativ
 
 Confidential transactions represent another cornerstone feature of the Liquid Network. When sending a transaction, observers can only see the UTXOs, sources, and destinations, similar to Bitcoin. However, both the asset type and the amount remain hidden from outside observers. This means a transaction swapping 10 Bitcoin for USDT appears identical to a simple payment between friends. The privacy implications extend beyond personal financial privacy to trading advantages, as no one can front-run transactions or determine address balances. This confidentiality was initially more expensive due to larger transaction sizes, roughly ten times bigger than non-confidential transactions. Recent protocol improvements through the Elements Improvement Proposal process have implemented discount CT, ensuring confidential and non-confidential transactions now cost exactly the same, removing any financial incentive to sacrifice privacy.
 
-The peg-in process allows users to bring Bitcoin into the Liquid Network. Users receive a pegging address, send their Bitcoin to that address, and after 102 blocks can claim the equivalent LBTC within Liquid. The 102-block requirement mirrors the same number of confirmations Bitcoin miners must wait before spending their mining rewards, following the principle that if this security measure is sufficient for miners, it is sufficient for the federation. The peg-out process is more restricted, limited to federation members only, as a security measure against potential unknown vulnerabilities. Regular users can still convert LBTC back to Bitcoin through atomic trustless swaps offered by various companies, often faster than a direct peg-out since these typically occur via Lightning.
+The peg-in process allows users to bring Bitcoin into the Liquid Network. Users receive a pegging address, send their Bitcoin to that address, and after 102 blocks can claim the equivalent LBTC within Liquid. The 102-block requirement is slightly above the 100 confirmations Bitcoin miners must wait before spending their mining rewards, following the principle that if this security measure is sufficient for miners, it is sufficient for the federation. The peg-out process is more restricted, limited to federation members only, as a security measure against potential unknown vulnerabilities. Regular users can still convert LBTC back to Bitcoin through atomic trustless swaps offered by various companies, often faster than a direct peg-out since these typically occur via Lightning.
 
 ### Federation Structure and Security Model
 
@@ -59,7 +107,7 @@ The Bitcoin wallet holding pegged funds operates on an 11 out of 15 multisignatu
 ## Liquid Ecosystem and Use Cases
 <chapterId>6a5d055c-93e5-4ae6-9dd5-d128b06c009e</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 # Running an Elements Node
 <partId>5dd19f3e-e56c-44d1-ac46-7631469fd06f</partId>
@@ -129,7 +177,7 @@ The datadir parameter tells both the daemon and client where to locate their con
 ## RPC Tutorial, RPC Extensions
 <chapterId>64b2d7f1-0170-4cf4-a9b9-eeb3de330de6</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 # Confidential Transactions & Issued Assets
 <partId>458b7043-797c-49df-8618-78250849e7fb</partId>
@@ -255,7 +303,7 @@ The federated signing model is controlled through the signBlockScript parameter,
 
 To build the required script, you first need to generate addresses on each participating node and extract their public keys. Using the getaddressinfo RPC on each node's address reveals the associated public key, while the dumpprivkey RPC retrieves the private key needed for signing operations later. These cryptographic components form the foundation of the multi-signature arrangement. With the public keys from both nodes collected, the createmultisig command constructs a redeem script specifying that two signatures are required from the two provided public keys.
 
-Before starting the chain with federated signing enabled, ensure that the con_max_block_sigsize parameter is set appropriately in each node's elements.conf file. A value of 2000 accommodates the larger signature data required for multi-signature blocks. Without this setting, the combined signatures may exceed the default size limit, causing blocks to be rejected as invalid despite having correct signatures.
+Before starting the chain with federated signing enabled, ensure that the con_max_block_sig_size parameter is set appropriately in each node's elements.conf file. A value of 2000 accommodates the larger signature data required for multi-signature blocks. Without this setting, the combined signatures may exceed the default size limit, causing blocks to be rejected as invalid despite having correct signatures.
 
 ### Chain Initialization and Key import
 
@@ -271,7 +319,7 @@ The block creation process under federated signing involves several distinct ste
 
 Each node must sign the proposed block using the signblock RPC with the block hex as input. This returns a JSON object containing the public key used for signing and the corresponding signature. Verify that the returned public key matches the one originally extracted from that node's address to ensure the correct key is being used. Repeat this signing process on the second node to obtain both required signatures.
 
-The combineblockssigs RPC merges the individual signatures into a single signed block. This command takes the original block hex and a list of public key and signature pairs from both nodes. The output includes a new hex representing the fully signed block and a complete field indicating whether all required signatures are present. If complete shows false, revisit the con_max_block_sigsize configuration setting, as insufficient size limits are a common cause of signature rejection.
+The combineblocksigs RPC merges the individual signatures into a single signed block. This command takes the original block hex and a list of public key and signature pairs from both nodes. The output includes a new hex representing the fully signed block and a complete field indicating whether all required signatures are present. If complete shows false, revisit the con_max_block_sig_size configuration setting, as insufficient size limits are a common cause of signature rejection.
 
 Finally, submit the signed block hex using the submitblock RPC. A successful submission returns no error, and running getblockcount on both nodes should show the chain height has increased by one. Both nodes validate the block independently, verify that the signatures satisfy the redeem script threshold, and add the block to their local copy of the blockchain. This process demonstrates how a federation collaboratively creates blocks through cryptographic signing rather than competitive mining, enabling fast and predictable block times while maintaining decentralized validation across network participants.
 
@@ -350,12 +398,12 @@ The reissuance tokens enable a powerful feature: the ability to mint additional 
 ## Liquid vs Elements
 <chapterId>96aaa5ae-cd19-43cf-ae29-ff5d7ffb6b40</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 ## Creating a 'Liquid-like Network': Config Parameters, Functionary Code, Peg-in/out, PAK Keys, HSM Security, Disaster Recovery, DynaFed
 <chapterId>7168c8e4-f612-4f5b-87b9-235082187c76</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 # Liquid Network Applications & Tools
 <partId>6c1f6d87-9855-4b46-9f99-3f454fb5bd52</partId>
@@ -363,17 +411,17 @@ The reissuance tokens enable a powerful feature: the ability to mint additional 
 ## Blockstream Explorer Services, Use Cases, and Demo
 <chapterId>5b38e3a4-ad31-46a3-b07e-c1f003599792</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 ## Asset Registry, AMP vs Non-AMP Assets, Blockstream AMP 3 Tutorial
 <chapterId>12ace544-e785-461a-8416-d4abc055f50b</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 ## Blockstream ECS and Custody Services
 <chapterId>a699cfc9-6c3b-4c2c-9485-086976bbd3aa</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 # Final Section
 <partId>25c221a3-ce9a-4e55-8e4a-7c905a1f0fdb</partId>
@@ -385,6 +433,11 @@ The reissuance tokens enable a powerful feature: the ability to mint additional 
 
 <isCourseReview>true</isCourseReview>
 
+
+## Final Exam
+<chapterId>14afc27a-a64f-4520-94c1-822a553a2baf</chapterId>
+
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 <chapterId>8cb06b89-9773-4672-aca6-957c1b89fe2a</chapterId>

@@ -12,7 +12,7 @@ objectives:
 
 In this course, you will learn how to build applications on the Liquid Network from the ground up. We start with the mental model shift from EVM-style development to Liquid's UTXO-based approach, then dive deep into Liquid Script opcodes and covenant capabilities that enable advanced transaction types.
 
-This is an advanced developer course designed for programmers who want to build on Bitcoin sidechains. You will work with the Liquid Wallet Kit (LWK), implement native and cross-chain swaps using protocols like LiquiDex and Boltz, and ultimately learn Simplicity—the next-generation smart contract language designed for formal verification and security. By the end, you will be equipped to architect and deploy secure decentralized applications on Liquid.
+This is an advanced developer course designed for programmers who want to build on Bitcoin sidechains. You will work with the Liquid Wallet Kit (LWK), implement native and cross-chain swaps using protocols like LiquiDex and Boltz, and ultimately learn Simplicity: the next-generation smart contract language designed for formal verification and security. By the end, you will be equipped to architect and deploy secure decentralized applications on Liquid.
 
 +++
 
@@ -28,7 +28,7 @@ This is an advanced developer course designed for programmers who want to build 
 
 The Liquid Network represents a federated sidechain solution built on top of Bitcoin, designed to extend Bitcoin's capabilities while maintaining a close relationship with its source code and operational principles. Before diving into the technical details, it is essential to understand the relationship between Blockstream and the Liquid Federation, as this is often misunderstood. Blockstream serves as the technical provider for the Liquid Federation, supplying software and hardware, but does not have direct access to or control over the Liquid Network itself. Each operator of the federation maintains their own independent access to their functionality, creating a separation between the technology provider and the network operators.
 
-The Liquid Network runs on Elements, which is essentially Bitcoin Core with specific extensions. The codebases are so closely related that Elements can synchronize a Bitcoin node up until the Taproot activation in November 2021. The slight differences that prevent full synchronization beyond that point stem from Taproot being developed first in Liquid before being ported to Bitcoin, resulting in minor variations like different exact opcodes. Approximately 80 to 90 percent of the Elements code comes directly from Bitcoin Core, making it a true extension rather than a separate implementation. This close relationship serves an important purpose: Liquid acts as a testing ground for new Bitcoin technologies, with both Segwit and Taproot being analyzed within Elements before their Bitcoin deployment.
+The Liquid Network runs on Elements, which is essentially Bitcoin Core with specific extensions. The codebases are so closely related that Elements can synchronize a Bitcoin node up until the Taproot activation in November 2021. The slight differences that prevent full synchronization beyond that point stem from Taproot being activated separately on Liquid, after Bitcoin, resulting in minor variations like different exact opcodes. Almost 80 percent of the Elements code comes directly from Bitcoin Core, making it a true extension rather than a separate implementation. This close relationship serves an important purpose: Liquid acts as a testing ground for new Bitcoin technologies, with Segwit having been tested within Elements before its Bitcoin deployment.
 
 The federation operates through a consensus mechanism requiring 11 out of 15 signatures for block validity. Block production follows a round-robin system where every minute, one of the 15 functionaries proposes a block, the remaining functionaries validate and sign it, and then everyone combines the signatures to add the block to the chain. If one functionary is unavailable during their turn, that round is simply skipped, and the next functionary continues the process. This built-in redundancy means the network can tolerate temporary outages without significant disruption, as handling such situations is part of the network's designed resilience.
 
@@ -38,7 +38,7 @@ One of the most significant features distinguishing Liquid from Bitcoin is nativ
 
 Confidential transactions represent another cornerstone feature of the Liquid Network. When sending a transaction, observers can only see the UTXOs, sources, and destinations, similar to Bitcoin. However, both the asset type and the amount remain hidden from outside observers. This means a transaction swapping 10 Bitcoin for USDT appears identical to a simple payment between friends. The privacy implications extend beyond personal financial privacy to trading advantages, as no one can front-run transactions or determine address balances. This confidentiality was initially more expensive due to larger transaction sizes, roughly ten times bigger than non-confidential transactions. Recent protocol improvements through the Elements Improvement Proposal process have implemented discount CT, ensuring confidential and non-confidential transactions now cost exactly the same, removing any financial incentive to sacrifice privacy.
 
-The peg-in process allows users to bring Bitcoin into the Liquid Network. Users receive a pegging address, send their Bitcoin to that address, and after 102 blocks can claim the equivalent LBTC within Liquid. The 102-block requirement mirrors the same number of confirmations Bitcoin miners must wait before spending their mining rewards, following the principle that if this security measure is sufficient for miners, it is sufficient for the federation. The peg-out process is more restricted, limited to federation members only, as a security measure against potential unknown vulnerabilities. Regular users can still convert LBTC back to Bitcoin through atomic trustless swaps offered by various companies, often faster than a direct peg-out since these typically occur via Lightning.
+The peg-in process allows users to bring Bitcoin into the Liquid Network. Users receive a pegging address, send their Bitcoin to that address, and after 102 blocks can claim the equivalent LBTC within Liquid. The 102-block requirement is slightly above the 100 confirmations Bitcoin miners must wait before spending their mining rewards, following the principle that if this security measure is sufficient for miners, it is sufficient for the federation. The peg-out process is more restricted, limited to federation members only, as a security measure against potential unknown vulnerabilities. Regular users can still convert LBTC back to Bitcoin through atomic trustless swaps offered by various companies, often faster than a direct peg-out since these typically occur via Lightning.
 
 ### Federation Structure and Security Model
 
@@ -57,7 +57,7 @@ The Bitcoin wallet holding pegged funds operates on an 11 out of 15 multisignatu
 ## Overview of the Liquid Ecosystem and Use Cases
 <chapterId>f38b612c-358b-4008-89b0-c10296beed86</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 # Liquid vs EVM Mental Models
 <partId>25f5d368-f564-4023-8102-ae48e8b5c6f4</partId>
@@ -73,12 +73,12 @@ The Bitcoin wallet holding pegged funds operates on an 11 out of 15 multisignatu
 ## Bitcoin Script vs Liquid Script, Demo
 <chapterId>40852b20-591b-442f-b1f8-10b5147e5da0</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 ## Comprehensive Deep Dive into Available Opcodes, Use Cases, Example Code Walkthrough
 <chapterId>a78be043-ac6b-4f27-bc71-b8198de7cf52</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 # Overview of Developer Tools
 <partId>4196370f-1e62-4515-af76-8a1430e9a603</partId>
@@ -86,12 +86,12 @@ The Bitcoin wallet holding pegged funds operates on an 11 out of 15 multisignatu
 ## Overview of Liquid Dev Tooling: LWK, GDK, Swap Protocols, Simplicity, etc.
 <chapterId>1a8fc4a3-a0ea-4cff-b1c1-5715aab1fbdd</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 ## Environment Setup, Nigiri, Demo and Other Tooling to Get Started
 <chapterId>0b028459-3b98-486f-be3c-e55f8ba90593</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 # Liquid Wallet Kit (LWK)
 <partId>481107ee-bf8b-4b21-8578-25762869556f</partId>
@@ -104,7 +104,7 @@ The Bitcoin wallet holding pegged funds operates on an 11 out of 15 multisignatu
 ## LWK Walk-through Demo, Cargo Install, CLI, liquidwebwallet.org
 <chapterId>5ee78e63-5ff2-4fc7-8d00-f2192d15f6a9</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 # Native and Cross-chain Liquid Swaps
 <partId>c8918dad-0606-47b2-9436-ace981c2575f</partId>
@@ -122,7 +122,7 @@ The Bitcoin wallet holding pegged funds operates on an 11 out of 15 multisignatu
 ## EVM vs Elements (Solidity vs Simplicity)
 <chapterId>b60a18d9-2b39-4346-bcbd-20cb347cae34</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 # Introduction to Simplicity and Simplicity HL
 <partId>5ccebdf5-2eda-4a59-bfd5-072a5f1edbda</partId>
@@ -130,12 +130,12 @@ The Bitcoin wallet holding pegged funds operates on an 11 out of 15 multisignatu
 ## Intro to Simplicity: History, Philosophy, and Design Goals
 <chapterId>03ee73ff-8a5f-4cbd-9e9b-f90eb4bcc58b</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 ## Simplicity Syntax, Jets, Combinators, and Simple Contract Examples with Demo
 <chapterId>2050afc0-5de1-4900-87b8-fd27a050960e</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 # Writing & Testing SimplicityHL Contracts
 <partId>784d251a-896f-4b04-9bcb-1fd093763aa5</partId>
@@ -143,12 +143,12 @@ The Bitcoin wallet holding pegged funds operates on an 11 out of 15 multisignatu
 ## Defining Contract Semantics, Type-checks, Simplicity HL Interpreter
 <chapterId>1e28fe14-3ffb-4bbe-ab7e-4d4dc284b332</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 ## Liquid Features Using SimplicityHL (e.g., Confidentiality Within Contracts)
 <chapterId>f3855a4c-9826-4cfa-99dc-7ca3779afd3c</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 # Building Simplicity Apps
 <partId>526bf638-3295-431e-9fb0-e07b6c5892ce</partId>
@@ -156,12 +156,12 @@ The Bitcoin wallet holding pegged funds operates on an 11 out of 15 multisignatu
 ## DApp Architectures: Wallets, Attestations, Assets
 <chapterId>c95aaabd-ed57-4ce9-adc4-375bfc01fcac</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 ## Security Best Practices and Formal Verification
 <chapterId>5f13beae-f09a-4f43-9713-43d350e16cc2</chapterId>
 
-**No video -- TBD**
+**No video: TBD**
 
 # Final Section
 <partId>ff916f68-42d3-45f3-beae-e1115768f5c0</partId>

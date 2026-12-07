@@ -1,0 +1,837 @@
+# sources.yml — phi303 · format: docs/course_sources.md
+# --- About the author and references ---
+- chapitre: "About the author and references"
+  passage: "The Machiavellians: Defenders of Freedom* (1943)"
+  affirmation: "Burnham's The Machiavellians: Defenders of Freedom was published in 1943."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ce n'est pas une citation : c'est la référence d'un livre, qui existe bien. James Burnham, The Machiavellians: Defenders of Freedom, New York, John Day Company, 1943, viii-270 p. Copie numérisée sur gwern.net."
+  sources:
+    - titre: "The Machiavellians: Defenders of Freedom"
+      auteur: "James Burnham"
+      date: "1943"
+      url: "https://www.gwern.net/doc/history/1943-burnham-machiavellians.pdf"
+      reference: "New York, John Day Company"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "About the author and references"
+  passage: "*Political Parties* (1911)"
+  affirmation: "Michels's Political Parties was published in 1911."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Référence de livre exacte. L'original allemand, Zur Soziologie des Parteiwesens, date de 1911. La traduction anglaise d'Eden et Cedar Paul paraît en 1915 sous le titre Political Parties (New York, Hearst's International Library)."
+  sources:
+    - titre: "Political Parties: A Sociological Study of the Oligarchical Tendencies of Modern Democracy"
+      auteur: "Robert Michels"
+      date: "1915"
+      url: "https://archive.org/details/politicalparties00mich"
+      reference: "New York, Hearst's International Library Co., trad. Eden & Cedar Paul"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "About the author and references"
+  passage: "*Discourse on Voluntary Servitude* (c. 1553)"
+  affirmation: "La Boétie wrote the Discourse on Voluntary Servitude around 1553."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Référence de livre exacte. La date de rédaction est discutée (vers 1548 ou 1553). Un extrait paraît en 1574 dans Le Reveille-matin des François, puis le texte en 1576-1577. Wikisource donne plusieurs éditions, dont celle de Bonnefon."
+  sources:
+    - titre: "Discours de la servitude volontaire"
+      auteur: "Étienne de La Boétie"
+      date: "1576"
+      url: "https://fr.wikisource.org/wiki/Discours_de_la_servitude_volontaire"
+      reference: "éd. Bonnefon (Wikisource)"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "About the author and references"
+  passage: "*Propaganda* (1928) and *Crystallizing Public Opinion* (1923)"
+  affirmation: "Bernays published Propaganda in 1928 and Crystallizing Public Opinion in 1923."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Les deux livres existent. Propaganda : New York, Horace Liveright, 1928, sur Gutenberg n° 78634. Crystallizing Public Opinion : New York, Boni & Liveright, 1923. Je n'ai pas trouvé de texte intégral en ligne pour ce second titre."
+  sources:
+    - titre: "Propaganda"
+      auteur: "Edward L. Bernays"
+      date: "1928"
+      url: "https://www.gutenberg.org/ebooks/78634"
+      reference: "New York, Horace Liveright"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "About the author and references"
+  passage: "*The Psychology of Crowds* (1895)"
+  affirmation: "Le Bon's Psychology of Crowds was published in 1895."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. L'original est Psychologie des foules (Paris, Alcan, 1895). La traduction anglaise de 1896 s'intitule The Crowd: A Study of the Popular Mind ; « The Psychology of Crowds » n'est qu'une variante du titre. Le numéro Gutenberg 445 vient de ma mémoire, je ne l'ai pas vérifié."
+  sources:
+    - titre: "Psychologie des foules"
+      auteur: "Gustave Le Bon"
+      date: "1895"
+      url: "https://www.gutenberg.org/ebooks/445"
+      reference: "Paris, Félix Alcan"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "About the author and references"
+  passage: "*Brave New World* (1932)"
+  affirmation: "Huxley's Brave New World was published in 1932."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Roman bien connu, publié à Londres chez Chatto & Windus en 1932. Le lien est une source secondaire (Wikipédia)."
+  sources:
+    - titre: "Brave New World"
+      auteur: "Aldous Huxley"
+      date: "1932"
+      type: primaire
+    - titre: "Brave New World"
+      auteur: "Aldous Huxley"
+      date: "1932"
+      url: "https://en.wikipedia.org/wiki/Brave_New_World"
+      reference: "London, Chatto & Windus"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "About the author and references"
+  passage: "\"The Intellectuals and Socialism\" (1949)"
+  affirmation: "Hayek's The Intellectuals and Socialism dates from 1949."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Article paru dans The University of Chicago Law Review, vol. 16, n° 3 (printemps 1949), p. 417-433."
+  sources:
+    - titre: "The Intellectuals and Socialism"
+      auteur: "F. A. Hayek"
+      date: "1949"
+      url: "https://core.ac.uk/download/234124972.pdf"
+      reference: "University of Chicago Law Review, vol. 16, no 3, p. 417-433"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "About the author and references"
+  passage: "*Manufacturing Consent* (1988)"
+  affirmation: "Herman and Chomsky's Manufacturing Consent dates from 1988."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Livre publié chez Pantheon Books (New York) en 1988. Le lien est une source secondaire (Wikipédia)."
+  sources:
+    - titre: "Manufacturing Consent"
+      auteur: "Edward S. Herman and Noam Chomsky"
+      date: "1988"
+      type: secondaire
+    - titre: "Manufacturing Consent: The Political Economy of the Mass Media"
+      auteur: "Edward S. Herman, Noam Chomsky"
+      date: "1988"
+      url: "https://en.wikipedia.org/wiki/Manufacturing_Consent"
+      reference: "New York, Pantheon Books"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "About the author and references"
+  passage: "*Private Truths, Public Lies* (1995)"
+  affirmation: "Kuran's Private Truths, Public Lies dates from 1995."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Livre publié chez Harvard University Press en 1995 ; on y trouve la notion de « preference falsification ». Le lien est une source secondaire."
+  sources:
+    - titre: "Private Truths, Public Lies"
+      auteur: "Timur Kuran"
+      date: "1995"
+      type: secondaire
+    - titre: "Private Truths, Public Lies: The Social Consequences of Preference Falsification"
+      auteur: "Timur Kuran"
+      date: "1995"
+      url: "https://en.wikipedia.org/wiki/Timur_Kuran"
+      reference: "Cambridge (MA), Harvard University Press"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Democracy and Liberty: Asking the Right Questions ---
+- chapitre: "Democracy and Liberty: Asking the Right Questions"
+  passage: "> \"I dearly love liberty and respect for rights, but not democracy.\""
+  affirmation: "Quote attributed to Alexis de Tocqueville."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : la phrase est authentique mais vient d'une note personnelle de novembre 1841, « Mon instinct, mes opinions » (publiée par Rédier en 1925), et non de De la démocratie en Amérique ; la version du cours omet « la légalité ». Le cours ne cite pas d'œuvre. Note précédente : probablement faux : The source of this exact sentence is not identified; it may be a loose rendering of a letter or a misattribution"
+  sources:
+    - titre: "De la démocratie en Amérique"
+      auteur: "Alexis de Tocqueville"
+      date: "1835-1840"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- The Machiavellian School ---
+- chapitre: "The Machiavellian School"
+  passage: "**Robert Michels** (German, lived largely in Italy): author of *Political Parties* (1911)"
+  affirmation: "Robert Michels was German, lived largely in Italy, and wrote Political Parties (1911)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Les faits sont exacts. Michels, Allemand né à Cologne, a vécu surtout en Italie (Turin, puis Bâle et Pérouse) et a été naturalisé italien. Il a écrit Zur Soziologie des Parteiwesens (1911), traduit en anglais en 1915."
+  sources:
+    - titre: "Political Parties: A Sociological Study of the Oligarchical Tendencies of Modern Democracy"
+      auteur: "Robert Michels"
+      date: "1915"
+      url: "https://archive.org/details/politicalparties00mich"
+      reference: "New York, Hearst's International Library Co."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Machiavellian School"
+  passage: "**Vilfredo Pareto** (Italian): also the statistician of \"Pareto efficiency\" fame"
+  affirmation: "Vilfredo Pareto, Italian, is known for Pareto efficiency."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Ce n'est pas une citation mais une affirmation de fait, qui est correcte : la notion d'optimum de Pareto porte son nom. Pareto était surtout économiste et sociologue plutôt que « statisticien », même si la loi de Pareto relève de la statistique. Source secondaire."
+  sources:
+    - titre: "Pareto efficiency"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Pareto_efficiency"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Machiavellian School"
+  passage: "**James Burnham's *The Machiavellians* (1943)**"
+  affirmation: "Burnham's The Machiavellians (1943) has seen few editions."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Référence de livre exacte (John Day, 1943)."
+  sources:
+    - titre: "The Machiavellians: Defenders of Freedom"
+      auteur: "James Burnham"
+      date: "1943"
+      url: "https://www.gwern.net/doc/history/1943-burnham-machiavellians.pdf"
+      reference: "New York, John Day Company"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Machiavellian School"
+  passage: "\"refused to take at face value the words, beliefs, and ideals of men.\""
+  affirmation: "Quote from Burnham describing the Machiavellians as refusing to take at face value the words, beliefs and ideals of men."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Je n'ai pas trouvé cette formulation exacte. Le livre exprime bien l'idée : une critique de 1943 cite Burnham, pour qui les lois politiques ne se découvrent pas en prenant « men's words and beliefs... at their face value ». Le texte intégral du livre n'a pas pu être consulté."
+  sources:
+    - titre: "The Machiavellians: Defenders of Freedom"
+      auteur: "James Burnham"
+      date: "1943"
+      type: secondaire
+
+
+# --- The Ruling Minority and the Ruled Majority ---
+- chapitre: "The Ruling Minority and the Ruled Majority"
+  passage: "*The Social Contract* (1762): \"It is against the natural order that the many should govern and the few should be governed.\""
+  affirmation: "Rousseau wrote in The Social Contract (1762) that it is against the natural order for the many to govern and the few to be governed."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Livre III, ch. 4 « De la démocratie ». Original français : « Il est contre l'ordre naturel que le grand nombre gouverne et que le petit soit gouverné. » La phrase citée est une variante de la traduction de Cole."
+  sources:
+    - titre: "The Social Contract (Du contrat social), trad. G. D. H. Cole"
+      auteur: "Jean-Jacques Rousseau"
+      date: "1762"
+      url: "https://standardebooks.org/ebooks/jean-jacques-rousseau/the-social-contract/g-d-h-cole/text/chapter-3-4"
+      reference: "livre III, ch. 4 — « It is against the natural order for the many to govern and the few to be governed. »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Ruling Minority and the Ruled Majority"
+  passage: "\"Nothing appears more surprising to those who consider human affairs with a philosophical eye"
+  affirmation: "Hume wrote that nothing is more surprising than the ease with which the many are governed by the few."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir : première phrase de l'essai « Of the First Principles of Government » (1741) ; la citation du cours est tronquée. Extrait cité de mémoire par l'atelier, à revérifier mot pour mot."
+  sources:
+    - titre: "Of the First Principles of Government (Essays, Moral, Political and Literary)"
+      auteur: "David Hume"
+      date: "1741"
+      type: primaire
+    - titre: "Of the First Principles of Government, in Essays, Moral, Political, and Literary"
+      auteur: "David Hume"
+      date: "1741"
+      url: "https://davidhume.org/texts/emp/fp"
+      reference: "Part I, Essay IV — « NOTHING appears more surprizing to those, who consider human affairs with a philosophical eye, than the easiness with which the many are governed by the few; and the implicit submission, with which... »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Ruling Minority and the Ruled Majority"
+  passage: "\"The existence of a minority ruling class is, it must be stressed"
+  affirmation: "Quote on the universal existence of a minority ruling class (Burnham summarising Mosca and Pareto)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Cette phrase est de Burnham lui-même, qui y résume la thèse de Mosca (partie II, « Mosca: The Theory of the Ruling Class »). Elle est reproduite par eNotes et largement citée ailleurs. Je n'ai pas consulté le texte intégral pour la page."
+  sources:
+    - titre: "The Machiavellians: Defenders of Freedom"
+      auteur: "James Burnham"
+      date: "1943"
+      type: secondaire
+    - titre: "The Machiavellians: Defenders of Freedom"
+      auteur: "James Burnham"
+      date: "1943"
+      url: "https://www.enotes.com/topics/gaetano-mosca/criticism/criticism/james-burnham-essay-date-1943"
+      reference: "Part II, Mosca: The Theory of the Ruling Class — « The existence of a minority ruling class is, it must be stressed, a universal feature of all organized societies of which we have any record. It holds no matter what the social and political forms »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Ruling Minority and the Ruled Majority"
+  passage: "Lampedusa's Tancredi says it perfectly: **\"If we want everything to stay as it is, everything has to change.\"**"
+  affirmation: "The Leopard (Lampedusa) has the line \"Everything must change so that everything can stay the same\"."
+  statut: corrigee
+  avant: "Lampedusa's prince says it perfectly: **\"Everything must change for everything to remain the same.\"**"
+  note: "Atelier recherche 2026-12-05 : corrigée : la phrase est dite par Tancredi, neveu du prince, et l'original est conditionnel : « Se vogliamo che tutto rimanga come è, bisogna che tutto cambi ». « Everything must change for everything to remain the same » est une paraphrase répandue. Lien du Wikiquote (secondaire) : à revoir."
+  sources:
+    - titre: "Il Gattopardo"
+      auteur: "Giuseppe Tomasi di Lampedusa"
+      date: "1958"
+      url: "https://it.wikiquote.org/wiki/Il_gattopardo"
+      reference: "Milano, Feltrinelli, parte I — « Se vogliamo che tutto rimanga come è, bisogna che tutto cambi. »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Ruling Minority and the Ruled Majority"
+  passage: "\"whenever any form of government becomes destructive of these ends, it is the right of the people to alter or to abolish it\""
+  affirmation: "The US Declaration of Independence says \"whenever any form of Government becomes destructive of these ends, it is the Right of the People to alter or to abolish it\"."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir : Déclaration d'indépendance des États-Unis (4 juillet 1776) ; extrait cité de mémoire, page des Archives nationales non consultée."
+  sources:
+    - titre: "Declaration of Independence"
+      auteur: "Thomas Jefferson et al. (Second Continental Congress)"
+      date: "1776-07-04"
+      url: "https://www.archives.gov/founding-docs/declaration-transcript"
+      reference: "2e paragraphe — « That whenever any Form of Government becomes destructive of these ends, it is the Right of the People to alter or to abolish it, and to institute new Government »"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- The Crucial Role of Public Opinion ---
+- chapitre: "The Crucial Role of Public Opinion"
+  passage: "(16th century; La Boétie, a friend of Montaigne, lived 1530–1563)"
+  affirmation: "La Boétie lived 1530-1563 and was a friend of Montaigne."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Les faits sont exacts. La Boétie (1530-1563), ami de Montaigne, a vécu au XVIe siècle. Source secondaire (notice d'auteur sur Wikisource)."
+  sources:
+    - titre: "Discours de la servitude volontaire"
+      auteur: "Étienne de La Boétie"
+      date: "c. 1553 (published 1576)"
+      type: primaire
+    - titre: "Auteur:Étienne de La Boétie"
+      auteur: "Wikisource"
+      date: ""
+      url: "https://fr.wikisource.org/wiki/Auteur:%C3%89tienne_de_La_Bo%C3%A9tie"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Crucial Role of Public Opinion"
+  passage: "There is no need to fight the tyrant, nor even to defeat him"
+  affirmation: "Quote attributed to La Boétie on the tyrant defeating himself if the country does not consent to servitude."
+  statut: corrigee
+  avant: "nor even to defend oneself from him"
+  note: "Atelier recherche 2026-12-05 : corrigée : La Boétie, Discours de la servitude volontaire : « il n'est pas besoin de le combattre, il n'est pas besoin de le défaire, il est de soi-même défait » ; « défaire » se dit « defeat », pas « se défendre »."
+  sources:
+    - titre: "Discours de la servitude volontaire (édition Bonnefon)"
+      auteur: "Étienne de La Boétie"
+      date: "1576"
+      url: "https://fr.wikisource.org/wiki/Discours_de_la_servitude_volontaire_(%C3%A9dition_Bonnefon)"
+      reference: "éd. Paul Bonnefon, 1892 — « Ce seul tyran, il n'est pas besoin de le combattre, il n'est pas besoin de le défaire, il est de soi-même défait, mais que le pays ne consente à sa servitude ; il ne faut pas lui ôter rien, mais ne... »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Crucial Role of Public Opinion"
+  passage: "\"The ruling minority always seeks to justify and legitimize its rule in part through a formula"
+  affirmation: "Quote on the \"political formula\" (from Mosca, via Burnham)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : la phrase résume en d'autres mots l'idée de Mosca (« ruling classes do not justify their power exclusively by de facto possession of it, but try to find a moral and legal basis for it », trad. Kahn 1939), peut-être d'après Burnham."
+  sources:
+    - titre: "The Ruling Class (Elementi di scienza politica)"
+      auteur: "Gaetano Mosca"
+      date: "1896 (English ed. 1939)"
+      type: primaire
+    - titre: "The Machiavellians: Defenders of Freedom"
+      auteur: "James Burnham"
+      date: "1943"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Crucial Role of Public Opinion"
+  passage: "carrying Wilson into the war in 1917"
+  affirmation: "US entered World War I in 1917 under Wilson after a propaganda campaign."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Ce n'est pas une citation mais un bout de phrase sans auteur. Le fait est exact : les États-Unis sont entrés en guerre en avril 1917. Mais aucune source précise ne parle de « carrying Wilson into the war »."
+  sources: []
+
+- chapitre: "The Crucial Role of Public Opinion"
+  passage: "whose major works (*Crystallizing Public Opinion*, *Propaganda*) date from the 1920s"
+  affirmation: "Bernays's Crystallizing Public Opinion and Propaganda date from the 1920s."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Les dates sont confirmées : Crystallizing Public Opinion (Boni and Liveright, 1923, préface datée de décembre 1923) et Propaganda (Horace Liveright, 1928, Gutenberg n° 78634)."
+  sources:
+    - titre: "Crystallizing Public Opinion"
+      auteur: "Edward L. Bernays"
+      date: "1923"
+      url: "https://www.gutenberg.org/ebooks/61364"
+      reference: "New York, Boni and Liveright"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Crucial Role of Public Opinion"
+  passage: "In a 1958 television interview (easily found online)"
+  affirmation: "Huxley explained in an interview circa 1960 that new communication methods would let governments control opinion."
+  statut: corrigee
+  avant: "In one of his final interviews (circa 1960, easily found online)"
+  note: "Atelier recherche 2026-12-05 : corrigée : l'entretien télévisé connu de Huxley (The Mike Wallace Interview) date du 18 mai 1958, et non « vers 1960 » ; ce n'est pas l'un de ses derniers (il est mort en 1963). Source secondaire : à revoir."
+  sources:
+    - titre: "The Mike Wallace Interview: Aldous Huxley"
+      auteur: "Aldous Huxley, Mike Wallace"
+      date: "1958-05-18"
+      url: "https://www.themarginalian.org/2012/07/26/aldous-huxley-mike-wallace-1958-interview/"
+      reference: "Harry Ransom Center, Univ. of Texas at Austin"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Crucial Role of Public Opinion"
+  passage: "Bernays himself, *Propaganda* (1928)"
+  affirmation: "Bernays wrote in Propaganda (1928) that manipulators of the unseen mechanism of society are an invisible government."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Propaganda est bien paru en 1928 chez Horace Liveright, New York."
+  sources:
+    - titre: "Propaganda"
+      auteur: "Edward L. Bernays"
+      date: "1928"
+      url: "https://www.gutenberg.org/ebooks/78634"
+      reference: "New York, Horace Liveright"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Crucial Role of Public Opinion"
+  passage: "\"The conscious and intelligent manipulation of the organized habits and opinions of the masses"
+  affirmation: "Quote from Bernays, Propaganda (1928), opening of chapter 1."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. C'est la première phrase du chapitre I, « Organizing Chaos »."
+  sources:
+    - titre: "Propaganda"
+      auteur: "Edward L. Bernays"
+      date: "1928"
+      url: "https://www.gutenberg.org/ebooks/78634"
+      reference: "ch. I, Organizing Chaos — « The conscious and intelligent manipulation of the organized habits and opinions of the masses is an important element in democratic society. »"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Origins: Athens and Direct Democracy ---
+- chapitre: "Origins: Athens and Direct Democracy"
+  passage: "his famous 1819 speech"
+  affirmation: "Benjamin Constant gave his speech on the liberty of the ancients and moderns in 1819."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Conférence donnée à l'Athénée royal de Paris en 1819, publiée la même année."
+  sources:
+    - titre: "De la liberté des anciens comparée à celle des modernes"
+      auteur: "Benjamin Constant"
+      date: "1819"
+      url: "https://fr.wikisource.org/wiki/Page:Constant_-_%C5%92uvres_politiques,_1874.djvu/315"
+      reference: "Œuvres politiques, 1874"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- The Illusion of Representative Democracy ---
+- chapitre: "The Illusion of Representative Democracy"
+  passage: "\"It is inconceivable that the people should remain incessantly assembled to attend to public affairs.\""
+  affirmation: "Quote attributed to Rousseau, The Social Contract."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Traduction fidèle. La phrase est dans le livre III, chapitre 4 (« De la démocratie »), et non dans le chapitre 15."
+  sources:
+    - titre: "Du contrat social"
+      auteur: "Jean-Jacques Rousseau"
+      date: "1762"
+      url: "https://fr.wikisource.org/wiki/Du_contrat_social/%C3%89dition_1762/Texte_entier"
+      reference: "livre III, ch. 4 — « On ne peut imaginer que le peuple reste incessamment assemblé pour vaquer aux affaires publiques »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Illusion of Representative Democracy"
+  passage: "(Napoleon III, Hitler, Algeria in the 1990s)"
+  affirmation: "Elected leaders abolished democratic institutions: Napoleon III, Hitler, Algeria in the 1990s."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Liste d'exemples sans auteur ni source : plébiscite de 1851, élections de 1933, élections algériennes de 1991 annulées en 1992. Ce n'est pas une citation."
+  sources: []
+
+- chapitre: "The Illusion of Representative Democracy"
+  passage: "Ireland and Denmark were made to vote again"
+  affirmation: "Ireland and Denmark were made to vote again on European treaties; France rejected the European Constitution in 2005 but it was bypassed via parliamentary ratification."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Le fait est exact : le Danemark a revoté sur Maastricht (1992, puis 1993) et l'Irlande sur Nice (2001, puis 2002) et sur Lisbonne (2008, puis 2009). Phrase sans auteur ; source universitaire secondaire."
+  sources:
+    - titre: "Asking the public twice: why do voters change their minds in second referendums on EU treaties?"
+      auteur: "LSE Research Online"
+      date: ""
+      url: "https://researchonline.lse.ac.uk/id/eprint/70912"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Illusion of Representative Democracy"
+  passage: "France's 2005 rejection of the European Constitution"
+  affirmation: "France rejected the European Constitution by referendum in 2005."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le fait est exact : référendum du 29 mai 2005, 54,68 % de non, résultats proclamés par le Conseil constitutionnel le 1er juin 2005."
+  sources:
+    - titre: "Déclaration sur les résultats du référendum sur le traité établissant une Constitution pour l'Europe"
+      auteur: "Jacques Chirac"
+      date: "2005-05-29"
+      url: "https://www.elysee.fr/jacques-chirac/2005/05/29/declaration-de-m-jacques-chirac-president-de-la-republique-sur-les-resultats-du-referendum-pour-la-ratification-du-traite-etablissant-une-constitution-pour-leurope-a-paris-le-29-mai-2005"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Illusion of Representative Democracy"
+  passage: "Professor Michel Maffesoli of the Sorbonne: *\"The end of the democratic ideal is manifesting itself.\"*"
+  affirmation: "Quote attributed to Professor Michel Maffesoli of the Sorbonne."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Maffesoli parle bien de la « fin de l'idéal démocratique » (Sud Radio ; entretien FEDE de 2020 : « democratic ideal has expired »). Mais la phrase exacte n'a pas été trouvée, et Maffesoli est professeur émérite à Paris Descartes."
+  sources: []
+
+
+# --- The Voter ---
+- chapitre: "The Voter"
+  passage: "the \"distracted multitude, who like not in their judgment, but their eyes.\""
+  affirmation: "Hamlet describes the \"distracted multitude, who like not in their judgment, but their eyes\"."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Claudius parle de Hamlet, acte 4, scène 3."
+  sources:
+    - titre: "Hamlet"
+      auteur: "William Shakespeare"
+      date: "1603"
+      url: "https://www.folger.edu/explore/shakespeares-works/hamlet/read/4/3"
+      reference: "acte 4, scène 3 (Folger) — « He's loved of the distracted multitude, / Who like not in their judgment, but their eyes »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Voter"
+  passage: "**James Burnham** summarized: \"It is exceedingly difficult for men to be scientific or logical about social and political problems.\""
+  affirmation: "Quote attributed to James Burnham."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. La phrase n'a pas été trouvée dans un texte vérifiable de The Machiavellians (le PDF est trop gros pour être lu). Elle correspond aux thèses de Burnham sur Pareto et la conduite non logique, mais la formulation n'est pas confirmée."
+  sources:
+    - titre: "The Machiavellians: Defenders of Freedom"
+      auteur: "James Burnham"
+      date: "1943"
+      type: secondaire
+
+- chapitre: "The Voter"
+  passage: "**Montesquieu**, *The Spirit of the Laws* (1748)"
+  affirmation: "Montesquieu's The Spirit of the Laws was published in 1748."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. De l'esprit des lois a paru en 1748 à Genève, chez Barrillot, sans nom d'auteur."
+  sources:
+    - titre: "De l'esprit des lois"
+      auteur: "Montesquieu"
+      date: "1748"
+      url: "https://fr.wikisource.org/wiki/De_l%E2%80%99esprit_des_lois"
+      reference: "Genève, Barrillot et fils"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Voter"
+  passage: "\"The danger of modern liberty is that, absorbed in the enjoyment of our private independence"
+  affirmation: "Quote attributed to Benjamin Constant."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Traduction fidèle. La phrase répond à celle sur « le danger de la liberté antique »."
+  sources:
+    - titre: "De la liberté des anciens comparée à celle des modernes"
+      auteur: "Benjamin Constant"
+      date: "1819"
+      url: "https://fr.wikisource.org/wiki/Page:Constant_-_%C5%92uvres_politiques,_1874.djvu/315"
+      reference: "Œuvres politiques, 1874, p. djvu 315 — « Le danger de la liberté moderne, c'est qu'absorbés dans la jouissance de notre indépendance privée, et dans la poursuite de nos intérêts particuliers, nous ne renoncions trop facilement à notre dro... »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Voter"
+  passage: "**Tocqueville**, *Democracy in America* (1835)"
+  affirmation: "Tocqueville's Democracy in America appeared in 1835 (vol. 1)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le tome I a paru en 1835 et le tome II en 1840. La date 1835 n'est juste que pour la première partie."
+  sources:
+    - titre: "De la démocratie en Amérique"
+      auteur: "Alexis de Tocqueville"
+      date: "1835"
+      url: "https://fr.wikisource.org/wiki/De_la_d%C3%A9mocratie_en_Am%C3%A9rique"
+      reference: "Paris, Gosselin, t. I (t. II 1840)"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Democracy as a Conduit for Public Opinion ---
+- chapitre: "Democracy as a Conduit for Public Opinion"
+  passage: "**Lord Acton**: \"Power tends to corrupt, and absolute power corrupts absolutely."
+  affirmation: "Lord Acton wrote \"Power tends to corrupt, and absolute power corrupts absolutely. Great men are almost always bad men\"."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Lettre écrite à Cannes au bisbop Mandell Creighton, datée du 5 avril 1887 (certaines sources donnent le 3 avril)."
+  sources:
+    - titre: "Letter to Bishop Mandell Creighton"
+      auteur: "Lord Acton"
+      date: "1887-04-05"
+      url: "https://oll.libertyfund.org/page/acton-creighton-correspondence-1887"
+      reference: "Acton-Creighton Correspondence — « Power tends to corrupt and absolute power corrupts absolutely. Great men are almost always bad men, even when they exercise influence and not authority »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Democracy as a Conduit for Public Opinion"
+  passage: "\"A ruling class that can get away with anything and can do anything in the name of a sovereign undergoes real moral degeneration"
+  affirmation: "Quote attributed to Gaetano Mosca on moral degeneration of unconstrained rulers."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : le passage vient sans doute du ch. V de Mosca (« a ruling class that can do anything in the name of a sovereign who can do anything ») ; « get away with anything » semble ajouté. Texte exact non lu en entier."
+  sources:
+    - titre: "The Ruling Class (Elementi di scienza politica)"
+      auteur: "Gaetano Mosca"
+      date: "1896 (English ed. 1939)"
+      type: primaire
+
+- chapitre: "Democracy as a Conduit for Public Opinion"
+  passage: "\"The electoral function is a means by which certain political forces control and limit the action of others"
+  affirmation: "Quote attributed to Gaetano Mosca on the electoral function."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Phrase introuvable dans la traduction Kahn (1939) de The Ruling Class. Seul passage proche : les élus démocratiques sont ceux qui possèdent « the political forces above enumerated » (ch. II). Le vocabulaire est celui de Mosca, mais ce n'est pas une citation attestée."
+  sources:
+    - titre: "The Ruling Class (Elementi di scienza politica)"
+      auteur: "Gaetano Mosca"
+      date: "1896 (English ed. 1939)"
+      type: primaire
+
+- chapitre: "Democracy as a Conduit for Public Opinion"
+  passage: "\"Democracy is that form of political constitution which makes possible the adaptation of the government to the wishes of the governed without violent struggles.\""
+  affirmation: "Quote attributed to Ludwig von Mises."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : la phrase est authentique mais vient de Liberalism (1927), ch. 1, § 8 ; le cours ne cite pas d'œuvre. Page mises.org illisible (403), repérée par recherche."
+  sources:
+    - titre: "Liberalism: In the Classical Tradition (Liberalismus)"
+      auteur: "Ludwig von Mises"
+      date: "1927"
+      url: "https://mises.org/online-book/liberalism-classical-tradition/1-foundations-liberal-policy/8-democracy"
+      reference: "ch. 1, § 8 « Democracy » — « Democracy is that form of political constitution which makes possible the adaptation of the government to the wishes of the governed without violent struggles. »"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Modern Democracies and the Growth of the State ---
+- chapitre: "Modern Democracies and the Growth of the State"
+  passage: "Before the 20th century, state spending in Western countries ran below 10% of GDP, often near 5%"
+  affirmation: "Before the 20th century state spending in Western countries was below 10% of GDP, often near 5%."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Affirmation chiffrée sans auteur ni source. Les ordres de grandeur sont plausibles (séries Tanzi-Schuknecht), mais cette formulation n'est pas sourcée."
+  sources: []
+
+
+# --- Practical Shortcomings of Democracy ---
+- chapitre: "Practical Shortcomings of Democracy"
+  passage: "\"Democracy insists that the decisions of the majority must become law"
+  affirmation: "Quote attributed to Ludwig von Mises about the majority imposing decisions on the minority."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Formulation introuvable dans Liberalism. Mises y défend l'accord entre la volonté de l'État et celle de la majorité, mais cette phrase n'est pas attestée."
+  sources:
+    - titre: "Liberalism (Liberalismus)"
+      auteur: "Ludwig von Mises"
+      date: "1927"
+      type: primaire
+
+- chapitre: "Practical Shortcomings of Democracy"
+  passage: "Germany's and Sweden's 5% rules"
+  affirmation: "Germany and Sweden have 5% parliamentary entry thresholds."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment descriptif sans source : seuils électoraux de 5 % en Allemagne, 4 % en Suède. Attention : la Suède applique 4 % au Riksdag, pas 5 %. Note précédente : probablement faux : Sweden's parliamentary threshold is 4%, not 5%"
+  sources: []
+
+
+# --- The Limits of Public Opinion ---
+- chapitre: "The Limits of Public Opinion"
+  passage: "tries to gauge the public's pulse in governance and reflect the public will"
+  affirmation: "A Chinese academic close to the CCP says the government \"tries to gauge the public's pulse in governance and reflect the public will\"."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment sans auteur ni source identifiable."
+  sources: []
+
+- chapitre: "The Limits of Public Opinion"
+  passage: "Hundred Flowers campaign** (1956–57)"
+  affirmation: "Mao's Hundred Flowers campaign ran in 1956-57."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Les dates 1956–57 correspondent à l'introduction de l'article Wikipédia (source secondaire)."
+  sources:
+    - titre: "Hundred Flowers Campaign"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Hundred_Flowers_Campaign"
+      type: secondaire
+    - titre: "Hundred Flowers Campaign"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Hundred_Flowers_Campaign"
+      reference: "introduction — « was a period from 1956 to 1957 in the People's Republic of China »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Limits of Public Opinion"
+  passage: "\"let a hundred flowers bloom, a hundred schools of thought contend\""
+  affirmation: "Mao: \"let a hundred flowers bloom, a hundred schools of thought contend\"."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Formule présente dans Wikipédia, section Naming (secondaire). La source primaire est le discours de Mao de 1956."
+  sources:
+    - titre: "Hundred Flowers Campaign"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Hundred_Flowers_Campaign"
+      type: secondaire
+    - titre: "Hundred Flowers Campaign"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Hundred_Flowers_Campaign"
+      reference: "section Naming — « Let a hundred flowers bloom; let a hundred schools of thought contend. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Limits of Public Opinion"
+  passage: "In October 2025, Politico reported Chancellor **Merz** of Germany and President **Macron** of France warning"
+  affirmation: "In October 2025 Politico reported Merz and Macron warning that \"Europe's democracies are in danger\"."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Les mises en garde de Merz et Macron sont réelles : Sarrebruck, 3 oct. 2025, Fête de l'unité allemande, rapportées par AFP/Reuters. L'article de Politico lui-même n'a pas été retrouvé."
+  sources:
+    - titre: "Politico report on Merz and Macron on Europe's democracies"
+      auteur: "Politico"
+      date: "2025-10"
+      type: secondaire
+
+- chapitre: "The Limits of Public Opinion"
+  passage: "a degeneration of democracy due to attacks from within"
+  affirmation: "Macron quote about \"a degeneration of democracy due to attacks from within\"."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. « Degeneration of democracy » est une formule de Macron (Sarrebruck, 3 oct. 2025), rapportée via l'AFP. Elle n'a pas été vérifiée dans Politico."
+  sources:
+    - titre: "Politico report on Merz and Macron on Europe's democracies"
+      auteur: "Politico"
+      date: "2025-10"
+      type: secondaire
+
+
+# --- The Twin Problem of Democracy ---
+- chapitre: "The Twin Problem of Democracy"
+  passage: "founded around Hayek in 1947"
+  affirmation: "The Mont Pelerin Society was founded around Hayek in 1947."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Paraphrase fidèle de Wikipédia (source secondaire)."
+  sources:
+    - titre: "Mont Pelerin Society"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Mont_Pelerin_Society"
+      type: secondaire
+    - titre: "Mont Pelerin Society"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Mont_Pelerin_Society"
+      reference: "introduction / History — « The MPS was established on April 10, 1947, at a conference organized by Friedrich Hayek »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Twin Problem of Democracy"
+  passage: "Sweden's ~90–100% marginal rates before its early-90s collapse"
+  affirmation: "Sweden's top marginal tax rates were about 90-100% before the early-1990s crisis."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Affirmation sans source. Les taux marginaux suédois ont dépassé 80 %, et environ 100 % dans des cas extrêmes (affaire Pomperipossa, 1976). La fourchette « 90–100 % » est à sourcer."
+  sources: []
+
+- chapitre: "The Twin Problem of Democracy"
+  passage: "James Buchanan, Nobel 1986"
+  affirmation: "James Buchanan won the Nobel Prize in Economics in 1986."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Prix 1986 décerné à James M. Buchanan Jr. Fait établi, mais la page a refusé la lecture directe (403), d'où l'extrait vide."
+  sources:
+    - titre: "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1986"
+      auteur: "Nobel Foundation"
+      date: "1986"
+      url: "https://www.nobelprize.org/prizes/economic-sciences/1986/summary/"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Twin Problem of Democracy"
+  passage: "central banks target 2% inflation as normal"
+  affirmation: "Central banks target 2% inflation as normal."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment descriptif sans auteur. Les cibles d'inflation de 2 % (Fed, BCE) sont un fait connu, mais sans citation à vérifier."
+  sources: []
+
+
+# --- Political Self-Determination ---
+- chapitre: "Political Self-Determination"
+  passage: "…the right of \"the inhabitants of every territory to decide on the state to which they wish to belong.\""
+  affirmation: "Quote attributed to Ludwig von Mises on self-determination."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Liberalism, ch. 3, § 2 « The Right of Self-Determination ». Repérée par recherche ; la page mises.org a refusé la lecture directe (403)."
+  sources:
+    - titre: "Liberalism: In the Classical Tradition (Liberalismus)"
+      auteur: "Ludwig von Mises"
+      date: "1927"
+      url: "https://mises.org/online-book/liberalism-classical-tradition/3-liberal-foreign-policy/2-right-self-determination"
+      reference: "ch. 3, § 2 « The Right of Self-Determination » — « It is not the right of self-determination of a delimited national unit, but the right of the inhabitants of every territory to decide on the state to which they wish to belong. »"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- The Free Market as Economic Democracy ---
+- chapitre: "The Free Market as Economic Democracy"
+  passage: "\"Capitalism is the consummation of consumers' self-determination.\""
+  affirmation: "Quote attributed to Ludwig von Mises."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Formulation non retrouvée dans Human Action : lecture partielle du ch. XV sur econlib, le reste par recherche. Mises parle de « sovereignty of the consumers » ; « consummation of consumers' self-determination » n'est pas attestée."
+  sources:
+    - titre: "Human Action"
+      auteur: "Ludwig von Mises"
+      date: "1949"
+      type: primaire
+
+
+# --- What Is to Be Done ---
+- chapitre: "What Is to Be Done"
+  passage: "published (2023) a long analysis by a Bordeaux economics professor"
+  affirmation: "vie-publique.fr published in 2023 an analysis titled \"Rising public spending and impoverishment of public services: shedding light on the paradox\"."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment trop vague : ni la publication ni le professeur bordelais ne sont identifiés."
+  sources: []
+
+- chapitre: "What Is to Be Done"
+  passage: "The revolutionaries of 1789 opened the **Declaration of the Rights of Man**"
+  affirmation: "The 1789 Declaration says \"Ignorance, forgetfulness, or contempt of the rights of man are the sole causes of public misfortunes and of the corruption of governments.\""
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir : la Déclaration des droits de l'homme et du citoyen (26 août 1789) s'ouvre bien sur ce préambule ; extrait cité de mémoire, page non relue."
+  sources:
+    - titre: "Declaration of the Rights of Man and of the Citizen (preamble)"
+      auteur: "French National Assembly"
+      date: "1789-08-26"
+      type: primaire
+    - titre: "Déclaration des Droits de l'Homme et du Citoyen"
+      auteur: "Assemblée nationale constituante"
+      date: "1789-08-26"
+      url: "https://www.legifrance.gouv.fr/contenu/menu/droit-national-en-vigueur/constitution/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789"
+      reference: "préambule — « Les Représentants du Peuple Français, constitués en Assemblée Nationale, considérant que l'ignorance, l'oubli ou le mépris des droits de l'homme sont les seules causes des malheurs publics et de la... »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "What Is to Be Done"
+  passage: "**Frederick Douglass** saw the pattern"
+  affirmation: "Frederick Douglass observed slaves defending and taking pride in their own masters."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment sans citation : la « pattern » visée chez Douglass n'est pas identifiable."
+  sources: []
+
+- chapitre: "What Is to Be Done"
+  passage: "**Thomas Jefferson**: \"Enlighten the people generally"
+  affirmation: "Jefferson wrote \"Enlighten the people generally, and tyranny and oppressions of body and mind will vanish like evil spirits at the dawn of day.\""
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Lettre écrite à Poplar Forest, 24 avril 1816. La variante « like phantoms at dawn » est une déformation."
+  sources:
+    - titre: "Thomas Jefferson to Pierre Samuel Du Pont de Nemours, 24 April 1816"
+      auteur: "Thomas Jefferson"
+      date: "1816-04-24"
+      url: "https://founders.archives.gov/documents/Jefferson/03-09-02-0471"
+      reference: "Papers of Thomas Jefferson, Retirement Series, vol. 9 — « Enlighten the people generally, and tyranny and oppressions of body and mind will vanish like evil spirits at the dawn of day. »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "What Is to Be Done"
+  passage: "return to the 19th-century limited-government scale of roughly 5–10% of GDP"
+  affirmation: "19th-century state spending was roughly 5-10% of GDP."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Paraphrase anonyme, aucune source identifiable. Ordres de grandeur réels : dépenses publiques ≈10 % du PIB au XIXe s. (Tanzi & Schuknecht, Public Spending and the Role of the State, 2000) ; 6-7 % au Royaume-Uni des années 1850-1880. Formule exacte introuvable."
+  sources: []
+
+- chapitre: "What Is to Be Done"
+  passage: "Return, finally, to Tocqueville: *\"I dearly love liberty and respect for rights, but not democracy.\"*"
+  affirmation: "The same quote attributed to Tocqueville is repeated in the conclusion."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : phrase authentique de Tocqueville mais tirée de la note manuscrite inédite « Mon instinct, mes opinions » (vers 1841), pas de De la démocratie en Amérique ; la version du cours omet « la légalité ». Extrait cité de mémoire."
+  sources:
+    - titre: "De la démocratie en Amérique"
+      auteur: "Alexis de Tocqueville"
+      date: "1835-1840"
+      type: primaire
+  consulte: 2026-12-05

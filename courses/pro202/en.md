@@ -9,7 +9,7 @@ objectives:
 ---
 # A Journey into Bitcoin's Scripts and Programs
 
-This intensive two-day course, taught by Jimmy Song, takes you deep into Bitcoin's technical foundations by building a complete Bitcoin library from the ground up. Starting with the essential mathematics of finite fields and elliptic curves, you'll progress through transaction parsing, script execution, and network communication. Through hands-on coding exercises in Jupyter notebooks, you'll create your own testnet address, construct transactions manually, and broadcast them directly to the network—all while gaining a profound understanding of the cryptographic principles that make Bitcoin secure and trustless.
+This intensive two-day course, taught by Jimmy Song, takes you deep into Bitcoin's technical foundations by building a complete Bitcoin library from the ground up. Starting with the essential mathematics of finite fields and elliptic curves, you'll progress through transaction parsing, script execution, and network communication. Through hands-on coding exercises in Jupyter notebooks, you'll create your own testnet address, construct transactions manually, and broadcast them directly to the network: all while gaining a profound understanding of the cryptographic principles that make Bitcoin secure and trustless.
 
 Enjoy the journey!
 
@@ -21,33 +21,49 @@ Note: The videos for this course are only available in English.
 
 <partId>bd35d5be-323e-42e0-a0ba-10729f71c3bd</partId>
 
-## Course Overview
+## Course overview
 
 <chapterId>ee9d6cdf-4c97-455b-8220-cf6dfc95cb8e</chapterId>
+
+### Welcome
 
 Welcome to the course PRO 202 _**Programming Bitcoin**_, an intensive journey that takes you from finite field arithmetic all the way to building and broadcasting real transactions on Bitcoin’s Testnet.
 
 In this course, you will progressively build a Bitcoin library in Python while acquiring the cryptographic, protocol, and software foundations necessary to reason precisely about Bitcoin’s security and inner workings. The PRO 202 approach is thoroughly hands-on: every concept is immediately implemented in Jupyter notebooks, ensuring that theory and code strengthen each other.
 
-### Essential Mathematical Concepts for Bitcoin
+### What you will learn
 
-This first section establishes the indispensable mathematical groundwork. You will implement finite field arithmetic and elliptic curve operations (group law, addition, doubling, scalar multiplication...) — the prerequisites for ECDSA. The goal is twofold: to understand the algebraic structure that makes cryptographic signatures possible and to build reliable Python tools for manipulating them.
+By the end of this course, you will be able to:
+
+- **Implement the mathematics behind Bitcoin**: code finite field arithmetic and elliptic curve operations in Python, up to the secp256k1 curve used by Bitcoin.
+- **Build and verify ECDSA signatures**: generate keys, serialize public keys in SEC format, encode signatures in DER, and sign and verify messages.
+- **Create Bitcoin addresses**: derive an address from a public key and create your own testnet address.
+- **Parse and construct transactions**: work with the UTXO model, inputs, outputs and serialization, and handle fees, change and malleability.
+- **Execute and validate Bitcoin Script**: write a minimal Script executor, run P2PK, P2PKH, multisig and P2SH scripts, and understand signature hashing.
+- **Understand blocks and the network**: read block headers, targets and difficulty, compute Merkle roots and proofs, and exchange messages with peer nodes.
+- **Explain Segregated Witness**: its goals and design, and the P2WPKH, P2WSH and backward-compatible P2SH-wrapped script types.
+
+### Curriculum
+
+The course is organized into three parts:
+
+**Part 1, Essential Mathematical Concepts for Bitcoin.** This first section establishes the indispensable mathematical groundwork. You will implement finite field arithmetic and elliptic curve operations (group law, addition, doubling, scalar multiplication...): the prerequisites for ECDSA. The goal is twofold: to understand the algebraic structure that makes cryptographic signatures possible and to build reliable Python tools for manipulating them.
 
 You will then formalize the components of ECDSA: key generation, point formatting, hashing, signature creation, and verification. This section directly connects theory to practice, emphasizing implementation details and the robustness of the underlying security model.
 
-### Bitcoin Transaction Inner Workings
-
-In the second section, you will dissect the structure of a Bitcoin transaction: UTXOs, inputs/outputs, sequences, scripts, encodings, and more. You will write code to construct, sign, and verify transactions, gaining a precise understanding of what is committed by the hash and why.
+**Part 2, Bitcoin Transaction Inner Workings.** In the second section, you will dissect the structure of a Bitcoin transaction: UTXOs, inputs/outputs, sequences, scripts, encodings, and more. You will write code to construct, sign, and verify transactions, gaining a precise understanding of what is committed by the hash and why.
 
 Next, you will implement a minimal _Script_ executor, review key opcodes, and validate spending paths. The objective is to make you capable of auditing transaction behavior, diagnosing validation failures, and reasoning about the safety of spending policies.
 
-### Bitcoin Network Inner Workings
-
-In the third section, you will place transactions within the broader system: block structure, headers, difficulty, and the Proof-of-Work mechanism. You will handle protocol messages, block headers, and Merkle trees.
+**Part 3, Bitcoin Network Inner Workings.** In the third section, you will place transactions within the broader system: block structure, headers, difficulty, and the Proof-of-Work mechanism. You will handle protocol messages, block headers, and Merkle trees.
 
 Finally, you will study peer-to-peer node communication, message optimization, and the introduction of SegWit.
 
 As with every course on Plan ₿ Academy, the final section includes an evaluation designed to consolidate your understanding. Ready to uncover the inner workings of Bitcoin and write the code that powers it? Let’s begin!
+
+### About the course author
+
+**[Jimmy Song](https://planb.academy/professors/jimmy-song)** is a Bitcoin developer, educator and entrepreneur, and the author of *Programming Bitcoin*. Jimmy Song's mission is to bring sound money to the world. You can follow Jimmy Song on [X](https://x.com/jimmysong).
 
 
 
@@ -85,22 +101,22 @@ so the inverse is n^(p–2). Python supports this directly with `pow(n, -1, p)`.
 
 Elliptic curves follow the equation y² = x³ + ax + b. Bitcoin uses secp256k1, defined as y² = x³ + 7 over a finite field. Points on an elliptic curve form a mathematical group under point addition. A line drawn through two points P and Q intersects the curve at a third point R; reflecting R across the x-axis yields P + Q. This system is associative and includes an identity element: the point at infinity.
 
-Doubling a point uses a tangent line instead of a secant line, with slope derived from the curve’s derivative. Although these formulas involve calculus over real numbers, they become fully discrete and exact when the curve is defined over a finite field—the context used in Bitcoin.
+Doubling a point uses a tangent line instead of a secant line, with slope derived from the curve’s derivative. Although these formulas involve calculus over real numbers, they become fully discrete and exact when the curve is defined over a finite field: the context used in Bitcoin.
 
 ### From Mathematics to Bitcoin Cryptography
 
-Finite fields provide deterministic, invertible arithmetic; elliptic curves provide a nonlinear structure where computing k·P is easy but reversing it is computationally infeasible. Combining both yields the foundation for Bitcoin’s public/private keys, ECDSA signatures, and transaction security. Understanding these fundamentals prepares students to implement keys, transactions, and signatures directly—without abstractions or external tools.
+Finite fields provide deterministic, invertible arithmetic; elliptic curves provide a nonlinear structure where computing k·P is easy but reversing it is computationally infeasible. Combining both yields the foundation for Bitcoin’s public/private keys, ECDSA signatures, and transaction security. Understanding these fundamentals prepares students to implement keys, transactions, and signatures directly: without abstractions or external tools.
 
 ## Elliptic Curve Cryptography
 <chapterId>fbbaf4e1-e292-5973-aae8-5d4ba593b9fb</chapterId>
 
 ![lecture](https://www.youtube.com/watch?v=xOXdKuF3UFw)
 
-This chapter introduces elliptic curves defined over finite fields and explains why they form the mathematical backbone of Bitcoin’s [cryptography](https://planb.academy/resources/glossary/cryptography). While elliptic curves over real numbers appear smooth and continuous, applying the same equations over a finite field creates a discrete, scattered set of points. Despite the visual difference, all point addition formulas, slopes, and algebraic rules behave exactly the same—only the arithmetic changes to modular arithmetic. Bitcoin uses the curve y² = x³ + 7 (secp256k1), which preserves symmetry and nonlinear behavior essential for cryptographic security.
+This chapter introduces elliptic curves defined over finite fields and explains why they form the mathematical backbone of Bitcoin’s [cryptography](https://planb.academy/resources/glossary/cryptography). While elliptic curves over real numbers appear smooth and continuous, applying the same equations over a finite field creates a discrete, scattered set of points. Despite the visual difference, all point addition formulas, slopes, and algebraic rules behave exactly the same: only the arithmetic changes to modular arithmetic. Bitcoin uses the curve y² = x³ + 7 (secp256k1), which preserves symmetry and nonlinear behavior essential for cryptographic security.
 
 ### Verifying Points and Finite Field Implementation
 
-A point lies on a finite-field elliptic curve if its coordinates satisfy the curve equation under modulo p. Verifying a point such as (73,128) on F₁₃₇ requires checking that y² mod p equals x³ + 7 mod p. Implementing this in code involves creating classes for finite field elements and curve points. Operator overloading ensures that all arithmetic—addition, multiplication, exponentiation, division—is automatically performed modulo p. Once these abstractions exist, more advanced cryptographic operations become straightforward to write and reason about.
+A point lies on a finite-field elliptic curve if its coordinates satisfy the curve equation under modulo p. Verifying a point such as (73,128) on F₁₃₇ requires checking that y² mod p equals x³ + 7 mod p. Implementing this in code involves creating classes for finite field elements and curve points. Operator overloading ensures that all arithmetic (addition, multiplication, exponentiation, division) is automatically performed modulo p. Once these abstractions exist, more advanced cryptographic operations become straightforward to write and reason about.
 
 #### Group Properties and Point Addition
 Elliptic curve points form a mathematical group under addition. The group satisfies closure, associativity, identity (the point at infinity), and inverses (reflection across the x-axis). Geometric constructions confirm these properties, making scalar multiplication (P added to itself repeatedly) well defined. These group rules enable elliptic curve cryptography and ensure consistent, predictable behavior under repeated point operations.
@@ -148,7 +164,7 @@ This adds overhead, expanding a 64‑byte signature to ~71–72 bytes. [Taproot]
 
 ### Signature Commitments and the Signing Process
 
-ECDSA signatures rely on a commitment equation: UG + VP = KG. The signer selects non‑zero U and V values, and a random [nonce](https://planb.academy/resources/glossary/nonce) K, proving knowledge of the private key without revealing it. The message is hashed into Z, a random K is generated, R is the x‑coordinate of KG, and S = (Z + RE)/K. The signature is the pair (R, S). Security critically depends on using a unique, unpredictable K—if K is reused or leaked, the private key is compromised. Modern implementations use deterministic K generation (RFC 6979) to avoid RNG failures.
+ECDSA signatures rely on a commitment equation: UG + VP = KG. The signer selects non‑zero U and V values, and a random [nonce](https://planb.academy/resources/glossary/nonce) K, proving knowledge of the private key without revealing it. The message is hashed into Z, a random K is generated, R is the x‑coordinate of KG, and S = (Z + RE)/K. The signature is the pair (R, S). Security critically depends on using a unique, unpredictable K: if K is reused or leaked, the private key is compromised. Modern implementations use deterministic K generation (RFC 6979) to avoid RNG failures.
 
 #### Signature Verification
 Given Z, (R, S), and public key P, the verifier computes U = Z/S and V = R/S, then checks whether the x‑coordinate of UG + VP equals R. This works because the verification algebra reconstructs KG without needing the private key. Forging signatures would require solving the discrete log problem or breaking the hash function.
@@ -169,7 +185,7 @@ A Bitcoin transaction consists of:
 Inputs reference previous [UTXOs](https://planb.academy/resources/glossary/utxo) by their transaction hash and output index, and include an unlocking [script](https://planb.academy/resources/glossary/script) (scriptSig) and a sequence number used for timelocks or RBF. Outputs specify the amount (8 bytes) and the locking script (scriptPubKey), defining spending conditions. Bitcoin addresses are representations of these scripts.
 
 #### The UTXO Model
-Bitcoin tracks unspent outputs rather than account balances. UTXOs must be spent entirely—partial spending is impossible. To spend 1 BTC from a 100 BTC UTXO, a transaction must include a change output. Forgetting the change output turns the remainder into a miner fee.
+Bitcoin tracks unspent outputs rather than account balances. UTXOs must be spent entirely: partial spending is impossible. To spend 1 BTC from a 100 BTC UTXO, a transaction must include a change output. Forgetting the change output turns the remainder into a miner fee.
 
 #### Transaction Serialization and Parsing
 
@@ -185,7 +201,7 @@ Outputs include an 8‑byte amount and scriptPubKey (varstr). Locktime controls 
 
 Fees are implicit:  
 fee = sum(input values) – sum(output values).  
-Any unassigned value becomes the fee, making correct change output construction essential. Before [SegWit](https://planb.academy/resources/glossary/segwit), signatures allowed malleability—modifying S to N-S produced a new valid transaction with a different ID. Bitcoin now enforces a low‑S rule, and SegWit isolates signatures from the txid calculation, making IDs stable and enabling second‑layer protocols like [Lightning](https://planb.academy/resources/glossary/lightning-network).
+Any unassigned value becomes the fee, making correct change output construction essential. Before [SegWit](https://planb.academy/resources/glossary/segwit), signatures allowed malleability, modifying S to N-S produced a new valid transaction with a different ID. Bitcoin now enforces a low‑S rule, and SegWit isolates signatures from the txid calculation, making IDs stable and enabling second‑layer protocols like [Lightning](https://planb.academy/resources/glossary/lightning-network).
 
 ## Bitcoin Script and Transaction Validation
 <chapterId>40b20c16-c21e-5173-9e4f-52620f5840a3</chapterId>
@@ -219,7 +235,7 @@ Because each input in a legacy transaction requires its own sighash computation 
 
 ### Script Puzzles and Security Lessons
 
-Script can express far more than simple “one signature unlocks these coins.” Script puzzles demonstrate this by encoding arbitrary conditions—math problems, hash preimage challenges, or even collision bounties—where anyone who provides the correct data can spend the coins. However, outputs that rely only on public data (no signatures) are vulnerable to [miner](https://planb.academy/resources/glossary/miner) front‑running: once a valid solution appears in the [mempool](https://planb.academy/resources/glossary/mempool), any miner can copy it and redirect the payout to themselves.
+Script can express far more than simple “one signature unlocks these coins.” Script puzzles demonstrate this by encoding arbitrary conditions (math problems, hash preimage challenges, or even collision bounties) where anyone who provides the correct data can spend the coins. However, outputs that rely only on public data (no signatures) are vulnerable to [miner](https://planb.academy/resources/glossary/miner) front‑running: once a valid solution appears in the [mempool](https://planb.academy/resources/glossary/mempool), any miner can copy it and redirect the payout to themselves.
 
 The practical lesson is that real-world contracts almost always include signature checks, even when they contain more complex logic such as multisig, timelocks, or hashlocks. Signatures bind the solution to a specific party, preserving incentives and preventing others from stealing the payout. Understanding Script’s stack model, standard patterns, and subtle pitfalls is essential for designing secure Bitcoin smart contracts and for reasoning about how transactions are actually validated on the network.
 
@@ -242,7 +258,7 @@ Each transaction input references a previous output by txid and index. Outputs s
 Bare multisig uses `OP_CHECKMULTISIG` to require m-of-n signatures. Due to an early off-by-one bug, OP_CHECKMULTISIG consumes an extra stack element, requiring an initial `OP_0` in the ScriptSig. Bare multisig is functional but inefficient: all public keys appear on-chain, making scriptPubKeys large, expensive, and difficult to encode as addresses. These limitations motivated the introduction of pay-to-script-hash.
 
 #### P2SH Architecture
-P2SH hides complex scripts behind a 20-byte HASH160. The scriptPubKey is fixed: `OP_HASH160 <20-byte hash> OP_EQUAL`. The underlying redeem script—containing multisig, timelocks, or other conditions—is only revealed and executed when spending. The sender only sees the hash, while the receiver manages the redeem script privately. This design reduces on-chain size, improves privacy, and enables complex contracts without burdening senders.
+P2SH hides complex scripts behind a 20-byte HASH160. The scriptPubKey is fixed: `OP_HASH160 <20-byte hash> OP_EQUAL`. The underlying redeem script (containing multisig, timelocks, or other conditions) is only revealed and executed when spending. The sender only sees the hash, while the receiver manages the redeem script privately. This design reduces on-chain size, improves privacy, and enables complex contracts without burdening senders.
 
 ### P2SH Spending and Implementation
 
@@ -270,7 +286,7 @@ Bitcoin [blocks](https://planb.academy/resources/glossary/block) group transacti
 
 ### Coinbase Transactions and Block Rewards
 
-Each block begins with exactly one [Coinbase transaction](https://planb.academy/resources/glossary/coinbase-transaction)—the only way new bitcoin enter circulation. It has a zeroed prev-tx hash and an index of 0xffffffff, uniquely identifying it. The subsidy started at 50 BTC and halves every 210,000 blocks (50, 25, 12.5, 6.25, 3.125, …). Miners also include transaction fees. Because the 4‑byte nonce is too small for modern ASICs, miners modify data in the Coinbase transaction to change the [Merkle](https://planb.academy/resources/glossary/merkle-tree) root and create additional search space. [BIP34](https://planb.academy/resources/glossary/bip) requires embedding the block height in the Coinbase scriptSig to ensure every Coinbase txid is unique.
+Each block begins with exactly one [Coinbase transaction](https://planb.academy/resources/glossary/coinbase-transaction): the only way new bitcoin enter circulation. It has a zeroed prev-tx hash and an index of 0xffffffff, uniquely identifying it. The subsidy started at 50 BTC and halves every 210,000 blocks (50, 25, 12.5, 6.25, 3.125, …). Miners also include transaction fees. Because the 4‑byte nonce is too small for modern ASICs, miners modify data in the Coinbase transaction to change the [Merkle](https://planb.academy/resources/glossary/merkle-tree) root and create additional search space. [BIP34](https://planb.academy/resources/glossary/bip) requires embedding the block height in the Coinbase scriptSig to ensure every Coinbase txid is unique.
 
 ### Block Header Fields and Soft Fork Signaling
 
@@ -289,9 +305,9 @@ The bits field encodes the target in compact form: target = coefficient × 256^(
 
 ### Difficulty, Validation, and Adjustments
 
-Difficulty is defined as lowest_target / current_target, expressing how much harder mining is today compared to the easiest possible difficulty. Validation requires only comparing the hash of the header to the target—extremely cheap relative to mining.
+Difficulty is defined as lowest_target / current_target, expressing how much harder mining is today compared to the easiest possible difficulty. Validation requires only comparing the hash of the header to the target: extremely cheap relative to mining.
 
-Every 2016 blocks, Bitcoin adjusts difficulty to target ~10‑minute block intervals. The adjustment compares the actual time for the previous 2016 blocks with the expected two weeks. Limits constrain adjustments to within a factor of four. Major real‑world events—such as China’s mining ban—demonstrated this mechanism’s resilience when hash rate dropped sharply and difficulty adjusted downward to compensate.
+Every 2016 blocks, Bitcoin adjusts difficulty to target ~10‑minute block intervals. The adjustment compares the actual time for the previous 2016 blocks with the expected two weeks. Limits constrain adjustments to within a factor of four. Major real‑world events (such as China’s mining ban) demonstrated this mechanism’s resilience when hash rate dropped sharply and difficulty adjusted downward to compensate.
 
 ### Block Subsidy and Total Supply
 
@@ -336,7 +352,7 @@ Only if both conditions succeed does a node accept the block, reflecting Bitcoin
 
 ![lecture](https://www.youtube.com/watch?v=itce1zdUqjQ)
 
-This session unifies advanced P2P networking with Segregated Witness, showing how modern Bitcoin software interacts directly with nodes while using SegWit-aware transaction structures. Developers learn to retrieve blocks, scan for relevant transactions, and construct transactions using only raw network communication—no block explorers required.
+This session unifies advanced P2P networking with Segregated Witness, showing how modern Bitcoin software interacts directly with nodes while using SegWit-aware transaction structures. Developers learn to retrieve blocks, scan for relevant transactions, and construct transactions using only raw network communication: no block explorers required.
 
 ### Block-Based Transaction Retrieval and Privacy
 

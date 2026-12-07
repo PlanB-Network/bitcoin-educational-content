@@ -34,6 +34,9 @@ You'll learn how to install LND on Umbrel, open and manage your channels, superv
 <chapterId>e0871abf-af6d-4221-9389-1a996aea9b79</chapterId>
 
 
+### Welcome
+
+
 LNP202 is a hands-on course designed to make you autonomous on Lightning by operating your own node. The objective is simple: start with a Bitcoin node already in place, deploy LND on Umbrel, secure it properly, open and manage your first channels, then use your node on a daily basis from a mobile wallet. This course assumes that you've already taken BTC 202, as I'm assuming that your Bitcoin node on Umbrel is in place and synchronized. We won't go back over how to set up a Bitcoin node here.
 
 
@@ -44,10 +47,26 @@ For a better understanding of Lightning's internal mechanics, the LNP 201 course
 
 https://planb.academy/courses/34bd43ef-6683-4a5c-b239-7cb1e40a4aeb
 
-In the first part of this LNP202 course, we'll take a look at what a Lightning node really is, how it differs from a simple wallet, and why operating a personal node is the only way to use Lightning without delegating your sats to a trusted third party. This section concludes with a strategic choice: which solution is right for you, from the simplest approaches to the classic Lightning node, the one we'll be implementing in this course.
+### What you will learn
+
+By the end of this course, you will be able to:
+
+- **Explain what a Lightning node really is**: how it differs from a simple wallet, and why operating your own node is the only way to use Lightning without delegating your sats to a trusted third party.
+- **Choose the solution that fits your use case**: from the simplest approaches to the classic Lightning node.
+- **Install LND on Umbrel and secure it**: put in place a realistic backup strategy and protect yourself against cheating with a watchtower.
+- **Open and manage your channels**: open your first channel, define your node operator profile (consumer, merchant, or router), and supervise your node with a node manager.
+- **Obtain inbound liquidity**: through paid or cooperative solutions.
+- **Use your node from your smartphone**: connect a mobile wallet via Tailscale or Nostr Wallet Connect, without giving up self-custody.
+- **Keep your node healthy over time**: monitor it, apply updates, check your backups and watchtower, and keep the amounts on your node reasonable.
+
+### Curriculum
+
+The course is organized into four parts:
+
+**Part 1, Introduction.** In the first part of this LNP202 course, we'll take a look at what a Lightning node really is, how it differs from a simple wallet, and why operating a personal node is the only way to use Lightning without delegating your sats to a trusted third party. This section concludes with a strategic choice: which solution is right for you, from the simplest approaches to the classic Lightning node, the one we'll be implementing in this course.
 
 
-In Part 2 of the course, you'll install LND on Umbrel, then put in place the elements that prevent the most costly mistakes: a realistic backup strategy and protection against cheating via a watchtower. Once these basics are in place, you'll open your first channel, so you can start paying on Lightning with your own infrastructure.
+**Part 2, Creating your first Lightning node.** In Part 2 of the course, you'll install LND on Umbrel, then put in place the elements that prevent the most costly mistakes: a realistic backup strategy and protection against cheating via a watchtower. Once these basics are in place, you'll open your first channel, so you can start paying on Lightning with your own infrastructure.
 
 
 So you see: in this LNP202 course, we'll be setting up a Lightning node in plug-and-play mode via Umbrel, rather than the classic command-line approach, to make it suitable for intermediate users. If you prefer a command-line installation, I recommend you follow the tutorial below. Other, more advanced, command-line oriented Lightning courses are also in preparation.
@@ -55,13 +74,19 @@ So you see: in this LNP202 course, we'll be setting up a Lightning node in plug-
 
 https://planb.academy/tutorials/node/lightning-network/lightning-network-daemon-linux-59d777e9-72c8-4b32-8c50-e86cdae8f2f9
 
-Part 3 will then take you from a node that works to one that you know how to control. You'll start by determining your Lightning node operator profile (consumer, merchant or router), then get to grips with a complete management software package, in order to track your channels and act cleanly on your topology. Finally, you'll tackle a very important Lightning point: how to obtain inbound liquidity, whether via paid or cooperative solutions.
+**Part 3, Managing your Lightning node.** Part 3 will then take you from a node that works to one that you know how to control. You'll start by determining your Lightning node operator profile (consumer, merchant or router), then get to grips with a complete management software package, in order to track your channels and act cleanly on your topology. Finally, you'll tackle a very important Lightning point: how to obtain inbound liquidity, whether via paid or cooperative solutions.
 
 
-Part 4 will focus on everyday use. You'll be setting up a connection between your node and a mobile customer, so you can pay and collect simply from your smartphone, without giving up self-custody. We'll look first at a network approach via *Tailscale*, then at a protocol approach via *Nostr Wallet Connect*, with their respective advantages and trade-offs. The course will conclude with a final chapter that will give you the right habits to sustain your self-custody, both operationally and pedagogically.
+**Part 4, Unlocking your Lightning node’s full potential.** Part 4 will focus on everyday use. You'll be setting up a connection between your node and a mobile customer, so you can pay and collect simply from your smartphone, without giving up self-custody. We'll look first at a network approach via *Tailscale*, then at a protocol approach via *Nostr Wallet Connect*, with their respective advantages and trade-offs. The course will conclude with a final chapter that will give you the right habits to sustain your self-custody, both operationally and pedagogically.
 
 
 If you follow this LNP202 course in the right order, by the end of it you'll have a complete configuration for your Lightning node, functional for everyday use and, above all, under control.
+
+Ready to take your first step towards autonomy on Lightning? Let's go!
+
+### About the course author
+
+**[Loïc Morel](https://planb.academy/professors/loic-morel)** writes educational content about Bitcoin. Loïc is behind [Pandul](https://www.pandul.fr/), and you can also follow Loïc's work on [Twitter](https://twitter.com/Loic_Pandul) and on Nostr.
 
 
 
@@ -92,7 +117,7 @@ A [Lightning node](https://planb.academy/resources/glossary/lightning-node) is a
 - exchange messages with the entire Lightning network.
 
 
-![Image](assets/fr/001.webp)
+![Logos of the four main Lightning implementations: LND, Core Lightning, Eclair and Lightning Dev Kit.](assets/fr/001.webp)
 
 
 ### Node vs. Lightning Wallet: an important distinction
@@ -123,13 +148,13 @@ In this section, I'll give you a quick reminder of how Lightning works. Once aga
 The heart of the Lightning network is based on bidirectional payment channels. A channel can be opened (i.e. created), updated as Lightning transactions take place, and then finally closed. From the onchain point of view, a channel is nothing more than a 2/2 [multisignature](https://planb.academy/resources/glossary/multisig) [output](https://planb.academy/resources/glossary/output).
 
 
-![Image](assets/fr/002.webp)
+![Diagram: onchain, a channel is a 2-of-2 multisig output of 130,000 sats that needs both Alice's and Bob's keys to unlock.](assets/fr/002.webp)
 
 
 From Lightning's point of view, it is a payment channel with [liquidity](https://planb.academy/resources/glossary/liquidity-lightning) divided between the two participants.
 
 
-![Image](assets/fr/003.webp)
+![Diagram: seen from Lightning, the same channel splits its liquidity, 100,000 sats on Alice's side and 30,000 on Bob's.](assets/fr/003.webp)
 
 
 
@@ -139,7 +164,7 @@ From Lightning's point of view, it is a payment channel with [liquidity](https:/
 Two nodes decide to open a channel. One of them commits bitcoins in an onchain transaction called *funding transaction*. This transaction creates an output based on a 2-of-2 multisignature [script](https://planb.academy/resources/glossary/script), which means that spending these funds on Bitcoin requires the [signature](https://planb.academy/resources/glossary/digital-signature) of both nodes in the channel. Before issuing this transaction, the party providing the funds asks the other to sign a *withdrawal transaction*, which is not issued onchain, but which enables it to recover its funds in the event of a problem.
 
 
-![Image](assets/fr/004.webp)
+![Funding transaction: Alice spends 0.002 BTC, locks 0.0013 BTC in a 2-of-2 multisig and gets 0.0007 BTC back as change.](assets/fr/004.webp)
 
 
 
@@ -155,7 +180,7 @@ With each Lightning payment, the two nodes sign a new state that replaces the pr
 The important idea here is that there is always a signed Bitcoin transaction, not broadcast onchain, kept by the nodes, and which enables the redistribution of each other's sats according to the payments made on Lightning Network.
 
 
-![Image](assets/fr/005.webp)
+![After Alice pays Bob 30,000 sats, a new commitment transaction splits the 0.0013 BTC: 0.001 to Alice, 0.0003 to Bob.](assets/fr/005.webp)
 
 
 
@@ -165,7 +190,7 @@ The important idea here is that there is always a signed Bitcoin transaction, no
 A channel can be closed cleanly via a cooperative closure, when both parties agree on the final state of the channel, or unilaterally (a forced closure) if one of the participants ceases to cooperate or becomes unreachable. In all cases, closure takes the form of an onchain transaction that spends the 2/2 output and distributes the funds between the participants according to the last valid state of the channel.
 
 
-![Image](assets/fr/006.webp)
+![Channel closure: the last commitment transaction, 0.001 BTC to Alice and 0.0003 BTC to Bob, is broadcast on the blockchain.](assets/fr/006.webp)
 
 
 Lightning thus functions as a secondary layer anchored on Bitcoin: only certain events (the opening and closing of channels) appear on the main blockchain. Intermediate payments remain offchain.
@@ -187,7 +212,7 @@ A channel isn't just for payments between two nodes: it's part of a global netwo
 Each node knows, via the [gossip protocol](https://planb.academy/resources/glossary/gossip), a map of this network: which channels exist, which nodes are connected by a bidirectional channel, and which capacities are published. To send a payment to a recipient without a direct channel, your node calculates a route consisting of several hops: your node → node X → node Y → recipient node. At each hop, the payment transits a channel that must have sufficient liquidity in the direction of payment.
 
 
-![Image](assets/fr/007.webp)
+![Diagram of a 40,000 sats payment routed over three hops, each channel needing enough liquidity in the payment's direction.](assets/fr/007.webp)
 
 
 The liquidity of a channel is therefore not symmetrical: one side may be heavily loaded, while the other is almost empty. Managing this liquidity, i.e. knowing where the sats are and in which direction they can flow, is one of the most important aspects of operating a Lightning node. We'll look at it in more detail in the practical chapters to come.
@@ -199,7 +224,7 @@ The liquidity of a channel is therefore not symmetrical: one side may be heavily
 To enable payments to pass through intermediate nodes without the need for trust, Lightning uses [smart contracts](https://planb.academy/resources/glossary/smart-contract) called *[HTLC](https://planb.academy/resources/glossary/htlc)* (*Hashed Time-Locked Contracts*). In simple terms, a HTLC makes the transfer of funds conditional on the revelation of a secret, and incorporates a time constraint to protect the sender in the event of transaction failure. Each payment is therefore subject to the presentation of a pre-image (a secret whose [hash](https://planb.academy/resources/glossary/hash-function) corresponds to an agreed value). If the final recipient provides this pre-image, he or she can claim the funds, which in turn enables each intermediary node to recover its own funds.
 
 
-![Image](assets/fr/008.webp)
+![Diagram of an HTLC route: 40,000 sats move hop by hop conditioned on r, and the secret s travels back so each node is paid.](assets/fr/008.webp)
 
 
 I'll spare you the technical details of how HTLCs work, as they're not essential for the purposes of this course. You'll find an in-depth explanation in the LNP 201 theory course. Just remember that HTLCs enable atomic exchanges: either the transfer is completed and no one is harmed in the routing, or it fails and each participant recovers his or her initial funds. There is no in-between.
@@ -217,7 +242,7 @@ As with Bitcoin, there are several implementations of the Lightning protocol. A 
 LND is a complete implementation of the Lightning protocol, written in Go and developed by Lightning Labs.
 
 
-![Image](assets/fr/009.webp)
+![Logo of LND, the Lightning implementation developed by Lightning Labs.](assets/fr/009.webp)
 
 
 #### Core Lightning (*CLN*)
@@ -226,7 +251,7 @@ LND is a complete implementation of the Lightning protocol, written in Go and de
 Core Lightning (formerly *C-Lightning*) is the implementation developed by Blockstream. It is written in C, with some components in Rust.
 
 
-![Image](assets/fr/010.webp)
+![Logo of Core Lightning, the Lightning implementation developed by Blockstream.](assets/fr/010.webp)
 
 
 #### Eclair
@@ -235,7 +260,7 @@ Core Lightning (formerly *C-Lightning*) is the implementation developed by Block
 Eclair is an implementation written in Scala and developed by the French company ACINQ. ACINQ operates one of the most important routing nodes in the Lightning network with Eclair, and uses this implementation as the software basis for its own products, such as the Phoenix application.
 
 
-![Image](assets/fr/011.webp)
+![Logo of Eclair, the Lightning implementation developed by ACINQ.](assets/fr/011.webp)
 
 
 #### LDK (*Lightning Development Kit*)
@@ -244,7 +269,7 @@ Eclair is an implementation written in Scala and developed by the French company
 LDK (*Lightning Development Kit*) is a Rust development kit, maintained by Spiral (Block, ex-Square). It's not a ready-to-use daemon like LND or CLN, but a library for developers wishing to integrate Lightning directly into their applications.
 
 
-![Image](assets/fr/012.webp)
+![Logo of LDK, Lightning Dev Kit, the Lightning library maintained by Spiral.](assets/fr/012.webp)
 
 
 In this LNP202 course, we'll be concentrating mainly on LND: the implementation that is most commonly used in turnkey solutions for private customers, such as Umbrel.
@@ -261,6 +286,8 @@ https://planb.academy/courses/34bd43ef-6683-4a5c-b239-7cb1e40a4aeb
 <chapterId>421db24e-511c-41ed-ad68-69b0662042ea</chapterId>
 
 
+### Custody and sovereignty
+
 Answering this question is quite simple, since it's rhetorical: without your own node, you're no longer really using Lightning, but only the illusion of Lightning across a company's infrastructure.
 
 
@@ -273,6 +300,8 @@ Bitcoin's two main value propositions are monetary sovereignty (no longer depend
 > What is needed is an electronic payment system based on cryptographic proof instead of trust, allowing any two willing parties to transact directly with each other without the need for a trusted third party.
 *Satoshi Nakamoto, Bitcoin White Paper
 
+### The concrete drawbacks of custodial wallets
+
 Philosophy aside, the more concrete disadvantages for you are as follows. Firstly, you have no way of verifying that the company actually holds the bitcoins corresponding to the balances displayed. It may operate on fractional reserve, be hacked, go bankrupt or simply disappear. In this case, you're just another creditor, with no real guarantee that you'll get your money back.
 
 
@@ -281,6 +310,8 @@ Secondly, the company is subject to regulatory risks: injunctions, freezing of f
 
 In terms of confidentiality, the situation is no better. A custodial operator sees all your flows: amounts, frequencies, recipients, balances, spending habits. Combined with information provided by the application and possibly the underlying chain analysis on Bitcoin, this information can provide a very precise profile of your financial activity. Once again, it is a far cry from Bitcoin's aim of reducing financial monitoring.
 
+
+### Running your own node today
 
 The good news is that today, operating your own Lightning node is no longer the preserve of technical experts, as it may have been in the late 2010s. Relatively simple solutions are available for home users, which we'll explain in detail in the next chapter.
 
@@ -303,7 +334,7 @@ The first solution is simply not to use Lightning natively, but to use a Bitcoin
 The principle is straightforward: your funds stay in Bitcoin, either on-chain or on Liquid, and you access them through a wallet where you hold the keys in the traditional manner. When you scan a Lightning invoice, your wallet initiates a transaction (on-chain or Liquid) to an atomic swap service. This service then manages the Lightning payment through its own node, using the bitcoins you provided on-chain or via Liquid. As a result, you don't have to handle any Lightning channels yourself, yet you can still settle Lightning invoices seamlessly.
 
 
-![Image](assets/fr/013.webp)
+![Diagram: Aqua and BULL Wallet hold funds onchain or on Liquid and pay Lightning through a swap service.](assets/fr/013.webp)
 
 
 The major advantage of this approach, compared with a conventional Lightning custodial wallet, is that you remain in 100% possession of your funds at all times. The bitcoins are in your onchain or Liquid wallet, with your own [mnemonic phrase](https://planb.academy/resources/glossary/seed). Even during the swap, you remain in possession of your funds, because the swap is atomic. It relies on a cryptographic mechanism that ensures there are only two possible outcomes: either the swap succeeds entirely, or it fails and the service cannot appropriate your funds.
@@ -332,7 +363,7 @@ The second category of solutions is based on Lightning nodes embedded directly i
 The idea is simple: the application actually runs a Lightning node, but all the complex operations are handled automatically in the background. You have a "*Lightning wallet*" interface with a mnemonic phrase for backup, you see a balance and pay invoices, but you don't manage channels, liquidity or most parameters.
 
 
-![Image](assets/fr/014.webp)
+![Home screen of a mobile wallet with an embedded Lightning node: 0 sat balance and an arrow pointing to the Receive button.](assets/fr/014.webp)
 
 
 These solutions are always self-custodial. The keys that control the funds are generated and stored on your phone, and backup is via a seed or equivalent mechanism. You don't simply hold an account with a service provider, you actually own bitcoins locked in channels that belong to you and can't be stolen.
@@ -380,21 +411,21 @@ This is precisely the path I propose you follow in this course, accompanying you
 To choose the right solution for your Lightning user profile, you need to consider two factors: how often you use Lightning, and your appetite for technical management.
 
 
-If you don't make many Lightning payments on an occasional basis, but still want to be able to settle LN invoices from your phone from time to time, without giving up self-custody: a Bitcoin or Liquid wallet with swap functionality is probably the best option. You retain ownership of your funds, manage no nodes, and accept slightly higher fees in exchange for simplicity.
+If you don't make many Lightning payments on an occasional basis, but still want to be able to settle LN invoices from your phone from time to time, without giving up self-custody: a wallet with swap functionality is probably the best option, such as Wallet of Satoshi in its self-custodial mode, which relies on the Spark layer. You retain ownership of your funds, manage no nodes, and accept slightly higher fees in exchange for simplicity. Its original custodial mode is even simpler, but only for small amounts, since the company then holds the funds.
 
 
-https://planb.academy/tutorials/wallet/mobile/bull-bitcoin-2c72127c-a228-4f50-b833-c6183d56aaf6
+https://planb.academy/tutorials/wallet/mobile/wallet-of-satoshi-self-custodial-66e3193b-a821-4713-a380-8d8d607d7f2c
 
-https://planb.academy/tutorials/wallet/mobile/aqua-8e6d7dd3-8c03-45cc-90dd-fe3899a7d125
+https://planb.academy/tutorials/wallet/mobile/wallet-of-satoshi-39149d86-e42b-4e8f-ae9f-7e061e7784f7
 
-If you use Lightning on a fairly regular basis and want the benefits of a real node, but don't want to spend time managing channels, fees or infrastructure, a mobile embedded Lightning node is a good solution. You retain custody of your funds, the UX remains very accessible, and all the complexity is hidden, at the price of a marked dependence on an operator.
+If you use Lightning on a fairly regular basis and want the benefits of a real node, but don't want to spend time managing channels, fees or infrastructure, a mobile embedded Lightning node such as Phoenix is a good solution. You retain custody of your funds, the UX remains very accessible, and all the complexity is hidden, at the price of a marked dependence on an operator. To move your savings off Lightning into cold storage, pair it with an onchain wallet such as Sparrow or Electrum.
 
 
 https://planb.academy/tutorials/wallet/mobile/phoenix-0f681345-abff-4bdc-819c-4ae800129cdf
 
-https://planb.academy/tutorials/wallet/mobile/bitkit-a7224674-85c4-4045-9baf-37018d89550c
+https://planb.academy/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7d1b0e262f5d
 
-https://planb.academy/tutorials/wallet/mobile/zeus-embedded-c67fa8bb-9ff5-430d-beee-80919cac96b9
+https://planb.academy/tutorials/wallet/desktop/electrum-efec9166-46b5-4937-8cee-6bc310975177
 
 If you're an intermediate or advanced user, willing to invest time in understanding and managing your infrastructure, and want maximum control over your channels, liquidity and costs: a classic server-based Lightning node is the way to go. It's the most demanding solution, but also the most consistent with Bitcoin's idea of sovereignty.
 
@@ -410,6 +441,8 @@ If you're an intermediate or advanced user, willing to invest time in understand
 <chapterId>a0014bf3-1bd3-4311-b15b-5ef2354ec744</chapterId>
 
 
+### Installing the Lightning Node app
+
 Now that we've reviewed the basics of Lightning and the solutions available, it's time to get down to business. To take this course, you'll need a Bitcoin node synchronized to Umbrel. This LNP202 training course is a continuation of BTC 202; if you don't yet have a Bitcoin node, I invite you to take this other training course before coming back here once your node has been synchronized. I strongly recommend that you consult it, as I won't go into detail about its operation, configuration and security measures.
 
 
@@ -421,25 +454,27 @@ In this first chapter, we'll look at how to install LND on your Umbrel. The way 
 From the home page, open the `App Store` at the bottom of the interface.
 
 
-![Image](assets/fr/015.webp)
+![Umbrel home with the App Store open on its Discover tab, the starting point to install the Lightning Node app.](assets/fr/015.webp)
 
 
 In the search bar, enter `Lightning Node`, then click on the application.
 
 
-![Image](assets/fr/016.webp)
+![Umbrel App Store search for lightning node, with the Lightning Node app first in the results.](assets/fr/016.webp)
 
 
 Then click on the `Install` button to launch the installation.
 
 
-![Image](assets/fr/017.webp)
+![Lightning Node app page in the Umbrel App Store, with the Install button at the top right.](assets/fr/017.webp)
 
+
+### Creating your node
 
 From the home page, click on the application to open it, then select `Setup a new node`.
 
 
-![Image](assets/fr/018.webp)
+![Lightning Node welcome window on Umbrel with the SETUP A NEW NODE button, below the option to recover a previous node.](assets/fr/018.webp)
 
 
 You are given a 24-word mnemonic phrase. Keep it in a safe place. We'll look in more detail in the next chapter at how to regain access to your Lightning node (this is a much more complex process than for a simple Bitcoin wallet), but remember for now that this phrase plays a crucial role and must be saved with the utmost care.
@@ -450,17 +485,19 @@ https://planb.academy/tutorials/wallet/backup/backup-mnemonic-22c0ddfa-fb9f-4e3a
 Save this phrase in the same way as a conventional mnemonic phrase: on a physical medium (paper or metal) stored in a secure location, then click on the `NEXT` button.
 
 
-![Image](assets/fr/019.webp)
+![Lightning Node window Note down your secret words showing the 24-word LND seed, words hidden, with the NEXT button.](assets/fr/019.webp)
 
 
 Then enter the words of your sentence to check that you've written them down correctly.
 
 
-![Image](assets/fr/020.webp)
+![Lightning Node window Enter your secret words with 24 empty fields to type the seed back in order and check it.](assets/fr/020.webp)
 
 
 A warning message will remind you that the application is in beta version and that Lightning Network remains an experimental technology. Obviously, never commit amounts to your Lightning node that you're not prepared to lose.
 
+
+### Exploring the dashboard
 
 You will then arrive at your Lightning node's main interface. On the left, you'll find your Bitcoin onchain wallet hosted on your node. This is the one generated from the 24-word phrase you've just saved.
 
@@ -476,13 +513,15 @@ On the right, you will see several important pieces of information about your no
 - Your total inbound liquidity, i.e. what you can theoretically receive on Lightning.
 
 
-![Image](assets/fr/021.webp)
+![Lightning Node dashboard on Umbrel: Bitcoin wallet, Lightning wallet, and a summary of peers, channels, max send and max receive.](assets/fr/021.webp)
 
+
+### Customizing your node
 
 Let's start by customizing our node. Click on the three small dots at the top right of the interface, then on `Advanced Settings`. In the `Personalization` submenu, you can define a public name for your node (avoid using your real name) and choose its color.
 
 
-![Image](assets/fr/046.webp)
+![Umbrel Lightning Node Advanced Settings: Personalization section to set the node name, here LNP202-NODE, and its color.](assets/fr/046.webp)
 
 
 Then click on the green `SAVE AND RESTART` button to restart your node and apply these changes.
@@ -514,7 +553,7 @@ On a Lightning node, it's not enough to save the seed and hope that everything w
 When you initialize LND, you receive a 24-word seed. This is a LND-specific format called "*aezeed*". It's not a classic seed BIP39, although it looks a lot like one. From this seed, LND derives the private keys of your onchain wallet associated with the Lightning node, i.e. the addresses into which you can receive or to which you can repatriate bitcoins following channel closures.
 
 
-![Image](assets/fr/019.webp)
+![Lightning Node window Note down your secret words showing the 24-word LND seed, words hidden, with the NEXT button.](assets/fr/019.webp)
 
 
 This seed can therefore be used to recreate the onchain wallet associated with your node, and to retrieve funds that have already been repatriated onchain (e.g. after a channel closure). On the other hand, the seed alone is not sufficient to restore your Lightning channels that are still open, as it does not contain the necessary information on the status of your channels.
@@ -640,7 +679,7 @@ https://planb.academy/tutorials/wallet/backup/backup-mnemonic-22c0ddfa-fb9f-4e3a
 Now that you've understood how the theory works, let's get down to the nitty-gritty. From your Lightning Node application (which is actually LND), click on the three small dots in the top right-hand corner.
 
 
-![Image](assets/fr/022.webp)
+![Lightning Node menu under the three dots: Download channel backup file, with the Automatic backups and Backup over Tor toggles on.](assets/fr/022.webp)
 
 
 There are three elements of interest here for the backup:
@@ -684,7 +723,7 @@ The penalty mechanism only works if the injured party is able to:
 - in the event of a revoked status, to broadcast the legal transaction in time, using the revocation key to recover all funds before the timelock expires.
 
 
-![Image](assets/fr/023.webp)
+![Each commitment transaction pays its broadcaster after a timelock, or the peer at once with the revocation key if it is old.](assets/fr/023.webp)
 
 
 In an ideal scenario, your Lightning node is online 24/7, it is synchronized and continuously monitoring the blockchain. For this reason, it can single-handedly detect a cheating attempt and react. In practice, however, a personal Lightning node can shut down, particularly in the event of a prolonged power cut or Internet connection failure.
@@ -710,7 +749,7 @@ A watchtower is designed to minimize the information it learns about your channe
 As the TXID transmitted to the watchtower is incomplete, it cannot decrypt the justice transaction. However, it can monitor the blockchain for a TXID that matches the part it owns. If it detects such a transaction, it then attempts to use the full TXID of that transaction to decrypt your penalty transaction. If the decryption succeeds, it knows it's a cheating attempt and immediately publishes the penalty transaction for you.
 
 
-![Image](assets/fr/024.webp)
+![Your node gives the watchtower an encrypted revocation transaction; if a breach appears onchain, it decrypts and broadcasts it.](assets/fr/024.webp)
 
 
 The watchtower therefore has no visibility of the details of your channels: neither the identity of your peers, nor the balances, nor the structure of the transactions. It only sees encrypted packets. The only information it can deduce is the rate at which your channels are updated, since it receives a packet for each new state, but is unable to know its content. In the event of cheating, it will certainly discover the channel information by decrypting the penalty transaction, but at least your sats will be saved.
@@ -753,28 +792,28 @@ Now that we are using an altruistic watchtower service, let's see how to configu
 
 From the `Lightning Node` application, click on the three dots at the top right of the interface, then select `Advanced Settings`.
 
-![Image](assets/fr/025.webp)
+![Lightning Node menu opened from the three dots at top right, with Advanced Settings among the options.](assets/fr/025.webp)
 
 Then go to the `Watchtower` menu.
 
-![Image](assets/fr/026.webp)
+![Advanced Settings window of the Lightning Node app, with the Watchtower section in the list.](assets/fr/026.webp)
 
 
 Activate the `Watchtower Client` option, then click on the `SAVE AND RESTART NODE` button. Wait for LND to restart.
 
-![Image](assets/fr/027.webp)
+![Watchtower settings with the Watchtower Client toggle turned on, an empty watchtower URI field and the sweep fee rate.](assets/fr/027.webp)
 
 Once the restart is complete, go back to the same menu and enter the ID of the altruistic watchtower of your choice in the field provided. Then click on the `ADD` button to confirm. You can also adjust the `Watchtower Client Sweep Fee Rate` parameter: this is the fee rate you are willing to pay for a possible justice transaction broadcast by the watchtower. There's no need to choose an excessively high rate, but you should also avoid a rate that's too low, otherwise the legal transaction won't be confirmed in time.
 
 Restart your node using the `SAVE AND RESTART NODE` button to apply these changes.
 
-![Image](assets/fr/028.webp)
+![Watchtower Client settings with a watchtower URI typed in the field next to ADD and the sweep fee rate set to 40 sat/vB.](assets/fr/028.webp)
 
 
 If you return to this same menu, you'll see that your Lightning node is now protected by the watchtower you've just added.
 
 
-![Image](assets/fr/029.webp)
+![Watchtower Client settings listing the added watchtower under WATCHTOWERS, showing the node is now protected.](assets/fr/029.webp)
 
 
 An altruistic watchtower is generally sufficient, especially if you don't place large amounts of money on your Lightning node and if you manage your node well (don't leave it off for too long). For even greater security, you can also add several by repeating the same process.
@@ -871,7 +910,7 @@ https://planb.academy/tutorials/node/lightning-network/1ml-37ada2ab-7a24-4473-87
 Here, however, I suggest you use [the Lightning Terminal tool from Lightning Labs](https://terminal.lightning.engineering/), which provides a ranking (admittedly based on partly subjective criteria) of the Lightning nodes deemed most relevant for opening a channel.
 
 
-![Image](assets/fr/030.webp)
+![Lightning Terminal Explore page ranking Lightning nodes by good peers, centrality, inbound quality, capacity and age.](assets/fr/030.webp)
 
 
 The problem with the very large Lightning nodes at the top of this ranking is that most don't accept channel openings below very high amounts. Many also apply strict peer management policies, which can lead to your channel being closed. On the other hand, these nodes generally have no need for inbound liquidity, given their number of connections.
@@ -880,7 +919,7 @@ The problem with the very large Lightning nodes at the top of this ranking is th
 I'd therefore advise you to work your way down the ranking to find a node that's well connected, reliable and sufficiently central in the network graph, without being excessively large. For example, here I've identified the Lightning node on stacker.news, which is very well connected, has high capacity and occupies a central position in the network graph.
 
 
-![Image](assets/fr/031.webp)
+![Lightning Terminal profile of the stacker.news node: capacity, age, good peers, centrality, Node ID and the Open Channel button.](assets/fr/031.webp)
 
 
 Another interesting approach is to open a channel to a node in need of inbound liquidity, such as a merchant you know, an association or a community. This strategy has three advantages:
@@ -903,19 +942,19 @@ Now that we've identified the node with which to open our first channel, we need
 From the main LND interface, locate your `Bitcoin Wallet`, then click on the `Deposit` button. An onchain receiving address is then generated: send sats to it. The amount you need to transfer depends on the capacity you wish to allocate to your first channel, but bear in mind that you need to send slightly more than the targeted capacity. For example, if you want to open a 500,000 sats channel, don't send exactly 500,000 sats, but a higher amount.
 
 
-![Image](assets/fr/032.webp)
+![Lightning Node dashboard with an empty Bitcoin wallet and its DEPOSIT button, to get an onchain address to fund the node.](assets/fr/032.webp)
 
 
 Once the transaction has been broadcast, it appears in the interface. Wait for confirmation before opening the channel. You'll see a green arrow next to it when it's confirmed.
 
 
-![Image](assets/fr/033.webp)
+![Lightning Node dashboard showing the incoming deposit in the Bitcoin wallet, balance hidden, still 0 channels.](assets/fr/033.webp)
 
 
 Scroll down to the main interface, then click on `+ OPEN CHANNEL`.
 
 
-![Image](assets/fr/034.webp)
+![Lightning Node dashboard scrolled down to the empty Payment Channels panel and its + OPEN CHANNEL button.](assets/fr/034.webp)
 
 
 Enter the `Node ID` of the node you wish to open a channel with, indicate the amount you wish to lock in, and then adjust the opening transaction fee according to the state of the onchain fee market. Of course, make sure you have sufficient funds in your LND onchain wallet beforehand.
@@ -924,7 +963,7 @@ Enter the `Node ID` of the node you wish to open a channel with, indicate the am
 Once all the parameters have been set, click on the `OPEN CHANNEL` button.
 
 
-![Image](assets/fr/035.webp)
+![Open channel window: peer Node ID, amount of 300,000 sats, transaction fee slider, then the OPEN CHANNEL button.](assets/fr/035.webp)
 
 
 Wait for the opening transaction to be confirmed onchain. Your first channel is now officially operational: congratulations!
@@ -933,7 +972,7 @@ Wait for the opening transaction to be confirmed onchain. Your first channel is 
 You can see that, for the moment, 100% of the channel's liquidity is on my side: that's normal, since I'm the one who opened the channel. As payments and routing evolve, this distribution will change, but the total capacity of the channel will always remain the same.
 
 
-![Image](assets/fr/036.webp)
+![Umbrel Lightning Node: the new channel to stacker.news shows all 299,340 sats in Max Send and 0 sats in Max Receive.](assets/fr/036.webp)
 
 
 Now that you have a channel, you can make your first Lightning payments, provided the chosen node is properly connected to the network. Of course, in later chapters we'll look at how to set up a more convenient method of paying Lightning invoices from your mobile. But for now, let's try making a first payment directly from LND to Umbrel.
@@ -942,25 +981,25 @@ Now that you have a channel, you can make your first Lightning payments, provide
 To do this, in the `Lightning Wallet` section, click on the `SEND` button, then paste the invoice to be set.
 
 
-![Image](assets/fr/037.webp)
+![Umbrel Lightning Node: after clicking SEND in the Lightning Wallet, an empty Paste Invoice field appears.](assets/fr/037.webp)
 
 
 The invoice amount is displayed. Confirm payment by clicking on the `SEND` button.
 
 
-![Image](assets/fr/038.webp)
+![Umbrel Lightning Node: the pasted invoice shows a 5,000 sat payment, ready to confirm with the SEND button.](assets/fr/038.webp)
 
 
 If a valid route is found, your first Lightning payment should be successful.
 
 
-![Image](assets/fr/039.webp)
+![Umbrel Lightning Node: green check mark confirming the 5,000 sat Lightning payment was paid.](assets/fr/039.webp)
 
 
 If we then look at the distribution of liquidity in the channel, we see that my peer now has 5,002 sats on his side. This corresponds to the 5,000 sats of the payment I just made, which he routed to the recipient's node. The additional 2 sats represent the routing fees I paid, since the recipient received exactly 5,000 sats.
 
 
-![Image](assets/fr/040.webp)
+![After the payment, the stacker.news channel shows 5,002 sats on the peer's side: the 5,000 sats plus 2 sats of fees.](assets/fr/040.webp)
 
 
 To improve the reliability of our payments, it will obviously be necessary to open up other channels. Depending on our objectives, we'll also need to find a way of making inbound liquidity available so that we can receive payments on Lightning. This will be the subject of the next section.
@@ -1064,31 +1103,31 @@ https://planb.academy/tutorials/node/lightning-network/alby-hub-62e6356c-6a6d-41
 These programs can all be installed very easily from the Umbrel App Store. As I said, we're going to use ThunderHub here, but if you'd like to test another one later, the procedure will be similar.
 
 
-![Image](assets/fr/041.webp)
+![Umbrel App Store page for ThunderHub, with the Install button at the top right.](assets/fr/041.webp)
 
 
 Umbrel provides you with a default password to access ThunderHub. Copy it: you'll need it right away. Remember also to save it in your password manager, as you'll be asked for it every time you open the software.
 
 
-![Image](assets/fr/042.webp)
+![Umbrel window Credentials for ThunderHub showing the default password to copy before opening the app.](assets/fr/042.webp)
 
 
 Click on `Login`, then paste the password supplied by Umbrel to log in.
 
 
-![Image](assets/fr/043.webp)
+![ThunderHub login page: the Umbrel default password pasted into the Password field before clicking Connect.](assets/fr/043.webp)
 
 
 You will then be taken to the ThunderHub home page, which displays the main information about your Lightning node.
 
 
-![Image](assets/fr/044.webp)
+![ThunderHub home page: Lightning and Bitcoin balances, the node's public key, and the left-hand menu.](assets/fr/044.webp)
 
 
 To begin with, I recommend that you activate two-factor authentication (2FA). In the settings, simply click on `Enable` next to `Enable 2FA`, then follow the usual process.
 
 
-![Image](assets/fr/045.webp)
+![ThunderHub settings: the Enable button next to Enable 2FA in the Security section.](assets/fr/045.webp)
 
 
 ### Use ThunderHub
@@ -1119,13 +1158,13 @@ https://planb.academy/tutorials/node/lightning-network/thunderhub-16909a39-2484-
 The menu we're most interested in here is `Channels`. It offers a detailed view of all the channels in your node, with their liquidity distribution. In particular, you can see which channels are open in `Open`, which are waiting to be opened or closed in `Pending`, and which are already closed in `Closed`.
 
 
-![Image](assets/fr/047.webp)
+![ThunderHub Channels page: the open channel with stacker.news, its capacity, fees and balance bar, with Open, Pending, Closed tabs.](assets/fr/047.webp)
 
 
 For a given channel, you can click on the peer's name or channel ID to open its Amboss page and get more information. You can also click on the pencil icon to modify the channel's parameters, including the fee policy applied to that channel if your node routes payments to your peer's node.
 
 
-![Image](assets/fr/048.webp)
+![ThunderHub Update Channel Policy window opened by the pencil icon: base fee, fee rate, CLTV delta and HTLC limits.](assets/fr/048.webp)
 
 
 If you're using your Lightning node mainly as a "consumer", you don't need to change these charges: you can keep the default values. On the other hand, if you'd like to better understand how routing charges work on Lightning, I recommend LNP 201 training, and in particular chapter 4.1:
@@ -1139,19 +1178,19 @@ By clicking on the small cross next to a peer, you can initiate the closing of a
 You then have two options. The first, and always preferable, is cooperative closure. By confirming this action, your node asks your peer to close the channel jointly. If he accepts, you can broadcast the onchain closing transaction and recover your share of the funds. The advantages of this method are that you choose the onchain fees for the transaction, thus avoiding unnecessary costs, and that the funds are recovered more quickly, without any timelock.
 
 
-![Image](assets/fr/049.webp)
+![ThunderHub Close Channel window with Force Close set to No, for a cooperative close where you choose the onchain fee.](assets/fr/049.webp)
 
 
 The second option is forced closure. In this case, you don't ask for the peer's agreement and directly broadcast the last commitment transaction in your possession. I wouldn't recommend this method unless it's a last resort, for example if the peer systematically refuses cooperative closures or no longer responds. Forced closure has two major disadvantages: the fees are often very high, as they have been set in advance to anticipate a rise in onchain fees, and there is a delay in recovering the funds, as they are blocked by a timelock. This timelock gives your peer the time to react in the event of a cheating attempt (which is obviously not the case here, but you still have to wait).
 
 
-![Image](assets/fr/050.webp)
+![ThunderHub Close Channel window with Force Close set to Yes: no fee choice, the last commitment transaction is broadcast.](assets/fr/050.webp)
 
 
 Finally, to open a new channel, go to the `Home` menu and click on `Open a Channel` in the `Liquidity` section. You'll then be able to enter the ID of the chosen node, the channel capacity, the desired Lightning routing fee, and the onchain fee for the opening transaction.
 
 
-![Image](assets/fr/051.webp)
+![ThunderHub Open a Channel form: peer node, channel size, routing fee rate and base fee, and the onchain fee for opening.](assets/fr/051.webp)
 
 
 These are the main actions you'll need to perform on ThunderHub. We'll discover other features as we go along in this LNP202 course.
@@ -1186,7 +1225,7 @@ There are many ways to buy inbound liquidity. The one I personally use and recom
 Go to [the Magma website](https://magma.amboss.tech/buy), in the `Buy Channels` section.
 
 
-![Image](assets/fr/052.webp)
+![Magma by Amboss, Buy Channels page: market depth chart and the Buy Lightning Channels form.](assets/fr/052.webp)
 
 
 If you wish, you can create an account to track your purchases, but this is not obligatory. If you do not create an account, Magma will simply provide you with a session ID, which will enable you to retrieve your purchases at a later date.
@@ -1195,49 +1234,49 @@ If you wish, you can create an account to track your purchases, but this is not 
 Once on the site, fill in the information required to purchase liquidity. Select `One Time` for a one-off purchase, then enter the amount you're willing to pay for inbound liquidity. The higher the amount paid, the greater the capacity of the channel opened to your node. An estimate of the channel's capacity appears below: this is an approximation, as the final amount will depend on the best offer found by Magma, which is sometimes higher, sometimes lower.
 
 
-![Image](assets/fr/053.webp)
+![Magma Buy Lightning Channels form, One Time selected and 7 dollars entered, for an estimated liquidity of about 3.78 million sats.](assets/fr/053.webp)
 
 
 Then enter your node ID. You can find it, for example, in the `Node ID` menu of the `Lightning Node` application on Umbrel.
 
 
-![Image](assets/fr/054.webp)
+![Umbrel Lightning Node: the Node ID window where you copy your node ID, with its QR code.](assets/fr/054.webp)
 
 
 Once all the information has been completed, click on the `Review & open order` button.
 
 
-![Image](assets/fr/055.webp)
+![Magma form completed with the recipient node ID, ready for the Review & open order button.](assets/fr/055.webp)
 
 
 If you have not created an account, Magma will provide you with a session key and a backup file. Keep these two items in a safe place, as they will enable you to retrieve the order at a later date, or to track its status in the event of a problem. Once you've saved the file, click on the `Pay with Lightning` button.
 
 
-![Image](assets/fr/056.webp)
+![Magma order review: session key, Download Backup File, order summary costing 7 dollars, and the Pay with Lightning button.](assets/fr/056.webp)
 
 
 Magma then generates a Lightning invoice for the amount you have chosen. You must pay it. If you already have channels on your Lightning node, you can pay directly from it, or use another external Lightning wallet.
 
 
-![Image](assets/fr/057.webp)
+![BTCPay Server checkout for the Magma liquidity order: Lightning invoice with QR code to pay.](assets/fr/057.webp)
 
 
 Once payment has been made, the transaction appears as being processed in the Magma interface.
 
 
-![Image](assets/fr/058.webp)
+![Magma My Magma section: the 7 dollar liquidity order for LNP202-NODE now shows the Confirmed status.](assets/fr/058.webp)
 
 
 After a few minutes, the request is processed: a channel with sats is being opened to your Lightning node. Once the opening transaction has been confirmed onchain, you'll have access to the corresponding inbound liquidity.
 
 
-![Image](assets/fr/059.webp)
+![ThunderHub Pending Channels: an incoming channel from Medium of Exchange is opening, about 2.15 million sats on the remote side.](assets/fr/059.webp)
 
 
 Magma is also integrated directly into ThunderHub. In the `Home` tab, scroll down to the `Liquidity` section and click on `Buy Inbound Liquidity`. All you have to do is enter the desired amount and confirm. You don't need to pay any invoices manually, as ThunderHub automatically takes care of payment from your node.
 
 
-![Image](assets/fr/060.webp)
+![ThunderHub home, Liquidity section: Magma integration to buy inbound liquidity for a chosen dollar amount from the node.](assets/fr/060.webp)
 
 
 If you're a merchant, this type of service is particularly suitable, as it enables you to quickly obtain a large amount of inbound liquidity from reliable nodes, guaranteeing that your customers will be able to pay you without difficulty. On the other hand, if you're a private individual, or if you don't wish to pay for inbound liquidity, there are also free solutions. Let's take a look.
@@ -1278,43 +1317,43 @@ To use Lightning Network +, you have two options: either use the application int
 Go to the [Lightning Network +](https://lightningnetwork.plus/) website and click on the `Login` button at the top right of the interface.
 
 
-![Image](assets/fr/061.webp)
+![Lightning Network+ home page, with the Login button at the top right.](assets/fr/061.webp)
 
 
 To authenticate yourself, you need to sign the message provided using your Lightning node's private key. With ThunderHub, this operation is very simple. Start by copying the message displayed by LN+.
 
 
-![Image](assets/fr/062.webp)
+![Lightning Network+ Lightning sign in page: the one-time message to copy and sign with your node.](assets/fr/062.webp)
 
 
 In ThunderHub, go to the `Tools` tab, then click on the `Sign` button in the `Messages` section.
 
 
-![Image](assets/fr/063.webp)
+![ThunderHub Tools tab: the Sign button next to Sign Message in the Messages section.](assets/fr/063.webp)
 
 
 Paste the authentication message provided by LN+, then click `Sign`.
 
 
-![Image](assets/fr/064.webp)
+![ThunderHub Sign Message: the LN+ login message pasted into the Message field, above the Sign button.](assets/fr/064.webp)
 
 
 ThunderHub then signs this message using your node's private key. Copy the generated signature.
 
 
-![Image](assets/fr/065.webp)
+![ThunderHub shows the signature generated for the LN+ message, with a Signature Copied notification.](assets/fr/065.webp)
 
 
 Paste this signature into the corresponding field on the LN+ site, then click `Sign in`.
 
 
-![Image](assets/fr/066.webp)
+![Lightning Network+ sign in page with the ThunderHub signature pasted into the field, ready for Sign in.](assets/fr/066.webp)
 
 
 You are now connected to LN+ with your Lightning node. This process allows LN+ to verify that you are the rightful owner of the node you are claiming on their platform.
 
 
-![Image](assets/fr/067.webp)
+![Lightning Network+ profile of LNP202-NODE after signing in: capacity, public channels, Tor connection and rank.](assets/fr/067.webp)
 
 
 If you wish, you can personalize your LN+ profile, for example by adding a short biography.
@@ -1323,7 +1362,7 @@ If you wish, you can personalize your LN+ profile, for example by adding a short
 To participate in your first circular channel opening, go to the `Swaps` menu at the top of the interface. Here you'll find all the swaps currently available, depending on your node's characteristics.
 
 
-![Image](assets/fr/068.webp)
+![Lightning Network+ Swaps page listing liquidity swaps, with the Start Liquidity Swap button at the top.](assets/fr/068.webp)
 
 
 To join an existing swap offer, simply click on it and register. However, on LN+, the creator of a swap may impose certain conditions on participants, such as a minimum number of channels or a minimum total node capacity. It is therefore possible, especially in the early days, that few offers will be available to your node. In my case, despite a few channels already open, no offers were available for my node. So I created my own swap, and you can do the same if you're in the same situation.
@@ -1341,55 +1380,55 @@ Click on `Start Liquidity Swap`, then enter your offer parameters:
 Once all the parameters have been set, click on the `Start Liquidity Swap` button.
 
 
-![Image](assets/fr/069.webp)
+![Lightning Network+ Create New Liquidity Swap form: participants, capacity, duration in months and optional restrictions.](assets/fr/069.webp)
 
 
 Your swap offer has now been created. Now all you have to do is wait for other node operators to sign up. If your conditions are not too restrictive, this shouldn't take too long. Remember to monitor the status of your swap in the hours or days that follow.
 
 
-![Image](assets/fr/070.webp)
+![Lightning Network+ swap page: the new triangle swap of 200,000 sats is open for application, with 2 places left to fill.](assets/fr/070.webp)
 
 
 All the swap places have been taken: we now move on to the channel opening phase. Each participant can see, from his LN+ interface, to which node he has to open a Lightning channel.
 
 
-![Image](assets/fr/084.webp)
+![LN+ swap in Opening Channels status, telling which node to open a channel to, with its address and the 200,000 sat capacity.](assets/fr/084.webp)
 
 
 On your side, open the channel using the Node ID supplied by LN+ and respecting the amount indicated. As we've seen in previous chapters, you can do this either via ThunderHub, with another Lightning node manager, or directly from the basic Lightning Node application interface.
 
 
-![Image](assets/fr/085.webp)
+![ThunderHub open channel form with the peer's node address and a 200,000 sat channel size, before clicking Open Channel.](assets/fr/085.webp)
 
 
 Once the opening has been launched, you can see it appear in the waiting channels section. In my case, it's the channel with the node `Plebian_fr`.
 
 
-![Image](assets/fr/086.webp)
+![ThunderHub Pending Channels: the channel to Plebians_fr opening, alongside an incoming one from Bifurcation Point.](assets/fr/086.webp)
 
 
 You can then return to LN+ to confirm that you have initiated channel opening. Simply click on the `Channel Opening Started` button.
 
 
-![Image](assets/fr/087.webp)
+![LN+ swap page scrolled down to the Channel Opening Started button, to click once the opening transaction is broadcast.](assets/fr/087.webp)
 
 
 When all the other participants have also opened the channel to which they have committed, remember to leave them a positive review.
 
 
-![Image](assets/fr/088.webp)
+![LN+ swap page asking to rate the peers you received a channel from and opened one to, with Happy and Sad buttons.](assets/fr/088.webp)
 
 
 In the event of difficulties or delays, you can contact your peers directly via the comments section at the bottom of the page.
 
 
-![Image](assets/fr/089.webp)
+![Comments section at the bottom of the LN+ swap page, to contact the other participants.](assets/fr/089.webp)
 
 
 Some participants may wish to rebalance the circular channels from the outset, by making a payment to themselves. This ensures a balanced distribution of cash in each channel. If you're in a "consumer" profile, this isn't essential, but you can either do this rebalancing yourself if you wish, or temporarily set your channel fees to zero to make it easier for the peer who wants to do it. Sometimes nobody wants to do it.
 
 
-![Image](assets/fr/090.webp)
+![LN+ Optional Rebalancing box, with buttons to volunteer to rebalance the swap channels or dismiss it.](assets/fr/090.webp)
 
 
 
@@ -1438,49 +1477,49 @@ For this first method, we'll need Tailscale. This is a VPN solution based on Wir
 To use it, first create an account. Go to the Tailscale website, then click on the `Get Started` button.
 
 
-![Image](assets/fr/071.webp)
+![Tailscale home page, with the Get started button at top right used to create an account.](assets/fr/071.webp)
 
 
 Then choose an identity provider for your Tailscale account. Personally, I used one of my GitHub accounts to log in.
 
 
-![Image](assets/fr/072.webp)
+![Tailscale sign-up page offering identity providers: Google, Microsoft, GitHub, Apple or OIDC.](assets/fr/072.webp)
 
 
 Once you've logged in, you'll be asked a few questions about your usage. Answer them briefly to continue.
 
 
-![Image](assets/fr/073.webp)
+![Tailscale onboarding questionnaire asking about your reason for using it, your role and current VPN; answer briefly.](assets/fr/073.webp)
 
 
 Tailscale then offers to install a client on your machine. For the moment, that's not what we're interested in: go directly to Umbrel and install the Tailscale application from the App Store.
 
 
-![Image](assets/fr/074.webp)
+![Tailscale app page in the Umbrel App Store, with the Install button.](assets/fr/074.webp)
 
 
 When the application opens, click on `Log In`, then follow the authentication process, using the same method as when you created your account.
 
 
-![Image](assets/fr/075.webp)
+![Tailscale app on Umbrel showing the Log in screen and its Log In button.](assets/fr/075.webp)
 
 
 Click `Connect` to confirm. Your Umbrel is now connected to your VPN network.
 
 
-![Image](assets/fr/076.webp)
+![Tailscale Connect device page asking to add the device umbrel to your tailnet, with the Connect button.](assets/fr/076.webp)
 
 
 Then download the Tailscale application onto your smartphone and log in using the same account. Please note: on Android, it's not possible to use two VPNs simultaneously. For Tailscale to work, you'll need to disable any other active VPN. What's more, every time you want to use your Lightning node via Zeus, you'll need to activate the Tailscale VPN, otherwise the connection won't be established.
 
 
-![Image](assets/fr/077.webp)
+![Tailscale on a smartphone: the Connect device page, then the app connected, listing the phone and umbrel with their addresses.](assets/fr/077.webp)
 
 
 On the Tailscale site, now that at least two clients are connected, you can access the administration console with a list of all your devices connected to the network and their Tailscale IP addresses.
 
 
-![Image](assets/fr/078.webp)
+![Tailscale admin console, Machines tab, listing the two connected devices, the phone and umbrel, with their Tailscale IPs.](assets/fr/078.webp)
 
 
 ### Connect Zeus
@@ -1489,13 +1528,13 @@ On the Tailscale site, now that at least two clients are connected, you can acce
 Install the Zeus application on your phone. When it opens, select `Advanced Setup`, then `Create or connect a wallet`.
 
 
-![Image](assets/fr/079.webp)
+![Zeus app: the welcome screen with Advanced Set-up, then the menu with Create or connect a wallet.](assets/fr/079.webp)
 
 
 In the `Wallet interface` section, choose `LND (REST)`. Then enter the Tailscale address of your Umbrel, which you can find from your Tailscale dashboard or directly in the Tailscale application on Umbrel. For the port, enter `8080`.
 
 
-![Image](assets/fr/080.webp)
+![Zeus Wallet Configuration: LND (REST), the Umbrel's Tailscale address and port 8080 filled in, the Macaroon field still empty.](assets/fr/080.webp)
 
 
 Zeus then asks you to provide a `Macaroon`. This is an authorization token which allows you to precisely define the rights granted to an application (in this case Zeus) to interact with your Lightning node. It is possible to generate a macaroon from ThunderHub, in the `Tools` menu, `Bakery` sub-menu, but for this purpose, the easiest way is to retrieve it directly from the `Lightning Node` application.
@@ -1504,19 +1543,19 @@ Zeus then asks you to provide a `Macaroon`. This is an authorization token which
 Click on the three small dots at the top right of the interface, then on `Connect Wallet`. Choose `REST (Local Network)`. You will then be able to copy a macaroon with the appropriate rights.
 
 
-![Image](assets/fr/081.webp)
+![Lightning Node app on Umbrel, Connect a wallet to your node window with REST (Local Network) chosen, to copy the macaroon.](assets/fr/081.webp)
 
 
 Paste it into the corresponding field in Zeus, then click on the `SAVE WALLET CONFIG` button.
 
 
-![Image](assets/fr/082.webp)
+![Zeus Wallet Configuration, same form now with the macaroon pasted, before tapping SAVE WALLET CONFIG.](assets/fr/082.webp)
 
 
 You can now access your Lightning node from the Zeus app. This means you can generate invoices to receive payments directly on your Lightning node from your smartphone, and also pay Lightning invoices wherever you are.
 
 
-![Image](assets/fr/083.webp)
+![Zeus home screen connected to the node, with a keypad and Request and Send buttons to receive or pay Lightning invoices.](assets/fr/083.webp)
 
 
 Tip: Tailscale is not limited to using your Lightning node remotely. It lets you access all your Umbrel's tools from other software, even remotely. For example, you can use the Tailscale IP address of your Umbrel to connect your Bitcoin node (via Electrs or Fulcrum) to Sparrow Wallet, without going through Tor. Once again, this avoids the slowness inherent in Tor. Simply install the Tailscale client on your computer and connect it to your network.
@@ -1559,25 +1598,25 @@ The difference in security models is also important. With Tailscale or Tor, you 
 Previously, there was an application specifically dedicated to NWC connections in the Umbrel App Store, but unfortunately this is no longer available. You'll now need to use Alby Hub to establish this type of connection. To do this, start by installing the Alby Hub application directly from the store.
 
 
-![Image](assets/fr/091.webp)
+![Alby Hub app page in the Umbrel App Store, with the Install button.](assets/fr/091.webp)
 
 
 On opening, skip the introductory screens, then click on the `Get Started (LND)` button. It's important to check that it says `LND`, not `LDK`, in brackets. If `LND` appears, this means that Alby Hub has correctly detected your existing Lightning node and will configure itself as the interface for it. On the other hand, if `LDK` is displayed, this indicates that Alby Hub has not detected your node and is about to create a new one, which is not the aim here.
 
 
-![Image](assets/fr/092.webp)
+![Alby Hub welcome screen; the Get Started button reads LND, meaning it detected your existing node.](assets/fr/092.webp)
 
 
 You will then be asked to set up a Alby account. For use limited to NWC, this is not necessary, but you may wish to do so if you wish to take advantage of Alby's specific services. If not, click on `Maybe later` to continue.
 
 
-![Image](assets/fr/093.webp)
+![Alby Hub setup, Connect Your Alby Account screen listing its benefits; click Maybe later to skip.](assets/fr/093.webp)
 
 
 Then choose a strong, unique password. This will protect access to Alby Hub on your node. Remember to save it in your password manager.
 
 
-![Image](assets/fr/094.webp)
+![Alby Hub setup, Create Password screen to set the password that protects access to Alby Hub.](assets/fr/094.webp)
 
 
 This brings you to the Alby Hub interface. You don't need to go through the whole configuration process, unless you want to use it as the main manager of your Lightning node. As we saw earlier, Alby Hub can in fact replace the use of ThunderHub for the administration of your node. If you'd like to find out more about Alby Hub's options, take a look at our dedicated tutorial:
@@ -1588,13 +1627,13 @@ https://planb.academy/tutorials/node/lightning-network/alby-hub-62e6356c-6a6d-41
 Go to the `Connections` menu.
 
 
-![Image](assets/fr/095.webp)
+![Alby Hub Connections menu, App Store of NWC-compatible apps including Alby Go and Zeus.](assets/fr/095.webp)
 
 
 Here you can see all the applications that can connect to your Lightning node via NWC. These include Zeus, already mentioned in the previous chapter. Here, we'll be using Alby Go. Click on Alby Go, then on the `Connect to Alby Go` button to start the connection process.
 
 
-![Image](assets/fr/096.webp)
+![Alby Go page in Alby Hub, with the Connect to Alby Go button at top right.](assets/fr/096.webp)
 
 
 ### Installing and connecting Alby Go
@@ -1611,37 +1650,37 @@ On your smartphone, install the Alby Go application:
 In Alby Hub, configure the rights you wish to grant to the Alby Go application on your Lightning node. You can, for example, set spending limits per period, an expiry date for the NWC link, or leave total control. Once you've set the parameters, click on the `Next` button.
 
 
-![Image](assets/fr/097.webp)
+![Alby Hub configuration of Alby Go's rights: Full Access, monthly budget renewal, optional expiry, then Next.](assets/fr/097.webp)
 
 
 Alby Hub then generates a QR code to establish the NWC connection between your Lightning node and Alby Go.
 
 
-![Image](assets/fr/098.webp)
+![Alby Hub Finalize step showing the NWC connection secret as a QR code, blurred, to scan with Alby Go.](assets/fr/098.webp)
 
 
 On the Alby Go application, when first opened, click on `Connect Wallet`, then scan the QR code supplied by Alby Hub.
 
 
-![Image](assets/fr/099.webp)
+![Alby Go app: the welcome screen with Connect Wallet, then the scanner to scan the NWC connection secret.](assets/fr/099.webp)
 
 
 Choose a name to identify this wallet. You now have remote access to your Lightning node via Alby Go. You can generate invoices to receive sats on your node, or set Lightning invoices directly with it.
 
 
-![Image](assets/fr/100.webp)
+![Alby Go: naming the wallet LNP202-NODE, then the home screen showing the node's balance with Receive and Send.](assets/fr/100.webp)
 
 
 For example, I sent 1543 sats from the Alby Go interface.
 
 
-![Image](assets/fr/101.webp)
+![Alby Go confirming a 1,543 sat payment sent from the LNP202-NODE node.](assets/fr/101.webp)
 
 
 If I go to the basic interface of my Lightning node on Umbrel, I can see that this payment has indeed been made by my node.
 
 
-![Image](assets/fr/102.webp)
+![Umbrel Lightning Node app, Lightning Wallet card listing the 1,543 sat payment, proof it went through the node.](assets/fr/102.webp)
 
 
 Now you know how to easily use your Lightning node from anywhere.
@@ -1652,11 +1691,15 @@ Now you know how to easily use your Lightning node from anywhere.
 <chapterId>691a0942-b46d-482a-8fbc-fe19b3814992</chapterId>
 
 
+### Maintaining your node
+
 We've now come to the end of this LNP202 hands-on course. You now have the basics you need to use Lightning Network in a sovereign way: you understand the real role of a node, the trade-offs of different approaches, and you've set up a LND instance on Umbrel with a consistent backup and protection strategy. You've also opened your first channels, learned how to manage liquidity, to make your payments reliable on a daily basis.
 
 
 From an operational point of view, your node should now enter a maintenance rhythm. The main thing is to monitor it (uptime, synchronization, channel status, payment failures, etc.), apply the updates offered by Umbrel when stable versions are available, and periodically check that your backups and watchtower configuration are still active.
 
+
+### Managing channels
 
 When it comes to channels, take a pragmatic approach: keep those that are useful to you, close those that are permanently inactive or associated with unstable peers, and gradually reallocate your capital towards a more robust topology.
 
@@ -1667,6 +1710,8 @@ When it comes to channels, take a pragmatic approach: keep those that are useful
 As far as tools are concerned, I recommend that you remain curious and attentive to new developments. In this training session, we discovered several of them, whether for managing your node, its connectivity or remote use to make payments. However, Lightning is a particularly dynamic field. Every year, new and relevant tools emerge, and many new applications also appear on Umbrel. Keeping abreast of these new developments may enable you to discover more powerful or more practical solutions than those presented in this course.
 
 
+### Keep learning
+
 On the educational front, if you haven't already done so, I strongly advise you to take Fanis Michalakis' LNP 201 theory course, dedicated to the operation of the Lightning Network. It will help you better understand the manipulations performed in this LNP202 course, and give you greater confidence in the day-to-day management of your node.
 
 
@@ -1676,6 +1721,8 @@ In a different vein, but just as essential to your bitcoin journey, I also recom
 
 
 https://planb.academy/courses/a51c7ceb-e079-4ac3-bf69-6700b985a082
+
+### Leave a review
 
 But before moving on, you can write a review of this LNP202 course and, of course, take the diploma to confirm that you've understood all of its content.
 

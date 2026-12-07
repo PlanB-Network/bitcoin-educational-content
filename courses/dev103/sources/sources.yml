@@ -1,0 +1,184 @@
+# sources.yml — dev103 · format: docs/course_sources.md
+
+# --- Start your development journey ---
+- chapitre: "Start your development journey"
+  passage: "JavaScript is the most popular programming language in the world"
+  affirmation: "JavaScript is the most popular programming language in the world."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Le sondage parle du langage le plus utilisé par ses répondants, pas du « plus populaire au monde ». En 2024 : « JavaScript has been a mainstay in the developer survey… », chaque année sauf 2013-2014 (SQL)."
+  sources:
+    - titre: "Stack Overflow Developer Survey 2023"
+      auteur: "Stack Overflow"
+      date: "2023"
+      url: "https://survey.stackoverflow.co/2023/"
+      reference: "2023 continues JavaScript’s streak as its eleventh year in a row as the most commonly-used programming language."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Basic types: numbers, strings, booleans ---
+- chapitre: "Basic types: numbers, strings, booleans"
+  passage: "It is named after the mathematician George Boole, who invented boolean logic."
+  affirmation: "The boolean type is named after George Boole, who invented boolean logic."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Cette phrase ne vient pas de Boole : c'est une phrase de type Wikipédia sur le type booléen. Elle est absente de The Mathematical Analysis of Logic (1847). L'auteur et la source annoncés sont faux."
+  sources:
+    - titre: "Boolean data type"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Boolean_data_type"
+      reference: "It is named after George Boole, who first defined an algebraic system of logic in the mid-19th century."
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- How did we get to Node ---
+- chapitre: "How did we get to Node"
+  passage: "In the 1990s, web browsers like Netscape Navigator added JavaScript"
+  affirmation: "JavaScript was added to Netscape Navigator in the 1990s (1995)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Le texte réel dit « add a programming language to Navigator » (1995), pas « browsers like Netscape Navigator added JavaScript ». La citation est une paraphrase."
+  sources:
+    - titre: "JavaScript"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/JavaScript"
+      reference: "so in 1995, Netscape decided to add a programming language to Navigator."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "How did we get to Node"
+  passage: "The original idea was to have Java as the core language for making websites"
+  affirmation: "Netscape's original plan was Java for the web with JavaScript as a lighter scripting companion."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Wikipédia décrit deux pistes parallèles (Java et Scheme), pas une « idée d'origine » de faire de Java le langage central du web. Paraphrase qui simplifie le texte."
+  sources:
+    - titre: "JavaScript"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/JavaScript"
+      reference: "They pursued two routes to achieve this: collaborating with Sun Microsystems to embed the Java language, while also hiring Brendan Eich to embed the Scheme language."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "How did we get to Node"
+  passage: "The core design was done by Brendan Eich, who at the time was an employee at Netscape, in less than 2 weeks."
+  affirmation: "Brendan Eich designed the first version of JavaScript at Netscape in about 10 days (less than 2 weeks), in May 1995."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. « in less than 2 weeks » est absent de la partie de l'article lue mot à mot. Les ~10 jours de conception sont un récit d'Eich lui-même, rapporté ailleurs ; la formulation donnée n'a pas été retrouvée."
+  sources:
+    - titre: "JavaScript (Wikipedia)"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/JavaScript"
+      type: secondaire
+
+- chapitre: "How did we get to Node"
+  passage: "It was developed at Google and released in 2008."
+  affirmation: "The V8 engine was developed at Google and released in 2008 with Chrome."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Les faits sont exacts (première version le 2008-09-02), mais v8.dev ne le dit pas. Phrase sourcée par Wikipédia, marquée [citation needed]. Formulation différente."
+  sources:
+    - titre: "V8 (JavaScript engine)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/V8_(JavaScript_engine)"
+      reference: "Google created V8 for its Chrome browser, so V8's first release coincided with Chrome's first release in 2008."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "How did we get to Node"
+  passage: "the V8 engine is a JIT (just-in-time) compiler"
+  affirmation: "V8 is a JIT compiler."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : La page v8.dev lue ne contient pas cette phrase. Wikipédia dit que V8 utilise la compilation JIT (Ignition/TurboFan), sans la formulation « is a JIT compiler »."
+  sources:
+    - titre: "V8 (JavaScript engine)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/V8_(JavaScript_engine)"
+      reference: "In other words, V8 compiles ECMAScript to native machine code using just-in-time compilation before executing it."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "How did we get to Node"
+  passage: "In 2009, Ryan Dahl published NodeJS"
+  affirmation: "Ryan Dahl published Node.js in 2009."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : « written » et non « published ». Première version le 27 mai 2009 ; présentation à la JSConf EU le 8 novembre 2009. Le sens est proche."
+  sources:
+    - titre: "Node.js"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Node.js"
+      reference: "Node.js was initially written by Ryan Dahl in 2009, about 13 years after the introduction of the first server-side JavaScript environment, Netscape's LiveWire Pro Web."
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- Modules ---
+- chapitre: "Modules"
+  passage: "ES modules were developed for the browser and only later added to Node"
+  affirmation: "ES modules were designed for browsers (ES2015) and later added to Node.js."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. La spécification ECMAScript 2015 normalise le langage et ne parle ni de navigateur ni de Node. Cette phrase historique est une glose de l'auteur du cours."
+  sources:
+    - titre: "ECMAScript 2015 Language Specification"
+      auteur: "Ecma International"
+      date: "2015"
+      url: "https://262.ecma-international.org/6.0/"
+      type: primaire
+
+# --- NPM ---
+- chapitre: "NPM"
+  passage: "The `^1.1.0` means “any version that is compatible with 1.1.0”, up to (but not including) 2.0.0"
+  affirmation: "In npm semver ranges, ^1.1.0 allows versions >=1.1.0 and <2.0.0."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : sens fidèle (règle du caret dans le README de semver). Le sens est fidèle, mais le README formule une règle avec des exemples, pas la phrase « any version that is compatible with 1.1.0 »."
+  sources:
+    - titre: "node-semver README — Caret Ranges"
+      auteur: "npm"
+      date: ""
+      url: "https://github.com/npm/node-semver"
+      reference: "Allows changes that do not modify the left-most non-zero element in the [major, minor, patch] tuple. ^1.2.3 := >=1.2.3 <2.0.0-0"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Networking in NodeJS ---
+- chapitre: "Networking in NodeJS"
+  passage: "in Node 22.7 or later, a `.js` file that uses top-level `await` is automatically treated as an ES module"
+  affirmation: "In Node 22.7 or later, a .js file using top-level await is automatically treated as an ES module (module syntax detection)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : détection de syntaxe activée par défaut depuis Node v22.7.0. Détection de syntaxe activée par défaut en v22.7.0 (et v20.19.0) ; le top-level await fait partie de la syntaxe ESM. Seulement si aucun package.json ne fixe « type ». Doc packages.html, pas esm.html."
+  sources:
+    - titre: "Node.js Documentation — Modules: Packages, Syntax detection"
+      auteur: "OpenJS Foundation"
+      date: ""
+      url: "https://nodejs.org/api/packages.html"
+      reference: "Node.js will inspect the source code of ambiguous input to determine whether it contains ES module syntax; if such syntax is detected, the input will be treated as an ES module."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Networking in NodeJS"
+  passage: "You assigned a status code of 200 (which indicates a successful operation)"
+  affirmation: "HTTP status 200 indicates success."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : la RFC dit « the request has succeeded » ; paraphrase fidèle. La RFC dit « the request has succeeded » ; la phrase du cours est une paraphrase. Extrait issu d'un résumé de lecture, non vérifié mot à mot."
+  sources:
+    - titre: "RFC 9110: HTTP Semantics"
+      auteur: "R. Fielding, M. Nottingham, J. Reschke (IETF)"
+      date: "2022-06"
+      url: "https://www.rfc-editor.org/rfc/rfc9110#section-15.3.1"
+      reference: "The 200 (OK) status code indicates that the request has succeeded."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Processing data: buffers, events, streams ---
+- chapitre: "Processing data: buffers, events, streams"
+  passage: "prints the ASCII number for 'a', which is 97"
+  affirmation: "The ASCII code of 'a' is 97."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : 'a' = 97 dans la table ASCII (recalculé : ord('a') == 97). Texte laissé. La table ASCII donne a = 97 (0x61) ; la ligne du tableau n'a pas été vérifiée mot à mot. La phrase « prints the ASCII number… » commente du code du cours et n'est pas sur Wikipédia."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "ord('a') = 97 = 0x61 (Python)"
+      type: primaire
+  consulte: 2026-12-05

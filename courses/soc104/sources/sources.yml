@@ -1,0 +1,807 @@
+# sources.yml, soc104 · format: docs/course_sources.md
+- chapitre: "Are you a liberal or a libertarian?"
+  passage: "despite usually winning between 0.3% and 1% of the presidential vote"
+  affirmation: "The Libertarian Party usually wins between 0.3% and 1% of the presidential vote, with 3.28% in 2016 with Gary Johnson."
+  statut: corrigee
+  avant: "despite averaging around 2% in elections, constitutes the third largest American political party. Those 2% can tip an election"
+  sources:
+    - titre: "Federal Elections 2016: Election Results for the U.S. President, the U.S. Senate and the U.S. House of Representatives"
+      auteur: "Federal Election Commission"
+      date: "2017-12"
+      url: "https://www.fec.gov/resources/cms-content/documents/federalelections2016.pdf"
+      type: primaire
+    - titre: "Federal Elections 2020"
+      auteur: "Federal Election Commission"
+      date: "2022"
+      url: "https://www.fec.gov/resources/cms-content/documents/federalelections2020.pdf"
+      type: primaire
+    - titre: "Federal Elections 2012"
+      auteur: "Federal Election Commission"
+      date: "2013"
+      url: "https://www.fec.gov/resources/cms-content/documents/federalelections2012.pdf"
+      type: primaire
+    - titre: "Federal Elections 2008"
+      auteur: "Federal Election Commission"
+      date: "2009"
+      url: "https://www.fec.gov/resources/cms-content/documents/federalelections2008.pdf"
+      type: primaire
+    - titre: "Federal Elections 2004"
+      auteur: "Federal Election Commission"
+      date: "2005"
+      url: "https://www.fec.gov/resources/cms-content/documents/federalelections2004.pdf"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : non vérifiée : l'atelier n'a pas pu ouvrir le PDF de la FEC. Phrase introuvable par recherche. Le PDF FEC « Federal Elections 2016 » n'a pas pu être ouvert (trop volumineux) ; la formule ressemble à un commentaire sur le Parti libertarien, pas à un recueil de résultats officiels. Chiffres de la note du 03/12 non reconfirmés : à vérifier en ligne. Texte laissé. Libertarian presidential share per FEC: 2004 Badnarik 0.32%, 2008 Barr 0.40%, 2012 Johnson 0.99%, 2016 Johnson 3.28%, 2020 Jorgensen 1.18%. Same correction in quiz 030 explanation."
+  consulte: 2026-12-04
+
+- chapitre: "Conservatives"
+  passage: "As a line often attributed to Otto von Bismarck puts it"
+  affirmation: "Bismarck is credited with saying that the economy is the surest path to national greatness."
+  statut: contestee
+  avant: "As Otto von Bismarck put it: \"The economy is the surest path to national greatness.\""
+  sources:
+    - titre: "Otto von Bismarck"
+      auteur: "Wikiquote"
+      date: "2026"
+      url: "https://en.wikiquote.org/wiki/Otto_von_Bismarck"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : attribution douteuse, contestée : le passage envoyé n'était que la phrase de liaison, et l'atelier a répondu sur la phrase des « saucisses », qui n'est pas celle du cours. Fragment de liaison, sans citation. Si c'est la phrase des « saucisses » : Wikiquote la classe en « Misattributed » (John Godfrey Saxe, 1869 ; liée à Bismarck depuis les années 1930). Section lue via résumé, pas mot à mot. La phrase du cours (« The economy is the surest path to national greatness ») reste sans source ; le cours dit déjà « often attributed ». Texte laissé. Not found among Bismarck's sourced quotes (speeches quoted in W. H. Dawson, Bismarck and State Socialism, 1891) nor in the Disputed or Misattributed sections. It is not the laws-and-sausages line, which Wikiquote traces to John Godfrey Saxe (University Chronicle, University of Michigan, 27 March 1869)."
+  consulte: 2026-12-04
+
+- chapitre: "Conservatives"
+  passage: "It follows that nothing should ever be done for the first time."
+  affirmation: "The line on nothing ever being done for the first time comes from F. M. Cornford's Microcosmographia Academica (1908), Principle of the Dangerous Precedent."
+  statut: corrigee
+  avant: "A conservative is someone who believes that nothing has ever been done for the first time. (Benjamin Disraeli)"
+  sources:
+    - titre: "Microcosmographia Academica: Being a Guide for the Young Academic Politician"
+      auteur: "F. M. Cornford (published anonymously)"
+      date: "1908"
+      reference: "Cambridge, Bowes and Bowes, 1908, chapter on Argument, pp. 27-28"
+      url: "https://archive.org/details/microcosmographi00cambiala"
+      type: primaire
+    - titre: "Microcosmographia Academica (1922 edition, under Cornford's name)"
+      auteur: "F. M. Cornford"
+      date: "1922"
+      url: "https://archive.org/details/microcosmographi0000fmco_r2z4"
+      type: primaire
+    - titre: "Microcosmographia Academica: Being a Guide for the Young Academic Politician"
+      auteur: "F. M. Cornford (publié anonymement)"
+      date: "1908"
+      url: "https://archive.org/stream/microcosmographi00cambiala/microcosmographi00cambiala_djvu.txt"
+      reference: "Cambridge, Bowes and Bowes, 1908, ch. VII « Argument », The Principle of the Dangerous Precedent"
+      type: primaire
+      extrait: "Every public action, which is not customary, either is wrong, or, if it is right, is a dangerous precedent. It follows that nothing should ever be done for the first time."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Texte exact, édition de 1908 (Bowes and Bowes, Cambridge), parue anonymement. Passage sur « The Principle of the Dangerous Precedent ». Exact 1908 text: \"Every public action, which is not customary, either is wrong, or, if it is right, is a dangerous precedent. It follows that nothing should ever be done for the first time.\" The Disraeli attribution has no known source; Cornford wrote it as satire of academic inertia."
+  consulte: 2026-12-04
+
+- chapitre: "Totalitarian regimes"
+  passage: "Often attributed to Vladimir Lenin"
+  affirmation: "Lenin is credited with saying that the people do not need freedom, freedom being a form of bourgeois dictatorship."
+  statut: contestee
+  avant: "Vladimir Lenin, *What Is to Be Done?*, 1902"
+  sources:
+    - titre: "What Is to Be Done? Burning Questions of Our Movement (full text, all chapters)"
+      auteur: "V. I. Lenin, Marxists Internet Archive"
+      date: "1902"
+      url: "https://www.marxists.org/archive/lenin/works/1901/witbd/index.htm"
+      type: primaire
+    - titre: "Vladimir Lenin"
+      auteur: "Wikiquote"
+      date: "2026"
+      url: "https://en.wikiquote.org/wiki/Vladimir_Lenin"
+      type: secondaire
+    - titre: "The State and Revolution, chapter IV"
+      auteur: "V. I. Lenin, Marxists Internet Archive"
+      date: "1917"
+      url: "https://www.marxists.org/archive/lenin/works/1917/staterev/ch04.htm"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : attribution ou formulation douteuse, contestée. Fragment de liaison : la citation visée n'est pas donnée, donc invérifiable dans « Que faire ? ». Wikiquote liste 9 phrases faussement attribuées à Lénine (corde vendue par les capitalistes, meules de l'impôt et de l'inflation, etc.). La phrase du cours reste sans source ; le cours dit déjà « often attributed ». Texte laissé. Absent from every chapter of What Is to Be Done? and from Wikiquote. Closest genuine passage: Lenin quoting Engels's letter to Bebel in The State and Revolution, \"so long as the proletariat still needs the state, it does not need it in the interests of freedom but in order to hold down its adversaries\"."
+  consulte: 2026-12-04
+
+- chapitre: "The socialists"
+  passage: "Socialists advocate health programs, market regulation"
+  affirmation: "Socialists advocate market regulation; regulatory capture is the opposite, a regulator co-opted by the interests it regulates."
+  statut: corrigee
+  avant: "Socialists advocate health programs, regulatory capture"
+  note: "Atelier recherche 2026-12-04 : non vérifiée : Phrase absente de la page Wikipédia « Regulatory capture » (qui traite de la capture du régulateur et cite bien Dal Bó 2006) et introuvable par recherche. La source annoncée ne correspond pas au texte. Phrase de prose du cours, pas une citation ; la source annoncée est à revoir. Texte laissé."
+  sources:
+    - titre: "Regulatory capture"
+      auteur: "Wikipedia (citing E. Dal Bó, Regulatory capture: A review, Oxford Review of Economic Policy 22(2), 2006)"
+      date: "2026"
+      url: "https://en.wikipedia.org/wiki/Regulatory_capture"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The socialists"
+  passage: "progressive taxation that increases more than proportionally with income"
+  affirmation: "Under a progressive tax the rate rises with income, so the tax grows more than proportionally."
+  statut: corrigee
+  avant: "progressive taxation that increases proportionally with income"
+  note: "Atelier recherche 2026-12-04 : le texte de la source diffère du cours. La formule « increases more than proportionally with income » n'est pas sur la page. Sens voisin, formulation différente. Merriam-Webster (4b) : « increasing in rate as the base increases », relevé via résumé seulement. Paraphrase du cours, texte laissé. Source secondaire, à revoir."
+  sources:
+    - titre: "Progressive tax"
+      auteur: "Wikipedia (citing Merriam-Webster, \"progressive\", 4b: increasing in rate as the base increases)"
+      date: "2026"
+      url: "https://en.wikipedia.org/wiki/Progressive_tax"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "Libertarians"
+  passage: "while he prefers gold and does not regard Bitcoin as true money"
+  affirmation: "Ron Paul prefers gold, does not regard Bitcoin as true money, but defends its right to compete with the dollar."
+  statut: contestee
+  avant: "he has seen in Bitcoin a form of sound money that could replace the gold standard"
+  sources: []
+  note: "Atelier recherche 2026-12-04 : introuvable. Fragment sans auteur ni personne nommée. La recherche ne donne aucune source pour cette phrase ; plusieurs économistes correspondent vaguement (Robert Murphy, Lawrence White, Peter Schiff), sans pouvoir trancher. L'atelier n'a pas su à qui rattacher la phrase (Ron Paul n'était pas nommé dans le passage envoyé). Toujours contestée, texte laissé. The earlier pass cites a Bloomberg TV interview (2013) and 2014 interviews; neither could be re-consulted today (search engines and the Wayback Machine unreachable, nothing on Wikipedia or Wikiquote). The correction stays, a primary link is still owed."
+  consulte: 2026-12-04
+
+- chapitre: "Totalitarian regimes"
+  passage: "Mussolini declared in 1925"
+  affirmation: "Mussolini's \"Everything in the State, nothing outside the State, nothing against the State\" dates from 1925."
+  statut: contestee
+  avant: "Mussolini declared in 1920"
+  sources:
+    - titre: "Benito Mussolini"
+      auteur: "Wikipedia"
+      date: "2026"
+      url: "https://en.wikipedia.org/wiki/Benito_Mussolini"
+      type: secondaire
+    - titre: "Benito Mussolini"
+      auteur: "Wikiquote (it)"
+      date: "2026"
+      url: "https://it.wikiquote.org/wiki/Benito_Mussolini"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : date contestée : Wikipédia situe la formule au discours du 3e anniversaire de la marche sur Rome (oct. 1925) ; en.wikiquote la date du 9 déc. 1928 (Chambre). Absente de it.wikiquote. Original italien non retrouvé, sources secondaires seules. Le cours garde 1925 (discours de la Scala du 28 octobre 1925 selon it.wikiquote, note du 03/12) ; original italien à vérifier en ligne. Wikipedia places the formula in 1925, in the speech for the third anniversary of the March on Rome; Italian Wikiquote dates that speech Milan, 28 October 1925 (Scritti e discorsi, vol. V, p. 163), the La Scala speech. The primary text itself was not consulted."
+  consulte: 2026-12-04
+
+- chapitre: "The political trend among bitcoiners"
+  passage: "the printing press in the fifteenth"
+  affirmation: "The printing press dates from the fifteenth century."
+  statut: corrigee
+  avant: "the printing press in the fourteenth"
+  sources:
+    - titre: "Printing press"
+      auteur: "Wikipedia"
+      date: "2026"
+      url: "https://en.wikipedia.org/wiki/Printing_press"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : fait confirmé par une source secondaire (verdict « douteuse » seulement parce que ce n'est pas une citation). Ce n'est pas une citation mais un fait (imprimerie au XVe siècle), cohérent avec Wikipédia. Source secondaire uniquement ; les mots du fragment ne figurent pas tels quels. Source secondaire. Gutenberg's press, circa 1440."
+  consulte: 2026-12-04
+
+- chapitre: "The political trend among bitcoiners"
+  passage: "Chancellor on brink of second bailout for banks"
+  affirmation: "The genesis block embeds \"The Times 03/Jan/2009 Chancellor on brink of second bailout for banks\"."
+  statut: corrigee
+  avant: "The Times 03/Jan/2009 Chancellor on the brink of a second bank bailout."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Texte exact dans le code source de Bitcoin Core (message du bloc genesis). C'est à l'origine la une du Times du 3 janvier 2009, reprise par Satoshi Nakamoto."
+  sources:
+    - titre: "src/kernel/chainparams.cpp (pszTimestamp)"
+      auteur: "Bitcoin Core"
+      date: "2026"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Who are the cypherpunks?"
+  passage: "a related list, the Cryptography mailing list"
+  affirmation: "Satoshi Nakamoto shared the white paper on the Cryptography mailing list (metzdowd.com), on October 31, 2008."
+  statut: corrigee
+  avant: "It was on this same list that Satoshi Nakamoto would share the Bitcoin White Paper"
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le fragment est une phrase du cours, pas de Satoshi. La source existe : message « Bitcoin P2P e-cash paper », Fri Oct 31 14:10:00 EDT 2008, pied de page « The Cryptography Mailing List ». Paraphrase du cours, texte laissé."
+  sources:
+    - titre: "Bitcoin P2P e-cash paper"
+      auteur: "Satoshi Nakamoto, Cryptography mailing list"
+      date: "2008-10-31"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-October/014810.html"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Who are the cypherpunks?"
+  passage: "Eric Hughes, A Cypherpunk's Manifesto, March 9, 1993."
+  affirmation: "A Cypherpunk's Manifesto is dated March 9, 1993."
+  statut: corrigee
+  avant: "Eric Hughes, A Cypherpunk's Manifesto, March 23, 1993."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Référence bibliographique exacte : titre « A Cypherpunk's Manifesto », « by Eric Hughes », signé « 9 March 1993 ». L'extrait est la première phrase du texte."
+  sources:
+    - titre: "A Cypherpunk's Manifesto"
+      auteur: "Eric Hughes"
+      date: "1993-03-09"
+      url: "https://www.activism.net/cypherpunk/manifesto.html"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Totalitarian regimes"
+  passage: "ruled by sentiment rather than by sober reasoning"
+  affirmation: "The quotation under Hitler's name is a sentence of Mein Kampf, vol. I, chapter VI ('War Propaganda'), in James Murphy's 1939 translation."
+  statut: corrigee
+  avant: "> The German people will be led not by reasoning, but by a leader who embodies the will of the people. / > Adolf Hitler, *Mein Kampf*, 1925"
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Phrase lue dans le fichier, fin du chap. VI du vol. I, juste avant « CHAPTER VII ». Page de titre non vue : l'attribution à la traduction Murphy 1939 repose sur la source annoncée. Original allemand de 1925. The old sentence is not in Murphy's translation (full text searched for 'will of the people', 'reasoning', 'embod'). Replaced by the real passage that carries the same idea (the masses moved by feeling rather than reason). The digital text has no page numbers: the reference gives the chapter."
+  sources:
+    - titre: "Mein Kampf, translated by James Murphy"
+      auteur: "Adolf Hitler"
+      date: "1925 (vol. I); translation 1939"
+      url: "https://gutenberg.net.au/ebooks02/0200601.txt"
+      reference: "London, Hurst and Blackett, 1939 (unexpurgated edition, tr. James Murphy), vol. I, chap. VI, 'War Propaganda'"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Governors and governed"
+  passage: "As the economist Adolphe Blanqui, Jean-Baptiste Say's successor, observed in 1837"
+  affirmation: "In all revolutions there have been only two parties: those who wish to live by their own labor and those who would live by the labor of others."
+  statut: contestee
+  avant: "As Frédéric Bastiat observed in the nineteenth century: / > \"In all revolutions, there have always been only two opposing parties: that of the people who want to live by their own labor, and that of those who would live by the labor of others.\""
+  sources:
+    - titre: "Histoire de l'économie politique en Europe depuis les anciens jusqu'à nos jours"
+      auteur: "Jérôme-Adolphe Blanqui"
+      date: "1837 (1st ed.); 1860 edition consulted"
+      url: "https://archive.org/stream/histoiredelcon01blanuoft/histoiredelcon01blanuoft_djvu.txt"
+      reference: "Introduction (« Dans toutes les révolutions, il n'y a jamais eu que deux partis en présence : celui des gens qui veulent vivre de leur travail et celui des gens qui veulent vivre du travail d'autrui »)"
+      type: primaire
+    - titre: "History of Political Economy in Europe, translated from the fourth French edition by Emily J. Leonard"
+      auteur: "Jérôme-Adolphe Blanqui"
+      date: "1885"
+      url: "https://archive.org/stream/historyofpolitic00blanuoft/historyofpolitic00blanuoft_djvu.txt"
+      reference: "New York and London, G. P. Putnam's Sons, Author's Introduction, p. xxviii"
+      type: primaire
+    - titre: "Pages d'histoire socialiste, I"
+      auteur: "Varlam Tcherkesoff"
+      url: "https://fr.wikisource.org/wiki/Pages_d%E2%80%99histoire_socialiste,_I/08"
+      type: secondaire
+    - titre: "Histoire de l'économie politique en Europe, depuis les anciens jusqu'à nos jours"
+      auteur: "Adolphe-Jérôme Blanqui"
+      date: "1837"
+      url: "https://fr.wikisource.org/wiki/Livre:Blanqui_-_Histoire_de_l%E2%80%99%C3%A9conomie_politique_en_Europe.djvu"
+      reference: "Paris, Guillaumin, 1837, Introduction, p. x (d'après Ralph Raico, non vérifié sur l'original)"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : attribution douteuse, contestée : phrase non lue dans l'original. L'édition existe (Paris, Guillaumin, 1837) mais l'Introduction n'est pas transcrite sur Wikisource. Phrase connue seulement par Ralph Raico (Institut Coppet), qui renvoie à la p. x ; ce PDF renvoie une erreur 404. Non lue dans l'original. Texte laissé, à vérifier en ligne. Not Bastiat: the sentence is Adolphe Blanqui's (the economist, brother of the revolutionary Auguste Blanqui). Tcherkesoff and Andler (commentary on the Communist Manifesto) cite it as Blanqui's. English aligned on Leonard's translation."
+  consulte: 2026-12-04
+- chapitre: "Controllers and non-controllers"
+  passage: "In *Time Enough for Love* (1973), through the notebooks of his character Lazarus Long"
+  affirmation: "Heinlein wrote that the human race divides politically into those who want people to be controlled and those who have no such desire."
+  statut: corrigee
+  avant: "To conclude this introduction, let us turn to a science-fiction novel from the 1960s. In *The Moon Is a Harsh Mistress* (1966), Robert Heinlein brilliantly synthesized"
+  sources:
+    - titre: "Time Enough for Love (Robert A. Heinlein), Wikiquote"
+      auteur: "Robert A. Heinlein"
+      date: "1973"
+      url: "https://en.wikiquote.org/wiki/Time_Enough_for_Love"
+      reference: "Time Enough for Love, 'Second Intermission: More from the Notebooks of Lazarus Long', p. 352 (edition as given by Wikiquote)"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire (verdict « douteuse » parce que le passage envoyé était la phrase d'introduction) : à revoir, source primaire à vérifier en ligne. Fragment d'introduction sans citation. Wikiquote donne trois citations p. 352 (« Second Intermission »), dont « Political tags… » (extrait tronqué, début seul). Roman non consulté : source secondaire seule. Wikiquote donne le passage de Lazarus Long qui commence par « Political tags » et contient la phrase du cours. Source secondaire. The quotation itself is exact. It is absent from the full text of The Moon Is a Harsh Mistress (archive.org djvu text searched for 'divides politically', 'no such desire'); it belongs to Time Enough for Love. Primary text not accessible online (lending only); the image on line 174 still shows the cover of The Moon Is a Harsh Mistress, which the corrected line keeps mentioning."
+  consulte: 2026-12-04
+- chapitre: "Socialist anarchism (the *libertaires*)"
+  passage: "Hence Proudhon's famous formula: \"Property is theft.\""
+  affirmation: "Proudhon's formula is « La propriété, c'est le vol »."
+  statut: verifiee
+  sources:
+    - titre: "Qu'est-ce que la propriété ?"
+      auteur: "Pierre-Joseph Proudhon"
+      date: "1840"
+      url: "https://fr.wikisource.org/wiki/Qu%E2%80%99est_ce_que_la_propri%C3%A9t%C3%A9_%3F/Chapitre_1"
+      reference: "Chapitre premier (Garnier frères, 1849 edition on Wikisource): « Qu'est-ce que la propriété ? [...] C'est le vol »"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Formule d'origine : « C'est le vol », en réponse à « Qu'est-ce que la propriété ? ». « La propriété, c'est le vol » en est la forme condensée usuelle. Extrait tronqué (la phrase continue). Ouvrage de 1840. The later evolution (property as a guarantee of freedom) refers to his posthumous Théorie de la propriété (1866); not a quotation, not audited further."
+  consulte: 2026-12-04
+- chapitre: "Anarcho-capitalism: historical roots"
+  passage: "wrote in 1849 an article entitled \"The Production of Security,\""
+  affirmation: "Molinari argued in 1849 that no government should have the right to prevent another from competing with it, or to require consumers of security to come exclusively to it."
+  statut: verifiee
+  sources:
+    - titre: "De la production de la sécurité"
+      auteur: "Gustave de Molinari"
+      date: "1849"
+      url: "https://fr.wikisource.org/wiki/De_la_production_de_la_s%C3%A9curit%C3%A9"
+      reference: "Journal des économistes, t. 22, 1849, p. 277-290: « Qu'aucun gouvernement ne devrait avoir le droit d'empêcher un autre gouvernement de s'établir concurremment avec lui, ou d'obliger les consommateurs de sécurité de s'adresser exclusivement à lui pour cette denrée »"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Article confirmé : Molinari, « De la production de la sécurité », Journal des économistes, t. 22, 1849, p. 277-290. La phrase annoncée figure en section II (extrait tronqué, elle continue par « ou d'obliger les consommateurs… »). Faithful paraphrase (no quotation marks in the course)."
+  consulte: 2026-12-04
+- chapitre: "The trap of intentional definitions"
+  passage: "One of the great mistakes is to judge policies and programs by their intentions"
+  affirmation: "Friedman said that judging policies by their intentions rather than their results is a great mistake, and that programs for the poor often have the opposite of their intended effects."
+  statut: contestee
+  avant: "Milton Friedman wrote: / > One of the biggest mistakes is to judge policies and programs on their intentions rather than their results."
+  sources:
+    - titre: "Milton Friedman, Wikiquote"
+      auteur: "Milton Friedman"
+      date: "1975-12-07"
+      url: "https://en.wikiquote.org/wiki/Milton_Friedman"
+      reference: "Interview with Richard Heffner, The Open Mind, 7 December 1975: « One of the great mistakes is to judge policies and programs by their intentions rather than their results. »"
+      type: secondaire
+    - titre: "The Open Mind : « Living Within Our Means » (entretien avec Richard Heffner)"
+      auteur: "Milton Friedman"
+      date: "1975-12-07"
+      url: "https://www.thirteen.org/openmind-archive/public-affairs/living-within-our-means/"
+      reference: "vidéo, vers 1 min 55 s (d'après Quote Investigator)"
+      type: primaire
+      extrait: "One of the great mistakes is to judge policies and programs by their intentions rather than their results."
+  note: "Atelier recherche 2026-12-04 : première phrase confirmée, mot pour mot, mais via Quote Investigator et Wikiquote (vidéo non visionnée). Vérifié via Quote Investigator (22 mars 2024), qui situe la phrase à 1 min 55 de l'épisode « Living Within Our Means » du 7 déc. 1975. Vidéo thirteen.org non visionnée directement. Wikiquote concorde. La suite du bloc reste non vérifiée : toujours contestée, à vérifier en ligne. First sentence corrected to its exact wording and source (spoken in an interview, not written). The rest of the blockquote (famous road paved with good intentions, programs for the poor having opposite effects) could not be checked against the transcript: thirteen.org Open Mind archive blocked (403) and the Wayback Machine offline today. To re-check."
+  consulte: 2026-12-04
+- chapitre: "Socialist thought in quotations"
+  passage: "We have come to a clear realization of the fact that true individual freedom"
+  affirmation: "FDR said in 1944 that true individual freedom cannot exist without economic security and independence."
+  statut: corrigee
+  avant: "> We have come to a clear realization that true individual freedom cannot exist without economic security and independence. Necessitous men are not free men. / > Franklin D. Roosevelt, 1944"
+  sources:
+    - titre: "State of the Union Message to Congress"
+      auteur: "Franklin D. Roosevelt"
+      date: "1944-01-11"
+      url: "https://www.presidency.ucsb.edu/documents/state-the-union-message-congress"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Texte exact, message sur l'état de l'Union du 11 janvier 1944 (« Second Bill of Rights »). Phrase suivante : « People who are hungry and out of a job are the stuff of which dictatorships are made. » Wording restored (« of the fact »); « Necessitous men are not free men » is in quotation marks in FDR's own text (he quotes an English legal maxim)."
+  consulte: 2026-12-04
+- chapitre: "Socialist thought in quotations"
+  passage: "Any society that claims to give men freedom must begin by guaranteeing them their existence."
+  affirmation: "Léon Blum held that a society that promises freedom must first guarantee existence."
+  statut: corrigee
+  avant: "> The goal of socialism is the economic emancipation of all men. / > Léon Blum, *On a Human Scale*, 1945"
+  sources:
+    - titre: "Léon Blum, Wikiquote (fr)"
+      auteur: "Léon Blum"
+      date: "1901"
+      url: "https://fr.wikiquote.org/wiki/L%C3%A9on_Blum"
+      reference: "Nouvelles conversations de Goethe avec Eckermann, Gallimard, p. 91, entry of 7 July 1898: « Toute société qui prétend assurer aux hommes la liberté, doit commencer par leur garantir l'existence. »"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire (verdict « douteuse » faute d'avoir lu le livre) : à revoir, source primaire à vérifier en ligne. L'anglais traduit fidèlement le français donné par Wikiquote, avec référence précise (Gallimard, 1937, entrée du 7 juillet 1898, p. 91 ; ouvrage paru en 1901). Livre non consulté : source secondaire seule. Source secondaire. The old sentence is not documented: absent from the À l'échelle humaine quotations on Wikiquote; full text not reachable (Gallica blocked, archive.org offline). The French course has yet another, also unverified, Blum sentence. Replaced by a documented Blum sentence carrying the same idea; translation ours. Primary page not seen: reference as given by Wikiquote."
+  consulte: 2026-12-04
+- chapitre: "Socialist thought in quotations"
+  passage: "We call socialist every doctrine which demands the connection of all economic functions"
+  affirmation: "Durkheim defined socialism as the doctrine demanding that economic functions be connected to the directing and conscious centres of society."
+  statut: corrigee
+  avant: "> Socialism is the doctrine that teaches that society must be organized in such a way as to ensure the well-being of all its members."
+  sources:
+    - titre: "Définition du socialisme"
+      auteur: "Émile Durkheim"
+      date: "1921 (course of 1895-1896; in book form Le Socialisme, 1928)"
+      reference: "Revue de métaphysique et de morale, t. XXVIII, 1921, p. 494: « le rattachement de toutes les fonctions économiques ou de certaines d'entre elles qui sont actuellement diffuses, aux centres directeurs et conscients de la société »"
+      type: primaire
+    - titre: "Dictionnaire de théologie catholique, article SOCIALISME"
+      url: "https://fr.wikisource.org/wiki/Dictionnaire_de_th%C3%A9ologie_catholique/SOCIALISME"
+      type: secondaire
+    - titre: "Définition du socialisme, Revue de métaphysique et de morale, t. XXVIII"
+      auteur: "Émile Durkheim"
+      date: "1921"
+      url: "https://fr.wikisource.org/wiki/Page:Revue_de_m%C3%A9taphysique_et_de_morale_-_28.djvu/538"
+      reference: "RMM t. 28, 1921, p. 494 (d'après le DTC) ; cours de 1895-1896, repris dans Le Socialisme, Alcan, 1928"
+      type: "primaire"
+      extrait: "On appelle socialiste toute doctrine qui réclame le rattachement de toutes les fonctions économiques, ou de certaines d'entre elles qui sont actuellement diffuses, aux centres directeurs et conscients de la société."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Phrase lue sur le scan Wikisource de la RMM 1921 (page non corrigée, OCR « rentres » pour « centres »). L'article du DTC annoncé ne cite que la formule partielle et renvoie à Durkheim, p. 494. Édition en livre de 1928 non consultée (site UQAC injoignable). The old sentence is a generic definition, not Durkheim's. The core formula was seen quoted (with page) in the DTC article; the opening words « On appelle socialiste toute doctrine qui réclame » follow the standard text of Le Socialisme, chap. I, not fetched today (classiques.uqac.ca unreachable). Translation ours. Attribution line (Le Socialisme, 1928) kept."
+  consulte: 2026-12-04
+- chapitre: "Socialist thought in quotations"
+  passage: "Democratic socialism means that we must reform a political system which is corrupt, that we must create an economy that works for all, not just the very wealthy."
+  affirmation: "Sanders defined democratic socialism in 2015 as an economy that works for all, not just the very wealthy."
+  statut: corrigee
+  avant: "Democratic socialism means that we must create an economy that works for all"
+  sources:
+    - titre: "Democratic Socialism in the United States"
+      auteur: "Bernie Sanders"
+      date: "2015-11-19"
+      url: "http://web.archive.org/web/20190213070708/https://berniesanders.com/democratic-socialism-in-the-united-states/"
+      reference: "Speech at Georgetown University, 19 November 2015 (campaign transcript, archived)"
+      type: primaire
+    - titre: "Remarks at Georgetown University in Washington, D.C."
+      auteur: "Bernie Sanders"
+      date: "2015-11-19"
+      url: "https://www.presidency.ucsb.edu/documents/remarks-georgetown-university-washington-dc"
+      reference: "The American Presidency Project (UC Santa Barbara)"
+      type: "primaire"
+      extrait: "Democratic socialism means that we must reform a political system which is corrupt, that we must create an economy that works for all, not just the very wealthy."
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Discours du 2015-11-19. La transcription lue (UCSB) intercale « reform a political system which is corrupt ». La forme courte figurerait dans le texte de campagne repris par la presse ; la page archivée annoncée n'a pas pu être ouverte. Le cours écrit maintenant « Democratic socialism means that we must reform a political system which is corrupt, that we must create an economy that works for all, not just the very wealthy »."
+  consulte: 2026-12-04
+- chapitre: "A problematic flexibility"
+  passage: "George W. Bush told CNN on December 16, 2008"
+  affirmation: "Bush said in a CNN interview of 16 December 2008 that he had abandoned free-market principles to save the free-market system."
+  statut: corrigee
+  avant: "George W. Bush declared: \"I have abandoned free-market principles to save the free-market system.\""
+  sources:
+    - titre: "Lou Dobbs Tonight, transcript (clip of the Bush interview)"
+      auteur: "CNN"
+      date: "2008-12-16"
+      url: "http://transcripts.cnn.com/TRANSCRIPTS/0812/16/ldt.01.html"
+      type: primaire
+    - titre: "Lou Dobbs Tonight (transcript)"
+      auteur: "CNN ; George W. Bush interrogé par Candy Crowley"
+      date: "2008-12-16"
+      url: "https://transcripts.cnn.com/TRANSCRIPTS/0812/16/ldt.01.html"
+      reference: "CNN Transcripts, émission diffusée à 19:00 ET"
+      type: "primaire"
+      extrait: "I've abandoned free market principles to save the free market system."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Le texte fourni n'est qu'une phrase d'introduction ; la citation visée est celle de Bush, extrait d'un entretien exclusif avec Candy Crowley (CNN). Transcription « Aired December 16, 2008 - 19:00 ET », sans trait d'union à « free market ». Exact words: « I've abandoned free market principles to save the free market system. » Date and outlet added, contraction restored."
+  consulte: 2026-12-04
+- chapitre: "A problematic flexibility"
+  passage: "Earlier, in his address to the nation of September 24, 2008"
+  affirmation: "Bush explained that his natural instinct as a believer in free enterprise was to oppose government intervention, but that the circumstances were not normal."
+  statut: corrigee
+  avant: "The following year, he added: \"I have gone against my free-market instincts and approved a temporary government intervention.\""
+  sources:
+    - titre: "Address to the Nation on the National Economy"
+      auteur: "George W. Bush"
+      date: "2008-09-24"
+      url: "https://www.presidency.ucsb.edu/documents/address-the-nation-the-national-economy"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Le texte fourni n'est qu'une phrase d'introduction ; le passage visé est très probablement celui-ci. Date confirmée sur la page : 24 septembre 2008. The old sentence was found in none of Bush's 43 documents mentioning « free market » between September 2008 and January 2009 (American Presidency Project); « the following year » (2009) is impossible for a sitting president's statement, as Bush left office on 20 January 2009."
+  consulte: 2026-12-04
+- chapitre: "Conservative thought in quotations"
+  passage: "To be conservative, then, is to prefer the familiar to the unknown"
+  affirmation: "Oakeshott described conservatism as a preference for the familiar over the unknown."
+  statut: corrigee
+  avant: "> Conservatism is not a rigid system of thought, but a disposition, an attitude toward life, a tradition. / > Michael Oakeshott"
+  sources:
+    - titre: "Michael Oakeshott, Wikiquote"
+      auteur: "Michael Oakeshott"
+      date: "1956"
+      url: "https://en.wikiquote.org/wiki/Michael_Oakeshott"
+      reference: "On Being Conservative (1956), reprinted in Rationalism in Politics (1962)"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Vérifiée seulement en source secondaire : Wikiquote (sans page) et extraits Google Books d'anthologies. Le livre lui-même n'a pas pu être lu (scans archive.org en prêt). Seuls le début et la fin de l'extrait ont été lus mot à mot ; le milieu est reconstitué. Source secondaire, à revoir. The old sentence is a paraphrase of Oakeshott's view (conservatism as a disposition), not his words. Primary text not fetched: no page number."
+  consulte: 2026-12-04
+- chapitre: "Conservative thought in quotations"
+  passage: "Conservatism starts from a sentiment that all mature people can readily share"
+  affirmation: "Scruton wrote that conservatism starts from the sentiment that good things are easily destroyed but not easily created."
+  statut: corrigee
+  avant: "> Conservatism is the conviction that there exists a moral truth that we did not invent and that we cannot abolish. / > Roger Scruton"
+  sources:
+    - titre: "Roger Scruton, Wikiquote"
+      auteur: "Roger Scruton"
+      date: "2014"
+      url: "https://en.wikiquote.org/wiki/Roger_Scruton"
+      reference: "How to Be a Conservative (Bloomsbury, 2014)"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Wikiquote (sans page) ; un extrait Google Books du livre lui-même (2014, ISBN 9781472903778) confirme le début, en pages liminaires (PR8, soit vers p. viii). Livre non lu en entier ; la jonction « : the sentiment that » n'a pas été lue mot à mot. Source secondaire, à revoir. The old sentence is not found among Scruton's documented quotations. Replacement taken from Wikiquote's How to Be a Conservative section; no page given there."
+  consulte: 2026-12-04
+- chapitre: "Libertarian thought in quotations"
+  passage: "The libertarian sees no inconsistency in being \"leftist\" on some issues"
+  affirmation: "Rothbard wrote that the libertarian sees no inconsistency in being leftist on some issues and rightist on others."
+  statut: corrigee
+  avant: "> The libertarian sees no contradiction in being \"left\" on some issues and \"right\" on others. On the contrary, he considers his position the only consistent one in practice, from the standpoint of the liberty of each individual."
+  sources:
+    - titre: "For a New Liberty: The Libertarian Manifesto"
+      auteur: "Murray N. Rothbard"
+      date: "1973 (2nd ed. 1978)"
+      url: "https://cdn.mises.org/For%20a%20New%20Liberty%20The%20Libertarian%20Manifesto_3.pdf"
+      reference: "Ludwig von Mises Institute, 2006, chap. 2 « Property and Exchange », p. 28"
+      type: primaire
+    - titre: "For a New Liberty: The Libertarian Manifesto"
+      auteur: "Murray N. Rothbard"
+      date: "1973"
+      url: "https://mises.org/book/export/html/132070"
+      reference: "Ludwig von Mises Institute (éd. en ligne), chap. 2 « Property and Exchange », repère [p. 24]"
+      type: "primaire"
+      extrait: "But the libertarian sees no inconsistency in being \"leftist\" on some issues and \"rightist\" on others. On the contrary, he sees his own position as virtually the only consistent one,"
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. La phrase commence par « But ». Chap. 2 « Property and Exchange », section « The Nonaggression Axiom ». L'édition en ligne de mises.org porte le repère [p. 24] ; la p. 28 annoncée (éd. 2006) n'a pas pu être vérifiée, le PDF étant illisible ici. Back-translation from French replaced by Rothbard's exact words."
+  consulte: 2026-12-04
+- chapitre: "Libertarian thought in quotations"
+  passage: "Often attributed to Ron Paul (no source found)"
+  affirmation: "Ron Paul said that if you don't have the right to rob your neighbor, you shouldn't send the government to rob for you."
+  statut: contestee
+  avant: "> Ron Paul, 2008"
+  sources:
+    - titre: "Ron Paul, Wikiquote"
+      auteur: "Ron Paul"
+      url: "https://en.wikiquote.org/wiki/Ron_Paul"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : introuvable par l'atelier : à vérifier en ligne. Aucune phrase à vérifier : le texte dit seulement « souvent attribué à Ron Paul (aucune source trouvée) ». Wikiquote n'a pas de section « Misattributed » ; sa section « Disputed » ne porte que sur les newsletters. Texte laissé. Not among Ron Paul's documented quotations (Wikiquote searched for rob/neighbor/steal); no 2008 source found. Close in idea to his documented 1987 line « All they can do is steal from one group and give it to another ». The search engines were not reachable today; if a primary source turns up, restore the attribution with it."
+  consulte: 2026-12-04
+- chapitre: "John Rawls: the philosophical dimension"
+  passage: "In summary (a paraphrase, not Rawls's own words):"
+  affirmation: "Rawls's overlapping consensus: citizens holding different comprehensive doctrines endorse the same political conception of justice, each from its own point of view."
+  statut: attribuee
+  avant: "notably in his book *Political Liberalism* (1993):"
+  sources:
+    - titre: "John Rawls, Stanford Encyclopedia of Philosophy"
+      auteur: "Leif Wenar"
+      url: "https://plato.stanford.edu/entries/rawls/"
+      reference: "§ 3.5 « Stability: An Overlapping Consensus »: « in an overlapping consensus, all reasonable comprehensive doctrines will endorse all of a political conception of justice, each from within its own point of view »"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Phrase de Leif Wenar (et non de Rawls) dans le § 3.5 « Stability: An Overlapping Consensus ». Le même § dit aussi : « In an overlapping consensus, citizens all endorse a core set of laws for different reasons. » The blockquote is a faithful summary but not a sentence of Political Liberalism; it is now introduced as a paraphrase. Political Liberalism full text not accessible online."
+  consulte: 2026-12-04
+- chapitre: "Centrist thought in quotations"
+  passage: "The important thing for Government is not to do things which individuals are doing already"
+  affirmation: "Keynes wrote that the important thing for government is to do the things which at present are not done at all."
+  statut: verifiee
+  sources:
+    - titre: "The End of Laissez-Faire"
+      auteur: "John Maynard Keynes"
+      date: "1926"
+      url: "https://www.panarchy.org/keynes/laissezfaire.1926.html"
+      reference: "Full text on panarchy.org (no page numbers)"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Section IV, point (2) sur l'Agenda de l'État. panarchy.org écrit « government » en minuscule ; la transcription de l'Economics Network met la majuscule. La fin de la phrase vient d'un résultat de recherche, non d'une lecture mot à mot de la page."
+  consulte: 2026-12-04
+
+- chapitre: Hannah Arendt's insight
+  passage: Totalitarianism strives not toward despotic rule over men
+  affirmation: Arendt writes that totalitarianism aims not at despotic rule over men but at a system in which men are superfluous.
+  statut: corrigee
+  avant: '"Totalitarianism does not tend to subject men to despotic rules, but to a system in which men are superfluous."'
+  sources:
+  - titre: The Origins of Totalitarianism (new edition with added prefaces)
+    auteur: Hannah Arendt
+    date: 1951; ed. 1973
+    url: https://archive.org/details/hannah-arendt-the-origins-of-totalitarianism
+    reference: Harcourt Brace, 1973, ch. 12 'Totalitarianism in Power', sect. III 'Total Domination', p. 457
+    type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Lue dans le texte intégral du scan : en-tête courant « TOTALITARIANISM IN POWER 457 », section « Total Domination ». Le scan est l'édition de poche Harvest/Harcourt Brace « New Edition with Added Prefaces » (copyright jusqu'à 1973). Exact text: \"Totalitarianism strives not toward despotic rule over men, but toward a system in which men are superfluous.\" The old wording was a back-translation of the teacher's French slide. Quiz 063 (en.yml) paraphrases the same idea faithfully, no change."
+  consulte: 2026-12-04
+- chapitre: 'Two models, one method: Hitler versus Stalin'
+  passage: A formula attributed to Raymond Aron
+  affirmation: Aron is credited with saying that Nazi and communist totalitarianisms rest on two principles, the faith of the militants and the fear of the opponents.
+  statut: contestee
+  avant: 'As Raymond Aron, an astute observer of twentieth-century totalitarian regimes, wrote: "Nazi'
+  sources:
+  - titre: soc104 teacher script and slides (French original)
+    auteur: soc104 course author (PowerPoint and script)
+    date: undated
+    reference: 'slide deck 12 ''Les familles politiques: Totalitarisme'', citing ''Raymond Aron, La démocratie et ses critiques, 1984'''
+    type: secondaire
+  note: "Atelier recherche 2026-12-04 : introuvable par l'atelier : à vérifier en ligne. Aucune phrase fournie. Aucun livre d'Aron intitulé « La démocratie et ses critiques » (1984) n'a été trouvé ; Aron est mort en 1983 et ce titre est celui de la traduction française de Robert Dahl. Son livre réel sur le sujet : Démocratie et totalitarisme (1965). Texte laissé. The French original sentence (« la foi des militants et la peur des opposants ») returns no hit in the Internet Archive full-text index, and the cited title does not exist among Aron's works (Democracy and Its Critics is Robert Dahl, 1989). Aron's relevant book is Démocratie et totalitarisme (1965), not consulted (no accessible text). Same change in quiz 065 (en.yml)."
+  consulte: 2026-12-04
+- chapitre: 'Two models, one method: Hitler versus Stalin'
+  passage: Thierry Wolton, author of *Une histoire mondiale du communisme*
+  affirmation: Wolton holds that Soviet communism and Nazism are twins sharing hatred of democracy, humanist values and individual freedom.
+  statut: contestee
+  avant: 'As Thierry Wolton, who has studied the comparison between these two regimes extensively, writes: "The twinship of Soviet communism and Nazism is a historical fact. [...]"'
+  sources:
+  - titre: soc104 teacher script (French original)
+    auteur: soc104 course author (PowerPoint and script)
+    date: undated
+    reference: cites Thierry Wolton, Une histoire mondiale du communisme, Grasset, 2015 to 2017
+    type: secondaire
+  - titre: "Une histoire mondiale du communisme : essai d'investigation historique (3 tomes)"
+    auteur: "Thierry Wolton"
+    date: "2015-2017"
+    url: "https://bibliotheques-numeriques.defense.gouv.fr/impression/document/9dd7d0b1-634a-40c0-9f24-57846ba65162"
+    reference: "Grasset ; t. 1 Les bourreaux, t. 2 Les victimes, t. 3 Les complices"
+    type: "secondaire"
+  note: "Atelier recherche 2026-12-04 : vérification douteuse : à vérifier en ligne. Aucune phrase à vérifier : simple mention. L'ouvrage existe bien : 3 tomes chez Grasset, 2015-2017 (Les bourreaux ; Les victimes ; Les complices), d'après une notice de catalogue lue via un résultat de recherche. Texte laissé. The work exists (3 vols, Grasset, 2015 to 2017, confirmed by bibliographies in the Internet Archive full-text index), but the verbatim passage (« La gémellité du communisme soviétique et du nazisme est un fait historique ») could not be located: no searchable text of the book. Rewritten as a paraphrase of his thesis, without quotation marks."
+  consulte: 2026-12-04
+- chapitre: Totalitarian thought in quotations
+  passage: After François Furet, *The Passing of an Illusion*, 1995 (a summary of his thesis
+  affirmation: Furet holds that Nazism and communism share an opposition to liberal democracy and to the bourgeoisie and both claim socialism.
+  statut: contestee
+  avant: '> François Furet, *The Passing of an Illusion*, 1995'
+  sources:
+  - titre: 'The Passing of an Illusion: The Idea of Communism in the Twentieth Century'
+    auteur: François Furet, tr. Deborah Furet
+    date: 1995; English tr. 1999
+    url: https://archive.org/details/passingofillusio00fure
+    reference: University of Chicago Press, 1999 (lending copy, searched through the full-text index only)
+    type: primaire
+  note: "Atelier recherche 2026-12-04 : vérification douteuse : à vérifier en ligne. Résumé de la thèse de Furet, sans phrase citée : rien à vérifier mot à mot, et aucune recherche n'a été faite dans le livre (exemplaire en prêt). Référence reprise telle qu'annoncée : Le Passé d'une illusion (1995), trad. anglaise 1999. Texte laissé. Full-text search of the English translation for « capitalist bourgeoisie », « claimed to be socialist », « image of socialism » returns nothing; the blockquote is the teacher's condensed French rendering (slide deck 12), so it is now labelled as a summary. Furet's book does discuss the common hatred of the bourgeois and the anti-fascist « common enemy » (hits found), so the thesis itself is his."
+  consulte: 2026-12-04
+- chapitre: The knowledge problem
+  passage: The knowledge of the circumstances of which we must make use never exists
+  affirmation: 'Hayek (1945): the knowledge needed for economic order exists only dispersed among separate individuals.'
+  statut: corrigee
+  avant: '> Knowledge never exists in a concentrated or integrated form, but only as dispersed fragments of incomplete and frequently contradictory knowledge possessed by all distinct individuals.'
+  sources:
+  - titre: The Use of Knowledge in Society
+    auteur: F. A. Hayek
+    date: 1945-09
+    url: https://archive.org/details/the-use-of-knowledge-in-society-f.-a.-hayek.-1945
+    reference: American Economic Review 35(4), September 1945, pp. 519-530, quotation p. 519
+    type: primaire
+  - titre: "The Use of Knowledge in Society"
+    auteur: "F. A. Hayek"
+    date: "1945-09"
+    url: "https://www.econlib.org/library/Essays/hykKnw.html"
+    reference: "American Economic Review 35(4), pp. 519-530 (p. 519 annoncée, non contrôlée)"
+    type: "primaire"
+    extrait: "The peculiar character of the problem of a rational economic order is determined precisely by the fact that the knowledge of the circumstances of which we must make use never exists in concentrated or integrated form but solely as the dispersed bits of incomplete and frequently contradictory knowledge which all the separate individuals possess."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Formulation exacte, lue dans la réédition Econlib de l'article de l'AER (sept. 1945, pp. 519-530). La page 519 annoncée n'a pas été contrôlée sur le fac-similé. Old text was a back-translation of the French. Quiz 083 (en.yml) paraphrases it faithfully, no change."
+  consulte: 2026-12-04
+- chapitre: Individualism according to Mises
+  passage: Only the individual thinks. Only the individual reasons. Only the individual acts.
+  affirmation: Mises wrote that only the individual thinks, reasons and acts.
+  statut: corrigee
+  avant: 'He wrote: *Only the individual thinks, only he reasons, only he acts.*'
+  sources:
+  - titre: 'Socialism: An Economic and Sociological Analysis'
+    auteur: Ludwig von Mises, tr. J. Kahane
+    date: 1922; English new ed. 1951
+    url: https://archive.org/details/SocialismAnEconomicAndSociologicalAnalysis
+    reference: Jonathan Cape, 1951, Part II, Section I, ch. I 'The Nature of Economic Activity', sect. 2 'Rational Action', p. 113
+    type: primaire
+  - titre: "Socialism: An Economic and Sociological Analysis"
+    auteur: "Ludwig von Mises, tr. J. Kahane"
+    date: "1922"
+    url: "https://www.econlib.org/library/Mises/msS.html?chapter_num=11"
+    reference: "Part II, ch. 5 « The Nature of Economic Activity », § 2 « Rational Action » (éd. Econlib) ; p. 113 éd. Cape 1951 non vérifiée"
+    type: "primaire"
+    extrait: "All rational action is in the first place individual action. Only the individual thinks. Only the individual reasons. Only the individual acts. How society arises from the action of individuals will be shown in a later part of our discussion."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Formulation exacte. Sur Econlib, le chapitre est numéroté Part II, ch. 5 « The Nature of Economic Activity », § 2 « Rational Action » ; l'édition Cape 1951 annoncée le numérote Section I, ch. I. La p. 113 n'a pas été vérifiée. Wording now exact and the work named. Quiz 086 (en.yml) paraphrases, no change."
+  consulte: 2026-12-04
+- chapitre: Kant and moral autonomy
+  passage: Kant's famous formula, *Sapere aude*
+  affirmation: Kant took Sapere aude from Horace and made it the motto of the Enlightenment in his 1784 essay.
+  statut: verifiee
+  sources:
+  - titre: 'Beantwortung der Frage: Was ist Aufklärung?'
+    auteur: Immanuel Kant
+    date: 1784-12
+    url: https://de.wikisource.org/wiki/Beantwortung_der_Frage:_Was_ist_Aufkl%C3%A4rung%3F
+    reference: Berlinische Monatsschrift 4 (1784), Zwölftes Stück, pp. 481-494
+    type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Orthographe de 1784. Texte daté de Königsberg, 30 septembre 1784, paru dans la livraison de décembre. « Sapere aude » vient d'Horace (Épîtres I, 2, 40) ; Kant en fait la devise des Lumières. Kant: « Sapere aude! Habe Muth dich deines eigenen Verstandes zu bedienen! ist also der Wahlspruch der Aufklärung », with the source Horace, Epistles I, 2, 40. « Dare to think for yourself » is a free gloss of Kant's own gloss (have courage to use your own understanding). Same in quiz 087 (en.yml)."
+  consulte: 2026-12-04
+- chapitre: Marx and historical materialism
+  passage: It is not the consciousness of men that determines their existence
+  affirmation: 'Marx: it is men''s social existence that determines their consciousness.'
+  statut: verifiee
+  sources:
+  - titre: A Contribution to the Critique of Political Economy, Preface
+    auteur: Karl Marx
+    date: '1859'
+    url: https://www.marxists.org/archive/marx/works/1859/critique-pol-economy/preface.htm
+    reference: Progress Publishers, Moscow, 1977 translation
+    type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Formulation exacte, dans la traduction Progress Publishers (Moscou, 1977). Préface datée de Londres, janvier 1859. Original allemand : Zur Kritik der politischen Ökonomie, Vorwort. Exact: « It is not the consciousness of men that determines their existence, but their social existence that determines their consciousness. » The course adds « on the contrary » (German « sondern umgekehrt »). Edit adds the source to the introducing line and replaces « what he called historical materialism » (Engels's later term) by « what came to be called »."
+  consulte: 2026-12-04
+- chapitre: The multiple faces of collectivism
+  passage: Each of them extols a different collectivist entity
+  affirmation: 'Mises: there is no uniform collectivist ideology but many collectivist doctrines, each extolling its own collective entity.'
+  statut: corrigee
+  avant: '*There is no uniform collectivist ideology, but many collectivist doctrines. Each exalts a different collective entity.*'
+  sources:
+  - titre: 'Theory and History: An Interpretation of Social and Economic Evolution'
+    auteur: Ludwig von Mises
+    date: '1957'
+    url: https://archive.org/details/TheoryAndHistory
+    reference: Yale University Press, 1957, ch. 11 'The Challenge of Scientism', sect. 2 'The Collectivist Dogma', p. 251
+    type: primaire
+  - titre: "Theory and History: An Interpretation of Social and Economic Evolution"
+    auteur: "Ludwig von Mises"
+    date: "1957"
+    url: "https://mises.org/online-book/theory-and-history/chapter-11-challenge-scientism"
+    reference: "ch. 11 « The Challenge of Scientism », § 2 « The Collectivist Dogma » (p. 251 Yale 1957 non vérifiée)"
+    type: "primaire"
+    extrait: "There is no uniform collectivist ideology, but many collectivist doctrines. Each of them extols a different collectivist entity and requests all decent people to submit to it."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Formulation exacte, ch. 11 « The Challenge of Scientism », § 2 « The Collectivist Dogma ». L'édition en ligne n'a pas de pagination : la p. 251 (Yale, 1957) n'a pas été vérifiée. Wording now exact and the work named (the French course already cited Théorie et Histoire)."
+  consulte: 2026-12-04
+- chapitre: Popper's open and closed societies
+  passage: the magical or tribal or collectivist society will also be called the closed society
+  affirmation: Popper calls the magical, tribal or collectivist society closed, and the society of personal decisions open.
+  statut: corrigee
+  avant: '> I call closed society the magical or tribal society, and open society that in which individuals are confronted with personal decisions.'
+  sources:
+  - titre: 'The Open Society and Its Enemies, vol. I: The Spell of Plato'
+    auteur: Karl Popper
+    date: '1945'
+    url: https://archive.org/details/in.ernet.dli.2015.187315
+    reference: Routledge & Kegan Paul, ch. 10 'The Open Society and Its Enemies', sect. I, p. 173
+    type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Lue dans le texte intégral du scan, ch. 10, p. 173. Le scan est un retirage de la 5e édition révisée (1966) et non l'édition de 1945. Seul le début est lu mot à mot ; la fin (après « closed society ») est reconstituée. Old text was a back-translation of the French edition (Tome I, p. 199). Quiz 088 (en.yml) paraphrases faithfully, no change."
+  consulte: 2026-12-04
+- chapitre: The flaw in the fiat system
+  passage: The root problem with conventional currency is all the trust
+  affirmation: Satoshi Nakamoto wrote that the root problem of conventional currency is the trust it requires, which central banks have often breached.
+  statut: corrigee
+  avant: '> The fundamental problem with conventional currencies is the trust that has to be placed in them for them to work. You have to trust the central bank not to devalue the currency, but the history of fiat currencies is full of violations of this trust.'
+  sources:
+  - titre: Bitcoin open source implementation of P2P currency
+    auteur: Satoshi Nakamoto, P2P Foundation forum
+    date: '2009-02-11'
+    url: https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/
+    type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Phrase authentique mais tronquée dans la citation donnée (il manque « that's required to make it work »). Message de Satoshi Nakamoto sur le forum P2P Foundation, 11 février 2009. Back-translation replaced by Satoshi's own English; the introducing line now names the post. Quiz 092 (en.yml) paraphrases faithfully, no change."
+  consulte: 2026-12-04
+- chapitre: The mailing list and the manifesto
+  passage: Privacy is necessary for an open society in the electronic age. [...]
+  affirmation: 'Hughes: privacy is necessary for an open society; we cannot expect large organizations to grant it.'
+  statut: corrigee
+  avant: '> Privacy is essential to an open society in the electronic age. We cannot expect governments, corporations, or other large organizations to guarantee our privacy.'
+  sources:
+  - titre: A Cypherpunk's Manifesto
+    auteur: Eric Hughes
+    date: '1993-03-09'
+    url: https://www.activism.net/cypherpunk/manifesto.html
+    type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Première phrase du manifeste, exacte. La page est signée « by Eric Hughes » et datée du 9 mars 1993. Two non-adjacent sentences, now exact with the omission marked. Quiz 097 (en.yml) paraphrases faithfully, no change. The date line (March 9, 1993) was already corrected today."
+  consulte: 2026-12-04
+- chapitre: 'Philosophy: cryptography over institutions'
+  passage: 'The cypherpunks drew the conclusion: in a digital society where cash is disappearing'
+  affirmation: The manifesto ties privacy to anonymous transaction systems, cash so far being the main one; the cypherpunks concluded that anonymous digital money had to be built.
+  statut: corrigee
+  avant: But in a digital society where cash is disappearing, **a digital currency with the same properties of anonymity must be invented.**
+  sources:
+  - titre: A Cypherpunk's Manifesto
+    auteur: Eric Hughes
+    date: '1993-03-09'
+    url: https://www.activism.net/cypherpunk/manifesto.html
+    type: primaire
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Cette phrase n'est pas dans le manifeste : c'est un commentaire à la 3e personne, pas du Hughes. Le texte réel dit seulement que la vie privée exige des systèmes de transaction anonymes, dont le cash était jusqu'ici le principal. Paraphrase du cours, texte laissé. Manifesto: « privacy in an open society requires anonymous transaction systems. Until now, cash has been the primary such system. » and cypherpunks defend privacy « with cryptography, with anonymous mail forwarding systems, with digital signatures, and with electronic money ». It does not say cash is disappearing: that inference is now presented as the course's. Same change in quiz 098 (en.yml)."
+  consulte: 2026-12-04
+- chapitre: '"Cypherpunks write code"'
+  passage: Hence the formula at the heart of the manifesto
+  affirmation: « Cypherpunks write code » is a formula of Hughes's manifesto.
+  statut: corrigee
+  avant: 'Hence the formula that concludes the manifesto:'
+  sources:
+  - titre: A Cypherpunk's Manifesto
+    auteur: Eric Hughes
+    date: '1993-03-09'
+    url: https://www.activism.net/cypherpunk/manifesto.html
+    type: primaire
+  note: "Atelier recherche 2026-12-04 : sans objet : Phrase de transition d'un commentateur, absente du manifeste (vérifié sur activism.net). Ce n'est pas une citation de Hughes ; la formule visée est probablement « Cypherpunks write code. » Phrase de transition du cours ; la formule citée ensuite, « Cypherpunks write code. », est bien dans le manifeste. Texte laissé. The sentence is in the body of the manifesto; the text ends with « Onward. » Quiz 099 (en.yml) does not repeat the « concludes » claim, no change."
+  consulte: 2026-12-04
+- chapitre: '"Cypherpunks write code"'
+  passage: he wrote the entire Bitcoin code before even writing the white paper
+  affirmation: Satoshi said he wrote the code before writing the white paper.
+  statut: verifiee
+  sources:
+  - titre: 'Re: Bitcoin P2P e-cash paper'
+    auteur: Satoshi Nakamoto, Cryptography mailing list
+    date: '2008-11-09'
+    url: https://satoshi.nakamotoinstitute.org/emails/cryptography/6/
+    type: primaire
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le texte donné est une paraphrase à la 3e personne. L'original, à la 1re personne, est dans la réponse de Satoshi à Hal Finney du 9 novembre 2008 (01:58:48 UTC), précédé de « I actually did this kind of backwards. » Paraphrase du cours, texte laissé. « I actually did this kind of backwards. I had to write all the code before I could convince myself that I could solve every problem, then I wrote the paper. » Same claim in quiz 099 (en.yml)."
+  consulte: 2026-12-04
+- chapitre: And what about Bitcoin?
+  passage: Drawing of Leonard Read with his quote
+  affirmation: 'Leonard Read: left and right both describe authoritarian positions; liberty has no horizontal relationship to authoritarianism.'
+  statut: contestee
+  sources:
+  - titre: Neither Left Nor Right
+    auteur: Leonard E. Read, The Freeman
+    date: 1956-01
+    url: https://fee.org/articles/neither-left-nor-right/
+    type: primaire
+  note: "Atelier recherche 2026-12-04 : introuvable par l'atelier : à vérifier en ligne. Ce n'est pas une citation mais une légende d'image. La phrase est absente de l'article « Neither Left Nor Right » de Leonard E. Read (The Freeman, janvier 1956), qui existe bien sur fee.org. Texte laissé. Exact: « \"Left\" and \"right\" are each descriptive of authoritarian positions. Liberty has no horizontal relationship to authoritarianism. » The image alt text paraphrases it faithfully."
+  consulte: 2026-12-04
+- chapitre: Quiz 031 (en.yml)
+  passage: Proudhon's famous formula "Property is theft."
+  affirmation: Proudhon's formula « Property is theft ».
+  statut: verifiee
+  sources:
+  - titre: Qu'est-ce que la propriété ?
+    auteur: Pierre-Joseph Proudhon
+    date: '1840'
+    url: https://fr.wikisource.org/wiki/Qu%E2%80%99est_ce_que_la_propri%C3%A9t%C3%A9_%3F/Chapitre_1
+    reference: ch. I
+    type: primaire
+  - titre: Pierre-Joseph Proudhon
+    auteur: Wikiquote
+    date: '2026'
+    url: https://en.wikiquote.org/wiki/Pierre-Joseph_Proudhon
+    type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. « Property is theft » traduit fidèlement « La propriété, c'est le vol », au chapitre I (1840). L'extrait réunit deux passages du même chapitre. Seule la formule est de Proudhon, la phrase d'introduction est du commentaire. French « La propriété, c'est le vol ! » (ch. I); Tucker's 1876 translation renders it « Property is robbery », « Property is theft » being the usual rendering."
+  consulte: 2026-12-04
+- chapitre: Quiz 050 (en.yml)
+  passage: '''abandoned free-market principles to save the free-market system'''
+  affirmation: Bush said he had abandoned free-market principles to save the free-market system.
+  statut: verifiee
+  sources:
+  - titre: Lou Dobbs Tonight, transcript
+    auteur: CNN
+    date: '2008-12-16'
+    url: http://transcripts.cnn.com/TRANSCRIPTS/0812/16/ldt.01.html
+    type: primaire
+  - titre: "Lou Dobbs Tonight, transcript (aired December 16, 2008, 19:00 ET)"
+    auteur: "George W. Bush, interviewé par Candy Crowley (CNN)"
+    date: "2008-12-16"
+    url: "https://transcripts.cnn.com/TRANSCRIPTS/0812/16/ldt.01.html"
+    reference: "CNN rush transcript, ldt.01"
+    type: "primaire"
+    extrait: "I've abandoned free market principles to save the free market system."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. L'auteur réel est George W. Bush (extrait vidéo d'un entretien avec Candy Crowley), diffusé dans Lou Dobbs Tonight le 16 décembre 2008. CNN n'est que le diffuseur. L'original est à la 1re personne (« I've abandoned »), sans trait d'union. Clip of Bush: « I've abandoned free market principles to save the free market system. » (CNN interview, 16 December 2008)."
+  consulte: 2026-12-04
+- chapitre: Quiz 037 (en.yml)
+  passage: one of the great mistakes is to judge policies and programs by their intentions rather than their results
+  affirmation: 'Friedman: judging policies by intentions rather than results is a great mistake.'
+  statut: corrigee
+  avant: Friedman wrote that one of the biggest mistakes is to judge policies on their intentions rather than their results
+  sources:
+  - titre: Milton Friedman
+    auteur: Wikiquote
+    date: '2026'
+    url: https://en.wikiquote.org/wiki/Milton_Friedman
+    reference: cites the interview with Richard Heffner, The Open Mind, 7 December 1975
+    type: secondaire
+  - titre: "The Open Mind: « Living Within Our Means » (entretien avec Richard Heffner)"
+    auteur: "Milton Friedman"
+    date: "1975-12-07"
+    url: "https://www.thirteen.org/openmind-archive/public-affairs/living-within-our-means/"
+    reference: "vidéo, à partir de 1 min 55 s (sur 28 min 38 s)"
+    type: "primaire"
+    extrait: "One of the great mistakes is to judge policies and programs by their intentions rather than their results."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. L'auteur est Milton Friedman, pas Wikiquote. Vidéo d'origine non consultée (page vide à la récupération) : texte et repère (1 min 55) repris de Quote Investigator, qui confirme l'attribution : https://quoteinvestigator.com/2024/03/22/intentions-results/ Spoken in a TV interview, not written. The following clause (programs « for the poor » with opposite effects) belongs to the same 1975 answer according to common citation, but was not verified here; the course blockquote at en.md line 500 is outside this audit range."
+  consulte: 2026-12-04

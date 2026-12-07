@@ -1,0 +1,433 @@
+# sources.yml — min303 · format: docs/course_sources.md
+
+# --- Bitcoin Mining Evolution, CPU to Industrial Scale ---
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "when IBM researchers published a semi-proof-of-work system"
+  affirmation: "In 1992 IBM researchers published a semi-proof-of-work (pricing via processing) system."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : Dwork et Naor (CRYPTO '92) étaient à IBM Almaden ; « semi-proof-of-work » est une formule de commentateur. L'article de Dwork et Naor (CRYPTO '92) existe bien. Les auteurs étaient alors à IBM Almaden, mais le texte ne parle jamais de « semi-proof-of-work ». C'est une formule de commentateur, pas une citation de l'article."
+  sources:
+    - titre: "Pricing via Processing or Combatting Junk Mail"
+      auteur: "Cynthia Dwork, Moni Naor"
+      date: "1992"
+      url: "https://www.microsoft.com/en-us/research/publication/pricing-via-processing-or-combatting-junk-mail/"
+      reference: "We present a computational technique for combatting junk mail in particular"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "Years later, Adam Back independently reinvented the concept with Hashcash"
+  affirmation: "Adam Back created Hashcash (1997) independently of earlier work."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : paraphrase fidèle (Back dit avoir ignoré Dwork et Naor), mais l'extrait n'a pas pu être relu dans le PDF : à vérifier en ligne. Le fond est juste : Back dit avoir ignoré les travaux de Dwork et Naor (hashcash date de 1997). La phrase du cours est une paraphrase. L'extrait n'a pas pu être relu dans le PDF (texte non extractible) : il est rapporté de mémoire et confirmé par recherche."
+  sources:
+    - titre: "Hashcash - A Denial of Service Counter-Measure"
+      auteur: "Adam Back"
+      date: "2002-08-01"
+      url: "https://cs.miami.edu/home/burt/learning/csc595.192/docs/hashcash.pdf"
+      reference: "At the time of publication of [1] the author was not aware of the prior work by Dwork and Naor in [2] who proposed a CPU pricing function for the application of combatting junk email."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "The Genesis block, mined January 3rd, 2009"
+  affirmation: "The genesis block was mined on January 3, 2009."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Le fait est exact et la reformulation fidèle. La seule source est Wikipédia."
+  sources:
+    - titre: "Bitcoin (section 2008–2009: Creation)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bitcoin"
+      reference: "On 3 January 2009, the bitcoin network was created when Nakamoto mined the starting block of the chain, known as the genesis block."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "\"Chancellor on brink of second bailout for banks,\""
+  affirmation: "The Times headline embedded in the genesis block reads 'Chancellor on brink of second bailout for banks' (embedded in the coinbase, not the block header)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ce texte est inscrit dans le coinbase du bloc genesis ; c'est le titre du Times du 3 janvier 2009. Wikipédia le cite aussi."
+  sources:
+    - titre: "Bitcoin Core source: src/kernel/chainparams.cpp"
+      auteur: "Satoshi Nakamoto / Bitcoin Core developers"
+      date: "2009-01-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp"
+      reference: "const char* pszTimestamp = \"The Times 03/Jan/2009 Chancellor on brink of second bailout for banks\";"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "The 50 bitcoins from this Genesis block cannot be spent"
+  affirmation: "The 50 BTC of the genesis block are unspendable."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Commentaire du code source. Le cours reformule (« 50 bitcoins »), mais le sens est le même."
+  sources:
+    - titre: "Bitcoin Core source: src/kernel/chainparams.cpp"
+      auteur: "Bitcoin Core developers"
+      date: ""
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp"
+      reference: "Build the genesis block. Note that the output of its generation transaction cannot be spent since it did not originally exist in the database."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "Genesis block's hash is approximately 2,500 times lower than necessary to meet difficulty requirements, suggesting Satoshi spent five to six days mining this specific block"
+  affirmation: "The genesis block hash is about 20 times below the target, suggesting 5-6 days of mining."
+  statut: corrigee
+  avant: "approximately 20 times lower than necessary"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Recalculé : cible de difficulté 1 = 0xFFFF × 2^208 ; hash du bloc genesis 0x000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f ; cible / hash = 2 536, soit environ 2 500 fois (deux zéros hexadécimaux de plus, comme le dit le Bitcoin Wiki), pas 20. Le Bitcoin Wiki indique deux zéros hexadécimaux de plus que nécessaire, soit un facteur d'environ 256 et non 20. Les 6 jours de minage n'y sont qu'une hypothèse parmi d'autres. Aucune source pour « 20 fois »."
+  sources:
+    - titre: "Genesis block"
+      auteur: "Bitcoin Wiki"
+      date: ""
+      url: "https://en.bitcoin.it/wiki/Genesis_block"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "The next block wasn't found until six days later on January 9th"
+  affirmation: "Block 1 was mined on January 9, 2009, six days after the genesis block."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Horodatage du bloc 1 : 2009-01-09 02:54:25 UTC, soit environ 6 jours après le genesis."
+  sources:
+    - titre: "Block 1"
+      auteur: "Bitcoin blockchain"
+      date: "2009-01-09"
+      url: "https://mempool.space/block/00000000839a8e6886ab5951d76f411475428afc90947ee320161bbf18eb6048"
+      reference: "\"timestamp\":1231469665"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "blockchain analysis by Sergio Demian Lerner in 2013"
+  affirmation: "Sergio Demian Lerner identified the Patoshi pattern in 2013 by analyzing extra nonce values of early blocks."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. L'analyse de Lerner date bien d'avril 2013 ; la phrase du cours ne fait que la décrire."
+  sources:
+    - titre: "The Well Deserved Fortune of Satoshi Nakamoto, Bitcoin creator, Visionary and Genius"
+      auteur: "Sergio Demian Lerner"
+      date: "2013-04-17"
+      url: "https://bitslog.com/2013/04/17/the-well-deserved-fortune-of-satoshi-nakamoto/"
+      reference: "I estimate at eyesight that Satoshi fortune is around 1M Bitcoins, or 100M USD at current exchange rate."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "evidenced by a \"double helix\" pattern around block 1,400"
+  affirmation: "Lerner found a 'double helix' pattern around block 1,400 suggesting two mining machines."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. L'article de Lerner du 17 avril 2013 ne parle ni de « double helix » ni du bloc 1400. La formule vient peut-être d'un billet ultérieur (non trouvé)."
+  sources:
+    - titre: "The Well Deserved Fortune of Satoshi Nakamoto"
+      auteur: "Sergio Demian Lerner"
+      date: "2013-04-17"
+      url: "https://bitslog.com/2013/04/17/the-well-deserved-fortune-of-satoshi-nakamoto/"
+      type: primaire
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "Estimates place Satoshi's holdings between 600,000 and 1.2 million bitcoins"
+  affirmation: "Estimates of Satoshi's holdings range from 600,000 to 1.2 million BTC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Lerner donne environ 1 million de BTC (1 148 800 BTC non dépensés sur les blocs 0 à 36288) ; la fourchette du cours reste une estimation non sourcée. Lerner avance environ 1 million de BTC, et 1 148 800 BTC jamais dépensés sur les blocs 0 à 36288. La fourchette « 600 000 à 1,2 million » ne figure pas dans l'article."
+  sources:
+    - titre: "The Well Deserved Fortune of Satoshi Nakamoto, Bitcoin creator, Visionary and Genius"
+      auteur: "Sergio Demian Lerner"
+      date: "2013-04-17"
+      url: "https://bitslog.com/2013/04/17/the-well-deserved-fortune-of-satoshi-nakamoto/"
+      reference: "I estimate at eyesight that Satoshi fortune is around 1M Bitcoins, or 100M USD at current exchange rate."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "Satoshi's mining ceased July 8th, 2010, just three days before Bitcoin gained widespread Slashdot attention"
+  affirmation: "Satoshi's Patoshi-pattern mining ceased on July 8, 2010, three days before the Slashdot post of July 11, 2010."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Les analyses du motif Patoshi (Whale Alert, Lerner) situent l'arrêt vers mai 2010 (vers le bloc 54316), pas le 8 juillet 2010. Aucune source primaire pour cette date."
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "A mysterious 24-hour period in May 2010 saw no blocks found"
+  affirmation: "In May 2010 there was a 24-hour period with no blocks found, followed by resumption of Satoshi's pattern."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source trouvée pour une période de 24 h sans bloc en mai 2010."
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "Satoshi's December 2009 plea for a \"gentleman's agreement\" to avoid GPU mining"
+  affirmation: "Satoshi asked for a 'gentleman's agreement' to postpone the GPU arms race in December 2009."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message du 12 décembre 2009 dans le fil « A few suggestions ». Le lien annoncé (topic=2185, daté 2010-12-10) est faux : il mène à un autre fil."
+  sources:
+    - titre: "Re: A few suggestions (Bitcointalk)"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-12-12"
+      url: "https://bitcointalk.org/index.php?topic=12.msg54#msg54"
+      reference: "We should have a gentleman's agreement to postpone the GPU arms race as long as we can for the good of the network. It's much easer to get new users up to speed if they don't have to worry about GPU drivers and compatibility."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "In May 2010, Laszlo Hanyecz published the first open-source GPU mining implementation"
+  affirmation: "Laszlo Hanyecz published the first open-source GPU miner in May 2010."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : le message du 10 mai 2010 annonce un prototype OpenCL ; « première implémentation open source publiée » n'est pas établi. Le 10 mai 2010, Laszlo annonce un prototype de minage par OpenCL. Que ce soit la « première implémentation open source publiée » n'est pas établi par ce message."
+  sources:
+    - titre: "Generating Bitcoins with your video card (OpenCL/CUDA)"
+      auteur: "Laszlo Hanyecz"
+      date: "2010-05-10"
+      url: "https://bitcointalk.org/index.php?topic=133.0"
+      reference: "I have a working prototype of Bitcoin generation with OpenCL."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "On May 18th, 2010, he offered 10,000 bitcoins for pizza delivery"
+  affirmation: "On May 22, 2010 Laszlo Hanyecz paid 10,000 BTC for two pizzas, the first known real-world purchase."
+  statut: corrigee
+  avant: "On May 22nd, 2010, he offered 10,000 bitcoins for pizza delivery, completing the first real-world Bitcoin transaction."
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. L'offre date du 18 mai ; le 22 mai Laszlo écrit « I successfully traded 10,000 bitcoins for pizza ». L'offre date du 18 mai 2010. Le 22 mai, c'est la livraison : « I just want to report that I successfully traded 10,000 bitcoins for pizza. »"
+  sources:
+    - titre: "Pizza for bitcoins?"
+      auteur: "Laszlo Hanyecz"
+      date: "2010-05-18"
+      url: "https://bitcointalk.org/index.php?topic=137.0"
+      reference: "I'll pay 10,000 bitcoins for a couple of pizzas.. like maybe 2 large ones so I have some left over for the next day."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "consuming approximately eight pizzas and spending over 100,000 bitcoins total"
+  affirmation: "Hanyecz repeated the offer, buying about eight pizzas for over 100,000 BTC in total."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. L'article Wikipédia annoncé n'existe plus (404) et l'article Bitcoin ne donne ni le total ni le nombre de pizzas. Le chiffre de 100 000 BTC vient d'entretiens de presse rapportés, sans source primaire trouvée."
+  sources:
+    - titre: "Bitcoin Pizza Day (Wikipedia)"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Bitcoin_pizza_day"
+      type: secondaire
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "The Slashdot effect of July 11th, 2010"
+  affirmation: "A Slashdot post about Bitcoin 0.3 on July 11, 2010 brought Bitcoin's first major publicity surge."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. L'article « Bitcoin Releases Version 0.3 » est paru sur Slashdot le 11 juillet 2010. L'extrait est la première phrase du texte de l'auteur, teppy."
+  sources:
+    - titre: "Bitcoin Releases Version 0.3"
+      auteur: "Slashdot (soumis par teppy)"
+      date: "2010-07-11"
+      url: "https://news.slashdot.org/story/10/07/11/1747245/bitcoin-releases-version-03"
+      reference: "How's this for a disruptive technology?"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "Bitcoin's only maximum difficulty adjustment (a 300% increase)"
+  affirmation: "The difficulty adjustment of mid-July 2010 hit the maximum (a 300% increase); it was the only time the cap applied."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Un tableau des ajustements publié sur Bitcointalk montre +300 % au 16 juillet 2010. Son auteur n'a pas été vérifié, ni le fait que ce soit le seul ajustement au plafond (×4)."
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "average block times dropping to 2.5 minutes"
+  affirmation: "Average block times dropped to 2.5 minutes before the difficulty adjustment."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source trouvée pour des blocs à 2,5 minutes en moyenne."
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "control an estimated 20-30% of network hash rate from mid to late 2010"
+  affirmation: "ArtForz controlled an estimated 20-30% of network hashrate in mid to late 2010."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source pour 20 à 30 % du hashrate en 2010. Les analyses Patoshi situent la fin de son minage vers mai 2010."
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "His \"ArtFarm\" featured 24 GPUs in Bitcoin's first purpose-built mining facility."
+  affirmation: "ArtForz's 'ArtFarm' had 24 GPUs and was the first purpose-built mining facility."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Only secondary sources. Bitcoin.com reports 24 Radeon 5970s, but another blog doubts they were all 5970s. Neither calls it the first purpose-built facility, and Laszlo Hanyecz's GPU mining came first."
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "The first ASIC, an Avalon miner delivered to Jeff Garzik in January 2013"
+  affirmation: "The first ASIC miner (Avalon) was delivered to Jeff Garzik in February 2013."
+  statut: corrigee
+  avant: "delivered to Jeff Garzik in February 2013"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Garzik a reçu la première unité Avalon fin janvier 2013 (source d'époque, secondaire). Garzik received the first Avalon unit at the end of January 2013, not February. Sources from the time (Bitcoin Magazine, CoinDesk, Bitcoin Wiki) agree on January. I could not check the current wording of the Wikipedia article."
+  sources:
+    - titre: "Working Avalon ASIC Confirmed"
+      auteur: "Bitcoin Magazine"
+      date: "2013-01-31"
+      url: "https://bitcoinmagazine.com/business/working-avalon-asic-confirmed-1359613230"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Mining Evolution, CPU to Industrial Scale"
+  passage: "Bitmain emerged dominant, controlling 75-80% of ASIC sales by 2017 with their commodity Antminer S9"
+  affirmation: "Bitmain controlled 75-80% of ASIC sales by 2017 with the Antminer S9."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : chiffre de Bitmain : 77 % du matériel Bitcoin en 2017 (prospectus d'introduction, via BitMEX Research) ; la fourchette 75-80 % est compatible mais attribuée au seul S9 sans source. Bitmain's own figure, from its IPO filing, is 77% of Bitcoin hardware in 2017. Bernstein (2018) estimated 70-80%. The 75-80% range attributed to the S9 alone is not sourced."
+  sources:
+    - titre: "Unboxing Bitmain's IPO"
+      auteur: "BitMEX Research"
+      date: "2018-08-30"
+      url: "https://www.bitmex.com/blog/unboxing-bitmain"
+      reference: "in 2017 Bitmain claims to have had a cryptocurrency market share of 85% and a Bitcoin share of 77%"
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- From Dice Games to Industrial Operations ---
+- chapitre: "From Dice Games to Industrial Operations"
+  passage: "A single chip from a five-year-old mining machine can outperform 30 top graphics cards"
+  affirmation: "One ASIC chip from a five-year-old miner outperforms 30 top graphics cards in hashrate."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. No source found. The closest is the Biostar BTC-24GH board (2013), said to equal 30 Radeon HD 7970s. That is a whole board, not one chip from a five-year-old machine."
+
+- chapitre: "From Dice Games to Industrial Operations"
+  passage: "Modern mining machines typically contain 150 or more specialized chips"
+  affirmation: "Modern miners contain 150 or more chips."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. No source found for this phrase."
+
+- chapitre: "From Dice Games to Industrial Operations"
+  passage: "Bitmain holding approximately 70% market share through their Antminer line"
+  affirmation: "Bitmain holds about 70% of the ASIC market."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Estimates from analysts (Bernstein, 2018) range from 70% to 80%, and some say up to 85%. There is no primary source for an exact 70%."
+
+- chapitre: "From Dice Games to Industrial Operations"
+  passage: "auto-tuning features improving efficiency by 9-19%"
+  affirmation: "Custom firmware auto-tuning improves efficiency by 9-19%."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Vendor figures vary by machine. Braiins gives 5% to 15%+ and +9% on the S19 XP. No source pairs 9% with 19%."
+
+# --- The Geopolitics of Bitcoin Mining ---
+- chapitre: "The Geopolitics of Bitcoin Mining"
+  passage: "Methane is 84 times more potent than CO₂"
+  affirmation: "Methane is 84 times more potent than CO2 (20-year GWP)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : « 84 fois plus puissant » n'est vrai que sur 20 ans (GWP20 = 84 ; GWP100 = 28). The source gives GWP20 of CH4 = 84 (no climate-carbon feedbacks), 86 with them, and GWP100 = 28. \"84 times more potent\" is a popular paraphrase that only holds over 20 years. The same value is in Table 8.A.1."
+  sources:
+    - titre: "Climate Change 2013: The Physical Science Basis. WG1 AR5, Chapter 8: Anthropogenic and Natural Radiative Forcing"
+      auteur: "Myhre, G. et al. (IPCC)"
+      date: "2013"
+      url: "https://www.ipcc.ch/site/assets/uploads/2018/02/WG1AR5_Chapter08_FINAL.pdf"
+      reference: "Table 8.7; Table 8.A.1, p. 731-738"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Geopolitics of Bitcoin Mining"
+  passage: "just 35 landfills powering 320 megawatts could make the entire Bitcoin network carbon neutral"
+  affirmation: "35 landfills powering 320 MW could make the Bitcoin network carbon neutral."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : la source dit « carbon negative » et environ 280 MW (35 × 8 MW), pas 320 MW ; estimation approximative d'une source favorable à Bitcoin. BatCoinz, a pro-Bitcoin source, says 35 landfills at 8 MW each, which is about 280 MW, not 320. It says \"carbon negative\", not \"carbon neutral\". This is a rough estimate."
+  sources:
+    - titre: "35 Landfills Mining Bitcoin = A Net zero emission Bitcoin network"
+      auteur: "BatCoinz"
+      date: "2022"
+      url: "https://batcoinz.com/?p=1654"
+      reference: "it would take only 35 landfills each producing 8 MW to make the network carbon negative"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Symbiosis of Bitcoin Mining and Electrification ---
+- chapitre: "Symbiosis of Bitcoin Mining and Electrification"
+  passage: "energy typically represents 80-85% of operational expenses"
+  affirmation: "Energy typically represents 80-85% of miners' operating expenses."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. No source found for 80-85%."
+
+- chapitre: "Symbiosis of Bitcoin Mining and Electrification"
+  passage: "With units consuming just 3–5 kilowatts"
+  affirmation: "Mining units consume 3-5 kilowatts."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. This fragment has no context and no source was found."
+
+- chapitre: "Symbiosis of Bitcoin Mining and Electrification"
+  passage: "removing miners from local grids often raises consumer bills by 25% or more"
+  affirmation: "European case studies show removing miners raises consumer bills by 25% or more."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. No study found. Studies found go the other way: miners raise bills by about 5-9% in Texas (Wood Mackenzie) and in upstate New York (Benetton et al.)."
+
+# --- Gridless Mining ---
+- chapitre: "Gridless Mining"
+  passage: "approximately 600 million people lacking electricity access"
+  affirmation: "About 600 million people in Africa lack electricity access."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : le 666 millions du rapport SDG 7 (2023) est mondial ; le texte parle de l'Afrique, où se trouve l'essentiel de ce déficit : chiffre africain non confirmé. The 2025 report says 666 million (2023 data). The 2026 edition says 655 million. \"About 600 million\" understates both."
+  sources:
+    - titre: "Tracking SDG 7: The Energy Progress Report 2025"
+      auteur: "IEA, IRENA, UNSD, World Bank, WHO"
+      date: "2025-06-25"
+      url: "https://www.worldbank.org/en/topic/energy/publication/tracking-sdg-7-the-energy-progress-report-2025"
+      reference: "Almost 92% of the world's population now has access to electricity, leaving over 666 million people without electricity in 2023."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Gridless Mining"
+  passage: "The continent possesses nearly 400 gigawatts of potential hydro capacity"
+  affirmation: "Africa has nearly 400 GW of potential hydro capacity."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. The source found cites IRENA for \"over 300 GW\" of untapped hydro potential in Africa. No source gives 400 GW."
+
+- chapitre: "Gridless Mining"
+  passage: "Mining revenue historically averages 7–11 cents per kilowatt-hour, with over 90% of days above 7 cents"
+  affirmation: "Mining revenue averages 7-11 cents per kWh, with over 90% of days above 7 cents."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. No source found for 7-11 cents per kWh or \"90% of days\"."
+
+- chapitre: "Gridless Mining"
+  passage: "producers often receive about 30% of gross revenue"
+  affirmation: "Energy producers in revenue-sharing deals often receive about 30% of gross revenue."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. This fragment has no context and no source was found."
+
+- chapitre: "Gridless Mining"
+  passage: "sometimes up to 70%"
+  affirmation: "Remote miners can form up to 70% of demand on small grids."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. This fragment has no context and no source was found."
+
+# --- Designing Smarter Mining Farms ---
+- chapitre: "Designing Smarter Mining Farms"
+  passage: "Butterfly Labs' \"Jalapeno"
+  affirmation: "Butterfly Labs' 'Jalapeno' was among the first ASIC devices, USB-stick-sized."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). The Jalapeno was Butterfly Labs' 5 GH/s ASIC, ordered in 2012 and shipped from April to June 2013 after long delays."
+  sources:
+    - titre: "Butterfly Labs' Jalapeno aims to spice up bitcoin mining"
+      auteur: "CoinDesk"
+      date: "2013-04-24"
+      url: "https://www.coindesk.com/jalapeno-aims-to-spice-up-bitcoin-mining"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Designing Smarter Mining Farms"
+  passage: "a situation that occurred during 2018 when many operations lost money daily"
+  affirmation: "In 2018 many mining operations ran at a loss."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. This general claim about the 2018 bear market has no specific source."
+
+# --- Understanding Stratum V2 Mining Protocol ---
+- chapitre: "Understanding Stratum V2 Mining Protocol"
+  passage: "Matt Corallo's 2018 proposal \"BetterHash\""
+  affirmation: "Stratum V2 emerged from Matt Corallo's 2018 'BetterHash' proposal."
+  statut: corrigee
+  avant: "Matt Corallo's 2018 research paper \"BetterHash\""
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. BetterHash est un projet de BIP posté sur bitcoin-dev le 2018-06-05, pas un article de recherche. BetterHash is a draft BIP posted to bitcoin-dev on 2018-06-05. It is a protocol proposal, not a research paper."
+  sources:
+    - titre: "BetterHash Mining Protocol(s) (draft BIP)"
+      auteur: "Matt Corallo"
+      date: "2018-06-05"
+      url: "https://github.com/TheBlueMatt/bips/blob/betterhash/bip-XXXX.mediawiki"
+      reference: "[BIP Proposal] BetterHash Mining Protocol Replacements"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Beyond Protocol Wars to Practical Solutions ---
+- chapitre: "Beyond Protocol Wars to Practical Solutions"
+  passage: "Since early 2024, approximately 90 Bitcoin addresses have captured everything"
+  affirmation: "Since early 2024 about 90 addresses captured all block rewards, with about 90% going to five pools."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source primaire ni secondaire trouvée avec « ~90 addresses … since early 2024 ». Le plus proche : BitMEX Research (2024), un dépositaire unique contrôle les sorties coinbase d'au moins 9 pools, soit environ 47 % du hashrate. Ce n'est pas la même affirmation."
+
+- chapitre: "Beyond Protocol Wars to Practical Solutions"
+  passage: "Ocean miners earned more than 10% above FPPS pool counterparts"
+  affirmation: "Ocean miners earned more than 10% above FPPS pool counterparts."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Pas de source primaire. Le compte X d'OCEAN annonce +3,6 % de BTC sur 12 mois glissants (TIDES contre FPPS). Le « ~10 % » ne vient que de témoignages de mineurs (Nostr, podcast Citadel Dispatch CD140, tous non vérifiés)."

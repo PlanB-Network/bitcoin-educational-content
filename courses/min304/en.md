@@ -22,30 +22,50 @@ Step-by-step guides walk you through the entire process so you can build Attakai
 
 <partId>a99dc130-3650-563f-8d42-a0b5160af0ab</partId>
 
-## Course Overview
+## Course overview
 
 <chapterId>7ad1abeb-a190-5c85-8bff-44df71331e4d</chapterId>
+
+### Welcome
 
 Welcome to MIN 304, the course on the Attakai project. Jim and Rogzy will guide you through the essential elements of Bitcoin mining, then accompany you step by step in building your Attakai, a DIY home heating system made from a used S9. We hope you enjoy the course and embark on the home mining adventure!
 
 This training takes you to the heart of the Bitcoin mining industry, providing both theoretical and practical knowledge. Whether you are a beginner or already familiar with the topic, this course will help you understand the economic and technical aspects of mining while completing a practical project of repurposing an ASIC for home heating.
 
-**Section 2: Mining, its operation, its industry and its challenges**
-In this section, we will provide a comprehensive understanding of Bitcoin mining. We will cover the technical functioning of mining, its role in the Bitcoin protocol, and its economic and geopolitical implications. You will also explore the complex relationship between bitcoin price and hashrate, as well as issues related to sovereignty and regulation in the industry.
+### What you will learn
 
-**Section 3: Home Mining and Heat Reuse**  
-Next, we will explore the practical application of the Attakai concept, which aims to democratize home mining by converting used S9 miners into home heating devices. You will learn how to purchase and modify a used ASIC, as well as prepare the necessary equipment for hardware modifications.
+By the end of this course, you will be able to:
 
-**Section 4: Modifying an Antminer S9 software**
-Here, you will learn how to configure your Antminer S9 for home use. We will guide you through setting up a Wi-Fi/Ethernet bridge, resetting your device, installing BraiinsOS+, and optimizing it for optimal mining performance.
+- **Explain how Bitcoin mining works**: the puzzle analogy, miners and their tools, the difficulty adjustment, and the evolution of mining machines.
+- **Understand the mining industry and its stakes**: mining pools, regulation and electricity tariffs, mining centralization, the power of miners, and the link between bitcoin price and hashrate.
+- **Buy a used ASIC and the parts to modify it**: what to check when sourcing an Antminer S9 and which hardware to order for the modifications.
+- **Install and configure BraiinsOS+ on an Antminer S9**: set up a Wi-Fi/Ethernet bridge, reset the machine, install BraiinsOS+ and use its dashboard and settings.
+- **Replace the fans of your S9**: swap the power supply fan and the main fans to reduce noise and turn the miner into an auxiliary heater.
+- **Mine your first sats at home**: join a mining pool and use auto-tuning to optimize the performance and energy efficiency of your Antminer S9.
 
-**Section 5: Modifying the fans**
-To optimize your Antminer S9 for use as an auxiliary heater, this section will guide you through replacing the power supply fans and the main fans. These modifications are essential for reducing noise and improving the thermal efficiency of the device.
+### Curriculum
 
-**Section 6: DIY heating setup**
-Finally, you will learn how to join a mining pool and optimize the performance of your Antminer S9. You will discover how to achieve optimal energy efficiency and effectively mine your first satoshis.
+The course is organized into five parts:
+
+**Part 1, Mining, its operation, its industry and its challenges.** In this section, we will provide a comprehensive understanding of Bitcoin mining. We will cover the technical functioning of mining, its role in the Bitcoin protocol, and its economic and geopolitical implications. You will also explore the complex relationship between bitcoin price and hashrate, as well as issues related to sovereignty and regulation in the industry.
+
+**Part 2, Home Mining and Heat Reuse.** Next, we will explore the practical application of the Attakai concept, which aims to democratize home mining by converting used S9 miners into home heating devices. You will learn how to purchase and modify a used ASIC, as well as prepare the necessary equipment for hardware modifications.
+
+**Part 3, Modifying the Software of an Antminer S9.** Here, you will learn how to configure your Antminer S9 for home use. We will guide you through setting up a Wi-Fi/Ethernet bridge, resetting your device, installing BraiinsOS+, and optimizing it for optimal mining performance.
+
+**Part 4, Modification of the Fans.** To optimize your Antminer S9 for use as an auxiliary heater, this section will guide you through replacing the power supply fans and the main fans. These modifications are essential for reducing noise and improving the thermal efficiency of the device.
+
+**Part 5, DIY Heating Configuration.** Finally, you will learn how to join a mining pool and optimize the performance of your Antminer S9. You will discover how to achieve optimal energy efficiency and effectively mine your first satoshis.
 
 Ready to discover the world of Bitcoin mining and take on the practical challenge of Attakai? Let's get started!
+
+### About the course author
+
+**[Jim](https://planb.academy/professors/jim)** is an expert in mining and connected devices who found a path into bitcoin through home mining. Jim is the originator of the Attakai project, which aims to democratize mining for as many people as possible by transforming used S9s into small auxiliary heaters. You can follow Jim on [Twitter](https://twitter.com/jimzap21).
+
+**[Rogzy](https://planb.academy/professors/rogzy)** is a Bitcoin entrepreneur, founder of [Découvre Bitcoin](https://www.decouvrebitcoin.com) and co-founder of Plan B Network. Passionate about Bitcoin since first discovering it, Rogzy chose to support its adoption through education and has created numerous courses to guide newcomers down the rabbit hole. Away from Bitcoin, Rogzy enjoys pool and hiking.
+
+**[asi0](https://planb.academy/professors/asi0)** is a "relentless owl flying through cyberspace, on a mission to create self-governed communities that coexist with their surroundings." asi0 is part of DecouvreBitcoin and can be followed on [Twitter](https://twitter.com/asi0_flammeus).
 
 
 # Mining, its operation, its industry and its challenges
@@ -60,7 +80,7 @@ Ready to discover the world of Bitcoin mining and take on the practical challeng
 
 To explain the concept of [mining](https://planb.academy/resources/glossary/mining) in a simplified way, a relevant analogy can be used: that of a puzzle. Just like a puzzle, mining is a complex task to perform, but easy to verify once completed. In the context of Bitcoin mining, [miners](https://planb.academy/resources/glossary/miner) strive to solve a complex digital puzzle as quickly as possible. The first miner to solve the puzzle presents their solution to the entire network, which can then easily verify its validity. This successful verification allows the miner to validate a new [block](https://planb.academy/resources/glossary/block) and add it to the Bitcoin Timechain. In recognition of their work, which involves significant costs, the miner is rewarded with a certain number of bitcoins. This reward serves as a financial incentive for miners to continue their work of validating [transactions](https://planb.academy/resources/glossary/transaction-tx) and securing the Bitcoin network.
 
-![image](assets/en/001.webp)
+![A golden bitcoin coin set on a background of puzzle pieces, echoing the puzzle analogy used to explain mining.](assets/en/001.webp)
 
 Initially in the Bitcoin network, the awarded reward was 50 bitcoins every ten minutes, parallel to the discovery of a block every ten minutes on average by miners. This reward undergoes a halving every 210,000 blocks, approximately every four years. This remuneration serves as a powerful incentive to encourage miners to participate in the mining process, despite its associated energy costs. Without a reward, the electricity-intensive mining would be abandoned, compromising the security and stability of the entire Bitcoin network.
 The current [mining reward](https://planb.academy/resources/glossary/block-reward) is twofold. On one hand, it includes the creation of new bitcoins, which has decreased from 50 bitcoins every ten minutes initially to 6.25 bitcoins today (2023). On the other hand, it includes [transaction fees](https://planb.academy/resources/glossary/transaction-fees), also known as mining fees, from the transactions that the miner chooses to include in their block. When a Bitcoin transaction is made, a transaction fee is paid. These fees function as a sort of auction where users indicate how much they are willing to pay to have their transaction included in the next block. To maximize their reward, miners, acting in their own interest, select the most profitable transactions to include in their block, taking into account the limited available space. Thus, the mining reward consists of both the generation of new bitcoins and transaction fees, ensuring a continuous incentive for miners and ensuring the longevity and security of the Bitcoin network.
@@ -71,7 +91,7 @@ The mining process involves finding a valid hash that is acceptable to the Bitco
 
 Initially, the CPU era dominated, where miners used their personal computers for Bitcoin mining. The discovery of the advantages of GPUs (graphics cards) for this task marked a turning point, substantially increasing the [hashrate](https://planb.academy/resources/glossary/hashrate) and reducing energy consumption. The progress did not stop there, with the subsequent introduction of FPGAs (field-programmable gate arrays). FPGAs served as a platform for the development of application-specific integrated circuits ([ASICs](https://planb.academy/resources/glossary/asic)).
 
-![image](assets/en/002.webp)
+![A collection of electronic chips of various shapes and sizes, illustrating the hardware miners moved through, up to ASICs.](assets/en/002.webp)
 
 ASICs are chips, comparable to a CPU chip; however, they are developed to perform only one specific type of calculation in the most efficient way possible. In other words, a CPU is capable of performing a multitude of different types of calculations without being particularly optimized for any one type, whereas an ASIC is designed to perform only one type of calculation, but very efficiently. In the case of Bitcoin ASICs, they are specifically designed for calculating the [SHA-256](https://planb.academy/resources/glossary/sha256) algorithm.
 Nowadays, miners exclusively use ASICs dedicated to this operation, optimized to test the maximum number of combinations with the smallest possible energy consumption and as quickly as possible. These computers, which are specifically designed for Bitcoin mining, serve as a tangible testament to the continuous evolution and increasing specialization of the Bitcoin mining industry. This constant evolution reflects the intrinsic dynamics of Bitcoin, where a [difficulty adjustment](https://planb.academy/resources/glossary/difficulty-adjustment) ensures the production of a block every ten minutes despite the exponential increase in mining capacity.
@@ -82,7 +102,7 @@ To illustrate the intensity of this process, consider a typical miner capable of
 
 Difficulty adjustment is a crucial mechanism in the operation of the Bitcoin network, ensuring that blocks are mined at an average rate of every 10 minutes. This duration is an average because the mining process is actually a game of probabilities, similar to rolling dice in the hope of getting a number lower than the number defined by the difficulty. Every 2016 blocks, the network adjusts the mining difficulty based on the average time required to mine the previous blocks. If the average time is greater than 10 minutes, the difficulty is reduced, and conversely, if the average time is lower, the difficulty is increased. This adjustment mechanism ensures that the mining time for new blocks remains constant over time, regardless of the number of miners or the network's overall computing power. This is why the Bitcoin [Blockchain](https://planb.academy/resources/glossary/blockchain) is also called the Timechain.
 
-![image](assets/en/003.webp)
+![Bitcoin mining difficulty from 2014 to 2023: a sharp fall after the 2021 China ban, then a quick recovery and further rise.](assets/en/003.webp)
 
 - Example from China:
   The case of China perfectly illustrates this difficulty in adjusting the mechanism. With abundant and inexpensive energy, China became the primary global hub for Bitcoin mining. In 2021, the country suddenly banned Bitcoin mining on its territory, resulting in a massive drop in the global Bitcoin network's hashrate, around 50%. This rapid decrease in mining power could have severely disrupted the Bitcoin network by increasing the average block time for mining. However, the difficulty adjustment mechanism kicked in, reducing the mining difficulty to ensure that the block mining frequency remains at an average of 10 minutes. This case demonstrates the efficiency and resilience of Bitcoin's difficulty adjustment mechanism, which ensures the stability and predictability of the network, even in the face of sudden and significant changes in the global mining landscape.
@@ -93,7 +113,7 @@ Regarding the evolution of Bitcoin mining machines, it is important to note that
 
 Faced with constant technological advancements in the mining field, professionals must strategically position themselves. The mining industry is subject to continuous innovation, as demonstrated by the recent release of the J version of the S19 and the anticipated release of the S19 XP, which offer significantly higher mining capabilities. Furthermore, improvements are not only related to the raw performance of the machines. For example, the new S19 XP model features a liquid cooling system, a technical modification that enables a significant improvement in energy efficiency. Although innovation remains a constant, future efficiency gains will likely be smaller compared to those observed so far, due to reaching a certain threshold of technological innovation.
 
-![image](assets/en/004.webp)
+![Bitcoin mining difficulty on a log scale, 2009 to 2020, rising with each hardware generation: CPU, GPU, FPGA, then ASIC chips.](assets/en/004.webp)
 
 In conclusion, the Bitcoin mining industry continues to adapt and develop, and industry players must anticipate diminishing efficiency gains in the future and adjust their strategies accordingly. Future technological advancements, although still present, are likely to occur on a smaller scale, reflecting the growing maturity of the sector.
 
@@ -105,7 +125,7 @@ In conclusion, the Bitcoin mining industry continues to adapt and develop, and i
 
 Currently, Bitcoin mining has evolved into a serious and substantial industry, with many players now publicly known and an increasing number of significant miners. This evolution has made mining almost inaccessible for small players due to the high cost associated with acquiring new mining machines. This raises the question of the distribution of hashrate among various market players. The situation is complex because it is essential to examine both the distribution of hashrate among different companies and among different [mining pools](https://planb.academy/resources/glossary/pool-mining).
 
-![image](assets/en/005.webp)
+![Illustration of a mining landscape with machines, solar panels and stacks of bitcoins, introducing how hashrate is spread.](assets/en/005.webp)
 
 A mining pool is a group of miners who combine their computing resources to increase their chances of mining. This cooperation is necessary because a small mining machine, operating in isolation, is competing against industry giants, significantly reducing its chances of success. Mining works on a lottery principle, and the chances of winning a block (and therefore the Bitcoin reward) every ten minutes are extremely low for an individual small miner. By pooling their computing power, miners can combine their resources, find blocks more frequently, and then distribute the rewards proportionally to each miner's contribution to the pool.
 
@@ -136,7 +156,7 @@ Mining centralization is addressed as a major challenge. Large players, such as 
 
 Regulation Risk: It is emphasized that if a country like the United States were to decide to regulate or ban certain Bitcoin transactions, it could have a significant impact on the network, especially if a large portion of the hashing power is centralized in that country.
 
-![image](assets/en/006.webp)
+![Share of blocks by mining pool: Foundry USA at 29.8 percent and AntPool at 25.2 percent mine over half, a sign of centralization.](assets/en/006.webp)
 
 To combat this centralization, different strategies are discussed:
 
@@ -160,7 +180,7 @@ The Attakai initiative stems from a personal home-mining experiment conducted by
 
 After presenting their project to the Bitcoin community and seeing the interest it generated, the inventors of Attakai decided to publish detailed guides on the Découvre Bitcoin platform, allowing anyone to replicate their home-mining experience. They now plan to extend this concept beyond the domestic setting. The goal is to demonstrate how a modified miner can be transformed into a quiet auxiliary heater usable during the winter, providing a smooth transition to the second part of the training, which focuses on the practical implementation of these modifications, illustrated by explanatory videos. However, the question remains whether this initiative can be expanded on a larger scale, offering a realistic and sustainable alternative to current centralized mining structures.
 
-![image](assets/en/007.webp)
+![An Antminer S9 with an orange fan on a wooden table beside a houseplant: the home miner Attakai turns into a quiet heater.](assets/en/007.webp)
 
 ### The limit of this decentralization?
 
@@ -174,7 +194,7 @@ The question of the long-term efficiency and feasibility of using bitcoin miners
 
 The question of rewarding in bitcoin rather than another currency is essential in the system envisioned by [Satoshi Nakamoto](https://planb.academy/resources/glossary/nakamoto-satoshi). The creation of Bitcoin is characterized by a fixed cap of 21 million units. The goal was to find a fair way to distribute these newly created units. Miners, by providing their computing power to secure the network and make any attack increasingly costly, effectively protect the Bitcoin network. In return for this crucial contribution, they are rewarded with newly created bitcoins, facilitating the distribution of coins within the ecosystem.
 
-It is a win-win system. Miners are rewarded for both securing the network and approving transactions. The newly created bitcoins are given as an incentive to strengthen security, and transaction fees are an additional income for approving transactions. These two elements combined make up the total reward for mining. The question of the future of mining arises due to the programmed reduction of mining rewards, which halve every four years —a phenomenon known as "[halving](https://planb.academy/resources/glossary/halving)." By 2032, the block reward will be less than one bitcoin, and by 2140, no new bitcoins will be created. At this point, miners will rely solely on transaction fees for compensation. The Bitcoin network will need to support a large number of transactions, with sufficiently high fees, to ensure mining profitability.
+It is a win-win system. Miners are rewarded for both securing the network and approving transactions. The newly created bitcoins are given as an incentive to strengthen security, and transaction fees are an additional income for approving transactions. These two elements combined make up the total reward for mining. The question of the future of mining arises due to the programmed reduction of mining rewards, which halve every four years: a phenomenon known as "[halving](https://planb.academy/resources/glossary/halving)." By 2032, the block reward will be less than one bitcoin, and by 2140, no new bitcoins will be created. At this point, miners will rely solely on transaction fees for compensation. The Bitcoin network will need to support a large number of transactions, with sufficiently high fees, to ensure mining profitability.
 
 The rise of the [Lightning Network](https://planb.academy/resources/glossary/lightning-network), which enables fast and low-cost transactions outside the main Bitcoin chain, raises questions about the future of mining. The Lightning Network has the potential to significantly reduce transaction fees, thereby impacting miners' income. However, this will depend on the adoption and use of the Lightning Network compared to the main Bitcoin network. In a pessimistic scenario, miners may find it profitable to mine even at a loss if they have amortized their costs and have access to cheap electricity. In a more optimistic scenario, transaction fees on the main Bitcoin network could remain high enough to maintain mining profitability.
 
@@ -184,7 +204,7 @@ Regarding the question of what should be included in a Bitcoin block, it is cruc
 
 With the expected growth of the Lightning Network and the consequent increase in channel openings and closings, space in Bitcoin blocks will become increasingly valuable. The Bitcoin community already tends to value the preservation of this space, recognizing its intrinsic limitation. This awareness has led to discussions about the legitimate use of block space, with concerns about "spam" on the blockchain from transactions considered non-essential.
 
-![image](assets/en/008.webp)
+![A block's transactions drawn as colored squares of various sizes filling the space: block space is a scarce resource.](assets/en/008.webp)
 
 Speculation surrounds the future use of block space, but it is generally accepted that it is a scarce resource that should be used wisely. Even though there is a desire to fill it, it is essential to preserve it to ensure the long-term viability of the Bitcoin network, anticipating a future increase in demand for block space. As in any free market, supply and demand will regulate the use of block space. With a limited supply, stakeholders will need to make informed decisions about the use of this valuable resource to ensure the long-term efficiency and security of the Bitcoin network.
 
@@ -198,7 +218,7 @@ The role of miners in the Bitcoin network has been a subject of intense debate d
 
 During the block size wars, many miners opposed certain developments in the network, highlighting the tension between different actors within the ecosystem. The question remains on how to balance power among miners, nodes, and users to ensure the long-term security of Bitcoin.
 
-![image](assets/en/009.webp)
+![Two teams play tug of war between a Bitcoin flag and a Bitcoin Cash flag, illustrating the tension of the block size wars.](assets/en/009.webp)
 
 The security dilemma of Bitcoin rests on a delicate balance. While miners play a crucial role in validating and creating blocks, nodes maintain integrity by verifying and validating transactions and blocks. An incorrect or fraudulent block will be rejected by the nodes, thereby censoring the miner and preserving the network's security. Power is also held by the nodes and users of the Bitcoin network. Nodes have the power of verification and validation, while users have the power to choose which blockchain to use. This distribution of power ensures the distribution and integrity of the Bitcoin network.
 
@@ -210,7 +230,7 @@ Ultimately, responsibility is shared among all actors in the Bitcoin network. A 
 
 Satoshi Nakamoto's elegant game theory established a situation where each actor in the Bitcoin network is incentivized to act correctly, thereby protecting both their own interests and those of other participants. This creates a balance where bad behavior can be reprimanded, thus enhancing the security and stability of the entire system. Despite this balance, states remain a potential threat. As indicated in the presentation at Surfing Bitcoin 2022, states can attempt to attack the mining industry, exposing the Bitcoin network to risks of centralization and attack. Hypothetical scenarios such as a military attack targeting mining hardware production facilities highlight the importance of geographical and industrial diversification for the resilience of the Bitcoin network.
 
-![image](assets/en/010.webp)
+![A worker in a hard hat and Bitcoin shirt walks between rows of machines in a mining farm.](assets/en/010.webp)
 
 The centralization of mining hardware production in China poses another risk. A refusal to export mining machines or an accumulation of hashrate for a potential 51% attack by China underscores the need for diversified mining hardware production. In response to these risks, the Bitcoin community is actively exploring solutions. Companies like Intel are considering producing mining equipment in the United States, contributing to the distribution of production. Other initiatives, such as Block's open-source Mining Development Kit (MDK), aim to decrease the monopoly of mining hardware design and production, allowing for a broader distribution of hashrate. At the heart of these discussions lies Bitcoin's fundamental mission: to be a censorship-resistant value exchange network. The Bitcoin community is constantly striving to strengthen distribution, resistance to censorship, and network anti-fragility, rejecting proposals such as the transition to proof of stake, which do not align with these fundamental principles.
 
@@ -218,7 +238,7 @@ The centralization of mining hardware production in China poses another risk. A 
 
 [Proof of Work](https://planb.academy/resources/glossary/proof-of-work) (PoW) is essential because it represents the physical link between the real world and the Bitcoin network. Although bitcoins are intangible, their production requires tangible energy, thus establishing a direct connection with the physical and real world. This connection ensures that the production and validation of bitcoins and blocks have a real energy cost, thereby anchoring the Bitcoin network in physical reality and preventing its complete domination by powerful entities. PoW acts as a bulwark against centralization, ensuring that participation in the network and validation of transactions require an investment in tangible resources. This prevents the monopolization of the network by entities that could otherwise take control without any significant entry barrier, thus ensuring a more equitable distribution of power and influence within the Bitcoin network.
 
-![image](assets/en/011.webp)
+![Proof of Work shown as a miner with a pickaxe, Proof of Stake as a man holding a key beside a safe: work versus held capital.](assets/en/011.webp)
 
 ### The limitations of Proof of Stake
 
@@ -238,7 +258,7 @@ The current hash rate, despite Bitcoin's price being at $30,000 compared to its 
 
 This situation also highlights the resilience of Bitcoin, which is often assessed based on its price. However, a deeper analysis of Bitcoin's health requires examining its hash rate, which measures the calculations per second in the Bitcoin network. While the price of Bitcoin fluctuates, its cost, which is linked to the electricity required to operate mining machines, remains a key factor in understanding market dynamics. By focusing on cost rather than price, a more consistent perspective on Bitcoin's stability and long-term viability is obtained. Generally, the cost of Bitcoin is proportional to its price, providing a better understanding of price fluctuations and future outlooks.
 
-![image](assets/en/012.webp)
+![Newhedge chart of Bitcoin hashrate and price, 2009 to 2023: hashrate keeps climbing even when the price falls back.](assets/en/012.webp)
 
 ### Hash rate and reward
 
@@ -272,7 +292,7 @@ However, mining offers unique opportunities to participate in the Bitcoin ecosys
 
 Despite these options, mining presents significant challenges. The well-known adage in the world of cryptocurrencies, "Not your keys, not your Bitcoins," finds a similar resonance in the world of mining: "Not your hashrate, not your reward." Stories of disappointments and disconnected machines are common, with many players promising exceptional results but failing to deliver. Issues with electricity supply and machine breakdowns can leave investors powerless, with expensive equipment they do not control. In this context, caution and a deep understanding of the mining sector are crucial before venturing into it. While opportunities for gains exist, the risks are significant, and an informed and thoughtful approach is essential for navigating this complex and often unpredictable field. It is therefore vital to conduct thorough research and carefully weigh the pros and cons before engaging in Bitcoin mining.
 
-![image](assets/en/013.webp)
+![Cartoon rabbit tinkering with an ASIC miner and dreaming of a whole wall of ASICs: the wish to own one's hashrate.](assets/en/013.webp)
 
 ### Virgin Bitcoins
 
@@ -286,7 +306,7 @@ In this context, adopting an autonomous and informed approach to mining appears 
 
 With the issue of the potential ban on mining in Europe, discussions about regulation are becoming increasingly relevant. The fluctuating regulatory landscape can indeed significantly influence the Bitcoin mining industry. The ban on mining in Europe is a conceivable scenario, especially considering precedents in China. Although mining operations continue in China despite the ban, Europe could follow a similar path. A broader distribution of the hashrate across different regions could help strengthen the mining community in Europe, enabling them to effectively counter misunderstandings and misconceptions about mining, its environmental impact, and its footprint on the electrical grid.
 
-![image](assets/en/014.webp)
+![A bitcoin coin on the European Union flag beside a judge's gavel, evoking the regulatory threat to mining in Europe.](assets/en/014.webp)
 
 Faced with campaigns like those of Greenpeace and the often misleading figures from some studies, the best weapon remains truthful information. It is essential to inform the general public and decision-makers about the reality of mining, its complexity, and its nuances, rather than relying on stereotypes and inaccurate information. The more people are informed and aware of what mining truly is, the better the industry can defend itself against potential restrictive regulations.
 
@@ -349,6 +369,8 @@ This is an excellent opportunity to learn by practicing while being rewarded for
 
 <chapterId>3b0b3bf0-859b-57f2-b92f-843ac70b7e68</chapterId>
 
+### Buying a used Antminer S9
+
 In this section, we will discuss best practices for purchasing a used Bitmain Antminer S9, the machine on which this radiator retrofitting tutorial will be based. This guide also applies to other models of ASICs, as it is a general buying guide for used mining hardware.
 
 The Antminer S9 is a device offered by Bitmain since May 2016. It consumes 1400W of electricity and produces 13.5 TH/s. Although it is considered outdated, it remains an excellent option for starting a mining operation. Since it has been produced in large quantities, spare parts are readily available in many regions of the world. It can generally be acquired peer-to-peer on sites such as eBay or LeBonCoin, as professional resellers no longer offer it due to its lower competitiveness compared to newer machines. It is less efficient than ASICs like the Antminer S19, which has been offered since March 2020, but this makes it an affordable used piece of hardware and more suitable for the modifications we will make.
@@ -357,41 +379,45 @@ The Antminer S9 comes in several variations (i, j) that make minor modifications
 
 The price of ASICs varies depending on several factors, including the price of bitcoin, network difficulty, machine efficiency, and electricity costs. Therefore, it is difficult to give an accurate estimate for the purchase of a used machine. In February 2023, the expected price in France generally ranges from €100 to €200, but these prices are subject to rapid change.
 
-![image](assets/en/015.webp)
+![A complete Antminer S9 with its Bitmain power supply, the used machine this buying guide is about.](assets/en/015.webp)
+
+### What an S9 is made of
 
 The Antminer S9 is composed of the following parts:
 
 - 3 hashboards that contain the chips that produce the hashing power.
 
-![image](assets/en/016.webp)
+![An Antminer S9 hashboard, the green board covered with heatsinks over the chips that produce the hashing power.](assets/en/016.webp)
 
 - A control board that includes a slot for an SD card, an Ethernet port, and connectors for the hashboards and fans. This is the brain of your ASIC.
 
-![image](assets/en/017.webp)
+![The Antminer S9 control board, with its SD card slot, Ethernet port and connectors for the hashboards and fans.](assets/en/017.webp)
 
 - 3 data cables that connect the hashboards to the control board.
 
-![image](assets/en/018.webp)
+![The three ribbon data cables that connect the hashboards to the control board.](assets/en/018.webp)
 
 - The power supply, which operates on 220V and can be plugged in like a regular household appliance.
 
-![image](assets/en/019.webp)
+![The Bitmain power supply of the Antminer S9, with its power socket, fan and bundle of PCIe power cables.](assets/en/019.webp)
 
 - 2 120mm fans.
 
-![image](assets/en/020.webp)
+![One of the two original 120 mm fans of the Antminer S9, a 12V model with its four-wire connector.](assets/en/020.webp)
 
 - A male C13 cable.
 
-![image](assets/en/021.webp)
+![Power cord with a European plug on one end and a C13 connector on the other, used to connect the power supply to the mains.](assets/en/021.webp)
+
+### Checking the machine before buying
 
 When purchasing a used machine, it is essential to verify that all necessary parts are included and in good working condition. During the exchange, you should ask the seller to turn on the machine to check its proper functioning. It is important to verify that the device turns on correctly, and then check the internet connectivity by plugging in an Ethernet cable and accessing the Bitmain login interface via a web browser on the same local network. You can find this IP address by connecting to your internet router interface and looking for connected devices. This address should have the following format: 192.168.x.x
 
-![image](assets/en/022.webp)
+![Web browser open on the bitmain.com home page, in Chinese.](assets/en/022.webp)
 
 Also, check that the default credentials work (username: root, password: root). If the default credentials do not work, you will need to reset the machine.
 
-![image](assets/en/023.webp)
+![Antminer Miner Status page: summary hashrate, pools marked Alive, the three hashboard chains working and the fan speeds.](assets/en/023.webp)
 
 Once connected, you should be able to see the status of each hashboard on the dashboard. If the miner is connected to a pool, you should see all the hashboards functioning. It is essential to note that miners generate a significant amount of noise, which is a normal occurrence. Also, ensure the fans are functioning properly.
 
@@ -406,35 +432,41 @@ To summarize this guide in one sentence: **"Don't trust, verify."**
 
 <chapterId>fa5f5eca-bcbf-5a83-9b03-98ecbadbabd6</chapterId>
 
+### Why modify your S9
+
 As the owner of an Antminer S9, you are likely aware of the loud and bulky nature of this equipment. However, it is possible to transform it into a silent and connected heater by following a few simple steps. In this section, we will outline the necessary equipment required for the modifications.
 
 If you are a skilled handyman and are looking to transform a miner into a heater, this tutorial is for you. We want to warn you that modifications made to an electronic device can present electrical risks. It is therefore essential to take all necessary precautions to avoid any damage or injury.
+
+### Modifications to make
 
 1. Replace the fans
 
 The original fans of the Antminer S9 are too noisy to use your Antminer as a heater. The solution is to replace them with quieter fans. Our team has tested several models from the Noctua brand and has selected the Noctua NF-A14 iPPC-2000 PWM as the best compromise. Be sure to choose the 12V version of the fans. This 140mm fan can produce up to 1200W of heating while maintaining a theoretical noise level of 31 dB. To install these 140mm fans, you will need to use a 140mm to 120mm adapter, which can be found on the DécouvreBitcoin store. We will also add 140mm protective grilles.
 
-![image](assets/en/024.webp)
-![image](assets/en/025.webp)
-![image](assets/en/026.webp)
+![An orange 3D-printed adapter to mount a 140 mm fan in place of the S9's original 120 mm fan.](assets/en/024.webp)
+![The Noctua NF-A14 iPPC-2000 PWM 140 mm fan chosen to replace the noisy original fans.](assets/en/025.webp)
+![Two round metal 140 mm fan grilles to protect the new fans.](assets/en/026.webp)
 
 The power supply fan is also quite noisy and needs to be replaced. We recommend the Noctua NF-A6x25 PWM. Note that the connectors on the Noctua fans differ from the original ones, so you will need a connector adapter to connect them. Two will be enough. Again, ensure that you choose the 12V version of the fan.
 
-![image](assets/en/027.webp)
-![image](assets/en/028.webp)
+![The Noctua NF-A6x25 PWM fan, the small fan recommended to replace the noisy power supply fan.](assets/en/027.webp)
+![A black screw terminal block, the connector used to join the fan wires.](assets/en/028.webp)
 
 2. Add a WIFI/Ethernet bridge
 
 Instead of using an Ethernet cable, you can connect your Antminer via WIFI by adding a WIFI/Ethernet bridge. We have selected the Vonets VAP11G-300 because it easily allows you to retrieve the WIFI signal from your Internet box and transmit it to your Antminer via Ethernet without creating a subnet. If you have electrical skills, you can power it directly with the Antminer's power supply without the need to add a USB charger. For this, you will need a female 5.5 mm x 2.1 mm jack.
 
-![image](assets/en/029.webp)
-![image](assets/en/030.webp)
+![The Vonets VAP11G-300 WIFI/Ethernet bridge with its Ethernet, USB and power jack cables.](assets/en/029.webp)
+![A female 5.5 mm x 2.1 mm DC jack with screw terminals, to power the bridge from the Antminer's power supply.](assets/en/030.webp)
 
 3. Optional: add a smart plug
 
 If you want to turn your Antminer on or off from your smartphone and monitor its power consumption, consider adding a smart plug. We tested the ANTELA plug in the 16A version, compatible with the SmartLife app. This smart plug allows you to view daily and monthly power consumption and connects directly to your internet router via WiFi.
 
-![image](assets/en/031.webp)
+![Two white ANTELA smart plugs, to switch the Antminer on or off from a smartphone and track its power use.](assets/en/031.webp)
+
+### Equipment list
 
 List of equipment and links
 
@@ -457,33 +489,39 @@ List of equipment and links
 
 <chapterId>3cf487a4-21ef-5b24-83d5-789b811f740f</chapterId>
 
+### Choosing a bridge
+
 To connect your ASIC via WIFI, you will need a device called a bridge. This device allows you to retrieve the WIFI signal from your router and transmit it to another device via Ethernet.
 
 Many devices can perform this function, but we recommend the VONETS WiFi Bridge/Repeater for its convenience.
 
 Power the bridge by connecting it via a USB cable.
 
+### Configuring the bridge
+
 From your computer, connect to the VONETS\_**\*\*** WIFI network with the password 12345678.
 
-![image](assets/en/032.webp)
+![Vonets bridge login page with username and password fields and the Login button, to log in with admin and admin.](assets/en/032.webp)
 
 Log in with the username "admin" and password "admin".
 
-![image](assets/en/033.webp)
+![Vonets bridge home screen with two tiles, Wizard and Operative Status: choose Wizard.](assets/en/033.webp)
 
 Choose Wizard.
 
-![image](assets/en/034.webp)
+![Vonets WiFi Hotspots list of nearby networks, all on the 2.4G band: select the network for the miner, then click Next.](assets/en/034.webp)
 
 Select the WIFI network you want to connect your miner to, then click Next.
 
 NOTE: The Vonet bridge only works on the 2.4GHz frequency. Nowadays, routers typically offer two Wi-Fi networks, one operating on 2.4 GHz and the other on 5 GHz.
 
-![image](assets/en/035.webp)
+![Vonets Security Settings: type the Wi-Fi password in Source WiFi hotspot password, tick Disable Hotspot if needed, then Apply.](assets/en/035.webp)
 
 Enter the password for your WIFI network in the "Source WIFI hotspot password" field. If you do not want to use your Vonet bridge to extend your WIFI network, check the "Disable Hotspot" box. Otherwise, leave it unchecked.
 
 You can then click Apply.
+
+### Rebooting and connecting the miner
 
 Finally, click on reboot to restart the bridge. It will take a few minutes to reboot.
 
@@ -495,15 +533,19 @@ Once the bridge is connected, connect the Ethernet cable from the bridge to your
 
 <chapterId>b518b6bd-9dae-5136-ae3c-1fafb1cb2592</chapterId>
 
+### Reset procedure
+
 Before installing BraiinOS+, it may be necessary to reset your S9 to its factory settings.
 This method can be applied between 2 minutes and 10 minutes after the miner starts.
 2 minutes after turning on the miner, please press the "Reset" button for 5 seconds, then release it. The miner will be restored to factory settings within 4 minutes and will restart automatically (there is no need to turn it off).
 
-![image](assets/en/036.webp)
+![Front panel of the Antminer S9 control board, the Reset button circled in red next to the Ethernet port and SD card slot.](assets/en/036.webp)
 
 ## Installing BraiinsOS+ on an Antminer S9
 
 <chapterId>38e8b1a8-8b1d-51ed-8b92-59d4ddb15184</chapterId>
+
+### Why Braiins OS+
 
 The original software installed on Antminer's mining machines is limited in functionality. That's why in this guide, we will install another software called BraiinsOS+. It is a third-party software developed by the first Bitcoin mining pool, offering more features and allowing, for example, the modification of the machine's power.
 
@@ -511,15 +553,17 @@ There are several methods for installing Braiins OS+ on an ASIC. You can refer t
 
 Here, we will guide you through the process of easily installing Braiins OS+ directly on the memory of your Antminer using the BOS toolbox software, replacing the original operating system, with detailed steps outlined below.
 
+### Installing with the BOS Toolbox
+
 1. Power on your Antminer and connect it to your internet box.
 2. Download the BOS toolbox for Windows / Linux.
 3. Unzip the downloaded file and open the bos-toolbox.bat file. Choose the language, and after a few moments, you will see this window:
 
-![image](assets/en/037.webp)
+![BOS Toolbox 1.12.0 window on the install tab, the screen shown once the toolbox is opened.](assets/en/037.webp)
 
 4. The Bos toolbox will allow you to easily find the IP address of your Antminer and install BraiinsOS+. If you already know the IP address of your machine, you can skip to step 8. Otherwise, go to the scan tab.
 
-![image](assets/en/038.webp)
+![BOS Toolbox scan tab with 192.168.1.0/24 in the IP range field and the Start button, to find the Antminer on the network.](assets/en/038.webp)
 
 5. Usually, on home networks, the IP address range is between 192.168.1.1 and 192.168.1.255, so enter "192.168.1.0/24" in the IP range field. If your network is different, please change these addresses accordingly. Then click on "Start".
 
@@ -527,13 +571,13 @@ Here, we will guide you through the process of easily installing Braiins OS+ dir
 
 7. You should see all the Antminers on your network appear here, and the IP address is 192.168.1.37.
 
-![image](assets/en/039.webp)
+![BOS Toolbox scan result, Finished: the Antminer found on the local network, its IP address framed in red.](assets/en/039.webp)
 
 8. Click on "Back" and then the "Install" tab, enter the previously found IP address, and click on "Start".
 
 > If the installation does not work, it may be necessary to perform a reset and try again (see the previous section).  
 
-![image](assets/en/040.webp)
+![BOS Toolbox install tab with the miner's IP address in the Miner(s) field and an admin password, ready to click Start.](assets/en/040.webp)
 
 9. After a few moments, your Antminer will restart, and you will be able to access the Braiins OS+ interface at the specified IP address, here 192.168.1.37, directly in the address bar of your browser. The default username is "root" and there is no default password.
 
@@ -554,7 +598,7 @@ You will then be greeted by the Brains OS+ Dashboard.
 
 ### Dashboard
 
-![image](assets/en/041.webp)
+![Braiins OS+ Dashboard of an Antminer S9: hashrate and temperature graph, real hashrate, chip temperature, power and fans.](assets/en/041.webp)
 
 On this first page, you can observe the real-time performance of your machine.
 
@@ -562,7 +606,7 @@ On this first page, you can observe the real-time performance of your machine.
 - On the right, the real hashrate, average chip temperature, estimated efficiency in W/THs, and power consumption.
 - Below, the fan speed as a percentage of the maximum speed and the number of rotations per minute.
 
-![image](assets/en/042.webp)
+![Lower part of the Braiins OS+ Dashboard: hashboard table, Pools list, Tuner Status and pool share statistics.](assets/en/042.webp)
 
 - Further down, you will find a detailed view of each hashboard. The average temperature of the board and the chips it contains, as well as the voltage and frequency.
 - Details on the active mining pools in Pools.
@@ -571,15 +615,15 @@ On this first page, you can observe the real-time performance of your machine.
 
 ### Configuration
 
-![image](assets/en/043.webp)
+![Braiins OS+ Configuration, Pools page: an enabled pool with its Pool URL, Username and Password fields, and Add New Pool.](assets/en/043.webp)
 
 ### System
 
-![image](assets/en/044.webp)
+![Braiins OS+ System, Settings page: color theme, language, change password and change hostname.](assets/en/044.webp)
 
 ### Quick actions
 
-![image](assets/en/045.webp)
+![Braiins OS+ Quick Actions menu: Reboot Device, Start, Stop or Restart BOSminer, Enable LED blinking and Get Help.](assets/en/045.webp)
 
 # Modification of the Fans
 
@@ -591,7 +635,7 @@ On this first page, you can observe the real-time performance of your machine.
 
 **WARNING:** It is essential to have previously installed Braiins OS+ on your miner, or any other software that can reduce the performance of your machine. This measure is crucial because, in order to reduce noise, we will install less powerful fans that can dissipate less heat.  
 
-![image](assets/en/046.webp)
+![The finished DIY heater: Antminer S9 with an orange 3D adapter, a large Noctua fan with grille and a Vonets Wi-Fi bridge.](assets/en/046.webp)
 
 ### Required materials
 
@@ -600,60 +644,60 @@ On this first page, you can observe the real-time performance of your machine.
 
 **WARNING:** First of all, before starting, make sure you have unplugged your miner to avoid any risk of electrocution.  
 
-![image](assets/en/047.webp)
+![Power supply of the modified S9, its power socket circled to show the cable to unplug before starting.](assets/en/047.webp)
 
 First, remove the 6 screws on the side of the case that hold it closed. Once the screws are removed, carefully open the case to remove the plastic protection covering the components.
 
-![image](assets/en/048.webp)
-![image](assets/en/049.webp)
+![Removing the screws on the side of the Bitmain power supply case with a screwdriver.](assets/en/048.webp)
+![Power supply case opened, its metal cover lifted to reveal the clear plastic protection over the components.](assets/en/049.webp)
 
 Next, it's time to remove the original fan, taking care not to damage the other components. To do this, remove the screws that hold it in place and gently peel off the white glue surrounding the connector. It is important to proceed with care to avoid damaging the wires or connectors.
 
-![image](assets/en/050.webp)
+![Open power supply case: a screwdriver on a screw holding the beige Noctua fan and its grille, next to the power socket.](assets/en/050.webp)
 
 Once the original fan is removed, you will notice that the connectors of the new Noctua fan do not match those of the original fan. Indeed, the new fan has 3 wires, including a yellow wire that allows for speed control. However, this wire will not be used in this specific case. To connect the new fan, it is therefore recommended to use a special adapter. However, it is essential to note that this adapter can sometimes be challenging to locate.
 
-![image](assets/en/051.webp)
+![Fan adapter cable with a small 2-pin connector at one end and a standard 3-pin fan connector at the other.](assets/en/051.webp)
 
 If you do not have this adapter, you can still proceed to connect the new fan using an electrician's sugar. To do this, you will need to cut the cables of the old and new fans.
 
-![image](assets/en/052.webp)
-![image](assets/en/053.webp)
+![Cutting the cable of the original power supply fan with pliers inside the open case.](assets/en/052.webp)
+![Cutting the cable of the removed original Nidec UltraFlo fan with pliers, near its white connector.](assets/en/053.webp)
 
 For the new fan, use a cutter to carefully cut the contours of the main sheath at 1 cm, without cutting the sheaths of the cables underneath.
 
-![image](assets/en/054.webp)
+![Scoring around the main sheath of the new fan's cable with a cutter blade, without cutting the wires inside.](assets/en/054.webp)
 
 Then, by pulling the main sheath downwards, cut the sheaths of the red and black cables in the same way as before. And cut the yellow cable flush.
 
-![image](assets/en/055.webp)
+![New fan cable with its sheath removed: black, red and yellow wires exposed, black and red stripped.](assets/en/055.webp)
 
 On the old fan, it is more delicate to cut the main sheath without damaging the sheaths of the red and black wires. For this, we used a needle that we slid between the main sheath and the red and black wires.
 
-![image](assets/en/056.webp)
-![image](assets/en/057.webp)
+![Cut cable of the old fan with the end of its main sheath opened, next to the needle used to separate it.](assets/en/056.webp)
+![Sliding a needle between the main sheath and the red and black wires of the old fan cable.](assets/en/057.webp)
 
 Once the red and black wires are exposed, cut the sheaths carefully to avoid damaging the electrical wires.
 
-![image](assets/en/058.webp)
+![Old fan cable with the main sheath split and the red and black wires stripped.](assets/en/058.webp)
 
 Then, connect the cables with a sugar, the black wire with the black, and the red wire with the red. You can also add electrical tape.
 
-![image](assets/en/059.webp)
-![image](assets/en/060.webp)
+![The two fan cables joined in a wire connector block, black to black and red to red.](assets/en/059.webp)
+![The splice between the two fan cables wrapped in black electrical tape, the old fan beside it.](assets/en/060.webp)
 
 Once the connection is made, it's time to install the new Noctua fan with the grille and the old screws. The new screws in the box will be reused later. Ensure it is placed in the correct orientation. You will notice an arrow on one side of the fan, indicating the direction of airflow. It is important to position the fan so that this arrow points towards the inside of the case. Then reconnect the fan.
 
-![image](assets/en/061.webp)
-![image](assets/en/062.webp)
+![New Noctua fan installed in the power supply case, a red arrow showing the airflow pointing into the case.](assets/en/061.webp)
+![Open power supply case: a screwdriver on a screw holding the beige Noctua fan and its grille, next to the power socket.](assets/en/062.webp)
 
 Optional: If you are knowledgeable in electricity, you can directly add a female 5.5mm jack connector to the 12V power output, which will power the Vonet Wi-Fi bridge directly. However, if you are unsure of your electrical skills, it is best to use the USB connector with a smartphone-type charger to avoid any risk of short circuit or electrical damage.  
 
-![image](assets/en/063.webp)
+![Optional 5.5 mm jack wired to the power supply's 12V output to power the Vonets Wi-Fi bridge placed on top.](assets/en/063.webp)
 
 Once the connections are made, place the plastic cover over the case plastic and not inside.
 
-![image](assets/en/064.webp)
+![Plastic protection put back, a red circle showing its edge resting over the case wall, not tucked inside.](assets/en/064.webp)
 
 Finally, put the case cover back in place and screw the 6 screws on the sides to hold everything in place. And there you have it, your power supply case is now equipped with a new fan.
 
@@ -663,7 +707,7 @@ Finally, put the case cover back in place and screw the 6 screws on the sides to
 
 **WARNING:** It is essential to have previously installed Braiins OS+ on your miner, or any other software that may reduce the performance of your machine. This measure is crucial because, to reduce noise, we will install less powerful fans, which will dissipate less heat.  
 
-![image](assets/en/046.webp)
+![The finished DIY heater: Antminer S9 with an orange 3D adapter, a large Noctua fan with grille and a Vonets Wi-Fi bridge.](assets/en/046.webp)
 
 ### Required Materials
 
@@ -675,38 +719,38 @@ Finally, put the case cover back in place and screw the 6 screws on the sides to
 
 1. First, disconnect the fans and unscrew them.
 
-![image](assets/en/065.webp)
+![Unscrewing one of the original Antminer S9 main fans with a screwdriver.](assets/en/065.webp)
 
 2. The connectors of the new Noctua fans do not match the original ones, but don't worry! Take out your cutter and carefully cut the small plastic tabs so that the connectors fit perfectly on your miner.
 
-![image](assets/en/066.webp)
-![image](assets/en/067.webp)
+![Trimming a small plastic tab off the new Noctua fan connector with a cutter so it fits the miner.](assets/en/066.webp)
+![Close-up of the cutter blade on the fan connector, its plastic tab being cut away.](assets/en/067.webp)
 
 3. It's time to install the 3D parts!
 Attach them on both sides of the miner using the screws you removed from the fans. Screw them in until the screw head is flush with the 3D part, and it is securely in place. Be careful not to tighten too much, as this could deform the part and cause one of the screws to come into contact with a capacitor.
 
-![image](assets/en/068.webp)
+![Screwing the orange 3D adapter onto the end of the miner with the screws taken from the original fan.](assets/en/068.webp)
 
 4. Now let's move on to the fans.
 
 Attach them to the 3D parts using the screws provided in the box. Pay attention to the direction of airflow; the arrows on the sides of the fans will indicate the direction to follow. Go from the Ethernet port side to the other side. See photo below.
 
-![image](assets/en/069.webp)
-![image](assets/en/070.webp)
-![image](assets/en/071.webp)
+![Side of a Noctua fan showing its two arrows, for rotation and airflow direction.](assets/en/069.webp)
+![Miner with both 3D adapters and fans, an arrow showing airflow from the Ethernet port side to the other end.](assets/en/070.webp)
+![Fan fixed to the orange 3D adapter with a screw provided in the Noctua box.](assets/en/071.webp)
 
 5. Last step: connect the fans and attach the grilles on top with the screws that were not used in the power supply fan box. You only have 4 of them, but 2 per grille in opposite corners will be enough. You can also look for similar screws in a hardware store if needed.
 
-![image](assets/en/072.webp)
-![image](assets/en/073.webp)
+![Noctua fan with its 140 mm grille held by two screws in opposite corners.](assets/en/072.webp)
+![The new fan cable plugged into the fan header on the control board, circled.](assets/en/073.webp)
 
 While waiting to offer a more stylish casing for your new heater, you can attach the case and power supply with electrician's cable ties.
 
-![image](assets/en/074.webp)
+![Power supply attached to the miner with cable ties, the Vonets Wi-Fi bridge sitting on top.](assets/en/074.webp)
 
 And for the finishing touch, connect the Vonet bridge to the Ethernet port and its power supply.
 
-![image](assets/en/075.webp)
+![Vonets Wi-Fi bridge plugged into the miner's Ethernet port and powered by a USB phone charger.](assets/en/075.webp)
 
 And there you have it, congratulations! You have just replaced the entire mechanical part of your miner. You should now hear much less noise.
 
@@ -718,6 +762,8 @@ And there you have it, congratulations! You have just replaced the entire mechan
 
 <chapterId>b57a6105-0a53-5fe9-bad1-d6d9daf97c0d</chapterId>
 
+### Why join a pool
+
 One can imagine a mining pool as a farming cooperative. Farmers pool their production together to reduce the variance between supply and demand, thereby obtaining a more stable income for their operation. A mining pool operates in a similar manner, with the shared resource being hashes. Indeed, the discovery of a single valid hash enables the creation of a block and the receipt of the [coinbase](https://planb.academy/resources/glossary/coinbase-transaction) reward, currently 6.25 BTC plus the transaction fees included in the block.
 
 If you mine alone, you will only be rewarded when you find a block. Being in competition against all other miners on the planet, you would have very little chance of winning this lottery, and you would still have to pay the fees associated with using your miner without any guarantee of success. Mining pools address this issue by pooling the computing power of several (thousands) of miners and sharing their rewards based on the percentage of participation in the pool's hashrate when a block is found. To visualize your chances of mining a block alone, you can use this tool. By entering the information for an Antminer S9, we can see that the chances of finding a hash that allows for the creation of a block are 1 in 24,777,849 for each block or 1 in 172,068 per day. On average (with a constant hashrate and difficulty), it would take at least 471 years to find a block (as difficulty increases).
@@ -725,6 +771,8 @@ If you mine alone, you will only be rewarded when you find a block. Being in com
 However, since everything in Bitcoin is based on probability, it sometimes happens that solo miners are rewarded for taking this risk: Solo Bitcoin Miner Solves Block With Hash Rate of Just 10 TH/s, Beating Extremely Unlikely Odds – Decrypt
 
 If you like to gamble, you can try it, but our guide will not focus on that direction. Instead, we will concentrate on the mining pool that best suits our needs for creating a heating system.
+
+### Choosing a pool
 
 Considerations to have when choosing a mining pool include the pool's reward system, which can vary, as well as the minimum amount required to withdraw rewards to an address. For example, Braiins, which offers the software we are discussing here, also offers a pool. This pool features a reward system called "Score" that incentivizes miners to mine for extended periods of time. Participation includes an uptime factor expressed as a "scoring hashrate". In our case, where we want a heating system that can be turned on for only a few minutes, this is not the ideal reward system. We prefer a reward system that gives us an equal reward for each participation. Additionally, the minimum withdrawal amount for Braiins Pool is 100,000 sats, and it is on-chain. So we lose some sats in transaction fees, and a portion of our reward can be locked if we don't mine enough during the winter.
 
@@ -734,19 +782,21 @@ The reward model that interests us is PPS, which stands for "pay-per-share". Thi
 
 - Linecoin: The advantage of Linecoin is the number of features offered, such as a detailed dashboard, the ability to make withdrawals with a [Paynym](https://planb.academy/resources/glossary/paynym) (BIP 47) for better privacy protection, and the integration of a Telegram bot, as well as directly configurable automations in the mobile application. This pool only mines Bitcoin blocks, but the minimum amount to withdraw remains high at 100,000 sats. We will examine the interface of one of these pools in more detail in a future article.
 
+### Configuring the pool in Braiins OS+
+
 To configure a pool in Braiins OS+, you will need to create an account in one of the pools of your choice. Here we will take the example of Linecoin:
 
-![image](assets/en/076.webp)
+![Lincoin pool dashboard, an arrow pointing to the Connect To Pool button.](assets/en/076.webp)
 
 Once your account is created, click on Connect to Pool
 
 Then copy the [Stratum](https://planb.academy/resources/glossary/stratum) address and your username:
 
-![image](assets/en/077.webp)
+![Lincoin Connect To Pool window: arrows to the Stratum address to copy and to the username, both masked.](assets/en/077.webp)
 
 You can now go back to the Braiins OS+ interface to enter these credentials. For the password, you can leave the field empty.
 
-![image](assets/en/078.webp)
+![Braiins OS+ Configuration, Pools page: an enabled pool with its Pool URL, Username and Password fields, and Add New Pool.](assets/en/078.webp)
 
 ## Optimizing the Performance of Your Antminer S9
 
@@ -760,7 +810,7 @@ Braiins OS+ supports overclocking, underclocking of ASICs, and autotuning. It al
 
 ### Optimizing the performance of your Antminer S9 with auto-tuning
 
-Before 2018, miners had two ways to gain an advantage in their activity: finding electricity at a reasonable cost and buying more efficient hardware. However, in 2018, a new advancement was discovered in the field of mining software and firmware, called AsicBoost. This technique allows miners to reduce their costs by approximately 13% by modifying the firmware running on their devices.
+Before 2018, miners had two ways to gain an advantage in their activity: finding electricity at a reasonable cost and buying more efficient hardware. However, in 2016, a new advancement was discovered in the field of mining software and firmware, called AsicBoost. This technique allows miners to speed up their mining by approximately 20% by modifying the firmware running on their devices.
 
 Today, a new advancement in the software and firmware mining sector has emerged, called autotuning, which offers an even greater advantage than AsicBoost. ASICs are composed of many small computer chips that perform hashing. These chips are made of silicon, the same element widely used in semiconductors and other microelectronic components. The key understanding here is that not all silicon chips are identical; each can vary slightly in its electrical properties. Hardware manufacturers are aware of this and publish the performance specifications of their mining machines based on the lower limit of their tolerances. In other words, manufacturers know the frequency that works best for average chips, and they use this frequency uniformly for all chips in the machine.
 

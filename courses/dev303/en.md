@@ -24,7 +24,7 @@ No prior Rust or Bitcoin development is strictly required, though familiarity wi
 ## Course overview
 <chapterId>36526df2-66a2-58df-8f38-378fb553f08c</chapterId>
 
-**Introduction**
+### Welcome
 
 Welcome to this beginner-friendly programming course on SDKs. In this training, you will learn the basics of Rust, then focus on Rust applied to Bitcoin programming, and finish with some use-cases using SDKs.
 
@@ -34,16 +34,38 @@ https://planb.academy/courses/3ce1d37c-05ba-4f54-aa15-7586d37b2bb7
 
 This training gives you the opportunity to develop your programming skills on the Lightning Network using Rust and various SDKs. It is designed for developers with a solid programming background who want to dive into Lightning Network-specific development. You’ll learn the basics of Rust, why it’s suitable for Bitcoin development, and then move on to hands-on implementation using specialized SDKs.
 
-**Section 2: Learn to code with Rust**  
-In this section, you’ll discover Rust fundamentals through a series of progressive chapters. You’ll learn to write Rust code, understand its specificities, and master its essential features over seven detailed parts. This module is essential to understand why Rust is a favored language for Bitcoin development.
+### What you will learn
 
-**Section 3: Rust & Bitcoin**  
-Here, we will explore in depth why Rust is a relevant choice for Bitcoin development. You will learn about its error model, the UniFFI tool, and asynchronous traits – all key elements in building robust and secure software.
+By the end of this course, you will be able to:
 
-**Section 4: LNP/BP development with SDKs**  
-You’ll learn how to develop LN nodes using various SDKs like Breez SDK and Greenlight for Lipa. You’ll see how to implement Lightning Network applications using libraries designed to simplify Bitcoin and Lightning development.
+- **Set up a Rust development environment**: install and manage Rust with Rustup, understand toolchains and components, and create projects with Cargo.
+- **Write safe Rust code**: work with variables, mutability, data types, and Rust's ownership, borrowing, and references system.
+- **Build complex programs**: use structures, methods, pattern matching, closures, iterators, smart pointers, reference counting, interior mutability, concurrency, and macros.
+- **Handle errors the Rust way**: tell unrecoverable panics from recoverable errors with `Result` and `Option`, and propagate errors cleanly.
+- **Explain why Rust suits Bitcoin development**: its static strong type system, modern tooling, cross-platform support, and error model.
+- **Expose Rust libraries to other languages**: use UniFFI and its UDL interface definitions to generate bindings.
+- **Compare Lightning development kits**: understand LDK's modular architecture, the Breez SDK with Lightning Service Providers and Greenlight, and the trade-offs between them.
+
+### Curriculum
+
+The course is organized into three parts:
+
+**Part 1, Learn how to code with the Rust book.** In this part, you’ll discover Rust fundamentals through a series of progressive chapters. You’ll learn to write Rust code, understand its specificities, and master its essential features over seven detailed chapters. This module is essential to understand why Rust is a favored language for Bitcoin development.
+
+**Part 2, Rust and Bitcoin.** Here, we will explore in depth why Rust is a relevant choice for Bitcoin development. You will learn about its error model, the UniFFI tool, and asynchronous traits: all key elements in building robust and secure software.
+
+**Part 3, Developing LNP/BP with SDKs.** You’ll learn how to develop LN nodes using various SDKs like Breez SDK and Greenlight for Lipa. You’ll see how to implement Lightning Network applications using libraries designed to simplify Bitcoin and Lightning development.
 
 Ready to grow your Lightning Network skills with Rust? Let’s go!
+
+### About the course authors
+
+**[Alekos Filini](https://planb.academy/professors/alekos)** is an Italian coder and hacker who builds Bitcoin software. Alekos has worked on various projects such as Bitcoin Dev Kit, Magical Bitcoin, and h4ckbs.
+
+**[Gabriel Comte](https://planb.academy/professors/gabriel-comte)** is a developer passionate about Bitcoin and cryptography, and a Lightning Network expert. His motto is "I write code and do stuff". He is currently involved in lipa, a Swiss Bitcoin Lightning Network company, under the role of "Lightning Legend".
+
+**[Jesse de Wit](https://planb.academy/professors/jesse-de-wit)** is an all-round data specialist with knowledge of Business Intelligence, Artificial Intelligence, and data analysis. As a developer, he can write ETL and model data. He is also a Lightning Network enthusiast, currently working as a Rust developer at Breez.
+
 # Learn how to code with the rust book
 <partId>152b58c9-fb33-5d3b-9c15-64919869aa34</partId>
 
@@ -57,7 +79,7 @@ Ready to grow your Lightning Network skills with Rust? Let’s go!
 
 When beginning your journey with Rust, the first step involves setting up a proper development environment. The most widely recommended approach for installing Rust is through Rustup, a toolchain management system that handles installation and updates across different projects and platforms.
 
-Rustup serves as more than just an installer—it functions as a comprehensive management tool for your Rust development environment. With Rustup, you can easily install additional compilation targets for different platforms, such as ARM64 for Android development or other architectures you might need to support. The tool also handles Rust updates seamlessly, which is particularly valuable given that Rust releases a new stable version approximately every six weeks. When you need to update to the latest release, a simple `rustup update` command handles everything automatically.
+Rustup serves as more than just an installer: it functions as a comprehensive management tool for your Rust development environment. With Rustup, you can easily install additional compilation targets for different platforms, such as ARM64 for Android development or other architectures you might need to support. The tool also handles Rust updates seamlessly, which is particularly valuable given that Rust releases a new stable version approximately every six weeks. When you need to update to the latest release, a simple `rustup update` command handles everything automatically.
 
 When installing Rustup, it's worth understanding the security model involved. The installation process downloads and executes a script from the official Rust website over HTTPS, which provides transport-layer cryptographic security. Packages downloaded by Rustup and Cargo come from trusted sources (crates.io and official Rust infrastructure) and benefit from HTTPS encryption. While this approach is secure for most development scenarios, some organizations with strict security policies may prefer installing Rust through their Linux distribution's package manager, which provides an additional layer of trust through the distribution's own package signing infrastructure. For learning and general development purposes, Rustup is a well-established and widely trusted tool in the Rust ecosystem.
 
@@ -175,7 +197,7 @@ This chapter covers one of Rust's most important concepts. While previous concep
 
 Rust was designed with a fundamental goal of preventing memory-related bugs that plague low-level languages like C and C++. These issues include use-after-free bugs, where memory is accessed after it has been released, and buffer overflows, where programs write outside allocated memory boundaries. Traditional solutions to these problems have involved trade-offs that Rust seeks to eliminate. Higher-level languages like Java and Go solve memory safety through garbage collection, where an automatic process periodically identifies and frees unused memory. However, garbage collectors introduce performance overhead and can cause unpredictable pauses during program execution, making them unsuitable for systems programming where consistent performance is critical.
 
-Rust achieves memory safety primarily through static analysis performed at compile time. The compiler examines source code and can determine whether most memory operations are safe without requiring garbage collection. For cases that cannot be verified statically—such as array access with runtime-computed indices—Rust inserts bounds checks that panic rather than allow undefined behavior. This approach differs fundamentally from static analyzers available for C and C++, which were retrofitted onto languages not originally designed for comprehensive static analysis. Rust's syntax and language rules were crafted from the ground up to enable extensive compile-time verification, ensuring that once a program compiles successfully, it will either run safely or panic predictably rather than exhibit undefined behavior.
+Rust achieves memory safety primarily through static analysis performed at compile time. The compiler examines source code and can determine whether most memory operations are safe without requiring garbage collection. For cases that cannot be verified statically (such as array access with runtime-computed indices) Rust inserts bounds checks that panic rather than allow undefined behavior. This approach differs fundamentally from static analyzers available for C and C++, which were retrofitted onto languages not originally designed for comprehensive static analysis. Rust's syntax and language rules were crafted from the ground up to enable extensive compile-time verification, ensuring that once a program compiles successfully, it will either run safely or panic predictably rather than exhibit undefined behavior.
 
 ### The Ownership System: Rules and Principles
 
@@ -274,7 +296,7 @@ Structure instances can also be created by copying values from existing instance
 
 Rust supports tuple structures, which are structures with unnamed fields accessed by index rather than by name. These are useful for simple wrapper types or when you need a structure but don't require named fields. You access tuple structure fields using dot notation followed by the field index, such as `.0` for the first field, `.1` for the second, and so on. This approach works well for structures that wrap a single value or contain just a few closely related values where names might be redundant.
 
-Unit structures represent the simplest form of structures—they contain no data at all. While this might seem pointless initially, unit structures become valuable when working with Rust's trait system, as they can implement behaviors without storing any data. These empty structures serve as markers or placeholders in more advanced Rust patterns.
+Unit structures represent the simplest form of structures: they contain no data at all. While this might seem pointless initially, unit structures become valuable when working with Rust's trait system, as they can implement behaviors without storing any data. These empty structures serve as markers or placeholders in more advanced Rust patterns.
 
 ### Methods and Associated Functions
 
@@ -341,7 +363,7 @@ fn main() {
 
 Enumerations in Rust have more capabilities than enums in many other languages. While they can represent simple sets of named constants, Rust enums can also carry data within each variant, making them suitable for modeling situations where a value can be one of several different types or states. Each enum variant can contain different types and amounts of data, from no data at all to complex structures with named fields.
 
-The ability to attach data to enum variants eliminates many common programming errors found in other languages. Instead of maintaining separate variables for a type indicator and the associated data—which can easily become inconsistent—Rust enums bundle the type information with the data itself. This design ensures that the data always matches the variant, preventing mismatches that could lead to runtime errors.
+The ability to attach data to enum variants eliminates many common programming errors found in other languages. Instead of maintaining separate variables for a type indicator and the associated data (which can easily become inconsistent) Rust enums bundle the type information with the data itself. This design ensures that the data always matches the variant, preventing mismatches that could lead to runtime errors.
 
 Enum variants can contain data in several forms: no data for simple flags, tuple-like data for unnamed fields, or struct-like data with named fields. You can even mix these styles within a single enum, choosing the most appropriate form for each variant. This flexibility makes enums suitable for modeling complex domain concepts where different cases require different information.
 
@@ -872,7 +894,7 @@ Rust's type system provides both static and strong typing characteristics that w
 
 The strength of Rust's type system refers to its expressiveness and rigor in modeling problems. Unlike languages with weaker type systems such as C, where developers are limited to basic types like numbers and structs, Rust allows for rich type modeling that can represent complex domain concepts accurately. For example, you can create types that distinguish between different kinds of lists or enforce that certain operations are only performed on specific object types.
 
-What makes Rust's type system relevant for Bitcoin development is its approach to memory safety. The same type system that models business logic also handles memory ownership and shared access control. This dual responsibility means that common classes of vulnerabilities, such as memory leaks, double-free errors, and race conditions, are eliminated entirely by the compiler. The type system enforces these safety guarantees through concepts like ownership, borrowing, and reference counting, making it extremely difficult to introduce memory-related bugs that could compromise security or stability.
+What makes Rust's type system relevant for Bitcoin development is its approach to memory safety. The same type system that models business logic also handles memory ownership and shared access control. This dual responsibility means that common classes of vulnerabilities, such as double-free errors and data races, are eliminated entirely by the compiler. The type system enforces these safety guarantees through concepts like ownership, borrowing, and reference counting, making it extremely difficult to introduce memory-related bugs that could compromise security or stability.
 
 ```rust
 // Example: Type-safe Bitcoin amount handling
@@ -1066,7 +1088,7 @@ The tool's design philosophy centers on enabling Rust developers to focus on the
 
 ### Understanding the UniFFI Architecture and Workflow
 
-UniFFI operates through a well-defined workflow that transforms Rust libraries into multi-language compatible packages. The process begins with the creation of a Unified Definition Language (UDL) file, which serves as an interface specification that describes what parts of your Rust library should be exposed to other languages. This UDL file acts as a contract between your Rust implementation and the generated language bindings.
+UniFFI operates through a well-defined workflow that transforms Rust libraries into multi-language compatible packages. The process begins with the creation of a UniFFI Definition Language (UDL) file, which serves as an interface specification that describes what parts of your Rust library should be exposed to other languages. This UDL file acts as a contract between your Rust implementation and the generated language bindings.
 
 The architecture follows a clear separation of concerns. Developers maintain their Rust library with standard Rust idioms and patterns, then create a separate UDL file that maps the public interface to UniFFI's type system. The UniFFI binding generator processes both the Rust library and the UDL specification to produce native language bindings for the requested target platforms. These generated bindings handle all the complex marshaling and unmarshaling of data between the foreign language runtime and the Rust code.
 
@@ -1074,7 +1096,7 @@ At runtime, the architecture creates a layered approach where application code w
 
 ### Working with UDL: Interface Definition and Type Mapping
 
-The Unified Definition Language serves as the cornerstone of UniFFI's functionality, providing a declarative way to specify which parts of a Rust library should be exposed and how they should be presented in target languages. UDL files must contain at least one namespace, which acts as a container for functions that can be called directly without requiring object instantiation. These namespace functions typically handle simple operations that take values as parameters and return results.
+The UniFFI Definition Language serves as the cornerstone of UniFFI's functionality, providing a declarative way to specify which parts of a Rust library should be exposed and how they should be presented in target languages. UDL files must contain at least one namespace, which acts as a container for functions that can be called directly without requiring object instantiation. These namespace functions typically handle simple operations that take values as parameters and return results.
 
 UDL supports a comprehensive set of built-in types that map naturally to corresponding Rust types. Basic types include standard primitives like booleans, various integer sizes (u8, u32, etc.), floating-point numbers, and strings. More complex types include vectors, hash maps, and Rust-specific concepts like Option types (represented with a question mark syntax) and Result types for error handling. The type system also supports enumerations, both simple value-based enums and complex enums that contain associated data, allowing for data modeling that translates across language boundaries.
 
@@ -1217,7 +1239,7 @@ The company's learnings from the Breez app led to a crucial insight: the future 
 
 The Breez SDK provides an alternative approach to integrating Lightning functionality into applications. Rather than requiring each app to run its own Lightning node, the SDK provides an architecture that maintains non-custodial principles while simplifying the developer experience. At its core, the SDK gives each end-user their own personal Lightning node running on Greenlight infrastructure, Blockstream's cloud-based Lightning node hosting service.
 
-This architecture solves several critical problems simultaneously. Users don't need to worry about database management, server uptime, or infrastructure maintenance—concerns that would be overwhelming for typical consumers. However, unlike traditional custodial solutions, Greenlight never has access to user keys. The Lightning node in the cloud cannot perform any operations without an actively connected application that can sign transactions and messages. This design maintains the security benefits of self-custody while eliminating the operational complexity.
+This architecture solves several critical problems simultaneously. Users don't need to worry about database management, server uptime, or infrastructure maintenance: concerns that would be overwhelming for typical consumers. However, unlike traditional custodial solutions, Greenlight never has access to user keys. The Lightning node in the cloud cannot perform any operations without an actively connected application that can sign transactions and messages. This design maintains the security benefits of self-custody while eliminating the operational complexity.
 
 The SDK also supports interoperability. Multiple applications can connect to the same user's Lightning node using the same seed phrase, allowing users to maintain a single Lightning balance across different specialized applications. For example, a user might have both a general Lightning wallet app and a specialized podcasting app, both accessing the same funds and Lightning channels. This architecture enables the development of focused, specialized applications while maintaining unified financial infrastructure.
 
@@ -1287,6 +1309,11 @@ Despite these centralization concerns, the practical benefits often outweigh the
 ## Reviews & Ratings
 <chapterId>9331e519-9e5c-5639-9d0d-055587d8ba4c</chapterId>
 <isCourseReview>true</isCourseReview>
+
+## Final Exam
+
+<chapterId>bd75b90b-bf08-4edf-945f-f8f298a4254c</chapterId>
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 <chapterId>d47b792e-d269-595b-9290-4788aba6e298</chapterId>

@@ -16,29 +16,59 @@ Recorded during the CUBO+ 2023 bootcamp in El Salvador, this course brings toget
 Note: The videos for this course are only available in English.
 
 +++
-# Introduction and Preparatory Courses
+# Introduction
 
 <partId>43a835de-c4e7-542b-9d1a-c92f049e88e6</partId>
 
-## Introduction to CUBO+ Courses
+## Course overview
 
 <chapterId>dcf2d37e-b32a-5eb8-aaa3-41ac92475ba9</chapterId>
+
+### Welcome
 
 :::video id=9b6aa5cf-245e-4a66-b3b8-c4860ab51e90:::
 
 Filippo and Mario provide an introductory talk on CUBO+ 2023, setting the stage for the comprehensive learning journey that awaits. They discuss the structure of the courses, the learning outcomes, and how these will empower students in the Bitcoin development space.
 
-### Objectives
+**Objectives.** The course aims to equip participants with a deep understanding of Bitcoin's underlying principles, practical development skills, and the ability to navigate and contribute to the Bitcoin ecosystem effectively. Through a blend of theoretical knowledge and practical exercises, students will master the essentials of Bitcoin security, the intricacies of its software stack, and the mechanisms of its governance.
 
-The course aims to equip participants with a deep understanding of Bitcoin's underlying principles, practical development skills, and the ability to navigate and contribute to the Bitcoin ecosystem effectively. Through a blend of theoretical knowledge and practical exercises, students will master the essentials of Bitcoin security, the intricacies of its software stack, and the mechanisms of its governance.
+**Prerequisite.** Participants are expected to bring a strong sense of curiosity, an eagerness to learn at a professional level, and some foundational knowledge in development. While a detailed background in Bitcoin is not required, a basic understanding of coding principles and an openness to engaging with complex technical concepts are essential for making the most of the accelerator.
 
-### Prerequisite
+**Tools.** Throughout the course, participants will leverage key tools that will aid their understanding and enhance their learning experience. The use of Linux, the command line interface, GitHub, and Docker will be integral in providing a hands-on approach to Bitcoin development. These tools will facilitate working with the Bitcoin software stack, managing development environments, and collaborating on projects in a real-world setting.
 
-Participants are expected to bring a strong sense of curiosity, an eagerness to learn at a professional level, and some foundational knowledge in development. While a detailed background in Bitcoin is not required, a basic understanding of coding principles and an openness to engaging with complex technical concepts are essential for making the most of the accelerator.
+### What you will learn
 
-#### Tools
+By the end of this course, you will be able to:
 
-Throughout the course, participants will leverage key tools that will aid their understanding and enhance their learning experience. The use of Linux, the command line interface, GitHub, and Docker will be integral in providing a hands-on approach to Bitcoin development. These tools will facilitate working with the Bitcoin software stack, managing development environments, and collaborating on projects in a real-world setting.
+- **Explain why Bitcoin matters**: its roots in the cypherpunk movement and Austrian economics, its role as uncensored money and a tool for financial inclusion, and the case of El Salvador.
+- **Install and run Bitcoin Core**: download and verify the release, run your own node, and prune the blockchain to save space.
+- **Think about Bitcoin like a security engineer**: weigh security against reliability, understand the role of free and open source software, and apply the cryptography every Bitcoin developer should know.
+- **Understand how Bitcoin evolves and is secured**: its governance model and the essentials of mining.
+- **Work with Bitcoin's Layer 1 software**: know the components of a node, parse a Bitcoin block by coding a parser in Rust, and build Bitcoin software with libraries such as the Bitcoin Development Kit (BDK).
+- **Master the Lightning Network**: follow the history of payment channels and atomic routing, review the BOLT specifications, and compare the major Lightning clients.
+- **Assess the challenges and future of Lightning**: its practical challenges, its possible evolutions, the protocols built on top of it, and privacy tools such as Joinmarket.
+
+### Curriculum
+
+The course is organized into five parts:
+
+**Part 1, Introduction.** After this overview, a series of preparatory lectures explains why Bitcoin matters and how it works, debunks common criticisms, shows how to install and run Bitcoin Core, and presents open problems in the Bitcoin ecosystem.
+
+**Part 2, Bitcoin Fundamentals.** We cover security thinking in Bitcoin, the role of free and open source software, the cryptography behind Bitcoin, its governance model, and the essentials of mining.
+
+**Part 3, Layer One Concepts.** We look at the components of a Bitcoin node, Bitcoin's data structures through a block parser written in Rust, and the Layer 1 software stack and node implementations.
+
+**Part 4, Lightning Network.** We trace the history of payment channels and atomic routing, review the BOLT specifications, and present the major Lightning clients.
+
+**Part 5, The Challenges of LN.** We examine the practical challenges of the Lightning Network, its future evolution, the protocols built on top of it, and Joinmarket.
+
+Let's begin!
+
+### About the course author
+
+**[Giacomo Zucco](https://planb.academy/professors/giacomo)** has an academic background in Physics and a background as a technology consultant. Since 2013, he has reinvented himself as an active Bitcoin entrepreneur (BSolutions, Coincapital, Bitsource, Greenaddress, inBitcoin, Blockchainlab, 0301, BTCTimes, Bcademy, BHB Network) and event organizer (Milan Bitcoin Meetup, Scaling Bitcoin conferences, Understanding Bitcoin conferences). He has also worked as a freelance consultant and trainer and supported engineers in the creation of several open standards (such as BOLT, OTS, RGB, BDK).
+
+He is still involved as a consultant and micro-investor in many Bitcoin-related companies and organizations (OCEAN, Relai, Satsback, Xsats, Geyser, Invebit, Lightning Ventures, Breez, LNP-BP Association, Plan B Foundation), but his main focus since 2024 has been the Plan B Network initiative. You can follow him on [X](https://twitter.com/giacomozucco) and on [his website](https://www.giacomozucco.com/).
 
 ## Why Bitcoin
 
@@ -50,12 +80,11 @@ Throughout the course, participants will leverage key tools that will aid their 
 
 Welcome to the first lecture of the **Cubo Plus** educational program. Today, we are diving into the world of Bitcoin, led by Rikki, the founder of the **Bitcoin Italia Podcast**. Rikki is a passionate human rights activist who uses Bitcoin as a tool to protect and promote human rights. With over six years of experience, Rikki has traveled extensively, documenting Bitcoin adoption in emerging markets like El Salvador and Guatemala. His work goes beyond podcasting; he’s also active on YouTube (**Bitcoin Explorers**) and Twitter (**BTC Explorer**, **Rikki6**). Rikki's commitment to Bitcoin stems from his belief that it offers financial freedom and privacy, challenging traditional, centralized banking systems.
 
-![Unbanked Population](assets/en/001.webp)
-_The Global Unbanked Population_
+![World map of the unbanked population, circles sized from 1 to 200 million per country, the largest in India, China and Indonesia](assets/en/001.webp "The Global Unbanked Population")
 
 ### Bitcoin: financial freedom and its impact on El Salvador
 
-This lecture, **"Why El Salvador Needs Bitcoin,"** provides an overview of the **Bitcoin protocol**, its roots in the **[Cypherpunk](https://planb.academy/resources/glossary/cypherpunks) movement**, and its role as a tool for freedom—enabling **uncensored money**, **financial inclusion**, and much more.
+This lecture, **"Why El Salvador Needs Bitcoin,"** provides an overview of the **Bitcoin protocol**, its roots in the **[Cypherpunk](https://planb.academy/resources/glossary/cypherpunks) movement**, and its role as a tool for freedom, enabling **uncensored money**, **financial inclusion**, and much more.
 
 **Definitions:**
 
@@ -74,9 +103,9 @@ Bitcoin is much more than just a digital currency. It is a tool for protecting p
 
 In authoritarian regimes, where financial repression is common, Bitcoin’s **uncensorable nature** allows people to [transact](https://planb.academy/resources/glossary/transaction-tx) without fear of their funds being frozen or confiscated. Its **[open-source](https://planb.academy/resources/glossary/foss)** nature encourages global participation, fostering a community that continually improves the network.
 
-![Image](assets/en/002.webp)
+![World map with a bitcoin coin linked by dotted lines to points on every continent: bitcoin as a global network](assets/en/002.webp)
 
-Despite its potential, Bitcoin faces significant challenges. In areas such as Africa and India, basic infrastructure like electricity and internet access is often lacking, limiting adoption. Moreover, **digital inclusion**—ensuring that people of all ages and educational levels can use technology—remains a major hurdle.
+Despite its potential, Bitcoin faces significant challenges. In areas such as Africa and India, basic infrastructure like electricity and internet access is often lacking, limiting adoption. Moreover, **digital inclusion** (ensuring that people of all ages and educational levels can use technology) remains a major hurdle.
 
 **Definitions:**
 
@@ -87,7 +116,7 @@ Despite its potential, Bitcoin faces significant challenges. In areas such as Af
 
 El Salvador's decision to adopt Bitcoin as legal tender demonstrates its transformative potential. By using Bitcoin, the country seeks to attract foreign investment and foster financial stability. Projects like **Bitcoin Beach** show how local economies can grow by adopting Bitcoin as a means of exchange.
 
-However, global Bitcoin adoption faces obstacles such as ignorance, resistance to new technologies, and challenges in infrastructure. The path to a more inclusive financial system—where Bitcoin can help elevate developing nations—is long but promising. The decentralized and open-source nature of Bitcoin offers hope for a future where financial fairness is available to everyone.
+However, global Bitcoin adoption faces obstacles such as ignorance, resistance to new technologies, and challenges in infrastructure. The path to a more inclusive financial system (where Bitcoin can help elevate developing nations) is long but promising. The decentralized and open-source nature of Bitcoin offers hope for a future where financial fairness is available to everyone.
 
 #### Conclusion
 
@@ -106,7 +135,7 @@ The **Cypherpunk movement** emerged in the late 20th century, advocating for pri
 
 #### Austrian economics
 
-At the same time, **[Austrian Economics](https://planb.academy/resources/glossary/austrian-school)** provided the foundation for Bitcoin's monetary principles. Economists like **Ludwig von Mises** and **Friedrich Hayek** argued that sound money should be scarce, durable, and a good store of value—core principles that shaped Bitcoin’s design.
+At the same time, **[Austrian Economics](https://planb.academy/resources/glossary/austrian-school)** provided the foundation for Bitcoin's monetary principles. Economists like **Ludwig von Mises** and **Friedrich Hayek** argued that sound money should be scarce, durable, and a good store of value: core principles that shaped Bitcoin’s design.
 
 **Definition:**
 - _Scarcity:_ Limited availability, creating value through the need for careful allocation.
@@ -133,7 +162,7 @@ At the same time, **[Austrian Economics](https://planb.academy/resources/glossar
 
 El Salvador's adoption of Bitcoin reflects its potential as a tool for financial freedom, aligning with **Austrian Economics** by promoting voluntary adoption and decentralization. This move challenges traditional financial systems by addressing key issues: competition, monopoly, and confiscation.
 
-![Image](assets/en/003.webp)
+![Map of El Salvador with a bitcoin coin at its centre, for the country’s adoption of bitcoin](assets/en/003.webp)
 
 - **Competition**: Bitcoin introduces competition to the financial landscape by offering an alternative to traditional banking, allowing Salvadorans to bypass financial gatekeepers and choose services that better meet their needs.
 
@@ -183,7 +212,7 @@ Bitcoin transactions are validated and added to [blocks](https://planb.academy/r
 
 Each **block** in the blockchain consists of a **[header](https://planb.academy/resources/glossary/block-header)** (with data like the previous block’s hash) and a list of transactions. The first block, known as the **[Genesis Block](https://planb.academy/resources/glossary/genesis-block)**, is unique because it has no predecessor.
 
-![Image](assets/en/004.webp)
+![Three chained blocks, n-1, n and n+1, each with a header holding the previous block hash, timestamp, nonce and Merkle root](assets/en/004.webp)
 
 Before transactions are included in a block, they reside in the **[mempool](https://planb.academy/resources/glossary/mempool)**, where they await validation. Once validated, these transactions are added to the newly mined block and then to the blockchain.
 
@@ -204,7 +233,7 @@ Bitcoin development has evolved to improve performance and security. Major upgra
 **Definitions:**
 
 - _SegWit:_ A Bitcoin upgrade that separates signature data from transaction data, improving efficiency.
-- _Taproot:_ An upgrade that enhances Bitcoin’s privacy and scalability by enabling more complex smart contracts.
+- _Taproot:_ An upgrade that enhances Bitcoin’s privacy and efficiency by enabling more complex smart contracts.
 - _Lightning Network:_ A second-layer solution for faster, cheaper Bitcoin transactions using payment channels.
 
 #### Conclusion
@@ -238,7 +267,7 @@ Another key distinction is that **Bitcoin** was created with the sole purpose of
 
 - _Shitcoins:_ Shitcoins are low-value or questionable quality cryptocurrencies that lack real utility. They are often highly speculative and are sometimes created for fraudulent purposes or without a clear purpose, taking advantage of the cryptocurrency market boom.
 
-![Image](assets/en/005.webp)
+![Perception versus reality: bitcoin seen as a small part of crypto, when in reality bitcoin stands alone and crypto sits inside fiat](assets/en/005.webp)
 
 ### Energy consumption and environmental impact
 
@@ -687,7 +716,7 @@ This concludes our lecture on security and device setup for Bitcoin using Specte
 
 Over more than a decade, Bitcoin has proven to be a transformative innovation in the financial world, successfully operating on a global scale and opening new possibilities in the digital economy. However, it still faces challenges that require creative and collaborative solutions. The ongoing evolution of Bitcoin presents a unique opportunity for those interested in shaping the future of decentralized finance.
 
-![Image](assets/en/006.webp)
+![Jigsaw pieces, two joined and two still apart, for the problems Bitcoin has yet to solve](assets/en/006.webp)
 
 #### Open problems in the Bitcoin usability
 
@@ -713,7 +742,7 @@ Flexibility within the Bitcoin protocol is necessary to foster improvements in p
 
 #### Usability vs. security and privacy
 
-![Image](assets/en/007.webp)
+![Balance scale with a weight marked usability on one pan and one marked security on the other: the trade-off between them](assets/en/007.webp)
 
 Efforts to enhance Bitcoin's usability often come at the expense of security and privacy. For instance, user-friendly custodial wallets, such as the Wallet of Satoshi, provide an accessible interface but compromise significantly on security and privacy. Simplified systems may increase usability but can lead to issues like address reuse, which undermines privacy. Therefore, any improvements in usability must be carefully weighed against potential security and privacy trade-offs.
 
@@ -735,7 +764,7 @@ Adhering to standardized practices in Bitcoin wallet development is crucial for 
 
 The traditional 12-word backup phrases, while effective for basic Bitcoin use, fall short in accommodating off-chain protocols like the Lightning Network. Future backup standards need to evolve to provide better security and usability for these advanced features, ensuring that users can safely manage their assets across different layers of the Bitcoin ecosystem.
 
-Simplifying the payment process through unified protocols is essential for enhancing user experience. Existing protocols like BIP70, BIP78, and Payneem offer various solutions, but there is room for further innovation. A more streamlined and user-friendly payment protocol can facilitate broader adoption and ease of use.
+Simplifying the payment process through unified protocols is essential for enhancing user experience. Existing protocols like BIP70, BIP78, and PayNym offer various solutions, but there is room for further innovation. A more streamlined and user-friendly payment protocol can facilitate broader adoption and ease of use.
 
 The development of better tools and hardware is vital for improving Bitcoin's usability and security. Innovations like hardware wallets (e.g., Ledger and Trezor) offer robust security solutions but must continue to evolve to address emerging threats. Improved tools can make Bitcoin more accessible and secure for a wider audience.
 
@@ -745,9 +774,7 @@ Simplifying user interactions with Bitcoin and the Lightning Network while maint
 
 Creating educational materials to improve Bitcoin's usability, security, and privacy is impactful. Educating users on best practices and the underlying principles of Bitcoin can empower them to make informed decisions and enhance their overall experience with the network.
 
-![Image](assets/en/008.webp)
-
-**Layer 1 and layer 2 changes**
+![Bitcoin logo drawn as a circuit chip in front of server racks](assets/en/008.webp "Layer 1 and layer 2 changes")
 
 Innovations at the base layer (Layer 1) are challenging but critical for the long-term evolution of Bitcoin. Layer 2 solutions, like the Lightning Network, allow for more experimental changes and can address scalability and privacy issues more flexibly. Both layers play a crucial role in Bitcoin's ongoing development.
 
@@ -786,7 +813,7 @@ While both security and reliability aim to maintain system integrity, their appr
 
 A quintessential example of reliability engineering can be traced back to the 18th century with the construction of a bridge. The quality of steel used, including its composition and manufacturing process, critically influenced the bridge’s reliability. Engineers had to consider single points of failure and use probability and statistics to assess and ensure the bridge's dependability over time.
 
-![Image](assets/en/009.webp)
+![The Clifton Suspension Bridge in Bristol, its iron chains anchored to a stone tower: an example of reliability engineering](assets/en/009.webp)
 
 Unlike reliability, security deals with intentional threats. For instance, a 256-bit cryptographic key provides a mathematical guarantee of security due to the infeasibility of brute-forcing it. Security measures must account for different threat models, from physical tampering to sophisticated cyber-attacks.
 
@@ -798,7 +825,7 @@ In another scenario, imagine an airport pickup where a driver uses a secret code
 
 In Guatemala, timestamping election results played a critical role in ensuring the integrity of the electoral process. By using cryptographic methods to timestamp data, election officials could provide tamper-evident proof of the results' authenticity, deterring potential manipulators driven by significant financial incentives.
 
-![Image](assets/en/010.webp)
+![SimpleProof page verifying a document timestamped on the Bitcoin blockchain: its SHA256 hash, block 804134 and the OTS file](assets/en/010.webp)
 
 ### Identifying and mitigating potential threats
 
@@ -857,7 +884,7 @@ One of Stallman's significant contributions was the development of the GNU Proje
 
 The gap was filled by Linus Torvalds' creation of the Linux kernel in 1991. Torvalds' kernel, combined with the GNU components, resulted in a fully functional free operating system known as GNU/Linux. This collaboration between Stallman's philosophical commitment to software freedom and Torvalds' practical contribution exemplifies the power of the open-source approach.
 
-![Image](assets/en/011.webp)
+![The GNU head and Tux the penguin above the word GNU/Linux, the free system born from GNU and the Linux kernel](assets/en/011.webp)
 
 The Free Software Movement has profoundly impacted the software industry, promoting the idea that software should be free for all to use, modify, and share. Its principles have laid the foundation for many of the open-source projects and communities that thrive today.
 
@@ -867,13 +894,13 @@ Funding and sustaining open-source projects present unique challenges and opport
 
 One successful example is Bitcoin Core, a critical part of the Bitcoin infrastructure. Developers working on Bitcoin Core are often funded through grants, donations, and sponsorships from organizations that benefit from the project's success. This model allows developers to focus on improving the software without the constraints of traditional commercial funding.
 
-![Image](assets/en/012.webp)
+![Bitcoin Core logo](assets/en/012.webp)
 
 Another prominent example is the Linux operating system. Many companies, such as IBM, Red Hat, and Intel, contribute to the development of Linux because their products and services depend on a robust and secure operating system. These companies provide financial support, contribute code, and offer resources to maintain and enhance the Linux ecosystem.
 
 Open-source licenses, such as the MIT, GPL, and AGPL, also play a crucial role in the economic dynamics of open-source software. Permissive licenses like MIT allow for more flexible use of the code, including commercialization. In contrast, copyleft licenses like GPL ensure that any derivative work must also be open-source, fostering a collaborative environment.
 
-![Image](assets/en/013.webp)
+![Free software versus open source: one stresses user freedom (AGPL, GPL, LGPL), the other practical benefits (MIT, BSD, LGPL, Apache)](assets/en/013.webp)
 
 In conclusion, the economics of open-source software are driven by community contributions, corporate sponsorships, and innovative funding models. These mechanisms ensure the sustainability and continuous improvement of open-source projects, benefiting both developers and users.
 
@@ -890,23 +917,23 @@ Welcome! Today, we will dive into the crucial aspects of cryptography that every
 
 In this section, we’ll delve into the key cryptographic concepts essential for Bitcoin developers, including hash functions, [Merkle trees](https://planb.academy/resources/glossary/merkle-tree), digital signatures, and elliptic curves.
 
-![Image](assets/en/014.webp)
+![Table of threats and defences: hashing for integrity and commitment, signatures for authentication, encryption for secrecy](assets/en/014.webp)
 
 **Hash functions**: A hash function takes an input and produces a fixed-length string of bytes. In Bitcoin, hash functions are fundamental for data integrity and security. Cryptographic hash functions must be efficient, generate seemingly random outputs, and produce fixed-length outputs regardless of input size. They are used for file integrity checks, ensuring that data has not been altered maliciously.
 
-![Image](assets/en/015.webp)
+![Alice sends files to Oliver, who gives each file name a random number by rolling a die: a hash function seen as a random oracle](assets/en/015.webp)
 
 **Security properties**: Cryptographic hash functions must adhere to several security properties. Pre-image resistance ensures that it is computationally infeasible to reverse-engineer the original input from the hash output. Second pre-image resistance means it should be difficult to find a different input that produces the same hash output. Collision resistance ensures that it is improbable to find two different inputs that yield the same hash output.
 
 **Merkle trees**: A Merkle tree is a data structure that enables efficient and secure verification of large data sets. Data items are hashed in pairs, with the resulting hashes combined iteratively to form a single root hash. In Bitcoin, Merkle trees are crucial in block creation and transaction verification, particularly for Simplified Payment Verification (SPV) clients and in Taproot (Mast).
 
-![Image](assets/en/016.webp)
+![Merkle tree over five fruits: their hashes are combined pair by pair up to a single root hash](assets/en/016.webp)
 
 **Digital signatures (ECDSA)**: The Elliptic Curve Digital Signature Algorithm (ECDSA) is used to ensure authenticity and integrity in Bitcoin transactions. It involves generating a signature using a private key that can be verified using the corresponding public key. Key concepts include understanding finite fields, discrete logarithms, and the importance of nonces.
 
 **Elliptic curves**: Elliptic curves are used in public key cryptography due to their efficiency and security. The security of elliptic curve cryptography relies on the difficulty of solving the discrete logarithm problem.
 
-![Image](assets/en/017.webp)
+![Graph of an elliptic curve of the form y² = x³ + Ax + B, the kind of curve used in Bitcoin cryptography](assets/en/017.webp)
 
 ### Practical cryptographic applications and security practices in Bitcoin
 
@@ -914,13 +941,13 @@ In this section, we will explore the application of these concepts in real-world
 
 **Cryptography = danger**: Cryptography is a double-edged sword. While it protects against accidental data damage and malicious actions, incorrect implementation can lead to severe vulnerabilities. Developers must deeply understand cryptographic mechanisms to ensure both secure implementation and the ability to troubleshoot potential issues. For example, SHA-2's 256-bit output ensures preimage attacks require around 2^256 work, with collision resistance around 2^128 work.
 
-![Image](assets/en/018.webp)
+![How a hash function works: the padded message is cut into blocks, fed in turn with the previous state into a compression function](assets/en/018.webp)
 
 **Merkle tree applications**: Understanding the logarithmic proof size and ensuring careful tree design is essential to avoid flaws, such as hash duplication in transaction verification. Merkle trees are used in block creation, transaction verification, and enhancements like Taproot.
 
 **Public key cryptography**: Discrete logarithms and finite fields are fundamental in cryptographic calculations in Bitcoin. Challenge-response protocols are used to verify knowledge of a private key without revealing it.
 
-![Image](assets/en/019.webp)
+![Diagram from the Bitcoin white paper: each owner signs the hash of the previous transaction and of the next owner’s public key](assets/en/019.webp)
 
 **Security implications**: Historical examples show significant financial losses due to nonce reuse. Understanding the importance of generating unique nonces is crucial. Using trusted libraries like LibSecP256k1 ensures robust and secure cryptographic operations.
 
@@ -932,7 +959,7 @@ In this section, we will explore the application of these concepts in real-world
 
 #### Conclusion
 
-In this lecture, we've explored the fundamental cryptographic concepts that underpin the security and functionality of Bitcoin. From the critical roles of hash functions, Merkle trees, and digital signatures to the intricate mathematics of elliptic curve cryptography, these elements form the backbone of Bitcoin's decentralized network. Understanding these concepts isn't just about grasping the theory—it's about recognizing the practical implications and potential pitfalls in real-world development.
+In this lecture, we've explored the fundamental cryptographic concepts that underpin the security and functionality of Bitcoin. From the critical roles of hash functions, Merkle trees, and digital signatures to the intricate mathematics of elliptic curve cryptography, these elements form the backbone of Bitcoin's decentralized network. Understanding these concepts isn't just about grasping the theory: it's about recognizing the practical implications and potential pitfalls in real-world development.
 
 As Bitcoin developers, it's essential to approach cryptographic implementations with caution and precision. The security of the Bitcoin network relies heavily on the correct and secure application of these cryptographic principles. Whether you're verifying transactions, designing new features, or ensuring the integrity of the blockchain, a deep knowledge of cryptography will enable you to build more robust, secure, and innovative solutions within the Bitcoin ecosystem.
 
@@ -957,13 +984,13 @@ Bitcoin Core and alternate implementations have maintainers who oversee the deve
 
 #### Soft forks vs hard forks
 
-[Soft forks](https://planb.academy/resources/glossary/soft-fork) are changes that tighten the existing rules of the Bitcoin protocol, making some previously valid transactions invalid. They are backward-compatible, meaning that non-upgraded nodes will still recognize the new rules. An example of a soft fork is the fix for the overflow bug in 2010, which prevented the creation of money out of thin air.
+[Soft forks](https://planb.academy/resources/glossary/soft-fork) are changes that tighten the existing rules of the Bitcoin protocol, making some previously valid transactions invalid. They are backward-compatible, meaning that non-upgraded nodes do not enforce the new rules but still accept the new blocks as valid. An example of a soft fork is the fix for the overflow bug in 2010, which prevented the creation of money out of thin air.
 
 [Hard forks](https://planb.academy/resources/glossary/hard-fork) are changes that loosen the existing rules, allowing new types of transactions. These are not backward-compatible, meaning that non-upgraded nodes will not recognize the new rules. An example of a hard fork might be needed for the Year 2106 problem to ensure Bitcoin continues functioning beyond this date.
 
-![Image](assets/en/020.webp)
+![Soft fork: one chain keeps growing, while blocks that break the new rules end up as short abandoned side branches](assets/en/020.webp)
 
-![Image](assets/en/021.webp)
+![Hard fork: from one block the chain splits for good, and the old branch and the new red branch both keep growing](assets/en/021.webp)
 
 ### Examples of governance
 
@@ -983,7 +1010,7 @@ Running nodes can validate Bitcoin rules and participate in the network, even wi
 
 The block size debate was a significant governance issue, revolving around whether to increase Bitcoin's block size. This controversy was resolved with the implementation of SegWit, a soft fork that increased the effective block size and enabled the Lightning Network.
 
-![Image](assets/en/022.webp)
+![Tug of war between two teams under a Bitcoin flag and a Bitcoin Cash flag: the block size debate](assets/en/022.webp)
 
 ### Forced changes and majority rule
 
@@ -1019,7 +1046,7 @@ Mining complexity in the context of Bitcoin primarily involves the technical and
 
 #### Key profitability factors
 
-![energy cost](assets/en/056.webp)
+![Electricity cost for miners: France at 0.28 $/kWh against El Salvador at 0.1477 $/kWh](assets/en/056.webp)
 
 1. **Electricity costs**: One of the most significant factors affecting mining profitability is the cost of electricity. In regions like France, electricity can be relatively expensive compared to countries like El Salvador, where lower costs provide a competitive edge for miners.
 2. **Hardware efficiency**: The efficiency of mining hardware, measured by its hash rate and power consumption, plays a pivotal role. Advanced ASIC miners like the S19J Pro are far more efficient than older models such as the Antminer S9.
@@ -1039,7 +1066,7 @@ Miners face three primary bottlenecks: hardware availability, energy access, and
 - Example of **Energy bottleneck**.
   In 2021, the Chinese government banned mining within its territory, causing mining companies in China to lose access to energy. This resulted in a **50%** drop in the hashrate over two weeks.
 
-![hashrate drop](assets/en/057.webp)
+![Bitcoin hashrate 2018–2024: it halves from 179 EH/s in May 2021 to 88 EH/s in June 2021, then climbs past 600 EH/s](assets/en/059.webp)
 
 ---
 
@@ -1049,7 +1076,7 @@ Miners face three primary bottlenecks: hardware availability, energy access, and
 
 The journey of mining hardware has been monumental, starting from simple CPU mining to the highly specialized ASIC miners we use today.
 
-![evolution hardware](assets/en/058.webp)
+![Mining hardware over time: CPU, GPU, FPGA, then the ASIC](assets/en/058.webp)
 
 1. **CPU mining**: In the early days, mining was performed using regular computer processors (CPUs). This method was quickly outpaced as the network grew.
 2. **GPU mining**: Graphics Processing Units (GPUs) provided a significant boost in mining efficiency, making CPUs obsolete for mining purposes.
@@ -1061,7 +1088,7 @@ The journey of mining hardware has been monumental, starting from simple CPU min
 - **S19J Pro**: Known for its high efficiency and reliability, the S19J Pro offers a superior hash rate with lower power consumption, making it ideal for large-scale operations.
 - **Antminer S9**: While older and less efficient, the Antminer S9 remains popular for smaller setups and hobbyists due to its affordability and decent performance.
 
-![s19j pro vs antminer s9](assets/en/059.webp)
+![Two ASIC miners compared: the S19J Pro at 100 TH/s and the Antminer S9 at 13.5 TH/s](assets/en/057.webp)
 
 #### Mining efficiency and learning
 
@@ -1082,7 +1109,7 @@ Regulation plays a significant role in shaping the mining landscape. For instanc
 #### Market dynamics
 
 1. **Hardware availability and cost**: The price and availability of ASIC miners are influenced by Bitcoin's market price. High demand during bull markets results in scarcity and inflated prices.
-2. **Hash value and hash price**: Understanding the distinction between hash value (satoshis earned per terahash per day) and hash price (monetary value of the hash rate) is essential. Both are impacted by network difficulty and Bitcoin's market price.
+2. **Hash value and hash price**: Understanding the distinction between hash value (satoshis earned per terahash per day) and hash price (monetary value of the hash rate) is essential. Both are impacted by network difficulty, and hash price is also impacted by Bitcoin's market price.
 
 #### Mining pools and reward mechanisms
 
@@ -1091,11 +1118,11 @@ Regulation plays a significant role in shaping the mining landscape. For instanc
 
    - **Pay per share**: Pay-Per-Share rewards miners for each valid share they submit, regardless of whether the pool finds a block. **Shares** are units of proof that miners have completed the required work, and the pool verifies these shares.
 
-   ![pps](assets/en/060.webp)
+   ![PPS dice example: a hash output under 4 finds a block and a share, under 99 a share, above 99 earns nothing](assets/en/061.webp)
 
    - **Proportional**: It depends on the pool mining a block to distribute the reward equally to the contribution of the miner to the total hashrate of the pool.
 
-   ![prop](assets/en/061.webp)
+   ![Proportional payout: in each pool the block reward is split among three miners according to their share of the hashrate](assets/en/060.webp)
 
 #### Future of mining
 
@@ -1144,7 +1171,7 @@ Running a Bitcoin node is essential for several reasons:
 - **Keeps history of blocks and heaviest chain**: Nodes store their own copy of the blockchain, which allows them to validate the authenticity of transactions and blocks.
 - **Maintains list of valid candidates; mempool**: Nodes must keep a list of possible transaction candidates in the mempool to be included in blocks.
 
-![nodes network](assets/en/023.webp)
+![Network of nodes linked as peers, each with its mempool and its copy of the blockchain, passing on transactions and blocks](assets/en/040.webp)
 
 **NOTE**: The mempool is a temporary storage area for transactions that have been validated but not yet included on a block.
 
@@ -1152,7 +1179,7 @@ Running a Bitcoin node is essential for several reasons:
 
 #### Bitcoin Core modules
 
-![Bitcoin core modules](assets/en/024.webp)
+![Diagram of Bitcoin Core’s modules: peer discovery, connection manager, mempool, validation engine, storage engine, wallet, RPC and miner](assets/en/041.webp)
 
 - **Peer discovery**: Peer discovery is the process by which a node finds other nodes to connect to.
 - **Validation engine**: The validation engine is responsible for checking the validity of transactions and blocks according to the network's rules.
@@ -1176,7 +1203,7 @@ The coins are not stored in addresses; they reside in UTXOs, which represent all
 bitcoin-cli gettxoutsetinfo
 ```
 
-![utxoset info command](assets/en/025.webp)
+![Output of bitcoin-cli gettxoutsetinfo: the height, the number of UTXOs, the total amount and the disk size of the UTXO set](assets/en/042.webp)
 
 We can audit that the number of Bitcoins is correct.
 
@@ -1189,7 +1216,7 @@ We can audit that the number of Bitcoins is correct.
 
 **IMPORTANT**: Transactions are not the same as UTXOs.
 
-![Txs and UTXOs](assets/en/026.webp)
+![Transaction table: Alice’s 3 BTC output is a UTXO, while Charles’s 1 BTC output, spent as another transaction’s input, is not](assets/en/043.webp)
 
 #### Mempool
 
@@ -1252,7 +1279,7 @@ The block header is the cornerstone of a Bitcoin block and contains the followin
 
 **Note**: Only the first 80 bytes (comprising the block header) are hashed during mining.
 
-![Block header structure](assets/en/027.webp)
+![Table of the block header fields: version, prev_block, merkle_root, timestamp, bits and nonce, with their sizes and data types](assets/en/023.webp)
 
 #### Simplifications
 
@@ -1281,10 +1308,10 @@ Each transaction in a Bitcoin block contains the following:
   - **PubKey script**: Contains the public key as a setup to claim the output.
 - **Lock Time**: Indicates the block height or timestamp at which this transaction can be included in a block.
 
-![Transaction structure](assets/en/028.webp)
-![TxIn structure](assets/en/029.webp)
-![Outpoint structure](assets/en/030.webp)
-![TxOut structure](assets/en/031.webp)
+![Table of a transaction’s fields, from version and the tx_in and tx_out lists to lock_time, with the SegWit flag and witnesses greyed out](assets/en/024.webp)
+![Table of a TxIn’s fields: the previous output as an outpoint, the script length, the signature script and the sequence](assets/en/025.webp)
+![Table of the OutPoint structure: the 32-byte hash of the referenced transaction and the 4-byte index of the output in it](assets/en/026.webp)
+![Table of a TxOut’s fields: the value, the pk_script length and the pk_script setting the conditions to spend the output](assets/en/027.webp)
 
 #### Parsing techniques
 
@@ -1442,9 +1469,9 @@ impl Parse for OpCode {
 }
 ```
 
-![op_checksig](assets/en/032.webp)
-![op_hash160](assets/en/033.webp)
-![op_push](assets/en/034.webp)
+![OP_CHECKSIG on the stack: it takes the public key and the signature and leaves 1 if the signature is valid, 0 if not](assets/en/028.webp)
+![OP_HASH160 on the stack: it takes the top value and puts its hash back in its place](assets/en/029.webp)
+![OP_PUSH on the stack: a value is pushed on top of what was already there](assets/en/030.webp)
 
 #### Challenges in script parsing
 
@@ -1475,7 +1502,7 @@ The use of compact blocks are currently used to enhance the efficiency of data t
 
 For consensus-critical applications, it is recommended to use existing libraries to avoid bugs and ensure security like [rust-bitcoin](https://docs.rs/bitcoin/latest/bitcoin/) or [bitcoin-dev-kit](https://docs.rs/bdk/latest/bdk/). Implementing your own parser can be educational but also risky in production environments.
 
-![libraries](assets/en/035.webp)
+![Logos of rust-bitcoin and BDK, two libraries for building Bitcoin software](assets/en/031.webp)
 
 ### Efficiency and security in Bitcoin mining
 
@@ -1490,7 +1517,7 @@ Mining empty blocks can be more efficient for miners:
 
 Empty blocks are sometimes mined due to timing issues. Miners might not have received the full list of transactions by the time they start mining the next block, so they choose to mine an empty block instead.
 
-![empty block](assets/en/036.webp)
+![Three blocks on a block explorer: block 857116, between two full ones, holds a single transaction and no fees, an empty block](assets/en/032.webp)
 
 #### Malicious mining of empty blocks
 
@@ -1527,11 +1554,11 @@ Bitcoin nodes are the backbone of the Bitcoin network. They connect to each othe
 
   - **Archival nodes**: A subset of full nodes, archival nodes retain all blockchain data, making them valuable for historical analysis and debugging.
 
-  ![archival node](assets/en/037.webp)
+  ![An archival node stores the whole blockchain and can send it, block by block, to a new node](assets/en/033.webp)
 
   - **Pruned nodes**: Pruned nodes save disk space by keeping only a portion of the blockchain, eliminating older data that is no longer needed for validation.
 
-  ![pruned node](assets/en/038.webp)
+  ![A pruned node deletes its old blocks, so it cannot send the blockchain to a new node](assets/en/034.webp)
 
 #### Bitcoin Core
 
@@ -1541,7 +1568,7 @@ Bitcoin Core is the most widely used full node implementation. It performs dual 
 - **Open-source nature**: The code is open-source, allowing developers to contribute and scrutinize its workings.
 - **Language**: Written in C++ with tests in Python, ensuring robust performance and reliability.
 
-![cli-gui](assets/en/039.webp)
+![CLI versus GUI: bitcoin-cli getwalletinfo in a terminal beside the Bitcoin Core wallet window, both showing an empty wallet](assets/en/035.webp)
 
 ##### Exploring bitcoin core
 
@@ -1580,7 +1607,7 @@ Beyond Bitcoin Core, there are several alternative node implementations:
 
 Implementing these alternatives comes with its own risks, particularly regarding the consensus rules. Deviating from established validation rules can lead to forks or inconsistencies. The Bitcoin Kernel project seeks to mitigate these risks by centralizing consensus code, ensuring uniformity across implementations.
 
-![implementation](assets/en/040.webp)
+![A node of another implementation finds block 2 invalid and gets stuck, while Bitcoin Core accepts it and follows the chain](assets/en/036.webp)
 
 ### Bitcoin wallets and security
 
@@ -1627,15 +1654,15 @@ Regardless of type, every Bitcoin wallet performs three fundamental functions:
 
 - Bitcoin wallets act as keychains, holding and generating cryptographic keys.
 
-![keychain](assets/en/041.webp)
+![One key leading to three padlocks marked address: a wallet holds keys and derives addresses from them](assets/en/037.webp)
 
 - They monitor the blockchain for incoming transactions.
 
-![monitor](assets/en/042.webp)
+![A wallet keeping watch over its five UTXOs and the amount in BTC of each](assets/en/038.webp)
 
 - Create transactions by selecting unspent transaction outputs (UTXOs), setting inputs and outputs, and optimizing for privacy and fees.
 
-![tx_builder](assets/en/043.webp)
+![A wallet with a hammer building a transaction: Bob’s 4 BTC input becomes 3 BTC for Alice and 1 BTC of change back to Bob](assets/en/039.webp)
 
 #### Reusability of wallet logic
 
@@ -1804,7 +1831,7 @@ While Bitcoin’s decentralization is one of its core strengths, it also poses s
 
 ### Payment channels as a solution
 
-![Gold coin](assets/en/044.webp)_Gold Standard Metaphor_
+![A 1922 US $100 gold certificate, payable in gold coin to the bearer on demand: the metaphor for a claim settled later](assets/en/044.webp "Gold Standard Metaphor")
 
 To address the inefficiencies and privacy issues of Bitcoin, payment channels have been proposed as a viable solution. Micro-payment channels allow transactions to occur off-chain, reducing the need for constant data sharing across the entire network. This significantly alleviates the burden on the blockchain, allowing for quicker and cheaper transactions.
 
@@ -1827,17 +1854,17 @@ In our previous discussions, we covered the fundamentals of basic payment channe
 
 ### Centralized hops
 
-To address these limitations, Manny Rosenfeld proposed the concept of centralized hops in 2012. This model introduced centralized payment processors, such as TrustPay, to route payments between users. While this method can reduce the need for multiple direct channels, it introduces significant drawbacks. Centralized hops suffer from security issues, trust concerns, privacy infringements, the potential for scams, censorship, and reliability problems. Users must trust these centralized entities to facilitate their transactions, which is contrary to the decentralization ethos.
+To address these limitations, Meni Rosenfeld proposed the concept of centralized hops in 2012. This model introduced centralized payment processors, such as TrustPay, to route payments between users. While this method can reduce the need for multiple direct channels, it introduces significant drawbacks. Centralized hops suffer from security issues, trust concerns, privacy infringements, the potential for scams, censorship, and reliability problems. Users must trust these centralized entities to facilitate their transactions, which is contrary to the decentralization ethos.
 
 ### Hashed Time Lock Contract (HTLC) and implementation
 
-The limitations and drawbacks of centralized hops called for a more secure and decentralized solution. This need led to the development of the Hashed Time Lock Contract ([HTLC](https://planb.academy/resources/glossary/htlc)), proposed in 2015 by Joseph Poon and Thaddeus Dreijer as part of the Lightning Network. HTLCs combine the principles of time locks and hash locks to ensure atomicity and trustlessness in transactions. This means that a transaction either fully completes or does not occur at all, mitigating risks associated with incomplete payments.
+The limitations and drawbacks of centralized hops called for a more secure and decentralized solution. This need led to the development of the Hashed Time Lock Contract ([HTLC](https://planb.academy/resources/glossary/htlc)), proposed in 2015 by Joseph Poon and Thaddeus Dryja as part of the Lightning Network. HTLCs combine the principles of time locks and hash locks to ensure atomicity and trustlessness in transactions. This means that a transaction either fully completes or does not occur at all, mitigating risks associated with incomplete payments.
 
 The workflow of HTLC involves a multi-step process that ensures secure routing through multiple intermediaries. Suppose Alice wants to pay Eric through intermediaries Bob, Carol, and Diana. Each step in the process involves creating commitment transactions with diminishing time locks and amounts. If necessary, the final step can be broadcast to the Bitcoin network to finalize the transaction.
 
 In an HTLC, Alice locks the payment with a hash of a secret "R." Bob, Carol, and Diana each create similar contracts with their subsequent intermediaries, ensuring that they can only claim their funds if they present the correct secret "R." This mechanism ensures atomicity; the payment fully completes or fails, safeguarding against partial fund losses.
 
-![Hash lock](assets/en/045.webp)_Hash lock function_
+![Hash lock: funds can be spent only by revealing a secret s whose hash equals the value x written in the script](assets/en/045.webp "Hash lock function")
 
 ### Practical considerations and network dynamics
 
@@ -1851,7 +1878,7 @@ Channels update their state based on mutual agreements and signatures between pa
 
 The HTLC mechanism ensures atomicity through the use of time locks and signatures. This safeguard ensures that the payment protocol guarantees either complete success or failure, protecting against partial fund losses.
 
-![Time lock and signatures](assets/en/046.webp)_Combine restrictions_
+![Combining restrictions: a signature plus a hash lock plus a time lock, the three conditions of an HTLC](assets/en/046.webp "Combine restrictions")
 
 #### Incentives and responsibilities
 
@@ -1869,7 +1896,7 @@ Nodes within the network can either be part of a publicly announced channel grap
 
 Alice must have knowledge of the network topology to decide on the payment route. Source routing is employed to preserve privacy despite the complexity of routing payments through multiple intermediaries.
 
-![Source Routing](assets/en/047.webp)_Source Routing Path_
+![Source routing on a graph of nodes: the sender picks the whole path A, C, F, K, L, Q to the recipient](assets/en/047.webp "Source Routing Path")
 
 #### Conclusion
 
@@ -1887,7 +1914,7 @@ Enter the Lightning Network, which functions as a second layer on top of the Bit
 
 To grasp the concept better, consider the analogy of a bar tab. When you open a tab at a bar, you can continuously order drinks without paying after each one. Finally, you settle the total amount at the end of the night. Similarly, a Lightning channel allows multiple transactions off-chain, which are only settled on-chain when the channel is closed. Another analogy is an airport, where routing a payment through multiple nodes is akin to taking connecting flights to reach your destination. Each node (or "flight") helps direct your payment to where it needs to go, ensuring efficient routing.
 
-![airport analogy](assets/en/048.webp)_The airport analogy of LN_
+![Airport analogy of Lightning: an airport is a node, a contract is a channel, changing flights is routing](assets/en/048.webp "The airport analogy of LN")
 
 In essence, the Lightning Network complements the Bitcoin network by addressing its limitations, transforming it from a mere settlement layer into a versatile system capable of handling everyday transactions efficiently.
 
@@ -1895,7 +1922,7 @@ In essence, the Lightning Network complements the Bitcoin network by addressing 
 
 The Lightning Network protocol is meticulously defined through 10 [BOLTs](https://planb.academy/resources/glossary/bolt) (Basis of Lightning Technology). These BOLTs were agreed upon during a conference in Milan and serve as the foundation for various implementations of the Lightning Network.
 
-![bolt](assets/en/049.webp)_BOLT Diagram _
+![The Lightning protocol stack in layers, from network connection to payment, each part mapped to its BOLT](assets/en/049.webp "BOLT Diagram")
 
 #### BOLT 1 (base protocol)
 
@@ -1937,7 +1964,7 @@ Commitment transactions incorporate mechanisms like nLockTime, OPCheckSequenceVe
 
 ### Routing & onion routing
 
-![onion routing](assets/en/050.webp)_Onion Routing diagram _
+![Onion routing: the payment wrapped in layers for the receiver, node 2 and node 1, each peeled with that hop’s key](assets/en/050.webp "Onion Routing diagram")
 
 Payments are routed using Onion routing, which involves creating encrypted packets sent through multiple nodes. HTLCs secure the transaction, ensuring privacy and security.
 
@@ -1945,7 +1972,7 @@ Payments are routed using Onion routing, which involves creating encrypted packe
 
 Lightning Network [invoices](https://planb.academy/resources/glossary/invoice-lightning) (BOLT 11) are encoded in Bech32 and include details like payment hash, description, and expiry. Each invoice must be used once to prevent reuse issues.
 
-![Invoice structure](assets/en/051.webp)_BOLT11 Invoice_
+![A BOLT 11 invoice with its QR code: a one-time payment request encoded in Bech32, human-readable part plus data](assets/en/051.webp "BOLT11 Invoice")
 
 #### Encryption & authentication
 
@@ -1957,7 +1984,7 @@ Other payment request methods like LNURL, KeySend, and BOLT 12 offer varying fea
 
 #### Network discovery
 
-Network discovery in the Lightning Network has evolved from its initial use of IRC (Internet Relay Communication) to a more sophisticated protocol defined by BOLT 7. This protocol uses specific Lightning messages—commonly referred to as gossip messages—to discover and maintain the network topology.
+Network discovery in the Lightning Network has evolved from its initial use of IRC (Internet Relay Communication) to a more sophisticated protocol defined by BOLT 7. This protocol uses specific Lightning messages (commonly referred to as gossip messages) to discover and maintain the network topology.
 
 #### Bolt7 messages
 
@@ -1982,7 +2009,7 @@ Nodes can broadcast their supported features, ensuring backward compatibility wh
 
 #### Handling Bolt11 invoices
 
-The network ensures the uniqueness of BOLT 11 invoices to avoid multiple payments for the same invoice. If an invoice is reused, network nodes intercept and prevent double payments, maintaining transaction integrity.
+BOLT 11 invoices are meant to be paid only once, but the network does not enforce it: nodes must accept several HTLCs with the same payment hash, so a reused invoice can be paid twice. Worse, once the first payment has revealed the preimage, any node that forwarded it can settle a second payment to the same hash itself, and the recipient never gets the money. This is why a new invoice, with a new payment hash, should be generated for each payment.
 
 #### Voice Data transmission
 
@@ -2008,7 +2035,7 @@ The Lightning Network (LN) represents a significant breakthrough in Bitcoin scal
 
 Lightning wallets are designed to make the process user-friendly, allowing even those with minimal technical knowledge to benefit from advanced Bitcoin functionalities. By enabling quick and cost-effective microtransactions, these wallets contribute significantly to the broader adoption of Bitcoin for everyday transactions.
 
-![LN Clients](assets/en/052.webp)_Lightning Wallets_
+![Logos of Lightning wallets: Alby, Blink, Blixt Wallet, Breez, OBW, Phoenix, Swiss Bitcoin Pay, Wallet of Satoshi](assets/en/052.webp "Lightning Wallets")
 
 ### Bitcoin wallets vs. Lightning wallets
 
@@ -2038,14 +2065,14 @@ Effective liquidity management is a cornerstone of successful Lightning Network 
 
 #### Example of liquidity management:
 
-![Example of Liquidity](assets/en/053.webp)_Lightning Liquidity_
+![Lightning liquidity: four nodes with the balance on each side of their channels, Bob unable to pay 0.3 BTC to Charlie](assets/en/053.webp "Lightning Liquidity")
 
 Consider a scenario involving Alice, Bob, Charlie, and Dan - typical LN users interconnected through various channels:
 
 - Alice wants to pay Dan but lacks sufficient local liquidity in her channel with Bob.
 - If Bob has an adequate balance and a channel with Charlie, and Charlie has a channel with Dan, Alice's payment can be routed through Bob and Charlie to reach Dan.
 
-![Example of Liquidity](assets/en/054.webp)_Lightning Liquidity_
+![Lightning liquidity: the same four nodes with new balances and a table of each node’s local, remote and total liquidity](assets/en/054.webp "Lightning Liquidity")
 
 However, if any of these channels face depletion or connectivity issues, the transaction may fail. This illustrates the importance of maintaining balanced liquidity across the network.
 
@@ -2087,7 +2114,7 @@ Wallets can be classified based on who holds the private keys and who manages li
 - **Custodial wallets**: Third-party holds private keys, usually offer automatic liquidity management. Examples include Wallet of Satoshi.
 - **Non-Custodial wallets**: Users hold private keys, may require manual liquidity management. Examples include Breez and OBW.
 
-![Liquidity Lightning](assets/en/055.webp)_2x2 Matrix of LN Clients_
+![Matrix of Lightning wallets by custody and liquidity management: no best wallet, the right one depends on the use](assets/en/055.webp "2x2 Matrix of LN Clients")
 
 ### Criticism and improvement areas
 
@@ -2115,7 +2142,7 @@ Earnings through routing fees are typically minimal, making it less attractive f
 
 - **Blink wallet**: El Salvador-based, custodial, requires phone number, features stable sats, but lacks advanced Lightning Network features.
 - **Blitz wallet**: Open-source, self-custody, requires user-managed liquidity, offers extensive information for power users.
-- **SwissBitcoinPay**: Designed for merchants, custodial for up to 24 hours, minimal fees for high-volume users.
+- **sattle.me (formerly Swiss Bitcoin Pay)**: Designed for merchants, custodial for up to 24 hours, minimal fees for high-volume users.
 
 #### Wallet use cases:
 
@@ -2237,7 +2264,7 @@ Developers need to implement backup solutions that allow users to recover their 
 
 #### Conclusion
 
-The Lightning Network offers tremendous benefits in terms of speed and cost efficiency for Bitcoin transactions, but it also presents several practical challenges. These challenges—**liquidity management**, **L1/L2 abstraction**, **receiving offline payments**, and **backup management**—require innovative solutions from both users and developers. As the network continues to evolve, overcoming these obstacles will be key to achieving widespread adoption and improving the overall user experience.
+The Lightning Network offers tremendous benefits in terms of speed and cost efficiency for Bitcoin transactions, but it also presents several practical challenges. These challenges (**liquidity management**, **L1/L2 abstraction**, **receiving offline payments**, and **backup management**) require innovative solutions from both users and developers. As the network continues to evolve, overcoming these obstacles will be key to achieving widespread adoption and improving the overall user experience.
 
 By addressing these challenges, the Lightning Network will continue to mature, becoming a more robust and reliable solution for scaling Bitcoin.
 
@@ -2309,9 +2336,9 @@ By understanding and appreciating these developments, we can recognize the multi
 
 #### Understanding Lightning payments
 
-Before delving into the extensions and integrations of Lightning payments, it's essential to understand the basic operation of a Lightning payment. A conventional Lightning payment involves several key components: the **payer**, the **payee**, and the **Lightning network** itself. The payer initiates a payment to the payee by generating an **invoice**, which includes critical information such as the amount to be paid and the destination (the payee's node).
+Before delving into the extensions and integrations of Lightning payments, it's essential to understand the basic operation of a Lightning payment. A conventional Lightning payment involves several key components: the **payer**, the **payee**, and the **Lightning network** itself. The payer initiates a payment to the payee, who generates an **invoice**, which includes critical information such as the amount to be paid and the destination (the payee's node).
 
-The process relies on **Hash Time-Locked Contracts (HTLCs)**, which ensure that payments can only be claimed by the rightful recipient within a specified time frame. Two important elements in this mechanism are **Onion eouting** and the **HTLC chain**:
+The process relies on **Hash Time-Locked Contracts (HTLCs)**, which ensure that payments can only be claimed by the rightful recipient within a specified time frame. Two important elements in this mechanism are **Onion routing** and the **HTLC chain**:
 
 - **Onion routing**: Provides privacy by encapsulating transaction data in layers, ensuring that each intermediary only knows its preceding and following nodes but not the entire route.
 - **HTLC chain**: A series of contracts that lock up the funds until the payment is either completed or reverted.
@@ -2386,4 +2413,24 @@ The extension and integration of Lightning payments through various protocols an
 
 :::video id=b89f2064-f2e1-49c3-97d0-580891eee1dd:::
 
+### Adam Gibson on Joinmarket
+
 Adam Gibson offers insight into Joinmarket, detailing how this [CoinJoin](https://planb.academy/resources/glossary/coinjoin) implementation enhances Bitcoin's privacy and fungibility. He discusses how Joinmarket facilitates collaborative, trustless, and anonymous transactions within the Bitcoin ecosystem. Then in a second part, he show how to run Joinmarket in Signet.
+
+# Final Section
+<partId>4c725686-7c65-4d27-96cc-9c2765c15e4b</partId>
+
+## Reviews & Ratings
+<chapterId>54f019a4-7eff-41ea-9bd6-7a273857fb53</chapterId>
+
+<isCourseReview>true</isCourseReview>
+
+## Final Exam
+<chapterId>a18a0ab9-76db-4b30-8d84-346c88456cb8</chapterId>
+
+<isCourseExam>true</isCourseExam>
+
+## Conclusion
+<chapterId>68f97fee-6b88-4676-9164-ba64dde4ab60</chapterId>
+
+<isCourseConclusion>true</isCourseConclusion>

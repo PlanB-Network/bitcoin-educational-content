@@ -1,0 +1,130 @@
+# sources.yml — btc102 · format: docs/course_sources.md
+- chapitre: "Tips for newcomers"
+  passage: "If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes"
+  affirmation: "Warren Buffett a écrit : « If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes. »"
+  statut: corrigee
+  avant: "If you're not willing to hold a stock for ten years, don't even think about holding it for ten minutes."
+  sources:
+    - titre: "Chairman's Letter - 1996"
+      auteur: "Warren E. Buffett, Berkshire Hathaway Inc."
+      date: "1997-02-28"
+      url: "https://www.berkshirehathaway.com/letters/1996.html"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Phrase lue mot pour mot dans la lettre aux actionnaires 1996, signée Warren E. Buffett, Chairman of the Board, datée du 28 février 1997. Citation exacte relevée dans la lettre aux actionnaires de 1996 (texte : « You must also resist the temptation to stray from your guidelines: If you aren't willing to own a stock for ten years, don't even think about owning it for ten minutes. »)."
+
+- chapitre: "Why is Bitcoin important?"
+  passage: "everybody is walking around with a Swiss bank account in their pocket"
+  affirmation: "En 2016, parlant d'un chiffrement inviolable, Barack Obama a averti que « everybody is walking around with a Swiss bank account in their pocket »."
+  statut: corrigee
+  avant: "Barack Obama once referred to Bitcoin as a \"Swiss bank in your pocket,\" and for good reason."
+  sources:
+    - titre: "Remarks During a Question-and-Answer Session at the South by Southwest Interactive Festival in Austin, Texas"
+      auteur: "Barack Obama, The American Presidency Project (UC Santa Barbara)"
+      date: "2016-03-11"
+      url: "https://www.presidency.ucsb.edu/documents/remarks-during-question-and-answer-session-the-south-southwest-interactive-festival-austin"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Transcription officielle, SXSW Interactive, Austin, 11 mars 2016. Obama parle du chiffrement des téléphones (accès de l'État, contrôle fiscal), pas de Bitcoin. Extrait recollé à partir de deux segments lus sur la page. Transcription : « if in fact you can't crack that at all, Government can't get in, then everybody is walking around with a Swiss bank account in their pocket ». Le propos porte sur le chiffrement, pas sur Bitcoin ; l'ancienne version lui prêtait une phrase sur Bitcoin. Quiz 024 corrigé dans le même sens."
+
+- chapitre: "The Layered Architecture of Bitcoin"
+  passage: "created by Thaddeus Dryja and Joseph Poon in 2015"
+  affirmation: "Le Lightning Network a été conçu par Thaddeus Dryja et Joseph Poon en 2015."
+  statut: corrigee
+  avant: "created by Thaddeus Dryja and Joseph Poon in 2016"
+  sources:
+    - titre: "The Bitcoin Lightning Network, DRAFT Version 0.5 (capture Wayback Machine du 1er mars 2015)"
+      auteur: "Joseph Poon, Thaddeus Dryja"
+      date: "2015-02"
+      url: "https://web.archive.org/web/20150301065655/http://lightning.network:80/lightning-network-paper-DRAFT-0.5.pdf"
+      type: primaire
+    - titre: "Lightning Network"
+      auteur: "Wikipedia"
+      date: "consulté 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Lightning_Network"
+      type: secondaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : le texte de la source diffère du cours. La page Wikipédia annoncée parle de la publication d'un livre blanc en février 2015, pas de « created by … in 2015 ». Le brouillon 0.5 sur Wayback Machine n'a pas pu être consulté (web.archive.org inaccessible d'ici). Paraphrase du cours, texte laissé. Source secondaire, à revoir. Wikipedia : « Joseph Poon and Thaddeus Dryja published a Lightning Network white paper in February 2015 ». Le brouillon 0.5 est archivé dès le 1er mars 2015. La version courante du papier (https://lightning.network/lightning-network-paper.pdf) est datée du 14 janvier 2016 (draft 0.5.9.2), d'où l'ancienne date. Quiz 033 corrigé de même."
+
+- chapitre: "Creating an inheritance plan"
+  passage: "I use my phone (iPhone 15) to access my Green wallet."
+  affirmation: "L'exemple de lettre d'héritage utilise des appareils et portefeuilles encore en service, ceux du tableau d'inventaire (Green sur iPhone 15, Jade Plus)."
+  statut: corrigee
+  avant: "I use my phone (Samsung Galaxy S8) to access my Samourai wallet. [...] I own a Trezor Model One hardware wallet"
+  sources:
+    - titre: "Samourai Wallet"
+      auteur: "Wikipedia"
+      date: "consulté 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Samourai_Wallet"
+      type: secondaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : sans objet : La page Wikipedia « Samourai Wallet », lue en entier, ne contient ni « iPhone », ni « Green wallet », ni cette phrase. C'est une phrase de témoignage personnel, sans rapport avec la source annoncée. Exemple fictif de lettre d'héritage, pas un fait à sourcer ; la source annoncée (Samourai Wallet) n'était pas la bonne. Texte laissé ; depuis, la ligne nomme Phoenix (liste d'outils de Rogzy). Wikipedia : Samourai Wallet « operated until 2024 » ; en avril 2024 le DOJ a inculpé ses fondateurs (catégorie « Domain name seizures by the United States »). Le reste du remplacement (iPhone 15, Jade Plus aux lignes 2 à 4 de l'inventaire) aligne la lettre sur le tableau d'inventaire du même chapitre, pas sur une source externe. Communiqué du DOJ (justice.gov) non lisible depuis la machine (page anti-robot), non cité."
+
+- chapitre: "Understanding the Bitcoin industry"
+  passage: "In 2025, there are five of them: Hennadii Stepanov, Michael Ford, Ava Chow, Gloria Zhao and Ryan Ofsky."
+  affirmation: "En 2025, Bitcoin Core compte cinq mainteneurs : Hennadii Stepanov, Michael Ford, Ava Chow, Gloria Zhao et Ryan Ofsky."
+  statut: verifiee
+  sources:
+    - titre: "contrib/verify-commits/trusted-keys (état du commit 59ebee3fb418, valable de mai 2023 à janvier 2026)"
+      auteur: "Bitcoin Core"
+      date: "2023-05-09"
+      url: "https://github.com/bitcoin/bitcoin/blob/59ebee3fb418/contrib/verify-commits/trusted-keys"
+      type: primaire
+    - titre: "Historique de contrib/verify-commits/trusted-keys"
+      auteur: "Bitcoin Core"
+      date: "consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/commits/master/contrib/verify-commits/trusted-keys"
+      type: primaire
+    - titre: "contrib/verify-commits/trusted-keys, commit 59ebee3 « add ryanofsky to trusted-keys »"
+      auteur: "Bitcoin Core (commit de ryanofsky)"
+      date: "2023-05-09"
+      url: "https://github.com/bitcoin/bitcoin/commit/59ebee3fb4181baf20fab263cf1b587ece1bd5e2"
+      reference: "commit 59ebee3fb4181baf20fab263cf1b587ece1bd5e2"
+      type: "primaire"
+      extrait: "E777299FC265DD04793070EB944D35F9AC3DB76A\nD1DBF2C4B96F2DEBF4C16654410108112E7EA81F\n152812300785C96444D3334D17565732E08E5E41\n6B002C6EA3F91B1B0DF0C9BC8F617F1200A6D25C\n4D1B3D5ECBA1A7E05371EEBE46800E30FC748A66"
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. La source est une liste de 5 empreintes PGP, sans noms ni phrase. L'historique des commits donne fanquake, hebasto, achow101, glozow, ryanofsky : 5 clés du 2023-05-09 au 2026-01-08 (ajout de sedited ; glozow retirée le 2026-01-28). Le fait est cohérent. Paraphrase du cours, texte laissé. Cinq clés tout au long de 2025 : hebasto (ajout 55d85834ccd7), achow101 (33b511251acb), glozow (ebe106a754d2), ryanofsky (59ebee3fb418), et la clé E777299F… de fanquake (Michael Ford), restée seule après le nettoyage d4b3dc5b0a72. Depuis janvier 2026 la liste a changé (sedited ajouté le 2026-01-08, glozow retirée le 2026-01-28) : la phrase reste juste car datée « In 2025 »."
+
+- chapitre: "You're Now Among the Top 0.1% Most Prepared Bitcoiners"
+  passage: "a 40-question test that will validate your understanding"
+  affirmation: "L'examen final compte 40 questions."
+  statut: verifiee
+  sources:
+    - titre: "packages/service-user/src/lib/courses/queries/insert-exam-attempt.ts (requête de tirage des questions, « LIMIT 40 »)"
+      auteur: "Plan ₿ Network, bitcoin-learning-management-system"
+      date: "2026-02-09"
+      url: "https://github.com/PlanB-Network/bitcoin-learning-management-system/blob/dev/packages/service-user/src/lib/courses/queries/insert-exam-attempt.ts"
+      type: primaire
+    - titre: "courses/btc102/quizz/ (vivier de l'examen : 70 questions) et balise <isCourseExam>true</isCourseExam> d'en.md"
+      auteur: "Plan ₿ Network, bitcoin-educational-content"
+      date: "2026-12-03"
+      reference: "courses/btc102/quizz/000 à 069, courses/btc102/en.md"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. La source est du code, pas une phrase. La requête tire 40 questions (CTE selected_questions : LIMIT 40, à partir de 20 difficiles, 15 intermédiaires, 5 faciles), ce qui confirme le chiffre. Lu sur la branche dev le 2026-12-04. Paraphrase du cours, texte laissé. Le nombre 40 n'est pas écrit dans ce dépôt : il est fixé par la plateforme, qui tire 20 questions difficiles + 15 intermédiaires + 5 faciles (complétées si une catégorie manque), plafonnées à 40, dans le vivier de quiz du cours. Le vivier de btc102 (70 questions) suffit. Lu dans la copie locale ~/pba/lms (dernier commit du fichier 0582ac1, 2026-02-09), et vérifié en ligne sur la branche dev le 2026-12-03."
+
+- chapitre: "Bitcoin in 5 minutes"
+  passage: "The Times 03/Jan/2009 Chancellor on brink of second bailout for banks"
+  affirmation: "Satoshi Nakamoto a inscrit dans le bloc de genèse le message « The Times 03/Jan/2009 Chancellor on brink of second bailout for banks »."
+  statut: verifiee
+  sources:
+    - titre: "Bloc 0 (genèse), transaction coinbase 4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b, champ scriptSig"
+      auteur: "Satoshi Nakamoto (chaîne Bitcoin), lu via l'API mempool.space"
+      date: "2009-01-03"
+      url: "https://mempool.space/api/tx/4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Le dernier push (69 octets) du scriptSig, décodé en ASCII, donne exactement « The Times 03/Jan/2009 Chancellor on brink of second bailout for banks ». Bloc 0, block_time 1231006505 (2009-01-03). Le scriptSig de la coinbase du bloc 0 (04ffff001d0104455468652054…) décodé en ASCII donne exactement « The Times 03/Jan/2009 Chancellor on brink of second bailout for banks ». Citation conforme, aucune modification."
+
+- chapitre: "Bitcoin in 5 minutes"
+  passage: "Bitcoin is defined as a \"peer-to-peer electronic cash system.\""
+  affirmation: "Bitcoin se définit comme un « peer-to-peer electronic cash system », d'après le titre de son livre blanc."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. « Peer-to-Peer Electronic Cash System » est le titre du livre blanc ; « is defined as » est une formule du cours. Seul « define » du texte : « We define an electronic coin as a chain of digital signatures. » Lu sur la version HTML du Nakamoto Institute, PDF non extrait. Paraphrase du cours, texte laissé. Titre du livre blanc : « Bitcoin: A Peer-to-Peer Electronic Cash System » ; le résumé s'ouvre sur « A purely peer-to-peer version of electronic cash ». Les mots cités sont exacts (seule la casse diffère, celle d'un titre). Aucune modification."

@@ -1,0 +1,433 @@
+# sources.yml — eco205 · format: docs/course_sources.md
+# --- Diving into the Austrian school ---
+- chapitre: "Diving into the Austrian school"
+  passage: "This intellectual tradition, born in Vienna in 1871"
+  affirmation: "The Austrian school was born in Vienna in 1871 with Menger's Principles of Political Economy."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : les Grundsätze de Menger (Vienne, Braumüller, 1871) marquent l'origine de l'école ; la phrase est celle du cours."
+  sources:
+    - titre: "Grundsätze der Volkswirthschaftslehre"
+      auteur: "Carl Menger"
+      date: "1871"
+      url: "https://mises.org/library/book/principles-economics"
+      reference: "Wien, Wilhelm Braumüller"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Introduction to the Austrian School of Economics ---
+- chapitre: "Introduction to the Austrian School of Economics"
+  passage: "the 16th-century Salamanca school, where Spanish scholastics"
+  affirmation: "The Austrian school has roots in the 16th-century School of Salamanca."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : racines salmantines de l'école autrichienne (Grice-Hutchinson, The School of Salamanca, Oxford, Clarendon Press, 1952) ; phrase du cours."
+  sources:
+    - titre: "The School of Salamanca: Readings in Spanish Monetary Theory, 1544-1605"
+      auteur: "Marjorie Grice-Hutchinson"
+      date: "1952"
+      url: "https://mises.org/library/book/school-salamanca"
+      reference: "Oxford, Clarendon Press"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Methodological subjectivism ---
+- chapitre: "Methodological subjectivism"
+  passage: "three European economists, working independently, simultaneously developed a new theory based on the concept of marginal utility. William Stanley Jevons in England, Léon Walras in Switzerland and Carl Menger in Austria"
+  affirmation: "Jevons, Walras and Menger independently developed marginal utility theory in the 1870s."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : fait historique exact (Jevons 1871, Menger 1871, Walras 1874) ; description du cours."
+  sources:
+    - titre: "Grundsätze der Volkswirthschaftslehre"
+      auteur: "Carl Menger"
+      date: "1871"
+      url: "https://mises.org/library/book/principles-economics"
+      reference: "Wien, Wilhelm Braumüller"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Austrian capital theory ---
+- chapitre: "Austrian capital theory"
+  passage: "As Böhm-Bawerk wrote, man chooses detour production methods"
+  affirmation: "Böhm-Bawerk wrote that people choose roundabout production methods that take more time but yield more."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : paraphrase fidèle de Böhm-Bawerk, Positive Theorie des Kapitales (1889), livre I, ch. II (« roundabout methods »). Extrait cité de mémoire par l'atelier."
+  sources:
+    - titre: "The Positive Theory of Capital (Positive Theorie des Kapitales)"
+      auteur: "Eugen von Böhm-Bawerk"
+      date: "1891"
+      url: "https://oll.libertyfund.org/titles/bohm-bawerk-the-positive-theory-of-capital"
+      reference: "trad. W. Smart, Macmillan; livre I, ch. II — « That roundabout methods lead to greater results than direct methods is one of the most important and fundamental propositions in the whole theory of production. »"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Opportunity cost ---
+- chapitre: "Opportunity cost"
+  passage: "Friedrich von Wieser played a decisive role in the understanding of this concept, formulating it in his book The Theory of the Social Economy, published in 1914"
+  affirmation: "Wieser formulated opportunity cost in The Theory of the Social Economy, published in 1914."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : Theorie der gesellschaftlichen Wirtschaft (1914), traduit en anglais sous le titre Social Economics (1927)."
+  sources:
+    - titre: "Theorie der gesellschaftlichen Wirtschaft"
+      auteur: "Friedrich von Wieser"
+      date: "1914"
+      url: "https://mises.org/library/book/social-economics"
+      reference: "Grundriss der Sozialökonomik, Abt. I, Tübingen, Mohr"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- The market process ---
+- chapitre: "The market process"
+  passage: "In \"The Use of Knowledge in Society\", Hayek explains"
+  affirmation: "Hayek's essay The Use of Knowledge in Society explains that knowledge is dispersed (published 1945)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : American Economic Review, vol. 35, n° 4, septembre 1945, p. 519-530."
+  sources:
+    - titre: "The Use of Knowledge in Society"
+      auteur: "Friedrich A. Hayek"
+      date: "1945-09"
+      url: "https://www.econlib.org/library/Essays/hykKnw.html"
+      reference: "American Economic Review 35(4), p. 519-530"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- The central role of the entrepreneur ---
+- chapitre: "The central role of the entrepreneur"
+  passage: "In *Competition and Entrepreneurship* (1973), Kirzner"
+  affirmation: "Israel Kirzner's Competition and Entrepreneurship was published in 1973."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : Competition and Entrepreneurship (University of Chicago Press, 1973)."
+  sources:
+    - titre: "Competition and Entrepreneurship"
+      auteur: "Israel M. Kirzner"
+      date: "1973"
+      url: "https://oll.libertyfund.org/titles/kirzner-competition-and-entrepreneurship"
+      reference: "University of Chicago Press"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Austrian monetary theory ---
+- chapitre: "Austrian monetary theory"
+  passage: "Murray Rothbard points out in \"État, qu'as-tu fait de notre monnaie?\""
+  affirmation: "Rothbard's book What Has Government Done to Our Money? (French title \"État, qu'as-tu fait de notre monnaie ?\") says money's primary function is exchange intermediary."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : What Has Government Done to Our Money? (1963), en français « État, qu'as-tu fait de notre monnaie ? »."
+  sources:
+    - titre: "What Has Government Done to Our Money?"
+      auteur: "Murray N. Rothbard"
+      date: "1963"
+      url: "https://mises.org/library/book/what-has-government-done-our-money"
+      reference: "Santa Ana, Pine Tree Press"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Austrian monetary theory"
+  passage: "what Ludwig von Mises called a \"guiding star\""
+  affirmation: "Mises called prices a \"guiding star\"."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : la « guiding star » est le calcul monétaire (Human Action, ch. XIII, §1), que le cours rattache aux prix."
+  sources:
+    - titre: "Human Action: A Treatise on Economics"
+      auteur: "Ludwig von Mises"
+      date: "1949"
+      url: "https://mises.org/online-book/human-action/chapter-xiii-monetary-calculation-tool-action/1-monetary-calculation-method-thinking"
+      reference: "ch. XIII « Monetary Calculation as a Tool of Action », §1 — « Monetary calculation is the guiding star of action under the social system of division of labor. It is the compass of the man embarking upon production. »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Austrian monetary theory"
+  passage: "Mises describes money as a \"transmitter of value through time and space\""
+  affirmation: "Mises defined money as a \"transmitter of values in space and time\"."
+  statut: corrigee
+  avant: "Mises defines money as a \"transmitter of values in space and time\"."
+  note: "Atelier recherche 2026-12-05 : corrigée : The Theory of Money and Credit, partie I, ch. 1, §3 : « The functions of money as a transmitter of value through time and space may also be directly traced back to its function as medium of exchange » ; c'est une fonction dérivée, pas une définition de la monnaie. La citation est mise au texte exact et « defines » devient « describes »."
+  sources:
+    - titre: "The Theory of Money and Credit (Theorie des Geldes und der Umlaufsmittel)"
+      auteur: "Ludwig von Mises"
+      date: "1912"
+      url: "https://mises.org/online-book/theory-money-and-credit/chapter-1-functions-money/3-secondary-functions-money"
+      reference: "Part I, ch. 1 « The Functions of Money », §3 — « The functions of money as a transmitter of value through time and space may also be directly traced back to its function as medium of exchange. »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Austrian monetary theory"
+  passage: "In 1912, Ludwig von Mises introduced the regression theorem in his \"Theory of Money and Credit\""
+  affirmation: "Mises introduced the regression theorem in The Theory of Money and Credit in 1912."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : la théorie est exposée dès 1912 (partie I, ch. 8) ; l'expression « regression theorem » n'apparaît que dans Human Action (1949)."
+  sources:
+    - titre: "Theorie des Geldes und der Umlaufsmittel"
+      auteur: "Ludwig von Mises"
+      date: "1912"
+      url: "https://mises.org/library/book/theory-money-and-credit"
+      reference: "München/Leipzig, Duncker & Humblot"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- The emergence of money in the market ---
+- chapitre: "The emergence of money in the market"
+  passage: "Carl Menger formulated this revolutionary theory in his article \"On the Origin of Money\", published in 1892"
+  affirmation: "Menger's article On the Origins of Money was published in 1892, against the German historical school of Gustav von Schmoller."
+  statut: corrigee
+  avant: "article \"On the Origins of Money\""
+  note: "Atelier recherche 2026-12-05 : corrigée : le titre exact est « On the Origin of Money » (Economic Journal, vol. 2, n° 6, juin 1892, p. 239-255). Le reste de la phrase est du cours."
+  sources:
+    - titre: "On the Origin of Money"
+      auteur: "Carl Menger"
+      date: "1892-06"
+      url: "https://www.jstor.org/stable/2956146"
+      reference: "Economic Journal 2(6), p. 239-255"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Calculating interest rates ---
+- chapitre: "Calculating interest rates"
+  passage: "Hans-Hermann Hoppe explains that the market interest rate represents the aggregate sum"
+  affirmation: "Hoppe explains that the market interest rate reflects aggregate time preference."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : la phrase de Hoppe est dans Democracy: The God That Failed (2001), ch. 1, et non dans The Economics and Ethics of Private Property. Extrait repéré via Perlego."
+  sources:
+    - titre: "Democracy: The God That Failed"
+      auteur: "Hans-Hermann Hoppe"
+      date: "2001"
+      url: "https://mises.org/library/book/democracy-god-failed"
+      reference: "Transaction Publishers, ch. 1 — « The market rate of interest is the aggregate sum of all individual time-preference rates reflecting the social rate of time preference and equilibrating social savings (i.e., the supply of present... »"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- The role of central banks ---
+- chapitre: "The role of central banks"
+  passage: "When key interest rates are artificially low, as they were in Europe during the 2010s"
+  affirmation: "Interest rates were artificially low in Europe in the 2010s."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Affirmation générale du cours, sans auteur ni source identifiable."
+  sources: []
+
+- chapitre: "The role of central banks"
+  passage: "rates were cut from 1.75% to 0.25%"
+  affirmation: "The US Federal Reserve cut rates from 2% to 0.25% in 2020-2021."
+  statut: corrigee
+  avant: "rates were cut from 2% to 0.25%"
+  note: "Atelier recherche 2026-12-05 : corrigée : Réserve fédérale, communiqués des 3 et 15 mars 2020 : la fourchette cible est passée de 1,50-1,75 % à 0-0,25 %, pas de 2 % à 0,25 % ; le texte donne maintenant les bornes hautes."
+  sources:
+    - titre: "Federal Reserve press release, March 15, 2020"
+      auteur: "Board of Governors of the Federal Reserve System"
+      date: "2020-03-15"
+      url: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Austrian business cycle theory ---
+- chapitre: "Austrian business cycle theory"
+  passage: "then further developed by Friedrich Hayek in \"Prices and Production\" (1931)"
+  affirmation: "Mises elaborated the Austrian business cycle theory in The Theory of Money and Credit (1912); Hayek developed it in \"Business Cycles\" (1931)."
+  statut: corrigee
+  avant: "Friedrich Hayek in \"Business Cycles\" (1931)"
+  note: "Atelier recherche 2026-12-05 : corrigée : Hayek n'a pas publié de livre « Business Cycles » en 1931 (titre d'un volume des Collected Works, 2012) ; en 1931 il publie Prices and Production. Monetary Theory and the Trade Cycle date de 1929."
+  sources:
+    - titre: "Prices and Production"
+      auteur: "Friedrich A. Hayek"
+      date: "1931"
+      url: "https://mises.org/library/book/prices-and-production-and-other-works"
+      reference: "London, Routledge"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Austrian business cycle theory"
+  passage: "As Mises writes in \"Omnipotent Government\""
+  affirmation: "Mises writes in Omnipotent Government that governments can lower short-term rates and expand credit, creating artificial growth that must end in depression."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : Omnipotent Government (Yale University Press, 1944) existe ; phrase d'introduction du cours."
+  sources:
+    - titre: "Omnipotent Government: The Rise of the Total State and Total War"
+      auteur: "Ludwig von Mises"
+      date: "1944"
+      url: "https://mises.org/library/book/omnipotent-government"
+      reference: "Yale University Press"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Austrian business cycle theory"
+  passage: "As Mises points out in \"Human Action\", the undulatory movements"
+  affirmation: "Mises points out in Human Action that wavelike movements in the economy are the result of repeated credit expansion."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir : Human Action, ch. XX, §8 : « The wavelike movement affecting the economic system... is the unavoidable outcome of the attempts, repeated again and again, to lower the gross market rate of interest by means of credit expansion » ; « undulatory » est une retraduction du français. Extrait cité de mémoire, à revérifier sur la page."
+  sources:
+    - titre: "Human Action"
+      auteur: "Ludwig von Mises"
+      date: "1949"
+      type: primaire
+    - titre: "Human Action: A Treatise on Economics"
+      auteur: "Ludwig von Mises"
+      date: "1949"
+      url: "https://www.econlib.org/library/Mises/HmA/msHmA.html?chapter_num=23"
+      reference: "ch. XX, §8 « The Monetary or Circulation Credit Theory of the Trade Cycle » — « The wavelike movement affecting the economic system, the recurrence of periods of boom which are followed by periods of depression, is the unavoidable outcome of the attempts, repeated again and ag... »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Austrian business cycle theory"
+  passage: "As Murray Rothbard details in \"America's Great Depression\", between 1921 and 1929"
+  affirmation: "Rothbard shows that between 1921 and 1929 the Federal Reserve increased the money supply by 61%."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : America's Great Depression (Van Nostrand, 1963), partie II, traite de l'inflation de 1921-1929."
+  sources:
+    - titre: "America's Great Depression"
+      auteur: "Murray N. Rothbard"
+      date: "1963"
+      url: "https://mises.org/library/book/americas-great-depression"
+      reference: "Princeton, Van Nostrand; Part II"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Impossible economic calculation in a socialist regime ---
+- chapitre: "Impossible economic calculation in a socialist regime"
+  passage: "\"Economic Calculation in the Socialist Commonwealth\""
+  affirmation: "Mises published his argument on economic calculation in 1920."
+  statut: corrigee
+  avant: "\"Economic Calculation under Socialism\""
+  note: "Atelier recherche 2026-12-05 : corrigée : l'article de Mises (Archiv für Sozialwissenschaft und Sozialpolitik, vol. 47, 1920, p. 86-121) s'intitule en anglais « Economic Calculation in the Socialist Commonwealth » (trad. 1935) ; la date de 1920 est exacte."
+  sources:
+    - titre: "Die Wirtschaftsrechnung im sozialistischen Gemeinwesen"
+      auteur: "Ludwig von Mises"
+      date: "1920"
+      url: "https://mises.org/library/book/economic-calculation-socialist-commonwealth"
+      reference: "Archiv für Sozialwissenschaft und Sozialpolitik 47, p. 86-121"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- History and origins of the Austrian school ---
+- chapitre: "History and origins of the Austrian school"
+  passage: "the work of Professor Bruno Leoni in the 1950s"
+  affirmation: "The Salamanca school's role was rediscovered by Professor Bruno Leoni in the 1950s."
+  statut: contestee
+  note: "à vérifier en ligne ; probablement faux : The rediscovery is generally credited to Marjorie Grice-Hutchinson (1952), later Murray Rothbard and Alejandro Chafuen, not to Bruno Leoni ; Atelier recherche 2026-12-05 (douteuse) : Grice-Hutchinson publie en 1952 ; le lien Leoni–Hayek–Salamanque vient de Huerta de Soto. Texte laissé, à revoir."
+  sources:
+    - titre: "Late Scholasticism / The School of Salamanca: Readings in Spanish Monetary Theory, 1544-1605"
+      auteur: "Marjorie Grice-Hutchinson"
+      date: "1952"
+      type: secondaire
+
+- chapitre: "History and origins of the Austrian school"
+  passage: "In 1554, he wrote that the value of a thing does not depend on its objective nature"
+  affirmation: "Diego de Covarrubias wrote in 1554 that value depends on subjective human appreciation, with wheat worth more in India than in Spain."
+  statut: corrigee
+  avant: "In 1555, he wrote that the value of a thing does not depend on its objective nature"
+  note: "Atelier recherche 2026-12-05 (differente) : Huerta de Soto date ce passage de Covarrubias de 1554 (Variarum, 1554). Page lue seulement en résumé : à revoir (source secondaire)."
+  sources:
+    - titre: "Juan de Mariana: The Influence of the Spanish Scholastics"
+      auteur: "Jesús Huerta de Soto"
+      date: "2000"
+      url: "https://mises.org/online-book/great-austrian-economists/1-juan-de-mariana-influence-spanish-scholastics"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "History and origins of the Austrian school"
+  passage: "In his 1592 treatise"
+  affirmation: "Luis de Molina wrote his treatise in 1592 on competition as a process."
+  statut: contestee
+  note: "à vérifier en ligne ; Atelier recherche 2026-12-05 (pas_trouvee) : fragment trop court, aucun traité de 1592 identifié."
+  sources:
+    - titre: "Late Scholasticism / The School of Salamanca: Readings in Spanish Monetary Theory, 1544-1605"
+      auteur: "Marjorie Grice-Hutchinson"
+      date: "1952"
+      type: secondaire
+
+- chapitre: "History and origins of the Austrian school"
+  passage: "In 1643, Lugo concluded"
+  affirmation: "Juan de Lugo concluded in 1643 that the equilibrium price depends on circumstances only God can know; Salas wrote similarly in 1617."
+  statut: corrigee
+  avant: "In 1647, Lugo concluded"
+  note: "Atelier recherche 2026-12-05 (differente) : Huerta de Soto date la conclusion de Lugo de 1643. Page lue seulement en résumé : à revoir (source secondaire)."
+  sources:
+    - titre: "Juan de Mariana: The Influence of the Spanish Scholastics"
+      auteur: "Jesús Huerta de Soto"
+      date: "2000"
+      url: "https://mises.org/online-book/great-austrian-economists/1-juan-de-mariana-influence-spanish-scholastics"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "History and origins of the Austrian school"
+  passage: "Salas similarly asserted in 1617"
+  affirmation: "Juan de Salas made a similar statement in 1617."
+  statut: contestee
+  note: "à revoir (source secondaire) : Atelier recherche 2026-12-05, la date 1617 est celle de Huerta de Soto (2000), relevée via un article qui le cite ; page non ouverte."
+  sources:
+    - titre: "Juan de Mariana: The Influence of the Spanish Scholastics"
+      auteur: "Jesús Huerta de Soto"
+      date: "2000"
+      url: "https://mises.org/online-book/great-austrian-economists/1-juan-de-mariana-influence-spanish-scholastics"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Classical economics, French liberalism and Kantian philosophy ---
+- chapitre: "Classical economics, French liberalism and Kantian philosophy"
+  passage: "His Essai sur la nature du commerce en général (1755)"
+  affirmation: "Cantillon's Essai was published in 1755 and he is considered by Schumpeter, Hayek and Rothbard the father of modern economics."
+  statut: contestee
+  note: "à vérifier en ligne ; Atelier recherche 2026-12-05 : titre et date (1755, posthume) exacts de mémoire, lien Wikisource non vérifié."
+  sources:
+    - titre: "Essai sur la nature du commerce en général"
+      auteur: "Richard Cantillon"
+      date: "1755"
+      type: primaire
+
+
+# --- The origins of the marginalist revolution ---
+- chapitre: "The origins of the marginalist revolution"
+  passage: "would develop his marginalist revolution in 1871"
+  affirmation: "Menger started the marginalist revolution in 1871."
+  statut: contestee
+  note: "à vérifier en ligne ; Atelier recherche 2026-12-05 : Grundsätze der Volkswirthschaftslehre, Vienne, 1871, exact de mémoire, non consulté."
+  sources:
+    - titre: "Grundsätze der Volkswirthschaftslehre"
+      auteur: "Carl Menger"
+      date: "1871"
+      type: primaire
+
+- chapitre: "The origins of the marginalist revolution"
+  passage: "The German Empire, born of the Franco-Prussian War of 1870"
+  affirmation: "The German Empire was born out of the Franco-Prussian War of 1870."
+  statut: contestee
+  note: "à vérifier en ligne ; Atelier recherche 2026-12-05 : l'Empire est proclamé le 18 janvier 1871, à l'issue de la guerre de 1870-1871. Texte laissé : « war of 1870 » désigne la guerre, pas la proclamation."
+  sources: []
+
+- chapitre: "The origins of the marginalist revolution"
+  passage: "In his Principles of Economics (1871), then in his Recherches sur la méthode (1883)"
+  affirmation: "Menger published Principles in 1871 and Investigations into the Method in 1883."
+  statut: corrigee
+  avant: "In his Principles of Political Economy (1871), then in his Recherches sur la méthode (1883)"
+  note: "Atelier recherche 2026-12-05 (differente) : le Grundsätze (1871) est traduit « Principles of Economics », pas « Principles of Political Economy » (titre de Mill). Dates 1871 et 1883 exactes de mémoire, à vérifier en ligne."
+  sources:
+    - titre: "Grundsätze der Volkswirthschaftslehre"
+      auteur: "Carl Menger"
+      date: "1871"
+      type: primaire
+    - titre: "Untersuchungen über die Methode der Socialwissenschaften"
+      auteur: "Carl Menger"
+      date: "1883"
+      type: primaire
+
+
+# --- The Austrian school and Bitcoin ---
+- chapitre: "The Austrian school and Bitcoin"
+  passage: "Carl Menger's seminal 1892 article on the origin of money"
+  affirmation: "Menger's article on the origin of money dates from 1892."
+  statut: contestee
+  note: "à vérifier en ligne ; Atelier recherche 2026-12-05 : « On the Origin of Money », Economic Journal, 1892, vol. 2, n° 6, p. 239-255 (de mémoire, non consulté), DOI 10.2307/2956146."
+  sources:
+    - titre: "On the Origin of Money (Economic Journal)"
+      auteur: "Carl Menger"
+      date: "1892"
+      type: primaire

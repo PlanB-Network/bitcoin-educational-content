@@ -1,0 +1,381 @@
+# sources.yml — biz205 · format: docs/course_sources.md
+# --- Introduction ---
+- chapitre: "Introduction"
+  passage: "With almost 102 hours of class spread across 34 lectures"
+  affirmation: "The 2024 Biz School has almost 102 hours of class across 34 lectures."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : sans objet : la source citée est un contenu Plan ₿ Academy (circulaire), jamais une source. À vérifier en ligne."
+  sources: []
+
+- chapitre: "Introduction"
+  passage: "The 18 curricular lectures are in English and were recorded from the Plan ₿ Hubs of Lugano (CH) and San Salvador (SV)"
+  affirmation: "18 curricular lectures were recorded in Lugano and San Salvador, and 16 guest lectures from Turin, Bangkok and Belgrade."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : sans objet : la source citée est un contenu Plan ₿ Academy (circulaire), jamais une source. À vérifier en ligne."
+  sources: []
+
+
+# --- Course overview ---
+- chapitre: "Course overview"
+  passage: "Since 2013, he has reinvented himself as an active Bitcoin entrepreneur"
+  affirmation: "Giacomo Zucco has been a Bitcoin entrepreneur since 2013."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : sans objet : la source citée est un contenu Plan ₿ Academy (circulaire), jamais une source. À vérifier en ligne."
+  sources: []
+
+
+# --- Discovery Of Money ---
+- chapitre: "Discovery Of Money"
+  passage: "which emerged in the early 1990s, sought to protect individual privacy"
+  affirmation: "The Cypherpunk movement emerged in the early 1990s."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipedia parle de « late 1980s ». La formule « emerged in the early 1990s » vient d'autres sites (CoinMarketCap : « late 1980s and early 1990s »). La liste de diffusion date de 1992."
+  sources:
+    - titre: "Cypherpunk"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Cypherpunk"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Before Satoshi ---
+- chapitre: "Before Satoshi"
+  passage: "introduced in the 1970s, this system allows users to have a pair of keys"
+  affirmation: "Asymmetric (public-key) cryptography was introduced in the 1970s."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Formulation propre au cours, sans source citable. Sur le fond, la cryptographie à clé publique date bien des années 1970 (Diffie–Hellman, « New Directions in Cryptography », 1976)."
+  sources: []
+
+- chapitre: "Before Satoshi"
+  passage: "Figures such as **Timothy May**, **Eric Hughes**, and **Nick Szabo** were instrumental"
+  affirmation: "Timothy May, Eric Hughes and Nick Szabo were instrumental in the cypherpunk ideals; (Szabo is not a founder of the cypherpunk list)."
+  statut: corrigee
+  avant: "Founders such as **Timothy May**"
+  note: "Atelier recherche 2026-12-05 : corrigée : Wikipedia et les sources primaires donnent Eric Hughes, Timothy C. May et John Gilmore comme fondateurs de la liste (1992) ; Nick Szabo y a participé sans en être fondateur. « Founders such as » devient « Figures such as »."
+  sources:
+    - titre: "Cypherpunk"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Cypherpunk"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Before Satoshi"
+  passage: "the invention of Bitcoin in 2009"
+  affirmation: "Bitcoin was invented in 2009 (network launched 3 January 2009; whitepaper 2008)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : « invention in 2009 » est un raccourci du cours : livre blanc daté du 31 octobre 2008, réseau lancé le 3 janvier 2009."
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+
+
+# --- After Satoshi ---
+- chapitre: "After Satoshi"
+  passage: "Following the groundbreaking release of Bitcoin by Satoshi Nakamoto in 2008"
+  affirmation: "Bitcoin was released by Satoshi Nakamoto in 2008 (the whitepaper; software released January 2009)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : le fait est exact (livre blanc publié le 31 octobre 2008) ; la phrase est un commentaire du cours, pas du texte de Nakamoto."
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+
+- chapitre: "After Satoshi"
+  passage: "never referred to the system as a \"blockchain\" but rather as a \"proof-of-work chain\" or \"chain of blocks.\""
+  affirmation: "Satoshi never used the word blockchain; he wrote \"chain of blocks\", \"timechain\" and \"proof-of-work chain\"."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Le livre blanc dit bien « proof-of-work chain ». En revanche, Nakamoto a écrit « block chain » en deux mots dans son code et ses messages. « Never » n'est vrai que pour « blockchain » en un seul mot."
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Basic ---
+- chapitre: "Basic"
+  passage: "The blockchain.info wallet weak RNG issue (2013-2014)"
+  affirmation: "The blockchain.info wallet had a weak random number generator problem in 2013-2014 (reported in 2014 and fixed in 2013-2014)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Incidents documentés : faille SecureRandom d'Android (août 2013, touchant notamment le portefeuille Blockchain.info) et bug d'entropie Android en 2015. Un incident fin 2014 est plausible, mais je n'ai pas vérifié sa source primaire."
+  sources: []
+
+
+# --- Bitcoin "Maximalism" ---
+- chapitre: "Bitcoin \"Maximalism\""
+  passage: "The **Protocol Wars** of the 1970s to 1990s"
+  affirmation: "The protocol wars (TCP/IP vs OSI) ran from the 1970s to the 1990s."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Formulation proche de l'article Wikipedia « Protocol Wars » (débat des années 1970 à 1990). Source secondaire seulement, texte non vérifié mot pour mot."
+  sources: []
+
+
+# --- Bitcoin Criticisms ---
+- chapitre: "Bitcoin Criticisms"
+  passage: "Bitcoin uses **less than 1%** of the world's energy"
+  affirmation: "Bitcoin uses less than 1% of the world's energy."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source citée. Le CBECI (Cambridge) estime Bitcoin à environ 0,5 % de l'électricité mondiale, ce qui est différent de « l'énergie » mondiale. Le chiffre dépend de l'année."
+  sources: []
+
+
+# --- Mining And Energy ---
+- chapitre: "Mining And Energy"
+  passage: "approximately 60% of Bitcoin mining is now powered by sustainable energy sources"
+  affirmation: "About 60% of Bitcoin mining is powered by sustainable energy."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le BMC annonce 58,9 % au 4e trimestre 2022 (59,4–59,5 % les trimestres précédents), donc « ~60 % » est cohérent. Ce sont des chiffres déclaratifs du BMC, contestés par le CBECI. Je n'ai pas vérifié la page Wikipedia citée."
+  sources:
+    - titre: "Bitcoin Mining Council"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bitcoin_Mining_Council"
+      type: secondaire
+
+- chapitre: "Mining And Energy"
+  passage: "Bitcoin Mining Council members leading with 63.1%"
+  affirmation: "Bitcoin Mining Council members used 63.1% sustainable energy in the graph shown."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Pour le 4e trimestre 2022, les sources donnent 63,8 % pour les membres du BMC, pas 63,1 %. Le chiffre est cité d'après le BMC dans un article secondaire."
+  sources:
+    - titre: "Bitcoin Mining Council"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bitcoin_Mining_Council"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Lightning And Open Source ---
+- chapitre: "Lightning And Open Source"
+  passage: "founded the Free Software Foundation (FSF) in the 1980s"
+  affirmation: "Richard Stallman founded the Free Software Foundation in 1985."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Paraphrase fidèle (« in the 1980s »). Confirmé aussi par Britannica et fsf.org : FSF fondée le 4 octobre 1985."
+  sources:
+    - titre: "Free Software Foundation"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Free_Software_Foundation"
+      type: secondaire
+    - titre: "Free Software Foundation"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Free_Software_Foundation"
+      reference: "« The Free Software Foundation (FSF) is a 501(c)(3) non-profit organization founded by Richard Stallman on October 4, 1985 »"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Bitcoin Market Cycles ---
+- chapitre: "Bitcoin Market Cycles"
+  passage: "author of \"Bitcoin Lo Cambia Todo,\""
+  affirmation: "Gael Sánchez co-founded AlphaBitcoin and wrote Bitcoin Lo Cambia Todo."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Il s'agit de Gael Sánchez Smith (livre de 2021). L'éditeur diffère selon les pages de l'IE University : Anaya ou Pirámide."
+  sources:
+    - titre: "Gael Sánchez Smith – speaker profile"
+      auteur: "Adopting Bitcoin"
+      date: "2021"
+      url: "https://sv21.adoptingbitcoin.org/es/speaker/GaelSanchezSmith"
+      reference: "« Gael is the author of the book \"Bitcoin lo Cambia Todo\" and the newsletter \"La Era de Bitcoin\" »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Market Cycles"
+  passage: "typically between 0.5% and 3%"
+  affirmation: "Typical Bitcoin portfolio allocations quoted are between 0.5% and 3%."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment hors contexte, aucune source identifiable."
+  sources: []
+
+- chapitre: "Bitcoin Market Cycles"
+  passage: "Screenshot of a 2023 Fortune article: ARK Invest's report says Bitcoin could reach $1.5 million in seven years"
+  affirmation: "A 2023 Fortune article reported ARK Invest's report that Bitcoin could reach $1.5 million in seven years."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Article de Fortune de Tristan Bove, 1er février 2023, sur le rapport « Big Ideas 2023 » d'ARK. Le montant exact est 1,48 M$ (cas haussier pour 2030) ; 1,5 M$ est un arrondi."
+  sources:
+    - titre: "Bitcoin price prediction (ARK Invest 2023 report)"
+      auteur: "ARK Invest"
+      date: "2023"
+      type: secondaire
+    - titre: "Cathie Wood's ARK Invest says Bitcoin could hit $1.5 million by 2030"
+      auteur: "Tristan Bove (Fortune)"
+      date: "2023-02-01"
+      url: "https://fortune.com/2023/02/01/cathie-wood-ark-invest-report-bitcoin-to-hit-1-5-million-by-2030/"
+      reference: "« ARK forecasted Bitcoin to bounce back from its current lows to eventually be worth $1.48 million by 2030 in a new report published this week »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Market Cycles"
+  passage: "gold leads at about $15.7 trillion, Bitcoin ranks ninth at about $1.3 trillion"
+  affirmation: "Gold had a market cap of about $15.7 trillion and Bitcoin about $1.3 trillion (ninth ranked asset)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Instantané daté (vers 2024) d'après companiesmarketcap. L'article indique aussi l'or à 15,7 T$. Chiffres périmés : l'or a dépassé 30 T$ en 2025–2026."
+  sources:
+    - titre: "Bitcoin closes in on Silver with a $1.3T market cap: Is Gold next?"
+      auteur: "AMBCrypto"
+      date: ""
+      url: "https://ambcrypto.com/bitcoin-closes-in-on-silver-with-a-1-3t-market-cap-is-gold-next/"
+      reference: "« Bitcoin ranked ninth with a market cap of $1.33 trillion, just behind Silver, which had a market cap of $1.8 trillion. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Bitcoin Legal Frameworks ---
+- chapitre: "Bitcoin Legal Frameworks"
+  passage: "The European Court of Justice (ECJ) ruled in 2015 that Bitcoin exchange transactions are exempt from VAT"
+  affirmation: "The ECJ ruled in 2015 that Bitcoin exchange transactions are exempt from VAT."
+  statut: corrigee
+  avant: "ruled in 2015 that Bitcoin transactions are exempt from VAT"
+  note: "Atelier recherche 2026-12-05 : corrigée : arrêt Hedqvist du 22 octobre 2015 (C-264/14) : l'exonération de TVA vise les services d'échange de devises traditionnelles contre des bitcoins, pas « toutes les transactions » ; « Bitcoin transactions » devient « Bitcoin exchange transactions ». Dispositif cité de mémoire, à revérifier mot pour mot sur CURIA."
+  sources:
+    - titre: "Skatteverket v David Hedqvist, Case C-264/14, Judgment of the Court (Fifth Chamber)"
+      auteur: "Court of Justice of the European Union"
+      date: "2015-10-22"
+      url: "https://curia.europa.eu/juris/liste.jsf?num=C-264/14"
+      reference: "ECLI:EU:C:2015:718, dispositif — « Article 135(1)(e) of Directive 2006/112 must be interpreted as meaning that the supply of services such as those at issue in the main proceedings, which consist of the exchange of traditional curre... »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Legal Frameworks"
+  passage: "El Salvador became the first country to adopt Bitcoin as legal tender in 2021"
+  affirmation: "El Salvador became the first country to adopt Bitcoin as legal tender in 2021 (September 2021)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Same idea, different wording. Law passed in June 2021 (page gives 8 or 9 June). The page also says it was 'substantially rescinded on January 29, 2025', so the course should mention that bitcoin is no longer legal tender."
+  sources:
+    - titre: "Bitcoin Law (El Salvador)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bitcoin_Law"
+      type: secondaire
+    - titre: "Bitcoin Law (El Salvador)"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bitcoin_Law"
+      reference: "Lead section — « which makes El Salvador the first country to have bitcoin as legal tender. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Legal Frameworks"
+  passage: "The Markets in Crypto-Assets (MiCA) regulation in the EU, expected to take full effect by 2024"
+  affirmation: "MiCA was expected to take full effect by 2024 (stablecoin rules from June 2024 and CASP rules from December 2024)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : « expected to take full effect by 2024 » reste compatible avec l'art. 149 (application complète le 30 décembre 2024) ; la formule « expected » est datée."
+  sources:
+    - titre: "Regulation (EU) 2023/1114 of the European Parliament and of the Council of 31 May 2023 on markets in crypto-assets (MiCA)"
+      auteur: "European Parliament and Council of the European Union"
+      date: "2023-05-31"
+      url: "https://eur-lex.europa.eu/eli/reg/2023/1114/oj"
+      reference: "OJ L 150, 9.6.2023, p. 40; Article 149(2) — « This Regulation shall apply from 30 December 2024. »"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Cybersecurity And FLOSS Practices ---
+- chapitre: "Cybersecurity And FLOSS Practices"
+  passage: "starting in the 1960s, faced a growing demand for adaptable and competitive software"
+  affirmation: "The software industry began commercialising in the late 1960s."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. No source found with this wording. Sources on the 1960s (IBM System/360, history of software) talk about demand for compatible software, but none use this sentence."
+  sources: []
+
+- chapitre: "Cybersecurity And FLOSS Practices"
+  passage: "leading to the extension of copyright to software, confirmed in 1980"
+  affirmation: "Software copyrights were introduced in 1974 (the CONTU report; US Copyright Act revised in 1976 and 1980)."
+  statut: corrigee
+  avant: "leading to the introduction of software copyrights in 1974"
+  note: "Atelier recherche 2026-12-05 : corrigée : 1974 est seulement la création de la commission CONTU ; elle a remis son rapport en 1978 et le droit d'auteur sur les programmes date de l'amendement de 1980 au Copyright Act. Source secondaire (Wikipedia) : à revoir."
+  sources:
+    - titre: "Software copyright"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Software_copyright"
+      reference: "Section United States — « In 1974, the Commission on New Technological Uses of Copyrighted Works (CONTU) was established. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Cybersecurity And FLOSS Practices"
+  passage: "Richard Stallman's launch of the GNU Project in 1983 and the publication of the GNU Manifesto in 1985"
+  affirmation: "Stallman launched the GNU Project in 1983 and published the GNU Manifesto in 1985."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). 1983 confirmed (27 Sept. 1983, Usenet). The page does not date the GNU Manifesto in a sentence; it was published in March 1985 (Dr. Dobb's Journal)."
+  sources:
+    - titre: "GNU Project"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/GNU_Project"
+      type: secondaire
+    - titre: "GNU Project"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/GNU_Project"
+      reference: "Lead section — « announced by Richard Stallman on September 27, 1983. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Cybersecurity And FLOSS Practices"
+  passage: "The introduction of the GNU General Public License (GPL) in 1989"
+  affirmation: "The GPL was introduced in 1989."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Version 1 of the GPL was released on 25 February 1989."
+  sources:
+    - titre: "GNU General Public License"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/GNU_General_Public_License"
+      type: secondaire
+    - titre: "GNU General Public License"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/GNU_General_Public_License"
+      reference: "Section History — « The original GPL was written by Richard Stallman in 1989 for use with programs released as part of the GNU Project. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Cybersecurity And FLOSS Practices"
+  passage: "release of the Linux kernel by Linus Torvalds in 1991"
+  affirmation: "Linus Torvalds released the Linux kernel in 1991."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Same meaning: created and released by Torvalds in 1991."
+  sources:
+    - titre: "Linux kernel"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Linux_kernel"
+      type: secondaire
+    - titre: "Linux kernel"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Linux_kernel"
+      reference: "Lead section — « The kernel was created by Linus Torvalds in 1991 and was soon adopted as the kernel for the GNU operating system. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Cybersecurity And FLOSS Practices"
+  passage: "Netscape's release of the Mozilla source code"
+  affirmation: "Netscape released the Mozilla source code in 1998, leading to the creation of the Open Source Initiative."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Same meaning, but the page says 'Netscape Communicator' and does not use the word 'Mozilla' (that code was released under the name Mozilla in 1998)."
+  sources:
+    - titre: "Open Source Initiative"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Open_Source_Initiative"
+      type: secondaire
+    - titre: "Open Source Initiative"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Open_Source_Initiative"
+      reference: "Section History — « part of a group inspired by the Netscape Communications Corporation publishing the source code for its flagship Netscape Communicator product. »"
+      type: secondaire
+  consulte: 2026-12-05

@@ -23,9 +23,11 @@ Join us to elevate your skills, unlock the full potential of Liquid and Elements
 
 <partId>8f34de87-6e9a-4e3b-a326-50fc7c1803b3</partId>
 
-## Course Overview
+## Course overview
 
 <chapterId>a721398e-7040-4edd-be53-b485ea759fa9</chapterId>
+
+### Welcome
 
 :::video id=e0166470-5561-4b3b-9d0d-4edee69b64d8:::
 
@@ -35,19 +37,35 @@ The goal of *Elements Academy* is to introduce and explain the key concepts of *
 
 This training aims to teach you how to use and develop with the open-source Elements platform, with a focus on the Liquid network. You will discover how these technologies can enhance the privacy, scalability, and functionality of your development projects. Whether you are a beginner or an experienced developer, this course will provide you with a strong foundation for mastering the fundamental concepts of Elements and Liquid, as well as their practical applications.
 
-**Section 1: Introduction**  
-We will start with a comprehensive overview of Elements concepts. You will learn how this platform was designed to provide a modular and flexible foundation for creating sidechains, such as Liquid. The goal is to understand the structure of Elements before diving into its practical applications.
+### What you will learn
 
-**Section 2: Elements**  
-This section will focus on how Elements works. You will learn how to configure an Elements node, operate it in standalone mode, or use it as a sidechain.
+By the end of this course, you will be able to:
 
-**Section 3: Using Elements – Practical Use Cases**  
-Once the theoretical foundations are mastered, we will cover practical applications of Elements. You will learn how to perform confidential transactions, issue assets, and manage asset reissuance.
+- **Explain what Elements is**: describe the open-source, sidechain-capable platform built on the Bitcoin Core codebase, and its main features: Confidential Transactions, Issued Assets, the Federated 2-Way Peg and Signed Blocks.
+- **Understand Strong Federations**: explain the roles of block signers and watchmen, and how they secure an Elements-based blockchain.
+- **Set up and run Elements nodes**: configure nodes and networking, and perform basic operations with `elementsd` and `elements-cli`.
+- **Send confidential transactions**: work with confidential addresses and blinding keys to hide the amount and type of asset transferred.
+- **Issue and manage assets**: issue and label assets, reissue them with a reissuance token, and destroy amounts.
+- **Set up federated block signing**: require a multisig threshold of signers for a block to be valid, using the signblockscript parameter.
+- **Run Elements as a sidechain or a standalone blockchain**: move funds with peg-in and peg-out using the FederatedPegScript, or start a standalone chain with its own default asset.
 
-**Section 4: Elements Federation**  
-Here, we will explore advanced mechanisms, including federated block signing, using Elements as a sidechain, and creating independent blockchains. This section will help you understand how to ensure the security, integrity, and interoperability of Elements-based blockchains.
+### Curriculum
+
+The course is organized into four parts:
+
+**Part 1, Introduction.** We will start with a comprehensive overview of Elements concepts. You will learn how this platform was designed to provide a modular and flexible foundation for creating sidechains, such as Liquid. The goal is to understand the structure of Elements before diving into its practical applications.
+
+**Part 2, Element.** This section will focus on how Elements works. You will learn how to configure an Elements node, operate it in standalone mode, or use it as a sidechain.
+
+**Part 3, Using Element Practical Use Case.** Once the theoretical foundations are mastered, we will cover practical applications of Elements. You will learn how to perform confidential transactions, issue assets, and manage asset reissuance.
+
+**Part 4, Element Federation.** Here, we will explore advanced mechanisms, including federated block signing, using Elements as a sidechain, and creating independent blockchains. This section will help you understand how to ensure the security, integrity, and interoperability of Elements-based blockchains.
 
 Ready to explore the potential of Elements and the Liquid sidechain? Let’s get started!
+
+### About the course author
+
+**[James Dorfman](https://planb.academy/professors/prochronist)** is a Bitcoin developer at Blockstream specializing in Liquid and Elements, passionate about building innovative solutions within the Bitcoin ecosystem. You can follow James Dorfman on [X](https://x.com/prochronist).
 
 
 ## Elements Overview
@@ -76,7 +94,7 @@ By default, all addresses in Elements are blinded using Confidential Transaction
 
 #### Issued Assets
 
-Issued Assets on Elements enables the issuance and transfer of multiple asset types between network participants. An Issued Asset also benefits from Confidential Transactions and can be reissued or destroyed by anyone holding the relevant reissuance token.
+Issued Assets on Elements enables the issuance and transfer of multiple asset types between network participants. An Issued Asset also benefits from Confidential Transactions and can be reissued by anyone holding the relevant reissuance token, and destroyed by anyone holding the asset.
 
 #### Federated 2-Way Peg
 
@@ -261,7 +279,7 @@ Every new address generated by an Elements node is confidential by default. We c
 e2-cli getnewaddress
 ```
 
-Note that the address begins with 'e1'. This identifies it as a Confidential Address. Examining the address in more detail using the getaddressinfo command reveals additional details about the address.
+Note that the address begins with 'el1'. This identifies it as a Confidential Address. Examining the address in more detail using the getaddressinfo command reveals additional details about the address.
 
 ```
 e2-cli getaddressinfo <address>
@@ -271,7 +289,7 @@ You can see that there is a confidential_key property, which indicates that it i
 
 The confidential_key is the public blinding key, which is added to the confidential address itself. This is the reason why a confidential address is so long.
 
-It also has an associated unconfidential address. If you wish to use regular, non-confidential transactions within Elements, please send assets to this address instead of the one with the 'lq1' prefix.
+It also has an associated unconfidential address. If you wish to use regular, non-confidential transactions within Elements, please send assets to this address instead of the one with the 'el1' prefix.
 
 We can now have e2 send some funds to the address it generated. This will later demonstrate that e1, as it is not one of the transacting parties, will not be able to view the transaction details.
 
@@ -357,6 +375,8 @@ That's it for this lesson; good luck on the quiz, and see you in the next one!
 
 :::video id=7ac63148-d730-496d-85d4-0032aaf09be1:::
 
+### How Issued Assets work
+
 In this section, you will learn how to use the Issued Assets feature of Elements.
 
 Issued Assets enable multiple types of assets to be issued and transferred between Elements network participants. Any node on the network can issue its own assets. Issuances may represent fungible ownership of any asset, including vouchers, coupons, currencies, deposits, bonds, shares, and other similar items. Issued Assets opens the door for building trustless exchanges, options, and other advanced smart contracts involving self-issued assets.
@@ -380,6 +400,8 @@ e2-cli listissuances
 As you can see, both nodes show the same issuance history. They both display one asset, the initial issuance of 21 million Bitcoin, which were created on chain initialization. You can see the hex ID of the asset in the results of running the command above, as well as the label assigned to the asset, which is 'bitcoin'.
 
 It is worth noting that the default asset is always given a label when the chain is initialized. When you issue your own assets, you can set labels for them yourself, which we'll be doing shortly. Before we can do that, we need to issue our own asset.
+
+### Issuing a new asset
 
 We'll have e1 issue the new asset. This is done using the issueasset command.
 
@@ -418,6 +440,8 @@ That shows us that e2 is not aware of the asset issuance e1 made. It can only se
 This is because e2 is unaware of, and is not watching, the address to which the new asset was sent when it was issued by e1.
 
 It is worth noting that even though e2 can not see the issuance itself, e1 could still send e2 some of the asset. The new asset would then show up as an available balance in e2's wallet, even though it is not aware of the original issuance.
+
+### Importing the address and labelling
 
 To enable e2 to view the actual issuance (and therefore the amount issued), we need to add the address to e2 as a watched address.
 
@@ -493,6 +517,8 @@ e2-cli listissuances
 
 Asset labels are local to each node; only the hex of the asset is recognised by other nodes on the network.
 
+### Transferring the asset
+
 The mapping of label to asset hex is useful when carrying out actions such as transactions and wallet balance queries, as it allows a shorthand way to refer to an asset. For example, if we wanted to send some of our new asset (an amount of 10) from e1 to e2 without using the label.
 
 First, we need to get an address to send the asset to.
@@ -537,6 +563,8 @@ In this section, we have seen how to issue and label assets. In the next section
 
 :::video id=7df967b0-ffff-42e1-b1d5-868e76289faf:::
 
+### Why reissue assets
+
 In this section, you will learn how to issue more of an already issued asset and also how to destroy a given amount of an issued asset.
 
 The need to reissue (or create more) of an asset or destroy a portion of the asset is likely to occur when the asset represents something that does not have a fixed supply. This could apply to assets that represent gold held in a vault. For example, as units of gold move in and out of the vault, the asset representing the vault's supply needs to be adjusted accordingly.
@@ -544,6 +572,8 @@ The need to reissue (or create more) of an asset or destroy a portion of the ass
 Reissuing an amount of an asset requires ownership of the associated token that was created alongside the asset when it was initially issued.
 
 When creating more of an asset, it does not matter which node initially issued the asset, as long as the node reissuing an amount of the asset is in possession of what is commonly called the asset's reissuance token. We'll examine how to initially create the reissuance token, how to utilize it to reissue a specified amount of an asset, and also how to transfer the reissuance token to other nodes, thereby granting them permission to reissue the asset.
+
+### Issuing with a reissuance token
 
 We'll need access to two Elements nodes, which we will refer to as e1 and e2. The nodes have had their blockchains reset, and the default asset has been split between them.
 
@@ -598,6 +628,8 @@ Also note that e1 has less of the default asset than before because it paid a sm
 ```
 e2-cli getwalletinfo
 ```
+
+### Reissuing and sharing the token
 
 As e1 holds the reissuance token, it can reissue more of it. This is done by using the reissueasset command. Let's have e1 reissue another 100 of the asset.
 
@@ -667,10 +699,12 @@ e2-cli getwalletinfo
 
 You can see that e2 now holds the amount reissued in its wallet balance and that the RIT itself is not consumed in the process of asset reissuance.
 
+### Destroying assets
+
 Destroying an amount of an asset is something anyone who holds at least that amount can do; it is not governed by the reissuance token.
 
 ```
-e2-cli destroyamount <asset-id>
+e2-cli destroyamount <asset-id> 5
 
 e2-cli getwalletinfo
 ```
@@ -901,7 +935,7 @@ Now we will import the private keys that we saved before, so that our nodes can 
 ```
 e1-cli importprivkey <priv-key-1>
 
-e2-cli importprivkey <priv-key-1>
+e2-cli importprivkey <priv-key-2>
 ```
 
 We now need to mature some blocks on both chains. Maturity of blocks is a requirement of the peg process, as it protects against block reorganizations on the main chain, which can lead to [inflation](https://planb.academy/resources/glossary/inflation) of the pegged asset supply within the side chain.
@@ -1258,6 +1292,11 @@ The next step is to challenge yourself with a cumulative quiz that covers all pr
 
 <chapterId>beae23bd-2fd1-49fe-8f38-ed169acde51d</chapterId>
 <isCourseReview>true</isCourseReview>
+
+## Final Exam
+<chapterId>c685bbc6-72c4-4059-a7f2-d19fa5a290f8</chapterId>
+
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 

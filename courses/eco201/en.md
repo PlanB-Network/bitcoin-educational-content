@@ -17,9 +17,11 @@ This school of thought has shaped debates for centuries, thanks to influential t
 
 <partId>265aa8b0-dd89-5456-b72a-656e988013d5</partId>
 
-## Course Overview
+## Course overview
 
 <chapterId>eae3de7b-cce6-516d-83d9-28fbd582c0ca</chapterId>
+
+### Welcome
 
 Welcome to the ECO201 course!
 
@@ -31,18 +33,35 @@ Economics is, in reality, a deeply social and complex field, composed of numerou
 
 In this course, you will explore the fundamental principles of this school of thought. Théo Mogenet, your instructor, is a passionate advocate of this economic approach and will guide you through the key concepts of Austrian Economics, showing you how these ideas particularly apply to the world of Bitcoin.
 
-**Section 1: Introduction to ECON**  
-We will begin with a general introduction to Austrian Economics, exploring its historical origins and the foundations of its thought. This section also covers essential concepts such as money, credit, banks, and central banks. You will understand why these institutions play a central role in Austrian thought, particularly in their criticism of monetary interventions.
+### What you will learn
 
-**Section 2: Theoretical Foundations**  
-This section will delve into the fundamental concepts of Austrian Economics, such as the subjective theory of value, which explains why the value of a good is not objective but depends on the perceived utility by each individual. You will also discover how money naturally emerges as a social phenomenon, along with the concepts of time preference, interest, and capital that are at the heart of the Austrian free-market theory.
+By the end of this course, you will be able to:
 
-**Section 3: Austrian Economic Perspectives**  
-Here, we will explore the practical applications of Austrian theory. You will learn in detail about the Austrian Business Cycle Theory, which explains how monetary manipulations create artificial booms followed by recessions. We will also see why economic calculation is impossible under a socialist system and how the Austrian methodology, based on praxeology (the study of human action), provides a unique and coherent approach to understanding economic phenomena.
+- **Explain how money is created today**: fractional reserve banking, the instability it brings, the lender of last resort, the Cantillon effect, and the consequences of zero interest rate policies.
+- **Apply the subjective theory of value**: understand the marginal revolution, voluntary exchange as a positive-sum game, valuation as an ordering of human desires, and the division of labor.
+- **Describe how money emerges**: see money as a solution to coordination problems, from the double coincidence of wants to salability.
+- **Reason with time preference and capital**: understand uncertainty, time preference, interest, and production detours through the story of Robinson Crusoe.
+- **Analyze the business cycle**: tell a fall in interest rates driven by savings from one driven by credit expansion, and see how the latter leads to booms and busts.
+- **Explain why economic calculation fails under socialism**: follow the economic calculation debate and its link to the Austrian business cycle theory.
+- **Compare Austrian methodology with other schools**: understand praxeology and the methodological differences between economists.
+
+### Curriculum
+
+The course is organized into three parts:
+
+**Part 1, Introduction.** We will begin with a general introduction to Austrian Economics, exploring its historical origins and the foundations of its thought. This part also covers essential concepts such as money, credit, banks, and central banks. You will understand why these institutions play a central role in Austrian thought, particularly in their criticism of monetary interventions.
+
+**Part 2, Theoretical foundations.** This part will delve into the fundamental concepts of Austrian Economics, such as the subjective theory of value, which explains why the value of a good is not objective but depends on the perceived utility by each individual. You will also discover how money naturally emerges as a social phenomenon, along with the concepts of time preference, interest, and capital that are at the heart of the Austrian free-market theory.
+
+**Part 3, Austrian economic perspectives.** Here, we will explore the practical applications of Austrian theory. You will learn in detail about the Austrian Business Cycle Theory, which explains how monetary manipulations create artificial booms followed by recessions. We will also see why economic calculation is impossible under a socialist system and how the Austrian methodology, based on praxeology (the study of human action), provides a unique and coherent approach to understanding economic phenomena.
 
 This course is a blend of economics and philosophy, led by an open discussion between Théo and me (Rogzy). I would like to warmly thank Théo Mogenet for creating this course. We greatly enjoyed developing this content, which is designed to be accessible to everyone. This course serves as an essential introduction and will lay the groundwork for our future, more advanced economic modules.
 
-And what if the key to understanding today's economy lies in a theory several centuries old? Let's discover it together!
+And what if the key to understanding today's economy lies in a theory several centuries old? Let's begin and discover it together!
+
+### About the course author
+
+**[Théo Mogenet](https://planb.academy/professors/theo-mogenet)** is a professor at Kedge Bordeaux, where Théo teaches Bitcoin and the economic theories of the Austrian School, and the founder of the Bitcoin Institute, an educational and training company located in Paris. Passionate about economics, history, literature, political science, and technology, Théo now works full-time on Bitcoin education and is the creator of ECON 201, an introduction to Austrian economics.
 
 ## Money, Credit, Banks, and Central Banks
 
@@ -63,9 +82,7 @@ When a financial institution holds a banking license, it essentially means that 
 
 Upon purchasing the house, you instruct your banker to transfer money to the seller's account. If the seller's account is with a different bank, your banker notifies the corresponding banker at the other institution to ensure the seller's account is credited accordingly, while debiting your account by the corresponding amount.
 
-![image](assets/en/001.webp)
-
-Figure 1: Money Creation as Bookkeeping Entries
+![Diagram of the balance sheets of a central bank, a commercial bank and the private sector: lending creates money, repayment destroys it, and the central bank refinances banks with reserves](assets/en/001.webp "Money creation as bookkeeping entries")
 
 > “It is well enough that people of our nation do not understand our banking and monetary system, for if they did, I believe there would be a revolution before tomorrow morning”
 >
@@ -78,21 +95,17 @@ This process allows banks to record all transactions, including wire transfers, 
 
 The main issue with this fractional reserve system is that significant withdrawals from a particular bank can potentially lead to its bankruptcy. Since banks must meet customer demands for cash while holding only a limited buffer of bank reserves, a simultaneous rush by many customers to withdraw funds can render the bank unable to satisfy these demands, resulting in bankruptcy. Given that many individuals, firms, and institutions have their funds deposited in banks, allowing a bank to fail could have severe economic consequences, such as a recession or even a depression.
 
-This conundrum gave rise to the modern central banks. In the 19th century in England, repeated bank runs threatened financial stability, leading to the establishment of the Bank of England as the “lender of last resort.” The Bank of England was tasked with lending funds to distressed banks during crises to prevent a domino effect that could paralyze the entire financial system. This concept of central banks as lenders of last resort has since spread worldwide and become commonplace.
+This conundrum gave rise to the modern central banks. In the 19th century in England, repeated bank runs threatened financial stability, leading the Bank of England (founded in 1694) to take on the role of “lender of last resort.” The Bank of England was tasked with lending funds to distressed banks during crises to prevent a domino effect that could paralyze the entire financial system. This concept of central banks as lenders of last resort has since spread worldwide and become commonplace.
 
 In addition to maintaining financial stability, central banks are responsible for setting key policy rates. These rates determine the cost at which licensed banks can borrow funds from the central bank, essentially defining the cost of liquidity for the financial institutions that play a crucial role in lending in our economies. Therefore, these rates serve as a benchmark for the entire financial system. As an individual, the interest rates you pay on your mortgage can be broken down into the policy rate and the bank’s margin.
 
-![image](assets/en/002.webp)
-
-Figure2: Lehman Brothers’ Bankruptcy (15/09/2008)
+![Two men on a pavement carry a long steel sign reading Lehman Brothers past the entrance of the Christie’s auction house](assets/en/002.webp "The Lehman Brothers sign carried in front of Christie’s, after the bank’s bankruptcy (15 September 2008)")
 
 During the major financial crisis of 2008, Lehman Brothers, a large investment bank, declared bankruptcy after suffering significant losses on its mortgage securities holdings and experiencing massive withdrawals from concerned clients. In response to this unprecedented financial turmoil, central bankers around the world injected large amounts of liquidity into financial markets, merged struggling investment banks with commercial banks, and lowered policy rates to near zero in an effort to prevent a systemic collapse.
 
 While these measures prevented a cascading wave of bankruptcies, they did little to alleviate the subsequent economic slowdown. Millions lost their jobs and homes, consumer spending plummeted, businesses went under, and banks incurred substantial losses. Despite historically low interest rates, few were willing to borrow, resulting in a vicious cycle where the initial decrease in spending and investment reinforced itself. Consequently, central bankers took further steps by implementing Quantitative Easing (QE) programs. These programs involved central banks purchasing government bonds and mortgage-backed securities from commercial banks with central bank reserves.
 
-![image](assets/en/003.webp)
-
-Figure3 : Interest Rates Across Major Economies / Source: ECB
+![Line chart of policy rates, 1985–2017: Japan’s rate drops to zero from 1999, the US and euro area rates follow after 2008, with Bank of Japan easing periods shaded](assets/en/003.webp "Policy interest rates in Japan, the United States and the euro area, 1985–2017 / Sources: Bank of Japan, Federal Reserve, ECB")
 
 Contrary to many expectations, QE programs did not significantly revive economic growth but did inflate financial assets to historic levels. This primarily benefited the wealthy and financial institutions, as they already held substantial quantities of such assets, thereby widening wealth disparities. Given the structure of the banking system explained earlier, this outcome should not come as a surprise. Since bank reserves cannot easily flow into the real economy, QE programs mainly boosted asset prices without effectively improving the financial situations of average individuals.
 
@@ -100,17 +113,13 @@ Contrary to many expectations, QE programs did not significantly revive economic
 
 Nonetheless, an essential economic principle can be drawn from this episode: when new money is created, it initially benefits those closest to the source of the money, at the expense of those further away. This economic insight dates back to the 18th century when Richard Cantillon outlined it in his "Essay on the Nature of Commerce in General." It is now colloquially referred as the “Cantillon Effect”.
 
-![image](assets/en/004.webp)
-
-Figure4: Cantillon Effect in a Nutshell / Source: River Financial
+![Three cartoon figures: a sad person holding one banknote, a smiling entrepreneur with a few money bags, and a top-hatted rich man buried in bags beneath a money printer](assets/en/004.webp "The Cantillon effect in a nutshell / Source: River Financial")
 
 In this instance, bankers, bank executives, stock and bond owners, real estate developers, real estate lenders, and anyone holding financial assets or real estate received a financial windfall, while the burden fell on everyone else. This situation persisted for years and largely explains the growing wealth inequality, the sense of disenfranchisement among hardworking individuals, and the seemingly unstoppable rise in asset prices despite sluggish GDP growth.
 
 In essence, the system is skewed. Banks are inherently unstable, yet their failure can jeopardize the entire economy. This moral hazard incentivizes bank executives to take excessive risks to maximize their bank's revenue, knowing that the central bank will ultimately bail them out, shifting the cost to taxpayers. In such scenarios, central bankers create conditions for a massive transfer of purchasing power from hardworking individuals and savers to asset owners and those connected to the financial system, thereby disconnecting the process of wealth creation from wealth accumulation.
 
-![image](assets/en/005.webp)
-
-Figure5: Wealth Distribution in China + Europe + the US / Source: OECD
+![Line chart of shares of global wealth, 1980–2050: the top 1% climbs towards 39%, the top 0.1% and 0.01% rise too, while the middle 40% declines](assets/en/005.webp "Share of global wealth held by the top 1%, 0.1%, 0.01% and the middle 40% in China, Europe and the US, 1980–2050 / Source: WID.world")
 
 ### Consequences of Zero Interest Rate Policies
 
@@ -118,15 +127,13 @@ During extended periods of Zero Interest Rate Policies (ZIRP), banks have limite
 
 Another unintended consequence of ZIRP is that it encourages governments to engage in extensive spending. Since governments face no borrowing costs and can rely on central banks to purchase their bonds through QE programs, they have a natural incentive to spend as much as possible, particularly in democratic contexts where spending can garner votes. This tendency often disregards the long-term consequences of such fiscal profligacy, leading to a significant increase in public debt levels across developed economies since the Global Financial Crisis (GFC).
 
-![image](assets/en/006.webp)
-
-Figure 6: Public & Private Debt as % of GDP (World, weighted by GDP per country) / Source IMF
+![Stacked bar chart of global public, household and corporate debt as a share of GDP, 1970–2020: the total climbs from about 110% to 256%, jumping in 2020](assets/en/006.webp "Public and private debt as a percentage of GDP, 1970–2020 (world, weighted by each country’s GDP) / Source: IMF")
 
 With [inflation](https://planb.academy/resources/glossary/inflation) on the rise due to substantial money creation in response to COVID-related lockdowns, central bankers are now raising policy rates in an attempt to curb inflation. However, this poses a significant challenge for the entire system. Banks are more leveraged than ever, governments carry historically high levels of debt, economic growth is sluggish, deficits are mounting, and consumers, grappling with rising prices for essential goods, are struggling to make ends meet. Controlling inflation would require raising rates to a level that could bankrupt governments, while banks risk losing depositors as individuals spend their savings on increasingly expensive essentials or seek refuge in hard assets and money market funds to hedge against inflation.
 
 ### Conclusion
 
-> “By this means (fractional reserve banking), governments may secretly and unobserved, confiscate the wealth of the people, and not man in a million would detect the theft”
+> “By a continuing process of inflation, governments can confiscate, secretly and unobserved, an important part of the wealth of their citizens.”
 >
 > John Maynard Keynes
 
@@ -158,17 +165,15 @@ Such questions have occupied economists and philosophers for many centuries and 
 
 After the physiocrats' theory of land value, positing that all value come from land, had been refuted by the classical economists' labor theory of value, postulating that the value of a good stems from the amount of labor going into its production, it was the turn of the marginal theory of value to supplant the latter. In the 1870s, following Marx, the last of the classical economists, three new schools of economic thought emerged almost simultaneously around a marginal theory of value: the Lausanne school with Léon Walras, the modern or neoclassical school with William Stanley Jevons, and the Austrian school with Carl Menger. This revolution in the theory of value constituted a significant renewal of economic thought.
 
-![image](assets/en/007.webp)
-
-From Left to Right: William Stanley Jevons, Carl Menger, Léon Walras
+![Three black-and-white portraits of bearded nineteenth-century economists side by side: William Stanley Jevons, Carl Menger wearing round glasses, and Léon Walras](assets/en/007.webp "From left to right: William Stanley Jevons, Carl Menger, Léon Walras")
 
 The marginal theory of value holds that economic value corresponds to what an economic agent willingly pays for the next unit of a good or service. As this theory emphasizes the fact that prices are formed at the margin, i.e. for the next unit of a given good, it was termed “marginalism”.
 
-It is common to present the marginalism of these three schools as similar. Indeed, Walras and Jevons are highly compatible, but Menger’s theorization diverges from the others in profound ways. In his work, now considered foundational to Austrian economic theory, titled "Grundsätze des Volkswirtschaftlehre" (Principles of Political Economy), published in 1874, Menger, offers a marginal, but primarily subjective, explanation of value, unlike Walras and Jevons, who consider value to be an objective and measurable phenomenon.
+It is common to present the marginalism of these three schools as similar. Indeed, Walras and Jevons are highly compatible, but Menger’s theorization diverges from the others in profound ways. In his work, now considered foundational to Austrian economic theory, titled "Grundsätze der Volkswirtschaftslehre" (Principles of Political Economy), published in 1871, Menger, offers a marginal, but primarily subjective, explanation of value, unlike Walras and Jevons, who consider value to be an objective and measurable phenomenon.
 
 ### Subjective Value
 
-![image](assets/en/008.webp)
+![Quote card with a black-and-white photo of an elderly Ludwig von Mises in a suit: value is not in things but in how people act](assets/en/008.webp)
 
 The Austrian economist refutes the conception of Adam Smith's successors and abandons the idea that the value of a good comes from the amount of labor used in its production, in favor of the notion that its value is determined by the individual, who, in each context, performs a mental act of valuation regarding a specific quantity of a good or service. This intellectual leap made by Menger challenges the objectivity of value: for him, value is not an objective property of goods; it is merely the result of the relationship that the individual has with that thing: "value does not exist outside of human consciousness."
 
@@ -192,9 +197,7 @@ This subjective conception of value, understood as a psychological relationship 
 
 ### The Division of Labor
 
-![image](assets/en/009.webp)
-
-Visiting a Nail Factory, Léonard Defrance (18th century)
+![Dark eighteenth-century painting of a forge: gentlemen in tricorn hats watch workers in white shirts hammering at anvils by the glow of a furnace](assets/en/009.webp "“Visiting a Nail Factory”, Léonard Defrance (18th century)")
 
 Everyone is unique and has a particular personal situation. Therefore, everyone possesses a superior ability to perform certain tasks than his peers (absolute advantage) or a superior ability to perform certain tasks than other ones (comparative advantage). It cannot be otherwise; to deny this elementary fact would be to claim that all humans are equal in all aspects.
 
@@ -258,7 +261,7 @@ This game illustrates a problem frequently encountered in real life: in the abse
 
 ### Money to Solve Coordination Problems
 
-![image](assets/en/010.webp)
+![Quote card with a sepia photo of Carl Menger: money is not an invention of the state but emerged naturally from economic relationships](assets/en/010.webp)
 
 This problem has less impact in small communities (e.g., family, friend circles) because, in such cases, everyone knows each other directly, making it possible to remember each other's contributions. Assuming that leaving the community (desertion) incurs a cost, a reputation system based on individual agents' memory is usually sufficient to avoid the pitfalls posed by the prisoner's dilemma.
 
@@ -278,7 +281,7 @@ In pre-civilization times, these technologies did not exist. Thus, our ancestors
 
 ### Double Coincidence of Wants and Salability
 
-![image](assets/en/011.webp)
+![Timeline of the evolution of money: icons joined by arrows go from a shell to raw metal, stacked coins, banknotes in a wallet, bank cards and finally bitcoin](assets/en/011.webp)
 
 Money can be seen as the solution discovered by our ancestors to address what economists call the "double coincidence of wants" problem. This problem has three dimensions: spatial, temporal, and interpersonal.
 
@@ -324,7 +327,7 @@ This subjective evaluation of the value of future goods compared to present good
 
 This concept of relative valuation of future goods over present goods is at the root of the phenomenon of interest. Indeed, in an economy with unmanipulated capital markets, reference interest rates (considered risk-free from default) are determined at the intersection of capital supply and demand. Therefore, these rates represent the state of time preferences for the entire economy: an increase in the interest rate results from a relative increase in demand for capital compared to supply, indicating higher time preferences. Conversely, a decrease in interest rates occurs due to an increase in savings, which is an increase in the supply of capital, indicating a reduction in time preferences.
 
-![image](assets/en/012.webp)
+![Line chart of yield against maturity, from one month to 30 years: yields stay near zero up to one year, then rise steadily to about 3%](assets/en/012.webp "An example of a yield curve where interest rates increase with the maturity of the instrument")
 
 In an economy where interest rates are not manipulated by the central bank, we tend to observe an upward-sloping yield curve: the longer the maturity of the debt, the higher the interest rate. The opposite situation can’t happen because it would entail that the future is more certain than the present, which is a logical impossibility.
 
@@ -332,7 +335,7 @@ The concept of time preference and how we express our own time preference by act
 
 ### Capital Theory
 
-![image](assets/en/013.webp)
+![Quote card with a sepia photo of Carl Menger: the present value of higher-order goods equals the value of the future product minus the capital services used](assets/en/013.webp)
 
 At the beginning of this course, we saw that, for Carl Menger, goods are only considered economic goods (valued) because they serve as means to ends chosen and valued by individuals. According to this view, all economic analysis revolves around consumption because it is ultimately the motivating objective behind all economic activity. Therefore, for Menger, the starting point of economic analysis is consumer goods, or final goods, as they represent the ultimate purpose of economic activity. All other goods in the economy, which we can call "intermediate goods," only have value because they enable individuals to obtain these consumer goods: they are goods used in the production of other goods.
 
@@ -348,15 +351,11 @@ Due to the sequential nature of human action, these intertemporal choices always
 
 To illustrate this point, let's revisit the example given by Böhm-Bawerk, in his work "Capital and Interest":
 
-![image](assets/en/014.webp)
-
-Eugen von Böhm-Bawerk (1851-1914)
+![Colorized portrait of Eugen von Böhm-Bawerk, a balding bearded man in round glasses and a dark suit, against a blue background](assets/en/014.webp "Eugen von Böhm-Bawerk (1851–1914)")
 
 ### Robinson Crusoe and Production Detour/Roundabout:
 
-![image](assets/en/015.webp)
-
-Robinson Crusoe Landing Stores from the Wreck, John Alexander Gilfillan (1793-1864)
+![Painting of a mountainous bay: Robinson Crusoe poles a raft loaded with chests towards the shore, a dog aboard, the wrecked ship listing behind him](assets/en/015.webp "“Robinson Crusoe Landing Stores from the Wreck”, John Alexander Gilfillan (1793–1864)")
 
 In his book, the Austrian economist invites us to consider the intertemporal trade-offs inherent in production detours through a thought experiment based on Robinson Crusoe alone on his island.
 
@@ -378,7 +377,7 @@ Now, as eluded in the first chapter, interest rates have been manipulated for de
 
 This is perfectly illustrated by the chart below: long-rates are lower than short-rates. First, this makes absolutely no sense, because it would entail that the future is more certain than the present. Second, it warrants an inquiry about the consequences for capital allocation: if everyone is incentivized to act as if savings were abundant, whereas savers are nowhere to be found because they are not rewarded for saving, what consequences could this yield for the economy?
 
-![image](assets/en/016.webp)
+![Line chart of US yields by maturity: short-term rates near 5.5% sit above long-term rates near 4.4%, an inverted curve; six months earlier the curve was about one point lower](assets/en/016.webp "U.S. Treasury yield curve on 18 September 2023, compared with one month and six months before")
 
 This is what we will find out in the next chapter dedicated to the Austrian Theory of the Business Cycle!
 
@@ -409,7 +408,7 @@ To describe this phenomenon of temporal miscoordination and its consequences as 
 
 To facilitate our explanation, we will return to Menger's classification of goods and represent the productive structure on a diagram consisting of an arbitrary number of stages:
 
-![image](assets/en/017.webp)
+![Diagram of the structure of production: a column of means of production beside a rising triangle of stages, from higher-order goods up to first-order goods at consumption](assets/en/017.webp)
 
 In the above diagram, initial resources pass through various stages of production, undergoing transformations that bring them closer to the state of final consumer goods (through interaction with original factors of production: time, land, labor). The height of the right side of the triangle schematically represents GDP since it denotes the sum of all consumer goods sold in a period. The gap between each bar corresponds to the value added (in monetary terms) generated by each stage of the process. This difference can also be seen as the income associated with each stage (revenues - costs).
 
@@ -417,7 +416,7 @@ If, at the aggregate level, economic agents increase their savings, the quantity
 
 We will then obtain an extended production structure, a change that can be qualitatively represented by the following diagram:
 
-![image](assets/en/018.webp)
+![Triangle diagram of the structure of production: five rising blocks from fifth-order to first-order goods, with consumption at the tall end](assets/en/018.webp)
 
 Here, the monetary value of demanded consumer goods has decreased, freeing up resources for the creation of an additional stage of production. In this scenario where the decrease in interest rates is a consequence of decreased consumption, i.e., increased savings, the area of the triangle, representing the quantity of money in circulation, remains unchanged. The transformation of the production structure (lengthening) simply results from a transfer of purchasing power from one part of the structure to another.
 
@@ -433,7 +432,7 @@ With lower interest rates, entrepreneurs can borrow more resources and thus crea
 
 Note that this is a completely logical consequence of the credit expansion. Insofar as banks produce fiduciary media by granting loans, one should naturally expect overall purchasing power to increase.
 
-![image](assets/en/019.webp)
+![Triangle diagram of the structure of production: five rising blocks from fifth-order to first-order goods, with consumption at the tall end](assets/en/019.webp)
 
 As credit enters the economy through loans to entrepreneurs, we should observe an increase in profits in the production sectors distant from consumption, and a decrease in relative profits in sectors closer to consumption. This higher profitability then supports a reallocation of capital towards these new, more capital-intensive stages (shipbuilding, automotive, construction, advanced technologies, etc.), and a decrease in investments in sectors closer to consumption.
 
@@ -449,7 +448,7 @@ Such an adjustment can be viewed as a period during which underconsumption, and 
 
 Unfortunately, this depressive mechanism is often interrupted by political power and central banks seeking to “boost” the economy through deficit spending and easy monetary policy.
 
-![image](assets/en/020.webp)
+![Cartoon: Uncle Sam drives a red car round a looping road past Boom, Bust and Bail out signs, trying to recall the saying about learning from history](assets/en/020.webp "A cartoon by Matt Wuerker (Politico) about the cycle of boom, bust and bailout in the economy")
 
 For both monetarists and Keynesians, the cause of the depression is insufficient aggregate demand, so neither pays attention to the evolution of relative prices, which, as we have seen, is the core of the problem. Thus, they believe that providing an incentive for credit expansion (lowering interest rates) and using the state's deficit capacity to boost demand will kickstart a recovery. In the short term, such measures may seem to produce the desired effects: the deficit supports spending, while the reduction in interest rates leads to higher asset prices, which, in turn, encourages asset holders to increase their spending. However, such boost eventually wanes off, while the structural problem remains, or even worsen as capital misallocation continues thanks to artificially low interest rates.
 
@@ -481,7 +480,7 @@ Despite the repeated failures of Marxist regimes over the last century, the econ
 
 ### The Economic Calculation Debate
 
-This debate was initially ignited by one of the most influential economic papers of the 20th century, "Economic Calculation in a Socialist Commonwealth," authored by Ludwig von Mises and published in 1920. During that era, socialism was on the rise, with the Bolsheviks seizing power in Russia, socialists taking office in the Weimar Republic (Germany), and socialist and communist parties gaining prominence across Europe.
+This debate was initially ignited by one of the most influential economic papers of the 20th century, "Economic Calculation in the Socialist Commonwealth," authored by Ludwig von Mises and published in 1920. During that era, socialism was on the rise, with the Bolsheviks seizing power in Russia, socialists taking office in the Weimar Republic (Germany), and socialist and communist parties gaining prominence across Europe.
 
 Before Mises's article, debates on socialism and capitalism primarily revolved around moral arguments and the incentive problem. Even if one assumed that a society organized around the Marxist principle of "from each according to his ability, to each according to his needs" was morally superior, the practical question of "who will take out the garbage" still needed to be addressed. The common response was that socialism would produce individuals devoid of capitalist instincts, willingly serving their peers even in the absence of monetary incentives.
 
@@ -489,7 +488,7 @@ With his article, Mises introduced a new dimension to the debate. Setting aside 
 
 ### Explaining the Impossibility of Economic Calculation
 
-![image](assets/en/021.webp)
+![Quote card with a black-and-white photo of Ludwig von Mises: economic calculation needs a monetary system free from government interference](assets/en/021.webp)
 
 Most misconceptions about Mises's arguments arise from a misunderstanding of the roles played by managerial and entrepreneurial classes in a capitalist economy. Mises never dismissed the ability of managers to devise efficient production plans within their own operations. Instead, he emphasized the significance of entrepreneurs and shareholders, who, as owners of the means of production, allocate capital across different industries, thereby forming prices that serve as inputs in the economic calculations of managers.
 
@@ -504,21 +503,21 @@ In essence, Mises argues that property rights, which place capital owners in a c
 
 Prior chapters have explained that values are subjective, economic actions reveal opportunity costs, and consumer prices express an ordinal hierarchy of consumer wants. Entrepreneurs compete for factors of production to construct production structures that maximize revenues over costs, satisfying consumer desires more effectively than alternative options. Therefore, prices of factors of production are derived from consumer prices: if a factor of production can generate greater monetary revenue (better satisfying consumer wants) in another industry or under a different plan, entrepreneurs will outbid its current owner, raising its price to its marginal productivity. This competition among entrepreneurs for factors of production, determining their highest marginal yield, is a process that generates relevant information about resource allocation.
 
-This process is crucial because it validates or invalidates the efficiency of various activities, ensuring that factors of production are allocated to their most productive uses. The market performs this function as a continuous process. In a constantly changing world—where consumer preferences, production conditions, technology, regulations, demographics, and more are in flux—prices for intermediate factors of production continually change through the actions of entrepreneurs and capitalists adapting to shifting conditions. Since these changes are localized, information must be disseminated to economic agents who cannot possess complete knowledge of the entire world. This is the role of the market: it allows entrepreneurs to act on localized, often qualitative, and complex information by proposing economic production structures that are then validated or invalidated by the market. In this way, pertinent information generated by this bottom-up process is condensed and distributed throughout the entire economy via the price system. This process of information production and distribution is essential for resource allocation because it enables economic agents, who have limited knowledge of the world, to make economic calculations and devise coherent economic plans by relying on prices.
+This process is crucial because it validates or invalidates the efficiency of various activities, ensuring that factors of production are allocated to their most productive uses. The market performs this function as a continuous process. In a constantly changing world (where consumer preferences, production conditions, technology, regulations, demographics, and more are in flux) prices for intermediate factors of production continually change through the actions of entrepreneurs and capitalists adapting to shifting conditions. Since these changes are localized, information must be disseminated to economic agents who cannot possess complete knowledge of the entire world. This is the role of the market: it allows entrepreneurs to act on localized, often qualitative, and complex information by proposing economic production structures that are then validated or invalidated by the market. In this way, pertinent information generated by this bottom-up process is condensed and distributed throughout the entire economy via the price system. This process of information production and distribution is essential for resource allocation because it enables economic agents, who have limited knowledge of the world, to make economic calculations and devise coherent economic plans by relying on prices.
 
 From this perspective, a centrally planned economy will inevitably experience capital misallocation. In the short to medium term, such misallocations might go unnoticed because there are no market prices or bankruptcies to reveal them. However, due to the absence of feedback (prices) and reallocation mechanisms (bankruptcies), errors will accumulate until the wastefulness becomes apparent through a significant decline in living conditions.
 
-![image](assets/en/022.webp)
+![Quote card with a black-and-white photo of Friedrich Hayek in round glasses: economics shows people how little they know about what they imagine they can design](assets/en/022.webp)
 
 ### The Austrian Perspective and the Failures of Other Schools of Economics
 
-One could argue that painting such a panorama in hindsight is easy. After all, we are all aware of the empty shelves in the USSR, Venezuela's hardships, and the humanitarian catastrophe in Cambodia. But Mises foresaw these events as early as 1920. Yet, until the collapse of the USSR in 1989, many economists, including numerous Nobel laureates, were praising the Soviet economic miracle and predicting that the Soviet economy would soon surpass that of the USA.
+One could argue that painting such a panorama in hindsight is easy. After all, we are all aware of the empty shelves in the USSR, Venezuela's hardships, and the humanitarian catastrophe in Cambodia. But Mises foresaw these events as early as 1920. Yet, until the collapse of the USSR in 1991, many economists, including numerous Nobel laureates, were praising the Soviet economic miracle and predicting that the Soviet economy would soon surpass that of the USA.
 
 Despite this impressive forecasting and numerous empirical demonstrations of the impossibility of economic calculation under socialism, political leaders worldwide are more eager than ever to set prices, nationalize entire industries, and propose five-year plans, often applauded by economically uninformed populations. The consequences of such interventionism are acutely felt by people in formerly prosperous Western countries who are slowly witnessing the decline of their living standards.
 
 ### The Austrian Business Cycle Theory as a Specific Case of the Impossibility of Economic Calculation under Socialism
 
-![image](assets/en/023.webp)
+![Quote card with a black-and-white photo of Ludwig von Mises: under socialism every economic change is groping in the dark, the end of rational economy](assets/en/023.webp)
 
 In a previous chapter, we elucidated the dynamics of overinvestment and capital misallocation resulting from interest rate manipulation by central banks. Essentially, what we explained can be viewed as a specific case of the impossibility of economic calculation under socialism, applied to the realm of money markets. When prices are fixed outside their market values, entrepreneurs and capital allocators are incentivized to engage in investments that cannot be sustained in the long term due to a lack of savings. By interfering with the price system, central planners (in this case, central bankers) create a miscoordination between economic agents. In this instance, the intertemporal miscoordination entails overinvestment in higher-order investment goods and underinvestment in lower-order investment goods, which represents a specific manifestation of capital misallocation across industries.
 

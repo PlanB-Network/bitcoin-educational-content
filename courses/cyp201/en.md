@@ -24,38 +24,54 @@ With clear pedagogy, over 60 explanatory diagrams, and concrete examples, CYP201
 
 <partId>32960669-d13a-592f-a053-37f70b997cbf</partId>
 
-## Course Introduction
+## Course overview
 
 <chapterId>fb4e8857-ea35-5a8a-ae8a-5300234e0104</chapterId>
 
 :::video id=8028e727-cd5d-4593-a946-a89bfa26f617:::
 
+### Welcome
+
 Welcome to the CYP201 course, where we will explore in depth the workings of HD Bitcoin wallets. This course is designed for anyone who wants to understand the technical basics of using Bitcoin, whether they are casual users, enlightened enthusiasts, or future experts.
 
 The goal of this training is to give you the keys to master the tools you use daily. HD Bitcoin wallets, which are at the heart of your user experience, are based on sometimes complex concepts, which we will try to make accessible. Together, we will demystify them!
 
-Before diving into the details of the construction and operation of Bitcoin wallets, we will start with a few chapters on the cryptographic primitives to know for what follows.
-We will start with cryptographic hash functions, fundamental for both wallets and the Bitcoin protocol itself. You will discover their main characteristics, the specific functions used in Bitcoin, and in a more technical chapter, you will learn in detail about the workings of the queen of hash functions: SHA256.
+### What you will learn
 
-![CYP201](assets/en/001.webp)
+By the end of this course, you will be able to:
 
-Next, we will discuss the operation of digital signature algorithms that you use every day to secure your UTXOs. Bitcoin uses two: ECDSA and the Schnorr protocol. You will learn which mathematical primitives underlie these algorithms and how they ensure the security of transactions.
+- **Understand cryptographic hash functions**: their characteristics, their uses in Bitcoin, the inner workings of SHA256, and the HMAC-SHA512 and PBKDF2 algorithms used for derivation.
+- **Explain how digital signatures secure your bitcoins**: elliptic curves and secp256k1, how a public key is calculated from a private key, signing and verifying with ECDSA and Schnorr, and the sighash flags.
+- **Master the mnemonic phrase**: how entropy is generated, how the checksum and the BIP39 word list turn it into 12 or 24 words, and which length to choose.
+- **Use a BIP39 passphrase wisely**: what it is, why you should use one, and how to choose a good one.
+- **Follow the derivation of an HD wallet**: from the seed to the master key and chain code, extended keys, child key derivations, and derivation paths.
+- **Understand descriptors and receiving addresses**: how output script descriptors are built, and how SegWit v0 and v1 addresses are derived from public keys.
 
-![CYP201](assets/en/002.webp)
+### Curriculum
 
-Once we have a good understanding of these elements of cryptography, we will finally move on to the heart of the training: deterministic and hierarchical wallets! First, there is a section dedicated to mnemonic phrases, these sequences of 12 or 24 words that allow you to create and restore your wallets. You will discover how these words are generated from a source of entropy and how they facilitate the use of Bitcoin.
+Before diving into the details of the construction and operation of Bitcoin wallets, we will start with a few chapters on the cryptographic primitives to know for what follows. The course is organized into four parts:
 
-![CYP201](assets/en/003.webp)
+**Part 1, Hash functions.** We will start with cryptographic hash functions, fundamental for both wallets and the Bitcoin protocol itself. You will discover their main characteristics, the specific functions used in Bitcoin, and in a more technical chapter, you will learn in detail about the workings of the queen of hash functions: SHA256.
 
-The training will continue with the study of the BIP39 passphrase, the seed (not to be confused with the mnemonic phrase), the master chain code, and the master key. We will see in detail what these elements are, their respective roles, and how they are calculated.
+![Diagram: one SHA256 compression round mixes state variables A to H with Wi and Ki through Ch, Σ1, Maj and Σ0 into a new A to H.](assets/en/001.webp)
 
-![CYP201](assets/en/004.webp)
+**Part 2, Digital signatures.** Next, we will discuss the operation of digital signature algorithms that you use every day to secure your UTXOs. Bitcoin uses two: ECDSA and the Schnorr protocol. You will learn which mathematical primitives underlie these algorithms and how they ensure the security of transactions.
+
+![Graph: on secp256k1, y² = x³ + 7, G is doubled by its tangent to give 2G, then 2G doubled to give 4G, each by mirroring across the x-axis.](assets/en/002.webp)
+
+**Part 3, The mnemonic phrase.** Once we have a good understanding of these elements of cryptography, we will finally move on to the heart of the training: deterministic and hierarchical wallets! First, there is a section dedicated to mnemonic phrases, these sequences of 12 or 24 words that allow you to create and restore your wallets. You will discover how these words are generated from a source of entropy and how they facilitate the use of Bitcoin.
+
+![Diagram: the twelve word ranks of the course example, each mapped to its word in the BIP39 list, give a 12-word mnemonic phrase.](assets/en/003.webp)
+
+**Part 4, Creation of Bitcoin wallets.** The training will continue with the study of the BIP39 passphrase, the seed (not to be confused with the mnemonic phrase), the master chain code, and the master key. We will see in detail what these elements are, their respective roles, and how they are calculated.
+
+![Diagram: HMAC-SHA512 of the seed s with the key ‘Bitcoin seed’ gives 512 bits: the first 256 are the master key kM, the last 256 the chain code CM.](assets/en/004.webp)
 
 Finally, from the master key, we will discover how cryptographic key pairs are derived in a deterministic and hierarchical manner up to the receiving addresses.
 
-![CYP201](assets/en/005.webp)
+![P2PKH execution: the scriptSig is pushed, so the signature and then the public key sit on the stack.](assets/en/005.webp)
 
-This training will enable you to use your wallet software with confidence, while enhancing your skills to identify and mitigate risks. Prepare to become a true expert in Bitcoin wallets!
+This training will enable you to use your wallet software with confidence, while enhancing your skills to identify and mitigate risks. Prepare to become a true expert in Bitcoin wallets! Let's go!
 
 This table provides you with a translation of the main English terms used, to help you better understand the diagrams and technical documents used in the CYP 201 course.
 
@@ -85,6 +101,10 @@ This table provides you with a translation of the main English terms used, to he
 | *Address*       | Bitcoin address (human-readable identifier for receiving funds, derived from the public key).      |
 | *Leaf*          | Leaf (terminal node in a derivation tree).                                                         |
 
+### About the course author
+
+**[Loïc Morel](https://planb.academy/professors/loic-morel)** writes educational content about Bitcoin. Loïc is behind [Pandul](https://www.pandul.fr/), and you can also follow Loïc's work on [Twitter](https://twitter.com/Loic_Pandul) and on Nostr.
+
 # Hash Functions
 
 <partId>3713fee1-2ec2-512e-9e97-b6da9e4d2f17</partId>
@@ -108,7 +128,7 @@ For example, the [SHA256](https://planb.academy/resources/glossary/sha256) hash 
 24f1b93b68026bfc24f5c8265f287b4c940fb1664b0d75053589d7a4f821b688
 ```
 
-![CYP201](assets/en/006.webp)
+![Diagram: SHA256 turns the input PlanB into the fixed-length hash 24f1…b688.](assets/en/006.webp)
 
 ### Characteristics of Hash Functions
 
@@ -125,7 +145,7 @@ Irreversibility means that it is easy to calculate the hash from the input infor
 
 In the given example, obtaining the hash `24f1b9…` by knowing the input "_PlanB_" is simple and quick. However, finding the message "_PlanB_" by only knowing `24f1b9…` is impossible.
 
-![CYP201](assets/en/007.webp)
+![Diagram: SHA256 goes from PlanB to its hash 24f1…b688, but the crossed-out return arrow shows the input cannot be found from the hash.](assets/en/007.webp)
 
 Therefore, it is impossible to find a preimage $m$ for a hash $h$ such that $h = \text{HASH}(m)$, where $\text{HASH}$ is a cryptographic hash function.
 
@@ -145,7 +165,7 @@ If we make a very slight change to the input by using "_Planb_" this time, then 
 bb038b4503ac5d90e1205788b00f8f314583c5e22f72bec84b8735ba5a36df3f
 ```
 
-![CYP201](assets/en/008.webp)
+![Diagram: avalanche effect, changing PlanB to Planb, one letter, gives a completely different SHA256 hash, 24f1…b688 versus bb03…df3f.](assets/en/008.webp)
 
 This property ensures that even a minor alteration of the original message is immediately detectable, as it does not just change a small part of the hash, but the entire hash. This can be of interest in various fields to verify the integrity of messages, software, or even Bitcoin transactions.
 
@@ -157,11 +177,11 @@ $$
 \text{HASH}(m_1) = \text{HASH}(m_2)
 $$
 
-![CYP201](assets/en/009.webp)
+![Diagram: a collision, two different messages m1 and m2 give the same SHA256 hash.](assets/en/009.webp)
 
 In reality, it is mathematically inevitable that collisions exist for hash functions, because the size of the inputs can be larger than the size of the outputs. This is known as the Dirichlet drawer principle: if $n$ objects are distributed into $m$ drawers, with $m < n$, then at least one drawer will necessarily contain two or more objects. For a hash function, this principle applies because the number of possible messages is (almost) infinite, while the number of possible hashes is finite ($2^{256}$ in the case of SHA256).
 
-Thus, this characteristic does not mean that there are no collisions for hash functions, but rather that a good hash function makes the probability of finding a collision negligible. This characteristic, for example, is no longer verified on the SHA-0 and SHA-1 algorithms, predecessors of SHA-2, for which collisions have been found. These functions are therefore now advised against and often considered obsolete.
+Thus, this characteristic does not mean that there are no collisions for hash functions, but rather that a good hash function makes the probability of finding a collision negligible. This characteristic, for example, no longer holds for the SHA-0 and SHA-1 algorithms, predecessors of SHA-2, for which collisions have been found. These functions are therefore now advised against and often considered obsolete.
 For a hash function of $n$ bits, the collision resistance is of the order of $2^{\frac{n}{2}}$, in accordance with the birthday attack. For example, for SHA256 ($n = 256$), the complexity of finding a collision is of the order of $2^{128}$ attempts. In practical terms, this means that if one passes $2^{128}$ different messages through the function, one is likely to find a collision.
 
 #### 4. Resistance to Second Preimage
@@ -174,7 +194,7 @@ $$
 
 Therefore, resistance to second preimage is somewhat similar to collision resistance, except here, the attack is more difficult because the attacker cannot freely choose $m_1$.
 
-![CYP201](assets/en/010.webp)
+![Diagram: second preimage, with m1 fixed (padlock) and its hash known, the attacker must find another m2 giving the same SHA256 hash.](assets/en/010.webp)
 
 ### Applications of Hash Functions in Bitcoin
 
@@ -202,7 +222,7 @@ This combination is used to generate shorter hashes, notably in the creation of 
 
 Finally, at the application level only, the [SHA512](https://planb.academy/resources/glossary/sha512) function is sometimes also used, which indirectly plays a role in key derivation for wallets. This function is very similar to SHA256 in its operation; both belong to the same SHA2 family, but SHA512 produces, as its name indicates, a 512-bit hash, compared to 256 bits for SHA256. We will detail its use in the following chapters.
 
-You now know the essential basics about hashing functions for what follows. In the next chapter, I propose to discover in more detail the workings of the function that is at the heart of Bitcoin: SHA256. We will dissect it to understand how it achieves the characteristics we have described here. This next chapter is quite long and technical, but it is not essential to follow the rest of the training. So, if you have difficulty understanding it, do not worry and move directly to the following chapter, which will be much more accessible.
+You now know the essential basics about hashing functions for what follows. In the next chapter, I propose that we discover in more detail the workings of the function that is at the heart of Bitcoin: SHA256. We will dissect it to understand how it achieves the characteristics we have described here. This next chapter is quite long and technical, but it is not essential to follow the rest of the training. So, if you have difficulty understanding it, do not worry and move directly to the following chapter, which will be much more accessible.
 
 ## The Inner Workings of SHA256
 
@@ -210,7 +230,7 @@ You now know the essential basics about hashing functions for what follows. In t
 
 :::video id=2e4a42df-4b49-47ff-b6bc-9bcaa53bc82f:::
 
-We have previously seen that hashing functions possess important characteristics that justify their use in Bitcoin. Let's now examine the internal mechanisms of these hashing functions that give them these properties, and to do this, I propose to dissect the operation of SHA256.
+We have previously seen that hashing functions possess important characteristics that justify their use in Bitcoin. Let's now examine the internal mechanisms of these hashing functions that give them these properties, and to do this, I propose that we dissect the operation of SHA256.
 
 The SHA256 and SHA512 functions belong to the same SHA2 family. Their mechanism is based on a specific construction called **Merkle-Damgård construction**. RIPEMD160 also uses this same type of construction.
 
@@ -227,7 +247,7 @@ $$
 
 $\text{mod}$, for modulo, is a mathematical operation that, between two integers, returns the remainder of the Euclidean division of the first by the second. For example: $16 \mod 5 = 1$. It is an operation widely used in cryptography.
 
-Here, the padding step ensures that, after adding the 64 bits in the next step, the total length of the equalized message will be a multiple of 512 bits. If the initial message has a length of $M$ bits, the number ($N$) of `0` bits to be added is thus:
+Here, the padding step ensures that, after adding the 64 bits in the next step, the total length of the padded message will be a multiple of 512 bits. If the initial message has a length of $M$ bits, the number ($N$) of `0` bits to be added is thus:
 
 $$
 N = (448 - (M + 1) \mod 512) \mod 512
@@ -262,7 +282,7 @@ Thus, we would have 9 `0`s in addition to the separator `1`. Our padding bits to
 
 After adding the padding bits to our message $M$, we also add a 64-bit representation of the original length of the message $M$, expressed in binary. This allows the hash function to be sensitive to the order of bits and the length of the message.
 
-If we go back to our example with an initial message of 950 bits, we convert the decimal number `950` into binary, which gives us `1110 1101 10`. We complete this number with zeros at the base to make a total of 64 bits. In our example, this gives:
+If we go back to our example with an initial message of 950 bits, we convert the decimal number `950` into binary, which gives us `1110 1101 10`. We pad this number with leading zeros to make a total of 64 bits. In our example, this gives:
 
 ```text
 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0000 0011 1011 0110
@@ -274,7 +294,7 @@ This padding size is added following the bit padding. Therefore, the message aft
 - A bit `1` followed by several bits `0` to form the bit padding;
 - A 64-bit representation of the length of $M$ to form the padding with the size.
 
-![CYP201](assets/en/011.webp)
+![Diagram: SHA256 preprocessing, the input is the message M, then the padding bits 1000 0000…, then the length of M on 64 bits.](assets/en/011.webp)
 
 ### Initialization of Variables
 
@@ -314,9 +334,9 @@ $$
 
 ### Division of the Input
 
-Now that we have an equalized input, we will now move on to the main processing phase of the SHA256 algorithm: the compression function. This step is very important, as it is primarily what gives the hash function its cryptographic properties that we studied in the previous chapter.
+Now that we have a padded input, we will now move on to the main processing phase of the SHA256 algorithm: the compression function. This step is very important, as it is primarily what gives the hash function its cryptographic properties that we studied in the previous chapter.
 
-First, we start by dividing our equalized message (result of the preprocessing steps) into several blocks $P$ of 512 bits each. If our equalized message has a total size of $n \times 512$ bits, we will therefore have $n$ blocks, each of 512 bits. Each 512-bit block will be processed individually by the compression function, which consists of 64 rounds of successive operations. Let's name these blocks $P_1$, $P_2$, $P_3$...
+First, we start by dividing our padded message (result of the preprocessing steps) into several blocks $P$ of 512 bits each. If our padded message has a total size of $n \times 512$ bits, we will therefore have $n$ blocks, each of 512 bits. Each 512-bit block will be processed individually by the compression function, which consists of 64 rounds of successive operations. Let's name these blocks $P_1$, $P_2$, $P_3$...
 
 ### Logical Operations
 
@@ -395,7 +415,7 @@ $$
 
 Schematically, the right shift operation could be seen like this:
 
-![CYP201](assets/en/012.webp)
+![Diagram: right shift ShR4 moves the bits of 101100001 four places right, drops the last four and fills the left with 0s, giving 000010110.](assets/en/012.webp)
 
 Another operation used in SHA256 for bit manipulation is the right circular rotation, denoted $RotR_n(x)$, which shifts the bits of $x$ to the right by $n$ positions, reinserting the shifted bits at the beginning of the string.
 For example, for $x = 101100001$ (over 9 bits) and $n = 4$:
@@ -409,7 +429,7 @@ $$
 
 Schematically, the right circular shift operation could be seen like this:
 
-![CYP201](assets/en/013.webp)
+![Diagram: right rotation RotR4 moves the bits of 101100001 four places right and wraps the last four bits to the front, giving 000110110.](assets/en/013.webp)
 
 ### Compression Function
 
@@ -438,7 +458,8 @@ In this case, $x$ equals $W_{i-15}$ for $\sigma_0(x)$ and $W_{i-2}$ for $\sigma_
 
 Once we have determined all the words $W_i$ for our 512-bit piece, we can move on to the compression function, which consists of performing 64 rounds.
 
-![CYP201](assets/en/014.webp)
+![Diagram: SHA256 compresses a piece Pn in 64 rounds, each with its Wi and Ki, then adds the result to the starting A to H.](assets/en/014.webp)
+
 For each round $i$ from 0 to 63, we have three different types of inputs. First, the $W_i$ that we have just determined, partly consisting of our message piece $P_n$. Next, the 64 constants $K_i$. Finally, we use the state variables $A$, $B$, $C$, $D$, $E$, $F$, $G$, and $H$, which will evolve throughout the hashing process and be modified with each compression function. However, for the first piece $P_1$, we use the initial constants given previously.
 
 We then perform the following operations on our inputs:
@@ -498,7 +519,7 @@ $$
 
 The following diagram represents a round of the SHA256 compression function as we have just described:
 
-![CYP201](assets/en/015.webp)
+![Diagram: one SHA256 compression round mixes state variables A to H with Wi and Ki through Ch, Σ1, Maj and Σ0 into a new A to H.](assets/en/015.webp)
 
 - The arrows indicate the flow of data;
 - The boxes represent the operations performed;
@@ -520,7 +541,7 @@ H = H_{\text{initial}} + H \mod 2^{32}
 \end{cases}
 $$
 
-These new values of $A$, $B$, $C$, $D$, $E$, $F$, $G$, and $H$ will serve as the initial values for the next block, $P_2$. For this block $P_2$, we replicate the same compression process with 64 rounds, then we update the variables for block $P_3$, and so on until the last block of our equalized input.
+These new values of $A$, $B$, $C$, $D$, $E$, $F$, $G$, and $H$ will serve as the initial values for the next block, $P_2$. For this block $P_2$, we replicate the same compression process with 64 rounds, then we update the variables for block $P_3$, and so on until the last block of our padded input.
 
 After processing all the message blocks, we concatenate the final values of the variables $A$, $B$, $C$, $D$, $E$, $F$, $G$, and $H$ to form the final 256-bit hash of our hashing function:
 
@@ -570,7 +591,7 @@ The structure of SHA256 is based on the Merkle-Damgård construction, which allo
 
 However, some old hash functions like SHA1 or MD5, which use this specific construction, are vulnerable to length extension attacks. This is a technique that allows an attacker who knows the hash of a message $M$ and the length of $M$ (without knowing the message itself) to calculate the hash of a message $M'$ formed by concatenating $M$ with additional content.
 
-SHA256, even though it uses the same type of construction, is theoretically resistant to this type of attack, unlike SHA1 and MD5. This might explain the mystery of the double hashing implemented throughout Bitcoin by [Satoshi Nakamoto](https://planb.academy/resources/glossary/nakamoto-satoshi). To avoid this type of attack, Satoshi might have preferred to use a double SHA256:
+SHA256, since it uses the same type of construction, is also vulnerable to this type of attack, like SHA1 and MD5. This might explain the mystery of the double hashing implemented throughout Bitcoin by [Satoshi Nakamoto](https://planb.academy/resources/glossary/nakamoto-satoshi). To avoid this type of attack, Satoshi might have preferred to use a double SHA256:
 
 $$
 
@@ -579,7 +600,7 @@ $$
 
 $$
 
-This enhances security against potential attacks related to the Merkle-Damgård construction, but it does not increase the hashing process's security in terms of collision resistance. Moreover, even if SHA256 had been vulnerable to this type of attack, it would not have had a serious impact, as all use cases of hash functions in Bitcoin involve public data. However, the length extension attack might only be useful for an attacker if the hashed data are private and the user has used the hash function as an authentication mechanism for these data, similar to a MAC. Thus, the implementation of double hashing remains a mystery in the design of Bitcoin.
+This enhances security against potential attacks related to the Merkle-Damgård construction, but it does not increase the hashing process's security in terms of collision resistance. Moreover, even though SHA256 is vulnerable to this type of attack, this does not have a serious impact, as all use cases of hash functions in Bitcoin involve public data. However, the length extension attack might only be useful for an attacker if the hashed data are private and the user has used the hash function as an authentication mechanism for these data, similar to a MAC. Thus, the implementation of double hashing remains a mystery in the design of Bitcoin.
 Now that we have looked in detail at the workings of hash functions, particularly SHA256, which is used extensively in Bitcoin, we will focus more specifically on the cryptographic derivation algorithms used at the application level, especially for deriving the keys for your wallet.
 
 ## The algorithms used for derivation
@@ -603,7 +624,7 @@ HMAC is a cryptographic algorithm that calculates an authentication code based o
 
 Here is its general operating scheme with $m$ being the input message and $K$ a secret key:
 
-![CYP201](assets/en/016.webp)
+![Diagram: HMAC-SHA512 takes a message m and a secret key K and returns one output.](assets/en/016.webp)
 
 Let's study in more detail what happens in this HMAC-SHA512 black box. The HMAC-SHA512 function with:
 
@@ -613,14 +634,14 @@ Let's study in more detail what happens in this HMAC-SHA512 black box. The HMAC-
 - $\text{SHA512}$: the SHA512 hash function;
 - $\oplus$: the XOR (exclusive or) operation;
 - $\Vert$: the concatenation operator, linking bit strings end-to-end;
-- $\text{opad}$: constant composed of the byte $0x5c$ repeated 128 times
+- $\text{opad}$: constant composed of the byte $0x5c$ repeated 128 times;
 - $\text{ipad}$: constant composed of the byte $0x36$ repeated 128 times.
   
-Before calculating the HMAC, it is necessary to equalize the key and constants according to the block size $B$. For example, if the key $K$ is shorter than 128 bytes, it is padded with zeros to reach the size $B$. If $K$ is longer than 128 bytes, it is compressed using SHA512, and then zeros are added until it reaches 128 bytes. In this way, an equalized key named $K'$ is obtained. The values of $\text{opad}$ and $\text{ipad}$ are obtained by repeating their base byte ($0x5c$ for $\text{opad}$, $0x36$ for $\text{ipad}$) until the size $B$ is reached. Thus, with $B = 128$ bytes, we have:
+Before calculating the HMAC, it is necessary to adjust the key and constants according to the block size $B$. For example, if the key $K$ is shorter than 128 bytes, it is padded with zeros to reach the size $B$. If $K$ is longer than 128 bytes, it is compressed using SHA512, and then zeros are added until it reaches 128 bytes. In this way, an adjusted key named $K'$ is obtained. The values of $\text{opad}$ and $\text{ipad}$ are obtained by repeating their base byte ($0x5c$ for $\text{opad}$, $0x36$ for $\text{ipad}$) until the size $B$ is reached. Thus, with $B = 128$ bytes, we have:
 
 $$
 
-\text{opad} = \underbrace{0x5c5c\ldots5c}\_{128 \  \text{bytes}}
+\text{opad} = \underbrace{0x5c5c\ldots5c}_{128 \, \text{bytes}}
 
 
 $$
@@ -645,7 +666,7 @@ This equation is broken down into the following steps:
 
 These steps can be summarized schematically as follows:
 
-![CYP201](assets/en/017.webp)
+![Diagram: HMAC-SHA512, K′ XOR ipad gives iKpad, K′ XOR opad gives oKpad; SHA512 of iKpad + m gives H1, SHA512 of oKpad + H1 gives H2.](assets/en/017.webp)
 
 HMAC is used in Bitcoin notably for key derivation in HD (Hierarchical Deterministic) wallets (we will talk about this in more detail in the coming chapters) and as a component of PBKDF2.
 
@@ -658,7 +679,7 @@ In Bitcoin, PBKDF2 is used to generate the seed of an HD wallet from a mnemonic 
 The PBKDF2 process is as follows, with:
 
 - $m$: the user's mnemonic phrase;
-- $s$: the optional passphrase to increase security (empty field if no passphrase);
+- $s$: the salt, made of the string "mnemonic" followed by the optional passphrase (just "mnemonic" if no passphrase);
 - $n$: the number of iterations of the function, in our case, it's 2048.
 
 The PBKDF2 function is defined iteratively. Each iteration takes the result of the previous one, passes it through HMAC-SHA512, and combines the successive results to produce the final key:
@@ -672,7 +693,7 @@ $$
 
 Schematically, PBKDF2 can be represented as follows:
 
-![CYP201](assets/en/018.webp)
+![Diagram: PBKDF2 repeats HMAC-SHA512 on the input m and the salt s 2048 times to produce the output.](assets/en/018.webp)
 
 In this chapter, we have explored the HMAC-SHA512 and PBKDF2 functions, which use hashing functions to ensure the integrity and security of key derivations in the Bitcoin protocol. In the next part, we will look into digital signatures, another cryptographic method widely used in Bitcoin.
 
@@ -711,7 +732,7 @@ An important property of these curves is that they are symmetric with respect to
 
 Here is a representation of an elliptic curve over the field of real numbers:
 
-![CYP201](assets/en/019.webp)
+![Graph: an elliptic curve over the real numbers, symmetric about the x-axis, a closed bulge on the left joined to two open branches.](assets/en/019.webp)
 
 Every elliptic curve is defined by an equation of the form:
 
@@ -737,10 +758,10 @@ $$
 
 Its graphical representation over the field of real numbers looks like this:
 
-![CYP201](assets/en/020.webp)
+![Graph: the secp256k1 curve y² = x³ + 7 over the real numbers, a smooth curve symmetric about the x-axis.](assets/en/020.webp)
 
 However, in cryptography, we work with finite sets of numbers. More specifically, we work on the finite field $\mathbb{F}_p$, which is the field of integers modulo a prime number $p$.
-**Definition**: A prime number is a natural integer greater than or equal to 2 that has only two distinct positive integer divisors: 1 and itself. For example, the number 7 is a prime number since it can only be divided by 1 and 7. On the other hand, the number 8 is not prime because it can be divided by 1, 2, 4, and 8.
+**Definition**: A prime number is a natural number greater than or equal to 2 that has only two distinct positive integer divisors: 1 and itself. For example, the number 7 is a prime number since it can only be divided by 1 and 7. On the other hand, the number 8 is not prime because it can be divided by 1, 2, 4, and 8.
 In Bitcoin, the prime number $p$ used to define the finite field is very large. It is chosen in such a way that the order of the field (i.e., the number of elements in $\mathbb{F}_p$) is sufficiently large to ensure cryptographic security.
 
 The prime number $p$ used is:
@@ -769,13 +790,13 @@ $$
 
 Given that this curve is defined over the finite field $\mathbb{F}_p$, it no longer resembles a continuous curve but rather a discrete set of points. For example, here is what the curve used in Bitcoin looks like for a very small $p = 17$:
 
-![CYP201](assets/en/021.webp)
+![Chart: secp256k1, y² = x³ + 7 mod 17, is no longer a curve but a scatter of points with whole-number coordinates from 0 to 16.](assets/en/021.webp)
 
 In this example, I have intentionally limited the finite field to $p = 17$ for educational reasons, but one must imagine that the one used in Bitcoin is immensely larger, almost $2^{256}$.
 
 We use a finite field of integers modulo $p$ to ensure the accuracy of operations on the curve. Indeed, elliptic curves over the field of real numbers are subject to inaccuracies due to rounding errors during computational calculations. If numerous operations are performed on the curve, these errors accumulate and the final result can be incorrect or difficult to reproduce. The exclusive use of positive integers ensures perfect accuracy of calculations and thus reproducibility of the result.
 
-The mathematics of elliptic curves over finite fields are analogous to those over the field of real numbers, with the adaptation that all operations are performed modulo $p$. To simplify explanations, we will continue in the following chapters to illustrate concepts using a curve defined over real numbers, while keeping in mind that, in practice, the curve is defined over a finite field.
+The mathematics of elliptic curves over finite fields is analogous to that over the field of real numbers, with the adaptation that all operations are performed modulo $p$. To simplify explanations, we will continue in the following chapters to illustrate concepts using a curve defined over real numbers, while keeping in mind that, in practice, the curve is defined over a finite field.
 
 If you wish to learn more about the mathematical foundations of modern cryptography, I also recommend consulting this other course on Plan ₿ Academy:
 
@@ -799,7 +820,7 @@ However, in practice, there are only $n$ distinct points on our elliptic curve s
 
 The number of possibilities for a Bitcoin private key is therefore about $n$, which is a number close to $1.158 \times 10^{77}$. This number is so large that if you choose a private key at random, it is statistically almost impossible to land on another user's private key. To give you an idea of scale, the number of possible private keys in Bitcoin is of an order of magnitude close to that of the estimated atoms in the observable universe.
 
-As we will see in the coming chapters, today, the majority of private keys used in Bitcoin are not generated randomly but are the result of deterministic derivation from a mnemonic phrase, itself pseudo-random (this is the famous phrase of 12 or 24 words). This information does not change anything for the use of signature algorithms like ECDSA, but it helps to refocus our popularization in Bitcoin.
+As we will see in the coming chapters, today, the majority of private keys used in Bitcoin are not generated randomly but are the result of deterministic derivation from a mnemonic phrase, itself pseudo-random (this is the famous phrase of 12 or 24 words). This information does not change anything for the use of signature algorithms like ECDSA, but it helps to put our explanation back in the Bitcoin context.
 
 For the rest of the explanation, the private key will be denoted by the lowercase letter $k$.
 
@@ -827,11 +848,11 @@ where:
 
 The fact that this point $G$ is common to all public keys in Bitcoin allows us to be sure that the same private key $k$ will always give us the same public key $K$:
 
-![CYP201](assets/en/022.webp)
+![Graph: the secp256k1 curve y² = x³ + 7 with the generator point G marked, the starting point shared by every public key.](assets/en/022.webp)
 
-The main characteristic of this operation is that it is a one-way function. It is easy to calculate the public key $K$ knowing the private key $k$ and the generator point $G$, but it is practically impossible to calculate the private key $k$ knowing only the public key $K$ and the generator point $G$. Finding $k$ from $K$ and $G$ amounts to solving the discrete logarithm problem on elliptic curves, a mathematically difficult problem for which no efficient algorithm is known. Even the most powerful current calculators are unable to solve this problem in a reasonable time.
+The main characteristic of this operation is that it is a one-way function. It is easy to calculate the public key $K$ knowing the private key $k$ and the generator point $G$, but it is practically impossible to calculate the private key $k$ knowing only the public key $K$ and the generator point $G$. Finding $k$ from $K$ and $G$ amounts to solving the discrete logarithm problem on elliptic curves, a mathematically difficult problem for which no efficient algorithm is known. Even the most powerful current computers are unable to solve this problem in a reasonable time.
 
-![CYP201](assets/en/023.webp)
+![Diagram: the private key k gives the public key K, but the crossed-out return arrow shows k cannot be found from K.](assets/en/023.webp)
 
 ### Addition and Doubling of Points on Elliptic Curves
 
@@ -846,7 +867,7 @@ $$
 
 Graphically, this can be represented as follows:
 
-![CYP201](assets/en/024.webp)
+![Graph: point addition on secp256k1, the line through P and Q meets the curve at R′, and its mirror across the x-axis is R = P + Q.](assets/en/024.webp)
 
 For the doubling of a point, that is the operation $P + P$, we draw the tangent to the curve at point $P$. This tangent intersects the curve at another point $S'$. We then take the mirror image of this point with respect to the x-axis to obtain the point $S$, which is the result of the doubling:
 
@@ -859,7 +880,7 @@ $$
 
 Graphically, this is shown as:
 
-![CYP201](assets/en/025.webp)
+![Graph: point doubling on secp256k1, the tangent at P meets the curve at S′, and its mirror across the x-axis is S = 2P.](assets/en/025.webp)
 
 By using these operations of addition and doubling, we can perform the scalar multiplication of a point by an integer $k$, denoted $kP$, by performing repeated doublings and additions.
 
@@ -877,7 +898,7 @@ Graphically, this corresponds to performing a series of additions and doublings:
 - Calculate $2G$ by doubling $G$.
 - Calculate $4G$ by doubling $2G$.
 
-![CYP201](assets/en/026.webp)
+![Graph: on secp256k1, y² = x³ + 7, G is doubled by its tangent to give 2G, then 2G doubled to give 4G, each by mirroring across the x-axis.](assets/en/026.webp)
 
 If we wish, for example, to calculate the point $3G$, we must first calculate the point $2G$ by doubling the point $G$, then add $G$ and $2G$. To add $G$ and $2G$, simply draw the line connecting these two points, retrieve the unique point $-3G$ at the intersection between this line and the elliptic curve, and then determine $3G$ as the opposite of $-3G$.
 
@@ -899,7 +920,7 @@ $$
 
 Graphically, this would be represented as follows:
 
-![CYP201](assets/en/027.webp)
+![Graph: on secp256k1, the tangent at G gives 2G, then the line through G and 2G meets the curve again, and its mirror gives 3G = 2G + G.](assets/en/027.webp)
 
 ### One-Way Function
 
@@ -923,7 +944,7 @@ Of course, in this simplified example with $k = 4$, it would be possible to find
 
 :::video id=fe3acbf4-a9d4-4c7d-82cc-79de24bf8aec:::
 
-Now that you know how to derive a public key from a private key, you can already receive bitcoins by using this pair of keys as a spending condition. But how to spend them? To spend bitcoins, you will need to unlock the _scriptPubKey_ attached to your UTXO to prove that you are indeed its legitimate owner. To do this, you must produce a signature $s$ that matches the public key $K$ present in the _scriptPubKey_ using the private key $k$ that was initially used to calculate $K$. The digital signature is thus irrefutable proof that you are in possession of the private key associated with the public key you claim.
+Now that you know how to derive a public key from a private key, you can already receive bitcoins by using this pair of keys as a spending condition. But how do you spend them? To spend bitcoins, you will need to unlock the _scriptPubKey_ attached to your UTXO to prove that you are indeed its legitimate owner. To do this, you must produce a signature $s$ that matches the public key $K$ present in the _scriptPubKey_ using the private key $k$ that was initially used to calculate $K$. The digital signature is thus irrefutable proof that you are in possession of the private key associated with the public key you claim.
 
 ### Elliptic Curve Parameters
 
@@ -953,7 +974,7 @@ The generator point or origin point $G$:
 G = 0x0279BE667EF9DCBBAC55A06295CE870B07029BFCDB2DCE28D959F2815B16F81798
 ```
 
-This number is the compressed form that only gives the abscissa of point $G$. The prefix `02` at the beginning determines which of the two values having this abscissa $x$ is to be used as the generating point.
+This number is the compressed form that only gives the abscissa of point $G$. The prefix `02` at the beginning determines which of the two values having this abscissa $x$ is to be used as the generator point.
 The order $n$ of $G$ (the number of existing points) and the cofactor $h$:
 
 ```text
@@ -982,7 +1003,7 @@ $$
 e = \text{HASH}(m)
 $$
 
-Next, we calculate a [nonce](https://planb.academy/resources/glossary/nonce). In cryptography, a nonce is simply a number generated in a random or pseudo-random manner that is used only once. That is to say, each time a new digital signature is made with this pair of keys, it will be very important to use a different nonce, otherwise, it will compromise the security of the private key. It is therefore sufficient to determine a random and unique integer $r$ such that $1 \leq r \leq n-1$, where $n$ is the order of the generating point $G$ of the elliptic curve.
+Next, we calculate a [nonce](https://planb.academy/resources/glossary/nonce). In cryptography, a nonce is simply a number generated in a random or pseudo-random manner that is used only once. That is to say, each time a new digital signature is made with this pair of keys, it will be very important to use a different nonce, otherwise, it will compromise the security of the private key. It is therefore sufficient to determine a random and unique integer $r$ such that $1 \leq r \leq n-1$, where $n$ is the order of the generator point $G$ of the elliptic curve.
 
 Then, we will calculate the point $R$ on the elliptic curve with the coordinates $(x_R, y_R)$ such that:
 
@@ -1047,7 +1068,7 @@ The signature is valid only if $x_V \equiv x_R \mod n$, where $x_V$ is the $x$ c
 ### Signature with the Schnorr Protocol
 
 The Schnorr signature scheme is an alternative to ECDSA that offers many advantages. It has been possible to use it in Bitcoin since 2021 and the introduction of Taproot, with the P2TR script patterns. Like ECDSA, the Schnorr scheme allows signing a message using a private key, in such a way that the signature can be verified by anyone knowing the corresponding public key.
-In the case of Schnorr, the exact same curve as ECDSA is used with the same parameters. However, public keys are represented slightly differently compared to ECDSA. Indeed, they are designated only by the $x$ coordinate of the point on the elliptic curve. Unlike ECDSA, where compressed public keys are represented by 33 bytes (with the prefix byte indicating the parity of $y$), Schnorr uses 32-byte public keys, corresponding only to the $x$ coordinate of the point $K$, and it is assumed that $y$ is even by default. This simplified representation reduces the size of the signatures and facilitates certain optimizations in the verification algorithms.
+In the case of Schnorr, the exact same curve as ECDSA is used with the same parameters. However, public keys are represented slightly differently compared to ECDSA. Indeed, they are designated only by the $x$ coordinate of the point on the elliptic curve. Unlike ECDSA, where compressed public keys are represented by 33 bytes (with the prefix byte indicating the parity of $y$), Schnorr uses 32-byte public keys, corresponding only to the $x$ coordinate of the point $K$, and it is assumed that $y$ is even by default. This simplified representation reduces the size of public keys and facilitates certain optimizations in the verification algorithms.
 The public key is then the $x$ coordinate of the point $K$:
 
 $$
@@ -1056,7 +1077,7 @@ $$
 
 The first step to generate a signature is to hash the message. But unlike ECDSA, it is done with other values and a labeled hash function is used to avoid collisions in different contexts. A labeled hash function simply involves adding an arbitrary label to the hash function's inputs alongside the message data.
 
-![CYP201](assets/en/028.webp)
+![Diagram: labeled hash, SHA256 of the tag gives tag_hash, written twice before the message m, then the whole is hashed again with SHA256.](assets/en/028.webp)
 
 In addition to the message, the $x$ coordinate of the public key $K_x$, as well as the point $R = r \cdot G$, calculated from the nonce $r$ (which is itself a unique integer for each signature, calculated deterministically from the private key and the message to avoid vulnerabilities related to nonce reuse), are also passed into the labeled function. Just like for the public key, only the $x$ coordinate of the nonce point $R_x$ is retained to describe the point.
 
@@ -1122,22 +1143,23 @@ $$
 
 The Schnorr signature scheme offers several advantages for Bitcoin over the original ECDSA algorithm. First, Schnorr allows for the aggregation of keys and signatures. This means that multiple public keys can be combined into a single key.
 
-![CYP201](assets/en/029.webp)
+![Diagram: Schnorr key aggregation, the public keys pk1, pk2, pk3 from private keys sk1, sk2, sk3 combine into one key pk123.](assets/en/029.webp)
 
 And similarly, multiple signatures can be aggregated into a single valid signature. Thus, in the case of a multisignature transaction, a set of participants can sign with a single signature and a single aggregated public key. This significantly reduces storage and computation costs for the network, as each node only needs to verify a single signature.
 
-![CYP201](assets/en/030.webp)
+![Diagram: Schnorr signature aggregation, the signatures sig1, sig2, sig3 made with sk1, sk2, sk3 combine into one signature sig123.](assets/en/030.webp)
 
 Moreover, signature aggregation improves privacy. With Schnorr, it becomes impossible to distinguish a multisignature transaction from a standard single-signature transaction. This homogeneity makes chain analysis more difficult, as it limits the ability to identify wallet fingerprints.
 
 Finally, Schnorr also offers the possibility of batch verification. By verifying multiple signatures simultaneously, nodes can gain efficiency, especially for blocks containing many transactions. This optimization reduces the time and resources needed to validate a block.
-Also, Schnorr signatures are not malleable, unlike signatures produced with ECDSA. This means that an attacker cannot modify a valid signature to create another valid signature for the same message and the same public key. This vulnerability was previously present in Bitcoin and notably prevented the secure implementation of the Lightning Network. It was resolved for ECDSA with the SegWit softfork in 2017, which involves moving the signatures to a separate database from the transactions to prevent their malleability.
+
+Also, Schnorr signatures are not malleable, unlike signatures produced with ECDSA. This means that an attacker cannot modify a valid signature to create another valid signature for the same message and the same public key. This vulnerability was previously present in Bitcoin and notably prevented the secure implementation of the Lightning Network. It was resolved for SegWit inputs with the SegWit softfork in 2017, which moves the signatures to a separate structure (the witness) that is excluded from the transaction identifier, so that their malleability no longer affects it.
 
 ### Why did Satoshi choose ECDSA?
 
 As we have seen, Satoshi initially chose to implement ECDSA for digital signatures in Bitcoin. Yet, we have also seen that Schnorr is superior to ECDSA in many aspects, and this protocol was created by Claus-Peter Schnorr in 1989, 20 years before the invention of Bitcoin.
 
-Well, we don't really know why Satoshi didn't choose it, but a likely hypothesis is that this protocol was under patent until 2008. Although Bitcoin was created a year later, in January 2009, no open-source standardization for Schnorr signatures was available at that time. Perhaps Satoshi deemed it safer to use ECDSA, which was already widely used and tested in open-source software and had several recognized implementations (notably the OpenSSL library used until 2015 in Bitcoin Core, then replaced by libsecp256k1 in version 0.10.0). Or maybe he simply wasn't aware that this patent was going to expire in 2008. In any case, the most probable hypothesis seems related to this patent and the fact that ECDSA had a proven history and was easier to implement.
+Well, we don't really know why Satoshi didn't choose it, but a likely hypothesis is that this protocol was under patent until 2008. Although Bitcoin was created a year later, in January 2009, no open-source standardization for Schnorr signatures was available at that time. Perhaps Satoshi deemed it safer to use ECDSA, which was already widely used and tested in open-source software and had several recognized implementations (notably the OpenSSL library, which Bitcoin Core replaced with libsecp256k1 for signing in version 0.10.0 in 2015, then for verification in version 0.12.0 in 2016). Or maybe he simply wasn't aware that this patent was going to expire in 2008. In any case, the most probable hypothesis seems related to this patent and the fact that ECDSA had a proven history and was easier to implement.
 
 ## The sighash flags
 
@@ -1150,7 +1172,7 @@ As we have seen in previous chapters, digital signatures are often used to unloc
 ### What is a sighash flag?
 
 In the specific case of Bitcoin, we've seen that the message $m$ corresponds to the transaction. However, in reality, it's a bit more complex. Indeed, thanks to sighash flags, it's possible to select specific data within the transaction that will be covered or not by the signature.
-The "sighash flag" is thus a parameter added to each input, allowing the determination of the components of a transaction that are covered by the associated signature. These components are the inputs and the outputs. The choice of the sighash flag thus determines which inputs and which outputs of the transaction are fixed by the signature and which can still be modified without invalidating it. This mechanism allows signatures to commit transaction data according to the signer's intentions.
+The "sighash flag" is thus a parameter added to each input, allowing the determination of the components of a transaction that are covered by the associated signature. These components are the inputs and the outputs. The choice of the sighash flag thus determines which inputs and which outputs of the transaction are fixed by the signature and which can still be modified without invalidating it. This mechanism allows signatures to commit to transaction data according to the signer's intentions.
 
 Obviously, once the transaction is confirmed on the blockchain, it becomes immutable, regardless of the sighash flags used. The possibility of modification via the sighash flags is limited to the period between the signing and the confirmation.
 
@@ -1162,31 +1184,31 @@ In Bitcoin, there are first and foremost 3 basic sighash flags:
 
 - `SIGHASH_ALL` (`0x01`): The signature applies to all the inputs and all the outputs of the transaction. The transaction is thus entirely covered by the signature and can no longer be modified. `SIGHASH_ALL` is the most commonly used sighash in everyday transactions when one simply wants to make a transaction without it being able to be modified.
 
-![CYP201](assets/en/031.webp)
+![Diagram: SIGHASH_ALL, all inputs and all outputs are orange, covered by the signature.](assets/en/031.webp)
 
 In all the diagrams of this chapter, the orange color represents the elements covered by the signature, while the black color indicates those that are not.
 
 - `SIGHASH_NONE` (`0x02`): The signature covers all the inputs but none of the outputs, thus allowing the modification of the outputs after the signature. In concrete terms, this is akin to a blank check. The signatory unlocks the UTXOs in inputs but leaves the field of outputs entirely modifiable. Anyone knowing this transaction can thus add the output of their choice, for example by specifying a receiving address to collect the funds consumed by the inputs, and then broadcast the transaction to recover the bitcoins. The signature of the owner of the inputs will not be invalidated, as it covers only the inputs.
 
-![CYP201](assets/en/032.webp)
+![Diagram: SIGHASH_NONE, all inputs are covered by the signature, no outputs are.](assets/en/032.webp)
 
 - `SIGHASH_SINGLE` (`0x03`): The signature covers all inputs as well as a single output, corresponding to the index of the signed input. For example, if the signature unlocks the _scriptPubKey_ of input #0, then it also covers output #0. The signature also protects all other inputs, which can no longer be modified. However, anyone can add an additional output without invalidating the signature, provided that output #0, which is the only one covered by it, is not modified.
 
-![CYP201](assets/en/033.webp)
+![Diagram: SIGHASH_SINGLE, all inputs and only the output with the same index as the signed input are covered by the signature.](assets/en/033.webp)
 
 In addition to these three sighash flags, there is also the modifier `SIGHASH_ANYONECANPAY` (`0x80`). This modifier can be combined with a basic sighash flag to create three new sighash flags:
 
 - `SIGHASH_ALL | SIGHASH_ANYONECANPAY` (`0x81`): The signature covers a single input while including all outputs of the transaction. This combined sighash flag allows, for example, the creation of a crowdfunding transaction. The organizer prepares the output with their address and the target amount, and each investor can then add inputs to fund this output. Once sufficient funds are gathered in inputs to satisfy the output, the transaction can be broadcast.
 
-![CYP201](assets/en/034.webp)
+![Diagram: SIGHASH_ALL | ANYONECANPAY, the signature covers one input and all outputs; the other inputs stay open.](assets/en/034.webp)
 
 - `SIGHASH_NONE | SIGHASH_ANYONECANPAY` (`0x82`): The signature covers a single input, without committing to any output;
 
-![CYP201](assets/en/035.webp)
+![Diagram: SIGHASH_NONE | ANYONECANPAY, the signature covers one input only and no output.](assets/en/035.webp)
 
 - `SIGHASH_SINGLE | SIGHASH_ANYONECANPAY` (`0x83`): The signature covers a single input as well as the output having the same index as this input. For example, if the signature unlocks the _scriptPubKey_ of input #3, it will also cover output #3. The rest of the transaction remains modifiable, both in terms of other inputs and other outputs.
 
-![CYP201](assets/en/036.webp)
+![Diagram: SIGHASH_SINGLE | ANYONECANPAY, the signature covers one input and the output with the same index, nothing else.](assets/en/036.webp)
 
 ### Projects to Add New Sighash Flags
 
@@ -1194,7 +1216,7 @@ Currently (2024), only the sighash flags presented in the previous section are u
 
 These two sighash flags would offer an additional possibility in Bitcoin: creating signatures that do not cover any specific input of the transaction.
 
-![CYP201](assets/en/037.webp)
+![Diagram: with SIGHASH_ANYPREVOUT, the signature covers all the outputs but none of the transaction's inputs.](assets/en/037.webp)
 
 This idea was initially formulated by Joseph Poon and Thaddeus Dryja in the Lightning White Paper. Before its renaming, this sighash flag was named `SIGHASH_NOINPUT`.
 If this sighash flag is integrated into Bitcoin, it will enable the use of [covenants](https://planb.academy/resources/glossary/covenant), but it is also a mandatory prerequisite for implementing Eltoo, a general protocol for second layers that defines how to jointly manage the ownership of a UTXO. Eltoo was specifically designed to solve the problems associated with the mechanisms for negotiating the state of Lightning channels, that is, between opening and closing.
@@ -1203,7 +1225,7 @@ To deepen your knowledge of the [Lightning Network](https://planb.academy/resour
 
 https://planb.academy/courses/34bd43ef-6683-4a5c-b239-7cb1e40a4aeb
 
-In the next part, I propose to discover how the mnemonic phrase at the base of your Bitcoin wallet works.
+In the next part, I propose that we discover how the mnemonic phrase at the base of your Bitcoin wallet works.
 
 # The mnemonic phrase
 
@@ -1224,15 +1246,16 @@ Before diving into the technical details, it is essential to clarify what is mea
 Unlike traditional wallets, which allow you to store physical bills and coins, a Bitcoin wallet does not "contain" bitcoins per se. Indeed, bitcoins do not exist in a physical or digital form that can be stored, but are represented by units of account depicted in the Bitcoin system in the form of **UTXOs** (_Unspent Transaction Outputs_).
 
 UTXOs thus represent fragments of bitcoins, of varying sizes, that can be spent provided that their _scriptPubKey_ is satisfied. To spend his bitcoins, a user must provide a _scriptSig_ that unlocks the _scriptPubKey_ associated with his UTXO. This proof is generally made through a digital signature, generated from the private key corresponding to the public key present in the _scriptPubKey_. Thus, the crucial element that the user must secure is the private key.
+
 The role of a Bitcoin wallet is precisely to manage these private keys securely. In reality, its role is more akin to that of a keychain than a wallet in the traditional sense.
 
 ### JBOK Wallets
 
 The first wallets used in Bitcoin were JBOK (_Just a Bunch Of Keys_) wallets, which grouped together private keys generated independently and without any link between them. These wallets operated on a simple model where each private key could unlock a unique Bitcoin receiving address.
 
-![CYP201](assets/en/038.webp)
+![Diagram of a JBOK wallet: six independent private keys with no link between them, each needing its own backup.](assets/en/038.webp)
 
-If one wished to use multiple private keys, it was then necessary to make as many backups to ensure access to funds in case of problems with the device hosting the wallet. If using a single private key, this wallet structure may suffice, since a single backup is enough. However, this poses a problem: in Bitcoin, it is strongly advised against using always the same private key. Indeed, a private key is associated with a unique address, and Bitcoin receiving addresses are normally designed for one-time use. Each time you receive funds, you should generate a new blank address.
+If one wished to use multiple private keys, it was then necessary to make as many backups to ensure access to funds in case of problems with the device hosting the wallet. If using a single private key, this wallet structure may suffice, since a single backup is enough. However, this poses a problem: in Bitcoin, it is strongly advised not to always use the same private key. Indeed, a private key is associated with a unique address, and Bitcoin receiving addresses are normally designed for one-time use. Each time you receive funds, you should generate a new blank address.
 
 This constraint stems from Bitcoin's privacy model. By reusing the same address, it makes it easier for external observers to trace Bitcoin transactions. That's why reusing a receiving address is strongly discouraged. However, to have multiple addresses and publicly separate our transactions, it is necessary to manage multiple private keys. In the case of JBOK wallets, this implies creating as many backups as there are new pairs of keys, a task that can quickly become complex and difficult to maintain for users.
 
@@ -1244,7 +1267,7 @@ https://planb.academy/courses/65c138b0-4161-4958-bbe3-c12916bc959c
 
 To address the limitation of JBOK wallets, a new wallet structure was subsequently utilized. In 2012, Pieter Wuille proposed an improvement with [BIP32](https://planb.academy/resources/glossary/bip0032), which introduces HD (Hierarchical Deterministic) wallets. The principle of an HD wallet is to derive all private keys from a single source of information, called a [seed](https://planb.academy/resources/glossary/seed), in a deterministic and hierarchical manner. This seed is generated randomly when the wallet is created and constitutes a unique backup that allows for the recreation of all the wallet's private keys. Thus, the user can generate a very large number of private keys to avoid address reuse and preserve their privacy, while only needing to make a single backup of their wallet via the seed.
 
-![CYP201](assets/en/039.webp)
+![Diagram of an HD wallet: keys derived from a single parent key in a tree, each level giving birth to child keys.](assets/en/039.webp)
 
 In HD wallets, key derivation is performed according to a hierarchical structure that allows keys to be organized into derivation subspaces, each subspace being further subdividable, to facilitate fund management and interoperability between different wallet software. Nowadays, this standard is adopted by the vast majority of Bitcoin users. For this reason, we will examine it in detail in the following chapters.
 
@@ -1277,9 +1300,9 @@ The initial entropy used for an HD wallet is generally 128 bits or 256 bits, whe
 - **128 bits of entropy** correspond to a mnemonic phrase of **12 words**;
 - **256 bits of entropy** correspond to a mnemonic phrase of **24 words**.
 
-In most cases, this random number is generated automatically by the wallet software using a PRNG (_Pseudo-Random Number Generator_). PRNGs are a category of algorithms used to generate sequences of numbers from an initial state, which have characteristics approaching that of a random number, without actually being one. A good PRNG must have properties such as output uniformity, unpredictability, and resistance to predictive attacks. Unlike true random number generators (TRNGs), PRNGs are deterministic and reproducible.
+In most cases, this random number is generated automatically by the wallet software using a PRNG (_Pseudo-Random Number Generator_). PRNGs are a category of algorithms used to generate sequences of numbers from an initial state, which have characteristics approaching those of a random number, without actually being one. A good PRNG must have properties such as output uniformity, unpredictability, and resistance to predictive attacks. Unlike true random number generators (TRNGs), PRNGs are deterministic and reproducible.
 
-![CYP201](assets/en/040.webp)
+![Diagram of a PRNG: entropy sets the first state, and each transformation to the next state outputs a random number.](assets/en/040.webp)
 
 An alternative is to manually generate the entropy, which offers better control but is also much riskier. I strongly advise against generating the entropy for your HD wallet yourself.
 
@@ -1315,7 +1338,7 @@ $$
 
 Once the checksum is calculated, it is concatenated with the entropy to obtain an extended bit sequence noted $\text{ENT} \Vert \text{CS}$ ("concatenate" means to put end-to-end).
 
-![CYP201](assets/en/041.webp)
+![Diagram: the first 8 bits of the SHA256 hash of a 256-bit entropy form the checksum, appended to it to build the mnemonic.](assets/en/041.webp)
 
 ### Correspondence between the Entropy and the Mnemonic Phrase
 
@@ -1345,19 +1368,19 @@ For example, for a 256-bit entropy, the result $\text{ENT} \Vert \text{CS}$ is 2
 
 The bit sequence $\text{ENT} \Vert \text{CS}$ is then divided into segments of 11 bits. Each 11-bit segment, once converted to decimal, corresponds to a number between 0 and 2047, which designates the position of a word [in a list of 2048 words standardized by BIP39](https://github.com/PlanB-Network/bitcoin-educational-content/blob/dev/resources/bet/bip39-wordlist/assets/BIP39-WORDLIST.pdf).
 
-![CYP201](assets/en/042.webp)
+![The BIP39 word list: 2048 numbered English words, from abandon to zoo, used to encode the mnemonic phrase.](assets/en/042.webp)
 
 For example, for a 128-bit entropy, the checksum is 4 bits, and thus the total sequence measures 132 bits. It is divided into 12 segments of 11 bits (the orange bits designate the checksum):
 
-![CYP201](assets/en/043.webp)
+![Diagram: a 132-bit sequence, 128 bits of entropy plus a 4-bit checksum in orange, split into twelve 11-bit segments.](assets/en/043.webp)
 
 Each segment is then converted into a decimal number that represents a word in the list. For example, the binary segment `01011010001` is equivalent in decimal to `721`. By adding 1 to align with the list's indexing (which starts at 1 and not 0), this gives the word rank `722`, which is "_focus_" in the list.
 
-![CYP201](assets/en/044.webp)
+![Diagram: each 11-bit segment converted to decimal, then plus 1, gives a word rank, e.g. 01011010001 is 721, rank 722.](assets/en/044.webp)
 
 This correspondence is repeated for each of the 12 segments, in order to obtain a 12-word phrase.
 
-![CYP201](assets/en/045.webp)
+![Diagram: the twelve word ranks of the course example, each mapped to its word in the BIP39 list, give a 12-word mnemonic phrase.](assets/en/045.webp)
 
 ### Characteristics of the BIP39 Word List
 
@@ -1408,13 +1431,13 @@ Be careful, the passphrase should not be confused with the PIN code of your hard
 
 The passphrase works in tandem with the mnemonic phrase, modifying the seed from which the keys are generated. Thus, even if someone obtains your 12 or 24-word phrase, without the passphrase, they cannot access your funds. Using a passphrase essentially creates a new wallet with distinct keys. Modifying (even slightly) the passphrase will generate a different wallet.
 
-![CYP201](assets/en/046.webp)
+![Diagram: PBKDF2 takes the mnemonic phrase and the optional passphrase (in orange) and outputs the seed.](assets/en/046.webp)
 
 ### Why should you use a passphrase?
 
 The passphrase is arbitrary and can be any combination of characters chosen by the user. Using a passphrase thus offers several advantages. First of all, it reduces all risks associated with the compromise of the mnemonic phrase by requiring a second factor to access the funds (burglary, access to your home, etc.).
 
-Next, it can be used strategically to create a decoy wallet, to face physical constraints to steal your funds like the infamous "_$5 wrench attack_". In this scenario, the idea is to have a wallet without a passphrase containing only a small amount of bitcoins, enough to satisfy a potential aggressor, while having a hidden wallet. This latter uses the same mnemonic phrase but is secured with an additional passphrase.
+Next, it can be used strategically to create a decoy wallet, to face physical coercion aimed at stealing your funds like the infamous "_$5 wrench attack_". In this scenario, the idea is to have a wallet without a passphrase containing only a small amount of bitcoins, enough to satisfy a potential aggressor, while having a hidden wallet. The latter uses the same mnemonic phrase but is secured with an additional passphrase.
 Finally, the use of a passphrase is interesting when one wishes to control the randomness of the generation of the seed of the HD wallet.
 
 ### How to choose a good passphrase?
@@ -1423,9 +1446,9 @@ For the passphrase to be effective, it must be sufficiently long and random. As 
 
 It is also important to properly save this passphrase, in the same way as the mnemonic phrase. **Losing it means losing access to your bitcoins**. I strongly advise against remembering it only by heart, as this unreasonably increases the risk of loss. The ideal is to write it down on a physical medium (paper or metal) separate from the mnemonic phrase. This backup must obviously be stored in a different place from where your mnemonic phrase is stored to prevent both from being compromised simultaneously.
 
-![CYP201](assets/en/047.webp)
+![Screenshot of Sparrow Wallet's keystore import: the 12 example words entered and a long random passphrase typed in its field.](assets/en/047.webp)
 
-In the following section, we will discover how these two elements at the base of your wallet — the mnemonic phrase and the passphrase — are used to derive the key pairs used in the _scriptPubKey_ that lock your UTXOs.
+In the following section, we will discover how these two elements at the base of your wallet (the mnemonic phrase and the passphrase) are used to derive the key pairs used in the _scriptPubKey_ that lock your UTXOs.
 
 # Creation of Bitcoin Wallets
 
@@ -1439,15 +1462,15 @@ In the following section, we will discover how these two elements at the base of
 
 Once the mnemonic phrase and the optional passphrase are generated, the process of deriving a Bitcoin HD wallet can begin. The mnemonic phrase is first converted into a seed which constitutes the base of all the keys of the wallet.
 
-![CYP201](assets/en/048.webp)
+![Diagram: a sprouting seed at the top produces the master key, from which every key of the HD wallet tree is derived.](assets/en/048.webp)
 
 ### The Seed of an HD Wallet
 
-The BIP39 standard defines the seed as a 512-bit sequence, which serves as the starting point for the derivation of all the keys of an HD wallet. The seed is derived from the mnemonic phrase and the possible passphrase using the **PBKDF2** algorithm (_Password-Based Key Derivation Function 2_) which we have already discussed in chapter 3.3. In this derivation function, we will use the following parameters:
+The BIP39 standard defines the seed as a 512-bit sequence, which serves as the starting point for the derivation of all the keys of an HD wallet. The seed is derived from the mnemonic phrase and the possible passphrase using the **PBKDF2** algorithm (_Password-Based Key Derivation Function 2_) which we have already discussed in chapter 2.3. In this derivation function, we will use the following parameters:
 
-- $m$ : the mnemonic phrase;
-- $p$ : an optional passphrase chosen by the user to enhance the security of the seed. If there is no passphrase, this field is left empty;
-- $\text{PBKDF2}$ : the derivation function with $\text{HMAC-SHA512}$ and $2048$ iterations;
+- $m$: the mnemonic phrase;
+- $p$: an optional passphrase chosen by the user to enhance the security of the seed, used as the salt after the prefix "mnemonic". If there is no passphrase, the salt is just "mnemonic";
+- $\text{PBKDF2}$: the derivation function with $\text{HMAC-SHA512}$ and $2048$ iterations;
 - $s$: the 512-bit wallet seed.
   Regardless of the mnemonic phrase length chosen (132 bits or 264 bits), the PBKDF2 function will always produce a 512-bit output, and the seed will therefore always be of this size.
 
@@ -1459,7 +1482,7 @@ $$
 s = \text{PBKDF2}_{\text{HMAC-SHA512}}(m, p, 2048)
 $$
 
-![CYP201](assets/en/049.webp)
+![Diagram: PBKDF2 with 2048 iterations takes the mnemonic phrase m and the passphrase p and outputs the seed s.](assets/en/049.webp)
 
 The value of the seed is thus influenced by the value of the mnemonic phrase and the passphrase. By changing the passphrase, a different seed is obtained. However, with the same mnemonic phrase and passphrase, the same seed is always generated, since PBKDF2 is a deterministic function. This ensures that the same pairs of keys can be retrieved through our backups.
 
@@ -1471,15 +1494,15 @@ Now that we have our seed, we can continue with the derivation of our Bitcoin wa
 
 Once the seed is obtained, the next step in deriving an HD wallet involves calculating the master private key and the master chain code, which will represent depth 0 of our wallet.
 
-To obtain the master private key and the master chain code, the HMAC-SHA512 function is applied to the seed, using a fixed key "_Bitcoin Seed_" identical for all Bitcoin users. This constant is chosen to ensure that the key derivations are specific to Bitcoin. Here are the elements:
+To obtain the master private key and the master chain code, the HMAC-SHA512 function is applied to the seed, using a fixed key "_Bitcoin seed_" identical for all Bitcoin users. This constant is chosen to ensure that the key derivations are specific to Bitcoin. Here are the elements:
 
 - $\text{HMAC-SHA512}$: the derivation function;
 - $s$: the 512-bit wallet seed;
-- $\text{"Bitcoin Seed"}$: the common derivation constant for all Bitcoin wallets.
+- $\text{"Bitcoin seed"}$: the common derivation constant for all Bitcoin wallets.
 
 $$
 
-\text{output} = \text{HMAC-SHA512}(\text{"Bitcoin Seed"}, s)
+\text{output} = \text{HMAC-SHA512}(\text{"Bitcoin seed"}, s)
 
 
 $$
@@ -1492,18 +1515,18 @@ The output of this function is therefore 512 bits. It is then divided into 2 par
 Mathematically, these two values can be written as follows with $k_M$ being the master private key and $C_M$ the master chain code:
 
 $$
-k_M = \text{HMAC-SHA512}(\text{"Bitcoin Seed"}, s)_{[:256]}
+k_M = \text{HMAC-SHA512}(\text{"Bitcoin seed"}, s)_{[:256]}
 $$
 
 $$
-C_M = \text{HMAC-SHA512}(\text{"Bitcoin Seed"}, s)_{[256:]}
+C_M = \text{HMAC-SHA512}(\text{"Bitcoin seed"}, s)_{[256:]}
 $$
 
-![CYP201](assets/en/050.webp)
+![Diagram: HMAC-SHA512 of the seed s with the key ‘Bitcoin seed’ gives 512 bits: the first 256 are the master key kM, the last 256 the chain code CM.](assets/en/050.webp)
 
 ### Role of the Master Key and the Chain Code
 
-The master private key is considered the parent key, from which all derived private keys — children, grandchildren, great-grandchildren, etc. — will be generated. It represents the zero level in the hierarchy of derivation.
+The master private key is considered the parent key, from which all derived private keys (children, grandchildren, great-grandchildren, etc.) will be generated. It represents the zero level in the hierarchy of derivation.
 
 The master chain code, on the other hand, introduces an additional source of entropy into the key derivation process for children, in order to counter certain potential attacks. Moreover, in the HD wallet, each pair of keys has a unique chain code associated with it, which is also used to derive child keys from this pair, but we will discuss this in more detail in the coming chapters.
 
@@ -1516,7 +1539,7 @@ Before continuing with the derivation of the HD wallet with the following elemen
 
 An [extended key](https://planb.academy/resources/glossary/extended-key) is simply the concatenation of a key (whether private or public) and its associated [chain code](https://planb.academy/resources/glossary/chain-code). This chain code is essential for the derivation of child keys because, without it, it is impossible to derive child keys from a parent key, but we will discover this process more precisely in the next chapter. These extended keys thus allow aggregating all the necessary information to derive child keys, thereby simplifying account management within an HD wallet.
 
-![CYP201](assets/en/051.webp)
+![Diagram: the private key k plus chain code C forms the xprv; the public key K, from k, plus the same C forms the xpub.](assets/en/051.webp)
 
 The extended key consists of two parts:
 - The payload, which contains the private or public key as well as the associated chain code;
@@ -1539,7 +1562,7 @@ For the following, we will adopt the following notation:
 - $K_{\text{CHD}}^h$: a hardened child public key;
 - $k_{\text{CHD}}^h$: a hardened child private key.
 
-![CYP201](assets/en/052.webp)
+![Diagram: an xprv can derive all child keys, normal and hardened, private and public; an xpub only normal child public keys.](assets/en/052.webp)
 
 ### Construction of an Extended Key
 
@@ -1567,7 +1590,7 @@ The complete format of an extended key is therefore 78 bytes without the checksu
 If one byte is added to the private key only, it's because the compressed public key is longer than the private key by one byte. This additional byte, added at the beginning of the private key as `0x00`, equalizes their size, ensuring that the payload of the extended key is of the same length, whether it's a public or a private key.
 
 ### Extended Key Prefixes
-As we have just seen, extended keys include a prefix that indicates both the version of the extended key and its nature. The notation `pub` indicates that it refers to an extended public key, and the notation `prv` indicates an extended private key. The additional letter at the base of the extended key helps to indicate whether the standard followed is Legacy, SegWit v0, SegWit v1, etc.
+As we have just seen, extended keys include a prefix that indicates both the version of the extended key and its nature. The notation `pub` indicates that it refers to an extended public key, and the notation `prv` indicates an extended private key. The additional letter at the start of the extended key helps to indicate whether the standard followed is Legacy, SegWit v0, SegWit v1, etc.
 Here is a summary of the prefixes used and their meanings:
 
 | Base 58 Prefix  | Base 16 Prefix  | Network | Purpose             | Associated Scripts  | Derivation            | Key Type     |
@@ -1578,7 +1601,7 @@ Here is a summary of the prefixes used and their meanings:
 | `tprv`          | `04358394`      | Testnet | Legacy and SegWit V1 | P2PK / P2PKH / P2TR | `m/44'/1'`, `m/86'/1'` | private      |
 | `ypub`          | `049d7cb2`      | Mainnet | Nested SegWit       | P2WPKH in P2SH      | `m/49'/0'`             | public       |
 | `yprv`          | `049d7878`      | Mainnet | Nested SegWit       | P2WPKH in P2SH      | `m/49'/0'`             | private      |
-| `upub`          | `049d7cb2`      | Testnet | Nested SegWit       | P2WPKH in P2SH      | `m/49'/1'`             | public       |
+| `upub`          | `044a5262`      | Testnet | Nested SegWit       | P2WPKH in P2SH      | `m/49'/1'`             | public       |
 | `uprv`          | `044a4e28`      | Testnet | Nested SegWit       | P2WPKH in P2SH      | `m/49'/1'`             | private      |
 | `zpub`          | `04b24746`      | Mainnet | SegWit V0           | P2WPKH              | `m/84'/0'`             | public       |
 | `zprv`          | `04b2430c`      | Mainnet | SegWit V0           | P2WPKH              | `m/84'/0'`             | private      |
@@ -1604,27 +1627,27 @@ xpub6CTNzMUkzpurBWaT4HQoYzLP4uBbGJuWY358Rj7rauiw4rMHCyq3Rfy9w4kyJXJzeFfyrKLUar2r
 
 This extended key breaks down into several distinct elements:
 
-1.**Version**: `0488B21E`
+1. **Version**: `0488B21E`
 
 The first 4 bytes are the version. Here, it corresponds to an extended public key on the Mainnet with a derivation purpose of either *Legacy* or *SegWit v1*.
 
-2.**Depth**: `03`
+2. **Depth**: `03`
 
 This field indicates the hierarchical level of the key within the HD wallet. In this case, a depth of `03` means that this key is three levels of derivation below the master key.
 
-3.**Parent fingerprint**: `6D5601AD`
+3. **Parent fingerprint**: `6D5601AD`
 
 These are the first 4 bytes of the HASH160 hash of the parent public key that was used to derive this `xpub`.
 
-4.**Index number**: `80000000`
+4. **Index number**: `80000000`
 
 This index indicates the key's position among its parent's children. The `0x80` prefix indicates that the key is derived in a hardened manner, and since the rest is filled with zeros, it indicates that this key is the first among its possible siblings.
 
-5.**Chain code**: `C605DF9FBD77FD6965BD02B77831EC5C78646AD3ACA14DC3984186F72633A893`
+5. **Chain code**: `C605DF9FBD77FD6965BD02B77831EC5C78646AD3ACA14DC3984186F72633A893`
 
-6.**Public Key**: `03772CCB99F4EF346078D167065404EED8A58787DED31BFA479244824DF5065805`
+6. **Public Key**: `03772CCB99F4EF346078D167065404EED8A58787DED31BFA479244824DF5065805`
 
-7.**Checksum**: `1F067C3A`
+7. **Checksum**: `1F067C3A`
 
 The checksum corresponds to the first 4 bytes of the hash (double SHA256) of everything else.
 
@@ -1640,7 +1663,7 @@ The derivation of child key pairs in Bitcoin HD wallets relies on a hierarchical
 
 All these derivations start with the master key and the master chain code, which are the first parents at depth level 0. They are, in a way, the Adam and Eve of your wallet's keys, common ancestors of all derived keys.
 
-![CYP201](assets/en/053.webp)
+![Diagram: the master private key kM and master chain code CM together sit at the root of the whole tree of child keys.](assets/en/053.webp)
 
 Let's explore how this deterministic derivation works.
 
@@ -1660,7 +1683,7 @@ The derivation of each child key is based on the HMAC-SHA512 function, which we 
 
 In all our calculations, I will denote $\text{hash}$ the output of the HMAC-SHA512 function.
 
-![CYP201](assets/en/054.webp)
+![Diagram: HMAC-SHA512 of the parent chain code with the parent key and index i gives a 64-byte hash, split into h1 and h2.](assets/en/054.webp)
 
 #### Derivation of a Child Private Key from a Parent Private Key
 
@@ -1695,7 +1718,7 @@ $$
 
 In this calculation, the operation $\text{parse256}(h_1)$ consists of interpreting the first 32 bytes of the $\text{hash}$ as a 256-bit integer. This number is then added to the parent private key, all taken modulo $n$ to stay within the order of the elliptic curve, as we saw in section 3 on digital signatures. Thus, to derive a normal child private key, although the parent public key is used as the basis for calculation in the inputs of the HMAC-SHA512 function, it is always necessary to have the parent private key to finalize the calculation.
 
-From this child private key, it is possible to derive the corresponding public key by applying ECDSA or Schnorr. This way, we obtain a complete pair of keys.
+From this child private key, it is possible to derive the corresponding public key by multiplying it by the generator point $G$ of the elliptic curve. This way, we obtain a complete pair of keys.
 
 Then, the second part of the $\text{hash}$ is simply interpreted as being the chain code for the child key pair that we have just derived:
 
@@ -1705,7 +1728,7 @@ $$
 
 Here is a schematic representation of the overall derivation:
 
-![CYP201](assets/en/055.webp)
+![Normal derivation: HMAC-SHA512 of C_PAR with K_PAR = G·k_PAR and i; k_CHD = k_PAR + h1, h2 is the child chain code.](assets/en/055.webp)
 
 For a **hardened child key** ($i \geq 2^{31}$), the calculation of the $\text{hash}$ is as follows:
 
@@ -1741,7 +1764,7 @@ $$
 
 Here is a schematic representation of the overall derivation:
 
-![CYP201](assets/en/056.webp)
+![Hardened derivation: HMAC-SHA512 of C_PAR with 0x00, k_PAR and i; k_CHD = k_PAR + h1, h2 is the child chain code.](assets/en/056.webp)
 
 We can see that normal derivation and hardened derivation function in the same way, with this difference: normal derivation uses the parent public key as input to the HMAC function, while hardened derivation uses the parent private key.
 
@@ -1791,7 +1814,7 @@ $$
 
 Here is a schematic representation of the overall derivation:
 
-![CYP201](assets/en/057.webp)
+![Diagram: from an xpub, HMAC-SHA512 on C_PAR and K_PAR with i; K_CHD = K_PAR + h1·G, and h2 is the child chain code.](assets/en/057.webp)
 
 ### Correspondence between child public and private keys
 
@@ -1872,7 +1895,7 @@ Each account defined at depth 3 is then structured into two chains:
 
 Finally, depth 5 represents the last step of derivation in the wallet. Although it is technically possible to continue indefinitely, current standards stop here. At this final depth, the pairs of keys that will actually be used to lock and unlock the UTXOs are derived. Each index allows distinguishing between sibling key pairs: thus, the first receiving address will use the index $/0/$, the second the index $/1/$, and so on.
 
-![CYP201](assets/en/058.webp)
+![Diagram of the derivation depths from m: m/84', coin m/84'/0', accounts, external and internal chains, then address indexes.](assets/en/058.webp)
 
 ### Notation of Derivation Paths
 
@@ -1941,7 +1964,7 @@ A descriptor consists of several elements:
 For example, a descriptor for a P2WPKH (SegWit v0) wallet could look like:
 
 ```text
-wpkh([cdeab12f/84h/0h/0h]xpub6CUGRUonZSQ4TWtTMmzXdrXDtyPWKiKbERr4d5qkSmh5h17C1TjvMt7DJ9Qve4dRxm91CDv6cNfKsq2mK1rMsJKhtRUPZz7MQtp3y6atC1U/<0;1>/*)#jy0l7nr4
+wpkh([cdeab12f/84h/0h/0h]xpub6CUGRUonZSQ4TWtTMmzXdrXDtyPWKiKbERr4d5qkSmh5h17C1TjvMt7DJ9Qve4dRxm91CDv6cNfKsq2mK1rMsJKhtRUPZz7MQtp3y6atC1U/<0;1>/*)#jf3mk4q0
 ```
 
 In this descriptor, the derivation function `wpkh` indicates a script type *Pay-to-Witness-Public-Key-Hash*. It is followed by the derivation path that contains:
@@ -1958,7 +1981,7 @@ xpub6CUGRUonZSQ4TWtTMmzXdrXDtyPWKiKbERr4d5qkSmh5h17C1TjvMt7DJ9Qve4dRxm91CDv6cNfK
 
 The notation `/<0;1>/*` indicates that the descriptor can generate addresses from both the external chain (`0`) and the internal chain (`1`). The wildcard character (`*`) at the end of the path means that, sequentially, all non-hardened (“*unhardened*”) child keys can be derived from this position, whether they are external or internal addresses. This syntax does not directly imply the concept of *gap limit*, which is part of a wallet-specific mechanism for address detection, but here only serves to indicate that all possible derivations at this position are considered.
 
-Finally, `#jy0l7nr4` represents the checksum to verify the integrity of the descriptor.
+Finally, `#jf3mk4q0` represents the checksum to verify the integrity of the descriptor.
 
 You now know everything about the operation of HD wallets in Bitcoin and the process of deriving key pairs. However, in the last chapters, we limited ourselves to the generation of private and public keys, without addressing the construction of receiving addresses. This will precisely be the subject of the next chapter!
 
@@ -1975,7 +1998,7 @@ As explained earlier, a transaction's role is to transfer the ownership of bitco
 
 When a user receives bitcoins, the sender creates a UTXO and locks it with a *scriptPubKey*. This script contains the rules to unlock the UTXO, typically specifying the signatures and public keys required. To spend this UTXO in a new transaction, the user must provide the requested information via a *scriptSig*. The execution of *scriptSig* in combination with *scriptPubKey* must return "true" or `1`. If this condition is met, the UTXO can be spent to create a new UTXO, itself locked by a new *scriptPubKey*, and so on.
 
-![CYP201](assets/en/059.webp)
+![Diagram: a transaction's 2 BTC input is unlocked by its scriptSig; its 1.5 and 0.5 BTC outputs are locked by scriptPubKeys.](assets/en/059.webp)
 
 It is precisely in the *scriptPubKey* that the receiving addresses are found. However, their use varies depending on the script standard adopted. Here is a summary table of the information contained in the *scriptPubKey* according to the standard used, as well as the information expected in the *scriptSig* to unlock the *scriptPubKey*.
 
@@ -2013,36 +2036,36 @@ The execution of the script I just gave as an example follows this process:
 
 - We have the *scriptSig*, the *scriptPubKey*, and the stack:
 
-![CYP201](assets/en/060.webp)
+![P2PKH execution, start: the scriptSig (signature, public key), the scriptPubKey from DUP to CHECKSIG, and an empty stack.](assets/en/060.webp)
 
 - The *scriptSig* is pushed onto the stack:
 
-![CYP201](assets/en/061.webp)
+![P2PKH execution: the scriptSig is pushed, so the signature and then the public key sit on the stack.](assets/en/061.webp)
 
 - `OP_DUP` duplicates the public key provided in the *scriptSig* on the stack:
 
-![CYP201](assets/en/062.webp)
+![P2PKH execution: DUP duplicates the public key, so the stack holds the signature and two copies of the public key.](assets/en/062.webp)
 
 - `OP_HASH160` returns the hash of the public key that was just duplicated:
 
-![CYP201](assets/en/063.webp)
+![P2PKH execution: HASH160 replaces the duplicated public key by its hash on top of the stack.](assets/en/063.webp)
 
 - `OP_PUSHBYTES_20 <pubKeyHash>` pushes the Bitcoin address contained in the *scriptPubKey* onto the stack:
 
-![CYP201](assets/en/064.webp)
+![P2PKH execution: the pubkey hash from the scriptPubKey is pushed, so two pubkey hashes now sit on top of the stack.](assets/en/064.webp)
 
 - `OP_EQUALVERIFY` verifies that the hashed public key matches the provided receiving address:
 
-![CYP201](assets/en/065.webp)
+![P2PKH execution: EQUALVERIFY checks that the two pubkey hashes match, and the check passes.](assets/en/065.webp)
 
-`OP_CHECKSIG` checks the signature contained in the *scriptSig* using the public key. This opcode essentially performs a signature verification as we described in part 3 of this training:
+- `OP_CHECKSIG` checks the signature contained in the *scriptSig* using the public key. This opcode essentially performs a signature verification as we described in part 3 of this training:
 
 
-![CYP201](assets/en/066.webp)
+![P2PKH execution: CHECKSIG verifies the signature against the public key, and the check passes.](assets/en/066.webp)
 
 - If `1` remains on the stack, then the script is valid:
 
-![CYP201](assets/en/067.webp)
+![P2PKH execution, end: only 1 remains on the stack, so the script is valid and the UTXO can be spent.](assets/en/067.webp)
 
 Therefore, to summarize, this script allows verifying, with the help of the digital signature, that the user claiming ownership of this UTXO and wishing to spend it indeed possesses the private key associated with the receiving address used during the creation of this UTXO.
 
@@ -2077,13 +2100,13 @@ P2WSH addresses use *bech32* encoding and always start with `bc1q`. This script 
 
 The P2TR model was introduced with the implementation of Taproot in November 2021. It is based on the Schnorr protocol for cryptographic key aggregation, as well as on a Merkle tree for alternative scripts, called MAST (*Merkelized Alternative Script Tree*). Unlike other types of scripts, where spending conditions are publicly exposed (either at receipt or at spending), P2TR allows for the hiding of complex scripts behind a single, apparent public key.
 
-Technically, a P2TR script locks bitcoins on a unique Schnorr public key, denoted as $Q$. This key $Q$ is actually an aggregate of a public key $P$ and a public key $M$, the latter being calculated from the Merkle root of a list of *scriptPubKey*. Bitcoins locked with this type of script can be spent in two ways:
+Technically, a P2TR script locks bitcoins on a unique Schnorr public key, denoted as $Q$. This key $Q$ is actually an aggregate of a public key $P$ and a public key $M$, the latter being calculated from the Merkle root of a list of scripts. Bitcoins locked with this type of script can be spent in two ways:
 - By publishing a signature for the public key $P$ (*key path*).
 - By satisfying one of the scripts contained in the Merkle tree (*script path*).
 
 P2TR thus offers great flexibility, as it allows locking bitcoins either with a unique public key, with several scripts of choice, or both simultaneously. The advantage of this Merkle tree structure is that only the spending script used is revealed during the transaction, but all other alternative scripts remain secret.
 
-![CYP201](assets/en/068.webp)
+![Diagram of P2TR: four scripts hashed in pairs into a Merkle root M, which tweaks the internal key P to give the key Q.](assets/en/068.webp)
 
 P2TR corresponds to version 1 SegWit outputs, which means that the signatures for P2TR inputs are stored in the transaction's *Witness* section, and not in the *scriptSig*. P2TR addresses use the *bech32m* encoding and start with `bc1p`, but they are quite unique because they do not use a hash function for their construction. Indeed, they directly represent the public key $Q$ which is simply formatted with metadata. It is, therefore, a script model close to P2PK.
 
@@ -2094,7 +2117,7 @@ Now that we have covered the theory, let's move on to practice! In the following
 
 :::video id=1517c0fd-d31b-426b-b99e-e4eb19635415:::
 
-Let's explore together how to generate a receiving address from a pair of keys located, for example, at depth 5 of an HD wallet. This address can then be used in a wallet software to lock a UTXO.
+Let's explore together how to generate a receiving address from a pair of keys located, for example, at depth 5 of an HD wallet. This address can then be used in wallet software to lock a UTXO.
 
 Since the process of generating an address depends on the script model adopted, let's focus on two specific cases: generating a SegWit v0 address in P2WPKH and a SegWit v1 address in P2TR. These two types of addresses cover the vast majority of uses today.
 
@@ -2103,10 +2126,12 @@ Since the process of generating an address depends on the script model adopted, 
 After performing all the derivation steps from the master key to depth 5 using the appropriate indexes, we obtain a pair of keys ($k$, $K$) with $K = k \cdot G$. Although it is possible to use this public key as is to lock funds with the P2PK standard, that is not our goal here. Instead, we aim to create an address in P2WPKH in the first instance, and then in P2TR for another example.
 
 The first step is to compress the public key $K$. To understand this process well, let's first recall some fundamentals covered in part 3.
+
 A public key in Bitcoin is a point $K$ located on an elliptic curve. It is represented in the form $(x, y)$, where $x$ and $y$ are the coordinates of the point. In its uncompressed form, this public key measures 520 bits: 8 bits for a prefix (initial value of `0x04`), 256 bits for the $x$ coordinate, and 256 bits for the $y$ coordinate.
+
 However, elliptic curves have a symmetry property with respect to the x-axis: for a given $x$ coordinate, there are only two possible values for $y$: $y$ and $-y$. These two points are located on either side of the x-axis. In other words, if we know $x$, it is sufficient to specify whether $y$ is even or odd to identify the exact point on the curve.
 
-![CYP201](assets/en/069.webp)
+![Chart of secp256k1, y² = x³ + 7: points (x, y) and (x, −y) mirror each other, so x and the parity of y fix the point.](assets/en/069.webp)
 
 To compress a public key, only $x$ is encoded, which occupies 256 bits, and a prefix is added to specify the parity of $y$. This method reduces the size of the public key to 264 bits instead of the initial 520. The prefix `0x02` indicates that $y$ is even, and the prefix `0x03` indicates that $y$ is odd.
 
@@ -2194,8 +2219,8 @@ $$
 11001 & 25 \\
 00111 & 7 \\
 10101 & 21 \\
-00101 & 5 \\
-00101 & 5 \\
+01001 & 9 \\
+01001 & 9 \\
 10101 & 21 \\
 \hline
 \end{array}
@@ -2207,7 +2232,7 @@ So, we have:
 HASH = 19 30 00 19 04 11 06 08 16 24 17 12 20 19 06 11 05 09 09 10 04 07 17 08 17 01 25 07 21 09 09 21
 ```
 
-Once the hash is encoded into groups of 5 bits, a checksum is added to the address. This checksum is used to verify that the payload of the address has not been altered during its storage or transmission. For example, it allows a wallet software to ensure that you have not made a typo when entering a receiving address. Without this verification, you could accidentally send bitcoins to an incorrect address, resulting in a permanent loss of funds, as you do not own the associated public or private key. Therefore, the checksum is a protection against human errors.
+Once the hash is encoded into groups of 5 bits, a checksum is added to the address. This checksum is used to verify that the payload of the address has not been altered during its storage or transmission. For example, it allows wallet software to ensure that you have not made a typo when entering a receiving address. Without this verification, you could accidentally send bitcoins to an incorrect address, resulting in a permanent loss of funds, as you do not own the associated public or private key. Therefore, the checksum is a protection against human errors.
 
 For the old Bitcoin *Legacy* addresses, the checksum was simply calculated from the beginning of the address hash with the HASH256 function. With the introduction of SegWit and the *bech32* format, BCH codes (*Bose, Ray-Chaudhuri, and Hocquenghem*) are now used. These error-correcting codes are used to detect and correct errors in data sequences. They ensure that the transmitted information arrives intact at its destination, even in the case of minor alterations. BCH codes are used in many fields, such as SSDs, DVDs, and QR codes. For example, thanks to these BCH codes, a partially obscured QR code can still be read and decoded.
 
@@ -2305,7 +2330,7 @@ The particularity of this _bech32_ alphabet is that it includes all alphanumeric
 
 To summarize, here is the derivation process:
 
-![CYP201](assets/en/070.webp)
+![Diagram: the public key goes through HASH160 to give the pubkey hash, then bech32 encoding gives the P2WPKH address.](assets/en/070.webp)
 
 This is how to derive a P2WPKH (SegWit v0) receiving address from a pair of keys. Let's now move on to P2TR (SegWit v1 / Taproot) addresses and discover their generation process.
 
@@ -2314,7 +2339,7 @@ This is how to derive a P2WPKH (SegWit v0) receiving address from a pair of keys
 For Taproot addresses, the generation process differs slightly. Let's look at this together!
 
 From the step of public key compression, a first distinction appears compared to ECDSA: the public keys used for Schnorr in Bitcoin are represented only by their abscissa ($x$). Therefore, there is no prefix, and the compressed key measures exactly 256 bits.
-As we saw in the previous chapter, a P2TR script locks bitcoins on a unique Schnorr public key, designated by $Q$. This key $Q$ is an aggregate of two public keys: $P$, a main internal public key, and $M$, a public key derived from the Merkle root of a list of _scriptPubKey_. The bitcoins locked with this type of script can be spent in two ways:
+As we saw in the previous chapter, a P2TR script locks bitcoins on a unique Schnorr public key, designated by $Q$. This key $Q$ is an aggregate of two public keys: $P$, a main internal public key, and $M$, a public key derived from the Merkle root of a list of scripts. The bitcoins locked with this type of script can be spent in two ways:
 
 - By publishing a signature for the public key $P$ (_key path_);
 - By satisfying one of the scripts included in the Merkle tree (_script path_).
@@ -2330,7 +2355,7 @@ $$
 
 Where $G$ is the generator of the elliptic curve used. This operation produces a new public key derived from the original key, while retaining cryptographic properties allowing its use.
 
-If you do not need to add alternative scripts (spending exclusively via the _key path_), you can generate a Taproot address established solely on the public key present at depth 5 of your wallet. In this case, it is necessary to create a non-spendable script for the _script path_, in order to satisfy the requirements of the structure. The tweak $t$ is then calculated by applying a tagged hash function, **`TapTweak`**, on the internal public key $P$:
+If you do not need to add alternative scripts (spending exclusively via the _key path_), you can generate a Taproot address established solely on the public key present at depth 5 of your wallet. In this case, BIP86 has the key commit to an unspendable _script path_ that contains no script, in order to satisfy the requirements of the structure. The tweak $t$ is then calculated by applying a tagged hash function, **`TapTweak`**, on the internal public key $P$:
 
 
 $$
@@ -2386,7 +2411,7 @@ With:
 - $sz$: the size of the script encoded in _CompactSize_ format;
 - $S$: the script.
 
-The different script hashes ($\text{h}_{\text{leaf}}$) are first sorted in lexicographical order. Then, they are concatenated in pairs and passed through a tagged hash function `TapBranch`. This process is repeated iteratively to build, step by step, the Merkle tree:
+The different script hashes ($\text{h}_{\text{leaf}}$) are then combined in pairs: at each node, the two child hashes are sorted in lexicographical order, concatenated, and passed through a tagged hash function `TapBranch`. This process is repeated iteratively to build, step by step, the Merkle tree:
 $$
 
 \text{h}_{\text{branch}} = \text{H}_{\text{TapBranch}}(\text{h}_{\text{leaf1}} \Vert \text{h}_{\text{leaf2}})
@@ -2395,7 +2420,7 @@ $$
 
 We then continue by concatenating the results two by two, passing them at each step through the tagged hash function `TapBranch`, until we obtain the Merkle tree root:
 
-![CYP201](assets/en/071.webp)
+![Diagram: Taproot script leaves hashed then combined in pairs into the Merkle root h1234, which tweaks P to give the key Q.](assets/en/071.webp)
 
 Once the Merkle root $h_{\text{root}}$ is calculated, we can calculate the tweak. For this, we concatenate the internal public key of the wallet $P$ with the root $h_{\text{root}}$, and then pass the whole through the tagged hash function `TapTweak`:
 

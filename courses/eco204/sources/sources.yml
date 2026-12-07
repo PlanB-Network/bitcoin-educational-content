@@ -1,0 +1,883 @@
+# sources.yml — eco204 · format: docs/course_sources.md
+# --- A monetary phenomenon ---
+- chapitre: "A monetary phenomenon"
+  passage: "\"Inflation is always and everywhere a monetary phenomenon.\""
+  affirmation: "Quote attributed to Milton Friedman."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir : Wincott Memorial Lecture, 16 septembre 1970 : la citation est le début d'une phrase plus longue. Extrait et page cités de mémoire par l'atelier, PDF non ouvert."
+  sources:
+    - titre: "The Counter-Revolution in Monetary Theory"
+      auteur: "Milton Friedman"
+      date: "1970"
+      type: primaire
+    - titre: "The Counter-Revolution in Monetary Theory (IEA Occasional Paper 33)"
+      auteur: "Milton Friedman"
+      date: "1970"
+      url: "https://iea.org.uk/publications/research/the-counter-revolution-in-monetary-theory"
+      reference: "Institute of Economic Affairs, Londres, p. 24 (non vérifié) — « Inflation is always and everywhere a monetary phenomenon in the sense that it is and can be produced only by a more rapid increase in the quantity of money than in output. »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "A monetary phenomenon"
+  passage: "A study reveals that the price of wheat in Egypt, measured in drachmas, increased by a factor of one million over a period of approximately 400 years, from 40 BC to 360 AD"
+  affirmation: "The price of wheat in Egypt in drachmas rose a millionfold from 40 BC to 360 AD, an average annual inflation of about 4.4%, starting around 238 AD."
+  statut: corrigee
+  avant: "an average annual inflation of about 4.4%"
+  note: "Atelier recherche 2026-12-05 : corrigée : recalculé : un facteur un million sur 400 ans donne 1 000 000^(1/400) - 1 = 3,51 % par an, et non 4,4 % (qui correspondrait à 320 ans). Le facteur un million lui-même reste non vérifié (Global Financial Data le situe entre 200 et 360 apr. J.-C.)."
+  sources:
+    - titre: "Coinage in the Roman Economy, 300 B.C. to A.D. 700"
+      auteur: "Kenneth W. Harl"
+      date: "1996"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "A monetary phenomenon"
+  passage: "Between 250 and 293 AD, the inflation rate was approximately 3.65%, and it increased to 22.28% between 293 and 301 AD"
+  affirmation: "Egyptian wheat price inflation was about 3.65% a year in 250-293 AD and 22.28% in 293-301 AD."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source sérieuse ne donne 3,65 % (250–293) ni 22,28 % (293–301). Selon l'AEA, Harl (1996, ch. 11) cite des prix sans en tirer d'indice."
+  sources:
+    - titre: "Coinage in the Roman Economy, 300 B.C. to A.D. 700"
+      auteur: "Kenneth W. Harl"
+      date: "1996"
+      type: secondaire
+
+- chapitre: "A monetary phenomenon"
+  passage: "the Antoninianus, appeared. This currency was supposed to be worth two denarii"
+  affirmation: "The Antoninianus was meant to be worth two denarii but contained much less silver."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment de cours sans auteur. Le fait est connu : selon Wikipédia (Roman currency), l'antoninien était nominalement évalué à deux deniers. Formulation non vérifiée mot à mot."
+  sources: []
+
+- chapitre: "A monetary phenomenon"
+  passage: "Between the 16th and 17th centuries, Europe witnessed a remarkable economic phenomenon"
+  affirmation: "The price revolution (15th-17th centuries) brought inflation of about 1 to 2% per year after the influx of American precious metals."
+  statut: corrigee
+  avant: "Between the 15th and 17th centuries, Europe"
+  note: "Atelier recherche 2026-12-05 : corrigée : Wikipedia situe la révolution des prix entre la seconde moitié du XVIe et la première moitié du XVIIe siècle, pas « du XVe au XVIIe ». Source secondaire : à revoir."
+  sources:
+    - titre: "Price revolution"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Price_revolution"
+      reference: "« The Price Revolution, sometimes known as the Spanish Price Revolution, was a series of economic events »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "A monetary phenomenon"
+  passage: "John Law, a Scottish economist and financier, persuaded the French government"
+  affirmation: "John Law persuaded France to adopt paper money in the 18th century, followed by the assignats during the Revolution."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment narratif sans auteur, aucune source identifiable."
+  sources: []
+
+- chapitre: "A monetary phenomenon"
+  passage: "Assignats from 1793"
+  affirmation: "Caption: assignats from 1793."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Légende d'image sans auteur, pas une citation."
+  sources: []
+
+- chapitre: "A monetary phenomenon"
+  passage: "In 1928, a $20 bill in the United States stated: \"redeemable in gold on demand.\""
+  affirmation: "In 1928 a US $20 bill was redeemable in gold on demand, $20.67 per ounce."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : L'article ne contient ni la phrase ni le billet de 1928 ; il dit seulement que les billets étaient « redeemable in gold ». La mention « redeemable in gold on demand » figure sur les billets de 1928 eux-mêmes."
+  sources:
+    - titre: "Executive Order 6102"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Executive_Order_6102"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "A monetary phenomenon"
+  passage: "In 1933, a major upheaval occurred with the issuance of Executive Order 6102."
+  affirmation: "Executive Order 6102 (1933) made it illegal for US citizens to hold gold."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Texte laissé : ordre exécutif 6102 signé le 5 avril 1933 (voir btc304 pour le texte primaire)."
+  sources:
+    - titre: "Executive Order 6102"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Executive_Order_6102"
+      type: secondaire
+    - titre: "Executive Order 6102"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Executive_Order_6102"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "A monetary phenomenon"
+  passage: "remained so until 1964"
+  affirmation: "Possessing gold certificates remained illegal until 1964."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Texte laissé : la détention privée de certificats-or a été légalisée en 1964 (celle de l'or lui-même en 1974-1975) ; le texte parle du certificat. Note précédente : probablement faux : Private ownership of gold bullion was legalised on 31 December 1974; gold certificates became legal to own earlier, in 1964"
+  sources:
+    - titre: "Executive Order 6102"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Executive_Order_6102"
+      type: secondaire
+    - titre: "Executive Order 6102"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Executive_Order_6102"
+      reference: "section Subsequent events — « The private ownership of gold certificates was legalized in 1964 »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "A monetary phenomenon"
+  passage: "In 1934, the price of gold was revalued to $35 per ounce, instead of $20.67"
+  affirmation: "In 1934 the gold price was raised to $35 per ounce from $20.67."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Paraphrase fidèle. La réévaluation découle du Gold Reserve Act de janvier 1934."
+  sources:
+    - titre: "Executive Order 6102"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Executive_Order_6102"
+      type: secondaire
+    - titre: "Executive Order 6102"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Executive_Order_6102"
+      reference: "introduction — « changing the statutory gold content of the U.S. Dollar from $20.67 to $35 an ounce. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "A monetary phenomenon"
+  passage: "However, the Gulf Wars marked a turning point in the history of the Swiss Dinar"
+  affirmation: "Iraq turned to China for banknote printing after the Gulf War, replacing the English supplier of the Swiss Dinar."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment sans auteur, aucune source identifiable. Le « Swiss dinar » est l'ancien dinar irakien."
+  sources: []
+
+
+# --- Types of Inflation ---
+- chapitre: "Types of Inflation"
+  passage: "the following decade did not experience high inflation, averaging between 0 and 2% per year"
+  affirmation: "After 2008 inflation averaged between 0 and 2% per year for the following decade."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment sans auteur ni contexte identifiable."
+  sources: []
+
+- chapitre: "Types of Inflation"
+  passage: "set at around 2% annually. This target has been adopted since the 1990s"
+  affirmation: "The 2% inflation target has been adopted since the 1990s."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment sans auteur. Le fait est connu : la Nouvelle-Zélande a adopté le ciblage d'inflation en 1990."
+  sources: []
+
+- chapitre: "Types of Inflation"
+  passage: "equivalent to an annual inflation rate of about 12,900%"
+  affirmation: "50% monthly inflation equals an annual rate of over 13,000% (the text later says about 12,800%)."
+  statut: corrigee
+  avant: "equivalent to an annual inflation rate of over 13,000%"
+  note: "Atelier recherche 2026-12-05 : corrigée : recalculé : 1,5^12 = 129,75 donc +12 875 % par an (« over 13,000% » est faux) ; arrondi à 12 900 %. Le seuil de 50 % par mois est bien celui de Cagan (1956)."
+  sources:
+    - titre: "The Monetary Dynamics of Hyperinflation, in Studies in the Quantity Theory of Money (ed. M. Friedman)"
+      auteur: "Phillip Cagan"
+      date: "1956"
+      url: "https://en.wikipedia.org/wiki/Hyperinflation"
+      reference: "University of Chicago Press, p. 25 (non vérifié) — « In this work, Cagan defined a hyperinflationary episode as starting in the month that the monthly inflation rate exceeds 50% »"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Definitions of hyperinflation ---
+- chapitre: "Definitions of hyperinflation"
+  passage: "Philip Cagan, who, in his 1956 work, \"The Monetary Dynamics of Hyperinflation,\""
+  affirmation: "Philip Cagan defined hyperinflation in 1956 as beginning when monthly inflation exceeds 50% and ending when it stays below 50% for at least a year."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Simple mention du titre et de la date, tous deux exacts. L'auteur s'écrit Phillip Cagan."
+  sources:
+    - titre: "The Monetary Dynamics of Hyperinflation (in Studies in the Quantity Theory of Money)"
+      auteur: "Philip Cagan"
+      date: "1956"
+      type: primaire
+    - titre: "The Monetary Dynamics of Hyperinflation, in Studies in the Quantity Theory of Money"
+      auteur: "Phillip Cagan"
+      date: "1956"
+      url: "https://en.wikipedia.org/wiki/Hyperinflation"
+      reference: "University of Chicago Press, pp. 25-117 (non vérifié) — « In this work, Cagan defined a hyperinflationary episode as starting in the month that the monthly inflation rate exceeds 50% »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Definitions of hyperinflation"
+  passage: "Hanke-Krus table, which documents 56 episodes of hyperinflation"
+  affirmation: "The Hanke-Krus table documents 56 hyperinflation episodes (57 with Venezuela)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Cato Working Paper n° 8, août 2012 (56 épisodes ; Venezuela ajouté en 2016) ; la page Cato a renvoyé une erreur 403, extrait repris d'un résumé."
+  sources:
+    - titre: "World Hyperinflations (Cato Working Paper No. 8)"
+      auteur: "Steve H. Hanke, Nicholas Krus"
+      date: "2012"
+      url: "https://www.cato.org/working-paper/world-hyperinflations"
+      reference: "« a table that contains all 56 episodes of hyperinflation »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Definitions of hyperinflation"
+  passage: "based on seven episodes of hyperinflation"
+  affirmation: "Cagan's study was based on seven hyperinflation episodes, the three lowest monthly rates being about 47%, 46% and 57%."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Cagan a étudié 7 hyperinflations : Autriche, Allemagne, Grèce, Hongrie (deux fois), Pologne, Russie. Fait de mémoire, sans extrait verbatim ; le chiffre « sept » vu sur Wikipédia n'a pas été vérifié."
+  sources:
+    - titre: "The Monetary Dynamics of Hyperinflation (in Studies in the Quantity Theory of Money)"
+      auteur: "Philip Cagan"
+      date: "1956"
+      type: primaire
+    - titre: "The Monetary Dynamics of Hyperinflation, in Studies in the Quantity Theory of Money"
+      auteur: "Phillip Cagan"
+      date: "1956"
+      url: "https://en.wikipedia.org/wiki/Hyperinflation"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Definitions of hyperinflation"
+  passage: "Bernholz, the author of Monetary Regimes and Inflation"
+  affirmation: "Bernholz, author of Monetary Regimes and Inflation, also considered the 50% threshold arbitrary."
+  statut: corrigee
+  avant: "Bernholz, the author of Monetary Regime and Inflation"
+  note: "Atelier recherche 2026-12-05 : corrigée : le titre exact est « Monetary Regimes and Inflation » (Edward Elgar, 2003) ; la faute de pluriel est corrigée. Source secondaire (Wikipedia) : à revoir."
+  sources:
+    - titre: "Monetary Regimes and Inflation: History, Economic and Political Relationships"
+      auteur: "Peter Bernholz"
+      date: "2003"
+      url: "https://en.wikipedia.org/wiki/Hyperinflation"
+      reference: "Edward Elgar — « Peter Bernholz analysed 29 hyperinflations (following Cagan's definition) »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Definitions of hyperinflation"
+  passage: "Cumulative inflation over three years approaching 100% (roughly 26% per year)"
+  affirmation: "An alternative definition: cumulative inflation of about 100% over three years, roughly 24% per year."
+  statut: corrigee
+  avant: "(roughly 24% per year)"
+  note: "Atelier recherche 2026-12-05 : corrigée : recalculé : 2^(1/3) = 1,26 donc +26 % par an (« 24 % » est faux). Le critère vient de la norme comptable IAS 29, pas de Bernholz."
+  sources:
+    - titre: "IAS 29 Financial Reporting in Hyperinflationary Economies"
+      auteur: "International Accounting Standards Board"
+      date: "1989"
+      url: "https://www.ifrs.org/issued-standards/list-of-standards/ias-29-financial-reporting-in-hyperinflationary-economies/"
+      reference: "paragraphe 3(e) (non vérifié) — « the cumulative inflation rate over three years is approaching, or exceeds, 100%. »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Definitions of hyperinflation"
+  passage: "The Hanke-Krus table (2012 version, updated in 2016 with Venezuela)"
+  affirmation: "The Hanke-Krus table dates from 2012, updated in 2016 with Venezuela, listing 57 periods."
+  statut: corrigee
+  avant: "The Hanky Cross table"
+  note: "Atelier recherche 2026-12-05 : corrigée : « Hanky Cross » est une déformation de Hanke-Krus ; le tableau (56 épisodes en 2012, Venezuela ajouté en décembre 2016 : 57) existe. Texte du working paper non lu (Cato renvoie 403)."
+  sources:
+    - titre: "World Hyperinflations (Cato Working Paper No. 8) ; amendement de 2016 : Venezuela Enters the Record Book"
+      auteur: "Steve H. Hanke and Nicholas Krus"
+      date: "2012-08-15"
+      url: "https://www.cato.org/blog/venezuela-enters-record-book-officially-hyperinflates"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Definitions of hyperinflation"
+  passage: "during the American War of Independence in November 1779, and during the American Civil War in March 1864"
+  affirmation: "Monthly inflation was 47.4% in November 1779 (Continental dollar) and 40% in March 1864 (Confederacy)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Ces dates (47,4 %/mois en nov. 1779, 40 % en mars 1864) viennent d'un article de Hanke seul (déc. 2008), d'après le résumé d'une recherche. Leur présence dans le working paper de 2012 n'est pas vérifiée (Cato renvoie 403)."
+  sources:
+    - titre: "World Hyperinflations (Cato Working Paper)"
+      auteur: "Steve H. Hanke and Nicholas Krus"
+      date: "2012"
+      type: primaire
+
+
+# --- Weimar vs Zimbabwe similarities ---
+- chapitre: "Weimar vs Zimbabwe similarities"
+  passage: "\"When Money Dies\" by Adam Fergusson"
+  affirmation: "When Money Dies is by Adam Fergusson and covers Germany, Austria and Hungary."
+  statut: corrigee
+  avant: "\"When Money Dies\" by Adam Ferguson"
+  note: "Atelier recherche 2026-12-05 : corrigée : le livre (1975) existe ; l'auteur s'écrit Fergusson, pas Ferguson. Source secondaire (Wikipedia) : à revoir."
+  sources:
+    - titre: "When Money Dies: The Nightmare of the Weimar Collapse"
+      auteur: "Adam Fergusson"
+      date: "1975"
+      url: "https://en.wikipedia.org/wiki/When_Money_Dies"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Weimar vs Zimbabwe similarities"
+  passage: "by Jérôme Gardner and Kudzai Joseph Gumunyu"
+  affirmation: "Two books on Zimbabwe's hyperinflation by Jérôme Gardner and Kudzai Joseph Gou Min-Yu."
+  statut: corrigee
+  avant: "Kudzai Joseph Gou Min-Yu"
+  note: "Atelier recherche 2026-12-05 : corrigée : « Hard-Boiled Egg Index » est de Kudzai Joseph Gumunyu (2019), pas « Gou Min-Yu » ; « Zimbabwe - Warm Heart, Ugly Face » est de Jerome Gardner (2010). Source secondaire : à revoir."
+  sources:
+    - titre: "Hard-Boiled Egg Index: Surviving Zimbabwe's Hyperinflation"
+      auteur: "Kudzai Joseph Gumunyu"
+      date: "2019"
+      url: "https://www.everand.com/book/524317834/Hard-Boiled-Egg-Index-Surviving-Zimbabwe-s-Hyperinflation"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Weimar vs Zimbabwe similarities"
+  passage: "Weimar: \"During this month, it will be increased to almost 4 billion paper marks"
+  affirmation: "Weimar quote on the paper mark issue (likely from Fergusson, When Money Dies)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Aucun texte intégral accessible du livre de Fergusson. Passage non vérifié."
+  sources:
+    - titre: "When Money Dies"
+      auteur: "Adam Fergusson"
+      date: "1975"
+      type: secondaire
+
+- chapitre: "Weimar vs Zimbabwe similarities"
+  passage: "The current total issue amounts to 63,000 billion"
+  affirmation: "Weimar quote: the total issue amounts to 63,000 billion marks; in a few days two-thirds of the total circulation can be issued in one day."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le chiffre est plausible pour la circulation de fin 1923, mais il n'est pas vérifié dans le texte de Fergusson."
+  sources:
+    - titre: "When Money Dies"
+      auteur: "Adam Fergusson"
+      date: "1975"
+      type: secondaire
+
+- chapitre: "Weimar vs Zimbabwe similarities"
+  passage: "On September 17, 2006, the governor of the RBZ, Gideon Gono, declared"
+  affirmation: "On 17 September 2006 RBZ governor Gideon Gono said \"10 trillion is still out there, and it has become manure\"."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Rien sur une déclaration de Gono le 17/09/2006 dans la partie lue de l'article Wikipedia. Le passage le plus proche date de juillet 2008 (nouveau dollar, 10 zéros retirés)."
+  sources:
+    - titre: "Hyperinflation in Zimbabwe"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe"
+      type: secondaire
+
+- chapitre: "Weimar vs Zimbabwe similarities"
+  passage: "The government introduced SI 175/2008 on December 12, 2008"
+  affirmation: "Zimbabwe introduced Statutory Instrument 175/2008 on 12 December 2008 on payment by cheque."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. « SI 175/2008 » est introuvable sur le web comme dans la partie lue de l'article Wikipedia."
+  sources:
+    - titre: "Hyperinflation in Zimbabwe"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe"
+      type: secondaire
+
+- chapitre: "Weimar vs Zimbabwe similarities"
+  passage: "Fritz Mannheimer, on the instructions of his boss, went out in August 1921"
+  affirmation: "Fritz Mannheimer bought foreign currencies at any price in August 1921 on his boss's orders."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Aucune source en ligne ne relie Fritz Mannheimer à When Money Dies. Passage non vérifié."
+  sources:
+    - titre: "When Money Dies"
+      auteur: "Adam Fergusson"
+      date: "1975"
+      type: secondaire
+
+- chapitre: "Weimar vs Zimbabwe similarities"
+  passage: "the tram system ceased to operate for lack of funds"
+  affirmation: "Quote: in Berlin the tram system ceased to operate for lack of funds."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Passage non vérifié dans le texte du livre."
+  sources:
+    - titre: "When Money Dies"
+      auteur: "Adam Fergusson"
+      date: "1975"
+      type: secondaire
+
+- chapitre: "Weimar vs Zimbabwe similarities"
+  passage: "electric copper line linking Harare to Dabuka (over 280 kilometers)"
+  affirmation: "Zimbabwe: the copper electric line between Harare and Dabuka (over 280 km) was stolen."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source trouvée. Le nom « Dabuka » semble lui-même douteux."
+  sources: []
+
+- chapitre: "Weimar vs Zimbabwe similarities"
+  passage: "salaries ranging from 12,000 to 20,000 per month (equivalent to between 12 and 19 pounds a year)"
+  affirmation: "Weimar quote: Berlin office employees earned 12,000-20,000 per month, equal to 12-19 pounds a year."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Passage non vérifié dans le texte du livre."
+  sources:
+    - titre: "When Money Dies"
+      auteur: "Adam Fergusson"
+      date: "1975"
+      type: secondaire
+
+
+# --- Weimar vs Zimbabwe: Differences and Contemporary Parallels ---
+- chapitre: "Weimar vs Zimbabwe: Differences and Contemporary Parallels"
+  passage: "Notgeld, particularly in the 1920s"
+  affirmation: "France also issued Notgeld-type emergency money in the 1920s."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Simple mention de thème (les Notgeld), pas une citation attribuable."
+  sources: []
+
+- chapitre: "Weimar vs Zimbabwe: Differences and Contemporary Parallels"
+  passage: "a price table from 1913 to 1921"
+  affirmation: "A Notgeld note shows a price table from 1913 to 1921."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Simple description d'un tableau, sans source identifiable."
+  sources: []
+
+- chapitre: "Weimar vs Zimbabwe: Differences and Contemporary Parallels"
+  passage: "\"necessity knows no law\""
+  affirmation: "The Notgeld note bears the inscription \"Necessity knows no law\"."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Original en allemand de Bethmann Hollweg au Reichstag, le 4 août 1914 (invasion de la Belgique). Cité ici par Rosa Luxemburg (1916) ; le compte rendu sténographique n'a pas été consulté."
+  sources: []
+  consulte: 2026-12-05
+
+- chapitre: "Weimar vs Zimbabwe: Differences and Contemporary Parallels"
+  passage: "A decision to revalue government-owned loans became law in 1925, resulting in shareholders receiving 2.5 percent"
+  affirmation: "Weimar: a 1925 law revalued loans, giving holders 2.5 percent of their initial investment."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. La loi de revalorisation de 1925 existe, mais le passage n'est pas vérifié dans le livre."
+  sources:
+    - titre: "When Money Dies"
+      auteur: "Adam Fergusson"
+      date: "1975"
+      type: secondaire
+
+- chapitre: "Weimar vs Zimbabwe: Differences and Contemporary Parallels"
+  passage: "a devalued ZDW 500,000 (bt \"000\") note from my pocket, now worth $1.67"
+  affirmation: "Zimbabwe quote: a ZWD 500,000 note was worth $1.67 on the parallel market in July 2007 and 0.49 percent of a monthly salary."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Témoignage anonyme sans source identifiable."
+  sources: []
+
+- chapitre: "Weimar vs Zimbabwe: Differences and Contemporary Parallels"
+  passage: "Christine Lagarde: \"We should be happier to have a job than to see our savings protected.\""
+  affirmation: "Quote attributed to Christine Lagarde."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Original en français : interview sur RTL du 30/10/2019. Le texte donné est une retraduction. La transcription officielle est introuvable ; seules des reprises de presse existent. Note précédente : probablement faux : Attribution of this sentence to Lagarde is not confirmed"
+  sources: []
+
+- chapitre: "Weimar vs Zimbabwe: Differences and Contemporary Parallels"
+  passage: "Approximately $300 billion of Russian reserves held abroad have indeed been frozen"
+  affirmation: "About $300 billion of Russian central bank reserves were frozen out of about $640 billion (20minutes.fr, May 2022)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. D'après un résumé non vérifié mot à mot, la page parle de réserves « over $300 billion » à propos de Borrell. Le chiffre d'environ 300 Md$ est confirmé par Reuters et par Siluanov (mars 2022)."
+  sources:
+    - titre: "International sanctions during the Russo-Ukrainian War"
+      auteur: "Wikipedia"
+      date: ""
+      type: secondaire
+
+- chapitre: "Weimar vs Zimbabwe: Differences and Contemporary Parallels"
+  passage: "forced them to deliver the first two million tons of wheat produced each year"
+  affirmation: "The Weimar \"Umlage\" forced farmers to deliver the first two million tons of wheat a year."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Passage non vérifié dans le texte du livre."
+  sources:
+    - titre: "When Money Dies"
+      auteur: "Adam Fergusson"
+      date: "1975"
+      type: secondaire
+
+
+# --- Redenominations in Latin America ---
+- chapitre: "Redenominations in Latin America"
+  passage: "Before 1826, Argentina used the Spanish dollar. After its independence in 1816"
+  affirmation: "Argentina became independent in 1816; the peso moneda nacional was introduced in 1881."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipedia dit que le « peso » désignait la pièce espagnole de huit réaux, et que les émissions en pesos commencent en 1826. Il ne parle pas de « Spanish dollar ». La date d'indépendance de 1816 n'apparaît pas dans le texte que j'ai pu lire. C'est une paraphrase, pas une citation."
+  sources: []
+  consulte: 2026-12-05
+
+- chapitre: "Redenominations in Latin America"
+  passage: "as early as 1747, the country began using its own \"Brazilian reàl,\" long before its declaration of independence in 1822"
+  affirmation: "Brazil began using its own real in 1747 and became independent in 1822."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : dates exactes (vieux real brésilien 1747-1942 ; indépendance du 7 septembre 1822), mais ni l'une ni l'autre ne figure sur l'article cité ; l'orthographe « reàl » reste à harmoniser."
+  sources:
+    - titre: "Brazilian real"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Brazilian_real"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Redenominations in Latin America"
+  passage: "the last redenomination in 1994 was done at a rate of 2,750 to 1"
+  affirmation: "Brazil's 1994 real replaced the cruzeiro real at 2,750 to 1."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Paraphrase fidèle. Wikipedia ne parle pas de « dernière redénomination », mais le taux de 2 750 pour 1 en 1994 est exact."
+  sources:
+    - titre: "Brazilian real"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Brazilian_real"
+      type: secondaire
+    - titre: "Brazilian real"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Brazilian_real"
+      reference: "« The current real was introduced in 1994 at 1 real = 2,750 cruzeiros reais. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Redenominations in Latin America"
+  passage: "Before its independence in 1825, Bolivia used the Spanish dollar"
+  affirmation: "Bolivia became independent in 1825; first banknotes in 1864; Boliviano introduced in 1864 at 1,000 to 1 over the sol."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : L'article cite le « Spanish real » (8 reales = 1 peso) aux XVIe–XIXe siècles et l'indépendance de 1825, sans parler de « Spanish dollar ». La page « Bolivian hyperinflation » annoncée n'existe pas (erreur 404)."
+  sources:
+    - titre: "Bolivian hyperinflation"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bolivian_boliviano"
+      type: secondaire
+
+- chapitre: "Redenominations in Latin America"
+  passage: "In 1985, Bolivia's annual inflation rate reached 11,749%"
+  affirmation: "Bolivia's annual inflation in 1985 reached 11,749%."
+  statut: corrigee
+  avant: "approximately 12,800%"
+  note: "Atelier recherche 2026-12-05 : corrigée : recalculé : 1,5^12 = 129,75 donc +12 875 % par an pour 50 % par mois, arrondi à 12 900 % (et non 12 800 %). Le chiffre de 11 749 % pour 1985 (Banque mondiale, WDI) n'est pas sur la page Wikipedia citée : à revoir."
+  sources:
+    - titre: "Inflation, consumer prices (annual %) – Bolivia (WDI FP.CPI.TOTL.ZG)"
+      auteur: "Banque mondiale"
+      date: ""
+      url: "https://www.indexmundi.com/facts/bolivia/inflation"
+      reference: "année 1985"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Redenominations in Latin America"
+  passage: "in 1987, Bolivia introduced a new currency, simply called the \"Boliviano,\" with an exchange rate of 1 million Bolivian Pesos"
+  affirmation: "In 1987 the new Boliviano replaced the peso at 1 million to 1."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Paraphrase fidèle. Il s'agit du deuxième boliviano, en vigueur au 1er janvier 1987."
+  sources:
+    - titre: "Bolivian hyperinflation"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bolivian_boliviano"
+      type: secondaire
+    - titre: "Bolivian boliviano"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bolivian_boliviano"
+      reference: "« The second boliviano was introduced in 1987 at a rate of 1 boliviano = 1,000,000 pesos bolivianos. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Redenominations in Latin America"
+  passage: "it declared its independence in 1821"
+  affirmation: "Peru declared independence in 1821; the Peruvian dollar circulated 1822-1863."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La page « Peruvian inti » ne mentionne ni 1821 ni l'indépendance. Le fait est exact par ailleurs (indépendance proclamée le 28 juillet 1821), mais il ne vient pas de cette source."
+  sources:
+    - titre: "Peruvian inti"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Peruvian_inti"
+      type: secondaire
+
+- chapitre: "Redenominations in Latin America"
+  passage: "In 1985, the currency \"Inti\" was introduced with a conversion rate of 1000 to 1"
+  affirmation: "Peru introduced the inti in 1985 at 1,000 to 1 and the sol in 1991 at 1 million to 1."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Paraphrase fidèle."
+  sources:
+    - titre: "Peruvian inti"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Peruvian_inti"
+      type: secondaire
+    - titre: "Peruvian inti"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Peruvian_inti"
+      reference: "« The inti was introduced on 1 February 1985, replacing the sol de oro which had suffered from high inflation. One inti was equivalent to 1,000 soles de oro. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Redenominations in Latin America"
+  passage: "In 1988, the annual inflation rate was 667%, with a peak of 50% in September"
+  affirmation: "Peru's 1988 annual inflation was 667% with a 50% peak in September; 1989 about 3000%; 1990 peak 7481%."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Les 667 % de 1988 sont confirmés (Banque mondiale, rapport BCRP 1998), mais ne figurent pas dans la page Wikipedia annoncée. Le pic mensuel de septembre 1988 est d'environ 114 % (Kiguel et Liviatan), pas de 50 %. Note précédente : probablement faux : Peru's annual inflation in 1988 is usually quoted around 1,700%, not 667%"
+  sources:
+    - titre: "Peruvian inti"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Peruvian_inti"
+      type: secondaire
+
+- chapitre: "Redenominations in Latin America"
+  passage: "In 1912, the country introduced the first Cordoba"
+  affirmation: "Nicaragua introduced the cordoba in 1912, the second in 1988 and the third in 1991; the peso became official in 1878."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Créé par la loi de conversion monétaire de mars 1912, le córdoba n'a circulé qu'à partir de 1913. Source secondaire seulement."
+  sources:
+    - titre: "Nicaraguan córdoba"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Nicaraguan_c%C3%B3rdoba"
+      reference: "section History — « The first córdoba was introduced with the new National Bank of Nicaragua »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Redenominations in Latin America"
+  passage: "before declaring independence in 1811. In 1879, it introduced the bolivar"
+  affirmation: "Venezuela declared independence in 1811 and introduced the bolivar in 1879, used until 1983."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La date de 1879 est confirmée. L'indépendance de 1811 n'apparaît pas dans le texte que j'ai pu lire de l'article."
+  sources:
+    - titre: "Venezuelan bolívar"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Venezuelan_bol%C3%ADvar"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Redenominations in Latin America"
+  passage: "a specific coin from 1929 weighing 25 grams and having a purity of 900"
+  affirmation: "A 1929 Venezuelan 5 bolivar silver coin weighs 25 grams at 900 fineness."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Je n'ai pas pu vérifier la pièce de 1929 de 25 g au titre 0,900 (sans doute la pièce de 5 bolívares en argent) : la partie de l'article sur les pièces ne m'a été accessible qu'en résumé."
+  sources:
+    - titre: "Venezuelan bolívar"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Venezuelan_bol%C3%ADvar"
+      type: secondaire
+
+- chapitre: "Redenominations in Latin America"
+  passage: "In 2008, the bolivar fuerte, or \"strong bolivar,\" was introduced"
+  affirmation: "The bolivar fuerte was introduced in 2008 (1,000 to 1), the Soberano in 2018 and a digital bolivar in 2021 (1 million to 1)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Le bolívar fuerte remplace le bolívar le 1er janvier 2008, au taux de 1 000 pour 1 (réforme annoncée le 7 mars 2007)."
+  sources:
+    - titre: "Venezuelan bolívar"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Venezuelan_bol%C3%ADvar"
+      type: secondaire
+    - titre: "Venezuelan bolívar"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Venezuelan_bol%C3%ADvar"
+      reference: "« It was then, on 1 January 2008, that the hard bolívar »"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- How to overcome hyperinflation ---
+- chapitre: "How to overcome hyperinflation"
+  passage: "Zimbabwe gained independence in 1980 and introduced its own currency"
+  affirmation: "Zimbabwe became independent in 1980; initially 2 Zimbabwean dollars were worth about 1.60 US dollars."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Paraphrase fidèle."
+  sources:
+    - titre: "Hyperinflation in Zimbabwe"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe"
+      type: secondaire
+    - titre: "Hyperinflation in Zimbabwe"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe"
+      reference: "« On 18 April 1980, the Republic of Zimbabwe was born from the former Republic of Rhodesia. The Rhodesian dollar was replaced by the Zimbabwean dollar at par value. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "How to overcome hyperinflation"
+  passage: "in 1997, following social measures in favor of war veterans, the currency devalued by 72% in one day during Black Friday"
+  affirmation: "On Black Friday (14 November 1997) the Zimbabwean dollar lost 72% in one day."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Le krach a lieu le 14 novembre 1997, après le versement de 4,2 milliards Z$ à plus de 50 000 vétérans. Le chiffre de 72 % est donné par Pindula, d'autres sources donnent 71,5 %. Les causes sont discutées. Rien de tout cela n'est sur la page annoncée."
+  sources:
+    - titre: "Hyperinflation in Zimbabwe"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe"
+      type: secondaire
+
+- chapitre: "How to overcome hyperinflation"
+  passage: "while Zimbabwe was a net exporter in 1999, it became a net importer in 2003"
+  affirmation: "Zimbabwe was a net food exporter in 1999 and a net importer in 2003."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. La page annoncée parle seulement d'une forte baisse de la production alimentaire de 1999 à 2009. Je n'ai trouvé nulle part le passage d'exportateur net à importateur net."
+  sources:
+    - titre: "Hyperinflation in Zimbabwe"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe"
+      type: secondaire
+
+- chapitre: "How to overcome hyperinflation"
+  passage: "In 2006, the country introduced a new version of its currency, the ZWN, with an exchange rate of 1 to 1,000. In 2008, another denomination, the ZWR, was introduced with an exchange rate of 1 to 10 billion"
+  affirmation: "Zimbabwe redenominated at 1 to 1,000 (ZWN, 2006) and 1 to 10 billion (ZWR, 2008), leading to the 100 trillion banknote."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Les taux 1 000:1 (2006) et 10 milliards ZWN = 1 ZWR (1er août 2008) sont confirmés. Mais en 2006 la banque centrale a gardé le code ZWD, et ces détails viennent de la page Zimbabwean dollar, pas de celle annoncée."
+  sources:
+    - titre: "Hyperinflation in Zimbabwe"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "How to overcome hyperinflation"
+  passage: "In 2007, Zimbabwe's inflation rate reached the threshold of 50% per month"
+  affirmation: "Zimbabwe's inflation passed 50% per month in 2007; hyperinflation ended with dollarization in 2009."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipedia date l'entrée en hyperinflation (critère de Cagan) de février 2007, sans citer le chiffre de 50 % par mois."
+  sources:
+    - titre: "Hyperinflation in Zimbabwe"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Hyperinflation_in_Zimbabwe"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "How to overcome hyperinflation"
+  passage: "\"Everything About Bitcoin,\""
+  affirmation: "David St-Onge wrote the book Tous sur Bitcoin (Everything About Bitcoin)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Aucun livre « Everything About Bitcoin » trouvé. Le plus proche est « Bitcoin: everything you need to know » / « Tout sur bitcoin : le comprendre et l'utiliser » de David St-Onge, vu seulement sur une fiche de librairie."
+  sources: []
+
+- chapitre: "How to overcome hyperinflation"
+  passage: "\"The Reich's Banker.\""
+  affirmation: "A comic book on the Rentenmark stabilisation is called The Reich's Banker."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Probablement la série « Le Banquier du Reich » (Pierre Boisserie, Glénat, tome 1 en juin 2020), sur Hjalmar Schacht. Titre d'origine en français, vu seulement sur une fiche de librairie."
+  sources: []
+
+
+# --- The Emergence of the Second Layer of Money and Central Banks ---
+- chapitre: "The Emergence of the Second Layer of Money and Central Banks"
+  passage: "the book \"Layered Money\" by Nik Bhatia"
+  affirmation: "Layered Money is by Nik Bhatia (the course writes Nick Battia)."
+  statut: corrigee
+  avant: "by Nick Battia"
+  note: "Atelier recherche 2026-12-05 : corrigée : le livre « Layered Money » existe (Nik Bhatia, 2021) ; l'auteur s'écrivait « Nick Battia »."
+  sources:
+    - titre: "Layered Money: From Gold and Dollars to Bitcoin and Central Bank Digital Currencies"
+      auteur: "Nik Bhatia"
+      date: "2021"
+      url: "https://mises.org/mises-wire/review-nik-bhatias-layered-money-gold-and-dollars-bitcoin-and-central-bank-digital-currencies"
+      reference: "« Layered Money: From Gold and Dollars to Bitcoin and Central Bank Digital Currencies »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Emergence of the Second Layer of Money and Central Banks"
+  passage: "\"time value of BTC,\" is not his invention"
+  affirmation: "The concept of discounting promissory notes originated at the Antwerp Stock Exchange."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le texte donné est un commentaire, pas une phrase de Bhatia. Bhatia est connu pour son essai « The Time Value of Bitcoin » (2018), et l'expression « time value of BTC » apparaît dans Layered Money. Aucune source trouvée pour « not his invention »."
+  sources:
+    - titre: "Layered Money"
+      auteur: "Nik Bhatia"
+      date: "2021"
+      type: secondaire
+
+- chapitre: "The Emergence of the Second Layer of Money and Central Banks"
+  passage: "These coins, dating back to 1722, were made of silver"
+  affirmation: "The Bank of Amsterdam introduced \"gold coins\" dating from 1722 that were made of silver."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase exacte introuvable. Les pièces de 1722 connues sont souvent en cuivre ou en laiton (Rosa Americana, sous français) ; certaines sont en argent (8 reales espagnols). Impossible de savoir de quelles pièces parle le texte. Note précédente : probablement faux : Self-contradictory wording (gold coins made of silver); to check what the 1722 coin was"
+  sources: []
+
+- chapitre: "The Emergence of the Second Layer of Money and Central Banks"
+  passage: "Panic of 1857"
+  affirmation: "Caption: bank panic at Seamen's Savings Bank during the Panic of 1857."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Ce n'est pas une citation : c'est le nom d'un événement historique (crise financière de 1857 aux États-Unis). Il n'y a ni auteur ni source primaire à attribuer. Seule source : Wikipédia (secondaire)."
+  sources: []
+
+- chapitre: "The Emergence of the Second Layer of Money and Central Banks"
+  passage: "Following the bank panic of 1796"
+  affirmation: "A bank panic in 1796 led the Bank of England to suspend convertibility into gold for about two decades."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. L'article Wikipédia existe et relie l'Act de 1797 à la crise de 1796-1797 (article « Panic of 1796–1797 »). Formulation exacte « Following the bank panic of 1796 » non vérifiée. Source secondaire uniquement."
+  sources:
+    - titre: "Bank Restriction Act 1797"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bank_Restriction_Act_1797"
+      type: secondaire
+
+
+# --- Books and Resources ---
+- chapitre: "Books and Resources"
+  passage: "\"When Money Dies: The Nightmare of Deficit Spending, Devaluation, and Hyperinflation in Weimar Germany\" by Adam Fergusson"
+  affirmation: "Bibliographic reference: Fergusson, When Money Dies (1975)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Référence de livre exacte. Première édition : William Kimber & Co., 1975 ; réédition PublicAffairs en 2010. Titre et auteur confirmés par le catalogue de l'éditeur (Hachette) et par Wikipédia."
+  sources:
+    - titre: "When Money Dies"
+      auteur: "Adam Fergusson"
+      date: "1975"
+      type: secondaire
+    - titre: "When Money Dies: The Nightmare of Deficit Spending, Devaluation, and Hyperinflation in Weimar Germany"
+      auteur: "Adam Fergusson"
+      date: "1975"
+      url: "https://en.wikipedia.org/wiki/When_Money_Dies"
+      reference: "William Kimber & Co., Londres ; rééd. PublicAffairs 2010 — « When Money Dies: The Nightmare of Deficit Spending, Devaluation, and Hyperinflation in Weimar Germany »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Books and Resources"
+  passage: "\"The Economics of Inflation - A Study of Currency Depreciation in Post-War Germany\" by Costantino Bresciani-Turroni"
+  affirmation: "Bresciani-Turroni, The Economics of Inflation (1937)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Référence de livre exacte, avec l'orthographe « Costantino » correcte. Première édition anglaise : Allen & Unwin, 1937 ; réédition Routledge. Le titre complet ajoute « 1914-1923 »."
+  sources:
+    - titre: "The Economics of Inflation: A Study of Currency Depreciation in Post-War Germany, 1914-1923"
+      auteur: "Costantino Bresciani-Turroni"
+      date: "1937"
+      url: "https://www.routledge.com/The-Economics-of-Inflation-A-Study-of-Currency-Depreciation-in-Post-War-Germany-1914-1923/Bresciani-Turroni/p/book/9780415434621"
+      reference: "George Allen & Unwin, Londres ; rééd. Routledge — « The Economics of Inflation: A Study of Currency Depreciation in Post-War Germany, 1914-1923 »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Books and Resources"
+  passage: "\"This Time Is Different: Eight Centuries of Financial Folly\" by Carmen M. Reinhart and Kenneth S. Rogoff"
+  affirmation: "Reinhart and Rogoff, This Time Is Different (2009)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Référence de livre exacte : Princeton University Press, septembre 2009."
+  sources:
+    - titre: "This Time Is Different: Eight Centuries of Financial Folly"
+      auteur: "Carmen M. Reinhart, Kenneth S. Rogoff"
+      date: "2009"
+      url: "https://wcfia.harvard.edu/publications/time-different-eight-centuries-financial-folly"
+      reference: "Princeton University Press — « This Time Is Different: Eight Centuries of Financial Folly »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Books and Resources"
+  passage: "\"Dying of Money: Lessons of the Great German and American Inflations\" by Jens O. Parsson"
+  affirmation: "Jens O. Parsson, Dying of Money (1974)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Référence de livre exacte. Publié en 1974 chez Wellspring Press, Boston (d'après mes connaissances ; les résultats de recherche ne confirment pas la date). Sources en ligne secondaires uniquement."
+  sources:
+    - titre: "Dying of Money: Lessons of the Great German and American Inflations"
+      auteur: "Jens O. Parsson"
+      date: "1974"
+      url: "https://thegreatestbooks.org/books/113285"
+      reference: "Wellspring Press, Boston — « Dying of Money: Lessons of the Great German and American Inflations »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Books and Resources"
+  passage: "\"The Downfall of Money: Germany’s Hyperinflation and the Destruction of the Middle Class\" by Frederick Taylor"
+  affirmation: "Frederick Taylor, The Downfall of Money (2013)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Référence de livre exacte, confirmée par une recension de la Fed de Richmond (2014). Bloomsbury Press, New York, 2013."
+  sources:
+    - titre: "The Downfall of Money: Germany's Hyperinflation and the Destruction of the Middle Class"
+      auteur: "Frederick Taylor"
+      date: "2013"
+      url: "https://www.richmondfed.org/publications/research/econ_focus/2014/q1/book_review"
+      reference: "Bloomsbury Press, New York — « The Downfall of Money: Germany's Hyperinflation and the Destruction of the Middle Class »"
+      type: secondaire
+  consulte: 2026-12-05

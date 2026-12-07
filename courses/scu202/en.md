@@ -38,84 +38,86 @@ This course targets intermediate users who want to go further in mastering their
 <chapterId>7bf90137-7387-462d-884f-fe48e812b739</chapterId>
 
 
-Welcome to the SCU202 course, the follow-up to the SCU101 course, which will take you further in your mastery of IT security by emphasizing individual sovereignty, privacy protection, and secure management of your personal data. Here's an overview of what you'll discover throughout SCU202 course.
+### Welcome
+
+Welcome to the SCU202 course, the follow-up to the SCU101 course, which will take you further in your mastery of IT security by emphasizing individual sovereignty, privacy protection, and secure management of your personal data.
+
+### What you will learn
+
+By the end of this course, you will be able to:
+
+- **Choose your operating system with full knowledge**: compare Linux, Windows and macOS, and pick the Linux distribution and desktop environment that best fit your needs.
+- **Install and use Ubuntu**: install and configure Ubuntu, and take your first steps from the graphical interface to the terminal.
+- **Harden your computer**: protect access to your machine, apply the principle of least privilege, separate your uses with sessions, virtual machines and sandboxing, and keep your system and software up to date.
+- **Verify and protect your data**: check the integrity and authenticity of the software you download, back up and encrypt your data, and clean the metadata of your files.
+- **Browse the web more safely**: choose a browser based on its rendering engine, and apply concrete best practices against phishing, tracking and risky extensions.
+- **Take back control of your phone**: understand the strengths and limits of Android, iOS and open-source alternatives, secure your smartphone for everyday use, and communicate through secure messaging.
+- **Secure your home network**: choose and configure your router, strengthen your Wi-Fi, segment your network, manage DNS, and monitor it to detect anomalies.
+
+### Curriculum
+
+Here's an overview of what you'll discover throughout SCU202 course. The course is organized into six parts:
 
 
-### Part 1 - Introduction
+**Part 1, Introduction.** The course begins with a brief review of the concepts covered in SCU101 which will ensure that you're  fully up to date on the fundamental principles necessary to properly approach what follows.
 
 
-The course begins with a brief review of the concepts covered in SCU101 which will ensure that you're  fully up to date on the fundamental principles necessary to properly approach what follows.
-
-
-### Part 2 - From click to terminal: mastering Linux
-
-
-This part introduces the GNU/Linux system, a pillar of digital sovereignty. You'll explore the differences between Linux, Windows and macOS, discover the fascinating history of Linux and free software, and understand why Linux is often synonymous with security and freedom.
+**Part 2, From click to terminal: mastering Linux.** This part introduces the GNU/Linux system, a pillar of digital sovereignty. You'll explore the differences between Linux, Windows and macOS, discover the fascinating history of Linux and free software, and understand why Linux is often synonymous with security and freedom.
 
 
 Next, you'll learn how to choose the Linux distribution that best fits your needs and desktop environment. Finally, you will take your first steps with Ubuntu through a detailed installation and configuration guide.
 
 
-![Image](assets/fr/064.webp)
+![Ubuntu terminal running sudo apt update && sudo apt full-upgrade, waiting for the sudo password before acting with administrator rights](assets/fr/064.webp)
 
 
-### Part 3 - Securing your computer
-
-In this section, you will learn how to strengthen the security of your computer. We will approach methods to effectively protect your access and separate your uses. You'll understand the importance of regular system and software updates to minimize potential vulnerabilities.
+**Part 3, Securing your computer.** In this section, you will learn how to strengthen the security of your computer. We will approach methods to effectively protect your access and separate your uses. You'll understand the importance of regular system and software updates to minimize potential vulnerabilities.
 
 
 You'll also be trained to verify the integrity and authenticity of downloaded software to avoid infection or compromise, as well as using encryption effectively to secure your personal data and backups. Finally, you'll discover why and how to clean up your files' metadata to protect your privacy online.
 
 
-![Image](assets/fr/235.webp)
+![Ubuntu terminal running gpg --verify on the Sparrow 2.2.3 manifest, with the highlighted line reporting a good signature from Craig Raw](assets/fr/235.webp)
 
 
-### Part 4 - The browser: an OS within the OS
-
-
-Nowadays, web browsers are everywhere in our daily digital lives, and are often the primary target for cyberattacks. In this section, we retrace the history of browsers and their evolution.
+**Part 4, The browser: an OS within the OS.** Nowadays, web browsers are everywhere in our daily digital lives, and are often the primary target for cyberattacks. In this section, we retrace the history of browsers and their evolution.
 
 
 You'll then discover an overview of today's rendering engines and browsers, their pros and cons, along with concrete best practices to secure your browsing as much as possible.
 
 
-![Image](assets/fr/098.webp)
+![Web browser market share chart, 1994 to 2005: Mosaic gives way to Netscape, then Internet Explorer passes 90% before Firefox appears](assets/fr/098.webp)
 
 
-### Part 5 - Taking back control of your phone
-
-
-Today, our smartphones are extensions of both our personal and professional lives, making it so important to control their security. We'll explore in detail the various mobile operating systems, their advantages and limitations, while discovering open source alternatives to regain full sovereignty over your device.
+**Part 5, Taking back control of your phone.** Today, our smartphones are extensions of both our personal and professional lives, making it so important to control their security. We'll explore in detail the various mobile operating systems, their advantages and limitations, while discovering open source alternatives to regain full sovereignty over your device.
 
 
 You'll then learn the best practices for everyday security, from updates to separating your personal and professional data. Finally, you'll discover secure communication tools and alternative open source applications to enhance the privacy and security of your phone.
 
 
-![Image](assets/fr/142.webp)
+![Smartphone lock methods ranked: password and PIN code in green, face and fingerprint biometrics in yellow, unlock pattern and no lock in red](assets/fr/142.webp)
 
 
-### Part 6 - Securing your local network
-
-
-Your home network is an important critical point when it comes to security. We'll start by taking a look at how a local network works, before moving on to the practical steps involved in securing it effectively.
+**Part 6, Securing your local network.** Your home network is an important critical point when it comes to security. We'll start by taking a look at how a local network works, before moving on to the practical steps involved in securing it effectively.
 
 
 You'll learn how to choose and configure a secure router, segment your network, strengthen your Wi-Fi network, and deploy monitoring tools to quickly detect any anomalies.
 
 
-![Image](assets/fr/193.webp)
-
-
-### Part 7 - Final section
+![Diagram of a request to planb.network going from the laptop through router, modem and ISP to the Plan ₿ Network server, and the page coming back](assets/fr/193.webp)
 
 
 To wrap up the course, you'll be able to attempt the final exam to obtain your certificate and verify your comprehension of the topics discussed.
 
 
-![Image](assets/fr/274.webp)
+![Plan ₿ Network completion diplomas and certificates fanned out around a stamp icon: the certificate earned by passing the final exam](assets/fr/274.webp)
 
 
 Are you ready to fully take control of your IT security, strengthen your individual sovereignty and guarantee your online privacy? Let's go!
+
+### About the course author
+
+**[Loïc Morel](https://planb.academy/professors/loic-morel)** writes educational content about Bitcoin. Loïc is behind [Pandul](https://www.pandul.fr/), and you can also follow Loïc's work on [Twitter](https://twitter.com/Loic_Pandul) and on Nostr.
 
 
 
@@ -147,7 +149,7 @@ Another good practice covered in the course involved cookies, those little files
 Generally speaking, secure browsing requires a certain amount of caution: avoid clicking on unknown links, avoid suspicious sites, and use a secure, up-to-date browser.
 
 
-![Image](assets/fr/268.webp)
+![Tor Browser logo next to a laptop showing its home page, “Explore. Privately.”: a secure browser for safer browsing](assets/fr/268.webp)
 
 
 ### Understanding VPNs and securing your Internet connection
@@ -159,7 +161,7 @@ SCU101 introduced you to the concept of a VPN (Virtual Private Network). In prac
 Moreover, we had seen that on public Wi-Fi networks, the connection is particularly exposed. That's why using a VPN is essential. If you can't use one, connect only to HTTPS sites to protect your data exchanges.
 
 
-![Image](assets/fr/269.webp)
+![Diagram comparing a connection without VPN, unencrypted through the ISP, and with VPN, encrypted from the VPN client to the VPN server](assets/fr/269.webp)
 
 
 ### Careful use of your computer
@@ -168,7 +170,7 @@ Moreover, we had seen that on public Wi-Fi networks, the connection is particula
 Security also means knowing your operating system (OS). You've explored the three main OSes: Windows, macOS and Linux, each with its own security features. On Windows especially, an up-to-date antivirus is essential to detect and block malware.
 
 
-![Image](assets/fr/270.webp)
+![Ubuntu logo next to a laptop showing the Ubuntu desktop: Linux, one of the three main operating systems with Windows and macOS](assets/fr/270.webp)
 
 
 SCU101 also warned you to never plug in unknown USB drives into your computer, as they may contain malware that could infect your system.
@@ -186,7 +188,7 @@ One of the most common attacks is phishing, in which fraudulent messages are sen
 Another major threat is ransomware, which blocks your data by encrypting it and demanding a ransom. To deal with this, regular backup of your data is essential.
 
 
-![Image](assets/fr/271.webp)
+![Laptop showing the WannaCry ransomware window: the files are encrypted and a ransom in bitcoin is demanded before a countdown ends](assets/fr/271.webp)
 
 
 ### Secure your mailboxes effectively
@@ -198,7 +200,7 @@ SCU101 particularly emphasized the importance of securing your e-mail, the gatew
 So you've seen the importance of creating secure, dedicated e-mail addresses. It is wise to have a specific e-mail address reserved for account recovery, separate from your main address.
 
 
-![Image](assets/fr/272.webp)
+![Proton Mail logo next to a laptop showing its inbox: a secure e-mail service for a dedicated address](assets/fr/272.webp)
 
 
 ### The importance of password managers
@@ -210,13 +212,13 @@ Digital security heavily relies on the quality of your passwords. SCU101 explain
 Password managers greatly simplify the task for you, since you only have to remember one master password for all the others.
 
 
-![Image](assets/fr/273.webp)
+![Bitwarden and KeePass logos: two password managers that generate and store a unique password for each service](assets/fr/273.webp)
 
 
 ### Two-factor authentication (2FA)
 
 
-Finally, SCU101 introduced you to two-factor authentication (2FA). The principle consists of performing authentication in two separate steps: your usual password and a second factor, like a temporary code generated by an application like Google Authenticator or Authy, or a hardware key like YubiKey.
+Finally, SCU101 introduced you to two-factor authentication (2FA). The principle consists of performing authentication in two separate steps: your usual password and a second factor, like a hardware key such as a YubiKey, or a temporary code generated by an application like Aegis or Ente Auth.
 
 
 2FA protects your accounts considerably better: even if your password is compromised, access remains impossible without the second factor. Be aware that codes sent by SMS or e-mail are less secure, as they can be intercepted or diverted.
@@ -253,7 +255,7 @@ An operating system is a set of central programs that acts as an intermediary be
 In concrete terms, the operating system receives, processes and then responds to requests from your software, using the computer's resources as efficiently as possible. It manages the simultaneous execution of several programs, controls the components of the PC, manages connections, allows file management, and ensures data security through authorization and authentication mechanisms.
 
 
-![Image](assets/fr/001.webp)
+![Layer diagram: the user, the applications, the operating system (Windows, macOS, Linux) in orange, then the computer, linked by arrows](assets/fr/001.webp)
 
 
 Without an operating system, each software program would have to include its own way of communicating with the hardware, making interaction between different programs almost impossible. Its role is therefore essential.
@@ -262,7 +264,7 @@ Without an operating system, each software program would have to include its own
 That's exactly how early computers operated. The very first operating system, GM-NAA I/O, didn't appear until 1956.  It brought in batch processing, which automated task management. The 1960s saw the appearance of multi-programming and time-sharing with CTSS (1961) and Multics (1969), which allowed several users to interact simultaneously with the same system. Then, in the 1970s, the invention of Unix revolutionized computing with its portability, multitasking management and simplicity.
 
 
-![Image](assets/fr/004.webp)
+![Timeline of operating systems from GM-NAA I/O in 1956 through CTSS, Multics, Unix, MS-DOS, Windows, Mac OS X and Ubuntu to Windows 11 in 2021](assets/fr/004.webp)
 
 
 ### The main operating systems and their market shares
@@ -296,10 +298,7 @@ macOS, meanwhile, has a market share of around 16%, and is generally chosen for 
 Linux remains a minority on personal computers (around 4%), but dominates servers (around 63%) and supercomputers (100%), thanks to its stability and performance.
 
 
-![Image](assets/fr/002.webp)
-
-
-*Source April 2025: [StatCounter Global Stats - OS Market Share](https://gs.statcounter.com/os-market-share/desktop/worldwide)*
+![Pie chart of desktop OS market share: Windows 71%, macOS 15.6%, Linux 4.3%, Chrome OS 1.8% and others 7.3%](assets/fr/002.webp "Source April 2025: StatCounter Global Stats - OS Market Share")
 
 
 Linux is also massively integrated into embedded devices such as routers, connected TVs, smartphones (Android is based on a Linux kernel) and even in the automotive industry. Windows maintains a strong presence in business, while macOS is favored by professionals in certain fields.
@@ -318,7 +317,7 @@ Windows is a proprietary operating system developed by Microsoft. It is installe
 For inexperienced users or those with limited needs (office work, multimedia, web browsing), Windows can be a simple entry point, benefiting from extensive documentation and fast learning curve. But in reality, the only field in which Windows clearly outperforms macOS and Linux is video games.
 
 
-![Image](assets/fr/005.webp)
+![Xbox Game Pass and Windows 11 banner over game covers such as Halo Infinite and Forza Horizon 5: video games, Windows’ strong point](assets/fr/005.webp)
 
 
 One of Windows' key strengths is the richness of its software ecosystem: almost all commercial programs (office suites, professional software, video games and hardware drivers) are compatible with Windows. For users looking for a ready-to-use solution with minimal configuration, this can be a logical choice.
@@ -330,13 +329,13 @@ However, this accessibility comes with a cost. Windows is a proprietary, central
 In terms of security, Windows is a prime target for malware. Its popularity and certain historical structural flaws partly explain this situation. Efforts have certainly been made in recent years (notably with Windows Defender and UAC), but overall it remains designed more for ease of use than resilience and user control.
 
 
-![Image](assets/fr/007.webp)
+![Windows Defender logo, a blue shield split into four panes: the antivirus built into Windows](assets/fr/007.webp)
 
 
 In my opinion, Windows occupies an unasserted central position: it can be secure, but less than Linux and macOS; it allows a certain amount of control, but much less than Linux; it is neither as powerful as macOS, nor as simple as Chrome OS or some beginner-friendly Linux systems. It's average in all aspects, without being truly bad in any area (except privacy, by default).
 
 
-![Image](assets/fr/006.webp)
+![Windows 11 logo](assets/fr/006.webp)
 
 
 When it comes to digital sovereignty and technical mastery, Windows quickly shows its limitations. Its model is based on an unbalanced relationship between the user and the publisher, to the benefit of the latter. For those who deeply want to understand, personalize and secure their computer, it's not a very suitable operating system.That is why, we won't dwell further on Windows in SCU202.
@@ -348,13 +347,13 @@ When it comes to digital sovereignty and technical mastery, Windows quickly show
 macOS is the operating system developed by Apple for its Mac computers.It is a system that inherits from Unix, via the NeXTSTEP system, which was acquired by Apple in 1997. macOS is based on a kernel called "*XNU*", which combines elements of BSD (*Berkeley Software Distribution*) and a Mach microkernel.
 
 
-![Image](assets/fr/008.webp)
+![NeXT cube logo next to a NeXTSTEP desktop with its file viewer and mail windows: the system macOS inherits from](assets/fr/008.webp)
 
 
 This solid foundation provides good stability, efficient resource management and a relatively secure architecture by default. Added to this is a particularly polished graphical interface, designed for a smooth user experience.
 
 
-![Image](assets/fr/003.webp)
+![Family tree from Unix (1969) through BSD, Mach, NeXTSTEP and OPENSTEP to Darwin/XNU (1999) and Mac OS X 10.0 (2001): macOS’s Unix roots](assets/fr/003.webp)
 
 
 One of the major strengths of macOS lies in the vertical integration of hardware and software. Apple controls the entire chain, from processor design to the smallest details of interface. The result is a generally reliable system, with few hardware bugs and optimized for performance.
@@ -363,7 +362,7 @@ One of the major strengths of macOS lies in the vertical integration of hardware
 However, this integration has the disadvantage of being increasingly locked into the Apple ecosystem. macOS is a partly proprietary system (with mostly closed source code) that only runs on hardwares manufactured by Apple. Users have little control over updates, advanced system configuration options or choice of hardware components. Hardware is difficult to modify or repair, and is often software-locked.
 
 
-![Image](assets/fr/009.webp)
+![An iMac, a MacBook Air and a MacBook Pro running macOS apps: Apple’s tight integration of hardware and software](assets/fr/009.webp)
 
 
 In terms of privacy, although macOS is less intrusive than Windows, it remains tied to a logic of data collection, cloud synchronization and dependence on centralized services. Most of the system's advanced functions rely on a permanent connection to the Apple ecosystem (iCloud, App Store, Siri...), which limits the user's independence.
@@ -381,7 +380,7 @@ GNU/Linux distinguishes itself strongly from the previous two by its free and op
 Linux's main assets are its robustness, stability and high level of security. Being open source, its code can be audited by any user or organization, which greatly limits the risk of malware or backdoors. Linux is very powerful, generally consuming fewer resources than Windows, and is particularly well suitable for modest hardware configurations or intensive use such as computing, server administration or cybersecurity.
 
 
-![Image](assets/fr/010.webp)
+![The GNU gnu head and Tux the penguin: the two halves of GNU/Linux](assets/fr/010.webp)
 
 
 However, Linux also presents a certain complexity for beginners. The large number of Linux available distributions can be confusing for uninitiated users. Similarly, the initial handling of the system, although simplified by some distributions, may require some prior learning to master it properly, particularly in view of the regular use of the terminal (command line). And that's just what this first part of the SCU202 course is all about!
@@ -415,7 +414,7 @@ Before looking at GNU/Linux distributions and the place this system occupies in 
 The birth of Linux cannot be understood without mentioning its direct ancestor: Unix. Created in the late 1960s and early 1970s by Ken Thompson, Dennis Ritchie and their colleagues at AT&T Bell Labs, Unix marked a major turning point in the history of operating systems. Initially developed in *Assembler*, then rewritten in *C* by Dennis Ritchie in 1973, Unix laid the foundations for a radically new OS model based on modularity and simplicity.
 
 
-![Image](assets/fr/011.webp)
+![Black and white photo of Ken Thompson and Dennis Ritchie, the creators of Unix at AT&T Bell Labs](assets/fr/011.webp)
 
 
 This approach is reflected in the founding principle articulated by Doug McIlroy:
@@ -432,10 +431,7 @@ It was at this point that Unix emerged, initially named "*UNICS*" for "*UNiplexe
 From the 1970s onwards, Unix developed in a research context, before being widely distributed in universities from 1975 onwards, not least because of the antitrust restrictions imposed on AT&T. This favored its adoption in many laboratories, such as Berkeley, where the BSD (*Berkeley Software Distribution*) branch was born. At the same time, AT&T began marketing Unix in the 1980s, leading to a proliferation of incompatible proprietary versions (System V, Xenix, SunOS, AIX, Solaris, HP-UX, etc.).
 
 
-![Image](assets/fr/012.webp)
-
-
-*Source: Unix history-simple, by Eraserhead1, Infinity0 and Sav_vas, image derived from the Unix History diagram by Éric Lévenez, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Unix_history-simple.svg).*
+![Unix history diagram from 1969 to 2023: BSD, System V, SunOS, AIX, HP-UX, Solaris, macOS and Linux branches, coloured open, mixed or closed source](assets/fr/012.webp "Source: Unix history-simple, by Eraserhead1, Infinity0 and Sav_vas, image derived from the Unix History diagram by Éric Lévenez, Wikimedia Commons.")
 
 
 The growing fragmentation between these branches (BSD on the academic side, and System V in particular on the industrial side) created considerable confusion and limited system interoperability. To find a stable, portable, royalty-free equivalent of Unix, the community launched several initiatives, including the GNU project in 1983, followed by the development of the Linux kernel in 1991, which filled the gap left by the absence of a free kernel in the GNU ecosystem. This was the starting point for the GNU/Linux system.
@@ -444,10 +440,10 @@ The growing fragmentation between these branches (BSD on the academic side, and 
 ### The GNU Project
 
 
-The GNU project (a recursive acronym for "*GNU's Not Unix*") was officially announced by Richard Stallman on September 27, 1983, in specialized newsgroups. At the time, Stallman was still working at MIT's Artificial Intelligence Laboratory. On January 5, 1984, he voluntarily resigned from his position to ensure that the code he was about to write could not be claimed by his employer. He then began development of GNU, with the aim of creating a completely free operating system, i.e. one that respected four fundamental freedoms: free execution, free study, free modification and free redistribution.
+The GNU project (a recursive acronym for "*GNU's Not Unix*") was officially announced by Richard Stallman on September 27, 1983, in specialized newsgroups. At the time, Stallman was still working at MIT's Artificial Intelligence Laboratory. In January 1984, he voluntarily resigned from his position to ensure that the code he was about to write could not be claimed by his employer. He then began development of GNU, with the aim of creating a completely free operating system, i.e. one that respected four fundamental freedoms: free execution, free study, free modification and free redistribution.
 
 
-![Image](assets/fr/013.webp)
+![The GNU project logo, a drawn gnu head](assets/fr/013.webp)
 
 
 Beyond its technical aspects, the GNU project is part of a philosophy inherited from the hacker culture of the 1970s: a culture based on knowledge sharing, peer cooperation and free access to source code. Richard Stallman wanted to preserve the spirit of collaboration that dominated the early days of computing, when manufacturers still freely distributed the source code of their systems. The GNU project aims not only to offer a free operating system, but to defend a political and ethical vision of computing: that of knowledge accessible to all, without monopoly or proprietary lock-in. The aim is to prevent users from becoming prisoners of software they can neither understand nor modify, and to promote emancipatory computing.
@@ -456,7 +452,7 @@ Beyond its technical aspects, the GNU project is part of a philosophy inherited 
 With this in mind, Stallman founded the *Free Software Foundation* (FSF) in 1985, an organization dedicated to encouraging and promoting the use and creation of free software.
 
 
-![Image](assets/fr/014.webp)
+![Free Software Foundation logo, the FSF founded by Richard Stallman in 1985](assets/fr/014.webp)
 
 
 GNU quickly provides a series of essential tools for its system:
@@ -470,13 +466,13 @@ GNU quickly provides a series of essential tools for its system:
 - GDB (debugger)
 
 
-![Image](assets/fr/018.webp)
+![GCC logo, a gnu breaking out of an egg: the GNU C compiler](assets/fr/018.webp)
 
 
 Some external bricks are also integrated, such as the X Window System, the TeX composition engine and the Mach microkernel, used with the GNU Hurd server package (together, Mach and Hurd fulfill the same roles as a classic Unix kernel, but in a microkernel + server architecture). This kernel replacement project was ambitious but highly complex. It will never become fully functional, leaving room for the Linux kernel.
 
 
-![Image](assets/fr/019.webp)
+![Monolithic kernel versus microkernel: in the first, drivers, file system and scheduler run in kernel space; in the second, servers run in user space](assets/fr/019.webp)
 
 
 Most of GNU was developed by volunteers, some in their spare time, others funded on an ad hoc basis by companies, universities, or associations. At the end of the 1980s, the FSF began to hire developers to speed up the work. Some companies, such as Cygnus Solutions (later part of Red Hat), played an active role in maintaining and marketing GNU Free Software.
@@ -491,13 +487,13 @@ When Linus Torvalds published his Linux kernel in 1991, it fitted in perfectly w
 The story of the Linux kernel begins in 1991, with Linus Torvalds, then a computer science student at the University of Helsinki, Finland. Dissatisfied with the limitations of Minix, a minimalist Unix operating system designed by Andrew S. Tanenbaum for educational purposes, Torvalds set about developing his own kernel for his personal computer, simply with the aim of learning by doing. On August 25, 1991, he publicly announced his project on the Usenet forum, modestly stating that it was still rudimentary and experimental. In early 1992, version 0.12 of the project was released under the GNU GPL free license.
 
 
-![Image](assets/fr/016.webp)
+![Black and white photo of a young Linus Torvalds typing at his computer, the student who created the Linux kernel in 1991](assets/fr/016.webp)
 
 
 This kernel, initially named Freax and later renamed Linux (a contraction of "Linus" and "Unix"), soon attracted the attention of other passionate developers. An international community spontaneously sprang up to contribute to the freely accessible source code. Unlike GNU, Linux is initially just a kernel: the software component responsible for managing the machine's hardware resources. Combined with the tools and applications already developed by the GNU project, this kernel finally provides a completely free and functional operating system. This combination is referred to as "GNU/Linux" to emphasize the synergy between the two projects. In common parlance, however, this operating system is generally referred to simply as "Linux".
 
 
-![Image](assets/fr/017.webp)
+![Tux, the seated penguin mascot of the Linux kernel](assets/fr/017.webp)
 
 
 → ***Tux***: the mascot and logo of the Linux kernel, created in 1996 by Larry Ewing using GIMP software.
@@ -515,10 +511,7 @@ While Richard Stallman and the FSF strongly advocate the idea of free software b
 Richard Stallman openly criticizes the use of the term "open source", deeming it too neutral, even depoliticized. He insists on the term "free software" to emphasize that the central issue is not technical, but social: that of users' freedom.
 
 
-![Image](assets/fr/015.webp)
-
-
-**Source: Nathaniel Welch**
+![Richard Stallman holding a sign reading “With Free Software You Have FREEDOM!”](assets/fr/015.webp "Source: Nathaniel Welch")
 
 
 The distinction between the two terms therefore lies in the underlying motivation: the free software movement primarily promotes a philosophy of individual and collective freedom with regard to software, while open source primarily values technical efficiency, transparency and collaboration as the means to a better product.
@@ -565,7 +558,7 @@ Each Linux distribution includes :
 - configuration scripts, documentation and, in some cases, support services
 
 
-![Image](assets/fr/050.webp)
+![Diagram of a Linux distribution: the Linux kernel between free and commercial software, plus distribution-specific software, user manuals and support](assets/fr/050.webp)
 
 
 This assembly work is specific to each distribution, which selects its components according to its philosophy (simplicity, lightness, security, stability, innovation, etc.), its target audiences (beginners, businesses, servers, workstations, embedded machines, ec.) and its development cycle (*rolling release* or *stable*). For example, Arch Linux focuses on structural simplicity and technical transparency, while Ubuntu concentrates on user experience and mainstream compatibility (but we'll come back to this in the final section of this chapter).
@@ -606,7 +599,7 @@ Developed at the University of Manchester, MCC Interim Linux is considered the v
 The SLS distribution is the very first to offer a more complete installation with a windowing system (X Window), shell, compiler and other preconfigured tools. Its aim is to provide a Unix-like system that can be used by the general public.
 
 
-![Image](assets/fr/049.webp)
+![Softlanding Linux System (SLS) MESH shell from 1994: a two-pane file manager listing the root directories with their permissions](assets/fr/049.webp)
 
 
 In its early days, SLS was a great success, but users soon voiced criticism of its instability and certain maintenance decisions. This prompted several developers to launch parallel projects, either to improve SLS or to replace it. Thus began the great tree of Linux distributions and their segmentation into families.
@@ -622,7 +615,7 @@ SLS no longer exists. Its last known version dates back to late 1994.
 Patrick Volkerding launched Slackware somewhat by accident, fixing and improving bugs in SLS as part of a school project at Minnesota State University. Through numerous modifications and optimizations, his modified version of SLS eventually became a truly independent Linux distribution, likely to appeal to the public disappointed by SLS's limitations. After obtaining the approval of his university, he published the first version of his distribution under the name Slackware on July 17, 1993.
 
 
-![Image](assets/fr/048.webp)
+![Patrick Volkerding, creator of Slackware, standing at a Slackware Linux exhibition booth decorated with Tux](assets/fr/048.webp)
 
 
 Slackware quickly became the most widely used Linux distribution in the 1990s. Its simple architecture, configuration shell scripts, respect for Unix standards and lack of abstraction made it a benchmark for advanced users looking for a minimalist, transparent system.
@@ -638,19 +631,13 @@ Slackware is still maintained today, making it the oldest Linux distribution sti
 Around the same time, Ian Murdock launched the Debian distribution, in a spirit very different from the practices of the time, notably those embodied by distributions like SLS, often maintained by a single person. Murdock conceived Debian as a structured community project, developed in an open way, in the spirit of free software and the GNU project. Unlike many other Linux distributions, Debian is a non-commercial distribution.
 
 
-![Image](assets/fr/047.webp)
-
-
-*Ian Murdock. Source: [Ilya Schurov CC BY-SA 2.0](https://www.flickr.com/photos/ivoyager/2398462112/).*
+![Photo of Ian Murdock, founder of Debian](assets/fr/047.webp "Ian Murdock. Source: Ilya Schurov CC BY-SA 2.0.")
 
 
 From a technical point of view, Debian distinguished itself from the outset by the quality of its packaging system, the traceability of updates, and above all by the introduction of a high-performance package manager, *dpkg*, quickly supplemented by *APT* in 1998, which enables automated and reliable management of software dependencies.
 
 
-![Image](assets/fr/046.webp)
-
-
-*Debian 1.3 (1997). Source: The Linux Distribution Archive*
+![Old Debian desktop: the Debian website in the Iceweasel browser, with mutt mail and vim terminal windows on top](assets/fr/046.webp "Debian 1.3 (1997). Source: The Linux Distribution Archive")
 
 
 Early on, the project formalized its ethical commitments with the publication of the *Debian Social Contract* and the Debian Free Software Guidelines (DFSG), to establish a clear charter on code freedom and transparency. Sponsored for a time by the Free Software Foundation, Debian then became legally independent by founding the non-profit organization Software in the Public Interest (SPI) in 1997.
@@ -666,13 +653,10 @@ Debian thus became one of the technical and ideological pillars of the GNU/Linux
 Marc Ewing published the first version of Red Hat Linux in 1994. This marked the birth of a distribution that would play a central role in the professionalization of Linux. Fascinated by the Unix universe, Ewing created a structured, accessible version of Linux, incorporating an important tool: the *Red Hat Package Manager* (RPM), which standardized the format of software packages and facilitated their installation, updating and removal, particularly in professional environments. This format would become a widely adopted standard.
 
 
-In 1995, Bob Young, founder of the AAC Corporation specializing in Linux software accessories, bought out Marc Ewing's company. The merger of the two entities gave birth to Red Hat Software. Together, they developed an original business model: the distribution of open-source software coupled with support and certification services for businesses. This business model became a benchmark, and can be found in many of the projects in the Bitcoin ecosystem.
+In 1995, Bob Young, founder of the ACC Corporation specializing in Linux software accessories, bought out Marc Ewing's company. The merger of the two entities gave birth to Red Hat Software. Together, they developed an original business model: the distribution of open-source software coupled with support and certification services for businesses. This business model became a benchmark, and can be found in many of the projects in the Bitcoin ecosystem.
 
 
-![Image](assets/fr/045.webp)
-
-
-*Bob Young and Marc Ewing. Photographer: Candice C Cusic/AP*
+![Bob Young and Marc Ewing, the founders of Red Hat Software, both wearing a red fedora](assets/fr/045.webp "Bob Young and Marc Ewing. Photographer: Candice C Cusic/AP")
 
 
 In 2003, Red Hat made a strategic split: the community branch became Fedora, an innovation laboratory with a rapid development cycle, while the commercial branch was transformed into Red Hat Enterprise Linux (RHEL), a certified, stable, long-term distribution designed for business-critical infrastructures. Since then, Fedora has been used as a testbed for technologies that will later be more rigorously integrated into RHEL. With this organization, Red Hat has succeeded in reconciling community agility and industrial rigor.
@@ -690,7 +674,7 @@ These pioneering distributions established today's major Linux families, each of
 This family is built around the APT package manager and the `.deb` package format. Debian stands out for its rigorous approach to free software and its robust dependency management system.
 
 
-![Image](assets/fr/044.webp)
+![Debian logo, the red swirl above the word debian](assets/fr/044.webp)
 
 
 Ubuntu, derived directly from Debian, popularizes Linux through its ease of installation and use. Ubuntu has many official variants, such as Kubuntu (KDE environment) and Xubuntu (XFCE). Other important Debian-based distributions are Linux Mint (also derived from Ubuntu), Kali Linux (computer security), and Raspberry Pi OS for Raspberry Pi microcomputers.
@@ -705,7 +689,7 @@ It's this family that we'll be concentrating on next, as it brings together some
 Centered around the RPM format (*Red Hat Package Manager*), this family therefore includes Fedora, the innovative community distribution serving as the technical basis for Red Hat Enterprise Linux (RHEL), a commercial distribution aimed at enterprises and renowned for its long-term stability.
 
 
-![Image](assets/fr/043.webp)
+![Red Hat logo, a red fedora with a black band](assets/fr/043.webp)
 
 
 Several major distributions are directly derived from RHEL, with the aim of offering free and compatible alternatives, without the expense of commercial support. Among them, CentOS long held an important place as a community clone of RHEL, until Red Hat changed its nature in 2020 to CentOS Stream, an intermediate version between Fedora and RHEL. This decision led to the creation of new forks such as AlmaLinux and Rocky Linux.
@@ -720,7 +704,7 @@ Other important distributions from this family include Oracle Linux, with specif
 The Arch Linux family is distinguished by a philosophy radically opposed to that of off-the-shelf distributions. They are minimalist, and designed according to the "*KISS*" ("*Keep It Simple, Stupid*") principle. Arch Linux provides a basic, uncluttered system, which the user has to build manually according to his or her needs.
 
 
-![Image](assets/fr/041.webp)
+![Arch Linux logo](assets/fr/041.webp)
 
 
 This approach is based on a *rolling release* model, where packages are updated continuously, without the need to reinstall the system with each major release. The Pacman package manager is fast and lightweight, making it easy to install and update software, and the AUR (*Arch User Repository*), a community repository, provides access to a vast array of unofficial and development packages.
@@ -732,7 +716,7 @@ https://planb.academy/tutorials/computer-security/operating-system/arch-linux-7a
 The best-known is Manjaro, which retains Arch's technical base while offering simplified installation, preconfigured desktop environments and a slightly delayed release cycle to stabilize updates.
 
 
-![Image](assets/fr/042.webp)
+![Manjaro logo, the Arch-based distribution](assets/fr/042.webp)
 
 
 #### The Slackware family
@@ -744,7 +728,7 @@ Slackware remains faithful to historic Unix principles, with an emphasis on simp
 This minimalist approach, combined with high stability, makes Slackware a distribution favored by experienced users or Unix purists, especially in contexts where predictability and control are important (servers, embedded systems, mission-critical environments, etc.).
 
 
-![Image](assets/fr/040.webp)
+![Slackware 15.0 KDE Plasma desktop: the Slackware Package Tool (pkgtool) in Konsole next to the About this System panel](assets/fr/040.webp)
 
 
 Slackware has spawned a number of derivative distributions, some of which seek to modernize its use while retaining its spirit: Salix, Porteus, Slackel...
@@ -756,10 +740,10 @@ Despite a smaller community than Debian or Red Hat, the Slackware family remains
 #### The Gentoo family
 
 
-An offshoot of the Enoch Linux project created in 1999, Gentoo was created by Daniel Robbins with the aim of designing a highly customizable distribution, with no precompiled binaries, and optimized for the user's hardware. Renamed Gentoo (after the Papuan penguin, one of the fastest penguins), the distribution is based on compiling packages from source, enabling very fine-tuned optimizations thanks to the use of *Portage*, a package management system inspired by BSD ports. Gentoo is aimed at experienced users looking for performance, control and lightness, at the price of longer installation and maintenance times.
+Initially released in 1999 as Enoch Linux, Gentoo was created by Daniel Robbins with the aim of designing a highly customizable distribution, with no precompiled binaries, and optimized for the user's hardware. Renamed Gentoo (after the Papuan penguin, one of the fastest penguins), the distribution is based on compiling packages from source, enabling very fine-tuned optimizations thanks to the use of *Portage*, a package management system inspired by BSD ports. Gentoo is aimed at experienced users looking for performance, control and lightness, at the price of longer installation and maintenance times.
 
 
-![Image](assets/fr/038.webp)
+![Gentoo logo, a purple and white 3D comma-shaped “g”, for the source-based Gentoo family of distributions](assets/fr/038.webp)
 
 
 Several derivatives have been created to extend its use: Funtoo, Redcore Linux (Sabayon), Calculate Linux, Pentoo, etc.
@@ -768,7 +752,7 @@ Several derivatives have been created to extend its use: Funtoo, Redcore Linux (
 Finally, ChromeOS, the operating system developed by Google for its Chromebooks, was originally derived from Gentoo, although it has since departed from it considerably.
 
 
-![Image](assets/fr/039.webp)
+![ChromeOS desktop with a Chrome window and the quick settings panel open: Google’s Chromebook system, originally derived from Gentoo](assets/fr/039.webp)
 
 
 To find out more about the Linux distribution families and visualize the branches of each, I recommend you consult this excellent and very comprehensive diagram on Wikimedia: [*Linux Distribution Timeline*](https://upload.wikimedia.org/wikipedia/commons/1/1b/Linux_Distribution_Timeline.svg).
@@ -790,7 +774,7 @@ The choice of a Linux distribution depends on your specific needs, your technica
 Developed by Canonical and launched in 2004, Ubuntu is one of the world's most popular distributions. Based on Debian, it offers a regular release cycle, with stable LTS (*Long Term Support*) versions maintained for five years. Ubuntu stands out for its excellent hardware compatibility, large community and abundant documentation, making it a very safe choice for beginners. In fact, we'll be using Ubuntu for the rest of the SCU202 training course, as it's a solid entry point into the world of GNU/Linux. Ubuntu integrates the GNOME desktop environment by default, with a few specific adjustments.
 
 
-![Image](assets/fr/020.webp)
+![Ubuntu desktop with its GNOME dock on the left and crown wallpaper, the distribution used for the rest of SCU202](assets/fr/020.webp)
 
 
 https://planb.academy/tutorials/computer-security/operating-system/ubuntu-78a3be56-5d51-4ec3-8629-0dd27c352ab5
@@ -807,7 +791,7 @@ https://planb.academy/tutorials/computer-security/operating-system/linux-mint-da
 Mint stands out for its simplicity, the presence by default of multimedia codecs and a well-designed update tool. On the other hand, it relies heavily on Ubuntu's infrastructure, making it dependent on Ubuntu's technical choices (particularly at kernel and repository level). Mint is particularly well-suited to non-technical users, or those who want a ready-to-use system that doesn't require too much learning.
 
 
-![Image](assets/fr/021.webp)
+![Linux Mint Cinnamon desktop with the Windows-like bottom-left application menu open on the Office category](assets/fr/021.webp)
 
 
 
@@ -820,7 +804,7 @@ Created in 2008 by an Irish team, Zorin OS explicitly targets Windows and macOS 
 Installation is smooth, essential software is pre-installed, and the "Lite" version lets you run the system on older machines. Some editions, such as "Pro", are not free (around €50), but the free version is still fully functional. Zorin OS is a good choice for those looking for a visually familiar, well-integrated environment with no manual configuration.
 
 
-![Image](assets/fr/022.webp)
+![Zorin OS layout choices: macOS-like, Windows Classic-like, Windows 11-like, ChromeOS-like, GNOME 2-like and Ubuntu-like desktops](assets/fr/022.webp)
 
 
 
@@ -831,7 +815,7 @@ Launched in 2011, elementary OS is an Ubuntu-based distribution that focuses abo
 https://planb.academy/tutorials/computer-security/operating-system/elementary-os-757a20be-22b5-484c-a032-2bdd909860ac
 
 
-![Image](assets/fr/023.webp)
+![elementary OS Pantheon desktop on a laptop, with the Applications grid open and a macOS-style dock at the bottom](assets/fr/023.webp)
 
 
 
@@ -841,10 +825,7 @@ https://planb.academy/tutorials/computer-security/operating-system/elementary-os
 Developed by the American company System76, Pop!OS is also based on Ubuntu. It targets both desktop users and developers, with a modified interface GNOME (and recently an in-house environment called COSMIC). Pop!OS integrates optimizations for NVIDIA GPUs by default, and features a mosaic window management mode. The system remains simple to use, but also offers advanced out-of-the-box functionalities. It is aimed at intermediate users, students or professionals who want an efficient system without having to configure their environment by hand.
 
 
-![Image](assets/fr/024.webp)
-
-
-*Source: [By Allman - Own work, CC BY-SA 4.0](https://commons.wikimedia.org/w/index.php?curid=114760696).*
+![Pop!_OS COSMIC desktop with the application library open on the Utilities folder and a dock at the bottom](assets/fr/024.webp "Source: By Allman - Own work, CC BY-SA 4.0.")
 
 
 #### Intermediate and high-performance distributions
@@ -857,7 +838,7 @@ Developed by the American company System76, Pop!OS is also based on Ubuntu. It t
 Fedora is a Red Hat-backed distribution, oriented towards the latest technologies (Wayland, PipeWire, Flatpak...). It uses the RPM format and the `dnf` package manager. Its rapid release cycle means that your system is always up to date, but you'll need to keep up with regular updates. It's an ideal distribution for developers or technical users looking for a modern system.
 
 
-![Image](assets/fr/025.webp)
+![Fedora KDE Plasma desktop playing music in Elisa and a Blender open movie in the Haruna video player](assets/fr/025.webp)
 
 https://planb.academy/tutorials/computer-security/operating-system/fedora-8c17b6ca-5acb-4825-a069-4474375534b0
 
@@ -867,7 +848,7 @@ https://planb.academy/tutorials/computer-security/operating-system/fedora-8c17b6
 openSUSE is available as a rolling release or stable distribution. It features the YaST tool for system configuration, and allows versatile use with several graphical environments. It requires a little more experience, but remains robust for everyday use.
 
 
-![Image](assets/fr/026.webp)
+![openSUSE Leap 15.5 Plasma desktop showing the “Ahoy, this is openSUSE” welcome window with Basics and Support buttons](assets/fr/026.webp)
 
 
 
@@ -877,7 +858,7 @@ openSUSE is available as a rolling release or stable distribution. It features t
 Debian exists in several branches, including *Stable* (very reliable, but older software) and *Testing* (more up-to-date, but slightly less proven). It uses `apt` and is known for its rigor, free philosophy and high compatibility. Debian is a good choice for users looking for stability, system administrators...
 
 
-![Image](assets/fr/027.webp)
+![Debian 12 GNOME activities overview: Firefox on debian.org and a terminal showing neofetch system information](assets/fr/027.webp)
 
 https://planb.academy/tutorials/computer-security/operating-system/debian-d09a57ec-8372-40ca-bcff-499415209e1f
 
@@ -887,7 +868,7 @@ https://planb.academy/tutorials/computer-security/operating-system/debian-d09a57
 Based on Arch, Manjaro makes Arch Linux accessible. This distribution offers graphical installation, in-house tools and good hardware support. Updates are deferred for greater stability. Manjaro is suitable for intermediate users looking for a modern Arch Linux distribution, without having to configure everything manually.
 
 
-![Image](assets/fr/028.webp)
+![Manjaro KDE Plasma desktop with the application launcher open and Konsole showing neofetch for Manjaro Linux](assets/fr/028.webp)
 
 
 
@@ -897,7 +878,7 @@ Based on Arch, Manjaro makes Arch Linux accessible. This distribution offers gra
 Arch Linux is a minimalist, continuously updatable distribution, delivered without an interface or superfluous software. It requires manual installation, but offers total control and excellent documentation (Arch Wiki). This distribution is recommended for advanced users who want to master everything.
 
 
-![Image](assets/fr/029.webp)
+![Minimal Arch Linux desktop with the i3 window manager: a single terminal showing neofetch over a misty forest wallpaper](assets/fr/029.webp)
 
 
 https://planb.academy/tutorials/computer-security/operating-system/arch-linux-7a3dc8a8-629b-4971-bb0d-4eab94f93973
@@ -909,7 +890,7 @@ https://planb.academy/tutorials/computer-security/operating-system/arch-linux-7a
 Kali Linux is a Debian-based distribution designed for penetration testing and security auditing. It includes hundreds of pentest tools. This distribution is not really suitable as a main system for everyday use.
 
 
-![Image](assets/fr/030.webp)
+![Kali Linux desktop with the application menu open on its numbered categories of pentest tools, over the Kali dragon logo](assets/fr/030.webp)
 
 
 
@@ -919,7 +900,7 @@ Kali Linux is a Debian-based distribution designed for penetration testing and s
 Parrot OS is also derived from Debian. It offers an environment for pentesting, offensive security and privacy protection. More versatile than Kali, this distribution is also suitable for light daily use, with pre-integrated security tools.
 
 
-![Image](assets/fr/031.webp)
+![Parrot OS desktop running AnonSurf to route traffic through Tor, with the nyx Tor bandwidth monitor in a terminal](assets/fr/031.webp)
 
 
 
@@ -934,7 +915,7 @@ https://planb.academy/tutorials/computer-security/operating-system/tails-1510890
 → **Note:** A live distribution is a Linux operating system that can be used directly from a USB stick or CD, without installation on the hard disk.
 
 
-![Image](assets/fr/032.webp)
+![Tails desktop with the About Tails window and Tor Browser open on its “Explore. Privately.” start page](assets/fr/032.webp)
 
 
 
@@ -944,7 +925,7 @@ https://planb.academy/tutorials/computer-security/operating-system/tails-1510890
 Qubes OS is based on Fedora and uses the Xen virtualization system to compartmentalize usage. Each application runs in an isolated virtual machine. It's a highly secure architecture, but resource-intensive and rather difficult to get to grips with.
 
 
-![Image](assets/fr/033.webp)
+![Qubes OS desktop menu listing color-coded qubes (personal, work, vault, disposable, sys-net…), with the work qube’s apps](assets/fr/033.webp)
 
 
 
@@ -954,7 +935,7 @@ Qubes OS is based on Fedora and uses the Xen virtualization system to compartmen
 BlackArch is a pentest-oriented extension to Arch Linux (like Kali on Debian). It provides over 2800 security tools. It's a very complete distribution, but reserved for advanced users already familiar with the Arch universe, and who need these specialized tools (security researchers, pentesters...).
 
 
-![Image](assets/fr/034.webp)
+![BlackArch Linux desktop with its nested menu of tool categories open on bluetooth tools, and Metasploit running in a terminal](assets/fr/034.webp)
 
 
 
@@ -964,7 +945,7 @@ BlackArch is a pentest-oriented extension to Arch Linux (like Kali on Debian). I
 PureOS is a Debian-derived distribution developed by Purism, totally free (FSF approval). It focuses on privacy, with free software only and a total absence of proprietary blobs.
 
 
-![Image](assets/fr/035.webp)
+![PureOS GNOME desktop with a photo viewer, a web browser on Blender Studio and a music player open](assets/fr/035.webp)
 
 
 
@@ -975,7 +956,7 @@ https://planb.academy/tutorials/computer-security/operating-system/pureos-2b6d5f
 Raspberry Pi OS (formerly Raspbian) is a distribution optimized for Raspberry Pi microcomputers. It is based on Debian, with packages recompiled for the ARM architecture. It can be used for educational projects, electronic testing or small personal servers.
 
 
-![Image](assets/fr/036.webp)
+![Raspberry Pi OS desktop with the main menu open on Programming tools: BlueJ, Geany, Python 3, Scratch, Thonny…](assets/fr/036.webp)
 
 
 
@@ -985,7 +966,7 @@ Raspberry Pi OS (formerly Raspbian) is a distribution optimized for Raspberry Pi
 Whonix combines Debian with the Tor network in a two-VM architecture (gateway + workstation). It's a security-oriented distribution, but dependent on virtualization. Recommended for those who really need privacy.
 
 
-![Image](assets/fr/037.webp)
+![Whonix Workstation Xfce desktop with icons for privacy tools: Tor Browser, OnionShare, KeePassXC, Electrum, qTox](assets/fr/037.webp)
 
 
 https://planb.academy/tutorials/computer-security/operating-system/whonix-06f9172c-2962-412e-9487-b665d8ca9f59
@@ -1009,7 +990,7 @@ A desktop environment (or "*DE*" for *Desktop Environment*) refers to the set of
 In Linux, it's important to clearly distinguish between all the layers: the kernel (which manages interaction with the hardware), the display server (which acts as an intermediary between applications, graphics drivers, and hardware via the kernel), and finally the desktop environment itself, which relies on this infrastructure to deliver a coherent graphical interface to the user. This distinction can sometimes be less clear, as many Linux distributions come with a pre-installed desktop environment that sometimes includes its own Wayland compositor, which then acts as a display server.
 
 
-![Image](assets/fr/052.webp)
+![Stack of layers from hardware up: Hardware, Linux Kernel, Desktop Environment (highlighted), Software Packages](assets/fr/052.webp)
 
 
 ### Typical components of an office environment
@@ -1061,13 +1042,13 @@ All these elements are based on a graphical toolkit, i.e., a software library th
 - Qt: used by KDE Plasma, LXQt...
 
 
-![Image](assets/fr/054.webp)
+![Logos of GTK (a colored cube) and Qt, the two main graphical toolkits Linux desktop environments are built on](assets/fr/054.webp)
 
 
 ### Overview of the main Linux desktop environments
 
 
-![Image](assets/fr/053.webp)
+![Timeline 1996–2012 of desktop environments: GTK side Xfce, GNOME and its forks MATE, Cinnamon, Unity, plus LXDE; Qt side KDE and LXQt](assets/fr/053.webp)
 
 
 #### GNOME
@@ -1076,7 +1057,7 @@ All these elements are based on a graphical toolkit, i.e., a software library th
 Launched in 1997 and first published in 1999, GNOME ("*GNU Network Object Model Environment*") is based on the GTK library and aims to minimize friction between the user and interface through a very simple organization. Since GNOME 3, its core, GNOME Shell, has abandoned the traditional metaphor of the icon-covered desktop: instead of juggling several simultaneously visible workspaces, users switch to a single activity selector where they manage windows, virtual desktops, and application launchers.
 
 
-![Image](assets/fr/051.webp)
+![GNOME logo beside a laptop showing the GNOME Shell activities overview with open windows and the dock](assets/fr/051.webp)
 
 
 Technically, the Mutter compositor combines window management and the Wayland stack, while remaining X11-compatible thanks to XWayland. By default, the environment provides Nautilus for file browsing, GNOME Terminal for the command line, and a centralized settings panel. GNOME's customization options are inherently limited.
@@ -1094,7 +1075,7 @@ The KDE project was launched in 1996, with the first version of its desktop envi
 KDE Plasma is based on Qt 6, a cross-platform C++ framework, and on KDE Frameworks, a modular collection of libraries facilitating the development of integrated applications. Its window manager, KWin, also acts as a complete Wayland compositor: it handles visual effects (blur, transparency, transitions), screen splitting with GPU acceleration, and multi-touch gestures via libinput.
 
 
-![Image](assets/fr/055.webp)
+![KDE Plasma desktop with the Dolphin file manager and its About KDE window featuring the Konqi dragon mascot](assets/fr/055.webp)
 
 
 One of the distinguishing points of KDE Plasma is its unified configuration center, which exposes a graphical interface for virtually all settings: virtual desktop behavior, global shortcuts, animation smoothness, power management, network configuration, window border appearance... No text configuration files need to be manually edited, making the desktop environment easy to customize.
@@ -1112,7 +1093,7 @@ Xfce is a free, open-source desktop environment created in 1996 by Olivier Fourd
 Xfce takes a traditional graphical interface approach, featuring an icon-driven desktop, application menu, taskbar, and configurable panels. The whole package is designed to be resource-efficient, both in terms of RAM and processor power. This makes it an ideal solution for older, less powerful computers, or simply for users looking for a fluid, stable and responsive system.
 
 
-![Image](assets/fr/056.webp)
+![Xfce desktop with the Thunar file manager, Task Manager and xfce4-terminal open, the Xfce mouse on the wallpaper](assets/fr/056.webp)
 
 
 #### LXQt
@@ -1124,7 +1105,7 @@ LXQt is a lightweight desktop environment designed to deliver a full graphical i
 LXQt is the result of the 2013 merger of two separate projects: LXDE (originally developed with the GTK+ library) and Razor-qt (a similar Qt-based environment). This merger gave birth to LXQt, with the aim of unifying efforts while benefiting from the power and modernity of the Qt framework, better suited to the evolution of Linux systems than GTK+ 2, used by LXDE.
 
 
-![Image](assets/fr/057.webp)
+![LXQt desktop with the PCManFM-Qt file manager, the LXQt Appearance Configuration and the About LXQt window](assets/fr/057.webp)
 
 
 #### Cinnamon
@@ -1139,7 +1120,7 @@ Initially, Cinnamon was a simple fork of GNOME Shell, but it gradually freed its
 Its main objective is to offer a classic, intuitive interface, in the continuity of GNOME 2 and Windows: a bottom-left applications menu, a taskbar, a notification zone, and a manageable desktop. This conservative approach is particularly interesting for novice users or those coming from Windows, who will quickly find their bearings.
 
 
-![Image](assets/fr/058.webp)
+![Linux Mint 22 Cinnamon desktop with the System Info window and Firefox open on Wikipedia, and a bottom panel](assets/fr/058.webp)
 
 
 #### MATE
@@ -1154,7 +1135,7 @@ Technically, MATE is based on the GTK 3 libraries (after having used GTK 2 for a
 Its interface is based on traditional desktop logic: one or two panels (menu, quick launch areas, clock, notification areas), a desktop with icons, and a floating window organization.
 
 
-![Image](assets/fr/059.webp)
+![MATE desktop with top and bottom panels, icons on the desktop, the Pluma text editor and the Desktop User Guide open](assets/fr/059.webp)
 
 
 ### Selection criteria
@@ -1334,7 +1315,7 @@ In all cases, the installation process follows the same technical principles, wh
 The Ubuntu installation file comes in the form of an ISO image, a file containing everything you need to boot and install the system. To get it, [go to the official website](https://ubuntu.com/download/desktop).
 
 
-![Image](assets/fr/060.webp)
+![Ubuntu website Download Ubuntu Desktop page offering Ubuntu 24.04.2 LTS with a green Download button](assets/fr/060.webp)
 
 
 There are 2 versions of Ubuntu Desktop:
@@ -1359,7 +1340,7 @@ To install Ubuntu on your computer, you need to make the ISO image bootable from
 Plug in a USB flash drive of at least 8 GB (beware, its contents will be erased), then use a tool like [BalenaEtcher](https://www.balena.io/etcher) to create bootable media from the ISO image. Simply select the ISO file, the USB key, and click on "*Flash*".
 
 
-![Image](assets/fr/061.webp)
+![balenaEtcher with the Ubuntu ISO and an 8 GB USB device selected, ready to click Flash! to create the bootable key](assets/fr/061.webp)
 
 
 #### Boot from USB key
@@ -1442,7 +1423,7 @@ Once installation is complete, remove the USB key when prompted, then reboot. Ub
 Congratulations, you now have a complete GNU/Linux system!
 
 
-![Image](assets/fr/062.webp)
+![Freshly installed Ubuntu desktop with the dock on the left: the installation is complete](assets/fr/062.webp)
 
 
 ### Initial system configuration
@@ -1456,7 +1437,7 @@ Ctrl+Alt+T
 ```
 
 
-![Image](assets/fr/063.webp)
+![Ubuntu desktop with a newly opened terminal waiting at the prompt, as after pressing Ctrl+Alt+T](assets/fr/063.webp)
 
 
 #### Update
@@ -1477,7 +1458,7 @@ The first command updates the local list of packages, downloads new versions and
 → The `sudo` command executes an action with administrator rights and asks for your password to confirm.
 
 
-![Image](assets/fr/064.webp)
+![Ubuntu terminal running sudo apt update && sudo apt full-upgrade, waiting for the sudo password before acting with administrator rights](assets/fr/064.webp)
 
 
 You can then restart your computer:
@@ -1527,7 +1508,7 @@ pwd
 This command displays the absolute path of the directory you're currently in. Very useful if you want to keep track of your location in the directory tree.
 
 
-![Image](assets/fr/065.webp)
+![Ubuntu terminal running pwd, which prints the absolute path of the current directory, the user’s home folder](assets/fr/065.webp)
 
 
 
@@ -1547,7 +1528,7 @@ This command lists the files and directories in the current directory in a detai
 - `-h`: "*human-readable*", displays sizes in readable format (KB, MB...).
 
 
-![Image](assets/fr/066.webp)
+![Ubuntu terminal running ls -lah: detailed list of the home folder with permissions, owner, size, date and hidden dotfiles](assets/fr/066.webp)
 
 
 Variant:
@@ -1573,7 +1554,7 @@ cd /path/to/directory
 `cd` stands for "*change directory*". This allows you to move around the file tree. For example, with the command `cd Music`, you will be in the `/Music` directory.
 
 
-![Image](assets/fr/067.webp)
+![Ubuntu terminal running cd Music: the prompt now shows ~/Music as the current directory](assets/fr/067.webp)
 
 
 
@@ -1596,7 +1577,7 @@ mkdir name
 Simply change "name" to the name of your new directory.
 
 
-![Image](assets/fr/068.webp)
+![Ubuntu terminal running mkdir Rock inside Music, and the Files window showing the new Rock folder in Music](assets/fr/068.webp)
 
 
 
@@ -1611,7 +1592,7 @@ cp file.txt destination
 ```
 
 
-![Image](assets/fr/069.webp)
+![Ubuntu terminal running cp file.txt Rock from Music, and the Files window showing file.txt now inside Music/Rock](assets/fr/069.webp)
 
 
 
@@ -1626,7 +1607,7 @@ mv file.txt /new/directory/
 The `mv` command allows you to move or rename a file or directory. If you specify a path to another directory after the file name, the file will be moved. If you specify a new name in the same directory, the file will be renamed.
 
 
-![Image](assets/fr/070.webp)
+![Ubuntu terminal running mv file.txt to the home Videos folder, and the Files window showing file.txt now in Videos](assets/fr/070.webp)
 
 
 
@@ -1641,7 +1622,7 @@ rm file.txt
 Warning: this command does not move files to a recycle bin.
 
 
-![Image](assets/fr/071.webp)
+![Ubuntu terminal running cd Videos then rm file.txt, and the Files window showing the Videos folder now empty](assets/fr/071.webp)
 
 
 
@@ -1750,7 +1731,7 @@ apt search gimp
 ```
 
 
-![Image](assets/fr/072.webp)
+![Ubuntu terminal showing apt search gimp results: the gimp package and related ones such as gimp-data and plugins, each with its description](assets/fr/072.webp)
 
 
 To install the package and all its dependencies:
@@ -1761,19 +1742,19 @@ sudo apt install gimp
 ```
 
 
-![Image](assets/fr/073.webp)
+![Ubuntu terminal running sudo apt install gimp: APT lists GIMP and its 30 new dependencies, then asks Do you want to continue, answered Y](assets/fr/073.webp)
 
 
 Once installation is complete, you'll find the executable in Ubuntu's applications menu, located at the bottom left of the interface.
 
 
-![Image](assets/fr/074.webp)
+![Ubuntu applications menu after the install: the GNU Image Manipulation Program (GIMP) icon now appears next to Terminal and Utilities](assets/fr/074.webp)
 
 
 Even simpler: you can also type the name of the software directly into the terminal (in this case, "gimp") to open it.
 
 
-![Image](assets/fr/075.webp)
+![Ubuntu desktop with GIMP open, launched by typing gimp in the terminal shown on the right](assets/fr/075.webp)
 
 
 To remove software, you can use the following command (replacing "gimp" with the name of the software you wish to uninstall):
@@ -1792,7 +1773,7 @@ sudo apt remove --purge gimp
 ```
 
 
-![Image](assets/fr/076.webp)
+![Ubuntu terminal running sudo apt remove --purge gimp: gimp marked for removal, 20 MB to free, waiting for the Y/n confirmation](assets/fr/076.webp)
 
 
 To update the database of available packages (`update`) and install the latest versions (`upgrade`), you can run the following two commands:
@@ -1804,7 +1785,7 @@ sudo apt upgrade
 ```
 
 
-![Image](assets/fr/077.webp)
+![Ubuntu terminal at the end of sudo apt update then sudo apt upgrade: package lists refreshed, 0 upgraded, 1 not upgraded](assets/fr/077.webp)
 
 
 → APT is fast, lightweight, and very well integrated into Ubuntu. For all software available in the official repositories, this is the preferred method.
@@ -1827,7 +1808,7 @@ snap find spotify
 ```
 
 
-![Image](assets/fr/078.webp)
+![Ubuntu terminal running snap find spotify: a table of Snap Store packages with name, version, publisher and summary, the official spotify first](assets/fr/078.webp)
 
 
 To install the package:
@@ -1841,7 +1822,7 @@ sudo snap install spotify
 Once the installation is complete, you'll find the executable in Ubuntu's applications menu, located at the bottom left of the interface. Or, even simpler: you can type the name of the software directly into the terminal (in this case, "spotify") to open it.
 
 
-![Image](assets/fr/079.webp)
+![Ubuntu desktop after sudo snap install spotify: the terminal confirms spotify is installed, and the Spotify app opens on its login screen](assets/fr/079.webp)
 
 
 To update all installed Snap packages:
@@ -1860,7 +1841,7 @@ sudo snap remove spotify
 ```
 
 
-![Image](assets/fr/080.webp)
+![Ubuntu terminal running sudo snap remove spotify, answered by spotify removed](assets/fr/080.webp)
 
 
 → Snap applications are installed in the `/var/snap` directory and mounted as separate file systems.
@@ -1896,7 +1877,7 @@ flatpak install flathub org.videolan.VLC
 ```
 
 
-![Image](assets/fr/081.webp)
+![Ubuntu terminal during flatpak install flathub org.videolan.VLC: VLC and its 10 Flathub runtimes downloading, installing 1 of 10](assets/fr/081.webp)
 
 
 In a nutshell:
@@ -1921,7 +1902,7 @@ Ubuntu includes an application called *App Center*, which serves as a graphical 
 So the App Center store is not an installation system in its own right, but an interface that brings together and unifies several software sources, with a search engine, descriptive information and beginner-friendly installation buttons.
 
 
-![Image](assets/fr/082.webp)
+![Ubuntu App Center on its Explore page: Featured Snaps banner, a search bar and app cards such as Mumble, kolourpaint and CLion](assets/fr/082.webp)
 
 
 ### Maintenance and updates
@@ -1944,7 +1925,7 @@ sudo systemctl status unattended-upgrades
 You should see an output indicating that the service is `active (running)`.
 
 
-![Image](assets/fr/083.webp)
+![Ubuntu terminal running sudo systemctl status unattended-upgrades: the service is loaded and shown active (running) in green](assets/fr/083.webp)
 
 
 If this is not the case, you can activate it manually:
@@ -1977,7 +1958,7 @@ sudo apt update && sudo apt full-upgrade
 - `apt full-upgrade` installs new versions, even if this means modifying certain dependencies (unlike `upgrade`, which is more conservative)
 
 
-![Image](assets/fr/084.webp)
+![Ubuntu terminal running sudo apt update && sudo apt full-upgrade: repositories refreshed, 3 packages upgradable, unneeded packages listed](assets/fr/084.webp)
 
 
 After the update, you can clean unnecessary files with:
@@ -2022,7 +2003,7 @@ sudo needrestart
 This program will analyze any services or processes still running older versions of libraries or kernels, and tell you whether a reboot is required to apply the updates.
 
 
-![Image](assets/fr/085.webp)
+![Ubuntu terminal running sudo needrestart after installing it: kernel and microcode up to date, no services or sessions need restarting](assets/fr/085.webp)
 
 
 Keeping your system and software up to date is an essential reflex when it comes to computer security. Having an up-to-date Linux system is a guarantee of stability, security and performance.
@@ -2048,7 +2029,7 @@ sudo ufw enable
 ```
 
 
-![Image](assets/fr/086.webp)
+![Ubuntu terminal running sudo ufw enable, answered by Firewall is active and enabled on system startup](assets/fr/086.webp)
 
 
 Once activated, you can check its status and current rules with:
@@ -2059,7 +2040,7 @@ sudo ufw status verbose
 ```
 
 
-![Image](assets/fr/087.webp)
+![Ubuntu terminal running sudo ufw status verbose: status active, default deny incoming, allow outgoing, disabled routed](assets/fr/087.webp)
 
 
 By default, UFW adopts a strategy of rejecting unsolicited incoming connections while allowing outgoing traffic, which is a good security/functionality compromise for a general-purpose personal machine.
@@ -2090,7 +2071,7 @@ sudo ufw status numbered
 ```
 
 
-![Image](assets/fr/088.webp)
+![Ubuntu terminal adding the rule sudo ufw allow 22/tcp comment ‘SSH’, then sudo ufw status numbered listing 22/tcp ALLOW IN for IPv4 and IPv6](assets/fr/088.webp)
 
 
 #### Define rules by IP range (local use)
@@ -2121,7 +2102,7 @@ sudo apt install gufw
 Once installed, launch it via the applications menu. You'll be able to activate the firewall, authorize or block services and view filtered connections in real time.
 
 
-![Image](assets/fr/089.webp)
+![GUFW firewall window on Ubuntu: status on, incoming Deny, outgoing Allow, and three rules, SSH on 22/tcp and port 6881 for 192.168.1.0/24](assets/fr/089.webp)
 
 
 → **Good practices:** Even if you don't expose any network services to the outside world, a firewall is still useful for blocking certain types of scans or access. Also remember to disable unnecessary services and always keep your network software up to date. This hardening of the local network is a first line of defense in a broader security strategy, but we'll come back to this later in the course.
@@ -2147,7 +2128,7 @@ For most users, the graphical interface integrated into GNOME (System settings �
 This intuitive management mode covers most of the classic needs of a personal computer.
 
 
-![Image](assets/fr/090.webp)
+![Ubuntu Settings, Network page: wired connection (cable unplugged), VPN not set up and proxy off, managed from the graphical interface](assets/fr/090.webp)
 
 
 #### Using the terminal with nmcli
@@ -2216,7 +2197,7 @@ sudo apt-mark hold firefox
 This freezes the currently installed `.deb` version. It will continue to be updated, but will remain in this format.
 
 
-![Image](assets/fr/091.webp)
+![Firefox welcome screen on Ubuntu after installing the .deb version, with We love keeping you safe and the Save and continue button](assets/fr/091.webp)
 
 
 We'll look at browsers in more detail in a later chapter, to help you choose the one best suited to your needs, and configure it optimally.
@@ -2256,7 +2237,7 @@ sudo apt install libreoffice-writer libreoffice-calc libreoffice-impress
 These three packages cover the essentials: word processing, spreadsheet and presentation.
 
 
-![Image](assets/fr/092.webp)
+![LibreOffice Start Center on Ubuntu after the install, offering to create a Writer document, Calc spreadsheet, Impress presentation and more](assets/fr/092.webp)
 
 
 Other alternatives also exist, such as OnlyOffice (closer to interface Microsoft Office), WPS Office (proprietary, but very fluid), or Calligra Suite (KDE project). These options can be installed via Flatpak, Snap or downloaded from their respective sites.
@@ -2407,10 +2388,7 @@ This password must be strong:
 - It should be as random as possible, and not contain any links to elements of your direct or indirect environment, such as a name, date or place.
 
 
-![Image](assets/fr/201.webp)
-
-
-*Source: [Hive Systems](https://www.hivesystems.com/)*
+![Hive Systems table of brute-force time by password length and character set: long passwords mixing all character types take billions of years](assets/fr/201.webp "Source: Hive Systems")
 
 
 A complex password is bound to be difficult to remember. I therefore recommend using a password manager like Bitwarden or KeePass.
@@ -2420,7 +2398,7 @@ https://planb.academy/tutorials/computer-security/authentication/bitwarden-0532f
 
 https://planb.academy/tutorials/computer-security/authentication/keepass-f8073bb7-5b4a-4664-9246-228e307be246
 
-Finally, change this password regularly—every 3 to 6 months—especially if your machine is used in shared or mobile environments.
+Finally, change this password regularly (every 3 to 6 months) especially if your machine is used in shared or mobile environments.
 
 
 #### Securing BIOS/UEFI access
@@ -2453,7 +2431,7 @@ To activate it, it will depend on your motherboard model, but generally you need
 - Save changes and restart computer
 
 
-![Image](assets/fr/203.webp)
+![Laptop showing a UEFI Password prompt at startup, with an Enter Password field and an Ok button: the firmware is locked by a password](assets/fr/203.webp)
 
 
 **Warning:** if you lose this password, you will be blocked and will have to reset the motherboard. So be sure to keep this password in a password manager or in a secure physical location.
@@ -2480,7 +2458,7 @@ In the same vein, I advise against using external accessories or peripherals tha
 To limit the risk of physical theft, you can equip a desktop PC with a physical locking system. Most professional PCs feature a Kensington security port, enabling a steel cable to be attached to a fixed piece of furniture. Variants are also available for laptops. These devices do not, of course, offer absolute protection against theft, but they are sufficient to deter opportunistic attacks.
 
 
-![Image](assets/fr/202.webp)
+![Laptop with a combination cable lock plugged into its Kensington security slot, next to the HDMI and USB ports](assets/fr/202.webp)
 
 
 In addition, always switch off your machine when you're away from it, especially in an unsecured environment. Unlike simple standby, a complete shutdown prevents the OS from loading, and protects against certain attacks targeting RAM. It also activates your BIOS/UEFI security.
@@ -2512,13 +2490,13 @@ In concrete terms, on your personal computer, this means that your main user acc
 On Windows, most users have an administrator account by default, even though this is bad practice. I recommend that you create a standard user account for everyday use, and leave the administrator account for operations that really need it. When you try to perform a task that requires elevated privileges, Windows will simply ask you to enter the administrator's password rather than simply clicking on the "*YES*" button.
 
 
-![Image](assets/fr/204.webp)
+![Windows User Account Control prompt from a standard account: to let an unknown-publisher app make changes, enter an admin username and password](assets/fr/204.webp)
 
 
 Under Linux, this principle of least privilege is better applied. By default, you have a user account with limited rights, and you can raise your privileges temporarily with the `sudo` command. It is also possible to configure `sudo` to authorize only certain commands depending on the user (via `/etc/sudoers`).
 
 
-![Image](assets/fr/064.webp)
+![Ubuntu terminal running sudo apt update && sudo apt full-upgrade, waiting for the sudo password before acting with administrator rights](assets/fr/064.webp)
 
 
 On macOS, although the first account created often has administrative rights, the system uses a mechanism similar to `sudo`: you need to confirm your actions with a password for any critical operation. Nevertheless, it's perfectly possible to create a standard user account and reserve the administrator account for occasional use, which I recommend if the computer is used by several people.
@@ -2551,7 +2529,7 @@ There are several advantages to adopting this approach. Firstly, applications in
 On Linux, this separation can be reinforced by mechanisms such as AppArmor or SELinux, which can be used to further restrict access rights for each session.
 
 
-![Image](assets/fr/205.webp)
+![Logos of AppArmor (red A on a shield) and SELinux (Tux the penguin with a vault door), two Linux tools to restrict access rights](assets/fr/205.webp)
 
 
 It's important to note that multisession does not replace the use of a non-administrator account, nor the application of the principle of least privilege. It complements it by adding a layer of logical isolation, which is easy to set up and particularly effective for hybrid family or professional use.
@@ -2569,7 +2547,7 @@ Virtual machines (or "VMs") enable you to create completely isolated environment
 This technology is based on a hypervisor, a software program that manages the creation and execution of VMs. The best-known solution is VirtualBox, an open-source, cross-platform software package. It makes it easy to create a VM in just a few clicks, by allocating specific resources to it.
 
 
-![Image](assets/fr/206.webp)
+![Oracle VM VirtualBox Manager listing several virtual machines, Ubuntu, Windows Server, Oracle Linux and CentOS, each running or powered off](assets/fr/206.webp)
 
 https://planb.academy/tutorials/computer-security/operating-system/virtualbox-6472f5be-10ce-4a07-8b24-097bfbcedd65
 
@@ -2694,13 +2672,13 @@ sudo apt update && sudo apt upgrade -y
 ```
 
 
-![Image](assets/fr/213.webp)
+![Ubuntu terminal running sudo apt update && sudo apt upgrade -y: repositories refreshed and 75 packages can be upgraded](assets/fr/213.webp)
 
 
 If you prefer to use a graphical Interface, on Ubuntu there's the *Software Updater* tool that lets you manage updates easily without going through the terminal.
 
 
-![Image](assets/fr/214.webp)
+![Ubuntu Software Updater window checking for updates, with a progress bar and a Stop button](assets/fr/214.webp)
 
 
 Under Red Hat (Fedora) :
@@ -2735,7 +2713,7 @@ Apple menu → System Settings → General → Software Update
 macOS automatically downloads security, system and application updates via the "*Automatic Updates*" option in the same menu.
 
 
-![Image](assets/fr/212.webp)
+![macOS System Settings, General, Software Update: macOS Sequoia 15.5 available with Update Now and Update Tonight, automatic updates on](assets/fr/212.webp)
 
 
 ### Software updates
@@ -2780,7 +2758,7 @@ winget upgrade --all
 This command queries public repositories for the latest versions of the software you have, and updates them automatically.
 
 
-![Image](assets/fr/211.webp)
+![Windows PowerShell running winget upgrade, which lists 14 upgradable programs, then winget upgrade oh-my-posh downloading and installing it](assets/fr/211.webp)
 
 
 Unfortunately, this command doesn't work for all software. That's why I recommend that you keep a list of all your software and manually check for updates on a regular basis, especially for sensitive applications. For the most critical software, such as your antivirus or web browser, I advise you to carry out this check on a daily basis.
@@ -2820,7 +2798,7 @@ sudo apt update \
 - sudo apt autoclean`: cleans the cache of obsolete packages.
 
 
-![Image](assets/fr/215.webp)
+![Ubuntu terminal running sudo apt update && sudo apt full-upgrade -y && sudo apt autoremove -y && sudo apt autoclean, split over four lines](assets/fr/215.webp)
 
 
 If you have software distributed as Flatpak or Snap packages, some update automatically, but you can update them all manually with the command:
@@ -2882,7 +2860,7 @@ sudo apt remove name_of_the_software
 ```
 
 
-![Image](assets/fr/216.webp)
+![Ubuntu terminal running sudo apt remove gimp: GIMP removed, with a hint to run sudo apt autoremove for the leftover dependencies](assets/fr/216.webp)
 
 
 Then run this command to automatically remove any dependencies that are no longer needed:
@@ -2899,7 +2877,7 @@ sudo apt autoremove
 Under macOS, there are 2 main methods: via *Launchpad* or via *Finder*. If the application has been downloaded from the App Store, open *Launchpad* (from the Dock or the `/Applications` directory), locate the application, then hold down the Option key or perform a long click until the icons start to shake. Then click on the cross next to the application, and confirm deletion.
 
 
-![Image](assets/fr/210.webp)
+![macOS Launchpad with the app icons shaking and showing delete crosses, and a prompt asking whether to delete the application Keynote](assets/fr/210.webp)
 
 
 If the delete button doesn't appear, the application hasn't been installed from the App Store. In this case, use *Finder*. Close the application first, if it's running. Open *Finder*, go to the `/Applications` directory, select the application you wish to delete, then move it to the recycle garbage can. Finally, empty the recycle garbage can to complete the uninstall.
@@ -2933,7 +2911,7 @@ As we saw in the previous section, Windows has historically been more exposed to
 - *Microsoft Defender*: on Windows, having a good antivirus is a basic necessity. For many years, Microsoft Defender (formerly Windows Defender), the system's built-in antivirus, was considered unreliable, and third-party solutions were recommended instead. But this software has improved considerably over time, and is now, in my opinion, sufficient to provide basic protection for personal use. That said, we mustn't overestimate the role of antivirus software: it's above all your own digital practices that ensure your security. One of Defender's advantages is its native integration with Windows. In addition to real-time protection, it offers comprehensive scans that you can schedule weekly or run manually at regular intervals.
 
 
-![Image](assets/fr/007.webp)
+![Windows Defender logo, a blue shield split into four panes: the antivirus built into Windows](assets/fr/007.webp)
 
 
 
@@ -2945,14 +2923,14 @@ As we saw in the previous section, Windows has historically been more exposed to
 - **Sigcheck**: checks digital signatures on files for malicious code.
 
 
-![Image](assets/fr/207.webp)
+![Sysinternals Suite on Windows: Process Explorer listing running processes, beside PowerShell showing the suite’s tools and the handle help](assets/fr/207.webp)
 
 
 
 - *GlassWire*: a network monitoring tool. It tracks incoming and outgoing connections in real time, and alerts you to unusual activity.
 
 
-![Image](assets/fr/208.webp)
+![GlassWire network monitor on Windows: firewall on, active apps such as Chrome, Telegram and Edge with their incoming and outgoing traffic](assets/fr/208.webp)
 
 
 #### Under Linux
@@ -2965,14 +2943,14 @@ On a well-maintained Linux machine used for personal purposes, the risks are low
 - *Fail2ban*: monitors system logs for unsuccessful access attempts (such as brute-force SSH login attempts). When suspicious behavior is detected, it temporarily bans the offending IP address via `iptables` ;
 
 
-![Image](assets/fr/217.webp)
+![Ubuntu terminal enabling and starting fail2ban with systemctl, then sudo fail2ban-client status showing one jail, sshd](assets/fr/217.webp)
 
 
 
 - *Lynis*: a comprehensive security audit tool that analyzes your system for misconfigurations, known weaknesses or deviations from best practice. It generates an easy-to-read report, with a security score and recommendations.
 
 
-![Image](assets/fr/218.webp)
+![Ubuntu terminal at the end of a Lynis security scan: hardening index 66, 250 tests performed, firewall found, no malware scanner](assets/fr/218.webp)
 
 https://planb.academy/tutorials/computer-security/operating-system/lynis-1cf865b3-a352-4dd2-94d2-f17fa65547af
 
@@ -2986,7 +2964,7 @@ macOS is renowned for its security, thanks in particular to its application sign
 - *KnockKnock*: scans all elements configured to run at startup (agents, daemons, kernel modules...) and identifies those that are potentially suspicious, unsigned or unknown. It allows you to quickly identify malicious persistence on your system.
 
 
-![Image](assets/fr/209.webp)
+![KnockKnock on macOS after a scan: Login Items category selected, each startup item listed with its path and a VirusTotal score of 0](assets/fr/209.webp)
 
 
 ### Conclusion: safety is a matter of regularity
@@ -3074,7 +3052,7 @@ sudo apt install gnupg
 ```
 
 
-![Image](assets/fr/232.webp)
+![Ubuntu terminal after sudo apt install gnupg: GnuPG is already installed in its newest version, nothing to do](assets/fr/232.webp)
 
 
 For macOS, if you haven't already installed the Homebrew package manager, do so with the following commands:
@@ -3100,7 +3078,7 @@ brew install gnupg
 For Windows, if you don't have GPG, you can install [Gpg4win](https://www.gpg4win.org/).
 
 
-![Image](assets/fr/219.webp)
+![Gpg4win home page with the green Download Gpg4win 4.3.1 button, to get GPG on Windows](assets/fr/219.webp)
 
 
 #### Download documents
@@ -3112,31 +3090,31 @@ To get started, you'll need several documents relating to the software you wish 
 Visit the official website of [Sparrow wallet in the "_Download_" section](https://sparrowwallet.com/download/). If you'd like to check out another program, please visit the site for that program.
 
 
-![Image](assets/fr/220.webp)
+![Sparrow Wallet Download page, latest release 2.0.0, with the Sparrow Desktop installers for macOS, Windows and Linux](assets/fr/220.webp)
 
 
 You can also go [to the project's GitHub repository](https://github.com/sparrowwallet/Sparrow/releases).
 
 
-![Image](assets/fr/221.webp)
+![GitHub Releases page of the sparrowwallet/sparrow repository showing version 2.0.0, tagged Latest, and its changelog](assets/fr/221.webp)
 
 
 Download the software installer for your operating system.
 
 
-![Image](assets/fr/222.webp)
+![Sparrow Wallet download table, an arrow pointing at the installer links for each operating system](assets/fr/222.webp)
 
 
 You'll also need the Hash of the file, often called "_SHA256SUMS_" or "_MANIFEST_".
 
 
-![Image](assets/fr/223.webp)
+![Sparrow Wallet download table, an arrow pointing at the Manifest row, sparrow-2.0.0-manifest.txt, the file of hashes](assets/fr/223.webp)
 
 
 Also download the PGP signature of the file. This is the `.asc` document.
 
 
-![Image](assets/fr/224.webp)
+![Sparrow Wallet download table, an arrow pointing at the Manifest Signature row, the sparrow-2.0.0-manifest.txt.asc file](assets/fr/224.webp)
 
 
 Be sure to place all these files in the same directory to facilitate the following steps.
@@ -3153,10 +3131,10 @@ curl https://keybase.io/craigraw/pgp_keys.asc | gpg --import
 ```
 
 
-![Image](assets/fr/225.webp)
+![Windows Command Prompt running curl https://keybase.io/craigraw/pgp_keys.asc | gpg --import: Craig Raw’s public key imported](assets/fr/225.webp)
 
 
-![Image](assets/fr/233.webp)
+![Ubuntu terminal running curl https://keybase.io/craigraw/pgp_keys.asc | gpg --import: Craig Raw’s public key imported](assets/fr/233.webp)
 
 
 To make sure that you're using the developer's real public key, and not one usurped by an attacker, I recommend that you cross-check sources: check that the key fingerprint matches on Keybase, on the project's official website, and on any social networks or communication channels of the developer.
@@ -3176,7 +3154,7 @@ gpg --import [key_path]
 Replace `[key_path]` with the location of the developer's public key file.
 
 
-![Image](assets/fr/226.webp)
+![Windows Command Prompt importing the downloaded pgp_keys.asc with gpg --import: Craig Raw’s key is already there, unchanged](assets/fr/226.webp)
 
 
 Check the signature with the following command:
@@ -3190,19 +3168,19 @@ gpg --verify [file.asc]
 Replace `[file.asc]` by the path of the signature file. In the case of Sparrow, this file is called "_sparrow-2.0.0-manifest.txt.asc_" for version 2.0.0.
 
 
-![Image](assets/fr/227.webp)
+![Windows Command Prompt with the command gpg --verify followed by the path of sparrow-2.0.0-manifest.txt.asc highlighted](assets/fr/227.webp)
 
 
-![Image](assets/fr/234.webp)
+![Ubuntu terminal: cd Downloads, then gpg --verify on the Sparrow manifest .asc signature file](assets/fr/234.webp)
 
 
 If the signature is valid, GPG will explicitly confirm it. You can then proceed to the next step, since this verification attests to the authenticity of the file.
 
 
-![Image](assets/fr/228.webp)
+![Windows Command Prompt, gpg --verify result with “Good signature from Craig Raw” highlighted, above the untrusted-key warning](assets/fr/228.webp)
 
 
-![Image](assets/fr/235.webp)
+![Ubuntu terminal running gpg --verify on the Sparrow 2.2.3 manifest, with the highlighted line reporting a good signature from Craig Raw](assets/fr/235.webp)
 
 
 #### Checking the Hash
@@ -3222,19 +3200,19 @@ CertUtil -hashfile [file_path] SHA256 | findstr /v "hash"
 Replace `[file_path]` with the installer location.
 
 
-![Image](assets/fr/229.webp)
+![Windows Command Prompt with the CertUtil -hashfile command on Sparrow-2.0.0.msi with SHA256 highlighted](assets/fr/229.webp)
 
 
 The terminal returns the Hash of the downloaded software.
 
 
-![Image](assets/fr/230.webp)
+![Windows Command Prompt showing the SHA256 hash of Sparrow-2.0.0.msi returned by CertUtil, highlighted](assets/fr/230.webp)
 
 
 Then compare the result with the corresponding value in the "_sparrow-2.0.0-manifest.txt_" file.
 
 
-![Image](assets/fr/231.webp)
+![The CertUtil hash of Sparrow-2.0.0.msi next to the same hash in sparrow-2.0.0-manifest.txt, both highlighted: they match](assets/fr/231.webp)
 
 
 In my case, the two hatchings match perfectly.
@@ -3283,13 +3261,13 @@ sparrow_2.0.0-1_amd64.deb: OK
 ```
 
 
-![Image](assets/fr/236.webp)
+![Ubuntu terminal running sha256sum --check on the Sparrow manifest with --ignore-missing: the .deb installer is OK](assets/fr/236.webp)
 
 
 You can now rest assured that the software you've downloaded is both genuine and honest. You can now install it on your machine.
 
 
-![Image](assets/fr/237.webp)
+![Ubuntu terminal: after the OK hash check, sudo apt install installs the verified Sparrow Wallet .deb package](assets/fr/237.webp)
 
 
 Verifying integrity and authenticity is a fairly straightforward practice, but it provides concrete, effective protection against the vast majority of threats associated with downloading and installing software.
@@ -3373,7 +3351,7 @@ Alice thus respects the 3-2-1 rule: it has 3 copies of its files (computer, USB 
 This strategy guarantees excellent resilience: if her computer crashes, she can restore her files from the USB stick or the cloud; if the cloud storage provider suffers a major breakdown, she still has her files locally; and even in the event of a burglary where her laptop and USB stick are stolen, she can recover her data via the cloud service.
 
 
-![Image](assets/fr/255.webp)
+![Orange drawing of a laptop sending folders to an SSD and to a server rack: copies of your files on separate media](assets/fr/255.webp)
 
 
 #### Automate to avoid forgetting
@@ -3388,13 +3366,13 @@ In practical terms, there are several ways to automate your backups. You can, fo
 If you have a NAS, tools like *Syncthing* or *Rclone* allow you to automate backups within your local network, without using the Internet.
 
 
-![Image](assets/fr/253.webp)
+![Syncthing web interface showing shared folders and connected devices with their sync status, to automate backups](assets/fr/253.webp)
 
 
 To automate backups to a cloud service, you can use integration software provided by the provider itself. One example is *Proton Drive*, which offers a synchronization client to automatically copy your local files to the cloud. You can also opt for more flexible software like *Duplicati*, which lets you schedule encrypted backups to numerous remote services (Dropbox, Google Drive, Proton Drive, FTP, WebDAV...).
 
 
-![Image](assets/fr/254.webp)
+![Duplicati dashboard with machines, backups, success rate, storage usage graph and backup alerts: scheduled backups](assets/fr/254.webp)
 
 
 Remember also to test your backups regularly, i.e. to check that you can restore them. A backup is useless if it's corrupted, incomplete or illegible.
@@ -3469,7 +3447,7 @@ sudo cryptsetup luksFormat /dev/sdb
 Type "YES" in uppercase to confirm the operation, then choose and confirm a strong passphrase. This password will enable you to access your data: remember to make a backup, as without it, access to the key's data will be permanently lost.
 
 
-![Image](assets/fr/238.webp)
+![Ubuntu terminal running sudo cryptsetup luksFormat /dev/sdb: overwrite warning, YES typed, passphrase entered and confirmed](assets/fr/238.webp)
 
 
 Unlock and open the volume:
@@ -3483,7 +3461,7 @@ sudo cryptsetup open /dev/sdb encrypted_usb
 You'll need to enter your passphrase to unlock the volume. `encrypted_usb` is the name given to the decrypted volume.
 
 
-![Image](assets/fr/239.webp)
+![Ubuntu terminal: after luksFormat, sudo cryptsetup open /dev/sdb encrypted_usb asks for the passphrase to unlock the volume](assets/fr/239.webp)
 
 
 Then format the decrypted partition. For a native Linux format:
@@ -3502,7 +3480,7 @@ sudo mkfs.vfat /dev/mapper/encrypted_usb
 ```
 
 
-![Image](assets/fr/240.webp)
+![Ubuntu terminal: sudo mkfs.ext4 /dev/mapper/encrypted_usb formats the unlocked volume in ext4](assets/fr/240.webp)
 
 
 Mount the key for use:
@@ -3541,7 +3519,7 @@ sudo cryptsetup close encrypted_usb
 ```
 
 
-![Image](assets/fr/241.webp)
+![Ubuntu terminal reopening the encrypted key: sudo cryptsetup open /dev/sdb encrypted_usb, then the mount command on /mnt/usb](assets/fr/241.webp)
 
 
 If you wish, you can also automate this sequence using Python or Bash scripts.
@@ -3566,13 +3544,13 @@ To open the software, go to Ubuntu's applications menu and search for "*Disks*".
 In the left-hand column, locate your USB key. If a partition already exists, select it; if not, create a new one: click on the "+" button below the list of partitions.
 
 
-![Image](assets/fr/242.webp)
+![GNOME Disks with the 8.1 GB USB drive selected in the left column, its single FAT partition shown under Volumes](assets/fr/242.webp)
 
 
 Then select the partition to be encrypted. Click on the cogwheel icon, then choose "Format Partition...".
 
 
-![Image](assets/fr/243.webp)
+![GNOME Disks, the cogwheel menu under the USB key’s partition open with Format Partition at the top](assets/fr/243.webp)
 
 
 In the:
@@ -3583,37 +3561,37 @@ In the:
 - Check the "Password protected volume (LUKS)" box.
 
 
-![Image](assets/fr/244.webp)
+![GNOME Disks Format Volume window: volume name usb, Ext4 type for Linux, Password protect volume (LUKS) box ticked](assets/fr/244.webp)
 
 
 Enter and confirm a robust passphrase.
 
 
-![Image](assets/fr/245.webp)
+![GNOME Disks Set Password window, empty Password and Confirm fields to choose the LUKS volume’s passphrase](assets/fr/245.webp)
 
 
 Confirm and wait for the partition to be completely formatted (all data will be deleted).
 
 
-![Image](assets/fr/246.webp)
+![GNOME Disks Confirm Details window warning that all data on the volume will be lost, with the red Format button](assets/fr/246.webp)
 
 
 Once the process is complete, the partition appears with a small padlock. Select it, then click on the padlock to unlock it.
 
 
-![Image](assets/fr/247.webp)
+![GNOME Disks showing the USB drive as a locked 8.1 GB LUKS volume, with the padlock button to unlock it and the eject button](assets/fr/247.webp)
 
 
 Enter the password, then click on "Unlock".
 
 
-![Image](assets/fr/248.webp)
+![GNOME Disks dialog Enter passphrase to unlock, with the Passphrase field and the Unlock button](assets/fr/248.webp)
 
 
 The volume will be automatically mounted and accessible from your file manager, usually in the `/media/username/usb` directory.
 
 
-![Image](assets/fr/249.webp)
+![Ubuntu Files showing the unlocked usb volume mounted at /media/loic/usb, still empty, with its eject button on the left](assets/fr/249.webp)
 
 
 To unmount the USB key and reactivate encryption, click the padlock icon again in GNOME Disks.
@@ -3622,7 +3600,7 @@ To unmount the USB key and reactivate encryption, click the padlock icon again i
 Finally, click on the arrow-shaped button in the top right-hand corner to eject the key cleanly from your PC. The next time you log on, Ubuntu should automatically detect your encrypted key and ask you for the password, without having to open GNOME Disks.
 
 
-![Image](assets/fr/250.webp)
+![GNOME Disks showing the USB drive as a locked 8.1 GB LUKS volume, with the padlock button to unlock it and the eject button](assets/fr/250.webp)
 
 
 
@@ -3632,7 +3610,7 @@ Finally, click on the arrow-shaped button in the top right-hand corner to eject 
 Under Windows, a native solution allows you to encrypt your disk. It's easy to activate: just go to the "*Privacy & Security*" settings, then tick the "*Device encryption*" box in the sub-menu of the same name. The recovery keys will then be automatically saved in your associated Microsoft account.
 
 
-![Image](assets/fr/251.webp)
+![Windows 11 Settings, Privacy & security, Device encryption page with the Device encryption switch On](assets/fr/251.webp)
 
 
 If you're using a local account, or if your machine doesn't support this feature natively, you can set up *BitLocker* manually (Microsoft's proprietary encryption software). But there are also open-source alternatives such as *VeraCrypt*.
@@ -3654,7 +3632,7 @@ https://planb.academy/tutorials/computer-security/data/veracrypt-d5ed4c83-7c1c-4
 On macOS, system disk encryption is based on *FileVault*, a native feature accessible from the security settings. If your Mac is equipped with an Apple Silicon chip (M1, M2...) or a T2 chip, hardware encryption is already permanently enabled. However, activating FileVault adds an extra layer of security by encrypting the entire system volume.
 
 
-![Image](assets/fr/252.webp)
+![FileVault icon: a silver house with a safe dial, macOS’s built-in disk encryption](assets/fr/252.webp)
 
 
 Once FileVault has been activated, you'll need to choose a recovery method in the event of password loss: either use your *iCloud* account, or generate a unique backup key. This key must be kept in a safe place, as its loss would render your data permanently inaccessible.
@@ -3688,7 +3666,7 @@ An excellent alternative is Cryptomator. This open source software allows you to
 https://planb.academy/tutorials/computer-security/data/cryptomator-84e52c76-2253-49fe-81da-e05e90c28d0d
 
 
-![Image](assets/fr/256.webp)
+![Cryptomator logo, a robot with a green shield, beside the app unlocking the “Family” vault stored in Google Drive](assets/fr/256.webp)
 
 
 https://planb.academy/tutorials/computer-security/data/picocrypt-98c213bd-9ace-425b-b012-bea71ce6b38f
@@ -3733,7 +3711,7 @@ sudo apt install libimage-exiftool-perl
 This package installs `exiftool`, which you can then use directly from the command line.
 
 
-![Image](assets/fr/259.webp)
+![Ubuntu terminal running sudo apt update then sudo apt install libimage-exiftool-perl to install ExifTool](assets/fr/259.webp)
 
 
 
@@ -3757,7 +3735,7 @@ exiftool Satoshi-Nakamoto-Lugano.webp
 ```
 
 
-![Image](assets/fr/260.webp)
+![Ubuntu terminal: exiftool on Satoshi-Nakamoto-Lugano.jpeg lists its metadata, file dates, type, resolution and image size](assets/fr/260.webp)
 
 
 You'll then see a long list of attributes, potentially including:
@@ -3785,13 +3763,13 @@ exiftool -all= name.webp
 ```
 
 
-![Image](assets/fr/261.webp)
+![Ubuntu terminal: exiftool -all= Satoshi-Nakamoto-Lugano.jpeg strips the metadata and reports 1 image file updated](assets/fr/261.webp)
 
 
 This command automatically creates a copy of the original file with the metadata removed. The original is preserved with the `_original` extension added to its name.
 
 
-![Image](assets/fr/262.webp)
+![Ubuntu Files, Downloads folder: the cleaned Satoshi-Nakamoto-Lugano.jpeg next to the copy ExifTool kept with the _original suffix](assets/fr/262.webp)
 
 
 If you don't want to keep the original, you can delete it with the command:
@@ -3805,7 +3783,7 @@ exiftool -all= -overwrite_original name.webp
 If we look again at our file's metadata, we can see that all unnecessary or sensitive metadata has been removed.
 
 
-![Image](assets/fr/263.webp)
+![Ubuntu terminal: exiftool rerun after cleaning shows a shorter list, only basic file and image properties left](assets/fr/263.webp)
 
 
 
@@ -3823,7 +3801,7 @@ exiftool -all= *.webp
 This deletes the metadata of all JPEG files in the current directory. You can adapt the extension to suit your needs (`*.webp`, `*.pdf`...).
 
 
-![Image](assets/fr/264.webp)
+![Ubuntu terminal: exiftool -all= *jpeg cleans every JPEG in the Downloads folder at once, 15 image files updated](assets/fr/264.webp)
 
 
 #### Using MAT2
@@ -3841,7 +3819,7 @@ sudo apt install mat2
 ```
 
 
-![Image](assets/fr/265.webp)
+![Ubuntu terminal running sudo apt install mat2, which pulls in metadata-cleaner and its Python dependencies](assets/fr/265.webp)
 
 
 Once installed, you can use it from the command line like this:
@@ -3852,13 +3830,13 @@ mat2 fichier.pdf
 ```
 
 
-![Image](assets/fr/266.webp)
+![Ubuntu terminal: mat2 bitcoin-white-paper.pdf run in the Downloads folder, returning silently once done](assets/fr/266.webp)
 
 
 By default, MAT2 does not modify the original file: it creates a cleaned-up version in the same directory with the `-clean` suffix added.
 
 
-![Image](assets/fr/267.webp)
+![Ubuntu Files, Downloads folder: MAT2 left bitcoin-white-paper.pdf untouched and created bitcoin-white-paper.cleaned.pdf beside it](assets/fr/267.webp)
 
 
 To clean an entire directory, such as the `/Downloads` directory:
@@ -3878,13 +3856,13 @@ On Windows and macOS, there are several methods for removing metadata from your 
 It's extremely easy to use: just run the software, then drag and drop one or more files into the window.
 
 
-![Image](assets/fr/257.webp)
+![ExifCleaner window, in French, with no file selected: drag and drop images, videos or PDF files to remove their metadata automatically](assets/fr/257.webp)
 
 
 Wait a few moments while the tool cleans up the metadata. Once the process is complete, you'll see a summary showing the initial and final metadata counts. All superfluous information will have been removed.
 
 
-![Image](assets/fr/258.webp)
+![ExifCleaner after the drop: Satoshi-Nakamoto-Lugano.jpeg went from 4 Exif tags before to 0 after](assets/fr/258.webp)
 
 
 Cleaning up the metadata of the files you share is therefore a good practice to adopt when it comes to IT security. Thanks to the simple tools presented in this chapter, it's a habit you can easily implement on a daily basis.
@@ -3922,13 +3900,13 @@ Yet it has not always held this central role. The history of browsers is marked 
 The history of web browsers begins with the birth of the *World Wide Web*, invented by Tim Berners-Lee in 1989-1990. It's a system for accessing pages containing text, images, videos or links via the Internet, using a web browser. To make this new system accessible, in autumn 1990 he developed the very first browser, called "WorldWideWeb", which laid the foundations for browsing as we know it today. It allows both viewing and creating web pages, including an integrated HTML editor. To avoid any confusion between the browser and the Web itself, its name was later changed to "Nexus".
 
 
-![Image](assets/fr/093.webp)
+![WorldWideWeb, Tim Berners-Lee’s first browser and editor on NeXTSTEP, with its green W logo and the Info and navigation panels](assets/fr/093.webp)
 
 
 In 1992, several other experimental browsers appeared. One of the most notable was Erwise, developed by four Finnish students for the Unix-based X Window System. It was the first browser to feature a graphical interface for this type of environment. Despite its technical merits, it suffered from a lack of funding and was not maintained after its first version. Other projects, such as ViolaWWW, also appeared during this period.
 
 
-![Image](assets/fr/094.webp)
+![Two early 1990s browsers: Erwise, the X Window browser by Finnish students, and ViolaWWW showing its Hypermedia Browser page](assets/fr/094.webp)
 
 
 1992 also saw the creation of Lynx, the oldest web browser still maintained and in use today. It was developed by a team of students at the University of Kansas.
@@ -3937,13 +3915,13 @@ In 1992, several other experimental browsers appeared. One of the most notable w
 But it was in 1993 that the Web really entered a phase of rapid growth with the arrival of NCSA Mosaic. This browser was developed by Marc Andreessen and Eric Bina at the NCSA (*National Center for Supercomputing Applications*) in the USA. Mosaic is the first mainstream browser to seamlessly combine text and images in a single window. It can display images directly in web pages (GIF and XBM formats), representing an ergonomic breakthrough compared with text browsers such as Lynx. Mosaic also introduced support for forms, paving the way for true interactivity between the user and web servers. Mosaic was quickly ported to several operating systems (Windows, Mac, Unix), making it easy to distribute. Within a year, it became the standard tool for exploring the Web.
 
 
-![Image](assets/fr/095.webp)
+![NCSA Mosaic showing the NCSA home page, text and images mixed in one window, with Back, Forward and Reload buttons](assets/fr/095.webp)
 
 
 In 1994, Marc Andreessen left NCSA and founded Netscape Communications with Jim Clark. A large part of the team who had worked on Mosaic joined him. Shortly afterwards, the company launches Netscape browser, a browser based on Mosaic's foundations, but with better performance and technical improvements. In 1995, Netscape innovated by introducing the JavaScript language, developed by Brendan Eich, which enabled web pages to become dynamic, i.e. capable of reacting to user actions without reloading the page.
 
 
-![Image](assets/fr/096.webp)
+![Netscape logo, a white N on a blue globe: the browser that led the early Web](assets/fr/096.webp)
 
 
 Thanks to its ease of use, cross-platform compatibility and speed, Netscape browser quickly established itself as the standard for the emerging Web. By 1995, it held up to 90% of market share, marking the beginning of the first era of web browsers. This massive success soon triggered Microsoft to react, leading to the browser war.
@@ -3952,13 +3930,13 @@ Thanks to its ease of use, cross-platform compatibility and speed, Netscape brow
 ### From browser wars to the age of monopoly
 
 
-The meteoric success of Netscape browser in the mid-1990s was not lost on Microsoft, which quickly realized the strategic importance of the web browser in the future of computing. In August 1995, a few days after the release of Windows 95, Microsoft launched the first version of Internet Explorer, initially based on a commercial license of the Spyglass Mosaic source code (a different commercial version of Mosaic from the one developed at NCSA).
+The meteoric success of Netscape browser in the mid-1990s was not lost on Microsoft, which quickly realized the strategic importance of the web browser in the future of computing. In August 1995, on the same day as the release of Windows 95, Microsoft launched the first version of Internet Explorer, initially based on a commercial license of the Spyglass Mosaic source code (a different commercial version of Mosaic from the one developed at NCSA).
 
 
 The first version of Internet Explorer was still rudimentary, but Microsoft began an aggressive development policy. In 1996, with Internet Explorer 3.0, Microsoft began integrating its browser directly into the Windows operating system, eliminating the need for users to download a third-party browser. This integration was strengthened with Internet Explorer 4.0 in 1997, which introduced a new proprietary rendering engine called Trident. This engine considerably improves page display speed and integrates deeply with Windows interface.
 
 
-![Image](assets/fr/097.webp)
+![Microsoft Internet Explorer logo with the Windows flag, the browser bundled with Windows that won the browser war](assets/fr/097.webp)
 
 
 Microsoft's strategy is based on several technical and commercial levers:
@@ -3972,7 +3950,7 @@ Microsoft's strategy is based on several technical and commercial levers:
 In the face of this competition, Netscape quickly lost ground. In less than three years, its market share dropped drastically. By the early 2000s, Internet Explorer held over 95% market share, making all other browsers almost marginal.
 
 
-![Image](assets/fr/098.webp)
+![Web browser market share chart, 1994 to 2005: Mosaic gives way to Netscape, then Internet Explorer passes 90% before Firefox appears](assets/fr/098.webp)
 
 
 This virtual monopoly led to a major slowdown in innovation. With no serious competitor left, Microsoft allowed Internet Explorer's development to stagnate. Between IE6 (released in 2001 with Windows XP) and its subsequent version IE7 (in 2006), no major version were released, despite security vulnerabilities, CSS incompatibilities and non-compliance with W3C standards. This technological inertia held back Web modernization for several years, and forced developers to code specifically for Trident's bugs or erratic behavior.
@@ -3993,7 +3971,7 @@ After several years of stagnation due to the virtual monopoly of Internet Explor
 In 2002, the Mozilla project, born from the release of Netscape's source code, launched a new browser: Phoenix, quickly renamed Firebird, then finally Firefox in 2004 to avoid naming conflicts. Firefox was based on a completely new rendering engine, called Gecko, designed to be fast, extensible and, above all, faithful to the Web standards defined by the W3C (*World Wide Web Consortium*). Unlike Trident, Gecko supports modern technologies such as CSS 2.1, DOM and SVG (*Scalable Vector Graphics*), along with enhanced security management.
 
 
-![Image](assets/fr/099.webp)
+![About page of Phoenix 0.1, the 2002 Mozilla browser later renamed Firefox, built on the Gecko engine](assets/fr/099.webp)
 
 
 Firefox also introduced several innovations that would have a lasting impact on web browsing:
@@ -4007,10 +3985,10 @@ Firefox also introduced several innovations that would have a lasting impact on 
 Its light weight, flexibility and respect for standards quickly attracted advanced users, web developers and anyone seeking a more open alternative to Internet Explorer. By 2005, Firefox had surpassed 10% market share, a considerable achievement against a browser pre-installed on all Windows PCs.
 
 
-Meanwhile, Apple was developing its own native browser for macOS. In January 2003, Safari was officially released. It is based on WebKit, an open source rendering engine derived from KHTML, originally developed by the KDE project for its Konqueror browser. WebKit is appreciated for its lightness, speed and ease of portability. Apple introduced numerous internal optimizations, notably for JavaScript processing, which was becoming a key issue with the rise of interactive web applications.
+Meanwhile, Apple was developing its own native browser for macOS. In January 2003, Safari was announced in beta (version 1.0 followed in June). It is based on WebKit, an open source rendering engine derived from KHTML, originally developed by the KDE project for its Konqueror browser. WebKit is appreciated for its lightness, speed and ease of portability. Apple introduced numerous internal optimizations, notably for JavaScript processing, which was becoming a key issue with the rise of interactive web applications.
 
 
-![Image](assets/fr/100.webp)
+![Safari compass icon, Apple’s WebKit browser launched in 2003](assets/fr/100.webp)
 
 
 Safari became the default browser on all Macs starting with Mac OS X Panther (10.3), gradually replacing Internet Explorer for Mac, which Microsoft abandoned in 2005. WebKit will also be used later in many other browsers.
@@ -4025,7 +4003,7 @@ These initiatives revived technological competition, gradually weakening Interne
 On September 2, 2008, Google announced the release of its own web browser: Google Chrome. At the time, Firefox was making progress and Internet Explorer was still dominant, but increasingly criticized for being slow, unstable and lagging behind modern standards. Google, which relies heavily on the web for its services (search, Gmail, Maps...), wanted a browser better suited to the era of complex web applications.
 
 
-![Image](assets/fr/101.webp)
+![Original Google Chrome logo beside the first 2008 Chrome new tab page with its Most visited thumbnails](assets/fr/101.webp)
 
 
 Chrome was initially based on two technical pillars:
@@ -4041,7 +4019,7 @@ But Chrome's real breakthrough comes from its multi-process architecture. Each t
 Backed by Google's brand and a highly effective marketing campaign, Chrome rapidly gained market share. Its speed and ease of use won users over. In 2012, Chrome surpassed Internet Explorer in global market share for the first time.
 
 
-![Image](assets/fr/102.webp)
+![StatCounter line chart of browser market share since 2009: Chrome overtakes Internet Explorer around 2012 and stays near 65%](assets/fr/102.webp)
 
 
 In 2013, Google announced a major strategic change: it would fork WebKit to create a new independent rendering engine, named Blink. This Fork is explained by technical and organizational differences with Apple, notably around the engine's architecture and the integration of experimental features. Blink became the exclusive engine for Chrome from version 28 onwards, and was later adopted by many other browsers: Opera (which abandoned Presto in 2013), Vivaldi, Brave, Microsoft Edge (since 2020), and others.
@@ -4085,10 +4063,7 @@ Developed by Microsoft for Internet Explorer 4, Trident is the engine that domin
 Trident also presented security problems and a slow JavaScript engine. Web developers often had to write specific code to work around its bugs. Microsoft replaced it in 2015 with EdgeHTML, a more modern engine that failed to reverse the trend. Trident remains symbolic of an era when an engine could impose its own rules on the Web.
 
 
-![Image](assets/fr/103.webp)
-
-
-*Source : pcworld.com*
+![Internet Explorer with its Trident engine displaying the late-1990s Yahoo! home page](assets/fr/103.webp "Source : pcworld.com")
 
 
 #### Gecko (1998)
@@ -4103,7 +4078,7 @@ Gecko has been the source of many innovations. However, its complex and historic
 In terms of market share, Gecko is now far behind Blink, since Firefox is the only major browser to use it. It is also marginally used by lesser-known and lesser-used browsers that are Firefox forks: Tor Browser, LibreWolf, Zen Browser, GNU IceCat, Waterfox... This makes Gecko a guarantor of diversity on the web, in the face of Blink's dominance.
 
 
-![Image](assets/fr/104.webp)
+![Gecko logo, a blue gecko: Mozilla’s rendering engine behind Firefox](assets/fr/104.webp)
 
 
 #### KHTML (1998 - 2005)
@@ -4112,7 +4087,7 @@ In terms of market share, Gecko is now far behind Blink, since Firefox is the on
 Developed by the KDE project for its Konqueror browser, KHTML is a lightweight, modular and fast engine. Written in C++, it respects standards and offers a clean, well-documented base. It was this engine that Apple chose in 2001 to create WebKit. KHTML is thus the technical ancestor of Chrome and Safari.
 
 
-![Image](assets/fr/105.webp)
+![Astronaut meme “Wait, it’s all KHTML?” “Always has been”: Chrome, Safari, Edge, Brave, Opera and others all descend from KHTML](assets/fr/105.webp)
 
 
 #### WebKit (2003)
@@ -4128,7 +4103,7 @@ WebKit is a Fork of KHTML launched by Apple to develop its own browser: Safari. 
 WebKit stands out for its speed and small footprint. On iOS, Apple has imposed its use on all browsers for reasons of security and energy efficiency: even Firefox or Chrome on the iPhone use WebKit under the hood.
 
 
-![Image](assets/fr/106.webp)
+![WebKit logo, a compass on stacked blue, yellow and orange layers: Apple’s engine behind Safari](assets/fr/106.webp)
 
 
 #### Blink (2013)
@@ -4137,7 +4112,7 @@ WebKit stands out for its speed and small footprint. On iOS, Apple has imposed i
 Blink is a Fork of WebKit initiated by Google to equip Chrome (and Chromium), then rapidly adopted by Opera, Brave, Vivaldi, and even Microsoft Edge since 2020. Blink introduces more flexible governance than Apple's, enabling Google to rapidly experiment with new web APIs.
 
 
-![Image](assets/fr/107.webp)
+![Blue Chromium logo, the open source project whose Blink engine Google created](assets/fr/107.webp)
 
 
 Today, Blink is the most widely used rendering engine in the world. However, this supremacy raises the question of a technical monoculture on the web, but we'll come back to that later.
@@ -4149,7 +4124,7 @@ Today, Blink is the most widely used rendering engine in the world. However, thi
 The successor to Trident, EdgeHTML has been designed by Microsoft to modernize Edge, with improved performance and compatibility. It incorporates some of Trident's code, but with a redesigned JavaScript engine. Despite these efforts, EdgeHTML struggled to convince users and web developers alike. In 2020, Microsoft decided to abandon EdgeHTML in favor of Blink, launching Edge Chromium, which became a Blink browser with a Microsoft interface layer.
 
 
-![Image](assets/fr/108.webp)
+![Blue “e” logo of the original Microsoft Edge, powered by the EdgeHTML engine from 2015 to 2020](assets/fr/108.webp)
 
 
 The evolution of rendering engines reflects the history of the web: tensions between innovation and standardization, the domination of major players, attempts at more ethical or technical alternatives. Today, almost all browsers are based on Blink, with the notable exceptions of Firefox (Gecko) and Safari (WebKit).
@@ -4167,7 +4142,7 @@ This situation brings certain benefits: Blink is powerful and backed by major en
 On the one hand, it marginalizes alternative engines, notably Gecko, used almost exclusively by Firefox. In 2025, Firefox will have less than 6% market share, which considerably limits its ability to make its voice heard in discussions on the evolution of web standards (W3C, WHATWG). Gecko is maintained by Mozilla, a nonprofit foundation with far fewer resources than Google. The engine remains competitive on certain technical aspects (notably privacy protection), but suffers from a lag in implementing certain modern APIs. And this phenomenon is part of a vicious circle: Gecko is less efficient, which leads to a drop in the number of users, which encourages developers to optimize their sites less for Gecko, so Gecko is less efficient... and so on.
 
 
-![Image](assets/fr/109.webp)
+![Mozilla Foundation dinosaur logo next to the current black and white moz://a logo: the nonprofit behind Firefox and Gecko](assets/fr/109.webp)
 
 
 On the other hand, this centralization around Blink means that Google de facto controls the pace of evolution and the technical priorities of the web. However, its commercial interests (advertising, behavioral tracking, proprietary formats, etc.) may conflict with the principles of neutrality, interoperability and privacy historically defended by players like Mozilla.
@@ -4208,7 +4183,7 @@ The aim of this chapter is to help you choose the browser that best fits your ne
 [Chrome](https://www.google.com/chrome/) benefits from rapid and continuous development, 	primarily led by Google. It is recognized for its high performance, speed, broad compatibility with modern web standards and a good integration of Google services.
 
 
-![Image](assets/fr/110.webp)
+![Google Chrome download page, “The browser built to be fast”, with a Download Chrome button and a usage statistics checkbox](assets/fr/110.webp)
 
 
 However, from a security and privacy perspective, Chrome raises major concerns. By default, the browser collects a large amount of data on its users (browsing, searches, history...), which is used mainly for advertising purposes by Google. The ability to isolate cookies and trackers is limited by default, and total deactivation of tracking remains complex. Also, even if Chrome is technically secure (effective sandbox, rapid updates...), it remains under the control of a major player whose commercial interests are naturally incompatible with true digital sovereignty.
@@ -4236,7 +4211,7 @@ https://planb.academy/tutorials/computer-security/data/proton-drive-03cbe49f-6dd
 Brave is based on Chromium and all its code is available on GitHub. Only minor parts are partially proprietary. Overall, Brave is very close to an open source browser.
 
 
-![Image](assets/fr/111.webp)
+![Brave new tab, in French: counters of blocked trackers and ads, bandwidth saved and time saved over a lake photo](assets/fr/111.webp)
 
 
 Brave is a powerful alternative to Chrome, combining speed, enhanced security, improved privacy by default and an intuitive Interface. However, I wouldn't necessarily recommend it, simply because it's based on Chromium.
@@ -4279,7 +4254,7 @@ To check whether your browser fingerprint makes you unique or if you blend in wi
 In terms of security, Vivaldi includes several features for blocking trackers and ads, but these protections remain slightly weaker than Brave. It is also less transparent in certain respects, as its source code is only partially open source. Nevertheless, it offers an interesting alternative, less focused on strict privacy than Brave, but more so than Chrome or Opera.
 
 
-![Image](assets/fr/112.webp)
+![Vivaldi on desktop and phone: workspaces, side panel, Speed Dial tiles and built-in Notes, Calendar and Mail](assets/fr/112.webp)
 
 
 #### Opera
@@ -4291,7 +4266,7 @@ In terms of security, Vivaldi includes several features for blocking trackers an
 However, in terms of privacy, Opera is highly controversial: it has been owned by a Chinese company since 2016, raising questions about the possible exploitation of user data. Opera includes an integrated VPN (proxy rather than a trued VPN), but the privacy policy is unclear about log management. Opera is also a proprietary browser. It is therefore not recommended, especially when privacy is a priority.
 
 
-![Image](assets/fr/113.webp)
+![Opera website, “Your personal browser”, with Download now buttons and a banner for Opera Air](assets/fr/113.webp)
 
 
 #### Specialized browsers
@@ -4310,7 +4285,7 @@ Developed by The Browser Company, [Arc](https://arc.net/) offers a radically dif
 From a technical point of view, Arc is based on Chromium, but remains proprietary software. It offers no transparency on data collection, and its privacy policy remains unclear, particularly when it comes to telemetry and synchronization in the cloud. It should therefore be avoided from a digital sovereignty perspective.
 
 
-![Image](assets/fr/114.webp)
+![Arc browser: tabs and folders in a sidebar instead of a tab bar, next to a conference web page](assets/fr/114.webp)
 
 
 
@@ -4323,7 +4298,7 @@ From a technical point of view, Arc is based on Chromium, but remains proprietar
 Polypane is a proprietary, paid proprietary browser based on Chromium, which makes it ideal for occasional professional use. It is not suitable for everyday browsing, and its privacy policy is in line with commercial software, with no particular guarantees.
 
 
-![Image](assets/fr/116.webp)
+![Polypane website, “The browser for ambitious web devs”, with synced viewports, emulation and accessibility tools](assets/fr/116.webp)
 
 
 ### Gecko-based browsers
@@ -4338,7 +4313,7 @@ Polypane is a proprietary, paid proprietary browser based on Chromium, which mak
 Mozilla is a not-for-profit organization, which gives it relative independence from purely commercial interests, even if it remains heavily dependent financially on partnerships with Google. The latter largely funds the Mozilla Foundation, officially so that its search engine remains the default in Firefox, and thus maintains its market share. Unofficially, this strategy enables Google to maintain a form of controlled competition: by supporting Mozilla, Google retains a minimal competitor, which mitigates accusations of abuse of dominant position and limits the risk of regulatory sanctions.
 
 
-![Image](assets/fr/117.webp)
+![Firefox new tab page with a Google search bar and shortcuts to Plan B Network, decouvrebitcoin and bitcoin](assets/fr/117.webp)
 
 
 Firefox is an open source browser, distributed under the MPL (*Mozilla Public License*). Its code is totally free, modifiable and redistributable, and is the subject of numerous external contributions.
@@ -4359,7 +4334,7 @@ https://planb.academy/tutorials/computer-security/communication/tor-browser-a847
 The downside is a significant reduction in performance (high latency) and limited compatibility with certain websites. Tor Browser is ideal for sensitive activities (journalism, activism...), but less suited to ordinary everyday use.
 
 
-![Image](assets/fr/118.webp)
+![Tor Browser new tab, “Explore. Privately.”, with a DuckDuckGo search bar and the Onionize switch](assets/fr/118.webp)
 
 
 #### Mullvad Browser
@@ -4375,7 +4350,7 @@ https://planb.academy/tutorials/computer-security/communication/mullvad-968ec5f5
 Mullvad Browser is an excellent solution if you're concerned about your privacy, whether you're a beginner or an advanced user.
 
 
-![Image](assets/fr/119.webp)
+![Mullvad website, “Free the internet with the Mullvad Browser”, a browser built with the Tor Project to fight tracking](assets/fr/119.webp)
 
 
 #### Librewolf
@@ -4387,7 +4362,7 @@ Mullvad Browser is an excellent solution if you're concerned about your privacy,
 By default, LibreWolf activates Firefox's advanced security settings (such as strict tracking protection mode) and disables DRM support. The project is entirely open source, community-based, and does not rely on any funding from private enterprise. I recommend it if you're looking for a "hardened" Firefox, with maximum control over your data.
 
 
-![Image](assets/fr/115.webp)
+![LibreWolf new tab, in French, dark theme, DuckDuckGo search by default and the uBlock Origin icon in the toolbar](assets/fr/115.webp)
 
 
 https://planb.academy/tutorials/computer-security/communication/librewolf-1783e9dc-9d41-4449-a3cf-ed116849057c
@@ -4421,7 +4396,7 @@ However, Safari remains closed, limited to macOS for its desktop version, and de
 Here, we're focusing on desktop browsers, but it's important to note that on iOS, Apple requires all browsers to use the WebKit rendering engine (a constraint that may soon change, however, as a result of certain European regulations). This means that browsers such as Chrome, Firefox or Brave must, on iOS, offer an application based on WebKit, and not on their usual rendering engine.
 
 
-![Image](assets/fr/120.webp)
+![Safari on Mac, iPhone and iPad, its Privacy Report showing how many trackers were stopped from profiling the user](assets/fr/120.webp)
 
 
 #### Orion
@@ -4455,7 +4430,7 @@ Lynx is the oldest web browser still maintained (1992). It operates exclusively 
 This radically minimalist approach makes it one of the most secure browsers: no malicious script can run, no intrusive advertising is displayed, and no data leaks via modern mechanisms (canvas fingerprinting, JavaScript trackers, etc) is possible.
 
 
-![Image](assets/fr/121.webp)
+![Lynx in an Ubuntu terminal, browsing kernel.org as plain text: links and release list, no images or scripts](assets/fr/121.webp)
 
 
 This model obviously has major limitations: total absence of graphical rendering, impossibility of using the majority of modern websites (many of which depend on JavaScript) and austere ergonomics intended for experienced users.
@@ -4474,7 +4449,7 @@ Lynx can still be interesting in certain very specific contexts:
 ### Which browser to choose?
 
 
-For users who prioritize security and privacy by default, without having to manually modify numerous settings, and who are looking for a general-purpose browser on a daily basis, the best choices in my opinion are LibreWolf and Mullvad Browser. In the same category, if you don't mind using a Chromium base (despite the risks involved and a very different philosophy), you might also consider Brave. As you can see, I prefer the Gecko rendering engine for many reasons, even if it is currently lagging behind Blink in terms of performance.
+For users who prioritize security and privacy by default, without having to manually modify numerous settings, and who are looking for a general-purpose browser on a daily basis, the best choices in my opinion are LibreWolf and Mullvad Browser. In the same category, Firefox, with a few settings adjusted, is also a solid choice. As you can see, I prefer the Gecko rendering engine for many reasons, even if it is currently lagging behind Blink in terms of performance.
 
 
 Firefox is also a very good option as a general-purpose browser, as long as it is properly configured to enhance privacy.
@@ -4535,7 +4510,7 @@ This technical complexity, combined with a massive attack surface, makes the bro
 To reduce these risks, browser publishers release very frequent, often weekly, updates that correct these vulnerabilities as soon as they are identified. These patches are not limited to interface or performance improvements: they actively block real, documented attack vectors.
 
 
-![Image](assets/fr/129.webp)
+![Firefox settings searched for “firefox updates”: the Firefox Updates section shows the installed version 138.0.3](assets/fr/129.webp)
 
 
 It is therefore imperative:
@@ -4591,7 +4566,7 @@ Using a password manager has a number of advantages: it simplifies your daily li
 When it comes to authentication, the use of a password manager must be complemented by a two-factor authentication (2FA) solution, to be used on all accounts that support it. Ideally, you should use a specialized application, or even better, a physical device such as a Yubikey.
 
 
-https://planb.academy/tutorials/computer-security/authentication/authy-a76ab26b-71b0-473c-aa7c-c49153705eb7
+https://planb.academy/tutorials/computer-security/authentication/ente-auth-1928e65a-3b43-40f3-9efd-457ee2d79bb9
 
 https://planb.academy/tutorials/computer-security/authentication/trezor-u2f-fido2-41d2939e-69b9-4c2e-b836-a2b09de58051
 
@@ -4608,7 +4583,7 @@ A VPN (*Virtual Private Network*) is a tunneling tool that encrypts network traf
 There are several advantages to using a VPN. It protects your browsing on insecure networks (such as public Wi-Fi in airports or hotels, for example), by preventing third parties from intercepting your data. It also hides your real IP address, which can be useful for avoiding basic tracking, or simulating a connection from another country. Last but not least, a VPN is a tool to circumvent censorship. In environments where access to certain content is blocked at ISP level, redirecting your traffic to a VPN server located in an unfiltered country allows you to regain free access.
 
 
-![Image](assets/fr/128.webp)
+![Diagram without and with a VPN: unencrypted traffic via the Internet Service Provider, versus an encrypted tunnel from VPN client to VPN server](assets/fr/128.webp)
 
 
 On the other hand, contrary to popular belief, a VPN does not provide anonymity. The VPN provider knows your real IP address, can record your connections, and becomes a trusted third party. You delegate your entire online activity to them. If the provider is malicious, subject to binding legal obligations or technically negligent, your data may be exposed.
@@ -4658,7 +4633,7 @@ In Firefox, for example, you can configure automatic deletion via Settings > Pri
 However, keep in mind that simply deleting cookies is not enough to guarantee your privacy: other, more advanced tracking techniques exist, such as fingerprinting (a unique fingerprint of your browser, your hardware, your IP, your usage...), which require additional measures to circumvent:
 
 
-- Use a browser offering native fingerprinting resistance: Tor Browser and Mullvad Browser are the best for this, otherwise, other fairly good options are LibreWolf, Brave or Firefox with manual hardening;
+- Use a browser offering native fingerprinting resistance: Tor Browser and Mullvad Browser are the best for this, otherwise, other fairly good options are LibreWolf or Firefox with manual hardening;
 - Limit or block JavaScript whenever possible;
 - Avoid non-essential extensions;
 - In general, adopt a commonplace, consistent profile, to blend in better and limit the possibilities of identification.
@@ -4685,7 +4660,7 @@ However, this mode does not hide your activity online: the websites you visit st
 So it's essential not to confuse private browsing with anonymity. For enhanced protection of your online privacy, you need to use complementary tools such as Tor or a good VPN, depending on the level of threat.
 
 
-![Image](assets/fr/127.webp)
+![Firefox New Private Tab: the notice says history is cleared when private windows close, but this doesn’t make you anonymous](assets/fr/127.webp)
 
 
 ### Identifying and avoiding phishing and social engineering
@@ -4788,7 +4763,7 @@ The aim is simple: to prevent an incident involving a specific activity (such as
 - **Use built-in containers**: Firefox offers the [Multi-Account Containers] extension (https://addons.mozilla.org/en-US/firefox/addon/multi-account-containers/), which lets you open separate tabs, each with its own login and cookies. You can also automatically assign certain sites to a specific container, to keep them separate each time they're opened.
 
 
-![Image](assets/fr/126.webp)
+![Firefox Browser Add-ons page for the Firefox Multi-Account Containers extension, with its Add to Firefox button](assets/fr/126.webp)
 
 
 
@@ -4812,7 +4787,7 @@ For added security:
 - Manually revoke permissions granted via browser settings on a regularly.
 
 
-![Image](assets/fr/125.webp)
+![Firefox Settings, Privacy & Security, Permissions section: Settings buttons for location, camera, microphone, notifications and more](assets/fr/125.webp)
 
 
 ### Check secure connections (HTTPS)
@@ -4832,7 +4807,7 @@ This is precisely the role of HTTPS (*HyperText Transfer Protocol Secure*). This
 In concrete terms, an HTTPS-enabled site is indicated by a closed padlock in your browser's address bar, usually at the top left of the Interface. Clicking on this padlock displays information about the site's TLS certificate (certification authority, validity date, etc.). The site address also systematically begins with `https://`.
 
 
-![Image](assets/fr/124.webp)
+![Browser address bar showing the closed padlock and an https:// address, the sign of an encrypted HTTPS connection](assets/fr/124.webp)
 
 
 Conversely, if the site is still using HTTP (without the "S"), the connection is unencrypted. Any information entered can then be intercepted by a malicious actor located between you and the site: network operator, access provider, booby-trapped Wi-Fi hotspot, local malware, etc.
@@ -4850,7 +4825,7 @@ In fact, very few sites today are accessible only via HTTP. This protocol is lar
 As we've already seen, it's important to distinguish between two elements that are often confused: the browser, which is an application installed on your computer (such as Firefox or Brave) and used to display web pages, and the search engine, which is an online service (such as Google) to which you submit queries to obtain results. These two elements are independent, although browsers often integrate a particular engine by default.
 
 
-![Image](assets/fr/122.webp)
+![Google Beta homepage from 1999, a search engine as a web service, distinct from the browser that displays it](assets/fr/122.webp)
 
 
 The search engine you use has a direct influence on your privacy. In fact, every search you do can be :
@@ -4875,7 +4850,7 @@ To limit this tracking, we recommend choosing privacy-respecting search engines 
 - [SearXNG](https://docs.searxng.org/) (which can be self-hosted).
 
 
-![Image](assets/fr/123.webp)
+![Startpage homepage with a search typed in the box, an example of a privacy-respecting search engine](assets/fr/123.webp)
 
 
 In most browsers, you can manually configure the default search engine in the settings. This lets you avoid Google without changing your browser.
@@ -4914,19 +4889,17 @@ Google bought Android Inc. in 2005 for around $50 million. Between 2005 and 2007
 
 But in January 2007, an event marked a major turning point in the history of the smartphone: Steve Jobs unveiled the first-generation iPhone. The general belief that a physical keyboard was indispensable was shattered. The iPhone introduced a device designed for fully touch based use, that single-handedly redefined market expectations.
 
-Faced with this revolution, Google was forced to completely rethink the direction of its Android project in order to make it compatible with a touch-sensitive interface. Later in 2007, Google officially launched Android as an open-source project based on a modified Linux kernel, under the name *Android open-source Project (AOSP)*.
+Faced with this revolution, Google was forced to completely rethink the direction of its Android project in order to make it compatible with a touch-sensitive interface. Later in 2007, Google officially announced Android as an open-source project (the code was published in 2008) based on a modified Linux kernel, under the name *Android open-source Project (AOSP)*.
 
 The first Android-powered device to reach the market, the HTC Dream, was released in 2008. It offered an environment that was still rudimentary, but entirely open: manufacturers and operators could freely adapt the system to their needs, while developers were able to create and distribute applications without prior validation. This approach quickly won over an active community and contributed to the widespread adoption of Android by many manufacturers.
 
-![Image](assets/fr/131.webp)
-
-*Source : [By Akela NDE - Own work](https://commons.wikimedia.org/w/index.php?curid=6680413), CC BY-SA 3.0*
+![HTC Dream, the first Android phone (2008), with its slide-out physical keyboard and an early Android home screen](assets/fr/131.webp "Source : By Akela NDE - Own work, CC BY-SA 3.0")
 
 However, this initial openness will gradually be limited by Google. Alongside the AOSP open-source code, the company is developing a suite of proprietary applications and APIs, grouped together under the name *Google Mobile Services (GMS)*. These will progressively include the Play Store, Google Maps, YouTube, Google Play Services, Gmail, Chrome and Voice Assistant. To be able to pre-install the Play Store, manufacturers must now sign a licensing agreement with Google and guarantee their devices' compatibility with GMS standards, which severely restricts their scope for customization.
 
 Android experienced a rapid rise: it overtook iOS in market share as early as July 2011, and became the dominant mobile operating system in June 2012, following the sudden collapse of SymbianOS after Nokia abandoned it in favor of Windows Phone. Android has since remained the undisputed leader of the mobile market, and today forms a duopoly with iOS.
 
-![Image](assets/fr/130.webp)
+![Pie chart of the smartphone market: Android 72.2%, iOS 27.4%, others 0.4%, a duopoly](assets/fr/130.webp)
 
 #### Open-source vs. Google
 
@@ -4938,7 +4911,7 @@ These components are not open-source: they can neither be freely audited by the 
 - visual highlighting of certain applications (Google Search, Play Store, Gemini, etc.) on the home screen
 - exclusive use of Google APIs for important functions such as synchronization, push notifications and geolocation
 
-![Image](assets/fr/132.webp)
+![Android logo: the Android wordmark next to the green robot head](assets/fr/132.webp)
 
 This is gradually creating a structural dependency for smartphone manufacturers, and making the transmission of personal data to Google's servers almost inevitable for the end user. These services aim to guarantee a smooth, consistent user experience, but also centralize sensitive functions such as automatic data backup, passive geolocation, or permanent authentication via a Google account (often required to fully exploit one's device).
 
@@ -4952,7 +4925,7 @@ To really regain control, it's therefore necessary to turn to alternatives such 
 
 iOS is the operating system developed by Apple for its smartphones, introduced with the first iPhone in 2007 (then called "*iPhone OS*"). From the outset, Apple has adopted a strategy of complete vertical integration: hardware, software, operating system, online services and application store are all designed, controlled and maintained by Apple. Initially, native applications not produced by Apple were not even supported. This approach contrasts sharply with Android, whose ecosystem was much more fragmented from the start, and still is today.
 
-![Image](assets/fr/133.webp)
+![Steve Jobs holding up the first-generation iPhone at its unveiling in January 2007](assets/fr/133.webp)
 
 iOS was initially based on the operating system used by the Mac: OS X. It uses a hybrid kernel derived from Darwin, itself derived from BSD Unix and the Mach microkernel. This technical foundation enables iOS to inherit a number of robustness and stability properties specific to Unix systems. The system is therefore designed around strict security principles, including:
 
@@ -4969,7 +4942,7 @@ However, this security relies on a strict lockdown of the end-user, who has virt
 
 Customization is also very limited. It's not possible to profoundly modify system behavior, freely change the runtime environment, or directly access system files. So, in practice, the smartphone remains Apple's property, even after purchase, since you don't have full control over it.
 
-![Image](assets/fr/134.webp)
+![iOS logo next to an iPhone home screen with Apple’s widgets and apps](assets/fr/134.webp)
 
 What's more, the mandatory integration of iCloud into the majority of services (backups, messaging, photos, location, Siri...) exposes users to a massive centralization of their personal data. Although Apple claims to have a privacy-focused model (and, unlike Google, its business model is not based on the exploitation of personal data), several limitations remain:
 
@@ -4991,7 +4964,7 @@ Installation requires unlocking the bootloader, an operation which allows a new 
 
 Some manufacturers prohibit or complicate this operation, or even deactivate certain functions (camera, sensors, etc.) when changing systems. So it's important to choose a compatible phone (often a Google Pixel).
 
-![Image](assets/fr/135.webp)
+![Google Pixel phone seen from the front, back and side, the usual choice for installing an alternative Android ROM](assets/fr/135.webp)
 
 #### GrapheneOS
 
@@ -5004,7 +4977,7 @@ Some manufacturers prohibit or complicate this operation, or even deactivate cer
 - hardware encryption independent of Google
 - etc.
 
-![Image](assets/fr/136.webp)
+![GrapheneOS home screen on a Pixel: a bare, minimal set of apps, with no Google services preinstalled](assets/fr/136.webp)
 
 GrapheneOS integrates no proprietary components. You are free to add Google services or not, but these are strictly isolated (sandboxed in dedicated profiles). This makes the system extremely resistant to local attacks and the exploitation of system vulnerabilities.
 
@@ -5018,7 +4991,7 @@ https://planb.academy/tutorials/computer-security/operating-system/grapheneos-08
 
 CalyxOS also offers pre-installed applications (Signal, F-Droid, Aurora Store, integrated VPN...), and a neat interface. It's easy to install via a graphical tool for Pixel users. Calyx is mainly compatible with Google Pixels, but also some Fairphone and Motorola models.
 
-![Image](assets/fr/137.webp)
+![CalyxOS logo: an eye-shaped emblem with a raised hand, next to the CALYXOS wordmark](assets/fr/137.webp)
 
 #### LineageOS
 
@@ -5028,7 +5001,7 @@ LineageOS gives you an Android system with no manufacturer overlays, no bloatwar
 
 On the security front, however, LineageOS does not integrate certain hardware protections or memory reinforcements found in GrapheneOS and CalyxOS. Its update system also depends on the community, which can introduce delays in security patches.
 
-![Image](assets/fr/138.webp)
+![LineageOS lock screen on a phone, with a teal theme and the time in the centre](assets/fr/138.webp)
 
 ### Which smartphone OS for which use?
 
@@ -5068,7 +5041,7 @@ I'm going to repeat myself here, but every update released by developers potenti
 
 Not applying these updates means deliberately leaving open known vulnerabilities, publicly documented in databases such as CVE (*Common Vulnerabilities and Exposures*). These flaws are sometimes automatically exploited by tools available online, without even requiring advanced skills. This makes an out-of-date phone an ideal target, even for large-scale automated attacks.
 
-![Image](assets/fr/139.webp)
+![Android security bulletin table of high-severity CVEs, with their type and the AOSP versions patched](assets/fr/139.webp)
 
 It is therefore essential to enable automatic updates in your system settings, and to manually check every week that your device has the latest security patches. On Android, this is usually done in `Settings > Security > System Update`, and on iOS in `Settings > General > Software Update`.
 
@@ -5088,7 +5061,7 @@ Before installing, take the time to check a few things: permissions required, nu
 
 On Android, alternative open-source stores such as [F-Droid](https://f-droid.org/) offer a more ethical and often more secure solution: each application is compiled from free sources, and manually audited. For necessary proprietary applications, tools like [Aurora Store](https://auroraoss.com/) allow access to the Play Store without a Google account, which limits data collection.
 
-![Image](assets/fr/140.webp)
+![Get it on F-Droid badge, the open-source alternative app store for Android](assets/fr/140.webp)
 
 In addition to the Operating System, the applications installed on your smartphone also need to be kept up to date. You can activate automatic updates via your app store settings, and get into the habit of running a manual check at least once a week.
 
@@ -5098,7 +5071,7 @@ On Android, if you install applications via `.apk` files, you'll need to manage 
 
 On a smartphone, any application can request direct access to sensitive resources: Microphone, camera, precise geographic position, address book, files, SMS, motion sensors, etc. Such access is not trivial: Technically, when permission is granted, the application can exploit it in the background, on a continuous or ad hoc basis, sometimes without visible notification. That's why it's important to apply the principle of least privilege: to give each application only those authorizations that are strictly essential to its minimal operation.
 
-![Image](assets/fr/141.webp)
+![Android App info screen for an app, with Permissions showing Camera and Storage, where access can be reviewed and revoked](assets/fr/141.webp)
 
 For example, a flashlight application doesn't need access to your contacts or geolocation. A weather application can work with manual localization, without GPS access. A PDF reader doesn't need to use the microphone or SMS. If in doubt, always refuse by default, then re-evaluate if the application isn't working properly. On some systems, it is also possible to grant authorizations only temporarily: either for a single use, or only when the application is running. This prevents an application from exploiting certain permissions in the background without your knowledge.
 
@@ -5124,7 +5097,7 @@ To sum up, here is the ranking from the best smartphone locking system to the wo
 - Graphic diagrams
 - No locking
 
-![Image](assets/fr/142.webp)
+![Smartphone lock methods ranked: password and PIN code in green, face and fingerprint biometrics in yellow, unlock pattern and no lock in red](assets/fr/142.webp)
 
 For sensitive devices, the best solution is a password combined with biometric deactivation, with manual unlocking only. This may seem restrictive, but it's the best way to ensure protection. Obviously, for a PIN code or alphanumeric password, the longer and more random the better. It must also be resistant to brute force attacks.
 
@@ -5136,11 +5109,11 @@ As we have seen in previous chapters, compartmentalization is an important pract
 
 The *Work Profile* is a feature native to Android (since Android 5.0), which allows you to create a separate software partition within the same smartphone. In practical terms, this profile functions as an isolated container: Applications, accounts and data stored in this space cannot interact with those in the personal profile. This separation prevents data leakage between the two spaces, and limits access rights for applications. This feature is often managed internally within companies, but there are also ways of using it personally to isolate applications.
 
-![Image](assets/fr/143.webp)
+![Android home screens with the Personal and Work tabs: the Work Profile keeps its own separate set of apps](assets/fr/143.webp)
 
 The Shelter tool is an open-source application that exploits this *Work Profile* feature of the Android system to offer non-professional users a simple way of creating an isolated environment. Shelter can be used to install and run sensitive applications in a protected space, greatly reducing their exposure to other software installed on the phone.
 
-![Image](assets/fr/144.webp)
+![Shelter app icon next to an Android app drawer on the Work tab, with isolated apps and a Pause work apps button](assets/fr/144.webp)
 
 #### Use several separate phones
 
@@ -5177,7 +5150,7 @@ To limit these risks, always disable these functions when you are not using them
 
 Smartphones are in constant communication with the base stations of telephone operators. This communication can be hijacked by certain *IMSI Catchers*, which simulate base stations to intercept your mobile data. These attacks enable a third party to identify your device, track your movements and, in some cases, intercept calls and messages.
 
-![Image](assets/fr/145.webp)
+![StingRay II front panel, an IMSI catcher that poses as a cell tower to intercept mobile phones](assets/fr/145.webp)
 
 Some applications, such as SnoopSnitch on Android, can detect suspicious behavior in your exchanges with the network. These tools analyze the metadata of mobile communications and can alert you to changes in radio configuration or abnormal behavior, making you more vigilant against interception attempts.
 
@@ -5203,7 +5176,7 @@ In practical terms, this means you can individually block Internet access for ce
 
 NetGuard, for example, lets you manage Internet access on an application-by-application basis, for both Wi-Fi and mobile data. RethinkDNS also offers advanced features such as DNS filtering, ad blocking and DNS query inspection to detect potential leaks.
 
-![Image](assets/fr/146.webp)
+![NetGuard firewall app on Android: per-app list where Wi-Fi and mobile data access can be blocked one app at a time](assets/fr/146.webp)
 
 ### Secure backup and management in the event of loss
 
@@ -5221,7 +5194,7 @@ A lost or stolen smartphone can become a rich source of information for an attac
 
 On Android, you can use *Find My Device* from Google Settings. On iOS, *Find My iPhone* plays the same role, accessible from iCloud. These tools allow you to immediately lock access, ring the device to locate it, or as a last resort, completely wipe data remotely. There are also similar services managed by manufacturers' software overlays, such as Samsung's *SmartThings Find*.
 
-![Image](assets/fr/147.webp)
+![Apple Find My app on an iPhone, Devices tab: a map locating the user’s iPhone and iPad](assets/fr/147.webp)
 
 However, these features present significant compromises: They centralize your sensitive information (geolocation, logins, remote access, etc.) on the servers of a private company, and require you to keep your location enabled.
 
@@ -5271,7 +5244,7 @@ Faced with the limitations of SMS, a number of modern applications have emerged,
 
 Signal is an instant messaging application designed from the outset to offer maximum confidentiality and security. It is based on the *Signal Protocol*, which ensures systematic end-to-end encryption for every message, voice or video call, as well as for file sharing. This protocol is reused by many other messaging services, such as WhatsApp, Facebook Messenger, Skype and Google Messages (in its RCS implementations).
 
-![Image](assets/fr/148.webp)
+![Signal website homepage, “Speak Freely”, with phones showing a group video call and an encrypted chat](assets/fr/148.webp)
 
 Technically, every conversation inside Signal is protected by an asymmetrical and ephemeral encryption mechanism: Session keys are dynamically negotiated and destroyed after use, thus limiting the risk of compromise. The transparency of the application, whose code is entirely open-source on both the client and server sides, means that any security expert or researcher can check its integrity and compliance with the stated cryptographic standards.
 
@@ -5291,9 +5264,9 @@ Also, the encryption applied by WathsApp cannot be verified, as its source code 
 
 Telegram is a very popular messaging service thanks to its ergonomics and features (public channels, bots, large groups...). However, its security is much more limited by default: only "secret exchanges" benefit from end-to-end encryption. All other conversations (the majority of users' daily exchanges) are stored unencrypted on Telegram's servers.
 
-![Image](assets/fr/149.webp)
+![Telegram chat on Android with a message’s menu open: reactions, Reply, Copy, Forward, Pin, Edit and Delete](assets/fr/149.webp)
 
-Telegram can therefore technically access the content of the majority of conversations that are not explicitly protected. Even if the company takes a firm stance towards government authorities, Telegram is not an optimal solution for confidential or sensitive exchanges, unless you explicitly use its "secret exchanges", which are far less practical on a day-to-day basis.
+Telegram can therefore technically access the content of the majority of conversations that are not explicitly protected. Even if the company takes a firm stance towards government authorities, Telegram is not an optimal solution for confidential or sensitive exchanges, unless you explicitly use its "secret exchanges", which are far less practical on a day-to-day basis. For private conversations, prefer Signal or SimpleX, presented in this section.
 
 https://planb.academy/tutorials/computer-security/communication/telegram-09ab3cf3-7625-4267-97a1-24e59a9e5943
 
@@ -5301,7 +5274,7 @@ https://planb.academy/tutorials/computer-security/communication/telegram-09ab3cf
 
 Threema, launched in Switzerland in 2012, stands out from most other secure messaging services thanks to its privacy-by-design approach. Unlike Signal, WhatsApp or Telegram, no phone number is required to create an account. The user is assigned a unique random identifier, enabling completely anonymous registration with no direct link to a real identity.
 
-![Image](assets/fr/150.webp)
+![Threema website homepage, “Secure. Anonymous. Trusted by millions.”, with the app’s chat list on a phone](assets/fr/150.webp)
 
 Technically, Threema offers end-to-end encryption on all communications: messages, calls, files, groups, and other functionalities. Since 2020, the source code for mobile applications has been open-source, enabling independent auditing. On the other hand, the server infrastructure remains proprietary, although it is located exclusively in Switzerland, a country whose legislation is favorable to the protection of personal data.
 
@@ -5317,7 +5290,7 @@ https://planb.academy/tutorials/computer-security/communication/threema-24382d25
 
 SimpleX Chat, launched in 2021, completely eliminates the notion of a user ID: no telephone number, no public pseudonym, no visible public key. Each user is identified solely by links or ephemeral QR codes. This architecture makes correlation between users virtually impossible, guaranteeing a high level of confidentiality.
 
-![Image](assets/fr/151.webp)
+![SimpleX Chat website, “Privacy redefined: the first messenger without user IDs”, with a chat on a phone](assets/fr/151.webp)
 
 Technically, messages are encrypted from end to end and pass through relay servers. These relays have no knowledge of the sender, recipient or their keys. Once a message has been transmitted, it is immediately deleted from the server. SimpleX adopts an unfederated, decentralized architecture: servers share no global directory, and each user can install his or her own relay. This contrasts with solutions such as Matrix, where federated servers keep track of exchanges.
 
@@ -5333,7 +5306,7 @@ https://planb.academy/tutorials/computer-security/communication/simplex-chat-7a1
 
 Session, launched in 2020 by the Oxen Privacy Tech Foundation, is a messaging app designed to offer enhanced privacy and resilience in the face of surveillance. Session requires no personal information on registration: no phone number, no e-mail, just a pair of locally generated cryptographic keys. This enables anonymous authentication.
 
-![Image](assets/fr/152.webp)
+![Session app on a phone: a one-to-one conversation after the message request has been accepted](assets/fr/152.webp)
 
 Technically, Session implements end-to-end encryption for messages, files, audio and calls, as well as for groups (up to 100 members). Messages are routed via a decentralized network based on node servers inspired by Tor's onion architecture. This mechanism offers advanced protection against network surveillance, including by ISPs and state actors.
 
@@ -5345,7 +5318,7 @@ https://planb.academy/tutorials/computer-security/communication/session-b0e3193c
 
 Keet, launched in 2022 by Holepunch (a company backed by Tether and Bitfinex), stands out for its radically decentralized approach: All communications (messages, audio and video calls, file transfers, etc.) take place directly between users, without passing through any central server. This P2P architecture eliminates intermediaries and considerably enhances the system's confidentiality and resilience.
 
-![Image](assets/fr/153.webp)
+![Keet app on a phone: a group room where members joined and exchanged their first messages](assets/fr/153.webp)
 
 Keet encrypts all communications end-to-end. Registration is completely anonymous: no telephone number, e-mail address or identifier is required. This ensures enhanced confidentiality from the moment the service is activated. Video calls are of the highest quality, and file transfers are unlimited in size, making it suitable for both professional and personal use.
 
@@ -5359,7 +5332,7 @@ https://planb.academy/tutorials/computer-security/communication/keet-efdb759d-5e
 
 Olvid, launched in 2019, is a French encrypted messaging service. Its strong point: Registration without any personal data. Identification is based on a direct exchange of cryptographic keys between users.
 
-![Image](assets/fr/154.webp)
+![Olvid logo next to two phones showing conversations in the app, in light and dark themes](assets/fr/154.webp)
 
 Technically, messages on Olvid are encrypted from end to end, using a proprietary protocol specifically designed to protect not only message content, but also metadata: No one, including the central server, can know who is communicating with whom, or when. This model significantly reduces the risks of espionage and surveillance.
 
@@ -5434,32 +5407,32 @@ Email remains an essential communication tool, but the most popular applications
 
 FairEmail is a comprehensive, security-oriented Android application. It supports all IMAP/SMTP providers, enables message encryption via OpenPGP, blocks remote images (used as trackers), and uses no third-party services. It gives you fine-grained control over connections, notifications and synchronization behavior.
 
-![Image](assets/fr/155.webp)
+![FairEmail app icon, a white envelope on a blue square: an open-source e-mail client for Android](assets/fr/155.webp)
 
 - [K-9 Mail](https://k9mail.app)
 
 K-9 Mail is an open-source Android mail client, recently integrated into Mozilla's Thunderbird ecosystem. It supports multiple accounts, PGP encryption via OpenKeychain, and works without an intermediate server.
 
-![Image](assets/fr/156.webp)
+![K-9 Mail app icon, a red envelope on a grey robot body: an open-source e-mail client for Android](assets/fr/156.webp)
 
 - [Thunderbird Mobile](https://www.thunderbird.net/mobile/)
 
 Thunderbird Mobile is the mobile version of the popular open-source e-mail client developed by the Mozilla Foundation. True to the project's philosophy, the application emphasizes confidentiality, code transparency and the absence of intrusive telemetry. Thunderbird Mobile is based on the K-9 Mail application, of which it is the official successor on Android. It features advanced management of IMAP and POP accounts, e-mail encryption (via OpenPGP), and a simple, efficient interface.
 
-![Image](assets/fr/157.webp)
+![Thunderbird app icon, a blue bird wrapped around a white envelope: Mozilla’s open-source e-mail client](assets/fr/157.webp)
 
 https://planb.academy/tutorials/computer-security/communication/thunderbird-91d02325-0361-4641-b152-8975890284a8
 - [Tuta](https://tuta.com/)
 
 Tuta (formerly "*Tutanota*") offers a complete end-to-end encrypted email solution, but its mobile client only supports Tuta accounts. It does not work with other providers. interface is modern and uncluttered, and registration requires no personal data.
 
-![Image](assets/fr/158.webp)
+![Tuta logo, a dark red cube shape and the tuta wordmark: an end-to-end encrypted e-mail service](assets/fr/158.webp)
 
 - [Proton Mail](https://proton.me/mail)
 
 Proton Mail is a secure Swiss-based messaging service offering native end-to-end encryption between Proton users. The mobile application is open-source, ad-free and collects no personal data upon registration. Proton Mail only supports Proton accounts, but allows encrypted sending even to external addresses via a password.
 
-![Image](assets/fr/159.webp)
+![Proton Mail logo, a purple envelope and the Proton Mail wordmark: an end-to-end encrypted e-mail service](assets/fr/159.webp)
 
 An email system is based on 2 distinct components: The email provider (such as Gmail, Tuta or Proton Mail), which handles receiving, sending and storing messages via servers; and the email client, which is the application used to view and write your emails (such as Gmail the application, Outlook, K-9 Mail or Thunderbird). The client can connect to different providers via standard protocols such as IMAP or SMTP.
 
@@ -5485,7 +5458,7 @@ Organic Maps is a free offline navigation application. It is based on data from 
 
 It contains no advertising, tracking or data collection. The app is particularly suited to journeys on foot, by bike or car, with interface simple, fast and distraction-free.
 
-![Image](assets/fr/160.webp)
+![Organic Maps app icon, a white map pin with two leaves on a green square: offline maps without tracking](assets/fr/160.webp)
 
 - [OsmAnd](https://osmand.net/)
 
@@ -5495,7 +5468,7 @@ You can activate different layers (pedestrian zones, public transport, etc.), de
 
 The free version is already very rich, and the paid version allows you to unlock even more features and support the project.
 
-![Image](assets/fr/161.webp)
+![OsmAnd offline map of a mountain area with trails and contour lines, in light and dark themes](assets/fr/161.webp)
 
 ### Office automation and documents
 
@@ -5509,13 +5482,13 @@ Collabora Office is a mobile version of LibreOffice, designed for Android and iO
 
 The application supports collaborative editing when connected to a Nextcloud instance with the Collabora Online extension. This makes it possible to reproduce a Google Docs-like experience, but by hosting your files yourself.
 
-![Image](assets/fr/162.webp)
+![Collabora Office logo, the mobile version of LibreOffice suggested instead of Google Docs or Microsoft Office](assets/fr/162.webp)
 
 - [ONLYOFFICE](https://www.onlyoffice.com/)
 
 ONLYOFFICE is an open-source office suite. It lets you open and edit Word, Excel and PowerPoint documents directly on your mobile, even locally. You can also connect it to various cloud services for automatic synchronization, such as Nextcloud.
 
-![Image](assets/fr/163.webp)
+![ONLYOFFICE logo, an open-source office suite for editing Word, Excel and PowerPoint files on a phone](assets/fr/163.webp)
 
 ### File manager and cloud
 
@@ -5529,7 +5502,7 @@ Nextcloud is an open-source personal cloud solution that you can host yourself o
 
 On Android, you can install the official Nextcloud mobile app to access your personal cloud from anywhere. You can also add functions such as photo management, office, calendar and messaging.
 
-![Image](assets/fr/164.webp)
+![Nextcloud logo, the self-hostable personal cloud suggested instead of Google Drive or Dropbox](assets/fr/164.webp)
 
 - [Material Files](https://github.com/zhanghai/MaterialFiles)
 
@@ -5537,7 +5510,7 @@ Material Files is an open-source file manager that's light and uncluttered. It l
 
 The application contains no ads or trackers, and requires no abusive permissions. It's an interesting alternative to the Google-supplied file explorer, often integrated into other proprietary cloud services.
 
-![Image](assets/fr/165.webp)
+![Material Files app icon, a white folder on blue: a light open-source file manager for Android](assets/fr/165.webp)
 
 ### Calendar / Diary
 
@@ -5549,25 +5522,25 @@ Many people use applications like Google Calendar or Outlook Calendar to manage 
 
 Etar is a simple, efficient and completely open-source calendar. It can run locally, but also allows synchronization via CalDAV, a standard protocol for synchronizing calendars with privacy-friendly services (such as Nextcloud or EteSync).
 
-![Image](assets/fr/166.webp)
+![Etar calendar on Android showing the month view of March 2020 with events, an open-source calendar that syncs via CalDAV](assets/fr/166.webp)
 
 - [Simple Calendar](https://simplemobiletools.com/simplecalendar/)
 
 This application is part of the "*Simple Mobile Tools*" suite. It requires no account or network access, making it ideal for completely offline use. You can add events, set reminders and organize views by day, week or month. Like the rest of the suite, Simple Calendar is ad-free, tracker-free and 100% open-source.
 
-![Image](assets/fr/167.webp)
+![Simple Calendar month view in French with color-coded events by category, an offline calendar with no account](assets/fr/167.webp)
 
 - [Tuta Calendar](https://tuta.com/calendar)
 
 Tuta Calendar, developed by the team behind Tuta Mail, is a fully end-to-end encrypted calendar designed to keep your events confidential. It works on Android, iOS and via a web client. Even the titles, descriptions and metadata of your events are encrypted, ensuring that no third party, including Tuta, can access your data.
 
-![Image](assets/fr/168.webp)
+![Tuta Calendar logo, the end-to-end encrypted calendar from the team behind Tuta Mail](assets/fr/168.webp)
 
 - [Proton Calendar](https://proton.me/calendar)
 
 Proton Calendar also offers native end-to-end encryption for your events and their metadata. It is accessible on mobile (Android, iOS) and via a web client, with a clear and intuitive interface. The service enables the creation of multiple calendars, import/export of events and sharing options. The web client is open-source, but the mobile applications are not yet fully open-source.
 
-![Image](assets/fr/169.webp)
+![Proton Calendar logo, Proton’s end-to-end encrypted calendar](assets/fr/169.webp)
 
 ### Note-taking
 
@@ -5579,7 +5552,7 @@ Applications like Evernote, Google Keep or OneNote are used to capture ideas, or
 
 Quillpad is a lightweight application designed specifically for Markdown note-taking. It lets you optionally encrypt your notes, organize your content by tags and colors, and add reminders. Everything works without an account or connection, and data remains stored on your device. They can also be saved encrypted on pCloud.
 
-![Image](assets/fr/170.webp)
+![Quillpad app icon, a green Q with a feather: a lightweight Markdown note-taking app](assets/fr/170.webp)
 
 - [Joplin](https://joplinapp.org/)
 
@@ -5587,7 +5560,7 @@ Joplin is a more comprehensive solution, offering synchronization of encrypted n
 
 Its interface is a little more complex than QuillNote's, but it's still perfectly usable on mobile, and suitable for both personal and professional use.
 
-![Image](assets/fr/171.webp)
+![Joplin on a laptop and a phone showing the same note with checklists, a table and images, synced across devices](assets/fr/171.webp)
 
 ### Password manager
 
@@ -5607,7 +5580,7 @@ https://planb.academy/tutorials/computer-security/authentication/bitwarden-0532f
 
 KeePass is a historical password manager based on encrypted local files. On mobile, KeePassDX is an excellent Android implementation, compatible with all KeePass databases. It works offline, without a cloud, making it a good solution for those who want to keep their data 100% local.
 
-![Image](assets/fr/172.webp)
+![KeePassDX app icon, a white key crossed by an orange bar on green: the Android client for KeePass databases](assets/fr/172.webp)
 
 There's also [KeePassium](https://keepassium.com/) for iOS, a well-integrated application in the Apple ecosystem, compatible with the KeePass format and open-source. Another iOS alternative for a KeePass client is Strongbox, but this software has not been open-source for several years.
 
@@ -5617,7 +5590,7 @@ https://planb.academy/tutorials/computer-security/authentication/keepass-f8073bb
 
 Launched by the Proton team (known for Proton Mail and Proton Drive, among others), Proton Pass combines ease of use, end-to-end encryption and privacy-friendly Swiss infrastructure. The mobile application is intuitive, lets you add secure notes, and supports auto-completion. It's an excellent alternative for those who want a turnkey solution, without worrying about technical management.
 
-![Image](assets/fr/173.webp)
+![Proton Pass logo, Proton’s end-to-end encrypted password manager](assets/fr/173.webp)
 
 ### VPN
 
@@ -5643,7 +5616,7 @@ https://planb.academy/tutorials/computer-security/communication/ivpn-5a0cd5df-29
 
 Developed by the Proton team, this VPN offers a free, ad-free plan. Proton VPN is based in Switzerland, subject to strict privacy laws, and publishes regular audits. Its clients are also open-source.
 
-![Image](assets/fr/174.webp)
+![Proton VPN logo, the Swiss VPN with a free, ad-free plan and open-source clients](assets/fr/174.webp)
 
 ### 2FA authentication
 
@@ -5655,7 +5628,7 @@ Two-factor authentication (2FA) is an additional layer of security on top of you
 
 Aegis is a comprehensive open-source application. It encrypts your 2FA database with a password, offers exportable backups (also encrypted), and lets you sort your accounts by directory. The interface is clear, modern and easy to restore on a new device, as long as you have the backup file and associated password.
 
-![Image](assets/fr/175.webp)
+![Aegis Authenticator logo, a blue stylized A: an open-source 2FA app with an encrypted database](assets/fr/175.webp)
 
 - [Ente Auth](https://ente.io/auth/)
 
@@ -5664,13 +5637,13 @@ Ente Auth is a modern, open-source, multi-platform solution with end-to-end encr
 https://planb.academy/tutorials/computer-security/authentication/ente-auth-1928e65a-3b43-40f3-9efd-457ee2d79bb9
 Ente Auth offers many additional features: Organization by tags, customized icons for each service, notes, favorites, integrated search, secure team code sharing.
 
-![Image](assets/fr/176.webp)
+![Ente Auth banner: open-source 2FA authenticator with end-to-end encrypted backups, and the app listing TOTP codes by tag](assets/fr/176.webp)
 
 - [Authy](https://www.authy.com/)
 
-Authy offers 2FA synchronization across multiple devices, which can be handy, but the application is not open-source and requires a phone number for registration. For beginners, however, it is more complete than Google Authenticator, thanks in particular to its cloud backup function.
+Authy offers 2FA synchronization across multiple devices, which can be handy, but the application is not open-source and requires a phone number for registration, so we no longer recommend it: prefer Aegis or Ente Auth, described above.
 
-https://planb.academy/tutorials/computer-security/authentication/authy-a76ab26b-71b0-473c-aa7c-c49153705eb7
+https://planb.academy/tutorials/computer-security/authentication/aegis-authenticator-22cc4d35-fb46-4e54-8833-bc4b411518bc
 
 https://planb.academy/tutorials/computer-security/authentication/proton-authenticator-047ca2eb-a922-4e0e-8f75-1b89d23951ae
 If you'd like to find out more about password managers, 2FA authentication and VPNs, I recommend you read the dedicated chapters in the SCU-101 course:
@@ -5687,19 +5660,19 @@ Classic weather applications like AccuWeather or Météo France often collect pe
 
 Geometric Weather offers detailed forecasts and customizable widgets, all without advertising or intrusive data collection. Its code is open-source. The application supports several weather providers.
 
-![Image](assets/fr/177.webp)
+![Geometric Weather logo next to a phone showing the current weather and daily forecast](assets/fr/177.webp)
 
 - [Prognoza](https://github.com/davidtakac/prognoza)
 
 Prognoza is a minimalist application that gets straight to the point: Displaying current weather and forecasts. It offers several widgets. Prognoza is ad-free, tracker-free and requires no unnecessary authorization.
 
-![Image](assets/fr/178.webp)
+![Prognoza weather app in dark mode: current temperature, rain and an hourly forecast on a minimalist screen](assets/fr/178.webp)
 
 - [Forecastie](https://github.com/martykan/forecastie)
 
 Simple weather application, based on OpenWeatherMap, open-source, configurable, with widgets.
 
-![Image](assets/fr/179.webp)
+![Forecastie weather app: current conditions for a city and the Tomorrow tab with 3-hourly forecasts from OpenWeatherMap](assets/fr/179.webp)
 
 More generally, on weather applications, it's better to manually configure the locations you're interested in than to activate automatic geolocation.
 
@@ -5713,7 +5686,7 @@ Popular platforms like Spotify or YouTube offer a seamless user experience, but 
 
 LibreTube is an Android application that lets you watch YouTube videos without Google tracking you. All requests are redirected via a Piped proxy server, which anonymizes access to videos. Its interface is modern, fast and ad-free. The application requires no Google account, and lets you anonymously subscribe to channels or create local playlists.
 
-![Image](assets/fr/180.webp)
+![LibreTube logo, an Android client to watch YouTube videos without Google tracking](assets/fr/180.webp)
 
 - [NewPipe](https://newpipe.net/)
 
@@ -5723,7 +5696,7 @@ NewPipe is another alternative YouTube client. Lightweight, ad-free, tracker-fre
 
 The popular VLC media player is also available on Android. It supports a wide range of audio and video formats, and lets you play files locally or over a network, all without advertising or data collection. It's an excellent solution for managing your own multimedia library locally, without connection to a third-party service.
 
-![Image](assets/fr/181.webp)
+![VLC logo, the orange traffic cone of the open-source media player also available on Android](assets/fr/181.webp)
 
 - [Funkwhale](https://funkwhale.audio/):
 
@@ -5743,7 +5716,7 @@ OpenBoard is a minimalist, open-source Android keyboard based on the AOSP (*Andr
 
 FlorisBoard offers a more modern, modular approach. Also open-source, it integrates advanced functions such as gesture input, personalized key layout and multilingual management. All data processing is done locally, without connection to external servers. FlorisBoard is still under development, but is already fully usable on a daily basis for those who want a powerful keyboard without sacrificing their privacy.
 
-![Image](assets/fr/182.webp)
+![FlorisBoard open-source keyboard on Android in dark mode, with a QWERTY layout and toolbar](assets/fr/182.webp)
 
 ### Calculator
 
@@ -5755,7 +5728,7 @@ The Google Calculator application, while effective, is still a Google product an
 
 OpenCalc is a fast and easy-to-use open-source calculator, perfectly suited to everyday needs. It collects no data and works entirely offline, without advertising or dependence on any external service.
 
-![Image](assets/fr/183.webp)
+![OpenCalc calculator on Android with scientific functions, an open-source offline calculator](assets/fr/183.webp)
 
 ### Application store
 
@@ -5767,7 +5740,7 @@ The Google Play Store is the default source of applications on the majority of A
 
 F-Droid is an exclusively open-source application catalog. All available software is freely auditable and downloadable, without advertising, tracking or dependence on Google services. The F-Droid application itself requires no user account.
 
-![Image](assets/fr/184.webp)
+![Get it on F-Droid badge, the open-source app catalog suggested instead of the Google Play Store](assets/fr/184.webp)
 
 - [Aurora Store](https://auroraoss.com/)
 
@@ -5807,19 +5780,19 @@ Simple Gallery is a minimalist open-source application that works entirely offli
 
 Aves is an alternative with a more modern interface. It provides smooth album navigation and advanced organization (tags, filters, sorting, etc.). It requires no Internet connection to operate, and collects no user data.
 
-![Image](assets/fr/185.webp)
+![Aves gallery on Android: a photo collection sorted by month and filtered by tags, all on the device](assets/fr/185.webp)
 
 - [Ente Photos](https://ente.io/)
 
 Ente Photos is an open-source service (clients + servers) for automatic photo backup with end-to-end encryption. Your images are encrypted on the device before being sent, ensuring that even Ente servers can't access them. Ente also offers a self-hosted version for advanced users.
 
-![Image](assets/fr/186.webp)
+![Ente Photos banner, safe home for your photos with end-to-end encryption, beside the app showing a photo library](assets/fr/186.webp)
 
 - [Stingle Photos](https://stingle.org/)
 
 Stingle is both a photo gallery and a camera application, combined with an encrypted backup service. Like Ente, photos are protected by end-to-end encryption. You can use their cloud service (1 GB free) or self-host the Stingle server for total control. The interface is simple, with no ads or trackers.
 
-![Image](assets/fr/187.webp)
+![Stingle Photos logo, an encrypted photo gallery and camera app with an end-to-end encrypted backup](assets/fr/187.webp)
 
 ### PDF reader
 
@@ -5845,7 +5818,7 @@ Google's Phone application, installed by default on many Android smartphones, wo
 
 Koler is an open-source telephony application designed to be beautiful, easy to use and privacy-friendly. It offers a fluid and intuitive interface for managing your calls, without trackers or personal data analysis. However, it does not currently include advanced call filtering or integration with third-party services.
 
-![Image](assets/fr/188.webp)
+![Koler app icon, a white phone handset on red: an open-source phone app for Android](assets/fr/188.webp)
 
 ### Translation
 
@@ -5859,7 +5832,7 @@ TranslateYou is an open-source translation application that respects the privacy
 
 No ads, no trackers, and an easy-to-use interface make TranslateYou a practical alternative to Google Translate.
 
-![Image](assets/fr/189.webp)
+![TranslateYou on Android translating Hallo Welt! into hello world!, with the language detected automatically](assets/fr/189.webp)
 
 ### Product scanner
 
@@ -5895,7 +5868,7 @@ Warpinator, developed by Linux Mint, makes it easy to transfer files between dev
 
 LocalSend is another free, full-featured alternative with a neat interface. Entirely open-source, this application enables decentralized, end-to-end encrypted file transfers between devices connected to the same local network. No intermediate servers are used, ensuring that your data never leaves your home network.
 
-![Image](assets/fr/190.webp)
+![LocalSend banner: share files to nearby devices, free, open-source, cross-platform, with a phone receiving files](assets/fr/190.webp)
 
 ### Books
 
@@ -5946,11 +5919,11 @@ In this chapter, we'll gradually explore the basic concepts of home networking, 
 
 The history of the Internet goes back to the late 1960s, in a context of scientific and military research. The initial project, dubbed "ARPANET", was launched by the American agency ARPA (now DARPA) to interconnect several research centers and enable the sharing of resources.
 
-![Image](assets/fr/191.webp)
+![ARPANET logical map from March 1977: the US research sites and their computers linked into one network](assets/fr/191.webp)
 
 The aim was also to design a resilient network, capable of continuing to operate even if part of its [nodes](https://planb.academy/resources/glossary/node) were destroyed (a necessity in the midst of the Cold War). ARPANET enabled the first communications between remote computers in 1969.
 
-![Image](assets/fr/192.webp)
+![Map of ARPANET nodes across the United States, linked to Hawaii and Norway, with TIP and IMP nodes in the legend](assets/fr/192.webp)
 
 Over the decades, the project expanded, notably with the standardization of the TCP/IP protocols in 1983, which became the common technical foundation of the entire Internet. In the 1990s, the advent of the *World Wide Web*, discussed in a previous chapter, made the Internet accessible to the general public by simplifying access to documents via browsers. This major turning point transformed the Internet into a universal communication and information tool.
 
@@ -5971,7 +5944,7 @@ In concrete terms, when you visit a website, for example by typing an address in
 
 This data then follows a complex path. First, it passes through your home router and modem, before reaching your ISP's infrastructure. From there, it potentially crosses several intermediate networks (sometimes transoceanic cables, transit routers, Internet exchange points, etc.) before reaching its destination: The server of the site you wish to visit. This in turn sends the data (the site's content) in the opposite direction.
 
-![Image](assets/fr/193.webp)
+![Diagram of a request to planb.network going from the laptop through router, modem and ISP to the Plan ₿ Network server, and the page coming back](assets/fr/193.webp)
 
 The Internet can therefore be summed up as an immense decentralized network, based on common rules, where each device can potentially communicate with another, wherever it may be in the world. But while this openness enables digital exchanges, it also requires you to adopt a vigilant posture: Every online action passes through infrastructures that you have no control over, and the confidentiality of your exchanges depends on how you configure and use these tools.
 
@@ -6005,7 +5978,7 @@ The local network, or "LAN" (*Local Area Network*), refers to all the digital co
 
 Unlike the Internet, which is a global, public network, the local network is a private, partly isolated space designed to enable devices to communicate with each other, without their exchanges leaving your home. For example, when you send a file from your computer to a Wi-Fi-connected printer, or control a connected light bulb via your telephone, these communications take place exclusively locally, without passing through a remote server.
 
-![Image](assets/fr/194.webp)
+![Diagram of a LAN: computers linked to the router, which goes through the modem to reach the Internet](assets/fr/194.webp)
 
 This is based on a set of standard technologies and protocols, the most important of which is the IP protocol. Each device on your local network is assigned a local IP address (usually in the format `192.168.x.x`), which serves to uniquely identify it within that network. This address is not visible from the Internet. Only your public IP address, shared by all devices via the modem, is exposed outside your home.
 
@@ -6023,7 +5996,7 @@ Wi-Fi (short for "*Wireless Fidelity*") is a wireless communication technology t
 
 But this ease of use comes with its own risks. Unlike wired connections (such as Ethernet), Wi-Fi signals penetrate walls and can be picked up from dozens of meters away. This means that people outside your home (on the street, in a neighboring building, even from a vehicle parked nearby) can try to detect your network and connect to it if it's not properly secured.
 
-![Image](assets/fr/195.webp)
+![A house sending Wi-Fi waves out to a car parked outside: the signal can be picked up beyond your walls](assets/fr/195.webp)
 
 An attacker with access to your Wi-Fi network could then:
 
@@ -6118,7 +6091,7 @@ If your router is no longer maintained but still works correctly from a hardware
 
 **Note**: Some ISPs supply their customers with bulk routers made by a single company that simultaneously provides many different ISPs around the world. You may find that in order to install one of the alternative firmwares on the router, someone else may have already discovered how to do it, even if they are on the other side of the world.
 
-![Image](assets/fr/196.webp)
+![OpenWrt logo and the OpenWrt 18.06.1 terminal banner, the open-source firmware for routers](assets/fr/196.webp)
 
 
 https://planb.academy/tutorials/computer-security/operating-system/opnsense-90c2785d-a0d7-4981-be8d-d290bbeb8263
@@ -6204,7 +6177,7 @@ One of the most effective strategies for reinforcing the security of a home netw
 
 Each VLAN functions as a small, autonomous network with its own communication rules. Exchanges between VLANs are blocked by default or strictly controlled. This prevents, for example, a compromised connected TV from reaching your personal computer or NAS. This approach is based on 2 of the fundamental principles of cybersecurity that we have already studied in previous chapters: Compartmentalization and least privilege.
 
-![Image](assets/fr/197.webp)
+![Network diagram with three VLANs behind one router: computers, connected devices such as cameras and TV, and guests](assets/fr/197.webp)
 
 In concrete terms, here are some examples of segmentation you could do:
 
@@ -6230,7 +6203,7 @@ To enhance your browsing privacy and block certain unwanted content right from t
 
 - [AdGuard DNS](https://adguard-dns.io/): Easy to configure, with ad blocking and tracker options
 
-![Image](assets/fr/199.webp)
+![AdGuard DNS dashboard: protection enabled and a chart of blocked requests over the last 30 days](assets/fr/199.webp)
 
 Next, activate a DNS query encryption protocol to prevent DNS queries from being intercepted or monitored. There are 2 main protocols for doing this:
 
@@ -6244,7 +6217,7 @@ In practical terms, DNS encryption and server switching can be implemented at va
 
 - At application level: Some software applications, such as the Firefox browser, allow you to configure DNS encryption protocols, such as DoH, directly. However, this solution only protects requests made via the application, and not the rest of your computer.
 
-![Image](assets/fr/198.webp)
+![Firefox Privacy & Security settings in French: DNS over HTTPS active with Quad9, set to Max Protection](assets/fr/198.webp)
 
 https://planb.academy/tutorials/computer-security/communication/firefox-11814cec-3415-4ed9-a06e-f6fda5c9510f
 - At operating system level: Some OSes natively integrate encrypted DNS support (DoT or DoH), which secures all DNS requests passing through the system's network stack. This does not, however, secure the entire computer or telephone: Applications can bypass this setting if they are configured to use a different DNS resolver or protocol.
@@ -6260,7 +6233,7 @@ https://planb.academy/tutorials/computer-security/communication/pi-hole-46a735c5
 
 These tools act like a small DNS server inside your network, blocking requests to domains known to host advertising, browser trackers, phishing or malicious sites. These tools also allow you to create your own blocking lists or customize filtering according to the devices connected.
 
-![Image](assets/fr/200.webp)
+![AdGuard and Pi-hole logos, two local DNS filtering tools that block ads, trackers and malicious domains](assets/fr/200.webp)
 
 ### Secure remote access via VPN
 
@@ -6319,7 +6292,7 @@ Finally, to improve your network's resilience in the event of power failure, inv
 
 By following these few steps, you'll build a robust, secure network environment that respects your privacy.
 
-# Final part
+# Final Section
 
 <partId>28fae323-cce7-405a-be8d-d15739ca74df</partId>
 

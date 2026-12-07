@@ -1,0 +1,326 @@
+# sources.yml — min304 · format: docs/course_sources.md
+
+# --- Explanation of Mining ---
+- chapitre: "Explanation of Mining"
+  passage: "approximately every four yea"
+  affirmation: "The subsidy halves every 210,000 blocks, about every four years."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : 210 000 blocs × 10 minutes ≈ 4 ans (nSubsidyHalvingInterval = 210000). Texte laissé. chainparams.cpp ne contient que « consensus.nSubsidyHalvingInterval = 210000; », sans commentaire. Le commentaire est dans validation.cpp (GetBlockSubsidy) et écrit « 4 years », pas « four years ». Sa formulation exacte n'a été lue qu'à travers un résumé."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "210 000 blocs × 10 min = 2 100 000 min ≈ 3,99 ans"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Explanation of Mining"
+  passage: "which has decreased from 50 bitcoins every ten minutes initially to 6.25 bitcoins today (2023)"
+  affirmation: "The block subsidy fell from 50 BTC to 6.25 BTC (valid in 2023, before April 2024 halving to 3.125)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Phrase non retrouvée telle quelle sur Wikipédia. Elle ressemble à une paraphrase du cours. Le fait est exact (50 BTC en 2009, 6,25 BTC de 2020 à 2024), mais Wikipédia n'est qu'une source secondaire."
+  sources:
+    - titre: "Bitcoin network: halving (Wikipedia)"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Bitcoin_network#Halving"
+      type: secondaire
+
+- chapitre: "Explanation of Mining"
+  passage: "In 2021, the country suddenly banned Bitcoin mining on its territory, resulting in a massive drop in the global Bitcoin network's hashrate, around 50%"
+  affirmation: "China banned Bitcoin mining in 2021, causing a hashrate drop of around 50%."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Formulation non vérifiée sur Wikipédia ; c'est sans doute une paraphrase du cours. L'interdiction chinoise de 2021 et la chute d'environ 50 % du hashrate sont des faits connus, mais aucune source primaire n'a été relevée."
+  sources:
+    - titre: "Bitcoin mining: China ban 2021 (Wikipedia)"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Bitcoin_mining"
+      type: secondaire
+
+- chapitre: "Explanation of Mining"
+  passage: "the Antminer S9, although an older model launched around 2016"
+  affirmation: "The Antminer S9 was launched around 2016."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Phrase non retrouvée telle quelle ; c'est une paraphrase du cours. L'Antminer S9 est bien sorti en 2016, mais cela n'a pas été vérifié dans une source primaire."
+  sources:
+    - titre: "Bitmain (Wikipedia)"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Bitmain"
+      type: secondaire
+
+- chapitre: "Explanation of Mining"
+  passage: "trading for around €100 to €200"
+  affirmation: "Used S9 machines trade for around 100-200 euros (2023)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Estimation de prix propre au cours, sans auteur ni source identifiable."
+
+- chapitre: "Explanation of Mining"
+  passage: "a newer model, the Antminer S19, is currently estimated to be around € 3,000"
+  affirmation: "The Antminer S19 costs around 3,000 euros (2023)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Estimation de prix propre au cours, sans auteur ni source identifiable."
+
+# --- The mining industry ---
+- chapitre: "The mining industry"
+  passage: "(usually around 2%)"
+  affirmation: "Mining pools typically charge about 2% commission."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ordre de grandeur des frais de pool donné par le cours, sans source identifiable."
+
+- chapitre: "The mining industry"
+  passage: "Braiinspool, which controls approximately 5% of the global hashrate"
+  affirmation: "Braiins Pool controls approximately 5% of global hashrate (as of 2023)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le tableau de bord de mempool.space change en continu : le chiffre de 5 % pour Braiins Pool ne vaut qu'à une date et ne peut pas être vérifié aujourd'hui. Ce n'est pas une phrase publiée."
+  sources:
+    - titre: "Mining pools - mempool.space"
+      auteur: "mempool.space"
+      url: "https://mempool.space/graphs/mining/pools"
+      type: primaire
+
+- chapitre: "The mining industry"
+  passage: "a miner can increase the efficiency of their machine by 25%"
+  affirmation: "BraiinsOS+ can increase a miner's efficiency by 25%."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Braiins annonce un gain d'efficacité pour Braiins OS+, mais le chiffre exact de 25 % n'a pas été retrouvé verbatim. Ce chiffre a varié selon les pages et les dates."
+  sources:
+    - titre: "Braiins OS+"
+      auteur: "Braiins"
+      url: "https://braiins.com/os"
+      type: primaire
+
+- chapitre: "The mining industry"
+  passage: "a large portion of the global hashrate is located in Texas, United States"
+  affirmation: "A large share of global hashrate is located in Texas, which has its own independent grid (ERCOT)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. La source annoncée est la carte CBECI de Cambridge, pas Wikipédia. La carte donne des parts par pays (États-Unis), pas par État : le Texas n'y apparaît pas sous cette forme. C'est une paraphrase."
+  sources:
+    - titre: "Cambridge Bitcoin Electricity Consumption Index / Mining map (Wikipedia)"
+      auteur: "Wikipedia"
+      url: "https://ccaf.io/cbnsi/cbeci/mining_map"
+      type: secondaire
+
+- chapitre: "The mining industry"
+  passage: "Large players, such as Foundry, dominate the market"
+  affirmation: "Foundry is among the largest mining pools."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Donnée dynamique (Foundry est la première pool) et non une phrase publiée ; non vérifiable à la date du cours."
+  sources:
+    - titre: "Mining pools - mempool.space"
+      auteur: "mempool.space"
+      url: "https://mempool.space/graphs/mining/pools"
+      type: primaire
+
+# --- Nuances of the Mining Industry ---
+- chapitre: "Nuances of the Mining Industry"
+  passage: "each consuming 3000 watts"
+  affirmation: "An Antminer S19 consumes about 3000 watts."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. La fiche officielle Bitmain de l'Antminer S19 n'a pas été consultée. La consommation varie selon la version (environ 3 250 W pour le S19 95 TH/s) : 3 000 W est une approximation."
+  sources:
+    - titre: "Antminer S19 specifications"
+      auteur: "Bitmain"
+      type: primaire
+
+- chapitre: "Nuances of the Mining Industry"
+  passage: "The creation of Bitcoin is characterized by a fixed cap of 21 million units."
+  affirmation: "Bitcoin's supply cap is 21 million."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase générique du cours, sans auteur. Le plafond de 21 millions découle du code (210 000 × 50 BTC, divisé par deux à chaque halving)."
+
+# --- Bitcoin Mining in the Bitcoin Protocol ---
+- chapitre: "Bitcoin Mining in the Bitcoin Protocol"
+  passage: "As indicated in the presentation at Surfing Bitcoin 2022"
+  affirmation: "A presentation at Surfing Bitcoin 2022 discussed state attacks on mining."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Renvoi interne du cours à une présentation de Surfing Bitcoin 2022 ; ni la présentation ni l'orateur n'ont été identifiés."
+
+- chapitre: "Bitcoin Mining in the Bitcoin Protocol"
+  passage: "Companies like Intel are considering producing mining equipment in the United States"
+  affirmation: "Intel was considering producing Bitcoin mining chips."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Paraphrase. Intel a bien conçu la puce Bonanza Mine (2022), puis a arrêté le projet en 2023. L'idée de « produire aux États-Unis » n'a pas été vérifiée."
+  sources:
+    - titre: "Intel Bonanza Mine (Wikipedia)"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Bonanza_Mine"
+      type: secondaire
+
+- chapitre: "Bitcoin Mining in the Bitcoin Protocol"
+  passage: "Block's open-source Mining Development Kit (MDK)"
+  affirmation: "Block announced an open-source Mining Development Kit (MDK)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le Mining Development Kit de Block (2023) existe, mais le communiqué d'origine n'a pas été consulté ; seule l'expression est reprise."
+  sources:
+    - titre: "Block announces Bitcoin mining development kit"
+      auteur: "Block, Inc."
+      type: primaire
+
+# --- Bitcoin Price and Hashrate, a Correlation? ---
+- chapitre: "Bitcoin Price and Hashrate, a Correlation?"
+  passage: "Bitcoin's price being at $30,000 compared to its previous peak of $69,000"
+  affirmation: "Bitcoin traded around $30,000 in 2023 after a previous peak of about $69,000 (Nov 2021)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Paraphrase du cours. Le sommet d'environ 69 000 $ (novembre 2021) est exact ; le prix de 30 000 $ correspond à la mi-2023. Phrase non retrouvée telle quelle sur Wikipédia."
+  sources:
+    - titre: "Bitcoin price history (Wikipedia)"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Bitcoin"
+      type: secondaire
+
+# --- Attakai - Making Home Mining Possible and Accessible! ---
+- chapitre: "Attakai - Making Home Mining Possible and Accessible!"
+  passage: "> Satoshi Nakamoto - August 8, 2010"
+  affirmation: "Satoshi wrote on August 8, 2010 that computer heat is not wasted if one heats with electricity, and that mining should occur where it is cost-effective."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : la date du 8 août 2010 ne correspond à aucun message de Satoshi (7 août 2010 à 17:46 UTC, bitcointalk topic=721.msg8114) ; texte de la citation inconnu. Aucun message de Satoshi n'est daté du 8 août 2010 (le Satoshi Nakamoto Institute passe du 7 au 9 août). Le message le plus proche sur le minage date du 7 août 2010 à 17:46 UTC (bitcointalk topic=721.msg8114). Le texte de la citation reste inconnu."
+  sources:
+    - titre: "Re: Bitcoin minting is thermodynamically perverse"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-08-07"
+      url: "https://satoshi.nakamotoinstitute.org/posts/bitcointalk/327/"
+      reference: "It's the same situation as gold and gold mining."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Attakai - Making Home Mining Possible and Accessible!"
+  passage: "Today, it is estimated to be 380 exahashes per second"
+  affirmation: "The hashrate is estimated at about 380 EH/s (2023)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Donnée dynamique ; 380 EH/s correspond à mi-2023 et n'est pas vérifiable à une date précise."
+  sources:
+    - titre: "Hashrate - mempool.space"
+      auteur: "mempool.space"
+      url: "https://mempool.space/graphs/mining/hashrate-difficulty"
+      type: primaire
+
+- chapitre: "Attakai - Making Home Mining Possible and Accessible!"
+  passage: "> Satoshi Nakamoto - November 2, 2008"
+  affirmation: "Satoshi wrote on November 2, 2008 that most users would eventually leave the network to specialists with server farms."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : réponse de Satoshi du 3 novembre 2008 à 01:37 UTC, soit le 2 novembre aux États-Unis : la date du cours est plausible (heure américaine). Réponse de Satoshi dans le fil « Bitcoin P2P e-cash paper », datée du 3 novembre 2008 à 01:37 UTC, soit le 2 novembre aux États-Unis. La citation du cours n'est probablement que cet extrait, mais son texte n'est pas fourni."
+  sources:
+    - titre: "Re: Bitcoin P2P e-cash paper"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-11-03"
+      url: "https://satoshi.nakamotoinstitute.org/emails/cryptography/2/"
+      reference: "At first, most users would run network nodes, but as the network grows beyond a certain point, it would be left more and more to specialists with server farms of specialized hardware."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Buying Guide for a Used ASIC ---
+- chapitre: "Buying Guide for a Used ASIC"
+  passage: "The Antminer S9 is a device offered by Bitmain since May 2016. It consumes 1400W of electricity and produces 13.5 TH/s."
+  affirmation: "The Antminer S9 was offered from May 2016, consumes 1400 W and produces 13.5 TH/s."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : fiches techniques : S9 13,5 TH/s ≈ 1 323 W (le cours dit 1 400 W) ; mai 2016 non confirmé. Aucune phrase sur l'Antminer S9 trouvée dans l'article Bitmain (lecture tronquée vers 40 000 car. sur 48 675, reste résumé). Fiches techniques : S9 13,5 TH/s ≈ 1323 W (pas 1400 W) ; mai 2016 non confirmé."
+  sources:
+    - titre: "Bitmain"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bitmain"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Buying Guide for a Used ASIC"
+  passage: "the Antminer S19, which has been offered since March 2020"
+  affirmation: "The Antminer S19 was offered from March 2020."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase du cours, sans source. Le fait est plausible : S19 annoncé le 2020-02-27 (communiqué Bitmain), première vente le 2020-03-23, livraisons à partir de mai 2020."
+
+- chapitre: "Buying Guide for a Used ASIC"
+  passage: "In February 2023, the expected price in France generally ranges from €100 to €200"
+  affirmation: "In February 2023, a used S9 cost 100-200 euros in France."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Estimation de prix sans auteur ni source identifiable."
+
+- chapitre: "Buying Guide for a Used ASIC"
+  passage: "With the affiliate code \"decouvre,\" you will receive a 10% discount"
+  affirmation: "21energy offers a 10% discount with code 'decouvre' on S9 bundles."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. 21energy.io/en/produkt/bitmain-antminer-s9-bundle redirige (301) vers 21energy.com, qui renvoie 404. Code « decouvre » et remise de 10 % invérifiables."
+  sources:
+    - titre: "21energy Bitmain Antminer S9 bundle"
+      auteur: "21energy"
+      url: "https://21energy.io/en/produkt/bitmain-antminer-s9-bundle/"
+      type: primaire
+
+# --- Guide for Purchasing Hardware Modifications for the S9 ---
+- chapitre: "Guide for Purchasing Hardware Modifications for the S9"
+  passage: "the Noctua NF-A14 iPPC-2000 PWM as the best compromise"
+  affirmation: "The Noctua NF-A14 iPPC-2000 PWM is a 140 mm 12 V fan."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. « Meilleur compromis » est un avis du cours, pas un texte de Noctua. Page de specs Noctua non lue (429) ; d'après les extraits de recherche, Noctua déconseille ce ventilateur pour les PC silencieux."
+  sources:
+    - titre: "Noctua NF-A14 industrialPPC-2000 PWM"
+      auteur: "Noctua"
+      type: primaire
+
+- chapitre: "Guide for Purchasing Hardware Modifications for the S9"
+  passage: "This 140mm fan can produce up to 1200W of heating while maintaining a theoretical noise level of 31 dB."
+  affirmation: "The Noctua NF-A14 iPPC-2000 PWM has a rated noise level of 31 dB(A)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : la fiche Noctua donne 31,5 dB(A) max et 2,16 W max ; « 1200 W de chauffe » est un chiffre propre au cours. Page de specs non lue (429). D'après les extraits de recherche et les fiches Noctua : 31,5 dB(A) max à 2000 tr/min, 2,16 W max. Aucune mention de « 1200 W de chauffe », chiffre propre au cours."
+  sources:
+    - titre: "NF-A14 industrialPPC-2000 PWM – Specifications"
+      auteur: "Noctua"
+      date: ""
+      url: "https://www.noctua.at/en/products/nf-a14-industrialppc-2000-pwm/specifications"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Joining a Mining Pool ---
+- chapitre: "Joining a Mining Pool"
+  passage: "Solo Bitcoin Miner Solves Block With Hash Rate of Just 10 TH/s, Beating Extremely Unlikely Odds – Decrypt"
+  affirmation: "A Decrypt article reported a solo miner with 10 TH/s solving a block."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Titre exact. Article de Max Koopsen, Decrypt, 22 janvier 2023 (bloc 772 793)."
+  sources:
+    - titre: "Solo Bitcoin Miner Solves Block With Hash Rate of Just 10 TH/s, Beating Extremely Unlikely Odds"
+      auteur: "Max Koopsen (Decrypt)"
+      date: "2023-01-22"
+      url: "https://decrypt.co/119717/solo-bitcoin-miner-solves-block-with-hash-rate-of-just-10-th-s-beating-extremely-unlikely-odds"
+      reference: "Solo Bitcoin Miner Solves Block With Hash Rate of Just 10 TH/s, Beating Extremely Unlikely Odds"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Joining a Mining Pool"
+  passage: "the minimum withdrawal amount is 2000 sats"
+  affirmation: "Nicehash minimum Lightning withdrawal is 2000 sats."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ni auteur ni service identifié ; seuil de retrait invérifiable."
+
+- chapitre: "Joining a Mining Pool"
+  passage: "the minimum amount to withdraw remains high at 100,000 sats"
+  affirmation: "Linecoin minimum withdrawal is 100,000 sats."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ni auteur ni service identifié ; seuil de retrait invérifiable."
+
+- chapitre: "Joining a Mining Pool"
+  passage: "(BIP 47)"
+  affirmation: "Paynym corresponds to BIP 47 (reusable payment codes)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. BIP 47, auteur Justus Ranvier, numéro attribué le 2015-04-24, statut Deployed."
+  sources:
+    - titre: "BIP 47: Reusable Payment Codes for Hierarchical Deterministic Wallets"
+      auteur: "Justus Ranvier"
+      date: "2015-04-24"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0047.mediawiki"
+      reference: "Title: Reusable Payment Codes for Hierarchical Deterministic Wallets"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Optimizing the Performance of Your Antminer S9 ---
+- chapitre: "Optimizing the Performance of Your Antminer S9"
+  passage: "in 2016, a new advancement was discovered in the field of mining software and firmware, called AsicBoost. This technique allows miners to speed up their mining by approximately 20%"
+  affirmation: "AsicBoost was discovered in 2018 and saves about 13% of costs."
+  statut: corrigee
+  avant: "in 2018, a new advancement was discovered in the field of mining software and firmware, called AsicBoost. This technique allows miners to reduce their costs by approximately 13%"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. L'article de Timo Hanke date d'avril 2016 (arXiv 1604.00575) et annonce un gain d'environ 20 %. Article de 2016 (soumis le 2016-04-03), pas de 2018. Il annonce un gain de vitesse d'environ 20 %, pas une baisse de coûts de 13 %. Version arXiv signée par Timo Hanke seul."
+  sources:
+    - titre: "AsicBoost - A Speedup for Bitcoin Mining"
+      auteur: "Timo Hanke"
+      date: "2016-04-03"
+      url: "https://arxiv.org/abs/1604.00575"
+      reference: "AsicBoost is a method to speed up Bitcoin mining by a factor of approximately 20%."
+      type: primaire
+  consulte: 2026-12-05

@@ -1,0 +1,225 @@
+# sources.yml — pro202 · format: docs/course_sources.md
+# --- Elliptic Curve Cryptography ---
+- chapitre: "Elliptic Curve Cryptography"
+  passage: "defined by y² = x³ + 7 over a prime field where p = 2²⁵⁶ − 2³² − 977"
+  affirmation: "Bitcoin uses secp256k1: y² = x³ + 7 over the field with p = 2^256 - 2^32 - 977."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : 2^256 - 2^32 - 977 = 0xFFFFFFFF...FFFFFFFE FFFFFC2F (valeur de SEC 2 : 2^256-2^32-2^9-2^8-2^7-2^6-2^4-1) et p est premier (Miller-Rabin) ; courbe y² = x³ + 7. Extrait SEC 2 cité de mémoire (PDF non extrait)."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "p = 2^256 - 2^32 - 977 = 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEFFFFFC2F (Python), p premier"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Elliptic Curve Cryptography"
+  passage: "The group order n is a large prime close to 2²⁵⁶"
+  affirmation: "The secp256k1 group order n is a prime close to 2^256, and 2^256 is about 10^77."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : n = 0xFFFFFFFF...BAAEDCE6 AF48A03B BFD25E8C D0364141 (SEC 2, §2.4.1) est premier (Miller-Rabin, 40 tours) et n / 2^256 = 0,99999999999999999999999999999999999999999999 ; 2^256 = 1,158 × 10^77, soit ~10^77 comme dit le texte. Cofacteur h = 1."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "n premier (Miller-Rabin 40 tours) ; 2^256 = 1.158e77"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Transaction Construction and Pay-to-Script Hash ---
+- chapitre: "Transaction Construction and Pay-to-Script Hash"
+  passage: "P2SH addresses use version byte 0x05 on mainnet"
+  affirmation: "P2SH addresses use version byte 0x05 on mainnet (\"3...\" addresses) and 0xC4 on testnet (\"2...\" addresses)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : les octets de version 0x05 (« 3… ») et 0xC4 (« 2… ») sont définis dans le BIP 13, pas dans le BIP 16 cité."
+  sources:
+    - titre: "BIP 16: Pay to Script Hash"
+      auteur: "Gavin Andresen"
+      date: "2012-01"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0016.mediawiki"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Bitcoin Blocks and Proof of Work ---
+- chapitre: "Bitcoin Blocks and Proof of Work"
+  passage: "Each block includes an 80‑byte"
+  affirmation: "A block header is 80 bytes."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La formule « Each block includes an 80-byte » est absente de la page. La seule mention de 80 octets est dans la description du message cmpctblock (champ header)."
+  sources:
+    - titre: "Bitcoin protocol documentation"
+      auteur: "Bitcoin Wiki"
+      date: ""
+      url: "https://en.bitcoin.it/wiki/Protocol_documentation"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Blocks and Proof of Work"
+  passage: "It has a zeroed prev-tx hash and an index of 0xffffffff"
+  affirmation: "A coinbase input has a zeroed previous transaction hash and index 0xffffffff."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ni la phrase ni son équivalent ne figurent dans Protocol documentation : la seule mention de 0xffffffff concerne les numéros de séquence. Le fait technique est exact, mais il est documenté ailleurs."
+  sources:
+    - titre: "Bitcoin protocol documentation"
+      auteur: "Bitcoin Wiki"
+      date: ""
+      url: "https://en.bitcoin.it/wiki/Protocol_documentation"
+      type: secondaire
+
+- chapitre: "Bitcoin Blocks and Proof of Work"
+  passage: "The subsidy started at 50 BTC and halves every 210,000 blocks (50, 25, 12.5, 6.25, 3.125, …)"
+  affirmation: "The subsidy started at 50 BTC and halves every 210,000 blocks (3.125 BTC since April 2024)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : résumé exact du code : nSubsidyHalvingInterval = 210000, GetBlockSubsidy décale 50 * COIN du nombre de halvings."
+  sources:
+    - titre: "Bitcoin Core src/kernel/chainparams.cpp et src/validation.cpp (GetBlockSubsidy)"
+      auteur: "Bitcoin Core developers"
+      date: ""
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp"
+      reference: "CMainParams — « consensus.nSubsidyHalvingInterval = 210000; »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Blocks and Proof of Work"
+  passage: "requires embedding the block height in the Coinbase scriptSig"
+  affirmation: "BIP34 requires embedding the block height in the coinbase scriptSig."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Reformulation fidèle de la spécification du BIP 34."
+  sources:
+    - titre: "BIP 34: Block v2, Height in Coinbase"
+      auteur: "Gavin Andresen"
+      date: "2012-07-06"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0034.mediawiki"
+      reference: "Specification — « Add height as the first item in the coinbase transaction's scriptSig, and increase block version to 2. »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Blocks and Proof of Work"
+  passage: "Version numbers evolved into a bit‑field signaling system via BIP9"
+  affirmation: "BIP9 defines version-bit signalling for soft forks."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : BIP 9 (assigné le 2015-10-04) lit le champ version comme un vecteur de bits ; « evolved into » est un commentaire historique du cours."
+  sources:
+    - titre: "BIP 9: Version bits with timeout and delay"
+      auteur: "Pieter Wuille, Peter Todd, Greg Maxwell, Rusty Russell"
+      date: "2015-10-04"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0009.mediawiki"
+      reference: "Abstract — « It relies on interpreting the version field as a bit vector, where each bit can be used to track an independent change. »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Blocks and Proof of Work"
+  passage: "will need updating around the year 2106"
+  affirmation: "The 32-bit block timestamp overflows in 2106."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Le wiki dit « limited to dates before the year 2106 » ou « Will overflow in 2106 », mais jamais « will need updating »."
+  sources:
+    - titre: "Bitcoin protocol documentation"
+      auteur: "Bitcoin Wiki"
+      date: ""
+      url: "https://en.bitcoin.it/wiki/Protocol_documentation"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Blocks and Proof of Work"
+  passage: "Every 2016 blocks, Bitcoin adjusts difficulty to target ~10‑minute block intervals"
+  affirmation: "Difficulty adjusts every 2016 blocks (two weeks) with changes limited to a factor of four."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Le livre blanc ne mentionne ni 2016 blocs ni 10 minutes : ces valeurs viennent du code. PDF non extrait, phrase citée de mémoire (§4)."
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin Blocks and Proof of Work"
+  passage: "subsidy = 5_000_000_000 >> (h // 210_000)"
+  affirmation: "The subsidy in satoshis is 5,000,000,000 right-shifted by the number of halvings, converging to about 21 million BTC."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : la formule 5_000_000_000 >> (h // 210_000) reproduit GetBlockSubsidy (50 * COIN >> halvings, 0 à partir de 64 halvings) ; somme sur les halvings : 20 999 999,9769 BTC, soit ~21 millions."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "sum(210000 * (5e9 >> k)) / 1e8 = 20999999.9769 BTC"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Network Communication and Merkle Trees ---
+- chapitre: "Network Communication and Merkle Trees"
+  passage: "specifying a type ID (1=tx, 2=block, 3=filtered block, 4=compact block)"
+  affirmation: "getdata inventory type IDs are 1=tx, 2=block, 3=filtered block, 4=compact block."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Texte laissé : les valeurs 1 TX, 2 BLOCK, 3 FILTERED_BLOCK, 4 CMPCT_BLOCK concordent avec le tableau du wiki (qui ajoute 0 ERROR et les types witness)."
+  sources:
+    - titre: "Bitcoin protocol documentation"
+      auteur: "Bitcoin Wiki"
+      date: ""
+      url: "https://en.bitcoin.it/wiki/Protocol_documentation"
+      type: secondaire
+    - titre: "Protocol documentation"
+      auteur: "Bitcoin Wiki"
+      date: ""
+      url: "https://en.bitcoin.it/wiki/Protocol_documentation"
+      reference: "Inventory Vectors — « The object type is currently defined as one of the following possibilities: »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Network Communication and Merkle Trees"
+  passage: "receiving up to 2000 headers in response"
+  affirmation: "A getheaders reply returns up to 2000 headers of 80 bytes each plus a zero transaction count."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Le chiffre 2000 apparaît dans la section getheaders, qui parle de « 2000 blocks ». La section headers n'indique aucune limite."
+  sources:
+    - titre: "Bitcoin protocol documentation"
+      auteur: "Bitcoin Wiki"
+      date: ""
+      url: "https://en.bitcoin.it/wiki/Protocol_documentation"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Advanced Node Communication and Segregated Witness ---
+- chapitre: "Advanced Node Communication and Segregated Witness"
+  passage: "old nodes still see ≤1 MB blocks, while upgraded nodes validate up to 4 MB"
+  affirmation: "SegWit lets upgraded nodes validate up to 4 MB of block weight while old nodes see at most 1 MB."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Le BIP 141 parle de poids (4 000 000 unités) et dit que les nœuds non mis à jour « will not see nor validate the witness data ». Il ne contient pas la formule ≤1 MB / 4 MB."
+  sources:
+    - titre: "BIP 141: Segregated Witness (Consensus layer)"
+      auteur: "Eric Lombrozo, Johnson Lau, Pieter Wuille"
+      date: "2015-12"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Advanced Node Communication and Segregated Witness"
+  passage: "Versioned witness programs (v0–v1 so far)"
+  affirmation: "Witness versions 0 (SegWit) and 1 (Taproot) are in use."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Les versions 0 à 16 sont définies par le BIP 141, et la v1 par le BIP 341. Le BIP 143 (hachage de signature) ne définit pas de versions. La phrase est un résumé."
+  sources:
+    - titre: "BIP 143 and BIP 340/341 (witness versions 0 and 1)"
+      auteur: "Bitcoin Improvement Proposals"
+      date: ""
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Advanced Node Communication and Segregated Witness"
+  passage: "Segregated Witness (SegWit) fixed transaction malleability"
+  affirmation: "SegWit fixed third-party transaction malleability by removing signatures from the txid computation."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le sens est fidèle. La section Motivation ajoute : « Nonintentional malleability becomes impossible »."
+  sources:
+    - titre: "BIP 141: Segregated Witness (Consensus layer)"
+      auteur: "Eric Lombrozo, Johnson Lau, Pieter Wuille"
+      date: "2015-12-21"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki"
+      reference: "Examples — « Segregated witness fixes the problem of transaction malleability fundamentally »"
+      type: primaire
+  consulte: 2026-12-05

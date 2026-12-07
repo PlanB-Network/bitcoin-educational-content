@@ -1,0 +1,155 @@
+# sources.yml — dev303 · format: docs/course_sources.md
+
+# --- A Rust Expedition for Bitcoin Builders ---
+- chapitre: "A Rust Expedition for Bitcoin Builders"
+  passage: "filmed during a seminar organised by Fulgur' Ventures in October 2023"
+  affirmation: "The course was filmed during a seminar organised by Fulgur Ventures in October 2023."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. No source shows a Fulgur Ventures seminar in October 2023. Fulgur's Tuscany Lightning Summit in Viareggio is first documented in April 2024 (Atlas21, NoBS Bitcoin). The original video was not found."
+
+# --- Course overview ---
+- chapitre: "Course overview"
+  passage: "organized last October in Tuscany by Fulgure Venture"
+  affirmation: "The seminar took place in Tuscany, organised by Fulgur Ventures."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. This is course narration, not a quote, and the name is misspelled (the firm is Fulgur Ventures). No Tuscany event in October 2023 was found; the documented editions are April 2024 and May 2025 in Viareggio."
+
+# --- Why Rust for Bitcoin Development ---
+- chapitre: "Why Rust for Bitcoin Development"
+  passage: "including the Bitcoin Development Kit (BDK), Lightning Development Kit (LDK), and BreezSDK"
+  affirmation: "BDK, LDK and Breez SDK are written in Rust."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. This is the course author's description, not a quote from bitcoindevkit.org. BDK, LDK and Breez SDK exist, but this wording was not found in any official source."
+  sources:
+    - titre: "Bitcoin Dev Kit"
+      auteur: "Bitcoin Dev Kit"
+      url: "https://bitcoindevkit.org/"
+      type: primaire
+    - titre: "Lightning Dev Kit"
+      auteur: "Spiral / Block"
+      url: "https://lightningdevkit.org/"
+      type: primaire
+    - titre: "Breez SDK"
+      auteur: "Breez"
+      url: "https://breez.technology/sdk/"
+      type: primaire
+
+- chapitre: "Why Rust for Bitcoin Development"
+  passage: "common classes of vulnerabilities, such as double-free errors and data races, are eliminated entirely by the compiler"
+  affirmation: "Rust's compiler eliminates memory leaks, double-free errors and race conditions entirely."
+  statut: corrigee
+  avant: "such as memory leaks, double-free errors, and race conditions, are eliminated"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Le livre officiel de Rust dit qu'une fuite mémoire reste possible en Rust sûr (cycles Rc/RefCell) ; seules les data races sont exclues, pas toutes les race conditions. The cited chapter says the opposite: memory leaks are possible in safe Rust, through Rc/RefCell reference cycles. The compiler does not eliminate them."
+  sources:
+    - titre: "The Rust Programming Language, ch. 15.6 Reference Cycles Can Leak Memory"
+      auteur: "Steve Klabnik, Carol Nichols"
+      date: ""
+      url: "https://doc.rust-lang.org/book/ch15-06-reference-cycles.html"
+      reference: "Rust's memory safety guarantees make it difficult, but not impossible, to accidentally create memory that is never cleaned up (known as a memory leak)."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- UniFFI, Bridging Rust Libraries to Multiple Languages ---
+- chapitre: "UniFFI, Bridging Rust Libraries to Multiple Languages"
+  passage: "UniFFI is a tool for making Rust libraries accessible across multiple programming languages and platforms. Developed by Mozilla"
+  affirmation: "UniFFI was developed by Mozilla."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : paraphrase du cours ; UniFFI est bien un projet Mozilla (générateur de bindings multi-langages). The README says 'toolkit for building cross-platform software components' and calls it a multi-language bindings generator. It is a Mozilla project, but the sentence is the course's paraphrase."
+  sources:
+    - titre: "uniffi-rs README"
+      auteur: "Mozilla"
+      date: ""
+      url: "https://github.com/mozilla/uniffi-rs"
+      reference: "UniFFI is a toolkit for building cross-platform software components in Rust."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "UniFFI, Bridging Rust Libraries to Multiple Languages"
+  passage: "The process begins with the creation of a UniFFI Definition Language (UDL) file"
+  affirmation: "UniFFI uses a UDL file ('UniFFI Definition Language') to describe the interface."
+  statut: corrigee
+  avant: "creation of a Unified Definition Language (UDL) file"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. UDL signifie « UniFFI Definition Language » ; le fichier UDL est facultatif (les proc-macros suffisent). La ligne suivante du cours (l. 1099) est corrigée de la même façon. UDL stands for 'UniFFI Definition Language', not 'Unified Definition Language'. A UDL file is also optional, since an interface can be defined with Rust proc-macros instead."
+  sources:
+    - titre: "The UniFFI user guide"
+      auteur: "Mozilla"
+      date: ""
+      url: "https://mozilla.github.io/uniffi-rs/"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- LDK vs Breez SDK ---
+- chapitre: "LDK vs Breez SDK"
+  passage: "real-world development at Lipa"
+  affirmation: "The seminar speaker's team at Lipa built a wallet on LDK before moving to Breez SDK."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. A course fragment with no identifiable source. An archived Plan B course (lnp402) mentions SDK development for Lipa, but that is a secondary source."
+
+- chapitre: "LDK vs Breez SDK"
+  passage: "One of the most critical missing features in LDK was support for LNURL"
+  affirmation: "LDK lacked LNURL support at the time of Lipa's evaluation."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. This reads as the speaker's opinion from the talk. It was not found on lightningdevkit.org or in LDK documentation. LDK does not provide LNURL natively."
+  sources:
+    - titre: "Lightning Development Kit"
+      auteur: "Spiral / Block"
+      url: "https://lightningdevkit.org/"
+      type: primaire
+
+- chapitre: "LDK vs Breez SDK"
+  passage: "the absence of anchor outputs presented serious operational challenges"
+  affirmation: "LDK lacked anchor outputs support at the time (2023)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. This wording was not found in the release notes. Anchor outputs support arrived in LDK in 2023. The sentence looks like the speaker's comment."
+  sources:
+    - titre: "Lightning Development Kit release notes"
+      auteur: "LDK developers"
+      url: "https://github.com/lightningdevkit/rust-lightning/releases"
+      type: primaire
+
+- chapitre: "LDK vs Breez SDK"
+  passage: "a cloud-based solution powered by Blockstream's Greenlight service"
+  affirmation: "Breez SDK (2023) used Blockstream's Greenlight, a cloud-hosted Core Lightning node service."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Breez's docs, not Blockstream's, call the Greenlight implementation a 'cloud-based' Lightning integration. The exact phrase and the attribution to Blockstream were not found."
+  sources:
+    - titre: "Greenlight"
+      auteur: "Blockstream"
+      url: "https://blockstream.com/lightning/greenlight/"
+      type: primaire
+
+- chapitre: "LDK vs Breez SDK"
+  passage: "leverages the battle-tested Core Lightning (CLN) implementation, which has been routing payments successfully for years as one of the original Lightning Network implementations"
+  affirmation: "Core Lightning is one of the original Lightning implementations."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Greenlight is indeed powered by Core Lightning, but the 'battle-tested… routing payments successfully for years' wording was not found in a Blockstream source."
+  sources:
+    - titre: "Core Lightning"
+      auteur: "Blockstream"
+      url: "https://github.com/ElementsProject/lightning"
+      type: primaire
+
+- chapitre: "LDK vs Breez SDK"
+  passage: "including Lightning Service Provider (LSP) functionality"
+  affirmation: "Breez SDK integrates LSP functionality for immediate receiving."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : le sens est celui de la doc (« Built-in LSP »). The docs list 'Built-in LSP' as a key feature, with LSPs run by third parties. The meaning is close, but the wording differs."
+  sources:
+    - titre: "About the Breez SDK - Greenlight"
+      auteur: "Breez"
+      date: ""
+      url: "https://sdk-doc.breez.technology/"
+      reference: "Built-in LSP"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "LDK vs Breez SDK"
+  passage: "Future roadmap items include spend-all functionality for complete wallet drainage, splicing for dynamic channel management, and a marketplace of competing LSPs"
+  affirmation: "Breez SDK roadmap (2023) included spend-all, splicing and an LSP marketplace."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. This roadmap (spend-all, splicing, LSP marketplace) was not found on the Breez SDK page. It probably comes from the 2023 talk, which was not located."
+  sources:
+    - titre: "Breez SDK"
+      auteur: "Breez"
+      url: "https://breez.technology/sdk/"
+      type: primaire

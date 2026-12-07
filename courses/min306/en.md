@@ -29,35 +29,42 @@ Note: The videos for this course are only available in English.
 
 <chapterId>1fac9579-0e1c-48e3-9bc5-e7a2960018c8</chapterId>
 
+### Welcome
+
 Welcome to the course MIN 306 _**Bitaxe Open Source Mining Mastery**_, a comprehensive journey into the world of Bitaxe mining. This course is designed for those who want to understand, build, and optimize their own Bitaxe mining hardware while exploring the philosophical and technical foundations that make this project unique within the Bitcoin ecosystem.
 
-### Understanding Bitaxe
+### What you will learn
 
-The first section lays the essential groundwork: you’ll discover the origins of the Bitaxe project, its evolution, and the values of decentralization and transparency that define it. You’ll learn what a Bitaxe actually is, how it differs from proprietary ASICs, and where to find community resources to deepen your knowledge. This section provides the context needed to understand why Bitaxe represents a turning point in Bitcoin mining history.
+By the end of this course, you will be able to:
 
-### Software and Operations
+- **Explain what makes Bitaxe different**: the origins of the project, its open-source philosophy, and how it differs from proprietary ASICs.
+- **Set up and run your Bitaxe with AxeOS**: configure the device and start your first mining operation.
+- **Contribute to the project and mine with Public Pool**: contribute to the open-source code, and install Public Pool on an Umbrel node for local and sovereign mining.
+- **Assemble and troubleshoot the hardware**: choose the right tools, fix solder issues, and debug your Bitaxe through AxeOS and over USB.
+- **Customize your own Bitaxe**: modify the PCB, create a factory file, use the Bitaxe Web Flasher, and create and order your PCB.
+- **Get the most out of your device**: benchmark your Bitaxe and overclock it efficiently while respecting its physical limits.
 
-The second section focuses on the software environment, with a detailed presentation of *AxeOS*: the open-source operating system designed specifically for Bitaxe devices. You’ll learn its main features and how to configure and interact with your device to start your first mining operation.
+### Curriculum
 
-### Community and Collaboration
+The course is organized into five parts:
 
-The third section highlights the collaborative aspect of the project. You’ll explore the open-source philosophy applied to both the hardware and software development of Bitaxe. Through practical exercises, you’ll learn how to contribute directly to the source code, and you’ll also discover _Public Pool_, a community platform for pooling computational power. You’ll also learn how to install it on an Umbrel node for local and sovereign integration.
+**Part 1, Understanding Bitaxe.** The first section lays the essential groundwork: you’ll discover the origins of the Bitaxe project, its evolution, and the values of decentralization and transparency that define it. You’ll learn what a Bitaxe actually is, how it differs from proprietary ASICs, and where to find community resources to deepen your knowledge. This section provides the context needed to understand why Bitaxe represents a turning point in Bitcoin mining history. It also presents the software environment, with a detailed presentation of *AxeOS*: the open-source operating system designed specifically for Bitaxe devices. You’ll learn its main features and how to configure and interact with your device to start your first mining operation.
 
-### Hardware Assembly and Troubleshooting
+**Part 2, Community and Collaboration.** The second section highlights the collaborative aspect of the project. You’ll explore the open-source philosophy applied to both the hardware and software development of Bitaxe. Through practical exercises, you’ll learn how to contribute directly to the source code, and you’ll also discover _Public Pool_, a community platform for pooling computational power. You’ll also learn how to install it on an Umbrel node for local and sovereign integration.
 
-In the fourth section, you’ll dive into the hardware itself. You’ll learn how to identify the tools needed to assemble a Bitaxe, fix soldering issues and perform a complete diagnostic using *AxeOS* and USB tools. This section emphasizes hands-on practice and a deep understanding of how hardware and software components interact.
+**Part 3, Hardware Assembly and Troubleshooting.** In the third section, you’ll dive into the hardware itself. You’ll learn how to identify the tools needed to assemble a Bitaxe, fix soldering issues and perform a complete diagnostic using *AxeOS* and USB tools. This section emphasizes hands-on practice and a deep understanding of how hardware and software components interact.
 
-### Advanced Customization
+**Part 4, Advanced Customization.** The fourth section is dedicated to customization. You’ll learn how to modify the PCB (printed circuit board), create a factory file, and use the _Bitaxe Web Flasher_. This section is aimed at those who want to go beyond simple assembly and truly design customized versions of their own device.
 
-The fifth section is dedicated to customization. You’ll learn how to modify the PCB (printed circuit board), create a factory file, and use the _Bitaxe Web Flasher_. This section is aimed at those who want to go beyond simple assembly and truly design customized versions of their own device.
-
-### Performance Optimization
-
-Finally, the sixth section covers advanced optimization techniques. You’ll learn how to benchmark your Bitaxe to evaluate its performance and how to overclock it efficiently. These skills will help you get the most out of your hardware while respecting its physical limitations.
+**Part 5, Performance Optimization.** Finally, the fifth section covers advanced optimization techniques. You’ll learn how to benchmark your Bitaxe to evaluate its performance and how to overclock it efficiently. These skills will help you get the most out of your hardware while respecting its physical limitations.
 
 As with every course on Plan ₿ Academy, the final section includes an evaluation designed to reinforce your knowledge.
 
-Dive right into this technical adventure — the future of Bitcoin mining is in your hands!
+Dive right into this technical adventure: the future of Bitcoin mining is in your hands! Let's begin.
+
+### About the course author
+
+**[wantclue](https://planb.academy/professors/wantclue)** is a passionate computer scientist with expertise in networking, cryptocurrency, and computing technologies, dedicated to helping people by finding innovative solutions to problems and sharing knowledge through educational content. wantclue specializes in Bitcoin mining hardware, particularly Bitaxe development, and provides practical tutorials on cryptocurrency infrastructure and hardware solutions. You can find wantclue's work at [wantclue.de](https://www.wantclue.de), on [GitHub](https://github.com/wantclue) and on [Twitter](https://twitter.com/wantclue).
 
 # Understanding Bitaxe
 <partId>ba1cb4ea-6a77-54fd-916c-57285c8c2418</partId>
@@ -117,7 +124,7 @@ The BM1397 chip's integration into the Bitaxe Max required careful consideration
 
 ### Bitaxe Ultra, Advanced Chip Technology
 
-The Bitaxe Ultra represents the evolution of the Bitaxe platform, incorporating the more advanced BM1366 ASIC chip from Bitmain's S19 series. This newer chip technology brings improved efficiency and performance characteristics to the Bitaxe platform while maintaining the same fundamental design philosophy. The upgrade to the BM1366 chip demonstrates the platform's adaptability and the community's commitment to incorporating technological advances into open-source mining solutions.
+The Bitaxe Ultra represents the evolution of the Bitaxe platform, incorporating the more advanced BM1366 ASIC chip from Bitmain's S19 XP. This newer chip technology brings improved efficiency and performance characteristics to the Bitaxe platform while maintaining the same fundamental design philosophy. The upgrade to the BM1366 chip demonstrates the platform's adaptability and the community's commitment to incorporating technological advances into open-source mining solutions.
 
 The transition from the BM1397 to the BM1366 chip required modifications to the board's power delivery systems, thermal management, and control algorithms. These changes illustrate the iterative nature of hardware development and the importance of maintaining compatibility while advancing performance. The Bitaxe Ultra's implementation provides users with access to more recent ASIC technology while preserving the educational and experimental nature of the platform.
 
@@ -197,9 +204,6 @@ Importantly, the list indicates whether each vendor contributes back to the OSMU
 The emphasis on non-affiliate links demonstrates the community's commitment to providing unbiased vendor recommendations. Users can trust that the recommendations are based on vendor legitimacy and community contribution rather than financial incentives, ensuring that purchasing decisions support both individual needs and community sustainability.
 
 
-# Software and Operations
-<partId>04b302a9-42ba-5ad4-834c-6979950c2948</partId>
-
 ## What is AxeOS?
 <chapterId>a0cdf10d-e007-58e2-a17b-b588fd393b5e</chapterId>
 :::video id=de7bcbf2-f9ac-4057-ad40-29dc223b4798:::
@@ -258,7 +262,7 @@ Additional system features include screen orientation control for devices used i
 
 ### GitHub and Its Role in Software Development
 
-GitHub represents a fundamental shift in how software development projects are managed and shared across the global programming community. As a cloud-based platform that hosts software development projects using Git, a distributed version control system, GitHub enables developers to collaborate seamlessly on projects regardless of their physical location. The platform serves as both a technical tool and a social network for programmers, allowing them to track changes, merge updates, maintain different versions of their code, and contribute to open-source initiatives like the BitX project from Open Source Miners United.
+GitHub represents a fundamental shift in how software development projects are managed and shared across the global programming community. As a cloud-based platform that hosts software development projects using Git, a distributed version control system, GitHub enables developers to collaborate seamlessly on projects regardless of their physical location. The platform serves as both a technical tool and a social network for programmers, allowing them to track changes, merge updates, maintain different versions of their code, and contribute to open-source initiatives like the Bitaxe project from Open Source Miners United.
 
 The power of GitHub lies in its ability to simplify the complex process of collaborative development. When multiple developers work on the same project, GitHub provides the infrastructure to manage contributions, review changes, handle project issues, and maintain comprehensive documentation. This collaborative approach has made GitHub an essential component of modern software development workflows, transforming how both individual developers and large organizations approach project management and code sharing.
 
@@ -266,15 +270,15 @@ The power of GitHub lies in its ability to simplify the complex process of colla
 
 Understanding the GitHub interface begins with recognizing the key elements that make up any repository page. The top navigation bar contains several critical sections including Code, Issues, Pull Requests, Discussions, Actions, Projects, Security, and Insights. Each section serves a specific purpose in the project management ecosystem, with the Code section displaying the actual files and folders that comprise the project.
 
-The repository structure itself reflects the organizational approach of the project maintainers. Some repositories contain just a single file, perhaps a simple shell script, while others like the BitX hardware project contain numerous files organized into directories and subdirectories. The repository name appears prominently and serves as both an identifier and a brief description of the project's purpose. Essential interactive elements include the Watch button for receiving notifications about repository updates, the Fork button for creating personal copies of the repository, and the Star button which functions as a community endorsement system similar to a "thumbs up" feature.
+The repository structure itself reflects the organizational approach of the project maintainers. Some repositories contain just a single file, perhaps a simple shell script, while others like the Bitaxe hardware project contain numerous files organized into directories and subdirectories. The repository name appears prominently and serves as both an identifier and a brief description of the project's purpose. Essential interactive elements include the Watch button for receiving notifications about repository updates, the Fork button for creating personal copies of the repository, and the Star button which functions as a community endorsement system similar to a "thumbs up" feature.
 
-The About section provides crucial project information in a condensed format, including a one-line description, licensing information, and key project details. For the BitX project, this section identifies it as "open source ASIC Bitcoin miner hardware" and specifies the GPL 3.0 license. Understanding licensing is particularly important because GitHub operates as an open-source platform where public repositories are accessible to the entire community but the content can only be used and distributed according to each license's compliance rules.
+The About section provides crucial project information in a condensed format, including a one-line description, licensing information, and key project details. For the Bitaxe project, this section identifies it as "open source ASIC Bitcoin miner hardware" and specifies the CERN-OHL-S-2.0 license. Understanding licensing is particularly important because GitHub operates as an open-source platform where public repositories are accessible to the entire community but the content can only be used and distributed according to each license's compliance rules.
 
 ### Working with Branches and Project Versions
 
 The concept of branches represents one of GitHub's most powerful features for managing different versions and development tracks within a single project. A branch essentially creates a copy or modified version of the main codebase, allowing developers to work on specific features, bug fixes, or experimental changes without affecting the primary development line. The master branch typically serves as the default and most stable version of the project, while additional branches accommodate different iterations, testing phases, or entirely different product variants.
 
-In the BitX hardware project, multiple branches exist to manage different hardware versions and configurations. For example, the Ultra v2 branch contains files specific to that hardware iteration, while the Super 401 branch focuses on implementations using the S21 ASIC chip for improved efficiency. Each branch may be several commits ahead or behind the master branch, indicating the extent of changes and development activity. When examining different branches, users will notice completely different file structures, documentation, and even visual representations, reflecting the unique requirements and specifications of each hardware variant.
+In the Bitaxe hardware project, multiple branches exist to manage different hardware versions and configurations. For example, the Ultra v2 branch contains files specific to that hardware iteration, while the Supra 401 branch focuses on implementations using the S21 ASIC chip for improved efficiency. Each branch may be several commits ahead or behind the master branch, indicating the extent of changes and development activity. When examining different branches, users will notice completely different file structures, documentation, and even visual representations, reflecting the unique requirements and specifications of each hardware variant.
 
 The branch system prevents confusion among contributors and users by clearly separating different development tracks. Rather than mixing experimental features with stable releases, or combining different hardware versions in a single location, branches provide clean separation while maintaining the ability to merge successful changes back into the main development line when appropriate. This organizational approach ensures that users can easily locate the specific version they need while developers can work on improvements without disrupting the primary project.
 
@@ -282,9 +286,9 @@ The branch system prevents confusion among contributors and users by clearly sep
 
 The Issues section serves as the primary communication channel between users and project maintainers for reporting problems, suggesting improvements, and documenting bugs. However, it's crucial to understand that the Issues section is specifically designed for legitimate technical problems rather than general questions or support requests. When users encounter actual malfunctions, unexpected behavior, or identify potential improvements, creating a well-documented issue helps the entire community by bringing attention to problems that may affect multiple users.
 
-Effective issue reporting requires detailed documentation of the problem, including the circumstances that led to the issue, steps to reproduce the problem, and any relevant technical details. The BitX project demonstrates this principle through various closed issues that show the resolution process, from initial problem identification through community discussion to final resolution. Some issues result in hardware improvements, such as the addition of mounting holes to increase cooling options, while others may be resolved through user education or software updates.
+Effective issue reporting requires detailed documentation of the problem, including the circumstances that led to the issue, steps to reproduce the problem, and any relevant technical details. The Bitaxe project demonstrates this principle through various closed issues that show the resolution process, from initial problem identification through community discussion to final resolution. Some issues result in hardware improvements, such as the addition of mounting holes to increase cooling options, while others may be resolved through user education or software updates.
 
-The distinction between Issues and Discussions is important for maintaining organized community interaction. While Issues focus on specific technical problems, the Discussions section provides a forum-like environment for questions, ideas, and general community engagement. Although the Discord server has become the primary communication channel for the BitX community, the GitHub Discussions section remains available for more formal or searchable conversations that benefit from permanent documentation and easy reference.
+The distinction between Issues and Discussions is important for maintaining organized community interaction. While Issues focus on specific technical problems, the Discussions section provides a forum-like environment for questions, ideas, and general community engagement. Although the Discord server has become the primary communication channel for the Bitaxe community, the GitHub Discussions section remains available for more formal or searchable conversations that benefit from permanent documentation and easy reference.
 
 ### Understanding Pull Requests
 
@@ -292,7 +296,7 @@ Pull requests represent the mechanism through which external contributors propos
 
 The pull request workflow typically begins when a contributor forks the repository, creates their own copy where they can make changes, and then submits those changes back to the original project through a pull request. Project maintainers can then review the proposed changes, discuss modifications with the contributor, and ultimately decide whether to merge the changes into the main project. This collaborative review process helps maintain project standards while encouraging community participation and improvement.
 
-Understanding tags and releases adds another layer to project management and version control. Tags serve as markers in the development timeline, identifying specific points that represent particular versions or milestones. In hardware projects like BitX, tags often correspond to specific model numbers or hardware revisions, providing clear reference points for users seeking particular versions. Releases, more commonly used in software projects, represent formal distributions of completed features and bug fixes, often accompanied by detailed release notes and downloadable packages.
+Understanding tags and releases adds another layer to project management and version control. Tags serve as markers in the development timeline, identifying specific points that represent particular versions or milestones. In hardware projects like Bitaxe, tags often correspond to specific model numbers or hardware revisions, providing clear reference points for users seeking particular versions. Releases, more commonly used in software projects, represent formal distributions of completed features and bug fixes, often accompanied by detailed release notes and downloadable packages.
 
 The GitHub ecosystem creates a comprehensive environment for open-source collaboration that extends far beyond simple file sharing. By understanding these various components and their proper usage, contributors can effectively participate in projects, help improve software and hardware designs, and benefit from the collective knowledge and effort of the global development community. Whether reporting issues, suggesting improvements, or contributing code, GitHub provides the tools and structure necessary for meaningful collaboration in the open-source world.
 
@@ -348,7 +352,7 @@ Public Pool represents a revolutionary approach to Bitcoin mining that addresses
 
 The most compelling feature of Public Pool is its zero-fee structure. When miners successfully find a block using Public Pool, they receive the complete block reward along with all associated [transaction fees](https://planb.academy/resources/glossary/transaction-fees), without any deductions for pool operation costs. This stands in stark contrast to traditional mining pools that typically charge fees ranging from 1-3% of mining rewards. The zero-fee model makes Public Pool particularly attractive for miners who want to maximize their potential returns while maintaining full control over their mining operations.
 
-To understand Public Pool's unique position, it's important to grasp the fundamental difference between solo mining and pooled mining. True solo mining means you mine independently and receive the full block reward (currently 3.125 BTC + fees) if you find a block, but the probability is proportional to your hash rate versus the entire network—creating extreme variance that can span months or years between rewards. Traditional pools combine hash power to find blocks more frequently, distributing rewards proportionally and providing steady, predictable income. For miners with significant capital invested in hardware and operating costs, pure solo mining is typically impractical regardless of its philosophical advantages—the variance makes it nearly impossible to cover electricity costs and recover investments. This economic reality means most miners will choose pooled mining for practical financial reasons. Public Pool operates as a solo mining pool, meaning you still face the variance of solo mining (you only get rewarded when you personally find a block), but you benefit from the pool's infrastructure and transparent, zero-fee operation.
+To understand Public Pool's unique position, it's important to grasp the fundamental difference between solo mining and pooled mining. True solo mining means you mine independently and receive the full block reward (currently 3.125 BTC + fees) if you find a block, but the probability is proportional to your hash rate versus the entire network, creating extreme variance that can span months or years between rewards. Traditional pools combine hash power to find blocks more frequently, distributing rewards proportionally and providing steady, predictable income. For miners with significant capital invested in hardware and operating costs, pure solo mining is typically impractical regardless of its philosophical advantages: the variance makes it nearly impossible to cover electricity costs and recover investments. This economic reality means most miners will choose pooled mining for practical financial reasons. Public Pool operates as a solo mining pool, meaning you still face the variance of solo mining (you only get rewarded when you personally find a block), but you benefit from the pool's infrastructure and transparent, zero-fee operation.
 
 ### The Open Source Advantage and Technical Implementation
 
@@ -635,7 +639,7 @@ Following the dependency installation, the npm run build command compiles the we
 
 The creation of factory files represents an advanced deployment strategy that embeds configuration settings directly into the firmware binary, eliminating the need for manual configuration during device setup. This approach proves particularly valuable for large-scale deployments or situations where consistent configuration across multiple devices is essential.
 
-The factory file creation process begins with generating a configuration binary from the CSV configuration file using the ESP-IDF's NVS partition generator tool. This tool, located within the ESP-IDF components directory under nvs-flash/nvs-partition-generator, converts the human-readable configuration into a binary format suitable for direct flash memory storage. The nvs-partition-gen.py script processes the config.csv file and generates a config.binary file that targets the 0x6000 memory address space.
+The factory file creation process begins with generating a configuration binary from the CSV configuration file using the ESP-IDF's NVS partition generator tool. This tool, located within the ESP-IDF components directory under nvs-flash/nvs-partition-generator, converts the human-readable configuration into a binary format suitable for direct flash memory storage. The nvs-partition-gen.py script processes the config.csv file and generates a config.bin file sized for the 0x6000-byte NVS partition at memory address 0x9000.
 
 The final assembly of factory files utilizes specialized merge scripts that combine the core firmware binaries with the configuration data. The repository provides multiple merge options, including a standard merge script for basic factory files and a configuration-inclusive merge script for comprehensive factory files. The merge-bin-with-config.sh script creates factory files that include both the firmware functionality and the pre-configured settings, resulting in a complete deployment package. This approach enables the creation of device-specific factory files, such as versions tailored for Bitaxe Ultra devices with specific board revisions, while maintaining the flexibility to generate generic factory files without embedded configurations for scenarios requiring manual setup flexibility.
 
@@ -735,7 +739,7 @@ The relationship between these metrics is complex and interdependent. Higher fre
 
 ### The Bitaxe Hashrate Benchmark Tool Architecture
 
-The [Bitaxe Hashrate Benchmark](https://github.com/mrv777/Bitaxe-Hashrate-Benchmark/) tool represents a sophisticated Python-based solution originally developed by WhiteCookie and subsequently enhanced by mrv777. This open-source tool, distributed under the GPLv3 license, automates the complex process of testing multiple configuration combinations to identify optimal settings for your specific hardware. The tool's primary strength lies in its systematic approach to parameter testing, incrementally adjusting frequency and voltage settings while continuously monitoring performance metrics and thermal conditions.
+The [Bitaxe Hashrate Benchmark](https://github.com/mrv777/Bitaxe-Hashrate-Benchmark/) tool represents a sophisticated Python-based solution originally developed by WhiteyCookie and subsequently enhanced by mrv777. This open-source tool, distributed under the GPLv3 license, automates the complex process of testing multiple configuration combinations to identify optimal settings for your specific hardware. The tool's primary strength lies in its systematic approach to parameter testing, incrementally adjusting frequency and voltage settings while continuously monitoring performance metrics and thermal conditions.
 
 The benchmarking process typically requires 30 to 40 minutes to complete, during which the tool methodically tests various combinations of ASIC frequency and voltage settings. The tool begins with conservative baseline settings, typically starting at 1.15 volts and 500 megahertz, then incrementally increases these parameters while monitoring hashrate, temperature, and stability. Importantly, the tool prioritizes safe operation over maximum performance, automatically backing down from settings that cause excessive heat generation or instability. This conservative approach ensures that the optimization process doesn't compromise hardware longevity or reliability.
 
@@ -760,7 +764,7 @@ The benchmarking tool also offers customization options for advanced users who w
 
 Overclocking a Bitaxe device requires careful consideration of both hardware limitations and cooling requirements. While many users prefer to underclock their devices for quieter operation, understanding proper overclocking techniques is essential for those seeking maximum performance without damaging their hardware. The process involves increasing the frequency and potentially adjusting voltage settings beyond factory specifications, which inherently increases heat generation and stress on components.
 
-The foundation of successful overclocking lies in adequate cooling infrastructure. Before attempting any frequency modifications, you must ensure your Bitaxe has proper heat dissipation capabilities. A Bitaxe Gamma with a quality heatsink and fan provides the necessary thermal management for safe overclocking. Devices with small heatsinks and inadequate fans should not be overclocked, as poor cooling performance will lead to thermal throttling and potential hardware damage. The relationship between heat and component longevity is critical to understand—excessive heat creates stress that degrades electronic components over time, significantly reducing the operational lifespan of your device.
+The foundation of successful overclocking lies in adequate cooling infrastructure. Before attempting any frequency modifications, you must ensure your Bitaxe has proper heat dissipation capabilities. A Bitaxe Gamma with a quality heatsink and fan provides the necessary thermal management for safe overclocking. Devices with small heatsinks and inadequate fans should not be overclocked, as poor cooling performance will lead to thermal throttling and potential hardware damage. The relationship between heat and component longevity is critical to understand: excessive heat creates stress that degrades electronic components over time, significantly reducing the operational lifespan of your device.
 
 ### Strategic Heatsink Placement
 
@@ -792,6 +796,11 @@ When using custom settings, maintain conservative increment sizes of 10-15 MHz p
 ## Evaluate this course
 <chapterId>785f8b92-c8a6-5a65-aa39-e9753a7edf51</chapterId>
 <isCourseReview>true</isCourseReview>
+
+## Final Exam
+<chapterId>40d40c30-e5ee-4507-b549-8806059d548d</chapterId>
+
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 <chapterId>758baee6-2404-56fb-b534-6a39e441ae29</chapterId>

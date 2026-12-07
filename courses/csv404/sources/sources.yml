@@ -1,0 +1,44 @@
+# sources.yml — csv404 · format: docs/course_sources.md
+
+# Citation audit 2026-12-03: en.md and quizz/*/en.yml contain no quotation attributed to a person,
+# no blockquote and no verbatim documentation quote (quotation marks only wrap terms, CLI values and
+# quiz strings). The entries below are the facts checked in the passages read for the audit.
+
+- chapitre: "Taproot Assets: A New Protocol for Multi-Asset Bitcoin and Lightning"
+  passage: "originally Taproot Asset Representation Overlay aka Taro"
+  affirmation: "Taproot Assets was originally called Taro, for Taproot Asset Representation Overlay (also quiz 000: 'Taro, for Taproot Asset Representation Overlay')."
+  statut: verifiee
+  sources:
+    - titre: "[bitcoin-dev] Taro: A Taproot Asset Representation Overlay"
+      auteur: "Olaoluwa Osuntokun"
+      date: "2022-04-05"
+      url: "https://lists.linuxfoundation.org/pipermail/bitcoin-dev/2022-April/020196.html"
+      type: primaire
+    - titre: "BIP-TAP: Taproot Assets Protocol"
+      auteur: "Olaoluwa Osuntokun"
+      date: "created 2021-12-10"
+      url: "https://github.com/Roasbeef/bips/blob/bip-tap/bip-tap.mediawiki"
+      type: primaire
+    - titre: "[bitcoin-dev] Taro: A Taproot Asset Representation Overlay"
+      auteur: "Olaoluwa Osuntokun"
+      date: "2022-04-05"
+      url: "https://www.mail-archive.com/bitcoin-dev@lists.linuxfoundation.org/msg11209.html"
+      reference: "liste bitcoin-dev, message 020196 (copie mail-archive msg11209)"
+      type: "primaire"
+      extrait: "Taro is a Taproot Asset Representation Overlay which allows the issuance of normal and also collectible assets on the main Bitcoin chain"
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Formule « orginally … aka Taro » introuvable : ni dans le message bitcoin-dev du 2022-04-05, ni dans bip-tap.mediawiki (lu en entier, qui dit « Taproot-native asset overlay »), ni par recherche web. Le message donne seulement le développé de l'acronyme Taro. La coquille « orginally » est déjà corrigée dans le cours (9193d71d8a). Texte laissé."
+  consulte: 2026-12-04
+
+- chapitre: "Install from Source"
+  passage: "we'll use version 0.3.0, the first release to support mainnet (still an alpha release)."
+  affirmation: "tapd v0.3.0 is the first release that supports Bitcoin mainnet."
+  statut: corrigee
+  avant: "we'll use version 0.3.0, which represents a stable release with full mainnet compatibility"
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Phrase absente des notes de version, et sens différent : la version est « v0.3.0-alpha » et la page précise « The daemon is still in alpha state », donc pas une « stable release ». Seul le support mainnet est confirmé. Formulation probablement issue d'un tutoriel. Le cours écrit maintenant « we'll use version 0.3.0, the first release to support mainnet (still an alpha release) ». Release notes: 'Starting with the release of version v0.3.0 the daemon does support the Bitcoin mainnet.' Published 2023-10-18 as v0.3.0-alpha."
+  sources:
+    - titre: "taproot-assets v0.3.0-alpha release notes"
+      auteur: "Lightning Labs"
+      date: "2023-10-18"
+      url: "https://github.com/lightninglabs/taproot-assets/releases/tag/v0.3.0"
+      type: primaire
+  consulte: 2026-12-04

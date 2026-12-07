@@ -1,0 +1,244 @@
+# sources.yml — cyp201 · format: docs/course_sources.md
+- chapitre: The Inner Workings of SHA256
+  passage: is also vulnerable to this type of attack, like SHA1 and MD5
+  affirmation: SHA256, construite sur Merkle-Damgård, est vulnérable à l'attaque par extension de longueur, comme SHA1 et MD5.
+  statut: corrigee
+  avant: is theoretically resistant to this type of attack, unlike SHA1 and MD5
+  sources:
+  - titre: Length extension attack
+    auteur: Wikipedia
+    date: consultée 2026-12-03
+    url: https://en.wikipedia.org/wiki/Length_extension_attack
+    type: secondaire
+  - titre: Strengths of Keccak - Design and security
+    auteur: Keccak Team (Bertoni, Daemen, Peeters, Van Assche)
+    date: s.d.
+    url: https://keccak.team/keccak_strengths.html
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : le texte de la source diffère du cours. Reformulation : Wikipédia dit « susceptible to this kind of attack » et vise MD5, SHA-1 et la plupart de SHA-2. La page Keccak dit seulement : « Unlike SHA-1 and SHA-2, Keccak does not have the length-extension weakness ». Paraphrase du cours, texte laissé. Source secondaire, à revoir. Wikipedia : « MD5, SHA-1 and most of SHA-2 [...] are susceptible » (seules les versions tronquées SHA-384, SHA-512/256 ne le sont pas) ; références citées : Duong & Rizzo, « Flickr's API Signature Forgery Vulnerability » (2009), https://dl.packetstormsecurity.net/0909-advisories/flickr_api_signature_forgery.pdf. Keccak Team : « Unlike SHA-1 and SHA-2, Keccak does not have the length-extension weakness ». Commit 856da324cb."
+- chapitre: The Inner Workings of SHA256
+  passage: even though SHA256 is vulnerable to this type of attack, this does not have a serious impact
+  affirmation: SHA256 étant vulnérable à l'extension de longueur, cela n'a pas d'impact grave car Bitcoin ne hache que des données publiques.
+  statut: contestee
+  avant: even if SHA256 had been vulnerable to this type of attack, it would not have had a serious impact
+  sources:
+  - titre: Length extension attack
+    auteur: Wikipedia
+    date: consultée 2026-12-03
+    url: https://en.wikipedia.org/wiki/Length_extension_attack
+    type: secondaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : introuvable par l'atelier : à vérifier en ligne. Phrase absente de l'article Wikipédia annoncé : ni « SHA256 »/« SHA-256 » ni « serious » n'y figurent. L'article dit seulement que « most of SHA-2 » est « susceptible » ; rien sur l'absence d'impact sérieux. Texte laissé. Même fait que l'entrée précédente (cohérence du paragraphe suivant). Commit 856da324cb."
+- chapitre: The algorithms used for derivation
+  passage: the salt, made of the string "mnemonic" followed by the optional passphrase
+  affirmation: Dans BIP39, le sel de PBKDF2 est la chaîne « mnemonic » suivie de la passphrase (seulement « mnemonic » sans passphrase).
+  statut: corrigee
+  avant: '- $s$: the optional passphrase to increase security (empty field if no passphrase);'
+  sources:
+  - titre: 'BIP39: Mnemonic code for generating deterministic keys'
+    auteur: Marek Palatinus, Pavol Rusnak, Aaron Voisine, Sean Bowe
+    date: '2013-09-10'
+    url: https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Sens fidèle, formulation différente (paraphrase). Fin de phrase lue en fragment (« the string \"mnemonic\" + passphrase (again in UTF-8 NFKD) used as the salt »), début reconstitué. L'en-tête porte « Assigned: 2013-09-10 ». Paraphrase du cours, texte laissé. BIP39 : « the string \"mnemonic\" + passphrase (again in UTF-8 NFKD) used as the salt ». Commit 481aafedb7."
+- chapitre: Creation of the Seed and Master Key
+  passage: used as the salt after the prefix "mnemonic"
+  affirmation: La passphrase sert de sel après le préfixe « mnemonic » ; sans passphrase, le sel vaut « mnemonic ».
+  statut: corrigee
+  avant: an optional passphrase chosen by the user to enhance the security of the seed. If there is no passphrase, this field is left empty;
+  sources:
+  - titre: 'BIP39: Mnemonic code for generating deterministic keys'
+    auteur: Marek Palatinus, Pavol Rusnak, Aaron Voisine, Sean Bowe
+    date: '2013-09-10'
+    url: https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Sens fidèle, mais le BIP ne dit pas « after the prefix » : il écrit « the string \"mnemonic\" + passphrase … used as the salt ». Début de phrase reconstitué, fin lue en fragment. Paraphrase du cours, texte laissé. Même fait que l'entrée PBKDF2, second passage. Commit 481aafedb7."
+- chapitre: Creation of the Seed and Master Key
+  passage: using a fixed key "_Bitcoin seed_"
+  affirmation: La clé HMAC-SHA512 de la clé maîtresse BIP32 est la chaîne « Bitcoin seed » (s minuscule ; une clé HMAC est sensible à la casse).
+  statut: corrigee
+  avant: using a fixed key "_Bitcoin Seed_"
+  sources:
+  - titre: 'BIP32: Hierarchical Deterministic Wallets'
+    auteur: Pieter Wuille
+    date: '2012-02-11'
+    url: https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Sens fidèle (clé HMAC fixe « Bitcoin seed »), mais la formule « using a fixed key » n'est pas dans le BIP, qui donne une ligne de calcul. L'en-tête porte « Assigned: 2012-02-11 ». Paraphrase du cours, texte laissé. BIP32 : « I = HMAC-SHA512(Key = \"Bitcoin seed\", Data = S) ». Corrigé aussi dans les quatre formules du chapitre (commit 47c24d5451) et dans le quiz 056 (commit 856da324cb). Les images 004/050 ont été redessinées depuis une source SVG (commit 0e759d1). Les 25 traductions hors fr/de corrigées le 03/12 (texte et formules) ; fr.md, de.md et les réponses du quiz 056 traduit gardent « Bitcoin Seed »."
+- chapitre: Extended Keys
+  passage: '| `upub`          | `044a5262`'
+  affirmation: Les octets de version de upub (testnet, P2WPKH dans P2SH, m/49'/1') sont 0x044a5262.
+  statut: corrigee
+  avant: '| `upub`          | `049d7cb2`'
+  sources:
+  - titre: 'SLIP-0132: Registered HD version bytes for BIP-0032'
+    auteur: Clark Moody (SatoshiLabs SLIPs)
+    date: '2018-02-08'
+    url: https://github.com/satoshilabs/slips/blob/master/slip-0132.md
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Donnée exacte : upub = 0x044a5262 (Bitcoin Testnet, P2WPKH in P2SH, m/49'/1'). La mise en forme diffère : préfixe « 0x » et colonnes dans un autre ordre dans la source. SLIP-0132 : « Bitcoin Testnet | 0x044a5262 - upub » ; 0x049d7cb2 est ypub (mainnet). Commit 856da324cb."
+- chapitre: Signing with the Private Key
+  passage: This simplified representation reduces the size of public keys
+  affirmation: La représentation x-only de Schnorr (32 octets au lieu de 33) réduit la taille des clés publiques, pas des signatures.
+  statut: corrigee
+  avant: This simplified representation reduces the size of the signatures
+  sources:
+  - titre: 'BIP340: Schnorr Signatures for secp256k1'
+    auteur: Pieter Wuille, Jonas Nick, Tim Ruffing
+    date: '2020-01-19'
+    url: https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Phrase absente du BIP340 (ni « simplified representation » ni « size of public keys »). L'idée y est : clés publiques sur 32 octets au lieu de 33. Extrait recomposé à partir de deux fragments de la même phrase. Paraphrase du cours, texte laissé. BIP340 : « Encoding only the X coordinate, resulting in 32-byte public keys and 64-byte signatures » ; « public keys in this proposal are encoded as 32 bytes » au lieu des 33 octets compressés. Commit 481aafedb7."
+- chapitre: Signing with the Private Key
+  passage: It was resolved for SegWit inputs with the SegWit softfork in 2017
+  affirmation: SegWit a neutralisé l'effet de la malléabilité des signatures sur le txid pour les entrées SegWit, en plaçant les signatures dans le witness exclu de l'identifiant de transaction.
+  statut: contestee
+  avant: It was resolved for ECDSA with the SegWit softfork in 2017, which involves moving the signatures to a separate database from the transactions to prevent their malleability.
+  sources:
+  - titre: 'BIP141: Segregated Witness (Consensus layer)'
+    auteur: Eric Lombrozo, Johnson Lau, Pieter Wuille
+    date: '2015-12-21'
+    url: https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : introuvable par l'atelier : à vérifier en ligne. Phrase absente du BIP141 (daté de 2015 ; « 2017 » n'y apparaît que pour les échéances BIP9) et du BIP341. BIP141 dit « Nonintentional malleability becomes impossible ». Aucune autre source trouvée par recherche web. Texte laissé. BIP141 : « Since signature data is no longer part of the transaction hash, changes to how the transaction was signed are no longer relevant to transaction identification » ; « as long as all inputs are signed ». La malléabilité ECDSA elle-même subsiste ; seul son effet sur le txid disparaît. Même correction dans le quiz 027 (explication)."
+- chapitre: Derivation of Child Key Pairs
+  passage: multiplying it by the generator point $G$ of the elliptic curve
+  affirmation: La clé publique s'obtient en multipliant la clé privée par le point générateur G, pas en appliquant ECDSA ou Schnorr.
+  statut: corrigee
+  avant: by applying ECDSA or Schnorr.
+  sources:
+  - titre: 'BIP32: Hierarchical Deterministic Wallets'
+    auteur: Pieter Wuille
+    date: '2012-02-11'
+    url: https://github.com/bitcoin/bips/blob/master/bip-0032.mediawiki
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Sens proche, formulation différente : le BIP32 parle de « secp256k1 base point », jamais de « generator point G ». Extrait recomposé à partir de deux fragments de la même ligne. Paraphrase du cours, texte laissé. BIP32 : « point(p): returns the coordinate pair resulting from EC point multiplication [...] of the secp256k1 base point with the integer p (i.e., the operation used to compute a public key from a private key) ». Commit 481aafedb7."
+- chapitre: Output script descriptors
+  passage: '#jf3mk4q0'
+  affirmation: La somme de contrôle du descripteur d'exemple wpkh([cdeab12f/84h/0h/0h]xpub6CUG...C1U/<0;1>/*) est jf3mk4q0.
+  statut: corrigee
+  avant: '#jy0l7nr4'
+  sources:
+  - titre: 'BIP380: Output Script Descriptors General Operation'
+    auteur: Pieter Wuille, Ava Chow
+    date: '2021-06-27'
+    url: https://github.com/bitcoin/bips/blob/master/bip-0380.mediawiki
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : introuvable par l'atelier : à vérifier en ligne. Somme de contrôle absente du BIP380, dont les vecteurs de test n'emploient que « #89f8spxm » et « #00000000 ». Aucune occurrence trouvée par recherche web ; sans le descripteur complet, elle est invérifiable. Recalculée localement le 2026-12-04 avec l'algorithme DescriptorChecksum de BIP380 sur le descripteur complet du cours : jf3mk4q0, conforme. Texte laissé. Recalculée le 2026-12-03 avec l'algorithme DescriptorChecksum de BIP380 (implémentation Python de la spec) : jf3mk4q0. Corrigé deux fois (le descripteur et la ligne « represents the checksum »). Commit 481aafedb7."
+- chapitre: Receiving Addresses
+  passage: calculated from the Merkle root of a list of scripts
+  affirmation: Dans P2TR, la clé M est calculée à partir de la racine de Merkle d'un arbre de scripts (pas de scriptPubKey).
+  statut: corrigee
+  avant: calculated from the Merkle root of a list of *scriptPubKey*.
+  sources:
+  - titre: 'BIP341: Taproot: SegWit version 1 spending rules'
+    auteur: Pieter Wuille, Jonas Nick, Anthony Towns
+    date: '2020-01-19'
+    url: https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Formule absente du BIP341. Le texte réel parle de la racine m d'un arbre de Merkle dont les feuilles sont un numéro de version et un script. Extrait = fragment de phrase, non la phrase entière. Paraphrase du cours, texte laissé. BIP341 : « the root m of a Merkle tree whose leaves consist of a version number and a script » ; « zero or more general conditions encoded in scripts organized in a tree ». Commit 481aafedb7."
+- chapitre: Address Derivation
+  passage: derived from the Merkle root of a list of scripts
+  affirmation: 'Même fait, second passage : la racine de Merkle Taproot engage des scripts.'
+  statut: corrigee
+  avant: derived from the Merkle root of a list of _scriptPubKey_.
+  sources:
+  - titre: 'BIP341: Taproot: SegWit version 1 spending rules'
+    auteur: Pieter Wuille, Jonas Nick, Anthony Towns
+    date: '2020-01-19'
+    url: https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Formule absente du BIP341 (variante de la n° 11). Le texte réel parle de la racine m d'un arbre de Merkle dont les feuilles sont un numéro de version et un script. Extrait = fragment de phrase. Paraphrase du cours, texte laissé. Commit 481aafedb7."
+- chapitre: Address Derivation
+  passage: BIP86 has the key commit to an unspendable _script path_ that contains no script
+  affirmation: 'Sans script alternatif, BIP86 fait engager la clé de sortie sur un chemin de script inutilisable (sans script) : Q = P + int(hashTapTweak(bytes(P)))G.'
+  statut: corrigee
+  avant: it is necessary to create a non-spendable script for the _script path_,
+  sources:
+  - titre: 'BIP86: Key Derivation for Single Key P2TR Outputs'
+    auteur: Ava Chow
+    date: '2021-06-22'
+    url: https://github.com/bitcoin/bips/blob/master/bip-0086.mediawiki
+    type: primaire
+  - titre: 'BIP341: Taproot: SegWit version 1 spending rules'
+    auteur: Pieter Wuille, Jonas Nick, Anthony Towns
+    date: '2020-01-19'
+    url: https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Phrase absente. Le BIP86 cite le BIP341 : s'engager sur un script path indépensable « instead of having no script path », et non un chemin « that contains no script ». Extrait recomposé à partir de deux fragments. Paraphrase du cours, texte laissé. BIP86 cite BIP341 : « the output key should commit to an unspendable script path instead of having no script path [...] Q = P + int(hashTapTweak(bytes(P)))G ». Commit 481aafedb7."
+- chapitre: Address Derivation
+  passage: at each node, the two child hashes are sorted in lexicographical order
+  affirmation: Dans l'arbre Taproot, à chaque nœud les deux hachages enfants sont triés lexicographiquement puis concaténés et passés dans TapBranch.
+  statut: corrigee
+  avant: The different script hashes ($\text{h}_{\text{leaf}}$) are first sorted in lexicographical order. Then, they are concatenated in pairs
+  sources:
+  - titre: 'BIP341: Taproot: SegWit version 1 spending rules'
+    auteur: Pieter Wuille, Jonas Nick, Anthony Towns
+    date: '2020-01-19'
+    url: https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Sens fidèle, phrase absente. La spécification écrit « Let k_j+1 depend on whether k_j < e_j (lexicographically) » ; la note de bas de page explique le tri des éléments enfants avant hachage. Paraphrase du cours, texte laissé. BIP341 : « If k_j < e_j: k_j+1 = hashTapBranch(k_j || e_j) ; if k_j ≥ e_j: hashTapBranch(e_j || k_j) » (tri à chaque nœud, pas des feuilles au départ). Commit 481aafedb7."
+- chapitre: Address Derivation
+  passage: 01001 & 9 \\
+  affirmation: Les groupes de 5 bits n°30 et 31 du hachage 9F81322CC88622CA4CCB2A52A21E2888727AA535 valent 01001 (9), comme la ligne HASH.
+  statut: corrigee
+  avant: 00101 & 5 \\
+  sources:
+  - titre: 'BIP173: Base32 address format for native v0-16 witness outputs'
+    auteur: Pieter Wuille, Greg Maxwell
+    date: '2017-03-20'
+    url: https://github.com/bitcoin/bips/blob/master/bip-0173.mediawiki
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Ligne LaTeX absente du BIP173, qui donne un tableau wiki en décimal. Dans ce tableau, le caractère « 9 » vaut 5 (00101) et la valeur 9 (01001) correspond à « f ». Si la ligne signifie 01001 = 9 en décimal, elle est juste mais hors source. Recalcul local le 2026-12-04 : les groupes de 5 bits n° 30 et 31 du hachage valent 9 et 9 ; la ligne donne la valeur décimale, juste. Texte laissé. Recalculé le 2026-12-03 : découpage en 5 bits du hachage = 19 30 0 19 4 11 6 8 16 24 17 12 20 19 6 11 5 9 9 10 4 7 17 8 17 1 25 7 21 9 9 21. Commit 856da324cb."
+- chapitre: Address Derivation
+  passage: bc1qn7qnytxgsc3v5nxt9ff2y83g3pe84ff42stydj
+  affirmation: Le hachage 9F81...A535 encodé en bech32 (version 0, hrp bc) donne l'adresse bc1qn7qnytxgsc3v5nxt9ff2y83g3pe84ff42stydj.
+  statut: verifiee
+  sources:
+  - titre: 'BIP173: Base32 address format for native v0-16 witness outputs'
+    auteur: Pieter Wuille, Greg Maxwell
+    date: '2017-03-20'
+    url: https://github.com/bitcoin/bips/blob/master/bip-0173.mediawiki
+    type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : introuvable par l'atelier : à vérifier en ligne. Adresse absente du BIP173, dont les exemples sont bc1qw508d6qejxtdg4y5r3zarvary0c5xw7kv8f3t4 et bc1qrp33g0q5c5txsp9arysrx4k6zdkfs4nce4xj0gdcccefvpysxf3qccfmv3. Aucune occurrence trouvée par recherche web. Recalculée localement le 2026-12-04 (bech32 BIP173, version 0, hrp bc) à partir du hachage 9F81322CC88622CA4CCB2A52A21E2888727AA535 : bc1qn7qnytxgsc3v5nxt9ff2y83g3pe84ff42stydj, conforme. Texte laissé. Recalculée le 2026-12-03 avec le polymod bech32 de BIP173 (somme de contrôle 10 16 11 4 13 18) : identique au cours."
+
+- chapitre: "Signing with the Private Key"
+  passage: "replaced with libsecp256k1 for signing in version 0.10.0"
+  affirmation: "Bitcoin Core switched signing from OpenSSL to libsecp256k1 in 0.10.0 (2015) and verification in 0.12.0 (2016)."
+  statut: corrigee
+  avant: "the OpenSSL library used until 2015 in Bitcoin Core, then replaced by libsecp256k1 in version 0.10.0"
+  sources:
+    - titre: "Bitcoin Core 0.10.0 release notes"
+      auteur: "Bitcoin Core"
+      date: "2015-02-16"
+      url: "https://bitcoincore.org/en/releases/0.10.0/"
+      type: primaire
+    - titre: "Bitcoin Core 0.12.0 release notes (libsecp256k1 used for signature validation)"
+      auteur: "Bitcoin Core"
+      date: "2016-02-23"
+      url: "https://bitcoincore.org/en/releases/0.12.0/"
+      type: primaire
+    - titre: "Bitcoin Core version 0.10.0 release notes"
+      auteur: "Bitcoin Core"
+      date: "2015-02-16"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-0.10.0.md"
+      reference: "section « Improved signing security »"
+      type: "primaire"
+      extrait: "This change is a result of switching signing to use libsecp256k1 instead of OpenSSL."
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Sens fidèle, formulation différente (section « Improved signing security »). L'URL annoncée bitcoincore.org/en/releases/0.10.0/ renvoie 404. Notes 0.12.0 : « Signature validation using libsecp256k1 ». Extrait recomposé de deux fragments. Paraphrase du cours, texte laissé."
+  consulte: 2026-12-04

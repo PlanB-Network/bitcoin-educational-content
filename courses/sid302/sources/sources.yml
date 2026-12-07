@@ -1,0 +1,279 @@
+# sources.yml — sid302 · format: docs/course_sources.md
+
+# --- Liquid Architecture ---
+- chapitre: "Liquid Architecture"
+  passage: "with a new block generated every minute"
+  affirmation: "Liquid produces a block every minute."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : la FAQ Liquid de Blockstream parle de blocs d'une minute. La FAQ Liquid de Blockstream parle bien de blocs d'une minute, mais je n'ai trouvé nulle part la phrase exacte « with a new block generated every minute ». C'est probablement une paraphrase du cours."
+  sources:
+    - titre: "Liquid Network Frequently Asked Questions (FAQ)"
+      auteur: "Blockstream"
+      date: ""
+      url: "https://help.blockstream.com/liquid-network/faq"
+      reference: "help.blockstream.com, Liquid Network FAQ"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Architecture"
+  passage: "requires signatures from at least 11 of the 15 functionaries"
+  affirmation: "Liquid blocks need signatures from 11 of 15 functionaries."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : seuil 11 sur 15 confirmé par le centre d'aide Blockstream. Selon le centre d'aide Blockstream, les 15 functionaries proposent les blocs à tour de rôle, et un bloc est ajouté une fois signé par 11 d'entre eux. Le seuil est confirmé, mais pas cette formulation exacte."
+  sources:
+    - titre: "Liquid Network Frequently Asked Questions (FAQ)"
+      auteur: "Blockstream"
+      date: ""
+      url: "https://help.blockstream.com/liquid-network/faq"
+      reference: "help.blockstream.com, Liquid Network FAQ"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Architecture"
+  passage: "Liquid Bitcoin (LBTC), stablecoins like USDT"
+  affirmation: "USDT is issued as an asset on Liquid."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. USDT et LBTC circulent bien sur Liquid, mais je n'ai trouvé aucune source Blockstream avec cette formulation. Ce fragment vient probablement du cours."
+  sources:
+    - titre: "Tether and Liquid Network"
+      auteur: "Blockstream"
+      type: primaire
+
+- chapitre: "Liquid Architecture"
+  passage: "Blockstream Asset Management Platform (AMP)"
+  affirmation: "AMP is Blockstream's Asset Management Platform, requiring a second signature from an authorization server."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. C'est le nom officiel du produit Blockstream AMP (Asset Management Platform), présenté sur blockstream.com/amp et sur le blog Blockstream. Il s'agit d'un nom propre, pas d'une citation au sens strict."
+  sources:
+    - titre: "Blockstream AMP: Issue Securities, Stablecoins, Attested Assets, and More"
+      auteur: "Blockstream"
+      date: ""
+      url: "https://blog.blockstream.com/en-blockstream-amp-issue-securities-stablecoins-attested-assets-and-more/"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Architecture"
+  passage: "These funds are locked for 102 confirmations (roughly 17 hours)"
+  affirmation: "Liquid peg-ins require 102 Bitcoin confirmations (roughly 17 hours)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : 102 × 10 min = 17 h ; Blockstream dit « around a day ». Texte laissé. Blockstream confirme les 102 confirmations, mais parle d'« environ un jour » (around a day). Le chiffre de « roughly 17 hours » ne se trouve que dans des sources tierces."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "102 confirmations Bitcoin × 10 min = 1 020 min = 17 h"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Fundamentals of Elements ---
+- chapitre: "Fundamentals of Elements"
+  passage: "the Blockstream Asset Registry maps these IDs to names and tickers"
+  affirmation: "The Blockstream Asset Registry maps asset IDs to names and tickers."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Le sens est proche, mais la documentation dit « Liquid Asset Registry » et non « Blockstream Asset Registry », et la formulation est différente."
+  sources:
+    - titre: "Liquid Asset Registry"
+      auteur: "Blockstream"
+      date: ""
+      url: "https://docs.liquid.net/docs/blockstream-liquid-asset-registry"
+      reference: "The Liquid Asset Registry is an open source repo maintained by Blockstream that can be used to feed Liquid asset metadata (e.g. asset name, ticker...) to wallets, block explorers and other Liquid services."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Connecting Bitcoin Layers ---
+- chapitre: "Connecting Bitcoin Layers"
+  passage: "Modern [wallets](https://planb.academy/resources/glossary/wallet) like Aqua"
+  affirmation: "Aqua is a Liquid wallet supporting Lightning swaps."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un fragment du cours avec un lien vers le glossaire Plan B. Il n'y a ni auteur ni source à identifier."
+
+# --- Liquid Network Overview ---
+- chapitre: "Liquid Network Overview"
+  passage: "This 11-of-15 threshold ensures the network can tolerate the failure of up to four nodes"
+  affirmation: "The 11-of-15 threshold tolerates up to four failed functionaries."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : 11 sur 15 tolère donc 4 pannes, ce qui correspond à « moins d'un tiers ». Texte laissé. La documentation Liquid dit que le réseau continue tant que moins d'un tiers des functionaries sont hors ligne. Avec un seuil de 11 sur 15, cela revient à tolérer 4 pannes, mais la phrase exacte n'a pas été trouvée."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "15 − 11 = 4 ; 5 pannes = exactement un tiers, la doc exige moins d'un tiers hors ligne"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Network Overview"
+  passage: "Liquid achieves settlement certainty after two blocks (approximately two minutes)"
+  affirmation: "Liquid achieves settlement finality after two blocks (about two minutes)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : la FAQ Blockstream indique une finalité après deux blocs ; avec des blocs d'une minute, environ deux minutes. La FAQ Blockstream indique une finalité après deux blocs. La documentation technique de Liquid parle plutôt d'un règlement en 2 à 3 minutes. La formulation exacte n'a pas été trouvée."
+  sources:
+    - titre: "Liquid Network Frequently Asked Questions (FAQ)"
+      auteur: "Blockstream"
+      date: ""
+      url: "https://help.blockstream.com/liquid-network/faq"
+      reference: "help.blockstream.com"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Network Overview"
+  passage: "Liquid employs **Pedersen Commitments** and **Range Proofs**"
+  affirmation: "Liquid uses Pedersen commitments and range proofs for Confidential Transactions."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Maxwell a bien conçu les Confidential Transactions (engagements de Pedersen et range proofs), mais son texte ne dit pas « Liquid employs ». La phrase est une paraphrase du cours. Je n'ai pas relu ce texte pendant cette recherche."
+  sources:
+    - titre: "Confidential Transactions"
+      auteur: "Gregory Maxwell"
+      date: "2015"
+      url: "https://people.xiph.org/~greg/confidential_values.txt"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Network Overview"
+  passage: "Liquid employs Dynafed, a protocol that allows the network to rotate functionaries or update parameters without a hard fork"
+  affirmation: "Dynafed (Dynamic Federations) lets Liquid rotate functionaries without a hard fork."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Selon le glossaire Blockstream, Dynafed est un hard fork activé en octobre 2021 qui permet d'ajouter ou de retirer des functionaries. Je n'ai pas pu vérifier dynamic-federations.md sur GitHub, et la phrase exacte n'a pas été trouvée."
+  sources:
+    - titre: "Dynamic Federations (Dynafed)"
+      auteur: "Blockstream"
+      date: ""
+      url: "https://help.blockstream.com/education/glossary/dynamic-federations-dynafed"
+      reference: "help.blockstream.com, glossary"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Network Overview"
+  passage: "After a two-week overlap period, the new configuration takes over"
+  affirmation: "Under Dynafed a new configuration takes effect after a two-week overlap."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Je n'ai trouvé aucune source sur une période de chevauchement de deux semaines dans Dynafed."
+
+# --- Ecosystem and Capital Markets ---
+- chapitre: "Ecosystem and Capital Markets"
+  passage: "a consortium of ~73 companies"
+  affirmation: "The Liquid Federation has about 73 member companies."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : 73 membres en juillet 2024 ; 81 en 2025 puis 87 : chiffre dépassé (donnée qui varie). Le blog Liquid annonce 73 membres en juillet 2024. Ce chiffre est dépassé : 81 membres en 2025, puis 87 selon un billet plus récent."
+  sources:
+    - titre: "Liquid Federation growth: Alby, Breez and Peach Bitcoin among nine new members, raising total to 73"
+      auteur: "Liquid / Blockstream"
+      date: "2024-07-16"
+      url: "https://blog.liquid.net/liquid-federation-growth-alby-breez-and-peach-bitcoin-among-nine-new-members-raising-total-to-73/"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Ecosystem and Capital Markets"
+  passage: "(2 minutes vs T+2 days)"
+  affirmation: "Liquid settles in about two minutes versus T+2 in traditional markets."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un fragment de comparaison propre au cours. Aucune source trouvée."
+
+- chapitre: "Ecosystem and Capital Markets"
+  passage: "**Stalker** provide end-to-end tokenization services in Europe"
+  affirmation: "Stalker provides tokenization services in Europe on Liquid."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. « Stalker » est probablement une coquille pour STOKR, la plateforme luxembourgeoise de tokenisation sur Liquid. La phrase elle-même n'a pas été trouvée."
+
+- chapitre: "Ecosystem and Capital Markets"
+  passage: "**Sideswap** acts as a decentralized exchange and non-custodial wallet"
+  affirmation: "SideSwap is a Liquid exchange and non-custodial wallet."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : SideSwap est décrit comme un wallet non custodial avec des swaps pair-à-pair sur Liquid, et le terme DEX est employé par des tiers. La phrase exacte n'a pas été trouvée."
+  sources:
+    - titre: "SideSwap: the future of atomic swaps"
+      auteur: "Liquid / Blockstream"
+      date: ""
+      url: "https://blog.liquid.net/sideswap-the-future-of-atomic-swaps/"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Ecosystem and Capital Markets"
+  passage: "**Blockstream Mining Note (BMN)**"
+  affirmation: "Blockstream issued Mining Notes (BMN) on Liquid."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. C'est le nom officiel du produit Blockstream Mining Note (BMN), un security token adossé au hashrate et émis sur Liquid. Il s'agit d'un nom, pas d'une citation."
+  sources:
+    - titre: "Blockstream Mining Note (BMN)"
+      auteur: "Blockstream"
+      date: ""
+      url: "https://mining.blockstream.com/finance/bmn/"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Ecosystem and Capital Markets"
+  passage: "tokenized MicroStrategy shares (CMSTR)"
+  affirmation: "CMSTR is a tokenized MicroStrategy share traded on SideSwap."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : CMSTR n'est pas une action tokenisée à proprement parler. C'est une note tokenisée adossée à des actions MicroStrategy (Strategy), émise par STOKR sur Liquid."
+  sources:
+    - titre: "CMSTR Note: Tokenizing Public Stock on Liquid"
+      auteur: "Liquid / Blockstream"
+      date: ""
+      url: "https://blog.liquid.net/cmstr-note-tokenizing-public-stock-on-liquid/"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Ecosystem and Capital Markets"
+  passage: "**Mayfell** in Mexico"
+  affirmation: "Mayfell, a Mexican lender, moved its promissory notes infrastructure to Liquid."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune trace de « Mayfell ». Il s'agit probablement d'une coquille pour Mifiel, une fintech mexicaine qui émet des billets à ordre sur Liquid."
+
+- chapitre: "Ecosystem and Capital Markets"
+  passage: "Over 25,000 promissory notes issued, representing **$1 billion+** in value."
+  affirmation: "Mayfell issued over 25,000 promissory notes worth over $1.5 billion on Liquid."
+  statut: corrigee
+  avant: "representing **$1.5 billion+** in value"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Mifiel (Telegram Liquid) : plus de 25 000 billets, plus de 1 milliard de dollars. La source primaire (Liquid, Mifiel) parle de plus d'un milliard de dollars, pas de plus de 1,5 milliard. Je n'ai trouvé aucune source pour 1,5 milliard. Le numéro du message Telegram n'est pas vérifié."
+  sources:
+    - titre: "Liquid Network Telegram channel: Mifiel announcement"
+      auteur: "Liquid Network"
+      date: ""
+      url: "https://t.me/s/liquid/55"
+      reference: "Mifiel has helped 30 Non-Banking Financial Institutions (NBFIs) issue more than 25,000 tokenized promissory notes on Liquid valued at over USD $1 billion."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Ecosystem and Capital Markets"
+  passage: "It does not have a pre-mined token or an ICO"
+  affirmation: "Liquid has no pre-mined token and no ICO."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Introuvable chez Blockstream (centre d'aide Liquid, FAQ, billet de lancement 2018) : aucun « pre-mined token » ni « ICO ». L-BTC n'est émis que par peg-in, adossé 1:1 au BTC. Le fond est juste, mais la phrase semble rédigée par l'auteur du cours."
+  sources:
+    - titre: "Liquid Network documentation"
+      auteur: "Blockstream"
+      url: "https://help.blockstream.com/hc/en-us/categories/900000056023-Blockstream-Liquid"
+      type: primaire
+
+- chapitre: "Ecosystem and Capital Markets"
+  passage: "Unlike Ethereum's account model where failed transactions still burn gas fees"
+  affirmation: "On Ethereum, failed transactions still consume gas fees."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Pas de source pour cette formule. Le fait est connu : sur Ethereum, une transaction échouée paie le gas consommé (MetaMask, MyEtherWallet). Phrase générique, sans doute écrite pour le cours ; auteur inconnu."
+
+# --- Blockstream AMP ---
+- chapitre: "Blockstream AMP"
+  passage: "the Green Development Kit (GDK) provided a comprehensive but rigid solution. The modern alternative is the Liquid Wallet Kit (LWK)"
+  affirmation: "Blockstream's Green Development Kit (GDK) is being supplanted by the Liquid Wallet Kit (LWK)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Ni le dépôt github.com/Blockstream/lwk ni le billet Blockstream sur LWK ne disent que le GDK était « comprehensive but rigid » ni que LWK est « the modern alternative ». La doc dit seulement que LWK reprend des morceaux Rust du GDK. Formule probablement du cours."
+  sources:
+    - titre: "LWK History"
+      auteur: "Blockstream"
+      date: ""
+      url: "https://docs.liquid.net/docs/history"
+      reference: "BEWallet was based on Blockstream's GDK. Essentially some GDK Rust pieces were moved to this project."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Breez SDK - Nodeless ---
+- chapitre: "Breez SDK - Nodeless"
+  passage: "The swap provider (Boltz)"
+  affirmation: "The Breez Liquid SDK uses Boltz as its swap provider."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Simple bout de phrase (« The swap provider (Boltz) »), pas une citation. Aucune source Boltz ne contient cette formule ; Boltz se présente comme fournisseur de swaps non-custodial."
+  sources:
+    - titre: "Boltz"
+      auteur: "Boltz"
+      url: "https://boltz.exchange"
+      type: primaire

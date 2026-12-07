@@ -1,0 +1,189 @@
+# sources.yml — csv402 · format: docs/course_sources.md
+
+# --- RGB in theory ---
+- chapitre: "RGB in theory"
+  passage: "proposed in 2016 by Peter Todd"
+  affirmation: "Single-use Seals were proposed in 2016 by Peter Todd."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : fait confirmé (Peter Todd, juin 2016, « Building Blocks of the State Machine Approach to Consensus » ; billet « commitments-and-single-use-seals » du 28 juin 2016). La phrase est une formulation du cours."
+  sources:
+    - titre: "Preventing Consensus Fraud with Commitments and Single-Use-Seals"
+      auteur: "Peter Todd"
+      date: "2016-12-07"
+      url: "https://petertodd.org/2016/commitments-and-single-use-seals"
+      reference: "« Now imagine if we had a way to securely commit to data that doesn't yet exist. We'll call this mechanism a Single-Use-Seal »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "RGB in theory"
+  passage: "Peter Todd also created the _Open Timestamps_ protocol"
+  affirmation: "Peter Todd created the OpenTimestamps protocol."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : confirmé par Peter Todd lui-même (« OpenTimestamps is actually my first Bitcoin project »)."
+  sources:
+    - titre: "OpenTimestamps: Scalable, Trust-Minimized, Distributed Timestamping with Bitcoin"
+      auteur: "Peter Todd"
+      date: "2016-09-15"
+      url: "https://petertodd.org/2016/opentimestamps-announcement"
+      reference: "« OpenTimestamps is actually my first Bitcoin project »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "RGB in theory"
+  passage: "drivechain-related proposals like BIP300"
+  affirmation: "BIP300 is the drivechain proposal (Hashrate Escrows)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : BIP 300 « Hashrate Escrows » (Paul Sztorc, CryptAxe), statut Draft ; « drivechain » est le mot du cours."
+  sources:
+    - titre: "BIP 300: Hashrate Escrows (Consensus layer)"
+      auteur: "Paul Sztorc, CryptAxe"
+      date: "2017-08-14"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0300.mediawiki"
+      reference: "« BIP-300 enables a new type of L2, where \"withdrawals\" (the L2-to-L1 txns) are governed by proof-of-work »"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- The commitment layer ---
+- chapitre: "The commitment layer"
+  passage: "this path was envisaged until 2021"
+  affirmation: "RGB envisaged a previous commitment path until 2021, abandoned as too complicated."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase du cours sans auteur ni source identifiable."
+  sources: []
+- chapitre: "The commitment layer"
+  passage: "The final option is the use of **Taproot** (introduced with BIP341)"
+  affirmation: "Taproot was introduced with BIP341."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : Taproot est défini par le BIP 341."
+  sources:
+    - titre: "BIP 341: Taproot: SegWit version 1 spending rules"
+      auteur: "Pieter Wuille, Jonas Nick, Anthony Towns"
+      date: "2020-01-19"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki"
+      reference: "« a new SegWit version 1 output type »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The commitment layer"
+  passage: "We had the overall vision from 2019"
+  affirmation: "Quotation about RGB: the overall vision (everything client-side, tokens off-chain) dates from 2019; speaker (likely Maxim Orlovsky) to identify."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Propos non attribué (probablement d'un interviewé du cours), sans source repérée."
+  sources: []
+- chapitre: "The commitment layer"
+  passage: "urn:ubideco:mpc:commitment#2024-01-31"
+  affirmation: "The MPC commitment tag is urn:ubideco:mpc:commitment#2024-01-31."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Tag présent tel quel dans « impl CommitmentId for Commitment » (dépôt LNP-BP/client_side_validation)."
+  sources:
+    - titre: "client_side_validation — commit_verify/src/mpc/atoms.rs"
+      auteur: "LNP/BP Standards Association"
+      date: "2024-01-31"
+      url: "https://github.com/LNP-BP/client_side_validation/blob/master/commit_verify/src/mpc/atoms.rs"
+      reference: "« const TAG: &'static str = \"urn:ubideco:mpc:commitment#2024-01-31\"; »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The commitment layer"
+  passage: "urn:ubideco:merkle:node#2024-01-31"
+  affirmation: "The merkle node tag is urn:ubideco:merkle:node#2024-01-31."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Tag présent tel quel dans le dépôt LNP-BP/client_side_validation."
+  sources:
+    - titre: "client_side_validation — commit_verify/src/merkle.rs"
+      auteur: "LNP/BP Standards Association"
+      date: "2024-01-31"
+      url: "https://github.com/LNP-BP/client_side_validation/blob/master/commit_verify/src/merkle.rs"
+      reference: "« const TAG: &'static str = \"urn:ubideco:merkle:node#2024-01-31\"; »"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- RGB in theory ---
+- chapitre: "RGB in theory"
+  passage: "urn:lnp-bp:rgb:bundle#2024-02-03"
+  affirmation: "The bundle tag is urn:lnp-bp:rgb:bundle#2024-02-03."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Tag présent tel quel dans « impl CommitmentId for BundleId » (rgb-core v0.11)."
+  sources:
+    - titre: "rgb-core — src/operation/bundle.rs"
+      auteur: "LNP/BP Standards Association"
+      date: "2024-02-03"
+      url: "https://github.com/RGB-WG/rgb-core/blob/v0.11/src/operation/bundle.rs"
+      reference: "branche v0.11 — « const TAG: &'static str = \"urn:lnp-bp:rgb:bundle#2024-02-03\"; »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "RGB in theory"
+  passage: "urn:lnp-bp:rgb:state-data#2024-02-12"
+  affirmation: "The state-data tag is urn:lnp-bp:rgb:state-data#2024-02-12."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Tag présent tel quel dans « impl CommitmentId for ConcealedData » (rgb-core v0.11)."
+  sources:
+    - titre: "rgb-core — src/operation/data.rs"
+      auteur: "LNP/BP Standards Association"
+      date: "2024-02-12"
+      url: "https://github.com/RGB-WG/rgb-core/blob/v0.11/src/operation/data.rs"
+      reference: "branche v0.11 — « const TAG: &'static str = \"urn:lnp-bp:rgb:state-data#2024-02-12\"; »"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- RGB Glossary ---
+- chapitre: "RGB Glossary"
+  passage: "Refers to Bitcoin's Segwit v1 transaction format"
+  affirmation: "Taproot is the Segwit v1 transaction format."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : le BIP 341 définit les sorties SegWit v1 (Taproot)."
+  sources:
+    - titre: "BIP 341: Taproot: SegWit version 1 spending rules"
+      auteur: "Pieter Wuille, Jonas Nick, Anthony Towns"
+      date: "2020-01-19"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki"
+      reference: "« A Taproot output is a native SegWit output (see BIP141) with version number 1, and a 32-byte witness program. »"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- DIBA and the Bitmask project ---
+- chapitre: "DIBA and the Bitmask project"
+  passage: "In February 2022, he joined **DIBA**"
+  affirmation: "Hunter Beast joined DIBA in February 2022 to work on RGB and the Bitmask wallet."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase biographique du cours, non attribuée, sans source repérée."
+  sources: []
+- chapitre: "DIBA and the Bitmask project"
+  passage: "Bitmask was still at version 0.01 and was running RGB at version 0.4"
+  affirmation: "At the time Bitmask was at version 0.01 and ran RGB version 0.4."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase du cours non attribuée ; version de Bitmask non vérifiée."
+  sources: []
+- chapitre: "DIBA and the Bitmask project"
+  passage: "already explored around 2012-2013"
+  affirmation: "Colored coins were explored around 2012-2013."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le livre blanc Colored Coins (Assia, Buterin, Hakim, Rosenfeld, 2012-2013) existe, mais la source primaire n'a pas été consultée. La phrase est une formulation du cours."
+  sources:
+    - titre: "Colored Coins whitepaper"
+      auteur: "Yoni Assia et al."
+      date: "2012"
+      type: secondaire
+
+# --- Bitfinex's work on RGB ---
+- chapitre: "Bitfinex's work on RGB"
+  passage: "Since around 2022, the Bitfinex RGB team"
+  affirmation: "The Bitfinex RGB team has been developing the RGB tech stack since around 2022."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase du cours non attribuée, sans source repérée."
+  sources: []
+
+# --- Course overview ---
+- chapitre: "Course overview"
+  passage: "Creator of RGB, Prime, Radiant and lnp_bp, mycitadel_io & cyphernet_io"
+  affirmation: "Maxim Orlovsky is the creator of RGB, Prime, Radiant, lnp_bp, mycitadel_io and cyphernet_io."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La bio GitHub actuelle (consultée en 2026-12) n'est pas la phrase citée, qui correspond probablement à une ancienne bio ou à un autre profil (X/Twitter)."
+  sources:
+    - titre: "Maxim Orlovsky on GitHub"
+      auteur: "Maxim Orlovsky"
+      url: "https://github.com/dr-orlovsky"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Course overview"
+  passage: "Currently working on RGB at Bitfinex"
+  affirmation: "Federico Tenga works on RGB at Bitfinex."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase du cours non attribuée, sans source repérée."
+  sources: []

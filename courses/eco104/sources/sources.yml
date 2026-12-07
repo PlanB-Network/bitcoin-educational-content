@@ -1,0 +1,670 @@
+# sources.yml — eco104 · format: docs/course_sources.md
+# --- An Examination of How We Got Here ---
+- chapitre: "An Examination of How We Got Here"
+  passage: "The term \"fiat\" is Latin for \"let it be done\""
+  affirmation: "The term fiat is Latin for \"let it be done\"."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Ce n'est pas une citation : c'est une étymologie courante. Les dictionnaires (sources secondaires) donnent bien fiat, subjonctif de fieri, « que cela soit fait ». La page n'a pas été ouverte, donc aucun extrait n'a été copié."
+  sources: []
+
+
+# --- A Look at Where We Are and What We Can Expect Moving Forward ---
+- chapitre: "A Look at Where We Are and What We Can Expect Moving Forward"
+  passage: "during economic downturns like the ones we faced in 2000, 2008, and 2020"
+  affirmation: "Central banks intervened on an unprecedented scale in the 2000, 2008 and 2020 downturns, injecting trillions of dollars."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Formulation propre au cours, sans auteur ni source externe identifiable."
+  sources: []
+
+- chapitre: "A Look at Where We Are and What We Can Expect Moving Forward"
+  passage: "salary of \\$30,000 per year"
+  affirmation: "Worked example: a \\$30,000 salary, a \\$15,000 car and \\$5,000 yearly savings give three years to save with zero inflation."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Exemple chiffré inventé pour le cours, ce n'est pas une citation."
+  sources: []
+
+- chapitre: "A Look at Where We Are and What We Can Expect Moving Forward"
+  passage: "the car would now cost \\$19,965"
+  affirmation: "After three years of 10% inflation, \\$15,000 becomes \\$19,965 (15,000 x 1.1^3), and \\$21,961 after a fourth year."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : 15 000 × 1,1^3 = 19 965 (manque 4 965) puis × 1,1^4 = 21 961,5 : exact."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "15000 * 1.1**3 = 19965.0 ; 15000 * 1.1**4 = 21961.5"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "A Look at Where We Are and What We Can Expect Moving Forward"
+  passage: "we now have to save for 4.7 years"
+  affirmation: "With 10% inflation, saving for the car takes 4.5 years instead of 3."
+  statut: corrigee
+  avant: "we now have to save for 4.5 years. That is 50% more time! 1.5 years"
+  note: "Atelier recherche 2026-12-05 : corrigée : recalculé : on cherche t tel que 5 000 t = 15 000 × 1,1^t, soit t = 3 × 1,1^t, d'où t = 4,69 ans (4,69 / 3 = +56 %) ; le texte disait 4,5 ans et +50 %."
+  sources: []
+  consulte: 2026-12-05
+
+- chapitre: "A Look at Where We Are and What We Can Expect Moving Forward"
+  passage: "a staggering \\$63.14 trillion, in contrast to the United States Gross Domestic Product (GDP) of \\$26.13 trillion"
+  affirmation: "US federal, corporate and household debt total \\$63.14 trillion against GDP of \\$26.13 trillion (241% debt-to-GDP)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source trouvée pour 63,14 T$ ni pour un PIB américain de 26,13 T$. Le chiffre est proche d'autres estimations (ex. projection du CBO de 63,7 T$ en 2036) mais ne correspond à aucune. Vérifier la source des données du cours."
+  sources: []
+
+- chapitre: "A Look at Where We Are and What We Can Expect Moving Forward"
+  passage: "\\$63.14t / \\$26.13t = 241%"
+  affirmation: "63.14 / 26.13 equals about 241%."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : 63,14 / 26,13 = 2,416, soit 241,6 % : exact (arrondi à 241 %)."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "63.14 / 26.13 = 2.4164"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "A Look at Where We Are and What We Can Expect Moving Forward"
+  passage: "3% \\* 241% = 7.23%"
+  affirmation: "An average 3% interest on 241% debt-to-GDP gives 7.23% of GDP in interest."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : 3 % × 241 % = 7,23 % : exact."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "0.03 * 241 = 7.23"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "A Look at Where We Are and What We Can Expect Moving Forward"
+  passage: "7.23% - 3.13% = 4.1%"
+  affirmation: "Debt would grow by 4.1% per year even without deficits, using a 3.13% GDP growth assumption."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : recalculé : 7,23 % - 3,13 % = 4,10 % : exact. Les chiffres de dette (63,14 T$) et de PIB (26,13 T$) restent à sourcer (entrée 6). À vérifier en ligne."
+  sources: []
+
+- chapitre: "A Look at Where We Are and What We Can Expect Moving Forward"
+  passage: "the ratio of house prices to wages has increased from just above four in the 1980s to above seven today"
+  affirmation: "The ratio of house prices to wages rose from just above four in the 1980s to above seven today."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase introuvable. Pour les États-Unis, le JCHS de Harvard donne environ 3,2 en 1988 et 4 à 5 récemment. Le passage de ~4 à ~7 rappelle plutôt la série anglaise (ONS/Nationwide), mais rien n'a été confirmé."
+  sources: []
+
+- chapitre: "A Look at Where We Are and What We Can Expect Moving Forward"
+  passage: "| Stock Market        | 236.84%                            | 11.67%"
+  affirmation: "Stock market grew 236.84% in total (11.67% annualised) from January 2010 to January 2021."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : recalculé : (1 + 2,3684)^(1/11) - 1 = 11,67 % par an sur 11 ans : exact. La source des données de marché reste inconnue : les valeurs de départ et d'arrivée ne sont pas vérifiées. À vérifier en ligne."
+  sources: []
+
+- chapitre: "A Look at Where We Are and What We Can Expect Moving Forward"
+  passage: "| Real Estate         | 66.38%                             | 4.74%"
+  affirmation: "Real estate grew 66.38% (4.74% annualised) from January 2010 to January 2021."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : recalculé : (1 + 0,6638)^(1/11) - 1 = 4,74 % par an sur 11 ans : exact. La source des données reste inconnue. À vérifier en ligne."
+  sources: []
+
+- chapitre: "A Look at Where We Are and What We Can Expect Moving Forward"
+  passage: "| Gold                | 73.10%                             | 5.11%"
+  affirmation: "Gold grew 73.10% (5.11% annualised) from January 2010 to January 2021."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : recalculé : (1 + 0,7310)^(1/11) - 1 = 5,11 % par an sur 11 ans : exact. La source des données reste inconnue. À vérifier en ligne."
+  sources: []
+
+- chapitre: "A Look at Where We Are and What We Can Expect Moving Forward"
+  passage: "| Average Hourly Wage | 33.37%                             | 2.65%"
+  affirmation: "Average hourly wage grew 33.37% (2.65% annualised) from January 2010 to January 2021."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : recalculé : (1 + 0,3337)^(1/11) - 1 = 2,65 % par an sur 11 ans : exact. La source des données reste inconnue. À vérifier en ligne."
+  sources: []
+
+
+# --- Pioneers, Innovators, & the Foundations of Bitcoin ---
+- chapitre: "Pioneers, Innovators, & the Foundations of Bitcoin"
+  passage: "the Cypherpunks mailing list, established in 1992"
+  affirmation: "The Cypherpunks mailing list was established in 1992."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. D'après les résultats de recherche, Wikipédia (source secondaire) situe la liste fin 1992, et Reason la date de septembre 1992. La page n'a pas été ouverte : la formulation exacte n'est pas vérifiée et aucun extrait n'a été copié."
+  sources:
+    - titre: "Cypherpunk"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Cypherpunk"
+      type: secondaire
+
+- chapitre: "Pioneers, Innovators, & the Foundations of Bitcoin"
+  passage: "**Timothy May:** Founding member of the Cypherpunks mailing list"
+  affirmation: "Timothy May was a founding member of the Cypherpunks mailing list."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Wikipédia (source secondaire) cite May parmi les fondateurs avec Hughes et Gilmore. La phrase exacte n'a pas été vue sur la page."
+  sources:
+    - titre: "Cypherpunk"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Cypherpunk"
+      type: secondaire
+
+- chapitre: "Pioneers, Innovators, & the Foundations of Bitcoin"
+  passage: "Eric Hughes:** Another founding member of the Cypherpunks and author of"
+  affirmation: "Eric Hughes co-founded the Cypherpunks and wrote A Cypherpunk's Manifesto (1993)."
+  statut: corrigee
+  avant: "Eric Huges:** Another founding member of the Cypherpunks and co-author of"
+  note: "Atelier recherche 2026-12-05 : corrigée : Eric Hughes est le seul auteur de « A Cypherpunk's Manifesto » (9 mars 1993) ; « co-author » devient « author » et « Huges » devient « Hughes ». Lien et extrait cités de mémoire par l'atelier."
+  sources:
+    - titre: "A Cypherpunk's Manifesto"
+      auteur: "Eric Hughes"
+      date: "1993-03-09"
+      url: "https://www.activism.net/cypherpunk/manifesto.html"
+      reference: "« A Cypherpunk's Manifesto by Eric Hughes »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Pioneers, Innovators, & the Foundations of Bitcoin"
+  passage: "**Whitfield Diffie and Martin Hellman:** Developed the concept of"
+  affirmation: "Diffie and Hellman developed public-key cryptography (1976)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment de phrase incomplet, impossible à vérifier tel quel."
+  sources: []
+
+- chapitre: "Pioneers, Innovators, & the Foundations of Bitcoin"
+  passage: "**Julian Assange:** Founder of WikiLeaks"
+  affirmation: "Julian Assange founded WikiLeaks."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le fait est notoire (Assange a fondé WikiLeaks en 2006), mais seule une source secondaire est annoncée et la formulation exacte n'a pas été vérifiée."
+  sources:
+    - titre: "WikiLeaks"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/WikiLeaks"
+      type: secondaire
+
+- chapitre: "Pioneers, Innovators, & the Foundations of Bitcoin"
+  passage: "**Bram Cohen:** Created BitTorrent"
+  affirmation: "Bram Cohen created BitTorrent."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le fait est notoire (protocole BitTorrent, 2001), mais aucune source n'a été consultée : ni primaire, ni secondaire."
+  sources: []
+
+- chapitre: "Pioneers, Innovators, & the Foundations of Bitcoin"
+  passage: "**John Gilmore:** An entrepreneur and libertarian who co-founded the Electronic Frontier Foundation"
+  affirmation: "John Gilmore co-founded the Electronic Frontier Foundation."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Texte laissé : la description n'est pas mot pour mot dans l'article, mais Gilmore est bien cofondateur de l'EFF. La description « An entrepreneur and libertarian who co-founded the EFF » n'apparaît pas dans l'article. D'après un résumé non vérifié mot pour mot, la liste des cypherpunks présente Gilmore comme « co-founder of the Cypherpunks and the Electronic Frontier Foundation »."
+  sources:
+    - titre: "Cypherpunk"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Cypherpunk"
+      reference: "In late 1992, Eric Hughes, Timothy C. May, and John Gilmore founded a small group that met monthly at Gilmore's company Cygnus Solutions"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Pioneers, Innovators, & the Foundations of Bitcoin"
+  passage: "In the early 1980s, David Chaum revolutionised the world of digital currencies"
+  affirmation: "David Chaum worked on blind signatures in the early 1980s."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Texte laissé : nuance de formulation (« revolutionised », « début des années 1980 »). Le mot « revolutionised » ne figure pas dans l'article. Il crédite Chaum de l'invention de la monnaie numérique sécurisée, mais par un article de 1983, et ne parle pas du « début des années 1980 »."
+  sources:
+    - titre: "David Chaum"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/David_Chaum"
+      reference: "Chaum is credited as the inventor of secure digital cash for his 1983 paper."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Pioneers, Innovators, & the Foundations of Bitcoin"
+  passage: "In 1982, David Chaum conceptualised"
+  affirmation: "David Chaum conceptualised Ecash in 1982, later implemented through his company DigiCash."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Texte laissé : nuance de formulation (article de 1982 selon DigiCash, de 1983 selon David Chaum). L'article DigiCash parle d'un article écrit en 1982, pas d'un concept imaginé (« conceptualised »). L'article David Chaum date l'article fondateur sur la monnaie numérique de 1983 : les deux pages ne concordent pas."
+  sources:
+    - titre: "David Chaum / DigiCash"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/David_Chaum"
+      type: secondaire
+    - titre: "DigiCash"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/DigiCash"
+      reference: "In 1982, while studying at the University of California, Berkeley, Chaum wrote a paper describing the technological advancements to public and private key technology"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Pioneers, Innovators, & the Foundations of Bitcoin"
+  passage: "Digicash was used as a micropayment system at one US bank from 1995 to 1998, the company eventually filed for bankruptcy"
+  affirmation: "DigiCash was used at one US bank (Mark Twain Bank) from 1995 to 1998 and the company went bankrupt."
+  statut: corrigee
+  avant: "Digicash was used as a micropayment system at one US bank from 1995 to 1998, Chaum eventually filed for bankruptcy"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. « Chaum » corrigé en « the company » : c'est DigiCash, pas Chaum, qui a fait faillite. La seule banque américaine était la Mark Twain Bank, mais la période 1995-1998 n'est pas écrite telle quelle. La faillite est celle de la société DigiCash en 1998, pas de Chaum lui-même."
+  sources:
+    - titre: "DigiCash"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/DigiCash"
+      reference: "DigiCash declared bankruptcy in 1998 and subsequently sold its assets to eCash Technologies"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Pioneers, Innovators, & the Foundations of Bitcoin"
+  passage: "in 1996, two innovators, Douglas Jackson and Barry Downey, introduced E-gold"
+  affirmation: "E-gold was introduced in 1996 by Douglas Jackson and Barry Downey."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Paraphrase fidèle de l'article. Le mot « innovators » est un ajout du cours."
+  sources:
+    - titre: "E-gold"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/E-gold"
+      reference: "E-gold was founded by Douglas Jackson, a radiation oncologist, and Barry Downey, an attorney, in 1996."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Pioneers, Innovators, & the Foundations of Bitcoin"
+  passage: "when WikiLeaks was banned from using traditional payment methods, it later turned to Bitcoin for funding"
+  affirmation: "WikiLeaks, banned from traditional payment methods in December 2010, turned to Bitcoin for funding."
+  statut: corrigee
+  avant: "In December [2010]"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Chronologie adoucie : le blocage des paiements date de décembre 2010 ; WikiLeaks n'a accepté le bitcoin qu'en 2011 (juin), d'où « later ». Fragment trop court pour être vérifié. Selon un résumé non vérifié mot pour mot, la page date de décembre 2010 le blocage par PayPal, Visa et Mastercard, mais l'acceptation du bitcoin de 2011."
+  sources:
+    - titre: "WikiLeaks"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/WikiLeaks"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Pioneers, Innovators, & the Foundations of Bitcoin"
+  passage: "\"The Times 03/Jan/2009 Chancellor on brink of second bailout for banks.\""
+  affirmation: "The first Bitcoin block contains the text \"The Times 03/Jan/2009 Chancellor on brink of second bailout for banks.\""
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte inscrit dans la coinbase du bloc 0 (bloc genèse), miné le 2009-01-03. La source primaire est la blockchain elle-même ; le lien Bitcoin Wiki la reproduit."
+  sources:
+    - titre: "Bitcoin genesis block (block 0), coinbase"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-01-03"
+      url: "https://en.bitcoin.it/wiki/Genesis_block"
+      reference: "The Times 03/Jan/2009 Chancellor on brink of second bailout for banks"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Pioneers, Innovators, & the Foundations of Bitcoin"
+  passage: "\"The root problem with conventional currency is all the trust that's required to make it work."
+  affirmation: "Quote attributed to Satoshi Nakamoto on the root problem of conventional currency, from his February 2009 P2P Foundation post."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Phrase identique. Message posté sur le forum P2P Foundation le 11 février 2009 à 22:27 UTC."
+  sources:
+    - titre: "Bitcoin open source implementation of P2P currency"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-02-11"
+      url: "https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/"
+      reference: "The root problem with conventional currency is all the trust that's required to make it work."
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- How Does Bitcoin Work? The Inner Workings of This Magical Internet Money ---
+- chapitre: "How Does Bitcoin Work? The Inner Workings of This Magical Internet Money"
+  passage: "Alice wants to send Bob one-thousandth of a bitcoin, around \\$29 at the time of writing"
+  affirmation: "One-thousandth of a bitcoin was around \\$29 at the time of writing (implying a price near \\$29,000)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Exemple pédagogique propre au cours. Aucune source trouvée ; le montant de 29 $ dépend de la date de rédaction."
+  sources: []
+
+
+# --- What Makes Bitcoin Different From Fiat? ---
+- chapitre: "What Makes Bitcoin Different From Fiat?"
+  passage: "the trucker rally in Canada, individuals donated to support the cause. Prime Minister Trudeau had some of these individuals' bank accounts frozen"
+  affirmation: "In early 2022 the Canadian government froze bank accounts of donors to the trucker convoy under emergency powers."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Texte laissé : nuance (le gouvernement fédéral a gelé les comptes liés aux organisateurs, en vertu de la Loi sur les mesures d'urgence ; Trudeau n'est pas nommé). L'article s'intitule désormais « Freedom Convoy ». Le gouvernement fédéral a gelé des comptes liés aux organisateurs, en vertu de la Loi sur les mesures d'urgence (14 février 2022). Trudeau n'est pas nommé, et les gels ne visent pas seulement des donateurs."
+  sources:
+    - titre: "Canada convoy protest"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Canada_convoy_protest"
+      type: secondaire
+    - titre: "Freedom Convoy (Canada convoy protest)"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Freedom_Convoy"
+      reference: "As part of these measures, the government froze bank accounts linked to protest organizers."
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Interacting With Bitcoin ---
+- chapitre: "Interacting With Bitcoin"
+  passage: "theoretical maximum size of 4 megabytes"
+  affirmation: "Bitcoin blocks have a theoretical maximum of 4 MB (weight), with an average around 1.5 MB at the time of writing."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : différente : à vérifier en ligne. Texte laissé : la limite de 4 millions d'unités de poids vient de SegWit (BIP141, 2017), pas du livre blanc ; source annoncée à remplacer. Le livre blanc ne mentionne aucune taille maximale de bloc de 4 Mo (il cite seulement des en-têtes de 80 octets, soit 4,2 Mo par an). La limite de 4 millions d'unités de poids vient de SegWit (BIP141, 2017). Lecture complète du PDF non vérifiée."
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+
+- chapitre: "Interacting With Bitcoin"
+  passage: "fees usually around 1-3% of the transaction value"
+  affirmation: "Layer-two payments in traditional finance (cards etc.) typically carry fees around 1-3% of the transaction value."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Affirmation générique sans source identifiable."
+  sources: []
+
+
+# --- An Introduction to Tether & the World of Stablecoins ---
+- chapitre: "An Introduction to Tether & the World of Stablecoins"
+  passage: "the average bank only operates from 10 am to 5 pm Monday to Saturday"
+  affirmation: "The average bank is open about 2,100 hours a year, 24% of the 8,760 hours in a year."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Affirmation générique sans source identifiable."
+  sources: []
+
+- chapitre: "An Introduction to Tether & the World of Stablecoins"
+  passage: "the Greek government's 2015 capital controls"
+  affirmation: "Greece imposed capital controls and a bank holiday in 2015."
+  statut: corrigee
+  avant: "the Greek government's 2015 bankruptcy"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Texte adouci : la Grèce n'a pas fait faillite formellement en 2015 ; elle a manqué un paiement au FMI (30 juin) et imposé un contrôle des capitaux. Aucune source. Il n'y a pas eu de « faillite » formelle de la Grèce en 2015 : le pays a manqué un paiement au FMI le 30 juin 2015 et a imposé un contrôle des capitaux."
+  sources: []
+  consulte: 2026-12-05
+
+- chapitre: "An Introduction to Tether & the World of Stablecoins"
+  passage: "Tether is \"a disruptor to the conventional financial system"
+  affirmation: "Quote presumably from Tether's own description of itself."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase absente de l'article Wikipédia sur Tether. Formulation proche seulement sur des fiches de jetons générées automatiquement (TradingView, Dexscreener)."
+  sources:
+    - titre: "Tether (cryptocurrency)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Tether_(cryptocurrency)"
+      type: secondaire
+
+
+# --- History of Stablecoins ---
+- chapitre: "History of Stablecoins"
+  passage: "Tether's USDt averages \\$20 billion in daily transaction volume"
+  affirmation: "USDt averaged \\$20 billion in daily volume, above bitcoin's \\$15 billion, and ranked third by market cap behind Bitcoin and Ethereum at the time of writing."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucun chiffre de volume quotidien dans l'article Wikipédia. Le chiffre de 20 milliards de dollars n'est pas sourcé."
+  sources: []
+
+- chapitre: "History of Stablecoins"
+  passage: "proposed in 2012 by the Mastercoin project"
+  affirmation: "A stable asset-backed cryptocurrency was proposed in 2012 by the Mastercoin project, with BitShares and NuBits launching in 2014."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Texte laissé : nuance (l'idée vient de J. R. Willett, livre blanc de 2012, puis Mastercoin). L'idée a été proposée en 2012 par J. R. Willett dans un livre blanc, puis mise en œuvre dans Mastercoin. Ce n'est donc pas « le projet Mastercoin » qui l'a proposée. L'article Omni_Layer n'existe pas (erreur 404)."
+  sources:
+    - titre: "Mastercoin / Omni Layer"
+      auteur: "Wikipedia"
+      date: ""
+      type: secondaire
+    - titre: "Tether (cryptocurrency)"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Tether_(cryptocurrency)"
+      reference: "In 2012, J. R. Willett published a white paper"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "History of Stablecoins"
+  passage: "it wasn't until Tether’s USDt was launched in 2014"
+  affirmation: "Tether (USDt) was launched in 2014."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Lancement en 2014 confirmé : premiers jetons émis le 6 octobre 2014."
+  sources:
+    - titre: "Tether (cryptocurrency)"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Tether_(cryptocurrency)"
+      reference: "The first tokens were issued on 6 October 2014, on the bitcoin blockchain."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "History of Stablecoins"
+  passage: "In 2017, Tether and BitFinex, both owned by iFinex Inc, were accused of artificially inflating the price of bitcoin"
+  affirmation: "In 2017 Tether and Bitfinex were accused of using unbacked USDt to inflate the bitcoin price."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Texte laissé : nuance (l'étude de Griffin et Shams date de juin 2018 et porte sur 2017 ; pas d'accusation formelle en 2017). Les accusations viennent de l'étude de Griffin et Shams publiée en juin 2018 et portant sur 2017, puis d'une enquête du DOJ en 2018. Aucune accusation formelle « en 2017 »."
+  sources:
+    - titre: "Tether (cryptocurrency)"
+      auteur: "Wikipedia contributors"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Tether_(cryptocurrency)"
+      reference: "Research by Griffin and Shams found that bitcoin prices increased after Tether minted new USD₮ during market downturns."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "History of Stablecoins"
+  passage: "an independent review of its bank balances was carried out in 2017, though it did not examine price manipulation"
+  affirmation: "An independent audit in 2017 found no evidence of price manipulation attempts by Tether."
+  statut: corrigee
+  avant: "an independent audit conducted in 2017 found no evidence of price manipulation attempts"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Texte adouci : aucun audit indépendant concluant à l'absence de manipulation n'existe ; la revue de 2017 ne portait que sur les soldes. Aucun audit indépendant de 2017 concluant à l'absence de manipulation, ni dans l'article ni ailleurs. Tether et Bitfinex ont seulement contesté l'étude de Griffin et Shams. Le mandat d'audit de Friedman LLP a pris fin en janvier 2018."
+  sources:
+    - titre: "Tether (cryptocurrency)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Tether_(cryptocurrency)"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Characteristics of Stablecoins ---
+- chapitre: "Characteristics of Stablecoins"
+  passage: "Circle, the issuer of USDC, had kept a portion of its reserves at Silicon Valley Bank"
+  affirmation: "Circle held part of USDC reserves at Silicon Valley Bank; USDC depegged in March 2023 and recovered after the Fed/FDIC guaranteed deposits."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le fait est confirmé : Circle avait 3,3 milliards $ des réserves de l'USDC, sur environ 40 milliards, bloqués à SVB (10-13 mars 2023). Je n'ai pas pu vérifier la phrase exacte dans l'article Wikipédia, qui n'est de toute façon qu'une source secondaire."
+  sources:
+    - titre: "Collapse of Silicon Valley Bank"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Collapse_of_Silicon_Valley_Bank"
+      type: secondaire
+
+- chapitre: "Characteristics of Stablecoins"
+  passage: "regularly move \\$5 billion or more daily"
+  affirmation: "Tokens like USDt regularly move \\$5 billion or more daily."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Je n'ai trouvé aucune source pour cette phrase, et le sujet n'est pas identifiable. Pour comparaison, Coin Metrics notait environ 3 milliards $ par jour sur le réseau Bitcoin en 2019."
+  sources: []
+
+- chapitre: "Characteristics of Stablecoins"
+  passage: "buying a whole ounce of gold for \\$1900"
+  affirmation: "Gold traded around \\$1,900 per ounce at the time of writing."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Je n'ai pas trouvé la source de la phrase. Une once d'or autour de 1 900 $ correspond au cours de 2023, sans que la phrase elle-même soit sourcée."
+  sources: []
+
+
+# --- Advantages of Tether’s Stablecoin Offerings ---
+- chapitre: "Advantages of Tether’s Stablecoin Offerings"
+  passage: "an extra 21% added to your income"
+  affirmation: "Remittance fees and exchange-rate losses amount to roughly 21% of a remitted amount."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Je n'ai trouvé la phrase exacte nulle part. Elle semble être un calcul de l'auteur du cours, probablement lié au coût moyen des envois d'argent (n° 5 à 8)."
+  sources: []
+
+- chapitre: "Advantages of Tether’s Stablecoin Offerings"
+  passage: "**China:** \\$21.21 fee + \\$2.60 exchange rate loss (23.81% loss)"
+  affirmation: "Remittance to China: \\$21.21 fee plus \\$2.60 exchange loss (23.81%)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : recalculé : 21,21 + 2,60 = 23,81 % : somme exacte. Les montants eux-mêmes restent à sourcer (Remittance Prices Worldwide ?). À vérifier en ligne."
+  sources: []
+
+- chapitre: "Advantages of Tether’s Stablecoin Offerings"
+  passage: "**Canada, USA, Mexico:** \\$16.86 fee + \\$1.20 exchange rate loss (18.06% loss)"
+  affirmation: "Remittance to Canada/USA/Mexico: \\$16.86 fee plus \\$1.20 exchange loss (18.06%)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : recalculé : 16,86 + 1,20 = 18,06 % : somme exacte. Les montants eux-mêmes restent à sourcer. À vérifier en ligne."
+  sources: []
+
+- chapitre: "Advantages of Tether’s Stablecoin Offerings"
+  passage: "**UK, Albania, Bosnia, Serbia, Slovenia:** \\$17.92 fee + \\$3.10 exchange rate loss (21.02% loss)"
+  affirmation: "Remittance to UK/Albania/Bosnia/Serbia/Slovenia: \\$17.92 fee plus \\$3.10 exchange loss (21.02%)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : recalculé : 17,92 + 3,10 = 21,02 % : somme exacte. Les montants eux-mêmes restent à sourcer. À vérifier en ligne."
+  sources: []
+
+- chapitre: "Advantages of Tether’s Stablecoin Offerings"
+  passage: "**Oceania and Southeast Asia:** \\$12.61 fee + \\$8.60 exchange rate loss (21.21% loss)"
+  affirmation: "Remittance to Oceania/Southeast Asia: \\$12.61 fee plus \\$8.60 exchange loss (21.21%)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : recalculé : 12,61 + 8,60 = 21,21 % : somme exacte. Les montants eux-mêmes restent à sourcer. À vérifier en ligne."
+  sources: []
+
+- chapitre: "Advantages of Tether’s Stablecoin Offerings"
+  passage: "a 10% inflation rate, close to the 10.6% experienced by the euro area in October 2022"
+  affirmation: "Europe experienced about 10% inflation in October 2022; at that rate purchasing power falls 61.5% in ten years."
+  statut: corrigee
+  avant: "a 10% inflation rate, as experienced by Europe in October 2022,"
+  note: "Atelier recherche 2026-12-05 : corrigée : Eurostat : inflation annuelle de la zone euro 10,6 % en octobre 2022 (estimation rapide 10,7 %), pas 10 %. Calcul : 1 - 1,10^-10 = 61,4 % de perte de pouvoir d'achat, donc « 61.5 % » reste exact pour 10 % ; le texte dit maintenant que 10 % est proche du chiffre réel."
+  sources:
+    - titre: "Euro area annual inflation up to 10.6% (October 2022)"
+      auteur: "Eurostat"
+      date: "2022-11-17"
+      url: "https://ec.europa.eu/eurostat/documents/2995521/15265521/2-17112022-AP-EN.pdf/"
+      reference: "Euro indicators 2-17112022-AP — « Euro area annual inflation was 10.6% in October 2022, up from 9.9% in September. »"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Misconceptions ---
+- chapitre: "Misconceptions"
+  passage: "since its birth in 2009"
+  affirmation: "Bitcoin was born in 2009."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : la date de 2009 est juste (bloc genèse du 3 janvier 2009, logiciel publié le 9 janvier 2009) ; la phrase n'est pas dans le livre blanc (31 octobre 2008)."
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+
+- chapitre: "Misconceptions"
+  passage: "Approximately every four years, this event slashes the mining reward by half"
+  affirmation: "The halving cuts the mining reward in half roughly every four years."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le fait est exact : la récompense est divisée par deux tous les 210 000 blocs, soit environ 4 ans. Je n'ai pas retrouvé la formulation sur Wikipédia, qui n'est qu'une source secondaire ; la source primaire est le code de Bitcoin."
+  sources:
+    - titre: "Bitcoin: halving"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bitcoin"
+      type: secondaire
+
+- chapitre: "Misconceptions"
+  passage: "bitcoin's total market value is sitting just shy of \\$550 billion"
+  affirmation: "Bitcoin's market value was just under \\$550 billion, versus gold at \\$10-20 trillion (about 1/40th)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Je n'ai pas trouvé la phrase exacte. Une capitalisation proche de 550 milliards $ correspond à plusieurs périodes (fin 2022 à mi-2023, ou début 2021), et la date n'est pas précisée."
+  sources: []
+
+- chapitre: "Misconceptions"
+  passage: "Global stock market: [\\$124.4 trillion]"
+  affirmation: "Global stock market size is \\$124.4 trillion (SIFMA fact book)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Je n'ai pas trouvé le chiffre exact de 124,4 T$. Un forum cite 124 T$ sans source, et Visual Capitalist donne 95,9 T$ pour 2022. Le chiffre n'est pas daté."
+  sources: []
+
+- chapitre: "Misconceptions"
+  passage: "Global fixed income/bond market: \\$126.9 trillion"
+  affirmation: "Global bond market size is \\$126.9 trillion."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Je n'ai trouvé aucune source donnant 126,9 T$ pour le marché obligataire mondial."
+  sources: []
+
+- chapitre: "Misconceptions"
+  passage: "Global real estate market: [\\$326.5 trillion]"
+  affirmation: "Global real estate is worth \\$326.5 trillion (Savills)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le chiffre est trouvé chez Visual Capitalist (source secondaire). La source primaire est Savills, avec des données de 2020."
+  sources: []
+
+- chapitre: "Misconceptions"
+  passage: "In 2018, two independent studies conducted by Charles Schwab and Grayscale Investments"
+  affirmation: "Two 2018 studies by Charles Schwab and Grayscale found bitcoin's volatility decreased substantially between 2011 and 2013."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Je n'ai trouvé aucune étude Schwab/Grayscale de 2018. L'étude Grayscale connue date de 2019 (publiée le 25-07-2019), et l'existence d'une étude Schwab de 2018 sur le bitcoin n'est pas confirmée. Note précédente : probablement faux : The studies are not known to exist as described, and 2011-2013 was a period of very high bitcoin volatility"
+  sources: []
+
+- chapitre: "Misconceptions"
+  passage: "A report by Bitwise Asset Management in 2019 found"
+  affirmation: "A 2019 Bitwise report found bitcoin's volatility had decreased since 2014 to levels comparable to stocks."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le rapport existe bien : Bitwise l'a présenté à la SEC en mars 2019, en concluant qu'environ 95 % du volume déclaré était fictif. Je ne l'ai vu que par la presse, sans consulter le document primaire."
+  sources: []
+
+- chapitre: "Misconceptions"
+  passage: "A study published by Coin Metrics in 2020"
+  affirmation: "A 2020 Coin Metrics study found bitcoin's volatility decreased over the past two years."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Coin Metrics a publié plusieurs études en 2020 (bilan annuel, rapports de transparence de l'offre). Sans contenu précis, je ne peux pas identifier laquelle est visée."
+  sources: []
+
+- chapitre: "Misconceptions"
+  passage: "The now-hyped zero-knowledge (ZK) technology was already being discussed in Bitcoin circles by Satoshi himself in 2010 and Gregory Maxwell in 2013"
+  affirmation: "Zero-knowledge technology originated in discussions by Satoshi in 2010 and Gregory Maxwell in 2013."
+  statut: corrigee
+  avant: "found its genesis in discussions by Satoshi himself in 2010 and Gregory Maxwell in 2013"
+  note: "Atelier recherche 2026-12-05 : corrigée : Satoshi a discuté des preuves à divulgation nulle en août 2010 pour dire qu'elles sont difficiles à appliquer, et Maxwell a proposé CoinWitness en 2013 ; la ZK elle-même date de 1985 (Goldwasser, Micali, Rackoff), donc « found its genesis » est adouci. Extrait cité de mémoire par l'atelier."
+  sources:
+    - titre: "Not a suggestion (fil BitcoinTalk)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-08-11"
+      url: "https://bitcointalk.org/index.php?topic=770.0"
+      reference: "« It's hard to think of how to apply zero-knowledge-proofs in this case. We're trying to prove the absence of something, which seems to require knowing about all and checking that the something isn't... »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Misconceptions"
+  passage: "each with a maximum size of around 1mb"
+  affirmation: "Bitcoin blocks have a maximum of around 1 MB, giving about seven transactions per second versus 1,700 tps for Visa/Mastercard."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. C'est la limite historique de 1 Mo par bloc, ajoutée par Satoshi en 2010. Depuis SegWit (2017), on parle plutôt de 4 millions d'unités de poids. Je n'ai pas trouvé de source pour la phrase elle-même. Note précédente : probablement faux : This contradicts the 4 MB maximum (weight) given earlier in the course"
+  sources: []
+
+- chapitre: "Misconceptions"
+  passage: "typically utilising only 40-60% of the energy it can produce"
+  affirmation: "The energy grid typically uses only 40-60% of the energy it can produce."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Une recherche sur la phrase exacte n'a rien donné. Seules des pages générales sur le rendement énergétique et le facteur de charge sont sorties. La phrase est générique et sans auteur, donc impossible à attribuer."
+  sources: []
+
+
+# --- Roya Mahboob ---
+- chapitre: "Roya Mahboob"
+  passage: "The Taliban's oppressive regime, which ruled from 1996 to 2001"
+  affirmation: "The Taliban ruled Afghanistan from 1996 to 2001."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Texte laissé : les talibans ont gouverné de 1996 à 2001 (« previously ruled the country from 1996 to 2001 ») ; « oppressive regime » est un jugement du cours, non vérifié."
+  sources:
+    - titre: "Taliban"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Taliban"
+      type: secondaire
+    - titre: "Taliban"
+      auteur: "Wikipedia (contributeurs)"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Taliban"
+      reference: "introduction de l'article — « Having previously ruled the country from 1996 to 2001 »"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Mercedes ---
+- chapitre: "Mercedes"
+  passage: "Born in Mexico in 1949"
+  affirmation: "Mercedes was born in Mexico in 1949."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment biographique générique sans sujet ni auteur identifiable. La recherche exacte ne renvoie que des fiches de personnes sans rapport, nées en Mexique en 1948 ou 1950, ou nées ailleurs en 1949. Impossible de retrouver une source."
+  sources: []

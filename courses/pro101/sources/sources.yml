@@ -1,0 +1,288 @@
+# sources.yml — pro101 · format: docs/course_sources.md
+# --- A journey into CUBO+ development courses for Bitcoin! ---
+- chapitre: "A journey into CUBO+ development courses for Bitcoin!"
+  passage: "Recorded during the CUBO+ 2023 bootcamp in El Salvador"
+  affirmation: "The course was recorded during the CUBO+ 2023 bootcamp in El Salvador."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ce n'est pas une citation : c'est une mention de contexte (enregistrement pendant le bootcamp CUBO+ 2023). Aucune source primaire n'a été cherchée ni trouvée."
+  sources: []
+
+
+# --- Why Bitcoin ---
+- chapitre: "Why Bitcoin"
+  passage: "Satoshi Nakamoto** combined these ideas to create Bitcoin in 2008"
+  affirmation: "Satoshi Nakamoto created Bitcoin in 2008 (whitepaper October 2008, network launch January 2009)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : différente : à vérifier en ligne. Texte laissé : paraphrase du cours ; le livre blanc ne dit pas qu'il combine ces idées. Le livre blanc ne dit pas qu'il « combine ces idées » : c'est une paraphrase du cours. Le PDF n'a pas pu être extrait ici, donc rien n'est copié de la source."
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+
+
+# --- How Bitcoin ---
+- chapitre: "How Bitcoin"
+  passage: "_Taproot:_ An upgrade that enhances Bitcoin’s privacy and efficiency"
+  affirmation: "Taproot (BIP 341) is the Bitcoin upgrade enhancing privacy and enabling complex scripts."
+  statut: corrigee
+  avant: "_Taproot:_ An upgrade that enhances Bitcoin’s privacy and scalability"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. « scalability » remplacé par « efficiency » : le BIP 341 parle de privacy, efficiency et flexibility. Le BIP 341 parle de privacy, efficiency et flexibility du scripting, sans nouvelle hypothèse de sécurité. Il ne parle pas de « scalability ». La phrase du cours est une paraphrase."
+  sources:
+    - titre: "BIP 341: Taproot: SegWit version 1 spending rules"
+      auteur: "Pieter Wuille, Jonas Nick, Anthony Towns"
+      date: "2020-01-19"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki"
+      reference: "This proposal aims to improve privacy, efficiency, and flexibility"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "How Bitcoin"
+  passage: "From **Hashcash** to a decentralized blockchain"
+  affirmation: "Bitcoin builds on Hashcash (Adam Back, 2002)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : différente : à vérifier en ligne. Texte laissé : le papier Hashcash ne parle pas de blockchain ; le lien vient du cours. Le papier Hashcash (2002) porte sur la limitation des abus (spam, remailers). Il ne parle pas de blockchain : le lien vers la blockchain vient du cours. Le PDF n'a pas pu être récupéré (erreur TLS)."
+  sources:
+    - titre: "Hashcash - A Denial of Service Counter-Measure"
+      auteur: "Adam Back"
+      date: "2002"
+      url: "http://www.hashcash.org/papers/hashcash.pdf"
+      type: primaire
+
+
+# --- Debunk Bitcoin ---
+- chapitre: "Debunk Bitcoin"
+  passage: "it accounts for less than 1% of global electricity consumption and less than 3% of wasted energy"
+  affirmation: "Bitcoin mining accounts for less than 1% of global electricity consumption and less than 3% of wasted energy."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Chiffres sans auteur ni source. Aucune source primaire n'a été identifiée."
+  sources: []
+
+
+# --- Improving Bitcoin ---
+- chapitre: "Improving Bitcoin"
+  passage: "Existing protocols like BIP70, BIP78, and PayNym"
+  affirmation: "BIP70 (payment protocol), BIP78 (payjoin) and PayNym (BIP47) are existing payment protocols."
+  statut: corrigee
+  avant: "Existing protocols like BIP70, BIP78, and Payneem"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Coquille corrigée (PayNym, BIP47) ; BIP70 et BIP78 existent bien. Ce n'est pas une citation. « Payneem » semble être une coquille (PayJoin ?). BIP70 et BIP78 existent bien."
+  sources: []
+  consulte: 2026-12-05
+
+
+# --- Free and Open Source Software (FLOSS) in Bitcoin ---
+- chapitre: "Free and Open Source Software (FLOSS) in Bitcoin"
+  passage: "The Free Software Movement has its roots in the early 1980s"
+  affirmation: "The Free Software Foundation was founded in 1985 by Richard Stallman."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Texte laissé : la page date la fondation de la FSF de 1985, ce que dit aussi le cours. La page ne contient pas cette phrase : elle date la fondation de la FSF au 4 octobre 1985. Wikipédia n'est qu'une source secondaire."
+  sources:
+    - titre: "Free Software Foundation"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Free_Software_Foundation"
+      reference: "The Free Software Foundation (FSF) is an American 501(c)(3) nonprofit organization founded by Richard Stallman on October 4, 1985"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Free and Open Source Software (FLOSS) in Bitcoin"
+  passage: "Linus Torvalds' creation of the Linux kernel in 1991"
+  affirmation: "Linus Torvalds created the Linux kernel in 1991."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Texte laissé : même fait, formulation différente. Le fait est le même, mais la formulation diffère. Wikipédia n'est qu'une source secondaire."
+  sources:
+    - titre: "Linux kernel"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Linux_kernel"
+      reference: "The kernel was created by Linus Torvalds in 1991 and was soon adopted as the kernel for the GNU operating system (OS), which was created to be a free replacement for Unix"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Cryptography in Bitcoin ---
+- chapitre: "Cryptography in Bitcoin"
+  passage: "hash duplication in transaction verification"
+  affirmation: "Merkle trees can have a duplication flaw in transaction verification (CVE-2012-2459)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : différente : à vérifier en ligne. Texte laissé : résumé du cours de la CVE-2012-2459 (transactions dupliquées dans l'arbre de Merkle). La CVE-2012-2459 porte sur les transactions dupliquées dans le calcul de l'arbre de Merkle. Le texte du cours est un résumé. La page NVD ne s'est pas affichée (JavaScript), donc rien n'est copié."
+  sources:
+    - titre: "CVE-2012-2459 (Merkle tree duplicate transaction weakness)"
+      auteur: "Bitcoin Core developers"
+      date: "2012"
+      type: primaire
+
+
+# --- Bitcoin's Governance Model ---
+- chapitre: "Bitcoin's Governance Model"
+  passage: "An example of a soft fork is the fix for the overflow bug in 2010"
+  affirmation: "The 2010 value overflow bug was fixed by a soft fork."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Texte laissé : reformulation, la page confirme que la correction était un soft fork. La page confirme que la correction de l'incident d'overflow d'août 2010 était un soft fork. La phrase du cours est une reformulation, pas une citation."
+  sources:
+    - titre: "Value overflow incident"
+      auteur: "Bitcoin Wiki"
+      date: "2010-08-15"
+      url: "https://en.bitcoin.it/wiki/Value_overflow_incident"
+      reference: "contained a soft forking change to the consensus rules that rejected output value overflow transactions"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Bitcoin's Governance Model"
+  passage: "The Year 2106 problem will likely require a hard fork"
+  affirmation: "The 32-bit block timestamp overflows in 2106 and will require a consensus change."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Affirmation du cours sans source précise. Aucune source primaire n'a été identifiée."
+  sources: []
+
+- chapitre: "Bitcoin's Governance Model"
+  passage: "The transition from the longest chain to the most work chain"
+  affirmation: "Bitcoin moved from the longest chain rule to the most-work chain rule."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : différente : à vérifier en ligne. Texte laissé : le livre blanc ne parle que de « longest chain » ; le passage à « most work chain » est venu dans le code (2010). Le livre blanc ne parle que de « longest chain » : le passage à « most work chain » est venu plus tard, dans le code (2010). Extrait cité de mémoire, le PDF n'a pas pu être extrait ici."
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+
+- chapitre: "Bitcoin's Governance Model"
+  passage: "If 60% of miners adopt a new rule, their blocks will be rejected by those running the original Bitcoin Core"
+  affirmation: "A hard fork supported by 60% of miners would be rejected by nodes running the original rules."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Exemple pédagogique sans source identifiable."
+  sources: []
+
+- chapitre: "Bitcoin's Governance Model"
+  passage: "An example of a failed hard fork due to lack of community support is Bitcoin Satoshi's Vision (BSV)."
+  affirmation: "BSV is cited as a failed hard fork."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Opinion du cours sans source primaire. BSV est issu du hard fork de BCH en 2018."
+  sources: []
+
+
+# --- Bitcoin Mining Essentials ---
+- chapitre: "Bitcoin Mining Essentials"
+  passage: "In 2021, the Chinese government banned mining within its territory"
+  affirmation: "China's 2021 mining ban caused a roughly 50% fall in hashrate over two weeks."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Texte laissé : même sens (juin 2021). Le sens est proche (juin 2021), mais la formulation diffère. La page d'origine redirige vers « Environmental impact of bitcoin ». Wikipédia n'est qu'une source secondaire."
+  sources:
+    - titre: "Bitcoin mining ban in China (2021)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Environmental_effects_of_bitcoin"
+      type: secondaire
+    - titre: "Environmental impact of bitcoin"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Environmental_impact_of_bitcoin"
+      reference: "After China banned bitcoin mining in June 2021, its mining operations moved to other countries."
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Bitcoin's Data Structures ---
+- chapitre: "Bitcoin's Data Structures"
+  passage: "Only the first 80 bytes (comprising the block header) are hashed during mining."
+  affirmation: "The Bitcoin block header is 80 bytes."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : différente : à vérifier en ligne. Texte laissé : le livre blanc cite les 80 octets à propos du stockage (section 7), pas du hachage. Le livre blanc cite les 80 octets à propos du stockage (section 7), pas du hachage pendant le minage. Extrait cité de mémoire, le PDF n'a pas pu être extrait ici."
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+
+
+# --- History of atomic routing ---
+- chapitre: "History of atomic routing"
+  passage: "Meni Rosenfeld proposed the concept of centralized hops in 2012"
+  affirmation: "Meni Rosenfeld proposed centralized hops (payment hubs) in 2012."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source n'a été trouvée pour cette proposition attribuée à Meni Rosenfeld en 2012."
+  sources: []
+
+- chapitre: "History of atomic routing"
+  passage: "proposed in 2015 by Joseph Poon and Thaddeus Dryja as part of the Lightning Network"
+  affirmation: "HTLCs were proposed in 2015 by Poon and Dryja in the Lightning Network paper."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : différente : à vérifier en ligne. Texte laissé : le papier existe (premier brouillon février 2015, version du 14 janvier 2016, Poon et Dryja). Le papier existe : premier brouillon en février 2015, version 0.5.9.2 du 14 janvier 2016. La phrase du cours parle du papier, elle n'en est pas tirée. Le PDF n'a pas pu être extrait ici. Doute antérieur : probablement faux : HTLC-like hash-timelocked contracts predate it (Tier Nolan's atomic swaps, 2013); the Poon-Dryja draft is from February 2015 and final version January 2016"
+  sources:
+    - titre: "The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments"
+      auteur: "Joseph Poon and Thaddeus Dryja"
+      date: "2016-01-14 (draft 0.5 of 2015-02-28)"
+      url: "https://lightning.network/lightning-network-paper.pdf"
+      type: primaire
+
+
+# --- BOLT Review ---
+- chapitre: "BOLT Review"
+  passage: "BOLT 1 outlines the message formatting using a Type-Length-Value (TLV) structure"
+  affirmation: "BOLT 1 defines the base protocol with TLV message formatting."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : paraphrase ; BOLT 1 décrit le format TLV (extensions rétrocompatibles). BOLT 1 décrit bien le format TLV, mais celui-ci sert à ajouter des champs de façon rétrocompatible. Ce n'est pas tout le formatage des messages. La phrase du cours est une paraphrase."
+  sources:
+    - titre: "BOLT #1: Base Protocol"
+      auteur: "Lightning Network developers"
+      date: ""
+      url: "https://github.com/lightning/bolts/blob/master/01-messaging.md"
+      reference: "Throughout the protocol, a TLV (Type-Length-Value) format is used to allow for the backwards-compatible addition"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "BOLT Review"
+  passage: "Handshake procedures and encryption (Chacha20) with authentication (Poly1305)"
+  affirmation: "Lightning (BOLT 8) uses ChaCha20-Poly1305 for transport encryption."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : résumé du cours ; ce contenu est dans BOLT 8 (Noise_XK, ChaChaPoly-1305). Ce contenu est dans BOLT 8 : handshake Noise_XK, chiffrement AEAD ChaChaPoly-1305. La phrase du cours est un résumé."
+  sources:
+    - titre: "BOLT #8: Encrypted and Authenticated Transport"
+      auteur: "Lightning Network developers"
+      date: ""
+      url: "https://github.com/lightning/bolts/blob/master/08-transport.md"
+      reference: "The composition of `ChaCha20` and `Poly1305` that are used MUST conform to `RFC 8439`."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "BOLT Review"
+  passage: "more sophisticated protocol defined by BOLT 7"
+  affirmation: "BOLT 7 defines peer discovery and gossip messages."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Introuvable dans lightning/bolts (master) : ni les BOLT 00-12 et README, ni la recherche GitHub ne donnent « sophisticated ». Aucune occurrence exacte sur le web. Les BOLT renvoient bien au BOLT #7 pour le gossip, mais pas avec cette phrase."
+  sources:
+    - titre: "BOLT specifications (Basis of Lightning Technology)"
+      auteur: "Lightning Network developers"
+      date: ""
+      url: "https://github.com/lightning/bolts"
+      type: primaire
+
+- chapitre: "BOLT Review"
+  passage: "BOLT 11 invoices are meant to be paid only once"
+  affirmation: "BOLT 11 invoices are meant to be paid once, but nodes may accept several HTLCs with the same payment hash."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Phrase absente de BOLT 11 et des autres BOLT. L'idée la plus proche est le point 8 de « Limitations of BOLT 11 » (BOLT 12, liste introduite par « The BOLT 11 invoice format has proven popular but has several limitations: »). « meant to be paid once » ne figure que dans des glossaires secondaires."
+  sources:
+    - titre: "BOLT specifications (Basis of Lightning Technology)"
+      auteur: "Lightning Network developers"
+      date: ""
+      url: "https://github.com/lightning/bolts"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Protocols on top of LN ---
+- chapitre: "Protocols on top of LN"
+  passage: "**BOLT 12 Offers**: This protocol is similar to LNURL but utilizes **Onion messaging**"
+  affirmation: "BOLT 12 Offers uses onion messaging to fetch invoices."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. BOLT 12 ne mentionne jamais LNURL ; la phrase est une paraphrase pédagogique. Le fond est exact : la spec fait passer invoice_request et invoice par des onion messages. Seules des sources secondaires (Bitcoin Magazine, Nasdaq, Spark) font la comparaison avec LNURL."
+  sources:
+    - titre: "BOLT specifications (Basis of Lightning Technology)"
+      auteur: "Lightning Network developers"
+      date: ""
+      url: "https://github.com/lightning/bolts"
+      type: primaire

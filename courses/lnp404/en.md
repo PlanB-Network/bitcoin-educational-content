@@ -17,6 +17,50 @@ By the end, you’ll not only understand how to maintain and scale your Lightnin
 
 +++
 
+# Introduction
+<partId>ce73a54b-a0b4-4c27-ad29-e925cab4c173</partId>
+
+## Course overview
+<chapterId>73302182-e5fe-4325-b818-be51909b51f8</chapterId>
+
+### Welcome
+
+Welcome to this course on navigating your Lightning node with Terminal.
+
+This course is a comprehensive journey into managing, optimizing, and understanding your Bitcoin Lightning node through the power of the command line. From installation to advanced multi-node management, it equips you with the practical skills and theoretical knowledge needed to operate your Lightning setup like a pro, using Lightning Terminal and the tools it bundles: LND, Loop, Pool, and Faraday.
+
+It is aimed at Lightning node operators who already run, or want to build, their own LND node and are ready to work with configuration files, the command line, and the Terminal interface.
+
+### What you will learn
+
+By the end of this course, you will be able to:
+
+- **Install and connect Lightning Terminal**: run LitD in remote mode next to an existing LND node, configure `lit.conf`, manage it with systemd, and access it locally or remotely through Lightning Node Connect.
+- **Assess your node's health**: read the six Health Check metrics, use Recommended Channels, and align your node's configuration with its purpose.
+- **Analyze your node's activity**: follow its financial performance, forwards, routing traffic, channels, and peers to make better decisions.
+- **Automate and optimize fees**: set up Autofees and understand the logic, privacy, and configuration behind it.
+- **Manage liquidity efficiently**: open several channels in a single on-chain transaction with Batch Opens, rebalance with Loop Out, Loop In, and Auto Loop, and read the Liquidity Report.
+- **Operate several nodes and users safely**: switch between nodes with multi-node connections, and segregate applications with LND Accounts.
+- **Build a node from scratch**: deploy Bitcoin Core and LITD with the Run LITD repository, from server preparation to wallet auto-unlock and systemd services.
+
+### Curriculum
+
+The course is organized into three parts:
+
+**Part 1, First steps of installing your Lightning Node.** We install Lightning Terminal and connect it to an existing LND node, then explore health checks and recommendations, insights on forwards and channels, and Autofees.
+
+**Part 2, Managing channels and liquidity.** We cover multi-node connections, batched channel opens, Lightning Loop, and peer insights.
+
+**Part 3, Last Steps.** We read liquidity reports, set up LND Accounts to share a node's liquidity with several applications, and build a complete node from scratch with Run LITD.
+
+Ready to take a deep dive into your Lightning node? Let's go!
+
+### About the course author
+
+**[Hannah Rosenberg](https://planb.academy/professors/hannah-rosenberg)** holds a bachelor's degree in Economics from the University of Illinois Chicago (UIC). During her studies, she became deeply fascinated with money, and when she discovered Bitcoin in 2012, she quickly fell in love.
+
+Having spent years as a web developer with a technical background, Hannah began studying and working within the cryptocurrency technology space. She founded Velas Commerce and, in 2017, began teaching crypto technology at UIC and various non-profits. Hannah is a Developer Advocate at Lightning Labs.
+
 # First steps of installing your Lightning Node
 <partId>d74ec352-1a5d-466d-a06d-571fc9f99937</partId>
 
@@ -32,7 +76,7 @@ Lightning Terminal (LitD) is a unified management stack for Lightning nodes, bun
 LitD requires up‑to‑date development tools:
 - Go 1.21.3+
 - Node.js 2.1.5+
-Verifying running services ensures compatibility—typically `bitcoind` and `lnd` are active, while `litd` is not yet present. Remote mode requires `rpcmiddleware.enable=true` in the LND config, enabling LitD to authenticate and communicate with LND.
+Verifying running services ensures compatibility: typically `bitcoind` and `lnd` are active, while `litd` is not yet present. Remote mode requires `rpcmiddleware.enable=true` in the LND config, enabling LitD to authenticate and communicate with LND.
 
 #### Repository Setup & Compilation
 To install LitD from source:
@@ -151,7 +195,7 @@ To support deeper analysis, the dashboard allows operators to adjust the timefra
 
 Beyond high-level financials, Terminal Web provides critical insights into the actual movement of funds through the node via its routing analysis tools. The **Top Routes** feature is essential for strategic optimization; it identifies the specific pathways and channel combinations that drive the majority of the node's forwarding volume. Recognizing these high-value routes allows operators to prioritize liquidity maintenance where it generates the most significant return.
 
-This analysis is segmented into "Top Outbound" and "Top Inbound" categories. This distinction helps operators understand the directionality of their traffic—identifying which peers are primarily sources of liquidity versus those that act as sinks. Understanding these flow patterns is crucial for preempting liquidity exhaustion on critical paths. Additionally, the dashboard maintains a comprehensive **Forwards Log**, which visualizes routing activity over time and provides a detailed history of individual forwarding events. Each entry logs the amount forwarded and the specific fee earned, creating an audit trail that is invaluable for troubleshooting failed routes or validating the effectiveness of fee adjustments.
+This analysis is segmented into "Top Outbound" and "Top Inbound" categories. This distinction helps operators understand the directionality of their traffic, identifying which peers are primarily sources of liquidity versus those that act as sinks. Understanding these flow patterns is crucial for preempting liquidity exhaustion on critical paths. Additionally, the dashboard maintains a comprehensive **Forwards Log**, which visualizes routing activity over time and provides a detailed history of individual forwarding events. Each entry logs the amount forwarded and the specific fee earned, creating an audit trail that is invaluable for troubleshooting failed routes or validating the effectiveness of fee adjustments.
 
 ### Channel Management and Liquidity Visualization
 
@@ -160,7 +204,7 @@ The Channels tab represents the operational core of Terminal Web, offering a det
 Rather than displaying raw numbers, Terminal Web utilizes visual bars to represent the balance distribution of each channel. This makes it immediately apparent which channels are "local-heavy" (full of outbound liquidity) or "remote-heavy" (full of inbound liquidity). This visual scan is far more efficient than parsing numerical tables, allowing operators to quickly identify channels that require rebalancing to maintain routing efficiency.
 
 #### Advanced Channel Actions
-Terminal Web goes beyond passive monitoring by integrating actionable controls directly into the analytics interface. Each channel displays a calculated ROI—specifically for channels initiated by the local operator—comparing earned fees against the on-chain cost of opening the channel. This per-channel profitability metric is decisive when determining whether to keep a connection alive. From this same interface, operators can execute critical lifecycle actions: they can adjust fee policies to influence traffic flow or initiate channel closures for underperforming peers. The system also logs all channel lifecycle events—opens, cooperative closes, and force closes—providing a historical context that helps operators refine their peer selection strategy over time.
+Terminal Web goes beyond passive monitoring by integrating actionable controls directly into the analytics interface. Each channel displays a calculated ROI (specifically for channels initiated by the local operator), comparing earned fees against the on-chain cost of opening the channel. This per-channel profitability metric is decisive when determining whether to keep a connection alive. From this same interface, operators can execute critical lifecycle actions: they can adjust fee policies to influence traffic flow or initiate channel closures for underperforming peers. The system also logs all channel lifecycle events (opens, cooperative closes, and force closes), providing a historical context that helps operators refine their peer selection strategy over time.
 
 ## Autofees
 <chapterId>c6264c0b-10f6-4261-8d1e-47593168d8ca</chapterId>
@@ -198,7 +242,7 @@ To further protect operator data, LitD employs a **Privacy Mapper**. Before any 
 Implementing Auto-Fees requires specific node configurations to function correctly. The most critical prerequisite is enabling the RPC middleware in the `lnd.conf` file. Without setting `rpcmiddleware.enable=true`, the Terminal cannot intercept and modify the fee policies.
 
 **Recommended Baseline:**
-Lightning Labs recommends setting a default `base_fee_msat` of approximately **2,500 millisatoshis** in the configuration. This specific value provides the algorithm with necessary "headroom"—a middle ground that allows the system flexibility to adjust fees both upward and downward as needed without hitting floor or ceiling constraints immediately.
+Lightning Labs recommends setting a high default fee rate in `lnd.conf`, with a suggested value of `bitcoin.feerate=2500` (**2,500 ppm**, i.e. 2,500 millionths of the forwarded amount). Starting high gives the algorithm the necessary "headroom": fees can then be lowered gradually without the risk of seeing a channel depleted without adequate compensation.
 
 **Enabling the Feature:**
 Once the configuration is set, activation is handled via the Terminal UI:
@@ -208,6 +252,9 @@ Once the configuration is set, activation is handled via the Terminal UI:
 
 The interface provides granular control, allowing operators to toggle Auto-Fees on or off for individual channels. This allows for a hybrid management style, where stable, high-volume channels are managed automatically, while experimental or strategic private channels remain under manual control.
 
+# Managing channels and liquidity
+<partId>04afafd9-7ab1-40dc-88c9-e4da46651581</partId>
+
 ## Multi-Node Connections
 <chapterId>9f6f9bf3-999e-4dad-9d2d-0b725178d754</chapterId>
 
@@ -215,9 +262,9 @@ The interface provides granular control, allowing operators to toggle Auto-Fees 
 
 ### Unified Infrastructure Management
 
-Lightning Terminal has evolved from a single-node utility into a comprehensive infrastructure management platform. The **Multi-Node Interface** enables operators to oversee distinct Lightning Network nodes—whether they are redundant backups, separate routing nodes, or nodes operating on different networks (e.g., Mainnet vs. Testnet)—from a single, unified dashboard.
+Lightning Terminal has evolved from a single-node utility into a comprehensive infrastructure management platform. The **Multi-Node Interface** enables operators to oversee distinct Lightning Network nodes, whether they are redundant backups, separate routing nodes, or nodes operating on different networks (e.g., Mainnet vs. Testnet), from a single, unified dashboard.
 
-This architecture eliminates the friction of logging in and out of different browser sessions or managing multiple disparate URLs. The integration is designed to be lightweight yet robust; adding a new node does not dilute the functionality available. Whether an operator manages two nodes or a dozen, the full suite of Terminal tools—Loop for liquidity, Pool for leasing, and health monitoring—remains fully accessible for every specific instance connected to the workspace.
+This architecture eliminates the friction of logging in and out of different browser sessions or managing multiple disparate URLs. The integration is designed to be lightweight yet robust; adding a new node does not dilute the functionality available. Whether an operator manages two nodes or a dozen, the full suite of Terminal tools (Loop for liquidity, Pool for leasing, and health monitoring), remains fully accessible for every specific instance connected to the workspace.
 
 ### Generating Connection Credentials
 
@@ -229,7 +276,7 @@ Operators can generate these strings via the LitD UI, but the Command Line Inter
 * **Type:** Defines the permission scope, typically set to "admin" for full management capabilities.
 
 #### Security Implications
-The generated connection string contains the authentication data necessary to administer the node. It functions effectively as a private key for administrative access. Consequently, these strings must be handled with extreme care—never shared in public forums or transmitted over unencrypted channels. Possession of the string grants the holder the ability to manipulate the node's channels and funds through the Terminal interface.
+The generated connection string contains the authentication data necessary to administer the node. It functions effectively as a private key for administrative access. Consequently, these strings must be handled with extreme care: never shared in public forums or transmitted over unencrypted channels. Possession of the string grants the holder the ability to manipulate the node's channels and funds through the Terminal interface.
 
 ### The Connection Workflow and Context Switching
 
@@ -256,7 +303,7 @@ In the Lightning Network, every payment channel is anchored by an on-chain Bitco
 
 Lightning Terminal solves this with **Batch Opens**. This feature allows node operators to aggregate multiple channel openings into a single on-chain transaction.
 
-The technical advantage is substantial. Instead of broadcasting five separate transactions to open five channels (paying overhead bytes for inputs and signatures five times), a batch open consumes a single UTXO (or set of UTXOs) and creates multiple outputs—one for each channel—within the same transaction envelope. This consolidation drastically reduces the cost per channel, making it a critical strategy for liquidity management during periods of high on-chain fee pressure. It also optimizes the node's UTXO set, preventing the fragmentation of wallet funds into "dust" outputs.
+The technical advantage is substantial. Instead of broadcasting five separate transactions to open five channels (paying overhead bytes for inputs and signatures five times), a batch open consumes a single UTXO (or set of UTXOs) and creates multiple outputs (one for each channel) within the same transaction envelope. This consolidation drastically reduces the cost per channel, making it a critical strategy for liquidity management during periods of high on-chain fee pressure. It also optimizes the node's UTXO set, preventing the fragmentation of wallet funds into "dust" outputs.
 
 ### Configuring the Batch Workflow
 
@@ -291,7 +338,7 @@ This on-chain footprint confirms that the batch logic was executed correctly, lo
 
 ### Liquidity Management with Loop Out
 
-Terminal’s Loop feature is a specialized tool for managing Lightning Network liquidity, specifically designed to rebalance channels without the costly and time-consuming process of closing and reopening them. A healthy routing node requires balanced channels to facilitate traffic in both directions. When a channel becomes "lopsided"—holding all funds on one side—its utility drops significantly.
+Terminal’s Loop feature is a specialized tool for managing Lightning Network liquidity, specifically designed to rebalance channels without the costly and time-consuming process of closing and reopening them. A healthy routing node requires balanced channels to facilitate traffic in both directions. When a channel becomes "lopsided" (holding all funds on one side), its utility drops significantly.
 
 **Loop Out** is the primary mechanism for acquiring **inbound liquidity**. This is necessary when a channel’s local balance is full, meaning the node can send payments but cannot receive them.
 
@@ -388,7 +435,7 @@ This data transforms abstract channel management into evidence-based strategy. I
 
 ### Visualizing Liquidity Health
 
-Managing liquidity is arguably the most complex aspect of running a Lightning node because failure is often silent. Unlike a crashed server or a rejected transaction, poor liquidity manifests as "invisible" problems—payments that simply route around your node because they cannot find a path, leaving you unaware of the lost revenue.
+Managing liquidity is arguably the most complex aspect of running a Lightning node because failure is often silent. Unlike a crashed server or a rejected transaction, poor liquidity manifests as "invisible" problems: payments that simply route around your node because they cannot find a path, leaving you unaware of the lost revenue.
 
 Lightning Terminal addresses this with the **Liquidity Report**, accessible via the **Loop** tab. This tool provides a diagnostic visualization of your node's ability to route payments and receive funds.
 
@@ -494,7 +541,7 @@ Once the software is installed, the operator must manually start LITD to generat
 **Systemd Integration:**
 The final setup script wraps both Bitcoin Core and LITD in `systemd` service files. This transforms them into background services that start on boot (`systemctl enable litd`). Verification involves checking the service status logs to ensure the node is successfully syncing with the blockchain and that all bundled sub-servers (Loop, Pool) are active and communicating.
 
-# Conclusion 
+# Final Section
 <partId>90cfdd76-7deb-4162-87a5-24bb845ba786</partId>
 
 

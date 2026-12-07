@@ -1,0 +1,135 @@
+# sources.yml — biz101 · format: docs/course_sources.md
+- chapitre: "Holding bitcoin in treasury"
+  passage: "*MICHAEL SAYLOR: \"The best #bitcoin price signal for technocrats or maximalists is the 4 year simple moving average.\"*"
+  affirmation: "Michael Saylor tweeted on June 7, 2022: \"The best #bitcoin price signal for technocrats or maximalists is the 4 year simple moving average.\""
+  statut: corrigee
+  avant: "*MICHAEL SAYLOR: \"The best Bitcoin price signal  is the 4-year simple moving average.\"* See above chart."
+  sources:
+    - titre: "Tweet @saylor, 2022-06-07 19:30 UTC"
+      auteur: "Michael Saylor"
+      date: "2022-06-07"
+      url: "https://twitter.com/saylor/status/1534256455456530441"
+      type: primaire
+    - titre: "Bitcoin's 4-Year Simple Moving Average: What Is It, And Why Is Michael Saylor Plugging It"
+      auteur: "International Business Times"
+      date: "2022-06-08"
+      url: "https://www.ibtimes.com/bitcoins-4-year-simple-moving-average-what-it-why-michael-saylor-plugging-it-3533078"
+      type: secondaire
+  consulte: 2026-12-03
+  note: "Reconfirmé par l'atelier recherche le 2026-12-04 (tweet intégré dans l'article IBTimes). Texte du tweet relu via l'API de syndication de X (cdn.syndication.twimg.com, id 1534256455456530441). La version 2025 du cours (« Bitcon ») et l'harmonisation 2026 avaient coupé « for technocrats or maximalists »."
+
+- chapitre: "Holding bitcoin in treasury"
+  passage: "As John Oliver quipped about cryptocurrencies in 2018, it is “everything you don’t understand about money combined with everything you don’t understand about computers.”"
+  affirmation: "John Oliver described cryptocurrency (Last Week Tonight, March 11, 2018) as \"everything you don't understand about money combined with everything you don't understand about computers\"."
+  statut: corrigee
+  avant: "As the saying goes, “Bitcoin is everything people don’t know about computers combined with everything they don’t understand about money.”"
+  sources:
+    - titre: "Cryptocurrencies: Last Week Tonight with John Oliver (HBO)"
+      auteur: "John Oliver, Last Week Tonight (HBO)"
+      date: "2018-03-11"
+      url: "https://www.youtube.com/watch?v=g6iDZspbRMg"
+      type: primaire
+    - titre: "John Oliver helps you explain cryptocurrencies to your neighbor"
+      auteur: "TechCrunch"
+      date: "2018-03-12"
+      url: "https://techcrunch.com/2018/03/12/john-oliver-helps-you-explain-cryptocurrencies-to-your-neighbor/"
+      type: secondaire
+  consulte: 2026-12-03
+  note: "Présentée comme un dicton anonyme, ordre inversé (ordinateurs avant monnaie) et « Bitcoin » au lieu de la cryptomonnaie en général. Formulation exacte confirmée par TechCrunch, The Verge et The Week (12/03/2018) ; vidéo non transcrite ici. Atelier recherche 2026-12-04 : retrouvée sur TechCrunch (secondaire) ; Time le même jour écrit « combines everything you don’t understand about money with everything… » ; l'émission elle-même n'a pas été revue : formulation à l'antenne à revoir."
+
+- chapitre: "Traditional currencies"
+  passage: "a \"double coincidence of wants\""
+  affirmation: "Barter requires a \"double coincidence of wants\": each party must want what the other offers."
+  statut: verifiee
+  sources:
+    - titre: "Money and the Mechanism of Exchange, ch. I « Barter »"
+      auteur: "William Stanley Jevons"
+      date: "1875"
+      reference: "W. S. Jevons, Money and the Mechanism of Exchange, London, Henry S. King, 1875, ch. I, § 1 ; texte en ligne Econlib"
+      url: "https://www.econlib.org/library/YPDBooks/Jevons/jvnMME1.html"
+      type: primaire
+  consulte: 2026-12-03
+  note: "Jevons écrit « there must be a double coincidence, which will rarely happen » ; l'expression « double coincidence of wants » est la forme devenue usuelle. Le cours ne l'attribue à personne : rien à changer."
+
+- chapitre: "Traditional payment systems"
+  passage: "Graphic: Global Trends in Point-of-Sale (POS) Payment Methods (2023-2027), The Global Payments Report 2024, Worldpay."
+  affirmation: "The chart comes from Worldpay's Global Payments Report 2024; digital wallets were 30% of point-of-sale spend in 2023."
+  statut: verifiee
+  sources:
+    - titre: "Worldpay Global Payments Report 2024: Digital Wallet Maturity Ushers in a Golden Age of Payments"
+      auteur: "Worldpay"
+      date: "2024-03-21"
+      url: "https://www.worldpay.com/en/press-releases/worldpay-global-payments-report-2024-digital-wallet-maturity"
+      type: primaire
+  consulte: 2026-12-03
+  note: "Le communiqué confirme 30 % du POS en 2023 ; la projection 2027 à 46 % du POS (lue sur le graphique) n'a pas été relue dans le rapport complet."
+
+- chapitre: "Holding bitcoin in treasury"
+  passage: "grows with the square of the number of users"
+  affirmation: "Metcalfe's law: a network's value is proportional to the square of its number of connected users, not exponential."
+  statut: corrigee
+  avant: "Bitcoin’s utility rises exponentially."
+  sources:
+    - titre: "Metcalfe's Law after 40 Years of Ethernet, IEEE Computer 46(12), pp. 26-31"
+      auteur: "Bob Metcalfe"
+      date: "2013"
+      url: "https://doi.org/10.1109/MC.2013.374"
+      type: primaire
+  consulte: 2026-12-03
+
+- chapitre: "Is Bitcoin too expensive?"
+  passage: "“bitcoin” is only a display unit equal to 100,000,000 satoshis"
+  affirmation: "Bitcoin's code counts every amount in satoshis, the block reward included; the bitcoin is a display unit of 100,000,000 satoshis."
+  statut: corrigee
+  avant: "all transactions are accounted for in satoshis, and the term “bitcoin” appears only in the “[coinbase](https://planb.academy/resources/glossary/coinbase-transaction),” the special transaction miners create to receive their reward."
+  sources:
+    - titre: "Bitcoin Core, src/consensus/amount.h (CAmount, COIN = 100000000)"
+      auteur: "Bitcoin Core contributors"
+      reference: "dépôt bitcoin/bitcoin, fichier src/consensus/amount.h (src/amount.h dans les versions anciennes)"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Fichier relu par l'atelier recherche le 2026-12-04 (branche master) : « /** Amount in satoshis (Can be negative) */ typedef int64_t CAmount; » et « COIN{100'000'000} ». Le cours paraphrase, il ne cite pas. L'ancienne phrase était fausse : le mot « bitcoin » est partout dans le code (noms de fichiers, messages, unités d'affichage), et la transaction coinbase ne contient pas ce mot ; seules les unités internes sont en satoshis."
+
+- chapitre: "Holding bitcoin in treasury"
+  passage: "the overall money supply grows by about 7% per year on average"
+  affirmation: "La masse monétaire (M1 zone euro ou États-Unis) croît d'environ 7 % par an en moyenne."
+  statut: contestee
+  sources: []
+  note: "Atelier recherche 2026-12-04 : phrase sans source identifiable. Ordres de grandeur voisins : M2 américain ≈ 7 %/an depuis 1960 ou 1971, masse monétaire mondiale ≈ 7,2 %/an, mais rien sur M1 zone euro. À ancrer sur une série primaire (FRED M2SL, BCE) avant de garder « M1 »."
+
+- chapitre: "Bitcoin as a financial asset"
+  passage: "Bitcoin is **one of the most liquid assets in the world**"
+  affirmation: "Bitcoin est l'un des actifs les plus liquides du monde, coté 24 h/24."
+  statut: corrigee
+  avant: "Bitcoin is the **most liquid asset in the world**"
+  sources: []
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : « le plus liquide » ne vient que de médias crypto (Bitcoin Magazine, BeInCrypto) ; les bons du Trésor américain s'échangent en volumes quotidiens bien supérieurs. Ramené à « l'un des plus liquides ». Avant : affirmation non sourcée et discutable telle quelle : la cotation 24 h/24 n'est pas la profondeur de marché (changes, bons du Trésor américain). Laissée en l'état en attendant une source ou une reformulation décidée."
+
+- chapitre: "Bitcoin as a financial asset"
+  passage: "Over the past decade, Bitcoin has exhibited an average annual growth rate of over 60%."
+  affirmation: "Sur la dernière décennie, le prix du bitcoin a crû de plus de 60 % par an en moyenne."
+  statut: contestee
+  sources: []
+  note: "Atelier recherche 2026-12-04 : phrase introuvable ; CryptoSlate/Glassnode donnent un taux annuel composé d'environ 63 % depuis 2014 (source secondaire, à revoir). La décennie de référence n'est pas donnée (le graphique 009 va de 2015 à 2025) ; à ancrer sur des années précises avec une série de prix sourcée."
+
+- chapitre: "Bitcoin adopted by Wall Street"
+  passage: "just about $1,800 billion (late 2024) compared to gold’s $18,000 billion or real estate’s roughly $300,000 billion. However, its market share of well under 1%"
+  affirmation: "Fin 2024, la capitalisation du bitcoin était d'environ 1 800 milliards de dollars, contre 18 000 pour l'or et environ 300 000 pour l'immobilier mondial ; sa part reste bien inférieure à 1 %."
+  statut: corrigee
+  avant: "real estate’s $500,000 billion. However, its roughly 0.1% market share"
+  sources: []
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : bitcoin ≈ 1 800 Md$ et or ≈ 18 000 Md$ retrouvés (Blockworks, secondaire) ; immobilier mondial estimé entre 280 000 et 370 000 Md$ selon les sources, jamais 500 000. « 0,1 % » était faux même avec 500 000 (1 800/500 000 = 0,36 %) ; part réelle ≈ 0,5 %. Sources primaires (Savills, World Gold Council) à citer quand l'atelier les rendra. Ancrage « late 2024 » ajouté d'après le contexte du chapitre (flux des ETF de janvier à novembre 2024) ; les trois montants restent à sourcer (capitalisation, stock d'or, immobilier mondial)."
+
+- chapitre: "Traditional payment systems"
+  passage: "Graphic: Global Trends in Point-of-Sale (POS) Payment Methods (2023-2027), The Global Payments Report 2024, Worldpay."
+  affirmation: "Le graphique 001 vient du Global Payments Report 2024 de Worldpay : les portefeuilles numériques passent de 30 % à 46 % des paiements en point de vente entre 2023 et 2027."
+  statut: contestee
+  sources:
+    - titre: "Worldpay Global Payments Report 2024: Digital Wallet Maturity Ushers in a Golden Age of Payments"
+      auteur: "Worldpay"
+      date: "2024-03-21"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : le communiqué confirme 30 % du point de vente en 2023 pour les portefeuilles numériques, et 49 % des ventes en ligne et en magasin réunies en 2027 ; ni ce graphique ni le 46 % en point de vente seul. Rapport complet (worldpay.globalpaymentsreport.com) non lu : à revoir."

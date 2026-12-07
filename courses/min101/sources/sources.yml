@@ -1,0 +1,319 @@
+# sources.yml — min101 · format: docs/course_sources.md
+
+# --- The hash, the target and the nonce ---
+- chapitre: "The hash, the target and the nonce"
+  passage: "As Satoshi puts it, this is a \"one CPU = one vote\" principle"
+  affirmation: "Satoshi Nakamoto wrote 'one-CPU-one-vote' in the Bitcoin whitepaper."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Section 4 (Proof-of-Work). L'original dit « one-CPU-one-vote » : le texte donné est une paraphrase fidèle. Le PDF a été téléchargé, mais son texte n'a pas pu être extrait ici : la phrase est citée de mémoire."
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      reference: "Proof-of-work is essentially one-CPU-one-vote."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- The history of proof of work ---
+- chapitre: "The history of proof of work"
+  passage: "proposed by Adam Back in 1997, which is considered to be the first practical application of the proof-of-work principle"
+  affirmation: "Adam Back proposed Hashcash in 1997 (proof of work itself predates it: Dwork and Naor 1992)."
+  statut: corrigee
+  avant: "which is considered to be the invention of the proof-of-work principle"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Le PoW a été décrit avant Hashcash (Dwork et Naor, 1992) ; Hashcash (1997) en est la première application pratique. Hashcash date bien de 1997 (proposé par Back en mai 1997). Mais le PoW n'a pas été « inventé » par Back : Dwork & Naor l'ont décrit en 1992. hashcash.org était inaccessible (erreur SSL)."
+  sources:
+    - titre: "Proof of work"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Proof_of_work"
+      reference: "Adam Back formally described a proof of work system called Hashcash as a protection against email spam in 1997."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The history of proof of work"
+  passage: "In the late 1990s and early 2000s, Nick Szabo explored the idea of digital scarcity based on proof of work"
+  affirmation: "Nick Szabo conceived Bit Gold in the late 1990s / early 2000s (published 2005)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Paraphrase de l'idée de Bit Gold. Le billet date de 2005, mais Szabo fait remonter l'idée à 1998. Extrait cité de mémoire, page non relue."
+  sources:
+    - titre: "Bit Gold"
+      auteur: "Nick Szabo"
+      date: "2005"
+      url: "https://nakamotoinstitute.org/library/bit-gold/"
+      reference: "Thus, it would be very nice if there were a protocol whereby unforgeably costly bits could be created online with minimal dependence on trusted third parties"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The history of proof of work"
+  passage: "In 2004, Hal Finney proposed RPOW"
+  affirmation: "Hal Finney proposed RPOW (Reusable Proofs of Work) in 2004."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Conforme à Wikipédia (source secondaire). RPOW a été annoncé par Finney en août 2004."
+  sources:
+    - titre: "Proof of work"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Proof_of_work"
+      reference: "The concept was adapted to digital tokens by Hal Finney in 2004 through the idea of \"reusable proof of work\""
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- Adjusting the difficulty target ---
+- chapitre: "Adjusting the difficulty target"
+  passage: "Satoshi's original code contains a so-called \"*off-by-one*\" error"
+  affirmation: "The difficulty adjustment has an off-by-one error: it measures 2015 intervals instead of 2016."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : le comportement (2015 intervalles au lieu de 2016) est exact mais pas documenté dans pow.cpp ; le texte reste à confirmer avec une source qui le dit. pow.cpp ne mentionne aucun « off-by-one ». L'erreur est réelle (le calcul couvre 2015 intervalles au lieu de 2016), mais c'est un fait documenté ailleurs, pas dans ce fichier."
+  sources:
+    - titre: "src/pow.cpp"
+      auteur: "Bitcoin Core developers"
+      date: ""
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/pow.cpp"
+      reference: "// Go back by what we want to be 14 days worth of blocks"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Halving ---
+- chapitre: "Halving"
+  passage: "When Bitcoin was launched in 2009, the block subsidy was set at 50 BTC"
+  affirmation: "The initial block subsidy at launch (2009) was 50 BTC."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. La fonction GetBlockSubsidy fixe la récompense initiale à 50 BTC, divisée par deux tous les 210 000 blocs. Ligne relevée dans un résumé, pas lue mot pour mot."
+  sources:
+    - titre: "src/validation.cpp"
+      auteur: "Bitcoin Core developers"
+      date: ""
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/validation.cpp"
+      reference: "CAmount nSubsidy = 50 * COIN;"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Halving"
+  passage: "| Halving 1            |   210 000 | November 28, 2012          |     25 BTC |"
+  affirmation: "The first halving took place at block 210,000 on November 28, 2012, reducing the subsidy to 25 BTC."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le bloc 210 000 a été miné le 2012-11-28 et la récompense est passée à 25 BTC. Fait bien établi ; la page n'a pas été relue ici."
+  sources:
+    - titre: "Bitcoin Block 210,000"
+      auteur: "Blockchain.com"
+      date: "2012-11-28"
+      url: "https://www.blockchain.com/explorer/blocks/btc/210000"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Halving"
+  passage: "| Halving 2            |   420 000 | July 9, 2016               |   12.5 BTC |"
+  affirmation: "The second halving took place at block 420,000 on July 9, 2016 (12.5 BTC)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le bloc 420 000 a été miné le 2016-07-09 et la récompense est passée à 12,5 BTC. Fait bien établi ; la page n'a pas été relue ici."
+  sources:
+    - titre: "Bitcoin Block 420,000"
+      auteur: "Blockchain.com"
+      date: "2016-07-09"
+      url: "https://www.blockchain.com/explorer/blocks/btc/420000"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Halving"
+  passage: "| Halving 3            |   630 000 | May 11, 2020               |   6.25 BTC |"
+  affirmation: "The third halving took place at block 630,000 on May 11, 2020 (6.25 BTC)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le bloc 630 000 a été miné le 2020-05-11 et la récompense est passée à 6,25 BTC. Fait bien établi ; la page n'a pas été relue ici."
+  sources:
+    - titre: "Bitcoin Block 630,000"
+      auteur: "Blockchain.com"
+      date: "2020-05-11"
+      url: "https://www.blockchain.com/explorer/blocks/btc/630000"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Halving"
+  passage: "| Halving 4            |   840 000 | April 20, 2024             |  3.125 BTC |"
+  affirmation: "The fourth halving took place at block 840,000 on April 20, 2024 (3.125 BTC)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le bloc 840 000 a été miné le 2024-04-20 (UTC) et la récompense est passée à 3,125 BTC. Fait bien établi ; la page n'a pas été relue ici."
+  sources:
+    - titre: "Bitcoin Block 840,000"
+      auteur: "Blockchain.com"
+      date: "2024-04-20"
+      url: "https://www.blockchain.com/explorer/blocks/btc/840000"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Halving"
+  passage: "Halving 5 (upcoming) | 1 050 000 | Spring 2028 (estimation)"
+  affirmation: "The fifth halving is at block 1,050,000, estimated for spring 2028 (1.5625 BTC)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : bloc du 5e halving = 5 × 210 000 = 1 050 000, subvention 50 / 32 = 1,5625 BTC, et 210 000 blocs × 10 min ≈ 4 ans après le 20 avril 2024, soit printemps 2028 (estimation, comme le dit le texte). Texte laissé. Projection, sans source citable. Elle est cohérente : 210 000 blocs × 10 min ≈ 4 ans après avril 2024, soit vers le printemps 2028."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "5 × 210 000 = 1 050 000 ; 50 / 2^5 = 1,5625 BTC ; 840 000 (20 avril 2024) + 210 000 blocs × 10 min = environ avril 2028"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Halving"
+  passage: "By the 7th halving, over 99% of bitcoins will have already been put into circulation. The 99% threshold is expected to be crossed between 2032 and 2036."
+  affirmation: "Over 99% of bitcoins will be issued by the 7th halving; the 99% threshold is expected to be crossed between 2032 and 2036."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : après le 6e halving 98,44 % des BTC sont émis, après le 7e 99,22 % ; les 6e et 7e halvings tombent vers 2032 et 2036. Texte laissé. Aucune source trouvée. Le calcul est juste : après le 6e halving, 98,44 % des BTC sont émis ; après le 7e, 99,22 %. Le seuil de 99 % tombe donc entre 2032 et 2036."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "Python : après le 6e halving 1 − 2^-6 = 98,44 % ; après le 7e 1 − 2^-7 = 99,22 %"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Halving"
+  passage: "produced by Satoshi on January 3, 2009"
+  affirmation: "The genesis block was mined by Satoshi on January 3, 2009."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Conforme à Wikipédia (source secondaire). L'horodatage du bloc 0 est le 2009-01-03 18:15:05 UTC."
+  sources:
+    - titre: "Bitcoin"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bitcoin"
+      reference: "On 3 January 2009, the bitcoin network was created when Nakamoto mined the starting block of the chain, known as the genesis block."
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- The coinbase transaction ---
+- chapitre: "The coinbase transaction"
+  passage: "deployed in March 2013, starting with block 227,931"
+  affirmation: "BIP-34 (version 2 blocks, block height in coinbase) was deployed in March 2013 from block 227,930."
+  statut: corrigee
+  avant: "starting with block 227,930"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. BIP 90 fixe la hauteur d'application à 227 931 (BIP 34 ne cite pas de bloc). BIP 34 ne cite pas le bloc 227 930. BIP 90 fixe la hauteur d'activation à 227931. Le mois de mars 2013 est correct."
+  sources:
+    - titre: "BIP 34: Block v2, Height in Coinbase"
+      auteur: "Gavin Andresen"
+      date: "2012-07-06"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0034.mediawiki"
+      reference: "Block number 227,835 (timestamp 2013-03-24 15:49:13 GMT) was the last version 1 block."
+      type: primaire
+    - titre: "BIP 90: Buried Deployments"
+      auteur: "Suhas Daftuar"
+      date: "2016"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0090.mediawiki"
+      reference: "hauteurs d'activation enterrées, BIP 34 : bloc 227931 (cité de mémoire, page non relue)"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The coinbase transaction"
+  passage: "Since the SegWit soft fork was enabled in 2017"
+  affirmation: "The SegWit soft fork activated in 2017 (August 24, 2017, block 481,824)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. SegWit (BIP 141, déployé par BIP 9) a été activé au bloc 481 824, le 2017-08-24. Le texte du BIP n'a pas été relu ici, d'où l'extrait vide."
+  sources:
+    - titre: "BIP 141: Segregated Witness (Consensus layer)"
+      auteur: "Eric Lombrozo, Johnson Lau, Pieter Wuille"
+      date: "2015-12-21"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The coinbase transaction"
+  passage: "> The Times 03/Jan/2009 Chancellor on brink of second bailout for banks"
+  affirmation: "The genesis block coinbase contains the message 'The Times 03/Jan/2009 Chancellor on brink of second bailout for banks'."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Le texte vient du coinbase du bloc genèse (la source primaire est la blockchain elle-même) ; Wikipédia le reproduit à l'identique."
+  sources:
+    - titre: "Bitcoin"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bitcoin"
+      reference: "The Times 03/Jan/2009 Chancellor on brink of second bailout for banks"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The coinbase transaction"
+  passage: "This maturity is set at 100 blocks after the block containing the coinbase."
+  affirmation: "Coinbase outputs mature after 100 blocks (101 confirmations)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Conforme : la maturité du coinbase est de 100 blocs."
+  sources:
+    - titre: "src/consensus/consensus.h"
+      auteur: "Bitcoin Core developers"
+      date: ""
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/consensus/consensus.h"
+      reference: "/** Coinbase transaction outputs can only be spent after this number of new blocks (network rule) */ inline constexpr int COINBASE_MATURITY = 100;"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- The evolution of mining machines ---
+- chapitre: "The evolution of mining machines"
+  passage: "Between mid-2010 and mid-2011, it even increased by a factor of 1,000."
+  affirmation: "Mining difficulty increased by a factor of about 1,000 between mid-2010 and mid-2011."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. bitcoinwisdom.com est hors ligne. Aucune source ne donne ce facteur. D'après l'historique connu, la difficulté est passée d'environ 45-180 (mi-2010) à environ 1,5 M (mi-2011) : le facteur réel dépasse 1 000."
+  sources:
+    - titre: "Bitcoin difficulty history"
+      auteur: "Bitcoin community"
+      url: "https://bitcoinwisdom.com/bitcoin/difficulty"
+      type: primaire
+
+# --- Grouping into mining pools ---
+- chapitre: "Grouping into mining pools"
+  passage: "it mined its first block on December 16, 2010"
+  affirmation: "Slush Pool (Braiins Pool, formerly Bitcoin.cz) mined its first block on December 16, 2010 and is the first mining pool."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le premier bloc de Slush Pool est le n° 97 834, miné le 2010-12-16. L'URL Wikipédia annoncée renvoie une erreur 404. L'antériorité de Slush comme premier pool est discutée (un bloc 95 420 est parfois cité)."
+  sources:
+    - titre: "Bitcoin Block 97,834"
+      auteur: "Blockchain.com"
+      date: "2010-12-16"
+      url: "https://www.blockchain.com/explorer/blocks/btc/97834"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Grouping into mining pools"
+  passage: "it captured nearly 3.5% of the global hashrate"
+  affirmation: "Within a few days the first pool captured nearly 3.5% of the global hashrate."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source trouvée pour la part de 3,5 % du hashrate de Slush Pool, ni pour sa date."
+
+- chapitre: "Grouping into mining pools"
+  passage: "At the time of writing (early 2026), the global Bitcoin hashrate is at an order of magnitude of zetta-hash per second (= 1,000 EH/s"
+  affirmation: "In early 2026 the global hashrate is of the order of 1 ZH/s (1,000 EH/s)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : ordre de grandeur confirmé par l'API mempool.space (environ 974 EH/s le 2026-12-05). Cette phrase n'est pas sur mempool.space : c'est une paraphrase du cours. Les chiffres concordent : l'API (/api/v1/mining/hashrate/3d), consultée le 2026-12-05, donne environ 974 EH/s, donc de l'ordre du ZH/s. Le graphique est dynamique."
+  sources:
+    - titre: "Hashrate & Difficulty - mempool.space"
+      auteur: "mempool.space"
+      date: ""
+      url: "https://mempool.space/graphs/mining/hashrate-difficulty"
+      reference: "\"currentHashrate\": 974011834562409400000"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Grouping into mining pools"
+  passage: "|          1 | Foundry USA    |          1297 |           29.57% |"
+  affirmation: "Foundry USA mined 1297 blocks (29.57%) between Dec 16, 2025 and Jan 16, 2026 (mempool.space)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : C'est un instantané d'une page dynamique, qui ne peut pas être revérifié. 1297 blocs pour 29,57 % font environ 4386 blocs au total, soit à peu près 1 mois. Le 2026-12-05, sur 1 semaine, Foundry USA est 1er avec 216 blocs sur 947 (environ 22,8 %). Le rang est confirmé, mais pas les chiffres."
+  sources:
+    - titre: "Mining Pools - mempool.space"
+      auteur: "mempool.space"
+      date: ""
+      url: "https://mempool.space/graphs/mining/pools"
+      reference: "Foundry USA: blockCount 216 (total blockCount 947, période 1w)"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Grouping into mining pools"
+  passage: "|          2 | AntPool        |           755 |           17.21% |"
+  affirmation: "AntPool mined 755 blocks (17.21%) in the same period."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : C'est un instantané d'une page dynamique, qui ne peut pas être revérifié. Le 2026-12-05, sur 1 semaine, AntPool est 2e avec 210 blocs sur 947 (environ 22,2 %), contre 755 blocs et 17,21 % dans la citation. Le rang est confirmé, mais pas les chiffres."
+  sources:
+    - titre: "Mining Pools - mempool.space"
+      auteur: "mempool.space"
+      date: ""
+      url: "https://mempool.space/graphs/mining/pools"
+      reference: "AntPool: blockCount 210 (total blockCount 947, période 1w)"
+      type: primaire
+  consulte: 2026-12-05

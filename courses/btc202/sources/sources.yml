@@ -1,0 +1,492 @@
+# sources.yml — btc202 · format: docs/course_sources.md
+
+# --- What is a Bitcoin node? ---
+
+- chapitre: "What is a Bitcoin node?"
+  passage: "Nakamoto, S. (2008). *Bitcoin: A Peer-to-Peer Electronic Cash System*. https://bitcoin.org/bitcoin.pdf"
+  affirmation: "Le livre blanc de Bitcoin se trouve à l'adresse https://bitcoin.org/bitcoin.pdf."
+  statut: corrigee
+  avant: "https://Bitcoin.org/Bitcoin.pdf"
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Référence bibliographique exacte (titre, auteur). Le PDF de bitcoin.org n'a pas pu être lu en texte ; titre et date du 31 octobre 2008 vérifiés sur la copie HTML du Satoshi Nakamoto Institute. Corrigé à trois endroits (deux dans ce chapitre, un dans « The different types of Bitcoin nodes »). L'ancienne forme en majuscules renvoie 404 ; la forme en minuscules renvoie 200 et le PDF porte bien ce titre."
+
+- chapitre: "What is a Bitcoin node?"
+  passage: "each user must check that no conflicting transaction exists in the system"
+  affirmation: "Pour empêcher la double dépense, chaque utilisateur doit vérifier qu'aucune transaction concurrente (dépensant les mêmes pièces) n'existe."
+  statut: corrigee
+  avant: "each user must check that no transaction exists in the system"
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System, section 2 « Transactions »"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. La phrase donnée est absente du livre blanc (texte lu sur la copie HTML du Satoshi Nakamoto Institute). La section 2 dit seulement que le bénéficiaire doit savoir qu'aucune transaction antérieure n'a été signée. C'est une paraphrase. Paraphrase du cours, texte laissé. Le livre blanc : « We need a way for the payee to know that the previous owners did not sign any earlier transactions » ; « The only way to confirm the absence of a transaction is to be aware of all transactions »."
+
+- chapitre: "What is a Bitcoin node?"
+  passage: "until it is included in a valid block by a miner, which then gives it its first [confirmation]"
+  affirmation: "Une transaction reçoit sa première confirmation quand elle est incluse dans un bloc valide."
+  statut: corrigee
+  avant: "until it is included in a valid block by a miner, who then acts on its first [confirmation]"
+  sources:
+    - titre: "Vocabulary: Confirmation"
+      auteur: "bitcoin.org"
+      date: "n.d."
+      url: "https://bitcoin.org/en/vocabulary"
+      type: secondaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Même idée, autre formulation : l'entrée « Confirmation » ne parle ni de « valid block », ni de « miner », ni de « first confirmation ». Page non datée. Paraphrase du cours, texte laissé. « Transactions receive a confirmation when they are included in a block and for each subsequent block. »"
+
+# --- Bitcoin Core and protocol implementations ---
+- chapitre: "Bitcoin Core and protocol implementations"
+  passage: "Initially known as \"*Bitcoin*\", then \"*Bitcoin-Qt*\""
+  affirmation: "Le logiciel s'est appelé Bitcoin-Qt avant d'être renommé Bitcoin Core (version 0.9.0, 2014)."
+  statut: corrigee
+  avant: "then \"*Bitcoin QT*\""
+  sources:
+    - titre: "Bitcoin Core version 0.9.0 release notes (« Rebranding to Bitcoin Core », « build Bitcoin-Qt »)"
+      auteur: "Bitcoin Core"
+      date: "2014 (version 0.9.0)"
+      url: "https://raw.githubusercontent.com/bitcoin/bitcoin/master/doc/release-notes/release-notes-0.9.0.md"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Les notes 0.9.0 attestent le renommage en Bitcoin Core et emploient « Bitcoin-Qt » (« to build Bitcoin-Qt »), mais ne contiennent pas la phrase « Initially known as Bitcoin, then Bitcoin-Qt ». Paraphrase du cours, texte laissé. Même graphie corrigée plus loin (guisettings.ini.bak, chapitre « Anatomy of your Bitcoin node »)."
+
+- chapitre: "Bitcoin Core and protocol implementations"
+  passage: "`bitcoin-qt` (the graphical interface) and `bitcoind`"
+  affirmation: "Depuis la version 0.5, Bitcoin Core est distribué avec deux exécutables : bitcoin-qt (interface graphique) et bitcoind."
+  statut: corrigee
+  avant: "`Bitcoin-qt` (the graphical interface)"
+  sources:
+    - titre: "Bitcoin version 0.5.0 release notes"
+      auteur: "Bitcoin Core"
+      date: "2011 (version 0.5.0)"
+      url: "https://raw.githubusercontent.com/bitcoin/bitcoin/master/doc/release-notes/release-notes-0.5.0.md"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Les deux noms figurent dans les notes 0.5.0 (« the first time you run bitcoin-qt or bitcoind », « install the bitcoin-qt package »), mais pas la formule « bitcoin-qt (the graphical interface) and bitcoind ». Paraphrase du cours, texte laissé. Les notes 0.5.0 annoncent la nouvelle interface Qt et parlent de « run bitcoin-qt or bitcoind » (nom de fichier en minuscules). Même correction dans le quiz 017."
+
+- chapitre: "Bitcoin Core and protocol implementations"
+  passage: "[data collected in August 2025 by Luke Dashjr](https://luke.dashjr.org/programs/bitcoin/files/charts/software.html)"
+  affirmation: "Les statistiques de répartition des implémentations sont publiées par Luke Dashjr à cette adresse."
+  statut: contestee
+  avant: "https://luke.dashjr.org/programs/Bitcoin/files/charts/software.html"
+  sources:
+    - titre: "Bitcoin node software chart"
+      auteur: "Luke Dashjr"
+      date: "n.d. (page mise à jour en continu)"
+      url: "https://luke.dashjr.org/programs/bitcoin/files/charts/software.html"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : vérification douteuse : à vérifier en ligne. La page existe (titre « Bitcoin Node Software »), mais son contenu est généré par script et n'a pas pu être lu. Elle est mise à jour en continu : les chiffres d'août 2025 ne sont pas vérifiables sans copie archivée. Texte laissé. L'ancienne adresse renvoie 404, la nouvelle 200. Le chiffre d'août 2025 (Knots 12,5 %) n'a pas été revérifié : la page ne montre que l'état actuel."
+
+- chapitre: "Bitcoin Core and protocol implementations"
+  passage: "and finally by Wladimir J. van der Laan from 2014 to 2023"
+  affirmation: "Le mainteneur principal de 2014 à 2023 est Wladimir J. van der Laan (particule en minuscules)."
+  statut: corrigee
+  avant: "Wladimir J. Van Der Laan"
+  sources:
+    - titre: "Bitcoin Core version 0.9.0 release notes, liste des contributeurs"
+      auteur: "Bitcoin Core"
+      date: "2014 (version 0.9.0)"
+      url: "https://raw.githubusercontent.com/bitcoin/bitcoin/master/doc/release-notes/release-notes-0.9.0.md"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Les notes 0.9.0 ne citent Wladimir J. van der Laan que dans la liste « Credits ». Rien sur un rôle de mainteneur ni sur les dates 2014 et 2023 : la source annoncée n'étaye pas l'affirmation. Paraphrase du cours, texte laissé. Graphie « Wladimir J. van der Laan » dans les crédits 0.9.0. À signaler : le profil GitHub laanwj porte aujourd'hui le nom « Mara van der Laan » (api.github.com/users/laanwj) ; le cours garde le nom de l'époque, choix éditorial non tranché ici."
+
+# --- Why run your own node? ---
+- chapitre: "Why run your own node?"
+  passage: "because the `-minrelaytxfee` option is set by default to `0.000001` (in BTC/kvB, i.e. 0.1 sat/vB, since Bitcoin Core 29.1; it was `0.00001` before)"
+  affirmation: "Depuis Bitcoin Core 29.1, l'option -minrelaytxfee vaut par défaut 0,000001 BTC/kvB, soit 0,1 sat/vB ; elle valait 0,00001 BTC/kvB (1 sat/vB) avant."
+  statut: corrigee
+  avant: "because the `minRelayTxFee` parameter is set to `0.00001` (in BTC/kB)."
+  sources:
+    - titre: "Bitcoin Core 29.1 release notes"
+      auteur: "Bitcoin Core"
+      date: "2025-09-04"
+      url: "https://bitcoincore.org/en/releases/29.1/"
+      type: primaire
+    - titre: "PR #33106 policy: lower the default blockmintxfee, incrementalrelayfee, minrelaytxfee"
+      auteur: "Bitcoin Core"
+      date: "2025"
+      url: "https://github.com/bitcoin/bitcoin/pull/33106"
+      type: primaire
+    - titre: "src/policy/policy.h (DEFAULT_MIN_RELAY_TX_FEE{100}) et src/init.cpp (-minrelaytxfee, en BTC/kvB)"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/policy/policy.h"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. 100 sat/kvB = 0.000001 BTC/kvB = 0,1 sat/vB : conforme. policy.h (master) : DEFAULT_MIN_RELAY_TX_FEE{100}. Version 29.1 publiée le 4 septembre 2025. L'ancienne valeur (0.00001) n'est pas dans la note de version. Notes 29.1 : « The default minimum relay feerate (-minrelaytxfee) ... have been changed to 100 satoshis per kvB » = 0,1 sat/vB. Même correction de l'exemple plus bas (« fees of less than 0.1 sat/vB », avant « 1 sat/vB »)."
+
+# --- Overview of hardware solutions ---
+- chapitre: "Overview of hardware solutions"
+  passage: "In the summer of 2025, the blockchain is already approaching 700 GB"
+  affirmation: "À l'été 2025, la blockchain approche 700 Go (sans les dépasser)."
+  statut: corrigee
+  avant: "With a blockchain exceeding 700 GB (quiz 039)"
+  sources:
+    - titre: "Blockchain Size (MB)"
+      auteur: "Blockchain.com"
+      date: "série consultée 2026-12-03"
+      url: "https://api.blockchain.info/charts/blocks-size?timespan=10years&format=json&sampled=true"
+      type: secondaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Fait chiffré confirmé par la série : 666 823 Mo le 2025-06-20, 675 859 Mo le 2025-08-01, 688 206 Mo le 2025-09-22, soit 667 à 688 Go à l'été 2025 (« approaching 700 GB »). La phrase elle-même n'est pas une citation. Correction dans le quiz 039 seulement (le texte disait déjà « approaching »). Série : environ 663 Go début juin 2025, 676 Go début août, 690 Go fin septembre : « approaching 700 GB » est juste, « exceeding » était faux."
+
+- chapitre: "Overview of hardware solutions"
+  passage: "it's a good idea to invest in a UPS to avoid sudden shutdowns"
+  affirmation: "Un onduleur (UPS) protège la machine contre les coupures brutales de courant."
+  statut: corrigee
+  avant: "invest in an inverter to avoid sudden shutdowns"
+  sources:
+    - titre: "Uninterruptible power supply"
+      auteur: "Wikipedia"
+      date: "consulté 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Uninterruptible_power_supply"
+      type: secondaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : le texte de la source diffère du cours. Wikipédia (source secondaire) décrit l'onduleur mais ne formule pas ce conseil d'achat dans la partie lue (première moitié de l'article). Le plus proche : autonomie suffisante pour « properly shut down the protected equipment ». Paraphrase du cours, texte laissé. Source secondaire, à revoir. Traduction de « onduleur » : en anglais un inverter ne fait que convertir le courant ; l'appareil anti-coupure est un UPS. Même correction dans les quiz 035 et 036."
+
+# --- Understanding IBD and the peer discovery process ---
+- chapitre: "Understanding IBD and the peer discovery process"
+  passage: "validity of scripts (except those skipped by `assumevalid`)"
+  affirmation: "assumevalid prend un hash de bloc ; les scripts de ce bloc et de ses ancêtres peuvent ne pas être vérifiés."
+  statut: corrigee
+  avant: "validity of scripts (except `assumevalid=1`)"
+  sources:
+    - titre: "src/init.cpp, aide de -assumevalid=<hex>"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/init.cpp"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le fait est confirmé par l'aide de -assumevalid (la vérification des scripts peut être sautée pour les ancêtres du bloc), mais la formulation donnée n'est pas dans le code. Master consulté le 2026-12-04. Paraphrase du cours, texte laissé. « -assumevalid=<hex>: If this block is in the chain assume that it and its ancestors are valid and potentially skip their script verification (0 to verify all ...) » : la valeur est un hash, pas 1."
+
+- chapitre: "Understanding IBD and the peer discovery process"
+  passage: "you trigger it with the `loadtxoutset` RPC command. This mechanism enables the software to load a snapshot of the UTXO set (created with `dumptxoutset`)"
+  affirmation: "AssumeUTXO n'est pas une option de configuration : on charge avec la commande RPC loadtxoutset un instantané créé par dumptxoutset."
+  statut: corrigee
+  avant: "`assumeutxo` is another existing parameter, but unlike `assumevalid`, it is not activated by default. This mechanism enables the software to load a snapshot of the UTXO set,"
+  sources:
+    - titre: "doc/assumeutxo.md"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/doc/assumeutxo.md"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Fond confirmé : loadtxoutset charge l'instantané, dumptxoutset le génère (« you can generate it yourself using `dumptxoutset` on another node that is already synced »). La formulation donnée est une paraphrase. Paraphrase du cours, texte laissé."
+  consulte: 2026-12-04
+
+- chapitre: "Understanding IBD and the peer discovery process"
+  passage: "- Pieter Wuille: `seed.bitcoin.sipa.be.`"
+  affirmation: "Les noms d'hôte des DNS seeds s'écrivent en minuscules, tels qu'ils figurent dans le code de Bitcoin Core."
+  statut: corrigee
+  avant: "`seed.Bitcoin.sipa.be.`, `dnsseed.Bitcoin.dashjr-list-of-P2P-nodes.us.`, `seed.Bitcoin.jonasschnelli.ch.`, `seed.Bitcoin.sprovoost.nl.`, `seed.Bitcoin.wiz.biz.`, `seed.Mainnet.achownodes.xyz.`"
+  sources:
+    - titre: "src/kernel/chainparams.cpp (vSeeds mainnet), tag v30.0"
+      auteur: "Bitcoin Core"
+      date: "2025-10"
+      url: "https://github.com/bitcoin/bitcoin/blob/v30.0/src/kernel/chainparams.cpp"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Seed DNS mainnet et opérateur exacts dans le tag v30.0 ; la source le présente comme une ligne de code avec commentaire, pas comme une liste à puces. Les neuf seeds du cours sont exactement ceux de v29.1 et v30.0. À signaler : la branche master (après v30) n'a plus seed.bitcoin.sipa.be ni dnsseed.bitcoin.dashjr-list-of-p2p-nodes.us ; la liste du cours vieillira avec la prochaine version."
+
+- chapitre: "Understanding IBD and the peer discovery process"
+  passage: "diversifies the sources (separate autonomous systems, clearnet, and Tor"
+  affirmation: "ASN signifie numéro de système autonome (autonomous system) ; Bitcoin Core diversifie ses pairs par système autonome."
+  statut: corrigee
+  avant: "separate autonomous networks"
+  sources:
+    - titre: "RFC 1930: Guidelines for creation, selection, and registration of an Autonomous System (AS)"
+      auteur: "J. Hawkinson, T. Bates (IETF)"
+      date: "1996-03"
+      url: "https://www.rfc-editor.org/rfc/rfc1930.txt"
+      type: primaire
+    - titre: "src/init.cpp, aide de -asmap (« asn mapping used for bucketing of the peers »)"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/init.cpp"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. La RFC 1930 (mars 1996) ne fait que définir un système autonome. La phrase sur la diversification des sources n'y est pas, ni dans la partie lue de init.cpp (aide de -asmap : « asn mapping used for bucketing of the peers »). Paraphrase du cours, texte laissé. Même correction dans « Anatomy of your Bitcoin node » (ip_asn.map : « autonomous system », avant « standalone system »)."
+
+# --- Anatomy of your Bitcoin node ---
+- chapitre: "Anatomy of your Bitcoin node"
+  passage: "Under GNU/Linux, this is usually in `~/.bitcoin/`"
+  affirmation: "Sous Linux, le répertoire de données par défaut de Bitcoin Core est ~/.bitcoin/."
+  statut: corrigee
+  avant: "`~/.Bitcoin/`"
+  sources:
+    - titre: "doc/files.md (Linux: $HOME/.bitcoin/)"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/doc/files.md"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Chemin par défaut confirmé dans le tableau « Data directory location » ; $HOME/.bitcoin/ équivaut à ~/.bitcoin/. La phrase est une reformulation du tableau."
+  consulte: 2026-12-04
+
+- chapitre: "Anatomy of your Bitcoin node"
+  passage: "#### rev*.dat files (undo data)"
+  affirmation: "Les fichiers rev*.dat contiennent les données d'annulation (undo data) des blocs."
+  statut: corrigee
+  avant: "#### rev*.dat files (cancellation data)"
+  sources:
+    - titre: "doc/files.md (revNNNNN.dat : « Block undo data »)"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/doc/files.md"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Le fichier s'écrit revNNNNN.dat dans la source et sa description est « Block undo data (custom format) » ; le titre du cours en est un résumé fidèle. Même passe : « In the event of a block abort » devenu « When a block is disconnected »."
+
+- chapitre: "Anatomy of your Bitcoin node"
+  passage: "create two new UTXOs as output (one for the payment and the other for the change"
+  affirmation: "Un paiement simple crée en général deux sorties : le paiement et le rendu de monnaie (change)."
+  statut: corrigee
+  avant: "(payment + exchange) (quiz 075)"
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System, section 9 « Combining and Splitting Value »"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. La section 9 dit « at most two outputs » et « if any » ; elle n'emploie pas le mot UTXO et ne dit pas qu'on en crée toujours deux. Extrait partiel (début de phrase non récupéré), lu sur la copie HTML du Satoshi Nakamoto Institute. Paraphrase du cours, texte laissé. Correction dans l'explication du quiz 075 seulement ; le texte disait déjà « change ». Livre blanc : « one for the payment, and one returning the change, if any, back to the sender »."
+
+# --- Understanding bitcoin.conf ---
+- chapitre: "Understanding bitcoin.conf"
+  passage: "`[main]`, `[test]` (testnet3), `[testnet4]`, `[signet]`, `[regtest]`"
+  affirmation: "Les sections réseau de bitcoin.conf sont [main], [test], [testnet4], [signet] et [regtest]."
+  statut: corrigee
+  avant: "`[bookmark]`"
+  sources:
+    - titre: "doc/bitcoin-conf.md"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/doc/bitcoin-conf.md"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Les cinq en-têtes sont confirmés ; l'extrait est tronqué, la même phrase nomme ensuite `[testnet4]`, `[signet]` et `[regtest]`. « signet » avait été traduit par erreur (marque-page)."
+
+- chapitre: "Understanding bitcoin.conf"
+  passage: "`38332` on signet"
+  affirmation: "Le port RPC par défaut sur signet est 38332."
+  statut: corrigee
+  avant: "`38332` on bookmark"
+  sources:
+    - titre: "src/chainparamsbase.cpp (signet : 38332)"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/chainparamsbase.cpp"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Port RPC par défaut de signet : 38332, confirmé (mainnet 8332, testnet3 18332, testnet4 48332, regtest 18443)."
+  consulte: 2026-12-04
+
+- chapitre: "Understanding bitcoin.conf"
+  passage: "By default, your node communicates over the clearnet, and over Tor or I2P only if a Tor or I2P router is running and configured for it."
+  affirmation: "Par défaut, le nœud n'utilise Tor ou I2P que si un routeur Tor ou I2P tourne et est configuré."
+  statut: corrigee
+  avant: "By default, your node communicates over clearnet, Tor, and I2P."
+  sources:
+    - titre: "doc/tor.md"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/doc/tor.md"
+      type: primaire
+    - titre: "doc/i2p.md"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/doc/i2p.md"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Synthèse non littérale. i2p.md exige un routeur I2P actif et l'option -i2psam (défaut : aucun). tor.md : « The following directions assume you have a Tor proxy running on port 9050. » Aucune phrase « By default… clearnet ». Paraphrase du cours, texte laissé. tor.md suppose un proxy Tor en marche (port 9050) ; i2p.md : I2P passe par -i2psam, sans défaut, et le pont SAM d'i2p « is not enabled by default; it must be started manually »."
+
+- chapitre: "Understanding bitcoin.conf"
+  passage: "your node dynamically raises its effective fee threshold and evicts the least profitable transactions first"
+  affirmation: "Quand maxmempool est atteint, le nœud évince d'abord les transactions au plus faible taux de frais."
+  statut: corrigee
+  avant: "and prioritizes the least profitable transactions"
+  sources:
+    - titre: "src/txmempool.cpp, CTxMemPool::TrimToSize"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/txmempool.cpp"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Phrase absente du fichier : c'est une paraphrase du cours. TrimToSize retire bien le pire « chunk » (GetWorstMainChunk) et relève le feerate minimal du mempool ; le sens est conforme, pas la formulation. Paraphrase du cours, texte laissé. TrimToSize retire en boucle le pire bloc (GetWorstMainChunk, au taux de frais) tant que la mempool dépasse la limite, et relève le minimum de la mempool au taux retiré."
+
+- chapitre: "Understanding bitcoin.conf"
+  passage: "(default: `0.000001` = 0.1 sat/vB since Bitcoin Core 29.1, `0.00001` = 1 sat/vB before)"
+  affirmation: "Valeur par défaut de minrelaytxfee : 0,000001 BTC/kvB (0,1 sat/vB) depuis Bitcoin Core 29.1, 0,00001 avant."
+  statut: corrigee
+  avant: "(default: `0.00001` = 1 sat/vB)"
+  sources:
+    - titre: "Bitcoin Core 29.1 release notes"
+      auteur: "Bitcoin Core"
+      date: "2025-09-04"
+      url: "https://bitcoincore.org/en/releases/29.1/"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Fait confirmé (100 sat/kvB = 0,1 sat/vB = 0.000001 BTC/kvB, publié le 2025-09-04), mais la parenthèse citée est une reformulation. La page n'écrit ni « 0.1 sat/vB » ni l'ancienne valeur de 1 sat/vB. Paraphrase du cours, texte laissé. Même correction dans le quiz 082 (réponse et mauvaise réponse inversées : 0,000001 BTC/kvB = 0,1 sat/vB est désormais la bonne)."
+
+- chapitre: "Understanding bitcoin.conf"
+  passage: "`bytespersigop=<n>`: Parameter which converts signature operations into equivalent bytes"
+  affirmation: "bytespersigop convertit les opérations de signature (sigops) en octets équivalents (défaut 20)."
+  statut: corrigee
+  avant: "converts signature transactions into equivalent bytes"
+  sources:
+    - titre: "src/init.cpp, aide de -bytespersigop ; src/policy/policy.h DEFAULT_BYTES_PER_SIGOP{20}"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/init.cpp"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. L'aide réelle de -bytespersigop est formulée autrement ; « Parameter which converts signature operations into equivalent bytes » ne figure pas dans init.cpp. Le défaut DEFAULT_BYTES_PER_SIGOP{20} est confirmé dans policy.h. Paraphrase du cours, texte laissé. « Equivalent bytes per sigop in transactions for relay and mining (default: 20) »."
+
+- chapitre: "Understanding bitcoin.conf"
+  passage: "`changetype=<legacy|p2sh-segwit|bech32|bech32m>`"
+  affirmation: "Les valeurs de changetype s'écrivent legacy, p2sh-segwit, bech32, bech32m, comme pour addresstype."
+  statut: corrigee
+  avant: "`changetype=<legacy|P2SH-SegWit|bech32|bech32m>`"
+  sources:
+    - titre: "src/outputtype.cpp (OUTPUT_TYPE_STRING_P2SH_SEGWIT = \"p2sh-segwit\") et src/wallet/init.cpp (-changetype)"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/outputtype.cpp"
+      type: primaire
+    - titre: "src/wallet/init.cpp (-changetype) et src/outputtype.cpp (OUTPUT_TYPE_STRING_*)"
+      auteur: "Bitcoin Core"
+      date: "2026-12-04"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/wallet/init.cpp"
+      reference: "branche master, argsman.AddArg(\"-changetype\")"
+      type: primaire
+      extrait: "What type of change to use (%s). Default is \"legacy\" when -addresstype=legacy, else it is an implementation detail."
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Les quatre valeurs sont confirmées dans src/outputtype.cpp (OUTPUT_TYPE_STRING_* = \"legacy\", \"p2sh-segwit\", \"bech32\", \"bech32m\"). La notation <a|b|c|d> est celle du cours ; l'aide insère la liste via FormatAllOutputTypes(). Valeur littérale de configuration : la casse compte."
+
+- chapitre: "Understanding bitcoin.conf"
+  passage: "if the node is only used for validation/relay"
+  affirmation: "disablewallet démarre Bitcoin Core sans portefeuille ni RPC de portefeuille, utile pour un nœud qui ne fait que valider et relayer."
+  statut: corrigee
+  avant: "if the node is only used for validation/release"
+  sources:
+    - titre: "src/wallet/init.cpp, aide de -disablewallet"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/wallet/init.cpp"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. « if the node is only used for validation/relay » n'apparaît pas dans le fichier : c'est un commentaire du cours. L'aide de -disablewallet ne dit que ce qui est dans l'extrait. Paraphrase du cours, texte laissé. « Do not load the wallet and disable wallet RPC calls ». « release » était une mauvaise traduction de « relais »."
+
+- chapitre: "Understanding bitcoin.conf"
+  passage: "Disable (`0`) on a purely validating node that doesn't expose any API and doesn't feed an Electrum server."
+  affirmation: "server=0 ne convient qu'à un nœud qui n'alimente pas de serveur Electrum : Electrs et Fulcrum ont besoin du RPC de bitcoind."
+  statut: corrigee
+  avant: "Disable (`0`) on a purely validating node that doesn't expose any API, or already uses an Electrum server."
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Phrase absente d'electrs config.md et du README Fulcrum : c'est un conseil du cours. electrs montre « bitcoind -server=1 -rest=1 -txindex=0 -prune=0 » ; Fulcrum exige « A supported bitcoin full node with its JSON-RPC service enabled ». Paraphrase du cours, texte laissé."
+  sources:
+    - titre: "electrs doc/config.md (authentification RPC à bitcoind par cookie)"
+      auteur: "Roman Zeyde et contributeurs"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/romanz/electrs/blob/master/doc/config.md"
+      type: primaire
+    - titre: "Fulcrum README (« A supported bitcoin full node with its JSON-RPC service enabled »)"
+      auteur: "Calin Culianu"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/cculianu/Fulcrum/blob/master/README.md"
+      type: primaire
+    - titre: "src/init.cpp, aide de -server (« Accept command line and JSON-RPC commands »)"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/init.cpp"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Understanding bitcoin.conf"
+  passage: "(e.g. `net`, `mempool`, `rpc`, `validation`...)"
+  affirmation: "Les catégories de journal de Bitcoin Core s'écrivent en minuscules, dont rpc."
+  statut: corrigee
+  avant: "`RPC`"
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Les quatre catégories net, mempool, rpc et validation sont dans la table LOG_CATEGORIES_BY_STR. La parenthèse elle-même est une liste d'exemples du cours, pas une phrase du code. Extrait abrégé ([...])."
+  sources:
+    - titre: "src/logging.cpp (table des catégories : {\"rpc\", BCLog::RPC})"
+      auteur: "Bitcoin Core"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/logging.cpp"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Understanding bitcoin.conf"
+  passage: "[Jameson Lopp's generator](https://jlopp.github.io/bitcoin-core-config-generator/)"
+  affirmation: "Le générateur de bitcoin.conf de Jameson Lopp se trouve à cette adresse."
+  statut: corrigee
+  avant: "https://jlopp.github.io/Bitcoin-core-config-generator/"
+  sources:
+    - titre: "Bitcoin Core Config Generator"
+      auteur: "Jameson Lopp"
+      date: "n.d."
+      url: "https://jlopp.github.io/bitcoin-core-config-generator/"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. L'outil existe à cette adresse, hébergé sur le compte GitHub de Jameson Lopp (dépôt jlopp/bitcoin-core-config-generator). La page récupérée n'affiche pas de nom d'auteur ; l'attribution repose sur le compte. L'ancienne adresse renvoie 404, la nouvelle 200."
+
+# --- Citations (audit des citations, 2026-12-03) ---
+
+- chapitre: "What is a Bitcoin node?"
+  passage: "Bitcoin presents itself as a [peer-to-peer](https://planb.academy/resources/glossary/peertopeer-p2p) electronic cash system. This simple sentence, which is the title of the [White Paper]"
+  affirmation: "Le titre du livre blanc de Satoshi Nakamoto est « Bitcoin: A Peer-to-Peer Electronic Cash System »."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. La phrase citée est de la prose du cours, pas de Satoshi. Seul le titre est d'origine, et il est exact ; le cours le paraphrase (« peer-to-peer electronic cash system »). Titre lu sur la transcription du Nakamoto Institute. Paraphrase du cours, texte laissé. Titre exact en tête de la page 1 du PDF. Couvre aussi le quiz 000 (réponse et explication : « Bitcoin: A Peer-to-Peer Electronic Cash System », publié en 2008), conforme."
+
+- chapitre: "What is a Bitcoin node?"
+  passage: "> The only way to confirm the absence of a transaction is to be aware of all transactions."
+  affirmation: "Le livre blanc dit que la seule façon de confirmer l'absence d'une transaction est de connaître toutes les transactions."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System, section 2 « Transactions », p. 2"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Texte exact, section 2 « Transactions ». Vérifié sur la transcription nakamotoinstitute.org/library/bitcoin/, le PDF de bitcoin.org n'ayant pas pu être lu ici ; le numéro de page (p. 2 annoncée) n'a donc pas été contrôlé. Mot pour mot dans la section 2, p. 2 : « The only way to confirm the absence of a transaction is to be aware of all transactions. »"
+
+- chapitre: "Why run your own node?"
+  passage: "> Don't trust, verify."
+  affirmation: "« Don't trust, verify » est une maxime des bitcoiners."
+  statut: attribuee
+  sources:
+    - titre: "Trust, but verify"
+      auteur: "Wikipedia"
+      date: "consulté 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Trust,_but_verify"
+      type: secondaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : le texte de la source diffère du cours. La page traite du proverbe « Trust, but verify » ; elle ne contient ni « Don't trust, verify » ni mention de Bitcoin. La maxime bitcoin en est un détournement anonyme, sans source primaire identifiée (glossaires seulement). Maxime anonyme, détournement du proverbe ; aucune source primaire n'est attendue. Texte laissé. Maxime collective, le cours ne l'attribue à personne et c'est juste. Elle détourne le proverbe russe « doveryay, no proveryay » (« Trust, but verify », popularisé par Reagan). Aucune source primaire datant son premier usage dans Bitcoin n'a été trouvée ; rien à corriger."
+
+- chapitre: "Why run your own node?"
+  passage: "> Not your node, not your rules."
+  affirmation: "« Not your node, not your rules » résume l'importance de faire tourner son propre nœud pour la gouvernance."
+  statut: contestee
+  sources:
+    - titre: "Not Your Node, Not Your Bitcoin: Why Knots Matters Now"
+      auteur: "privkey (Substack)"
+      url: "https://privkey.substack.com/p/not-your-node-not-your-bitcoin-why"
+      type: secondaire
+      extrait: "Not your node, not your rules."
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : attribution ou formulation douteuse, contestée. Slogan anonyme de la communauté Bitcoin, calqué sur « Not your keys, not your coins ». Aucune origine ni auteur identifiable ; seulement des sources secondaires (billet Substack pro-Knots vu via un résultat de recherche, page non ouverte). Texte laissé tel quel. Maxime communautaire sans auteur, calquée sur « Not your keys, not your coins » ; le cours la présente comme une formule, pas comme une citation attribuée. Aucune source d'origine trouvée ; texte laissé tel quel, rien d'inventé."

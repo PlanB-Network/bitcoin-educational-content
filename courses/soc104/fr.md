@@ -36,7 +36,7 @@ Nombreux sont ceux qui estiment que le clivage le plus marquant en Occident aujo
 
 Ainsi, pour identifier les tendances politiques des individus, on les inscrit sur une simple ligne horizontale. On se positionne à l’extrême gauche, à gauche, au centre, à droite et à l’extrême droite de la ligne, selon les différentes tendances.
 
-![Political spectrum](./assets/fr/001.webp)
+![Spectre politique linéaire : une flèche va de l’extrême gauche (radical) au centre (modéré) puis à l’extrême droite (réactionnaire)](./assets/fr/001.webp)
 
 Certains penchent vers ceux pour qui l’ordre doit être conservé et imposé à tout prix, c’est la **droite**. D’autres penchent vers ceux pour qui l’égalité doit être appliquée à tout prix, quitte à tout réformer, c’est la **gauche**.
 
@@ -60,13 +60,13 @@ Qu’en est-il des libéraux classiques et des écoles de pensée contemporaines
 
 En son temps, l’économiste et député Frédéric Bastiat disait qu’il votait tantôt avec la gauche, tantôt avec la droite, selon le projet de loi discuté. 
 
-![Frédéric Bastiat](./assets/fr/002.webp)
+![Gravure en noir et blanc de Frédéric Bastiat, portrait en buste en redingote et cravate nouée](./assets/fr/002.webp)
 
 Cela ne voulait pas dire qu’il était centriste ni social-démocrate. Bastiat était fermement opposé à tout étatisme, à tout dirigisme quel qu’il soit. Il était favorable à un maximum de libertés économiques et de libertés personnelles compatibles avec le respect d’autrui, car il considérait que l’ordre social pouvait émerger d’en bas, par l’initiative privée, la coopération sociale et la responsabilité individuelle, avec un minimum de lois.
 
 Prenons un autre exemple : **Bitcoin est-il de droite ou de gauche ?**
 
-![Bitcoin](./assets/fr/003.webp)
+![Logo de Bitcoin : un B barré orange dans un cercle orange](./assets/fr/003.webp)
 
 Indéniablement, bitcoin est un projet de rupture avec la politique monétaire actuelle. Donc c’est un projet politique. Mais il est difficile de placer Bitcoin sur un simple axe linéaire allant de l'extrême gauche à l'extrême droite.
 
@@ -79,7 +79,7 @@ En réalité, la dichotomie traditionnelle entre la droite et la gauche, est ina
 
 De plus, un simple axe linéaire qui va de gauche à droite ne fonctionne pas bien, car des idéologies comme le fascisme et le communisme ont des similitudes (totalitarisme) qui ne sont pas apparentes sur un tel axe.
 
-![Spectre politique en fer à cheval](./assets/fr/004.webp)
+![Spectre politique en fer à cheval : communisme et fascisme se rejoignent presque aux deux extrémités, sous le centrisme](./assets/fr/004.webp)
 
 Par ailleurs, bien que la droite soit sans doute plus libérale économiquement que la gauche, les deux camps partagent une même méfiance à l'égard du marché libre, de la liberté contractuelle, de la propriété privée et un même attrait pour l'interventionnisme étatique. Pour les gouvernants, qu'ils soient de droite ou de gauche, tout problème trouve sa solution dans une nouvelle réglementation ou un nouvel impôt, plutôt que dans l'autorégulation des interactions individuelles.
 
@@ -126,15 +126,15 @@ Dans toutes ces questions, il y a un sujet central et déterminant qui apparait 
 
 La question politique fondamentale qui doit se poser est donc la suivante : **Qui doit décider ? ** Pour le dire autrement : **Est-ce que vous prenez les décisions importantes concernant votre vie personnelle et sociale, ou est-ce quelqu'un d'autre qui les prend pour vous ?**
 
-En 1966, dans *Révolte sur la Lune* (The Moon is a Harsh Mistress), le romancier Robert Heinlein développe l'idée que les gouvernements finissent toujours par accumuler du pouvoir et contrôler les citoyens, ce qu'il qualifie d’inévitable maladie des êtres humains .
+Le romancier Robert Heinlein, auteur de *Révolte sur la Lune* (The Moon is a Harsh Mistress, 1966), un roman de révolte libertarienne, a résumé dans *Time Enough for Love* (1973), à travers les carnets de son personnage Lazarus Long, ce qui constitue selon lui la véritable ligne de fracture politique.
 
-![The Moon is a Harsh Mistress](./assets/fr/005.webp)
+![Couverture du roman The Moon is a Harsh Mistress de Robert Heinlein : une fusée décolle devant une planète](./assets/fr/005.webp)
 
-Il observe que le genre humain se divise politiquement entre ceux qui veulent contrôler la vie des autres, et ceux qui n’éprouvent pas ce désir  
+Dans ces carnets, il observe que le genre humain se divise politiquement entre ceux qui veulent contrôler la vie des autres, et ceux qui n’éprouvent pas ce désir  
 
 > The human race divides politically into those who want people to be controlled and those who have no such desire.
 
-![The Moon is a Harsh Mistress quote](./assets/fr/006.webp)
+![Citation de Robert A. Heinlein (The Moon is a Harsh Mistress, 1966) : « Il n’y a pire tyrannie que de forcer un homme à payer pour ce qu’il ne veut pas »](./assets/fr/006.webp)
 
 Or à l’heure actuelle, tous les partis politiques, qu’ils soient de gauche, du centre ou de droite, défendent le droit de l’État de gouverner la vie des gens et d’intervenir sur tous les sujets par des réglementations et des taxes. Dans les médias traditionnels, on trouve la même chose : le cadre de référence est étatiste.
 
@@ -158,9 +158,9 @@ C’est ce qu’a bien compris David Nolan, fondateur du Libertarian Party en 
 
 Son idée est d’ajouter à l’axe gauche-droite un deuxième axe liberté/pouvoir qui va de l’étatisme en bas (point zéro) au libertarianisme au sommet. Plus on s’éloigne du point zéro, plus le positionnement idéologique est favorable aux libertés.
 
-![Graphique](./assets/fr/007.webp)
+![Diagramme de Nolan : libertarien en haut, gauche (socialiste) et droite (conservateur) sur les côtés, étatiste en bas, centriste au milieu](./assets/fr/007.webp)
 
-![Graphique](./assets/fr/008.webp)
+![Diagramme de Nolan traduit du World’s Smallest Political Quiz : thèmes sociaux et économiques notés de 0 à 100, de l’étatiste au libertarien](./assets/fr/008.webp)
 
 Le diagramme est à un carré divisé en cinq sections, avec une étiquette attribuée à chacune des sections suivantes :
 -	En bas : l’étatisme le plus autoritaire, voire totalitaire, correspondant à ceux qui soutiennent une très faible liberté économique et personnelle. 
@@ -186,12 +186,12 @@ Exemples d’activité économique : créer une entreprise ; acheter une maison 
 - **À droite de l'axe** (vers le 100 sur les Thèmes économiques) : préférence pour la **liberté économique**. Cela signifie que l'on souhaite moins d'intervention de l'État dans l'économie, moins de régulations, moins d'impôts, et une plus grande liberté pour les entreprises et les individus à produire, échanger et consommer. On met l'accent sur le marché libre, la propriété privée et la concurrence comme moteurs de la prospérité.
   - *Figures emblématiques :* Margaret Thatcher (UK), Ronald Reagan (USA), Javier Milei (Argentine).
 
-![Right Graphique](./assets/fr/009.webp)
+![Diagramme de Nolan : Thatcher, Reagan et Trump placés à droite, Milei plus haut vers la liberté économique et personnelle](./assets/fr/009.webp)
 
 - **À gauche de l'axe** (vers le 0 sur les Thèmes économiques) : préférence pour une **intervention étatique forte dans l'économie**. Cela implique des régulations, des impôts élevés pour financer des services publics (santé, éducation, transport), des nationalisations, et une redistribution des richesses. L'objectif est souvent de réduire les inégalités et de garantir une certaine justice sociale.
   - *Figures emblématiques :* Franklin D. Roosevelt (USA), Jean Jaurès (France), Bernie Sanders, Barack Obama.
 
-![Left Graphique](./assets/fr/010.webp)
+![Diagramme de Nolan : Barack Obama et F. D. Roosevelt placés à gauche, côté forte intervention de l’État dans l’économie](./assets/fr/010.webp)
 
 ### Les libertés personnelles et sociétales
 
@@ -203,13 +203,13 @@ La catégorie des libertés personnelles comprend ce que vous faites dans vos re
   - *Figures emblématiques :* Nelson Mandela, Simone Veil, Noam Chomsky.
 
 
-![Left Libertes Graphique](./assets/fr/011.webp)    
+![Diagramme de Nolan : Nelson Mandela, Simone Veil et Noam Chomsky placés à gauche, côté libertés personnelles](./assets/fr/011.webp)    
 
 - **En bas de l'axe** (vers le 0 sur les Thèmes sociétaux) : préférence pour **l'ordre, la sécurité, et les valeurs traditionnelles**. L'État a un rôle à jouer pour encadrer les mœurs, maintenir l'ordre public, et parfois défendre une certaine vision de la moralité ou de la tradition, y compris par la violence. On peut y retrouver des positions en faveur de la peine de mort, de restrictions sur l'immigration, ou d'une promotion dirigiste de la famille traditionnelle .
   - *Figures emblématiques :* Joseph de Maistre (philosophe contre-révolutionnaire français) – pour ses idées sur l'ordre divin et l'autorité. Certains dirigeants autoritaires contemporains comme Vladimir Poutine en Russie ou Xi Jinping en Chine.
 
 
-![Libertes Graphique](./assets/fr/012.webp)
+![Diagramme de Nolan : Vladimir Poutine et Xi Jinping placés en bas, dans la zone autoritaire](./assets/fr/012.webp)
 
 ## Êtes-vous étatiste de droite ou de gauche ?
 
@@ -233,7 +233,7 @@ Or c’est la définition même de l’étatisme : le fait d’utiliser la légi
 
 C’est pourquoi on peut dire que les uns sont des **étatistes de droite**, les autres des **étatistes de gauche** ou du centre.
 
-![Libertes Graphique](./assets/fr/013.webp)
+![Diagramme de Nolan : gauche, centre et droite tous marqués « étatiste », seul le haut libertarien y échappe](./assets/fr/013.webp)
 
 Pour les uns c’est au nom de la défense de la civilisation, pour les autres c’est au nom de la défense de la classe ouvrière, de la nature, ou des opprimés. Et les centristes approuvent cela également, quand ça les arrange.
 
@@ -260,7 +260,7 @@ Le libertarien conservateur sur le plan culturel peut désapprouver moralement c
 
 En pratique, des figures comme Ron Paul ou des penseurs comme Rothbard et Hoppe aux États-Unis ont tenté de concilier ces deux visions, en défendant à la fois des valeurs traditionnelles et une liberté individuelle maximale.
 
-![Libertes Graphique](./assets/fr/014.webp)
+![Diagramme de Nolan : Hoppe, Rothbard et Ron Paul placés en haut à droite, entre conservateur et libertarien](./assets/fr/014.webp)
 
 ## Êtes-vous libéral ou libertarien ?
 <chapterId>d382c40b-78ce-416f-9f63-6ad43768406b</chapterId>
@@ -334,7 +334,7 @@ Les chapitres suivants expliquent comment définir les familles politiques de ma
 
 ![video](https://www.youtube.com/watch?v=-JBJDQqgH_k)
 
-![Socialistes Graphique](./assets/fr/015.webp)
+![Diagramme de Nolan : la zone progressiste, à gauche, colorée en rouge](./assets/fr/015.webp)
 
 - **Les libertés :** assez fortes dans le domaine sociétal mais faibles dans le domaine économique.
 - **Valeurs cardinales :** l’égalité, le progrès, la justice sociale, la solidarité.
@@ -357,14 +357,14 @@ Le New Deal de Franklin Delano Rossevelt a joué un rôle dans la formation d’
 Selon Bernie Sanders, *ces réformes, sont devenues le tissu social de la nation et le fondement de la classe moyenne* américaine.
 
 
-> Le socialisme est la méthode qui substitue, à la propriété individuelle des moyens de production et d'échange, la propriété sociale.  — Léon Blum, *À l'échelle humaine*, 1945.
+> Toute société qui prétend donner aux hommes la liberté doit commencer par leur garantir l'existence.  — Léon Blum, *Nouvelles conversations de Goethe avec Eckermann*, 1901.
 
 ## Les conservateurs
 <chapterId>4e068cd8-a5c3-44f8-ac77-309f249a59eb</chapterId>
 
 ![video](https://www.youtube.com/watch?v=G-9CnoEcfqQ)
 
-![Conservateurs Graphique](./assets/fr/016.webp)
+![Diagramme de Nolan : la zone conservatrice, à droite, colorée en bleu](./assets/fr/016.webp)
 
 - **Libertés :** elles sont fortes dans le domaine économique mais faibles dans le domaine sociétal.
 
@@ -396,7 +396,7 @@ Certains revendiquent ainsi désormais l’étiquette de *paléoconservateurs*, 
 
 ![video](https://www.youtube.com/watch?v=ftE1NG34yno)
 
-![Libertariens Graphique](./assets/fr/017.webp)
+![Diagramme de Nolan : la zone libertarienne, en haut, colorée en jaune](./assets/fr/017.webp)
 
 - **Libertés :** elles sont fortes dans les deux domaines, sociétal et économique.
 
@@ -425,7 +425,7 @@ Cependant, toutes deux s'accordent sur le principe fondamental de souveraineté 
 
 ![video](https://www.youtube.com/watch?v=ZJVwYWhdhrU)
 
-![Centristes Graphique](./assets/fr/018.webp)
+![Diagramme de Nolan : la zone centriste, au milieu, colorée en gris clair](./assets/fr/018.webp)
 
 - **Libertés :** Ils soutiennent modérément les libertés individuelles et économiques.
 
@@ -454,7 +454,7 @@ Sur le plan philosophique, on peut se référer au très célèbre philosophe po
 
 Ses deux principes de justice (liberté égale pour tous et principe de différence permettant des inégalités uniquement si elles bénéficient aux plus désavantagés) incarnent cette tentative de synthèse entre libéralisme et égalitarisme.
 
-Le concept de **consensus par recoupement** (ou overlapping consensus en anglais) est également central dans la pensée de John Rawls, notamment dans son ouvrage *Libéralisme politique* (1993). Voici une citation qui illustre ce concept :
+Le concept de **consensus par recoupement** (ou overlapping consensus en anglais) est également central dans la pensée de John Rawls, notamment dans son ouvrage *Libéralisme politique* (1993). En résumé (paraphrase, et non les mots de Rawls lui-même) :
 
 > Un consensus par recoupement est atteint lorsque les citoyens, bien qu’ils adhèrent à différentes doctrines compréhensives, religieuses ou philosophiques, convergent néanmoins sur un ensemble de principes politiques de justice qu’ils peuvent tous endosser à partir de leurs propres perspectives.
 
@@ -467,7 +467,7 @@ Il veut démontrer qu'il est possible de concilier des doctrines fondamentales i
 
 Il est important de noter ici que le terme totalitarisme fait référence à un système politique et non à une idéologie politique au sens où l'on parle de conservatisme ou de centrisme. Un régime totalitaire est caractérisé par un contrôle étendu et coercitif de l'État sur tous les aspects de la vie publique et privée.
 
-![regimes totalitaires Graphique](./assets/fr/019.webp)
+![Diagramme de Nolan : la zone autoritaire, en bas, colorée en gris foncé, celle des régimes totalitaires](./assets/fr/019.webp)
 
 - **Libertés :** les régimes totalitaires soutiennent un contrôle gouvernemental très fort sur la vie personnelle et économique. Il y a totalitarisme quand l’Etat dirige tout dans la société et dispose d’un pouvoir sans limite.
 - **Philosophie :** les totalitaires pensent que l'autorité centralisée est seule à même de garantir l'ordre et l'équité, tandis que la liberté est facteur de désordre. Ils veulent que l'État contrôle tous les aspects de la vie économique et personnelle car ils croient qu'un tel contrôle est plus susceptible de donner naissance à une société idéale. Ce sont des régimes révolutionnaires qui justifient la violence au motif que le système existant avant était entièrement mauvais et qu’il faut instaurer un nouveau modèle par la table rase. Ils ne peuvent tolérer une diversité excessive d’opinions ou toute expression qui remet en question leur autorité. 
@@ -669,7 +669,7 @@ Les langues, par exemple ou les coutumes, sont des choses créées par l'homme. 
 
 **La connaissance dispersée**
 
-> La connaissance n'existe jamais sous une forme concentrée ou intégrée, mais uniquement comme fragments dispersés de connaissances incomplètes et fréquemment contradictoires que possèdent tous les individus distincts. 
+> La connaissance des circonstances dont nous devons faire usage n'existe jamais sous une forme concentrée ou intégrée, mais uniquement comme fragments dispersés de connaissances incomplètes et fréquemment contradictoires que possèdent tous les individus distincts. 
 >
 >F. Hayek, L’utilisation de la connaissance dans la société, 1945
 
@@ -704,7 +704,7 @@ Pour les libertariens la vraie régulation de la société n’est pas la démoc
 ![video](https://www.youtube.com/watch?v=PsEfNf5xHdk)
 
 L'individualisme et le collectivisme représentent deux visions fondamentalement opposées de la relation entre l'individu et la société. 
-L’économiste autrichien Ludwig Von Mises avait l’habitude de dire : Seul l’individu pense, seul il raisonne, seul il agit.
+L’économiste autrichien Ludwig Von Mises a écrit dans *Le Socialisme* (1922) : *Seul l’individu pense. Seul l’individu raisonne. Seul l’individu agit.*
 
 Il en résulte qu’une collectivité n'a pas d'existence ni de réalité, autre que les actions des individus qui en sont membres. La société n’a pas de volonté ni de pensée. Toutes les actions collectives doivent être expliquées à partir de leurs composants individuels. On ne saurait parler de *l’action de l’Etat, d’un pays ou d’une entreprise, d’un syndicat* : ce sont toujours des individus qui agissent.
 
@@ -733,7 +733,7 @@ Il y a ainsi pour Mises des collectivismes de droite et de gauche. Le national-s
 À partir de cette distinction, on peut analyser les familles politiques de la manière suivante : 
 *Deux conceptions opposées de la société resteront toujours inconciliables : la conception individualiste - pour laquelle l'homme est un être de raison et de liberté, capable d'organiser lui-même ses rapports avec les autres hommes - et la conception collectiviste, d'après laquelle la **société** existe indépendamment des hommes qui la composent, de leurs désirs, de leurs volontés. La conception collectiviste a connu certaines de ses concrétisations les plus monstrueuses dans le totalitarisme marxiste, mais, malgré les apparences, c'est aussi à elle que se rattache la social-démocratie.* Pascal Salin, Libéralisme.
 
-De façon similaire, dans son ouvrage La Société ouverte et ses ennemis (1945), le philosophe Karl Popper écrivait : *J'appelle société close la société magique ou tribale, et société ouverte, celle où les individus sont confrontés à des décisions personnelles.* (Tome I, p.199). 
+De façon similaire, dans son ouvrage La Société ouverte et ses ennemis (1945), le philosophe Karl Popper écrivait : *Dans ce qui suit, la société magique, tribale ou collectiviste sera aussi appelée société close, et la société où les individus sont confrontés à des décisions personnelles, société ouverte.* (Tome I, p.199). 
 Selon Karl Popper, la société ouverte et la société close sont des concepts fondamentaux qui décrivent des principes d'organisation sociale radicalement différents, sans possibilité de synthèse entre elles :
   -	La société close est une société qui refuse par principe la liberté critique des individus, les échanges avec l'extérieur, les progrès et la diversité qui en résultent. C’est un modèle sociétal ancré dans une mentalité collective qui craint le changement, rejette la critique et la responsabilité individuelle, et idéalise un ordre statique et harmonieux, souvent tribal.
   -	La société ouverte est caractérisée par l'aptitude de l'homme à exercer un jugement critique, à pratiquer une responsabilité individuelle. Avec elle s'impose donc un nouveau principe d'organisation sociale fondé sur le primat de la responsabilité, du libre choix de ses valeurs, de ses croyances, de ses échanges et de ses relations, dans le cadre de règles abstraites de juste conduite.
@@ -764,11 +764,11 @@ Au terme de ce cours, il nous parait essentiel d’aborder la question du positi
 Bitcoin est une [cryptomonnaie](https://planb.academy/resources/glossary/cryptocurrency) décentralisée, créée par Satoshi Nakamoto en 2008, qui permet des transactions financières sans tiers, de confiance, de [pair à pair](https://planb.academy/resources/glossary/peertopeer-p2p). 
 Bitcoin est contrôlé par un protocole logiciel [open source](https://planb.academy/resources/glossary/foss), sans CEO, sans siège social, sans budget marketing, sans autorité désignée. Ce qui signifie qu'aucune entité politique ou gouvernement n'en a le contrôle.
 
-Cette neutralité est déconcertante pour certains et peut laisser penser qu’il s’agit d’une technologie apolitique, comme l’Internet au XXe siècle ou l’imprimerie au XIVe siècle.
+Cette neutralité est déconcertante pour certains et peut laisser penser qu’il s’agit d’une technologie apolitique, comme l’Internet au XXe siècle ou l’imprimerie au XVe siècle.
 
 Si Bitcoin en lui-même n’est ni de droite, ni de gauche, ni d’aucune religion, il a malgré tout été inventé pour résoudre un problème, celui de la confiance dans les échanges financiers et les entités centralisées. Et c’est en soi un problème politique.
 
-![Bitcoin Whitepaper Abstract](./assets/fr/020.webp)
+![En-tête du livre blanc Bitcoin: A Peer-to-Peer Electronic Cash System et son résumé : un paiement en ligne sans institution financière](./assets/fr/020.webp)
 
 À la lecture du [White Paper](https://planb.academy/resources/glossary/white-paper) de Satoshi Nakamoto, on voit que Bitcoin a été pensé pour offrir une protection novatrice face à deux menaces contemporaines majeures : la surveillance généralisée et l'accélération de la création monétaire artificielle.
 
@@ -776,7 +776,7 @@ Si Bitcoin en lui-même n’est ni de droite, ni de gauche, ni d’aucune religi
 
 2. Bitcoin permet à chacun de protéger son épargne contre la spoliation de la propriété privée qu'incarne l'[inflation](https://planb.academy/resources/glossary/inflation) monétaire. Il est une tentative de contester la mainmise de l'État sur la gestion de la monnaie en tant qu'instrument d'échange et donc de concurrencer l'État. La crise financière de 2008 et la pandémie de Covid 19 ont permis de mettre en évidence les failles du système actuel. Les milliers de milliards de dollars imprimés à partir de rien pour empêcher l’économie de s’effondrer davantage ont eu ensuite des effets dévastateurs, que nous payons encore.
 
-![Bitcoin Counterflow Abstract](./assets/fr/021.webp)
+![Graphique de Bitcoin Counterflow : le cours du bitcoin suit la hausse de la masse monétaire M2 mondiale, avec son taux de croissance annuel](./assets/fr/021.webp)
 
 Ainsi Bitcoin est bien plus qu’une technologie financière, c’est un projet pour changer le monde, pour l'améliorer. C’est un projet politique ambitieux de redéfinition des rapports de pouvoir entre individus et institutions :
 
@@ -786,9 +786,9 @@ Cette citation de Satoshi Nakamoto est fondamentale pour comprendre la philosoph
 
 Le point de départ de la démarche intellectuelle de Satoshi Nakamoto, c'est donc la trop grande confiance des gens dans la monnaie fiat et la fausse croyance que l'Etat peut résoudre les crises. En effet, dans le premier bloc miné de l'histoire de Bitcoin, Satoshi Nakamoto a inséré une phrase symbolique issue d'un article paru à la Une du London Times : 
 
-> Le Times 03/Jan/2009 Chancelier à l'aube d'un deuxième plan de sauvetage des banques.
+> The Times 03/Jan/2009 Chancellor on brink of second bailout for banks
 
-![Genesis Block Title](./assets/fr/022.webp)
+![Une du Times du 3 janvier 2009 : « Le chancelier au bord d’un deuxième sauvetage des banques », titre repris dans le bloc de genèse](./assets/fr/022.webp)
 
 L'inclusion de ce titre dans le [bloc de genèse](https://planb.academy/resources/glossary/genesis-block) est sujette à interprétation. Mais elle peut apparaître comme un commentaire de Satoshi sur les échecs des institutions financières traditionnelles et comme une déclaration de l'objectif de Bitcoin : offrir une alternative aux systèmes bancaires centralisés.
 
@@ -825,17 +825,17 @@ Ils apparaissent dans un contexte où les technologies de l'information et de la
 
 L’idée était de rendre l'anonymat et la liberté financière accessibles à tous grâce aux outils cryptographiques numériques. De cette façon les pouvoirs gouvernementaux n'auraient aucun contrôle sur les activités en ligne.
 
-La première liste de diffusion Cypherpunk, dont Satoshi faisait partie et où il a partagé pour la première fois le livre blanc de Bitcoin, a été lancée en 1992 par Tim May et Eric Hughes. Leur objectif était de soutenir la création de nouveaux logiciels pour protéger la vie privée.
+La première liste de diffusion Cypherpunk a été lancée en 1992 par Tim May et Eric Hughes. Leur objectif était de soutenir la création de nouveaux logiciels pour protéger la vie privée. C'est sur une liste apparentée, la Cryptography mailing list, que Satoshi Nakamoto a partagé pour la première fois le livre blanc de Bitcoin, en 2008.
 
 Le Manifeste Cypherpunk, rédigé par Eric Hughes en 1993, résume bien leur philosophie :
 
-> La vie privée est essentielle à une société ouverte à l'ère de l'électronique (…) Nous ne pouvons pas attendre des gouvernements, des entreprises ou d'autres grandes organisations anonymes qu'ils nous garantissent la confidentialité (…) Mon objectif principal pour les Cypherpunks, est de faire en sorte que les gens défendent leur confidentialité, plutôt que de compter sur quelqu'un d'autre pour leur fournir.
+> La vie privée est nécessaire à une société ouverte à l’ère électronique. [...] Nous ne pouvons pas attendre des gouvernements, des entreprises ou d’autres grandes organisations sans visage qu’ils nous accordent la vie privée par bienveillance.
 >
->Eric Hughes - Cypherpunk Mailinglist, le 23 mars 1993.
+>Eric Hughes, Un manifeste cypherpunk, 9 mars 1993.
 
-Et il ajoute : 
+Le manifeste affirme aussi que la confidentialité dans une société ouverte exige des systèmes de transactions anonymes. Jusqu'à présent, l'argent liquide a été le principal système de ce type.
 
-> la confidentialité dans une société ouverte exige des systèmes de transactions anonymes. Jusqu'à présent, l'argent liquide a été le principal système de ce type.
+Les cypherpunks en tirent la conclusion : dans une société numérique où l'argent liquide disparaît, **il faut inventer une monnaie numérique dotée des mêmes propriétés d'anonymat**, et le manifeste cite la monnaie électronique parmi les outils qu'ils construisent. C'est précisément ce qu'apportera Bitcoin.
 
 C’est pourquoi la [cryptographie](https://planb.academy/resources/glossary/cryptography) sera utilisée comme un outil de résistance contre les formes de contrôle étatique et corporatif. Elle permet de s'assurer que chaque partie à une transaction n'ait connaissance que de ce qui est strictement nécessaire à cette transaction. 
 
@@ -845,9 +845,9 @@ Ils prônent un modèle où la confiance est placée dans des systèmes cryptogr
 
 #### La méthode des cypherpunks
 
-> Les Cypherpunks écrivent du code,
+> Les Cypherpunks écrivent du code.
 
-proclame Éric Hughes en conclusion de son manifeste.
+Telle est la formule au cœur du manifeste d'Éric Hughes.
 
 Pour lui, le chemin passe par la construction active de systèmes anonymes qui rendent les divisions politiques arbitraires sans importance et inutiles. Le code est fondé sur l'application de la cryptographie pour transformer l'idée abstraite de la liberté en une nouvelle réalité économique et sociétale.
 
@@ -857,13 +857,13 @@ Politiquement ils cherchent à construire des réseaux décentralisés où les d
 
 Cette philosophie de liberté et de construction active, héritée des Cypherpunks, sera incarnée par Satoshi Nakamoto en 2008, avec l’invention de Bitcoin. Il est le premier à concrétiser l'idée d'une monnaie électronique non censurable et souveraine.
 
-![Cypherpunk Diagramme](./assets/fr/023.webp)
+![Diagramme de Nolan : les cypherpunks placés tout en haut, sur la bordure libertarienne, entre gauche et droite](./assets/fr/023.webp)
 
 Bitcoin limite le pouvoir étatique en offrant une alternative monétaire décentralisée, pseudonyme et difficile à contrôler. Qu’il soit adopté par des militants de droite ou de gauche, par des défenseurs de la liberté ou de l’égalité, ou simplement par des épargnants sans étiquette politique, il donne aux individus la possibilité de s'émanciper du système financier traditionnel et de retrouver la maîtrise de leur argent.
 
 De ce point de vue, sans se revendiquer explicitement d'un camp politique, Bitcoin porte en lui les germes d'une révolution silencieuse et rejoint le haut du cadran, dans le diagramme de Nolan.
 
-![Politique Diagramme](./assets/fr/024.webp)
+![Diagramme de Nolan : le logo de Bitcoin placé tout en haut, dans la zone libertarienne](./assets/fr/024.webp)
 
 ## Qui devrait décider ?
 <chapterId>cfc7688e-d647-4af1-880d-c70d3ae7d823</chapterId>
@@ -904,7 +904,7 @@ Ainsi Bitcoin, grâce à son offre fixe et sa nature décentralisée, représent
 
 Finalement, Bitcoin n'est pas un projet politique classique, au sens d'une initiative étatique ou coercitive. C'est une technologie qui permet aux individus de décider par eux-mêmes, ce qui a, paradoxalement, des conséquences politiques profondes en limitant les pouvoirs centralisés et dominateurs.
 
-![Leonard Read Quote](./assets/fr/025.webp)
+![Citation de Leonard Read (FEE) : « La gauche et la droite décrivent toutes deux des positions autoritaires ; la liberté n’a pas de rapport horizontal à l’autoritarisme »](./assets/fr/025.webp)
 
 # Section finale
 

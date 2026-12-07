@@ -108,7 +108,7 @@ Il y a deux aspects majeurs de la décentralisation dans le Bitcoin : La décent
 La décentralisation des mineurs fait référence au fait que le traitement des [transactions](https://planb.academy/resources/glossary/transaction-tx) n'est ni effectué ni coordonné par une entité centrale. La décentralisation des noeuds complets fait référence au fait que la validation des [blocs](https://planb.academy/resources/glossary/block), c'est-à-dire les données produites par les mineurs, est effectuée à la périphérie du réseau, en fin de compte par ses utilisateurs, et non par quelques autorités de confiance.
 
 
-![](assets/fr/001.webp)
+![Illustration de boîtes noires lumineuses reliées par des câbles en une toile dense, image du réseau décentralisé de nœuds de Bitcoin](assets/fr/001.webp)
 
 
 ### La décentralisation des mineurs
@@ -158,7 +158,7 @@ La résistance à la censure grâce à la décentralisation est ce qui différen
 
 Il utilise ici l'expression étrange de "serveur distribué d'horodatage pair à pair". Le mot clé est ici *distribué*, ce qui, dans ce contexte, signifie qu'il n'y a pas de point de contrôle central. Nakamoto explique ensuite comment la [preuve de travail](https://planb.academy/resources/glossary/proof-of-work) est la solution.
 
-Pourtant, personne ne l'explique mieux que [Gregory Maxwell sur Reddit](https://www.reddit.com/r/Bitcoin/comments/ddddfl/question_on_the_vulnerability_of_bitcoin/f2g9e7b/), où il répond à quelqu'un qui propose de limiter la [puissance de Hash](https://planb.academy/resources/glossary/hashrate) des mineurs pour éviter les attaques potentielles de 51 % :
+Pourtant, personne ne l'explique mieux que [Gregory Maxwell sur Reddit](https://www.reddit.com/r/Bitcoin/comments/ddddfl/question_on_the_vulnerability_of_bitcoin/f2g9e7b/), où il répond à quelqu'un qui propose de limiter la [puissance de hachage](https://planb.academy/resources/glossary/hashrate) des mineurs pour éviter les attaques potentielles de 51 % :
 
 
 > Un système décentralisé comme Bitcoin utilise une élection publique. Mais on ne peut pas se contenter d'un vote des "gens" dans un système décentralisé, car il faudrait alors qu'une partie centralisée autorise les gens à voter. Bitcoin utilise plutôt un vote de puissance informatique, car il est possible de vérifier la puissance informatique sans l'aide d'un système centralisé
@@ -232,7 +232,7 @@ Tant que vous respectez les règles, vous êtes libre de l'utiliser comme bon vo
 À tous les niveaux, essayer d'imposer des restrictions sur qui peut utiliser Bitcoin pour quoi que ce soit nuira à Bitcoin au point qu'il ne sera plus à la hauteur de sa proposition de valeur.
 
 
-Pieter Wuille https://Bitcoin.stackexchange.com/a/92055/69518 [répond à une question sur la Stock Exchange] sur la façon dont la Blockchain est liée aux bases de données normales. Il explique comment l'absence de permission est possible grâce à l'utilisation de la preuve de travail en combinaison avec des incitations économiques.
+Pieter Wuille https://Bitcoin.stackexchange.com/a/92055/69518 [répond à une question sur la Stack Exchange] sur la façon dont la Blockchain est liée aux bases de données normales. Il explique comment l'absence de permission est possible grâce à l'utilisation de la preuve de travail en combinaison avec des incitations économiques.
 
 
 Il conclut :
@@ -266,7 +266,7 @@ La façon dont Bitcoin fonctionne grâce à la décentralisation ressemble à l'
 Elle souligne que de nombreux systèmes, qu'ils soient naturels ou artificiels, peuvent fonctionner sans chef et le font, et qu'ils sont puissants et résistants. Chaque individu n'interagit qu'avec son environnement immédiat, mais ensemble, ils forment quelque chose de formidable.
 
 
-![](assets/fr/002.webp)
+![Un grand banc de poissons bleus aux nageoires jaunes nageant ensemble, aucun d’entre eux en tête](assets/fr/002.webp "Les bancs de poissons n’ont pas de chef")
 
 
 
@@ -291,25 +291,25 @@ Les systèmes décentralisés peuvent être difficiles à comprendre, mais il ex
 
 
 
-![](assets/fr/003.webp)
+![Illustration d’une poignée de main entre deux hommes en costume, deux lézards enroulés autour de leurs mains, en ouverture du chapitre sur l’absence de confiance](assets/fr/003.webp)
 
 
-Ce chapitre analyse le concept d'absence de confiance, ce qu'il signifie du point de vue de l'informatique et pourquoi Bitcoin doit être Trustless pour conserver sa proposition de valeur.
+Ce chapitre analyse le concept d'absence de confiance, ce qu'il signifie du point de vue de l'informatique et pourquoi Bitcoin doit être sans confiance pour conserver sa proposition de valeur.
 
-Nous discuterons ensuite de ce que signifie utiliser Bitcoin d'une manière Trustless, et du type de garanties qu'un noeud complet peut ou ne peut pas vous donner.
+Nous discuterons ensuite de ce que signifie utiliser Bitcoin d'une manière sans confiance, et du type de garanties qu'un noeud complet peut ou ne peut pas vous donner.
 
 Dans la dernière section, nous examinerons l'interaction réelle entre Bitcoin et les logiciels ou les utilisateurs réels, ainsi que la nécessité de faire des compromis entre la commodité et l'absence de confiance pour obtenir quoi que ce soit.
 
 
-Les gens disent souvent des choses comme "Bitcoin est génial parce que c'est Trustless".
+Les gens disent souvent des choses comme "Bitcoin est génial parce que c'est sans confiance".
 
 
-Qu'entend-on par Trustless ? Pieter Wuille explique ce terme très répandu sur [Stack Exchange](https://Bitcoin.stackexchange.com/a/45674/69518) :
+Qu'entend-on par « sans confiance » ? Pieter Wuille explique ce terme très répandu sur [Stack Exchange](https://Bitcoin.stackexchange.com/a/45674/69518) :
 
 
-> La confiance dont nous parlons dans "Trustless" est un terme technique abstrait. Un système distribué est appelé Trustless lorsqu'il ne nécessite aucune partie de confiance pour fonctionner correctement.
+> La confiance dont nous parlons dans "sans confiance" est un terme technique abstrait. Un système distribué est appelé sans confiance lorsqu'il ne nécessite aucune partie de confiance pour fonctionner correctement.
 
-En bref, le terme *Trustless* fait référence à une propriété du protocole Bitcoin qui lui permet de fonctionner logiquement sans "aucune partie de confiance". Cela diffère de la confiance que vous devez inévitablement accorder au logiciel ou au matériel que vous utilisez. Ce dernier aspect de la confiance sera abordé plus loin dans ce chapitre.
+En bref, le terme *trustless* fait référence à une propriété du protocole Bitcoin qui lui permet de fonctionner logiquement sans "aucune partie de confiance". Cela diffère de la confiance que vous devez inévitablement accorder au logiciel ou au matériel que vous utilisez. Ce dernier aspect de la confiance sera abordé plus loin dans ce chapitre.
 
 
 Dans les systèmes centralisés, nous nous appuyons sur la réputation d'un acteur central pour nous assurer qu'il veillera à la sécurité ou qu'il fera marche arrière en cas de problème, ainsi que sur le système juridique pour sanctionner toute violation. Ces exigences de confiance sont problématiques dans les systèmes décentralisés pseudonymes, il n'y a pas de possibilité de recours et il ne peut donc pas y avoir de confiance. Dans l'introduction du [livre blanc Bitcoin](https://Bitcoin.org/bitcoin.pdf), Satoshi Nakamoto décrit ce problème :
@@ -323,7 +323,7 @@ confiance.
 Il semble que nous ne puissions pas avoir un système décentralisé basé sur la confiance, et c'est pourquoi l'absence de confiance est importante dans Bitcoin.
 
 
-Pour utiliser Bitcoin de manière Trustless, vous devez faire fonctionner un nœud Bitcoin à validation complète. Ce n'est qu'alors que vous pourrez vérifier que les blocs que vous recevez des autres suivent les règles du consensus ; par exemple, que le calendrier d'émission des pièces est respectée et qu'il n'y a pas de double dépense sur la Blockchain. Si vous ne gérez pas de noeud complet, vous confiez la vérification des blocs Bitcoin à quelqu'un d'autre et vous lui faites confiance pour vous dire la vérité, ce qui signifie que vous n'utilisez pas le Bitcoin de manière Trustless.
+Pour utiliser Bitcoin de manière sans confiance, vous devez faire fonctionner un nœud Bitcoin à validation complète. Ce n'est qu'alors que vous pourrez vérifier que les blocs que vous recevez des autres suivent les règles du consensus ; par exemple, que le calendrier d'émission des pièces est respectée et qu'il n'y a pas de double dépense sur la Blockchain. Si vous ne gérez pas de noeud complet, vous confiez la vérification des blocs Bitcoin à quelqu'un d'autre et vous lui faites confiance pour vous dire la vérité, ce qui signifie que vous n'utilisez pas le Bitcoin de manière sans confiance.
 
 
 David Harding a rédigé [un article sur le site web Bitcoin.org](https://bitcoin.org/en/bitcoin-core/features/validation) expliquant comment la gestion d'un noeud complet, ou l'utilisation sans confiance de Bitcoin, vous aide réellement :
@@ -349,7 +349,7 @@ Il affirme que l'utilisation d'un noeud complet vous aidera à vérifier tous le
 Quel que soit le degré d'avancement de votre logiciel, vous devez toujours être certain que les blocs contenant vos pièces ne seront pas réécrits. Toutefois, comme le souligne Harding, vous pouvez attendre un certain nombre de confirmations, après quoi vous considérez que la probabilité d'une réécriture de la chaîne est suffisamment faible pour être acceptable.
 
 
-Les incitations à utiliser Bitcoin d'une manière Trustless s'alignent sur le besoin de décentralisation des noeuds complets du système. Plus il y a de personnes qui utilisent leurs propres nœuds complets, plus la décentralisation des noeuds complets est importante, et donc plus Bitcoin est résistant aux modifications malveillantes du protocole. Malheureusement, comme nous l'avons expliqué dans la section sur la décentralisation des noeuds complets, les utilisateurs optent souvent pour des services de confiance en raison de l'inévitable compromis entre l'absence de confiance et la commodité.
+Les incitations à utiliser Bitcoin d'une manière sans confiance s'alignent sur le besoin de décentralisation des noeuds complets du système. Plus il y a de personnes qui utilisent leurs propres nœuds complets, plus la décentralisation des noeuds complets est importante, et donc plus Bitcoin est résistant aux modifications malveillantes du protocole. Malheureusement, comme nous l'avons expliqué dans la section sur la décentralisation des noeuds complets, les utilisateurs optent souvent pour des services de confiance en raison de l'inévitable compromis entre l'absence de confiance et la commodité.
 
 
 L'absence de confiance de Bitcoin est absolument impérative du point de vue du système. En 2018, Matt Corallo a [parlé de l'absence de confiance](https://btctranscripts.com/baltic-honeybadger/2018/trustlessness-scalability-and-directions-in-security-models/) lors de la conférence Baltic Honeybadger à Riga.
@@ -358,14 +358,14 @@ L'absence de confiance de Bitcoin est absolument impérative du point de vue du 
 ![video](https://youtu.be/66ZoGUAnY9s?t=4019)
 
 
-L'essentiel de cet exposé est qu'il n'est pas possible de construire des systèmes Trustless au-dessus d'un système avec besoin de confiance, mais qu'il est possible de construire des systèmes avec besoin de confiance, par exemple, un système Wallet de garde, au-dessus d'un système Trustless.
+L'essentiel de cet exposé est qu'il n'est pas possible de construire des systèmes sans confiance au-dessus d'un système avec besoin de confiance, mais qu'il est possible de construire des systèmes avec besoin de confiance, par exemple, un système de portefeuille de garde, au-dessus d'un système sans confiance.
 
 
 
 
 
 
-Une couche de base qui est Trustless permet de faire des compromis à des niveaux plus élevés
+Une couche de base qui est sans confiance permet de faire des compromis à des niveaux plus élevés
 
 
 Ce modèle de sécurité permet au concepteur du système de faire des compromis qui ont un sens pour eux, sans imposer ces compromis aux autres.
@@ -375,7 +375,7 @@ Ce modèle de sécurité permet au concepteur du système de faire des compromis
 
 
 
-Bitcoin fonctionne de manière Trustless mais vous devez toujours faire confiance à votre logiciel et à votre matériel dans une certaine mesure. En effet, il se peut que votre logiciel ou votre matériel ne soit pas programmé pour faire ce qui est indiqué sur la boîte :
+Bitcoin fonctionne de manière sans confiance mais vous devez toujours faire confiance à votre logiciel et à votre matériel dans une certaine mesure. En effet, il se peut que votre logiciel ou votre matériel ne soit pas programmé pour faire ce qui est indiqué sur la boîte :
 
 
 
@@ -411,7 +411,7 @@ Il existe un mantra auquel souscrivent de nombreux bitcoiners et qui résume bie
 Cela fait référence à la phrase "[trust, but verify](https://en.wikipedia.org/wiki/Trust,_but_verify)" que l'ancien président américain Ronald Reagan a utilisée dans le contexte du désarmement nucléaire. les [Bitcoiners](https://twitter.com/Truthcoin/status/1491415722123153408?s=20&t=ZyROxZxlBppdRpuuzsiF5w) l'ont inversée pour souligner le rejet de la confiance et l'importance d'exécuter un noeud complet.
 
 
-Il appartient aux utilisateurs de décider dans quelle mesure ils souhaitent vérifier le logiciel qu'ils utilisent et les données Blockchain qu'ils reçoivent. Comme pour beaucoup d'autres choses dans le Bitcoin, il y a un compromis entre la commodité et la confiance. Il est presque toujours plus pratique d'utiliser un Wallet dont on a la garde que d'exécuter le Bitcoin Core sur son propre matériel. Cependant, comme le logiciel Bitcoin mûrit et que les interfaces utilisateur s'améliorent, il devrait, avec le temps, mieux supporter les utilisateurs désireux de travailler sans confiance. En outre, au fur et à mesure que les utilisateurs acquièrent des connaissances, ils devraient être en mesure d'éliminer progressivement la confiance de l'équation.
+Il appartient aux utilisateurs de décider dans quelle mesure ils souhaitent vérifier le logiciel qu'ils utilisent et les données Blockchain qu'ils reçoivent. Comme pour beaucoup d'autres choses dans le Bitcoin, il y a un compromis entre la commodité et la confiance. Il est presque toujours plus pratique d'utiliser un portefeuille dont on a la garde que d'exécuter le Bitcoin Core sur son propre matériel. Cependant, comme le logiciel Bitcoin mûrit et que les interfaces utilisateur s'améliorent, il devrait, avec le temps, mieux supporter les utilisateurs désireux de travailler sans confiance. En outre, au fur et à mesure que les utilisateurs acquièrent des connaissances, ils devraient être en mesure d'éliminer progressivement la confiance de l'équation.
 
 
 Certains utilisateurs pensent de manière contradictoire et vérifient la plupart des aspects du logiciel qu'ils utilisent. En conséquence, ils réduisent le besoin de confiance au strict minimum, puisqu'ils ne doivent faire confiance qu'à leur matériel informatique et à leur système d'exploitation. Ce faisant, ils aident également les personnes qui ne vérifient pas leur matériel de manière aussi approfondie en faisant entendre leur voix en public pour les avertir de tout problème qu'ils pourraient trouver. Un bon exemple de cela est un [événement survenu en 2018](https://bitcoincore.org/en/2018/09/20/notice/), lorsque quelqu'un a découvert un bug qui permettait aux mineurs de dépenser une sortie deux fois dans la même transaction :
@@ -429,10 +429,10 @@ Cependant, les utilisateurs ne devraient pas faire confiance à d'autres pour as
 
 
 
-Le protocole Bitcoin est Trustless parce qu'il permet aux utilisateurs d'interagir avec lui sans faire confiance à un tiers. Dans la pratique, cependant, la plupart des gens ne sont pas en mesure de vérifier l'ensemble des logiciels et du matériel sur lesquels ils exécutent le protocole Bitcoin. Les personnes qualifiées qui vérifient les logiciels ou le matériel sont en mesure d'avertir d'autres personnes moins qualifiées lorsqu'elles trouvent des codes malveillants ou des bogues.
+Le protocole Bitcoin est sans confiance parce qu'il permet aux utilisateurs d'interagir avec lui sans faire confiance à un tiers. Dans la pratique, cependant, la plupart des gens ne sont pas en mesure de vérifier l'ensemble des logiciels et du matériel sur lesquels ils exécutent le protocole Bitcoin. Les personnes qualifiées qui vérifient les logiciels ou le matériel sont en mesure d'avertir d'autres personnes moins qualifiées lorsqu'elles trouvent des codes malveillants ou des bogues.
 
 
-Sans confiance, il ne peut y avoir de décentralisation, car la confiance implique inévitablement un point d'autorité central. On peut construire un système de confiance au-dessus d'un système Trustless, mais on ne peut pas construire un système Trustless au-dessus d'un système de confiance.
+Sans confiance, il ne peut y avoir de décentralisation, car la confiance implique inévitablement un point d'autorité central. On peut construire un système de confiance au-dessus d'un système sans confiance, mais on ne peut pas construire un système sans confiance au-dessus d'un système de confiance.
 
 
 ## Vie privée
@@ -441,7 +441,7 @@ Sans confiance, il ne peut y avoir de décentralisation, car la confiance impliq
 
 
 
-![](assets/fr/004.webp)
+![Illustration d’un visage à moitié dissous dans un mur de blocs de données et de symboles, en ouverture du chapitre sur la vie privée](assets/fr/004.webp)
 
 
 Ce chapitre traite de la manière de garder pour soi ses informations financières privées. Il explique ce qu'est la vie privée dans le contexte de Bitcoin, pourquoi elle est importante et ce que signifie le fait que Bitcoin soit pseudonyme. Il examine également la manière dont les données privées peuvent fuir, tant en On-Chain qu'en off-chain.
@@ -521,7 +521,7 @@ Satoshi Nakamoto réfléchit à la confidentialité On-Chain dans la section 7 d
 Le document résume les principaux problèmes de confidentialité sur la Blockchain, à savoir la réutilisation d'adresse et le regroupement d'adresse. Le premier s'explique de lui-même, le second fait référence à la capacité de décider, avec un certain niveau de certitude, qu'un ensemble d'adresses différentes appartient au même utilisateur.
 
 
-![](assets/fr/005.webp)
+![Schéma de deux fuites de confidentialité : réutiliser l’adresse A révèle que son détenteur a au moins 3 BTC ; dépenser B et C ensemble révèle un même portefeuille](assets/fr/005.webp "Fuites de confidentialité typiques sur la blockchain : réutilisation d’adresse et regroupement d’adresses")
 
 
 
@@ -594,7 +594,7 @@ Plusieurs techniques ont été mises au point pour aider les gens à se protége
 L'article énumère également certaines mesures directement liées à Bitcoin :
 
 
-- noeud complet : Si vous n'utilisez pas votre propre noeud complet, vous ferez fuir beaucoup d'informations sur votre Wallet vers des serveurs sur Internet. L'utilisation d'un noeud complet est une excellente première étape.
+- noeud complet : Si vous n'utilisez pas votre propre noeud complet, vous ferez fuir beaucoup d'informations sur votre portefeuille vers des serveurs sur Internet. L'utilisation d'un noeud complet est une excellente première étape.
 - Lightning Network : Plusieurs protocoles existent au-dessus de Bitcoin, par exemple le Lightning Network et le Liquid de Blockstream Sidechain.
 - CoinJoin : Un moyen pour plusieurs personnes de fusionner leurs transactions en une seule, ce qui rend plus difficile l'analyse en chaîne.
 
@@ -654,7 +654,7 @@ Pour obtenir une protection décente de la vie privée dans Bitcoin, vous devez 
 
 
 
-![](assets/fr/006.webp)
+![Sablier avec un bitcoin dans son sable qui s’écoule, devant un cadran d’horloge dans un désert étoilé, en ouverture du chapitre sur la quantité finie](assets/fr/006.webp)
 
 
 Ce chapitre examine la limite de Bitcoin de 21 millions de BTC, ou combien est-elle en réalité ? Nous expliquons comment cette limite est appliquée et ce que l'on peut faire pour vérifier qu'elle est respectée. En outre, nous jetons un coup d'œil dans la boule de cristal et discutons de la dynamique qui entrera en jeu lorsque la récompense d'un bloc passera d'un système de subventions à un système de redevances.
@@ -701,7 +701,7 @@ Même si certains nœuds complets passent du côté obscur et décident d'accept
 
 
 
-La [récompense de bloc](https://planb.academy/resources/glossary/block-reward) se compose de la [bloc subsidy](https://planb.academy/resources/glossary/block-subsidy) et des [frais de transaction](https://planb.academy/resources/glossary/transaction-fees). La récompense de bloc doit couvrir les coûts de sécurité du Bitcoin. Nous pouvons affirmer avec certitude que dans les conditions actuelles, en ce qui concerne la bloc subsidy, les frais de transaction, le prix du Bitcoin, la taille de la [Mempool](https://planb.academy/resources/glossary/mempool), la puissance de Hash, le degré de décentralisation, etc., les incitations pour chaque acteur à respecter les règles sont suffisamment élevées pour préserver un système monétaire sûr.
+La [récompense de bloc](https://planb.academy/resources/glossary/block-reward) se compose de la [bloc subsidy](https://planb.academy/resources/glossary/block-subsidy) et des [frais de transaction](https://planb.academy/resources/glossary/transaction-fees). La récompense de bloc doit couvrir les coûts de sécurité du Bitcoin. Nous pouvons affirmer avec certitude que dans les conditions actuelles, en ce qui concerne la bloc subsidy, les frais de transaction, le prix du Bitcoin, la taille de la [Mempool](https://planb.academy/resources/glossary/mempool), la puissance de hachage, le degré de décentralisation, etc., les incitations pour chaque acteur à respecter les règles sont suffisamment élevées pour préserver un système monétaire sûr.
 
 
 Que se passe-t-il lorsque la bloc subsidy globale s'approche de zéro ? Pour simplifier les choses, supposons qu'elle soit effectivement égale à zéro. À ce stade, le coût de la sécurité du système est couvert uniquement par les frais de transaction. Nous ne pouvons pas savoir ce que l'avenir nous réserve à ce moment-là. Les facteurs d'incertitude sont nombreux et nous en sommes réduits à des spéculations. Par exemple, la contribution de Paul Sztorc à ce sujet [dans son blog Truthcoin](https://www.truthcoin.info/blog/security-budget/) est principalement constituée de spéculations, mais il a au moins un point solide (veuillez noter que M2, tel que mentionné par Sztorc, est une mesure d'une quantité de monnaie fiduciaire ) :
@@ -721,7 +721,7 @@ Au fil du temps, la prise en charge des coûts de sécurité se déplacera des d
 Lorsque les frais de transaction sont la principale motivation du minage, les incitations changent. Notamment, si la Mempool d'un mineur ne contient pas assez de frais de transaction, il peut devenir plus rentable pour ce mineur de réécrire l'histoire du Bitcoin plutôt que de la prolonger. Bitcoin Optech a une [section sur ce comportement](https://bitcoinops.org/en/topics/fee-sniping/), appelée *[fee sniping](https://planb.academy/resources/glossary/fee-sniping)*, écrite par David Harding :
 
 
-> Le "fee sniping" est un problème qui peut survenir lorsque la bloc subsidy de Bitcoin continue à diminuer et que les frais de transaction commencent à dominer les récompenses des blocs de Bitcoin. Si les frais de transaction sont tout ce qui compte, alors un mineur avec `x` pour cent du taux de Hash a `x` pour cent de chance de miner le bloc suivant, donc la valeur attendue pour eux de miner honnêtement est `x` pour cent de la [meilleure série de transactions](https://bitcoinops.org/en/newsletters/2021/06/02/#candidate-set-based-csb-block-template-construction) dans leur Mempool.
+> Le "fee sniping" est un problème qui peut survenir lorsque la bloc subsidy de Bitcoin continue à diminuer et que les frais de transaction commencent à dominer les récompenses des blocs de Bitcoin. Si les frais de transaction sont tout ce qui compte, alors un mineur avec `x` pour cent du taux de hachage a `x` pour cent de chance de miner le bloc suivant, donc la valeur attendue pour eux de miner honnêtement est `x` pour cent de la [meilleure série de transactions](https://bitcoinops.org/en/newsletters/2021/06/02/#candidate-set-based-csb-block-template-construction) dans leur Mempool.
 >
 
 > Alternativement, un mineur pourrait tenter malhonnêtement de re-miner le bloc précédent plus un tout nouveau bloc pour étendre la chaîne. Ce comportement est connu sous le nom de fee sniping, et la probabilité que le mineur malhonnête y parvienne si tous les autres mineurs sont honnêtes est de `(x/(1-x))^2`. Même si le fee sniping a une probabilité de succès globalement plus faible que le minage honnête, tenter le minage malhonnête pourrait être le choix le plus rentable si les transactions du bloc précédent ont payé des taux significativement plus élevés que les transactions actuellement dans la Mempool, une petite chance pour un gros montant peut valoir plus qu'une grande chance pour un petit montant.
@@ -736,7 +736,7 @@ Il est impossible de le dire, mais nous savons certaines choses :
 
 
 - Un siècle est une période *longue* du point de vue de Bitcoin. S'il existe toujours, il aura probablement énormément évolué.
-- Si une majorité économique écrasante juge nécessaire de changer les règles et d'introduire, par exemple, une inflation monétaire annuelle perpétuelle de 0,1 % ou 1 %, la Supply de la Bitcoin ne sera plus finie.
+- Si une majorité économique écrasante juge nécessaire de changer les règles et d'introduire, par exemple, une inflation monétaire annuelle perpétuelle de 0,1 % ou 1 %, l'offre de bitcoins ne sera plus finie.
 - Avec une subvention de bloc nulle et une Mempool vide ou presque vide, la situation peut devenir précaire en raison des pressions exercées sur les tarifs.
 
 
@@ -766,7 +766,7 @@ Nous ne pouvons pas dire aujourd'hui si la quantité de Bitcoin dépassera les 2
 
 
 
-![](assets/fr/007.webp)
+![De minuscules ouvriers en combinaison orange réparent un circuit imprimé géant autour d’une puce, en ouverture du chapitre sur la mise à jour](assets/fr/007.webp)
 
 
 Il peut être extrêmement difficile de mettre à jour Bitcoin en toute sécurité. Certains changements prennent plusieurs années à se mettre en place. Dans ce chapitre, nous abordons le vocabulaire commun relatif à la mise à jour de Bitcoin et explorons quelques exemples de mises à jour historiques de son protocole, ainsi que les enseignements que nous en avons tirés. Enfin, nous aborderons la question du fractionnement des chaînes, ainsi que les risques et les coûts qui y sont liés.
@@ -799,26 +799,26 @@ Une norme assure la compatibilité future si un produit conforme aux versions an
 À l'inverse, la [rétrocompatibilité](https://en.wikipedia.org/wiki/Backward_compatibility) désigne le fait que les données d'un ancien logiciel sont utilisables avec des logiciels plus récents. On dit d'une modification qu'elle est pleinement compatible si elle est à la fois compatible dans le futur et rétrocompatible.
 
 
-Une modification des règles de consensus de Bitcoin est dite *[Soft Fork](https://planb.academy/resources/glossary/soft-fork)* si elle est entièrement compatible. C'est la façon la plus courante de mettre à jour Bitcoin, pour un certain nombre de raisons que nous aborderons plus loin dans ce chapitre. Si une modification des règles de consensus Bitcoin est rétrocompatible mais pas avec l'avenir, elle est appelée *[Hard Fork](https://planb.academy/resources/glossary/hard-fork)*.
+Une modification des règles de consensus de Bitcoin est dite *[soft fork](https://planb.academy/resources/glossary/soft-fork)* si elle est entièrement compatible. C'est la façon la plus courante de mettre à jour Bitcoin, pour un certain nombre de raisons que nous aborderons plus loin dans ce chapitre. Si une modification des règles de consensus Bitcoin est rétrocompatible mais pas avec l'avenir, elle est appelée *[hard fork](https://planb.academy/resources/glossary/hard-fork)*.
 
 
-Pour un aperçu technique des forks Soft et Hard, veuillez lire le [chapitre 11 de Grokking Bitcoin](https://rosenbaum.se/book/grokking-bitcoin-11.html). Il explique ces termes et aborde également les mécanismes de mise à niveau. Il est recommandé, mais pas strictement nécessaire, de se familiariser avec ces notions avant de poursuivre la lecture.
+Pour un aperçu technique des soft forks et hard forks, veuillez lire le [chapitre 11 de Grokking Bitcoin](https://rosenbaum.se/book/grokking-bitcoin-11.html). Il explique ces termes et aborde également les mécanismes de mise à niveau. Il est recommandé, mais pas strictement nécessaire, de se familiariser avec ces notions avant de poursuivre la lecture.
 
 
 ### Améliorations historiques
 
 
 
-Un bloc Bitcoin n'est plus le même aujourd'hui qu'au moment de la création du bloc Genesis. Plusieurs améliorations ont été apportées au fil des ans. En 2018, Eric Lombrozo [s'est exprimé lors de la conférence Breaking Bitcoin](https://btctranscripts.com/breaking-Bitcoin/2017/changing-consensus-rules-without-breaking-Bitcoin/) sur les différents mécanismes de mise à jour de Bitcoin, soulignant à quel point ils ont évolué au fil du temps. Il a même expliqué comment Satoshi Nakamoto a une fois mis à niveau Bitcoin par le biais d'un Hard Fork :
+Un bloc Bitcoin n'est plus le même aujourd'hui qu'au moment de la création du bloc de genèse. Plusieurs améliorations ont été apportées au fil des ans. En 2018, Eric Lombrozo [s'est exprimé lors de la conférence Breaking Bitcoin](https://btctranscripts.com/breaking-Bitcoin/2017/changing-consensus-rules-without-breaking-Bitcoin/) sur les différents mécanismes de mise à jour de Bitcoin, soulignant à quel point ils ont évolué au fil du temps. Il a même expliqué comment Satoshi Nakamoto a une fois mis à niveau Bitcoin par le biais d'un hard fork :
 
 
-> Il y avait en fait un Hard-Fork dans Bitcoin que Satoshi a fait et que nous ne ferions jamais de cette façon - c'est une assez mauvaise façon de le faire. Si vous regardez la description du commit git ici [[757f076](https://github.com/Bitcoin/Bitcoin/commit/757f0769d8360ea043f469f3a35f6ec204740446)], il dit quelque chose à propos de makefile.unix wx-config version 0.3.6. C'est exact. C'est tout ce qu'il dit. Il n'y a aucune indication qu'il y a un changement de rupture. Il l'a en fait caché là-dedans. Il a également [posté sur bitcointalk](https://bitcointalk.org/index.php?topic=626.msg6451#msg6451) et a dit, s'il vous plaît mettez à jour vers 0.3.6 ASAP. Nous avons corrigé un bug d'implémentation où il est possible que de fausses transactions soient affichées comme acceptées. N'acceptez pas de paiements Bitcoin tant que vous n'êtes pas passé à la version 0.3.6. Si vous ne pouvez pas mettre à jour tout de suite, il serait préférable d'arrêter votre nœud Bitcoin jusqu'à ce que vous le fassiez. Et en plus de cela, je ne sais pas pourquoi il a décidé de faire cela, il a décidé d'ajouter des optimisations dans le même code. Corriger un bug et ajouter des optimisations.
+> Il y avait en fait un hard fork dans Bitcoin que Satoshi a fait et que nous ne ferions jamais de cette façon - c'est une assez mauvaise façon de le faire. Si vous regardez la description du commit git ici [[757f076](https://github.com/Bitcoin/Bitcoin/commit/757f0769d8360ea043f469f3a35f6ec204740446)], il dit quelque chose à propos de makefile.unix wx-config version 0.3.6. C'est exact. C'est tout ce qu'il dit. Il n'y a aucune indication qu'il y a un changement de rupture. Il l'a en fait caché là-dedans. Il a également [posté sur bitcointalk](https://bitcointalk.org/index.php?topic=626.msg6451#msg6451) et a dit, s'il vous plaît mettez à jour vers 0.3.6 ASAP. Nous avons corrigé un bug d'implémentation où il est possible que de fausses transactions soient affichées comme acceptées. N'acceptez pas de paiements Bitcoin tant que vous n'êtes pas passé à la version 0.3.6. Si vous ne pouvez pas mettre à jour tout de suite, il serait préférable d'arrêter votre nœud Bitcoin jusqu'à ce que vous le fassiez. Et en plus de cela, je ne sais pas pourquoi il a décidé de faire cela, il a décidé d'ajouter des optimisations dans le même code. Corriger un bug et ajouter des optimisations.
 
-Il souligne que, intentionnellement ou non, ce Hard Fork a créé des opportunités pour de futurs Soft forks, à savoir les opérateurs de script ([opcodes](https://planb.academy/resources/glossary/opcodes)) OP_NOP1-OP_NOP10. Nous examinerons plus en détail ce changement de code dans le document cve-2010-5141. Ces opcodes ont été utilisés pour deux forks Soft jusqu'à présent :
+Il souligne que, intentionnellement ou non, ce hard fork a créé des opportunités pour de futurs soft forks, à savoir les opérateurs de script ([opcodes](https://planb.academy/resources/glossary/opcodes)) OP_NOP1-OP_NOP10. Nous examinerons plus en détail ce changement de code dans le document cve-2010-5141. Ces opcodes ont été utilisés pour deux soft forks jusqu'à présent :
 
 
 - [BIP65](https://github.com/Bitcoin/bips/blob/master/bip-0065.mediawiki) (OP_CHECKLOCKTIMEVERIFY)
-- [BIP113](https://github.com/Bitcoin/bips/blob/master/bip-0112.mediawiki) (OP_SEQUENCEVERIFY).
+- [BIP112](https://github.com/Bitcoin/bips/blob/master/bip-0112.mediawiki) (OP_CHECKSEQUENCEVERIFY).
 
 
 M. Lombrozo donne également un aperçu de l'évolution des mécanismes de mise à jour au fil des ans, jusqu'en 2017. Depuis lors, seule une autre mise à jour majeure, la [Taproot](https://planb.academy/resources/glossary/taproot), a été déployée. Le processus long et quelque peu chaotique qui a conduit à son activation nous a permis de mieux comprendre les mécanismes d'amélioration du Bitcoin.
@@ -831,26 +831,26 @@ M. Lombrozo donne également un aperçu de l'évolution des mécanismes de mise 
 Alors que toutes les mises à jour précédant [SegWit](https://planb.academy/resources/glossary/segwit) avaient été plus ou moins indolores, celle-ci était différente. Lorsque le code d'activation de SegWit a été publié, en octobre 2016, les utilisateurs de Bitcoin semblaient la soutenir massivement, mais pour une raison quelconque, les mineurs n'ont pas signalé leur soutien à cette mise à niveau, ce qui a bloqué l'activation sans qu'aucune solution ne soit en vue.
 
 
-Aaron van Wirdum décrit ce chemin sinueux dans son article du magazine Bitcoin [The Long Road To SegWit](https://bitcoinmagazine.com/technical/the-long-road-to-SegWit-how-bitcoins-biggest-protocol-upgrade-became-reality). Il commence par expliquer ce qu'est SegWit et comment il s'inscrit dans le débat sur la taille des blocs. M. Van Wirdum décrit ensuite la tournure des événements qui ont conduit à son activation finale. Au centre de ce processus se trouvait un mécanisme de mise à niveau appelé *user activated Soft Fork*, ou [UASF](https://planb.academy/resources/glossary/uasf) en abrégé, proposé par l'utilisateur Shaolinfry :
+Aaron van Wirdum décrit ce chemin sinueux dans son article du magazine Bitcoin [The Long Road To SegWit](https://bitcoinmagazine.com/technical/the-long-road-to-SegWit-how-bitcoins-biggest-protocol-upgrade-became-reality). Il commence par expliquer ce qu'est SegWit et comment il s'inscrit dans le débat sur la taille des blocs. M. Van Wirdum décrit ensuite la tournure des événements qui ont conduit à son activation finale. Au centre de ce processus se trouvait un mécanisme de mise à niveau appelé *user activated soft fork*, ou [UASF](https://planb.academy/resources/glossary/uasf) en abrégé, proposé par l'utilisateur Shaolinfry :
 
 
-> Shaolinfry a proposé une alternative : un Soft Fork activé par l'utilisateur (UASF). Au lieu d'une activation basée sur la puissance de hachage, un soft fork activé par les utilisateurs (UASF) utiliserait une “activation par date butoir” (flag day activation), où les nœuds commenceraient à appliquer les nouvelles règles à un moment prédéterminé dans le futur. Tant qu’un tel UASF est soutenu par une majorité économique, cela devrait contraindre la majorité des mineurs à suivre (ou activer) le soft fork.
+> Shaolinfry a proposé une alternative : un soft fork activé par l'utilisateur (UASF). Au lieu d'une activation basée sur la puissance de hachage, un soft fork activé par les utilisateurs (UASF) utiliserait une “activation par date butoir” (flag day activation), où les nœuds commenceraient à appliquer les nouvelles règles à un moment prédéterminé dans le futur. Tant qu’un tel UASF est soutenu par une majorité économique, cela devrait contraindre la majorité des mineurs à suivre (ou activer) le soft fork.
 
-Entre autres choses, il cite le courriel de Shaolinfry à la liste de diffusion Bitcoin-dev. À cette occasion, Shaolinfry [s'est prononcé contre les Soft Forks activés par la puissance de hashage](https://gnusha.org/pi/bitcoindev/jo5-7HCZX7tgdMpIQgK85HCPP14FWxvOIbjV_oerIfc-HOP1GbK3SxFX82Ls23yU1L7y95QsFFggddMNdo5Sxy7YhTJhRFN1f8d6PaA8b7s=@protonmail.ch/), en énumérant un certain nombre de problèmes qu'ils posent :
+Entre autres choses, il cite le courriel de Shaolinfry à la liste de diffusion Bitcoin-dev. À cette occasion, Shaolinfry [s'est prononcé contre les soft forks activés par la puissance de hashage](https://gnusha.org/pi/bitcoindev/jo5-7HCZX7tgdMpIQgK85HCPP14FWxvOIbjV_oerIfc-HOP1GbK3SxFX82Ls23yU1L7y95QsFFggddMNdo5Sxy7YhTJhRFN1f8d6PaA8b7s=@protonmail.ch/), en énumérant un certain nombre de problèmes qu'ils posent :
 
 
-> Tout d'abord, il faut faire confiance à la puissance de hashage pour qu'elle soit validée après l'activation.  Dans le cas du BIP66 Soft Fork, 95 % du Hashrate signalait qu'elle était prête, mais en réalité, environ la moitié ne validait pas les règles mises à jour et exploitait par erreur un bloc non valide.
+> Tout d'abord, il faut faire confiance à la puissance de hashage pour qu'elle soit validée après l'activation.  Dans le cas du BIP66 soft fork, 95 % du Hashrate signalait qu'elle était prête, mais en réalité, environ la moitié ne validait pas les règles mises à jour et exploitait par erreur un bloc non valide.
 >
 
-> Deuxièmement, le signalement des mineurs comporte un droit de veto naturel qui permet à un petit pourcentage de Hashrate d'empêcher l'activation du nœud de la mise à jour pour tout le monde. Jusqu'à présent, les forks Soft ont profité du paysage relativement centralisé de Mining où il y a relativement peu de pools Mining qui construisent des blocs valides ; au fur et à mesure que nous nous dirigeons vers une plus grande décentralisation de Hashrate, il est probable que nous souffrirons de plus en plus de " l'inertie des mises à jour " qui mettra son veto à la plupart des mises à jour.
+> Deuxièmement, le signalement des mineurs comporte un droit de veto naturel qui permet à un petit pourcentage de Hashrate d'empêcher l'activation du nœud de la mise à jour pour tout le monde. Jusqu'à présent, les soft forks ont profité du paysage relativement centralisé de minage où il y a relativement peu de pools de minage qui construisent des blocs valides ; au fur et à mesure que nous nous dirigeons vers une plus grande décentralisation de Hashrate, il est probable que nous souffrirons de plus en plus de " l'inertie des mises à jour " qui mettra son veto à la plupart des mises à jour.
 
-Shaolinfry a également attiré l'attention sur une mauvaise interprétation courante du signalement des mineurs : les gens pensaient généralement qu'il s'agissait d'un moyen par lequel les mineurs pouvaient décider des mises à jour du protocole, plutôt que d'une action qui aidait à coordonner les mises à jour. En raison de ce malentendu, les mineurs ont pu se sentir obligés de proclamer publiquement leur opinion sur un certain Soft Fork, comme si cela donnait du poids à la proposition.
+Shaolinfry a également attiré l'attention sur une mauvaise interprétation courante du signalement des mineurs : les gens pensaient généralement qu'il s'agissait d'un moyen par lequel les mineurs pouvaient décider des mises à jour du protocole, plutôt que d'une action qui aidait à coordonner les mises à jour. En raison de ce malentendu, les mineurs ont pu se sentir obligés de proclamer publiquement leur opinion sur un certain soft fork, comme si cela donnait du poids à la proposition.
 
 
 La proposition de l'UASF consiste, en résumé, en une date butoir à laquelle les nœuds commencent à appliquer de nouvelles règles spécifiques. De cette façon, les mineurs n'ont pas besoin de faire un effort collectif pour coordonner la mise à jour, mais *peuvent* déclencher l'activation avant la date butoir si suffisamment de blocs signalent leur soutien :
 
 
-> Ma suggestion est d'avoir le meilleur des deux mondes. Étant donné qu'un Soft Fork activé par l'utilisateur nécessite un délai relativement long avant l'activation, nous pouvons le combiner avec le BIP9 pour offrir l'option d'une activation plus rapide coordonnée par la puissance de hashage ou d'une activation par date butoir, selon ce qui est le plus tôt.
+> Ma suggestion est d'avoir le meilleur des deux mondes. Étant donné qu'un soft fork activé par l'utilisateur nécessite un délai relativement long avant l'activation, nous pouvons le combiner avec le BIP9 pour offrir l'option d'une activation plus rapide coordonnée par la puissance de hashage ou d'une activation par date butoir, selon ce qui est le plus tôt.
 > Dans les deux cas, nous pouvons exploiter les systèmes d'alerte du BIP9. La modification est relativement simple : il s'agit d'ajouter un paramètre de temps d'activation qui fera passer l'état BIP9 à LOCKED_IN avant la fin du délai de déploiement du BIP9.
 
 Cette idée a suscité beaucoup d'intérêt, mais n'a pas semblé faire l'unanimité, ce qui a fait craindre une rupture potentielle de la chaîne. L'article d'Aaron van Wirdum explique comment ce problème a finalement été résolu grâce à [BIP91](https://github.com/Bitcoin/bips/blob/master/bip-0091.mediawiki), dont l'auteur est James Hilliard :
@@ -864,23 +864,23 @@ Le BIP a dû prendre en considération d'autres facteurs de complication (par ex
 #### Discussion post-SegWit
 
 
-Après le déploiement de SegWit, une discussion sur les mécanismes de déploiement a émergé. Comme l'ont noté Eric Lombrozo dans [son exposé à la conférence Breaking Bitcoin](https://btctranscripts.com/breaking-Bitcoin/2017/changing-consensus-rules-without-breaking-Bitcoin/) et Shaolinfry, un Soft Fork activé par les mineurs n'est pas le mécanisme de mise à niveau idéal :
+Après le déploiement de SegWit, une discussion sur les mécanismes de déploiement a émergé. Comme l'ont noté Eric Lombrozo dans [son exposé à la conférence Breaking Bitcoin](https://btctranscripts.com/breaking-Bitcoin/2017/changing-consensus-rules-without-breaking-Bitcoin/) et Shaolinfry, un soft fork activé par les mineurs n'est pas le mécanisme de mise à niveau idéal :
 
 
 > À un moment donné, nous voudrons probablement ajouter d'autres fonctionnalités au protocole Bitcoin. C'est une grande question philosophique que nous nous posons. Faisons-nous un UASF pour le prochain ? Pourquoi pas une approche hybride ? L'activation par mineurs en tant que telle a été exclue. Nous n'utiliserons plus le bip9.
 
-En janvier 2020, Matt Corallo [a envoyé un courriel](https://gnusha.org/pi/bitcoindev/4a132f8a-22e3-8e31-e338-bed9ef46d2ef@mattcorallo.com/) à la liste de diffusion Bitcoin-dev qui a lancé une discussion sur les futurs mécanismes de déploiement Soft Fork. Il a énuméré cinq objectifs qu'il jugeait essentiels dans une mise à niveau. David Harding [les résume dans un bulletin d'information d'Optech sur le Bitcoin](https://bitcoinops.org/en/newsletters/2020/01/15/#discussion-of-Soft-Fork-activation-mechanisms) comme suit :
+En janvier 2020, Matt Corallo [a envoyé un courriel](https://gnusha.org/pi/bitcoindev/4a132f8a-22e3-8e31-e338-bed9ef46d2ef@mattcorallo.com/) à la liste de diffusion Bitcoin-dev qui a lancé une discussion sur les futurs mécanismes de déploiement soft fork. Il a énuméré cinq objectifs qu'il jugeait essentiels dans une mise à niveau. David Harding [les résume dans un bulletin d'information d'Optech sur le Bitcoin](https://bitcoinops.org/en/newsletters/2020/01/15/#discussion-of-Soft-Fork-activation-mechanisms) comme suit :
 
 
-> La possibilité d'interrompre le processus en cas d'objection sérieuse aux modifications des règles consensuelles proposées . L'allocation d'un délai suffisant après la publication du logiciel mis à jour pour s'assurer que la plupart des nœuds économiques sont mis à niveau pour appliquer ces règles . L'espoir que le taux de Hash du réseau sera à peu près le même avant et après le changement, ainsi que pendant toute transition . La prévention, dans la mesure du possible, de la création de blocs qui ne sont pas valides en vertu des nouvelles règles, ce qui pourrait entraîner de fausses confirmations dans les nœuds non mis à niveau et les clients SPV . L'assurance que les mécanismes d'annulation ne peuvent pas être utilisés à mauvais escient par des "griefers" ou des partisans pour empêcher une mise à jour largement souhaitée et sans problème connu
+> La possibilité d'interrompre le processus en cas d'objection sérieuse aux modifications des règles consensuelles proposées . L'allocation d'un délai suffisant après la publication du logiciel mis à jour pour s'assurer que la plupart des nœuds économiques sont mis à niveau pour appliquer ces règles . L'espoir que le taux de hachage du réseau sera à peu près le même avant et après le changement, ainsi que pendant toute transition . La prévention, dans la mesure du possible, de la création de blocs qui ne sont pas valides en vertu des nouvelles règles, ce qui pourrait entraîner de fausses confirmations dans les nœuds non mis à niveau et les clients SPV . L'assurance que les mécanismes d'annulation ne peuvent pas être utilisés à mauvais escient par des "griefers" ou des partisans pour empêcher une mise à jour largement souhaitée et sans problème connu
 
-Ce que Corallo propose est une combinaison d'un Soft Fork activé par mineur et d'un Soft Fork activé par l'utilisateur :
+Ce que Corallo propose est une combinaison d'un soft fork activé par mineur et d'un soft fork activé par l'utilisateur :
 
 
 > Ainsi, pour être un peu plus concret, je pense qu'une méthode d'activation qui créerait un bon précédent et prendrait en compte de manière appropriée les objectifs susmentionnés serait la suivante :
 >
 
-> 1) un déploiement standard du BIP 9 avec un horizon temporel d'un an pour une activation avec 95% de préparation Miner, +
+> 1) un déploiement standard du BIP 9 avec un horizon temporel d'un an pour une activation avec 95% de préparation des mineurs, +
 
 > 2) si aucune activation n'a lieu dans un délai d'un an, un délai de six mois est accordé pour la mise en œuvre de l'accord, période de calme pendant laquelle la communauté peut analyser et discuter les raisons de l'absence d'activation et, +
 
@@ -899,18 +899,18 @@ Lorsque Taproot a été prêt à être déployé en octobre 2020, c'est-à-dire 
 De nombreuses propositions de mécanismes d'activation ont commencé à circuler, et David Harding [résumé sur le wiki Bitcoin](https://en.Bitcoin.it/wiki/Taproot_activation_proposals). Dans son article, il explique certaines propriétés du BIP8 qui, à l'époque, avaient fait l'objet de modifications récentes visant à le rendre plus flexible.
 
 
-> Au moment de la rédaction du présent document, [BIP8](https://github.com/Bitcoin/bips/blob/master/bip-0008.mediawiki) a été rédigé sur la base des enseignements tirés en 2017. Un changement notable suite aux BIP 9+148 est que l'activation forcée est désormais basée sur la hauteur du bloc plutôt que sur le temps médian passé ; un second changement notable est que l'activation forcée est un paramètre booléen choisi lorsque les paramètres d'activation d'un Soft Fork sont définis soit pour le déploiement initial, soit mis à jour lors d'un déploiement ultérieur.
+> Au moment de la rédaction du présent document, [BIP8](https://github.com/Bitcoin/bips/blob/master/bip-0008.mediawiki) a été rédigé sur la base des enseignements tirés en 2017. Un changement notable suite aux BIP 9+148 est que l'activation forcée est désormais basée sur la hauteur du bloc plutôt que sur le temps médian passé ; un second changement notable est que l'activation forcée est un paramètre booléen choisi lorsque les paramètres d'activation d'un soft fork sont définis soit pour le déploiement initial, soit mis à jour lors d'un déploiement ultérieur.
 
 Le BIP8 sans activation forcée est très similaire aux bits de la version [BIP9](https://github.com/Bitcoin/bips/blob/master/bip-0009.mediawiki) avec délai d'attente et retard, la seule différence significative étant l'utilisation par le BIP8 des hauteurs de blocs par rapport à l'utilisation par le BIP9 du temps médian écoulé. Ce paramètre permet à la tentative d'échouer (mais elle peut être réessayée plus tard).
 
 
-Le BIP8 avec activation forcée se termine par une période de signalisation obligatoire au cours de laquelle tous les blocs produits conformément à ses règles doivent signaler qu'ils sont prêts pour le Soft Fork d'une manière qui déclenchera l'activation dans un déploiement antérieur du même Soft Fork avec une activation non obligatoire. En d'autres termes, si la version x du nœud est publiée sans activation forcée et que, plus tard, la version y est publiée et oblige les mineurs à commencer à signaler qu'ils sont prêts dans le même délai, les deux versions commenceront à appliquer les nouvelles règles de consensus en même temps.
+Le BIP8 avec activation forcée se termine par une période de signalisation obligatoire au cours de laquelle tous les blocs produits conformément à ses règles doivent signaler qu'ils sont prêts pour le soft fork d'une manière qui déclenchera l'activation dans un déploiement antérieur du même soft fork avec une activation non obligatoire. En d'autres termes, si la version x du nœud est publiée sans activation forcée et que, plus tard, la version y est publiée et oblige les mineurs à commencer à signaler qu'ils sont prêts dans le même délai, les deux versions commenceront à appliquer les nouvelles règles de consensus en même temps.
 
 
 Cette flexibilité de la proposition révisée du BIP8 permet d'exprimer d'autres idées en termes de ce à quoi elles ressembleraient en utilisant le BIP8. Cela permet de disposer d'un facteur commun à utiliser pour classer de nombreuses propositions différentes.
 
 
-À partir de là, les discussions sont devenues très animées, notamment sur la question de savoir si `lockinontimeout` devait être `true` (comme dans un Soft Fork activé par l'utilisateur, appelé "BIP8 avec activation forcée" par Harding) ou `false` (comme dans un Soft Fork activé par mineurs, appelé "BIP8 sans activation forcée" par Harding).
+À partir de là, les discussions sont devenues très animées, notamment sur la question de savoir si `lockinontimeout` devait être `true` (comme dans un soft fork activé par l'utilisateur, appelé "BIP8 avec activation forcée" par Harding) ou `false` (comme dans un soft fork activé par mineurs, appelé "BIP8 sans activation forcée" par Harding).
 
 
 Parmi les propositions énumérées, l'une d'entre elles était intitulée "Voyons ce qui se passe". Pour une raison ou une autre, cette proposition n'a pas eu beaucoup d'écho jusqu'à sept mois plus tard.
@@ -946,37 +946,37 @@ Ce mécanisme de déploiement a été affiné pendant deux mois, puis publié da
 #### Mécanismes de déploiement futurs
 
 
-Etant donné les problèmes rencontrés avec les récents forks Soft, SegWit et Taproot, il n'est pas évident de savoir comment la prochaine mise à jour sera déployée. Speedy Trial a été utilisé pour déployer Taproot, mais il a été utilisé pour combler le fossé entre les foules de l'UASF et de la MASF, et non parce qu'il s'est imposé comme le mécanisme de déploiement le plus connu.
+Etant donné les problèmes rencontrés avec les récents soft forks, SegWit et Taproot, il n'est pas évident de savoir comment la prochaine mise à jour sera déployée. Speedy Trial a été utilisé pour déployer Taproot, mais il a été utilisé pour combler le fossé entre les foules de l'UASF et de la MASF, et non parce qu'il s'est imposé comme le mécanisme de déploiement le plus connu.
 
 
 ### Risques
 
 
-Lors de l'activation d'un Fork, qu'il s'agisse d'un Hard ou d'ue Soft, d'un activé par mineurs ou d'un activé par l'utilisateur, il existe un risque de rupture durable de la chaîne. Une scission qui dure plus de quelques blocs peut causer de graves dommages au sentiment autour du Bitcoin ainsi qu'à son prix. Mais surtout, il en résulterait une grande confusion sur ce qu'est Bitcoin. Bitcoin est-il cette chaîne ou cette chaîne ?
+Lors de l'activation d'un Fork, qu'il s'agisse d'un hard fork ou d'un soft fork, d'un activé par mineurs ou d'un activé par l'utilisateur, il existe un risque de rupture durable de la chaîne. Une scission qui dure plus de quelques blocs peut causer de graves dommages au sentiment autour du Bitcoin ainsi qu'à son prix. Mais surtout, il en résulterait une grande confusion sur ce qu'est Bitcoin. Bitcoin est-il cette chaîne ou cette chaîne ?
 
 
-Le risque d'un Soft Fork activé par l'utilisateur est que les nouvelles règles soient activées même si la majorité de la puissance de hashage ne les soutient pas. Ce scénario entraînerait une rupture durable de la chaîne, qui persisterait jusqu'à ce que la majorité de la puissance de hashage adopte les nouvelles règles. Il pourrait être particulièrement difficile d'inciter les mineurs à passer à la nouvelle chaîne s'ils ont déjà extrait des blocs après la scission sur l'ancienne chaîne, car en changeant de branche, ils abandonneraient les récompenses de leurs propres blocs. Toutefois, il convient de mentionner un épisode remarquable : en mars 2013, une scission de longue durée s'est produite en raison d'un Hard Fork involontaire et, contrairement à cette incitation, deux grands pools de minage ont pris la décision d'abandonner leur branche de la scission afin de rétablir le consensus.
+Le risque d'un soft fork activé par l'utilisateur est que les nouvelles règles soient activées même si la majorité de la puissance de hashage ne les soutient pas. Ce scénario entraînerait une rupture durable de la chaîne, qui persisterait jusqu'à ce que la majorité de la puissance de hashage adopte les nouvelles règles. Il pourrait être particulièrement difficile d'inciter les mineurs à passer à la nouvelle chaîne s'ils ont déjà extrait des blocs après la scission sur l'ancienne chaîne, car en changeant de branche, ils abandonneraient les récompenses de leurs propres blocs. Toutefois, il convient de mentionner un épisode remarquable : en mars 2013, une scission de longue durée s'est produite en raison d'un hard fork involontaire et, contrairement à cette incitation, deux grands pools de minage ont pris la décision d'abandonner leur branche de la scission afin de rétablir le consensus.
 
 
-D'autre part, le risque d'un Soft Fork activé par mineurs est dû au fait que les mineurs peuvent émettre de faux signaux, ce qui signifie que la part réelle de la puissance de hashage qui soutient le changement pourrait être plus petite qu'il n'y paraît. Si le soutien réel ne représente pas une majorité de la puissance de hashage, nous assisterons probablement à une scission en chaîne durable similaire à celle décrite dans le paragraphe précédent. Ce problème, ou du moins un problème similaire, s'est déjà produit dans la réalité lorsque le BIP66 a été déployé, mais il a été résolu en l'espace de 6 blocs environ.
+D'autre part, le risque d'un soft fork activé par mineurs est dû au fait que les mineurs peuvent émettre de faux signaux, ce qui signifie que la part réelle de la puissance de hashage qui soutient le changement pourrait être plus petite qu'il n'y paraît. Si le soutien réel ne représente pas une majorité de la puissance de hashage, nous assisterons probablement à une scission en chaîne durable similaire à celle décrite dans le paragraphe précédent. Ce problème, ou du moins un problème similaire, s'est déjà produit dans la réalité lorsque le BIP66 a été déployé, mais il a été résolu en l'espace de 6 blocs environ.
 
 
 #### Coûts d'une scission
 
 
 
-Jimmy Song [a parlé des coûts associés aux fourches Hard](https://btctranscripts.com/breaking-Bitcoin/2017/socialized-costs-of-Hard-forks/) lors du Breaking Bitcoin à Paris, mais une grande partie de ce qu'il a dit s'applique également à une rupture de chaîne due à un Soft Fork défaillant. Il a parlé des *externalités négatives* et les a définies comme le prix que quelqu'un d'autre doit payer pour vos propres actions :
+Jimmy Song [a parlé des coûts associés aux hard forks](https://btctranscripts.com/breaking-Bitcoin/2017/socialized-costs-of-Hard-forks/) lors du Breaking Bitcoin à Paris, mais une grande partie de ce qu'il a dit s'applique également à une rupture de chaîne due à un soft fork défaillant. Il a parlé des *externalités négatives* et les a définies comme le prix que quelqu'un d'autre doit payer pour vos propres actions :
 
 
 > L'exemple classique d'une externalité négative est celui d'une usine. Il s'agit peut-être d'une raffinerie de pétrole qui produit un bien qui est bon pour l'économie, mais qui produit également quelque chose qui constitue une externalité négative, comme la pollution. Ce n'est pas seulement quelque chose que tout le monde doit payer, nettoyer ou subir. Mais il y a aussi des effets de deuxième et troisième ordre, comme l'augmentation de la circulation vers l'usine en raison de l'augmentation du nombre de travailleurs qui doivent s'y rendre. Il se peut aussi que vous mettiez en danger la faune et la flore des environs. Ce n'est pas tout le monde qui doit payer pour les externalités négatives, il peut s'agir de personnes spécifiques, comme les personnes qui utilisaient auparavant cette route ou les animaux qui se trouvaient à proximité de l'usine, et qui paient également pour le coût de l'usine.
 
-Dans le contexte de Bitcoin, il illustre les externalités négatives en utilisant Bitcoin Cash (bcash), qui est un Hard Fork de Bitcoin crée peu avant cette conférence en 2017. Il classe les externalités négatives d'un Hard Fork en coûts ponctuels et en coûts permanents.
+Dans le contexte de Bitcoin, il illustre les externalités négatives en utilisant Bitcoin Cash (bcash), qui est un hard fork de Bitcoin crée peu avant cette conférence en 2017. Il classe les externalités négatives d'un hard fork en coûts ponctuels et en coûts permanents.
 
 
 Parmi les nombreux exemples de coûts non récurrents, il cite ceux encourus par les plateformes d'échanges :
 
 
-> Nous avons donc un certain nombre de plateformes d'échanges et ils ont dû faire face à de nombreux coûts ponctuels. La première chose qui s'est produite, c'est que les dépôts et les retraits ont dû être interrompus pendant un jour ou deux pour ces plateformes d'échanges parce qu'elles ne savaient pas ce qui allait se passer. Nombre de ces plateformes d'échanges ont dû puiser dans les Cold storage parce que leurs utilisateurs demandaient du bcash. Cela fait partie de leurs obligations fiduciaires. Il faut également auditer le nouveau logiciel. C'est quelque chose que nous avons dû faire chez itbit. Nous voulons dépenser de l'argent liquide, comment faire ? Nous devons télécharger electron cash ? Y a-t-il des logiciels malveillants ? Nous devons procéder à un audit. Nous avons eu environ 10 jours pour déterminer si c'était bon ou pas. Ensuite, il faut décider si l'on va se contenter d'autoriser un retrait unique ou si l'on va inscrire cette nouvelle pièce sur la liste Il n'est pas facile pour une plateforme d'échange d'inscrire une nouvelle pièce, il y a toutes sortes de nouvelles procédures pour le stockage, la signature, les dépôts et les retraits du Cold storage. On peut aussi se contenter d'un événement ponctuel où l'on donne la monnaie à un moment donné et où l'on n'y pense plus. Mais cela pose aussi des problèmes. Enfin, quelle que soit la façon dont vous procédez, retrait ou inscription, vous aurez besoin d'une nouvelle infrastructure pour travailler avec ce token, même s'il s'agit d'un retrait unique. Vous avez besoin d'un moyen de donner ces jetons à vos utilisateurs. Encore une fois, le préavis est court. C'est ça ? Pas le temps de faire ça, il faut faire vite.
+> Nous avons donc un certain nombre de plateformes d'échanges et ils ont dû faire face à de nombreux coûts ponctuels. La première chose qui s'est produite, c'est que les dépôts et les retraits ont dû être interrompus pendant un jour ou deux pour ces plateformes d'échanges parce qu'elles ne savaient pas ce qui allait se passer. Nombre de ces plateformes d'échanges ont dû puiser dans les stockages à froid parce que leurs utilisateurs demandaient du bcash. Cela fait partie de leurs obligations fiduciaires. Il faut également auditer le nouveau logiciel. C'est quelque chose que nous avons dû faire chez itbit. Nous voulons dépenser de l'argent liquide, comment faire ? Nous devons télécharger electron cash ? Y a-t-il des logiciels malveillants ? Nous devons procéder à un audit. Nous avons eu environ 10 jours pour déterminer si c'était bon ou pas. Ensuite, il faut décider si l'on va se contenter d'autoriser un retrait unique ou si l'on va inscrire cette nouvelle pièce sur la liste Il n'est pas facile pour une plateforme d'échange d'inscrire une nouvelle pièce, il y a toutes sortes de nouvelles procédures pour le stockage, la signature, les dépôts et les retraits du stockage à froid. On peut aussi se contenter d'un événement ponctuel où l'on donne la monnaie à un moment donné et où l'on n'y pense plus. Mais cela pose aussi des problèmes. Enfin, quelle que soit la façon dont vous procédez, retrait ou inscription, vous aurez besoin d'une nouvelle infrastructure pour travailler avec ce token, même s'il s'agit d'un retrait unique. Vous avez besoin d'un moyen de donner ces jetons à vos utilisateurs. Encore une fois, le préavis est court. C'est ça ? Pas le temps de faire ça, il faut faire vite.
 
 Il énumère également les coûts ponctuels supportés par les commerçants, les processeurs de paiement, les portefeuilles, les mineurs et les utilisateurs, ainsi que certains coûts permanents, tels que la perte de confidentialité et le risque accru de refonte.
 
@@ -990,7 +990,7 @@ En effet, lorsqu'une scission se produit et que la chaîne qui applique les règ
 Bitcoin grandit et évolue avec le temps. Différents mécanismes de mise à niveau ont été utilisés au fil des ans et la courbe d'apprentissage est raide. Des méthodes de plus en plus sophistiquées et robustes sont inventées au fur et à mesure que nous en apprenons davantage sur la façon dont le réseau réagit.
 
 
-Pour préserver l'harmonie de Bitcoin, les Soft forks se sont avérées être la voie à suivre, mais la grande question n'a pas encore trouvé de réponse : comment déployer en toute sécurité les fourches Soft sans provoquer de discorde ?
+Pour préserver l'harmonie de Bitcoin, les soft forks se sont avérées être la voie à suivre, mais la grande question n'a pas encore trouvé de réponse : comment déployer en toute sécurité les soft forks sans provoquer de discorde ?
 
 
 ## Pensée contradictoire
@@ -998,7 +998,7 @@ Pour préserver l'harmonie de Bitcoin, les Soft forks se sont avérées être la
 <chapterId>d4982f3d-4694-51cc-99be-28f54b03a2a2</chapterId>
 
 
-![](assets/fr/008.webp)
+![Statue de pierre d’une figure musclée qui s’arc-boute devant un bitcoin géant parmi des rochers, en ouverture du chapitre sur la pensée adversariale](assets/fr/008.webp)
 
 
 Ce chapitre traite de la *pensée contradictoire*, un état d'esprit qui se concentre sur ce qui pourrait mal tourner et sur la façon dont les adversaires pourraient agir. Nous commençons par discuter des hypothèses et du modèle de sécurité de Bitcoin, après quoi nous expliquons comment les utilisateurs ordinaires peuvent améliorer leur souveraineté personnelle et la décentralisation d'un noeud complet de Bitcoin en pensant de manière contradictoire. Ensuite, nous examinons quelques menaces réelles pour Bitcoin ainsi que l'esprit de l'adversaire. Enfin, nous parlerons de l'"axiome de résistance" qui peut vous aider à comprendre pourquoi les gens travaillent sur Bitcoin en premier lieu.
@@ -1044,14 +1044,14 @@ L'importance de la pensée contradictoire s'étend également aux utilisateurs q
 
 > Pour rendre Bitcoin et nous-mêmes plus forts, nous devons penser comme les ingénieurs logiciels qui contribuent à Bitcoin. Ils procèdent à une évaluation par les pairs, cherchant impitoyablement les failles. Lors de leurs événements techniques, ils parlent de toutes les façons dont une proposition peut échouer. Ils pensent de manière contradictoire. Ils sont conservateurs
 
-Il qualifie ces récits simplistes de monomanies. Par cette définition, il veut dire qu'en se concentrant sur une seule chose, par exemple, "juste HODL", on risque de négliger des choses sans doute plus importantes, comme de garder son Bitcoin en sécurité ou de faire de son mieux pour utiliser Bitcoin d'une manière qui soit conforme à la Trustless.
+Il qualifie ces récits simplistes de monomanies. Par cette définition, il veut dire qu'en se concentrant sur une seule chose, par exemple, "juste HODL", on risque de négliger des choses sans doute plus importantes, comme de garder son Bitcoin en sécurité ou de faire de son mieux pour utiliser Bitcoin d'une manière qui soit conforme à la sans confiance.
 
 
 ### Menaces
 
 
 
-Il y a beaucoup de faiblesses connues dans Bitcoin, et beaucoup d'entre elles sont activement exploitées. Pour s'en rendre compte, il suffit de consulter la [page des faiblesses](https://en.Bitcoin.it/wiki/Weaknesses) sur le wiki Bitcoin. Il y est fait mention d'une grande variété de problèmes, tels que le vol de Wallet et les attaques par déni de service :
+Il y a beaucoup de faiblesses connues dans Bitcoin, et beaucoup d'entre elles sont activement exploitées. Pour s'en rendre compte, il suffit de consulter la [page des faiblesses](https://en.Bitcoin.it/wiki/Weaknesses) sur le wiki Bitcoin. Il y est fait mention d'une grande variété de problèmes, tels que le vol de portefeuilles et les attaques par déni de service :
 
 
 > Si un attaquant tente de remplir le réseau avec des clients qu'il contrôle, il est fort probable que vous ne vous connectiez qu'aux nœuds de l'attaquant. Bien que Bitcoin n'utilise jamais un nombre de nœuds pour quoi que ce soit, isoler complètement un nœud du réseau honnête peut être utile pour l'exécution d'autres attaques.
@@ -1068,7 +1068,7 @@ Les exemples ci-dessus sont des menaces réelles auxquelles il faut faire face.
 ### Champ de sabotage simple
 
 
-![](assets/fr/009.webp)
+![Page tamponnée « Déclassifié » du Simple Sabotage Field Manual : passer par la voie hiérarchique, faire de longs discours, tout renvoyer en commission…](assets/fr/009.webp "Extrait du Simple Sabotage Field Manual")
 
 
 
@@ -1116,7 +1116,7 @@ Pour assurer la sécurité de Bitcoin, il faut connaître ses ennemis et leurs m
 
 
 
-![](assets/fr/010.webp)
+![Illustration façon plan d’architecte de personnes étudiant un immense schéma de tuyaux intitulé Bitcoin, en ouverture du chapitre sur la source ouverte](assets/fr/010.webp)
 
 
 Bitcoin est construit à l'aide de logiciels libres. Dans ce chapitre, nous analysons ce que cela signifie, comment fonctionne la maintenance du logiciel, et comment le logiciel libre de Bitcoin permet un développement sans permission. Nous nous plongeons dans la *[cryptographie](https://planb.academy/resources/glossary/cryptography) de sélection*, qui traite de la sélection et de l'utilisation des bibliothèques dans les systèmes cryptographiques. Le chapitre comprend une section sur le processus de révision de Bitcoin, suivie d'une autre sur la façon dont les développeurs de Bitcoin sont financés. La dernière section explique comment la culture open source de Bitcoin peut sembler vraiment bizarre de l'extérieur, et pourquoi cette bizarrerie perçue est en fait un signe de bonne santé.
@@ -1202,7 +1202,7 @@ Il est probablement tout aussi important que les utilisateurs soient libres de d
 - [Lightning Network](https://planb.academy/resources/glossary/lightning-network) : Un réseau de paiement qui permet le paiement rapide de très petits montants. Il nécessite très peu de transactions [On-Chain](https://planb.academy/resources/glossary/onchain). Il existe plusieurs implémentations interopérables, telles que [Core Lightning](https://github.com/ElementsProject/lightning), [LND](https://github.com/lightningnetwork/LND), [Eclair](https://github.com/ACINQ/eclair) et [Lightning Dev Kit](https://github.com/lightningdevkit).
 - [CoinJoin](https://planb.academy/resources/glossary/coinjoin) : Plusieurs parties collaborent pour combiner leurs paiements en une seule transaction afin de rendre le regroupement d'adresse plus difficile. Il existe plusieurs implémentations.
 - Chaînes latérales : Ce système peut verrouiller une pièce sur la Blockchain de Bitcoin afin de la déverrouiller sur une autre Blockchain. Cela permet de déplacer des bitcoins vers une autre Blockchain, à savoir une [Sidechain](https://planb.academy/resources/glossary/sidechain), afin d'utiliser les fonctionnalités disponibles sur cette Sidechain. Parmi les exemples, on peut citer [la Elements de Blockstream](https://github.com/ElementsProject/Elements).
-- OpenTimestamps : il vous permet de [Timestamp un document](https://opentimestamps.org/) sur la Blockchain de Bitcoin de manière privée. Vous pouvez ensuite utiliser cette [Timestamp](https://planb.academy/resources/glossary/timestamp) pour prouver qu'un document a dû exister avant une certaine date.
+- OpenTimestamps : il vous permet de [horodater un document](https://opentimestamps.org/) sur la Blockchain de Bitcoin de manière privée. Vous pouvez ensuite utiliser cet [horodatage](https://planb.academy/resources/glossary/timestamp) pour prouver qu'un document a dû exister avant une certaine date.
 
 
 Sans développement libre et ouvert, beaucoup de ces projets n’auraient pas été possibles. Comme indiqué dans le chapitre sur la neutralité, si les développeurs devaient demander l'autorisation de créer des protocoles sur la base de Bitcoin, seuls les protocoles autorisés par le comité central d'octroi de licences aux développeurs seraient développés.
@@ -1353,7 +1353,7 @@ Par exemple, le mécanisme de déploiement du Taproot a fait l'objet de longues 
 Le débat a semblé durer une éternité, et il était vraiment difficile de voir un consensus se former à ce sujet dans un avenir proche. Les gens se sont donc sentis frustrés et le débat s'est intensifié. Gregory Maxwell (en tant qu'utilisateur nullc) s'est inquiété [sur Reddit](https://www.reddit.com/r/Bitcoin/comments/hrlpnc/technical_taproot_why_activate/fyqbn8s/?utm_source=share&utm_medium=web2x&context=3) que les longues discussions rendent la mise à jour moins sûre :
 
 
-> À ce stade, une attente supplémentaire n'apporte pas plus d'examen et de certitude. Au contraire, un délai supplémentaire sape l'inertie et augmente potentiellement le risque, car les gens commencent à oublier des détails, à retarder le travail sur l'utilisation en aval (comme la prise en charge du Wallet) et à ne pas investir autant d'efforts de révision supplémentaires qu'ils le feraient s'ils avaient confiance dans le délai d'activation.
+> À ce stade, une attente supplémentaire n'apporte pas plus d'examen et de certitude. Au contraire, un délai supplémentaire sape l'inertie et augmente potentiellement le risque, car les gens commencent à oublier des détails, à retarder le travail sur l'utilisation en aval (comme la prise en charge du portefeuille) et à ne pas investir autant d'efforts de révision supplémentaires qu'ils le feraient s'ils avaient confiance dans le délai d'activation.
 
 Finalement, ce différend a été résolu grâce à une nouvelle proposition de David Harding et Russel O'Connor appelée [Speedy Trial](https://planb.academy/resources/glossary/speedy-trial), qui impliquait une période de signalisation comparativement plus courte pour les mineurs afin de verrouiller l'activation du Taproot, ou échouer rapidement. S'ils l'activent pendant cette période, le Taproot sera déployé environ 6 mois plus tard.
 
@@ -1396,7 +1396,7 @@ Le processus de développement de Bitcoin est radicalement ouvert, ce qui peut d
 
 
 
-![](assets/fr/011.webp)
+![Foule de personnes minuscules vue d’en haut, rassemblée en un ₿ géant fait de pièces, en ouverture du chapitre sur la scalabilité](assets/fr/011.webp)
 
 
 
@@ -1423,7 +1423,7 @@ Nous nous pencherons bientôt sur les différentes approches de la scalabilité,
 
 
 
-La scalabilité a été un point central de discussion depuis la Genesis de Bitcoin. La toute première phrase du [tout premier courriel](https://www.metzdowd.com/pipermail/cryptography/2008-November/014814.html) en réponse à l'annonce par Satoshi du [livre blanc](https://planb.academy/resources/glossary/white-paper) de Bitcoin sur la liste de diffusion Cryptographie concernait en effet la scalabilité :
+La scalabilité a été un point central de discussion depuis la genèse de Bitcoin. La toute première phrase du [tout premier courriel](https://www.metzdowd.com/pipermail/cryptography/2008-November/014814.html) en réponse à l'annonce par Satoshi du [livre blanc](https://planb.academy/resources/glossary/white-paper) de Bitcoin sur la liste de diffusion Cryptographie concernait en effet la scalabilité :
 
 
 > Satoshi Nakamoto a écrit :
@@ -1490,7 +1490,7 @@ Supposons que la limite de taille des blocs soit levée et que la taille moyenne
 Les mineurs n'aiment pas que leurs blocs soient bloqués parce qu'ils perdent les récompenses de blocs. Ils feront donc tout leur possible pour éviter ce scénario. Les mesures qu’ils peuvent prendre incluent :
 
 
-- Report de la validation d'un bloc entrant, également connu sous le nom de *validationless Mining*. Les mineurs peuvent simplement vérifier la preuve de travail de l'en-tête du bloc et miner par-dessus, tout en téléchargeant le bloc complet et en le validant.
+- Report de la validation d'un bloc entrant, également connu sous le nom de minage sans validation (*validationless mining*). Les mineurs peuvent simplement vérifier la preuve de travail de l'en-tête du bloc et miner par-dessus, tout en téléchargeant le bloc complet et en le validant.
 - Connexion à un [pool de minage](https://planb.academy/resources/glossary/pool-mining) avec une plus grande largeur de bande et une meilleure connectivité.
 
 
@@ -1536,7 +1536,7 @@ Une approche qui n'est pas assez appréciée est ce que l'on peut appeler *inwar
 Les améliorations obtenues grâce à l'échelonnement vers l'intérieur sont impressionnantes, c'est le moins que l'on puisse dire. Pour vous donner une idée générale des améliorations apportées au fil des ans, Jameson Lopp [a effectué des tests de référence](https://blog.lopp.net/Bitcoin-core-performance-evolution/) sur la synchronisation de la Blockchain, en comparant de nombreuses versions différentes de Bitcoin Core en remontant jusqu'à la version 0.8.
 
 
-![](assets/fr/012.webp)
+![Graphique des performances de synchronisation de Bitcoin Core, versions 0.8 à 0.22 : synchroniser jusqu’au bloc 720 000 passe d’environ 3 400 minutes à moins de 400](assets/fr/012.webp "Performances du téléchargement initial des blocs des versions 0.8 à 0.22 de Bitcoin Core / Source : Jameson Lopp")
 
 
 Performances de téléchargement des blocs initiaux de différentes versions de Bitcoin Core. L'axe des ordonnées indique la hauteur du bloc synchronisé et l'axe des abscisses indique le temps qu'il a fallu pour synchroniser à cette hauteur
@@ -1551,7 +1551,7 @@ Les améliorations peuvent être classées comme suit : économie d'espace (RAM,
 Un bon exemple d'amélioration du calcul se trouve dans la bibliothèque [libsecp256k1](https://github.com/Bitcoin-core/secp256k1), qui, entre autres, implémente les primitives cryptographiques nécessaires à la création et à la vérification des [signatures numériques](https://planb.academy/resources/glossary/digital-signature). Pieter Wuille est l'un des contributeurs de cette bibliothèque, et il a écrit un [fil Twitter](https://twitter.com/pwuille/status/1450471673321381896) présentant les améliorations de performance obtenues grâce à diverses demandes d'extraction.
 
 
-![](assets/fr/013.webp)
+![Graphique du coût de vérification ECDSA dans libsecp256k1, de 2015 à 2022 : sur ARM64 comme sur x86-64, il baisse de près de moitié, surtout en 2020 et 2021](assets/fr/013.webp "Performances de la vérification des signatures ECDSA dans libsecp256k1 au fil du temps, sur ARM64 et x86-64 / Source : Pieter Wuille")
 
 
 Performance de la vérification des signatures au fil du temps, avec les demandes de retrait significatives marquées sur la ligne du temps
@@ -1563,7 +1563,7 @@ Le graphique montre la tendance pour deux types de CPU 64 bits différents, à s
 Il existe également plusieurs bons exemples d'améliorations permettant d'économiser de l'espace et contribuant à l'amélioration des performances. Dans un [Medium blog post](https://murchandamus.medium.com/2-of-3-Multisig-inputs-using-Pay-to-Taproot-d5faf2312ba3) sur la contribution de Taproot à l'économie d'espace, l'utilisateur Murch compare l'espace de bloc nécessaire à une signature à seuil 2 sur 3, en utilisant Taproot de différentes manières et en ne l'utilisant pas du tout.
 
 
-![](assets/fr/014.webp)
+![Tableau des tailles : une entrée Taproot par chemin de clé (57,5 vB) est plus petite qu’en SegWit natif à signature unique (68,5) ou 2-sur-3 (104,5) ; une sortie Taproot fait 43 B](assets/fr/014.webp "Taille des entrées et des sorties pour une dépense à signature unique et 2-sur-3 : SegWit natif comparé à Taproot (P2TR) / Source : Murch")
 
 
 Gain de place pour les différents types de dépenses, Taproot et anciennes versions.
@@ -1578,25 +1578,19 @@ Outre l'élargissement vers l'intérieur du logiciel Bitcoin, les utilisateurs p
 L'idée de la mise en lot des transactions est de combiner plusieurs paiements en une seule transaction, au lieu d'effectuer une transaction par paiement. Cela peut vous permettre d'économiser beaucoup de frais, tout en réduisant la charge de l'espace de bloc.
 
 
-![](assets/fr/015.webp)
-
-
-La mise en lot des transactions permet de regrouper plusieurs paiements en une seule transaction afin d'économiser des frais.
+![Payer A, B et C séparément demande six entrées et trois changes ; une seule transaction en lot n’a besoin que de deux entrées et d’un change : moins de données, moins cher](assets/fr/015.webp "La mise en lot des transactions regroupe plusieurs paiements en une seule transaction pour économiser des frais")
 
 
 La consolidation des sorties consiste à profiter des périodes de faible demande d'espace de stockage pour combiner plusieurs sorties en une seule. Cela peut réduire le coût de la redevance plus tard, lorsque vous devrez effectuer un paiement alors que la demande d'espace de stockage est élevée.
 
 
-![](assets/fr/016.webp)
-
-
-Consolidation des sorties : Faites fondre vos pièces en une seule lorsque les frais sont peu élevés afin d'économiser des frais par la suite.
+![Croquis : quatre pièces sont consolidées en une seule pièce de 13 BTC quand les frais sont bas, si bien qu’un paiement ultérieur à frais élevés ne dépense qu’une entrée](assets/fr/016.webp "Consolidation des sorties : transformez vos pièces en une seule grosse pièce quand les frais sont bas, pour économiser des frais plus tard")
 
 
 Il n'est peut-être pas évident de comprendre comment la consolidation des sorties contribue à la scalabilité vers l'intérieur. Après tout, la quantité totale des données de la Blockchain est même légèrement augmentée avec cette méthode. Néanmoins, l'ensemble UTXO, c'est-à-dire la base de données qui permet de savoir qui possède quelles pièces, diminue car vous dépensez plus d'UTXO que vous n'en créez. Cela allège le fardeau des nœuds complets qui doivent maintenir leurs ensembles UTXO.
 
 
-Malheureusement, ces deux techniques de gestion *UTXO* peuvent être néfastes pour votre vie privée ou celle de vos bénéficiaires. Dans le cas de la mise en lots, chaque bénéficiaire saura que toutes les sorties mises en lots proviennent de vous et sont destinées à d'autres bénéficiaires (à l'exception, éventuellement, de la modification). Dans le cas de la consolidation de la UTXO, vous révélerez que les sorties que vous consolidez appartiennent au même Wallet. Il se peut donc que vous deviez faire un compromis entre la rentabilité et le respect de la vie privée.
+Malheureusement, ces deux techniques de gestion *UTXO* peuvent être néfastes pour votre vie privée ou celle de vos bénéficiaires. Dans le cas de la mise en lots, chaque bénéficiaire saura que toutes les sorties mises en lots proviennent de vous et sont destinées à d'autres bénéficiaires (à l'exception, éventuellement, de la modification). Dans le cas de la consolidation de la UTXO, vous révélerez que les sorties que vous consolidez appartiennent au même portefeuille. Il se peut donc que vous deviez faire un compromis entre la rentabilité et le respect de la vie privée.
 
 
 #### La scalabilité en couches
@@ -1609,11 +1603,11 @@ L'approche la plus efficace de la scalabilité est probablement la superposition
 Un protocole à plusieurs niveaux commence par l'accord de deux personnes ou plus sur une transaction de départ qui est placée sur la Blockchain, comme illustré dans la figure ci-dessous.
 
 
-![](assets/fr/017.webp)
+![Croquis d’un protocole de couche 2 : il commence et finit par des transactions sur la blockchain Bitcoin, tout ce qui se passe entre les deux est off-chain](assets/fr/017.webp "Un protocole de couche 2 typique au-dessus de la couche 1 de Bitcoin")
 
 
 
-La manière dont cette transaction de démarrage est créée varie d'un protocole à l'autre, mais un thème commun est que les participants créent une transaction de démarrage non signée et un certain nombre de transactions de punition pré-signées, qui dépensent la sortie de la transaction de démarrage de diverses manières. Par la suite, la transaction de départ est entièrement signée et publiée sur la Blockchain, et les transactions de punition peuvent être entièrement signées et publiées pour punir une partie qui s'est mal comportée. Cela incite les participants à tenir leurs promesses afin que le protocole puisse fonctionner de manière Trustless.
+La manière dont cette transaction de démarrage est créée varie d'un protocole à l'autre, mais un thème commun est que les participants créent une transaction de démarrage non signée et un certain nombre de transactions de punition pré-signées, qui dépensent la sortie de la transaction de démarrage de diverses manières. Par la suite, la transaction de départ est entièrement signée et publiée sur la Blockchain, et les transactions de punition peuvent être entièrement signées et publiées pour punir une partie qui s'est mal comportée. Cela incite les participants à tenir leurs promesses afin que le protocole puisse fonctionner de manière sans confiance.
 
 
 Une fois que la transaction de départ est sur la Blockchain, le protocole peut faire ce qu'il est censé faire. Par exemple, il peut effectuer des paiements ultra-rapides entre les participants, mettre en œuvre des techniques d'amélioration de la confidentialité ou utiliser des scripts plus avancés qui ne seraient pas pris en charge par la Blockchain Bitcoin.
@@ -1662,7 +1656,7 @@ Nous savons aujourd'hui que Bitcoin ne s'adapte pas bien verticalement ("acheter
 
 
 
-![](assets/fr/018.webp)
+![Pierre tombale ornée d’un bitcoin dans un cimetière automnal, en ouverture du chapitre sur les bugs et les vulnérabilités](assets/fr/018.webp)
 
 Bitcoin est construit par des personnes. Ce sont eux qui écrivent le logiciel, et ce sont eux qui l'exécutent. Lorsqu'une faille de sécurité ou un bogue grave est découvert, y a-t-il vraiment une distinction entre les deux ?, ce sont toujours des personnes, en chair et en os, qui les découvrent. Ce chapitre examine ce que les gens font, devraient faire et ne devraient pas faire quand tout dérape. La première section explique le terme "divulgation responsable", qui fait référence à la façon dont une personne qui découvre une vulnérabilité peut agir de manière responsable pour aider à minimiser les dommages causés par cette vulnérabilité. Le reste du chapitre vous emmène à la découverte de quelques-unes des vulnérabilités les plus graves découvertes au fil des ans, et de la manière dont elles ont été traitées par les développeurs, les mineurs et les utilisateurs. Les choses n'étaient pas aussi rigoureuses dans la petite enfance de Bitcoin qu'elles le sont aujourd'hui.
 
@@ -1824,7 +1818,7 @@ Le message de Satoshi décrivait également une optimisation des performances po
 
 - Satoshi a fait une version binaire de la 0.3.5 contenant le correctif. Aucun correctif ou code n'a été fourni, peut-être dans le but d'obscurcir le problème.
 - 0.3.5 [n'a même pas fonctionné](https://bitcointalk.org/index.php?topic=626.msg6455#msg6455).
-- Le correctif de la 0.3.6 était en fait un Hard Fork.
+- Le correctif de la 0.3.6 était en fait un hard fork.
 
 
 Un autre point discutable est de savoir s'il est bon ou mauvais que les utilisateurs aient été invités à éteindre leurs nœuds. Cela ne serait pas possible aujourd'hui, mais à l'époque, de nombreux utilisateurs suivaient activement les forums pour obtenir des mises à jour et étaient généralement au courant de la situation. Étant donné qu'il était possible de le faire, il aurait été judicieux de le faire.
@@ -1870,7 +1864,7 @@ Dans un fil de discussion connexe, [Satoshi a posté](https://bitcointalk.org/in
 
 > Un premier patch sera dans le SVN rev 132.  Il n'est pas encore téléchargé.  Je pousse d'abord d'autres changements divers, puis je mettrai en ligne le correctif pour ceci.
 
-Son plan consistait à créer un Soft Fork pour invalider les transactions comme celle dont il est question ici, invalidant ainsi les blocs (en particulier le bloc 74638) qui contenaient de telles transactions. Moins d'une heure plus tard, il a déposé un [patch dans la révision 132](https://sourceforge.net/p/Bitcoin/code/132/) du dépôt Subversion et [posté sur le forum](https://bitcointalk.org/index.php?topic=823.msg9548#msg9548) décrivant ce qu'il pensait que les utilisateurs devaient faire :
+Son plan consistait à créer un soft fork pour invalider les transactions comme celle dont il est question ici, invalidant ainsi les blocs (en particulier le bloc 74638) qui contenaient de telles transactions. Moins d'une heure plus tard, il a déposé un [patch dans la révision 132](https://sourceforge.net/p/Bitcoin/code/132/) du dépôt Subversion et [posté sur le forum](https://bitcointalk.org/index.php?topic=823.msg9548#msg9548) décrivant ce qu'il pensait que les utilisateurs devaient faire :
 
 
 > Le correctif est téléchargé dans le SVN rev 132 !
@@ -1902,7 +1896,7 @@ Comparé au problème de la [OP_RETURN](https://planb.academy/resources/glossary
 
 - Pas de version binaire du correctif
 - Le logiciel publié a fonctionné comme prévu
-- Non Hard Fork
+- Non hard fork
 
 
 Il a également été demandé aux utilisateurs d'arrêter le miange pendant cette période. Nous pouvons débattre de la question de savoir si c'est une bonne idée ou non, mais imaginez que vous êtes un mineur et que vous êtes convaincu que tous les blocs situés au-dessus du mauvais bloc seront finalement effacés lors d'une profonde réorganisation : pourquoi gaspilleriez-vous des ressources à miner des blocs condamnés ?
@@ -1926,7 +1920,7 @@ Un problème très intéressant et très instructif est apparu en mars 2013. Il 
 
 > Afin de rétablir une chaîne canonique le plus rapidement possible, BTCGuild et Slush ont rétrogradé leurs nœuds Bitcoin 0.8 en 0.7 afin que leurs pools rejettent également le bloc le plus important. Cela a placé la majorité de la puissance de hachage sur la chaîne sans le bloc plus grand, ce qui a finalement conduit les nœuds 0.8 à se réorganiser vers la chaîne pré-0.8.
 
-L'action rapide des pools de minage BTCGuild et Slush a été impérative dans cette situation d'urgence. Ils ont été capables de faire basculer la majorité de la puissance du Hash vers la branche pré-0.8 du split, et ainsi aider à restaurer le consensus. Cela a donné aux développeurs le temps de trouver une solution durable.
+L'action rapide des pools de minage BTCGuild et Slush a été impérative dans cette situation d'urgence. Ils ont été capables de faire basculer la majorité de la puissance de hachage vers la branche pré-0.8 du split, et ainsi aider à restaurer le consensus. Cela a donné aux développeurs le temps de trouver une solution durable.
 
 
 Ce qui est également très intéressant dans ce problème, c'est que la version 0.7.2 était incompatible avec elle-même, comme c'était le cas pour les versions précédentes. Ceci est expliqué dans la [section Cause première du BIP50](https://github.com/Bitcoin/bips/blob/master/bip-0050.mediawiki#root-cause) :
@@ -1949,10 +1943,10 @@ La solution retenue, outre les mesures immédiates prises par les deux pools pou
 À l'exception de l'augmentation de la limite de verrouillage global mentionnée au deuxième point, ces règles ont été mises en œuvre temporairement pour une durée prédéterminée. Il était prévu de supprimer ces limites une fois que la plupart des nœuds auraient été mis à niveau.
 
 
-Cette Soft Fork a considérablement réduit le risque d'échec du consensus et, quelques mois plus tard, le 15 mai, les règles temporaires ont été désactivées de concert sur l'ensemble du réseau. Il convient de noter que cette désactivation était en fait un Hard Fork, mais qu'elle n'était pas litigieuse. En outre, elle a été publiée en même temps que le Soft Fork précédent, de sorte que les personnes utilisant le logiciel qui a été Soft-fork savaient parfaitement qu'un Hard Fork suivrait. Par conséquent, la grande majorité des nœuds sont restés dans le consensus lorsque le Hard Fork a été activé. Malheureusement, quelques nœuds qui n'ont pas été mis à jour ont été perdus dans le processus.
+Ce soft fork a considérablement réduit le risque d'échec du consensus et, quelques mois plus tard, le 15 mai, les règles temporaires ont été désactivées de concert sur l'ensemble du réseau. Il convient de noter que cette désactivation était en fait un hard fork, mais qu'elle n'était pas litigieuse. En outre, elle a été publiée en même temps que le soft fork précédent, de sorte que les personnes utilisant le logiciel mis à jour par soft fork savaient parfaitement qu'un hard fork suivrait. Par conséquent, la grande majorité des nœuds sont restés dans le consensus lorsque le hard fork a été activé. Malheureusement, quelques nœuds qui n'ont pas été mis à jour ont été perdus dans le processus.
 
 
-On peut se demander si cela serait possible aujourd'hui. Le paysage du minage est plus complexe aujourd'hui et, en fonction de la puissance de Hash de chaque côté de la scission, il pourrait être difficile de déployer assez rapidement un correctif tel que celui du BIP50. Il serait probablement difficile de convaincre les mineurs de la "mauvaise" branche de renoncer à leurs récompenses de bloc.
+On peut se demander si cela serait possible aujourd'hui. Le paysage du minage est plus complexe aujourd'hui et, en fonction de la puissance de hachage de chaque côté de la scission, il pourrait être difficile de déployer assez rapidement un correctif tel que celui du BIP50. Il serait probablement difficile de convaincre les mineurs de la "mauvaise" branche de renoncer à leurs récompenses de bloc.
 
 
 #### BIP66
@@ -2003,7 +1997,7 @@ La divulgation complète de cette question a été publiée le 28 juillet 2015 p
 Le courriel explique en détail comment le problème a été découvert et, plus précisément, ce qui l'a provoqué. À la fin, il soumet une chronologie des événements, dont nous reprendrons ici les plus importants. Certains d'entre eux ont déjà été décrits, comme l'illustre la figure ci-dessus.
 
 
-![](assets/fr/019.webp)
+![Chronologie du BIP66, de juillet 2014 à juillet 2015 : la découverte de la vulnérabilité, l’activation du BIP66 et la divulgation de Wuille en noir, le reste grisé](assets/fr/019.webp "Chronologie des événements autour du BIP66. Les éléments en noir ont été expliqués plus haut")
 
 
 Chronologie des événements entourant le BIP66. Les éléments en noir ont été expliqués ci-dessus.
@@ -2030,7 +2024,7 @@ OpenSSL a publié de nouvelles versions de son logiciel avec des correctifs qui,
 
 > Alors que pour la plupart des applications, il est généralement acceptable de rejeter avec empressement certaines signatures, Bitcoin est un système consensuel dans lequel tous les participants doivent être d'accord sur la validité ou l'invalidité exacte des données d'entrée.  Dans un sens, la cohérence est plus importante que la "justesse".
 > [...]
-> Les correctifs ci-dessus ne corrigent toutefois qu'un symptôme du problème général : le recours à des logiciels non conçus ou distribués pour une utilisation consensuelle (en particulier OpenSSL) pour un comportement conforme aux normes consensuelles.  Par conséquent, en tant qu'amélioration progressive, je propose un Soft-Fork ciblé pour appliquer bientôt une stricte conformité DER, en utilisant un sous-ensemble de BIP62.
+> Les correctifs ci-dessus ne corrigent toutefois qu'un symptôme du problème général : le recours à des logiciels non conçus ou distribués pour une utilisation consensuelle (en particulier OpenSSL) pour un comportement conforme aux normes consensuelles.  Par conséquent, en tant qu'amélioration progressive, je propose un soft fork ciblé pour appliquer bientôt une stricte conformité DER, en utilisant un sous-ensemble de BIP62.
 
 Il souligne que l'utilisation d'un code qui n'est pas destiné à être utilisé dans les systèmes de consensus présente de sérieux risques, et propose que le Bitcoin mette en œuvre un codage DER strict. Il s'agit là d'un exemple très clair de l'importance d'une bonne cryptographie de sélection.
 
@@ -2041,7 +2035,7 @@ Ces événements pourraient vous donner l'impression que Gregory Maxwell connais
 Ensuite, comme l'a proposé Maxwell, le BIP66 a été créé comme un sous-ensemble du BIP62 qui ne spécifiait que l'encodage DER strict. Ce BIP a apparemment été largement accepté et déployé en juillet, bien que deux scissions de Blockchain se soient ironiquement produites en raison de *minage sans validation*. Ces scissions sont discutées dans la section suivante.
 
 
-![](assets/fr/020.webp)
+![Chronologie du BIP66, de juillet 2014 à juillet 2015, tous les événements en noir sauf les scissions de chaîne du 4 juillet 2015, encore grisées](assets/fr/020.webp)
 
 
 Il en ressort que les BIP doivent être plus ou moins *atomiques*, c'est-à-dire qu'ils doivent être suffisamment complets pour fournir quelque chose d'utile ou résoudre un problème spécifique, mais suffisamment petits pour permettre un large soutien de la part des utilisateurs. Plus vous mettez de choses dans un BIP, plus les chances qu'il soit accepté sont faibles.
@@ -2051,10 +2045,10 @@ Il en ressort que les BIP doivent être plus ou moins *atomiques*, c'est-à-dire
 
 
 
-Malheureusement, l'histoire du BIP66 ne s'est pas arrêtée là. Lorsque le BIP66 a été activé, il s'est avéré assez désordonné parce que certains mineurs n'ont pas vérifié les blocs qu'ils essayaient d'étendre. C'est ce qu'on appelle le minage sans validation, ou SPV-Mining (Simplified Payment Verification). Un message d'alerte a été envoyé aux nœuds Bitcoin avec un lien vers [une page web décrivant le problème](https://bitcoin.org/en/alert/2015-07-04-spv-mining) :
+Malheureusement, l'histoire du BIP66 ne s'est pas arrêtée là. Lorsque le BIP66 a été activé, il s'est avéré assez désordonné parce que certains mineurs n'ont pas vérifié les blocs qu'ils essayaient d'étendre. C'est ce qu'on appelle le minage sans validation, ou minage SPV (Simplified Payment Verification). Un message d'alerte a été envoyé aux nœuds Bitcoin avec un lien vers [une page web décrivant le problème](https://bitcoin.org/en/alert/2015-07-04-spv-mining) :
 
 
-> Tôt dans la matinée du 4 juillet 2015, le seuil de 950/1000 (95 %) a été atteint. Peu de temps après, un petit mineur (faisant partie des 5 % non améliorés) a miné un bloc invalide, ce qui était prévisible. Malheureusement, il s'est avéré qu'environ la moitié du taux de hashage du réseau minait sans validation complète des blocs (appelé SPV Mining), et a construit de nouveaux blocs au-dessus de ce bloc invalide.
+> Tôt dans la matinée du 4 juillet 2015, le seuil de 950/1000 (95 %) a été atteint. Peu de temps après, un petit mineur (faisant partie des 5 % non améliorés) a miné un bloc invalide, ce qui était prévisible. Malheureusement, il s'est avéré qu'environ la moitié du taux de hashage du réseau minait sans validation complète des blocs (appelé minage SPV), et a construit de nouveaux blocs au-dessus de ce bloc invalide.
 
 La page d'alerte demandait aux utilisateurs d'attendre 30 confirmations supplémentaires au cas où ils utiliseraient des versions plus anciennes de Bitcoin Core.
 
@@ -2062,7 +2056,7 @@ La page d'alerte demandait aux utilisateurs d'attendre 30 confirmations supplém
 La scission mentionnée ci-dessus s'est produite le 2015-07-04 à 02:10 UTC après la hauteur du bloc [363730](https://Mempool.space/block/000000000000000006a320d752b46b532ec0f3f815c5dae467aff5715a6e579e). Ce problème a été résolu à 03:50 le même jour, après que 6 blocs invalides aient été minés. Malheureusement, le même problème s'est reproduit le lendemain, c'est-à-dire le 2015-07-05 à 21:50, mais cette fois la branche invalide n'a duré que 3 blocs.
 
 
-![](assets/fr/021.webp)
+![Chronologie complète du BIP66, de juillet 2014 à juillet 2015, tous les événements en noir, du changement apporté au BIP62 aux scissions de chaîne et à la divulgation de Wuille](assets/fr/021.webp)
 
 Les événements qui ont conduit à BIP66, son déploiement et ses conséquences constituent un très bon étude de cas qui montre à quel point les développeurs de Bitcoin doivent être prudents. Quelques éléments clés à retenir de BIP66 :
 
@@ -2089,6 +2083,8 @@ Nous avons examiné certains des problèmes les plus graves qui sont apparus au 
 
 <chapterId>91462ca7-f09c-55da-a5b9-3e211de31da5</chapterId>
 
+
+### Comment utiliser ces questions
 
 Ces questions de discussion ne sont pas seulement un récapitulatif du contenu de "Bitcoin development philosophy", elles ont pour but de vous encourager à faire des recherches plus approfondies, alors n'hésitez pas à sortir et à explorer.
 

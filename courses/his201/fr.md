@@ -70,7 +70,7 @@ Ce cours est divisé en quatre parties, qui s'intéressent respectivement aux or
 
 **Précisions**
 
-Toutes les dates et les heures sont données selon le fuseau horaire UTC (correspondant au méridien de Greenwich) et peuvent ainsi différer des dates américaines. Il est vraisemblable que Satoshi Nakamoto se trouvait aux États-Unis lorsqu'il travaillait sur son projet. Toutefois, Bitcoin est un projet international, auquel a notamment contribué le développeur finlandais Martti Malmi (heure d'Europe de l'Est, UTC+2 / UTC+3), et nous nous référerons donc au fuseau universel. Ainsi, nous dirons que le lancement effectif du réseau principal a eu lieu le 9 janvier à 2 heures 54 du matin, plutôt que le 8 janvier à 18 heures 54, qui correspond au fuseau horaire de la côte Est (heure du pacifique, UTC-8 / UTC-7).
+Toutes les dates et les heures sont données selon le fuseau horaire UTC (correspondant au méridien de Greenwich) et peuvent ainsi différer des dates américaines. Il est vraisemblable que Satoshi Nakamoto se trouvait aux États-Unis lorsqu'il travaillait sur son projet. Toutefois, Bitcoin est un projet international, auquel a notamment contribué le développeur finlandais Martti Malmi (heure d'Europe de l'Est, UTC+2 / UTC+3), et nous nous référerons donc au fuseau universel. Ainsi, nous dirons que le lancement effectif du réseau principal a eu lieu le 9 janvier à 2 heures 54 du matin, plutôt que le 8 janvier à 18 heures 54, qui correspond au fuseau horaire de la côte Ouest (heure du pacifique, UTC-8 / UTC-7).
 
 Le contenu est partiellement adapté du livre [*L'Élégance de Bitcoin*](https://bitcoinbook.shop/products/lelegance-de-bitcoin) (2024), écrit par l'auteur de ce cours. En plus des sources directes archivées sur Internet, nous nous basons sur un certain nombre d'ouvrages de référence. En voici les principaux :
 
@@ -109,11 +109,11 @@ C'est pour résoudre ce problème que la cryptographie *asymétrique*, aussi app
 
 Ce type de cryptographie permet à la fois de mettre en place des algorithmes de chiffrement et des procédés de signature. Le chiffrement asymétrique consiste à utiliser la clé publique comme une clé de chiffrement et la clé privée comme une clé de déchiffrement. L'utilisateur génère une paire de clés, conserve la clé privée et partage la clé publique à ses interlocuteurs pour qu'ils lui envoient des messages. Ce type de chiffrement est analogue à une boîte aux lettres que le destinataire utiliserait pour recevoir des lettres et dont lui seul posséderait la clé.
 
-![Chiffrement asymétrique](assets/fr/001.webp)
+![Schéma : le mot Bitcoin est chiffré avec une clé publique en un texte hexadécimal, envoyé, puis déchiffré avec la clé privée](assets/fr/001.webp)
 
 La [signature numérique](https://planb.academy/resources/glossary/digital-signature) repose à l'inverse sur le fait d'utiliser la clé privée comme une clé de signature et la clé publique comme clé de vérification. L'utilisateur génère une paire de clés, signe un message à l'aide de la clé privée et l'envoie à ses interlocuteurs, qui peuvent vérifier son authenticité en utilisant la clé publique. Ces derniers n'ont ainsi jamais besoin de connaître la clé privée.
 
-![Signature numérique](assets/fr/002.webp)
+![Schéma : le message Bitcoin est signé avec une clé privée, envoyé avec sa signature, puis vérifié avec la clé publique](assets/fr/002.webp)
 
 La cryptographie asymétrique a été découverte indépendamment par plusieurs groupes de chercheurs au cours des années 70. Néanmoins, les premiers à présenter ce qu'ils avaient trouvé ont été Whitfield Diffie et Martin Hellman, deux cryptographes de l'université Stanford. En novembre 1976, ils ont publié un article intitulé « [New Directions in Cryptography](https://ee.stanford.edu/~hellman/publications/24.pdf) » dans la revue *IEEE Transactions on Information Theory*, qui décrivait un algorithme d'échange de clés (destiné à la transmission de clés secrètes pour le chiffrement symétrique) ainsi qu'un procédé de signature numérique. Dans l'introduction de cet article, ils écrivaient :
 
@@ -121,7 +121,7 @@ La cryptographie asymétrique a été découverte indépendamment par plusieurs 
 
 Voici une photographie de 1977, prise par Chuck Painter pour le Stanford News Service, où l'on peut voir Whitfield Diffie (à droite) et Martin Hellman (au centre). La personne à gauche est le cryptographe Ralph Merkle, qui était sur le point de faire la même découverte.
 
-![Ralph Merkle, Martin Hellman et Whitfield Diffie en 1977](assets/fr/003.webp)
+![Photo en noir et blanc de Ralph Merkle, Martin Hellman et Whitfield Diffie examinant ensemble un listing en 1977](assets/fr/003.webp)
 
 L'article de Diffie et Hellman a ouvert la voie à une multitude d'innovations. L'une d'elles était le cryptosystème [RSA](https://people.csail.mit.edu/rivest/Rsapaper.pdf), qui a été conçu en 1977 par les cryptographes Ronald Rivest, Adi Shamir et Leonard Adleman (qui leur ont donné son nom) et breveté par le MIT en 1983. Ce système permet à la fois de chiffrer et de signer des messages, grâce à l'interversion des rôles des clés. RSA a été présenté publiquement pour la première fois au sein d'un [article de Martin Gardner](https://simson.net/ref/1977/Gardner_RSA.pdf) publié dans le magazine *Scientific American* en août 1977, qui était intitulé « *Mathematical Games: A new kind of cipher that would take millions of years to break* » (en français : « Un nouveau type de code dont le déchiffrement prendrait des millions d'années »).
 
@@ -133,17 +133,15 @@ https://planb.academy/courses/46b0ced2-9028-4a61-8fbc-3b005ee8d70f
 
 ### Les signatures aveugles et l'argent liquide électronique
 
-Cette révolution dans le domaine de la cryptographie a également inspiré le jeune David Chaum, informaticien originaire de la côte Ouest et alors doctorant à l'université de Berkeley. Ce dernier s'est très vite pris de passion pour la protection de la vie privée. Il était en effet très inquiet pour l'avenir de la liberté et de la confidentialité dans une société qui était en train de s'informatiser de plus en plus.
+Cette révolution dans le domaine de la cryptographie a également inspiré le jeune David Chaum, informaticien originaire de la côte Ouest et alors doctorant à l'université de Californie à Berkeley. Ce dernier s'est très vite pris de passion pour la protection de la vie privée. Il était en effet très inquiet pour l'avenir de la liberté et de la confidentialité dans une société qui était en train de s'informatiser de plus en plus.
 
-![David Chaum dans les années 90](assets/fr/004.webp)
-
-David Chaum dans les années 90 (source : [Elixxir](https://www.youtube.com/watch?v=X45NmCBpYUw))
+![David Chaum dans les années 1990, barbu, en costume, parlant à un bureau devant des étagères de livres](assets/fr/004.webp "David Chaum dans les années 90 (source : Elixxir)")
 
 Dans son [article fondateur](https://www.cs.ru.nl/~jhh/pub/secsem/chaum1985bigbrother.pdf), « *Security Without Identification: Transaction Systems to Make Big Brother Obsolete* » publié en 1985 dans *Communications of the ACM*, il écrivait :
 
 > « Les bases d'une société du fichage sont en train d'être établies, société dans laquelle les ordinateurs pourraient être utilisés pour déduire les modes de vie, les habitudes, les déplacements et les associations des individus à partir de données collectées dans le cadre de transactions de consommation ordinaires. L'incertitude quant à la sécurité des données contre les abus de ceux qui les conservent ou les exploitent peut avoir un "effet paralysant", incitant les gens à modifier leurs activités observables. À mesure que l'informatisation se généralise, ces problèmes risquent de s'aggraver considérablement. »
 
-Cette obsession pour la protection de la vie privée explique son intérêt pour le domaine de la cryptographie, auquel il a contribué dès l'année 1979. En 1981, il a décrit les bases de la communication anonyme au travers de réseaux de mélange (*mix networks*), qui servirait notamment aux services de relai de courriel (Mixmaster) et au réseau anonyme Tor. En 1982, il a participé à la fondation de l'*International Association for Cryptologic Research* (IACR) lors de la conférence annuelle CRYPTO '82. La même année (et c'est ce qui nous intéresse ici), dans un [article](https://chaum.com/wp-content/uploads/2022/01/Chaum-blind-signatures.pdf) intitulé « *Blind Signature for Untraceable Payments* », il a publié le procédé de [signature aveugle](https://planb.academy/resources/glossary/blind-signature), qui est à la base de son modèle de monnaie électronique respectueux de la vie privée : eCash.
+Cette obsession pour la protection de la vie privée explique son intérêt pour le domaine de la cryptographie, auquel il a contribué dès l'année 1979. En 1981, il a décrit les bases de la communication anonyme au travers de réseaux de mélange (*mix networks*), qui servirait notamment aux services de relai de courriel (Mixmaster) et au réseau anonyme Tor. En 1982, il a participé à la fondation de l'*International Association for Cryptologic Research* (IACR) lors de la conférence annuelle CRYPTO '82. La même année (et c'est ce qui nous intéresse ici), dans un [article](https://chaum.com/wp-content/uploads/2022/01/Chaum-blind-signatures.pdf) intitulé « *Blind Signatures for Untraceable Payments* », il a publié le procédé de [signature aveugle](https://planb.academy/resources/glossary/blind-signature), qui est à la base de son modèle de monnaie électronique respectueux de la vie privée : eCash.
 
 Comme [l'expliquait](https://chaum.com/wp-content/uploads/2022/01/05-07-96-DigiCash_s-Ecash%E2%84%A2-to-be-Issued-by-Deutsche-Bank.pdf) David Chaum dans un communiqué de presse en 1996 :
 
@@ -157,7 +155,7 @@ Dans son fonctionnement technique, le modèle eCash se fonde sur le procédé de
 
 Voici une illustration des différentes étapes qui interviennent dans la création et le remplacement d'un billet chaumien (provenant de *L'Élégance de Bitcoin*) :
 
-![Création et remplacement d'un billet chaumien](assets/fr/005.webp)
+![Schéma de l’eCash de Chaum : la banque 1 signe à l’aveugle le billet de 10 ¢ d’Alice, qui paie Bob ; la banque 2 le crédite après contrôle des billets dépensés](assets/fr/005.webp)
 
 Les actions (qui correspondent chacune à une opération mathématique ou à une transmission d'information) sont les suivantes :
 
@@ -182,15 +180,13 @@ Tout cela implique qu'aucune banque du système ne peut relier le paiement à l'
 
 En 1990, David Chaum a fondé sa propre société, DigiCash B.V., pour mettre en application son idée d'argent liquide électronique. Cette entreprise était basée à Amsterdam aux Pays-Bas et détenait les brevets de son invention. À l'époque, Internet était encore naissant (le Web était encore en développement) et le commerce électronique inexistant ; de ce fait, le modèle eCash constituait une formidable opportunité.
 
-![Logo de DigiCash](assets/fr/006.webp)
+![Logo de DigiCash : le nom écrit à la verticale à côté du slogan « des nombres qui sont de l’argent »](assets/fr/006.webp)
 
 Toutefois, ce n'est pas l'entreprise de David Chaum qui a testé pour la première fois le modèle : ce sont les cypherpunks qui ont mis en œuvre la chose sans tenir compte des brevets et qui n'ont pas demandé d'autorisation pour le faire. Ainsi, un protocole nommé Magic Money a été [proposé](https://cypherpunks.venona.com/date/1994/02/msg00247.html) sur la liste de diffusion des cypherpunks le 4 février 1994 par un développeur anonyme se faisant appeler Pr0duct Cypher. Ce protocole permettait de créer sa monnaie en faisant fonctionner un serveur de courrier électronique qui servait de monnaierie eCash. Les cypherpunks se sont amusés avec en créant toutes sortes d'unités de compte comme les Tacky Tokens, les GhostMarks, les DigiFrancs ou encore les NexusBucks. L'utilité de ces jetons était cependant minimale, et les échanges très rares.
 
 Du côté de DigiCash, après quelques années de développement, un prototype a été [présenté](https://chaum.com/wp-content/uploads/2022/01/05-27-94-World_s-first-electronic-cash-payment-over-computer-networks.pdf) en mai 1994 lors de la première conférence internationale sur le World Wide Web au CERN à Genève. La société a ensuite réalisé un essai qui a débuté le 19 octobre de cette année, avec l'émission d'unités appelées les « CyberBucks » qui n'étaient pas adossées à une autre monnaie. Divers commerçants acceptaient les CyberBucks dans le cadre de cette expérience. Les cypherpunks se sont également appropriés la chose en l'utilisant pour procéder à des échanges réels. Les CyberBucks ont ainsi acquis une valeur sur le marché. Cependant, celle-ci s'est effondrée lorsque eCash a été déployé dans le système bancaire classique.
 
-![Photo (floue) de l'équipe de DigiCash en 1995](assets/fr/007.webp)
-
-Photo (floue) de l'équipe de DigiCash en 1995 : David Chaum se trouve tout à gauche (source : [Chaum.com](https://chaum.com/ecash/))
+![Photo floue de l’équipe de DigiCash réunie autour d’une table de réunion en 1995](assets/fr/007.webp "Photo (floue) de l'équipe de DigiCash en 1995 : David Chaum se trouve tout à gauche (source : Chaum.com)")
 
 L'arrivée de eCash dans le système bancaire a commencé en octobre 1995 avec le début du partenariat de DigiCash avec la Mark Twain Bank, une petite banque du Missouri. Contrairement au cas des CyberBucks dont le taux de change était flottant, l'unité de compte était adossée au dollar américain. Entre 1996 et 1998, six banques ont suivi la Mark Twain Bank : la Merita Bank en Finlande, la Deutsche Bank en Allemagne, l'Advance Bank en Australie, la Bank Austria en Autriche, la Den norske Bank en Norvège et le Crédit Suisse en Suisse. La presse promettait alors à ce système un avenir radieux.
 
@@ -231,15 +227,13 @@ Toutefois, les choses ont changé avec la guerre de Sécession, gagnée par l'Un
 
 > « Quiconque, sauf dans le cas où cela est autorisé par la loi, fabrique, met en circulation ou fait passer, ou tente de mettre en circulation ou de faire passer, des pièces d'or ou d'argent ou d'autres métaux, ou des alliages de métaux, destinées à être utilisées comme monnaie courante, qu'elles ressemblent à des pièces des États-Unis ou de pays étrangers, ou qu'elles soient de conception originale, sera condamné à une amende en vertu du présent titre ou à une peine d'emprisonnement de cinq ans au maximum, ou aux deux. »
 
-Pour faire appliquer ces restrictions, une agence étatique a été fondée en 1965 par Abraham Lincoln : le Secret Service. La mission initiale du Secret Service était de lutter contre le faux-monnayage et la fraude financière en général. Elle servait, de façon détournée, à affermir le seigneuriage de l'État fédéral en confiant le monopole sur la production de monnaie à l'*United States Mint*.
+Pour faire appliquer ces restrictions, le gouvernement fédéral a créé une agence en 1865 : le Secret Service. La mission initiale du Secret Service était de lutter contre le faux-monnayage et la fraude financière en général. Elle servait, de façon détournée, à affermir le seigneuriage de l'État fédéral en confiant le monopole sur la production de monnaie à l'*United States Mint*.
 
 La situation s'est encore plus restreinte par la suite. La banque centrale, appelée la Réserve Fédérale des États-Unis, a été créée en 1913, conséquemment à la panique bancaire de 1907. Puis, l'étalon-or classique a été abandonné en 1933 dans le cadre du *New Deal* de F.D. Roosevelt, avec l'[ordre exécutif 6102](https://fr.wikipedia.org/wiki/Executive_Order_6102) qui interdisait aux particuliers et aux entreprises situées aux États-Unis de détenir de l'or. La référence à l'or dans le système monétaire a finalement été abandonnée en 1971 lorsque Richard Nixon a annoncé mettre fin à la convertibilité du dollar en or à l'international.
 
 Avec l'abrogation de l'interdiction de la détention d'or et le développement d'Internet à partir des années 1970, l'idée de déployer des monnaies privées est réapparue. Ça a été le cas de Bernard von NotHaus, qui a lancé le Liberty Dollar en 1998, une monnaie basée sur l'or et l'argent qu'on pouvait retrouver sous forme de pièces d'argent et de billets représentatifs. Le système était géré par une organisation à but non lucratif appelée la NORFED (acronyme de *National Organization for the Repeal of the Federal Reserve and Internal Revenue Code*). À partir de 2003, le Liberty Dollar était également disponible sous forme numérique, au travers d'un système de comptes à la e-gold (voir section suivante). Le système a connu un certain succès. Outre les pièces de monnaies en circulation, les coffres de la NORFED contenaient environ 8 millions de dollars en métaux précieux pour assurer la convertibilité de la devise, dont 6 pour garantir l'unité numérique.
 
-![Pièce de Liberty Dollar en argent 2003](assets/fr/008.webp)
-
-Pièce de Liberty Dollar (10 $) en argent datant de 2003 (source : [Numista](https://en.numista.com/catalogue/exonumia242820.html))
+![Les deux faces d’un Liberty Dollar en argent de 2003 valant 10 dollars : la tête de la Liberté, et une torche](assets/fr/008.webp "Pièce de Liberty Dollar (10 $) en argent datant de 2003 (source : Numista)")
 
 En septembre 2006, l'*U.S. Mint* a émis un [communiqué de presse](https://www.usmint.gov/news/press-releases/20060914-liberty-dollars-not-legal-tender-united-states-mint-warns-consumers), écrit conjointement avec le département de la Justice, dans lequel elle concluait que l'utilisation des pièces de la NORFED violait la section 486 du titre 18 du Code des États-Unis et constituait « un crime fédéral ». Par conséquent, après une descente du FBI dans les locaux de la NORFED en 2007, les violations ont été retenues contre NotHaus et ses associés, qui ont été arrêtés en 2009 et jugés en mars 2011. En 2014, Bernard von NotHaus a été condamné en appel à six mois d'assignation à résidence et à trois ans de liberté conditionnelle.
 
@@ -251,7 +245,7 @@ Le principe est que chaque unité d'e-gold pouvait être convertie en or réel. 
 
 Le système e-gold profitait du Web naissant, et en particulier du tout récent navigateur Netscape. Chaque client pouvait accéder à son compte depuis le site web, plutôt que devoir faire fonctionner un logiciel dédié. Pour l'époque, la plateforme était très performante, mettant à profit un système à règlement brut en temps réel inspiré du virement interbancaire. Voici à quoi ressemblait l'envoi d'e-gold en 2005 (image tirée d'un [tutoriel](https://www.geocities.ws/rizuan_mahrol/setpbystep.html) de l'époque) :
 
-![Envoi sur e-gold en 2005](assets/fr/009.webp)
+![Formulaire d’ordre de paiement d’e-gold en 2005 : payer l’équivalent de 10,00 dollars américains en or à un autre compte e-gold](assets/fr/009.webp)
 
 Le système e-gold a rencontré un grand succès : à son apogée en 2006, il [garantissait](https://web.archive.org/web/20060907024202if_/http://www.e-gold.com:80/examiner.html) 3,6 tonnes d'or, soit plus de 80 millions de dollars, [traitait](https://web.archive.org/web/20060208044937/http://www.e-gold.com/stats.html) 75 000 transactions par jour, pour un volume annualisé de 3 milliards de dollars, et gérait plus de 2,7 millions de comptes.
 
@@ -263,9 +257,7 @@ D'autres systèmes ont été créés sur le même modèle. Nous pouvons citer Go
 
 Un autre exemple de monnaie privée centralisée est le système Liberty Reserve, qui permettait à ses utilisateurs de détenir et de transférer des devises électroniques indexées sur le dollar étasunien, sur l'euro ou sur l'or. Ce système a été créé par Arthur Budovsky, un Américain d'origine ukrainienne, et Vladimir Kats, immigré russe de Saint-Pétersbourg. En 2006, Arthur Budovsky s'est expatrié au Costa Rica, alors considéré comme un paradis fiscal, où il a enregistré sa société, Liberty Reserve S.A.
 
-![Logo de Liberty Reserve en 2009](assets/fr/010.webp)
-
-Logo de Liberty Reserve en 2009 (source : [Wikimedia](https://commons.wikimedia.org/wiki/File:LR_Logo-1-.jpg))
+![Logo de Liberty Reserve : le nom en gris à côté d’un toit stylisé gris et rouge](assets/fr/010.webp "Logo de Liberty Reserve en 2009 (source : Wikimedia)")
 
 Le système était assez similaire à e-gold, à l'exception faite que les fonds (en dollars principalement) étaient conservés sur des comptes en banque *offshore*, et non pas dans des coffres propres. Liberty Reserve a grandement bénéficié de l'arrêt de e-gold en avril 2007 suite à l'inculpation de Douglas Jackson et de ses associés. En mai 2013, [d'après le département de la Justice américaine](https://www.justice.gov/sites/default/files/usao-sdny/legacy/2015/03/25/Liberty%20Reserve%2C%20et%20al.%20Indictment%20-%20Redacted_0.pdf), la plateforme possédait plus d'un million d'utilisateurs dans le monde, dont plus de 200 000 aux États-Unis, et traitait 12 millions de transactions financières annuellement, pour un volume combiné de plus de 1,4 milliard de dollars. L'utilisation se faisait majoritairement dans le cadre d'activités criminelles, mais [ne se limitait pas](https://web.archive.org/web/20150422023243/https://www.theatlantic.com/magazine/archive/2015/05/bank-of-the-underworld/389555/) à ces dernières : Liberty Reserve était aussi utilisé par les traders du Forex ou bien pour les transferts à l'étranger.
 
@@ -285,9 +277,7 @@ La vision originelle de PayPal était révolutionnaire, conformément à la visi
 
 > « Ce que nous qualifions de "pratique" pour les utilisateurs américains sera révolutionnaire pour les pays en développement. Les États de nombre de ces pays jouent avec leur monnaie. Ils ont recours à l'inflation et parfois à des dévaluations monétaires massives, comme nous l'avons vu en Russie et dans plusieurs pays d'Asie du Sud-Est l'année dernière, pour priver leurs citoyens de leurs richesses. La plupart des gens ordinaires n'ont jamais l'occasion d'ouvrir un compte à l'étranger ou de mettre la main sur plus de quelques billets d'une monnaie stable comme le dollar américain. Un jour, PayPal sera en mesure de changer cette situation. À l'avenir, lorsque notre service sera disponible en dehors des États-Unis et que la pénétration d'Internet continuera à s'étendre à tous les niveaux économiques, PayPal permettra aux citoyens du monde entier d'exercer un contrôle plus direct sur leurs monnaies que jamais auparavant. Il sera pratiquement impossible pour les États corrompus de voler les richesses de leurs citoyens par leurs anciens moyens, car, dans le cas où ils essaient, les citoyens se tourneront vers le dollar, la livre ou le yen, abandonnant ainsi leur monnaie locale sans valeur pour quelque chose de plus sûr. »
 
-![Peter Thiel le 20 octobre 1999 lors de son discours donné à Oakland en Californie pour l'Independent Institute](assets/fr/011.webp)
-
-Peter Thiel le 20 octobre 1999 lors de son discours donné à Oakland en Californie pour l'*Independent Institute* (source : [Youtube](https://www.youtube.com/watch?v=e-X8D1gOU1E))
+![Peter Thiel parlant au micro d’un pupitre en 1999, le poing levé](assets/fr/011.webp "Peter Thiel le 20 octobre 1999 lors de son discours donné à Oakland en Californie pour l'Independent Institute (source : Youtube)")
 
 Toutefois, les choses n'ont pas évolué dans le sens souhaité et PayPal a dû se conformer aux réglementations financières en tous genres, à tel point que le service est devenu aujourd'hui célèbre pour sa censure des paiements et ses gels de compte tout autour du monde. Il était vain de croire qu'un tel système pouvait défier le pouvoir en place.
 
@@ -314,7 +304,7 @@ Dans ce chapitre, nous étudierons l'émergence des divers éléments techniques
 
 Avec l'émergence des ordinateurs dans les années 1950, est apparue la possibilité de les connecter entre eux. C'est ainsi que les premiers réseaux informatiques se sont formés, menant au développement d'Internet, le « réseau des réseaux », dans les années 70. La question de l'infrastructure de ces réseaux s'est inévitablement posée. C'est pourquoi l'informaticien polono-américain Paul Baran, dans son article fondateur de 1964 (décrivant la commutation de paquets), recensait trois types de réseaux : le réseau centralisé, reposant sur un [nœud](https://planb.academy/resources/glossary/node) unique ; le réseau distribué, où chaque point est un nœud ; le réseau décentralisé (non distribué), reposant sur un réseau distribué de nœuds multiples.
 
-![Les réseaux centralisé, décentralisé et distribué selon Paul Baran](assets/fr/012.webp)
+![Les trois schémas de réseau de Paul Baran : un seul centre (centralisé), plusieurs centres reliés (décentralisé), un maillage régulier (distribué)](assets/fr/012.webp)
 
 On peut dégager deux modèles purs de ces considérations : le modèle client-serveur, où un serveur central répond aux requêtes des clients, et le modèle [pair à pair](https://planb.academy/resources/glossary/peertopeer-p2p), où chaque nœud a le même rôle dans le système. Ce dernier modèle a particulièrement été utile pour le partage de fichiers dans les années 2000, avec la création de BitTorrent et d'autres protocoles similaires. Le réseau Tor est lui décentralisé, pas purement pair à pair.
 
@@ -322,7 +312,7 @@ Un problème qu'on rencontre dans le cas des architectures distribuées est le p
 
 Le problème est énoncé sous la forme d'une métaphore faisant intervenir des généraux de l'armée de l'Empire byzantin, qui assiègent une ville ennemie avec leurs troupes dans le but de l'attaquer et qui ne peuvent communiquer qu'à l'aide de messagers. L'objectif est de trouver une stratégie (c'est-à-dire un algorithme) permettant de gérer la présence de traîtres et de s'assurer que tous les généraux loyaux se mettent d'accord sur un plan de bataille pour que l'attaque soit un succès. En voici une illustration (source : *L'Élégance de Bitcoin*) :
 
-![Le problème des généraux byzantins](assets/fr/013.webp)
+![Schéma de généraux autour d’une forteresse : une attaque dispersée par des traîtres est une défaite, l’attaque commune des loyaux une victoire](assets/fr/013.webp)
 
 La résolution de ce problème est importante pour les systèmes distribués qui gèreraient une unité de compte. De tels systèmes demandent en effet que les participants se mettent d'accord sur la propriété des unités de compte, à savoir sur qui possède quoi.
 
@@ -338,11 +328,9 @@ Mais l'horodatage est particulièrement utile dans le monde numérique, où les 
 
 En 1991, une technique d'horodatage confidentielle et sécurisée a été proposée par Stuart Haber et Scott Stornetta, deux chercheurs travaillant pour Bell Communications Research Inc. (communément appelé « Bellcore »), un consortium de R&D situé dans le New Jersey. Dans [leur article](http://www.staroceans.org/e-book/Haber_Stornetta.pdf), intitulé « *How to time-stamp a digital document* », ils décrivaient comment un service d'horodatage certifié pouvait utiliser une fonction à sens unique (comme la fonction de hachage MD4) et un algorithme de signature pour accroître la confidentialité des documents des clients et la fiabilité de la certification. En particulier, l'idée était de chaîner les informations en faisant intervenir l'horodatage précédent dans l'application de la fonction à sens unique.
 
-![Exemple d'horodatage certifié](assets/fr/014.webp)
+![Schéma de l’horodatage certifié : une entreprise envoie l’empreinte de ses données à une autorité, qui signe empreinte et date et les lui renvoie](assets/fr/014.webp "Exemple d'horodatage certifié (source : Wikimedia)")
 
-Exemple d'horodatage certifié (source : [Wikimedia](https://en.m.wikipedia.org/wiki/File:Trusted_timestamping.svg))
-
-Haber et Stornetta ont mis leur idée en application par la publication d'empreintes cryptographiques (résultant d'un hachage des données utiles) dans les petites annonces du New York Times à partir de 1992. Ils ont ensuite créé leur propre société en 1994, Surety Technologies, dans le but de se consacrer pleinement à cette activité. Ils sont ainsi [connus](https://www.vice.com/en/article/j5nzx4/what-was-the-first-blockchain) pour avoir créé la première chaîne temporelle d'horodatages, l'empreinte précédente étant prise en compte dans le calcul de la nouvelle empreinte à publier dans le journal, ce qui préfigurait la [chaîne de blocs](https://planb.academy/resources/glossary/blockchain) de Bitcoin.
+Haber et Stornetta ont créé leur propre société en 1994, Surety Technologies, dans le but de se consacrer pleinement à leur idée, et dès 1995 elle a publié des empreintes cryptographiques (résultant d'un hachage des données utiles) dans les petites annonces du New York Times. Ils sont ainsi [connus](https://www.vice.com/en/article/j5nzx4/what-was-the-first-blockchain) pour avoir créé la première chaîne temporelle d'horodatages, l'empreinte précédente étant prise en compte dans le calcul de la nouvelle empreinte à publier dans le journal, ce qui préfigurait la [chaîne de blocs](https://planb.academy/resources/glossary/blockchain) de Bitcoin.
 
 Trois articles de Haber et Stornetta ont été cités par Satoshi Nakamoto dans [livre blanc de Bitcoin](https://github.com/PlanB-Network/bitcoin-educational-content/blob/dev/courses/his201/assets/bitcoin-20090324.pdf) : l'article de 1991 précédemment mentionné, un [article](https://www.math.columbia.edu/~bayer/papers/Timestamp_BHS93.pdf) de 1993 qui améliorait les protocoles proposés dans le précédent, notamment par l'utilisation des [arbres de Merkle](https://planb.academy/resources/glossary/merkle-tree), et un [article](https://cdn.nakamotoinstitute.org/docs/secure-names-bit-strings.pdf) de 1997 qui présentait une façon de nommer les fichiers de manière universelle au moyen de fonctions à sens unique. Était aussi cité un [article](https://cdn.nakamotoinstitute.org/docs/secure-timestamping-service.pdf) décrivant un nouveau système d'horodatage écrit en 1999 par Henri Massias, Xavier Serret-Avila et Jean-Jacques Quisquater, trois hommes travaillant pour le groupe de recherche en cryptographie de l'Université catholique de Louvain, en Belgique.
 
@@ -354,8 +342,7 @@ Le concept de preuve de travail a été décrit pour la première fois en 1992 p
 
 Avec la popularisation d'Internet dans les années 90, le problème du courrier électronique indésirable est devenu de plus en plus prégnant, y compris sur la liste de diffusion des cypherpunks. C'est pourquoi le concept de Dwork et Naor a été [implémenté](https://cypherpunks.venona.com/date/1997/03/msg00774.html) par le jeune cypherpunk britannique Adam Back en 1997 avec [Hashcash](https://planb.academy/resources/glossary/hashcash), un algorithme produisant des preuves de travail simples au moyen d'une fonction de hachage. Plus précisément, il s'agit de trouver une collision partielle de la fonction de hachage considérée, c'est-à-dire à obtenir deux messages ayant une empreinte commençant par les mêmes bits de données (note : à partir de la version 1.0 sortie en 2002, il s'agit de découvrir une collision partielle pour l'empreinte zéro, à savoir trouver un antécédent dont l'empreinte commence par un nombre de zéros binaires déterminés). Puisque la fonction de hachage est à sens unique, une telle obtention ne peut être réalisée qu'en testant une à une les différentes possibilités, ce qui demande une dépense énergétique.
 
-![Adam Back en 2001](assets/fr/015.webp)
-Adam Back en 2001 (source : [archive de la page personnelle d'Adam Back](https://web.archive.org/web/20040404011747/http://www.cypherspace.org/adam/))
+![Photo d’identité d’Adam Back en 2001, barbu, en pull bleu](assets/fr/015.webp "Adam Back en 2001 (source : archive de la page personnelle d'Adam Back)")
 
 Mais les cypherpunks ne se limitaient pas à considérer la preuve de travail comme un simple moyen de limiter le spam ; ils souhaitaient également l'utiliser comme une manière de garantir le coût de production d'une monnaie numérique. Ainsi, en 1997, Adam Back [envisageait](https://cypherpunks.venona.com/date/1997/04/msg00822.html) lui-même cette idée, mais il avait conscience que les preuves de travail ainsi obtenues ne pouvaient pas être transférées d'une manière pleinement distribuée (à cause du problème de la double dépense) et qu'il fallait par conséquent passer par un système centralisé à la eCash. De même, en 1996, les cryptographes Ronald Rivest et Adi Shamir ont décrit [MicroMint](https://people.csail.mit.edu/rivest/pubs/RS96a.pdf), un système de micropaiement centralisé dont les pièces devaient être impossibles à contrefaire grâce à la production de preuves de travail.
 
@@ -375,7 +362,7 @@ Même s'il était assez ingénieux, le concept de b-money présenté par Wei Dai
 
 Après sa publication sur la liste, b-money a attiré l'attention des cypherpunks, et en particulier [celle d'Adam Back](https://cypherpunks.venona.com/date/1998/12/msg00203.html). Néanmoins, Wei Dai n'a jamais implémenté son modèle, non seulement parce que ce dernier était dysfonctionnel, mais aussi à cause de la [désillusion](https://www.lesswrong.com/posts/YdfpDyRpNyypivgdu/aalwa-ask-any-lesswronger-anything#XKwphuwm366RegQ3d) du cryptographe à l'égard de la cryptoanarchie. Toutefois, b-money a fini par être cité dans le livre blanc de Bitcoin, ce qui en fait l'un de ses précurseurs.
 
-![Citation de b-money dans le livre blanc de Bitcoin](assets/fr/016.webp)
+![Référence 1 du livre blanc de Bitcoin : W. Dai, « b-money », 1998, avec son adresse sur weidai.com](assets/fr/016.webp)
 
 ### bit gold : l'or numérique avant Bitcoin
 
@@ -383,8 +370,7 @@ Le deuxième modèle à avoir émergé des idées des cypherpunks était le conc
 
 En 1994, Nick Szabo avait créé une liste de diffusion privée appelée libtech-l, qui avait pour but, comme son nom l'indique, d'héberger des discussions sur les techniques libératrices, permettant de protéger les libertés individuelles face aux assauts des autorités. Y avaient accès des cypherpunks comme Wei Dai et Hal Finney, ainsi que les économistes Larry White et George Selgin, partisans de la concurrence des monnaies hayekienne et de la banque libre.
 
-![Nick Szabo en 1997](assets/fr/017.webp)
-Nick Szabo en 1997 (source : [Adrien Chen](https://twitter.com/AdrianChen/status/456922865992863744/photo/1))
+![Image vidéo de Nick Szabo en 1997, assis dans un auditoire](assets/fr/017.webp "Nick Szabo en 1997 (source : Adrien Chen)")
 
 C'est sur la liste libtech-l que Nick Szabo a initialement décrit son concept, avant d'héberger une [ébauche](https://web.archive.org/web/20140406003811/http://szabo.best.vwh.net/bitgold.html) de livre blanc en 1999 sur son site personnel. Il a ensuite présenté bit gold en 2005, dans un [article](https://unenumerated.blogspot.com/2005/12/bit-gold.html) publié sur son blog, Unenumerated.
 
@@ -406,7 +392,7 @@ Les jetons de preuve de travail réutilisable étaient gérés par le serveur, q
 
 En voici une illustration [conçue](https://nakamotoinstitute.org/finney/rpow/slides/slide004.html) par Hal Finney lui-même :
 
-![Échange dans RPOW](assets/fr/018.webp)
+![Schéma de RPOW : un jeton Hashcash ou RPOW va au serveur RPOW, qui consulte sa base des jetons déjà vus et émet un nouveau RPOW](assets/fr/018.webp)
 
 Hal Finney a non seulement conçu le modèle, mais l'a aussi personnellement mis en œuvre. Le 15 août 2004, il a ainsi [annoncé](https://lists.cpunks.org/archives/list/cypherpunks-legacy@lists.cpunks.org/message/M2HERXWHTGPIOUFP3JXOXTGZXWBHFYC5/) le lancement du système RPOW sur la liste des cypherpunks, en plus de documenter son fonctionnement sur le site web consacré (rpow.net). Il l'a ensuite [présenté](https://web.archive.org/web/20050204193327/http://rpow.net/slides/slide001.html) à la conférence CodeCon 2005 organisée à San Francisco, où il a pu faire part des utilisations qu'il envisageait pour les jetons de preuve de travail, à savoir : le transfert de la valeur, la régulation du courrier indésirable, le commerce dans les jeux vidéos, le jeu d'argent en ligne comme le poker, et l'anti-parasitisme sur les protocoles de partage de fichiers comme BitTorrent.
 
@@ -415,14 +401,13 @@ Toutefois, RPOW présentait des défauts intrinsèques qui peuvent expliquer pou
 - Son modèle de sécurité était plutôt faible, car il reposait sur un serveur centralisé ;
 - Sa politique monétaire (basée sur le hachage) n'était pas spécialement attractive en raison de la hausse exponentielle des performances informatiques.
 
-Ainsi, l'utilisation réelle de RPOW a été anecdotique, mais Hal Finney a eu le mérite d'« [ouvrir la voie](https://mmalmi.github.io/satoshi/#email-24) » à Bitcoin en mettant sur pied une preuve de concept expérimentale, quatre ans avant l'arrivée de Satoshi Nakamoto.
+Ainsi, l'utilisation réelle de RPOW a été anecdotique, mais Hal Finney a eu le mérite que Satoshi Nakamoto lui a reconnu en 2009 : « il a porté cette torche il y a des années avec son *Reusable Proof Of Work* (RPOW) », en mettant sur pied une preuve de concept expérimentale, quatre ans avant l'arrivée de Satoshi Nakamoto.
 
 ### Ripple : la décentralisation du crédit
 
 Un autre modèle prédécesseur de Bitcoin, moins connu, mais qui a pour autant sa place ici, est le protocole de crédit distribué Ripple, conçu par le développeur canadien Ryan Fugger en 2004. Le jeune homme canadien avait été inspiré par le concept du [système d'échange local](https://fr.wikipedia.org/wiki/Syst%C3%A8me_d%27%C3%A9change_local) (SEL), quelque chose qu'il avait expérimenté à Vancouver avant de concevoir son protocole. Il a publié le [livre blanc](https://web.archive.org/web/20060221162102/http://ripple.sourceforge.net/decentralizedcurrency.pdf) de Ripple le 14 avril 2004 et l'a ensuite mis en œuvre par le biais d'une preuve de concept appelée RipplePay, qui fonctionnait sur un serveur central et qui permettait aux utilisateurs de se connecter avec une simple adresse de courrier électronique.
 
-![Ryan Fugger vers 2010](assets/fr/019.webp)
-Ryan Fugger vers 2010 (source : [Crunchbase](https://www.crunchbase.com/person/ryan-fugger))
+![Photo de Ryan Fugger vers 2010, en plein air, les cheveux au vent](assets/fr/019.webp "Ryan Fugger vers 2010 (source : Crunchbase)")
 
 Le concept de Ripple se fondait sur l'idée que la monnaie était essentiellement constituée de reconnaissances de dette (IOUs), c'est-à-dire de crédit. Il s'agissait d'établir un réseau pair à pair dont les liens seraient des relations de crédit entre les personnes. Les paiements se faisaient alors par le routage d'une série d'emprunts, tous les participants étant des banquiers se prêtant de l'argent mutuellement. Alice pouvait payer 10 $ à David, en prêtant 10 $ à Bob, et en demandant à Bob de faire de même auprès de Carole, puis à Carole de faire de même auprès de David : le compte de David était ensuite crédité de 10 $ issus de la création monétaire d'Alice. Le système fonctionnait en quelque sorte par ondulations, ce qui explique le nom du projet.
 
@@ -434,7 +419,7 @@ Malgré l'enthousiasme de sa communauté et quelques milliers d'utilisateurs, Ri
 
 Voyant que son projet n'allait nulle part, Ryan Fugger a laissé les rênes de Ripple aux dirigeants de l'entreprise OpenCoin Inc., Chris Larsen et Jed McCaleb, en novembre 2012. La société a été renommée en Ripple Labs en 2013. Ces derniers en ont fait un protocole sensiblement différent du concept initial, reposant sur un algorithme de consensus et sur une unité de compte native, le XRP. Ryan Fugger a fini par modifier le nom de sa preuve de concept en [Rumplepay](https://rumplepay.com/) en 2020 pour éviter la confusion.
 
-Ripple était pour ainsi dire contemporain de Bitcoin, et il s'avère que beaucoup de gens intéressés par ce dernier s'étaient aussi intéressés au premier. En effet, Ripple constituait un modèle novateur, fondé sur une architecture distribuée, une caractéristique partagée avec Bitcoin. À ce sujet, Satoshi Nakamoto [écrirait](https://diyhpl.us/~bryan/irc/bitcoin-satoshi/p2presearch-again/p2pfoundation.net/backups/p2p_research-archives/2009-February.txt.gz) que « Ripple est unique en ce qu'il répartit la confiance plutôt que de la concentrer ».
+Ripple était pour ainsi dire contemporain de Bitcoin, et il s'avère que beaucoup de gens intéressés par ce dernier s'étaient aussi intéressés au premier. En effet, Ripple constituait un modèle novateur, fondé sur une architecture distribuée, une caractéristique partagée avec Bitcoin. À ce sujet, Satoshi Nakamoto [écrirait](https://diyhpl.us/~bryan/irc/bitcoin-satoshi/p2presearch-again/p2pfoundation.net/backups/p2p_research-archives/2009-February.txt.gz) que « parmi les systèmes de confiance, Ripple est unique en ce qu'il répartit la confiance plutôt que de la concentrer ».
 
 ### Bitcoin, l'aboutissement d'une quête
 
@@ -474,11 +459,11 @@ C'est en août 2008 que Satoshi se décide à préparer la sortie de Bitcoin. Le
 
 Le 20 août, le créateur de Bitcoin [entre en contact](https://s3.documentcloud.org/documents/24439625/adam-back-exhibit-ab1-1.pdf) avec Adam Back en lui envoyant un courriel pour lui demander un conseil sur la façon de citer son article sur Hashcash dans le livre blanc. Difficile de ne pas y voir un prétexte servant à faire en sorte que l'inventeur de Hashcash prenne connaissance de son nouveau système.
 
-![Adam Back en 2012](assets/fr/020.webp)Adam Back en 2012 (source : [page personnelle d'Adam Back](http://www.cypherspace.org/adam/))
+![Portrait d’Adam Back en 2012, en lunettes et cravate, au bord de la mer](assets/fr/020.webp "Adam Back en 2012 (source : page personnelle d'Adam Back)")
 
 Le courriel contient un lien vers une ébauche du livre blanc. Le nom du fichier PDF est `ecash.pdf` et son titre est « *Electronic Cash Without a Trusted Third Party* » : « Argent liquide électronique sans tiers de confiance » en français. Le résumé est le même que celui de la première version qui sera publiée en octobre, à un mot près. Malheureusement nous ne disposons pas du document intégral.
 
-Le lendemain, ayant lu le résumé envoyé par Satoshi (mais pas le papier), Adam Back le redirige vers la proposition b-money de Wei Dai, qui semble posséder des similarités avec son concept. Satoshi répond en le remerciant pour son indication et en précisant que « \[ses propres\] idées partent exactement du même point ». Adam Back lui indique aussi l'existence de MicroMint, mais Satoshi ne répondra pas.
+Le lendemain, ayant lu le résumé envoyé par Satoshi (mais pas le papier), Adam Back le redirige vers la proposition b-money de Wei Dai, qui semble posséder des similarités avec son concept. Satoshi répond en le remerciant pour son indication et en précisant que « mes idées partent exactement de ce point ». Adam Back lui indique aussi l'existence de MicroMint, mais Satoshi ne répondra pas.
 
 Le surlendemain, le 22 août, Satoshi envoie donc un courriel à Wei Dai pour lui dire qu'il « se prépare à publier un document qui étend \[ses\] idées à un système complètement fonctionnel » et pour lui demander l'année de publication de sa page sur la b-money afin d'y faire référence dans le livre blanc. Comme dans le cas de son échange avec Adam Back, il partage avec Wei Dai l'ébauche du livre blanc.
 
@@ -499,12 +484,12 @@ Il liste également les propriétés principales de son modèle :
 - « Les doubles dépenses sont empêchées grâce à un réseau pair à pair. »
 - « Pas de monnaierie ni d'autre tiers de confiance. »
 - « Les participants peuvent être anonymes. »
-- « Les nouvelles unités sont fabriquées à partir d'une preuve de travail de style Hashcash. »
-- « La preuve de travail utilisée pour la génération des nouvelles unités permet également au réseau d'empêcher les doubles dépenses. »
+- « Les nouvelles pièces sont créées à partir d'une preuve de travail de style Hashcash. »
+- « La preuve de travail pour la génération de nouvelles pièces permet aussi au réseau d'empêcher les doubles dépenses. »
 
 Dans son courriel, il inclut un lien vers le livre blanc, déjà hébergé sur Bitcoin.org, qui est un court document de 9 pages, présenté comme un article scientifique, décrivant le fonctionnement technique de Bitcoin. Ce document est centré sur le problème des paiements en ligne.
 
-![Titre et résumé de la première version du livre blanc (octobre 2008)](assets/fr/021.webp)
+![Titre et résumé de la première version du livre blanc, « Bitcoin: A Peer-to-Peer Electronic Cash System », de Satoshi Nakamoto](assets/fr/021.webp)
 
 Suite à cette annonce, Satoshi reçoit quelques réponses, mais la plupart d'entre elles sont sceptiques. On lui reproche notamment trois choses :
 
@@ -512,9 +497,9 @@ Suite à cette annonce, Satoshi reçoit quelques réponses, mais la plupart d'en
 - Le deuxième commentaire négatif provient de John R. Levine, auteur du livre *Internet pour les Nuls* et consultant spécialisé dans l'infrastructure du courrier électronique, le filtrage des spams et les brevets logiciels. Ce dernier [critique](https://www.metzdowd.com/pipermail/cryptography/2008-November/014817.html) la sécurité de Bitcoin en évoquant la puissance de calcul détenue par les « fermes de machines zombies » composées d'ordinateurs contrôlés par des pirates. Il explique en particulier que, sur Internet, « les gentils ont une puissance de calcul nettement inférieure à celle des méchants ». Satoshi [répond](https://www.metzdowd.com/pipermail/cryptography/2008-November/014818.html) brillamment : « L'exigence est que les gentils disposent collectivement d'une puissance de calcul supérieure à celle de n'importe quel attaquant individuel. »
 - Enfin, un individu du nom de Ray Dillinger (utilisant le pseudonyme bear) [s'interroge](https://www.metzdowd.com/pipermail/cryptography/2008-November/014822.html) sur la valeur de l'unité de compte, déplorant le fait que « les preuves de travail informatiques n'ont pas de valeur intrinsèque » et reprochant leur caractère inflationniste en raison de l'évolution technique du matériel informatique. Satoshi lui [répond](https://www.metzdowd.com/pipermail/cryptography/2008-November/014831.html) que « l'augmentation de la vitesse du matériel est prise en charge » par l'ajustement périodique de la difficulté de production.
 
-Même si le scepticisme est l'attitude majoritaire sur la liste, il n'est pas partagé par l'intégralité des personnes inscrites sur la liste de diffusion. En particulier, une personne se démarque des autres par son enthousiasme : il s'agit de Hal Finney, qui a une vision optimiste de l'avenir et qui n'a jamais abandonné l'idée de l'argent liquide électronique, malgré les échecs des années 90. Il [déclarera](https://bitcointalk.org/index.php?topic=155054.msg1643833#msg1643833) à ce sujet quelques années plus tard que « les cryptographes grisonnants \[...\] ont tendance à devenir cyniques » mais que lui « était plus idéaliste » ayant « toujours aimé la cryptographie, son mystère et son paradoxe ». Ainsi, le 7 novembre, il écrit dans un [courriel](https://www.metzdowd.com/pipermail/cryptography/2008-November/014827.html) adressé à la liste que « Bitcoin semble être une idée très prometteuse » et compare le modèle de Satoshi au bit gold de Nick Szabo.
+Même si le scepticisme est l'attitude majoritaire sur la liste, il n'est pas partagé par l'intégralité des personnes inscrites sur la liste de diffusion. En particulier, une personne se démarque des autres par son enthousiasme : il s'agit de Hal Finney, qui a une vision optimiste de l'avenir et qui n'a jamais abandonné l'idée de l'argent liquide électronique, malgré les échecs des années 90. Il [déclarera](https://bitcointalk.org/index.php?topic=155054.msg1643833#msg1643833) à ce sujet quelques années plus tard : « J'ai remarqué que les cryptographes grisonnants (j'étais au milieu de la cinquantaine) ont tendance à devenir cyniques. J'étais plus idéaliste ; j'ai toujours aimé la cryptographie, son mystère et son paradoxe. » Ainsi, le 7 novembre, il écrit dans un [courriel](https://www.metzdowd.com/pipermail/cryptography/2008-November/014827.html) adressé à la liste que « Bitcoin semble être une idée très prometteuse » et compare le modèle de Satoshi au bit gold de Nick Szabo.
 
-![Hal Finney en 2007](assets/fr/022.webp)
+![Portrait de Hal Finney en 2007, souriant devant une haie](assets/fr/022.webp)
 Hal Finney en 2007
 
 ### La politique monétaire et le code du logiciel
@@ -527,7 +512,7 @@ Grâce à cet ajustement de la difficulté, Bitcoin peut donc avoir une politiqu
 
 > « L'ajout régulier d'une quantité constante de nouvelles unités est analogue aux mineurs d'or qui dépensent des ressources pour ajouter de l'or dans la circulation. »
 
-Cette propriété, confirmée par Satoshi [sur la liste de diffusion](https://www.metzdowd.com/pipermail/cryptography/2008-November/014831.html) et [dans sa correspondance privée](https://mmalmi.github.io/satoshi/#email-3), n'échappe pas à James A. Donald. Le 9 novembre, ce dernier [reproche](https://www.metzdowd.com/pipermail/cryptography/2008-November/014837.html) ainsi au « travail de suivi de qui possède quoi » (c'est-à-dire au [minage](https://planb.academy/resources/glossary/mining)) d'être « payé par le seigneuriage » et de « nécessiter de l'inflation », même s'il fait remarquer qu'« une inflation prévisible est moins choquante qu'une inflation qui est traficotée de temps à autre pour transférer des richesses d'un groupe électoral à un autre ». En outre, il [remarque](https://www.metzdowd.com/pipermail/cryptography/2008-November/014841.html) aussi qu'un nœud minier qui « ignore toutes les dépenses dont il ne se préoccupe pas » ne subit « aucune conséquence négative », évoquant par là le problème de la censure.
+Cette propriété, confirmée par Satoshi [sur la liste de diffusion](https://www.metzdowd.com/pipermail/cryptography/2008-November/014831.html) et [dans sa correspondance privée](https://mmalmi.github.io/satoshi/#email-3), n'échappe pas à James A. Donald. Le 9 novembre, ce dernier [reproche](https://www.metzdowd.com/pipermail/cryptography/2008-November/014837.html) ainsi au « travail de suivi de qui possède quelles pièces » (c'est-à-dire au [minage](https://planb.academy/resources/glossary/mining)) d'être « payé par le seigneuriage, ce qui nécessite de l'inflation », même s'il fait remarquer qu'« une inflation prévisible est moins choquante qu'une inflation qui est traficotée de temps à autre pour transférer des richesses d'un groupe électoral à un autre ». En outre, il [remarque](https://www.metzdowd.com/pipermail/cryptography/2008-November/014841.html) aussi que « si un nœud ignore toutes les dépenses dont il ne se préoccupe pas, il ne subit aucune conséquence négative », évoquant par là le problème de la censure.
 
 Ces remarques font probablement prendre conscience à Satoshi qu'il peut mettre en place un [mécanisme de frais de transaction](https://www.metzdowd.com/pipermail/cryptography/2008-November/014842.html) qui résout les deux problèmes, en remplaçant la création de nouvelles unités et en [incitant](https://www.metzdowd.com/pipermail/cryptography/2008-November/014843.html) les [mineurs](https://planb.academy/resources/glossary/miner) à « inclure toutes les transactions payantes qu'ils reçoivent ».
 
@@ -557,7 +542,7 @@ Le 8 janvier 2009 à 19 heures 27, Satoshi Nakamoto publie la première version 
 
 > « Voici la première version de Bitcoin, un nouveau système de monnaie électronique qui utilise un réseau pair à pair pour empêcher la double dépense. &nbsp;C'est un système complètement décentralisé, sans serveur ni autorité centrale. »
 
-Il précise que « le logiciel est encore en version alpha et en phase expérimentale » et qu'« il n'y a aucune garantie que l'état du système ne doive pas être redémarré à un moment donné ». Il y a deux moyens d'obtenir des bitcoins : en réceptionnant des fonds de quelqu'un d'autre, ou bien en activant la génération de pièces par CPU. Il y a également deux façons d'envoyer des unités : en utilisant l'adresse IP du destinataire, ou bien en passant par une adresse Bitcoin, ce qui permet d'envoyer un paiement hors-ligne. Enfin, le courriel décrit la politique monétaire finale de Bitcoin, dont nous parlerons dans le chapitre suivant.
+Il précise : « Le logiciel est encore alpha et expérimental. Il n'y a aucune garantie que l'état du système n'ait pas à être redémarré à un moment donné si cela devient nécessaire, bien que j'aie tout fait pour y intégrer de l'extensibilité et du versionnage. » Il y a deux moyens d'obtenir des bitcoins : en réceptionnant des fonds de quelqu'un d'autre, ou bien en activant la génération de pièces par CPU. Il y a également deux façons d'envoyer des unités : en utilisant l'adresse IP du destinataire, ou bien en passant par une adresse Bitcoin, ce qui permet d'envoyer un paiement hors-ligne. Enfin, le courriel décrit la politique monétaire finale de Bitcoin, dont nous parlerons dans le chapitre suivant.
 
 Le code publié est lui un peu plus complexe que présenté et est écrit pour le développement futur d'une interface qui permettrait de faire plus de choses que transférer des bitcoins. Satoshi a en effet [intégré](https://plan99.net/~mike/satoshi-emails/thread4.html) au client les rudiments d'une « place de marché de type eBay » qui [pourrait](https://plan99.net/~mike/satoshi-emails/thread1.html) notamment « faciliter les opérations de change de monnaies ». Le code contient également [quelques fonctions](https://github.com/trottier/original-bitcoin/blob/4184ab26345d19e87045ce7d9291e60e7d36e096/src/uibase.cpp#L1573-L1731) dédiées à la mise en place d'une éventuelle application de poker directement dans le logiciel. Le poker en ligne connaît alors un essor fantastique aux États-Unis depuis 2003 (grâce à l'« effet Moneymaker ») mais est victime d'une forme de censure financière suite à l'adoption de l'[*Unlawful Internet Gambling Enforcement Act*](https://www.pgt.com/news/what-if-poker-wasnt-part-of-the-uigea-back-in-2006) en 2006, ce qui explique cet ajout.
 
@@ -571,8 +556,7 @@ De ces échanges entre Satoshi et Hal Finney émergent la version 0.1.3, [publi�
 
 Mais Hal Finney n'est pas la seule personne à essayer Bitcoin à ce moment-là. C'est aussi le cas de Dustin D. Trammell, un chercheur en sécurité informatique américain qui s'intéresse alors aux monnaies numériques (et en particulier à la version électronique du Liberty Dollar) qui découvre Bitcoin via la liste de diffusion. Le 11 janvier, il exécute le logiciel sur une de ses machines de travail (mais il ne mine son premier [bloc](https://mempool.space/block/00000000d3ec2f50772c2d42d4afb054c283555766a0ca1d8da65b9b5058a49e) que le 13 à cause d'un problème technique). Dans la nuit du 11 au 12, il rentre en contact avec Satoshi, avec lequel il [communique](https://www.dustintrammell.com/s/Satoshi_Nakamoto.zip) longuement au cours des jours suivants. Le 15 janvier, Dustin Trammell [reçoit](https://mempool.space/tx/d71fd2f64c0b34465b7518d240c00e83f6a5b10138a7079d1252858fe7e6b577) également 25 bitcoins de sa part.
 
-![Dustin Trammell](assets/fr/023.webp)
-Dustin Trammell (source : [archive du blog de Dustin Trammell](https://web.archive.org/web/20100419181845/http://blog.dustintrammell.com/))
+![Portrait de Dustin Trammell, chapeau de feutre et lunettes](assets/fr/023.webp "Dustin Trammell (source : archive du blog de Dustin Trammell)")
 
 Par la suite, d'autres personnes essaient de faire fonctionner le logiciel. C'est le cas de Nicholas Bohm, un avocat britannique, qui envoie un courriel le 25 janvier sur bitcoin-list car il rencontre un problème technique et échange en privé avec Satoshi. Un certain Jeff Kane arrive de son côté à faire fonctionner la version 0.1.3 le 30 janvier. Nicholas Bohm sera mentionné aux côtés de Dustin Trammell dans les crédits de la version 0.1.5 du logiciel sorti début février.
 
@@ -597,7 +581,7 @@ Dans ce chapitre, nous nous intéresserons aux codes culturels qui sont issus de
 
 ### Le bloc de genèse
 
-Le lancement lors du mois de janvier 2009 est l'occasion pour Satoshi Nakamoto d'établir les paramètres fixes de son système. Comme il l'[écrira](https://bitcointalk.org/index.php?topic=195.msg1611#msg1611) plus tard, la nature de Bitcoin est telle que, « dès la version 0.1 lancée », son fonctionnement de base est « gravé dans le marbre pour le reste de son existence », de sorte qu'il est nécessaire de bien régler les choses avant que le système prenne de l'ampleur. En particulier, deux éléments fondateurs revêtent une importance culturelle majeure : le contenu du bloc de genèse et la limite des 21 millions d'unités.
+Le lancement lors du mois de janvier 2009 est l'occasion pour Satoshi Nakamoto d'établir les paramètres fixes de son système. Comme il l'[écrira](https://bitcointalk.org/index.php?topic=195.msg1611#msg1611) plus tard, la nature de Bitcoin est telle que, « une fois la version 0.1 publiée, la conception de base était gravée dans le marbre pour le reste de sa durée de vie », de sorte qu'il est nécessaire de bien régler les choses avant que le système prenne de l'ampleur. En particulier, deux éléments fondateurs revêtent une importance culturelle majeure : le contenu du bloc de genèse et la limite des 21 millions d'unités.
 
 Le bloc de genèse (ou *genesis block* en anglais) est le bloc de base de la chaîne de blocs de Bitcoin, à partir duquel elle doit être prolongée. Il est par conséquent inscrit en dur dans le logiciel. Avant le lancement du réseau, Satoshi construit ce premier maillon en produisant la preuve de travail requise et en l'horodatant au 3 janvier 2009 à 18:15:05 UTC. Dans ce bloc (et plus précisément dans la transaction de récompense), il inscrit le message suivant :
 
@@ -610,7 +594,7 @@ Il s'agit du titre de la une du quotidien britannique *The Times* de ce jour-là
 - D'une part, elle empêche l'antidatage du lancement du réseau en prouvant que le système n'a pas démarré avant le 3 janvier, car Satoshi ne pouvait pas connaître cette une avant la date de parution du journal ;
 - D'autre part, elle indique symboliquement ce à quoi Bitcoin s'oppose en faisant référence au contexte monétaire et financier de l'époque.
 
-![The Times : Chancellor on brink of second bailout for banks](assets/fr/024.webp)
+![Une du Times titrant « Chancellor on brink of second bailout for banks », le titre cité dans le bloc de genèse](assets/fr/024.webp)
 
 À l'époque, le monde subit en effet de plein fouet les effets de la crise financière amorcée en 2007 par le dégonflement de la bulle des subprimes aux États-Unis. Les États renflouent les institutions financières pour éviter de nouvelles faillites après la chute de la banque d'investissement Lehman Brothers survenue le 15 septembre 2008, et les banques centrales procèdent à des assouplissements quantitatifs en injectant des liquidités sur les marchés financiers. Cette utilisation d'argent public créé pour l'occasion, a pour effet de troubler un certain nombre de citoyens qui réalisent que le système bancaire est en réalité un système de profits privés et de pertes socialisées.
 
@@ -630,9 +614,9 @@ Cela nous amène au second élément présenté par Satoshi le jour du lancement
 >
 > Lorsque cela sera épuisé, le système pourra prendre en charge les frais de transaction si nécessaire. »
 
-Quelques jours plus tard, Hal Finney [réagit](https://www.metzdowd.com/pipermail/cryptography/2009-January/015004.html) favorablement à cette politique monétaire sur la liste en s'enthousiasmant du fait que « le système peut être configuré pour n'autoriser qu'un nombre maximum certain d'unités à être générées ». Dans son courriel, il estime que si Bitcoin devient « le système de paiement dominant utilisé dans le monde entier », chaque unité aura alors « une valeur d'environ 10 millions » de dollars. Il conclut en écrivant que « la possibilité de générer des unités aujourd'hui avec quelques centimes de temps de calcul » peut constituer « un très bon pari ». Même si l'estimation est contestable (car elle se base sur une valorisation du bitcoin qui serait équivalente à la totalité de la richesse mondiale), le raisonnement se tient.
+Quelques jours plus tard, Hal Finney [réagit](https://www.metzdowd.com/pipermail/cryptography/2009-January/015004.html) favorablement à cette politique monétaire sur la liste en s'enthousiasmant du fait que « le système peut être configuré pour n'autoriser que la génération d'un nombre maximum déterminé de pièces ». Dans son courriel, il estime que si Bitcoin devient « le système de paiement dominant utilisé dans le monde entier », chaque unité aura alors « une valeur d'environ 10 millions » de dollars. Il conclut en écrivant que « la possibilité de générer des pièces aujourd'hui avec quelques centimes de temps de calcul » peut constituer « un assez bon pari ». Même si l'estimation est contestable (car elle se base sur une valorisation du bitcoin qui serait équivalente à la totalité de la richesse mondiale), le raisonnement se tient.
 
-Le 16 janvier, Satoshi reprend cette idée d'« investissement à long terme » dans un courriel envoyé à la liste de diffusion, où il décrit les cas d'utilisation potentiels de Bitcoin. Il [déclare](https://www.metzdowd.com/pipermail/cryptography/2009-January/015014.html) alors qu'il « pourrait être judicieux d'en avoir au cas où cela prendrait » et que « si suffisamment de gens pensent la même chose, cela deviendra une prophétie autoréalisatrice ». Il [réitérera](https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/3/) cette affirmation un mois plus tard en expliquant que le montant limité d'unités est susceptible de créer une « boucle de rétroaction positive » dans le sens où « plus les utilisateurs sont nombreux, plus la valeur augmente, ce qui pourrait attirer davantage d'utilisateurs désireux de profiter de la valeur croissante ». De ce fait, l'élément spéculatif est présent dès le départ, dans le but d'amorcer le système.
+Le 16 janvier, Satoshi reprend cette idée d'« investissement à long terme » dans un courriel envoyé à la liste de diffusion, où il décrit les cas d'utilisation potentiels de Bitcoin. Il [déclare](https://www.metzdowd.com/pipermail/cryptography/2009-January/015014.html) alors qu'il « pourrait être judicieux d'en avoir juste au cas où cela prendrait » et que « si suffisamment de gens pensent la même chose, cela deviendra une prophétie autoréalisatrice ». Il [réitérera](https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/3/) cette affirmation un mois plus tard en expliquant que le montant limité d'unités est susceptible de créer une « boucle de rétroaction positive » dans le sens où « à mesure que le nombre d'utilisateurs augmente, la valeur monte, ce qui pourrait attirer davantage d'utilisateurs pour profiter de la valeur croissante ». De ce fait, l'élément spéculatif est présent dès le départ, dans le but d'amorcer le système.
 
 ### La réglementation, les réseaux de zombies et l'écologie
 
@@ -640,14 +624,13 @@ Dans la foulée, une autre discussion se développe sur la liste de diffusion. S
 
 D'abord, survient la question de la réglementation et de la potentielle interdiction de Bitcoin par les États. Cette question est [soulevée](https://www.metzdowd.com/pipermail/cryptography/2009-January/015016.html) par Jonathan Thornburg, chercheur pour le département d'astronomie de l'université de l'Indiana à Bloomington et habitué de la liste. Dans son courriel en réponse aux cas d'utilisation proposés par Satoshi, il dresse la situation de la surveillance financière mondiale et indique que Bitcoin pourrait permettre de transférer des montants supérieurs au seuil toléré par les autorités. La conséquence logique de son raisonnement est qu'« aucun État majeur n'est susceptible d'autoriser le fonctionnement à grande échelle de Bitcoin sous sa forme actuelle ».
 
-Cette question intéresse Hal Finney qui écrit un [tweet](https://twitter.com/halfin/status/1136749815) le 21 janvier indiquant qu'il cherche « un moyen d'ajouter plus d'anonymat à bitcoin ». Puis le 24, il [répond](https://www.metzdowd.com/pipermail/cryptography/2009-January/015036.html) à Jonathan Thornburg en écrivant qu'« il s'agit certainement d'un argument valable » mais que « Bitcoin dispose de plusieurs atouts », dont le principal est qu'il est « distribué, sans point de défaillance unique, sans "monnaierie", sans société dont les dirigeants peuvent être assignés à comparaître ».
+Cette question intéresse Hal Finney qui écrit un [tweet](https://twitter.com/halfin/status/1136749815) le 21 janvier indiquant qu'il cherche « un moyen d'ajouter plus d'anonymat à bitcoin ». Puis le 24, il [répond](https://www.metzdowd.com/pipermail/cryptography/2009-January/015036.html) à Jonathan Thornburg en écrivant qu'« il s'agit certainement d'un argument valable » mais que « Bitcoin dispose de plusieurs atouts », dont le principal est qu'il est « distribué, sans point de défaillance unique, sans "monnaierie", sans société dont les dirigeants peuvent être assignés à comparaître et arrêtés, et qui peut être fermée ».
 
-Ensuite, dans le même courriel, Jonathan Thornburg aborde le sujet des réseaux d'ordinateurs zombies, qui pourraient trivialement « passer à travers les filtres de courrier électronique payants », en référence au cas d'utilisation ayant été mis en avant par Satoshi. Ce dernier lui [répond](https://mmalmi.github.io/satoshi/#email-3) en privé, lui expliquant qu'il pourrait dans ce cas « réaliser un joli profit en créant des adresses électroniques payantes et en collectant tout l'argent du spam », une opinion qu'il [retranscrit](https://www.metzdowd.com/pipermail/cryptography/2009-January/015041.html) sur la liste le 25. Hal Finney de son côté rappelle que la preuve de travail « vise principalement à garantir la fiabilité de la base de données de l'historique des transactions », puis ajoute que si les jetons de preuve de travail sont utiles, alors les machines ne resteront plus inutilisées et le parasitage diminuera.
+Ensuite, dans le même courriel, Jonathan Thornburg aborde le sujet des réseaux d'ordinateurs zombies, qui pourraient « venir à bout trivialement des filtres de courrier électronique payants à l'envoi », en référence au cas d'utilisation ayant été mis en avant par Satoshi. Ce dernier lui [répond](https://www.metzdowd.com/pipermail/cryptography/2009-January/015041.html) sur la liste le 25, puis [écrit](https://mmalmi.github.io/satoshi/#email-3) en privé quelques mois plus tard à Martti Malmi que, dans ce cas, on pourrait « réaliser un joli profit en créant des adresses électroniques payantes à l'envoi et en collectant tout l'argent du spam ». Hal Finney de son côté rappelle que la preuve de travail « est principalement orientée vers la garantie de la solidité de la base de données historique des transactions », puis ajoute que si les jetons de preuve de travail sont utiles, alors les machines ne resteront plus inutilisées et le parasitage diminuera.
 
-Enfin, le dernier commentaire émane de John Gilmore, ancien membre fondateur des cypherpunks et tenancier de la première liste de diffusion du mouvement entre 1992 et 1997. Dans un courriel envoyé le 25 janvier, il met en avant les supposées conséquences écologiques de Bitcoin et [écrit](https://www.metzdowd.com/pipermail/cryptography/2009-January/015042.html) que « la dernière chose dont nous avons besoin est de déployer un système conçu pour brûler tous les cycles disponibles, consommant de l'électricité et générant du dioxyde de carbone, partout sur Internet, afin de produire de petites quantités de bitbux pour faire passer des courriels ou des spams ». Satoshi lui [répond](https://mmalmi.github.io/satoshi/#email-3) en privé qu'« il serait ironique de devoir choisir entre la liberté économique et la préservation de l'environnement ». Il ajoute que « la preuve de travail est la seule solution \[qu'il a\] trouvée pour faire fonctionner un système d'argent électronique pair à pair » et que, même si elle devait consommer beaucoup d'énergie, « elle gaspillerait toujours moins que l'activité bancaire conventionnelle nécessitant beaucoup de main-d'œuvre et de ressources ».
+Enfin, le dernier commentaire émane de John Gilmore, ancien membre fondateur des cypherpunks et tenancier de la première liste de diffusion du mouvement entre 1992 et 1997. Dans un courriel envoyé le 25 janvier, il met en avant les supposées conséquences écologiques de Bitcoin et [écrit](https://www.metzdowd.com/pipermail/cryptography/2009-January/015042.html) que « la dernière chose dont nous avons besoin est de déployer un système conçu pour brûler tous les cycles disponibles, consommant de l'électricité et générant du dioxyde de carbone, partout sur Internet, afin de produire de petites quantités de bitbux pour faire passer des courriels ou des spams ». Satoshi lui [répond](https://mmalmi.github.io/satoshi/#email-3) en privé : « Ironique si nous finissons par devoir choisir entre la liberté économique et la préservation de l'environnement. » Il ajoute : « Malheureusement, la preuve de travail est la seule solution que j'ai trouvée pour faire fonctionner de l'argent électronique pair à pair sans tiers de confiance », et que, même si elle devait consommer beaucoup d'énergie, « je pense qu'elle gaspillerait quand même moins que l'activité bancaire conventionnelle, gourmande en main-d'œuvre et en ressources, qu'elle remplacerait ».
 
-![John Gilmore en 2007](assets/fr/025.webp)
-John Gilmore en 2007 (source : [Flickr](https://www.flickr.com/photos/35034362831@N01/2115939762/))
+![Portrait de John Gilmore en 2007, barbu, en lunettes, sur fond de lumières chaudes](assets/fr/025.webp "John Gilmore en 2007 (source : Flickr)")
 
 Le 27, Hal Finney [évoque](https://www.metzdowd.com/pipermail/cryptography/2009-January/015056.html) des pistes qui permettait de réduire la dissipation énergétique liée au calcul des preuves de travail. Une heure plus tard, il [écrit](https://twitter.com/halfin/status/1153096538) sur Twitter « réfléchir à la manière de réduire les émissions de CO2 liées à une mise en œuvre généralisée de Bitcoin ».
 
@@ -659,24 +642,23 @@ Un lien vers ce texte finira par être [ajouté](https://web.archive.org/web/200
 
 ### Le pair-à-pair et la défiance des banques centrales
 
-Comme nous l'avons dit, si la communication de Satoshi se restreint au départ à la *Cryptography mailing list*, elle s'élargit ensuite à d'autres horizons. En février 2009, il intervient ainsi sur le forum et la liste de diffusion de la Fondation P2P, une organisation créée en 2007 qui étudie l'impact des infrastructures pair à pair sur la société. Il y interagit avec plusieurs de ses membres, toujours dans le but de promouvoir son modèle.
+Comme nous l'avons dit, si la communication de Satoshi se restreint au départ à la *Cryptography mailing list*, elle s'élargit ensuite à d'autres horizons. En février 2009, il intervient ainsi sur le forum et la liste de diffusion de la Fondation P2P, une organisation créée en 2005 qui étudie l'impact des infrastructures pair à pair sur la société. Il y interagit avec plusieurs de ses membres, toujours dans le but de promouvoir son modèle.
 
 Le 11 février, Satoshi publie un [message d'introduction](https://p2pfoundation.ning.com/forum/topics/bitcoin-open-source) présentant Bitcoin sur le forum (p2pfoundation.ning.com), dont il envoie une [copie](https://diyhpl.us/~bryan/irc/bitcoin-satoshi/p2presearch-again/p2pfoundation.net/backups/p2p_research-archives/2009-February/001347.html) par courriel à la liste (p2p-research). Dans ce texte, il écrit :
 
-> « Le problème fondamental de la monnaie conventionnelle est toute la confiance nécessaire pour la faire fonctionner. &nbsp;Il faut faire confiance à la banque centrale pour qu'elle ne déprécie pas la monnaie, mais l'histoire des monnaies fiat est pleine de violations de cette confiance. &nbsp;Il faut faire confiance aux banques pour détenir notre argent et le transférer par voie électronique, mais elles le prêtent par vagues de bulles de crédit avec à peine une fraction en réserve. &nbsp;Nous devons leur faire confiance pour protéger notre vie privée, pour ne pas laisser les voleurs d'identité vider nos comptes. &nbsp;Leurs frais généraux considérables rendent les micropaiements impossibles. »
+> « Le problème à la racine de la monnaie conventionnelle est toute la confiance requise pour la faire fonctionner. &nbsp;Il faut faire confiance à la banque centrale pour qu'elle ne déprécie pas la monnaie, mais l'histoire des monnaies fiat est pleine de violations de cette confiance. &nbsp;Il faut faire confiance aux banques pour détenir notre argent et le transférer par voie électronique, mais elles le prêtent par vagues de bulles de crédit avec à peine une fraction en réserve. &nbsp;Nous devons leur faire confiance pour protéger notre vie privée, pour ne pas laisser les voleurs d'identité vider nos comptes. &nbsp;Leurs frais généraux considérables rendent les micropaiements impossibles. »
 
 Sur son [profil](https://p2pfoundation.ning.com/profile/SatoshiNakamoto), il indique être un homme japonais, mais ce n'est pas tout. Une mise à jour de l'interface en 2011 fera apparaître son âge : 35 ans, soit 32 ou 33 ans en 2009. Puis, on [découvrira](https://www.reddit.com/r/Bitcoin/comments/229qvr/happy_birthday_satoshi_nakamoto/) en 2014 qu'il a indiqué une date de naissance particulière : le 5 avril 1975. Cette date, d'apparence bénigne, est vraisemblablement une date composite faisant référence à l'interdiction pour les citoyens américains de détenir de l'or entre 1933 et 1975 aux États-Unis. Le jour du 5 avril se rapporte au jour de l'instauration de cette interdiction par l'[Ordre exécutif 6102](https://www.presidency.ucsb.edu/documents/executive-order-6102-forbidding-the-hoarding-gold-coin-gold-bullion-and-gold-certificates) signé par le président Franklin Delano Roosevelt le 5 avril 1933, et l'année 1975 correspond à son année d'abrogation lors de l'entrée en vigueur de la [Public Law 93-373](https://www.govtrack.us/congress/bills/93/s2665/text). Ce détail est très important puisque cette prohibition a mis fin à l'étalon-or classique (où chacun pouvait obtenir de l'or en échange d'un billet représentatif), a permis de dévaluer le dollar (par le biais du *Gold Reserve Act* en 1934) et a facilité l'instauration du régime monétaire à taux de change flottants que nous connaissons suite au *Nixon Shock* de 1971.
 
-![Profil de Satoshi Nakamoto sur le forum de la Fondation P2P, capture du 17 mars 2011](assets/fr/026.webp)
-Profil de Satoshi Nakamoto sur le forum de la Fondation P2P le 17 mars 2011 (source : [capture du forum](https://web.archive.org/web/20110317060514/http://p2pfoundation.ning.com:80/profile/SatoshiNakamoto))
+![Profil de Satoshi Nakamoto sur la P2P Foundation en 2011 : une silhouette vide, 35 ans, homme, Japon, aucun cadeau reçu](assets/fr/026.webp "Profil de Satoshi Nakamoto sur le forum de la Fondation P2P le 17 mars 2011 (source : capture du forum)")
 
 Ce n'est pas la seule référence aux métaux précieux qui se retrouve dans les interventions de Satoshi. Le créateur de Bitcoin [écrit](https://p2pfoundation.ning.com/forum/topics/bitcoin-open-source?commentId=2003008:Comment:9562) ainsi dans les commentaires le 18 février :
 
-> « Il n'y a personne pour agir en tant que banque centrale ou réserve fédérale afin d'ajuster la masse monétaire au fur et à mesure que le nombre d'utilisateurs augmente. &nbsp;Il aurait fallu qu'un tiers de confiance détermine la valeur, car je ne connais aucun moyen pour un logiciel de connaître la valeur des choses dans le monde réel. &nbsp;S'il existait un moyen astucieux, ou si nous voulions faire confiance à quelqu'un pour gérer activement la masse monétaire afin de l'ancrer à quelque chose, les règles auraient pu être programmées à cet effet. &nbsp;En ce sens, c'est un système qui se comporte davantage comme un métal précieux. »
+> « À la question de Sepp, il n'y a effectivement personne pour agir en tant que banque centrale ou réserve fédérale afin d'ajuster la masse monétaire au fur et à mesure que le nombre d'utilisateurs augmente. &nbsp;Il aurait fallu qu'un tiers de confiance détermine la valeur, car je ne connais aucun moyen pour un logiciel de connaître la valeur des choses dans le monde réel. &nbsp;S'il existait un moyen astucieux, ou si nous voulions faire confiance à quelqu'un pour gérer activement la masse monétaire afin de l'ancrer à quelque chose, les règles auraient pu être programmées à cet effet. &nbsp;En ce sens, c'est un système qui se comporte davantage comme un métal précieux. »
 
 Satoshi Nakamoto est aussi actif sur la liste de diffusion où il échange notamment avec Martien van Steenbergen, un consultant en gestion de projet néerlandais. Le 13 février, il aborde le sujet de la programmabilité de Bitcoin et [écrit](https://diyhpl.us/~bryan/irc/bitcoin-satoshi/p2presearch-again/p2pfoundation.net/backups/p2p_research-archives/2009-February/001362.html) à ce dernier :
 
-> « Je considère Bitcoin comme une pierre angulaire, comme une première étape si l'on veut mettre en œuvre des monnaies sociales de pair à pair programmables telles que décrites par les idées de Marc \[Fawzi\] et d'autres discutées ici. &nbsp;Il faut d'abord qu'une monnaie pair à pair basique et normale fonctionne. &nbsp;Une fois qu'elle est établie et éprouvée, il est facile de passer à l'étape suivante, celle de la monnaie automatique dynamique.
+> « Je considère Bitcoin comme une base et une première étape si l'on veut mettre en œuvre des monnaies sociales de pair à pair programmables comme les idées de Marc et d'autres discutées ici. &nbsp;Il faut d'abord qu'une monnaie pair à pair basique et normale fonctionne. &nbsp;Une fois qu'elle est établie et éprouvée, il est facile de passer à l'étape suivante, celle de la monnaie automatique dynamique.
 >
 > J'aime beaucoup l'idée de communautés virtuelles, sans appartenance géographique, qui expérimentent de nouveaux paradigmes économiques. »
 
@@ -687,9 +669,9 @@ Tout cela montre que le créateur de Bitcoin cherche à s'adapter à son public 
 
 La stratégie de communication de Satoshi porte peu à peu ses fruits. Au mois d'avril 2009, d'autres personnes commencent à s'intéresser à son invention. C'est le cas de Mike Hearn, un développeur britannique de 24 ans travaillant pour Google depuis la Suisse, et s'adonnant au logiciel libre sur son temps libre. Ce dernier s'intéresse alors aux systèmes de paiement numériques, et en particulier à Ripple, le projet de Ryan Fugger. Et c'est justement sur le Google Group de Ripple qu'il entend parler de Bitcoin par le biais d'un [fil de discussion](https://groups.google.com/g/rippleusers/c/1GsQzGv9Y14) créé en mars par Charles N. Wyble, un jeune informaticien et entrepreneur américain.
 
-Le 12 avril, Mike Hearn envoie un [courriel](https://plan99.net/~mike/satoshi-emails/thread1.html) à Satoshi dans lequel il pose une série de questions à propos de Bitcoin. Il précise qu'« il est rare de rencontrer des idées vraiment révolutionnaires » et ne manque pas de mentionner Ripple.
+Le 12 avril, Mike Hearn envoie un [courriel](https://plan99.net/~mike/satoshi-emails/thread1.html) à Satoshi dans lequel il pose une série de questions à propos de Bitcoin. Il précise qu'« il est rare que je rencontre des idées vraiment révolutionnaires » et ne manque pas de mentionner Ripple.
 
-![Mike Hearn](assets/fr/027.webp)
+![Portrait en noir et blanc de Mike Hearn](assets/fr/027.webp)
 
 Mike Hearn et Satoshi Nakamoto discutent de différents aspects de Bitcoin comme le passage à l'échelle, les micropaiements, le fonctionnement du logiciel ou l'absence de rétrofacturation. En particulier, Mike Hearn demande à Satoshi pourquoi il a choisi la quantité de « 24 millions » (*sic*) pour le montant total de bitcoins et si ces derniers peuvent être fractionnés. Satoshi donne alors l'explication suivante :
 
@@ -705,8 +687,7 @@ La communication de Satoshi ne laisse pas non plus indifférent un jeune étudia
 
 > « Le système est anonyme, et aucun État ne pourrait possiblement taxer ou empêcher les transactions. Il n'y a pas de banque centrale qui puisse déprécier la devise avec la création illimitée de nouvelle monnaie. L'adoption généralisée d'un tel système ressemblerait à quelque chose qui pourrait avoir un effet dévastateur sur la capacité de l'État à se nourrir à partir de son bétail. »
 
-![Martti Malmi en 2013](assets/fr/028.webp)
-Martti Malmi en 2013 (source : [Business Insider](https://www.businessinsider.com/bitcoins-martti-malmi-not-worried-about-liberty-reserve-2013-5))
+![Martti Malmi en 2013 devant son ordinateur, le site de Bitcoin à l’écran](assets/fr/028.webp "Martti Malmi en 2013 (source : Business Insider)")
 
 Martti envoie ensuite un [courriel](https://mmalmi.github.io/satoshi/#email-1) un Satoshi précisant qu'il est l'auteur de ce texte, où il écrit qu'il « aimerait aider avec Bitcoin » même s'il n'a « pas encore beaucoup d'expérience en matière de développement ». Satoshi Nakamoto lui répond le 2 mai, en lui disant que sa « compréhension de Bitcoin » est « en plein dans le mille ».
 
@@ -719,7 +700,7 @@ Le créateur de Bitcoin le met à contribution pour remplir la [page web](https:
 
 Satoshi [approuve](https://mmalmi.github.io/satoshi/#email-5) globalement cette présentation même s'il émet quelques réserves. Il [est](https://mmalmi.github.io/satoshi/#email-19) en particulier « mal à l'aise » avec le fait de déclarer que le bitcoin est un « investissement », redoutant probablement les répercussions légales à ce sujet. La page est [publiée](https://mmalmi.github.io/satoshi/#email-9) le 6 mai et, deux jours plus tard, Martti Malmi en fait la promotion en partageant un lien sur les plateformes [Hackernews](https://news.ycombinator.com/item?id=599852) et [Reddit](https://www.reddit.com/r/business/comments/8itlf/bitcoin_a_peertopeer_network_based_anonymous/). Une version quelque peu modifiée de la description présente [se retrouvera](https://web.archive.org/web/20100106082749/http://www.bitcoin.org/) sur le site web principal à la fin de l'année 2009.
 
-Le printemps 2009 est également marqué par l'apparition du mot « [cryptomonnaie](https://planb.academy/resources/glossary/cryptocurrency) » (« *cryptocurrency* » en anglais) qui est initialement utilisé pour se référer à Bitcoin. Le 11 mai, Satoshi [écrit](https://mmalmi.github.io/satoshi/#email-19) ainsi à Martti Malmi :
+Le printemps 2009 est également marqué par l'apparition du mot « [cryptomonnaie](https://planb.academy/resources/glossary/cryptocurrency) » (« *cryptocurrency* » en anglais) qui est initialement utilisé pour se référer à Bitcoin. Le 11 juin, Satoshi [écrit](https://mmalmi.github.io/satoshi/#email-19) ainsi à Martti Malmi :
 
 > « Quelqu'un a proposé le mot "cryptomonnaie"... c'est peut-être un mot que nous devrions utiliser pour décrire Bitcoin, ça te plaît ? »
 
@@ -741,7 +722,7 @@ Après quelques discussions sur la solution technique à adopter, Martti Malmi [
 
 Les premiers utilisateurs commencent à s'inscrire au début du mois suivant. Le 9 décembre, le [premier message](https://bitcointalk.org/index.php?topic=12.msg40#msg40) publié par une autre personne que Satoshi apparaît, ce qui lance véritablement les discussions. À titre d'illustration, voici une [capture](https://web.archive.org/web/20100529193636/http://www.bitcoin.org/smf/) du forum le 29 mai 2010 :
 
-![Capture du forum de Bitcoin du 29 mai 2010](assets/fr/029.webp)
+![Index du forum de Bitcoin en 2010 : une section Bitcoin et une section Économie, de trois sous-forums chacune](assets/fr/029.webp)
 
 Le lancement du nouveau forum est l'occasion de publier la [version 0.2](https://bitcointalk.org/index.php?topic=16.msg73#msg73) du logiciel, sur laquelle Satoshi Nakamoto et Martti Malmi travaillent depuis des mois, ce qui est fait le 16 décembre. Celle-ci inclut des améliorations comme la minimisation dans la barre des tâches, le lancement automatique au démarrage ou le *multithreading* pour la production minière. Le logiciel est également adapté pour Linux, grâce à la contribution de Malmi et aux tests réalisés par le nouvellement arrivé NewLibertyStandard (dont le cas sera abordé dans le prochain chapitre).
 
@@ -764,7 +745,7 @@ Dans les chapitres précédents, nous avons observé comment Satoshi Nakamoto a 
 
 L'émergence de la valeur du bitcoin n'était en revanche pas une chose aisée. Il s'agissait en effet de donner une importance économique à un objet qui n'en avait pas auparavant, et ce pour des raisons entièrement subjectives. Hal Finney l'expliquait très bien dans son [courriel](https://www.metzdowd.com/pipermail/cryptography/2009-January/015004.html) du 11 janvier 2009 adressé à la *Cryptography mailing list*, où il écrivait :
 
-> « Un des problèmes immédiats avec n'importe quelle nouvelle monnaie est de savoir comment lui donner une valeur. Même en ignorant le problème pratique lié au fait que quasiment personne ne l'acceptera au début, il est toujours difficile de trouver un argument raisonnable justifiant l'attribution d'une valeur non nulle pour les unités. »
+> « Un problème immédiat avec n'importe quelle nouvelle monnaie est de savoir comment lui donner une valeur. Même en ignorant le problème pratique lié au fait que quasiment personne ne l'acceptera au début, il est toujours difficile de trouver un argument raisonnable justifiant l'attribution d'une valeur non nulle pour les unités. »
 
 Ainsi, le phénomène monétaire nécessitait une première évaluation qui se fasse pour une raison non monétaire. Comme l'[écrivait](https://mmalmi.github.io/satoshi/#email-1) Satoshi à Martti, il fallait une « étincelle » pour lancer la combustion d'un matériau inflammable.
 
@@ -776,7 +757,7 @@ Cet amorçage économique de Bitcoin s'est fait peu à peu à partir du lancemen
 
 Cependant, comme nous l'avons indiqué dans l'introduction, les bitcoins n'ont aucune valeur sur le marché. Il faut donc que les mineurs trouvent des raisons, subjectives, de réaliser un tel effort. Les raisons principales sont au nombre de trois : la curiosité technique, la motivation idéologique et l'intérêt spéculatif.
 
-Le premier motif, qui est probablement le moins important, est la curiosité technique. Les premiers adeptes de Bitcoin sont en effet souvent des passionnés d'informatique, et exercent la plupart du temps des professions liées à la programmation ou à l'ingénierie. Ils aiment donc savoir comment fonctionnent les choses « sous le capot », ce qui les pousse à lancer le logiciel et à générer quelques bitcoins. C'est notamment le cas de Mike Hearn qui, après avoir posé ses questions à Satoshi le 12 avril 2009, s'[empresse](https://plan99.net/~mike/satoshi-emails/thread1.html) d'« essayer l'application » sur son ordinateur et de produire quelques blocs.
+Le premier motif, qui est probablement le moins important, est la curiosité technique. Les premiers adeptes de Bitcoin sont en effet souvent des passionnés d'informatique, et exercent la plupart du temps des professions liées à la programmation ou à l'ingénierie. Ils aiment donc savoir comment fonctionnent les choses « sous le capot », ce qui les pousse à lancer le logiciel et à générer quelques bitcoins. C'est notamment le cas de Mike Hearn qui, après avoir posé ses questions à Satoshi le 12 avril 2009, s'[empresse](https://plan99.net/~mike/satoshi-emails/thread1.html) d'essayer l'application sur son ordinateur (« J'ai essayé l'appli hier ») et de produire quelques blocs.
 
 La deuxième raison pour miner est la motivation idéologique. Beaucoup des premiers utilisateurs du logiciel le font « pour la bonne cause », en raison de leurs croyances personnelles. Ils mettent à disposition leur puissance de calcul pour contribuer à la naissance d'une monnaie numérique robuste qui ne repose sur aucune autorité centrale. Hal Finney est le premier à mettre en avant cette conception le 13 novembre 2008 en [écrivant](https://www.metzdowd.com/pipermail/cryptography/2008-November/014848.html) :
 
@@ -800,7 +781,7 @@ Les deux dernières raisons sont bien plus importantes dans la mesure où elles 
 
 À la fin du mois de septembre 2009, un individu utilisant le pseudonyme NewLibertyStandard (que nous abrègerons en NLS) découvre Bitcoin. Il essaie le logiciel et se met à miner. Le premier bloc qu'il produit est le [bloc 23 940](https://mempool.space/block/000000002f74e369b0cab9c836d7777aabb66ae11741910c61da819f17605a50). Il est utilisateur de Linux et passe donc par l'« émulateur » Wine pour faire tourner le logiciel. Il est intéressé par la liberté politique et par les métaux précieux, comme en témoigne son [avatar](https://bitcointalk.org/index.php?action=profile;u=26) sur le forum qui représente un Eagle américain (voir l'image ci-dessous) sur lequel le mot « *liberty* » est inscrit. Il voit ainsi Bitcoin comme un équivalent de l'or dans le monde numérique : sur sa [page personnelle](https://web.archive.org/web/20091229132559/http://newlibertystandard.wetpaint.com/), il présente la création de Satoshi Nakamoto comme « une révolution économique » et comme « la référence de la monnaie numérique ».
 
-![Avatar de NewLibertyStandard sur le forum de Bitcoin représentant un Eagle américain](assets/fr/030.webp)
+![Avatar de NewLibertyStandard sur le forum : une pièce American Gold Eagle de 2009 montrant la Liberté](assets/fr/030.webp)
 
 En octobre 2009, il met en place le premier service de change permettant aux gens de convertir leurs dollars en bitcoins et leurs bitcoins en dollars. Il s'inscrit sur le forum consacré à Bitcoin sur SourceForge et y annonce l'ouverture de son service. Pour estimer le taux de change, il se fonde sur le coût énergétique qui lui est nécessaire pour obtenir une unité, en prenant en compte le prix de l'électricité à son emplacement et la fréquence de sa production personnelle. Sur sa page, il [écrit](https://web.archive.org/web/20091229132610/http://newlibertystandard.wetpaint.com/page/Exchange+Rate) :
 
@@ -808,7 +789,7 @@ En octobre 2009, il met en place le premier service de change permettant aux gen
 
 Voici les taux de change indicatifs du service, également publiés sur la page personnelle de NLS :
 
-![Taux de change indicatifs du service de NLS](assets/fr/031.webp)
+![Table des cours de NewLibertyStandard en octobre 2009 : un dollar américain valait 1 309 BTC le 5, puis environ 790 BTC le 29](assets/fr/031.webp)
 
 Les échanges se règlent par courriel à l'adresse newlibertystandard@gmail.com. Les transferts en dollars se font uniquement par Paypal et des frais sont prélevés dans l'opération.
 
@@ -832,7 +813,7 @@ L'effort de coordination se fait principalement sur le forum. Le 27 janvier, un 
 
 Le 5 février, NLS [propose](https://bitcointalk.org/index.php?topic=41.msg238#msg238) que le bitcoin, à l'instar des monnaies négociées sur le marché des changes, adopte le sigle boursier BTC et le symbole du baht thaïlandais (฿). Jusqu'à présent, il n'y avait pas d'usage établi : par exemple, Satoshi et Martti utilisaient les lettres `bc` pour décrire les unités dans leur [correspondance](https://mmalmi.github.io/satoshi/#email-119). L'utilisation du sigle BTC se normalise rapidement. Le 24 février, le symbole de la monnaie (le B majuscule traversé par deux barres verticales) est [conçu](https://bitcointalk.org/index.php?topic=64.msg504#msg504) par Satoshi, qui crée alors le premier véritable logo de Bitcoin.
 
-![Premier véritable logo de Bitcoin conçu par Satoshi Nakamoto (2010)](assets/fr/032.webp)
+![Logo de Bitcoin de Satoshi Nakamoto en 2010 : une pièce d’or frappée d’un B barré de deux traits](assets/fr/032.webp)
 
 Peu à peu, les gens commencent à accepter le bitcoin. C'est le cas de l'utilisateur SmokeTooMuch en décembre 2009, fraîchement arrivé, qui [signale l'existence](https://web.archive.org/web/20191215200234/https://bitcointalk.org/index.php?topic=15.msg65#msg65) d'un service de vente de cartes-cadeaux paysafecard nommé BTC 2 PSC. Le service sera d'ailleurs [mentionné](https://mmalmi.github.io/satoshi/#email-141) positivement par Satoshi le 4 février 2010. C'est également le cas de NLS qui, le 9 février, [ouvre](https://bitcointalk.org/index.php?topic=30.msg305#msg305) son propre magasin en ligne, le *Liberty Swap Variety Shop*, où il propose à la vente des timbres et des autocollants.
 
@@ -842,7 +823,7 @@ Le change avec le dollar se développe aussi et, en l'espace de deux mois, ce ne
 - BitcoinExchange (bitcoinexchange.com), la plateforme de Martti Malmi, qui a pour particularité de [jauger](https://mmalmi.github.io/satoshi/#email-25) l'offre et la demande en prenant en compte les euros et les bitcoins déposés par les usagers, et qui est [ouverte au public](https://bitcointalk.org/index.php?topic=68.msg591#msg591) le 2 mars 2010 ;
 - Bitcoin Market (bitcoinmarket.com), une place de marché de pair à pair utilisant PayPal qui est [lancée](https://bitcointalk.org/index.php?topic=20.msg726#msg726) par un dénommé dwdollar le 16 mars, et qui connaîtra un certain succès avant l'apparition de Mt. Gox en juillet.
 
-![Capture ultérieure de l'interface de Bitcoin Market, 26 août 2011](assets/fr/033.webp)
+![Bitcoin Market en août 2011 : ses 50 derniers échanges de bitcoins contre des dollars, avec acheteur, vendeur, prix et quantité](assets/fr/033.webp)
 [Capture](https://web.archive.org/web/20110826231728/https://www.bitcoinmarket.com/market/trades/) ultérieure de l'interface de Bitcoin Market (août 2011)
 
 Le 11 mars, la première partie de poker mettant en jeu des bitcoins est [organisée](https://bitcointalk.org/index.php?topic=80.msg781#msg781) par l'administrateur de BitcoinFX, ce qui inaugure la relation forte qui existera entre le jeu d'argent et la cryptomonnaie. La partie est remportée par dwdollar, qui gagne [600 BTC](https://mempool.space/tx/6477a88f0196e1fcf6c608e446be62c708556f34a79d169fbb05b1fee92f5761).
@@ -851,11 +832,11 @@ D'autres services acceptant le bitcoin apparaissent comme le service de voix sur
 
 On voit également le premier service dépositaire dédié à Bitcoin apparaître : il s'agit de MyBitcoin, une application web permettant un usage facile et serein de la cryptomonnaie, notamment sur mobile. Grâce à ce service, les utilisateurs n'ont en effet pas besoin de télécharger les données complètes de la chaîne pour envoyer et recevoir des transactions, ni de conserver leurs bitcoins eux-mêmes en sauvegardant leurs clés privées.
 
-![Logo de MyBitcoin provenant de l'archive du site mybitcoin.com](assets/fr/034.webp)
+![Logo de MyBitcoin : le nom en blanc sur un ovale bleu, sous un bitcoin doré](assets/fr/034.webp)
 
 À cette époque, les portefeuilles légers (dits « [SPV](https://planb.academy/resources/glossary/spv-node-light-node) ») n'existent pas, si bien que Satoshi Nakamoto lui-même juge qu'il est alors acceptable de passer par ce type de logiciel, même si cette utilisation va à l'encontre du principe de désintermédiation à la base de Bitcoin. Le 18 mai 2010, il [écrit](https://bitcointalk.org/index.php?topic=125.msg1149#msg1149) ainsi sur le forum :
 
-> « Entretemps, des sites comme vekja.net et www.mybitcoin.com ont expérimenté des systèmes basés sur des comptes. &nbsp;On crée un compte sur un site web, on y conserve ses bitcoins et on les transfère depuis et vers ce dernier. &nbsp;Créer un compte sur un site web est beaucoup plus facile que d'installer un logiciel et d'apprendre à l'utiliser, et c'est une méthode plus familière pour la plupart des gens. &nbsp;Le seul inconvénient c'est qu'il faut faire confiance au site, mais cela ne pose pas de problème pour la petite monnaie destinée aux micropaiements et aux dépenses diverses. &nbsp;Il s'agit d'un moyen facile de commencer, et on peut passer au logiciel bitcoin proprement dit si les montants reçus deviennent plus importants. »
+> « Entretemps, des sites comme vekja.net et www.mybitcoin.com ont expérimenté des sites basés sur des comptes. &nbsp;On crée un compte sur un site web, on y conserve ses bitcoins et on les transfère depuis et vers ce dernier. &nbsp;Créer un compte sur un site web est beaucoup plus facile que d'installer un logiciel et d'apprendre à l'utiliser, et c'est une méthode plus familière pour la plupart des gens. &nbsp;Le seul inconvénient c'est qu'il faut faire confiance au site, mais cela ne pose pas de problème pour la petite monnaie destinée aux micropaiements et aux dépenses diverses. &nbsp;Il s'agit d'un moyen facile de commencer, et on peut passer au logiciel bitcoin proprement dit si les montants reçus deviennent plus importants. »
 
 Enfin, le 19 mai, un utilisateur se faisant appeler Teppy commence à [accepter](https://bitcointalk.org/index.php?topic=30.msg1159#msg1159) le bitcoin pour le jeu massivement multijoueur dont il est l'administrateur, *A Tale in the Desert*.
 
@@ -894,11 +875,11 @@ Dans ce chapitre, nous allons nous intéresser au premier déploiement du minage
 
 ### Le minage par processeur graphique
 
-La demande de plus en plus importante pour le bitcoin s'accompagne d'une hausse progressive de l'activité minière sur le réseau. Durant toute l'année 2009, la difficulté sur le réseau est au plancher minimal de 1, ce qui impose à tous les nœuds de réaliser environ 4,3 milliards de calculs pour miner un bloc. Toutefois, en décembre 2009, cela change grâce à l'algorithme d'ajustement qui fait passer le facteur de difficulté de 1 à 1,18.
+La demande de plus en plus importante pour le bitcoin s'accompagne d'une hausse progressive de l'activité minière sur le réseau. Durant toute l'année 2009, la difficulté sur le réseau est au plancher minimal de 1, ce qui impose au réseau de réaliser en moyenne environ 4,3 milliards de calculs pour miner un bloc. Toutefois, en décembre 2009, cela change grâce à l'algorithme d'ajustement qui fait passer le facteur de difficulté de 1 à 1,18.
 
 Satoshi Nakamoto est très soucieux de l'augmentation de cette difficulté et maintient un [historique](https://bitcointalk.org/index.php?topic=43.msg249#msg249) sur le forum à partir de février 2010. Voici à quoi cela ressemblait :
 
-![Évolution de la difficulté telle que décrite par Satoshi Nakamoto sur le forum](assets/fr/035.webp)
+![Table de la difficulté de Satoshi Nakamoto, de décembre 2009 à août 2010 : de 1 à 623, avec +300 % en juillet 2010](assets/fr/035.webp)
 
 Malgré cet enthousiasme à propos de l'accroissement de la puissance de calcul sur le réseau, Satoshi cherche néanmoins à ralentir la spécialisation du minage pour favoriser la distribution des unités. Jusqu'alors, les mineurs sollicitaient leurs processeurs centraux (CPU) pour extraire les nouveaux bitcoins. Néanmoins, ces processeurs s'avèrent peu performants pour effectuer des opérations répétées, comparés aux processeurs graphiques (GPU) qui sont largement plus adaptés à ce type de calcul répétitif. Par conséquent, tout le monde sait à ce moment-là que cette évolution est inéluctable, y compris Satoshi lui-même. Le 19 décembre 2009, il [déclare](https://bitcointalk.org/index.php?topic=12.msg54#msg54) ainsi :
 
@@ -906,8 +887,7 @@ Malgré cet enthousiasme à propos de l'accroissement de la puissance de calcul 
 
 Cependant, quelques mois plus tard, la boîte de Pandore est ouverte. Le fauteur de trouble est Laszlo Hanyecz, développeur américain d'origine hongroise de 28 ans, qui vit en Floride. Celui-ci découvre Bitcoin en avril 2010. Le 9, il se [procure](https://mempool.space/tx/faf172f5dc06b0ae03268555dddcd65be47e9a8a8bb44a122b12bfaf735f9a81#vout=1) 3 300 bitcoins auprès de NLS pour environ 20 $, puis essaie le système en faisant quelques transferts. Le 18, il tente d'engorger le réseau en multipliant les transactions à partir de son [adresse publique](https://mempool.space/address/1XPTgDRhN8RFnzniWCddobD9iKZatrvH4), mais ce dernier tient le coup.
 
-![Laszlo Hanyecz avec son fils en mai 2018](assets/fr/036.webp)
-Laszlo Hanyecz avec son fils en mai 2018 (source : [The Telegraph](https://www.telegraph.co.uk/technology/2018/05/22/inside-story-behind-famous-2010-bitcoin-pizza-purchase-today/))
+![Laszlo Hanyecz chez lui en 2018, serrant son fils dans ses bras](assets/fr/036.webp "Laszlo Hanyecz avec son fils en mai 2018 (source : The Telegraph)")
 
 Par la suite, il [adapte](https://bitcointalk.org/index.php?topic=116.msg972#msg972) le code du logiciel pour le faire fonctionner sur le système d'exploitation Mac OS X. Puis il travaille à optimiser le minage en utilisant l'environnement OpenCL qui permet de [faire intervenir le GPU](https://bitcointalk.org/index.php?topic=124.msg1100#msg1100) dans la génération de bitcoins. Le 10 mai, il publie son [exécutable](https://bitcointalk.org/index.php?topic=124.msg1100#msg1100) et [propose](https://bitcointalk.org/index.php?topic=133.msg1103#msg1103) d'écrire des correctifs pour permettre aux autres mineurs de le faire. Cette optimisation lui permet d'occuper rapidement une place importante dans la production des blocs.
 
@@ -923,7 +903,7 @@ Cet essor du minage a aussi une conséquence importante : Satoshi arrête de pr
 
 L'activité minière de Satoshi possède un motif particulier, de sorte qu'il est possible d'identifier les blocs qu'il a probablement trouvés, à quelques faux positifs près. Ce motif de minage sera [mis en lumière](https://bitslog.com/2013/04/17/the-well-deserved-fortune-of-satoshi-nakamoto/) par le développeur Sergio Lerner en 2013 et sera appelé le *Patoshi Pattern*.
 
-![Patoshi Pattern entre les blocs 0 et 50 000](assets/fr/037.webp)
+![Patoshi Pattern : l’ExtraNonce des blocs 0 à 50 000 dessine des traînées obliques récurrentes, la marque d’un seul mineur](assets/fr/037.webp)
 
 Le *Patoshi Pattern* entre les blocs 0 et 50 000 tel qu'on peut l'observer sur le site [satoshiblocks.info](http://satoshiblocks.info/) : chaque point correspond à un bloc, les lignes bleues sont formées des blocs de Satoshi, les autres lignes représentent la production des autres mineurs
 
@@ -931,11 +911,11 @@ D'après une étude de Whale Alert publiée en 2020, Satoshi aurait ainsi miné 
 
 Avec l'augmentation de la puissance de calcul à l'automne 2009, la proportion de la puissance de calcul de Satoshi par rapport à la puissance totale du réseau chute progressivement. Elle passe de 75 % en mars 2009 à 60 % en septembre, pour descendre jusqu'à 15 % en décembre et atteindre les 0 % en mai. Voici ci-dessous un graphe réalisé par [Organofcorti](https://organofcorti.blogspot.com/2014/08/167-satoshis-hashrate.html) en 2014 :
 
-![Estimation de la proportion de la puissance de calcul de Satoshi par rapport à la puissance totale entre janvier 2009 et juillet 2010](assets/fr/038.webp)
+![Graphique de la part de Satoshi dans la puissance du réseau : près de 100 % en janvier 2009, presque rien à la mi-2010](assets/fr/038.webp)
 
 De plus, cette chute de la dominance minière de Satoshi n'est pas uniquement passive : il ralentit lui-même sa production sur la même période. En effet, le but affiché de Satoshi est que tout le monde puisse participer : il ne mine pas pour le gain financier, mais pour assurer le fonctionnement du réseau jusqu'à ce que les incitations jouent leur rôle. Ainsi, il réduit son [taux de hachage](https://planb.academy/resources/glossary/hashrate) (le nombre de calculs réalisés chaque seconde) à trois reprises au cours de cette période de minage : la première fois de 4,5 à 2,5 MH/s en juin 2009, la deuxième fois de 2,5 à 1 MH/s en octobre, et la troisième fois de 1 à 0 MH/s en mai 2010. Voici un graphique de l'évolution de son taux de hachage durant cette période ([Organofcorti](https://organofcorti.blogspot.com/2014/08/167-satoshis-hashrate.html)) :
 
-![Estimation du taux de hachage de Satoshi entre janvier 2009 et mai 2010](assets/fr/039.webp)
+![Graphique du taux de hachage estimé de Satoshi : environ 4,5 MH/s début 2009, puis des paliers jusqu’à environ 1 MH/s au printemps 2010](assets/fr/039.webp)
 
 Le minage de Satoshi est donc résolument altruiste comme le [fera remarquer](https://blog.lopp.net/was-satoshi-a-greedy-miner/) Jameson Lopp. Lorsqu'il s'arrête de miner le 3 mai 2010 (son dernier bloc est le [bloc 54 316](https://mempool.space/block/000000000d1e2cf92a7e6afdbed6d34fc3ac2cc863d9a236ca4db394a94ece2e)), cela constitue un autre accomplissement dans le lent développement de Bitcoin : la prise en charge de la confirmation des transactions par des acteurs économiques.
 
@@ -943,22 +923,21 @@ Le minage de Satoshi est donc résolument altruiste comme le [fera remarquer](ht
 
 Le mois de mai 2010 est également marqué par un évènement fondateur : le premier achat d'un bien physique en bitcoins. C'est Laszlo Hanyecz qui fait le premier pas. Alors qu'il a accumulé plus de 20 000 bitcoins grâce à son algorithme, il cherche à les réinjecter dans l'économie en obtenant des pizzas. Le 18 mai, il écrit l'[annonce](https://bitcointalk.org/index.php?topic=137.msg1141#msg1141) suivante sur le forum :
 
-> « Je paierai 10 000 bitcoins pour deux ou trois pizzas... genre peut-être 2 grandes pour qu'il m'en reste le lendemain. &nbsp;J'aime avoir des restes de pizza à grignoter pour plus tard. &nbsp;Vous pouvez faire la pizza vous-même et l'amener jusqu'à chez moi ou la commander pour moi dans un service de livraison, mais mon objectif c'est de me faire livrer, en échange de bitcoins, de la nourriture que je n'ai pas à commander ou à préparer moi-même ; un peu comme lorsqu'on commande un "plateau de petit-déjeuner" dans un hôtel ou autre, on vous apporte juste quelque chose à manger et vous êtes content ! \[...\] Si vous êtes intéressé, faites-le moi savoir et nous pourrons nous arranger. »
+> « Je paierai 10 000 bitcoins pour une paire de pizzas... genre peut-être 2 grandes pour qu'il m'en reste le lendemain. &nbsp;J'aime avoir des restes de pizza à grignoter pour plus tard. &nbsp;Vous pouvez faire la pizza vous-même et l'amener jusqu'à chez moi ou la commander pour moi dans un service de livraison, mais mon objectif c'est de me faire livrer, en échange de bitcoins, de la nourriture que je n'ai pas à commander ou à préparer moi-même ; un peu comme lorsqu'on commande un "plateau de petit-déjeuner" dans un hôtel ou autre, on vous apporte juste quelque chose à manger et vous êtes content ! \[...\] Si vous êtes intéressé, faites-le moi savoir et nous pourrons nous arranger. »
 
 Cette offre trouve preneur au bout de quatre jours. C'est un jeune Californien du nom de Jeremy Sturdivant qui accepte l'échange sur la messagerie instantanée IRC.
 
-![Jeremy Sturdivant en mai 2018](assets/fr/040.webp)
-Jeremy Sturdivant en mai 2018 (source : [The Telegraph](https://www.telegraph.co.uk/technology/2018/05/22/inside-story-behind-famous-2010-bitcoin-pizza-purchase-today/))
+![Jeremy Sturdivant en 2018, longs cheveux et barbe roux, souriant en plein air](assets/fr/040.webp "Jeremy Sturdivant en mai 2018 (source : The Telegraph)")
 
 Le 22 mai, ce dernier commande deux pizzas de Papa John's qui sont livrées chez Laszlo à Jacksonville en Floride. Il [reçoit](https://mempool.space/tx/a1075db55d416d3ca199f55b6084e2115b9345e16c5cf302fc80e9d5fbf5d48d) en échange 10 000 bitcoins, soit environ 44 $ au cours de Bitcoin Market. Voici une photographie de ces deux pizzas, [partagée](https://web.archive.org/web/20110703134805/http://heliacal.net/~solar/bitcoin/pizza/) par Laszlo lui-même :
 
-![Pizzas de chez Papa John's livrées chez Laszlo Hanyecz le 22 mai 2010](assets/fr/041.webp)
+![Deux pizzas Papa John’s dans leurs boîtes ouvertes : celles que Laszlo Hanyecz a achetées en bitcoins en mai 2010](assets/fr/041.webp)
 
-Cela clôt le premier achat d'un bien physique en bitcoins, même si cet achat est indirect. Laszlo est félicité par [Martti Malmi](https://bitcointalk.org/index.php?topic=137.msg1196#msg1196) qui écrit qu'« une grande étape a été franchie ». NLS ajoute lui aussi un [commentaire positif](https://bitcointalk.org/index.php?topic=137.msg1197#msg1197) à ce sujet.
+Cela clôt le premier achat d'un bien physique en bitcoins, même si cet achat est indirect. Laszlo est félicité par [Martti Malmi](https://bitcointalk.org/index.php?topic=137.msg1196#msg1196) qui écrit : « Félicitations laszlo, une grande étape a été franchie ». NLS ajoute lui aussi un [commentaire positif](https://bitcointalk.org/index.php?topic=137.msg1197#msg1197) à ce sujet.
 
 Le 12 juin, Laszlo Hanyecz [réitère](https://bitcointalk.org/index.php?topic=137.msg1526#msg1526) son offre en écrivant sur le forum :
 
-> « Il s'agit d'une offre ouverte au fait... J'échangerai 10 000 BTC contre 2 de ces pizzas à n'importe quel moment tant que j'ai les fonds. »
+> « Il s'agit d'une offre ouverte au fait... J'échangerai 10 000 BTC contre 2 de ces pizzas à n'importe quel moment tant que j'ai les fonds (j'en ai généralement beaucoup). »
 
 Il réalisera ainsi plusieurs autres transactions du même type, jusqu'au 4 août où il [écrira](https://bitcointalk.org/index.php?topic=137.msg7544#msg7544) qu'il ne peut pas vraiment se « permettre de continuer à faire ça » puisqu'il ne peut plus « générer des milliers d'unités par jour ». En cause : la hausse du prix amenée par l'afflux de Slashdot du 11 juillet, ce qui lui vaudra par ailleurs les remarques moqueuses des membres du forum, qui sous-entendent qu'il aurait mieux fait de garder ses bitcoins. Quelques mois plus tard en novembre, alors que le prix du bitcoin gravite autour des 25 centimes, l'utilisateur ribuck [écrira](https://bitcointalk.org/index.php?topic=137.msg25352#msg25352) de manière quasi prophétique : « Cette pizza deviendra-t-elle la première pizza à un million de dollars ? »
 
@@ -968,16 +947,15 @@ Néanmoins la hausse du pouvoir d'achat de la cryptomonnaie n'enlèvera rien à 
 
 Cette période voit aussi l'arrivée d'un personnage clé de l'histoire de Bitcoin : Gavin Andresen, un développeur de 44 ans né en Australie qui a [acquis](https://gavinthink.blogspot.com/2007/06/seven-years-ago-today.html) la nationalité étasunienne en 2004 et qui vit alors à Amherst dans le Massachusetts. De retour de voyage en Australie et momentanément sans emploi, ce dernier découvre Bitcoin à la fin du mois de mai par l'intermédiaire d'un [article](https://www.infoworld.com/article/2627013/open-source-innovation-on-the-cutting-edge.html?page=3) de Neil McAllister publié sur InfoWorld. Cet article présente le projet de Satoshi Nakamoto comme une « innovation open source ».
 
-![Photo de profil de Gavin Andresen, prise à Townsville dans le Queensland en Australie](assets/fr/042.webp)
-Gavin Andresen à Townsville dans le Queensland en Australie (source : [archive de CIO](https://web.archive.org/web/20110326160734/http://www.cio.com.au/article/380394/open_source_identity_bitcoin_technical_lead_gavin_andresen/))
+![Gavin Andresen de profil, en lunettes, regardant une baie depuis une hauteur](assets/fr/042.webp "Gavin Andresen à Townsville dans le Queensland en Australie (source : archive de CIO)")
 
 Curieux et inventif, il se met rapidement à travailler sur un projet personnel : un « *Bitcoin Faucet* » (ou « robinet à bitcoins » en français) qui donne des bitcoins à quiconque en fait la requête. Le 11 juin, il [lance](https://bitcointalk.org/index.php?topic=183.msg1488#msg1488) son service et le présente sur le forum de la façon suivante :
 
 > « Pour mon premier projet de programmation sur Bitcoin, j'ai décidé de faire quelque chose qui semble vraiment stupide : j'ai créé un site web qui distribue des bitcoins. \[...\] &nbsp;Pourquoi ? Parce que je veux que le projet Bitcoin réussisse, et je pense qu'il a plus de chances de réussir si les gens peuvent obtenir une poignée d'unités pour l'essayer. »
 
-Satoshi réagit favorablement au lancement de ce service, même s'il ne le remarque pas tout de suite. Une semaine plus tard, le 18 juin, il le [félicite](https://bitcointalk.org/index.php?topic=183.msg1620#msg1620) en écrivant qu'il s'agit d'un « excellent choix pour un premier projet » et qu'il avait « prévu de faire exactement la même chose si personne d'autre ne le faisait ».
+Satoshi réagit favorablement au lancement de ce service, même s'il ne le remarque pas tout de suite. Une semaine plus tard, le 18 juin, il le [félicite](https://bitcointalk.org/index.php?topic=183.msg1620#msg1620) en écrivant qu'il s'agit d'un « excellent choix pour un premier projet » et qu'il avait « prévu de faire exactement cela si quelqu'un d'autre ne le faisait pas, de sorte que, lorsqu'il devient trop difficile pour de simples mortels de générer 50 BTC, les nouveaux utilisateurs puissent obtenir tout de suite quelques pièces pour jouer ».
 
-La contribution de Gavin Andresen ne s'arrête pas là. Il s'intéresse profondément à la façon dont Bitcoin fonctionne et entreprend de disséquer le code. Il [découvre](https://bitcointalk.org/index.php?topic=195.msg1606#msg1606) ainsi le système de [script](https://planb.academy/resources/glossary/script) intégré au protocole, chose qu'il s'empresse de partager sur le forum. Il fait part de son appréhension vis-à-vis de cette possibilité, car cette dernière réduit la sécurité du système (« la complexité est l'ennemi de la sécurité ») et rend plus difficile le développement d'une seconde implémentation logicielle. Satoshi [explique](https://bitcointalk.org/index.php?topic=195.msg1611#msg1611) alors la raison derrière l'intégration de ce mécanisme, qu'il appelle Script :
+La contribution de Gavin Andresen ne s'arrête pas là. Il s'intéresse profondément à la façon dont Bitcoin fonctionne et entreprend de disséquer le code. Il [découvre](https://bitcointalk.org/index.php?topic=195.msg1606#msg1606) ainsi le système de [script](https://planb.academy/resources/glossary/script) intégré au protocole, chose qu'il s'empresse de partager sur le forum. Il fait part de son appréhension vis-à-vis de cette possibilité, car cette dernière réduit la sécurité du système (« la complication est l'ennemie de la sécurité ») et rend plus difficile le développement d'une seconde implémentation logicielle. Satoshi [explique](https://bitcointalk.org/index.php?topic=195.msg1611#msg1611) alors la raison derrière l'intégration de ce mécanisme, qu'il appelle Script :
 
 > « La nature de Bitcoin est telle que, dès la version 0.1 lancée, son fonctionnement de base était gravé dans le marbre pour le reste de son existence. &nbsp;C'est pour cette raison que je voulais concevoir Bitcoin pour qu'il supporte tous les types de transaction auxquels je pouvais penser. \[...\] &nbsp;La solution était script, qui généralisait le problème de façon à ce que les parties contractantes puissent décrire leurs transactions comme des prédicats que les nœuds du réseau évaluaient. &nbsp;Les nœuds ont seulement besoin de comprendre la transaction dans la mesure où ils évaluent si les conditions de l'expéditeur sont remplies ou non. »
 
@@ -1006,25 +984,25 @@ Le 22 juin, Satoshi [demande](https://bitcointalk.org/index.php?topic=199.msg165
 
 Le 6 juillet, Satoshi Nakamoto annonce la sortie de la version 0.3 du logiciel. Sachant que cette version risque d'être importante pour l'avancée de Bitcoin, il soigne la présentation et il [écrit](https://bitcointalk.org/index.php?topic=238.msg2004#msg2004) :
 
-> « Voici la version 0.3 de Bitcoin, la cryptomonnaie pair à pair ! &nbsp;Bitcoin est une monnaie numérique qui utilise la cryptographie et un réseau distribué pour remplacer le besoin d'un serveur central de confiance. &nbsp;Échappez au risque d'inflation arbitraire propre aux monnaies gérées de manière centralisée ! &nbsp;Le nombre total de bitcoins en circulation est limité à 21 millions d'unités. &nbsp;Les unités sont progressivement distribuées aux nœuds du réseau en fonction de la puissance de calcul qu'ils fournissent, de sorte que vous pouvez en obtenir une partie en mettant à contribution votre temps CPU inactif. »
+> « Annonce de la version 0.3 de Bitcoin, la cryptomonnaie P2P ! &nbsp;Bitcoin est une monnaie numérique qui utilise la cryptographie et un réseau distribué pour remplacer le besoin d'un serveur central de confiance. &nbsp;Échappez au risque d'inflation arbitraire propre aux monnaies gérées de manière centralisée ! &nbsp;Le nombre total de bitcoins en circulation est limité à 21 millions d'unités. &nbsp;Les unités sont progressivement distribuées aux nœuds du réseau en fonction de la puissance de calcul qu'ils fournissent, de sorte que vous pouvez en obtenir une partie en mettant à contribution votre temps CPU inactif. »
 
 ### Une présentation pour Slashdot
 
-À l'occasion de la sortie de la nouvelle version du logiciel, l'utilisateur du forum appelé Teppy (l'administrateur du MMORPG qui a commencé à accepter le bitcoin en mai) [propose](https://bitcointalk.org/index.php?topic=199.msg1662#msg1662) de faire la publicité sur Slashdot, un site d'actualité très populaire traitant de sujets pour les *nerds* comme l'informatique, les jeux vidéo, la science, Internet, etc. qui tire son nom des deux caractères `/.`. Le 22 juin, il demande ainsi sur le forum s'il ne faut pas « faire un peu de publicité » en précisant que « Slashdot est un bon endroit si nous pouvons y accéder ». Martti Malmi [commente](https://bitcointalk.org/index.php?topic=199.msg1664#msg1664) en écrivant qu'« atteindre Slashdot, avec ses millions de lecteurs techniquement compétents, serait génial, peut-être la meilleure chose que l'on puisse imaginer ! »
+À l'occasion de la sortie de la nouvelle version du logiciel, l'utilisateur du forum appelé Teppy (l'administrateur du MMORPG qui a commencé à accepter le bitcoin en mai) [propose](https://bitcointalk.org/index.php?topic=199.msg1662#msg1662) de faire la publicité sur Slashdot, un site d'actualité très populaire traitant de sujets pour les *nerds* comme l'informatique, les jeux vidéo, la science, Internet, etc. qui tire son nom des deux caractères `/.`. Le 22 juin, il demande ainsi sur le forum s'il ne faut pas « faire un peu de publicité » en précisant que « Slashdot, c'est bien si on peut l'avoir ». Martti Malmi [commente](https://bitcointalk.org/index.php?topic=199.msg1664#msg1664) en écrivant qu'« Slashdot, avec ses millions de lecteurs férus de technologie, serait génial, peut-être la meilleure chose imaginable ! »
 
 Le 5 juillet, Teppy rédige une présentation qu'il compte soumettre lui-même à Slashdot et la [publie](https://bitcointalk.org/index.php?topic=234.msg1969#msg1969) sur le forum :
 
 > « Que pensez-vous de cette technologie disruptive ? Bitcoin est une cryptomonnaie anonyme pour l'acheteur et le vendeur, dépourvue de banque centrale ou de frais de transaction. En utilisant un concept similaire à Hashcash, les clients brûlent des cycles de processeur en essayant de récupérer quelques-uns des 21 000 000 de Bitcoins qui finiront par être trouvés. On s'attend à ce qu'avec le temps, la valeur marchande des Bitcoins atteigne la parité avec l'énergie nécessaire pour les générer, créant ainsi une monnaie adossée à l'énergie, hors de portée de tout État. »
 
-Plusieurs membres du forum font des suggestions pour qu'il améliore ce texte. Satoshi [intervient](https://bitcointalk.org/index.php?topic=234.msg1976#msg1976) lui-même quelques heures après le premier message pour donner son avis. Il écrit qu'il « apprécie l'effort », mais qu'« il y a beaucoup de choses qui ne vont pas », puis il liste les éléments qui le gênent :
+Plusieurs membres du forum font des suggestions pour qu'il améliore ce texte. Satoshi [intervient](https://bitcointalk.org/index.php?topic=234.msg1976#msg1976) lui-même quelques heures après le premier message pour donner son avis. Il écrit : « J'apprécie vraiment l'effort, mais il y a beaucoup de problèmes. » Puis il liste les éléments qui le gênent :
 
-- À propos de l'absence d'influence étatique, il affiche une certaine prudence en écrivant qu'il ne fait « certainement pas ce genre de provocation ou d'affirmation » ;
-- À propos de l'adossement à l'énergie, il considère que la monnaie « n'est pas stable par rapport à l'énergie » et ajoute : « Ce sujet a fait l'objet d'une discussion. &nbsp;Elle n'est pas liée au coût de l'énergie. &nbsp;L'estimation de NLS basée sur l'énergie était un bon point de départ, mais les forces du marché domineront de plus en plus. » ;
-- À propos de l'aspect anonyme du système, il affirme qu'il ne veut pas « mettre l'aspect "anonyme" au premier plan » et qu'il avait « l'intention de modifier la page d'accueil » dans ce sens.
+- À propos de l'absence d'influence étatique, il affiche une certaine prudence en citant la phrase « Les développeurs s'attendent à ce que cela produise une monnaie stable par rapport à l'énergie, hors de portée de tout gouvernement. » et en répondant : « Je ne fais certainement pas une telle provocation ou affirmation. » ;
+- À propos de l'adossement à l'énergie, il écrit : « Elle n'est pas stable par rapport à l'énergie. Ce sujet a fait l'objet d'une discussion. &nbsp;Elle n'est pas liée au coût de l'énergie. &nbsp;L'estimation de NLS basée sur l'énergie était un bon point de départ, mais les forces du marché domineront de plus en plus. » ;
+- À propos de l'aspect anonyme du système, il déclare : « Nous ne voulons pas mettre en avant "anonyme". (J'avais l'intention de modifier la page d'accueil) »
 
 Dans un [courriel](https://mmalmi.github.io/satoshi/#email-197) adressé à Martti Malmi quelques heures plus tard, Satoshi donne deux raisons principales pour expliquer cette volonté de mise en retrait de l'anonymat : le danger pour l'utilisateur et la perception du public. Il écrit :
 
-> « Je pense que nous devrions mettre moins l'accent sur l'aspect anonyme. &nbsp;Avec la popularité des adresses bitcoin au lieu de l'envoi par IP, nous ne pouvons pas donner l'impression que tout est automatiquement anonyme. &nbsp;Il est possible d'être pseudonyme, mais il faut être prudent. \[...\] &nbsp;De plus, "anonyme" sonne un peu suspect. &nbsp;Je pense que les gens qui veulent de l'anonymat le découvriront sans que nous en fassions la promotion. »
+> « Je pense que nous devrions mettre moins l'accent sur l'angle anonyme. &nbsp;Avec la popularité des adresses bitcoin au lieu de l'envoi par IP, nous ne pouvons pas donner l'impression que tout est automatiquement anonyme. &nbsp;Il est possible d'être pseudonyme, mais il faut être prudent. \[...\] &nbsp;De plus, "anonyme" sonne un peu louche. &nbsp;Je pense que les gens qui veulent de l'anonymat le découvriront quand même sans que nous le claironnions. »
 
 Il conclut son message sur le forum par :
 
@@ -1038,11 +1016,11 @@ Le 11 juillet 2010, une version rectifiée de la présentation de Bitcoin rédig
 
 > « Que pensez-vous de cette technologie disruptive ? Bitcoin est une monnaie numérique basée sur un réseau pair à pair, sans banque centrale, et sans frais de transaction. À l'aide d'un concept de preuve de travail, les nœuds brûlent des cycles de processeur pour chercher des paquets d'unités et diffusent leurs résultats sur le réseau. L'analyse de la consommation d'énergie révèle que la valeur marchande des bitcoins est déjà supérieure à la valeur de l'énergie nécessaire pour les générer, ce qui indique une demande saine. La communauté a bon espoir que la monnaie restera hors de portée de tout État. »
 
-![Logo de Slashdot en 2010](assets/fr/043.webp)
+![Logo de Slashdot : le nom en blanc sur fond bleu-vert foncé](assets/fr/043.webp)
 
 La publication est remarquée et près de 500 commentaires sont publiés en quelques jours. Du côté de Bitcoin, ce succès provoque un afflux massif de visiteurs sur le site et sur le forum. L'utilisation de la chaîne explose : le nombre de transactions effectuées sur le réseau passe de 42 le 10 juillet à 1 641 le 12, pour atteindre 5 554 le 14, un record absolu. Le système tient le choc malgré la montée en charge. Le 14, le développeur Gavin Andresen [écrit](https://bitcointalk.org/index.php?topic=286.msg2745#msg2745) ainsi sur le forum :
 
-> « Je pense que Satoshi a fait un travail fantastique : au cours des deux derniers jours où Bitcoin a été "slashdotté", je n'ai entendu parler d'AUCUN problème de perte de transactions Bitcoin, ni de panne du réseau en raison de la charge, ou de quelque problème que ce soit concernant les fonctionnalités de base.
+> « Je pense que Satoshi a fait un travail incroyablement fantastique ; au cours des deux derniers jours où Bitcoin a été "slashdotté", je n'ai entendu parler d'AUCUN problème de transactions Bitcoin perdues, ni de panne du réseau en raison de la charge, ni d'aucun problème concernant les fonctionnalités de base.
 
 La première conséquence de cet afflux est que le prix du bitcoin connaît une hausse fulgurante, en [passant](https://bitcoin.zorinaq.com/price/) de 0,008 $ à 0,08 $ en une semaine, soit une multiplication par 10 !
 
@@ -1052,13 +1030,11 @@ Un autre effet de l'afflux de personnes provenant de Slashdot est l'accroissemen
 
 Parmi les personnes qui découvrent Bitcoin grâce à Slashdot, il y a Jed McCaleb, un entrepreneur et programmeur américain de 35 ans, connu pour avoir cofondé et développé le logiciel de partage de fichiers en pair à pair eDonkey2000 dans les années 2000. Constatant à quel point il est pénible de se procurer du bitcoin contre des dollars, il [décide](https://bitcointalk.org/index.php?topic=4187.msg60610#msg60610) « sur un coup de tête » de créer une place de marché performante. Pour ce faire, il réutilise un de ses anciens projets mis au point [en 2007](https://gwern.net/doc/bitcoin/2014-mccaleb) : *Magic The Gathering Online eXchange* (MTGOX), un site web qui permettait d'acheter et de vendre des cartes du jeu en ligne *Magic: The Gathering Online*. Il reprend le nom de domaine de ce projet (mtgox.com), qui donne son nom à la nouvelle plateforme : Mt. Gox, prononcé « *Mount Gox* ».
 
-![Jed McCaleb en 2013](assets/fr/044.webp)
-Jed McCaleb en 2013 (source : Ariel Zambelich pour [Wired](https://web.archive.org/web/20131001233752/http://www.wired.com/wiredenterprise/2013/09/jed_mccaleb/))
+![Jed McCaleb en 2013, souriant, en tee-shirt blanc](assets/fr/044.webp "Jed McCaleb en 2013 (source : Ariel Zambelich pour Wired)")
 
-Une semaine plus tard, le 18 juillet, Jed McCaleb lance sa plateforme de change et l'[annonce](https://bitcointalk.org/index.php?topic=444.msg3866#msg3866) sur le forum. Grâce à son expertise, il fait en sorte que la plateforme fonctionne comme une place de marché automatisée, à l'instar des bourses en ligne modernes. [D'après lui](https://bitcointalk.org/index.php?topic=444.msg3891#msg3891), elle se distingue de Bitcoin Market par le fait qu'elle est « toujours en ligne, automatisée », que « le site est plus rapide et a un hébergement dédié » et que « l'interface est plus agréable ». Par conséquent, Mt. Gox s'impose rapidement comme le moyen principal de se procurer du bitcoin, devenant la référence en ce qui concerne la cotation en dollars.
+Une semaine plus tard, le 18 juillet, Jed McCaleb lance sa plateforme de change et l'[annonce](https://bitcointalk.org/index.php?topic=444.msg3866#msg3866) sur le forum. Grâce à son expertise, il fait en sorte que la plateforme fonctionne comme une place de marché automatisée, à l'instar des bourses en ligne modernes. [D'après lui](https://bitcointalk.org/index.php?topic=444.msg3891#msg3891), elle se distingue de Bitcoin Market par le fait qu'elle est « toujours en ligne, automatisée », que « le site est plus rapide et a un hébergement dédié » et que « je pense que l'interface est plus agréable ». Par conséquent, Mt. Gox s'impose rapidement comme le moyen principal de se procurer du bitcoin, devenant la référence en ce qui concerne la cotation en dollars.
 
-![Interface de la plateforme Mt. Gox en février 2011](assets/fr/045.webp)
-Interface de la plateforme Mt. Gox en février 2011 (source : [archive de Mt. Gox](https://web.archive.org/web/20110203031942/http://mtgox.com/))
+![Page d’accueil de Mt. Gox en 2011, plateforme d’échange de bitcoins ouverte jour et nuit, avec des encadrés pour découvrir, acheter et vendre](assets/fr/045.webp "Interface de la plateforme Mt. Gox en février 2011 (source : archive de Mt. Gox)")
 
 Initialement, la plateforme accepte les paiements via PayPal. Cependant, en octobre 2010, suite à de trop nombreuses demandes de rétrofacturation, PayPal [bloquera](https://bitcointalk.org/index.php?topic=1419.msg16421#msg16421) le compte de Jed McCaleb, ce qui le contraindra à suspendre momentanément les dépôts et les retraits sur la plateforme. Quelques semaines plus tard, il [rétablira](https://bitcointalk.org/index.php?topic=1699.msg20700#msg20700) les transferts en ajoutant Liberty Reserve comme moyen de paiement. Par la suite, il acceptera également sur demande les transactions via [Paxum](https://bitcointalk.org/index.php?topic=2052.msg27809#msg27809), et les virements bancaires [en dollars](https://bitcointalk.org/index.php?topic=4187.msg60610#msg60610) (ACH) et [en euros](https://bitcointalk.org/index.php?topic=2515.msg34040#msg34040) (SEPA).
 
@@ -1085,12 +1061,11 @@ Toutefois, le créateur de Bitcoin n'est pas seul à travailler sur le code. Il 
 
 On peut enfin citer Jeff Garzik (utilisant le pseudonyme jgarzik sur le forum), qui est un développeur américain, contributeur dans le monde du logiciel libre, notamment pour la distribution Red Hat, et libertarien adepte de l'école autrichienne d'économie. Ce dernier découvre Bitcoin avec l'article publié sur Slashdot et s'investit presque immédiatement dans Bitcoin.
 
-![Jeff Garzik en 2013](assets/fr/046.webp)
-Jeff Garzik en 2013 (source : [Benson Samuel](https://web.archive.org/web/20230607093908/https://bensonsamuel.com/bitcoin-3/talking-bitcoin-with-jeff-garzik/))
+![Jeff Garzik en 2013, en chemise à carreaux, interviewé devant une bibliothèque](assets/fr/046.webp "Jeff Garzik en 2013 (source : Benson Samuel)")
 
 Le premier objectif de Satoshi est de rendre le logiciel et le protocole plus sûrs, pour faire face à l'accroissement récent de l'utilisation. Avec Gavin Andresen, ils envisagent les diverses attaques qui pourraient avoir lieu (notamment les attaques par déni de service) et s'évertuent à corriger les vulnérabilités découvertes. C'est ainsi qu'un système de points de contrôle (*checkpoints*) est ajouté le 17 juillet ([v0.3.2](https://bitcointalk.org/index.php?topic=437.msg3807#msg3807)), interdisant à la chaîne d'être réécrite avant une certaine date, et que la notion de travail est intégrée le 25 juillet ([v0.3.3](https://bitcointalk.org/index.php?topic=570.msg5707#msg5707)) pour affiner le mécanisme de sélection de la chaîne correcte par les nœuds.
 
-Gavin et Satoshi corrigent également plusieurs bugs. Le principal d'entre eux est le « *1 RETURN bug* », une vulnérabilité dans le système de script qui rend possible la dépense de bitcoins à partir de n'importe quelle adresse grâce à un script spécifique. Cette vulnérabilité est signalée par ArtForz le 28 juillet, qui au lieu d'exploiter la faille et de s'enrichir discrètement, choisit de faire part de sa découverte à Satoshi et à Gavin. Satoshi s'empresse d'inclure la correction dans le logiciel ([v0.3.6](https://bitcointalk.org/index.php?topic=626.msg6451#msg6451)) et recommande à tous les utilisateurs de se mettre à niveau. Bitcoin échappe ainsi au pire. Cette vulnérabilité sera plus tard enregistrée auprès de la MITRE Corporation sous l'identifiant [CVE-2010-5141](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2010-5141).
+Gavin et Satoshi corrigent également plusieurs bugs. Le principal d'entre eux est le « *1 RETURN bug* », une vulnérabilité dans le système de script qui rend possible la dépense de bitcoins à partir de n'importe quelle adresse grâce à un script spécifique. Cette vulnérabilité est signalée par ArtForz le 28 juillet, qui au lieu d'exploiter la faille et de s'enrichir discrètement, choisit de faire part de sa découverte à Satoshi et à Gavin. Satoshi s'empresse d'inclure la correction dans le logiciel ([v0.3.5](https://bitcointalk.org/index.php?topic=626.msg6451#msg6451), rapidement suivie de la v0.3.6) et recommande à tous les utilisateurs de se mettre à niveau. Bitcoin échappe ainsi au pire. Cette vulnérabilité sera plus tard enregistrée auprès de la MITRE Corporation sous l'identifiant [CVE-2010-5141](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2010-5141).
 
 Le second objectif est d'améliorer les performances du système, en apportant des modifications au protocole ou en optimisant le fonctionnement du logiciel. C'est dans cette catégorie que rentre l'ajout des codes opération `OP_NOP` au système de script interne, réalisé discrètement par Satoshi le 29 juillet (v0.3.6), avec pour seul [commentaire](https://sourceforge.net/p/bitcoin/code/119/) le mot « expansion ». Ces codes opération sont des instructions muettes qui n'ont aucun effet si elles sont présentes dans un script, mais n'invalident pas la transaction non plus. Par conséquent, on peut modifier le comportement de ces instructions sans rendre les scripts incompatibles avec une ancienne version du protocole, d'où le commentaire de Satoshi. Ces codes opération permettront notamment de procéder à ce qu'on appellera des « *soft forks* » (ou « embranchements convergents » en français) en 2015 et 2016, en transformant les instructions `OP_NOP2` et `OP_NOP3` en `OP_CHECKLOCKTIMEVERIFY` et `OP_CHECKSEQUENCEVERIFY` (respectivement).
 
@@ -1100,9 +1075,9 @@ Toutes ces améliorations font que Bitcoin se renforce de jour en jour, tant au 
 
 ### Le value overflow incident
 
-Le 15 août 2010 vers 17 heures (UTC), un bloc qui contient une transaction créant plus de 184 *milliards* de bitcoins est ajouté à la chaîne à la hauteur 74 638. Cette émission extraordinairement élevée exploite une vulnérabilité de dépassement de mémoire (*overflow*) à l'endroit de la représentation des quantités : l'attaquant a créé deux sorties transactionnelles de 92 233 720 368,54277039 BTC soit un montant proche du maximum d'unités pouvant être représenté par un entier signé sur 64 bits (le format utilisé dans le protocole).
+Le 15 août 2010 vers 17 heures (UTC), un bloc qui contient une transaction créant plus de 184 *milliards* de bitcoins est ajouté à la chaîne à la hauteur 74 638. Cette émission extraordinairement élevée exploite une vulnérabilité de dépassement d'entier (*overflow*) à l'endroit de la représentation des quantités : l'attaquant a créé deux sorties transactionnelles de 92 233 720 368,54277039 BTC soit un montant proche du maximum d'unités pouvant être représenté par un entier signé sur 64 bits (le format utilisé dans le protocole).
 
-Une heure plus tard, le problème est repéré par Jeff Garzik, qui [avertit](https://bitcointalk.org/index.php?topic=822.msg9474#msg9474) la communauté sur le forum en évoquant un « bloc étrange ». La réaction de Satoshi a lieu vers 21 heures : il [publie](https://bitcointalk.org/index.php?topic=823.msg9530#msg9530) une modification préliminaire du code sur le forum et [conseille](https://bitcointalk.org/index.php?topic=823.msg9531#msg9531) aux gens d'« arrêter de générer ». Après avoir fait quelques révisions et les avoir téléversées sur SourceForge, il finit par [publier](https://bitcointalk.org/index.php?topic=827.msg9590#msg9590) un correctif pour Windows, Linux et Mac OS X à 23 heures 48.
+Une heure plus tard, le problème est repéré par Jeff Garzik, qui [avertit](https://bitcointalk.org/index.php?topic=822.msg9474#msg9474) la communauté sur le forum en signalant que la « valeur en sortie » (*value out*) d'un bloc est « assez étrange ». La réaction de Satoshi a lieu vers 21 heures : il [publie](https://bitcointalk.org/index.php?topic=823.msg9530#msg9530) une modification préliminaire du code sur le forum et [conseille](https://bitcointalk.org/index.php?topic=823.msg9531#msg9531) aux gens d'« arrêter de générer ». Après avoir fait quelques révisions et les avoir téléversées sur SourceForge, il finit par [publier](https://bitcointalk.org/index.php?topic=827.msg9590#msg9590) un correctif pour Windows, Linux et Mac OS X à 23 heures 48.
 
 Ce correctif permet aux mineurs de rejeter la transaction incriminée comme invalide et de créer une branche alternative qui ne la contient pas. Le [premier bloc](https://mempool.space/block/000000000069e1affe7161ab4bcbeacebb4ddf155b50e807f42de971b688a09b) de cette branche est trouvé à 23 heures 53.
 
@@ -1128,7 +1103,7 @@ Bien que Satoshi n'ait pas mentionné l'existence de la limite de taille des blo
 
 Enfin, la présence de ce paramètre affecte Jeff Garzik qui [déclare](https://bitcointalk.org/index.php?topic=1314.msg14750#msg14750) être « beaucoup plus préoccupé par le passage à l'échelle que par la coupure \[de Bitcoin\] par un État » et qui [demande](https://bitcointalk.org/index.php?topic=1341.msg15107#msg15107) comment il est possible de « vendre le bitcoin à des investisseurs sérieux, avec des limitations intégrées telles que la limite de 463 transactions par minute ». Par conséquent, le 3 octobre, il propose un correctif sur le forum pour élever la limite de taille des blocs à 7,168 Mo afin d'« égaler le taux transactionnel moyen de PayPal ». Theymos lui répond en disant que « l'application de ce correctif \[le\] rendra incompatible avec les autres clients Bitcoin ». Ce message est approuvé par Satoshi Nakamoto qui [recommande](https://bitcointalk.org/index.php?topic=1347.msg15139#msg15139) de pas utiliser le correctif et qui déclare : « Nous pouvons introduire un changement plus tard si nous en avons besoin. » Ce dernier [précisera](https://bitcointalk.org/index.php?topic=1347.msg15366#msg15366) sa pensée le lendemain en donnant la marche à suivre pour réaliser un tel changement du protocole.
 
-![Message de Satoshi Nakamoto décrivant une augmentation de la taille limite des blocs en 2010](assets/fr/047.webp)
+![Message de Satoshi Nakamoto en octobre 2010 : relever la taille limite des blocs à partir d’une hauteur donnée, en avertissant les anciennes versions](assets/fr/047.webp)
 
 Cette discussion marque le début du débat sur la scalabilité, qui finira par engendrer une véritable guerre civile entre 2015 et 2017, connue sous le nom de guerre des blocs ou de *blocksize war*.
 
@@ -1159,23 +1134,21 @@ Durant les mois qui ont suivi, les améliorations techniques, économiques et mi
 
 Dans la partie précédente, nous avons étudié l'effet qu'a eu la publication de la présentation de Bitcoin sur Slashdot (*slashdotting*) et la façon dont les premiers ennuis techniques ont été gérés par Satoshi et ses auxiliaires. À la fin de l'été, le projet avait tenu le choc et était prêt à accueillir un nombre croissant de personnes. L'automne 2010 a ainsi constitué une période de succès pour Bitcoin.
 
-Il a constitué en particulier une période fastueuse pour le minage, qui s'est énormément amélioré avec l'émergence des premières fermes de cartes graphiques et de la première coopérative. Les moyens déployés étaient croissants et la performance des algorithmes consacrés s'améliorait. C'était en quelque sorte une « ruée vers l'or numérique », comme l'[écrivait](https://web.archive.org/web/20100828094955/http://www.bitcoinblogger.com/2010/08/bitcoins-new-digital-gold-rush.html) un blogueur de l'époque (utilisant le pseudonyme jimbobway), constatant que des « milliers d'internautes » minaient des bitcoins « dans l'espoir de faire fortune » et que beaucoup d'entre eux tentaient « de développer des outils logiciels et matériels pour miner des bitcoins plus efficacement ».
+Il a constitué en particulier une période fastueuse pour le minage, qui s'est énormément amélioré avec l'émergence des premières fermes de cartes graphiques et de la première coopérative. Les moyens déployés étaient croissants et la performance des algorithmes consacrés s'améliorait. C'était en quelque sorte une « ruée vers l'or numérique », comme l'[écrivait](https://web.archive.org/web/20100828094955/http://www.bitcoinblogger.com/2010/08/bitcoins-new-digital-gold-rush.html) un blogueur de l'époque (utilisant le pseudonyme jimbobway), constatant que des « milliers d'internautes » minaient des bitcoins « dans l'espoir de faire fortune » et que beaucoup d'entre eux tentaient « de développer des outils logiciels et matériels pour miner des bitcoins plus efficacement dans l'espoir de devenir immensément riches ».
 
 ### La première ferme de cartes graphiques
 
 Après le slashdotting de Bitcoin en juillet 2010, la récompense financière élevée apportée par la hausse du prix et par l'éventualité de croissances futures incite les individus à se consacrer à la génération de bitcoins de manière plus poussée. C'est pourquoi le [taux de hachage](https://bitinfocharts.com/comparison/bitcoin-hashrate.html#alltime) du réseau, qui était de 0,22 GH/s le 11 juillet, passe à 2,78 GH/s le 17, puis à 5,79 GH/s le 15 août, pour ensuite atteindre 9,94 GH/s le 19 septembre et enfin 12,58 GH/s le 29.
 
-![Taux de hachage total du réseau du 11 juillet au 5 octobre 2010](assets/fr/048.webp)
-Taux de hachage total du réseau du 11 juillet au 5 octobre 2010 (source : [CoinWarz](https://www.coinwarz.com/mining/bitcoin/hashrate-chart))
+![Graphique de CoinWarz : le taux de hachage du réseau monte de moins de 1 à environ 10 GH/s entre juillet et octobre 2010](assets/fr/048.webp "Taux de hachage total du réseau du 11 juillet au 5 octobre 2010 (source : CoinWarz)")
 
 Le plus gros mineur de cette période est un développeur allemand qui se fait appeler ArtForz. Après avoir découvert l'existence de Bitcoin par le biais de Slashdot, il s'investit rapidement dans le développement du logiciel et passe beaucoup de temps sur le canal IRC #bitcoin-dev. En particulier, il développe son propre algorithme de minage par GPU avec OpenCL, qu'il fait fonctionner avec la carte graphique de son ordinateur.
 
 Il se met à générer des bitcoins le 19 juillet. Le 25 juillet, dans un fil sondant les utilisateurs sur leur nombre de bitcoins possédés, ArtForz [affirme](https://web.archive.org/web/20151121004205/https://bitcointalk.org/index.php?topic=564.msg5617#msg5617) avoir généré 1 700 bitcoins en 6 jours, ce qui correspond à 4 % du taux de hachage, soit 80 MH/s. Peu à peu, il construit une grande ferme de minage, qui sera connue sous le nom d'« ArtFarm ». En août, sa ferme [comprend](https://www.ofnumbers.com/2014/04/20/how-artforz-changed-the-history-of-bitcoin-mining/) 6 ATI Radeon HD 5770, ce qui lui permet de passer de 76 MH/s le 9 août à environ 450 MH/s le 13.
 
-![Production minière d'ArtForz entre août et octobre 2010](assets/fr/049.webp)
-Production minière d'ArtForz entre août et octobre 2010 (source : Blackburn et al., "[*Cooperation among an anonymous group protected Bitcoin during failures of decentralization*](https://arxiv.org/pdf/2206.02871)")
+![Nuage des nonces de blocs, d’août à octobre 2010 : les blocs d’ArtForz, en rouge, forment des traînées raides qui montrent sa grande part](assets/fr/049.webp "Production minière d'ArtForz entre août et octobre 2010 (source : Blackburn et al., “Cooperation among an anonymous group protected Bitcoin during failures of decentralization”)")
 
-Au fil des semaines, ArtForz en vient à contrôler une portion importante de la puissance de calcul du réseau. Le 2 septembre, le mineur puddinpop [affirme](https://bitcointalk.org/index.php?topic=133.msg11957#msg11957) qu'il possède « environ 12 5770 utilisant son client OpenCL » et qu'il a « plus de 1 Ghash/s », lui donnant « 20 % de la capacité de hachage » du réseau. Le 23 septembre, ArtForz [déclare](https://web.archive.org/web/20180118035138/http://bitcoinstats.com:80/irc/bitcoin-dev/logs/2010/09/23#l1285234390.0) détenir un taux de hachage de près de 2 GH/s et représente alors encore 20 % du hachage. Le 3 octobre, theymos [affirme](https://bitcointalk.org/index.php?topic=1327.msg15118#msg15118) que ArtForz « dispose de 20 à 30 % de la puissance de calcul du réseau ».
+Au fil des semaines, ArtForz en vient à contrôler une portion importante de la puissance de calcul du réseau. Le 2 septembre, le mineur puddinpop [affirme](https://bitcointalk.org/index.php?topic=133.msg11957#msg11957) qu'« il y a déjà 1 personne qui détient 20 % de la capacité de hachage », puis précise : « ArtForz, sur IRC, a une douzaine de 5770 qui font tourner son propre client OpenCL. L'ensemble du réseau tourne autour de 5-6 Ghash/s, et lui seul a déclaré avoir plus de 1 Ghash/s ». Le 23 septembre, ArtForz [déclare](https://web.archive.org/web/20180118035138/http://bitcoinstats.com:80/irc/bitcoin-dev/logs/2010/09/23#l1285234390.0) détenir un taux de hachage de près de 2 GH/s et représente alors encore 20 % du hachage. Le 3 octobre, theymos [affirme](https://bitcointalk.org/index.php?topic=1327.msg15118#msg15118) que ArtForz « dispose de 20 à 30 % de la puissance CPU du réseau ».
 
 Toutefois, cette position est vite concurrencée au cours de l'automne par d'autres individus qui se mettent à jour. Par la suite, ArtForz s'éloignera progressivement de l'activité minière pour se concentrer sur le développement logiciel. En août 2011, il [affirmera](https://bitcointalk.org/index.php?topic=37904.msg478671#msg478671) ainsi avoir moins de 1 % de la puissance de calcul du réseau.
 
@@ -1185,7 +1158,7 @@ Toutefois, cette position est vite concurrencée au cours de l'automne par d'aut
 
 Le 2 septembre, le mineur puddinpop [partage](https://bitcointalk.org/index.php?topic=133.msg11940#msg11940) l'exécutable de son client de minage, exploitant un algorithme utilisant CUDA. Il y intègre la perception de 10 % pour quiconque l'exploite. Cette façon de faire ne plaît pas particulièrement aux membres du forum attachés au logiciel libre.
 
-Le 6 septembre, suite à la suggestion d'un membre du forum, il [affirme](https://bitcointalk.org/index.php?topic=133.msg12107#msg12107) qu'il serait « peut-être disposé à rendre le code open source » s'il recevait « un don important ». Le 15, Jeff Garzik fait une [offre](https://bitcointalk.org/index.php?topic=133.msg12921#msg12921) dans ce sens en proposant à puddinpop de lui donner 10 000 bitcoins, ce qui représente environ 600 $ à ce moment-là. Ce dernier accepte : la transaction a [lieu](https://mempool.space/tx/f79314da84567196905f6e061e2bc9f3ee8b30d40f7b80dac90fcb1f4b4c71ea) le 18 et l'algorithme est [publié](https://bitcointalk.org/index.php?topic=133.msg13135#msg13135) sous licence libre par puddinpop dans la foulée.
+Le 6 septembre, suite à la suggestion d'un membre du forum, il [affirme](https://bitcointalk.org/index.php?topic=133.msg12107#msg12107) que « si je recevais un don conséquent, je pourrais être disposé à rendre le code open source ». Le 15, Jeff Garzik fait une [offre](https://bitcointalk.org/index.php?topic=133.msg12921#msg12921) dans ce sens en proposant à puddinpop de lui donner 10 000 bitcoins, ce qui représente environ 600 $ à ce moment-là. Ce dernier accepte : la transaction a [lieu](https://mempool.space/tx/f79314da84567196905f6e061e2bc9f3ee8b30d40f7b80dac90fcb1f4b4c71ea) le 18 et l'algorithme est [publié](https://bitcointalk.org/index.php?topic=133.msg13135#msg13135) sous licence libre par puddinpop dans la foulée.
 
 D'autres algorithmes sont rendus publics dans le même temps. Le 9 septembre, un membre du forum se faisant appeler nelisky [partage](https://bitcointalk.org/index.php?topic=1009.msg12264#msg12264) son propre algorithme de minage utilisant CUDA. Le 1er octobre, un certain Momchil Georgiev, arrivé sur le forum en février et utilisant le pseudonyme m0mchil, [publie](https://web.archive.org/web/20101206143359/http://www.bitcoin.org/smf/index.php?topic=1334.0) son algorithme (POCLBM) en le qualifiant de « mineur OpenCL pour la masse ».
 
@@ -1195,7 +1168,7 @@ Cette amélioration permet aux individus les plus compétents techniquement de g
 
 L'augmentation massive du taux de hachage due à la spécialisation du minage a pour conséquence de rendre difficile la génération par processeur central, qui devient de moins en moins abordable. En effet, la possibilité de générer des bitcoins est de plus en plus dépendante de la variance, certains individus n'arrivant jamais à produire un bloc. La solution à ce problème est le minage coopératif.
 
-Le 1er octobre, Momchil [publie](https://bitcointalk.org/index.php?topic=1333.msg14840#msg14840) une modification de l'API qui permet aux nœuds clients de récupérer un bloc candidat par le biais d'une nouvelle fonction appelée `getwork` et de renvoyer la preuve de travail si une solution est trouvée. Il écrit que ce correctif « ouvre la voie aux mineurs de bitcoin externes » et « permet le montage de plusieurs mineurs pour un client ».
+Le 1er octobre, Momchil [publie](https://bitcointalk.org/index.php?topic=1333.msg14840#msg14840) une modification de l'API qui permet aux nœuds clients de récupérer un bloc candidat par le biais d'une nouvelle fonction appelée `getwork` et de renvoyer la preuve de travail si une solution est trouvée. Il écrit que ce correctif « ouvre la voie aux mineurs de bitcoin externes » et « si un RPC non local est utilisé, cela permet aussi un agencement de plusieurs mineurs vers un client ».
 
 Le même jour, l'idée de « génération groupée » est [évoquée](https://bitcointalk.org/index.php?topic=1332.msg14838#msg14838) en premier par un membre du forum dans un fil intitulé « *How to overthrow the GPU Oligarchs* ». Le 13 octobre, puddinpop [propose](https://bitcointalk.org/index.php?topic=1458.msg16906#msg16906) un modèle de ce type. La puissance de calcul du hacheur est mesurée à l'aide d'un métahachage, qui est l'empreinte d'un tampon incluant le premier octet de chaque hachage du bloc. Le serveur peut alors vérifier périodiquement que le client procède bien au calcul tel qu'il a été défini. Ce modèle est complexe et [ne donne pas le droit à l'erreur](https://bitcointalk.org/index.php?topic=1458.msg17015#msg17015).
 
@@ -1205,7 +1178,7 @@ Le 23 novembre, une version modifiée de la fonction `getwork` est ajoutée au [
 
 Le 27 novembre, un jeune développeur tchèque appelé Marek Palatinus et utilisant le pseudonyme slush [publie](https://web.archive.org/web/20101206144824/http://www.bitcoin.org/smf/index.php?topic=1976.0) une description de « minage coopératif » sur le forum, modèle qui exploite `getwork` et la logique de Jeff Garzik. Ce modèle se base sur les preuves de travail partielles produites par les hacheurs (appelées « parts »). Le lendemain, Satoshi Nakamoto [approuve](https://bitcointalk.org/index.php?topic=1976.msg25119#msg25119) le concept.
 
-![Marek Palatinus (slush) lors de la conférence Z-DAY à Prague le 11 mai 2013](assets/fr/050.webp)
+![Marek Palatinus (slush) parlant au micro lors d’une conférence en 2013](assets/fr/050.webp)
 Marek Palatinus (slush) lors de la conférence Z-DAY à Prague le 11 mai 2013
 
 Les deux modèles d'estimation sont mis en œuvre en décembre. Tout d'abord, le concept de puddinpop est appliqué le 1er décembre par l'utilisateur doublec qui [invite](https://bitcointalk.org/index.php?topic=2027.msg25859#msg25859) les gens à se connecter à son serveur de minage groupé. Le regroupement ainsi formé [produit](https://bitcointalk.org/index.php?topic=2027.msg26688#msg26688) son premier bloc (95 420) le 4 décembre. Après avoir produit un bloc supplémentaire quelques jours plus tard, le serveur de doublec est [arrêté](https://bluishcoder.co.nz/bitcoin-pool/) le 15. Le service ferme définitivement ses portes le 17, dû à l'émergence d'une coopérative bien plus efficace : BitcoinCZ Mining.
@@ -1216,8 +1189,7 @@ Dans la nuit du 15 au 16 décembre, la coopérative est finalement [mise en lign
 
 La coopérative deviendra une référence en ce qui concerne le minage de Bitcoin. Elle [portera](https://en.bitcoin.it/w/index.php?title=Slush_Pool&action=history) plusieurs noms au fil des années : Bitcoin Pooled Mining (BPM), BitcoinCZ Mining, et enfin Slush Pool, en référence à son créateur. Elle deviendra Braiins Pool en septembre 2022.
 
-![Logo de la coopérative de Slush en septembre 2011](assets/fr/051.webp)
-Logo de la coopérative de Slush en septembre 2011 (source : [archive](https://web.archive.org/web/20110923151034/http://mining.bitcoin.cz:80/) du site)
+![Logo de la coopérative de Slush, Bitcoin.cz Mining : deux anneaux entrelacés sur fond bleu foncé](assets/fr/051.webp "Logo de la coopérative de Slush en septembre 2011 (source : archive du site)")
 
 ### Le grand bon en avant du minage
 
@@ -1246,14 +1218,13 @@ C'est avec la communauté française que les choses changent, notamment grâce �
 
 Quelques jours plus tard, le 30, il publie une [dépêche](https://linuxfr.org/news/connaissez-vous-les-bitcoins) en français sur LinuxFr.org (DLFP). Celle-ci, intitulée « Connaissez-vous les bitcoins ? », est probablement le premier texte de présentation de Bitcoin écrit dans la langue de Molière. L'article touche un grand nombre de personnes, générant près de 350 commentaires. En voici le premier paragraphe tel qu'il [apparaît](https://web.archive.org/web/20101003105210/http://linuxfr.org/2010/09/30/27430.html) à ce moment-là :
 
-![Connaissez-vous les bitcoins ?](assets/fr/052.webp)
+![Article de LinuxFr de septembre 2010, « Connaissez-vous les bitcoins ? », qui présente Bitcoin comme une monnaie pair à pair sous licence MIT](assets/fr/052.webp)
 
 > **Articles : Connaissez-vous les bitcoins ?** Bitcoin est une monnaie électronique conçue en 2009 par un certain Satoshi Nakamoto. Cette monnaie se distingue des autres monnaies électroniques par son caractère entièrement décentralisé en peer-to-peer et son utilisation astucieuse de concepts cryptographiques de base. Elle s’appuie sur un logiciel écrit en C++ et publié sous licence libre MIT.
 
 En particulier, cette dépêche a pour effet d'attirer l'attention d'un certain Ploum, de son vrai nom Lionel Dricot, blogueur et libriste belge de 29 ans. Le 25 octobre, ce dernier [publie](https://ploum.net/monnaie-de-geek-monnaie-de-singe/) un article sur son blog, intitulé « Monnaie de geek, monnaie de singe ? », dans lequel il prône la décentralisation et adhère au principe de Bitcoin. De nombreux internautes francophones entendent parler de Bitcoin par ce biais, dont [Amaury Séchet](https://www.reddit.com/r/Bitcoincash/comments/6y7ssg/ama_i_am_amaury_s%C3%A9chet_udeadalnix_bitcoin_abc/dml9h55/), le développeur qui sera à l'origine de la création de Bitcoin Cash en 2017.
 
-![Lionel Dricot (Ploum) en 2012, alors candidat sous la bannière du Parti Pirate pour les élections communales et provinciales belges](assets/fr/053.webp)
-Lionel Dricot (Ploum) en 2012, alors candidat sous la bannière du Parti Pirate pour les élections communales et provinciales belges (source : [Framablog](https://framablog.org/2012/10/10/lionel-dricot-ploum-parti-pirate-belgique/))
+![Lionel Dricot (Ploum) souriant devant un drapeau violet du Parti pirate](assets/fr/053.webp "Lionel Dricot (Ploum) en 2012, alors candidat sous la bannière du Parti Pirate pour les élections communales et provinciales belges (source : Framablog)")
 
 Le même jour, Ploum ouvre le [fil de discussion](https://bitcointalk.org/index.php?topic=1567.0) « French » sur le forum de Bitcoin. Les messages des membres francophones du forum se multiplient lors des mois qui suivent. On y voit notamment intervenir David François ([davout](https://bitcointalk.org/index.php?topic=1567.msg21218#msg21218)), inscrit le 17 octobre et futur fondateur de Bitcoin-Central, et Mark Karpelès ([MagicalTux](https://bitcointalk.org/index.php?topic=1567.msg29336#msg29336)), inscrit le 7 novembre et futur repreneur de la plateforme Mt. Gox. Il verra aussi le passage d'un certain Jean-Luc qui ouvrira le site [Bitcoin.fr](https://web.archive.org/web/20110107145746/http://www.bitcoin.fr:80/) le 23 décembre et commencera à en faire la [promotion](https://bitcointalk.org/index.php?topic=1567.msg37524#msg37524) en janvier. Un [sous-forum français](https://web.archive.org/web/20110217005824/http://www.bitcoin.org/smf/index.php?board=13.0) finira par être créé par Martti Malmi le 1er février 2011.
 
@@ -1261,16 +1232,15 @@ Le même jour, Ploum ouvre le [fil de discussion](https://bitcointalk.org/index.
 
 Outre le développement des communautés linguistiques, on assiste à une certaine innovation dans les moyens employés pour la communication au sujet de Bitcoin. Le 4 octobre, un Australien de 38 ans utilisant le pseudonyme noagendamarket [lance](https://bitcointalk.org/index.php?topic=1355.msg15217#msg15217) une initiative portant le nom de BitcoinMedia. L'idée est de promouvoir Bitcoin en créant divers contenus et d'en faire la publicité à des endroits susceptibles d'attirer un public. Bien que cette initiative ne rencontre pas le succès escompté, elle a le mérite de mener à la production des premières vidéos parlant de Bitcoin. La première vidéo de la chaîne, [publiée](https://bitcointalk.org/index.php?topic=1355.msg15461#msg15461) le 5 octobre, est une *Google Search Story*, créée grâce à l'outil Youtube (voir la capture ci-dessous). Les autres vidéos seront générées avec Xtranormal, un outil facile de réalisation de séquences vidéo à partir d'un ensemble de personnages et de décors préconçus.
 
-![Première vidéo sur Bitcoin (Google Search Story)](assets/fr/054.webp)
+![Image de la vidéo « Bitcoin the rise of the machines », une Google Search Story : des résultats de recherche sur les bitcoins derrière un bouton de lecture](assets/fr/054.webp)
 
 Les billets de blog à propos de Bitcoin se multiplient durant cette période. C'est notamment le cas de Jon Matonis, qui tient le blog *The Monetary Future* où il traite de sujets liés aux monnaies numériques, à la banque libre et à la cryptographie. Il a découvert Bitcoin en mars et a [échangé](https://web.archive.org/web/20140511100607/https://bitcoinfoundation.org/forum/index.php?/topic/54-my-first-message-to-satoshi/#entry514) avec Satoshi, suite à quoi il s'est mis à écrire sur le sujet. En octobre, il publie un [troisième article](https://themonetaryfuture.blogspot.com/2010/10/rally-in-bitcoin.html) où il parle de la hausse du prix et détaille les nouveautés de l'écosystème.
 
-![Photo de profil de Jon Matonis en 2011](assets/fr/055.webp)
-Photo de profil de Jon Matonis en 2011 (source : [Forbes](https://www.forbes.com/sites/jonmatonis/))
+![Photo d’identité de Jon Matonis en 2011](assets/fr/055.webp "Photo de profil de Jon Matonis en 2011 (source : Forbes)")
 
 C'est aussi à ce moment-là qu'un nouveau logo de Bitcoin est proposé. Le 1er novembre, un membre du forum utilisant le pseudonyme bitboy [publie](https://bitcointalk.org/index.php?topic=1631.0) des éléments graphiques permettant de mettre en avant la cryptomonnaie. L'un de ces éléments est un logo orange avec le B barré légèrement incliné :
 
-![Logo de Bitcoin conçu par bitboy, novembre 2010](assets/fr/056.webp)
+![Logo de Bitcoin dessiné par bitboy en 2010 : un B blanc incliné à deux barres sur un disque orange](assets/fr/056.webp)
 
 ### Une économie en croissance
 
@@ -1278,7 +1248,7 @@ Cette période est également marquée par une croissance remarquable de l'écos
 
 Tous ces éléments mènent le prix à augmenter de manière drastique. Alors qu'il se stabilise autour de 6 ¢ depuis août, celui-ci commence à augmenter au début du mois d'octobre. Il passe à 10 ¢, pour atteindre 20 ¢ à la fin du mois. Le 6 novembre, il dépasse même les 50 ¢, ce qui ne manque pas d'[enthousiasmer](https://bitcointalk.org/index.php?topic=1681.0) les membres du forum.
 
-![Prix du BTC entre le 18 juillet et le 18 octobre 2010 sur Mt. Gox](assets/fr/057.webp)Prix du BTC entre le 18 juillet et le 18 octobre 2010 sur Mt. Gox (source : [*The Monetary Future*](https://themonetaryfuture.blogspot.com/2010/10/rally-in-bitcoin.html))
+![Graphique du prix du BTC sur Mt. Gox, de juillet à octobre 2010 : stable vers 6 cents pendant des mois, puis une envolée vers 14 cents en octobre](assets/fr/057.webp "Prix du BTC entre le 18 juillet et le 18 octobre 2010 sur Mt. Gox (source : The Monetary Future)")
 
 L'essor de Bitcoin fait qu'on commence à mesurer les choses, que ce soit au niveau du prix, de l'activité sur la chaîne ou bien du minage. Tout le monde sait que l'écosystème connaît une certaine croissance mais personne ne sait l'estimer correctement. C'est pourquoi des services émergent durant la deuxième moitié de l'année 2010 et au début de l'année 2011, dont les principaux sont :
 
@@ -1294,7 +1264,7 @@ Un dernier élément indiquant le succès de Bitcoin est le fait que certains ch
 
 Un évènement marquant de la fin de l'année 2010 est l'acceptation du bitcoin par l'*Electronic Frontier Foundation*, une organisation internationale de protection des libertés sur Internet, cofondée en 1990 par Mitch Kapor, John Gilmore et John Perry Barlow. Celle-ci tient à cœur aux premiers adeptes de Bitcoin, cypherpunks dans l'âme. Ils tiennent ainsi à ce qu'elle accepte le bitcoin.
 
-![Logo de l'Electronic Frontier Foundation](assets/fr/058.webp)
+![Logo de l’Electronic Frontier Foundation : les lettres EFF dans un bloc rouge et noir, à côté du nom](assets/fr/058.webp)
 
 C'est le membre du forum appelé Kiba qui franchit le pas le 13 août 2010, en [proposant](https://bitcointalk.org/index.php?topic=804.msg9021#msg9021) de contacter l'EFF et de lui proposer de recevoir un don, [récolté](https://bitcointalk.org/index.php?topic=778.msg8578#msg8578) auprès de la communauté. Il met pour cela en place un [compte](https://mempool.space/address/1MCwBbhNGp5hRm5rC1Aims2YFRe2SXPYKt) sur MyBitcoin où il récupère les fonds et dont il souhaite transmettre les accès à l'EFF. Il rédige un courriel (corrigé par la communauté) qu'il envoie à la fin du mois d'août.
 
@@ -1345,28 +1315,27 @@ Ce départ du créateur de Bitcoin précipité s'explique par deux raisons : d'
 
 Satoshi Nakamoto, lui, ne s'y connecte jamais, si bien que la parole y est plus libérée que sur le forum. Il arrive donc souvent que les décisions de développement de Satoshi soient remises en question, voire même qu'on critique son statut vis-à-vis de Bitcoin.
 
-Satoshi est en effet le meneur attitré du projet, soit ce qu'on appelle dans le monde du logiciel libre un « [dictateur bienveillant à vie](https://fr.wikipedia.org/wiki/Benevolent_Dictator_for_Life) ». Son rôle est d'assurer la stabilité du développement ouvert en prenant les décisions pour tout le monde, ce qui limite le risque de rébellion et de scission. Comme l'[explique](https://buildingbitcoin.org/bitcoin-dev/log-2010-09-27.html#l-528) Gavin Andresen, il est le « gardien » : « tout le code passe par lui ».
+Satoshi est en effet le meneur attitré du projet, soit ce qu'on appelle dans le monde du logiciel libre un « [dictateur bienveillant à vie](https://fr.wikipedia.org/wiki/Benevolent_Dictator_for_Life) ». Son rôle est d'assurer la stabilité du développement ouvert en prenant les décisions pour tout le monde, ce qui limite le risque de rébellion et de scission. Comme l'[explique](https://buildingbitcoin.org/bitcoin-dev/log-2010-09-27.html#l-528) Gavin Andresen : « Satoshi est le gardien en ce moment, tout le code passe par lui ».
 
 Le code source de Bitcoin reste cependant libre, de sorte que n'importe qui peut le copier et le modifier, ce qui empêche l'évolution du protocole d'être complètement arbitraire. Tel que l'[exprime](https://buildingbitcoin.org/bitcoin-dev/log-2010-11-19.html#l-1538) Jeff Garzik le 19 novembre :
 
-> « \[S\]atoshi a sorti des chiffres magiques de son chapeau, et nous soutenons collectivement cette direction. \[...\] À la minute où Satoshi fera quelque chose de fou qui n'est pas soutenu par la communauté, il y aura un véritable embranchement du protocole / de la base de code. »
+> « satoshi a sorti des chiffres magiques de son chapeau, et nous soutenons collectivement ce leadership :) \[...\] la minute où satoshi fera quelque chose de fou et qui n'est pas soutenu par la communauté est le moment où le protocole / la base de code sera véritablement forké. »
 
 Ainsi, le rôle de meneur de Satoshi n'empêche pas la critique d'avoir lieu. C'est pourquoi des tensions apparaissent progressivement dans la communauté à partir du mois de juillet. On voit par exemple surgir des contestations à l'occasion du [déploiement](https://bitcointalk.org/index.php?topic=898.msg10745#msg10745) du système d'alerte en août ou de la [modification](https://bitcointalk.org/index.php?topic=1901.msg24050#msg24050) de la fonction `getwork` de Momchil en novembre. La frustration vis-à-vis de cette prise de décision dictatoriale est parfois exprimée de manière [beaucoup plus ouverte](https://buildingbitcoin.org/bitcoin-dev/log-2010-11-24.html#l-384) sur IRC.
 
-Gavin, qui est proche de Satoshi mais qui discute également avec les autres développeurs, voit bien le problème posé par cette situation. Le 27 septembre 2010 sur IRC, Gavin [déclare](https://buildingbitcoin.org/bitcoin-dev/log-2010-09-27.html#l-522) qu'il aimerait « pouvoir convaincre \[Satoshi\] de basculer vers un modèle de développement plus collaboratif ». En octobre, Gavin [obtient]((https://sourceforge.net/p/bitcoin/code/165/)) son accès en écriture au dépôt sur SourceForge, ce qui améliore les choses. Et en décembre, le problème se règlera de lui-même par la mise en retrait précipitée de Satoshi, suite à l'explosion de l'affaire WikiLeaks.
+Gavin, qui est proche de Satoshi mais qui discute également avec les autres développeurs, voit bien le problème posé par cette situation. Le 27 septembre 2010 sur IRC, Gavin [déclare](https://buildingbitcoin.org/bitcoin-dev/log-2010-09-27.html#l-522) : « J'aimerais juste pouvoir le convaincre de passer à un modèle de développement plus collaboratif ». En octobre, Gavin [obtient]((https://sourceforge.net/p/bitcoin/code/165/)) son accès en écriture au dépôt sur SourceForge, ce qui améliore les choses. Et en décembre, le problème se règlera de lui-même par la mise en retrait précipitée de Satoshi, suite à l'explosion de l'affaire WikiLeaks.
 
 ### L'affaire WikiLeaks
 
 L'élément déclencheur du départ de Satoshi est l'affaire WikiLeaks. WikiLeaks est une organisation non gouvernementale fondée par le cypherpunk Julian Assange en 2006, ayant pour but de donner une audience aux lanceurs d'alertes et aux fuites d'information, tout en protégeant leurs sources. Au cours de l'année 2010, les documents confidentiels révélés par l'ONG sont relayés par les grands médias et font du bruit dans l'opinion publique. Ceux-ci concernent notamment les agissements excessifs de l'armée américaine, comme les victimes civiles et les actes de torture perpétrés, en Afghanistan (Afghan War Diary) et en Irak (Iraq War Logs).
 
-![Logo de WikiLeaks en novembre 2010](assets/fr/059.webp)
+![Logo de WikiLeaks : un sablier où un globe sombre s’écoule dans un globe clair](assets/fr/059.webp)
 
 Le financement de WikiLeaks repose essentiellement sur les dons du public, de sorte que l'organisation dépend des processeurs de paiement pour recevoir des versements en ligne. Toutefois, suite à ces révélations, la pression est mise sur ces tiers qui craignent la réaction du régulateur. C'est pourquoi la société de paiement en ligne Moneybookers [gèle](https://www.theguardian.com/media/2010/oct/14/wikileaks-says-funding-is-blocked) le compte de l'ONG le 14 octobre.
 
 Cet état de fait ouvre une voie royale pour l'utilisation de Bitcoin, qui ne repose sur aucun tiers de confiance et qui résisterait beaucoup mieux à la censure financière. L'hypothèse est ouverte sur le forum en novembre par Amir Taaki, un jeune britannique d'origine iranienne de 22 ans utilisant le pseudonyme genjix.
 
-![Amir Taaki en décembre 2012 à Bratislava](assets/fr/060.webp)
-Amir Taaki en décembre 2012 à Bratislava (source : [Mitch Altman](https://www.flickr.com/photos/maltman23/8272321106/))
+![Amir Taaki assis en 2012, la tête dans la main, accoudé au dossier d’une chaise](assets/fr/060.webp "Amir Taaki en décembre 2012 à Bratislava (source : Mitch Altman)")
 
 Hackeur, anarchiste et [joueur de poker](https://bitcointalk.org/index.php?topic=1487.0), celui-ci a fraîchement appris l'existence du modèle de Satoshi Nakamoto. Il voit dans la situation de WikiLeaks une opportunité de démontrer l'utilité de Bitcoin. Le 10 novembre, il [écrit](https://bitcointalk.org/index.php?topic=1735.msg21271#msg21271) le message suivant sur le forum :
 
@@ -1406,9 +1375,9 @@ Dans les jours qui suivent, l'article publié sur PC World produit son effet. Le
 
 Dès le début du mois de décembre, Satoshi organise sa succession. Puisqu'il compte partir, ou du moins se mettre en retrait, il doit transmettre les différentes responsabilités aux personnes en qui il a confiance, en l'occurrence Martti Malmi et Gavin Andresen. Toutefois, il ne leur indique jamais son intention.
 
-Tout d'abord, il tient à ajouter leurs adresses de courriel à la [page de contact](https://web.archive.org/web/20101215111454/http://www.bitcoin.org/contact) du site. Le 7 décembre, il [envoie](https://mmalmi.github.io/satoshi/#email-245) un courriel à Martti lui demandant s'il peut l'« ajouter à la liste de développeurs du projet sur la page de contact », chose que le jeune Finlandais accepte. Le créateur de Bitcoin fait la même demande à Gavin, qui accepte également. Satoshi ajoute leurs adresses à la page et retire la sienne. Gavin [déclarera](https://www.huffingtonpost.co.uk/entry/gavin-andresen-bitcoin_n_3093316) quelques années plus tard :
+Tout d'abord, il tient à ajouter leurs adresses de courriel à la [page de contact](https://web.archive.org/web/20101215111454/http://www.bitcoin.org/contact) du site. Le 7 décembre, il [envoie](https://mmalmi.github.io/satoshi/#email-245) un courriel à Martti lui demandant : « Cela ne vous dérange pas que je vous ajoute à la liste des développeurs du projet sur la page de contact ? », chose que le jeune Finlandais accepte. Le créateur de Bitcoin fait la même demande à Gavin, qui accepte également. Satoshi ajoute leurs adresses à la page et retire la sienne. Gavin [déclarera](https://www.huffingtonpost.co.uk/entry/gavin-andresen-bitcoin_n_3093316) quelques années plus tard :
 
-> « \[Satoshi\] a fini par me rouler dans la farine en me demandant s'il pouvait mettre mon adresse de courrier électronique sur la page d'accueil de bitcoin, et j'ai dit oui, sans me rendre compte que, lorsqu'il mettrait mon adresse, il enlèverait la sienne. »
+> « Et finalement, il m'a roulé dans la farine parce qu'il m'a demandé si cela ne posait pas de problème qu'il mette mon adresse de courrier électronique sur la page d'accueil de bitcoin, et j'ai dit oui, sans me rendre compte que, lorsqu'il mettrait mon adresse, il enlèverait la sienne. »
 
 Mais ce n'est pas tout. Satoshi souhaite également transmettre son contrôle sur le logiciel à Gavin Andresen. Gavin, qui a déjà obtenu un accès en écriture au dépôt sur SourceForge [en octobre](https://sourceforge.net/p/bitcoin/code/165/), devient le mainteneur principal du dépôt. Le 19 décembre, il [crée](https://api.github.com/repos/bitcoin/bitcoin) le dépôt sur GitHub, étant probablement plus à l'aise avec Git. Le même jour, il écrit un long message sur le forum expliquant qu'il va s'impliquer plus dans le développement. Il [annonce](https://bitcointalk.org/index.php?topic=2367.msg31651#msg31651) :
 
@@ -1416,7 +1385,7 @@ Mais ce n'est pas tout. Satoshi souhaite également transmettre son contrôle su
 
 Satoshi transmet le contrôle sur le site web, le forum et le wiki à Martti, qui co-gérait déjà ces éléments. Puis, il se volatilise définitivement durant le printemps 2011.
 
-Parmi les dernières personnes à communiquer avec Satoshi, il y a aussi Mike Hearn, l'ingénieur de Google qui l'avait approché deux ans auparavant. Ce dernier a repris le contact avec le créateur de Bitcoin en décembre 2010 pour lui poser d'autres questions d'ordre technique. Il [travaille](https://plan99.net/~mike/satoshi-emails/thread3.html) alors sur une « implémentation en Java de la vérification de paiement simplifiée, en vue de construire un client fonctionnant sur les téléphones Android ». Les deux hommes échangent jusqu'au 23 avril. Dans son [dernier courriel](https://plan99.net/~mike/satoshi-emails/thread5.html) à Mike Hearn, Satoshi déclare qu'il est « passé à autre chose » et que Bitcoin est « entre de bonnes mains avec Gavin et les autres ».
+Parmi les dernières personnes à communiquer avec Satoshi, il y a aussi Mike Hearn, l'ingénieur de Google qui l'avait approché deux ans auparavant. Ce dernier a repris le contact avec le créateur de Bitcoin en décembre 2010 pour lui poser d'autres questions d'ordre technique. Il [travaille](https://plan99.net/~mike/satoshi-emails/thread3.html) alors sur une « implémentation en Java de la vérification de paiement simplifiée, en vue de construire un client fonctionnant sur les téléphones Android ». Les deux hommes échangent jusqu'au 23 avril. Dans son [dernier courriel](https://plan99.net/~mike/satoshi-emails/thread5.html) à Mike Hearn, Satoshi déclare : « Je suis passé à autre chose. Il est entre de bonnes mains avec Gavin et tout le monde. »
 
 Le 26 avril 2011, Satoshi envoie un [dernier message](http://gavinandresen.ninja/eleven-years-ago-today) par courrier électronique à Gavin, dans lequel il écrit :
 
@@ -1430,7 +1399,7 @@ Enfin, début mai, il fait également ses adieux à Martti. Ses derniers mots po
 
 ### La CIA, WikiLeaks et l'EFF
 
-Le 26 avril 2011, Gavin Andresen envoie un [dernier courriel](http://gavinandresen.ninja/eleven-years-ago-today) à Satoshi Nakamoto, auquel ce dernier ne répondra pas. Dans ce courriel, il [indique](http://gavinandresen.ninja/eleven-years-ago-today) avoir été invité par l'In-Q-Tel, un fonds américain de capital-investissement géré par la CIA, afin qu'il présente Bitcoin. Il a très bien conscience du type de réaction que cette visite va engendrer mais décide tout de même d'y aller. Il se justifie en écrivant à Satoshi :
+Le 26 avril 2011, Gavin Andresen envoie un [dernier courriel](http://gavinandresen.ninja/eleven-years-ago-today) à Satoshi Nakamoto, auquel ce dernier ne répondra pas. Dans ce courriel, il [indique](http://gavinandresen.ninja/eleven-years-ago-today) avoir été invité par l'In-Q-Tel, un fonds américain de capital-investissement soutenu par la CIA, afin qu'il présente Bitcoin. Il a très bien conscience du type de réaction que cette visite va engendrer mais décide tout de même d'y aller. Il se justifie en écrivant à Satoshi :
 
 > « J'espère qu'en parlant directement avec "eux" et, plus important encore, en écoutant leurs questions/préoccupations, ils considéreront Bitcoin comme je le fais, comme une monnaie tout simplement meilleure, plus efficace, moins sujette aux caprices de la politique. Pas comme un outil de marché noir tout-puissant qui sera utilisé par les anarchistes pour renverser le Système. »
 
@@ -1450,7 +1419,7 @@ Des pistes à son propos ont été données au fil des années et des noms de pe
 
 Cette dimension mystérieuse entourant le créateur de Bitcoin a par ailleurs été bien résumée par Hal Finney en juin 2013, qui, dans [l'un de ses derniers messages](https://bitcointalk.org/index.php?topic=234330.msg2479328#msg2479328) sur le forum avant sa mort en 2014, partageait une citation du film *Man of Steel* tout juste sorti en salle :
 
-> « Comment retrouver quelqu'un qui a toujours brouillé les pistes ?
+> « Comment retrouver quelqu'un qui a passé sa vie à brouiller les pistes ?
 >
 > Pour certains, c'était un ange gardien. Pour d'autres, \[une énigme,\] un fantôme, toujours un peu à l'écart.
 >
@@ -1490,27 +1459,27 @@ Faute de temps, Martti est contraint de fermer progressivement sa plateforme d'�
 
 Mais c'est surtout la gestion du site web que Martti a besoin de déléguer. À la fin de l'année 2010 et au début de l'année 2011, Bitcoin.org rencontre [quelques](https://bitcointalk.org/index.php?topic=2026.msg25845#msg25845) [problèmes](https://bitcointalk.org/index.php?topic=3328.msg46775#msg46775). Le 28 mars, Martti [publie](https://bitcointalk.org/index.php?topic=5052.msg73922#msg73922) une annonce sur le forum demandant de l'aide technique et reçoit plusieurs réponses. L'hébergement est alors [rendu](https://bitcointalk.org/index.php?topic=13375.msg184002#msg184002) plus robuste, ce qui évite que le site soit mis hors ligne à chaque afflux massif de visiteurs.
 
-Son aspect change également. En décembre 2010, le site web ressemblait toujours à ce qu'il a été lors de l'ère Satoshi. Voici une [capture](https://web.archive.org/web/20101110005546/http://www.bitcoin.org/) du 5 décembre :
+Son aspect change également. En décembre 2010, le site web ressemblait toujours à ce qu'il a été lors de l'ère Satoshi. Voici une [capture](https://web.archive.org/web/20101205135648/http://www.bitcoin.org/) du 5 décembre :
 
-![Capture de Bitcoin.org du 5 décembre 2010](assets/fr/061.webp)
+![Bitcoin.org en décembre 2010 : une simple page de texte présentant Bitcoin comme une cryptomonnaie pair à pair et listant ses avantages](assets/fr/061.webp)
 
 Ainsi, une touche de couleur est [ajoutée](https://web.archive.org/web/20110216125441/http://www.bitcoin.org/) début 2011 :
 
-![Capture de Bitcoin.org du 16 février 2011](assets/fr/062.webp)
+![Bitcoin.org en février 2011 : un bandeau bleu, une courte présentation, une capture du logiciel et des liens de téléchargement](assets/fr/062.webp)
 
 En avril, suite à une refonte [organisée](https://bitcointalk.org/index.php?topic=4223.msg80581#msg80581) par la communauté, le site web change de disposition. Voici à quoi il [ressemble](https://web.archive.org/web/20110411071904/http://www.bitcoin.org/) alors :
 
-![Capture de Bitcoin.org du 11 avril 2011](assets/fr/063.webp)
+![Bitcoin.org en avril 2011 : le logo de Bitcoin au-dessus des ressources, des téléchargements, des développeurs du projet et des liens de la communauté](assets/fr/063.webp)
 
 Enfin en septembre 2011, un nouveau changement est [réalisé](https://buildingbitcoin.org/bitcoin-dev/log-2011-08-31.html#l-691) par Nils Schneider. Un nouveau dépôt GitHub est [créé](https://github.com/bitcoin/bitcoin.org) pour l'occasion. Ce modèle restera plus longtemps : il ne sera pas modifié avant l'année 2013. Le [voici](https://web.archive.org/web/20110923155001/http://bitcoin.org/) (notons que Bitcoin-le-logiciel est alors décrit comme « un projet open source piloté par la communauté ») :
 
-![Capture de Bitcoin.org du 23 septembre 2011](assets/fr/064.webp)
+![Bitcoin.org en septembre 2011 : un en-tête bleu avec un encadré de téléchargement de la version 0.3.24, puis ressources, développeurs et communauté](assets/fr/064.webp)
 
 Pour ce qui est du wiki, celui-ci est initialement basé sur DokuWiki, un moteur libre et intégré au site web. Toutefois, en décembre 2010, Mark Karpelès, un développeur français habitant au Japon et utilisant le pseudonyme MagicalTux sur le forum, crée un nouveau wiki, à l'adresse bitcoin.it. Ce wiki est basé sur le moteur MediaWiki, qu'il juge plus élégant et plus facile à utiliser. L'idée au début n'est pas de remplacer la documentation existante, mais, comme Mark l'[exprime](https://buildingbitcoin.org/bitcoin-dev/log-2010-12-16.html#l-2848) sur IRC, de développer « un wiki moins formel et plus axé sur la communauté ».
 
 Ce nouveau wiki séduit [Martti Malmi](https://bitcointalk.org/index.php?topic=2321.msg30873#msg30873) et [Gavin Andresen](https://bitcointalk.org/index.php?topic=2321.msg31535#msg31535), de sorte qu'ils envisagent rapidement d'en faire le wiki principal. En voici une [capture](https://web.archive.org/web/20110521044430/https://en.bitcoin.it/wiki/Main_Page), réalisée le 21 mai :
 
-![Capture du wiki Bitcoin.it du 21 mai 2011](assets/fr/065.webp)
+![Page d’accueil du wiki Bitcoin.it en mai 2011, avec un logo de pièce d’or, une introduction à Bitcoin et des liens par thème](assets/fr/065.webp)
 
 Quelques jours après le lancement, le lien intitulé « wiki » présent sur la page de garde de Bitcoin.org [pointe](https://bitcointalk.org/index.php?topic=2321.msg30872#msg30872) vers Bitcoin.it. Le contenu est progressivement rapatrié depuis la version DokuWiki. Le 31 janvier, Martti [indique](https://bitcointalk.org/index.php?topic=293.msg42789#msg42789) sur le forum qu'il s'agit du nouveau wiki.
 
@@ -1530,13 +1499,11 @@ Le mois de février marque aussi la [première présentation filmée](https://ww
 
 Même si les premiers évènements ont lieu aux États-Unis, la communauté française n'est pas en reste. Le 25 mai, à l'occasion de la venue de Gavin Andresen à Paris, un déjeuner est organisé dans le quartier de la Défense, où sont notamment présents Lucien Grondin, David François et Jon Matonis (qui est aussi de passage).
 
-![Rencontre à la Défense à Paris avec Gavin Andresen, en chemise rose](assets/fr/066.webp)
-Rencontre à la Défense à Paris avec Gavin Andresen, en chemise rose (source : [archive du forum](https://web.archive.org/web/20140715000000*/https://bitcointalk.org/index.php?topic=5587.40))
+![Huit personnes posant devant les tours de la Défense à Paris, dont Gavin Andresen en chemise rose](assets/fr/066.webp "Rencontre à la Défense à Paris avec Gavin Andresen, en chemise rose (source : archive du forum)")
 
 Un mois plus tard, le 15 juin, la première présentation publique de Bitcoin en français [a lieu](https://bitcointalk.org/index.php?topic=11384.msg225831#msg225831), encore à Paris. Elle est le fait de Renaud Lifchitz (nono2357), jeune expert en sécurité informatique, qui a découvert Bitcoin un an auparavant. Le [contenu présenté](https://prezi.com/tikwkjt9ouey/bitcoin-une-monnaie-electronique-pour-tous/) est de très bonne qualité et l'audience répond à l'appel, si bien que la salle est bondée.
 
-![Présentation de Bitcoin par Renaud Lifchitz le 15 juin 2011](assets/fr/067.webp)
-Présentation de Bitcoin par Renaud Lifchitz le 15 juin 2011 (source : [archive du forum](https://web.archive.org/web/20140406141205/https://bitcointalk.org/index.php?topic=11384.0))
+![Renaud Lifchitz debout devant sa diapositive « Bitcoin : une monnaie électronique pour tous », en juin 2011](assets/fr/067.webp "Présentation de Bitcoin par Renaud Lifchitz le 15 juin 2011 (source : archive du forum)")
 
 Suite à cette expérience, la communauté parisienne [organise](https://bitcointalk.org/index.php?topic=21991.msg276443#msg276443) un apéritif, qui a lieu le 11 juillet. Celui-ci réunit des personnes comme Pierre Noizat ou Émilien Dutang.
 
@@ -1548,7 +1515,7 @@ Enfin, un peu plus tard dans l'année, en novembre, une conférence européenne 
 
 ### La couverture médiatique
 
-L'année 2011 est également une année où la couverture médiatique s'élargit considérablement. L'affaire WikiLeaks et l'article publié sur PC World en décembre ont grandement attiré l'attention sur Bitcoin, si bien que toutes sortes de médias se saisissent du sujet. On assiste à une « avalanche d'intérêt de la presse pour \[B\]itcoin » comme l'[écrit](https://bitcointalk.org/index.php?topic=8940.msg129623#msg129623) alors Gavin Andresen.
+L'année 2011 est également une année où la couverture médiatique s'élargit considérablement. L'affaire WikiLeaks et l'article publié sur PC World en décembre ont grandement attiré l'attention sur Bitcoin, si bien que toutes sortes de médias se saisissent du sujet. On assiste à une « avalanche d'intérêt de la presse pour bitcoin » comme l'[écrit](https://bitcointalk.org/index.php?topic=8940.msg129623#msg129623) alors Gavin Andresen.
 
 Tout d'abord, les vidéos sur le sujet fleurissent sur Youtube. Le 22 mars, la première vidéo de qualité au sujet de Bitcoin fait son apparition. Celle-ci, intitulée sobrement « *What is Bitcoin?* », est produite par Stefan Thomas (justmoon) grâce à un [financement participatif](https://bitcointalk.org/index.php?topic=697.msg70001#msg70001) de la communauté. Elle est publiée sur le portail WeUseCoins dédié à l'éducation et la popularisation de la cryptomonnaie. D'autres vidéos de présentation réalisées indépendamment suivront comme [celle de howtovanish](https://www.youtube.com/watch?v=LSLByqTusaQ) en avril, [celle de Reason](https://www.youtube.com/watch?v=yYTqvYqXRbY) ou [celle de Rocketboom](https://www.youtube.com/watch?v=9LaSrxtWfgc) en juin.
 
@@ -1556,8 +1523,7 @@ Tout d'abord, les vidéos sur le sujet fleurissent sur Youtube. Le 22 mars, la p
 
 En avril, le sujet de la monnaie numérique est abordé par des grands noms de la presse généraliste comme [The Atlantic](https://www.theatlantic.com/business/archive/2011/04/how-to-start-your-own-private-currency/73327/), [Time Magazine](https://techland.time.com/2011/04/16/online-cash-bitcoin-could-challenge-governments/) et [Forbes](https://www.forbes.com/forbes/2011/0509/technology-psilocybin-bitcoins-gavin-andresen-crypto-currency.html). En mai, le mouvement s'amplifie et Bitcoin est évoqué un peu partout, notamment dans [Wired UK](https://web.archive.org/web/20110517122859/http://www.wired.co.uk/news/archive/2011-05/16/bitcoin-p2p-currency), sur [Slate](https://slate.com/business/2011/05/bitcoin-why-the-new-electronic-currency-is-a-favorite-of-libertarian-hipsters-and-criminals.html), sur [Gizmodo](https://gizmodo.com/what-is-bitcoin-5803124) et sur [TechCrunch](https://techcrunch.com/2011/05/20/bitcoin-ven-and-the-end-of-currency/).
 
-![Gavin Andresen dans Forbes en avril 2011](assets/fr/068.webp)
-Gavin Andresen dans Forbes en avril 2011 (source : [archive de Forbes](https://web.archive.org/web/20110502052302/https://www.forbes.com/forbes/2011/0509/technology-psilocybin-bitcoins-gavin-andresen-crypto-currency.html))
+![Gavin Andresen tenant des billets de banque et une allumette enflammée, comme pour les brûler, sur une photo pour Forbes](assets/fr/068.webp "Gavin Andresen dans Forbes en avril 2011 (source : archive de Forbes)")
 
 La radio est également utilisée pour parler de la cryptomonnaie. Un épisode d'une émission de la radio canadienne CBC Radio est [consacré](https://web.archive.org/web/20110227214049/http://www.cbc.ca/spark/2011/02/spark-139-february-27-march-2-2011/) au sujet de la monnaie et de Bitcoin le 27 février. Bitcoin est également mentionné dans plusieurs épisodes de FreeTalkLive, une émission d'orientation libertarienne aux États-Unis. En particulier, le sujet est [abordé](https://web.archive.org/web/20110318163416/http://www.freetalklive.com/content/podcast_2011_03_16) plus longuement le 16 mars 2011, notamment dans le cadre de l'essor de Silk Road. Enfin, le 24 mai, Bitcoin est le sujet d'une [courte capsule](https://www.npr.org/2011/05/24/136620231/what-are-bitcoins) sur la *National Public Radio* aux États-Unis.
 
@@ -1567,14 +1533,11 @@ Les blogueurs individuels sont de même intéressés. C'est le cas de Rick Falkv
 
 La popularisation de Bitcoin fait que son prix augmente de manière significative. Alors qu'il est redescendu à 20 centimes en décembre 2010, il atteint la parité avec le dollar le 9 février 2011. À ce moment-là, Hal Finney [déclare](https://bitcointalk.org/index.php?topic=2734.msg37307#msg37307) que les membres de la communauté ont « vraiment de la chance d'être au début d'un nouveau phénomène potentiellement explosif ». Il a du flair, car ce qui se produit ensuite est fulgurant.
 
-![Photographie postée par jimbobway sur le forum le jour de la parité avec le dollar](assets/fr/069.webp)
-Photographie publiée par jimbobway sur le forum le jour de la parité avec le dollar (source : [Bitcointalk](https://bitcointalk.org/index.php?topic=2734.msg37144#msg37144))
+![Une personne coiffée de plumes tenant une pancarte en carton : « Arrêtez la Fed ! Utilisez des bitcoins ! »](assets/fr/069.webp "Photographie publiée par jimbobway sur le forum le jour de la parité avec le dollar (source : Bitcointalk)")
 
 L'effervescence médiatique du printemps a en effet pour conséquence de créer progressivement un phénomène spéculatif sans précédent. Après avoir stagné autour de 1 $ pendant plusieurs mois, le prix remonte et atteint 3 $ à la fin du mois d'avril. En mai, il est de 8 $. Enfin, le 8 juin, le prix du bitcoin atteint un sommet historique de 32 $ sur Mt. Gox ! Cette hausse correpond à une multiplication par 160 en 6 mois.
 
-![Prix moyen du BTC entre le 1er janvier et le 30 juin 2011](assets/fr/070.webp)
-
-Prix moyen du BTC entre le 1er janvier et le 30 juin 2011 (source : [Bitbo.io](https://calendar.bitbo.io/price/))
+![Graphique du prix moyen du BTC au premier semestre 2011 : moins de 1 dollar jusqu’en avril, puis un pic vers 30 dollars en juin](assets/fr/070.webp "Prix moyen du BTC entre le 1er janvier et le 30 juin 2011 (source : Bitbo.io)")
 
 Bien évidemment, ce mouvement spéculatif fait penser à une bulle financière, c'est-à-dire à une surévaluation d'un produit financier par rapport à sa valeur fondamentale. Dans le cas d'une monnaie comme le bitcoin, il s'agit d'un enthousiasme passager qui se traduit par une hausse vertigineuse du cours, suivie d'une baisse brutale provoquée par le manque de conviction des nouveaux participants. C'est ainsi que l'évolution du prix est [qualifiée](https://web.archive.org/web/20110530074512/http://blogs.reuters.com/columns/2011/05/27/virtual-bitcoins-are-appealing-but-probably-doomed/) de « bulle » par un chroniqueur de Reuters le 27 mai, dans un des premiers « avis de décès » de Bitcoin.
 

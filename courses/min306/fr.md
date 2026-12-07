@@ -44,37 +44,31 @@ Bienvenue au cours MIN 306 _**Bitaxe Open Source Mining Mastery**_, un voyage co
 ### Comprendre Bitaxe
 
 
-La première section pose les bases essentielles : vous découvrirez les origines du projet Bitaxe, son évolution, et les valeurs de décentralisation et de transparence qui le définissent. Vous apprendrez ce qu'est réellement un Bitaxe, en quoi il diffère des ASICs propriétaires, et où trouver les ressources de la communauté pour approfondir vos connaissances. Cette section fournit le contexte nécessaire pour comprendre pourquoi Bitaxe représente un tournant dans l'histoire du minage de bitcoin.
-
-
-### Logiciels et opérations
-
-
-La deuxième section se concentre sur l'environnement logiciel, avec une présentation détaillée de *AxeOS* : le système d'exploitation open source conçu spécifiquement pour les appareils Bitaxe. Vous apprendrez ses principales fonctionnalités et comment configurer et interagir avec votre appareil pour démarrer votre première opération de minage.
+La première section pose les bases essentielles : vous découvrirez les origines du projet Bitaxe, son évolution, et les valeurs de décentralisation et de transparence qui le définissent. Vous apprendrez ce qu'est réellement un Bitaxe, en quoi il diffère des ASICs propriétaires, et où trouver les ressources de la communauté pour approfondir vos connaissances. Cette section fournit le contexte nécessaire pour comprendre pourquoi Bitaxe représente un tournant dans l'histoire du minage de bitcoin. Elle présente aussi l'environnement logiciel, avec une présentation détaillée de *AxeOS* : le système d'exploitation open source conçu spécifiquement pour les appareils Bitaxe. Vous apprendrez ses principales fonctionnalités et comment configurer et interagir avec votre appareil pour démarrer votre première opération de minage.
 
 
 ### Communauté et collaboration
 
 
-La troisième section met en lumière l'aspect collaboratif du projet. Vous explorerez la philosophie open source appliquée au développement matériel et logiciel de Bitaxe. Au travers d'exercices pratiques, vous apprendrez à contribuer directement au code source, et vous découvrirez également _Public Pool_, une plateforme communautaire de mise en commun de la puissance de calcul. Vous apprendrez également à l'installer sur un nœud Umbrel pour une intégration locale et souveraine.
+La deuxième section met en lumière l'aspect collaboratif du projet. Vous explorerez la philosophie open source appliquée au développement matériel et logiciel de Bitaxe. Au travers d'exercices pratiques, vous apprendrez à contribuer directement au code source, et vous découvrirez également _Public Pool_, une plateforme communautaire de mise en commun de la puissance de calcul. Vous apprendrez également à l'installer sur un nœud Umbrel pour une intégration locale et souveraine.
 
 
 ### Assemblage du matériel et dépannage
 
 
-Dans la quatrième section, vous plongerez dans le matériel lui-même. Vous apprendrez à identifier les outils nécessaires à l'assemblage d'un Bitaxe, à résoudre les problèmes de soudure et à effectuer un diagnostic complet en utilisant *AxeOS* et les outils USB. Cette section met l'accent sur la pratique et une compréhension profonde de la façon dont les composants matériels et logiciels interagissent.
+Dans la troisième section, vous plongerez dans le matériel lui-même. Vous apprendrez à identifier les outils nécessaires à l'assemblage d'un Bitaxe, à résoudre les problèmes de soudure et à effectuer un diagnostic complet en utilisant *AxeOS* et les outils USB. Cette section met l'accent sur la pratique et une compréhension profonde de la façon dont les composants matériels et logiciels interagissent.
 
 
 ### Personnalisation avancée
 
 
-La cinquième section est consacrée à la personnalisation. Vous apprendrez à modifier le PCB (circuit imprimé), à créer un fichier d'usine et à utiliser le _Bitaxe Web Flasher_. Cette section s'adresse à ceux qui veulent aller plus loin que le simple assemblage et véritablement concevoir des versions personnalisées de leur propre appareil.
+La quatrième section est consacrée à la personnalisation. Vous apprendrez à modifier le PCB (circuit imprimé), à créer un fichier d'usine et à utiliser le _Bitaxe Web Flasher_. Cette section s'adresse à ceux qui veulent aller plus loin que le simple assemblage et véritablement concevoir des versions personnalisées de leur propre appareil.
 
 
 ### Optimisation des performances
 
 
-Enfin, la sixième section couvre les techniques d'optimisation avancées. Vous apprendrez à benchmarker votre Bitaxe pour évaluer ses performances et à l'optimiser efficacement. Ces compétences vous aideront à tirer le meilleur parti de votre matériel tout en respectant ses limites physiques.
+Enfin, la cinquième section couvre les techniques d'optimisation avancées. Vous apprendrez à benchmarker votre Bitaxe pour évaluer ses performances et à l'optimiser efficacement. Ces compétences vous aideront à tirer le meilleur parti de votre matériel tout en respectant ses limites physiques.
 
 
 Comme pour tous les cours de Plan ₿ Academy, la section finale comprend une évaluation destinée à renforcer vos connaissances.
@@ -169,7 +163,7 @@ L'intégration de la puce BM1397 dans le Bitaxe Max a nécessité un examen minu
 ### Bitaxe Ultra, technologie avancée des puces
 
 
-Le Bitaxe Ultra représente l'évolution de la plateforme Bitaxe, incorporant la puce BM1366 ASIC plus avancée de la série S19 de Bitmain. Cette nouvelle technologie apporte à la plateforme Bitaxe une efficacité et des performances accrues, tout en conservant la même philosophie de conception fondamentale. La mise à niveau vers la puce BM1366 démontre l'adaptabilité de la plateforme et l'engagement de la communauté à incorporer les avancées technologiques dans les solutions de minage open source.
+Le Bitaxe Ultra représente l'évolution de la plateforme Bitaxe, incorporant la puce BM1366 ASIC plus avancée du S19 XP de Bitmain. Cette nouvelle technologie apporte à la plateforme Bitaxe une efficacité et des performances accrues, tout en conservant la même philosophie de conception fondamentale. La mise à niveau vers la puce BM1366 démontre l'adaptabilité de la plateforme et l'engagement de la communauté à incorporer les avancées technologiques dans les solutions de minage open source.
 
 
 Le passage de la puce BM1397 à la puce BM1366 a nécessité des modifications des systèmes d'alimentation de la carte, de la gestion thermique et des algorithmes de contrôle. Ces changements illustrent la nature itérative du développement du matériel et l'importance de maintenir la compatibilité tout en améliorant les performances. La mise en œuvre du Bitaxe Ultra permet aux utilisateurs d'accéder à la technologie ASIC plus récente tout en préservant la nature éducative et expérimentale de la plateforme.
@@ -288,11 +282,6 @@ L'accent mis sur les liens non affiliés démontre l'engagement de la communaut�
 
 
 
-# Logiciels et opérations
-
-<partId>04b302a9-42ba-5ad4-834c-6979950c2948</partId>
-
-
 ## Qu'est-ce que l'AxeOS ?
 
 <chapterId>a0cdf10d-e007-58e2-a17b-b588fd393b5e</chapterId>
@@ -380,7 +369,7 @@ Les autres caractéristiques du système comprennent le contrôle de l'orientati
 ### GitHub et son rôle dans le développement de logiciels
 
 
-GitHub représente un changement fondamental dans la manière dont les projets de développement de logiciels sont gérés et partagés au sein de la communauté mondiale des programmeurs. En tant que plateforme basée sur le cloud qui héberge des projets de développement de logiciels utilisant Git, un système de contrôle de version distribué, GitHub permet aux développeurs de collaborer de manière transparente sur des projets, indépendamment de leur emplacement physique. La plateforme sert à la fois d'outil technique et de réseau social pour les programmeurs, leur permettant de suivre les modifications, de fusionner les mises à jour, de maintenir différentes versions de leur code et de contribuer à des initiatives open source telles que le projet BitX d'Open Source Miners United.
+GitHub représente un changement fondamental dans la manière dont les projets de développement de logiciels sont gérés et partagés au sein de la communauté mondiale des programmeurs. En tant que plateforme basée sur le cloud qui héberge des projets de développement de logiciels utilisant Git, un système de contrôle de version distribué, GitHub permet aux développeurs de collaborer de manière transparente sur des projets, indépendamment de leur emplacement physique. La plateforme sert à la fois d'outil technique et de réseau social pour les programmeurs, leur permettant de suivre les modifications, de fusionner les mises à jour, de maintenir différentes versions de leur code et de contribuer à des initiatives open source telles que le projet Bitaxe d'Open Source Miners United.
 
 
 La puissance de GitHub réside dans sa capacité à simplifier le processus complexe du développement collaboratif. Lorsque plusieurs développeurs travaillent sur un même projet, GitHub fournit l'infrastructure nécessaire pour gérer les contributions, examiner les modifications, traiter les problèmes liés au projet et maintenir une documentation complète. Cette approche collaborative a fait de GitHub un composant essentiel des flux de développement de logiciels modernes, transformant la façon dont les développeurs individuels et les grandes organisations abordent la gestion de projet et le partage de code.
@@ -392,10 +381,10 @@ La puissance de GitHub réside dans sa capacité à simplifier le processus comp
 Pour comprendre l'interface de GitHub, il faut d'abord reconnaître les éléments clés qui composent la page d'un dépôt. La barre de navigation supérieure contient plusieurs sections essentielles, notamment **Code, Issues, Pull Requests, Discussions, Actions, Projects, Security et Insights**. Chaque section a une fonction spécifique dans l'écosystème de la gestion de projet, la section **Code** affichant les fichiers et dossiers qui composent le projet.
 
 
-La structure du dépôt reflète l'approche organisationnelle des responsables du projet. Certains dépôts ne contiennent qu'un seul fichier, peut-être un simple script shell, tandis que d'autres, comme le projet matériel BitX, contiennent de nombreux fichiers organisés en répertoires et sous-répertoires. Le nom du dépôt apparaît en évidence et sert à la fois d'identifiant et de brève description de l'objectif du projet. Parmi les éléments interactifs essentiels figurent le bouton "Watch", qui permet de recevoir des notifications sur les mises à jour du dépôt, le bouton "Fork", qui permet de créer des copies personnelles du dépôt, et le bouton "Star", qui fonctionne comme un système d'approbation par la communauté, similaire à un "pouce levé".
+La structure du dépôt reflète l'approche organisationnelle des responsables du projet. Certains dépôts ne contiennent qu'un seul fichier, peut-être un simple script shell, tandis que d'autres, comme le projet matériel Bitaxe, contiennent de nombreux fichiers organisés en répertoires et sous-répertoires. Le nom du dépôt apparaît en évidence et sert à la fois d'identifiant et de brève description de l'objectif du projet. Parmi les éléments interactifs essentiels figurent le bouton "Watch", qui permet de recevoir des notifications sur les mises à jour du dépôt, le bouton "Fork", qui permet de créer des copies personnelles du dépôt, et le bouton "Star", qui fonctionne comme un système d'approbation par la communauté, similaire à un "pouce levé".
 
 
-La section "À propos" fournit des informations cruciales sur le projet dans un format condensé, y compris une description en une ligne, des informations sur la licence et des détails clés sur le projet. Pour le projet BitX, cette section l'identifie comme "open source ASIC Bitcoin miner hardware" et spécifie la licence GPL 3.0. Il est particulièrement important de comprendre les licences, car GitHub fonctionne comme une plateforme open source où les dépôts publics sont accessibles à l'ensemble de la communauté, mais où le contenu ne peut être utilisé et distribué que conformément aux règles de conformité de chaque licence.
+La section "À propos" fournit des informations cruciales sur le projet dans un format condensé, y compris une description en une ligne, des informations sur la licence et des détails clés sur le projet. Pour le projet Bitaxe, cette section l'identifie comme "open source ASIC Bitcoin miner hardware" et spécifie la licence CERN-OHL-S-2.0. Il est particulièrement important de comprendre les licences, car GitHub fonctionne comme une plateforme open source où les dépôts publics sont accessibles à l'ensemble de la communauté, mais où le contenu ne peut être utilisé et distribué que conformément aux règles de conformité de chaque licence.
 
 
 ### Travailler avec des branches et des versions de projet
@@ -404,7 +393,7 @@ La section "À propos" fournit des informations cruciales sur le projet dans un 
 Le concept de branches représente l'une des fonctionnalités les plus puissantes de GitHub pour gérer différentes versions et pistes de développement au sein d'un même projet. Une branche crée essentiellement une copie ou une version modifiée de la base de code principale, permettant aux développeurs de travailler sur des fonctionnalités spécifiques, des corrections de bogues ou des modifications expérimentales sans affecter la ligne de développement principale. La branche principale sert généralement de version par défaut et la plus stable du projet, tandis que des branches supplémentaires permettent de gérer différentes itérations, phases de test ou variantes de produits entièrement différentes.
 
 
-Dans le projet matériel BitX, plusieurs branches existent pour gérer les différentes versions et configurations matérielles. Par exemple, la branche Ultra v2 contient des fichiers spécifiques à cette itération matérielle, tandis que la branche Super 401 se concentre sur les implémentations utilisant la puce S21 ASIC pour une meilleure efficacité. Chaque branche peut avoir plusieurs commits d'avance ou de retard par rapport à la branche principale, ce qui indique l'ampleur des modifications et de l'activité de développement. En examinant les différentes branches, les utilisateurs remarqueront des structures de fichiers, une documentation et même des représentations visuelles complètement différentes, reflétant les exigences et les spécifications uniques de chaque variante matérielle.
+Dans le projet matériel Bitaxe, plusieurs branches existent pour gérer les différentes versions et configurations matérielles. Par exemple, la branche Ultra v2 contient des fichiers spécifiques à cette itération matérielle, tandis que la branche Supra 401 se concentre sur les implémentations utilisant la puce S21 ASIC pour une meilleure efficacité. Chaque branche peut avoir plusieurs commits d'avance ou de retard par rapport à la branche principale, ce qui indique l'ampleur des modifications et de l'activité de développement. En examinant les différentes branches, les utilisateurs remarqueront des structures de fichiers, une documentation et même des représentations visuelles complètement différentes, reflétant les exigences et les spécifications uniques de chaque variante matérielle.
 
 
 Le système de branches évite toute confusion parmi les contributeurs et les utilisateurs en séparant clairement les différentes pistes de développement. Plutôt que de mélanger des fonctionnalités expérimentales avec des versions stables, ou de combiner différentes versions de matériel en un seul endroit, les branches permettent une séparation nette tout en conservant la possibilité de fusionner les changements réussis dans la ligne de développement principale lorsque c'est nécessaire. Cette approche organisationnelle permet aux utilisateurs de trouver facilement la version spécifique dont ils ont besoin, tandis que les développeurs peuvent travailler sur des améliorations sans perturber le projet principal.
@@ -416,10 +405,10 @@ Le système de branches évite toute confusion parmi les contributeurs et les ut
 La section Issues est le principal canal de communication entre les utilisateurs et les responsables du projet pour signaler les problèmes, suggérer des améliorations et documenter les bogues. Cependant, il est essentiel de comprendre que la section Issues est spécifiquement conçue pour les problèmes techniques légitimes plutôt que pour les questions générales ou les demandes d'assistance. Lorsque les utilisateurs rencontrent des dysfonctionnements réels, des comportements inattendus ou identifient des améliorations potentielles, la création d'un problème bien documenté aide l'ensemble de la communauté en attirant l'attention sur des problèmes susceptibles d'affecter plusieurs utilisateurs.
 
 
-Un rapport d'incident efficace nécessite une documentation détaillée du problème, y compris les circonstances qui ont conduit à l'incident, les étapes pour reproduire le problème et tous les détails techniques pertinents. Le projet BitX illustre ce principe à travers divers problèmes clos qui montrent le processus de résolution, depuis l'identification initiale du problème jusqu'à la résolution, en passant par les discussions au sein de la communauté. Certains problèmes donnent lieu à des améliorations matérielles, comme l'ajout de trous de montage pour augmenter les options de refroidissement, tandis que d'autres peuvent être résolus par l'éducation des utilisateurs ou des mises à jour logicielles.
+Un rapport d'incident efficace nécessite une documentation détaillée du problème, y compris les circonstances qui ont conduit à l'incident, les étapes pour reproduire le problème et tous les détails techniques pertinents. Le projet Bitaxe illustre ce principe à travers divers problèmes clos qui montrent le processus de résolution, depuis l'identification initiale du problème jusqu'à la résolution, en passant par les discussions au sein de la communauté. Certains problèmes donnent lieu à des améliorations matérielles, comme l'ajout de trous de montage pour augmenter les options de refroidissement, tandis que d'autres peuvent être résolus par l'éducation des utilisateurs ou des mises à jour logicielles.
 
 
-La distinction entre Issues et Discussions est importante pour maintenir une interaction organisée au sein de la communauté. Alors que les Issues se concentrent sur des problèmes techniques spécifiques, la section Discussions fournit un environnement de type forum pour les questions, les idées et l'engagement général de la communauté. Bien que le serveur Discord soit devenu le principal canal de communication pour la communauté BitX, la section Discussions de GitHub reste disponible pour des conversations plus formelles ou consultables qui bénéficient d'une documentation permanente et d'une référence facile.
+La distinction entre Issues et Discussions est importante pour maintenir une interaction organisée au sein de la communauté. Alors que les Issues se concentrent sur des problèmes techniques spécifiques, la section Discussions fournit un environnement de type forum pour les questions, les idées et l'engagement général de la communauté. Bien que le serveur Discord soit devenu le principal canal de communication pour la communauté Bitaxe, la section Discussions de GitHub reste disponible pour des conversations plus formelles ou consultables qui bénéficient d'une documentation permanente et d'une référence facile.
 
 
 ### Comprendre les Pull Requests
@@ -431,7 +420,7 @@ Les demandes de fusion représentent le mécanisme par lequel les contributeurs 
 Le processus de demande de fusion commence généralement lorsqu'un contributeur clône le dépôt, crée sa propre copie où il peut apporter des modifications, puis soumet ces modifications au projet d'origine par le biais d'une demande de fusion. Les responsables du projet peuvent alors examiner les modifications proposées, en discuter avec le contributeur et, enfin, décider de les intégrer ou non dans le projet principal. Ce processus d'examen collaboratif permet de maintenir les normes du projet tout en encourageant la participation et l'amélioration de la communauté.
 
 
-La compréhension des balises et des versions ajoute une couche supplémentaire à la gestion de projet et au contrôle des versions. Les balises servent de marqueurs dans le calendrier de développement, en identifiant des points spécifiques qui représentent des versions ou des étapes particulières. Dans les projets de matériel comme BitX, les balises correspondent souvent à des numéros de modèles spécifiques ou à des révisions de matériel, fournissant des points de référence clairs pour les utilisateurs qui recherchent des versions particulières. Les versions, plus couramment utilisées dans les projets de logiciels, représentent des distributions formelles de fonctionnalités achevées et de corrections de bogues, souvent accompagnées de notes de version détaillées et de paquets téléchargeables.
+La compréhension des balises et des versions ajoute une couche supplémentaire à la gestion de projet et au contrôle des versions. Les balises servent de marqueurs dans le calendrier de développement, en identifiant des points spécifiques qui représentent des versions ou des étapes particulières. Dans les projets de matériel comme Bitaxe, les balises correspondent souvent à des numéros de modèles spécifiques ou à des révisions de matériel, fournissant des points de référence clairs pour les utilisateurs qui recherchent des versions particulières. Les versions, plus couramment utilisées dans les projets de logiciels, représentent des distributions formelles de fonctionnalités achevées et de corrections de bogues, souvent accompagnées de notes de version détaillées et de paquets téléchargeables.
 
 
 L'écosystème GitHub crée un environnement complet pour la collaboration open source qui va bien au-delà du simple partage de fichiers. En comprenant ces différents composants et leur utilisation correcte, les contributeurs peuvent participer efficacement aux projets, aider à améliorer la conception des logiciels et du matériel, et bénéficier de la connaissance collective et des efforts de la communauté mondiale du développement. Qu'il s'agisse de signaler des problèmes, de suggérer des améliorations ou de contribuer au code, GitHub fournit les outils et la structure nécessaires à une collaboration fructueuse dans le monde du logiciel libre.
@@ -941,7 +930,7 @@ Après l'installation des dépendances, la commande npm run build compile les co
 La création de fichiers d'usine représente une stratégie de déploiement avancée qui intègre les paramètres de configuration directement dans le binaire du micrologiciel, éliminant ainsi la nécessité d'une configuration manuelle lors de l'installation de l'appareil. Cette approche s'avère particulièrement précieuse pour les déploiements à grande échelle ou pour les situations où une configuration cohérente sur plusieurs appareils est essentielle.
 
 
-Le processus de création du fichier d'usine commence par la génération d'un binaire de configuration à partir du fichier de configuration CSV à l'aide de l'outil NVS partition generator de l'ESP-IDF. Cet outil, situé dans le répertoire des composants de l'ESP-IDF sous nvs-flash/nvs-partition-generator, convertit la configuration lisible par l'homme en un format binaire adapté au stockage direct en mémoire flash. Le script nvs-partition-gen.py traite le fichier config.csv et génère un fichier config.binary qui cible l'espace d'adressage mémoire 0x6000.
+Le processus de création du fichier d'usine commence par la génération d'un binaire de configuration à partir du fichier de configuration CSV à l'aide de l'outil NVS partition generator de l'ESP-IDF. Cet outil, situé dans le répertoire des composants de l'ESP-IDF sous nvs-flash/nvs-partition-generator, convertit la configuration lisible par l'homme en un format binaire adapté au stockage direct en mémoire flash. Le script nvs-partition-gen.py traite le fichier config.csv et génère un fichier config.bin dimensionné pour la partition NVS de 0x6000 octets située à l'adresse mémoire 0x9000.
 
 
 L'assemblage final des fichiers d'usine utilise des scripts de fusion spécialisés qui combinent les binaires du micrologiciel de base avec les données de configuration. Le référentiel propose plusieurs options de fusion, notamment un script de fusion standard pour les fichiers d'usine de base et un script de fusion incluant la configuration pour les fichiers d'usine complets. Le script merge-bin-with-config.sh crée des fichiers d'usine qui incluent à la fois les fonctionnalités du micrologiciel et les paramètres préconfigurés, ce qui permet d'obtenir un ensemble complet de déploiement. Cette approche permet de créer des fichiers d'usine spécifiques aux appareils, tels que des versions adaptées aux appareils Bitaxe Ultra avec des révisions de cartes spécifiques, tout en conservant la flexibilité de générer des fichiers d'usine génériques sans configurations intégrées pour les scénarios nécessitant une flexibilité de configuration manuelle.
@@ -1090,7 +1079,7 @@ La relation entre ces paramètres est complexe et interdépendante. Des fréquen
 ### Architecture de l'outil de référence Bitaxe Hashrate
 
 
-L'outil [Bitaxe Hashrate Benchmark](https://github.com/mrv777/Bitaxe-Hashrate-Benchmark/) est une solution sophistiquée basée sur Python, développée à l'origine par White Cookie et améliorée par la suite par mrv777. Cet outil open source, distribué sous licence GPLv3, automatise le processus complexe de test de multiples combinaisons de configurations afin d'identifier les paramètres optimaux pour votre matériel spécifique. La principale force de l'outil réside dans son approche systématique du test des paramètres, en ajustant progressivement les paramètres de fréquence et de tension tout en surveillant continuellement les mesures de performance et les conditions thermiques.
+L'outil [Bitaxe Hashrate Benchmark](https://github.com/mrv777/Bitaxe-Hashrate-Benchmark/) est une solution sophistiquée basée sur Python, développée à l'origine par WhiteyCookie et améliorée par la suite par mrv777. Cet outil open source, distribué sous licence GPLv3, automatise le processus complexe de test de multiples combinaisons de configurations afin d'identifier les paramètres optimaux pour votre matériel spécifique. La principale force de l'outil réside dans son approche systématique du test des paramètres, en ajustant progressivement les paramètres de fréquence et de tension tout en surveillant continuellement les mesures de performance et les conditions thermiques.
 
 
 Le processus d'évaluation comparative dure généralement de 30 à 40 minutes, au cours desquelles l'outil teste méthodiquement diverses combinaisons de paramètres de fréquence et de tension ASIC. L'outil commence par des réglages de base conservateurs, généralement à 1,15 volt et 500 mégahertz, puis augmente progressivement ces paramètres tout en surveillant le hashrate, la température et la stabilité. Il est important de noter que l'outil donne la priorité à un fonctionnement sûr plutôt qu'à des performances maximales, en revenant automatiquement sur les paramètres qui provoquent une génération de chaleur excessive ou une instabilité. Cette approche conservatrice garantit que le processus d'optimisation ne compromet pas la longévité ou la fiabilité du matériel.
@@ -1176,6 +1165,11 @@ Lors de l'utilisation de réglages personnalisés, il convient de conserver des 
 <chapterId>785f8b92-c8a6-5a65-aa39-e9753a7edf51</chapterId>
 
 <isCourseReview>true</isCourseReview>
+
+## Examen final
+<chapterId>40d40c30-e5ee-4507-b549-8806059d548d</chapterId>
+
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 

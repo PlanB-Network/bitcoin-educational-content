@@ -57,7 +57,7 @@ Si vous cherchez des compétences plus avancées sur le sujet, nos ressources, t
 
 Pour commencer, nous discuterons de l'importance du choix d'un navigateur web et de ses implications en matière de sécurité. Nous explorerons ensuite les spécificités des navigateurs, notamment en ce qui concerne la gestion des cookies. Nous verrons également comment garantir une navigation plus sécurisée et anonyme, grâce à des outils tels que TOR. Par la suite, nous mettrons l'accent sur l'utilisation des VPN pour renforcer la protection de vos données. Enfin, nous terminerons par des recommandations concernant l'utilisation sécurisée des connexions WiFi.
 
-![nimage](assets/fr/001.webp)
+![Schéma de la partie 1 : icônes Wi-Fi, Tor et VPN reliées par une flèche à « Navigation en ligne »](assets/fr/001.webp)
 
 **Section 2: Les bonnes pratiques d'utilisation de l'ordinateur**
 
@@ -66,19 +66,19 @@ Pour commencer, nous discuterons de l'importance du choix d'un navigateur web et
 
 Dans cette section, nous aborderons trois domaines clés de la sécurité informatique. Premièrement, nous explorerons les différents systèmes d'exploitation : Mac, PC et Linux, en soulignant leurs spécificités et leurs points forts. Ensuite, nous nous pencherons sur les méthodes pour se protéger efficacement des tentatives de piratage et renforcer la sécurité de vos appareils. Enfin, nous mettrons l'accent sur l'importance de protéger et de sauvegarder régulièrement vos données pour prévenir toute perte ou ransomware.
 
-![image](assets/fr/002.webp)
+![Schéma de la partie 2 : logos Apple, Linux et Windows et une icône de hacker à capuche reliés par une flèche à « Utilisation de l’ordinateur »](assets/fr/002.webp)
 
 **Section 3: Mise en place des solutions.**
 
-- Chapitre 6 - Gestion de la boîte mail
-- Chapitre 7 - Gestionnaire de mots de passe
-- Chapitre 8 - Les 2 facteurs d’authentification
+- Chapitre 5 - Gestion de la boîte mail
+- Chapitre 6 - Gestionnaire de mots de passe
+- Chapitre 7 - Les 2 facteurs d’authentification
 
 Dans cette troisième section pratique, nous allons passer à la pratique avec la mise en place de vos solutions concrètes.
 
 D'abord, nous verrons comment protéger votre boîte mail, essentielle pour vos communications et souvent ciblée par les pirates. Ensuite, nous vous présenterons ce qu'est un gestionnaire de mots de passe : une solution pratique pour ne plus oublier ou mélanger vos mots de passe tout en les gardant sécurisés. Enfin, nous évoquerons une mesure de sécurité supplémentaire, l'authentification à deux facteurs, qui ajoute une couche de protection à vos comptes. Tout sera expliqué de manière claire et accessible.
 
-![image](assets/fr/003.webp)
+![Schéma de la partie 3 : logo Proton Mail, icône de téléphone 2FA et logo Bitwarden reliés par une flèche à « Solutions concrètes »](assets/fr/003.webp)
 
 **Section Bonus: Interview avec Pantamis et Renaud**
 
@@ -104,13 +104,13 @@ Lors de la navigation sur internet, il est important d'éviter certaines erreurs
 Il est recommandé de télécharger des logiciels depuis le site officiel de l'éditeur plutôt que des sites génériques.
 Exemple: Utiliser www.signal.org/download et non pas www.logicieltelechargement.fr/signal.
 
-![image](assets/fr/004.webp)
+![Ordinateur portable affichant la page officielle de téléchargement de Signal pour Windows, avec une coche orange : télécharger un logiciel sur le site de l’éditeur](assets/fr/004.webp)
 
 Il est également conseillé de privilégier les logiciels [open source](https://planb.academy/resources/glossary/foss) car ils sont souvent plus sûrs et exempts de logiciels malveillants. Un logiciel "open-source" aka ouvert ou libre, est un logiciel dont le code est connu de tous et accessible par tous. On peut donc vérifier entre autre qu'il y ait pas d'accès caché pour voler vos données personnelles.
 
-> Bonus: les logiciels libres sont souvent gratuit! Cette université est 100% open source, vous pouvez donc vous aussi vérifier notre code via notre GitHub
+> Bonus: les logiciels libres sont souvent gratuit! Le Plan ₿ Academy est 100% open source, vous pouvez donc vous aussi vérifier notre code via notre GitHub
 
-![image](assets/fr/005.webp)
+![Ordinateur portable affichant le dépôt GitHub public du contenu de Plan ₿ Academy, à côté du logo GitHub : le code est open source](assets/fr/005.webp)
 
 ### Gestion des cookies : Erreurs et bonnes pratiques
 
@@ -122,9 +122,9 @@ Les cookies sont des fichiers créés par les sites web pour stocker des informa
 
 Il existe deux grandes familles de navigateurs : ceux basés sur Chrome et ceux basés sur Firefox.
 
-Bien que les deux familles offrent un niveau de sécurité similaire, il est recommandé d'éviter le navigateur Chrome de Google en raison de ses trackers. Des alternatives plus légères de Chrome, telles que Chromium ou Brave, peuvent être préférées. Brave est particulièrement recommandé pour son bloqueur de publicités intégré. Il peut être nécessaire d'utiliser plusieurs navigateurs pour accéder à certains sites.
+Bien que les deux familles offrent un niveau de sécurité similaire, il est recommandé d'éviter le navigateur Chrome de Google en raison de ses trackers. Des alternatives plus légères de Chrome, telles que Chromium, Firefox ou Mullvad Browser, peuvent être préférées. Mullvad Browser est particulièrement recommandé pour sa protection intégrée contre les traceurs. Il peut être nécessaire d'utiliser plusieurs navigateurs pour accéder à certains sites.
 
-![image](assets/fr/006.webp)
+![Logos des navigateurs web Chrome, Chromium, Brave et Firefox](assets/fr/006.webp)
 
 ### La navigation privée, TOR et autres alternatives pour une navigation plus sécurisée et anonyme
 
@@ -134,7 +134,7 @@ Une alternative plus avancée est le réseau [TOR](https://planb.academy/resourc
 
 TOR est légal et est utilisé par des journalistes, des activistes de la liberté et d'autres personnes souhaitant échapper à la censure dans des pays autoritaires. Cependant, il est important de comprendre que TOR ne sécurise pas les sites visités ni l'ordinateur lui-même. De plus, l'utilisation de TOR peut ralentir la connexion Internet car les données passent par les ordinateurs de trois autres personnes avant d'atteindre leur destination. Il est également essentiel de noter que TOR n'est pas une solution infaillible pour garantir l'anonymat à 100% et ne doit pas être utilisé pour mener des activités illégales.
 
-![image](assets/fr/007.webp)
+![Logo de Tor Browser à côté d’un ordinateur portable affichant sa page d’accueil « Explore. Privately. » avec une barre de recherche DuckDuckGo](assets/fr/007.webp)
 
 https://planb.academy/tutorials/computer-security/communication/tor-browser-a847e83c-31ef-4439-9eac-742b255129bb
 
@@ -150,7 +150,7 @@ La protection de votre connexion internet est un aspect crucial de la sécurité
 
 Les VPN sont des outils qui chiffrent les données transmises sur internet, rendant ainsi la connexion plus sécurisée. Dans un contexte professionnel, les VPN permettent aux employés d'accéder à distance au réseau interne de l'entreprise de manière sécurisée. Les données échangées sont chiffrées, rendant leur interception par des tiers beaucoup plus difficile. En plus de sécuriser l'accès à un réseau interne, l'utilisation d'un VPN peut permettre à un utilisateur de faire passer sa connexion internet par le réseau interne de l'entreprise, donnant l'impression que sa connexion provient de l'entreprise. Cela peut être particulièrement utile pour accéder à des services en ligne qui sont géographiquement restreints.
 
-![image](assets/fr/008.webp)
+![Sans VPN, le trafic va en clair de l’utilisateur au FAI puis à Internet ; avec un VPN, il est chiffré entre le client VPN et le serveur VPN](assets/fr/008.webp)
 
 ### Les types de VPN
 
@@ -158,7 +158,7 @@ Il existe deux types principaux de VPN : les VPN d'entreprise et les VPN grand p
 
 Cependant, l'utilisation d'un VPN grand public ne garantit pas une anonymisation complète. De nombreux fournisseurs de VPN conservent des informations sur leurs utilisateurs, ce qui peut potentiellement compromettre leur anonymat. Bien que les VPN puissent être utiles pour améliorer la sécurité en ligne, ils ne sont pas une solution universelle. Ils sont efficaces pour certaines utilisations spécifiques, comme l'accès à des services géographiquement limités ou l'amélioration de la sécurité en déplacement, mais ils ne garantissent pas une sécurité totale. Lors du choix d'un VPN, il est essentiel de privilégier la fiabilité et la technicité plutôt que la popularité. Les fournisseurs de VPN qui recueillent le moins d'informations personnelles sont généralement les plus sûrs. Des services comme iVPN et Mullvad ne recueillent pas d'informations personnelles et permettent même les paiements en Bitcoin pour une confidentialité accrue.
 
-![image](assets/fr/009.webp)
+![Logos de trois fournisseurs de VPN respectueux de la vie privée : IVPN, Mullvad VPN et Proton VPN](assets/fr/009.webp)
 
 Enfin, un VPN peut également être utilisé pour bloquer les publicités en ligne, offrant ainsi une expérience de navigation plus agréable et sécurisée. Cependant, il est important de faire ses propres recherches pour trouver le VPN le plus adapté à ses besoins spécifiques. L'utilisation d'un VPN est recommandée pour renforcer la sécurité, même lorsqu'on navigue sur internet à domicile. Cela contribue à garantir un niveau de sécurité plus élevé pour les données échangées en ligne. Enfin, assurez-vous de vérifier les URL et le petit cadenas dans la barre d'adresse pour confirmer que vous êtes bien sur le site que vous pensez visiter.
 
@@ -172,7 +172,7 @@ En matière de sécurité en ligne, il est essentiel de comprendre que la 4G est
 
 Dans l'Union européenne, la protection des données est réglementée par le Règlement général sur la protection des données (RGPD). Il est donc plus sûr d'utiliser des fournisseurs européens de points d'accès Wi-Fi, comme la SNCF, qui ne revendent pas les données de connexion des utilisateurs.Néanmoins, le simple fait qu'un site affiche un cadenas ne garantit pas son authenticité. Il est important de vérifier la clé publique du site à l'aide d'un système de certificats pour confirmer son authenticité. Bien que le chiffrement des données empêche les tiers d'intercepter les données échangées, il reste possible pour un individu malveillant de se faire passer pour le site et de transférer les données en clair.Pour éviter les escroqueries en ligne, il est crucial de vérifier l'identité du site sur lequel vous naviguez, en contrôlant notamment l'extension et le nom de domaine. De plus, soyez vigilant face aux escrocs qui utilisent des lettres similaires dans les URL pour tromper les utilisateurs.
 
-![image](assets/fr/010.webp)
+![Anatomie de l’URL https://planb.academy/en/tutorials : protocole, nom de domaine (domaine de second niveau planb, domaine de premier niveau .academy) et chemin](assets/fr/010.webp)
 
 En résumé, l'utilisation de VPN peut grandement améliorer la sécurité en ligne, tant pour les entreprises que pour les utilisateurs individuels. De plus, la mise en pratique de bonnes habitudes de navigation peut contribuer à une meilleure hygiène numérique. Dans le prochain segment de ce cours, nous aborderons la sécurité de l'ordinateur, y compris les mises à jour, l'antivirus et la gestion des mots de passe.
 
@@ -196,19 +196,19 @@ La sécurité de nos ordinateurs est un enjeu majeur dans le monde numérique ac
 
 Concernant le choix de l'ordinateur, il n'y a pas de différence significative de sécurité entre les anciens et les nouveaux ordinateurs. Cependant, des différences de sécurité existent entre les systèmes d'exploitation : Windows, Linux et Mac.
 
-![image](assets/fr/011.webp)
+![Logos des trois systèmes d’exploitation comparés : Linux, macOS et Windows](assets/fr/011.webp)
 
 Concernant Windows, Il est recommandé de ne pas utiliser un compte administrateur au quotidien, mais plutôt de créer deux comptes distincts : un compte administrateur et un compte pour usage quotidien. Windows est souvent plus exposé aux logiciels malveillants du fait de son grand nombre d'utilisateurs et de la facilité à passer de l'utilisateur à l'administrateur. Par contre, les menaces sont moins nombreuses sous Linux et Mac.
 
 Le choix du système d'exploitation doit être effectué en fonction de vos besoins et de vos préférences. Les systèmes Linux ont considérablement évolué ces dernières années, devenant de plus en plus conviviaux. Ubuntu est une alternative intéressante pour les débutants, avec une interface graphique facile à utiliser. Il est possible de partitionner un ordinateur pour expérimenter avec Linux tout en conservant Windows, mais cela peut se révéler complexe. Il est souvent préférable d'avoir un ordinateur dédié, une machine virtuelle ou une clé USB pour tester Linux ou Ubuntu.
 
-![image](assets/fr/012.webp)
+![Logo Ubuntu à côté d’un ordinateur portable affichant le bureau Ubuntu, un Linux accessible aux débutants](assets/fr/012.webp)
 
 ### Mise à jour des logiciels
 
 En ce qui concerne les mises à jour la règle est simple: **la mise à jour régulière du système d'exploitation et des applications est primordiale.**
 
-Sur Windows 10, les mises à jour sont quasi continues et il est crucial de ne pas les bloquer ou les retarder. Chaque année, environ 15 000 vulnérabilités sont identifiées, ce qui souligne l'importance de maintenir les logiciels à jour pour se prémunir contre les virus. En général, le support logiciel se termine entre 3 et 5 ans après sa sortie, il est donc nécessaire de passer à la version supérieure pour continuer à bénéficier de la sécurité.
+Sur Windows 10, les mises à jour sont quasi continues et il est crucial de ne pas les bloquer ou les retarder. Chaque année, des dizaines de milliers de vulnérabilités sont identifiées (environ 40 000 en 2024), ce qui souligne l'importance de maintenir les logiciels à jour pour se prémunir contre les logiciels malveillants et autres cybermenaces. En général, le support logiciel se termine entre 3 et 5 ans après sa sortie, il est donc nécessaire de passer à la version supérieure pour continuer à bénéficier de la sécurité.
 
 La règle s'applique à la quasi-totalité des logiciels. En effet, les mises à jour n'ont pas pour but de rendre obsolète ou lent votre machine, mais bien de la protéger des nouvelles menaces. Certaines mises à jour sont d'ailleurs considérées comme majeures et sans elles, votre ordinateur encourt de sérieux risques d'exploitation.
 
@@ -221,9 +221,9 @@ Pour vous donner un exemple concret d'erreur : un logiciel craqué qui ne peut p
 
 Le choix et la mise en place d'un anti virus est important. Windows Defender, l'antivirus intégré à Windows, est une solution sûre et efficace. Pour une solution gratuite il est extrêmement bon et bien mieux que de nombreuses solution gratuite trouvable en ligne. En effet, Il convient de faire preuve de prudence avec les antivirus téléchargés sur Internet, qui peuvent être malveillants ou obsolètes.
 
-Pour ceux qui souhaitent investir dans un antivirus payant, il est recommandé de choisir un antivirus qui analyse intelligemment les menaces inconnues et émergentes, comme Kaspersky. Les mises à jour de l'antivirus sont essentielles pour se protéger contre les nouvelles menaces.
+Pour ceux qui souhaitent investir dans un antivirus payant, il est recommandé de choisir un antivirus qui analyse intelligemment les menaces inconnues et émergentes, comme Kaspersky (notez que sa vente est interdite aux États-Unis depuis 2024). Les mises à jour de l'antivirus sont essentielles pour se protéger contre les nouvelles menaces.
 
-![image](assets/fr/013.webp)
+![Logos de deux antivirus : Kaspersky, une option payante, et Windows Defender, intégré à Windows](assets/fr/013.webp)
 
 Note: Linux et Mac, grâce à leur système de séparation des droits des utilisateurs, n'ont souvent pas besoin d'antivirus.
 
@@ -260,7 +260,7 @@ La règle d'or ici est de bien vérifier le nom complet de l'expéditeur ainsi q
 
 Le ransomware est un type de logiciel malveillant qui chiffre les données de l'utilisateur et exige une rançon pour les déchiffrer. Ce type d'attaque est de plus en plus courant et peut devenir très embêtant pour une société ou un particulier. Afin de se protéger, il est impératif de créer des backups des fichiers les plus sensibles! Ceci ne va pas arrêter le ransomware, mais vous permettra de simplement l'ignorer.
 
-![image](assets/fr/014.webp)
+![Ordinateur portable affichant l’écran du ransomware WannaCry : fichiers chiffrés, comptes à rebours et rançon exigée en bitcoin](assets/fr/014.webp)
 
 Sauvegardez régulièrement vos données importantes sur un support externe ou un service de stockage en ligne sécurisé. Ainsi, en cas d'attaque informatique ou de panne matérielle, vous pourrez récupérer vos données sans perdre d'informations cruciales.
 
@@ -268,7 +268,7 @@ Solution simple:
 
 - Achat d'un disque dur externe et copier-coller vos données dessus. On débranche et on range quelque part dans la maison. (Faire cela deux fois et stocker l'un des deux disques dans un autre endroit permet de se prémunir d'un potentiel incendie.)
 
-- Créer un backup "cloud" via ProtonMail Drive, Sync ou même Google Drive. Vous n'avez qu'à upload vos données sensibles dans cet hébergeur en ligne. Attention néanmoins ; vos données sont donc potentiellement sur Internet et détenues par un tiers de confiance.
+- Créer un backup "cloud" via Proton Drive, Sync ou même Google Drive. Vous n'avez qu'à upload vos données sensibles dans cet hébergeur en ligne. Attention néanmoins ; vos données sont donc potentiellement sur Internet et détenues par un tiers de confiance.
 
 ### Faut il payer les hackers ?
 
@@ -296,7 +296,7 @@ Nous entamons désormais la section 2 du cours. Dans cette section, nous aborder
 
 La boîte mail est le point central de votre activité en ligne : si elle est compromise, un pirate peut l'utiliser pour recréer tous vos mots de passe via la fonction "mot de passe oublié" et ainsi avoir accès à de nombreux autres sites. C'est pourquoi vous devez bien la sécuriser.
 
-Une boîte mail doit donc être créée avec un mot de passe unique et fort (détail dans le chapitre 7) et idéalement avec un système d'authentification à deux facteurs (détail chapitre 8).
+Une boîte mail doit donc être créée avec un mot de passe unique et fort (détail dans le chapitre 6) et idéalement avec un système d'authentification à deux facteurs (détail chapitre 7).
 
 Bien que nous ayons tous déjà une boîte mail, il est important de considérer la création d'une nouvelle, plus moderne, pour repartir sur de bonnes bases.
 
@@ -304,7 +304,7 @@ Bien que nous ayons tous déjà une boîte mail, il est important de considérer
 
 La gestion adéquate de nos adresses mail est cruciale pour assurer la sécurité de nos accès en ligne. Il est important de choisir un fournisseur de messagerie sécurisé et respectueux de la vie privée. Par exemple, ProtonMail est un service de messagerie sécurisé et respectueux de la vie privée.
 
-![image](assets/fr/015.webp)
+![Logo Proton Mail à côté d’un ordinateur portable affichant la boîte de réception Proton Mail, un service d’e-mail sécurisé et respectueux de la vie privée](assets/fr/015.webp)
 
 Lors du choix d'un fournisseur de messagerie et de la création d'un mot de passe, il est essentiel de ne jamais réutiliser le même mot de passe pour différents services en ligne. Il est recommandé de créer de nouvelles adresses mail régulièrement et de séparer les utilisations en utilisant différentes adresses mail. Il est préférable d'opter pour un service de messagerie sécurisé pour les comptes critiques. Il convient également de noter que certains services limitent la longueur des mots de passe, il est donc important de faire attention à cette limitation. Des services sont également disponibles pour la création d'adresses mail temporaires, qui peuvent être utilisées pour des comptes à durée limitée.
 
@@ -314,7 +314,7 @@ Il est important de prendre en considération que les anciens fournisseurs de me
 
 Il est conseillé d'utiliser le site Have I Been Pwned (Avez-vous été piraté) - https://haveibeenpwned.com/ - pour vérifier si notre adresse mail a été compromise et pour être avertis des futures fuites de données. Une base de données piratée peut être exploitée par des pirates pour envoyer des mails de phishing ou réutiliser des mots de passe compromis.
 
-![image](assets/fr/016.webp)
+![Ordinateur portable affichant la page d’accueil de Have I Been Pwned, avec un champ pour vérifier si une adresse e-mail figure dans une fuite de données](assets/fr/016.webp)
 
 En règle générale, se mettre à utiliser une nouvelle adresse mail plus sécurisée n'est pas une mauvaise pratique et même nécessaire si l'on souhaite repartir sur des bases saines.
 
@@ -340,7 +340,7 @@ Avec un gestionnaire de mots de passe, vous n'avez plus à vous soucier d'oublie
 
 - Dashlane : C'est également un service tiers, avec une interface intuitive et des fonctionnalités supplémentaires comme le suivi des informations de carte de crédit et des notes sécurisées.
 
-![image](assets/fr/017.webp)
+![Logos des gestionnaires de mots de passe tiers Dashlane et LastPass](assets/fr/017.webp)
 
 ### Auto-hébergement pour plus de contrôle :
 
@@ -348,7 +348,7 @@ Avec un gestionnaire de mots de passe, vous n'avez plus à vous soucier d'oublie
 
 - KeePass : C'est une solution open source qui est principalement destinée à l'auto-hébergement. Vos données sont stockées localement par défaut, mais vous pouvez synchroniser la base de données de mots de passe à l'aide de différents moyens si vous le souhaitez. KeePass est largement reconnu pour sa sécurité et sa flexibilité, bien qu'il puisse être un peu moins convivial pour les novices.
 
-![image](assets/fr/018.webp)
+![Logos des gestionnaires de mots de passe open source et auto-hébergeables Bitwarden et KeePass](assets/fr/018.webp)
 
 Pour les solutions auto-hébergées comme KeePass, il est possible de synchroniser votre base de données entre plusieurs appareils sans passer par des services tiers centralisés. Des outils comme **Syncthing** permettent une synchronisation chiffrée et décentralisée directement entre vos appareils. Cette approche conserve vos données sous votre contrôle tout en assurant leur disponibilité sur l’ensemble de vos équipements.
 
@@ -386,10 +386,10 @@ L'authentification à deux facteurs (2FA) est une couche de sécurité suppléme
 Cette seconde étape peut être :
 
 - Un code temporaire envoyé par SMS.
-- Un code généré par une application comme Google Authenticator ou Authy.
+- Un code généré par une application comme Aegis ou Ente Auth.
 - Une clé de sécurité physique que vous insérez dans votre ordinateur.
 
-![image](assets/fr/019.webp)
+![Options de second facteur : SMS, Google Authenticator, Authy et une clé de sécurité matérielle](assets/fr/019.webp)
 
 Avec la 2FA, même si un pirate obtient votre mot de passe, il ne pourra pas accéder à votre compte sans ce deuxième facteur de vérification. Cela rend la 2FA essentielle pour protéger vos comptes en ligne contre les accès non autorisés.
 
@@ -420,7 +420,7 @@ Continuez à apprendre et à mettre en place petit à petit les bonnes pratiques
 
 Règle d'or : La sécurité informatique est une cible mouvante qui va s'adapter à votre parcours d'apprentissage !
 
-https://planb.academy/tutorials/computer-security/authentication/authy-a76ab26b-71b0-473c-aa7c-c49153705eb7
+https://planb.academy/tutorials/computer-security/authentication/aegis-authenticator-22cc4d35-fb46-4e54-8833-bc4b411518bc
 
 https://planb.academy/tutorials/computer-security/authentication/security-key-61438267-74db-4f1a-87e4-97c8e673533e
 
@@ -432,6 +432,8 @@ https://planb.academy/tutorials/computer-security/authentication/security-key-61
 
 <chapterId>afc9ab5d-7664-5a9b-ab50-225ac9ba8f7c</chapterId>
 
+### Protéger votre messagerie
+
 Protéger sa boîte mail est une étape importante pour sécuriser ses activités en ligne et préserver ses données personnelles. Ce tutoriel vous guidera, pas à pas, dans la création et la configuration d’un compte ProtonMail, un fournisseur reconnu pour son haut niveau de sécurité qui propose un chiffrement de bout en bout de vos communications. Que vous soyez novice ou utilisateur expérimenté, les bonnes pratiques proposées ici vous aideront à renforcer la sécurité de votre messagerie, tout en tirant parti des fonctionnalités avancées de ProtonMail :
 
 https://planb.academy/tutorials/computer-security/communication/proton-mail-c3b010ce-254d-4546-b382-19ab9261c6a2
@@ -442,9 +444,13 @@ https://planb.academy/tutorials/computer-security/communication/proton-mail-c3b0
 
 <chapterId>09468ec1-95b7-56a4-a636-7618044568e1</chapterId>
 
-L'authentification à deux facteurs (2FA) est devenue essentielle pour sécuriser vos comptes en ligne. Dans ce tutoriel, vous apprendrez à configurer et utiliser l'application 2FA Authy, qui génère des codes dynamiques à 6 chiffres pour protéger vos comptes. Authy est très simple à prendre en mains et se synchronise sur plusieurs appareils. Découvrez comment installer et configurer Authy, et renforcez ainsi la sécurité de vos comptes en ligne dès maintenant :
+### Application d'authentification : Ente Auth
 
-https://planb.academy/tutorials/computer-security/authentication/authy-a76ab26b-71b0-473c-aa7c-c49153705eb7
+L'authentification à deux facteurs (2FA) est devenue essentielle pour sécuriser vos comptes en ligne. Dans ce tutoriel, vous apprendrez à configurer et utiliser l'application 2FA Ente Auth, qui génère des codes dynamiques à 6 chiffres pour protéger vos comptes. Ente Auth est très simple à prendre en mains et se synchronise sur plusieurs appareils. Découvrez comment installer et configurer Ente Auth, et renforcez ainsi la sécurité de vos comptes en ligne dès maintenant :
+
+https://planb.academy/tutorials/computer-security/authentication/ente-auth-1928e65a-3b43-40f3-9efd-457ee2d79bb9
+
+### Clé de sécurité physique
 
 Une autre option est d'utiliser une clé de sécurité physique. Cet autre tutoriel vous montre comment configurer et utiliser une clé de sécurité en tant que second facteur d'authentification :
 
@@ -456,11 +462,15 @@ https://planb.academy/tutorials/computer-security/authentication/security-key-61
 
 <chapterId>ed579680-4e7b-5f65-8541-14e519a3b242</chapterId>
 
+### Bitwarden, un gestionnaire de mots de passe open source
+
 La gestion des mots de passe est un défi à l'ère numérique. Nous avons tous de nombreux comptes en ligne à sécuriser. Le gestionnaire de mots de passe vous aide à créer et stocker des mots de passe forts et uniques pour chaque compte.
 
 Dans ce tutoriel, découvrez comment configurer Bitwarden, un gestionnaire de mots de passe open-source, et comment synchroniser vos identifiants sur tous vos appareils pour simplifier votre utilisation au quotidien :
 
 https://planb.academy/tutorials/computer-security/authentication/bitwarden-0532f569-fb00-4fad-acba-2fcb1bf05de9
+
+### KeePass, une alternative locale
 
 Pour les utilisateurs plus confirmés, je vous propose également un tutoriel sur un autre logiciel gratuit et open-source à utiliser en local pour gérer vos mots de passe :
 
@@ -471,6 +481,8 @@ https://planb.academy/tutorials/computer-security/authentication/keepass-f8073bb
 ## Sécurisation de vos comptes
 
 <chapterId>7a774b34-aed0-57dd-b8f7-cf3be51c0d70</chapterId>
+
+### Sécuriser vos comptes en ligne
 
 Dans ces deux tutoriels, je vous guide également dans la sécurisation vos comptes en ligne et je vous explique comment adopter progressivement des pratiques plus sécurisées pour la gestion de vos mots de passe au quotidien.
 
@@ -484,6 +496,8 @@ https://planb.academy/tutorials/computer-security/authentication/keepass-f8073bb
 
 <chapterId>8dc08feb-313c-5259-a54f-64aa68a07608</chapterId>
 
+### VPN : IVPN et Mullvad
+
 La protection de votre vie privée en ligne est également un point à prendre en compte pour assurer votre sécurité. L'utilisation d'un VPN peut être une première solution pour y parvenir.
 
 Je vous propose de découvrir deux solutions de VPN fiables et payables en bitcoin, que sont IVPN et Mullvad. Ces tutoriels vous guide pour installer, configurer et utiliser Mullvad ou IVPN sur tous vos appareils :
@@ -491,6 +505,8 @@ Je vous propose de découvrir deux solutions de VPN fiables et payables en bitco
 https://planb.academy/tutorials/computer-security/communication/ivpn-5a0cd5df-29f1-4382-a817-975a96646e68
 
 https://planb.academy/tutorials/computer-security/communication/mullvad-968ec5f5-b3f0-4d23-a9e0-c07a3e85aaa8
+
+### Tor Browser
 
 Découvrez également comment utiliser Tor Browser, un navigateur spécifiquement conçu pour protéger votre confidentialité en ligne :
 
@@ -502,9 +518,13 @@ https://planb.academy/tutorials/computer-security/communication/tor-browser-a847
 
 <chapterId>01cfcde1-77cb-506c-8df1-fa18a2e8cc6b</chapterId>
 
+### Sauvegarde cloud avec Proton Drive
+
 Protéger vos fichiers personnels est également un point essentiel. Ce tutoriel vous montre comment mettre en place une stratégie de sauvegarde efficace grâce à Proton Drive. Découvrez comment utiliser cette solution cloud sécurisée pour appliquer la méthode 3-2-1 : trois copies de vos données sur deux supports différents, dont une copie hors site. Assurez ainsi l'accessibilité et la sécurité de vos fichiers sensibles :
 
 https://planb.academy/tutorials/computer-security/data/proton-drive-03cbe49f-6ddc-491f-8786-bc20d98ebb16
+
+### Chiffrer les supports amovibles avec VeraCrypt
 
 Et pour sécuriser vos fichiers stockés sur des support amovibles comme une clé usb ou un disque dur, je vous montre également comment chiffrer et déchiffrer ces supports facilement grâce à VeraCrypt :
 
@@ -552,7 +572,7 @@ L'évolution constante des menaces nécessite une veille régulière des actuali
 
 En maîtrisant ces compétences et outils, vous serez bien équipé pour naviguer avec succès dans le monde de la cybersécurité.
 
-![image](assets/fr/020.webp)
+![Logos d’outils et de compétences en cybersécurité : Nmap, Metasploit, Python et normes ISO](assets/fr/020.webp)
 
 ## Interview de Renaud
 
@@ -566,9 +586,9 @@ Il y a trois dimensions clés à considérer lorsque l'on parle des gestionnaire
 
 Il est généralement déconseillé de recourir à des extensions de navigateur pour le remplissage automatique des mots de passe. Ces outils sont susceptibles de rendre l'utilisateur plus vulnérable face aux attaques de type phishing. Renaud, expert reconnu en cybersécurité, privilégie une gestion manuelle via KeePass, ce qui implique un copier-coller manuel du mot de passe. Les extensions tendent à augmenter la surface d'attaque, peuvent ralentir les performances du navigateur et présentent par conséquent un risque non négligeable. Ainsi, l'usage minimal d'extensions sur le navigateur est une pratique recommandée.
 
-Les gestionnaires de mots de passe encouragent généralement l'usage de facteurs d'authentification supplémentaires, comme l'authentification à deux facteurs. Pour une sécurité optimale, il est conseillé de conserver les OTP (One-Time Passwords) sur son appareil mobile. AndoTP offre une solution open source pour générer et stocker les codes OTP sur son téléphone. Si Google Authenticator permet l'exportation des graines de codes d'authentification, la confiance accordée à la sauvegarde sur un compte Google reste limitée. Les applications OTI et AndoTP sont donc préconisées pour une gestion autonome des OTP.
+Les gestionnaires de mots de passe encouragent généralement l'usage de facteurs d'authentification supplémentaires, comme l'authentification à deux facteurs. Pour une sécurité optimale, il est conseillé de conserver les OTP (One-Time Passwords) sur son appareil mobile. Aegis Authenticator offre une solution open source pour générer et stocker les codes OTP sur son téléphone. Si Google Authenticator permet l'exportation des graines de codes d'authentification, la confiance accordée à la sauvegarde sur un compte Google reste limitée. Les applications Aegis Authenticator et Ente Auth sont donc préconisées pour une gestion autonome des OTP.
 
-![image](assets/fr/021.webp)
+![Logos des applications andOTP et Authy, qui génèrent sur téléphone des codes 2FA à usage unique](assets/fr/021.webp)
 
 La question de l'héritage numérique et du deuil numérique soulève l'importance d'avoir une procédure pour transmettre les mots de passe après le décès d'une personne. Un gestionnaire de mots de passe facilite cette transition en stockant de manière sécurisée tous les secrets numériques en un seul endroit. Le gestionnaire de mots de passe permet également d'identifier tous les comptes ouverts et de gérer leur fermeture ou transfert. Il est recommandé d'inscrire le mot de passe maître sur un papier, mais il convient de le conserver dans un endroit dissimulé et sécurisé. Si le disque dur est chiffré et l'ordinateur verrouillé, le mot de passe ne sera pas accessible, même en cas de cambriolage.
 
@@ -578,7 +598,7 @@ Les mots de passe, bien qu'omniprésents, comportent de nombreux inconvénients,
 
 Passkeys, par exemple, offre des clés aléatoires chiffrées, conjuguées à un facteur local (biométrie ou NIP), qui sont hébergées par un fournisseur, mais qui restent hors de sa portée. Bien que cela nécessite une mise à jour des sites internet, l'approche supprime le besoin de mots de passe, offrant ainsi un niveau de sécurité élevé sans les contraintes associées aux mots de passe traditionnels ou la problématique de la gestion du coffre-fort numérique.
 
-Passkiz est une autre alternative viable et sécurisée pour la gestion des mots de passe. Néanmoins, une question majeure demeure : celle de la disponibilité en cas de défaillance du fournisseur. Il serait donc souhaitable que les géants de l'internet proposent des systèmes pour garantir cette disponibilité.
+Les passkeys sont donc une alternative viable et sécurisée pour la gestion des mots de passe. Néanmoins, une question majeure demeure : celle de la disponibilité en cas de défaillance du fournisseur. Il serait donc souhaitable que les géants de l'internet proposent des systèmes pour garantir cette disponibilité.
 
 L'authentification directe sur le service concerné constitue une option intéressante pour ne plus dépendre d'un tiers. Toutefois, le SSO (Single Sign-On) proposé par les géants de l'internet pose également des problèmes en termes de disponibilité et de risques de censure. Afin d'éviter les fuites de données, il est crucial de minimiser la quantité d'informations recueillies lors du processus d'authentification.
 
@@ -586,12 +606,12 @@ L'authentification directe sur le service concerné constitue une option intére
 
 La sécurité informatique peut être compromise par des pratiques simples et l'utilisation de mots de passe par défaut, tels que "admin". Des attaques sophistiquées ne sont pas toujours nécessaires pour mettre en péril la sécurité informatique. Par exemple, les mots de passe administrateurs d'une chaîne YouTube étaient écrits dans le code source privé d'une entreprise. Les failles de sécurité sont souvent la conséquence de la négligence humaine.
 
-Il est également à noter que l'Internet est très centralisé et largement sous contrôle américain. Le serveur DNS peut être soumis à la censure et emploie souvent des DNS menteurs pour bloquer l'accès à certains sites. DNS est un protocole ancien et insuffisamment sécurisé, ce qui peut entraîner des problèmes de sécurité. De nouveaux protocoles, tels que DNSsec, sont apparus mais sont encore peu utilisés. Pour contourner la censure et le blocage des publicités, il est possible de choisir des fournisseurs DNS alternatifs.
+Il est également à noter que l'Internet est très centralisé et largement sous contrôle américain. Le serveur DNS peut être soumis à la censure et emploie souvent des DNS menteurs pour bloquer l'accès à certains sites. DNS est un protocole ancien et insuffisamment sécurisé, ce qui peut entraîner des problèmes de sécurité. De nouveaux protocoles, tels que DNSSEC, sont apparus mais sont encore peu utilisés. Pour contourner la censure et le blocage des publicités, il est possible de choisir des fournisseurs DNS alternatifs.
 
-Des alternatives aux publicités intrusives incluent Google DNS, OpenDNS et d'autres services indépendants. Le protocole DNS standard laisse les requêtes DNS visibles pour le fournisseur d'accès à Internet. DOH (DNS over HTTPS) et DOT (DNS over TLS) permettent de chiffrer la connexion DNS, offrant une plus grande confidentialité et sécurité. Ces protocoles sont largement utilisés en entreprise en raison de leur sécurité renforcée et sont nativement supportés par Windows, Android et iPhone. Pour utiliser DOH et DOT, un nom d'hôte TLS doit être saisi à la place d'une adresse IP. Les fournisseurs gratuits de DOH et DOT sont disponibles en ligne. DOH et DOT améliorent la confidentialité et la sécurité en évitant les attaques de type "man in the middle".
+Des alternatives aux serveurs DNS de votre fournisseur d'accès à Internet incluent Google DNS, OpenDNS et d'autres services indépendants, dont certains bloquent aussi les publicités intrusives. Le protocole DNS standard laisse les requêtes DNS visibles pour le fournisseur d'accès à Internet. DOH (DNS over HTTPS) et DOT (DNS over TLS) permettent de chiffrer la connexion DNS, offrant une plus grande confidentialité et sécurité. Ces protocoles sont largement utilisés en entreprise en raison de leur sécurité renforcée et sont nativement supportés par Windows, Android et iPhone. Pour utiliser DOH et DOT, un nom d'hôte TLS doit être saisi à la place d'une adresse IP. Les fournisseurs gratuits de DOH et DOT sont disponibles en ligne. DOH et DOT améliorent la confidentialité et la sécurité en évitant les attaques de type "man in the middle".
 Autres considérations clés
 
-Il convient également de mentionner le système appelé "l'authentification [Lightning](https://planb.academy/resources/glossary/lightning-network)". Ce système génère un identifiant différent par service, sans nécessité de renseigner une adresse email ou des informations personnelles. Il est possible d'avoir des identités décentralisées contrôlées par l'utilisateur, mais il manque de normalisation et de standardisation dans les projets d'identité décentralisée. Les gestionnaires de paquets tels que Nuget et Chocolaté, qui permettent de télécharger des logiciels open source en dehors du Microsoft Store, sont recommandés pour éviter les attaques malveillantes. En somme, le DNS est crucial pour la sécurité en ligne, mais il est nécessaire de rester vigilant face aux attaques potentielles sur les serveurs DNS.
+Il convient également de mentionner le système appelé "l'authentification [Lightning](https://planb.academy/resources/glossary/lightning-network)". Ce système génère un identifiant différent par service, sans nécessité de renseigner une adresse email ou des informations personnelles. Il est possible d'avoir des identités décentralisées contrôlées par l'utilisateur, mais il manque de normalisation et de standardisation dans les projets d'identité décentralisée. Les gestionnaires de paquets tels que NuGet et Chocolatey, qui permettent de télécharger des logiciels open source en dehors du Microsoft Store, sont recommandés pour éviter les attaques malveillantes. En somme, le DNS est crucial pour la sécurité en ligne, mais il est nécessaire de rester vigilant face aux attaques potentielles sur les serveurs DNS.
 
 # Section finale
 

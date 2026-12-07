@@ -46,44 +46,44 @@ Prêt à redécouvrir les racines françaises du libéralisme économique ? Allo
 
 À l’abord du XVIIIe siècle, l’état de la France est des plus préoccupants. Les populations agricoles produisent à peine le nécessaire et sont lourdement imposées. 
 
-![image](assets/fr/001.webp)
+![Tableau d’une famille paysanne se reposant près d’une charrette de foin, avec des cochons et de la volaille](assets/fr/001.webp)
 
 Les artisans des villes, enfermés dans des corporations rigides, innovent peu et peinent à se soutenir. Par ailleurs, de tous côtés les autres nations européennes dépassent la France et viennent concurrencer ses productions. Les succès commerciaux de l’Angleterre et de la Hollande sont dans tous les esprits.
  
 Mais comment trouver la solution aux maux de l’époque ? Il n’existe pas encore de science de l’économie, pas encore donc de médecine spéciale à appliquer. Les principes de politique économique sont encore choisis sans discernement, faisant alterner des périodes plutôt restrictives et les périodes plus libérales. Certainement, on a des modèles, des références historiques à suivre. Il y a d’abord Sully, le ministre d’Henri IV, défenseur de l’agriculture et partisan d’une plus grande liberté des échanges à l’intérieur du territoire français. 
 
-![image](assets/fr/002.webp)
+![Portrait du duc de Sully, Mémoires du duc de Sully, ministre d’Henri IV](assets/fr/002.webp)
 
 
 
 Mais il y a aussi Colbert, ministre de Louis XIV, soutenant tour à tour les règlements et la liberté mais appliquant plutôt les règlements. Or, à la toute fin du XVIIe siècle, Colbert a pris le pas sur Sully : les ministres se réclament de son héritage et tâchent d’appliquer ce qu’ils disent être ses maximes.
 
-![image](assets/fr/003.webp)
+![Jean-Baptiste Colbert, contrôleur général des finances sous Louis XIV](assets/fr/003.webp)
 
 Les maximes de Colbert, dans l’esprit des hommes d’État de la toute fin du XVIIe siècle, sont au nombre de quatre.
 (1) L’industrie a besoin de règlements et doit être contenue dans le cadre de corporations. Ces règlements spécifient par exemple comment doivent être fabriqués les draps et les toiles, leur taille et leur poids. On en compte alors des centaines, qui remplissent un volume spécial à chaque type d’industrie. Ces règlements ne suffisant pas, aux yeux des disciples de Colbert, il faut en outre encadrer l’industrie dans les corporations. 
 
 
-![image](assets/fr/004.webp)
+![Atelier de plumassier au XVIIIe siècle](assets/fr/004.webp)
 
 Tout individu qui veut exercer un métier doit ainsi passer plusieurs années d’apprentissage, puis de compagnonnage, avant de tenter son accession à la maîtrise en réussissant à produire un "chef-d’œuvre" et en versant une somme conséquente à la corporation. La concurrence à l’intérieur de chaque métier est donc sévèrement limitée.
 
-(2) Le commerce est un jeu à somme nulle. Sur le sujet du commerce, les disciples de Colbert partagent les préjugés des peuples barbares de l’Antiquité. Selon le ministre de Louis XIV, il est "une guerre perpétuelle". Pourquoi ? La raison est simple. Pour Colbert et ses successeurs, toute augmentation de richesse pour un pays se traduit par un appauvrissement d’une autre nation. On ne peut pas autoriser les Anglais ou les Hollandais à s’enrichir, car ils nous voleraient notre prospérité. 
+(2) Le commerce est un jeu à somme nulle. Sur le sujet du commerce, les disciples de Colbert partagent les préjugés des peuples barbares de l’Antiquité. Selon le ministre de Louis XIV, il est "une guerre perpétuelle et pacifique d’esprit et d’industrie". Pourquoi ? La raison est simple. Pour Colbert et ses successeurs, toute augmentation de richesse pour un pays se traduit par un appauvrissement d’une autre nation. On ne peut pas autoriser les Anglais ou les Hollandais à s’enrichir, car ils nous voleraient notre prospérité. 
 
-![image](assets/fr/005.webp)
+![Port de Bordeaux au XVIIIe siècle par Vernet](assets/fr/005.webp)
 
 Il faut donc interdire ou taxer lourdement les produits venant de ces pays, et sans scrupules, car le commerce est une guerre où on ne peut souhaiter que la ruine des ennemis. 
 
-> Les Français ne peuvent augmenter leur commerce qu’en écrasant les Hollandais 
+> Si les Français ne peuvent accroître leur commerce qu’en écrasant les Hollandais, pourquoi hésiteraient-ils à recourir à la force pour réaliser une ambition légitime ? 
 > Colbert
 
 (3) Si l’Etat manque d’argent, il suffit de lever davantage d’impôts. Colbert et ses disciples sont loin de penser que la richesse des contribuables est une ressource limitée. Il ne peut pas y avoir de problème de dépenses publiques, car il est seulement nécessaire de prélever suffisamment. Et si le peuple se révolte, c’est que les ministres s’y prennent mal pour lever l’argent, car "l'art de lever l'impôt consiste à plumer les oies sans trop les faire crier", aurait dit cyniquement Colbert.
 
-![image](assets/fr/006.webp)
+![Dessin humoristique : un « Robin des États » masqué détrousse un petit homme en disant « L’impôt ou la vie ! »](assets/fr/006.webp)
 
 (4) La richesse, c’est avant tout l’or et l’argent. Avant la naissance de la science économique, beaucoup d’auteurs se sont succédés en partageant à peu près un même dogme sur la nature de la richesse, qu’on a appelé le mercantilisme. Colbert et ses successeurs ont continué dans cette voie. Les mercantilistes, en peu de mots, considèrent que le signe de la prospérité d’une nation, c’est l’amas de métaux précieux, argent et or. 
 
-![image](assets/fr/007.webp)
+![Picsou plongeant dans les pièces d’or de son coffre-fort](assets/fr/007.webp)
 
 > Il n’y a que l’abondance d’argent dans un État qui fasse la différence de sa grandeur et de sa puissance.
 > Colbert 
@@ -102,20 +102,20 @@ Aujourd’hui que la pression fiscale continue de croître dans notre pays, au r
 
 Premier dans l’ordre chronologique de ces réformateurs de l’impôt, et non moins dans celui du mérite, est le grand Maréchal Sébastien Le Prestre Vauban, célèbre constructeur des places fortes et des citadelles.
 
-![image](assets/fr/008.webp)
+![Portrait de Vauban, citadelle de Lille par Vauban](assets/fr/008.webp)
 
 
 Comme nous l’avons malheureusement oublié, Vauban le militaire fut également un économiste. Il s’intéressa au sort des masses et proposa en 1695 (Projet de capitation) puis 1707 (Projet d’une dîme royale) une réforme audacieuse de la fiscalité : remplacer la plupart des impôts existants par une taxe proportionnelle au revenu, une _flat tax_ avant l’heure.
 
-![image](assets/fr/009.webp)
+![Vauban, « Projet d’une dîme royale »](assets/fr/009.webp)
 
 Vauban en est venu à ses idées par sa curiosité. Il était un observateur avisé, cherchant à étudier rigoureusement, presque scientifiquement, la vie sociale et la réalité économique. Il insista notamment beaucoup sur la nécessité de compter, via des recensements.
 
-![image](assets/fr/010.webp)
+![Page manuscrite d’un registre de recensement du XVIIIe siècle, chaque habitant avec son âge et sa qualité en colonnes](assets/fr/010.webp)
 
-Son deuxième mérite est la description touchante et véridique de la misère des masses de son époque. Vauban écrit : "Il ne faut pas se flatter ; le dedans du royaume est ruiné, tout souffre, tout pâtit et tout gémit : il n’y a qu’à voir et examiner le fond des provinces, on trouvera encore pire que je ne dis". Loin d’être exagérés, ces aperçus lugubres étaient un témoignage parfaitement objectif de la réalité des conditions de vie du début du XVIIIe siècle. Conscient de cela, Alexis de Tocqueville qualifiera le constat de la Dîme Royale de Vauban d’"effrayant", car véridique. 
+Son deuxième mérite est la description touchante et véridique de la misère des masses de son époque. Vauban écrit : "Il ne faut pas se flatter ; le dedans du royaume est ruiné, tout souffre, tout pâtit et tout gémit : il n’y a qu’à voir et examiner le fond des provinces, on trouvera encore pire que je ne dis". Loin d’être exagérés, ces aperçus lugubres étaient un témoignage parfaitement objectif de la réalité des conditions de vie du début du XVIIIe siècle. Conscient de cela, Alexis de Tocqueville parlera plus tard de l’"effrayant essai de statistique administrative" laissé par Vauban. 
 
-![image](assets/fr/011.webp)
+![Tocqueville, « L’Ancien Régime et la Révolution », les trois ordres](assets/fr/011.webp)
 
 L’autre grand mérite de Vauban en tant qu’économiste est son attention à la proposition d’une réforme fiscale de grande envergure, capable d’éradiquer ou de faire diminuer en intensité le mal qu’il observe et décrit. En cela, il touchait juste, car l’économie française de l’Ancien régime était paralysée par l’impôt, inégalitaire, instable et illisible.
 
@@ -145,7 +145,7 @@ Peu avant sa mort, son idée fut suivie par les ministres de Louis XIV. Seulemen
 
 Rares sont les économistes français du passé qui, dans leur propre pays, jouissent aujourd’hui d’une célébrité à la mesure de leurs talents. Boisguilbert ne fait pas exception. 
 
-![image](assets/fr/012.webp)
+![Pierre Lepesant de Boisguilbert](assets/fr/012.webp)
 
 Peu goûté par les lecteurs de son époque, éloigné des cercles du pouvoir par son excentrisme et son enthousiasme excessif, cet économiste ne marqua pas non plus le XVIIIe siècle. Heureusement, il est peu à peu redécouvert depuis le début du siècle dernier.
 
@@ -153,7 +153,7 @@ Seulement, à travers cette redécouverte récente, il apparaît que l’on a co
 
 Né à Rouen en 1646, élève de Port-Royal à Paris, Boisguilbert commence une carrière littéraire sans succès, puis acquiert diverses fonctions dont celle de Lieutenant-général de Rouen. Il écrit alors plusieurs livres pour défendre ses idées, dont le Détail de la France, en 1695, qu’il republiera l’année suivante avec un titre très représentatif : La France ruinée sous le règne de Louis XIV, par qui et comment, avec les moyens de la rétablir.
 
-![image](assets/fr/013.webp)
+![Boisguilbert, « La France ruinée sous le règne de Louis XIV », plan de Port-Royal des Champs](assets/fr/013.webp)
 
 
 Et tel est le fond des livres de Boisguilbert : la misère française et ses causes.
@@ -168,13 +168,13 @@ D’abord, on empêche le peuple de consommer parce qu’on le taxe arbitraireme
 
 La deuxième raison de la misère française, c’est que trop d’entraves empêchent le commerce libre des produits, notamment agricoles. Il y a des douanes aux frontières et même à l’intérieur du pays, entre les différentes régions, ce qui paralyse tout commerce. Ces restrictions empêchent l’établissement du prix d’équilibre et limitent les débouchés. Les paysans ne peuvent donc pas vivre de leur production, car ne pouvant pas vendre avantageusement, ils subissent les effets de prix agricoles non rémunérateurs — une préoccupation encore toute actuelle, qui est au centre de la théorie de Boisguilbert. Sur le point des entraves au commerce, Boisguilbert conseille de laisser les chemins libres, c’est-à-dire d’établir le libre-échange.
 
-![image](assets/fr/014.webp)
+![Tableau d’un chemin de terre désert qui monte entre des talus herbeux](assets/fr/014.webp)
 
 Et la liberté est bien sa conclusion finale. "Il n’est pas question d’agir, dit-il, il est nécessaire seulement de cesser d’agir avec une très grande violence que l’on fait à la nature, qui tend toujours à la liberté et à la perfection." Tout ira bien, répète-t-il inlassablement, "pourvu qu’on laisse faire la nature, c’est-à-dire qu’on lui donne sa liberté, et que qui que ce soit ne se mêle à ce commerce que pour y départir protection à tous, et empêcher la violence."
 
 Ce dernier passage est crucial. Boisguilbert est le premier à réclamer distinctement une politique économique de laissez-faire, à en faire son credo, et à bâtir un véritable système autour de cette notion. Selon lui, il existe un ordre naturel des choses, et il convient de ne pas le corrompre, de ne pas le détruire, par des interventions publiques intempestives. L’Etat ne doit pas agir en ce qui concerne l’économie, mais laisser agir, sous peine de causer la misère. 
 
-Boisguilbert en veut aux "bonnes âmes", comme il dit, qui souhaitent le bonheur du peuple mais s’y prennent tout de travers. Ils souhaitent le bas prix du pain pour le peuple, mais ce bas prix forcé empêche les cultivateurs de vivre de leur travail, il les ruine, les chasse de leurs terres et les précipite dans la misère. C’est en effet, on le sait bien, de bonnes intentions qu’est pavé l’enfer.
+Boisguilbert en veut aux "gens charitables", comme il dit, qui souhaitent le bonheur du peuple mais s’y prennent tout de travers. Ils souhaitent le bas prix du pain pour le peuple, mais ce bas prix forcé empêche les cultivateurs de vivre de leur travail, il les ruine, les chasse de leurs terres et les précipite dans la misère. C’est en effet, on le sait bien, de bonnes intentions qu’est pavé l’enfer.
 
 ## Cantillon 
 <chapterId>bc206d41-6a64-5688-a489-40fcfa0e5397</chapterId>
@@ -183,11 +183,11 @@ Boisguilbert en veut aux "bonnes âmes", comme il dit, qui souhaitent le bonheur
 
 Auteur de l’Essai sur la nature du commerce en général (écrit vers 1730, et publié en 1755), Richard Cantillon est considéré comme l’un des pionniers de la science économique moderne. Dans son Histoire de la pensée économique, l’économie Murray Rothbard qualifiera Cantillon de fondateur de la science économique moderne.
 
-![image](assets/fr/015.webp)
+![Couverture de An Austrian Perspective on the History of Economic Thought de Murray N. Rothbard, volumes I et II](assets/fr/015.webp)
 
 Né en Irlande, Richard Cantillon s’installe à Paris dès sa jeunesse et acquiert la nationalité française. Il travaille comme banquier et fait fortune lors de l’époque du système de John Law. 
 
-![image](assets/fr/016.webp)
+![Richard Cantillon, « Essai sur la nature du commerce en général », John Law](assets/fr/016.webp)
 
 C’est à cette occasion, aussi, qu’il se met à la théorie économique.
 Vers 1730, Cantillon compose son Essai sur la nature du commerce en général. 
@@ -204,9 +204,9 @@ Deuxième point, Cantillon voit dans l’entrepreneur, bien que défini peu pré
 
 Troisième point, la monnaie. En réaction à l’expérience de John Law, Cantillon nous explique ce qui arrive ou ce qui doit arriver lorsque la monnaie est sans valeur réelle. 
 
-![image](assets/fr/017.webp)
+![Billet de la banque de Law](assets/fr/017.webp)
 
-Il voit deux principales conséquences de la substitution d’une monnaie sans valeur réelle comme le papier-monnaie à une monnaie métallique. La première conséquence, c’est ce qu’il appelle le "rejet par les peuples", et qui signifie une défiance croissante envers la monnaie sans valeur. La seconde conséquence, c’est [l’inflation](https://planb.academy/resources/glossary/inflation). L’affaiblissement monétaire enchérit les marchandises.
+Il voit deux principales conséquences de la substitution d’une monnaie sans valeur réelle comme le papier-monnaie à une monnaie métallique. La première conséquence, c’est le rejet : "les habitants eux-mêmes le rejetteraient en apercevant sa faible valeur réelle", ce qui signifie une défiance croissante envers la monnaie sans valeur. La seconde conséquence, c’est [l’inflation](https://planb.academy/resources/glossary/inflation). L’affaiblissement monétaire enchérit les marchandises.
 
 Dans son analyse de l’inflation, Cantillon va plus loin que ses contemporains, et c’est notre quatrième point. Observateur de la faillite du système de Law, Cantillon avait pu se convaincre du fait que les effets de l’inflation monétaire étaient loin d’être uniformes : tandis qu’elle enrichissait les uns, elle appauvrissait les autres. Il en conclut que l’inflation ne touche pas chacun uniformément : selon les canaux de transmission que la nouvelle monnaie emprunte, l’inflation a un effet redistributif. Ceux qui bénéficient le plus tôt de cette nouvelle monnaie profitent d’un pouvoir d’achat supplémentaire, tandis que les derniers utilisateurs, confrontés à l’inflation qui s’est installé peu à peu, s’appauvrissent par l’émission monétaire nouvelle.
 
@@ -225,16 +225,16 @@ Parmi ces cinq grandes idées de son Essai, la plus importante est certainement 
 
 De tous les auteurs que nous avons sélectionnés pour rejoindre le panthéon des penseurs français du laissez-faire au XVIIIe siècle, l’Abbé de Saint-Pierre est sans aucun doute le plus méconnu. 
 
-![image](assets/fr/018.webp)
+![L’Abbé de Saint-Pierre](assets/fr/018.webp)
 
 C’est un peu de sa faute, parce qu’il a beaucoup, beaucoup écrit, et qu’il est assez pénible à lire, se répétant sans cesse. Jean-Jacques Rousseau essaya de résumer ses ouvrages ; il commença à le faire, mais abandonna assez vite cette tâche, car il comprit qu’elle était au-dessus de ses forces. Au milieu du XIXe siècle, Gustave de Molinari a fait beaucoup d’honneur à l’Abbé de Saint-Pierre en publiant sur lui un ouvrage complet, dans lequel il rend hommage au pacifiste et à l’économiste qu’était l’Abbé de Saint-Pierre. Mais cela n’a pas suffi pour le faire sortir de l’oubli car il y est encore plongé de nos jours.
 
-![image](assets/fr/019.webp)
+![Portrait de Gustave de Molinari, L’Abbé de Saint-Pierre par Molinari](assets/fr/019.webp)
 
 
 L’Abbé de Saint-Pierre a écrit sur l’économie, mais c’est plutôt comme pacifiste que l’on s’intéresse d’habitude à lui. Il est l’auteur d’un Projet de paix perpétuelle, qui est antérieur à celui, bien connu, d’Emmanuel Kant.
 
-![image](assets/fr/020.webp)
+![L’Abbé de Saint-Pierre, « Projet pour rendre la paix perpétuelle en Europe »](assets/fr/020.webp)
 
 Il y montre que les guerres sont destructives pour ceux qui les perdent comme pour ceux qui les gagnent, et même pour ceux qui n’y participent pas, car leur commerce en est atteint. 
 
@@ -242,15 +242,15 @@ Pour lutter contre le fléau de la guerre, il recommande la constitution d’une
 
 Il y a aussi, dans la vie de l’Abbé de Saint-Pierre, un fait qui illustre bien l’intention critique qui est à la base de la démarche du laissez-faire français. Il était entré en 1695 à l’Académie française. Il en fut expulsé en 1718 pour avoir osé critiquer le bilan du règne de Louis XIV. En cela il est à rapprocher de Vauban et de Boisguilbert, qui ont osé parler de la misère populaire cachée sous le faste du règne du Roi Soleil. 
 
-![image](assets/fr/021.webp)
+![Louis XIV, Versailles, galerie des Glaces](assets/fr/021.webp)
 
 L’Abbé de Saint-Pierre avait soutenu que le règne de Louis XIV, apogée du luxe de la cour et de l’esprit de conquête militaire, n’était pas celui d’un roi vertueux. Il refusait d’admettre que Louis XIV puisse mériter le titre de Louis le Grand. 
 
 
 
-Ruiner ses voisins et son peuple en même temps, ce n’est pas de la grandeur, disait-il. L’Académie française, qui avait fini par s’occuper à plein temps de faire des éloges du Roi, sous toutes les formes littéraires possibles, en fut très choquée et prononça à la quasi-unanimité le renvoi de l’Abbé de Saint-Pierre.
+"La grande puissance seule ne fera jamais un grand homme", écrira-t-il plus tard dans ses *Annales politiques*. L’Académie française, qui avait fini par s’occuper à plein temps de faire des éloges du Roi, sous toutes les formes littéraires possibles, en fut très choquée et prononça à la quasi-unanimité le renvoi de l’Abbé de Saint-Pierre.
 
-![image](assets/fr/022.webp)
+![Académie française](assets/fr/022.webp)
 
 En économie, il a toujours suivi le principe de l’utile, comme Bentham plus tard, et a fourni généralement de bons aperçus. Il était, c’est certain, encore imprégné de mercantilisme, à une époque où personne ne s’en était encore pleinement détaché. 
 
@@ -259,7 +259,7 @@ Avant Condillac, dont c’est l’un des principaux mérites, il a énoncé cett
 
 > Quand il se fait une vente entre marchands, le vendeur y gagne et l'acheteur aussi ; car, sans un gain réciproque et réel ou apparent, ni le vendeur ne vendrait à tel prix, ni l'acheteur, de son côté, n'achèterait à tel prix.
 
-![image](assets/fr/023.webp)
+![Première page du « Projet pour perfectionner le commerce de France », une proposition du XVIIIe siècle](assets/fr/023.webp)
 
 
 Il a aussi mis l’accent, avant Vincent de Gournay, sur les vertus du travail et sur la nécessité de le laisser attractif. "Tout travail est pénible, dit l’Abbé de Saint-Pierre, et lorsque l'homme voit que son travail ne lui rapporte pas ou ne lui rapporte pas suffisamment, il demeure oisif et ne se donne pas de peines inutiles." Ce même propos sera repris par le Marquis d’Argenson, par Vincent de Gournay et par les physiocrates pour s’opposer aux règlements tatillons et au système corporatif. Les corporations et les règlements, dirent-ils, découragent le travailleur, lui causent des peines inutiles, et le poussent finalement dans l’oisiveté, qu’il finit par trouver préférable à une activité productive exercée dans ces conditions.
@@ -271,7 +271,7 @@ Il a aussi mis l’accent, avant Vincent de Gournay, sur les vertus du travail e
 
 Le Marquis d’Argenson est un fondateur oublié de la doctrine du laissez-faire. 
 
-![image](assets/fr/024.webp)
+![Marquis d’Argenson, Laissez-faire, laissez-passer](assets/fr/024.webp)
 
 Il a été redécouvert par August Oncken, auteur d’un livre sur la doctrine du laissez-faire laissez-passer, qui conclut au rôle majeur joué par le Marquis d’Argenson dans la naissance de cette idée.
 
@@ -280,7 +280,7 @@ Il a été redécouvert par August Oncken, auteur d’un livre sur la doctrine d
 René-Louis Voyer, Marquis d’Argenson, est né en 1694. Il commença dans la politique en servant en tant que conseiller au parlement, puis au Conseil d’État. 
 Trente ans avant Adam Smith, le Marquis d’Argenson défendit les mérites de la division du travail et de la spécialisation. 
 
-![image](assets/fr/025.webp)
+![Manufacture d’épingles, planche de l’« Encyclopédie » de Diderot et d’Alembert](assets/fr/025.webp)
 
 Il critiqua fortement les règlements qui tendaient, disait-il, à modifier les préférences qu’on faisait dans chaque lieu. Ainsi il s’étonnait qu’on voulait faire fabriquer à Tours, une ville pauvre à l’époque, des draps et des velours aussi beaux qu’à Gènes, ville prospère, connue pour son luxe. Il concluait : "Il faut laisser à chaque lieu le choix des manufactures qui lui sont propres. Liberté ! Liberté !" 
 
@@ -288,15 +288,15 @@ Il ne manqua pas non plus de reconnaître un autre principe central chez Smith, 
 
 Avant Adam Smith, il comprenait que l’intérêt personnel bien entendu menait à l’intérêt général par la construction d’un ordre naturel spontané. 
 
-![image](assets/fr/026.webp)
+![Portrait d’Adam Smith](assets/fr/026.webp)
 
 Il comparait ainsi la société à une ruche d’abeilles où chaque où chaque insecte agit selon son instinct. Il résulte de leurs actions, disait-il précisément, un grand amas pour les besoins de la petite société ; mais cela ne s’est pas opéré par des ordres, ou des généraux, qui aient obligé chaque individu à suivre les vues de leur chef." Une telle formulation est la plus proche que l’on trouve dans les écrits économiques français de la célèbre main invisible d’Adam Smith.
 
-Le Marquis d’Argenson fut toujours outré des idées que partageaient les ministres de l’époque. La seule question qu’ils posaient était : faut-il réglementer de cette manière ou de cette manière, conduire l’économie dans telle direction ou dans telle autre ?  N’y aurait-il pas lieu d’examiner auparavant, leur répondit le Marquis d’Argenson, s’il convient de diriger toutes ces choses, ou de les laisser aller d’elles-mêmes ?
+Le Marquis d’Argenson fut toujours outré des idées que partageaient les ministres de l’époque. La seule question qu’ils posaient était : faut-il réglementer de cette manière ou de cette manière, conduire l’économie dans telle direction ou dans telle autre ?  N’y aurait-il pas lieu d’examiner auparavant, leur répondit le Marquis d’Argenson, s’il convient de diriger toutes ces choses avec autant de soin et d’inquiétude qu’on le propose, ou de les laisser aller d’elles-mêmes, en se contentant de les protéger ?
  
-À vrai dire, le Marquis d’Argenson s’étonnait qu’on ait tant de mal à comprendre ou plutôt à voir les mauvais effets des règlements de toute sorte sur l’économie. Il suffisait selon lui d’ouvrir les yeux pour les voir. Que de choses vont encore passablement aujourd’hui, notait-il amèrement, par la seule raison qu’elles ont échappé jusqu’à présent aux lois. Parfois, il désespérait de voir ses idées si peu comprises. 
+À vrai dire, le Marquis d’Argenson s’étonnait qu’on ait tant de mal à comprendre ou plutôt à voir les mauvais effets des règlements de toute sorte sur l’économie. Il suffisait selon lui d’ouvrir les yeux pour les voir. Que de choses vont encore passablement aujourd’hui, notait-il amèrement, par la seule raison qu’elles ont échappé jusqu’à présent à une prétendue police législative. Parfois, il désespérait de voir ses idées si peu comprises. 
 
-![image](assets/fr/027.webp)
+![Marquis d’Argenson, « Journal et mémoires »](assets/fr/027.webp)
 
 L’idéal de politique économique qu’il défendait s’inscrivait donc contre les tendances de son époque. Son idéal définissait pour l’État un rôle essentiellement négatif. "Le retranchement des obstacles est tout ce qu’il faut au commerce, écrit-il. Il ne demande à la puissance publique que de bons juges, la punition du monopole, une égale protection à tous les citoyens, des monnaies invariables, des chemins et des canaux." C’était la définition de l’Etat minimal, qui allait être un des socles de la tradition française en économie politique.
 
@@ -315,13 +315,13 @@ Sur la question du commerce des subsistances, le Marquis d’Argenson n’avait 
 
 Vincent de Gournay est l’un des premiers représentants du laissez-faire en France et l’un de ses premiers défenseurs dans l’administration publique et dans les cercles intellectuels. Il mérite, à ce titre, une mention plus que conséquente dans l’histoire des idées, mention qui lui est encore rarement faite. J’ai essayé pour ma part de signaler ses mérites dans un récent livre.
 
-![image](assets/fr/028.webp)
+![Benoît Malbranque, « Vincent de Gournay »](assets/fr/028.webp)
 
 Fils de commerçant, devenu commerçant lui-même, Gournay a acquis une grande fortune avant d’obtenir un poste dans l’administration. Au sein du Bureau du commerce, il milita avec ferveur pour la liberté du travail et la liberté du commerce.
 Mêlé avec tous les grands économistes de son temps, Gournay a cependant peu écrit, ou plutôt peu publié. Il composa surtout des lettres administratives, des mémoires non rendus publics ou publiés par d’autres auteurs après retouches. 
 On a de lui (1) des Remarques sur une traduction d’un ouvrage de l’économiste anglais Josiah Child ; 
 
-![image](assets/fr/029.webp)
+![Couverture des « Traités sur le commerce » de Josiah Child avec les remarques de Gournay, et deux pages des observations de Gournay](assets/fr/029.webp)
 
 (2) des "Observations" insérées dans l’Examen des avantages et des désavantages de la prohibition des toiles peintes ; 
 
@@ -347,7 +347,7 @@ Enfin, Gournay remarquait qu’en Angleterre et en Hollande, deux pays plus pros
 
 Sur ces différents points, Gournay a participé au débat d’idées au milieu du dix-huitième siècle. Sa défense de la liberté du travail est antérieure de dix ans à celle des Physiocrates, de vingt ans à celle d’Adam Smith. Cependant, c’est sur Turgot que Vincent de Gournay eut l’influence la plus visible. Gournay prit sous son aile le jeune Turgot et le forma à ses idées.
 
-![image](assets/fr/030.webp)
+![Portrait de Turgot](assets/fr/030.webp)
 
 Plus tard, le futur ministre de Louis XVI composa un Eloge de Gournay en l’honneur de son ami défunt. Et si Turgot ne se rangea jamais complètement à la physiocratie de François Quesnay, c’est qu’il conservait un attachement invincible à son premier maître, Vincent de Gournay.
 
@@ -358,11 +358,11 @@ Plus tard, le futur ministre de Louis XVI composa un Eloge de Gournay en l’hon
 
 Sur l’époque des débuts de la science économique, l’histoire a surtout retenu le souvenir de la première école de pensée, la Physiocratie de François Quesnay et de ses disciples. Dix ans auparavant, il avait toutefois existé un autre groupe, plus informel, mais tout aussi important, autour de l’économiste Vincent de Gournay.
 
-![image](assets/fr/031.webp)
+![Le cercle de Vincent de Gournay](assets/fr/031.webp)
 
 Comme nous l’avons vu lors de la précédente leçon, Gournay était fasciné par l’exemple des nations étrangères comme l’Angleterre et la Hollande. Il avait la même admiration pour leurs économistes, comme Josiah Child, Jean de Witt ou David Hume.
 
-![image](assets/fr/032.webp)
+![Portrait de David Hume](assets/fr/032.webp)
 
 C’est ce qui l’incita à traduire et à faire traduire ces écrits économiques.
 
@@ -370,7 +370,7 @@ Or il s’avérait que sa position dans la haute administration permettait à Go
 
 Grâce à la collaboration de plusieurs membres du cercle de Gournay, de nombreux auteurs publièrent aussi des écrits sous leur nom. Ces livres, ainsi que les traductions, eurent un véritable succès. On peut citer notamment l’Essai sur la police générale des grains de Herbert (6 éditions en 4 ans),
 
-![image](assets/fr/033.webp)
+![Abbé Gabriel-François Coyer, « La Noblesse commerçante », Essai sur la police générale des grains (1755)](assets/fr/033.webp)
 
 la Noblesse commerçante de Coyer (5 éditions en 2 ans),
 
@@ -380,17 +380,17 @@ les Remarques sur les avantages et les désavantages de l’Angleterre par Pluma
 
 On doit aussi au cercle de Gournay d’avoir lancé la publication de l’Essai sur la nature du commerce en général de Richard Cantillon. 
 
-![image](assets/fr/034.webp)
+![Richard Cantillon, « Essai sur la nature du commerce en général »](assets/fr/034.webp)
 
 Ce livre, composé vers 1730, était resté à l’état de manuscrit à la mort de l’auteur. C’est Gournay, aidé par ses amis économistes, qui en assura la publication en 1755. Selon l’Abbé Morellet, membre du cercle, Gournay en recommanda la lecture à tous les économistes qu’il connaissait.
 
 Ces productions intellectuelles du cercle de Gournay ont eu un impact considérable sur l’histoire des idées. À ce titre, le cercle de Gournay est à placer aux origines de la science économique en France. Christine Théré, de l’INED, a travaillé sur les publications économiques dans l’histoire, et elle montre que pas moins de 349 ouvrages d’économie furent publiés entre 1750 et 1759, contre seulement 83 entre 1740 et 1749. Cette révolution, dans la décennie 1750, est à mettre en grande partie au crédit du cercle de Gournay.
 
-![image](assets/fr/035.webp)
+![Première page de « Édition économique et auteurs, 1566-1789 »](assets/fr/035.webp)
 
 Pour diffuser le goût des discussions économiques dans la population française, Gournay et ses amis travaillèrent à rendre ces questions accessibles en utilisant le roman. C’est ainsi qu’après un Mémoire sur les corps de métiers, critiquant les corporations, Gournay et Cliquot-Blervache aidèrent l’Abbé Coyer à écrire le texte connu sous le nom de Chinki : histoire cochinchinoise applicable à d’autres pays. 
 
-![image](assets/fr/036.webp)
+![Abbé Gabriel-François Coyer, « Chinki »](assets/fr/036.webp)
 
 Il s’agit d’un court roman dans lequel le personnage principal, Chinki, abandonne ses terres à cause de la fiscalité excessive et cherche à trouver un travail artisanal pour ses enfants en ville. Or tous les métiers leur sont fermés à cause des règlements abusifs des corporations et il va ainsi de déception en déception, le tout avec humour.
 
@@ -403,11 +403,11 @@ Le cercle de Gournay est donc à l’origine d’une intense activité de public
 
 La France a connu deux grands Mirabeau, le père et le fils, mais un seul est rentré dans l’histoire. Est resté célèbre en effet le fils Mirabeau, tribun révolutionnaire, l’une des personnalités centrales des évènements de la Révolution française. 
 
-![image](assets/fr/037.webp)
+![Débat aux États généraux, France, 1789](assets/fr/037.webp)
 
 Par son talent et sa place dans l’histoire de France, il a fait oublier son père économiste, pilier de l’école de François Quesnay, dont il avait été, dès 1758, son premier membre.
 
-![image](assets/fr/038.webp)
+![Portrait de Mirabeau, Mirabeau, « L’Ami des hommes »](assets/fr/038.webp)
 
 Le Marquis de Mirabeau avait d’ailleurs connu une immense célébrité avant même son adhésion à la Physiocratie. C’était en 1757, un an avant sa rencontre avec Quesnay, de par un livre intitulé L’Ami des Hommes. Traité de la population. 
 
@@ -416,13 +416,13 @@ Le Marquis de Mirabeau avait d’ailleurs connu une immense célébrité avant m
 Ce fut un immense succès, peut-être le plus grand succès de l’histoire pour un livre d’économie. On compta en effet pas moins de 20 éditions de 1757 à 1760, pour ce livre que le public attribua d’abord à Montesquieu, frappé par la qualité des raisonnements. Le dauphin, père de Louis XVI, prétendait savoir le livre par cœur, et ce fut pendant quelques mois une lecture à la mode à Versailles.
 
 
-Aujourd’hui c’est un livre qu’on ne lit plus, mais qui est souvent cité ; et déjà au XIXe siècle Edmond Roussel disait : 
+Aujourd’hui c’est un livre qu’on ne lit plus, mais qui est souvent cité ; et déjà au XIXe siècle Edmond Rousse écrivait : 
 
 > L’Ami des Hommes est un de ces livres dont tout le monde parle, que presque personne ne connaît, et que dans chaque génération, un courageux citoyen devrait lire … pour en dispenser tous les autres. 
 
 En ce début de sa carrière d’économiste, Mirabeau s’inspirait de Richard Cantillon. Il possédait en effet depuis 15 ans un manuscrit de son Essai sur la nature du commerce en général, qu’il avait analysé et commenté patiemment.
 
-![image](assets/fr/039.webp)
+![Richard Cantillon, « Essai sur la nature du commerce en général »](assets/fr/039.webp)
 
  L’Ami des Hommes fut d’ailleurs, aux origines, conçu comme un simple commentaire de l’Essai de Cantillon. Mais comme Mirabeau était un esprit un peu éclectique, c’est-à-dire, en clair, un peu fou, il a très vite dérivé de son plan. Finalement, dans l’Ami des Hommes, Mirabeau parle tout simplement de toutes les questions économiques qu’il connait, en s’éloignant de temps en temps de Cantillon. C’est un livre difficile à lire, au plan farfelu et avec des digressions à chaque chapitre.
 Mirabeau avouait lui-même que c’était un chaos et que son style était apocalyptique. 
@@ -437,7 +437,7 @@ Dans ce chaos qu’est l’Ami des Hommes, quelques idées sont à noter :
 *Il se plaint de la condition du peuple et notamment des paysans*
 *Enfin il défend la liberté du commerce et la fraternité des nations dans la paix*
 
-![image](assets/fr/040.webp)
+![Les doctrines économiques et sociales du marquis de Mirabeau](assets/fr/040.webp)
 
 
 De ce point de vue, pourtant, il est difficile de classer le Mirabeau de l’Ami des Hommes dans une catégorie comme le libéralisme ou l’antilibéralisme, car il oscille constamment, et souvent sans s’en apercevoir, entre l’un et l’autre. Assez souvent le libéralisme domine cependant, et il a des phrases éclair comme celle-ci : 
@@ -446,13 +446,13 @@ De ce point de vue, pourtant, il est difficile de classer le Mirabeau de l’Ami
 
 Auréolé du plus grand succès, Mirabeau est courtisé. François Quesnay, qui vient de s’intéresser à l’économie, le fait venir à Versailles dans son entresol. 
 
-![image](assets/fr/041.webp)
+![François Quesnay](assets/fr/041.webp)
 
 Ils débattent furieusement et finalement, chose qui normalement n’arrive jamais dans des débats, Mirabeau avoue platement s’être trompé. Il se range aux idées de Quesnay et se dit prêt à en être le propagateur. 
 
 Ensemble, ils forment le noyau dur de ce qui deviendra l’école physiocratique, grâce aux recrues régulières qu’ils feront. Dès après la conversion de Mirabeau, Quesnay l’utilise pour défendre ses idées fiscales : ce sera la Théorie de l’Impôt, pour lequel Mirabeau est envoyé quelques jours à la prison de Vincennes, puis exilé à Bignon. 
 
-![image](assets/fr/042.webp)
+![Pierre Samuel Dupont de Nemours, Mirabeau, « Théorie de l’impôt »](assets/fr/042.webp)
 
 Par la suite, Mirabeau fera beaucoup pour recruter des nouveaux membres pour l’école de Quesnay. Il parvint à convaincre notamment le jeune Dupont de Nemours. 
 
@@ -469,7 +469,7 @@ Tout au long de sa vie, Mirabeau est resté un écrivain infatigable. Il est l�
 
 François Quesnay est l’un des économistes français les plus célèbres. 
 
-![image](assets/fr/043.webp)
+![Portrait gravé de François Quesnay à côté de son « Tableau économique »](assets/fr/043.webp)
 
 Son nom est cité dans tous les manuels d’économie et d’histoire de la pensée économique. Ils indiquent sur lui qu’il a composé le Tableau économique pour représenter schématiquement l’économie, qu’il fut le chef de l’école des Physiocrates, et qu’il s’est trompé en pensant que seule la terre est productive — et qu’enfin Adam Smith est venu pour rétablir la vérité. C’est à peu de chose près le résumé des manuels au sujet de François Quesnay. 
 
@@ -485,14 +485,14 @@ Il devient célèbre en 1730, à 36 ans, en s’opposant à la saignée, pratiqu
 
 En 1740, il devient secrétaire de l’Académie de chirurgie. En 1748, il a 54 ans quand il devient le médecin personnel de Mme de Pompadour. Il s’installe à Versailles.
 
-![image](assets/fr/044.webp)
+![François Quesnay](assets/fr/044.webp)
 
 Il fut très lié à Mme de Pompadour. Quesnay dira même, au moment où on annonçait la disgrâce de la favorite, qu’il ne voudrait pas rester médecin à Versailles sans elle : "J’ai été attachée à Mme de Pompadour dans sa prospérité ; je le serai dans sa disgrâce."
 
 Il publie alors plusieurs livres médicaux : Traité sur la Suppuration (1749), Traité sur la gangrène (1749), Traité des fièvres continues (1753), trois ouvrages plusieurs fois réédités de son vivant.
 À 60 ans, initié aux discussions économiques à la mode à l’époque, il commence à écrire sur l’économie. En 1755, il écrit l’article Fermiers et Grains pour l’Encyclopédie. 
 
-![image](assets/fr/045.webp)
+![Volume de l’Encyclopédie ouvert au portrait de d’Alembert, et page de titre de la « Théorie de l’impôt »](assets/fr/045.webp)
 
 Ils paraissent en 1757. La même année il rencontre le célèbre Mirabeau et parvient à le convaincre à ses idées : le noyau de la Physiocratie est formé. Quesnay compose ensuite le Tableau économique, imprimé sur les presses royales, sous les yeux du roi, dit-on, au château de Versailles.Dès lors il reçoit régulièrement économistes et philosophes dans son entresol versaillais et ils y discutent librement. Quesnay collabore à la Théorie de l’impôt de Mirabeau, parue en 1759. 
 
@@ -502,13 +502,13 @@ La censure intervient, Mirabeau est envoyé en prison, et Quesnay est réprimand
 
 Il en trouve rapidement : Baudeau, Dupont de Nemours, Le Trosne, Mercier de la Rivière, etc. Ce sont ces hommes qui vont diffuser et populariser la pensée du maître Quesnay. Cependant celui-ci, qui avait besoin de disciples, n’était pas pleinement satisfait de l’aspect sectaire de son groupe. Témoin de cela ses lettres à Mirabeau, où il lui dit : 
 
-> Pensez par vous-mêmes. Je me suis aperçu que mes misérables brouillons vous rendaient paresseux. Pensez à votre tour. Vous en savez autant que moi.
+> J’ai remarqué que mes misérables brouillons vous rendaient paresseux. Pensez à votre tour. Vous en savez autant que moi.
 
 Cependant ces disciples furent très dévoués à Quesnay et ont beaucoup servi à sa popularité. Quand il meurt, Mirabeau prononce son éloge funèbre et dit : "Nous avons perdu notre père, car nous lui devions tout." En vérité, c’est Quesnay qui leur devait tout : car sans eux il se retrouvait coincé à Versailles, où sa pensée avait de quoi séduire ou inquiéter, mais qui n’intéressait pas grand monde.
 
 Grâce à l’activité de ses collaborateurs, ses idées avaient une tribune : d’abord des journaux, le Journal de l’Agriculture et les Ephémérides du Citoyen. 
 
-![image](assets/fr/046.webp)
+![« Physiocratie », recueil d’articles de Quesnay, 1768, « Éphémérides du citoyen », journal officiel des physiocrates](assets/fr/046.webp)
 
 Ensuite des ouvrages : outre les livres des disciples, un recueil important qui paraît en 1768 et auquel Dupont de Nemours donne le titre "Physiocratie".
 
@@ -529,7 +529,7 @@ La Physiocratie a été à la mode en France, mais aussi en Europe, pendant à p
 
 Ses origines peuvent être trouvées dans le développement des idées économiques au cours de la décennie 1750. De ce point de vue, plusieurs auteurs ont permis un passage de relai entre Boisguilbert et ceux qu’on nommera les Physiocrates. Comme nous l’avons étudié précédemment, Vincent de Gournay et son cercle d’économistes furent à l’origine de nombreuses publications, qui transmirent aux Français les enseignements économiques venus de l’étranger ainsi que la passion pour l’économie. Le fond de la doctrine des physiocrates se retrouvait déjà, en germes, dans plusieurs livres, notamment le Détail de la France de Boisguilbert et l’Essai sur la nature du commerce en général de Cantillon. 
 
-![image](assets/fr/047.webp)
+![Boisguilbert, « Détail de la France », Cantillon, « Essai sur la nature du commerce en général »](assets/fr/047.webp)
 
 
 
@@ -540,7 +540,7 @@ Il restait à faire de cette masse d’idées une doctrine précise et complète
 
 Nous sommes en 1756 ; l’histoire de la Physiocratie peut dès lors commencer. François Quesnay, chirurgien devenu médecin personnel de Mme de Pompadour, la favorite de Louis XV, invite Mirabeau à Versailles pour débattre de ses idées économiques. 
 
-![image](assets/fr/048.webp)
+![Quesnay, Tableau économique de Quesnay, Mirabeau, « Théorie de l’impôt »](assets/fr/048.webp)
 
 Au bout de la discussion, Mirabeau se range aux idées de Quesnay. Dès lors ils vont écrire : Quesnay produit un Tableau économique (1758) schématisant la circulation des richesses dans l’économie, et les deux publient ensemble la Théorie de l’impôt (1759).
 
@@ -549,21 +549,21 @@ Au bout de la discussion, Mirabeau se range aux idées de Quesnay. Dès lors ils
 
 
 
-L’accueil fait à leurs efforts n’est pas excellent. À la Cour, c’est l’indifférence qui prédomine. Le Roi reconnaît le goût de Quesnay pour les théories et l’appelle avec fierté "mon penseur". Mais outre cette marque d’affection, les travaux des deux économistes se soldent sur un échec. Avec la Théorie de l’impôt, ils parviennent même à se mettre à dos les administrateurs de l’impôt, durement critiqués dans le livre. Ceux-ci réclament et obtiennent que Mirabeau soit envoyé en prison. Madame de Pompadour l’en sortira mais il continuera quelques semaines un exil sur ses terres de Bignon. 
+L’accueil fait à leurs efforts n’est pas excellent. À la Cour, c’est l’indifférence qui prédomine. Le Roi reconnaît le goût de Quesnay pour les théories et l’appelle avec fierté "le Penseur". Mais outre cette marque d’affection, les travaux des deux économistes se soldent sur un échec. Avec la Théorie de l’impôt, ils parviennent même à se mettre à dos les administrateurs de l’impôt, durement critiqués dans le livre. Ceux-ci réclament et obtiennent que Mirabeau soit envoyé en prison. Madame de Pompadour l’en sortira mais il continuera quelques semaines un exil sur ses terres de Bignon. 
 
-![image](assets/fr/049.webp)
+![Portrait de Madame de Pompadour](assets/fr/049.webp)
 
 La première moitié de la décennie 1760 se passe donc dans un certain silence. À cause de sa position à Versailles, Quesnay est contraint de ne plus écrire, du moins de ne rien publier de son nom. Mirabeau, déjà condamné une fois, est prévenu, et il n’ignore pas que la favorite du Roi ne pourra pas éternellement lui sauver la mise.
 
 Après ce silence passager, les deux économistes commencent à recruter des disciples : c’est là l’unique solution pour populariser leurs idées. Dès 1765, les succès sont frappants. Dupont de Nemours, Abeille, Mercier de la Rivière, Le Trosne, Baudeau, rejoignent rapidement les rangs. Ils forment une école : ils ont leur journal, les Éphémérides du Citoyen, et se réunissent même chaque mardi chez Mirabeau.
 
-![image](assets/fr/050.webp)
+![Éphémérides du citoyen, journal officiel des physiocrates](assets/fr/050.webp)
 
 Entre 1765 et 1775, les Physiocrates, ainsi réunis, seront au sommet de leur gloire. Le monde littéraire n’a d’yeux que pour eux, ce qui permet la diffusion de leurs idées. On les appelle les économistes, ou la "secte" des économistes pour les tourner en dérision. Quoiqu’il en soit, leur célébrité est totale. Après un voyage à Metz, en 1774, M. de Vaublanc notera dans ses Mémoires son étonnement : autour de lui, les gens parlaient d’économie et raisonnaient comme les élèves de Quesnay. "C’était à la mode, dit-il. Tout le monde était économiste."
 
 Dès 1770, cependant, leur audience a commencé à s’affaiblir. Le groupe connait ses premières défections et résiste de moins en moins bien aux critiques, qui sont nombreuses : Condillac, Mably, Voltaire, Galiami, Linhuet, Graslin et même Adam Smith en Ecosse. 
 
-![image](assets/fr/051.webp)
+![Bandeau de portraits et de pages de titre des auteurs des Lumières qui critiquèrent les physiocrates, Voltaire à gauche](assets/fr/051.webp)
 
 Leur journal ne paraît plus régulièrement. C’est la fin de la période active du mouvement.
 
@@ -576,7 +576,7 @@ La Physiocratie continuera cependant à avoir une influence jusque sous la Révo
 
 Le terme Physiocratie, signifiant "gouvernement par la nature", a été inventé par Dupont de Nemours et donné comme titre à un recueil d’articles de Quesnay publié en 1768. 
 
-![image](assets/fr/052.webp)
+![Physiocratie, recueil d’articles de Quesnay, 1768](assets/fr/052.webp)
 
 C’est là une formule obscure. Aucun élève de Quesnay ne nous en a fourni la véritable signification. 
 Cela étant, leur système de pensée était loin d’être obscur. Il était en fait articulé autour de quelques principes très clairs, que nous énoncerons ici.
@@ -587,7 +587,7 @@ Cette première idée est celle qui a retenu l’attention des historiens. Aujou
 
 Cependant, on ne peut pas critiquer les Physiocrates d’ avoir accordé une importance démesurée à l’agriculture, puisqu’au milieu du XVIIIe siècle, l’agriculture emploie 90% de la population et forme la base de l’économie française.
 
-![image](assets/fr/053.webp)
+![Jean-François Millet, « Paysans »](assets/fr/053.webp)
 
 L’idée des Physiocrates est d’ailleurs subtile. Selon eux, il existe une différence entre la production et le gain. L’industriel et le négociant peuvent gagner : mais il n’y a que l’agriculteur qui produit, car la production est une création de matière utile, plutôt qu’une addition d’utilité sur une matière préexistante.
 
@@ -597,7 +597,7 @@ On doit aussi chercher à comprendre pourquoi ils ont rejeté comme improductive
 
 Aujourd’hui, pour insulter quelqu’un, on dit qu’il n’est pas démocrate. Et si les historiens pardonnent à la rigueur aux physiocrates leur conception de la productivité unique des terres, ils ne pardonnent pas leur opposition à la démocratie, surtout qu’ils viennent à l’époque de l’apogée de cette idée. Au milieu du siècle des Lumières, et jusqu’à la veille de la Révolution, les Physiocrates représentent pour eux les ennemis du progrès.
 
-![image](assets/fr/054.webp)
+![Tocqueville, « L’Ancien Régime et la Révolution »](assets/fr/054.webp)
 
 Tocqueville a insisté sur cette idée :
 
@@ -606,7 +606,7 @@ Tocqueville a insisté sur cette idée :
 
 Libéraux en économie, les Physiocrates ne l’étaient donc pas en matière politique. Quesnay écrit en effet dans ses Maximes : "Que l’autorité souveraine soit unique et supérieure à tous les individus de la société et à toutes les entreprises injustes des intérêts particuliers." Et plus loin, dans la même maxime : "Le système des contre-force dans un gouvernement est une opinion funeste, qui ne laisse apercevoir que la discorde entre les grands et l’accablement des petits." 
 
-![image](assets/fr/055.webp)
+![Louis XVI](assets/fr/055.webp)
 
 Les Physiocrates, Tocqueville le remarque bien, ont repoussé la démocratie dès qu’ils en ont aperçu les formes. Ils sont sceptiques envers la démocratie : ce sera une constante dans l’économie politique française. Car la démocratie est loin d’être un système parfait : c’est potentiellement l’oppression des minorités par la majorité ; elle peut être un instrument d’usurpation, de tyrannie et de spoliation.
 
@@ -615,7 +615,7 @@ Les Physiocrates, Tocqueville le remarque bien, ont repoussé la démocratie dè
 
 Pour vivre, l’homme doit pouvoir travailler librement et conserver pour lui le produit de son travail. Telle est la conception des Physiocrates. La propriété, ainsi, est le fondement des sociétés. L’Etat a reçu pour seule mission de protéger les possessions légitimes des individus. En outre, du point de vue économique, affirment les physiocrates, l’inviolabilité de la propriété encourage le travail et l’effort et est une condition du progrès économique.
 
-![image](assets/fr/056.webp)
+![Millet, « L’Angélus »](assets/fr/056.webp)
 
 Quesnay l’exprime dans des termes très clairs : "Que la propriété des biens-fonds et des richesses mobilières soit assurée à ceux qui en sont les possesseurs légitimes, car la sûreté de la propriété est le fondement essentiel de l’ordre économique et de la sûreté de la société ; c’est la sûreté de la possession permanente qui provoque le travail et l’emploi des richesses à l’amélioration et à la culture des terres et aux entreprises du commerce et de l’industrie." 
 
@@ -624,7 +624,7 @@ Quesnay l’exprime dans des termes très clairs : "Que la propriété des biens
 
 Dans ses maximes déjà citées, Quesnay affirme : "Que l’on maintienne l’entière liberté du commerce, car la police du commerce intérieur et extérieur la plus sûre, la plus exacte, la plus profitable à la nation et à l’État consiste dans la pleine liberté de la concurrence."
 
-![image](assets/fr/057.webp)
+![Le port de Bordeaux au XVIIIe siècle](assets/fr/057.webp)
 
 Les Physiocrates reconnaissent que quand l’Etat est intervenu dans le commerce des marchandises, et notamment du blé, il a causé plus de mal que de bien. Il faut reconnaître, disent-ils, que l’autorité n’arrivera jamais à administrer le commerce aussi bien que le font les individus, car il faudrait qu’elle puisse suivre chaque besoin, réagir à chaque évolution de la demande ou de l’offre. Tout cela est bien au-dessus des forces d’un gouvernement même le plus sage qu’on puisse concevoir. Il faut donc laisser faire, laisser passer.
 
@@ -647,13 +647,13 @@ La défense de leurs idées, dans des livres, des brochures et dans leur journal
 
 À l’étranger, le succès se fait jour très tôt. En Allemagne, le margrave de Bade s’intéresse de près aux idées physiocratiques et entretient une correspondance suivie avec Mirabeau et Dupont de Nemours. 
 
-![image](assets/fr/058.webp)
+![Portrait de Charles-Frédéric, grand-duc de Bade](assets/fr/058.webp)
 
 Il charge l’économiste Johann August Schlettwein, physiocrate convaincu, de mettre en place une réforme fiscale et la libéralisation du commerce des grains. En avril 1770, une première expérimentation eut lieu dans le petit village de Dietlingen. Les villageois paraissent avoir accueilli avec enthousiasme les mesures, mais les fonctionnaires en place en étaient peu partisans, ce qui retarda l’opération générale. 
 
 En Russie, Catherine II préparait une réforme de la législation et demanda à Diderot de lui envoyer un brillant esprit pour l’épauler. 
 
-![image](assets/fr/059.webp)
+![Catherine II de Russie, Mercier de la Rivière, « L’Ordre naturel et essentiel des sociétés politiques »](assets/fr/059.webp)
 
 Marqué par la lecture de L’ordre naturel et essentiel des sociétés politiques, paru en 1767, il lui envoya son auteur, le physiocrate Mercier de la Rivière. 
 
@@ -665,19 +665,19 @@ En Suède, avec Gustave III, et en Italie, avec Léopold de Toscane, les Physioc
 
 En France, les Physiocrates connurent un succès flamboyant avec la nomination de Turgot au poste de Contrôleur général des finances en 1774. 
 
-![image](assets/fr/060.webp)
+![Portrait de Turgot](assets/fr/060.webp)
 
 Conscient de la perte de notoriété qu’ils étaient en train de connaître, Turgot ne se présenta jamais comme l’un des fidèles disciples des Physiocrates — ni d’ailleurs comme un encyclopédiste, quoiqu’il en était un, parce qu’ils étaient détestées par les membres du Clergé. Au pouvoir, Turgot composa six fameux édits qui forment un début d’application pratique du programme physiocratique : la liberté du commerce, la liberté du travail, la fin des monopoles. 
 
-![image](assets/fr/061.webp)
+![Édit royal](assets/fr/061.webp)
 
 Lors de la Révolution française, les Physiocrates n’étaient plus très nombreux. Après la mort du marquis de Mirabeau, le 13 juillet 1789 — tout un symbole —, il ne restait plus qu’Abeille, d’ailleurs éloigné désormais de la Physiocratie, et Dupont de Nemours, qui y resta toujours fidèle. Nommé à l’Assemblée, Dupont de Nemours porta la voix de la physiocratie et demanda des réformes économiques en faveur de la propriété et de la liberté du commerce. 
 
-![image](assets/fr/062.webp)
+![Convocation des États généraux à Versailles en 1789](assets/fr/062.webp)
 
 Il lutta aussi, sans succès, contre les assignats. Malgré cet échec, la pensée physiocratique était encore très présente dans le débat d’idée et influença les premières réalisations de la Révolution. Tout ce que la Révolution fit en faveur des libertés, dira Joseph Rambaud, est dû aux Physiocrates. 
 
-![image](assets/fr/063.webp)
+![Adam Smith, « La Richesse des nations », Joseph Rambaud, « Histoire des doctrines économiques »](assets/fr/063.webp)
 
 Enfin, les Physiocrates ont exercé une grande influence dans l’histoire de la pensée économique. Adam Smith, qui les avait rencontré à Paris lors de son passage en France, s’inspira beaucoup de leurs écrits et songea à dédier son livre La Richesse des Nations à François Quesnay. 
 
@@ -692,7 +692,7 @@ Le chef de file des Physiocrates décéda deux ans avant la parution du livre et
 
 Aux Etats-Unis, on connait bien la société DuPont, aussi appelée "E.I. du Pont de Nemours et compagnie", firme multinationale du domaine de la chimie et de la biologie. 
 
-![image](assets/fr/064.webp)
+![Logo de l’entreprise DuPont et portrait de Dupont de Nemours](assets/fr/064.webp)
 
 Aujourd’hui, son chiffre d’affaires monte à plus de 35 000 milliards de dollars et elle emploie près de 65 000 personnes à travers le monde. Il s’avère que cette entreprise est liée de près au destin de Samuel-Pierre Dupont de Nemours, économiste français de l’école physiocratique. 
 
@@ -700,7 +700,7 @@ Aujourd’hui, son chiffre d’affaires monte à plus de 35 000 milliards de dol
 
 Né en 1739, Samuel-Pierre Dupont de Nemours se rapprocha des Physiocrates dès l’âge de vingt-quatre ans. À l’époque, il se cherchait un peu une vocation, et ayant lu une courte brochure intitulée la Richesse de l’Etat, il entreprit d’en faire la critique, car elle était remplie d’inepties du point de vue économique. Il publia donc des Réflexions sur la Richesse de l’Etat en 1763. Le public vanta cet écrit et des lecteurs lui dirent : "Vous êtes un disciple de Mirabeau !" Or Dupont de Nemours ne connaissait pas Mirabeau. 
 
-![image](assets/fr/065.webp)
+![Marquis de Mirabeau, Journal de l’agriculture, du commerce et des finances](assets/fr/065.webp)
 
 Intrigué, il se mit à lire les écrits de Mirabeau, l’Ami des Hommes et la Théorie de l’impôt. Il rencontra Mirabeau puis Quesnay et intégra leur école. En 1765, on lui proposa de diriger le Journal de l’agriculture, du commerce et des finances, la publication périodique la plus en vue à l’époque dans le domaine des réflexions économiques. 
 
@@ -712,7 +712,7 @@ Les témoignages des membres de l’école physiocrates concordent pour dire que
 
 Dupont de Nemours garda toujours intacte la grande estime qu’il avait pour Quesnay.
 
-![image](assets/fr/066.webp)
+![Quesnay, Journal des Physiocrates](assets/fr/066.webp)
 
 Il dira un jour : "Je n’étais qu’un enfant quand Quesnay me tendit les bras ; c’est lui qui a fait de moi un homme." C’est Quesnay en tout cas qui fit de Dupont de Nemours un économiste majeur sur la scène littéraire de l’époque. Après le Journal de l’agriculture, on lui offrit la direction des Ephémérides du Citoyen, devenues l’organe officiel des Physiocrates. 
 
@@ -720,7 +720,7 @@ Il dira un jour : "Je n’étais qu’un enfant quand Quesnay me tendit les bras
 
 Il a fait de ce recueil périodique un haut lieu de la théorie économique, le soutenant même dans la période de déclin des Physiocrates, en rédigeant de lui-même la presque totalité des derniers volumes. C’est Dupont de Nemours, d’ailleurs, qui inventa le terme "physiocratie", à partir de deux mots grecs signifiant ensemble le gouvernement de la nature. Il utilisa ce terme pour intituler un recueil d’articles de Quesnay, qui paraîtra en 1768, et celui-ci s’imposa finalement dans l’histoire. On sait qu’entre eux, les physiocrates se nommaient les "économistes" et c’est encore comme cela qu’on les appelait sous la Révolution.
 
-![image](assets/fr/067.webp)
+![Turgot, Physiocratie, recueil de textes de Quesnay](assets/fr/067.webp)
 
 Lors du passage de Turgot au ministère, Dupont de Nemours devint son conseiller spécial et fut le seul physiocrate en rapport avec Turgot, celui-ci évitant de fréquenter les autres. 
 
@@ -730,13 +730,13 @@ Au moment de la Révolution, il se fait élire dans le baillage de Nemours et se
 
 Sous la Révolution, il prend les armes en août 1792 pour défendre le Roi au Palais des Tuileries, face à la foule. 
 
-![image](assets/fr/068.webp)
+![Joseph Schumpeter, « Histoire de l’analyse économique », prise du palais des Tuileries en 1792](assets/fr/068.webp)
 
 Le Roi lui dit : "Monsieur Dupont, on vous trouve toujours là où on a besoin de vous !" Après avoir échappé miraculeusement à la Terreur — condamné, il attend d’être guillotiné mais en réchappe suite à la chute de Robespierre —il fut poussé à l’exil sous Napoléon et trouva le bonheur aux États-Unis, où l’un de ses fils fonda, avec l’assistance paternelle, la Dupont company.
 
 
 
-Malgré cette vie bien remplie, pendant laquelle il publia des dizaines et des dizaines d’articles, de brochures et de livres, il est resté jusqu’à ce jour encore assez peu connu. Il paye peut-être le fait d’être resté un Physiocrate convaincu jusqu’à une époque où cette doctrine était entièrement passé de mode. Car en effet, comme l’écrira Schumpeter, Dupont de Nemours resta fidèle à la Physiocratie "tout au long d’une carrière au cours de laquelle les occasions de la renier ne manquèrent pas". C’était un homme de conviction.
+Malgré cette vie bien remplie, pendant laquelle il publia des dizaines et des dizaines d’articles, de brochures et de livres, il est resté jusqu’à ce jour encore assez peu connu. Il paye peut-être le fait d’être resté un Physiocrate convaincu jusqu’à une époque où cette doctrine était entièrement passé de mode. Car en effet, comme l’écrira Schumpeter, Dupont de Nemours conserva "sa fidélité au credo physiocratique tout au long d’une carrière qui offrait toutes les excuses pour l’abandonner". C’était un homme de conviction.
 
 
 # Les Lumières et L'Économie Politique
@@ -749,7 +749,7 @@ Malgré cette vie bien remplie, pendant laquelle il publia des dizaines et des d
 
 Le XVIIIe siècle français voit l’émergence de la science économique et de la première école de pensée économique, la Physiocratie. Adam Smith s’y forme à l’économie et les économistes français sont alors reconnus dans le monde comme des références. Cependant, ce siècle n’est pas resté dans l’histoire comme le siècle de l’économie, mais comme celui de la philosophie. Si le mouvement physiocratique se rattache, dans ses ambitions, à la philosophie des Lumières, l’attitude des philosophes, Diderot et Voltaire en tête, mérite d’être étudiée. Nous verrons que les philosophes des Lumières ont beaucoup aidé la diffusion de l’idée du laissez-faire en France.
 
-![image](assets/fr/069.webp)
+![Adam Smith, Encyclopédie](assets/fr/069.webp)
 
 La plus célèbre des réalisations de la philosophie des Lumières est sans aucun doute l’Encyclopédie de Diderot et d’Alembert. 
 
@@ -759,23 +759,23 @@ Naturellement, les articles économiques furent écrits par des économistes. Po
 
 Dans de nombreux autres articles de l’Encyclopédie, des philosophes, Diderot en tête, défendent l’idéal de la liberté en tout : en religion, en politique, en économie. 
 
-![image](assets/fr/070.webp)
+![Denis Diderot](assets/fr/070.webp)
 
 La liberté du travail, face au système des corporations, est également un thème récurrent à travers les différents articles comme Arts, Métier, Communauté, etc.
 
 Le parcours de Diderot, du point de vue des théories économiques, est curieux. Dans l’Encyclopédie, il se montra toujours grand partisan de la liberté économique et c’est lui qui sollicitera la collaboration des économistes libéraux, comme le prouve encore une lettre où sont énoncés les articles que Turgot pourrait lui composer. Dans les premières années de la Physiocratie, il est un adepte et même un artisan du succès de l’école de Quesnay. En 1769 et 1770, il écrit dans les Ephémérides du Citoyen, au grand dam de ses amis philosophes antilibéraux, comme Melchior Grimm. Très vite, cependant, il prend ses distances avec le groupe. Séduit par l’intelligence survoltée de l’abbé Galiani, il l’aide à publier en français son livre sur le commerce des grains, et le fait en effet publier au moment où Galiani doit repartir en Italie. 
 
-![image](assets/fr/071.webp)
+![Dialogues sur le commerce des blés, par Galiani, Éphémérides du citoyen](assets/fr/071.webp)
 
 
 
 Ce livre représente l’attaque la plus virulente qui fut faite contre les idées des physiocrates et leur porta un coup terrible. Par la suite, Diderot défendra encore Galiani contre l’abbé Morellet, proche des physiocrates, dans l’Apologie de Galiani. Quelques années plus tard, au moment du ministère de Turgot, on voit Diderot applaudir à l’instauration de la liberté du travail par la suppression des corporations. Cette fois-ci, Diderot, le fils d’artisan, se trouve de l’avis des économistes libéraux et écrit une lettre très critique à Galiani, qui disait que la liberté du travail provoquerait en l’espace de vingt ou trente ans la ruine totale de l’industrie française — on sait, avec la Révolution industrielle, ce qu’il est plutôt advenu. Revenu dans le sillage des économistes libéraux, Diderot ne leur inspire plus confiance et reste isolé. Très caractéristique est sa lettre à Dupont de Nemours, en 1774, dans laquelle il écrit : "Vous aviez autrefois de l'amitié pour moi ; à présent vous n'en avez plus, parce que vous êtes si occupé que vous n'avez plus le temps d'aimer personne." 
 
-![image](assets/fr/072.webp)
+![Portrait de Voltaire, souriant, en habit gris galonné d’or, un livre à la main](assets/fr/072.webp)
 
 Voltaire connut un parcours similaire, à cause de l’absence de solidité dans les idées qu’il pouvait avoir sur l’économie. Admirateur de Vincent de Gournay, correspondant des économistes (Dupont de Nemours et Turgot notamment), il admire le travail des physiocrates notamment leur défense de l’agriculture. Il les encense dans une Diatribe à l’auteur des Ephémérides. Cependant il critiquera leur théorie fiscale de l’impôt unique sur les terres dans un livre, L’homme aux quarante écus, qui fit également beaucoup de bruit. Enfin, comme Diderot, il célèbrera le ministère Turgot, le qualifiant d’âge d’or et couvrant d’éloges ses deux grands édits sur la liberté du travail et la liberté du commerce.
 
-![image](assets/fr/073.webp)
+![Voltaire, « L’Homme aux quarante écus »](assets/fr/073.webp)
 
 Finalement, le bilan de l’activité des philosophes est contrasté. À côté de leurs éloges et de leurs critiques des idées des économistes libéraux, ils auront participé à leur faire une place dans le débat intellectuel du siècle des Lumières. À ce titre, ils ont, en partie volontairement, en partie involontairement, servi au développement de l’idée de laissez-faire jusqu’à la Révolution.
 
@@ -790,7 +790,7 @@ Dans un passage célèbre de son histoire de la pensée économique, l’économ
 
 le présentant comme le plus grand économiste du XVIIIe siècle avec Cantillon. 
 
-![image](assets/fr/074.webp)
+![Turgot, Montesquieu, « De l’esprit des lois », Encyclopédie](assets/fr/074.webp)
 
 Si Turgot est parvenu à de tels sommets, il le doit à la combinaison de trois facteurs. Le premier, sa famille illustre, qui a donné de nombreux intendants. Le second, l’époque dorée dans laquelle il naît et grandit. Turgot avait 21 ans lorsque Montesquieu publia L’Esprit des Lois, et vingt-quatre lorsque parut le premier volume de l’Encyclopédie. 
 
@@ -803,7 +803,7 @@ Quoiqu’encore jeune, il collabore à l’Encyclopédie, écrivant les articles
 
 Au cours de ces premières années, il a pour maître Vincent de Gournay, qui le prend sous son aile et se lie d’amitié avec lui. À la mort de Gournay en 1759, Turgot compose son éloge, dans lequel on trouve un superbe résumé de la doctrine du laissez-faire. Il écrit notamment : "Sous tous les points de vue par lesquels le commerce peut intéresser l’État, l’intérêt particulier abandonné à lui-même produira toujours plus sûrement le bien général que les opérations du gouvernement, toujours fautives et nécessairement dirigées par une théorie vague et incertaine."
 
-![image](assets/fr/075.webp)
+![Turgot, « Éloge de Gournay », Turgot, « Réflexions sur la formation et la distribution des richesses »](assets/fr/075.webp)
 
 En 1767, alors intendant, il compose un précis d’économie sous le titre de Réflexions sur la formation et la distribution des richesses. 
 
@@ -811,7 +811,7 @@ En 1767, alors intendant, il compose un précis d’économie sous le titre de R
 
 Division du travail, souveraineté du consommateur, propriété privée, rôle du capital, etc., tous les grands thèmes économiques sont évoqués. De nombreux historiens, le dernier en date étant une historienne, Anne-Claire Hoyng, ont souligné les ressemblances entre ce livre de Turgot et celui d’Adam Smith, la Richesse des Nations, publié neuf ans plus tard.
 
-![image](assets/fr/076.webp)
+![Turgot, « Lettres sur la liberté du commerce des grains », Turgot et Smith, « Une étrange proximité »](assets/fr/076.webp)
 
 Turgot a défendu la liberté du commerce des grains dans des lettres à l’Abbé Terray, ensuite communiquées au Roi, mais dont la moitié est désormais perdue. Il écrit :
 
@@ -821,11 +821,11 @@ Turgot a défendu la liberté du commerce des grains dans des lettres à l’Abb
 
 
 
-En 1769, Turgot composa l’article Valeurs et monnaie, pour le Dictionnaire de Commerce de l’Abbé Morellet, qui finalement ne paraîtra jamais. Galiani avait déjà remarqué que "l’homme est la commune mesure de toute chose", préfigurant cette analyse subjective que conduira Turgot trente ans plus tard dans cet article, où celui-ci développe cette proposition et la prouve.
+En 1769, Turgot composa l’article Valeurs et monnaie, pour le Dictionnaire de Commerce de l’Abbé Morellet, qui finalement ne paraîtra jamais. Galiani avait déjà remarqué que "l’homme est la commune mesure de toutes les valeurs", préfigurant cette analyse subjective que conduira Turgot trente ans plus tard dans cet article, où celui-ci développe cette proposition et la prouve.
 
 En 1770, bien avant Bentham, Turgot compose un mémoire réclamant la liberté du taux de l’intérêt et de l’usure. 
 
-![image](assets/fr/077.webp)
+![Couverture du Mémoire sur les prêts d’argent de Turgot, édition de l’Institut Coppet](assets/fr/077.webp)
 
 "C'est une erreur de croire que l'intérêt de l'argent dans le commerce doive être fixé par les lois des princes, dit-il : c'est un prix courant qui se règle de lui-même, comme celui de toutes les autres marchandises." Pour défendre cette position, il réfute l’opposition d’Aristote et celle des pères de l’Eglise.
 
@@ -835,7 +835,7 @@ On trouve dans un écrit oublié de 1773, une lettre à l’Abbé Terray sur la 
 
 On trouve là un énoncé très clair de la doctrine du laissez-faire ainsi qu’une préfiguration des analyses de Friedrich Hayek sur la prétention du savoir, c’est-à-dire l’impossibilité qu’a un Etat de connaître les forces économiques afin de les piloter. 
 
-![image](assets/fr/078.webp)
+![Friedrich A. Hayek](assets/fr/078.webp)
 
 ## Turgot, le Réformateur
 <chapterId>9177429f-1679-51c4-bfd2-dd036d24a1cc</chapterId>
@@ -844,7 +844,7 @@ On trouve là un énoncé très clair de la doctrine du laissez-faire ainsi qu�
 
 Comme nous l’avons rapidement rappelé dans le chapitre précédent, Turgot est le fils d’une grande famille qui s’est illustrée dans la haute fonction publique française. 
 
-![image](assets/fr/079.webp)
+![Portrait de Turgot](assets/fr/079.webp)
 
 Son père était prévôt des marchands de Paris et son grand-père intendant. Après de brillantes études, le dernier né des Turgot entend atteindre au minimum ces fonctions. 
 Il est d’abord un temps maître des requêtes, c’est-à-dire correspondant des intendants à Versailles. C’est un poste prestigieux, pour lequel il a du d’ailleurs obtenir une dispense d’âge, mais Turgot voit plus grand. La mort de son maître Gournay l’incite d’ailleurs à viser plus haut et il sollicite du pouvoir un poste d’intendant.
@@ -853,7 +853,7 @@ En 1759 il demande d’abord l'intendance de Grenoble, mais elle lui est refusé
 
 Dans le limousin les paysans sont pauvres et vivent dans des conditions précaires, notamment en ce qui concerne l'habitation et l'alimentation.  Le niveau d'instruction du peuple y est extrêmement faible. Les routes, peu nombreuses, sont dans un état désastreux.
 
-![image](assets/fr/080.webp)
+![J.-F. Millet, « Des glaneuses », 1857](assets/fr/080.webp)
 
 Trop pauvre, le Limousin n’intéresse pas les ministres. Turgot y sera donc libre d’essayer des réformes. On peut lister trois grands projets de Turgot en Limousin :
 
@@ -861,17 +861,17 @@ Trop pauvre, le Limousin n’intéresse pas les ministres. Turgot y sera donc li
 - la corvée, impôt en nature, travail forcé pour les paysans à la construction de routes. En visitant la région il a vite vu le défaut des routes. Il remplaça la corvée par une taxe en argent.
 - le recrutement des milices, armées de paysans pour servir en temps de guerre. 
 
-![image](assets/fr/081.webp)
+![Gravure d’une foule de village autour d’une table où les jeunes hommes tirent au sort pour la milice](assets/fr/081.webp)
 
 On procède alors par tirage au sort, d'où la peur et des violences à cause des fuyards. Turgot remplace ces levées obligatoires par des volontaires, payés.
 
-Ces mesures eurent un succès certain, puisqu’en juillet 1774 Turgot fut nommé ministre. Etant donné son manque d’expérience, le Roi le nomme d’abord au ministère de la Marine. Cette nomination en a amusé plus d’un. Turgot lui-même reconnaissait : "Je ne connais rien à la Marine" Et Voltaire disait : "Je ne crois pas Turgot plus marin que moi."
+Ces mesures eurent un succès certain, puisqu’en juillet 1774 Turgot fut nommé ministre. Etant donné son manque d’expérience, le Roi le nomme d’abord au ministère de la Marine. Cette nomination en a amusé plus d’un. Turgot lui-même reconnaissait : "Je ne connais rien à la Marine" Et Voltaire écrivait : "Entre nous, je ne crois pas qu’il soit plus marin que moi."
 
 Un mois plus tard, cependant, Turgot est nommé Contrôleur général des finances, c’est-à-dire ministre de l’économie et des finances.
 
 On connait la lettre par laquelle il a détaillé ses impératifs à Louis XVI : "Point de banqueroute. Point d’augmentation d’impôts. Point d’emprunts." Cette sagesse, qu’on critique aujourd’hui comme de la "rigueur" sans intérêt, devait permettre de sauver la monarchie. 
 
-![image](assets/fr/082.webp)
+![Cahier de doléances du bailliage de Nemours, Édit du Roy](assets/fr/082.webp)
 
 Turgot prépara six édits pour réformer l’économie française. 
 
@@ -881,9 +881,9 @@ C’était la première fois, et déjà l’une des dernières, où un spéciali
 
 À son entrée au ministère, Turgot savait qu’il devrait composer avec la résistance des privilégiés. "Je serai craint, haï même de la plus grande partie de la Cour, de tout ce qui sollicite des grâces" avait-il dit au Roi. Les privilégiés se coalisèrent contre lui et causèrent son renvoi du Contrôle général des finances. Voltaire, tout acquis aux réformes de Turgot, écrira dans sa correspondance : 
 
-> Ah ! quelle funeste nouvelle j’apprends ! Que deviendrons-nous ? Je suis atterré ! Nous ne nous consolerons jamais d’avoir vu naître et périr l’âge d’or ! Ce coup de foudre m’est tombé sur la cervelle et sur le cœur.
+> Ah ! mon Dieu, monsieur, quelle funeste nouvelle j’apprends ! La France eût été trop heureuse ! Que deviendrons-nous ? [...] Je suis atterré et au désespoir. *(à Jean de Vaines, 15 mai 1776)* [...] Je ne vois que la mort devant moi depuis que M. Turgot est hors de place [...]. Ce coup de foudre m’est tombé sur la cervelle et sur le cœur. *(à La Harpe, 1776)*
 
-![image](assets/fr/083.webp)
+![Voltaire, Louis XVI](assets/fr/083.webp)
 
 Depuis lors, on soutient, non toujours sans validité, que la France est un pays impossible à réformer. Il faut dire que cet échec de Turgot sonne comme un aveu : il avait été préparé par un demi-siècle de théorie économique libérale, les philosophes des Lumières lui étaient acquis, et le Roi lui-même, disposant de tout pouvoir, le soutenait. 
 
@@ -898,7 +898,7 @@ Finalement les parlements et les privilégiés l’emportèrent et le Roi n’eu
 
 Tout comme le mercantilisme, qui est sa manifestation pratique la plus évidente, le sophisme de Montaigne a mis du temps avant de disparaître. 
 
-![image](assets/fr/084.webp)
+![Portraits de Michel de Montaigne, col en fraise, et d’Étienne Bonnot de Condillac dans une gravure ovale](assets/fr/084.webp)
 
 Ce sophisme, c’est l’idée que le commerce, l’échange, est un jeu à somme nulle. Tout ce qu’un agent gagne dans un échange, est forcément perdu par celui avec lequel il échange. Cela vaut, soutiennent ses partisans, aussi bien entre les individus qu’entre les nations.
 
@@ -910,7 +910,7 @@ Définitivement est peut-être exagéré, parce que dans le débat public, ce so
 
 Pour la plupart des historiens de la pensée économique, l’année 1776 est marquée par la parution de la Richesse des Nations, qui fonde la science économique. Les quinze leçons que nous venons de faire, dans lesquelles nous avons étudié la science économique française d’avant Adam Smith, suffisent pour prouver l’erreur de cette conception. En cette année 1776, d’ailleurs, un autre livre mérite peut-être plus que le livre d’Adam Smith l’éloge des historiens : il est écrit par Condillac et est intitulé sobrement "Le Commerce et le Gouvernement considérés relativement l’un avec l’autre". 
 
-![image](assets/fr/085.webp)
+![Condillac, Le Commerce et le Gouvernement](assets/fr/085.webp)
 
 Pour Condillac, si le sophisme de l’échange vu comme un jeu à somme nulle persiste, les physiocrates en sont en partie coupables, parce qu’ils soutiennent que l’échange est un rapport d’égalité. Selon Condillac, cela est faux : l’échange est un rapport inégal, où on donne toujours moins pour obtenir plus.
 
@@ -936,7 +936,7 @@ Pour résumer la théorie de Condillac, on peut lister trois propositions :
 
 Première proposition : on recherche les biens pour leur utilité. Cela semble évident, mais c’est une donnée centrale pour la science économique que les hommes échangent pour acquérir des utilités, ce que Jean-Baptiste Say, du reste, a parfaitement développé.
 
-![image](assets/fr/086.webp)
+![Jean-Baptiste Say](assets/fr/086.webp)
 
 Deuxième proposition, la valeur préexiste et est le motif des échanges. Le jugement subjectif que chacun fait sur les biens et services implique que ces mêmes biens et services ont pour lui une valeur, qu’ils valent plus ou moins les uns et les autres selon l’utilité qu’ils paraissent pouvoir apporter. Bien entendu, chaque individu juge différemment d’un autre et la valeur est différente d’un individu à un autre.
 
@@ -953,7 +953,7 @@ Elles détruisent donc entièrement les critiques au libre-échange, puisque le 
 
 Condorcet est certainement le philosophe le plus économiste du siècle des Lumières. 
 
-![image](assets/fr/087.webp)
+![Nicolas de Condorcet](assets/fr/087.webp)
 
 Pendant une grande partie de sa carrière, il s’est occupé de tout autre chose que d’économie, et il avait raison, car son talent a fait faire de grands progrès dans les sciences auxquelles il s’est le plus consacré. Mais vers 1770, il s’est senti appelé par les questions économiques, peut-être parce que les philosophes, Voltaire et Diderot notamment, ne daignaient pas y consacrer leurs loisirs, mais aussi parce qu’il s’était lié d’amitié avec Turgot. 
 
@@ -961,15 +961,15 @@ Condorcet se rapprocha sensiblement des idées de laissez-faire et de liberté d
 
 Il était donc préparé à soutenir la liberté quand son ami, Turgot, accéda au Contrôle général des finances. 
 
-![image](assets/fr/088.webp)
+![Portrait de Turgot](assets/fr/088.webp)
 
-Dès lors la carrière de Condorcet prend un tournant et il s’insère dans le débat économique, soutenant inlassablement les réformes libérales du nouveau ministre. Favorable à la concurrence, à la liberté du commerce, Condorcet réclamait aussi la suppression des corvées, des corporations, et la juste répartition des impôts. Il porta ces convictions à la tribune de l’opinion publique puisque l’occasion se présentait. Il le fit visiblement avec enthousiasme car il écrivit beaucoup, et on trouve cette phrase dans un de ces écrits : "Permettez-moi de vous parler encore de la liberté du commerce, j’aime à m’occuper de cet objet."
+Dès lors la carrière de Condorcet prend un tournant et il s’insère dans le débat économique, soutenant inlassablement les réformes libérales du nouveau ministre. Favorable à la concurrence, à la liberté du commerce, Condorcet réclamait aussi la suppression des corvées, des corporations, et la juste répartition des impôts. Il porta ces convictions à la tribune de l’opinion publique puisque l’occasion se présentait. Il le fit visiblement avec enthousiasme car il écrivit beaucoup, et on trouve cette phrase dans un de ces écrits : "Permettez-moi de vous parler encore de cette liberté ; j’aime à m’arrêter sur cet objet."
 
 Ses interventions, toutes marquées par son adhésion à l’idée du laissez-faire, sont nombreuses entre 1774 et 1776, temps qu’a duré le ministère de Turgot. On recense les Lettres d’un laboureur de Picardie à M. Necker, auteur prohibitif, pour défendre la liberté du commerce. Monopoles et monopoleurs, pour défendre la libre concurrence. Réflexions sur les corvées, pour en réclamer l’abolition, suivi de Sur l’abolition des corvées. Enfin des Réflexions sur le commerce des blés, qui entonne une nouvelle foi l’hymne de la liberté du commerce et critique point par point le livre de Necker publié sur le même sujet. 
 
 Dans les Lettres sur le commerce des grains, Condorcet défend plusieurs idées. 
 
-![image](assets/fr/089.webp)
+![Galiani, « Lettres sur le commerce des grains »](assets/fr/089.webp)
 
 D’abord, il est faux que le haut prix des céréales qu’on observait alors était le résultat de la liberté du commerce. Il s’agissait de la conséquence de mauvaises récoltes, et Condorcet le prouve bien. Il explique ensuite pourquoi le laissez-faire est une politique convenable et même la seule convenable, malgré les préjugés populaires. Car en effet, "on est si accoutumé à voir le gouvernement se mêler du commerce des blés, qu’il semble que de ne rien faire ce soit une action extraordinaire et nouvelle." Et plus loin : "Presque tous les hommes, et surtout ceux qui remplissent des places [fonctions publiques], croient que rien ne va de soi-même et que tout est perdu si le Gouvernement ne se mêle de tout." Dès lors Condorcet reprend les arguments des Physiocrates et de Turgot et établit la supériorité du libre-échange sur tout type d’interventionnisme.
 
@@ -977,7 +977,10 @@ Cette action de promotion du programme économique libéral de Turgot était cou
 
 Sensible à l’affection que Condorcet manifestait à son égard en défendant ses idées, Turgot le nomma inspecteur des monnaies. Condorcet demanda à démissionner dès que son ami fut sorti du ministère. 
 
-Bien qu’il employât toute son énergie à défendre Turgot, Condorcet n’avait aucune illusion sur l’issue de son passage au ministère. Turgot disait à la fin de sa vie qu’il vivait avec le regret, écrit-il un jour dans une lettre, "de n’avoir pu faire à ma nation et à l’humanité un bien que je croyais très facile." Condorcet, plus réaliste, pointait du doigt les adversaires que Turgot ne manquerait pas d’avoir : les favoris du roi, les parlements, le clergé, la noblesse, les corporations, etc. Ces gens là attendaient d’être flattés, non d’être réformés. Condorcet disait à Turgot : "Vous n’êtes point du tout charlatan et c’est un défaut, vu ce qu’on est à Paris." Et il vit parfaitement juste puisqu’en 1776, deux ans à peine après son arrivée, Turgot quittait déjà le Contrôle général des finances.
+Bien qu’il employât toute son énergie à défendre Turgot, Condorcet n’avait aucune illusion sur l’issue de son passage au ministère. Turgot disait à la fin de sa vie qu’il vivait avec le regret, écrit-il un jour dans une lettre, "de n’avoir pu faire à ma nation et à l’humanité un bien que je croyais très facile." Condorcet, plus réaliste, pointait du doigt les adversaires que Turgot ne manquerait pas d’avoir : les favoris du roi, les parlements, le clergé, la noblesse, les corporations, etc. Ces gens là attendaient d’être flattés, non d’être réformés. Condorcet disait à Turgot : "Vous n’êtes point du tout charlatan et c’est un défaut, vu ce qu’on est à Paris et à Versailles." Et il vit parfaitement juste puisqu’en 1776, deux ans à peine après son arrivée, Turgot quittait déjà le Contrôle général des finances.
+
+# La période révolutionnaire et au-delà
+<partId>fa0b490e-c292-4796-ad25-ffbc93e76fbd</partId>
 
 ## Le bon-sens libéral sous la Révolution
 <chapterId>95e9a90d-e37a-58ff-b1ac-928b42e76ecf</chapterId>
@@ -988,7 +991,7 @@ Dupont de Nemours était le plus jeune des disciples de François Quesnay, qui a
 
 Dupont de Nemours rédigea le cahier de doléance du baillage de Nemours. 
 
-![image](assets/fr/090.webp)
+![Convocation des États généraux à Versailles, 5 mai 1789, Champagney, « Cahier de doléances »](assets/fr/090.webp)
 
 On trouve dans ce curieux document toutes les plaintes des économistes libéraux contre les restrictions au commerce, les monopoles et les atteintes à la propriété. Dupont de Nemours fut aussi élu à l’Assemblée nationale.
 
@@ -998,9 +1001,9 @@ Sous la Révolution, il représenta le bon-sens libéral face à la pression tou
 
 Dès novembre 1789, quand il fut question de donner un monopole à la Caisse d’Escompte, de manière à la transformer potentiellement en banque publique, en banque de France, Dupont de Nemours rappela à la tribune les vertus de la concurrence. 
 
-![image](assets/fr/091.webp)
+![Dupont de Nemours, « Discours prononcé à l’Assemblée nationale », 1789](assets/fr/091.webp)
 
-Il vaudrait mieux, dit-il, abandonner l’entreprise des banques aux lois de la liberté du commerce.  Et il ajoute : 
+Le premier amendement qu’il demande, dit-il, est "d’abandonner l’entreprise des banques aux lois de la liberté du commerce". Et il ajoute : 
 
 > Je n’ai pas compris ce que le ministre a voulu dire en vous parlant d’un privilège pour la Caisse d’Escompte. Si ce privilège renferme quelque chose d’exclusif, vous devez le refuser : vous êtes venus ici pour détruire les privilèges exclusifs, et non pour en créer de nouveaux.
 
@@ -1013,19 +1016,19 @@ En cette même année 1790, les débats commencèrent autour de l’émission d�
 
 Dupont de Nemours s’y opposa fermement et publia une brochure intitulée Effets des assignats sur le prix du pain. Son titre est juste puisque l’auteur explique que la création des assignats conduira irrémédiablement à l’inflation, c’est-à-dire à la hausse du prix des denrées, dont le pain.
 
-![image](assets/fr/092.webp)
+![Dupont de Nemours, « Effet des assignats sur le prix du pain »](assets/fr/092.webp)
 
 Dupont de Nemours avait signé sa brochure : par un ami du peuple. Ce court écrit fit assez sensation puisque à l’Assemblée, il fut question de savoir qui en était l’auteur. Dupont de Nemours se leva alors et avoua que c’était lui et qu’il ne rougissait pas d’avoir choisi le nom d’ami du peuple puisqu’en effet c’était rendre service au peuple que de lutter contre les assignats.
 
 Encore une fois, on passa outre son avis, et les assignats furent créés. 
 
-![image](assets/fr/093.webp)
+![Assignat de 100 livres](assets/fr/093.webp)
 
 On sait quelle catastrophe, quelle ruine ils causèrent, et quelle fut aussi la misère du peuple, certains ayant tout perdu, quand il s’avéra que les assignats étaient sans valeur et qu’on devait se résigner à les brûler.
 
-Quelques années plus tard, l’Assemblée s’occupa de réfléchir à la création d’une véritable banque de France, qui serait dotée d’un monopole sur la production de monnaie.
+Quelques années plus tard, sous le Directoire, les assignats s’étaient effondrés et le Conseil des Anciens continuait de débattre de nouveaux expédients de papier-monnaie.
 
-Dupont de Nemours, toujours aussi fermement opposé à l’idée d’une banque publique, car il s’agit de rien d’autre qu’un monopole, rappela en vieux sage l’expérience des Assignats. Il prit la parole devant l’Assemblée et dit :
+Dupont de Nemours, alors membre du Conseil des Anciens, rappela à ses collègues l’expérience désastreuse des assignats. Il leur dit :
 
 > Ne vous préparez pas des regrets analogues à ceux qui tourmentèrent mes collègues de l'Assemblée constituante. On rejeta dans le temps la proposition que j'avais faite de n'employer les assignats qu'au paiement des biens nationaux et de n'en pas faire une monnaie courante. Aujourd'hui l’on dit : Ah! si nous avions écouté Dupont de Nemours !
 
@@ -1042,7 +1045,7 @@ Certainement, les Jean-Baptiste Say, les Frédéric Bastiat, les Gustave de Moli
 
 Boisguilbert affirme que les bonnes âmes, qui prétendent tout arranger en faisant intervenir le gouvernement, bouleversent nécessairement de fond en comble l’économie et qu’il convient donc plutôt de laisser faire l’ordre naturel des choses.
 
-![image](assets/fr/094.webp)
+![Pierre Le Pesant de Boisguilbert, Cantillon, « Essai sur la nature du commerce en général », Josiah Child, « Traités sur le commerce »](assets/fr/094.webp)
 
 Cantillon affirme que la monnaie ne doit pas être manipulée au gré d’objectifs politiques. Laisser l’Etat gérer la monnaie à sa guise, c’est préparer l’avènement d’immenses désordres financiers et économiques.
 
@@ -1054,7 +1057,7 @@ Vincent de Gournay affirme que la sur-réglementation du travail décourage les 
 
 Le Marquis d’Argenson affirme qu’aucun gouvernement n’est capable de tout prévoir, de tout mesurer, et que par conséquent, il faut s’en remettre à l’intérêt personnel de chaque individu. 
 
-![image](assets/fr/095.webp)
+![Portraits du marquis d’Argenson, de Quesnay et de Condillac](assets/fr/095.webp)
 
 Quesnay et les physiocrates affirment que la propriété privée est le fondement des sociétés humaines. Sans la propriété privée, l’homme perd la motivation à faire des efforts, à travailler, car il ne peut jouir du produit de son travail ni accumuler.
 
@@ -1066,7 +1069,7 @@ Condillac affirme que l’échange est toujours mutuellement avantageux et qu’
 
 Toutes ces idées seront reprises par les économistes du XIXe siècle. Certains, comme Jean-Baptiste Say, donneront à ces conceptions une expression scientifique, dans un Traité d’économie politique rigoureux. D’autres, à l’inverse, chercheront à populariser ces maximes fondamentales en investissant le domaine du conte, du roman et des petites histoires amusantes, comme le fera avec talent Frédéric Bastiat.
 
-## Biographie 
+## Bibliographie
 <chapterId>17cf2865-e53c-5f3b-a5c2-a43560efaf01</chapterId>
 
 BIBLIOGRAPHIE SELECTIVE

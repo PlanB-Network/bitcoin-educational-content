@@ -85,7 +85,7 @@ Une topologie en anneau se caractérise par une connexion des équipements selon
 
 L’avantage d’une telle organisation réside dans la simplicité de son câblage et dans l’absence de dépendance vis-à-vis d’un équipement central. Toutefois, la continuité du réseau repose sur la bonne santé de chaque élément : la défaillance d’un seul poste peut interrompre l’ensemble de la communication, ce qui impose souvent la mise en place de mécanismes de redondance ou de contournement.
 
-![Image](assets/fr/001.webp)
+![Topologie en anneau : cinq ordinateurs sur une même boucle fermée, chacun relié à ses deux voisins](assets/fr/001.webp)
 
 ### Réseau en arbre
 
@@ -93,7 +93,7 @@ Le réseau en arbre, ou topologie hiérarchique, s’inspire directement de la s
 
 Cette organisation hiérarchique est particulièrement adaptée aux réseaux étendus nécessitant une répartition claire des responsabilités et une gestion segmentée. Toutefois, cette structuration rend le réseau vulnérable à la défaillance des nœuds supérieurs : la perte du sommet ou d’un branchement principal peut priver de connectivité une partie entière de l’infrastructure.
 
-![Image](assets/fr/002.webp)
+![Topologie en arbre : un ordinateur au sommet, deux en dessous, chacun relié à deux autres, en niveaux hiérarchiques](assets/fr/002.webp)
 
 ### Réseau en bus
 
@@ -101,7 +101,7 @@ Dans une topologie en bus, tous les équipements partagent un même support de t
 
 Le principal avantage d’un réseau en bus est son coût d’installation réduit grâce à un câblage simplifié. Cependant, dans les implémentations historiques reposant sur un support coaxial (Ethernet 10BASE2/10BASE5), la déconnexion ou la panne d’une station peut perturber, voire interrompre, l’ensemble du trafic : la continuité électrique du bus et son impédance de terminaison ne sont alors plus respectées. Aussi, le support physique unique représente un point critique : toute coupure ou dysfonctionnement de ce média entraîne l’arrêt complet de la communication pour l’ensemble du réseau.
 
-![Image](assets/fr/003.webp)
+![Topologie en bus : quatre ordinateurs raccordés à un même câble partagé](assets/fr/003.webp)
 
 ### Réseau en étoile
 
@@ -109,7 +109,7 @@ La topologie en étoile, appelée "*hub and spoke*", est aujourd’hui la plus r
 
 Cette disposition offre une grande facilité de gestion et de maintenance : la défaillance d’un nœud périphérique n’affecte pas la totalité du réseau. En revanche, le dispositif central représente un point de défaillance unique : sa panne entraîne l’arrêt global de la communication. Il convient également de veiller à la qualité du câblage et à la longueur des liaisons afin d’assurer des performances optimales.
 
-![Image](assets/fr/004.webp)
+![Topologie en étoile : quatre ordinateurs reliés chacun à un équipement central](assets/fr/004.webp)
 
 **Remarque** : il existe encore des réseaux organisés selon une topologie linéaire, proche du bus, où les équipements sont raccordés les uns à la suite des autres. Cette solution, bien que peu coûteuse à déployer, présente l’inconvénient majeur qu’une seule rupture isole une partie des hôtes et scinde le réseau en sous-ensembles indépendants.
 
@@ -119,7 +119,7 @@ Le réseau maillé est conçu pour offrir une redondance maximale : chaque éq
 
 En contrepartie, le nombre de connexions à établir croît rapidement avec le nombre de terminaux. Pour `N` points de connexion, il faut prévoir `N × (N-1) / 2` liaisons distinctes, ce qui rend cette topologie coûteuse et complexe à mettre en place. Elle est donc réservée aux réseaux critiques nécessitant une haute disponibilité, comme certains segments d’Internet ou des infrastructures industrielles sensibles.
 
-![Image](assets/fr/005.webp)
+![Topologie maillée : cinq ordinateurs, chacun relié directement à tous les autres](assets/fr/005.webp)
 
 Il existe par ailleurs d’autres variantes topologiques, telles que les réseaux en grille ou en hypercube, qui répondent à des besoins spécifiques en matière de calcul distribué ou de traitement parallèle.
 
@@ -128,7 +128,9 @@ Il existe par ailleurs d’autres variantes topologiques, telles que les réseau
 ## Les origines de TCP/IP
 <chapterId>266b6864-8789-48d7-bc85-001cb9f1651f</chapterId>
 
-À l’origine du protocole TCP, on trouve l’**ARPA** (*Advanced Research Projects Agency*, renommée "DARPA" en 1972), qui lança dès 1966 le projet **ARPANET**. Le premier segment d’ARPANET devient opérationnel en octobre 1969, et interconnecte les universités de l’UCLA et de Stanford. L’objectif était de relier des centres de recherche au moyen d’un réseau à commutation de paquets capable de poursuivre ses communications même en cas de défaillance partielle de l’infrastructure.
+### De l'ARPANET à TCP/IP
+
+À l’origine du protocole TCP, on trouve l’**ARPA** (*Advanced Research Projects Agency*, renommée "DARPA" en 1972), qui lança dès 1966 le projet **ARPANET**. Le premier segment d’ARPANET devient opérationnel en octobre 1969, et interconnecte l’UCLA et le Stanford Research Institute (SRI). L’objectif était de relier des centres de recherche au moyen d’un réseau à commutation de paquets capable de poursuivre ses communications même en cas de défaillance partielle de l’infrastructure.
 
 Dans cette dynamique, l'ARPA finança notamment l'université de Berkeley afin d’intégrer les premiers protocoles TCP/IP au sein de son système Unix BSD, ce qui a contribué à la diffusion et à la normalisation de ce protocole dans le monde académique et plus tard dans le monde industriel.
 
@@ -141,6 +143,8 @@ ARPANET constitue donc le socle historique de l’Internet moderne. En effet, In
 - le World Wide Web (www),
 - le transfert et le partage de fichiers...
 
+### La gouvernance des protocoles d'Internet
+
 La gouvernance et l’évolution de ces protocoles sont supervisées par l’***Internet Architecture Board*** (IAB). Cet organisme coordonne les orientations techniques par l’intermédiaire de deux structures principales :
 - **IRTF** (_Internet Research Task Force_), qui mène des recherches de fond sur l’évolution et l’amélioration des protocoles ;
 - **IETF** (_Internet Engineering Task Force_), qui élabore, standardise et documente les protocoles opérationnels déployés sur Internet.
@@ -148,6 +152,8 @@ La gouvernance et l’évolution de ces protocoles sont supervisées par l’***
 Pour la distribution des ressources réseau (plages d’adresses IP, numéros de systèmes autonomes, noms de domaine racine...) la coordination internationale relève aujourd’hui de l’**IANA/ICANN**. La gestion opérationnelle s’appuie sur cinq **RIR** (*Regional Internet Registries*) : **RIPE NCC** (Europe, Moyen-Orient, Asie centrale), **ARIN**, **APNIC**, **LACNIC** et **AFRINIC**.
 
 L’ensemble des spécifications des protocoles TCP/IP est consigné dans des documents appelés **RFC** (_Request For Comments_), véritables références techniques, dont la numérotation est en perpétuelle évolution pour refléter l’enrichissement constant de la suite protocolaire.
+
+### Le modèle en couches TCP/IP
 
 La pile TCP/IP est souvent représentée comme un empilement de quatre couches fonctionnelles, parfois mises en parallèle avec le modèle **OSI** (_Open Systems Interconnection_) élaboré par l’**ISO** (_International Standards Organization_), qui compte sept couches et constitue une référence conceptuelle en matière de réseaux.
 
@@ -157,7 +163,7 @@ On distingue ainsi dans la pile TCP/IP :
 - la couche TRANSPORT, qui garantit la fiabilité et la gestion des flux de données grâce à des protocoles tels que TCP ou UDP ;
 - la couche APPLICATION, qui regroupe les protocoles destinés aux utilisateurs et aux logiciels comme HTTP, FTP, SMTP ou encore DNS.
 
-![Image](assets/fr/006.webp)
+![Les sept couches OSI à côté des quatre couches TCP/IP : application, transport, internet et accès réseau](assets/fr/006.webp)
 
 Aujourd’hui, la version la plus utilisée du protocole IP est IPv4, mais ses limitations en matière d’adressage (32 bits) ont conduit à l’élaboration de la version IPv6. Cette dernière, avec son adressage sur 128 bits, offre une capacité quasi illimitée, essentielle pour accompagner l’expansion fulgurante des équipements connectés et répondre aux enjeux de l’Internet des objets, de la mobilité et de la sécurité.
 
@@ -182,6 +188,8 @@ https://planb.academy/tutorials/computer-security/operating-system/pfsense-24eea
 ## Le protocole QoS IPv5
 <chapterId>570ded19-be61-4005-844e-9490570a6455</chapterId>
 
+### L'en-tête IP et son champ de version
+
 L’en-tête d’un paquet IP est une structure de données essentielle, organisée en plusieurs champs distincts, chacun remplissant une fonction précise pour assurer la bonne transmission et le traitement des paquets tout au long de leur parcours sur le réseau. Parmi ces champs, on trouve notamment l’adresse IP de destination, indispensable pour aiguiller correctement le paquet vers son destinataire final, mais aussi la longueur de l’en-tête, indiquée par le champ IHL (*Internet Header Length*), et la longueur totale du paquet, stockée dans le champ *Total Length*, des informations de contrôle et de vérification, et d’autres paramètres permettant de gérer le flux et la qualité de la communication.
 
 Le tout premier champ de cet en-tête se nomme "Version". Il occupe 4 bits et indique clairement la version du protocole IP à laquelle le paquet se conforme. Cette version est importante, car elle informe chaque routeur ou équipement intermédiaire de la manière dont il doit interpréter et manipuler les données encapsulées.
@@ -202,7 +210,9 @@ Le tout premier champ de cet en-tête se nomme "Version". Il occupe 4 bits et in
 | 10–14             | Non assigné | Non assigné                  |                         |
 | 15                | Réservé     | Réservé                      |                         |
 
-Parmi ces versions figure la version IPv5, qui, bien que méconnue du grand public, a bel et bien existé sous la forme du protocole ST (_Stream Protocol_). Conçu dans les années 1980, IPv5 visait principalement à répondre à un besoin émergent à l’époque : garantir une "_Quality of Service_" ou "QoS" pour certains flux de données nécessitant une transmission continue et stable, comme la voix sur IP ou les flux multimédias. L’objectif était d’offrir une bande passante et une priorité garanties de bout en bout, un concept similaire à ce que propose aujourd’hui le protocole RSVP (_Resource Reservation Protocol_) pour la réservation dynamique de ressources réseau sur les routeurs modernes.
+### IPv5 et le protocole ST
+
+Parmi ces versions figure la version IPv5, qui, bien que méconnue du grand public, a bel et bien existé sous la forme du protocole ST (_Stream Protocol_). Conçu à la fin des années 1970, IPv5 visait principalement à répondre à un besoin émergent à l’époque : garantir une "_Quality of Service_" ou "QoS" pour certains flux de données nécessitant une transmission continue et stable, comme la voix sur IP ou les flux multimédias. L’objectif était d’offrir une bande passante et une priorité garanties de bout en bout, un concept similaire à ce que propose aujourd’hui le protocole RSVP (_Resource Reservation Protocol_) pour la réservation dynamique de ressources réseau sur les routeurs modernes.
 
 Cependant, le protocole IPv5 est resté au stade expérimental et n’a été mis en œuvre que sur une poignée d’équipements réseau. Son adoption limitée et l’évolution rapide des besoins en adressage ont conduit les concepteurs de l’Internet à opter pour un saut direct de la version IPv4 à IPv6. Ce choix visait notamment à contourner les limitations d’adressage posées par IPv4, tout en évitant toute confusion ou incompatibilité avec les spécifications expérimentales de la version 5.
 
@@ -247,7 +257,7 @@ Chaque technologie de réseau impose son propre MTU en fonction de ses caractér
 
 Quand un datagramme dépasse le MTU d’un segment de réseau qu’il doit emprunter, les équipements de routage se chargent de le **fragmenter** en plusieurs morceaux plus petits, chacun respectant la limite imposée. Cette opération se produit typiquement lors du passage d’un réseau à haut MTU vers un réseau à plus faible capacité. Par exemple, un datagramme provenant d’un réseau FDDI peut être fragmenté pour être transmis sur un segment Ethernet.
 
-![Image](assets/fr/007.webp)
+![Un routeur entre un réseau au MTU de 4000 et un réseau au MTU de 1500 découpe chaque gros paquet en fragments plus petits](assets/fr/007.webp)
 
 Le processus de fragmentation se déroule ainsi :
 - Le routeur découpe le datagramme en fragments de taille inférieure ou égale au MTU du réseau cible.
@@ -268,13 +278,13 @@ Lorsqu’un message est émis, il traverse successivement les quatre couches de 
 
 Ainsi, la transmission suit un processus structuré : la couche Application génère le **message** initial, contenant les données brutes. La couche Transport encapsule ce message dans un **segment**, en y adjoignant notamment les ports source et destination, les numéros de séquence et les mécanismes de contrôle de flux. La couche Internet prend le segment, y ajoute un entête IP pour former un **datagramme**, spécifiant notamment les adresses IP source et destination. Enfin, la couche Accès Réseau encapsule ce datagramme dans une **trame**, en ajoutant des informations comme les adresses MAC et les codes de vérification d’intégrité (CRC).
 
-![Image](assets/fr/008.webp)
+![Encapsulation : de la couche application à la couche accès réseau, chaque couche ajoute son propre en-tête aux données](assets/fr/008.webp)
 
 Ce processus d’encapsulation assure non seulement l’intégrité et la traçabilité des données, mais aussi leur adaptabilité : à chaque transition d’un réseau à un autre, les entêtes fournissent aux équipements les informations essentielles pour décider de l’itinéraire, vérifier la validité ou procéder à la fragmentation si nécessaire.
 
 À l’arrivée, le mécanisme s’inverse : la machine réceptrice reçoit la trame au niveau de la couche Accès Réseau, qui lit l’entête correspondant et le retire. Le datagramme est ensuite transmis à la couche Internet, qui lit l’entête IP, puis l’enlève à son tour pour livrer le segment à la couche Transport. Cette dernière traite les entêtes de transport, vérifie l’intégrité du flux et remet finalement le **message** à l’application cible dans son état originel.
 
-![Image](assets/fr/009.webp)
+![Les données de l’application forment le champ de données d’un datagramme IP, placé dans une trame Ethernet entre un en-tête et une séquence de contrôle](assets/fr/009.webp)
 
 Ce schéma illustre la transformation progressive des données à chaque niveau :
 
@@ -283,7 +293,7 @@ Ce schéma illustre la transformation progressive des données à chaque niveau�
 - **Datagramme** : forme prise à la suite de l’ajout de l’entête IP par la couche Internet.
 - **Trame** : bloc final prêt à être transmis sur le support physique par la couche Accès Réseau.
 
-![Image](assets/fr/010.webp)
+![Un message « Hello » encapsulé couche par couche dans une trame, envoyé sous forme de flux binaire, puis décapsulé sur l’autre ordinateur](assets/fr/010.webp)
 
 Ce processus, essentiel à la fiabilité et à l’universalité des communications sur Internet, garantit que chaque donnée, aussi fragmentée ou complexe soit-elle, puisse être transportée de bout en bout tout en restant compréhensible et exploitable par la machine réceptrice.
 
@@ -308,7 +318,7 @@ Il faut savoir que toutes les combinaisons binaires ne sont pas exploitables pou
 
 Le nombre maximum d’adresses varie sensiblement d’une classe à l’autre, ce qui permet d’adapter le plan d’adressage aux besoins : de vastes réseaux publics pour les classes A, des réseaux d’entreprise pour les classes B, ou des réseaux plus restreints pour les classes C.
 
-![Image](assets/fr/011.webp)
+![Classes IPv4 A à E avec leurs bits de tête et le découpage netid/hostid : la classe A donne peu de grands réseaux, la C beaucoup de petits](assets/fr/011.webp)
 
 Certaines plages d’adresses sont réservées et ne transitent jamais sur Internet. On parle alors d’**adresses privées**, destinées aux réseaux internes d’organisations, d’entreprises ou de particuliers. Elles ne peuvent pas être routées directement sur Internet sans passer par une traduction d’adresses, généralement assurée par un dispositif NAT (*Network Address Translation*). Ces plages sont :
 - Pour la **Classe A** : de 10.0.0.0 à 10.255.255.255
@@ -351,7 +361,7 @@ Prenons un cas concret. Soit un réseau de **classe C** : 192.168.1.0/24 avec un
 
 **Étape 5** : Ainsi, on obtient quatre sous-réseaux, chacun capable d’héberger jusqu’à 62 machines, tout en conservant l’efficacité du plan d’adressage global. La partie _hostid_ de l’adresse est donc subdivisée en deux : une pour le _subnetid_ et l’autre pour l’hôte proprement dit.
 
-![Image](assets/fr/012.webp)
+![Découpage en sous-réseaux d’une adresse de classe B : une partie du hostid devient un subnetid](assets/fr/012.webp)
 
 Ce principe fondamental du subnetting reste incontournable dans l’ingénierie réseau moderne, car il permet d’allouer les ressources IP avec précision, de contrôler le trafic et d’assurer une bonne isolation entre segments tout en maintenant une gestion claire et évolutive.
 
@@ -401,6 +411,8 @@ https://planb.academy/tutorials/computer-security/communication/angry-ip-scanner
 ## Le protocole TCP
 <chapterId>860bf7d5-a502-4d10-a12c-9827f6c2d393</chapterId>
 
+### Le rôle de TCP
+
 Le **protocole TCP** (_Transmission Control Protocol_) occupe une place centrale au sein de la **couche TRANSPORT** du modèle TCP/IP. Il constitue un maillon entre les applications et la couche Internet, en organisant le transfert fiable des données échangées entre deux machines distantes. Là où le protocole IP se contente de transmettre des paquets sans garantie de livraison ni d’ordre, TCP prend en charge l’intégrité et la cohérence du flux de données, ce qui garantit ainsi aux applications une communication sans perte, sans doublon et dans l’ordre d’envoi.
 
 Les principales responsabilités de TCP peuvent se résumer ainsi :
@@ -411,13 +423,15 @@ Les principales responsabilités de TCP peuvent se résumer ainsi :
 
 Concrètement, TCP est un protocole orienté connexion, ce qui signifie qu’il met en place une relation explicite et suivie entre le client et le serveur. Pour cela, il s’appuie sur un système de **numéros de séquence** et d’**accusés de réception** : à chaque segment envoyé, un identifiant unique est attribué pour permettre à la machine réceptrice de vérifier l’intégrité et l’ordre des données reçues. En retour, le destinataire renvoie un segment de confirmation avec un **flag ACK** positionné à 1, indiquant la bonne réception et précisant le prochain numéro attendu.
 
-![Image](assets/fr/013.webp)
+![Accusé de réception : la machine réceptrice renvoie ACK 1 pour le segment 1 avant que l’émetteur n’envoie le segment 2](assets/fr/013.webp)
 
 Pour renforcer la fiabilité, TCP intègre une minuterie : dès l’envoi d’un segment, un délai est activé. Si l’accusé de réception ne parvient pas dans ce laps de temps, le segment est réémis automatiquement, l’émetteur considérant qu’il a été perdu durant le transit. Ce mécanisme de retransmission automatique compense les pertes inhérentes aux réseaux IP, qui peuvent survenir en cas de surcharge, d’erreur de routage ou de panne d’équipement.
 
-![Image](assets/fr/014.webp)
+![Retransmission : le segment 1 ne reçoit aucun accusé de réception avant l’expiration de la minuterie, il est donc renvoyé puis acquitté](assets/fr/014.webp)
 
 TCP est capable de détecter et gérer les doublons éventuels. Si un segment est réémis mais que l’original arrive tout de même, le destinataire, grâce aux numéros de séquence, identifie le doublon et ne conserve que la version correcte, ce qui élimine ainsi toute ambiguïté dans le flux reçu.
+
+### Ports et connexion en trois temps
 
 Pour que ce processus fonctionne, il est indispensable que les deux machines partagent une compréhension commune des numéros de séquence initiaux. Cela suppose que l’établissement de la connexion s’effectue en respectant une procédure stricte : d’un côté, le **serveur** écoute sur un port spécifique en attente d’une demande entrante (mode passif) ; de l’autre, le **client** initie activement la connexion en envoyant une requête au serveur via le même port de service.
 
@@ -429,7 +443,7 @@ L’échange de synchronisation des séquences repose sur le fameux mécanisme d
 2. Le serveur à la réception répond en retour avec un segment d’accusé de réception (**SYN-ACK**) : il accuse réception du numéro de séquence du client et communique à son tour son propre numéro de séquence initial, incrémenté de 1 ;
 3. Enfin, le client envoie un dernier segment (**ACK**) confirmant qu’il a bien reçu le numéro de séquence du serveur et finalise la synchronisation : le flag SYN est alors désactivé et le flag ACK reste positionné pour signifier que la connexion est prête.
 
-![Image](assets/fr/015.webp)
+![Three-way handshake TCP : SYN avec la séquence C, puis SYN avec ACK C+1 et la séquence S, puis ACK S+1](assets/fr/015.webp)
 
 Ce protocole d’échange garantit que les deux parties partagent la même base de numérotation avant de transmettre des données utiles. Une fois cette synchronisation réalisée, la session est ouverte : les segments peuvent circuler dans les deux sens, chacun étant accusé de réception, ce qui assure une fiabilité maximale du flux.
 
@@ -437,13 +451,15 @@ Ce ***three-way handshake*** concerne uniquement l’établissement de la connex
 
 Enfin, bien que conçu pour la robustesse et la fiabilité, ce processus a aussi donné naissance à certaines vulnérabilités exploitables : des attaques comme l’**IP Spoofing** visent à contourner ou corrompre cette relation de confiance, en se faisant passer pour une machine autorisée grâce à la falsification des numéros de séquence, ouvrant ainsi une brèche pour intercepter ou manipuler le flux de données échangé.
 
+### La fenêtre glissante
+
 Afin de limiter ces risques liés au détournement du mécanisme de synchronisation des séquences et de maîtriser la charge réseau, le protocole TCP a recours à une technique de gestion du flux appelée "**méthode de la fenêtre glissante**" ("_Sliding Window_"). Ce système permet de réguler la quantité de données qui peuvent être envoyées sans nécessiter immédiatement d’accusé de réception pour chaque segment, ce qui réduit ainsi la surcharge inutile sur le réseau tout en maintenant une bonne fiabilité.
 
 Concrètement, la fenêtre glissante définit une plage de numéros de séquence autorisés à circuler librement entre l’émetteur et le récepteur sans que chaque segment individuel ne doive être accusé de réception. À mesure que des accusés de réception parviennent au système émetteur, la fenêtre "glisse" : elle se décale vers la droite pour inclure de nouveaux segments à transmettre. La taille de cette fenêtre (importante pour optimiser le débit tout en évitant la congestion) est précisée dans le champ "*Window*" de l’en-tête TCP.
 
 **Exemple** : si le numéro de séquence initial est 3 et que la fenêtre autorise jusqu’à la séquence 5, les segments compris entre 3 et 5 peuvent être envoyés sans attendre d’accusé de réception pour chacun.
 
-![Image](assets/fr/016.webp)
+![Fenêtre glissante : les segments 3 à 5 sont envoyés à la suite sans attendre chaque accusé de réception, puis la fenêtre avance](assets/fr/016.webp)
 
 Il est important de souligner que la taille de la fenêtre glissante n’est pas fixe. Elle s’ajuste dynamiquement en fonction de l’état du réseau et de la capacité de traitement du récepteur. Lorsqu’un récepteur estime pouvoir traiter un volume de données plus important, il peut indiquer au travers du champ "fenêtre" qu’une extension est souhaitée. L’émetteur adapte alors sa fenêtre en conséquence. À l’inverse, en cas de surcharge ou de risque de saturation, le récepteur peut demander une réduction : l’émetteur attendra alors que la fenêtre se déplace avant de poursuivre l’envoi de segments supplémentaires.
 
@@ -453,7 +469,9 @@ Concernant la **clôture d’une connexion TCP**, le protocole prévoit une proc
 
 Cette gestion précise, qui allie la souplesse de l’acheminement IP au contrôle rigoureux de TCP, est souvent illustrée par un schéma mettant en parallèle la rapidité du protocole IP (qui fonctionne selon le principe **"best effort"** sans garantie de livraison) et la fiabilité du protocole TCP (qui encadre la transmission grâce à une logique d’accusés de réception et de séquences négociées).
 
-![Image](assets/fr/017.webp)
+![Deux lettres : l’une envoyée en best effort sans confirmation, comme IP, l’autre confirmée à réception, comme TCP](assets/fr/017.webp)
+
+### TCP et UDP
 
 Cependant, dans certaines situations, la priorité n’est pas donnée à la fiabilité absolue mais à la vitesse de transmission et à la simplicité. C’est notamment le cas pour des applications comme le streaming en direct ou la voix sur IP, qui tolèrent quelques pertes de paquets sans impact majeur sur l’expérience utilisateur. Dans ces cas, on privilégie le recours au **protocole UDP** (_User Datagram Protocol_).
 
@@ -476,11 +494,11 @@ Deux aspects fondamentaux organisent ces échanges :
 
 - L’**aspect vertical**, qui décrit la relation entre une couche et la couche qui la surplombe ou la sous-tend (de la couche N vers la couche N+1, et inversement).
 
-![Image](assets/fr/018.webp)
+![Couches N−1, N et N+1 reliées par des interfaces : chaque couche utilise le service de la couche inférieure et en fournit un à la couche supérieure](assets/fr/018.webp)
 
 - L’**aspect horizontal**, qui met en lumière l’interaction entre les applications distantes, c’est-à-dire le dialogue qui s’établit d’un **client** vers un **serveur**, ou réciproquement.
 
-![Image](assets/fr/019.webp)
+![Deux hôtes, A et B : les entités de couche N dialoguent entre elles grâce aux primitives de service des couches qui les entourent](assets/fr/019.webp)
 
 L’architecture en couches repose sur le principe que chaque niveau ne traite que les informations qui relèvent de sa compétence : ainsi, les structures de données, les entêtes et les mécanismes de contrôle varient d’une couche à l’autre, mais l’ensemble forme un tout cohérent, permettant l’acheminement progressif des données vers leur destination finale.
 
@@ -500,7 +518,7 @@ Au cœur de ce fonctionnement, les échanges entre couches reposent sur des **pr
 
 Ainsi, le modèle TCP/IP combine l’aspect horizontal (communication entre applications distribuées) et l’aspect vertical (interactions internes entre couches) pour offrir une architecture complète et extensible. La superposition de ces deux aspects donne une vue d’ensemble de l’échange de données dans une communication réseau structurée.
 
-![Image](assets/fr/020.webp)
+![Systèmes A et B : les entités de couche N dialoguent d’un système à l’autre, chacune utilisant la couche N−1 et servant la couche N+1 via des interfaces d’accès](assets/fr/020.webp)
 
 ### Synthèse de la partie
 
@@ -521,6 +539,8 @@ En maîtrisant ces concepts : couches, protocoles, primitives de services, adres
 ## Utilisation de l’IPv4
 <chapterId>79e4dd18-446a-435b-9f25-c88a00f8bec6</chapterId>
 
+### Anatomie d'une adresse IPv4
+
 Cette deuxième partie approfondit les principes abordés précédemment en mettant l’accent sur la manière dont les **adresses IPv4** sont effectivement mises en œuvre dans un réseau informatique concret. Il s’agit ici de comprendre en détail non seulement leur format et leur logique, mais aussi les mécanismes qui permettent de relier ces adresses aux autres éléments indispensables du réseau : **noms DNS**, **adresses MAC**, **sous-réseaux** et **techniques de traduction**.
 
 Une adresse IP est, pour rappel, un identifiant numérique unique attribué à chaque **interface réseau** d’un équipement. Elle permet de localiser cet équipement au sein d’un réseau et de l’atteindre pour lui transmettre des données. Ainsi, un routeur, un serveur, un poste de travail, une imprimante réseau ou même une caméra de surveillance dispose d’au moins une adresse IP propre. L’adresse IP sert de base à la **routabilité**, c’est-à-dire la capacité des équipements à acheminer les paquets d’un point A à un point B, même s’ils sont physiquement très éloignés.
@@ -531,7 +551,7 @@ Le protocole **IPv4**, toujours dominant malgré l’émergence de l’IPv6, uti
 
 _Exemple : l’adresse 172.16.254.1_
 
-![Image](assets/fr/021.webp)
+![Adresse IPv4 172.16.254.1 écrite en binaire : quatre octets de 8 bits, soit 32 bits au total](assets/fr/021.webp)
 
 Chaque bit au sein d’un octet a un poids bien défini : le bit de gauche (bit de poids fort) vaut 128, le suivant 64, puis 32, 16, 8, 4, 2 et 1 pour le bit de droite (bit de poids faible). Ainsi, l’écriture binaire est convertie en décimal par simple addition des poids activés.  
 Le tableau ci-dessous rappelle cette correspondance :
@@ -559,11 +579,15 @@ Par exemple, pour convertir une adresse IP binaire en notation décimale, on add
 | `11111110` | 254           |
 | `00000001` | 1             |
 
+### Identifiants de réseau et d'hôte
+
 Il est important de noter qu’une adresse IP identifie **une interface réseau** et non l’appareil dans sa globalité. Un serveur multi-cartes, comme un pare-feu ou un routeur, possède donc plusieurs interfaces, chacune avec sa propre adresse IP. De plus, une seule interface peut se voir attribuer plusieurs adresses IP, notamment pour répondre à plusieurs réseaux virtuels ou services.
 
 Chaque paquet IP encapsule l’adresse IP de **l’expéditeur** et celle du **destinataire** dans son en-tête. Les **routeurs**, situés aux jonctions des réseaux, lisent ces informations pour déterminer la route optimale pour transmettre le paquet de proche en proche jusqu’à la machine cible. Sans un adressage rigoureux, le trafic ne saurait être orienté correctement et l’interconnexion mondiale des réseaux serait impossible.
 
 L’adressage IPv4 obéit à des règles précises : chaque adresse est composée de deux parties : le **NetID**, qui désigne le réseau de rattachement, et le **HostID**, qui identifie l’équipement au sein de ce réseau. La délimitation entre NetID et HostID est fixée par le **masque de sous-réseau**, qui précise combien de bits appartiennent à chaque portion. Plus le NetID est long, plus le nombre de sous-réseaux possibles est grand, mais le nombre d’hôtes par sous-réseau diminue en conséquence.
+
+### Les classes d'adresses
 
 Dans les débuts d’IPv4, les réseaux étaient organisés en **classes** (A, B, C, D et E). Chaque classe correspond à une plage spécifique de NetID et définit une granularité fixe :
 
@@ -580,6 +604,8 @@ Dans les débuts d’IPv4, les réseaux étaient organisés en **classes** (A, B
 | C      | 110          | 192 – 223              | 255.255.255.0                    | Petits réseaux                          |
 | D      | 1110         | 224 – 239              | N/A                              | Adresses multicast                      |
 | E      | 1111         | 240 – 255              | N/A                              | Expérimental (non utilisé publiquement) |
+
+### Adresses spéciales et réservées
 
 Certaines adresses ont un rôle bien particulier. L’**adresse de réseau** désigne l’identifiant du réseau lui-même et sert à configurer les tables de routage ; l’**adresse de diffusion** (_broadcast_) permet d’envoyer un paquet à tous les hôtes d’un même sous-réseau en une seule émission : pour cela, tous les bits du HostID sont mis à 1.
 
@@ -605,6 +631,8 @@ Pour conclure, l’adresse de diffusion reste une fonction pratique pour envoyer
 ## Les différents types d’adresses IPv4
 <chapterId>2adfad24-a90d-45b5-b808-3d2f6598bebf</chapterId>
 
+### Les adresses publiques
+
 L’adressage IPv4 se divise principalement en deux grandes catégories : les adresses publiques, directement accessibles sur Internet, et les adresses privées, destinées à un usage interne dans un réseau local.
 
 Une adresse IPv4 publique est une adresse unique au niveau mondial. Elle est enregistrée auprès d’un organisme officiel et est routable sur l’ensemble du réseau Internet. Les entreprises et organisations s’en servent pour rendre accessibles leurs services : serveurs web, infrastructures de messagerie, services de cloud public, etc. L’unicité mondiale de ces adresses est indispensable pour éviter tout conflit ou collision d’acheminement.
@@ -615,6 +643,8 @@ Ces blocs d’adresses unicast sont confiés par l’IANA aux **Registres Intern
 
 Pour vérifier à qui appartient une adresse IP publique, il est possible de consulter les bases des RIR grâce à la commande **whois** ou en utilisant les interfaces web mises à disposition par chaque registre. Ces outils permettent de remonter à l’organisation ou au fournisseur ayant déclaré cette adresse.
 
+### Les adresses privées
+
 À l’opposé, on trouve les adresses IPv4 privées, qui constituent une réponse pragmatique à la pénurie d’adresses publiques. Ces adresses, non routables sur Internet, sont réservées à des environnements locaux : réseaux d’entreprises, LAN domestiques, datacenters ou clusters de calcul. Elles ne sont pas uniques au niveau mondial : de nombreux réseaux privés peuvent réutiliser les mêmes plages sans interférence tant qu’ils restent isolés ou qu’ils passent par un dispositif de traduction d’adresses pour sortir sur Internet.
 
 Pour qu’un équipement interne, configuré avec une adresse privée, puisse accéder au réseau global, on recourt au mécanisme de **NAT** (_Network Address Translation_). Le NAT joue un rôle important : il traduit l’adresse privée en adresse publique à la volée, ce qui permet à des dizaines, voire des centaines de postes internes de partager une seule adresse publique. Cette méthode optimise l’utilisation de l’espace IPv4 tout en ajoutant une couche de sécurité par dissimulation des topologies internes.
@@ -622,6 +652,8 @@ Pour qu’un équipement interne, configuré avec une adresse privée, puisse ac
 Par ailleurs, certaines adresses spéciales sont dites **non spécifiées**. La notation **0.0.0.0** ou sa version en IPv6 **::/128** indique l’absence d’adresse concrète : cette valeur est illégale comme adresse de destination sur le réseau, mais elle peut être utilisée localement par un hôte pour signifier "toutes les interfaces" ou "adresse non encore assignée". Ce mécanisme est couramment exploité lors de l’attribution dynamique par DHCP ou pour l’écoute sur toutes les interfaces d’un serveur.
 
 En IPv6, comme nous le verrons dans la partie suivante, le principe d’adressage privé existe aussi, même si le standard recommande de privilégier l’adressage public pour éviter la multiplication des couches NAT. Les anciennes **adresses locales de site** (_site-local_) du bloc **fec0::/10** ont été déclarées obsolètes par le **RFC 3879**, pour des raisons de cohérence et de sécurité. Elles ont été remplacées par le concept d’**adresses locales uniques** (_ULA_), situées dans le bloc **fc00::/7**. Les ULA permettent de construire des réseaux privés IPv6 tout en assurant une interconnexion interne propre, grâce à un identifiant aléatoire sur 40 bits qui garantit l’unicité à l’échelle locale.
+
+### Face à l'épuisement de l'IPv4
 
 Face à la saturation de l’espace IPv4 (l’épuisement des blocs libres fut officiellement constaté en 2011) plusieurs stratégies ont vu le jour pour prolonger la viabilité du protocole. Parmi elles : la migration progressive vers **IPv6**, la généralisation du **NAT**, le durcissement des politiques d’allocation par les RIR (imposant une gestion plus fine et la justification des besoins) et, plus rarement, la récupération de blocs non utilisés ou rendus par des entreprises.
 
@@ -631,11 +663,15 @@ Ces différentes catégories et stratégies illustrent à quel point l’adressa
 ## Le DNS, un annuaire d’adresses
 <chapterId>511244ec-ba43-44ac-b4c3-b41579a15cff</chapterId>
 
+### Pourquoi le DNS existe
+
 Il faut bien admettre que pour nous autres humains, mémoriser de longues suites de chiffres binaires ou décimaux n’est pas chose aisée. Cette difficulté devient encore plus marquée lorsque l’on considère la complexité de l’adressage IP et la multiplicité des adresses qu’une seule peut parfois masquer, notamment lorsqu’on emploie des mécanismes comme le NAT ou l’hébergement virtuel.
 
 Pour pallier cette limite naturelle, la couche Application s’appuie sur un système capable de faire le lien entre une adresse IP et un nom logique plus compréhensible et surtout plus simple à manipuler. C’est précisément le rôle du **DNS**, pour *Domain Name System*, un immense annuaire hiérarchique et distribué qui associe des noms de domaine lisibles à des adresses IP. Ce système repose sur un ensemble de protocoles et de services, dont le plus connu est **BIND** (_Berkeley Internet Name Domain_), un logiciel libre servant de référence pour la majorité des serveurs DNS dans le monde.
 
 Le principe fondamental du DNS est simple : pour tout équipement connecté (qu’il s’agisse d’un site web, d’un serveur de messagerie ou d’un service réseau) on enregistre une correspondance entre un nom de domaine et une ou plusieurs adresses IP. Cette correspondance est bidirectionnelle : on peut résoudre un nom en adresse (résolution directe) ou retrouver un nom à partir d’une adresse IP (résolution inverse). Cela rend l’adressage humainement exploitable tout en maintenant la précision technique indispensable pour le routage.
+
+### Hiérarchie et zones
 
 Un nom de domaine est toujours structuré hiérarchiquement, chaque niveau étant séparé par un point : le nom complet est appelé **FQDN** (_Fully Qualified Domain Name_). L’élément le plus à droite est le **TLD** (_Top Level Domain_) comme `.com`, `.org` ou `.fr`. L’élément le plus à gauche désigne l’hôte, c’est-à‑dire la machine spécifique à laquelle l’adresse IP est liée.
 
@@ -644,6 +680,8 @@ Le système DNS est conçu comme un **arbre de zones**. Chaque **zone** représe
 Ainsi, il devient possible non seulement de pointer vers un domaine principal (par exemple `example.com`) mais aussi de gérer finement chaque hôte (`www`, `mail`, `ftp`, etc.) par des enregistrements précis. À l’origine, cette fonction de résolution était assurée par de simples fichiers statiques (`/etc/hosts` sous Linux) mais cette méthode s’est vite révélée inadaptée pour un Internet mondial, évolutif et interconnecté.
 
 Il est important de comprendre qu’un **serveur DNS** peut avoir un périmètre limité : un DNS interne à une entreprise, par exemple, peut ne pas être accessible directement depuis Internet. Si ce DNS n’est pas configuré pour déléguer les requêtes ou n’a pas de relation de confiance avec d’autres serveurs, certaines requêtes échoueront : ni le nom ni l’adresse IP ne pourront alors être résolus en dehors de la zone définie.
+
+### DNS et messagerie
 
 Un serveur DNS contient également des informations spécifiques au routage des courriels. Par exemple, un enregistrement de type **MX** (_Mail Exchange_) désigne les serveurs de messagerie responsables de recevoir les e-mails pour un domaine donné. Ces enregistrements définissent des priorités (facteur de pondération) et des solutions de basculement en cas de panne. Le fichier de zone d’un serveur DNS contient obligatoirement un enregistrement **SOA** (_Start Of Authority_), qui désigne le serveur comme source officielle de l’information pour la zone qu’il administre.
 
@@ -703,11 +741,11 @@ Il est donc important de garder à l’esprit que l’adresse MAC et l’adresse
 
 - Exemple visuel d’adresse MAC :
 
-![Image](assets/fr/022.webp)
+![Adresse MAC en blocs de 8 bits : l’identifiant du constructeur en premier, et deux bits indiquant une adresse de groupe ou individuelle, locale ou unique](assets/fr/022.webp)
 
 - Exemple visuel d’adresse IP :
 
-![Image](assets/fr/023.webp)
+![Adresse IPv4 172.16.254.1 écrite en binaire : quatre octets de 8 bits, soit 32 bits au total](assets/fr/023.webp)
 
 Dans un environnement d’entreprise, ces deux niveaux d’adressage ne peuvent fonctionner séparément. Par exemple, lors de l’attribution automatique d’une adresse IP par un serveur DHCP, c’est l’adresse MAC de l’équipement qui sert de point de départ. L’ordinateur envoie une requête DHCP en broadcast, incluant son adresse MAC, afin de se voir attribuer une adresse IP disponible par le serveur. Sans cette identification matérielle, le serveur DHCP ne saurait pas à quel appareil délivrer l’adresse.
 
@@ -750,7 +788,7 @@ Ce procédé présente un avantage immédiat : il masque totalement l’architec
 
 En plus de répondre à la pénurie d’adresses IPv4, le NAT renforce donc la sécurité en créant une première barrière logique entre le réseau interne et le réseau public. Les communications entrantes non sollicitées sont ainsi naturellement filtrées, car seules les connexions initiées depuis l’intérieur bénéficient de la traduction nécessaire pour recevoir les réponses.
 
-![Image](assets/fr/024.webp)
+![NAT : un serveur de routage d’adresse publique 157.54.130.1 relie Internet à un réseau privé de machines en 192.168.20.x](assets/fr/024.webp)
 
 ### Types de traduction
 
@@ -800,7 +838,7 @@ De manière générale, tout protocole intégrant une référence explicite à l
 
 _Pour illustrer le fonctionnement concret, prenons l’exemple suivant :_
 
-![Image](assets/fr/025.webp)
+![Port forwarding : la passerelle de l’entreprise envoie le trafic web arrivant sur 85.152.44.14 vers le serveur web ou le serveur extranet internes](assets/fr/025.webp)
 
 Dans ce scénario, un poste interne peut accéder au serveur web interne en appelant directement l’URL `http://192.168.1.20:80`. Ici, l’indication du port est optionnelle puisque `80` est le port standard pour le HTTP. À l’inverse, si une requête est initiée depuis l’extérieur, l’utilisateur saisira l’adresse publique `http://85.152.44.14:80`. Le routeur NAT réceptionne la requête, consulte sa table de correspondance et traduit automatiquement l’adresse publique en adresse privée, redirigeant la connexion vers `http://192.168.1.20:80`.
 
@@ -924,7 +962,7 @@ Cette structuration modulaire reste valable et facilement automatisable sur les 
 
 Dans les environnements professionnels, on cherche à garantir la continuité de service et/ou à agréger la bande passante. Les mécanismes de *bonding* (ou *teaming* avec _teamd_) répondent à ces besoins : plusieurs interfaces physiques fonctionnent comme une seule interface logique, souvent nommée `bond0` ou `team0`.
 
-![Image](assets/fr/026.webp)
+![Bonding : les deux cartes réseau d’un serveur, eth0 et eth1, chacune câblée à son propre commutateur, réunies en une seule interface, bond0](assets/fr/026.webp)
 
 Prérequis :
 - Charger le module `bonding` (ou utiliser `teamd`) ;
@@ -1055,7 +1093,7 @@ Nous abordons à présent la nouvelle génération d’adressage IP : le protoco
 
 Les motivations qui ont conduit à l’adoption d’IPv6 sont multiples et répondent à des besoins critiques pour l’évolution d’Internet. Tout d’abord, IPv6 devait permettre de supporter la croissance exponentielle du nombre d’équipements connectés (un objectif inatteignable avec l’espace d’adressage limité d’IPv4). Ensuite, le protocole vise à réduire la taille des tables de routage, ce qui contribue à rendre les échanges plus efficaces et allège le travail des routeurs sur le long terme.
 
-IPv6 ambitionne également de simplifier certains aspects du traitement des paquets, afin de fluidifier la circulation des datagrammes et d’optimiser la vitesse de transfert entre les réseaux. Du point de vue de la sécurité, les en-têtes AH/ESP du protocole *IPsec* font partie du jeu de base, et tous les nœuds IPv6 doivent pouvoir les prendre en charge (RFC 6434). Leur usage reste toutefois optionnel : l’administrateur décide de les activer ou non selon le contexte.
+IPv6 ambitionne également de simplifier certains aspects du traitement des paquets, afin de fluidifier la circulation des datagrammes et d’optimiser la vitesse de transfert entre les réseaux. Du point de vue de la sécurité, les en-têtes AH/ESP du protocole *IPsec* font partie du jeu de base, et les nœuds IPv6 devraient pouvoir les prendre en charge (RFC 6434). Leur usage reste toutefois optionnel : l’administrateur décide de les activer ou non selon le contexte.
 
 Parmi les autres objectifs, on note une prise en compte plus fine des types de services, notamment pour garantir une meilleure qualité pour les applications temps réel (voix sur IP, visioconférence...). IPv6 doit également permettre une gestion plus souple de la mobilité : un appareil peut ainsi changer de point d’accès sans changer d’adresse de manière visible pour ses correspondants.
 
@@ -1213,6 +1251,8 @@ Ainsi, le périmètre des adresses IPv6 structure finement la manière dont les 
 ## Assignation des adresses dans un réseau local
 <chapterId>4c9c3e52-59bc-499a-af0a-6dd369a9e029</chapterId>
 
+### La structure d'une adresse IPv6
+
 Dans ce chapitre, nous allons aborder l’un des aspects les plus concrets de la mise en œuvre d’IPv6 : l’assignation des adresses IP aux hôtes dans un réseau local. L’architecture IPv6 a été pensée pour offrir une grande souplesse et permettre à chaque machine de générer automatiquement sa propre adresse, tout en laissant la possibilité d’une configuration entièrement manuelle.
 
 Un réseau local IPv6 repose sur un découpage systématique de l’adresse en deux parties : les 64 premiers bits représentent le préfixe du sous-réseau, fourni généralement par un routeur ou une autorité d’adressage, tandis que les 64 bits restants sont utilisés par l’hôte pour s’identifier de manière unique sur ce segment. Ce modèle simplifie grandement l’agrégation des routes et la gestion des blocs d’adresses.
@@ -1221,11 +1261,15 @@ Pour attribuer des adresses aux équipements, deux approches principales sont ut
 - La configuration manuelle, dans laquelle l’administrateur spécifie précisément l’adresse de chaque interface ;
 - La configuration automatique, qui permet aux équipements de générer ou d’obtenir dynamiquement leur propre adresse.
 
+### Configuration manuelle
+
 En configuration manuelle, l’administrateur définit l’adresse IPv6 complète sur chaque interface. Attention : certaines valeurs restent toutefois réservées :
 - `::/128` : adresse non spécifiée, jamais attribuée de façon permanente ;
 - `::1/128` : adresse de bouclage (_loopback_), équivalent IPv4 : `127.0.0.1`.
 
 Il n’existe en revanche aucun concept de diffusion générale (_broadcast_) comme en IPv4 ; les autres combinaisons "tout à 0" ou "tout à 1" dans la partie hôte n’ont pas de rôle particulier. Cette approche manuelle reste pertinente dans des environnements maîtrisés, mais elle devient vite lourde à maintenir à grande échelle.
+
+### Configuration automatique
 
 En configuration automatique, plusieurs méthodes existent pour permettre aux équipements d’obtenir une adresse IPv6 fonctionnelle sans intervention manuelle. Le protocole **NDP** (_Neighbor Discovery Protocol_), spécifié par la RFC4862, permet l’auto-configuration *stateless*. Dans ce mode, l’hôte reçoit un préfixe réseau depuis un routeur local, et complète lui-même l’adresse avec un identifiant basé sur son adresse MAC. Cette méthode est extrêmement simple à mettre en œuvre et ne nécessite aucun serveur central.
 
@@ -1237,9 +1281,11 @@ Une autre méthode largement utilisée est l’emploi du protocole DHCPv6, spéc
 
 Voici un exemple de transformation d’une adresse MAC en EUI-64 :
 
-![Image](assets/fr/027.webp)
+![Adresse MAC 00:1E:33:3B:5A:94 transformée en identifiant EUI-64 02:1E:33:FF:FE:3B:5A:94 : FF:FE inséré, premier octet modifié](assets/fr/027.webp)
 
 Cependant, en raison des inquiétudes croissantes autour du traçage des appareils, les systèmes d’exploitation modernes (notamment Linux, Windows 10+, macOS, Android) proposent par défaut des mécanismes de "privacy extension", qui utilisent des identifiants d’interface aléatoires renouvelés périodiquement pour les connexions sortantes, tout en conservant un identifiant stable pour les communications internes (DNS, DHCPv6…).
+
+### Durée de vie des adresses
 
 Comme pour le DHCP en IPv4, les adresses IPv6 automatiquement assignées peuvent être associées à deux durées de vie définies par les routeurs ou serveurs DHCPv6 :
 - *Preferred lifetime* : au-delà de cette durée, l’adresse reste valide, mais elle n’est plus utilisée pour initier de nouvelles connexions ;
@@ -1331,7 +1377,7 @@ Voici un aperçu des différents types d’en-têtes d’extension définis par 
 
 Cet en-tête, s’il est présent, est toujours placé immédiatement après l’en-tête de base. Il contient des informations destinées à être lues par chaque routeur traversé, ce qui le distingue des autres en-têtes généralement traités uniquement par la destination. Il est typiquement utilisé pour signaler des paramètres globaux ou déclencher des traitements spécifiques tout au long du trajet.
 
-![Image](assets/fr/028.webp)
+![En-tête d’options Hop-by-Hop d’IPv6 : Next Header, longueur, puis les options](assets/fr/028.webp)
 
 #### En-tête de routage
 
@@ -1348,7 +1394,7 @@ Les quatre premiers champs de cet en-tête sont les suivants :
 Le champ "Segments Left" est initialisé au nombre total de segments restant et est décrémenté d’une unité à chaque saut.
 
 
-![Image](assets/fr/029.webp)
+![En-tête de routage IPv6 : Next Header, longueur, type, Segments Left, puis les données de routage](assets/fr/029.webp)
 
 #### En-tête de fragmentation
 
@@ -1359,7 +1405,7 @@ L’en-tête de fragmentation contient les champs suivants :
 - **Fragment Offset** : position du fragment dans le datagramme original.
 - **M flag** : indique s’il reste d’autres fragments.
 
-![Image](assets/fr/030.webp)
+![En-tête de fragmentation IPv6, 8 octets : Next Header, réservé, offset sur 13 bits, 2 bits réservés, M flag et identification](assets/fr/030.webp)
 
 #### En-tête d’authentification (AH)
 
@@ -1367,7 +1413,7 @@ Cet en-tête vise à sécuriser les communications en garantissant l’authentic
 
 En cas de tentative de modification frauduleuse, le code d’authentification ne correspondra plus, et le datagramme pourra être rejeté. Ce mécanisme permet également de lutter contre les attaques par rejeu, en détectant les duplications non autorisées.
 
-![Image](assets/fr/031.webp)
+![En-tête d’authentification IPv6 : Next Header, longueur, réservé, SPI, numéro de séquence et valeur de contrôle d’intégrité (ICV)](assets/fr/031.webp)
 
 #### En-tête Option de destination
 
@@ -1375,7 +1421,7 @@ Cet en-tête est destiné uniquement au destinataire final du datagramme. Il per
 
 Initialement, aucune option de ce type n’était définie dans le protocole. Toutefois, cet en-tête a été introduit dès la conception d’IPv6 pour permettre l’ajout futur d’extensions sans modifier la structure globale des paquets. L’option nulle, par exemple, sert uniquement à compléter l’en-tête jusqu’à un multiple de 8 octets, pour des raisons d’alignement mémoire.
 
-![Image](assets/fr/032.webp)
+![En-tête d’options de destination IPv6 : Next Header, longueur, puis les options](assets/fr/032.webp)
 
 
 La conception des paquets IPv6 repose donc sur une séparation claire entre un en-tête de base minimaliste et des en-têtes d’extension optionnels, introduits de manière modulaire. Cette architecture garantit à la fois la performance du traitement standard et la souplesse nécessaire pour faire évoluer le protocole, intégrer des mécanismes de sécurité, de routage complexe ou de qualité de service, tout en maintenant la compatibilité avec les infrastructures futures.
@@ -1606,7 +1652,7 @@ Wireshark est disponible sur de nombreux systèmes d’exploitation, notamment L
 - les détails décodés par protocole ;
 - les données brutes hexadécimales.
 
-![Image](assets/fr/033.webp)
+![Options de capture de Wireshark : une interface réseau locale sélectionnée, le mode promiscuité activé et un filtre de capture tcp port http](assets/fr/033.webp)
 
 Wireshark excelle dans les scénarios où l’on souhaite observer les comportements complexes des protocoles, reconstituer les dialogues applicatifs (comme une session HTTP ou DNS), ou étudier les temps de réponse d’un service. Il est également possible d’appliquer des filtres d’affichage très précis à l’aide de sa syntaxe dédiée (différente de celle de `tcpdump`), afin de ne visualiser que les paquets pertinents.
 
@@ -1641,7 +1687,7 @@ ethtool enp0s3
 
 Cette commande renvoie un ensemble complet de données sur l’interface `enp0s3`, souvent rencontrée dans les distributions basées sur CentOS ou RHEL.
 
-![Image](assets/fr/034.webp)
+![Sortie de ethtool enp0s3 : modes de liaison pris en charge, vitesse 1000 Mb/s, full duplex, port paire torsadée et auto-négociation activée](assets/fr/034.webp)
 
 #### Modifier dynamiquement les paramètres d’une interface
 
@@ -2045,7 +2091,7 @@ nmap 192.168.0.0/24
 
 Dans cet exemple, tous les hôtes de l’espace `192.168.0.0` à `192.168.0.255` seront interrogés. Le résultat présentera, pour chaque adresse IP, la liste des ports ouverts, leur état (open, filtered…), et si possible, le nom du service correspondant.
 
-![Image](assets/fr/035.webp)
+![Résultat de Nmap pour un hôte : 998 ports fermés masqués, ports 22 (ssh) et 111 (rpcbind) ouverts](assets/fr/035.webp)
 
 Un administrateur peut s’appuyer sur `nmap` pour plusieurs tâches :
 - Détection d’hôtes actifs : en scannant un sous-réseau, on identifie les machines qui répondent à une requête ;

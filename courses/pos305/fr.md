@@ -37,7 +37,7 @@ L'objectif de cette formation est de vous apprendre à installer, configurer et 
 
 **Section 1 : Introduction au serveur BTCPay
 
-Nous commencerons par une présentation générale de BTCPay Server, y compris l'écran de connexion, la gestion des comptes utilisateurs et la création d'une nouvelle boutique. Cette introduction vous aidera à comprendre le Interface de BTCPay Server et à saisir les fonctionnalités de base nécessaires pour commencer à utiliser cet outil.
+Nous commencerons par une présentation générale de BTCPay Server, y compris l'écran de connexion, la gestion des comptes utilisateurs et la création d'une nouvelle boutique. Cette introduction vous aidera à comprendre l'interface de BTCPay Server et à saisir les fonctionnalités de base nécessaires pour commencer à utiliser cet outil.
 
 
 **Section 2 : Introduction à la sécurisation des clés Bitcoin**
@@ -45,7 +45,7 @@ Nous commencerons par une présentation générale de BTCPay Server, y compris l
 La sécurité de vos fonds Bitcoin est très importante. Dans cette section, nous explorerons la génération de clés cryptographiques, l'utilisation de portefeuilles matériels pour sécuriser ces clés, et comment interagir avec vos clés via le serveur BTCPay. Vous apprendrez également comment configurer un serveur BTCPay Lightning Wallet pour optimiser vos transactions.
 
 
-**Section 3 : Serveur BTCPay Interface**
+**Section 3 : L'interface du serveur BTCPay**
 
 Cette partie vous guidera à travers l'utilisateur de BTCPay Server Interface. Vous apprendrez à naviguer dans le tableau de bord, à configurer les paramètres de la boutique et du serveur, à gérer les paiements et à profiter des plugins intégrés. L'objectif est de vous fournir les outils nécessaires pour personnaliser votre installation en fonction de vos besoins spécifiques.
 
@@ -80,7 +80,7 @@ Qu'entend-on par "open source" et qu'est-ce qui entre dans la composition d'un t
 
 [FOSS](https://planb.academy/resources/glossary/foss) est l'acronyme de Free & Open-Source Software (logiciel libre et gratuit). Le premier terme fait référence aux conditions qui permettent à quiconque de copier, modifier et même distribuer des versions (même à des fins lucratives) du logiciel. Le second fait référence au partage ouvert du code source, encourageant le public à y contribuer et à l'améliorer.
 
-Cela attire des utilisateurs expérimentés qui sont enthousiastes à l'idée de contribuer au logiciel qu'ils utilisent déjà et dont ils tirent de la valeur, ce qui s'avère en fin de compte plus efficace en termes d'adoption que les logiciels propriétaires. Elle est conforme à l'éthique de Bitcoin selon laquelle "l'information aspire à être libre" Il rassemble des personnes passionnées qui forment une communauté et il est tout simplement plus amusant. Comme Bitcoin, le logiciel libre est inévitable.
+Cela attire des utilisateurs expérimentés qui sont enthousiastes à l'idée de contribuer au logiciel qu'ils utilisent déjà et dont ils tirent de la valeur, ce qui s'avère en fin de compte plus efficace en termes d'adoption que les logiciels propriétaires. Elle est conforme à l'éthique de Bitcoin selon laquelle "l'information veut être libre" Il rassemble des personnes passionnées qui forment une communauté et il est tout simplement plus amusant. Comme Bitcoin, le logiciel libre est inévitable.
 
 
 ### Avant de commencer
@@ -189,15 +189,15 @@ Les clients achètent un produit dans le magasin avec Bitcoin.
   - Le montant approprié était récompensé si le contenu était valide.
 - Jouez la séquence des événements :
   - Client - il parcourt le magasin en ligne et trouve un article à 25 $ qu'il veut, et informe le commerçant qu'il souhaite l'acheter
-  - Le marchand demande le paiement en envoyant au client une Invoice/Address à partir de sa [Wallet](https://planb.academy/resources/glossary/wallet).
-  - Le client effectue une transaction (envoi de 25 $ de BTC à un Address fourni par le marchand) et la diffuse sur le réseau Bitcoin.
+  - Le marchand demande le paiement en envoyant au client une facture/adresse à partir de sa [portefeuille](https://planb.academy/resources/glossary/wallet).
+  - Le client effectue une transaction (envoi de 25 $ de BTC à une adresse fournie par le marchand) et la diffuse sur le réseau Bitcoin.
 - Ordinateurs - reçoivent la transaction et la vérifient :
-  - Il y a au moins 25 $ de BTC dans le Address envoyé de
+  - Il y a au moins 25 $ de BTC dans l'adresse envoyée de
   - La transaction est signée correctement ("déverrouillée" par le client)
   - Si ce n'est pas le cas, la transaction ne sera pas propagée dans le réseau, et si c'est le cas, elle se propagera et sera mise en attente.
   - Les commerçants peuvent vérifier que la transaction est en attente.
 - Un ordinateur est choisi "au hasard" pour proposer de finaliser la transaction proposée en diffusant "un [bloc](https://planb.academy/resources/glossary/block)" la contenant ; si elle est vérifiée, il recevra une récompense en BTC.
-  - OPTIONNEL/AMÉLIORÉ - au lieu de sélectionner un ordinateur au hasard, simuler Mining en demandant aux ordinateurs de lancer des dés jusqu'à ce qu'un résultat prédéterminé se produise (par exemple, le premier à obtenir un double six est sélectionné)
+  - OPTIONNEL/AMÉLIORÉ - au lieu de sélectionner un ordinateur au hasard, simuler le minage en demandant aux ordinateurs de lancer des dés jusqu'à ce qu'un résultat prédéterminé se produise (par exemple, le premier à obtenir un double six est sélectionné)
   - Il peut également reproduire ce qui se passerait si deux ordinateurs gagnaient à peu près simultanément, ce qui entraînerait une scission en chaîne.
   - Les ordinateurs vérifient la validité, mettent à jour/ajoutent des enregistrements à leurs grands livres si les règles sont respectées et diffusent le bloc de transactions à leurs homologues.
   - L'ordinateur choisi au hasard reçoit une récompense pour avoir proposé un bloc valide.
@@ -205,14 +205,14 @@ Les clients achètent un produit dans le magasin avec Bitcoin.
 - Commentaires :
   - Notez qu'il n'était pas nécessaire d'avoir une relation bancaire préexistante.
   - Aucune tierce partie n'est nécessaire pour faciliter les choses ; le code et les mesures d'incitation les remplacent.
-  - Aucune collecte de données par quiconque en dehors de la Exchange directe, et seule la quantité nécessaire doit être échangée entre les participants (par exemple, l'expédition de la Address).
+  - Aucune collecte de données par quiconque en dehors de l'échange direct, et seule la quantité nécessaire doit être échangée entre les participants (par exemple, l'expédition de l'adresse).
   - Aucune confiance n'est requise entre les personnes (autres que le marchand qui envoie l'objet), comme pour un achat en espèces à bien des égards.
   - L'argent appartient directement aux individus.
   - Le Bitcoin Ledger est représenté en dollars pour plus de simplicité, mais en réalité, il s'agit de BTC.
   - Nous simulons la diffusion d'une seule transaction, mais en réalité, plusieurs transactions sont en attente dans le réseau, et les blocs comprennent des milliers de transactions à la fois. Les nœuds vérifient également qu'aucune transaction à [double dépense](https://planb.academy/resources/glossary/double-spending-attack) n'est en attente (dans ce cas, j'écarterais toutes les transactions sauf une).
 - Scénarios de tricherie :
   - Que se passe-t-il si le client ne dispose pas de 25 BTC ?
-    - Ils ne pourraient pas créer la transaction car "déverrouiller" et "Ownership" sont la même chose, et les ordinateurs vérifient que la transaction est correctement signée ; dans le cas contraire, ils la rejettent
+    - Ils ne pourraient pas créer la transaction car "déverrouiller" et "propriété" sont la même chose, et les ordinateurs vérifient que la transaction est correctement signée ; dans le cas contraire, ils la rejettent
   - Que se passe-t-il si l'ordinateur choisi au hasard tente de "changer le Ledger" ?
     - Le bloc serait rejeté, car tous les autres ordinateurs disposent d'un historique complet et remarqueraient le changement, violant ainsi l'une de leurs règles.
     - L'ordinateur aléatoire ne recevrait pas de récompense et aucune transaction de son bloc ne serait finalisée.
@@ -246,7 +246,7 @@ Définir les termes clés suivants introduits dans la section précédente :
 **Discuter en groupe de la signification de certains termes supplémentaires:**
 
 
-Blockchain, transaction, double dépense, problème byzantin des généraux, [Mining](https://planb.academy/resources/glossary/mining), Proof of Work (PoW), [Hash fonction](https://planb.academy/resources/glossary/hash-function), Block reward, Blockchain, chaîne la plus longue, attaque à 51 %, sortie, verrouillage de la sortie, changement, [satoshis](https://planb.academy/resources/glossary/satoshi-sat), [clé publique](https://planb.academy/resources/glossary/public-key)/privée, Address, [cryptographie](https://planb.academy/resources/glossary/cryptography) à clé publique, [signature numérique](https://planb.academy/resources/glossary/digital-signature), Wallet
+Blockchain, transaction, double dépense, problème byzantin des généraux, [Mining](https://planb.academy/resources/glossary/mining), Proof of Work (PoW), [Hash fonction](https://planb.academy/resources/glossary/hash-function), Block reward, Blockchain, chaîne la plus longue, attaque à 51 %, sortie, verrouillage de la sortie, changement, [satoshis](https://planb.academy/resources/glossary/satoshi-sat), [clé publique](https://planb.academy/resources/glossary/public-key)/privée, adresse, [cryptographie](https://planb.academy/resources/glossary/cryptography) à clé publique, [signature numérique](https://planb.academy/resources/glossary/digital-signature), portefeuille
 
 
 # Présentation du serveur BTCPay
@@ -264,7 +264,7 @@ Blockchain, transaction, double dépense, problème byzantin des généraux, [Mi
 ### Travailler avec le serveur BTCPay
 
 
-L'objectif de ce bloc de cours est d'acquérir une compréhension générale du logiciel BTCPay Server. Dans un environnement partagé, il est recommandé de suivre la démonstration de l'instructeur et de se référer au manuel de cours de BTCPay Server pour suivre le professeur. Vous apprendrez à créer une Wallet à l'aide de plusieurs méthodes. Les exemples incluent des configurations Hot Wallet et des [portefeuilles matériels](https://planb.academy/resources/glossary/hardware-wallet) connectés via BTCPay Server Vault. Ces objectifs se déroulent dans l'environnement de démonstration, affiché et accessible par votre instructeur de cours.
+L'objectif de ce bloc de cours est d'acquérir une compréhension générale du logiciel BTCPay Server. Dans un environnement partagé, il est recommandé de suivre la démonstration de l'instructeur et de se référer au manuel de cours de BTCPay Server pour suivre le professeur. Vous apprendrez à créer un portefeuille à l'aide de plusieurs méthodes. Les exemples incluent des configurations Hot Wallet et des [portefeuilles matériels](https://planb.academy/resources/glossary/hardware-wallet) connectés via BTCPay Server Vault. Ces objectifs se déroulent dans l'environnement de démonstration, affiché et accessible par votre instructeur de cours.
 
 
 Si vous suivez ce cours par vous-même, vous pouvez trouver une liste d'hôtes tiers à des fins de démonstration à l'adresse https://docs.btcpayserver.org/Deployment/ThirdPartyHosting/. Nous déconseillons fortement d'utiliser ces options tierces comme environnements de production ; cependant, elles servent à introduire l'utilisation de Bitcoin et de BTCPay Server.
@@ -282,13 +282,13 @@ De nombreuses options de BTCPay Server existent sous une forme ou une autre dans
 Lorsque vous êtes accueilli dans l'environnement de démonstration, il vous est demandé de vous "connecter" ou de "créer votre compte" Les administrateurs du serveur peuvent désactiver la fonction de création de nouveaux comptes pour des raisons de sécurité. Les logos et les couleurs des boutons de BTCPay Server peuvent être modifiés car BTCPay Server est un logiciel Open Source. Un hébergeur tiers peut mettre le logiciel en marque blanche et en modifier l'apparence complète.
 
 
-![image](assets/en/001.webp)
+![Écran de connexion de BTCPay Server avec les champs e-mail et mot de passe, le bouton Se connecter et un lien Créer votre compte](assets/en/001.webp)
 
 
 ### Fenêtre Créer un compte
 
 
-La création de comptes sur le serveur BTCPay nécessite des chaînes Address valides pour l'email ; example@email.com serait une chaîne valide pour l'email.
+La création de comptes sur le serveur BTCPay nécessite des chaînes d'adresse valides pour l'email ; example@email.com serait une chaîne valide pour l'email.
 
 
 Le mot de passe doit comporter au moins 8 caractères, y compris des lettres, des chiffres et des caractères. Après avoir défini le mot de passe une fois, vous devrez vérifier que le mot de passe est le même que celui qui a été saisi dans le premier champ de mot de passe.
@@ -297,7 +297,7 @@ Le mot de passe doit comporter au moins 8 caractères, y compris des lettres, de
 Lorsque les champs Email et Mot de passe sont correctement remplis, cliquez sur le bouton "Créer un compte". L'adresse électronique et le mot de passe seront enregistrés sur l'instance du serveur BTCPay de l'instructeur.
 
 
-![image](assets/en/002.webp)
+![Formulaire Créer un compte de BTCPay Server : champs e-mail, mot de passe et confirmation au-dessus du bouton Créer un compte](assets/en/002.webp)
 
 
 **!Note!**
@@ -312,19 +312,19 @@ Si vous suivez ce cours de manière indépendante, la création de ce compte ser
 L'administrateur de l'instance de BTCPay Server peut également créer des comptes pour BTCPay Server. L'Administrateur de l'instance de BTCPay Server peut cliquer sur 'Paramètres du serveur' (1), cliquer sur l'onglet 'Utilisateurs' (2), et cliquer sur le bouton "+ Ajouter un utilisateur" (3) en haut à droite de l'onglet Utilisateurs. Dans l'Objectif (4.3), vous en apprendrez davantage sur le contrôle des comptes par l'administrateur.
 
 
-![image](assets/en/003.webp)
+![Paramètres du serveur de BTCPay Server, onglet Utilisateurs : la liste des comptes et le bouton Ajouter un utilisateur en haut à droite](assets/en/003.webp)
 
 
-En tant qu'administrateur, vous aurez besoin de l'adresse électronique de l'utilisateur Address et vous définirez un mot de passe standard. Il est recommandé à l'administrateur d'informer l'utilisateur qu'il doit changer ce mot de passe avant d'utiliser le compte pour des raisons de sécurité. Si l'administrateur ne définit pas de mot de passe et que le protocole SMTP a été configuré sur le serveur, l'utilisateur recevra un courriel contenant un lien d'invitation à créer son compte et à définir lui-même un mot de passe.
+En tant qu'administrateur, vous aurez besoin de l'adresse électronique de l'utilisateur et vous définirez un mot de passe standard. Il est recommandé à l'administrateur d'informer l'utilisateur qu'il doit changer ce mot de passe avant d'utiliser le compte pour des raisons de sécurité. Si l'administrateur ne définit pas de mot de passe et que le protocole SMTP a été configuré sur le serveur, l'utilisateur recevra un courriel contenant un lien d'invitation à créer son compte et à définir lui-même un mot de passe.
 
 
 ### Exemple
 
 
-Si vous suivez le cours avec un instructeur, suivez le lien fourni par l'instructeur et créez votre compte dans l'environnement de démonstration. Assurez-vous que votre email Address et votre mot de passe sont sauvegardés en toute sécurité ; vous aurez besoin de ces identifiants de connexion pour le reste des objectifs de démonstration de ce cours.
+Si vous suivez le cours avec un instructeur, suivez le lien fourni par l'instructeur et créez votre compte dans l'environnement de démonstration. Assurez-vous que votre adresse email et votre mot de passe sont sauvegardés en toute sécurité ; vous aurez besoin de ces identifiants de connexion pour le reste des objectifs de démonstration de ce cours.
 
 
-Il se peut que votre instructeur ait recueilli l'email Address à l'avance et envoyé un lien d'invitation avant cet exercice. Si c'est le cas, vérifiez votre courrier électronique.
+Il se peut que votre instructeur ait recueilli l'adresse email à l'avance et envoyé un lien d'invitation avant cet exercice. Si c'est le cas, vérifiez votre courrier électronique.
 
 
 Si vous suivez le cours sans instructeur, créez votre compte en utilisant l'environnement de démonstration de BTCPay Server
@@ -343,7 +343,7 @@ Dans cette section, vous avez appris ce qui suit :
 
 
 
-- Comment créer un compte sur un serveur hébergé via le Interface.
+- Comment créer un compte sur un serveur hébergé via l'interface.
 - Comment un administrateur de serveur peut ajouter manuellement des utilisateurs dans les paramètres du serveur.
 
 
@@ -374,7 +374,7 @@ Une fois que le propriétaire d'une boutique a créé son compte, il peut le gé
 - Gérer le compte.
 
 
-![image](assets/en/004.webp)
+![Menu Compte de BTCPay Server : thème sombre, l’interrupteur Masquer les informations sensibles, Gérer le compte et Déconnexion](assets/en/004.webp)
 
 
 ### Mode sombre et mode clair
@@ -386,7 +386,7 @@ Les utilisateurs de BTCPay Server peuvent choisir entre une version de l'interfa
 ### Hide Sensitive Info Toggle (masquer les informations sensibles)
 
 
-Le bouton Hide Sensitive Info offre une sécurité Layer simple et rapide. Lorsque vous devez utiliser votre serveur BTCPay, mais qu'il peut y avoir des gens qui regardent par-dessus votre épaule dans un espace public, activez le bouton Cacher les informations sensibles, et toutes les valeurs de BTCPay Server seront cachées. Il se peut que quelqu'un puisse regarder par-dessus votre épaule, mais il ne pourra plus voir les valeurs que vous traitez.
+Le bouton Hide Sensitive Info offre une couche de sécurité simple et rapide. Lorsque vous devez utiliser votre serveur BTCPay, mais qu'il peut y avoir des gens qui regardent par-dessus votre épaule dans un espace public, activez le bouton Cacher les informations sensibles, et toutes les valeurs de BTCPay Server seront cachées. Il se peut que quelqu'un puisse regarder par-dessus votre épaule, mais il ne pourra plus voir les valeurs que vous traitez.
 
 
 ### Gérer le compte
@@ -398,19 +398,19 @@ Une fois le compte utilisateur créé, c'est ici que l'on peut gérer les mots d
 ### Gérer le compte - Compte
 
 
-En option, mettez à jour votre compte avec un email Address différent. Pour s'assurer que votre email Address est correct, le serveur BTCPay vous permet d'envoyer un email de vérification. Cliquez sur enregistrer si l'utilisateur définit un nouvel email Address et confirme que la vérification a fonctionné. Le nom d'utilisateur reste le même que l'email précédent.
+En option, mettez à jour votre compte avec une adresse email différent. Pour s'assurer que votre adresse email est correct, le serveur BTCPay vous permet d'envoyer un email de vérification. Cliquez sur enregistrer si l'utilisateur définit un nouvel adresse email et confirme que la vérification a fonctionné. Le nom d'utilisateur reste le même que l'email précédent.
 
 
 Un utilisateur peut décider de supprimer l'ensemble de son compte. Pour ce faire, il suffit de cliquer sur le bouton "Supprimer" dans l'onglet "Compte".
 
 
-![image](assets/en/005.webp)
+![Page Gérer le compte de BTCPay Server : champs nom d’utilisateur et e-mail, un bouton d’envoi d’e-mail de vérification, Enregistrer et Supprimer le compte](assets/en/005.webp)
 
 
 **!Note!**
 
 
-Après avoir changé l'adresse électronique, le nom d'utilisateur du compte ne changera pas. L'email Address donné précédemment restera le nom de connexion.
+Après avoir changé l'adresse électronique, le nom d'utilisateur du compte ne changera pas. L'adresse email donné précédemment restera le nom de connexion.
 
 
 ### Gérer le compte - Mot de passe
@@ -419,7 +419,7 @@ Après avoir changé l'adresse électronique, le nom d'utilisateur du compte ne 
 Un étudiant peut vouloir modifier son mot de passe. Il peut le faire en allant dans l'onglet Mot de passe. Il doit alors saisir son ancien mot de passe et peut le remplacer par un nouveau.
 
 
-![image](assets/en/006.webp)
+![Formulaire de changement de mot de passe de BTCPay Server : mot de passe actuel, nouveau mot de passe et confirmation, puis Mettre à jour](assets/en/006.webp)
 
 
 ### Authentification à deux facteurs (2fa)
@@ -428,7 +428,7 @@ Un étudiant peut vouloir modifier son mot de passe. Il peut le faire en allant 
 Pour limiter les conséquences d'un vol de mot de passe, vous pouvez utiliser l'authentification à deux facteurs (2FA), une méthode de sécurité relativement récente. Vous pouvez activer l'authentification à deux facteurs via le compte Gérer et l'onglet pour l'authentification à deux facteurs. Vous devez effectuer une deuxième étape après vous être connecté avec votre nom d'utilisateur et votre mot de passe.
 
 
-Le serveur BTCPay prend en charge deux méthodes pour activer le 2FA : le 2FA basé sur une application (Authy, Google, Microsoft Authenticators) ou via des dispositifs de sécurité (FIDO2 ou LNURL Auth).
+Le serveur BTCPay prend en charge deux méthodes pour activer le 2FA : des dispositifs de sécurité (FIDO2 ou LNURL Auth), que nous recommandons en premier, ou le 2FA basé sur une application (Ente Auth, Aegis ou une autre application d'authentification).
 
 
 ### Authentification à deux facteurs - basée sur une application
@@ -440,9 +440,9 @@ En fonction du système d'exploitation de votre téléphone portable (Android ou
 1. Téléchargez un authentificateur à deux facteurs.
 
 
-   - Authy pour [Android](https://play.google.com/store/apps/details?id=com.authy.authy) ou [iOS](https://apps.apple.com/us/app/authy/id494168017)
+   - Ente Auth pour [Android, iOS et ordinateur](https://ente.io/auth/)
    - Microsoft Authenticator pour [Android](https://play.google.com/store/apps/details?id=com.azure.authenticator) ou [iOS](https://apps.apple.com/us/app/microsoft-authenticator/id983156458)
-   - Google Authenticator pour [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=e%C2%80) ou [iOS](https://apps.apple.com/us/app/google-authenticator/id388497605)
+   - Aegis Authenticator pour [Android](https://getaegis.app/)
 
 2. Après avoir téléchargé et installé l'application Authenticator.
 
@@ -453,7 +453,7 @@ En fonction du système d'exploitation de votre téléphone portable (Android ou
 3. L'application Authenticator vous fournira un code unique. Entrez le code unique dans BTCPay Server pour vérifier la configuration, et cliquez sur Vérifier pour terminer le processus.
 
 
-![image](assets/en/007.webp)
+![Configuration de la 2FA par application dans BTCPay Server : applis d’authentification à télécharger, QR code et clé à scanner, champ du code de vérification](assets/en/007.webp)
 
 
 ### Résumé des compétences
@@ -488,7 +488,7 @@ Décrivez comment le 2FA basé sur une application permet de sécuriser votre co
 Lorsqu'un nouvel utilisateur se connecte à BTCPay Server, l'environnement est vide et a besoin d'un premier magasin. L'assistant d'introduction de BTCPay Server donnera à l'utilisateur l'option de "Créer votre magasin" (1). Un magasin peut être considéré comme une maison pour vos besoins Bitcoin. Un nouveau nœud de BTCPay Server commencera par synchroniser le Bitcoin Blockchain (2). Selon l'infrastructure sur laquelle vous exécutez BTCPay Server, cela peut prendre de quelques heures à quelques jours. La version actuelle de l'instance est affichée dans le coin inférieur droit de l'interface utilisateur de BTCPay Server. Ceci est utile pour se référer lors du dépannage.
 
 
-![image](assets/en/008.webp)
+![Écran d’accueil d’une nouvelle instance BTCPay Server : Créer votre magasin (1), l’état de synchronisation du nœud (2) et le numéro de version (3)](assets/en/008.webp)
 
 
 ### Créez votre assistant de magasin
@@ -500,13 +500,13 @@ En suivant ce cours, vous commencerez par un écran légèrement différent de c
 Un utilisateur peut décider de supprimer l'ensemble de son compte. Pour ce faire, il suffit de cliquer sur le bouton "Supprimer" dans l'onglet "Compte".
 
 
-![image](assets/en/009.webp)
+![Formulaire de création d’un nouveau magasin BTCPay Server : nom du magasin (1), devise par défaut USD (2), source de prix Kraken (3) et Créer (4)](assets/en/009.webp)
 
 
 **!Note!**
 
 
-Les comptes BTCPay Server peuvent créer un nombre illimité de magasins. Chaque magasin est un Wallet ou " home ".
+Les comptes BTCPay Server peuvent créer un nombre illimité de magasins. Chaque magasin est un portefeuille ou " home ".
 
 
 ### Exemple
@@ -515,7 +515,7 @@ Les comptes BTCPay Server peuvent créer un nombre illimité de magasins. Chaque
 Commencez par cliquer sur "Créer votre magasin".
 
 
-![image](assets/en/010.webp)
+![Le bouton Créer votre magasin de l’assistant de création de magasin de BTCPay Server](assets/en/010.webp)
 
 
 Cela créera votre première page d'accueil et votre premier tableau de bord pour l'utilisation de BTCPay Server.
@@ -524,31 +524,31 @@ Cela créera votre première page d'accueil et votre premier tableau de bord pou
 (1) Après avoir cliqué sur "Créer votre boutique", le serveur BTCPay vous demandera de donner un nom à la boutique ; ce nom peut être n'importe quoi d'utile pour vous.
 
 
-![image](assets/en/011.webp)
+![Le champ Nom, vide, du formulaire de nouveau magasin de BTCPay Server](assets/en/011.webp)
 
 
 (2) Il faut ensuite définir la devise par défaut du magasin, soit une devise fiduciaire, soit une devise libellée en Bitcoin ou Sats. Pour l'environnement de démonstration, nous choisirons l'USD.
 
 
-![image](assets/en/012.webp)
+![Le champ Devise par défaut du formulaire de nouveau magasin de BTCPay Server, réglé sur USD](assets/en/012.webp)
 
 
-(3) Comme dernier paramètre de la configuration de la boutique, BTCPay Server vous demande de définir une "source de prix préférée" pour comparer le prix du Bitcoin au prix fiat actuel afin que votre boutique affiche le taux Exchange correct entre le Bitcoin et la devise fiat définie par la boutique. Nous nous en tiendrons à la valeur par défaut dans l'exemple de démonstration et définirons le taux Exchange de Kraken. Le serveur BTCPay utilise l'API Kraken pour vérifier les taux Exchange.
+(3) Comme dernier paramètre de la configuration de la boutique, BTCPay Server vous demande de définir une "source de prix préférée" pour comparer le prix du Bitcoin au prix fiat actuel afin que votre boutique affiche le taux de change correct entre le Bitcoin et la devise fiat définie par la boutique. Nous nous en tiendrons à la valeur par défaut dans l'exemple de démonstration et définirons le taux de change de Kraken. Le serveur BTCPay utilise l'API Kraken pour vérifier les taux de change.
 
 
-![image](assets/en/013.webp)
+![Le champ Source de prix préférée du formulaire de nouveau magasin, réglé sur Kraken, recommandée selon la devise par défaut](assets/en/013.webp)
 
 
 (4) Maintenant que ces paramètres de boutique ont été définis, cliquez sur le bouton Créer, et BTCPay Server créera le tableau de bord de votre première boutique, où l'assistant se poursuivra.
 
 
-![image](assets/en/014.webp)
+![Le bouton vert Créer qui termine la création du magasin dans BTCPay Server](assets/en/014.webp)
 
 
 Félicitations, vous avez créé votre premier magasin, ce qui clôt cet exercice.
 
 
-![image](assets/en/015.webp)
+![Tableau de bord BTCPay Server du nouveau magasin Educational : magasin créé, étapes suivantes Configurer un portefeuille ou un nœud Lightning](assets/en/015.webp)
 
 
 ### Résumé des compétences
@@ -577,26 +577,26 @@ Dans cette section, vous avez appris
 ### Qu'est-ce qui permet de générer les clés Bitcoin ?
 
 
-Les portefeuilles Bitcoin, lorsqu'ils sont créés, créent ce que l'on appelle un "[seed](https://planb.academy/resources/glossary/seed)". Dans le dernier objectif, vous avez créé un "seed". La série de mots générée précédemment est également connue sous le nom de phrases Mnemonic. La seed est utilisée pour dériver les clés Bitcoin individuelles et pour envoyer ou recevoir des Bitcoin. Les phrases seed ne doivent jamais être partagées avec des tiers ou des pairs non fiables.
+Les portefeuilles Bitcoin, lorsqu'ils sont créés, créent ce que l'on appelle un "[seed](https://planb.academy/resources/glossary/seed)". Dans le dernier objectif, vous avez créé un "seed". La série de mots générée précédemment est également connue sous le nom de phrases mnémoniques. La seed est utilisée pour dériver les clés Bitcoin individuelles et pour envoyer ou recevoir des Bitcoin. Les phrases seed ne doivent jamais être partagées avec des tiers ou des pairs non fiables.
 
 
 La génération de seed est réalisée selon la norme industrielle connue sous le nom de cadre "déterministe hiérarchique" (HD).
 
 
-![image](assets/en/016.webp)
+![Structure d’un portefeuille HD : la graine donne une clé étendue maîtresse, dont dérivent objectifs, réseaux, comptes, puis adresses de réception et de change](assets/en/016.webp)
 
 
 ### Adresses
 
 
-Le serveur BTCPay est construit pour generate un nouveau Address. Cela permet d'éviter le problème de la réutilisation de la clé publique ou du Address. L'utilisation de la même clé publique facilite le suivi de l'ensemble de votre historique de paiement. Considérer les clés comme des bons à usage unique améliorerait considérablement la protection de votre vie privée. Nous utilisons également des adresses Bitcoin, à ne pas confondre avec les clés publiques.
+Le serveur BTCPay est construit pour generate une nouvelle adresse. Cela permet d'éviter le problème de la réutilisation de la clé publique ou de l'adresse. L'utilisation de la même clé publique facilite le suivi de l'ensemble de votre historique de paiement. Considérer les clés comme des bons à usage unique améliorerait considérablement la protection de votre vie privée. Nous utilisons également des adresses Bitcoin, à ne pas confondre avec les clés publiques.
 
 
-Une Address est dérivée de la clé publique au moyen d'un "algorithme de hachage" Cependant, la plupart des portefeuilles et des transactions affichent des adresses plutôt que des clés publiques. Les adresses sont, en général, plus courtes que les clés publiques et commencent par `1`, `3`, ou `bc1`, alors que les clés publiques commencent par `02`, `03`, ou `04`.
+Une adresse est dérivée de la clé publique au moyen d'un "algorithme de hachage" Cependant, la plupart des portefeuilles et des transactions affichent des adresses plutôt que des clés publiques. Les adresses sont, en général, plus courtes que les clés publiques et commencent par `1`, `3`, ou `bc1`, alors que les clés publiques commencent par `02`, `03`, ou `04`.
 
 
 
-- Les adresses commençant par `1.....` sont encore très courantes. Comme indiqué dans le chapitre "Création d'un nouveau magasin", il s'agit d'adresses anciennes. Ce type d'adresse Address est destiné aux transactions P2PKH. P2Pkh utilise le codage Base58, ce qui rend la Address sensible à la casse. Sa structure est basée sur la clé publique avec un chiffre supplémentaire comme identifiant.
+- Les adresses commençant par `1.....` sont encore très courantes. Comme indiqué dans le chapitre "Utilisation de vos clés Bitcoin", il s'agit d'adresses anciennes. Ce type d'adresse d'adresse est destiné aux transactions P2PKH. P2Pkh utilise le codage Base58, ce qui rend l'adresse sensible à la casse. Sa structure est basée sur la clé publique avec un chiffre supplémentaire comme identifiant.
 
 
 
@@ -604,11 +604,11 @@ Une Address est dérivée de la clé publique au moyen d'un "algorithme de hacha
 
 
 
-- Les adresses commençant par "3...`" sont encore couramment utilisées par les bourses pour les adresses de dépôt. Ces adresses sont mentionnées dans le chapitre "Créer un nouveau magasin". Il s'agit d'adresses SegWit enveloppées ou imbriquées. Cependant, elles peuvent également fonctionner comme des "Multisig Address". Lorsqu'elles sont utilisées en tant que SegWit Address, elles permettent de réaliser des économies sur les frais de transaction, mais dans une moindre mesure que les adresses SegWit natives. Les adresses P2SH utilisent le codage Base58. Elles sont donc sensibles à la casse, comme l'ancienne Address.
+- Les adresses commençant par "3...`" sont encore couramment utilisées par les bourses pour les adresses de dépôt. Ces adresses sont mentionnées dans le chapitre "Utilisation de vos clés Bitcoin". Il s'agit d'adresses SegWit enveloppées ou imbriquées. Cependant, elles peuvent également fonctionner comme des "Multisig Address". Lorsqu'elles sont utilisées en tant que adresse SegWit, elles permettent de réaliser des économies sur les frais de transaction, mais dans une moindre mesure que les adresses SegWit natives. Les adresses P2SH utilisent le codage Base58. Elles sont donc sensibles à la casse, comme l'ancienne d'adresse.
 
 
 
-- Les adresses commençant par `2...` sont des adresses Testnet. Elles sont destinées à recevoir des Testnet Bitcoin (tBTC). Il ne faut jamais confondre et envoyer du Bitcoin à ces adresses. À des fins de développement, vous pouvez generate une Testnet Wallet. Il existe de nombreux robinets en ligne pour obtenir des Testnet Bitcoin. N'achetez jamais de Testnet Bitcoin. La Testnet Bitcoin est minée. Cela peut être une raison pour un développeur d'utiliser Regtest à la place. Il s'agit d'un environnement de jeu pour les développeurs, auquel il manque certains composants réseau. Bitcoin est cependant très utile pour le développement.
+- Les adresses commençant par `2...` sont des adresses Testnet. Elles sont destinées à recevoir des Testnet Bitcoin (tBTC). Il ne faut jamais confondre et envoyer du Bitcoin à ces adresses. À des fins de développement, vous pouvez generate un portefeuille Testnet. Il existe de nombreux robinets en ligne pour obtenir des Testnet Bitcoin. N'achetez jamais de Testnet Bitcoin. La Testnet Bitcoin est minée. Cela peut être une raison pour un développeur d'utiliser Regtest à la place. Il s'agit d'un environnement de jeu pour les développeurs, auquel il manque certains composants réseau. Bitcoin est cependant très utile pour le développement.
 
 
 ### Clés publiques
@@ -622,7 +622,7 @@ Les clés publiques sont moins utilisées dans la pratique aujourd'hui. Au fil d
 
 
 
-- Les portefeuilles HD, cependant, utilisent une structure différente. les clés `xpub...`, `ypub...` ou `zpub...` sont appelées clés publiques étendues, ou [xpubs](https://planb.academy/resources/glossary/xpub). Ces clés sont utilisées pour dériver de nombreuses clés publiques dans le cadre du HD Wallet. Comme votre xpub contient les enregistrements de tout votre historique, c'est-à-dire les transactions passées et futures, ne les partagez jamais avec des parties non fiables.
+- Les portefeuilles HD, cependant, utilisent une structure différente. les clés `xpub...`, `ypub...` ou `zpub...` sont appelées clés publiques étendues, ou [xpubs](https://planb.academy/resources/glossary/xpub). Ces clés sont utilisées pour dériver de nombreuses clés publiques dans le cadre du portefeuille HD. Comme votre xpub contient les enregistrements de tout votre historique, c'est-à-dire les transactions passées et futures, ne les partagez jamais avec des parties non fiables.
 
 
 ### Résumé des compétences
@@ -638,7 +638,7 @@ Dans cette section, vous avez appris ce qui suit :
 ### Évaluation des connaissances
 
 
-Décrivez l'avantage de l'utilisation d'adresses fraîches pour chaque transaction par rapport à la réutilisation de Address ou aux méthodes à clé publique.
+Décrivez l'avantage de l'utilisation d'adresses fraîches pour chaque transaction par rapport à la réutilisation d'adresse ou aux méthodes à clé publique.
 
 
 ## Sécurisation des clés avec un Hardware Wallet
@@ -650,13 +650,13 @@ Décrivez l'avantage de l'utilisation d'adresses fraîches pour chaque transacti
 ### Stockage des clés Bitcoin
 
 
-Après avoir généré une phrase seed, la liste de 12 à 24 mots générée dans ce livre nécessite des sauvegardes et une sécurité appropriées, car ces mots sont le seul moyen de récupérer l'accès à une Wallet. La structure des portefeuilles HD et la façon dont ils génèrent des adresses de manière déterministe en utilisant une seule seed signifie que toutes les adresses créées seront sauvegardées en utilisant cette seule liste de mots Mnemonic, qui représente votre seed ou votre phrase de récupération.
+Après avoir généré une phrase seed, la liste de 12 à 24 mots générée dans ce livre nécessite des sauvegardes et une sécurité appropriées, car ces mots sont le seul moyen de récupérer l'accès à un portefeuille. La structure des portefeuilles HD et la façon dont ils génèrent des adresses de manière déterministe en utilisant une seule seed signifie que toutes les adresses créées seront sauvegardées en utilisant cette seule liste de mots mnémoniques, qui représente votre seed ou votre phrase de récupération.
 
 
-Protégez votre phrase de recouvrement. Si quelqu'un y accède, notamment avec des intentions malveillantes, il peut déplacer vos fonds. Garder la seed en sécurité, tout en se rappelant qu'il s'agit d'un échange mutuel. Il existe plusieurs méthodes de stockage des [clés privées](https://planb.academy/resources/glossary/private-key) Bitcoin, chacune présentant des avantages et des inconvénients en termes de sécurité, de confidentialité, de commodité et de stockage physique. En raison de l'importance des clés privées, les utilisateurs du Bitcoin ont tendance à les stocker et à les conserver en toute sécurité en "garde personnelle" plutôt que d'utiliser des services de "garde" comme les banques. Selon l'utilisateur, il doit utiliser soit une solution de stockage Cold, soit une solution Hot Wallet.
+Protégez votre phrase de recouvrement. Si quelqu'un y accède, notamment avec des intentions malveillantes, il peut déplacer vos fonds. Garder la seed en sécurité, tout en se rappelant qu'il s'agit d'un échange mutuel. Il existe plusieurs méthodes de stockage des [clés privées](https://planb.academy/resources/glossary/private-key) Bitcoin, chacune présentant des avantages et des inconvénients en termes de sécurité, de confidentialité, de commodité et de stockage physique. En raison de l'importance des clés privées, les utilisateurs du Bitcoin ont tendance à les stocker et à les conserver en toute sécurité en "garde personnelle" plutôt que d'utiliser des services de "garde" comme les banques. Selon l'utilisateur, il doit utiliser soit une solution de stockage à froid, soit un Hot Wallet.
 
 
-### Hot et Cold stockage des clés Bitcoin
+### Stockage à chaud et à froid des clés Bitcoin
 
 
 En général, les portefeuilles Bitcoin sont libellés en Hot Wallet ou en [Cold Wallet](https://planb.academy/resources/glossary/cold-wallet). La plupart des compromis portent sur la commodité, la facilité d'utilisation et les risques de sécurité. Chacune de ces méthodes peut également être utilisée dans le cadre d'une solution de dépôt. Toutefois, les compromis sont principalement liés à la sécurité et à la protection de la vie privée et dépassent le cadre de ce cours.
@@ -665,16 +665,16 @@ En général, les portefeuilles Bitcoin sont libellés en Hot Wallet ou en [Cold
 ### Hot Wallet
 
 
-Les portefeuilles Hot sont le moyen le plus pratique d'interagir avec le Bitcoin par le biais d'un logiciel mobile, web ou de bureau. Le Wallet est toujours connecté à Internet, ce qui permet aux utilisateurs d'envoyer ou de recevoir des Bitcoin. Cependant, c'est aussi sa faiblesse ; le Wallet étant toujours en ligne, il est désormais plus vulnérable aux attaques de pirates ou de logiciels malveillants sur votre appareil. Dans BTCPay Server, les portefeuilles Hot stockent les clés privées sur l'instance. Toute personne accédant à votre magasin BTCPay Server pourrait potentiellement voler des fonds à partir de ce Address si elle est malveillante. Lorsque BTCPay Server fonctionne dans un environnement hébergé, vous devez toujours en tenir compte dans votre profil de sécurité et, de préférence, ne pas utiliser de Hot Wallet dans un tel cas. Lorsque BTCPay Server est installé sur un matériel que vous possédez et sécurisez, le profil de risque diminue considérablement, mais il ne disparaît jamais complètement.
+Les portefeuilles chauds sont le moyen le plus pratique d'interagir avec le Bitcoin par le biais d'un logiciel mobile, web ou de bureau. Le portefeuille est toujours connecté à Internet, ce qui permet aux utilisateurs d'envoyer ou de recevoir des Bitcoin. Cependant, c'est aussi sa faiblesse ; le portefeuille étant toujours en ligne, il est désormais plus vulnérable aux attaques de pirates ou de logiciels malveillants sur votre appareil. Dans BTCPay Server, les portefeuilles chauds stockent les clés privées sur l'instance. Toute personne accédant à votre magasin BTCPay Server pourrait potentiellement voler des fonds à partir de cette adresse si elle est malveillante. Lorsque BTCPay Server fonctionne dans un environnement hébergé, vous devez toujours en tenir compte dans votre profil de sécurité et, de préférence, ne pas utiliser de Hot Wallet dans un tel cas. Lorsque BTCPay Server est installé sur un matériel que vous possédez et sécurisez, le profil de risque diminue considérablement, mais il ne disparaît jamais complètement.
 
 
 ### Cold Wallet
 
 
-Les particuliers placent leur Bitcoin dans un Cold Wallet parce qu'il permet d'isoler les clés privées de l'internet, les protégeant ainsi des menaces potentielles en ligne. La suppression de la connexion à Internet réduit le risque de logiciels malveillants, de logiciels espions et d'échanges de cartes SIM. Le stockage Cold est considéré comme supérieur au stockage Hot en termes de sécurité et d'autonomie, à condition que des précautions adéquates soient prises pour éviter la perte des clés privées Bitcoin. Le stockage Cold convient mieux aux grandes quantités de Bitcoin, qui ne sont pas destinées à être dépensées souvent en raison de la complexité de la configuration Wallet.
+Les particuliers placent leur Bitcoin dans un Cold Wallet parce qu'il permet d'isoler les clés privées de l'internet, les protégeant ainsi des menaces potentielles en ligne. La suppression de la connexion à Internet réduit le risque de logiciels malveillants, de logiciels espions et d'échanges de cartes SIM. Le stockage à froid est considéré comme supérieur au stockage à chaud en termes de sécurité et d'autonomie, à condition que des précautions adéquates soient prises pour éviter la perte des clés privées Bitcoin. Le stockage à froid convient mieux aux grandes quantités de Bitcoin, qui ne sont pas destinées à être dépensées souvent en raison de la complexité de la configuration de portefeuille.
 
 
-Il existe différentes méthodes de stockage des clés Bitcoin dans le stockage Cold, des portefeuilles papier aux portefeuilles cérébraux, en passant par les portefeuilles matériels ou, depuis le début, un fichier Wallet. La plupart des portefeuilles utilisent [BIP](https://planb.academy/resources/glossary/bip) 39 pour generate la phrase seed. Cependant, au sein du logiciel Bitcoin core, il n'y a pas encore de consensus sur son utilisation. Le logiciel Bitcoin core continuera à generate un fichier Wallet.dat, que vous devez stocker dans un emplacement hors ligne sécurisé.
+Il existe différentes méthodes de stockage des clés Bitcoin dans le stockage à froid, des portefeuilles papier aux portefeuilles cérébraux, en passant par les portefeuilles matériels ou, depuis le début, un fichier de portefeuille. La plupart des portefeuilles utilisent [BIP](https://planb.academy/resources/glossary/bip) 39 pour generate la phrase seed. Cependant, au sein du logiciel Bitcoin core, il n'y a pas encore de consensus sur son utilisation. Le logiciel Bitcoin core continuera à generate un fichier de portefeuille.dat, que vous devez stocker dans un emplacement hors ligne sécurisé.
 
 
 ### Résumé des compétences
@@ -684,34 +684,34 @@ Dans cette section, vous avez appris
 
 
 
-- Les différences entre les portefeuilles Hot et Cold en termes de fonctionnalité et leurs compromis.
+- Les différences entre les portefeuilles chauds et froids en termes de fonctionnalité et leurs compromis.
 
 
 ### Évaluation des connaissances Révision conceptuelle
 
 
 
-- Qu'est-ce qu'un Wallet ?
+- Qu'est-ce qu'un portefeuille ?
 
 
 
-- Quelle est la différence entre les portefeuilles Hot et Cold ?
+- Quelle est la différence entre les portefeuilles chauds et froids ?
 
 
 
-- Qu'entend-on par "générer une Wallet" ?
+- Qu'entend-on par "générer un portefeuille" ?
 
 
-## Utilisation des touches de votre Bitcoin
+## Utiliser vos clés Bitcoin
 
 
 <chapterId>bff488de-5052-56e6-b696-97e896f762ae</chapterId>
 
 
-### Serveur BTCPay Wallet
+### Portefeuille du serveur BTCPay
 
 
-BTCPay Server comprend les fonctions Wallet standard suivantes :
+BTCPay Server comprend les fonctions de portefeuille standard suivantes :
 
 
 
@@ -728,7 +728,7 @@ BTCPay Server comprend les fonctions Wallet standard suivantes :
 ### Transactions
 
 
-Les administrateurs peuvent voir les transactions entrantes et sortantes pour les On-Chain Wallet connectés à ce magasin spécifique dans la vue des transactions. Chaque transaction comporte une distinction entre les montants reçus et envoyés. Les transactions reçues seront en Green, et les transactions sortantes seront en rouge. Dans la vue des transactions de BTCPay Server, les administrateurs verront également un ensemble d'[étiquettes](https://planb.academy/resources/glossary/label) standard.
+Les administrateurs peuvent voir les transactions entrantes et sortantes pour les portefeuille On-Chain connectés à ce magasin spécifique dans la vue des transactions. Chaque transaction comporte une distinction entre les montants reçus et envoyés. Les transactions reçues seront en Green, et les transactions sortantes seront en rouge. Dans la vue des transactions de BTCPay Server, les administrateurs verront également un ensemble d'[étiquettes](https://planb.academy/resources/glossary/label) standard.
 
 
 
@@ -736,7 +736,7 @@ Les administrateurs peuvent voir les transactions entrantes et sortantes pour le
 | ------------------- | ----------------------------------------------- |
 | Application         | Le paiement a été reçu via une facture créée par une application |
 | Facture             | Le paiement a été reçu via une facture          |
-| [Payjoin](https://planb.academy/resources/glossary/payjoin)             | Non payé, le minuteur de la facture n'a pas encore expiré |
+| [Payjoin](https://planb.academy/resources/glossary/payjoin)             | L'[UTXO](https://planb.academy/resources/glossary/utxo) a fait partie d'une transaction payjoin |
 | Payjoin-exposé      | L'[UTXO](https://planb.academy/resources/glossary/utxo) a été exposé via une proposition de payjoin dans une facture |
 | Demande de paiement | Le paiement a été reçu via une demande de paiement |
 | Paiement            | Le paiement a été envoyé via un paiement ou un remboursement |
@@ -744,7 +744,7 @@ Les administrateurs peuvent voir les transactions entrantes et sortantes pour le
 ### Comment envoyer
 
 
-La fonction d'envoi du serveur BTCPay envoie les transactions depuis votre serveur BTCPay On-Chain Wallet. Le serveur BTCPay permet plusieurs façons de signer vos transactions pour dépenser des fonds. Une transaction peut être signée avec ;
+La fonction d'envoi du serveur BTCPay envoie les transactions depuis votre serveur BTCPay portefeuille On-Chain. Le serveur BTCPay permet plusieurs façons de signer vos transactions pour dépenser des fonds. Une transaction peut être signée avec ;
 
 
 
@@ -760,7 +760,7 @@ La fonction d'envoi du serveur BTCPay envoie les transactions depuis votre serve
 BTCPay Server intègre la prise en charge de Hardware Wallet, ce qui vous permet d'utiliser votre Hardware Wallet avec BTCPay Vault sans divulguer d'informations à des applications ou des serveurs tiers. L'intégration de Hardware Wallet dans BTCPay Server vous permet d'importer votre Hardware Wallet et de dépenser les fonds entrants avec une simple confirmation sur votre appareil. Vos clés privées ne quittent jamais l'appareil et tous les fonds sont validés par rapport à votre Full node, ce qui garantit qu'il n'y a pas de fuite de données.
 
 
-#### Signature avec une Wallet prenant en charge la PSBT
+#### Signature avec un portefeuille prenant en charge la PSBT
 
 
 PSBT (Partially Signed Bitcoin Transactions) est un format d'échange pour les transactions Bitcoin qui doivent encore être entièrement signées. PSBT est pris en charge par le serveur BTCPay et peut être signé avec des portefeuilles matériels et logiciels compatibles.
@@ -771,35 +771,35 @@ La construction d'une transaction Bitcoin entièrement signée passe par les ét
 
 
 - Une PSBT est construite avec des entrées et des sorties spécifiques, mais sans signature
-- Le PSBT exporté peut être importé par un Wallet qui prend en charge ce format
-- Les données de la transaction peuvent être contrôlées et signées à l'aide du Wallet
-- Le fichier PSBT signé est exporté à partir du Wallet et importé sur le serveur BTCPay
+- Le PSBT exporté peut être importé par un portefeuille qui prend en charge ce format
+- Les données de la transaction peuvent être contrôlées et signées à l'aide du portefeuille
+- Le fichier PSBT signé est exporté à partir du portefeuille et importé sur le serveur BTCPay
 - Le serveur de BTCPay produit la transaction Bitcoin finale
 - Vous vérifiez le résultat et le diffusez sur le réseau
 
 
-#### Signature avec la clé privée du disque dur ou Mnemonic seed
+#### Signature avec la clé privée du disque dur ou seed mnémonique
 
 
-Si vous avez créé une Wallet avant d'utiliser le serveur BTCPay, vous pouvez dépenser les fonds en saisissant votre clé privée dans un champ approprié. Définissez un "AccountKeyPath" approprié dans Wallet> Settings ; sinon, vous ne pourrez pas dépenser.
+Si vous avez créé un portefeuille avant d'utiliser le serveur BTCPay, vous pouvez dépenser les fonds en saisissant votre clé privée dans un champ approprié. Définissez un "AccountKeyPath" approprié dans portefeuille> Settings ; sinon, vous ne pourrez pas dépenser.
 
 
 #### Signature avec un Hot Wallet
 
 
-Si vous avez créé une nouvelle Wallet lors de la configuration de votre magasin et que vous l'avez activée en tant que Hot Wallet, elle utilisera automatiquement la seed stockée sur un serveur pour signer.
+Si vous avez créé un nouveau portefeuille lors de la configuration de votre magasin et que vous l'avez activée en tant que Hot Wallet, elle utilisera automatiquement la seed stockée sur un serveur pour signer.
 
 
 ### RBF (Replace-by-fee)
 
 
-Replace-by-fee (RBF) est une fonction du protocole Bitcoin qui vous permet de remplacer une transaction précédemment diffusée (alors qu'elle n'est pas encore confirmée). Cela permet de rendre aléatoire l'empreinte de la transaction de votre Wallet ou de la remplacer par un taux de frais plus élevé afin de placer la transaction plus haut dans la file d'attente de la priorité de confirmation (Mining). Cela remplacera effectivement la transaction originale car le taux de frais plus élevé sera prioritaire et, une fois confirmé, il invalidera la transaction originale (pas de double dépense).
+Replace-by-fee (RBF) est une fonction du protocole Bitcoin qui vous permet de remplacer une transaction précédemment diffusée (alors qu'elle n'est pas encore confirmée). Cela permet de rendre aléatoire l'empreinte de la transaction de votre portefeuille ou de la remplacer par un taux de frais plus élevé afin de placer la transaction plus haut dans la file d'attente de la priorité de confirmation (minage). Cela remplacera effectivement la transaction originale car le taux de frais plus élevé sera prioritaire et, une fois confirmé, il invalidera la transaction originale (pas de double dépense).
 
 
 Appuyez sur le bouton "Paramètres avancés" pour afficher les options RBF.
 
 
-![image](assets/en/017.webp)
+![Paramètres avancés d’envoi de BTCPay Server : le menu Autoriser l’augmentation des frais (RBF) avec Aléatoire pour plus de confidentialité, Oui et Non](assets/en/017.webp)
 
 
 
@@ -808,42 +808,42 @@ Appuyez sur le bouton "Paramètres avancés" pour afficher les options RBF.
 - Non, ne permettez pas que la transaction soit remplacée.
 
 
-### Sélection Coin
+### Sélection des pièces
 
 
-La sélection Coin est une fonction avancée d'amélioration de la confidentialité qui vous permet de sélectionner les pièces que vous souhaitez dépenser lors de l'élaboration d'une transaction. Par exemple, payer avec des pièces qui viennent d'être mélangées.
+La sélection des pièces est une fonction avancée d'amélioration de la confidentialité qui vous permet de sélectionner les pièces que vous souhaitez dépenser lors de l'élaboration d'une transaction. Par exemple, payer avec des pièces qui viennent d'être mélangées.
 
 
-La sélection Coin fonctionne de manière native avec la fonction d'étiquetage Wallet. Cela vous permet d'étiqueter les fonds entrants pour une gestion et des dépenses plus faciles.
+La sélection des pièces fonctionne de manière native avec la fonction d'étiquetage de portefeuille. Cela vous permet d'étiqueter les fonds entrants pour une gestion et des dépenses plus faciles.
 
 
-BTCPay Server prend en charge la norme BIP-329 pour la gestion des étiquettes. Si vous transférez à partir d'un Wallet qui prend en charge BIP-329 et que vous avez défini des étiquettes, BTCPay Server les reconnaîtra et les importera automatiquement. Lors de la migration des serveurs, ces informations peuvent également être exportées et importées dans le nouvel environnement.
+BTCPay Server prend en charge la norme BIP-329 pour la gestion des étiquettes. Si vous transférez à partir d'un portefeuille qui prend en charge BIP-329 et que vous avez défini des étiquettes, BTCPay Server les reconnaîtra et les importera automatiquement. Lors de la migration des serveurs, ces informations peuvent également être exportées et importées dans le nouvel environnement.
 
 
 ### Comment recevoir
 
 
-Lorsque l'on clique sur le bouton de réception dans BTCPay Server, cela génère une Address inutilisée qui peut être utilisée pour recevoir des paiements. Les administrateurs peuvent également créer une nouvelle Address en créant une nouvelle "Invoice"
+Lorsque l'on clique sur le bouton de réception dans BTCPay Server, cela génère une adresse inutilisée qui peut être utilisée pour recevoir des paiements. Les administrateurs peuvent également créer une nouvelle adresse en créant une nouvelle "facture"
 
 
-Le serveur BTCPay vous invitera toujours à cliquer sur le generate du Address disponible suivant afin d'éviter la réutilisation du Address. Après avoir cliqué sur "generate next available BTC Address", BTCPay Server a généré une nouvelle Address et un QR. Il vous permet également d'attribuer directement une étiquette à la Address pour une meilleure gestion de vos adresses.
+Le serveur BTCPay vous invitera toujours à cliquer sur le generate de l'adresse disponible suivant afin d'éviter la réutilisation de l'adresse. Après avoir cliqué sur "generate next available BTC Address", BTCPay Server a généré une nouvelle adresse et un QR. Il vous permet également d'attribuer directement une étiquette à l'adresse pour une meilleure gestion de vos adresses.
 
 
-![image](assets/en/018.webp)
+![Écran Recevoir des BTC de BTCPay Server avec le bouton Générer la prochaine adresse BTC disponible](assets/en/018.webp)
 
 
-![image](assets/en/019.webp)
+![Écran Recevoir des BTC de BTCPay Server montrant une nouvelle adresse et son QR code, un champ Étiquettes et Générer une autre adresse](assets/en/019.webp)
 
 
 #### Re-scanner
 
 
-La fonction Rescan s'appuie sur le "Scantxoutset" de Bitcoin core 0.17.0 pour analyser l'état actuel du Blockchain (appelé UTXO Set) à la recherche de pièces appartenant au schéma de dérivation configuré. Un rescan de Wallet résout deux problèmes communs que les utilisateurs du serveur BTCPay rencontrent fréquemment.
+La fonction Rescan s'appuie sur le "Scantxoutset" de Bitcoin core 0.17.0 pour analyser l'état actuel du Blockchain (appelé UTXO Set) à la recherche de pièces appartenant au schéma de dérivation configuré. Un rescan de portefeuille résout deux problèmes communs que les utilisateurs du serveur BTCPay rencontrent fréquemment.
 
 
-1. Problème de limite d'écart - La plupart des portefeuilles tiers sont des portefeuilles légers qui partagent un nœud entre plusieurs utilisateurs. Les portefeuilles légers et dépendant de la Full node limitent le nombre (généralement 20) d'adresses sans solde qu'ils suivent sur la Blockchain afin d'éviter les problèmes de performance. Le serveur BTCPay génère une nouvelle Address pour chaque Invoice. Compte tenu de ce qui précède, après que BTCPay Server ait généré 20 factures impayées consécutives, la Wallet externe cesse de récupérer les transactions, en supposant qu'aucune nouvelle transaction n'a eu lieu. Votre Wallet externe ne les affichera pas une fois que les factures auront été payées le 21, le 22, etc. D'autre part, en interne, la Wallet du serveur BTCPay suit toutes les Address qu'elle génère, ainsi qu'une limite d'écart nettement plus élevée. Il ne dépend pas d'un tiers et peut toujours afficher un solde correct.
+1. Problème de limite d'écart - La plupart des portefeuilles tiers sont des portefeuilles légers qui partagent un nœud entre plusieurs utilisateurs. Les portefeuilles légers et dépendant de la Full node limitent le nombre (généralement 20) d'adresses sans solde qu'ils suivent sur la Blockchain afin d'éviter les problèmes de performance. Le serveur BTCPay génère une nouvelle adresse pour chaque facture. Compte tenu de ce qui précède, après que BTCPay Server ait généré 20 factures impayées consécutives, le portefeuille externe cesse de récupérer les transactions, en supposant qu'aucune nouvelle transaction n'a eu lieu. Votre portefeuille externe ne les affichera pas une fois que les factures auront été payées le 21, le 22, etc. D'autre part, en interne, le portefeuille du serveur BTCPay suit toutes les adresses qu'il génère, ainsi qu'une limite d'écart nettement plus élevée. Il ne dépend pas d'un tiers et peut toujours afficher un solde correct.
 
-2. La solution de la limite d'écart - Si votre [Wallet externe/existant](https://docs.btcpayserver.org/WalletSetup/#use-an-existing-Wallet) permet la configuration de la limite d'écart, la solution la plus simple est de l'augmenter. Cependant, la majorité des portefeuilles ne le permettent pas. À notre connaissance, les seuls portefeuilles qui prennent actuellement en charge la configuration de la limite de l'écart sont Electrum, Wasabi et Sparrow wallet. Malheureusement, il est probable que vous rencontriez un problème avec de nombreux autres portefeuilles. Pour une expérience utilisateur et une confidentialité optimales, envisagez d'utiliser le Wallet interne du serveur BTCPay plutôt que des portefeuilles externes.
+2. La solution de la limite d'écart - Si votre [portefeuille externe/existant](https://docs.btcpayserver.org/WalletSetup/#use-an-existing-Wallet) permet la configuration de la limite d'écart, la solution la plus simple est de l'augmenter. Cependant, la majorité des portefeuilles ne le permettent pas. À notre connaissance, les seuls portefeuilles qui prennent actuellement en charge la configuration de la limite de l'écart sont Electrum, Wasabi et Sparrow wallet. Malheureusement, il est probable que vous rencontriez un problème avec de nombreux autres portefeuilles. Pour une expérience utilisateur et une confidentialité optimales, envisagez d'utiliser le portefeuille interne du serveur BTCPay plutôt que des portefeuilles externes.
 
 
 #### Le serveur BTCPay utilise "mempoolfullrbf=1"
@@ -861,19 +861,19 @@ BTCPAYGEN_EXCLUDE_FRAGMENTS="$BTCPAYGEN_EXCL UDE_FRAGMENTS;opt-mempoolfullrbf"
 ```
 
 
-### Paramètres du serveur BTCPay Wallet
+### Paramètres du portefeuille du serveur BTCPay
 
 
-Les paramètres Wallet dans BTCPay Server fournissent un aperçu clair et concis des paramètres généraux de votre Wallet. Tous ces paramètres sont pré-remplis si le Wallet a été créé avec BTCPay Server.
+Les paramètres de portefeuille dans BTCPay Server fournissent un aperçu clair et concis des paramètres généraux de votre portefeuille. Tous ces paramètres sont pré-remplis si le portefeuille a été créé avec BTCPay Server.
 
 
-![image](assets/en/020.webp)
+![Paramètres du portefeuille BTC watch-only dans BTCPay Server, menu Actions ouvert : rescanner, élaguer, enregistrer, remplacer, supprimer](assets/en/020.webp)
 
 
-Les paramètres Wallet dans BTCPay Server fournissent un aperçu clair et concis des paramètres généraux de votre Wallet. Tous ces paramètres sont pré-remplis si la Wallet a été créée avec BTCPay Server. Les paramètres Wallet de BTCPay Server commencent par le statut de la Wallet. S'agit-il d'une Wallet Watch-only ou Hot ? Selon le type de Wallet, les actions peuvent varier, y compris la réanalyse de la Wallet pour les transactions manquantes, l'élagage des anciennes transactions de l'historique, l'enregistrement de la Wallet pour les liens de paiement, ou le remplacement et la suppression de la Wallet actuelle attachée à la boutique. Dans les paramètres Wallet de BTCPay Server, les administrateurs peuvent définir une étiquette pour le Wallet afin d'améliorer la gestion du Wallet. Ici, l'administrateur pourra également voir le schéma de dérivation, la clé de compte (xpub), l'empreinte digitale et le chemin d'accès. Les paiements dans les paramètres Wallet ont seulement deux paramètres principaux. Le paiement est invalide si la transaction n'est pas confirmée dans les minutes qui suivent l'expiration de la Invoice. La Invoice est considérée comme confirmée lorsque la transaction de paiement a reçu un nombre X de confirmations. Les administrateurs peuvent également activer l'affichage des frais recommandés sur l'écran de paiement ou fixer un objectif de confirmation manuelle en nombre de blocs.
+Les paramètres de portefeuille dans BTCPay Server fournissent un aperçu clair et concis des paramètres généraux de votre portefeuille. Tous ces paramètres sont pré-remplis si le portefeuille a été créé avec BTCPay Server. Les paramètres de portefeuille de BTCPay Server commencent par le statut du portefeuille. S'agit-il d'un portefeuille Watch-only ou chaud ? Selon le type de portefeuille, les actions peuvent varier, y compris la réanalyse du portefeuille pour les transactions manquantes, l'élagage des anciennes transactions de l'historique, l'enregistrement du portefeuille pour les liens de paiement, ou le remplacement et la suppression du portefeuille actuel attaché à la boutique. Dans les paramètres de portefeuille de BTCPay Server, les administrateurs peuvent définir une étiquette pour le portefeuille afin d'améliorer la gestion du portefeuille. Ici, l'administrateur pourra également voir le schéma de dérivation, la clé de compte (xpub), l'empreinte digitale et le chemin d'accès. Les paiements dans les paramètres de portefeuille ont seulement deux paramètres principaux. Le paiement est invalide si la transaction n'est pas confirmée dans les minutes qui suivent l'expiration de la facture. La facture est considérée comme confirmée lorsque la transaction de paiement a reçu un nombre X de confirmations. Les administrateurs peuvent également activer l'affichage des frais recommandés sur l'écran de paiement ou fixer un objectif de confirmation manuelle en nombre de blocs.
 
 
-![image](assets/en/021.webp)
+![Paramètres du portefeuille dans BTCPay Server : étiquette, schéma de dérivation, clé de compte (xpub), empreinte maîtresse et chemin de la clé de compte](assets/en/021.webp)
 
 
 **!Note!**
@@ -888,28 +888,28 @@ Si vous suivez ce cours de manière indépendante, la création de ce compte se 
 #### Configurer un Bitcoin Wallet dans le serveur BTCPay
 
 
-Le serveur BTCPay propose deux méthodes pour configurer une Wallet. La première consiste à importer une Bitcoin Wallet existante. L'importation peut se faire en connectant une Hardware Wallet, en important un fichier Wallet, en saisissant une clé publique étendue, en scannant le code QR d'une Wallet ou, ce qui est le moins intéressant, en saisissant à la main une seed de récupération Wallet précédemment créée. Dans BTCPay Server, il est également possible de créer une nouvelle Wallet. Il existe deux façons de configurer BTCPay Server lors de la création d'une nouvelle Wallet.
+Le serveur BTCPay propose deux méthodes pour configurer un portefeuille. La première consiste à importer une Bitcoin Wallet existante. L'importation peut se faire en connectant une Hardware Wallet, en important un fichier de portefeuille, en saisissant une clé publique étendue, en scannant le code QR d'un portefeuille ou, ce qui est le moins intéressant, en saisissant à la main une seed de récupération de portefeuille précédemment créée. Dans BTCPay Server, il est également possible de créer un nouveau portefeuille. Il existe deux façons de configurer BTCPay Server lors de la création d'un nouveau portefeuille.
 
 
-L'option Hot Wallet de BTCPay Server permet des fonctions telles que 'PayJoin' ou 'Liquid'. Il y a cependant un inconvénient : la seed de récupération générée pour cette Wallet sera stockée sur le serveur, où toute personne disposant d'un contrôle administratif pourra la récupérer. Comme votre clé privée est dérivée de votre seed de recouvrement, un acteur malveillant pourrait avoir accès à vos fonds actuels et futurs !
+L'option Hot Wallet de BTCPay Server permet des fonctions telles que 'PayJoin' ou 'Liquid'. Il y a cependant un inconvénient : la seed de récupération générée pour ce portefeuille sera stockée sur le serveur, où toute personne disposant d'un contrôle administratif pourra la récupérer. Comme votre clé privée est dérivée de votre seed de recouvrement, un acteur malveillant pourrait avoir accès à vos fonds actuels et futurs !
 
 
-Pour atténuer ce risque dans le serveur BTCPay, un administrateur peut définir la valeur dans Paramètres du serveur > Politiques > "Autoriser les non-administrateurs à créer des portefeuilles Hot pour leurs magasins" sur "non", car c'est la valeur par défaut. Pour renforcer la sécurité de ces portefeuilles Hot, l'administrateur du serveur doit activer l'authentification 2FA sur les comptes autorisés à avoir des portefeuilles Hot. Le stockage de clés privées sur un serveur public est une pratique dangereuse qui comporte des risques importants. Certains sont similaires aux risques liés à la norme Lightning Network (voir le chapitre suivant pour les risques liés à la norme Lightning Network).
+Pour atténuer ce risque dans le serveur BTCPay, un administrateur peut définir la valeur dans Paramètres du serveur > Politiques > "Autoriser les non-administrateurs à créer des portefeuilles chauds pour leurs magasins" sur "non", car c'est la valeur par défaut. Pour renforcer la sécurité de ces portefeuilles chauds, l'administrateur du serveur doit activer l'authentification 2FA sur les comptes autorisés à avoir des portefeuilles chauds. Le stockage de clés privées sur un serveur public est une pratique dangereuse qui comporte des risques importants. Certains sont similaires aux risques liés à la norme Lightning Network (voir le chapitre suivant pour les risques liés à la norme Lightning Network).
 
 
-La deuxième option offerte par BTCPay Server pour générer une nouvelle Wallet consiste à créer une Watch-only wallet. BTCPay Server generate vos clés privées une fois. Une fois que l'utilisateur a confirmé avoir écrit sa phrase seed, BTCPay Server efface les clés privées du serveur. Par conséquent, votre boutique a maintenant une Watch-only wallet connectée à elle. Pour dépenser les fonds reçus sur votre Watch-only wallet, voir le chapitre Comment envoyer, soit en utilisant le Coffre-fort du serveur BTCPay, PSBT (Partially Signed Bitcoin Transaction), soit, ce qui est le moins recommandé, en fournissant manuellement votre phrase seed.
+La deuxième option offerte par BTCPay Server pour générer un nouveau portefeuille consiste à créer une Watch-only wallet. BTCPay Server generate vos clés privées une fois. Une fois que l'utilisateur a confirmé avoir écrit sa phrase seed, BTCPay Server efface les clés privées du serveur. Par conséquent, votre boutique a maintenant une Watch-only wallet connectée à elle. Pour dépenser les fonds reçus sur votre Watch-only wallet, voir le chapitre Comment envoyer, soit en utilisant le Coffre-fort du serveur BTCPay, PSBT (Partially Signed Bitcoin Transaction), soit, ce qui est le moins recommandé, en fournissant manuellement votre phrase seed.
 
 
-Vous avez créé un nouveau 'Store' dans la dernière partie. L'assistant d'installation continue en vous demandant de "Configurer un Wallet" ou "Configurer un nœud Lightning". Dans cet exemple, vous suivrez la procédure de l'assistant "Set up a Wallet" (1).
+Vous avez créé un nouveau 'Store' dans la dernière partie. L'assistant d'installation continue en vous demandant de "Configurer un portefeuille" ou "Configurer un nœud Lightning". Dans cet exemple, vous suivrez la procédure de l'assistant "Set up a Wallet" (1).
 
 
-![image](assets/en/022.webp)
+![Tableau de bord BTCPay Server du nouveau magasin Educational, avec Configurer un portefeuille mis en évidence comme étape 1](assets/en/022.webp)
 
 
-Après avoir cliqué sur "Set up a Wallet", l'assistant continuera en vous demandant comment vous voulez continuer ; BTCPay Server offre maintenant l'option de connecter un Bitcoin Wallet existant à votre nouveau magasin. Si vous n'avez pas de Wallet, BTCPay Server suggère d'en créer une nouvelle. Cet exemple suivra les étapes pour "créer une nouvelle Wallet" (2). Suivez les étapes pour apprendre à "Connecter une Wallet existante" (1).
+Après avoir cliqué sur "Set up a Wallet", l'assistant continuera en vous demandant comment vous voulez continuer ; BTCPay Server offre maintenant l'option de connecter un Bitcoin Wallet existant à votre nouveau magasin. Si vous n'avez pas de portefeuille, BTCPay Server suggère d'en créer une nouvelle. Cet exemple suivra les étapes pour "créer un nouveau portefeuille" (2). Suivez les étapes pour apprendre à "Connecter un portefeuille existant" (1).
 
 
-![image](assets/en/023.webp)
+![Écran Commençons de BTCPay Server : Connecter un portefeuille existant (1) ou Créer un nouveau portefeuille (2)](assets/en/023.webp)
 
 
 **!Note!**
@@ -918,22 +918,22 @@ Après avoir cliqué sur "Set up a Wallet", l'assistant continuera en vous deman
 Si vous suivez ce cours dans une salle de classe, veuillez noter que l'exemple actuel et la seed que nous avons générés sont uniquement destinés à des fins éducatives. Il ne devrait jamais y avoir de quantité substantielle autre que celle requise tout au long des exercices sur ces adresses.
 
 
-(1) Poursuivre l'assistant "Nouvelle Wallet" en cliquant sur le bouton "Créer une nouvelle Wallet".
+(1) Poursuivre l'assistant "Nouveau portefeuille" en cliquant sur le bouton "Créer un nouveau portefeuille".
 
 
-![image](assets/en/024.webp)
+![L’option Créer un nouveau portefeuille de l’assistant de portefeuille de BTCPay Server, mise en évidence comme étape 1](assets/en/024.webp)
 
 
-(2) Après avoir cliqué sur "Créer une nouvelle Wallet", la fenêtre suivante de l'assistant propose les options "Hot Wallet" et "Watch-only wallet" Si vous suivez un instructeur, votre environnement est une démo partagée et vous ne pouvez créer qu'une Watch-only wallet. Remarquez la différence entre les deux figures ci-dessous. Si vous êtes dans l'environnement de démonstration et que vous suivez l'instructeur, créez une "Watch-only wallet" et continuez avec l'assistant "Nouvelle Wallet".
+(2) Après avoir cliqué sur "Créer un nouveau portefeuille", la fenêtre suivante de l'assistant propose les options "Hot Wallet" et "Watch-only wallet" Si vous suivez un instructeur, votre environnement est une démo partagée et vous ne pouvez créer qu'une Watch-only wallet. Remarquez la différence entre les deux figures ci-dessous. Si vous êtes dans l'environnement de démonstration et que vous suivez l'instructeur, créez une "Watch-only wallet" et continuez avec l'assistant "Nouveau portefeuille".
 
 
-![image](assets/en/025.webp)
+![Écran de choix du type de portefeuille de BTCPay Server pour un administrateur : Hot wallet (mis en évidence) ou Watch-only wallet](assets/en/025.webp)
 
 
-![image](assets/en/026.webp)
+![Écran de choix du type de portefeuille de BTCPay Server pour un non-administrateur : Hot wallet grisé, seul Watch-only wallet est disponible](assets/en/026.webp)
 
 
-(3) En continuant le nouvel assistant Wallet, vous êtes maintenant dans la section Créer un BTC Watch-only wallet. C'est ici que nous définissons le "type Address" de la Wallet BTCPay Server vous permet de choisir votre type de Address préféré ; au moment de la rédaction de ce cours, il est toujours recommandé d'utiliser les adresses bech32. Vous trouverez plus de détails sur les adresses dans le premier chapitre de cette partie.
+(3) En continuant le nouvel assistant de portefeuille, vous êtes maintenant dans la section Créer un BTC Watch-only wallet. C'est ici que nous définissons le "type d'adresse" de la Wallet BTCPay Server vous permet de choisir votre type d'adresse préféré ; au moment de la rédaction de ce cours, il est toujours recommandé d'utiliser les adresses bech32. Vous trouverez plus de détails sur les adresses dans le premier chapitre de cette partie.
 
 
 
@@ -951,34 +951,34 @@ Si vous suivez ce cours dans une salle de classe, veuillez noter que l'exemple a
   - Exemple : `37BBXXXXXXXXXXXXX`
 
 
-Choisissez SegWit (recommandé) comme type Wallet Address préféré.
+Choisissez SegWit (recommandé) comme type de portefeuille d'adresse préféré.
 
 
-![image](assets/en/027.webp)
+![Création d’un portefeuille BTC watch-only dans BTCPay Server : le menu Type d’adresse avec Segwit (recommandé), Segwit wrapped, Legacy et Taproot](assets/en/027.webp)
 
 
-(4) Lors du paramétrage du Wallet, le serveur BTCPay permet aux utilisateurs de paramétrer un passphrase optionnel par l'intermédiaire du BIP39 ; veillez à confirmer votre mot de passe.
+(4) Lors du paramétrage du portefeuille, le serveur BTCPay permet aux utilisateurs de paramétrer un passphrase optionnel par l'intermédiaire du BIP39 ; veillez à confirmer votre mot de passe.
 
 
-![image](assets/en/028.webp)
+![Création d’un portefeuille BTC watch-only dans BTCPay Server, paramètres avancés ouverts : la passphrase BIP39 facultative et sa confirmation](assets/en/028.webp)
 
 
-(5) Après avoir défini le type Address de la Wallet et éventuellement quelques options avancées, cliquez sur Créer, et BTCPay Server créera la generate de votre nouvelle Wallet. Notez qu'il s'agit de la dernière étape avant de générer votre phrase seed. Veillez à ne le faire que dans un environnement où quelqu'un ne pourrait pas voler la phrase seed en regardant votre écran.
+(5) Après avoir défini le type d'adresse du portefeuille et éventuellement quelques options avancées, cliquez sur Créer, et BTCPay Server créera la generate de votre nouveau portefeuille. Notez qu'il s'agit de la dernière étape avant de générer votre phrase seed. Veillez à ne le faire que dans un environnement où quelqu'un ne pourrait pas voler la phrase seed en regardant votre écran.
 
 
-![image](assets/en/029.webp)
+![Création d’un portefeuille BTC watch-only dans BTCPay Server : type d’adresse Segwit choisi (1), puis le bouton Créer (2)](assets/en/029.webp)
 
 
-(6) Dans l'écran suivant de l'assistant, BTCPay Server vous montre la phrase de récupération seed pour votre Wallet nouvellement générée ; ce sont les clés pour récupérer votre Wallet et signer des transactions. BTCPay Server génère une phrase seed de 12 mots. Ces mots seront effacés du serveur après cet écran de configuration. Cette Wallet est spécifiquement une Watch-only wallet. Il est conseillé de ne pas stocker cette phrase seed sous forme numérique ou photographique. Les utilisateurs ne peuvent aller plus loin dans l'assistant que s'ils reconnaissent avoir écrit leur phrase seed.
+(6) Dans l'écran suivant de l'assistant, BTCPay Server vous montre la phrase de récupération seed pour votre portefeuille nouvellement généré ; ce sont les clés pour récupérer votre portefeuille et signer des transactions. BTCPay Server génère une phrase seed de 12 mots. Ces mots seront effacés du serveur après cet écran de configuration. Ce portefeuille est spécifiquement une Watch-only wallet. Il est conseillé de ne pas stocker cette phrase seed sous forme numérique ou photographique. Les utilisateurs ne peuvent aller plus loin dans l'assistant que s'ils reconnaissent avoir écrit leur phrase seed.
 
 
-![image](assets/en/030.webp)
+![Écran Sécurisez votre phrase de récupération de BTCPay Server : 12 mots numérotés, masqués ici, et la case pour confirmer les avoir notés](assets/en/030.webp)
 
 
-(7) Après avoir cliqué sur Terminé et sécurisé la phrase Bitcoin seed nouvellement générée, le serveur BTCPay mettra à jour votre boutique avec la nouvelle Wallet jointe et sera prêt à recevoir des paiements. Dans la Interface de l'utilisateur, dans le menu de navigation de gauche, remarquez que la Bitcoin est maintenant surlignée et activée sous la Wallet.
+(7) Après avoir cliqué sur Terminé et sécurisé la phrase Bitcoin seed nouvellement générée, le serveur BTCPay mettra à jour votre boutique avec le nouveau portefeuille joint et sera prêt à recevoir des paiements. Dans l'interface de l'utilisateur, dans le menu de navigation de gauche, remarquez que la Bitcoin est maintenant surlignée et activée sous le portefeuille.
 
 
-![image](assets/en/031.webp)
+![Portefeuille BTC Educational dans BTCPay Server : paramètres du portefeuille mis à jour (1) et Bitcoin désormais actif sous Portefeuilles (2)](assets/en/031.webp)
 
 
 ### Exemple : Écrire une phrase seed
@@ -1027,7 +1027,7 @@ Dans cette section, vous avez appris ce qui suit :
 
 
 - La vue transactionnelle de la Bitcoin Wallet et ses différentes catégorisations.
-- Différentes options sont disponibles pour l'envoi à partir d'un Bitcoin Wallet, du matériel aux portefeuilles Hot.
+- Différentes options sont disponibles pour l'envoi à partir d'un Bitcoin Wallet, du matériel aux portefeuilles chauds.
 - Le problème de la limite de l'écart rencontré lors de l'utilisation de la plupart des portefeuilles et la manière d'y remédier.
 - Comment generate une nouvelle Bitcoin Wallet dans le serveur BTCPay, y compris le stockage des clés dans une Hardware Wallet et la sauvegarde de la phrase de récupération.
 
@@ -1059,7 +1059,7 @@ Si vous suivez une classe, la connexion d'un nœud Lightning à votre serveur BT
 L'administrateur du serveur peut utiliser le nœud Lightning interne de BTCPay Server. Quelle que soit l'implémentation de Lightning, la connexion au nœud interne de Lightning est la même.
 
 
-Allez dans un magasin de configuration précédent, et cliquez sur le Wallet "Lightning" dans le menu de gauche. BTCPay Server offre deux possibilités de configuration : utiliser le nœud interne (administrateur du serveur uniquement par défaut) ou un nœud personnalisé (connexion externe). Les administrateurs de serveur peuvent cliquer sur l'option "Utiliser le nœud interne". Aucune autre configuration n'est nécessaire. Cliquez sur le bouton "save" et remarquez la notification "BTC Lightning node updated". Le magasin a maintenant obtenu avec succès les capacités Lightning Network.
+Allez dans un magasin de configuration précédent, et cliquez sur le portefeuille "Lightning" dans le menu de gauche. BTCPay Server offre deux possibilités de configuration : utiliser le nœud interne (administrateur du serveur uniquement par défaut) ou un nœud personnalisé (connexion externe). Les administrateurs de serveur peuvent cliquer sur l'option "Utiliser le nœud interne". Aucune autre configuration n'est nécessaire. Cliquez sur le bouton "save" et remarquez la notification "BTC Lightning node updated". Le magasin a maintenant obtenu avec succès les capacités Lightning Network.
 
 
 ### Connecter un nœud externe (utilisateur du serveur/propriétaire du magasin)
@@ -1082,7 +1082,7 @@ Le serveur BTCPay nécessite des informations de connexion ; la solution pré-fa
 - LNDhub via l'API REST
 
 
-![image](assets/en/032.webp)
+![Connexion d’un nœud Lightning personnalisé dans BTCPay Server : une chaîne de connexion LNDhub vers Alby, en partie floutée, et Tester la connexion](assets/en/032.webp)
 
 
 Cliquez sur "tester la connexion" pour vous assurer que vous avez correctement saisi les détails de la connexion. Une fois que la connexion est confirmée comme étant bonne, cliquez sur " Enregistrer ", et BTCPay Server indique que la boutique a été mise à jour avec un nœud Lightning.
@@ -1126,7 +1126,7 @@ En cliquant sur le logo Ride the Lightning dans la tuile "Lightning services" ou
 Si vous ne parvenez pas à vous connecter à votre nœud Lightning, vous pouvez essayer de redémarrer votre serveur, ou lire plus de détails dans la documentation officielle de BTCPay Server ; https://docs.btcpayserver.org/Troubleshooting/. Vous ne pouvez pas accepter les paiements Lightning dans votre boutique tant que votre nœud Lightning n'apparaît pas "en ligne". Essayez de tester votre connexion Lightning en cliquant sur le lien "Public Node Info".
 
 
-### Éclair Wallet
+### Portefeuille Lightning
 
 
 Dans l'option Lightning Wallet de la barre de menu de gauche, les administrateurs de serveur trouveront un accès facile à RTL, à leurs informations de nœud public et aux paramètres Lightning spécifiques à leur magasin BTCPay Server.
@@ -1138,7 +1138,7 @@ Dans l'option Lightning Wallet de la barre de menu de gauche, les administrateur
 Les administrateurs de serveurs peuvent cliquer sur les informations relatives au nœud interne pour afficher l'état de leur serveur (en ligne/hors ligne) et la chaîne de connexion pour Clearnet ou [Tor](https://planb.academy/resources/glossary/tor).
 
 
-![image](assets/en/033.webp)
+![Infos du nœud interne de BTCPay Server pour un nœud Lightning BTC affiché En ligne, avec les onglets Clearnet et Tor et un QR code de connexion](assets/en/033.webp)
 
 
 #### Modifier la connexion
@@ -1147,7 +1147,7 @@ Les administrateurs de serveurs peuvent cliquer sur les informations relatives a
 Pour modifier le nœud Lightning externe, allez dans "Lightning Settings" et cliquez sur "Change connection" (à côté de "Public Node info"). Cette opération réinitialise la configuration existante. Saisissez les détails du nouveau nœud, cliquez sur Enregistrer et la boutique sera mise à jour en conséquence.
 
 
-![image](assets/en/034.webp)
+![Paramètres Lightning BTC de BTCPay Server pour un nœud LNDhub personnalisé, avec le lien Modifier la connexion mis en évidence](assets/en/034.webp)
 
 
 #### Services
@@ -1162,7 +1162,7 @@ Si l'administrateur du serveur décide d'installer plusieurs services pour l'imp
 Après avoir ajouté le nœud Lightning à la boutique lors d'une étape précédente, les propriétaires de boutiques peuvent encore choisir de le désactiver pour leur boutique en utilisant le bouton situé en haut des paramètres Lightning.
 
 
-![image](assets/en/035.webp)
+![Paramètres Lightning BTC de BTCPay Server pour un nœud LNDhub personnalisé, avec l’interrupteur Activé mis en évidence pour activer ou couper Lightning](assets/en/035.webp)
 
 
 #### Options de paiement Lightning
@@ -1173,7 +1173,7 @@ Les propriétaires de magasins peuvent définir les paramètres suivants pour am
 
 
 - Afficher les montants des paiements éclairs en Satoshis.
-- Ajouter des indications de saut pour les canaux privés au Lightning Invoice.
+- Ajouter des indications de saut pour les canaux privés au Lightning facture.
 - Unifier les codes URL/QR des paiements On-Chain et Lightning au moment du paiement.
 - Définir un modèle de description pour les factures éclair.
 
@@ -1187,7 +1187,7 @@ Les propriétaires de magasins peuvent choisir d'utiliser ou non LNURL. L'URL Li
 
 - Activer LNURL
 - LNURL Mode classique
-  - Pour la compatibilité avec Wallet, URL codée en Bech32 (classique) contre URL en clair (à venir)
+  - Pour la compatibilité avec portefeuille, URL codée en Bech32 (classique) contre URL en clair (à venir)
 - Permettre au bénéficiaire de transmettre un commentaire.
 
 
@@ -1225,7 +1225,7 @@ La gestion du nœud d'éclairage est une tâche qui incombe à l'administrateur 
 - Vous pouvez également utiliser des services tels que Loop.
 
 
-Toute la gestion des nœuds Lightning est effectuée en standard avec RTL (en supposant que vous utilisez une implémentation LND). Les administrateurs peuvent cliquer sur leur Wallet Lightning dans BTCPay Server et trouver un bouton pour ouvrir RTL. Le tableau de bord principal de BTCPay Server est maintenant mis à jour avec les tuiles Lightning Network, y compris l'accès rapide à RTL.
+Toute la gestion des nœuds Lightning est effectuée en standard avec RTL (en supposant que vous utilisez une implémentation LND). Les administrateurs peuvent cliquer sur leur portefeuille Lightning dans BTCPay Server et trouver un bouton pour ouvrir RTL. Le tableau de bord principal de BTCPay Server est maintenant mis à jour avec les tuiles Lightning Network, y compris l'accès rapide à RTL.
 
 
 ### Exemple 2
@@ -1237,7 +1237,7 @@ Toute la gestion des nœuds Lightning est effectuée en standard avec RTL (en su
 Pour entrer en contact avec un dépositaire comme Alby, les propriétaires de magasins doivent d'abord créer un compte et se rendre sur le site https://getalby.com/
 
 
-![image](assets/en/036.webp)
+![Page d’accueil d’Alby, un compagnon web pour Bitcoin et Nostr, avec les boutons Ajouter l’extension de navigateur et Créer un compte](assets/en/036.webp)
 
 
 Après avoir créé le compte Alby, allez dans votre magasin BTCPay Server.
@@ -1246,25 +1246,25 @@ Après avoir créé le compte Alby, allez dans votre magasin BTCPay Server.
 Étape 1 : Cliquez sur "Configurer un nœud Lightning" sur le tableau de bord ou sur "Lightning" sous les portefeuilles.
 
 
-![image](assets/en/037.webp)
+![Tableau de bord du magasin dans BTCPay Server avec Configurer un nœud Lightning et l’entrée Lightning sous Portefeuilles mis en évidence](assets/en/037.webp)
 
 
-Étape 2 : Insérez vos identifiants de connexion Wallet fournis par Alby. Sur le tableau de bord d'Alby, cliquez sur Wallet. Vous y trouverez "Wallet Connection Credentials". Copiez ces informations d'identification. Collez les informations d'identification d'Alby dans le champ de configuration de la connexion dans BTCPay Server.
+Étape 2 : Insérez vos identifiants de connexion de portefeuille fournis par Alby. Sur le tableau de bord d'Alby, cliquez sur portefeuille. Vous y trouverez "Wallet Connection Credentials". Copiez ces informations d'identification. Collez les informations d'identification d'Alby dans le champ de configuration de la connexion dans BTCPay Server.
 
 
-![image](assets/en/038.webp)
+![Page Se connecter à un nœud Lightning de BTCPay Server avec un nœud personnalisé, le champ de configuration de connexion mis en évidence](assets/en/038.webp)
 
 
 Étape 3 : Après avoir fourni au serveur BTCPay les détails de la connexion, cliquez sur le bouton "Tester la connexion" pour vous assurer que la connexion fonctionne correctement. Remarquez le message "Connection to lightning node successful" en haut de votre écran. Cela confirme que tout fonctionne comme prévu.
 
 
-![image](assets/en/039.webp)
+![Page Se connecter à un nœud Lightning de BTCPay Server avec un message indiquant que la connexion au nœud LNDhub d’Alby a réussi](assets/en/039.webp)
 
 
 Étape 4 : Cliquez sur "Enregistrer", et votre magasin est maintenant connecté à un nœud Lightning par Alby.
 
 
-![image](assets/en/040.webp)
+![Bouton vert Enregistrer de BTCPay Server qui sauvegarde la connexion au nœud Lightning](assets/en/040.webp)
 
 
 **!Note!**
@@ -1291,7 +1291,7 @@ Dans cette section, vous avez appris
 Décrivez quelques-unes des différentes options permettant de connecter un Lightning Wallet à votre magasin.
 
 
-# Serveur BTCPay Interface
+# L'interface du serveur BTCPay
 
 
 <partId>25e88b81-e1ab-515f-a035-09f2a3075556</partId>
@@ -1303,7 +1303,7 @@ Décrivez quelques-unes des différentes options permettant de connecter un Ligh
 <chapterId>410ff28b-a272-5c91-93e0-48d5b28c53ab</chapterId>
 
 
-BTCPay Server est un logiciel modulaire. Cependant, il existe des normes auxquelles chaque serveur BTCPay doit adhérer, et ces normes régiront l'interaction entre l'administrateur et les utilisateurs. En commençant par le tableau de bord. Le point d'entrée principal de chaque serveur BTCPay après la connexion. Le tableau de bord fournit une vue d'ensemble des performances de votre magasin, du solde actuel de la Wallet et des transactions des 7 derniers jours. Comme il s'agit d'une vue modulaire, les plugins peuvent utiliser cette vue à leur avantage et créer leurs propres tuiles sur le tableau de bord. Pour ce cours, nous ne discuterons que des plugins et applications standards, ainsi que de leurs vues respectives, dans BTCPay Server.
+BTCPay Server est un logiciel modulaire. Cependant, il existe des normes auxquelles chaque serveur BTCPay doit adhérer, et ces normes régiront l'interaction entre l'administrateur et les utilisateurs. En commençant par le tableau de bord. Le point d'entrée principal de chaque serveur BTCPay après la connexion. Le tableau de bord fournit une vue d'ensemble des performances de votre magasin, du solde actuel du portefeuille et des transactions des 7 derniers jours. Comme il s'agit d'une vue modulaire, les plugins peuvent utiliser cette vue à leur avantage et créer leurs propres tuiles sur le tableau de bord. Pour ce cours, nous ne discuterons que des plugins et applications standards, ainsi que de leurs vues respectives, dans BTCPay Server.
 
 
 ### Carreaux du tableau de bord
@@ -1313,7 +1313,7 @@ Dans la vue principale du tableau de bord de BTCPay Server, quelques tuiles stan
 
 
 
-- Wallet équilibre
+- Solde du portefeuille
 - Activité de transaction
 - Solde Lightning (si Lightning est activé sur le magasin)
 - Services Lightning (si Lightning est activé sur la boutique)
@@ -1323,13 +1323,13 @@ Dans la vue principale du tableau de bord de BTCPay Server, quelques tuiles stan
 - Performances du magasin / articles les plus vendus.
 
 
-### Wallet équilibre
+### Solde du portefeuille
 
 
-La tuile Wallet Balance donne un aperçu rapide des fonds et de la performance de votre Wallet. Il peut être visualisé en BTC ou en monnaie fiduciaire dans un graphique hebdomadaire, mensuel ou annuel.
+La tuile Wallet Balance donne un aperçu rapide des fonds et de la performance de votre portefeuille. Il peut être visualisé en BTC ou en monnaie fiduciaire dans un graphique hebdomadaire, mensuel ou annuel.
 
 
-![image](assets/en/041.webp)
+![Tuile Solde du portefeuille du tableau de bord BTCPay Server : un graphique hebdomadaire du solde, basculable entre BTC et USD et entre 1W, 1M et 1Y](assets/en/041.webp)
 
 
 ### Activité de transaction
@@ -1338,7 +1338,7 @@ La tuile Wallet Balance donne un aperçu rapide des fonds et de la performance d
 À côté de la tuile Wallet Balance, BTCPay Server affiche un aperçu rapide des paiements en attente, le nombre de transactions au cours des 7 derniers jours, et si votre boutique a émis des remboursements. En cliquant sur le bouton Gérer, vous accédez à la gestion des paiements en attente (pour en savoir plus sur les paiements, consultez le chapitre Paiements de BTCPay Server).
 
 
-![image](assets/en/042.webp)
+![Tuile du tableau de bord BTCPay Server comptant les paiements en attente, les transactions des 7 derniers jours et les remboursements émis, avec un lien Gérer](assets/en/042.webp)
 
 
 ### L'équilibre de la foudre
@@ -1350,7 +1350,7 @@ Elle n'est visible que lorsque l'éclair est activé.
 Lorsque l'administrateur a autorisé l'accès à Lightning Network, le tableau de bord de BTCPay Server comporte désormais une nouvelle tuile contenant des informations sur votre nœud Lightning. Combien de BTC sont dans les canaux, comment ils sont équilibrés localement ou à distance (liquidité entrante ou sortante), si les canaux se ferment ou s'ouvrent, et combien de Bitcoin est détenu par On-Chain sur le nœud Lightning.
 
 
-![image](assets/en/043.webp)
+![Tuile Solde Lightning du tableau de bord BTCPay Server : BTC dans les canaux avec solde local et distant, et BTC détenus on-chain](assets/en/043.webp)
 
 
 ### Services de foudre
@@ -1362,7 +1362,7 @@ Elle n'est visible que lorsque la foudre est active.
 En plus de voir votre solde Lightning sur le tableau de bord de BTCPay Server, les administrateurs verront également la tuile des services Lightning. Ici, les administrateurs peuvent trouver des boutons rapides pour les outils qu'ils utilisent pour gérer leur nœud Lightning ; par exemple, Ride the Lightning est l'un des outils standard de BTCPay Server pour la gestion des nœuds Lightning.
 
 
-![image](assets/en/044.webp)
+![Tuile Services Lightning du tableau de bord BTCPay Server avec l’icône Ride The Lightning et un lien Infos du nœud](assets/en/044.webp)
 
 
 ### Transactions récentes
@@ -1371,31 +1371,31 @@ En plus de voir votre solde Lightning sur le tableau de bord de BTCPay Server, l
 La tuile Transactions récentes affiche les transactions les plus récentes de votre boutique. En un clic, l'administrateur de l'instance du serveur BTCPay peut désormais voir la dernière transaction et déterminer si elle nécessite une attention particulière.
 
 
-![image](assets/en/045.webp)
+![Tuile Transactions récentes du tableau de bord BTCPay Server listant les dernières transactions avec date, ID et montant, et un lien Tout voir](assets/en/045.webp)
 
 
 ### Factures récentes
 
 
-La tuile Factures récentes affiche les 6 dernières factures générées par votre serveur BTCPay, y compris le statut et le montant Invoice. La tuile comprend également un bouton "Voir tout" pour accéder facilement à l'aperçu complet de la Invoice.
+La tuile Factures récentes affiche les 5 dernières factures générées par votre serveur BTCPay, y compris le statut et le montant de la facture. La tuile comprend également un bouton "Voir tout" pour accéder facilement à l'aperçu complet de la facture.
 
 
-![image](assets/en/046.webp)
+![Tuile Factures récentes du tableau de bord BTCPay Server listant les dernières factures avec date, ID, statut et montant, et un lien Tout voir](assets/en/046.webp)
 
 
 ### Point de vente et crowdfunding
 
 
-Comme BTCPay Server fournit un ensemble de plugins ou d'applications standard, Point Of Sale et Crowdfund sont les deux plugins principaux de BTCPay Server. Avec chaque magasin et Wallet, un utilisateur de BTCPay Server peut generate autant de points de vente ou de crowdfunds qu'il le souhaite. Chacun d'entre eux créera une nouvelle tuile de tableau de bord montrant la performance des plugins.
+Comme BTCPay Server fournit un ensemble de plugins ou d'applications standard, Point Of Sale et Crowdfund sont les deux plugins principaux de BTCPay Server. Avec chaque magasin et portefeuille, un utilisateur de BTCPay Server peut generate autant de points de vente ou de crowdfunds qu'il le souhaite. Chacun d'entre eux créera une nouvelle tuile de tableau de bord montrant la performance des plugins.
 
 
-![image](assets/en/047.webp)
+![Tuiles du tableau de bord BTCPay Server pour une app Point de vente : un graphique hebdomadaire des ventes avec un lien Gérer et une liste Top Items](assets/en/047.webp)
 
 
 Remarquez la légère différence entre une tuile Point de vente et une tuile Crowdfund. L'administrateur voit les articles les plus vendus dans la tuile Point de vente. Dans la tuile Crowdfund, cela devient Top Perks. Les deux tuiles sont dotées de boutons rapides permettant de gérer les applications respectives et de consulter les factures récentes créées par les meilleurs articles ou les meilleurs avantages.
 
 
-![image](assets/en/048.webp)
+![Tuiles du tableau de bord BTCPay Server pour une app Crowdfund : un graphique hebdomadaire des contributions avec un lien Gérer et une liste Top Perks](assets/en/048.webp)
 
 
 **!Note!**
@@ -1473,11 +1473,11 @@ Ce paramètre est destiné aux développeurs ou aux constructeurs de BTCPay Serv
 #### Ajouter des frais supplémentaires (frais de réseau) aux factures
 
 
-Une fonction de BTCPay pour protéger les marchands des attaques Dust ou les clients d'encourir des frais élevés plus tard lorsque le marchand a besoin de déplacer une grande quantité de Bitcoin en une seule fois. Par exemple, le client a créé une Invoice pour 20$ et l'a payée partiellement, en payant 1$ 20 fois jusqu'à ce que la Invoice soit entièrement payée. Le commerçant a maintenant une transaction plus importante, ce qui augmente le coût de la Mining si le commerçant décide de transférer ces fonds plus tard. Par défaut, BTCPay applique un coût de réseau supplémentaire au montant total de la Invoice afin de couvrir cette dépense pour le commerçant lorsque la Invoice est payée en plusieurs transactions. BTCPay offre plusieurs options pour personnaliser cette fonction de protection. Vous pouvez appliquer des frais de réseau :
+Une fonction de BTCPay pour protéger les marchands des attaques Dust ou les clients d'encourir des frais élevés plus tard lorsque le marchand a besoin de déplacer une grande quantité de Bitcoin en une seule fois. Par exemple, le client a créé une facture pour 20$ et l'a payée partiellement, en payant 1$ 20 fois jusqu'à ce que la facture soit entièrement payée. Le commerçant a maintenant une transaction plus importante, ce qui augmente le coût de l'exploitation minière si le commerçant décide de transférer ces fonds plus tard. Par défaut, BTCPay applique un coût de réseau supplémentaire au montant total de la facture afin de couvrir cette dépense pour le commerçant lorsque la facture est payée en plusieurs transactions. BTCPay offre plusieurs options pour personnaliser cette fonction de protection. Vous pouvez appliquer des frais de réseau :
 
 
 
-- Uniquement si le client effectue plus d'un paiement pour la Invoice (dans l'exemple ci-dessus, si le client a créé une Invoice pour 20 $ et a payé 1 $, la Invoice totale due est maintenant de 19 $ + la redevance de réseau. Les frais de réseau sont appliqués après le premier paiement)
+- Uniquement si le client effectue plus d'un paiement pour la facture (dans l'exemple ci-dessus, si le client a créé une facture pour 20 $ et a payé 1 $, la facture totale due est maintenant de 19 $ + la redevance de réseau. Les frais de réseau sont appliqués après le premier paiement)
 - Sur chaque paiement (y compris le premier paiement, dans notre exemple, le total sera de 20 $ + les frais de réseau immédiatement, même sur le premier paiement)
 - Ne jamais ajouter de frais de réseau (désactive complètement les frais de réseau)
 
@@ -1485,22 +1485,22 @@ Une fonction de BTCPay pour protéger les marchands des attaques Dust ou les cli
 Bien qu'elle protège contre les transactions Dust, elle peut également avoir un effet négatif sur les entreprises si elle n'est pas communiquée correctement. Les clients peuvent avoir des questions supplémentaires et penser que vous les surfacturez.
 
 
-#### La Invoice expire si le montant total n'a pas été payé après ?
+#### La facture expire si le montant total n'a pas été payé après ?
 
 
-La minuterie Invoice est réglée par défaut sur 15 minutes. Le minuteur sert de mécanisme de protection contre la volatilité, car il bloque le montant de la Bitcoin en fonction des taux Bitcoin-to-fiat Exchange. Si le client ne paie pas la Invoice dans la période définie, la Invoice est considérée comme expirée. La Invoice est considérée comme "payée" dès que la transaction est visible sur la Blockchain (avec zéro confirmation), et est "complète" lorsqu'elle atteint le nombre de confirmations défini par le commerçant (généralement de 1 à 6). Le minuteur est personnalisable en minutes.
+La minuterie de facture est réglée par défaut sur 15 minutes. Le minuteur sert de mécanisme de protection contre la volatilité, car il bloque le montant de la Bitcoin en fonction des taux de change bitcoin-fiat. Si le client ne paie pas la facture dans la période définie, la facture est considérée comme expirée. La facture est considérée comme "payée" dès que la transaction est visible sur la Blockchain (avec zéro confirmation), et est "complète" lorsqu'elle atteint le nombre de confirmations défini par le commerçant (généralement de 1 à 6). Le minuteur est personnalisable en minutes.
 
 
-#### La Invoice est-elle considérée comme payée même si le montant payé est inférieur de X % au montant prévu ?
+#### La facture est-elle considérée comme payée même si le montant payé est inférieur de X % au montant prévu ?
 
 
-Lorsqu'un client utilise une Exchange Wallet pour payer directement une Invoice, la Exchange prend une petite commission. Cela signifie que cette Invoice n'est pas considérée comme entièrement achevée. La Invoice est marquée comme "payée partiellement". Vous pouvez définir le taux de pourcentage ici si un commerçant souhaite accepter des factures insuffisamment payées.
+Lorsqu'un client utilise un portefeuille de plateforme d'échange pour payer directement une facture, la plateforme d'échange prend une petite commission. Cela signifie que cette facture n'est pas considérée comme entièrement achevée. La facture est marquée comme "payée partiellement". Vous pouvez définir le taux de pourcentage ici si un commerçant souhaite accepter des factures insuffisamment payées.
 
 
 ### Tarifs
 
 
-Dans BTCPay Server, lorsqu'un Invoice est généré, il a toujours besoin du prix Bitcoin-to-fiat le plus récent et le plus précis. Lors de la création d'un nouveau magasin dans BTCPay Server, les administrateurs sont invités à définir leur source de prix préférée. Une fois la boutique configurée, les propriétaires de la boutique peuvent à tout moment modifier leur source de prix dans cet onglet.
+Dans BTCPay Server, lorsqu'une facture est générée, il a toujours besoin du prix Bitcoin-to-fiat le plus récent et le plus précis. Lors de la création d'un nouveau magasin dans BTCPay Server, les administrateurs sont invités à définir leur source de prix préférée. Une fois la boutique configurée, les propriétaires de la boutique peuvent à tout moment modifier leur source de prix dans cet onglet.
 
 
 #### Scripting avancé des règles de tarification
@@ -1518,10 +1518,10 @@ Un lieu de test rapide pour vos paires de devises préférées. Cette fonctionna
 ### Apparence de la caisse
 
 
-L'onglet "Checkout Appearance" commence par des paramètres spécifiques à Invoice et une méthode de paiement par défaut, puis active des méthodes de paiement spécifiques lorsque les conditions requises sont remplies.
+L'onglet "Checkout Appearance" commence par des paramètres spécifiques à la facture et une méthode de paiement par défaut, puis active des méthodes de paiement spécifiques lorsque les conditions requises sont remplies.
 
 
-#### Paramètres Invoice
+#### Paramètres de facture
 
 
 Méthodes de paiement par défaut. Le serveur BTCPay, dans sa configuration standard, offre trois options.
@@ -1536,49 +1536,49 @@ Méthodes de paiement par défaut. Le serveur BTCPay, dans sa configuration stan
 Nous pouvons définir des paramètres pour notre magasin, où un client n'interagira avec Lightning que lorsque le prix est inférieur à un montant X, et vice versa pour les transactions On-Chain, lorsque X est supérieur à Y, toujours présenter l'option de paiement On-Chain.
 
 
-![image](assets/en/049.webp)
+![Paramètres de facture de BTCPay Server : moyen de paiement par défaut au checkout, et paiement on-chain ou off-chain activé seulement au-dessus d’un montant](assets/en/049.webp)
 
 
 #### Sortie de caisse
 
 
-Depuis la version 1.7 de BTCPay Server, un nouveau Checkout Interface, Checkout V2, a été introduit. Depuis que la version 1.9 a été standardisée, les administrateurs et les propriétaires de magasins peuvent toujours régler la caisse sur la version précédente. En utilisant l'option "Use the classic checkout", le propriétaire d'une boutique peut revenir à l'ancienne méthode de paiement. BTCPay Server dispose également d'un ensemble de préréglages sélectionnés pour le commerce en ligne ou l'expérience en magasin.
+Depuis la version 1.7 de BTCPay Server, une nouvelle interface de paiement (Checkout), Checkout V2, a été introduite. Depuis que la version 1.9 a été standardisée, les administrateurs et les propriétaires de magasins peuvent toujours régler la caisse sur la version précédente. En utilisant l'option "Use the classic checkout", le propriétaire d'une boutique peut revenir à l'ancienne méthode de paiement. BTCPay Server dispose également d'un ensemble de préréglages sélectionnés pour le commerce en ligne ou l'expérience en magasin.
 
 
-![image](assets/en/050.webp)
+![Menu de préréglage du checkout de BTCPay Server proposant En ligne, pour l’appareil du client, ou En magasin, pour l’appareil du commerçant](assets/en/050.webp)
 
 
-Lorsqu'un client interagit avec la boutique et génère une Invoice, il y a un délai d'expiration pour la Invoice. Par défaut, BTCPay Server fixe ce délai à 5 minutes, mais les administrateurs peuvent l'adapter à leurs préférences. La page de paiement peut également être personnalisée en vérifiant les paramètres suivants :
+Lorsqu'un client interagit avec la boutique et génère une facture, il y a un délai d'expiration pour la facture. Par défaut, BTCPay Server fixe ce délai à 15 minutes, mais les administrateurs peuvent l'adapter à leurs préférences. La page de paiement peut également être personnalisée en vérifiant les paramètres suivants :
 
 
 
 - Célébrer le paiement en montrant des confettis
 - Afficher l'en-tête du magasin (nom et logo)
-- Afficher le bouton "Pay in Wallet" (payer en Wallet)
+- Afficher le bouton "Pay in wallet" (payer dans le portefeuille)
 - Unifier les URL/QR des paiements On-Chain et off-chain
 - Affichage des montants des paiements éclairs en Satoshis
 - Détection automatique de la langue lors du paiement
 
 
-![image](assets/en/051.webp)
+![Paramètres du checkout de BTCPay Server : l’interrupteur du checkout classique, un minuteur d’expiration et des options comme les confettis et l’en-tête du magasin](assets/en/051.webp)
 
 
 Lorsque la fonction de détection automatique de la langue n'est pas activée, le serveur BTCPay affiche par défaut l'anglais. Le propriétaire d'un magasin peut modifier cette valeur par défaut pour la remplacer par la langue de son choix.
 
 
-![image](assets/en/052.webp)
+![Liste déroulante Langue par défaut du checkout de BTCPay Server, réglée sur l’anglais](assets/en/052.webp)
 
 
 Cliquez sur le menu déroulant et les propriétaires de magasins peuvent définir un titre HTML personnalisé à afficher sur la page de paiement.
 
 
-![image](assets/en/053.webp)
+![Champ de BTCPay Server pour un titre HTML personnalisé à afficher sur la page de paiement](assets/en/053.webp)
 
 
-Pour s'assurer que les clients connaissent leur méthode de paiement, le propriétaire d'une boutique peut explicitement paramétrer son processus de paiement pour demander aux utilisateurs de choisir leur méthode de paiement préférée. Une fois que le Invoice est payé, le serveur BTCPay permet au client de retourner à la boutique en ligne. Les propriétaires de magasins peuvent paramétrer cette redirection pour qu'elle soit automatiquement appliquée après le paiement du client.
+Pour s'assurer que les clients connaissent leur méthode de paiement, le propriétaire d'une boutique peut explicitement paramétrer son processus de paiement pour demander aux utilisateurs de choisir leur méthode de paiement préférée. Une fois que la facture est payée, le serveur BTCPay permet au client de retourner à la boutique en ligne. Les propriétaires de magasins peuvent paramétrer cette redirection pour qu'elle soit automatiquement appliquée après le paiement du client.
 
 
-![image](assets/en/054.webp)
+![Options du checkout de BTCPay Server pour obliger le client à choisir le moyen de paiement et pour rediriger automatiquement une fois payé](assets/en/054.webp)
 
 
 #### Réception du public
@@ -1587,7 +1587,7 @@ Pour s'assurer que les clients connaissent leur méthode de paiement, le propri�
 Dans les paramètres des reçus publics, le propriétaire d'un magasin peut rendre les pages de reçus publiques, en affichant la liste des paiements sur la page de reçus et le code QR pour que le client puisse y accéder facilement.
 
 
-![image](assets/en/055.webp)
+![Paramètres du reçu public de BTCPay Server : une page de reçu public pour les factures réglées, avec sa liste des paiements et son QR code](assets/en/055.webp)
 
 
 ### Jetons d'accès
@@ -1596,7 +1596,7 @@ Dans les paramètres des reçus publics, le propriétaire d'un magasin peut rend
 Les jetons d'accès sont utilisés pour l'appariement avec certaines intégrations de commerce électronique ou des intégrations personnalisées.
 
 
-![image](assets/en/056.webp)
+![Page Jetons d’accès de BTCPay Server avec un bouton Créer un jeton, au-dessus de la section des anciennes clés API avec Révoquer et Régénérer](assets/en/056.webp)
 
 
 ### Utilisateurs
@@ -1605,7 +1605,7 @@ Les jetons d'accès sont utilisés pour l'appariement avec certaines intégratio
 Les utilisateurs du magasin sont l'endroit où le propriétaire du magasin peut gérer les membres de son personnel, leurs comptes et l'accès au magasin. Une fois que les membres du personnel ont créé leur compte, le propriétaire du magasin peut ajouter des utilisateurs spécifiques au magasin en tant qu'utilisateurs invités ou propriétaires. Pour définir plus précisément le rôle de l'employé, reportez-vous à la section suivante "Paramètres de la boutique de BTCPay Server - Rôles"
 
 
-![image](assets/en/057.webp)
+![Page Utilisateurs du magasin de BTCPay Server : un champ e-mail, un choix de rôle Invité ou Propriétaire et un bouton Ajouter un utilisateur, au-dessus de la liste](assets/en/057.webp)
 
 
 ### Rôles
@@ -1617,13 +1617,13 @@ Le propriétaire d'un magasin peut estimer que les rôles standard de l'utilisat
 (1) Pour créer un nouveau rôle, cliquez sur le bouton "+ Ajouter un rôle".
 
 
-![image](assets/en/058.webp)
+![Page Rôles de BTCPay Server : les rôles Propriétaire et Invité valables sur tout le serveur et leurs permissions, avec le bouton Ajouter un rôle mis en évidence](assets/en/058.webp)
 
 
 (2) Saisissez un nom de rôle, par exemple "Caissier".
 
 
-![image](assets/en/059.webp)
+![Formulaire de création de rôle de BTCPay Server avec Cashier saisi comme nom du rôle](assets/en/059.webp)
 
 
 (3) Configurez les autorisations individuelles pour le rôle.
@@ -1631,14 +1631,14 @@ Le propriétaire d'un magasin peut estimer que les rôles standard de l'utilisat
 
 
 - Modifiez vos magasins.
-- Gérer les comptes Exchange liés à vos magasins.
-  - Voir les comptes Exchange liés à vos magasins.
+- Gérer les comptes d'échange liés à vos magasins.
+  - Voir les comptes d'échange liés à vos magasins.
 - Gérez vos paiements de tirage.
 - Créer des paiements tirés.
   - Créer des paiements tirés non approuvés.
 - Modifier les factures.
   - Consulter les factures.
-  - Créer une Invoice.
+  - Créer une facture.
   - Créez des factures à partir des nœuds lumineux associés à vos magasins.
 - Voir vos magasins.
   - Consulter les factures.
@@ -1649,15 +1649,15 @@ Le propriétaire d'un magasin peut estimer que les rôles standard de l'utilisat
 - Utilisez les nœuds de foudre associés à vos magasins.
   - Visualisez les factures éclair associées à vos magasins.
   - Créez des factures à partir des nœuds lumineux associés à vos magasins.
-- Déposez des fonds sur les comptes Exchange liés à vos magasins.
-- Retirer des fonds des comptes Exchange vers votre magasin.
-- Échangez des fonds sur les comptes Exchange de votre magasin.
+- Déposez des fonds sur les comptes d'échange liés à vos magasins.
+- Retirer des fonds des comptes d'échange vers votre magasin.
+- Échangez des fonds sur les comptes d'échange de votre magasin.
 
 
 Lorsque le rôle est créé, le nom est fixe et ne peut être modifié une fois qu'il est en mode édition.
 
 
-![image](assets/en/060.webp)
+![Page Rôles de BTCPay Server avec le nouveau rôle Cashier et ses permissions mis en évidence sous les rôles Propriétaire et Invité](assets/en/060.webp)
 
 
 ### Crochets Web
@@ -1666,13 +1666,13 @@ Lorsque le rôle est créé, le nom est fixe et ne peut être modifié une fois 
 Dans BTCPay Server, il est relativement facile de créer un nouveau "Webhook". Dans les paramètres de la boutique de BTCPay Server - onglet Webhooks, un propriétaire de boutique peut facilement créer un nouveau webhook en cliquant sur le bouton "+ Create Webhook". Les Webhooks permettent à BTCPay Server d'envoyer des événements HTTP liés à votre boutique à d'autres serveurs ou intégrations de commerce électronique.
 
 
-![image](assets/en/061.webp)
+![Page Webhooks de BTCPay Server sans aucun webhook pour l’instant et un bouton Créer un webhook](assets/en/061.webp)
 
 
 Vous êtes maintenant dans la vue de création d'un Webhook. Assurez-vous de connaître l'URL de la charge utile et collez-la dans votre serveur BTCPay. Lorsque vous avez collé l'URL de la charge utile, le secret du webhook apparaît en dessous. Copiez le secret du webhook et fournissez-le au point de terminaison. Une fois que tout a été configuré, vous pouvez basculer dans BTCPay Server sur "Automatic redelivery" BTCPay Server essaiera de relivrer toute livraison échouée après 10 secondes, 1 minute, et jusqu'à 6 fois après 10 minutes. Vous pouvez basculer entre chaque événement ou spécifier les événements en fonction de vos besoins. Assurez-vous d'activer le webhook et cliquez sur le bouton "Add webhook" pour le sauvegarder.
 
 
-![image](assets/en/062.webp)
+![Paramètres de webhook de BTCPay Server : URL de payload, secret, interrupteurs de renvoi automatique et Activé, événements et un bouton Ajouter le webhook](assets/en/062.webp)
 
 
 Les Webhooks ne sont pas conçus pour être compatibles avec l'API Bitpay. Il existe deux IPN distincts (en termes de BitPay : "Notifications de paiement instantané") dans le serveur BTCPay.
@@ -1695,15 +1695,15 @@ Les processeurs de paiement fonctionnent avec le concept de paiement de BTCPay S
 Le propriétaire du magasin peut cliquer sur les deux processeurs de paiement et les configurer séparément. Un propriétaire de magasin peut vouloir exécuter le processeur On-Chain une fois toutes les X heures, alors que le processeur off-chain peut être exécuté toutes les quelques minutes. Pour le On-Chain, vous pouvez également définir un objectif pour le bloc dans lequel il doit être inclus. Par défaut, cette valeur est fixée à 1 (ou au prochain bloc disponible). Notez que la configuration du processeur de paiement off-chain ne comporte que le minuteur d'intervalle et pas d'objectif de bloc. Les paiements de la Lightning Network sont instantanés.
 
 
-![image](assets/en/063.webp)
+![Paramètres du processeur de paiement on-chain de BTCPay Server : un intervalle de 60 minutes et une cible de frais de 1 bloc](assets/en/063.webp)
 
-![image](assets/en/064.webp)
+![Paramètres du processeur de paiement Lightning de BTCPay Server : uniquement un intervalle de 60 minutes, sans cible en blocs](assets/en/064.webp)
 
 
 Les propriétaires de magasins ne peuvent configurer le processeur On-Chain que si un Hot Wallet est connecté à leur magasin.
 
 
-![image](assets/en/065.webp)
+![Bannière d’erreur de BTCPay Server : le processeur de paiement on-chain ne peut pas fonctionner tant qu’aucun hot wallet n’est configuré dans le magasin](assets/en/065.webp)
 
 
 Après avoir configuré un processeur de paiement, vous pouvez rapidement le supprimer ou le modifier en retournant à l'onglet Processeur de paiement dans les paramètres du magasin du serveur BTCPay.
@@ -1712,7 +1712,7 @@ Après avoir configuré un processeur de paiement, vous pouvez rapidement le sup
 **Note**
 
 
-Processeur de paiement On-Chain - Le processeur de paiement On-Chain ne peut fonctionner que sur une boutique configurée avec un Hot Wallet connecté. Si aucun Hot Wallet n'est connecté, le serveur BTCPay ne détient pas les clés Wallet et ne sera pas en mesure de traiter les paiements automatiquement.
+Processeur de paiement On-Chain - Le processeur de paiement On-Chain ne peut fonctionner que sur une boutique configurée avec un Hot Wallet connecté. Si aucun Hot Wallet n'est connecté, le serveur BTCPay ne détient pas les clés de portefeuille et ne sera pas en mesure de traiter les paiements automatiquement.
 
 
 ### Courriels
@@ -1721,7 +1721,7 @@ Processeur de paiement On-Chain - Le processeur de paiement On-Chain ne peut fon
 BTCPay Server peut utiliser les e-mails pour les notifications ou, lorsqu'ils sont correctement configurés, pour récupérer les comptes créés sur l'instance. Par défaut, BTCPay Server n'envoie pas d'e-mail en cas de perte du mot de passe, par exemple.
 
 
-![image](assets/en/066.webp)
+![Paramètres E-mails du magasin dans BTCPay Server : Règles d’e-mail avec un bouton Configurer, le formulaire Serveur e-mail avec Quick Fill et une section Test](assets/en/066.webp)
 
 
 Avant qu'un propriétaire de boutique puisse définir des règles d'envoi de courriels pour déclencher des événements spécifiques dans sa boutique, il doit d'abord définir quelques paramètres de base pour les courriels. BTCPay Server a besoin de ces paramètres pour envoyer des courriels pour les événements liés à votre boutique ou pour les réinitialisations de mot de passe.
@@ -1738,10 +1738,10 @@ Le serveur BTCPay a facilité le remplissage de ces informations en utilisant l'
 - SendGrid
 
 
-En utilisant l'option de remplissage rapide, BTCPay Server pré-remplit les champs pour le serveur SMTP et le port. Le propriétaire de la boutique n'a plus qu'à remplir ses informations d'identification, y compris l'adresse électronique Address, le login (qui correspond généralement à votre adresse électronique Address) et son mot de passe. L'option avancée dans les paramètres de messagerie du serveur BTCPay consiste à désactiver les contrôles de sécurité du certificat TLS ; par défaut, cette option est activée.
+En utilisant l'option de remplissage rapide, BTCPay Server pré-remplit les champs pour le serveur SMTP et le port. Le propriétaire de la boutique n'a plus qu'à remplir ses informations d'identification, y compris l'adresse électronique, le login (qui correspond généralement à votre adresse électronique) et son mot de passe. L'option avancée dans les paramètres de messagerie du serveur BTCPay consiste à désactiver les contrôles de sécurité du certificat TLS ; par défaut, cette option est activée.
 
 
-![image](assets/en/067.webp)
+![Formulaire Serveur e-mail de BTCPay Server : un bouton Quick Fill, puis serveur SMTP, port, adresse de l’expéditeur, identifiant et mot de passe, et Enregistrer](assets/en/067.webp)
 
 
 Grâce aux règles d'e-mail, le propriétaire d'un magasin peut définir des événements spécifiques qui déclencheront l'envoi d'e-mails à des adresses électroniques spécifiques.
@@ -1750,17 +1750,17 @@ Grâce aux règles d'e-mail, le propriétaire d'un magasin peut définir des év
 
 - Invoice Créé
 - Invoice Paiement reçu
-- Traitement de la Invoice
+- Traitement de la facture
 - Invoice Périmé
 - Invoice réglée
 - Invoice Invalide
 - Invoice Paiement réglé
 
 
-Si le client a fourni un courriel Address, ces déclencheurs peuvent également envoyer l'information au client. Les propriétaires de magasins peuvent pré-remplir la ligne Objet afin d'indiquer clairement la raison de l'envoi de cet e-mail et ce qui l'a déclenché.
+Si le client a fourni une adresse courriel, ces déclencheurs peuvent également envoyer l'information au client. Les propriétaires de magasins peuvent pré-remplir la ligne Objet afin d'indiquer clairement la raison de l'envoi de cet e-mail et ce qui l'a déclenché.
 
 
-![image](assets/en/068.webp)
+![Formulaire Règles d’e-mail de BTCPay Server : un déclencheur InvoiceCreated, les destinataires, une option pour écrire à l’acheteur, un objet et un corps](assets/en/068.webp)
 
 
 ### Formulaires
@@ -1772,13 +1772,13 @@ Si le client a fourni un courriel Address, ces déclencheurs peuvent également 
 Lors de la création d'un nouveau formulaire, BTCPay Server ouvre une nouvelle fenêtre demandant des informations de base sur ce que vous voulez que votre nouveau formulaire demande. Tout d'abord, le propriétaire de la boutique doit donner un nom clair à son nouveau formulaire ; ce nom ne peut pas être modifié une fois qu'il a été défini.
 
 
-![image](assets/en/069.webp)
+![Paramètres du magasin de BTCPay Server, onglet Formulaires : aucun formulaire pour l’instant et le bouton Créer un formulaire](assets/en/069.webp)
 
 
-Une fois que le propriétaire du magasin a donné un nom au formulaire, vous pouvez également activer l'interrupteur "Autoriser l'utilisation publique du formulaire", qui deviendra Green. Cela permet de s'assurer que le formulaire est utilisé dans tous les points de vente en contact avec la clientèle. Par exemple, si le propriétaire d'un magasin crée un formulaire Invoice distinct qui n'est pas utilisé dans son point de vente, il peut souhaiter recueillir des informations auprès du client. Cette option permet de collecter ces informations.
+Une fois que le propriétaire du magasin a donné un nom au formulaire, vous pouvez également activer l'interrupteur "Autoriser l'utilisation publique du formulaire", qui deviendra Green. Cela permet de s'assurer que le formulaire est utilisé dans tous les points de vente en contact avec la clientèle. Par exemple, si le propriétaire d'un magasin crée un formulaire de facture distinct qui n'est pas utilisé dans son point de vente, il peut souhaiter recueillir des informations auprès du client. Cette option permet de collecter ces informations.
 
 
-![image](assets/en/070.webp)
+![Page Créer un formulaire de BTCPay Server : un formulaire nommé Tablenumber avec « Autoriser l’usage public du formulaire » activé](assets/en/070.webp)
 
 
 Chaque formulaire commence par au moins un nouveau champ. Le propriétaire du magasin peut choisir le type de champ.
@@ -1801,13 +1801,13 @@ Chaque formulaire commence par au moins un nouveau champ. Le propriétaire du ma
 Chaque type est accompagné de ses propres paramètres à remplir. Le propriétaire du magasin peut les définir à sa guise. En dessous du premier champ créé, les propriétaires de magasins peuvent ajouter de nouveaux champs à ce formulaire.
 
 
-![image](assets/en/071.webp)
+![Éditeur de formulaire de BTCPay Server : un premier champ texte et ses réglages de type, libellé, nom, valeur par défaut, texte d’aide, requis et constant](assets/en/071.webp)
 
 
 #### Formulaires personnalisés avancés
 
 
-BTCPay Server vous permet également de construire des formulaires en code. JSON, en particulier. Au lieu de regarder l'éditeur, les propriétaires de magasins peuvent cliquer sur le bouton CODE juste à côté de l'éditeur et entrer dans le code de leurs formulaires. Dans une définition de champ, seuls les champs suivants peuvent être définis ; les valeurs des champs sont stockées dans les métadonnées de la Invoice :
+BTCPay Server vous permet également de construire des formulaires en code. JSON, en particulier. Au lieu de regarder l'éditeur, les propriétaires de magasins peuvent cliquer sur le bouton CODE juste à côté de l'éditeur et entrer dans le code de leurs formulaires. Dans une définition de champ, seuls les champs suivants peuvent être définis ; les valeurs des champs sont stockées dans les métadonnées de la facture :
 
 
 
@@ -1826,7 +1826,7 @@ BTCPay Server vous permet également de construire des formulaires en code. JSON
 | .fields.helpText | Texte supplémentaire pour fournir une explication sur le champ. |
 | .fields.fields | Vous pouvez organiser vos champs selon une hiérarchie, permettant aux champs enfants d'être imbriqués dans les métadonnées de la facture. Cette structure peut vous aider à mieux organiser et gérer les informations collectées, ce qui facilite leur accès et leur interprétation. Par exemple, si vous avez un formulaire qui recueille des informations sur les clients, vous pouvez regrouper les champs sous un champ parent appelé customer. À l'intérieur de ce champ parent, vous pourriez avoir des champs enfants tels que name, Email et address. |
 
-Le nom du champ représente le nom de la propriété JSON qui stocke la valeur fournie par l'utilisateur dans les métadonnées du Invoice. Certains noms bien connus peuvent être interprétés et modifiés pour ajuster les paramètres du Invoice.
+Le nom du champ représente le nom de la propriété JSON qui stocke la valeur fournie par l'utilisateur dans les métadonnées de la facture. Certains noms bien connus peuvent être interprétés et modifiés pour ajuster les paramètres de la facture.
 
 
 
@@ -1835,14 +1835,14 @@ Le nom du champ représente le nom de la propriété JSON qui stocke la valeur f
 | invoice_amount   | Montant de la facture |
 | invoice_currency | Devise de la facture  |
 
-Vous pouvez pré-remplir automatiquement les champs d'un formulaire Invoice en ajoutant des chaînes de requête à l'URL du formulaire, telles que "?votre_champ=valeur".
+Vous pouvez pré-remplir automatiquement les champs d'un formulaire de facture en ajoutant des chaînes de requête à l'URL du formulaire, telles que "?votre_champ=valeur".
 
 
 Voici quelques cas d'utilisation de cette fonctionnalité :
 
 
 
-- Aide à la saisie par l'utilisateur : Pré-remplir les champs avec des informations connues sur le client afin de faciliter le remplissage du formulaire. Par exemple, si vous connaissez déjà l'adresse électronique d'un client Address, vous pouvez pré-remplir le champ de l'adresse électronique pour lui faire gagner du temps.
+- Aide à la saisie par l'utilisateur : Pré-remplir les champs avec des informations connues sur le client afin de faciliter le remplissage du formulaire. Par exemple, si vous connaissez déjà l'adresse électronique d'un client, vous pouvez pré-remplir le champ de l'adresse électronique pour lui faire gagner du temps.
 - Personnalisation : Personnalisez le formulaire en fonction des préférences des clients ou de la segmentation. Par exemple, si vous avez différents niveaux de clients, vous pouvez pré-remplir le formulaire avec des données pertinentes, telles que leur niveau d'adhésion ou des offres spécifiques.
 - Suivi : Suivez la source des visites des clients à l'aide de champs cachés et de valeurs pré-remplies. Par exemple, vous pouvez créer des liens avec des valeurs utm_media pré-remplies pour chaque canal de marketing (par exemple, Twitter, Facebook, Email). Cela vous permet d'analyser l'efficacité de vos efforts de marketing.
 - Tests A/B : Remplissez les champs avec différentes valeurs pour tester différentes versions du formulaire, ce qui vous permet d'optimiser l'expérience de l'utilisateur et les taux de conversion.
@@ -1856,7 +1856,7 @@ Dans cette section, vous avez appris ce qui suit :
 
 
 - La disposition et les fonctions des onglets dans les paramètres du magasin
-- Une multitude d'options pour affiner le traitement des taux Exchange sous-jacents, des paiements partiels, des légers sous-paiements, etc.
+- Une multitude d'options pour affiner le traitement des taux de change sous-jacents, des paiements partiels, des légers sous-paiements, etc.
 - Personnaliser l'apparence de la caisse, y compris la chaîne principale en fonction du prix par rapport à l'activation de Lightning sur les factures.
 - Gérer les niveaux d'accès au magasin et les autorisations en fonction des rôles.
 - Configurer les courriels automatisés et leurs déclencheurs
@@ -1875,7 +1875,7 @@ Quelle est la différence entre les paramètres du magasin et les paramètres du
 #### KA Hypothétique
 
 
-Décrivez certaines options que vous pourriez sélectionner dans Apparence de la caisse > Paramètres Invoice, et expliquez pourquoi.
+Décrivez certaines options que vous pourriez sélectionner dans Apparence de la caisse > Paramètres de facture, et expliquez pourquoi.
 
 
 ## BTCPay Server - Paramètres du serveur
@@ -1899,7 +1899,7 @@ Comme mentionné dans la partie précédente, les administrateurs de serveur peu
 BTCPay Server dispose de deux types de rôles personnalisés : les rôles personnalisés spécifiques aux magasins et les rôles personnalisés à l'échelle du serveur dans les paramètres de BTCPay Server. Les deux détiennent un ensemble similaire d'autorisations ; cependant, s'ils sont définis par le biais des Paramètres de BTCPay Server - onglet Rôles, le rôle appliqué sera à l'échelle du serveur et s'appliquera à plusieurs magasins. Notez que les rôles personnalisés dans les paramètres du serveur sont marqués "à l'échelle du serveur".
 
 
-![image](assets/en/072.webp)
+![Page Rôles de BTCPay Server : les rôles Propriétaire et Invité valables sur tout le serveur et leurs permissions, avec le bouton Ajouter un rôle mis en évidence](assets/en/072.webp)
 
 
 ### Rôles personnalisés à l'échelle du serveur
@@ -1910,14 +1910,14 @@ Jeu d'autorisations pour les rôles personnalisés à l'échelle du serveur ;
 
 
 - Modifiez vos magasins.
-- Gérer les comptes Exchange liés à vos magasins.
-  - Visualisez les comptes Exchange liés à vos magasins.
+- Gérer les comptes d'échange liés à vos magasins.
+  - Visualisez les comptes d'échange liés à vos magasins.
 - Gérez vos paiements de tirage.
 - Créer des paiements tirés.
   - Créer des paiements tirés non approuvés.
 - Modifier les factures.
   - Consulter les factures.
-  - Créer une Invoice.
+  - Créer une facture.
   - Créez des factures à partir des nœuds lumineux associés à vos magasins.
 - Voir vos magasins.
   - Consulter les factures.
@@ -1928,9 +1928,9 @@ Jeu d'autorisations pour les rôles personnalisés à l'échelle du serveur ;
 - Utilisez les nœuds de foudre associés à vos magasins.
   - Visualisez les factures éclair associées à vos magasins.
   - Créez des factures à partir des nœuds lumineux associés à vos magasins.
-- Déposez des fonds sur les comptes Exchange liés à vos magasins.
-- Retirer des fonds des comptes Exchange vers votre magasin.
-- Échangez des fonds sur les comptes Exchange de votre magasin.
+- Déposez des fonds sur les comptes d'échange liés à vos magasins.
+- Retirer des fonds des comptes d'échange vers votre magasin.
+- Échangez des fonds sur les comptes d'échange de votre magasin.
 
 
 **!Note!**
@@ -1945,7 +1945,7 @@ Lorsque le rôle est créé, le nom est fixe et ne peut être modifié une fois 
 Les paramètres de courrier électronique pour l'ensemble du serveur sont similaires à ceux des paramètres de courrier électronique spécifiques aux points de vente. Cependant, cette configuration gère non seulement les déclencheurs pour les magasins ou les journaux des administrateurs, mais aussi les déclencheurs pour d'autres événements. Cette configuration d'email rend également la récupération du mot de passe disponible sur le serveur BTCPay lors de la connexion. Elle fonctionne de la même manière que les paramètres spécifiques aux magasins ; les administrateurs peuvent rapidement remplir leurs paramètres d'email et entrer leurs informations d'identification, ce qui permet au serveur d'envoyer des emails.
 
 
-![image](assets/en/073.webp)
+![Paramètres e-mail du serveur dans BTCPay Server remplis par Quick Fill pour Gmail, avec l’option de désactiver la vérification des certificats TLS](assets/en/073.webp)
 
 
 ### Politiques
@@ -1954,7 +1954,7 @@ Les paramètres de courrier électronique pour l'ensemble du serveur sont simila
 Les administrateurs de politiques de BTCPay Server peuvent définir divers paramètres sur des sujets tels que les paramètres des utilisateurs existants, les paramètres des nouveaux utilisateurs, les paramètres de notification et les paramètres de maintenance. Ces paramètres sont destinés à enregistrer les nouveaux utilisateurs en tant qu'administrateurs ou utilisateurs réguliers, ou à cacher le serveur BTCPay aux moteurs de recherche en l'ajoutant à l'en-tête de votre serveur.
 
 
-![image](assets/en/074.webp)
+![Paramètres du serveur de BTCPay Server, onglet Politiques : réglages utilisateurs, notifications, maintenance, plugins, personnalisation et explorateur de blocs](assets/en/074.webp)
 
 
 #### Utilisateur existant Paramètres
@@ -1966,13 +1966,13 @@ Les options disponibles ici sont distinctes des rôles personnalisés. Ces autor
 
 - Permettre aux non-administrateurs d'utiliser le nœud interne de Lightning dans leurs magasins.
   - Cela permettrait aux propriétaires de magasins d'utiliser le nœud Lightning de l'administrateur du serveur et, par conséquent, ses fonds ! Attention, il ne s'agit pas d'une solution pour donner accès à Lightning.
-- Permettre aux non-administrateurs de créer des portefeuilles Hot pour leurs magasins.
-  - Cela permettrait à toute personne ayant un compte sur votre instance de serveur BTCPay de créer des portefeuilles Hot et de stocker leur récupération seed sur le serveur de l'administrateur. Cela pourrait rendre l'administrateur responsable de la détention de fonds de tiers !
-- Permettre aux non-administrateurs d'importer des portefeuilles Hot pour leurs magasins.
-  - Comme pour la création de portefeuilles Hot, cette politique permet d'importer un Hot Wallet, avec les mêmes dangers que ceux mentionnés dans la section sur la création de portefeuilles Hot.
+- Permettre aux non-administrateurs de créer des portefeuilles chauds pour leurs magasins.
+  - Cela permettrait à toute personne ayant un compte sur votre instance de serveur BTCPay de créer des portefeuilles chauds et de stocker leur récupération seed sur le serveur de l'administrateur. Cela pourrait rendre l'administrateur responsable de la détention de fonds de tiers !
+- Permettre aux non-administrateurs d'importer des portefeuilles chauds pour leurs magasins.
+  - Comme pour la création de portefeuilles chauds, cette politique permet d'importer un Hot Wallet, avec les mêmes dangers que ceux mentionnés dans la section sur la création de portefeuilles chauds.
 
 
-![image](assets/en/075.webp)
+![Paramètres des utilisateurs existants de BTCPay Server : options décochées permettant aux non-admins d’utiliser le nœud Lightning interne ou de créer ou importer des hot wallets](assets/en/075.webp)
 
 
 #### Paramètres du nouvel utilisateur
@@ -1991,13 +1991,13 @@ Nous pouvons définir certains paramètres importants pour gérer les nouveaux u
 Par défaut, BTCPay Server a désactivé l'option "Disable new user registration on the server" (Désactiver l'enregistrement de nouveaux utilisateurs sur le serveur) et a désactivé l'accès des non-administrateurs au point de terminaison de l'API de création d'utilisateurs. C'est pour des raisons de sécurité, afin que les personnes qui tombent par hasard sur votre login BTCPay ne puissent pas créer de comptes.
 
 
-![image](assets/en/076.webp)
+![Paramètres des nouveaux utilisateurs de BTCPay Server : inscription des nouveaux utilisateurs et accès des non-admins à l’API de création d’utilisateurs désactivés par défaut](assets/en/076.webp)
 
 
 #### Paramètres de notification
 
 
-![image](assets/en/077.webp)
+![Paramètres de notification de BTCPay Server : options pour empêcher les notifications de s’afficher et les magasins d’utiliser l’e-mail du serveur en secours](assets/en/077.webp)
 
 
 #### Paramètres de maintenance
@@ -2012,7 +2012,7 @@ BTCPay Server est un projet Open Source qui vit sur GitHub. Chaque fois que BTCP
 - Activer les fonctions expérimentales.
 
 
-![image](assets/en/078.webp)
+![Paramètres de maintenance de BTCPay Server, tous cochés : vérifier les nouvelles versions sur GitHub, dissuader les moteurs de recherche, activer les fonctions expérimentales](assets/en/078.webp)
 
 
 #### Plugins
@@ -2021,7 +2021,7 @@ BTCPay Server est un projet Open Source qui vit sur GitHub. Chaque fois que BTCP
 BTCPay Server peut ajouter des plugins et étendre ses fonctionnalités. Les plugins, par défaut, sont chargés à partir du dépôt de BTCPay Server plugin-builder. Un administrateur peut cependant choisir de voir les plugins dans un état de préversion, et si le développeur du plugin l'autorise, l'administrateur du serveur peut maintenant installer des versions bêta des plugins.
 
 
-![image](assets/en/079.webp)
+![Politique des plugins de BTCPay Server : l’adresse du serveur plugin-builder et l’option d’afficher les plugins en préversion cochée](assets/en/079.webp)
 
 
 ##### Paramètres de personnalisation
@@ -2035,7 +2035,7 @@ Un déploiement standard de BTCPay Server sera accessible via le domaine défini
   - Affiche une liste d'applications possibles à afficher sur le domaine racine.
 
 
-![image](assets/en/080.webp)
+![Paramètres de personnalisation de BTCPay Server : l’app à afficher à la racine du site, réglée sur aucune, et un lien pour associer des domaines à des apps](assets/en/080.webp)
 
 
 
@@ -2043,16 +2043,16 @@ Un déploiement standard de BTCPay Server sera accessible via le domaine défini
   - Lorsque vous cliquez pour configurer un domaine spécifique pour des applications spécifiques, l'administrateur peut configurer autant de domaines pointant vers des applications spécifiques que nécessaire.
 
 
-![image](assets/en/081.webp)
+![Association domaine-app dans BTCPay Server : un champ de domaine et l’app vers laquelle il pointe, avec un bouton pour ajouter d’autres associations](assets/en/081.webp)
 
 
 #### Explorateurs de blocs
 
 
-BTCPay Server est livré en standard avec Mempool.space comme Block explorer pour les transactions. Lorsque BTCPay Server génère un nouveau Invoice et qu'une transaction y est liée, le propriétaire du magasin peut cliquer pour ouvrir la transaction. Par défaut, BTCPay Server pointera vers Mempool.space en tant que Block explorer ; cependant, un administrateur de serveur peut changer cette option pour celle qu'il préfère.
+BTCPay Server est livré en standard avec Mempool.space comme Block explorer pour les transactions. Lorsque BTCPay Server génère une nouvelle facture et qu'une transaction y est liée, le propriétaire du magasin peut cliquer pour ouvrir la transaction. Par défaut, BTCPay Server pointera vers Mempool.space en tant que Block explorer ; cependant, un administrateur de serveur peut changer cette option pour celle qu'il préfère.
 
 
-![image](assets/en/082.webp)
+![Réglage Explorateurs de blocs de BTCPay Server : les transactions Bitcoin s’ouvrent sur mempool.space par défaut](assets/en/082.webp)
 
 
 ### Services
@@ -2064,13 +2064,13 @@ L'onglet "Paramètres de BTCPay Server : Services" est un aperçu des composants
 Un administrateur du serveur de BTCPay peut cliquer sur "Voir les informations" derrière chaque service pour l'ouvrir et définir des paramètres spécifiques.
 
 
-![image](assets/en/083.webp)
+![Paramètres du serveur de BTCPay Server, onglet Services : les services exposés par le serveur, comme LND, Ride The Lightning, SSH et Tor](assets/en/083.webp)
 
 
 #### LND (gRPC)
 
 
-BTCPay expose le service GRPC du LND pour la consommation extérieure ; vous trouverez des informations de connexion dans ce menu de paramètres spécifique ; les portefeuilles compatibles sont listés ici. Le serveur BTCPay fournit également un code QR pour la connexion, qui peut être scanné et appliqué dans un Wallet mobile.
+BTCPay expose le service GRPC du LND pour la consommation extérieure ; vous trouverez des informations de connexion dans ce menu de paramètres spécifique ; les portefeuilles compatibles sont listés ici. Le serveur BTCPay fournit également un code QR pour la connexion, qui peut être scanné et appliqué dans un portefeuille mobile.
 
 
 Les administrateurs de serveur peuvent ouvrir plus de détails pour voir.
@@ -2089,7 +2089,7 @@ Les administrateurs de serveur peuvent ouvrir plus de détails pour voir.
 #### LND (REST)
 
 
-BTCPay expose le service REST de LND pour la consommation externe ; vous trouverez les informations de connexion [ici]((https://docs.btcpayserver.org/FAQ/LightningNetwork/#how-to-find-node-info-and-open-a-direct-channel-with-a-store-using-btcpay)) ; les portefeuilles compatibles sont listés [ici](https://docs.btcpayserver.org/FAQ/Wallet/#can-i-use-a-hardware-wallet-with-btcpay-server). Parmi les portefeuilles compatibles figurent Joule, Alby et ZeusLN. Le serveur BTCPay fournit un code QR pour la connexion, qui peut être scanné et appliqué dans un Wallet compatible.
+BTCPay expose le service REST de LND pour la consommation externe ; vous trouverez les informations de connexion [ici]((https://docs.btcpayserver.org/FAQ/LightningNetwork/#how-to-find-node-info-and-open-a-direct-channel-with-a-store-using-btcpay)) ; les portefeuilles compatibles sont listés [ici](https://docs.btcpayserver.org/FAQ/Wallet/#can-i-use-a-hardware-wallet-with-btcpay-server). Parmi les portefeuilles compatibles figurent Joule, Alby et ZeusLN. Le serveur BTCPay fournit un code QR pour la connexion, qui peut être scanné et appliqué dans un portefeuille compatible.
 
 
 
@@ -2103,7 +2103,7 @@ BTCPay expose le service REST de LND pour la consommation externe ; vous trouver
 #### LND seed Sauvegarde
 
 
-La sauvegarde LND seed est utile pour récupérer les fonds de votre LND Wallet en cas de corruption du serveur. Le nœud Lightning étant un Hot-Wallet, vous trouverez sur cette page les informations confidentielles relatives au seed.
+La sauvegarde LND seed est utile pour récupérer les fonds de votre portefeuille LND en cas de corruption du serveur. Le nœud Lightning étant un portefeuille chaud, vous trouverez sur cette page les informations confidentielles relatives au seed.
 
 
 LND documente le processus de récupération. Voir https://github.com/lightningnetwork/LND/blob/master/docs/recovery.md pour la documentation.
@@ -2112,13 +2112,13 @@ LND documente le processus de récupération. Voir https://github.com/lightningn
 #### La foudre au bout des doigts
 
 
-Ride the Lightning est un outil de gestion des nœuds Lightning construit en tant que logiciel Open Source. BTCPay Server utilise RTL comme composant de gestion de nœuds Lightning dans sa pile. Les administrateurs de BTCPay Server peuvent accéder à RTL via les paramètres du serveur - onglet Services ou en cliquant sur le Wallet de Lightning.
+Ride the Lightning est un outil de gestion des nœuds Lightning construit en tant que logiciel Open Source. BTCPay Server utilise RTL comme composant de gestion de nœuds Lightning dans sa pile. Les administrateurs de BTCPay Server peuvent accéder à RTL via les paramètres du serveur - onglet Services ou en cliquant sur le portefeuille de Lightning.
 
 
 #### Full node P2P
 
 
-Les administrateurs de serveur peuvent vouloir connecter leur nœud Bitcoin à un Wallet mobile. Cette page fournit des informations sur la façon de se connecter à distance à votre Full node via le protocole P2P. Au moment de la rédaction de ce cours, BTCPay Server répertorie les portefeuilles Blockstream Green et Wasabi comme portefeuilles compatibles. BTCPay Server fournit un code QR pour la connexion, qui peut être scanné et appliqué dans un Wallet compatible.
+Les administrateurs de serveur peuvent vouloir connecter leur nœud Bitcoin à un portefeuille mobile. Cette page fournit des informations sur la façon de se connecter à distance à votre Full node via le protocole P2P. Au moment de la rédaction de ce cours, BTCPay Server répertorie les portefeuilles Blockstream Green et Wasabi comme portefeuilles compatibles. BTCPay Server fournit un code QR pour la connexion, qui peut être scanné et appliqué dans un portefeuille compatible.
 
 
 #### Full node RPC
@@ -2136,7 +2136,7 @@ SSH est utilisé à des fins de maintenance. BTCPay Server affiche la commande d
 #### DNS dynamique
 
 
-Le DNS dynamique vous permet d'avoir un nom DNS stable pointant vers votre serveur, même si votre IP Address change régulièrement. Ceci est recommandé si vous hébergez le serveur BTCPay chez vous et que vous souhaitez avoir un domaine clair pour accéder à votre serveur.
+Le DNS dynamique vous permet d'avoir un nom DNS stable pointant vers votre serveur, même si votre adresse IP change régulièrement. Ceci est recommandé si vous hébergez le serveur BTCPay chez vous et que vous souhaitez avoir un domaine clair pour accéder à votre serveur.
 
 
 Notez que vous devez configurer correctement votre NAT et l'installation de BTCPay Server pour obtenir le certificat HTTPS.
@@ -2151,7 +2151,7 @@ BTCPay Server est livré en standard avec deux thèmes : Light et Dark. Ceux-ci 
 Les administrateurs peuvent étendre le thème Light/Dark en ajoutant leur propre CSS personnalisé ou en définissant leur thème personnalisé comme un thème entièrement personnalisé.
 
 
-![image](assets/en/084.webp)
+![Paramètres du thème de BTCPay Server : thème Clair ou Sombre par défaut, avec un interrupteur pour utiliser un thème CSS personnalisé](assets/en/084.webp)
 
 
 #### L'image de marque du serveur
@@ -2160,7 +2160,7 @@ Les administrateurs peuvent étendre le thème Light/Dark en ajoutant leur propr
 Les administrateurs de serveur peuvent modifier l'image de marque de BTCPay Server en définissant une image de marque de votre entreprise pour l'ensemble du serveur. Comme BTCPay Server est un logiciel libre, les administrateurs de serveur peuvent mettre le logiciel en marque blanche et personnaliser l'apparence pour l'adapter à leur entreprise.
 
 
-![image](assets/en/085.webp)
+![Paramètres d’image de marque de BTCPay Server : un champ pour téléverser un logo valable sur tout le serveur](assets/en/085.webp)
 
 
 ### Maintenance
@@ -2172,7 +2172,7 @@ En tant qu'administrateur de serveur, vos utilisateurs attendent de vous que vou
 BTCPay Server est un projet Open Source et est fréquemment mis à jour. Chaque nouvelle version est annoncée soit par les notifications de BTCPay Server, soit sur les canaux officiels par lesquels BTCPay Server communique.
 
 
-![image](assets/en/086.webp)
+![Paramètres du serveur de BTCPay Server, onglet Maintenance : changer le nom de domaine, redémarrer, nettoyer et mettre à jour le serveur](assets/en/086.webp)
 
 
 #### Nom de domaine
@@ -2181,7 +2181,7 @@ BTCPay Server est un projet Open Source et est fréquemment mis à jour. Chaque 
 Après la mise en place de BTCPay Server, un administrateur peut vouloir changer de domaine. Dans l'onglet Maintenance, l'administrateur peut changer de domaine. Après avoir cliqué sur confirmer et configuré les enregistrements DNS appropriés sur le domaine, BTCPay Server se met à jour et redémarre pour revenir au nouveau domaine.
 
 
-![image](assets/en/087.webp)
+![Onglet Maintenance de BTCPay Server, Nom de domaine : un champ pour saisir le nouveau domaine et un bouton Confirmer](assets/en/087.webp)
 
 
 #### Redémarrage
@@ -2190,7 +2190,7 @@ Après la mise en place de BTCPay Server, un administrateur peut vouloir changer
 Redémarrez le serveur BTCPay et les services associés.
 
 
-![image](assets/en/088.webp)
+![Onglet Maintenance de BTCPay Server : le bouton Redémarrer, qui redémarre BTCPay Server et ses services associés](assets/en/088.webp)
 
 
 #### Nettoyer
@@ -2199,7 +2199,7 @@ Redémarrez le serveur BTCPay et les services associés.
 BTCPay Server fonctionne avec des composants Docker ; avec les mises à jour, il peut y avoir des restes d'images Docker, des fichiers temporaires, etc. Les administrateurs du serveur peuvent libérer de l'espace en exécutant le script Clean.
 
 
-![image](assets/en/089.webp)
+![Onglet Maintenance de BTCPay Server : le bouton Nettoyer, qui supprime du système les images Docker inutilisées](assets/en/089.webp)
 
 
 #### Mise à jour
@@ -2208,7 +2208,7 @@ BTCPay Server fonctionne avec des composants Docker ; avec les mises à jour, il
 C'est l'option la plus importante de l'onglet Maintenance. BTCPay Server est construit par la communauté et, par conséquent, ses cycles de mise à jour sont plus fréquents que ceux de la plupart des logiciels. Lorsque BTCPay Server a une nouvelle version, les administrateurs en seront informés dans leur centre de notification. En cliquant sur le bouton de mise à jour, BTCPay Server vérifiera GitHub pour la dernière version, mettra à jour le serveur et redémarrera. Avant de procéder à une mise à jour, il est toujours conseillé aux administrateurs de serveur de lire les notes de version distribuées par les canaux officiels de BTCPay Server.
 
 
-![image](assets/en/090.webp)
+![Onglet Maintenance de BTCPay Server : le bouton Mettre à jour, qui installe la dernière version de BTCPay Server](assets/en/090.webp)
 
 
 ### Journaux
@@ -2403,10 +2403,10 @@ Le serveur BTCPay dispose d'un système de fichiers local, ce qui lui permet de 
 Lorsque l'administrateur du serveur se trouve dans l'onglet Stockage de fichiers, il est possible de télécharger directement vers votre serveur ou de changer le fournisseur de stockage de fichiers pour un système de fichiers local ou Azure Blob Storage.
 
 
-![image](assets/en/091.webp)
+![Page Stockage de fichiers de BTCPay Server : un fichier à téléverser, une image téléversée listée avec Obtenir le lien et Supprimer, et un bouton Paramètres](assets/en/091.webp)
 
 
-![image](assets/en/092.webp)
+![Paramètres de stockage de BTCPay Server : fournisseur passé du système de fichiers local à Azure Blob Storage, avec un avertissement que les fichiers actuels deviennent inaccessibles](assets/en/092.webp)
 
 
 ### Résumé des compétences
@@ -2451,28 +2451,28 @@ Décrivez quelques actions qu'un administrateur peut effectuer régulièrement d
 <chapterId>e2b71ff9-3f4f-5e71-9771-8e03fbbef00f</chapterId>
 
 
-La Invoice est un document que le vendeur remet à l'acheteur pour encaisser le paiement.
+La facture est un document que le vendeur remet à l'acheteur pour encaisser le paiement.
 
 
-Dans le serveur BTCPay, une Invoice représente un document qui doit être payé dans un intervalle de temps défini à un taux Exchange fixe. Les factures ont des dates d'expiration parce qu'elles bloquent le taux Exchange dans un laps de temps spécifié, protégeant ainsi le destinataire des fluctuations de prix.
+Dans le serveur BTCPay, une facture représente un document qui doit être payé dans un intervalle de temps défini à un taux de change fixe. Les factures ont des dates d'expiration parce qu'elles bloquent le taux de change dans un laps de temps spécifié, protégeant ainsi le destinataire des fluctuations de prix.
 
 
-Le cœur de BTCPay Server est sa capacité à agir en tant que système de gestion Bitcoin Invoice. Un Invoice est un outil essentiel pour le suivi et la gestion des paiements reçus.
+Le cœur de BTCPay Server est sa capacité à agir en tant que système de gestion Bitcoin facture. Une facture est un outil essentiel pour le suivi et la gestion des paiements reçus.
 
 
-A moins que vous n'utilisiez un [Wallet](https://docs.btcpayserver.org/Wallet/) intégré pour recevoir les paiements manuellement, tous les paiements d'un magasin seront affichés sur la page Factures. Cette page trie les paiements par date et sert de ressource centrale pour la gestion et le dépannage des paiements.
+A moins que vous n'utilisiez un [portefeuille](https://docs.btcpayserver.org/Wallet/) intégré pour recevoir les paiements manuellement, tous les paiements d'un magasin seront affichés sur la page Factures. Cette page trie les paiements par date et sert de ressource centrale pour la gestion et le dépannage des paiements.
 
 
-![image](assets/en/093.webp)
+![Page Factures de BTCPay Server : factures du magasin listées par date avec commande, statut et montant, plus filtres, export et Créer une facture](assets/en/093.webp)
 
 
 ### Général
 
 
-#### Statuts Invoice
+#### Statuts de facture
 
 
-Le tableau ci-dessous énumère et décrit les statuts Invoice standard dans BTCPay, ainsi que les actions communes suggérées. Les actions ne sont que des recommandations. Il appartient aux utilisateurs de définir le meilleur plan d'action pour leur cas d'utilisation et leur entreprise.
+Le tableau ci-dessous énumère et décrit les statuts de facture standard dans BTCPay, ainsi que les actions communes suggérées. Les actions ne sont que des recommandations. Il appartient aux utilisateurs de définir le meilleur plan d'action pour leur cas d'utilisation et leur entreprise.
 
 
 
@@ -2484,7 +2484,7 @@ Le tableau ci-dessous énumère et décrit les statuts Invoice standard dans BTC
 | Expired (paidPartial) ** | Payée partiellement et expirée | Contactez l'acheteur pour organiser un remboursement ou demandez-lui de payer le solde. Marquez éventuellement comme settled ou invalid |
 | Expired (paidLate) | Payée intégralement après l'expiration du minuteur de la facture | Contactez l'acheteur pour un remboursement ou traitez la commande si les confirmations tardives sont acceptées. |
 | Settled (paidOver) | Payée plus que le montant, réglée, nombre suffisant de confirmations reçu | Contactez l'acheteur pour rembourser le trop-perçu, ou attendez qu'il vous contacte |
-| Processing | Payée intégralement, mais n'a pas reçu assez de confirmations selon les paramètres | Contactez l'acheteur pour rembourser le trop-perçu, ou attendez qu'il vous contacte |
+| Processing | Payée intégralement, mais n'a pas reçu assez de confirmations selon les paramètres | Attendez que la facture passe en Settled avant d'exécuter la commande |
 | Processing (paidOver) | Payée plus que le montant, confirmations insuffisantes | Attendez le règlement, puis contactez l'acheteur pour le remboursement du trop-perçu, ou attendez son contact |
 | Settled | Payée intégralement, nombre suffisant de confirmations reçu en boutique | Exécutez la commande |
 | Settled (marked) | Le statut a été changé manuellement en settled depuis processing ou invalid | L'admin de la boutique a marqué le paiement comme settled |
@@ -2492,16 +2492,16 @@ Le tableau ci-dessous énumère et décrit les statuts Invoice standard dans BTC
 | Invalid (marked) | Le statut a été changé manuellement en invalid depuis settled ou expired | L'admin de la boutique a marqué le paiement comme invalid |
 | Invalid (paidOver) | Payée plus que le montant, mais confirmations insuffisantes dans le délai imparti | Vérifiez la transaction sur un explorateur de blockchain ; si confirmations suffisantes, marquez comme settled |
 
-#### Invoice détails
+#### Détails de la facture
 
 
-La page de détails Invoice contient toutes les informations relatives à une Invoice.
+La page de détails de facture contient toutes les informations relatives à une facture.
 
 
-Les informations Invoice sont créées automatiquement en fonction du statut Invoice, du taux Exchange, etc. Les informations sur les produits sont créées automatiquement si la Invoice a été créée avec des informations sur les produits, par exemple dans l'application Point de vente.
+Les informations de facture sont créées automatiquement en fonction du statut de facture, du taux de change, etc. Les informations sur les produits sont créées automatiquement si la facture a été créée avec des informations sur les produits, par exemple dans l'application Point de vente.
 
 
-#### Filtration Invoice
+#### Filtrage des factures
 
 
 Les factures peuvent être filtrées à l'aide des filtres rapides situés à côté du bouton de recherche ou des filtres avancés, que l'on peut faire basculer en cliquant sur le lien (Aide) en haut de la page. Les utilisateurs peuvent filtrer les factures par magasin, numéro de commande, numéro d'article, statut ou date.
@@ -2510,19 +2510,19 @@ Les factures peuvent être filtrées à l'aide des filtres rapides situés à c�
 #### Invoice export
 
 
-Les factures de BTCPay Server peuvent être exportées au format CSV ou JSON. Pour plus d'informations sur l'exportation et la comptabilité Invoice.
+Les factures de BTCPay Server peuvent être exportées au format CSV ou JSON. Pour plus d'informations sur l'exportation et la comptabilité de facture.
 
 
-#### Remboursement d'une Invoice
+#### Remboursement d'une facture
 
 
-Si, pour une raison quelconque, vous souhaitez effectuer un remboursement, vous pouvez facilement créer un remboursement à partir de la vue Invoice.
+Si, pour une raison quelconque, vous souhaitez effectuer un remboursement, vous pouvez facilement créer un remboursement à partir de la vue de facture.
 
 
 #### Archivage des factures
 
 
-En raison de la fonction de non-réutilisation Address de BTCPay Server, il est courant de voir de nombreuses factures expirées sur la page Invoice de votre boutique. Pour les masquer, sélectionnez-les dans la liste et marquez-les comme archivées. Les factures marquées comme archivées ne sont pas supprimées. Le paiement d'une Invoice archivée sera toujours détecté par votre serveur BTCPay (statut paidLate). Vous pouvez consulter les factures archivées du magasin à tout moment en sélectionnant Factures archivées dans le menu déroulant du filtre de recherche.
+En raison de la fonction de non-réutilisation d'adresse de BTCPay Server, il est courant de voir de nombreuses factures expirées sur la page de facture de votre boutique. Pour les masquer, sélectionnez-les dans la liste et marquez-les comme archivées. Les factures marquées comme archivées ne sont pas supprimées. Le paiement d'une facture archivée sera toujours détecté par votre serveur BTCPay (statut paidLate). Vous pouvez consulter les factures archivées du magasin à tout moment en sélectionnant Factures archivées dans le menu déroulant du filtre de recherche.
 
 
 #### Monnaie par défaut
@@ -2531,43 +2531,43 @@ En raison de la fonction de non-réutilisation Address de BTCPay Server, il est 
 Devise par défaut du magasin, définie lors de l'assistant de création du magasin.
 
 
-#### Permettre à n'importe qui de créer une Invoice
+#### Permettre à n'importe qui de créer une facture
 
 
-Vous devez activer cette option si vous souhaitez permettre au monde extérieur de créer des factures dans votre boutique. Cette option n'est utile que si vous utilisez le bouton de paiement ou si vous émettez des factures via l'API ou un site web HTML tiers. L'application PoS est pré-autorisée et ne nécessite pas l'activation de ce paramètre pour qu'un visiteur aléatoire puisse ouvrir votre point de vente et créer une Invoice.
+Vous devez activer cette option si vous souhaitez permettre au monde extérieur de créer des factures dans votre boutique. Cette option n'est utile que si vous utilisez le bouton de paiement ou si vous émettez des factures via l'API ou un site web HTML tiers. L'application PoS est pré-autorisée et ne nécessite pas l'activation de ce paramètre pour qu'un visiteur aléatoire puisse ouvrir votre point de vente et créer une facture.
 
 
-#### Ajouter une redevance supplémentaire (redevance de réseau) à la Invoice
+#### Ajouter une redevance supplémentaire (redevance de réseau) à la facture
 
 
 
-- Uniquement si le client effectue plus d'un paiement pour la Invoice
+- Uniquement si le client effectue plus d'un paiement pour la facture
 - Sur chaque paiement
 - Ne jamais ajouter de frais de réseau
 
 
-#### La Invoice expire si le montant total n'a pas été payé après ... Procès-verbal.
+#### La facture expire si le montant total n'a pas été payé après ... Procès-verbal.
 
 
-La minuterie du Invoice est réglée par défaut sur 15 minutes. La minuterie sert de mécanisme de protection contre la volatilité, car elle bloque le montant en crypto-monnaie sur la base des taux crypto-fiat. Si le client ne paie pas la Invoice dans la période définie, la Invoice est considérée comme expirée. La Invoice est considérée comme "payée" dès que la transaction est visible sur la Blockchain (avec zéro confirmation), et est considérée comme "complète" lorsqu'elle atteint le nombre de confirmations défini par le commerçant (généralement de 1 à 6). La minuterie est personnalisable.
+La minuterie de la facture est réglée par défaut sur 15 minutes. La minuterie sert de mécanisme de protection contre la volatilité, car elle bloque le montant en crypto-monnaie sur la base des taux crypto-fiat. Si le client ne paie pas la facture dans la période définie, la facture est considérée comme expirée. La facture est considérée comme "payée" dès que la transaction est visible sur la Blockchain (avec zéro confirmation), et est considérée comme "complète" lorsqu'elle atteint le nombre de confirmations défini par le commerçant (généralement de 1 à 6). La minuterie est personnalisable.
 
 
-#### La Invoice est considérée comme payée même si le montant payé est inférieur de ...% au montant attendu.
+#### La facture est considérée comme payée même si le montant payé est inférieur de ...% au montant attendu.
 
 
-Dans le cas où un client utilise une Exchange Wallet pour payer directement une Invoice, la Exchange prélève des frais minimes. Cela signifie que cette Invoice n'est pas considérée comme entièrement terminée. La Invoice est marquée comme "payée partiellement" Si un commerçant souhaite accepter des factures insuffisamment payées, vous pouvez définir le pourcentage ici
+Dans le cas où un client utilise un portefeuille de plateforme d'échange pour payer directement une facture, la plateforme d'échange prélève des frais minimes. Cela signifie que cette facture n'est pas considérée comme entièrement terminée. La facture est marquée comme "payée partiellement" Si un commerçant souhaite accepter des factures insuffisamment payées, vous pouvez définir le pourcentage ici
 
 
 ### Demandes
 
 
-Les demandes de paiement sont une fonctionnalité qui permet aux propriétaires de boutiques BTCPay de créer des factures de longue durée. Les fonds sont versés conformément à la demande de paiement en utilisant le taux Exchange en vigueur au moment du paiement. Cela permet aux utilisateurs d'effectuer des paiements à leur convenance sans avoir à négocier ou à vérifier les taux Exchange avec le propriétaire du magasin au moment du paiement.
+Les demandes de paiement sont une fonctionnalité qui permet aux propriétaires de boutiques BTCPay de créer des factures de longue durée. Les fonds sont versés conformément à la demande de paiement en utilisant le taux de change en vigueur au moment du paiement. Cela permet aux utilisateurs d'effectuer des paiements à leur convenance sans avoir à négocier ou à vérifier les taux de change avec le propriétaire du magasin au moment du paiement.
 
 
-Les utilisateurs peuvent payer leurs demandes par paiements partiels. La demande de paiement reste valable jusqu'à ce qu'elle soit payée en totalité ou si le propriétaire du magasin exige un délai d'expiration. Les adresses ne sont jamais réutilisées. Une nouvelle Address est générée chaque fois que l'utilisateur clique sur "payer" pour créer une Invoice pour la demande de paiement.
+Les utilisateurs peuvent payer leurs demandes par paiements partiels. La demande de paiement reste valable jusqu'à ce qu'elle soit payée en totalité ou si le propriétaire du magasin exige un délai d'expiration. Les adresses ne sont jamais réutilisées. Une nouvelle adresse est générée chaque fois que l'utilisateur clique sur "payer" pour créer une facture pour la demande de paiement.
 
 
-Les propriétaires de boutiques peuvent imprimer les demandes de paiement (ou exporter les données Invoice) à des fins d'archivage et de comptabilité. BTCPay étiquette automatiquement les factures en tant que demandes de paiement dans la liste Invoice de votre boutique.
+Les propriétaires de boutiques peuvent imprimer les demandes de paiement (ou exporter les données de facture) à des fins d'archivage et de comptabilité. BTCPay étiquette automatiquement les factures en tant que demandes de paiement dans la liste de facture de votre boutique.
 
 
 #### Personnalisez vos demandes de paiement
@@ -2582,7 +2582,7 @@ Les propriétaires de boutiques peuvent imprimer les demandes de paiement (ou ex
 - Apparence - Couleur et style avec les thèmes CSS
 
 
-![image](assets/en/094.webp)
+![Page Demandes de paiement de BTCPay Server, encore vide, avec le bouton Créer une demande de paiement mis en évidence](assets/en/094.webp)
 
 
 #### Créer une demande de paiement
@@ -2591,7 +2591,7 @@ Les propriétaires de boutiques peuvent imprimer les demandes de paiement (ou ex
 Dans le menu de gauche, allez à Demande de paiement et cliquez sur "Créer une demande de paiement".
 
 
-![image](assets/en/095.webp)
+![Liste des demandes de paiement de BTCPay Server : une demande Sponsorship et son clone, avec le bouton Créer une demande de paiement mis en évidence](assets/en/095.webp)
 
 
 Indiquez le nom de la demande, le montant, la dénomination affichée, le magasin associé, l'heure d'expiration et la description (facultatif)
@@ -2606,13 +2606,13 @@ Cliquez sur Enregistrer et consulter pour revoir votre demande de paiement.
 BTCPay crée une URL pour la demande de paiement. Partagez cette URL pour voir votre demande de paiement. Vous avez besoin de plusieurs demandes identiques ? Vous pouvez dupliquer les demandes de paiement en utilisant l'option Cloner dans le menu principal.
 
 
-![image](assets/en/096.webp)
+![Formulaire Créer une demande de paiement de BTCPay Server : titre, montant, devise, date d’expiration, e-mail, données client et description](assets/en/096.webp)
 
 
 **ATTENTION**
 
 
-Les demandes de paiement dépendent du magasin, ce qui signifie que chaque demande de paiement est associée à un magasin lors de sa création. Veillez à ce qu'une Wallet soit connectée au magasin auquel appartient la demande de paiement.
+Les demandes de paiement dépendent du magasin, ce qui signifie que chaque demande de paiement est associée à un magasin lors de sa création. Veillez à ce qu'un portefeuille soit connecté au magasin auquel appartient la demande de paiement.
 
 
 #### Demande payée
@@ -2621,7 +2621,7 @@ Les demandes de paiement dépendent du magasin, ce qui signifie que chaque deman
 Le bénéficiaire et le demandeur peuvent consulter le statut de la demande de paiement après l'envoi du paiement. Si le paiement a été reçu dans son intégralité, le statut est réglé. Si seuls des paiements partiels ont été effectués, le montant dû affichera le solde restant.
 
 
-![image](assets/en/097.webp)
+![Demande de paiement BTCPay Server marquée Réglée : montant dû à zéro, montant total payé et l’historique des paiements liste la facture](assets/en/097.webp)
 
 
 #### Personnaliser les demandes de paiement
@@ -2658,7 +2658,7 @@ color: white;
 ### Tirer les paiements
 
 
-Traditionnellement, un destinataire partage son Bitcoin Address pour effectuer un paiement Bitcoin, et l'expéditeur envoie ensuite de l'argent à ce Address. Ce système est appelé "paiement poussé", car l'expéditeur initie le paiement alors que le destinataire n'est peut-être pas disponible, poussant ainsi le paiement vers le destinataire.
+Traditionnellement, un destinataire partage son adresse Bitcoin pour effectuer un paiement Bitcoin, et l'expéditeur envoie ensuite de l'argent à cette adresse. Ce système est appelé "paiement poussé", car l'expéditeur initie le paiement alors que le destinataire n'est peut-être pas disponible, poussant ainsi le paiement vers le destinataire.
 
 
 Mais qu'en est-il de l'inversion des rôles ?
@@ -2669,10 +2669,10 @@ Et si, au lieu de pousser le paiement, l'expéditeur permettait au destinataire 
 
 
 - Un service d'abonnement (où l'abonné permet au service de retirer de l'argent tous les x temps)
-- Remboursements (lorsque le commerçant permet au client de retirer l'argent du remboursement sur sa Wallet quand il le souhaite)
-- Facturation au temps passé pour les freelances (lorsque la personne qui embauche autorise le freelance à verser de l'argent dans son Wallet au fur et à mesure que le temps passé est comptabilisé)
+- Remboursements (lorsque le commerçant permet au client de retirer l'argent du remboursement sur son portefeuille quand il le souhaite)
+- Facturation au temps passé pour les freelances (lorsque la personne qui embauche autorise le freelance à verser de l'argent dans son portefeuille au fur et à mesure que le temps passé est comptabilisé)
 - Mécénat (lorsque le mécène permet au bénéficiaire de retirer de l'argent chaque mois pour continuer à soutenir son travail)
-- Vente automatique (le client d'un Exchange peut autoriser un Exchange à prélever de l'argent sur son Wallet pour le vendre automatiquement chaque mois)
+- Vente automatique (le client d'une plateforme d'échange peut autoriser une plateforme d'échange à prélever de l'argent sur son portefeuille pour le vendre automatiquement chaque mois)
 - Système de retrait du solde (lorsqu'un service à fort volume permet aux utilisateurs de demander des retraits de leur solde, le service peut alors facilement regrouper tous les paiements à de nombreux utilisateurs à des intervalles fixes)
 
 
@@ -2685,7 +2685,7 @@ La fonctionnalité de paiement est liée à la fonction [Pull Payments](https://
 #### Exemple 1 : Remboursement
 
 
-Commençons par l'exemple du remboursement. Le client a acheté un article dans votre magasin, mais il doit malheureusement le retourner. Il souhaite être remboursé. Dans BTCPay, vous pouvez créer un [Refund](https://docs.btcpayserver.org/Refund/) et fournir au client le lien pour réclamer ses fonds. Une fois que le client a fourni son Address et réclamé les fonds, ceux-ci seront affichés dans la section Paiements.
+Commençons par l'exemple du remboursement. Le client a acheté un article dans votre magasin, mais il doit malheureusement le retourner. Il souhaite être remboursé. Dans BTCPay, vous pouvez créer un [Refund](https://docs.btcpayserver.org/Refund/) et fournir au client le lien pour réclamer ses fonds. Une fois que le client a fourni son adresse et réclamé les fonds, ceux-ci seront affichés dans la section Paiements.
 
 
 Le premier statut est "En attente d'approbation". Les employés du magasin peuvent vérifier si plusieurs demandes sont en attente, et après avoir fait la sélection, vous utilisez le bouton Actions.
@@ -2700,7 +2700,7 @@ Options du bouton d'action
 - Annuler les paiements sélectionnés
 
 
-L'étape suivante consiste à approuver et à envoyer les paiements sélectionnés, car nous voulons rembourser le client. Vérifiez la Address du client, qui indique le montant et si nous souhaitons que les frais soient soustraits du remboursement ou non. Une fois les vérifications effectuées, il ne reste plus qu'à signer la transaction.
+L'étape suivante consiste à approuver et à envoyer les paiements sélectionnés, car nous voulons rembourser le client. Vérifiez l'adresse du client, qui indique le montant et si nous souhaitons que les frais soient soustraits du remboursement ou non. Une fois les vérifications effectuées, il ne reste plus qu'à signer la transaction.
 
 
 Le client est maintenant mis à jour sur la page de réclamation. Il peut suivre la transaction car il dispose d'un lien vers une Block explorer et sa transaction. Une fois la transaction confirmée, son statut passe à "Terminé".
@@ -2715,7 +2715,7 @@ Passons maintenant au paiement des salaires, puisqu'il est piloté depuis le mag
 Allez dans l'onglet Paiements tirés de votre serveur BTCPay. En haut à droite, cliquez sur le bouton Créer un paiement tiré.
 
 
-Nous en sommes maintenant à la création du paiement. Donnez-lui un nom et indiquez le montant souhaité dans la devise choisie. Remplissez la description, afin que l'employé sache de quoi il s'agit. La partie suivante est similaire aux remboursements. L'employé remplit le formulaire Address de destination et le montant qu'il souhaite réclamer pour ce paiement. Il peut décider de faire deux demandes distinctes, à des adresses différentes, ou même de faire une demande partielle sur l'éclairage.
+Nous en sommes maintenant à la création du paiement. Donnez-lui un nom et indiquez le montant souhaité dans la devise choisie. Remplissez la description, afin que l'employé sache de quoi il s'agit. La partie suivante est similaire aux remboursements. L'employé remplit le formulaire d'adresse de destination et le montant qu'il souhaite réclamer pour ce paiement. Il peut décider de faire deux demandes distinctes, à des adresses différentes, ou même de faire une demande partielle sur l'éclairage.
 
 
 Si plusieurs paiements sont en attente, vous pouvez les grouper pour les signer et les envoyer. Une fois signés, les paiements sont déplacés vers l'onglet En cours et affichent la transaction. Une fois accepté par le réseau, le paiement passe dans l'onglet Terminé. L'onglet Terminé a une fonction purement historique. Il contient les paiements traités et les transactions qui s'y rapportent
@@ -2772,8 +2772,8 @@ Dans cette section, vous avez appris ce qui suit :
 
 
 
-- Compréhension approfondie des statuts Invoice du serveur BTCPay, ainsi que des actions qui peuvent être effectuées sur ces statuts
-- Personnaliser et gérer les mécanismes Invoice à durée de vie étendue, connus sous le nom de requêtes.
+- Compréhension approfondie des statuts de facture du serveur BTCPay, ainsi que des actions qui peuvent être effectuées sur ces statuts
+- Personnaliser et gérer les mécanismes de facture à durée de vie étendue, connus sous le nom de requêtes.
 - Les possibilités de paiement flexibles supplémentaires offertes par la fonction unique de paiement par tirage de BTCPay Server, en particulier pour le traitement des remboursements et des paiements de salaires.
 
 
@@ -2807,7 +2807,7 @@ Le serveur BTCPay est livré avec un ensemble standard de plugins (applications)
 ### Point de vente
 
 
-L'un des plugins standard de BTCPay Server est le point de vente (PoS). Avec le plugin PoS, le propriétaire d'un magasin peut créer une boutique en ligne directement à partir de BTCPay Server ; il n'a pas besoin de solutions de commerce électronique tierces pour gérer une boutique en ligne. L'application PoS basée sur le web permet aux utilisateurs de magasins de briques et de mortier d'accepter facilement des Bitcoin, sans frais ni tiers, directement dans leur Wallet. Le PoS peut être facilement affiché sur des tablettes ou d'autres appareils qui prennent en charge la navigation sur le web. Les utilisateurs peuvent facilement créer un raccourci sur l'écran d'accueil pour accéder rapidement à l'application web.
+L'un des plugins standard de BTCPay Server est le point de vente (PoS). Avec le plugin PoS, le propriétaire d'un magasin peut créer une boutique en ligne directement à partir de BTCPay Server ; il n'a pas besoin de solutions de commerce électronique tierces pour gérer une boutique en ligne. L'application PoS basée sur le web permet aux utilisateurs de magasins de briques et de mortier d'accepter facilement des Bitcoin, sans frais ni tiers, directement dans leur portefeuille. Le PoS peut être facilement affiché sur des tablettes ou d'autres appareils qui prennent en charge la navigation sur le web. Les utilisateurs peuvent facilement créer un raccourci sur l'écran d'accueil pour accéder rapidement à l'application web.
 
 
 #### Comment créer un nouveau point de vente
@@ -2819,7 +2819,7 @@ BTCPay Server permet aux propriétaires de magasins de créer rapidement un poin
 Lorsque le propriétaire de la boutique clique sur "Point de vente" dans la barre de menu de gauche, BTCPay Server demande un nom ; ce nom sera visible dans la barre de menu de gauche. Cliquez sur Créer pour créer le PoS.
 
 
-![image](assets/en/098.webp)
+![Page Créer un nouveau PointOfSale de BTCPay Server, avec le champ Nom de l’app et le bouton Créer, Point de vente sélectionné dans le menu de gauche](assets/en/098.webp)
 
 
 #### Mettre à jour le point de vente nouvellement créé
@@ -2840,7 +2840,7 @@ Le nom donné ici à votre point de vente sera visible dans le menu principal du
 Le public verra le titre ou le nom de votre boutique lorsqu'il la visitera. Par défaut, le serveur BTCPay nomme votre boutique "Tea shop" Remplacez ce nom par le nom de votre boutique.
 
 
-![image](assets/en/099.webp)
+![Page Mettre à jour le point de vente de BTCPay Server, avec les champs Nom de l’application et Titre d’affichage mis en évidence](assets/en/099.webp)
 
 
 #### Choisir le style du point de vente
@@ -2860,31 +2860,31 @@ Le serveur BTCPay est capable d'afficher son point de vente de plusieurs façons
   - Si vous ne pouvez pas toujours afficher votre liste de produits numériquement, vous avez besoin d'une solution "hors ligne" pour les produits ; BTCPay Server dispose d'un écran d'impression pour fonctionner comme un magasin hors ligne.
 
 
-![image](assets/en/100.webp)
+![Page Mettre à jour le point de vente de BTCPay Server, avec les quatre styles mis en évidence : liste de produits, liste avec panier, clavier seul, affichage imprimable](assets/en/100.webp)
 
 
 #### Point Of Sale Style - Liste des produits
 
 
-![image](assets/en/101.webp)
+![Point de vente en style Liste de produits : une boutique de thé où chaque fiche produit a son propre prix et son bouton Payer](assets/en/101.webp)
 
 
 #### Style Point de Vente - Liste des produits + Panier
 
 
-![image](assets/en/102.webp)
+![Point de vente en style Liste de produits avec panier : des thés à gauche et à droite un panier avec un champ de remise et un bouton Confirmer](assets/en/102.webp)
 
 
 #### Style point de vente - Clavier uniquement
 
 
-![image](assets/en/103.webp)
+![Point de vente en style Clavier seul : un montant en USD saisi sur un pavé numérique, avec les options Remise et Pourboire et un bouton Encaisser](assets/en/103.webp)
 
 
 #### Style du point de vente - Présentoir d'impression
 
 
-![image](assets/en/104.webp)
+![Point de vente en style Affichage imprimable : une page à imprimer listant chaque thé avec son prix et un QR code pour le payer](assets/en/104.webp)
 
 
 #### Monnaie
@@ -2899,7 +2899,7 @@ Le propriétaire du magasin peut définir une devise différente de la devise pa
 Parlez au monde entier de votre boutique ; que vendez-vous et à quel prix ? Tout ce qui explique votre boutique se trouve ici.
 
 
-![image](assets/en/105.webp)
+![Page Mettre à jour le point de vente de BTCPay Server, avec le champ Devise réglé sur USD et l’éditeur de description mis en évidence](assets/en/105.webp)
 
 
 #### Produits
@@ -2928,7 +2928,7 @@ Une fois que le propriétaire du magasin a rempli tous les champs relatifs aux n
 Les propriétaires de magasins peuvent également utiliser l'"éditeur brut" pour configurer leurs produits. L'éditeur brut nécessite une compréhension de base des structures JSON.
 
 
-![image](assets/en/106.webp)
+![Section Produits des paramètres du point de vente : deux thés par défaut avec des boutons Modifier et de suppression, plus Ajouter et Basculer vers l’éditeur brut](assets/en/106.webp)
 
 
 #### Sortie de caisse
@@ -2952,7 +2952,7 @@ En tant que propriétaire d'un magasin, vous pouvez souhaiter offrir au client u
 #### Paiements personnalisés
 
 
-Lorsque l'option Paiements personnalisés est activée, le client peut saisir un prix fixe égal ou supérieur au prix original Invoice généré par le magasin.
+Lorsque l'option Paiements personnalisés est activée, le client peut saisir un prix fixe égal ou supérieur au prix initial de la facture générée par le magasin.
 
 
 #### Options supplémentaires
@@ -2979,7 +2979,7 @@ En plus du plugin de point de vente, BTCPay Server offre la possibilité de cré
 Cliquez sur le plugin Crowdfund dans le menu principal à gauche de votre serveur BTCPay, sous la section Plugin. BTCPay Server demandera alors un nom pour le Crowdfund ; ce nom sera également affiché dans la barre de menu de gauche.
 
 
-![image](assets/en/107.webp)
+![Page Créer un nouveau Crowdfund de BTCPay Server, avec le champ Nom de l’app et le bouton Créer, Crowdfund sélectionné dans le menu de gauche](assets/en/107.webp)
 
 
 #### Mettre à jour le point de vente nouvellement créé
@@ -3006,7 +3006,7 @@ Le titre est donné au Crowdfund pour le public.
 Donnez au crowdfunding une phrase pour expliquer l'objet de la collecte de fonds.
 
 
-![image](assets/en/108.webp)
+![Page Mettre à jour le Crowdfund de BTCPay Server, avec les champs Nom de l’application, Titre d’affichage et Slogan mis en évidence](assets/en/108.webp)
 
 
 #### URL de l'image vedette
@@ -3027,7 +3027,7 @@ Cette option rend votre Crowdfund public et donc visible au monde extérieur. A 
 Parlez au monde entier de votre crowdfunding. Pourquoi collectez-vous des fonds ? Tout ce qui explique votre crowdfunding se trouve ici.
 
 
-![image](assets/en/109.webp)
+![Page Mettre à jour le Crowdfund de BTCPay Server, avec le champ URL de l’image mise en avant et l’interrupteur Rendre le Crowdfund public mis en évidence](assets/en/109.webp)
 
 
 #### Objectif du crowdfunding
@@ -3036,7 +3036,7 @@ Parlez au monde entier de votre crowdfunding. Pourquoi collectez-vous des fonds 
 Fixez un objectif pour ce que la collecte de fonds doit rapporter au projet et dans quelle devise l'objectif doit être libellé. Si vos objectifs sont fixés à des dates différentes, veillez à inclure ces dates d'objectif et de fin sous Objectifs dans le crowdfunding.
 
 
-![image](assets/en/110.webp)
+![Section Objectif d’un Crowdfund BTCPay Server : montant cible, devise réglée sur USD, et dates de début et de fin facultatives](assets/en/110.webp)
 
 
 #### Avantages
@@ -3062,7 +3062,7 @@ La création d'un nouvel avantage consiste à remplir les champs suivants.
 Une fois que le propriétaire du magasin a rempli tous les champs du nouvel avantage, cliquez sur Enregistrer, et vous remarquerez que la section Avantages dans Crowdfunds est maintenant remplie.
 
 
-![image](assets/en/111.webp)
+![Section Perks d’un Crowdfund BTCPay Server, encore vide, avec les boutons Ajouter et Basculer vers l’éditeur brut](assets/en/111.webp)
 
 
 ### Serveur BTCPay - Point de vente
@@ -3201,7 +3201,7 @@ Lorsque le client termine son achat, il est redirigé vers ce lien si celui-ci a
 #### Options avancées du bouton de paiement
 
 
-Spécifiez des paramètres de chaîne de requête supplémentaires qui doivent être ajoutés à la page de paiement une fois que la Invoice est créée. Par exemple, `lang=da-DK` chargera la page de paiement en danois par défaut.
+Spécifiez des paramètres de chaîne de requête supplémentaires qui doivent être ajoutés à la page de paiement une fois que la facture est créée. Par exemple, `lang=da-DK` chargera la page de paiement en danois par défaut.
 
 
 #### Utiliser l'application comme point final
@@ -3243,7 +3243,7 @@ Lorsque le client termine son achat, il est redirigé vers ce lien si celui-ci a
 #### Options avancées du bouton de paiement
 
 
-Spécifiez des paramètres de chaîne de requête supplémentaires qui doivent être ajoutés à la page de paiement une fois que la Invoice est créée. Par exemple, `lang=da-DK` chargera la page de paiement en danois par défaut.
+Spécifiez des paramètres de chaîne de requête supplémentaires qui doivent être ajoutés à la page de paiement une fois que la facture est créée. Par exemple, `lang=da-DK` chargera la page de paiement en danois par défaut.
 
 
 #### Utiliser l'application comme point final
@@ -3320,13 +3320,13 @@ https://docs.btcpayserver.org.
 Tout d'abord, rendez-vous sur le site web de LunaNode.com, où nous créerons un nouveau compte. Cliquez sur Sign Up en haut à droite ou utilisez l'assistant Get Started sur leur page d'accueil.
 
 
-![image](assets/en/112.webp)
+![Page d’accueil de LunaNode, avec le bouton Sign Up en haut à droite et le formulaire d’inscription Get Started](assets/en/112.webp)
 
 
 Après avoir créé votre nouveau compte, LunaNode vous envoie un e-mail de vérification. Une fois que vous avez vérifié le compte, par rapport à Voltage, vous avez immédiatement la possibilité d'augmenter le solde de votre compte. Ce solde est nécessaire pour couvrir les frais d'espace serveur et d'hébergement.
 
 
-![image](assets/en/113.webp)
+![Tableau de bord LunaNode après vérification de l’adresse e-mail, qui invite à ajouter du crédit avec le bouton Deposit Credit](assets/en/113.webp)
 
 
 #### Ajouter du crédit à votre compte LunaNode
@@ -3350,7 +3350,7 @@ Dans votre tableau de bord LunaNode, cliquez sur API en haut à droite. Une nouv
 Après avoir créé les informations d'identification de l'API, vous obtenez une longue chaîne de lettres et de caractères. Il s'agit de votre clé API.
 
 
-![image](assets/en/114.webp)
+![Page Billing de LunaNode pour ajouter du crédit : un montant en dollars et la passerelle de paiement réglée sur Bitcoin ou Bitcoin+Lightning via BTCPay](assets/en/114.webp)
 
 
 #### Comment déployer un nouveau serveur ?
@@ -3365,7 +3365,7 @@ Ici, il vous sera demandé de fournir votre clé API et votre ID API. Cela vous 
 Vous pouvez retourner à la page avec le Launcher, remplir les champs avec votre clé API et votre ID, et cliquer sur continuer.
 
 
-![image](assets/en/115.webp)
+![Lanceur BTCPay Server sur LunaNode demandant votre API ID et votre API Key LunaNode, en partie masqués, avant de cliquer sur Continue](assets/en/115.webp)
 
 
 Dans l'étape suivante, vous pouvez fournir un nom de domaine. Si vous possédez déjà un domaine et que vous souhaitez l'utiliser pour le serveur BTCPay, assurez-vous d'ajouter également l'enregistrement DNS (appelé enregistrement A) sur votre domaine. Si vous ne possédez pas de domaine, utilisez le domaine fourni par LunaNode à la place (vous pouvez le modifier plus tard dans les paramètres du serveur BTCPay) et cliquez sur Continuer.
@@ -3386,7 +3386,7 @@ Ce guide vise à mettre en place un environnement Mainnet (Bitcoin dans le monde
 Vous pouvez choisir votre implémentation de Lightning. LunaNode propose deux implémentations différentes, LND et Core Lightning. Pour ce guide, nous prendrons LND. Les différences entre les deux implémentations sont peu nombreuses mais réelles ; pour en savoir plus, nous vous recommandons de lire la documentation complète : https://docs.btcpayserver.org/LightningNetwork#getting-started-with-btcpay-server-and-core-lightning-cln
 
 
-![image](assets/en/116.webp)
+![Formulaire du lanceur BTCPay Server sur LunaNode : Bitcoin coché, puis e-mail, réseau, implémentation Lightning, offre de VM et accélération de la synchro](assets/en/116.webp)
 
 
 LunaNode propose plusieurs plans de machines virtuelles (VM). Ceux-ci diffèrent en termes de gamme de prix et de spécifications de serveur. Pour ce guide, un plan m2 suffira ; cependant, si vous avez choisi plus que le Bitcoin comme monnaie, envisagez d'utiliser au moins un plan m4.
@@ -3401,7 +3401,7 @@ Après avoir rempli le formulaire, vous devez cliquer sur Launch VM, et Lunanode
 Après le processus de création, cliquez sur le lien vers votre serveur BTCPay ; ici, il vous sera demandé de créer un compte administrateur.
 
 
-![image](assets/en/117.webp)
+![Lanceur BTCPay Server sur LunaNode en train de créer le serveur, avec un indicateur de chargement et une demande de patienter une ou deux minutes](assets/en/117.webp)
 
 
 ### Résumé des compétences
@@ -3444,19 +3444,19 @@ https://docs.btcpayserver.org.
 Tout d'abord, rendez-vous sur le site Web Voltage.cloud et créez un nouveau compte. Lors de la création du compte, vous pouvez vous inscrire pour un essai gratuit de 7 jours. Cliquez sur Sign Up en haut à droite ou utilisez la fonction "Try a free 7-day trial" sur la page d'accueil.
 
 
-![image](assets/en/118.webp)
+![Page d’accueil de Voltage, avec le bouton Sign Up en haut à droite et le bouton d’essai gratuit de 7 jours](assets/en/118.webp)
 
 
 Après avoir créé un compte, cliquez sur le bouton "NODES" sur votre tableau de bord. Une fois que nous avons sélectionné Nodes et créé un nouveau nœud, les offres possibles de Voltage nous sont présentées. Comme ce guide couvrira également le Lightning Network, chez Voltage, nous devons d'abord choisir notre implémentation Lightning avant de créer un serveur BTCPay. Cliquez sur LightningNode.
 
 
-![image](assets/en/119.webp)
+![Page de Voltage demandant quoi déployer : un nœud Lightning, un BTCPay Server ou Bitcoin Core](assets/en/119.webp)
 
 
 Ici, vous devrez sélectionner le type de nœud d'éclairage que vous souhaitez. Voltage dispose d'une variété d'options pour votre configuration d'éclairage. Il en va différemment lors d'un déploiement avec, par exemple, LunaNode. Pour les besoins de ce guide, un Lite Node suffira. Pour en savoir plus sur les différences, consultez Voltage.cloud.
 
 
-![image](assets/en/120.webp)
+![Page de déploiement d’un nœud Lightning sur Voltage, avec le type Lite Node sélectionné, Mainnet, la région US West et son prix mensuel](assets/en/120.webp)
 
 
 Donnez un nom à votre nœud, définissez un mot de passe et sécurisez ce mot de passe. Si ce mot de passe est perdu, vous perdez l'accès à vos sauvegardes et Voltage ne peut pas le récupérer. Créez le nœud, et Voltage vous montre la progression. Voltage a créé votre nœud Lightning. Nous pouvons maintenant créer l'instance du serveur BTCPay et accéder directement au Lightning Network.
@@ -3468,7 +3468,7 @@ Cliquez sur Nœuds en haut à gauche de votre tableau de bord. Ici, vous pouvez 
 Voltage vous montre la géolocalisation de votre serveur BTCPay, qui est hébergé dans la région Ouest des Etats-Unis. Vous y verrez également le coût de l'hébergement du serveur. Cliquez sur Créer et donnez un nom à votre serveur BTCPay. Activez Lightning et Voltage vous montre le nœud Lightning créé à l'étape précédente. Cliquez sur Créer, et Voltage créera une instance de serveur BTCPay.
 
 
-![image](assets/en/121.webp)
+![Page de déploiement d’un BTCPay Server sur Voltage, affichant la région US West, le prix mensuel et le bouton Create](assets/en/121.webp)
 
 
 Après avoir cliqué sur créer, Voltage vous présente le nom d'utilisateur et le mot de passe par défaut. Ceux-ci sont similaires au mot de passe que vous avez défini précédemment dans Voltage. Cliquez sur le bouton Connexion au compte pour vous rediriger vers votre serveur BTCPay.
@@ -3509,7 +3509,7 @@ A la fin de ces étapes, vous pouvez accepter des paiements Lightning dans votre
 https://umbrel.com/
 
 
-![image](assets/en/122.webp)
+![Écran d’accueil d’Umbrel avec les apps Bitcoin Node et Lightning Node installées](assets/en/122.webp)
 
 
 ### Serveur BTCPay - Déploiement d'Umbrel
@@ -3518,13 +3518,13 @@ https://umbrel.com/
 Une fois que votre nœud Umbrel est entièrement synchronisé avec le Bitcoin Blockchain, allez dans l'App Store d'Umbrel, et cherchez BTCPay Server sous Apps.
 
 
-![image](assets/en/123.webp)
+![App Store d’Umbrel, section Finance, avec l’app BTCPay Server mise en évidence](assets/en/123.webp)
 
 
 Cliquez sur BTCPay Server pour voir les détails de l'application. Lorsque les détails de BTCPay Server sont ouverts, le coin inférieur droit montre les conditions requises pour que l'application fonctionne correctement. Il indique que l'application nécessite un Bitcoin et un nœud Lightning. Si vous n'avez pas installé le nœud Lightning sur votre Umbrel, cliquez sur Installer. Ce processus peut prendre quelques minutes.
 
 
-![image](assets/en/124.webp)
+![Page de l’app BTCPay Server dans l’App Store d’Umbrel, ses prérequis mis en évidence : Bitcoin Node installé, Lightning Node encore à installer](assets/en/124.webp)
 
 
 Après avoir installé votre Node :
@@ -3537,7 +3537,7 @@ Après avoir installé votre Node :
 3. Notez-les.
 
 
-![image](assets/en/125.webp)
+![Installation de l’app Lightning Node sur Umbrel : une fenêtre indique qu’elle doit accéder à Bitcoin Node, déjà installé, avec Continue](assets/en/125.webp)
 
 
 Umbrel vous demandera de vérifier les mots que vous venez d'écrire. Une fois le nœud Lightning configuré, retournez dans l'App Store d'Umbrel et trouvez BTCPay Server. Cliquez sur le bouton d'installation, et Umbrel montrera si les composants requis sont installés et que BTCPay Server nécessite l'accès à ces composants. Après l'installation, cliquez sur Open dans le coin supérieur droit des détails de l'application ou ouvrez BTCPay Server via votre tableau de bord Umbrel.
@@ -3546,7 +3546,7 @@ Umbrel vous demandera de vérifier les mots que vous venez d'écrire. Une fois l
 Umbrel demandera une vérification des mots qui viennent d'être écrits.
 
 
-![image](assets/en/126.webp)
+![Écran d’Umbrel demandant de noter vos 24 mots de récupération secrets, masqués ici, avant de cliquer sur Next](assets/en/126.webp)
 
 
 **!Note!**
@@ -3558,13 +3558,13 @@ Veillez à les conserver dans un endroit sûr, comme vous l'avez appris précéd
 Une fois le nœud Lightning configuré, retournez à l'App Store d'Umbrel et trouvez BTCPay Server. Cliquez sur le bouton d'installation, et Umbrel montrera si les composants requis sont installés et que BTCPay Server nécessite l'accès à ces composants.
 
 
-![image](assets/en/127.webp)
+![Installation de BTCPay Server sur Umbrel : une fenêtre indique qu’il doit accéder à Bitcoin Node et Lightning Node, tous deux installés](assets/en/127.webp)
 
 
 Après l'installation, cliquez sur Ouvrir en haut à droite des détails de l'application ou ouvrez BTCPay Server via votre tableau de bord Umbrels.
 
 
-![image](assets/en/128.webp)
+![Écran d’accueil d’Umbrel avec BTCPay Server désormais installé à côté des apps Bitcoin Node et Lightning Node](assets/en/128.webp)
 
 
 ### Résumé des compétences
@@ -3599,6 +3599,11 @@ En quoi la configuration d'Umbrel diffère-t-elle des deux options d'hébergemen
 <chapterId>d90bb93d-b894-551e-9fd6-6855c739a904</chapterId>
 
 <isCourseReview>true</isCourseReview>
+
+## Examen final
+<chapterId>0d8eddcd-bad5-489f-9991-635d30849df1</chapterId>
+
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion du cours
 

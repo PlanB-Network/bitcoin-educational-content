@@ -206,7 +206,7 @@ L'accès aux tableaux utilise la notation entre crochets comme la plupart des la
 
 
 
-## Ownership et sécurité de la mémoire dans Rust
+## Propriété (*ownership*) et sécurité de la mémoire dans Rust
 
 <chapterId>918ca359-c123-5414-af01-253016670f3a</chapterId>
 
@@ -224,7 +224,7 @@ Le Rust a été conçu dans le but fondamental de prévenir les bogues liés à 
 Le Rust assure la sécurité de la mémoire principalement grâce à l'analyse statique effectuée au moment de la compilation. Le compilateur examine le code source et peut déterminer si la plupart des opérations de mémoire sont sûres sans nécessiter le ramassage des ordures. Pour les cas qui ne peuvent pas être vérifiés statiquement, comme l'accès à un tableau avec des indices calculés au moment de l'exécution, Rust insère des vérifications de limites qui provoquent une panique plutôt que d'autoriser un comportement indéfini. Cette approche diffère fondamentalement des analyseurs statiques disponibles pour C et C++, qui ont été adaptés à des langages qui n'avaient pas été conçus à l'origine pour une analyse statique complète. La syntaxe et les règles de langage de Rust ont été conçues dès le départ pour permettre une vérification approfondie au moment de la compilation, ce qui garantit qu'une fois qu'un programme a été compilé avec succès, il s'exécutera en toute sécurité ou paniquera de manière prévisible au lieu de présenter un comportement indéfini.
 
 
-### Le système Ownership : Règles et principes
+### Le système de propriété (*ownership*) : règles et principes
 
 
 La pierre angulaire des garanties de sécurité de la mémoire de Rust est le système de propriété, qui régit la gestion de la mémoire tout au long de l'exécution d'un programme. L'Ownership fonctionne sur la base de trois règles fondamentales que le compilateur applique à tout moment :
@@ -242,7 +242,7 @@ Dans Rust, les portées sont généralement définies par des accolades, que ce 
 Ce nettoyage automatique est mis en œuvre par le mécanisme d'abandon de Rust, où le langage appelle implicitement une fonction d'abandon sur les variables qui sortent du champ d'application. Pour les types de base, cela signifie simplement que la mémoire est marquée comme disponible pour la réutilisation. Pour les types plus complexes qui gèrent des ressources, les implémentations Drop personnalisées peuvent effectuer des opérations de nettoyage supplémentaires, telles que la fermeture des handles de fichiers ou la libération des connexions réseau. Ce modèle, emprunté au RAII (Resource Acquisition Is Initialization) de C++, garantit que les ressources sont toujours correctement libérées sans que le programmeur n'ait besoin d'un code de nettoyage explicite.
 
 
-### Déplacement du Ownership et disposition de la mémoire
+### Déplacement de la propriété (*ownership*) et disposition de la mémoire
 
 
 Pour comprendre comment la propriété est transférée entre les variables, il faut examiner la différence entre les types simples et les types complexes en termes de disposition de la mémoire et de comportement de copie. Les types simples comme les entiers, les booléens et les nombres à virgule flottante ont une taille fixe et connue au moment de la compilation et peuvent être copiés efficacement. Lorsque vous affectez une variable entière à une autre, Rust crée une copie complète et indépendante de la valeur, ce qui permet aux deux variables d'exister simultanément sans aucun problème de propriété.
@@ -467,12 +467,12 @@ Les vecteurs offrent plusieurs façons d'accéder aux éléments, chacune avec d
 Les règles d'emprunt de Rust s'appliquent aux vecteurs, ce qui permet d'éviter les problèmes courants de sécurité de la mémoire. Si vous détenez une référence à un élément du vecteur, vous ne pouvez pas modifier le vecteur tant que cette référence n'est pas sortie du champ d'application. Cela permet d'éviter les situations où les références peuvent pointer vers de la mémoire désallouée après des opérations vectorielles telles que l'ajout de nouveaux éléments ou l'effacement du vecteur.
 
 
-#### Cartes Hash : Stockage clé-valeur
+#### Tables de hachage (`HashMap`) : stockage clé-valeur
 
 
-Les cartes Hash offrent un stockage clé-valeur efficace qui permet de rechercher rapidement des valeurs en fonction des clés qui leur sont associées. Les clés et les valeurs peuvent être de n'importe quel type, mais les clés doivent implémenter les traits nécessaires au hachage et à la comparaison d'égalité. Les cartes Hash sont propriétaires des valeurs insérées, à moins que celles-ci n'implémentent le trait Copy.
+Les tables de hachage offrent un stockage clé-valeur efficace qui permet de rechercher rapidement des valeurs en fonction des clés qui leur sont associées. Les clés et les valeurs peuvent être de n'importe quel type, mais les clés doivent implémenter les traits nécessaires au hachage et à la comparaison d'égalité. Les tables de hachage sont propriétaires des valeurs insérées, à moins que celles-ci n'implémentent le trait Copy.
 
-Les cartes Hash offrent plusieurs méthodes pour insérer et mettre à jour des valeurs. La méthode de base `insert()` écrase les valeurs existantes, tandis que `entry()` fournit une logique d'insertion plus flexible. L'API `entry()` vous permet d'insérer des valeurs uniquement si elles n'existent pas déjà, ou de mettre à jour des valeurs existantes en fonction de leur état actuel. Cette API est utile pour les modèles tels que le comptage des occurrences ou le maintien des totaux en cours.
+Les tables de hachage offrent plusieurs méthodes pour insérer et mettre à jour des valeurs. La méthode de base `insert()` écrase les valeurs existantes, tandis que `entry()` fournit une logique d'insertion plus flexible. L'API `entry()` vous permet d'insérer des valeurs uniquement si elles n'existent pas déjà, ou de mettre à jour des valeurs existantes en fonction de leur état actuel. Cette API est utile pour les modèles tels que le comptage des occurrences ou le maintien des totaux en cours.
 
 Lors de la récupération de valeurs dans les cartes de hachage, la méthode `get()` renvoie une `Option` puisque la clé demandée peut ne pas exister. Vous pouvez utiliser des méthodes comme `copied()` pour convertir `Option<&T>` en `Option<T>` pour les types Copy, et `unwrap_or()` pour fournir des valeurs par défaut lorsque des clés sont manquantes.
 
@@ -1044,7 +1044,7 @@ Le système de types de Rust offre des caractéristiques de typage statique et f
 
 La force du système de types de Rust réside dans son expressivité et sa rigueur dans la modélisation des problèmes. Contrairement aux langages dotés de systèmes de types plus faibles, comme le C, où les développeurs sont limités à des types de base tels que les nombres et les structures, le Rust permet une modélisation riche des types qui peut représenter avec précision des concepts de domaine complexes. Par exemple, vous pouvez créer des types qui font la distinction entre différents types de listes ou qui imposent que certaines opérations ne soient effectuées que sur des types d'objets spécifiques.
 
-Ce qui rend le système de types de Rust pertinent pour le développement de Bitcoin, c'est son approche de la sécurité de la mémoire. Le même système de types qui modélise la logique commerciale gère également la propriété de la mémoire et le contrôle de l'accès partagé. Cette double responsabilité signifie que les classes communes de vulnérabilités, telles que les fuites de mémoire, les erreurs de double absence et les conditions de course, sont entièrement éliminées par le compilateur. Le système de types applique ces garanties de sécurité grâce à des concepts tels que la propriété, l'emprunt et le comptage de références, ce qui rend extrêmement difficile l'introduction de bogues liés à la mémoire qui pourraient compromettre la sécurité ou la stabilité.
+Ce qui rend le système de types de Rust pertinent pour le développement de Bitcoin, c'est son approche de la sécurité de la mémoire. Le même système de types qui modélise la logique commerciale gère également la propriété de la mémoire et le contrôle de l'accès partagé. Cette double responsabilité signifie que les classes communes de vulnérabilités, telles que les erreurs de double libération (double-free) et les data races, sont entièrement éliminées par le compilateur. Le système de types applique ces garanties de sécurité grâce à des concepts tels que la propriété, l'emprunt et le comptage de références, ce qui rend extrêmement difficile l'introduction de bogues liés à la mémoire qui pourraient compromettre la sécurité ou la stabilité.
 
 
 ```rust
@@ -1263,17 +1263,17 @@ La philosophie de conception de l'outil est centrée sur le fait de permettre au
 ### Comprendre l'architecture et le flux de travail de l'interface utilisateur unique
 
 
-L'interface utilisateur unifiée fonctionne selon un processus bien défini qui transforme les bibliothèques Rust en paquets compatibles avec plusieurs langues. Le processus commence par la création d'un fichier UDL (Unified Definition Language), qui sert de spécification d'interface décrivant les parties de votre bibliothèque Rust qui doivent être exposées à d'autres langues. Ce fichier UDL fait office de contrat entre votre implémentation Rust et les liaisons linguistiques générées.
+UniFFI fonctionne selon un processus bien défini qui transforme les bibliothèques Rust en paquets compatibles avec plusieurs langues. Le processus commence par la création d'un fichier UDL (UniFFI Definition Language), qui sert de spécification d'interface décrivant les parties de votre bibliothèque Rust qui doivent être exposées à d'autres langues. Ce fichier UDL fait office de contrat entre votre implémentation Rust et les liaisons linguistiques générées.
 
 L'architecture suit une séparation claire des préoccupations. Les développeurs maintiennent leur bibliothèque Rust avec les idiomes et les modèles Rust standard, puis créent un fichier UDL séparé qui fait correspondre l'interface publique au système de types d'UniFFI. Le générateur de liens UniFFI traite à la fois la bibliothèque Rust et la spécification UDL afin de produire des liens en langage natif pour les platesformes cibles demandées. Les liaisons générées gèrent toutes les opérations complexes d'échange de données entre le système d'exécution en langue étrangère et le code Rust.
 
 Au moment de l'exécution, l'architecture crée une approche en couches où le code d'application écrit dans le langage cible (tel que Kotlin pour Android) interagit avec le code de liaison généré qui semble entièrement natif de ce langage. Cette couche de liaison gère la traduction entre les types spécifiques à la langue et les types Rust, gère la mémoire en toute sécurité à travers les frontières linguistiques et fournit une gestion des erreurs qui suit les conventions de la langue cible. La logique commerciale sous-jacente de Rust reste inchangée et n'est pas consciente des multiples interfaces linguistiques construites au-dessus d'elle.
 
 
-### Travailler avec l'UDL : Interface Définition et correspondance des types
+### Travailler avec l'UDL : définition d'interface et correspondance des types
 
 
-Le langage de définition unifié (UDL) est la pierre angulaire de la fonctionnalité de l'interface utilisateur unifiée. Il fournit un moyen déclaratif de spécifier les parties d'une bibliothèque Rust qui doivent être exposées et la manière dont elles doivent être présentées dans les langues cibles. Les fichiers UDL doivent contenir au moins un espace de noms, qui sert de conteneur pour les fonctions qui peuvent être appelées directement sans nécessiter l'instanciation d'un objet. Ces fonctions de l'espace de noms gèrent généralement des opérations simples qui prennent des valeurs en paramètre et renvoient des résultats.
+Le langage de définition d'UniFFI (UDL) est la pierre angulaire de la fonctionnalité d'UniFFI. Il fournit un moyen déclaratif de spécifier les parties d'une bibliothèque Rust qui doivent être exposées et la manière dont elles doivent être présentées dans les langues cibles. Les fichiers UDL doivent contenir au moins un espace de noms, qui sert de conteneur pour les fonctions qui peuvent être appelées directement sans nécessiter l'instanciation d'un objet. Ces fonctions de l'espace de noms gèrent généralement des opérations simples qui prennent des valeurs en paramètre et renvoient des résultats.
 
 L'UDL prend en charge un ensemble complet de types intégrés qui correspondent naturellement aux types Rust. Les types de base comprennent des primitives standard comme les booléens, différentes tailles d'entiers (u8, u32, etc.), des nombres à virgule flottante et des chaînes de caractères. Les types plus complexes comprennent les vecteurs, les cartes de hachage et les concepts spécifiques à Rust comme les types Option (représentés avec une syntaxe de point d'interrogation) et les types Result pour la gestion des erreurs. Le système de types prend également en charge les énumérations, qu'il s'agisse d'énumérations simples basées sur des valeurs ou d'énumérations complexes contenant des données associées, ce qui permet de modéliser les données au-delà des frontières linguistiques.
 
@@ -1534,6 +1534,11 @@ Malgré ces problèmes de centralisation, les avantages pratiques l'emportent so
 <chapterId>9331e519-9e5c-5639-9d0d-055587d8ba4c</chapterId>
 
 <isCourseReview>true</isCourseReview>
+
+## Examen final
+
+<chapterId>bd75b90b-bf08-4edf-945f-f8f298a4254c</chapterId>
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 

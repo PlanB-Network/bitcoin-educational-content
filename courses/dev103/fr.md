@@ -26,6 +26,55 @@ Ce cours est conçu pour les personnes qui sont complètement novices en program
 
 
 +++
+
+# Introduction
+
+<partId>c8d1b044-b2a7-443c-8df4-e0709d373c4f</partId>
+
+## Aperçu du cours
+
+<chapterId>b18202b4-0e3a-4371-928a-0d2aa3d19996</chapterId>
+
+### Bienvenue
+
+Bienvenue dans ce cours consacré à JavaScript et NodeJS.
+
+JavaScript est le langage de programmation le plus populaire au monde : c'est le langage de script des navigateurs modernes, il est donc quasiment impossible de créer une application web moderne sans écrire *un peu* de JavaScript ; et avec l'environnement d'exécution NodeJS, il peut aussi être utilisé en dehors des navigateurs, pour créer des scripts et des applications qui s'exécutent directement sur votre ordinateur.
+
+Ce cours est conçu pour les personnes qui débutent complètement en programmation, ou qui ont déjà utilisé d'autres langages mais veulent comprendre comment fonctionne JavaScript, en particulier dans le contexte de NodeJS.
+
+### Ce que vous allez apprendre
+
+À la fin de ce cours, vous serez capable de :
+
+- **Écrire et exécuter vos premiers programmes JavaScript** : installer NodeJS, et utiliser les variables, nombres, chaînes de caractères, booléens, tableaux, `null` et `undefined`.
+- **Contrôler le flux de vos programmes** : travailler avec les portées, les conditions, les boucles et les fonctions qui prennent des arguments et renvoient des valeurs.
+- **Modéliser des données avec des objets et des classes** : créer des objets, définir des classes et des constructeurs, et utiliser l'héritage, les accesseurs (getters), les mutateurs (setters) et les propriétés privées et statiques.
+- **Gérer les erreurs et éviter les bugs** : lever et intercepter des erreurs, comprendre le système de types faible de JavaScript et le mode strict, et distinguer le passage par valeur du passage par référence.
+- **Écrire du code asynchrone** : utiliser les fonctions de rappel (callbacks), les promesses (Promises) et `async`/`await`, ainsi que les itérateurs, les générateurs et les itérateurs asynchrones.
+- **Construire des outils avec NodeJS** : lire les arguments de la ligne de commande, organiser le code en modules, travailler avec le système de fichiers, installer des paquets avec NPM, effectuer des requêtes réseau et traiter des données avec les tampons, les événements et les flux.
+
+### Programme
+
+Le cours est organisé en cinq parties :
+
+**Partie 1, JavaScript de base.** Nous installons NodeJS et écrivons un premier programme, puis nous abordons les variables et les commentaires, les types de base, les tableaux, `null` et `undefined`, les blocs et le flux de contrôle, les fonctions, ainsi que les objets et les classes.
+
+**Partie 2, JavaScript intermédiaire.** Nous étudions la gestion des erreurs, les sources courantes de bugs, la différence entre valeur et référence, et des façons plus avancées de travailler avec les fonctions, les objets, les clés et les valeurs, ainsi que des objets utilitaires tels que `console` et `Math`.
+
+**Partie 3, JavaScript avancé.** Nous explorons d'autres collections, les itérateurs et les générateurs, la concurrence avec les fonctions de rappel, les promesses et `async`/`await`, les itérateurs asynchrones, ainsi que le sucre syntaxique d'affectation du JavaScript moderne.
+
+**Partie 4, NodeJS.** Nous voyons comment JavaScript est arrivé jusqu'à Node, puis nous utilisons les arguments de la ligne de commande, les modules et le module `fs`.
+
+**Partie 5, NodeJS en pratique.** Nous utilisons NPM, la mise en réseau, ainsi que les tampons, les événements et les flux pour traiter des données.
+
+À la fin du cours, vous devriez être capable d'écrire vos propres programmes en JavaScript, d'utiliser la bibliothèque standard de NodeJS, et d'installer et d'utiliser des paquets tiers pour construire des outils utiles. C'est parti !
+
+### À propos de l'auteur du cours
+
+**[Simone Butera](https://planb.academy/professors/simone-butera)** est ingénieur logiciel, spécialisé dans le développement open source et les technologies pair-à-pair. Il est également très passionné par la DX (l'expérience développeur) et la conception des langages de programmation.
+
++++
 # JavaScript de base
 
 <partId>a617327c-e5a2-52ca-9380-c63f44623dd4</partId>
@@ -50,7 +99,7 @@ Les commandes qu'ils contiennent sont écrites dans le langage de programmation 
 Un moteur d'exécution JavaScript est un programme spécial qui exécute ces fichiers.
 
 
-![](assets/en/001.webp)
+![Schéma : un programme JavaScript composé de fichiers comme index.js, example.js et utils.js est exécuté par un environnement d'exécution JavaScript, NodeJS.](assets/en/001.webp)
 
 
 ### L'environnement d'exécution NodeJS
@@ -71,7 +120,7 @@ Comme NodeJS est disponible pour les trois systèmes d'exploitation, les program
 Cela signifie que vous pouvez, par exemple, écrire un jeu vidéo simple en JavaScript sur votre PC Windows et le transmettre à votre ami pour qu'il l'exécute sur son Mac.
 
 
-![](assets/en/002.webp)
+![Schéma : le même programme JavaScript tourne sur l'environnement d'exécution NodeJS sous Windows, OS X et Linux, un seul programme marche donc sur les trois.](assets/en/002.webp)
 
 
 
@@ -680,7 +729,7 @@ Vous pouvez combiner des booléens à l'aide d'opérateurs logiques :
 - `!` signifie "not", il est appliqué devant un booléen, et il l'inverse : si le booléen est `true`, il retournera `false`, et vice versa.
 
 
-![](assets/en/003.webp)
+![Table de vérité des opérateurs logiques : && est vrai seulement si les deux valeurs sont vraies, || si au moins une l'est, et ! inverse la valeur.](assets/en/003.webp)
 
 
 Exemples :
@@ -703,10 +752,10 @@ Vous pouvez comparer des valeurs en JavaScript à l'aide d'opérateurs tels que 
 const first = 10
 const second = 5
 
-const firstIsGreater   = (a > b)
-const secondIsGreater  = (a < b)
-const theyAreEqual     = (a === b)
-const theyAreDifferent = (a !== b)
+const firstIsGreater   = (first > second)
+const secondIsGreater  = (first < second)
+const theyAreEqual     = (first === second)
+const theyAreDifferent = (first !== second)
 
 console.log(firstIsGreater)   // true
 console.log(secondIsGreater)   // false
@@ -885,7 +934,7 @@ Si vous créez une variable mais que vous ne lui donnez pas de valeur, elle sera
 
 
 ```javascript
-const name
+let name
 console.log(name)
 ```
 
@@ -1243,9 +1292,9 @@ Ceci affiche :
 
 
 ```
-0
 1
 2
+3
 ```
 
 
@@ -2297,7 +2346,7 @@ console.log(`${this.brand} car is ready to drive!`)
 La classe `Car` **hérite** maintenant de la classe `Vehicle`. Elle obtient la propriété `brand`, et nous avons remplacé la méthode `start()` par notre propre version.
 
 
-![](assets/en/004.webp)
+![Schéma : la classe Car hérite de la classe Vehicle.](assets/en/004.webp)
 
 
 Essayons-la :
@@ -2351,7 +2400,7 @@ myCar.start()
 ```
 
 
-![](assets/en/005.webp)
+![Schéma : la classe Car hérite de Vehicle, et myCar est un objet créé à partir de la classe Car.](assets/en/005.webp)
 
 
 
@@ -2920,13 +2969,13 @@ sayHello()        // Hello, friend!
 La valeur par défaut `"friend"` est utilisée lorsque rien n'est transmis.
 
 
-### Paramètres de diffusion (...)
+### Paramètres du reste (...)
 
 
 Que se passe-t-il si votre fonction prend un nombre flexible d'arguments ?
 
 
-Vous pouvez utiliser l'opérateur **spread** (`...`) pour les rassembler dans un tableau :
+Vous pouvez utiliser l'opérateur **rest** (`...`) pour les rassembler dans un tableau :
 
 
 ```javascript
@@ -2951,7 +3000,7 @@ console.log(item)
 ```
 
 
-L'opérateur d'étalement est utile lorsque vous ne savez pas combien d'arguments seront transmis.
+L'opérateur rest est utile lorsque vous ne savez pas combien d'arguments seront transmis.
 
 
 ### Fonctions d'ordre supérieur
@@ -4614,7 +4663,7 @@ Ou vous pouvez utiliser `await`...
 Le mot-clé `await` dit à JavaScript : "attend que cette promesse soit réalisée, et donne-moi le résultat"
 
 
-Mais vous ne pouvez utiliser `await` qu'**à l'intérieur d'une fonction asynchrone**.
+Mais vous ne pouvez utiliser `await` qu'**à l'intérieur d'une fonction asynchrone** (ou au niveau supérieur d'un module ES, que nous verrons plus loin dans ce cours).
 
 
 Réécrivons l'exemple en utilisant `await` :
@@ -5230,7 +5279,7 @@ JavaScript est un langage interprété, par opposition aux langages compilés co
 Le code écrit dans un langage compilé est transformé en binaire, et le binaire est transmis directement au processeur de l'ordinateur.
 
 
-![](assets/en/006.webp)
+![Schéma d'un langage compilé : le code C passe dans un compilateur, qui produit un binaire exécutable que le CPU exécute.](assets/en/006.webp)
 
 
 Les langages interprétés, en revanche, tendent à être plus conviviaux et sont plus proches de la façon dont les humains pensent ("haut niveau") que de la façon dont les machines fonctionnent ("bas niveau") ; c'est pourquoi ces langages interprétés disposent généralement d'une machine virtuelle pour exécuter leur code.
@@ -5248,7 +5297,7 @@ Les applications web devenant de plus en plus complexes, il était nécessaire d
 Alors que les anciens moteurs JavaScript étaient principalement des machines virtuelles traditionnelles, le moteur V8 est un compilateur Just In Time (JIT), ou juste à temps en français.
 
 
-Le code JavaScript est transmis au moteur V8, qui tente d'en compiler des parties sous forme de binaires natifs à la volée. Cela permet de bénéficier de l'expérience utilisateur d'un langage de haut niveau, avec des performances un peu plus proches de celles des langages de bas niveau. Cela a fait de JavaScript le langage de haut niveau le plus rapide au monde, un peu comme le meilleur des deux mondes.
+Le code JavaScript est transmis au moteur V8, qui tente d'en compiler des parties sous forme de binaires natifs à la volée. Cela permet de bénéficier de l'expérience utilisateur d'un langage de haut niveau, avec des performances un peu plus proches de celles des langages de bas niveau. Cela a rendu JavaScript bien plus rapide qu'il ne l'était sur les moteurs plus anciens, un peu comme le meilleur des deux mondes.
 
 
 ### Le moteur d'exécution NodeJS
@@ -5263,7 +5312,7 @@ En quoi cela pose-t-il un problème ?
 Comme les navigateurs exécutent du code provenant de millions de sources différentes sur l'internet, ils peuvent facilement se transformer en logiciels malveillants, c'est pourquoi ils sont séparés du reste du système d'exploitation.
 
 
-![](assets/en/007.webp)
+![Schéma : dans le navigateur, le moteur V8 et d'autres environnements d'exécution JavaScript tournent dans un bac à sable, isolés du système d'exploitation.](assets/en/007.webp)
 
 
 JavaScript ne pouvait pas accéder au système de fichiers et à d'autres ressources locales de votre ordinateur (du moins pas aussi facilement que d'autres langages), ce qui limitait considérablement le type d'applications que vous pouviez créer avec lui.
@@ -5272,7 +5321,7 @@ JavaScript ne pouvait pas accéder au système de fichiers et à d'autres ressou
 En 2009, Ryan Dahl a publié NodeJS, qui est un moteur d'exécution permettant d'utiliser le moteur V8 en dehors du navigateur, directement sur le système d'exploitation natif de votre ordinateur. Il ajoute également de nombreuses fonctionnalités utiles pour l'écriture de programmes côté serveur et en ligne de commande. Par exemple, vous pouvez utiliser NodeJS pour créer un serveur web, lire et écrire des fichiers ou créer des outils qui automatisent des tâches.
 
 
-![](assets/en/008.webp)
+![Schéma : NodeJS enveloppe le moteur V8 et lui permet d'échanger des données directement avec le système d'exploitation, sans le bac à sable du navigateur.](assets/en/008.webp)
 
 
 Dans ce cours, nous avons exploré les fonctionnalités JavaScript présentes à la fois dans le navigateur et dans NodeJS. Ces fonctionnalités nous ont permis de définir des données et de les manipuler de manière abstraite. Dans les prochaines leçons, nous explorerons les fonctionnalités spécifiques à NodeJS qui nous permettent d'interagir avec le système d'exploitation.
@@ -5793,6 +5842,11 @@ main().catch(err => console.error(err))
 
 
 
+# NodeJS en pratique
+
+<partId>3aea817b-89ee-4ea7-b541-7d6eff791162</partId>
+
+
 ## NPM
 
 <chapterId>a91d9a75-55cc-51a3-a48f-0c0be6fe6e72</chapterId>
@@ -5986,7 +6040,7 @@ Exemple :
 ```
 
 
-Le `^1.1.0` signifie "toute version compatible avec 1.1.x", donc flexible.
+Le `^1.1.0` signifie "toute version compatible avec 1.1.0", jusqu'à 2.0.0 (non incluse), donc flexible.
 
 
 
@@ -6043,6 +6097,8 @@ const data = await response.text()
 
 console.log(data)
 ```
+
+Remarquez qu'ici nous utilisons `await` en dehors de toute fonction asynchrone. C'est ce qu'on appelle le *top-level await*, et cela ne fonctionne que dans les modules ES : enregistrez ce code dans un fichier `.mjs`, ou bien, à partir de Node 22.7, un fichier `.js` qui utilise `await` au niveau supérieur est automatiquement traité comme un module ES.
 
 
 Lorsque vous exécutez ce programme, vous verrez quelque chose comme :
@@ -6441,7 +6497,7 @@ NodeJS dispose de quatre types principaux de flux :
 
 
 
-### Readable streams
+### Flux lisibles (Readable streams)
 
 
 Imaginons que vous ayez un `gros fichier.txt` à traiter. Vous pouvez créer un flux lisible avec le module `fs` pour lire le fichier morceau par morceau.
@@ -6556,7 +6612,7 @@ Voici ce qu'il se passe :
 Tout comme les flux lisibles, les flux inscriptibles sont adaptés aux données volumineuses car ils n'ont pas besoin de tout conserver en mémoire en même temps.
 
 
-### Piping streams
+### Chaînage de flux (Piping streams)
 
 
 L'un des aspects les plus intéressants des flux est qu'il est possible de les **emboiter** ensemble : connecter un flux lisible directement à un flux inscriptible.
@@ -6577,7 +6633,7 @@ Ici :
 
 
 - Le flux lisible lit à partir de `bigfile.txt`.
-- Le flux inscriptible écrit dans `copy.txt`.
+- Le flux inscriptible écrit dans `target.txt`.
 - `.pipe()` envoie les données directement du flux lisible au flux inscriptible.
 
 
@@ -6710,6 +6766,8 @@ Vous n'avez donc à vous soucier de la contre-pression que lorsque, pour une rai
 <chapterId>139e2ab8-df67-525a-85f0-5a2fa5e478f2</chapterId>
 
 
+### Continuer à construire
+
 Voilà, si vous avez suivi les leçons, vous devriez maintenant être capable d'écrire quelques programmes simples en NodeJS.
 
 
@@ -6737,6 +6795,11 @@ Bonne chance !
 <chapterId>3e93ac86-6fbc-11f0-8bae-9b2ed7914843</chapterId>
 
 <isCourseReview>true</isCourseReview>
+
+## Examen final
+<chapterId>e180b1c6-ba0a-4d7b-a740-34a2c66ddd32</chapterId>
+
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 

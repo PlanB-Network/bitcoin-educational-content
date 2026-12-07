@@ -8,7 +8,7 @@ description: How can you run the Plan ₿ Academy in a local environment to test
 
 This tutorial provides step-by-step instructions for setting up the Bitcoin Learning Management System from Plan ₿ Academy on your local machine using Docker, dummy keys, and custom repository configurations. 
 
-If you didn’t understand the part above, don’t worry—this tutorial is for you!
+If you didn’t understand the part above, don’t worry: this tutorial is for you!
 
 ---
 

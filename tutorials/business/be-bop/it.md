@@ -221,7 +221,7 @@ Sempre in `/admin/settings`, tramite il modulo **ARM**, assicurarsi che l'accoun
 
 Il software offre una funzionalità multilingue per adattarsi a un pubblico internazionale e migliorare l'esperienza dell'utente. Per attivare la funzionalità multilingue, è importante configurare le lingue disponibili e definire una **lingua predefinita**.
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 ## Interfaccia e configurazione dell'identità in be-BOP

@@ -18,7 +18,7 @@ Our commitment to top-tier security and compliance ensures that locals and expat
 
 ![https://bitcoinvn.io/](https://bitcoinvn.io/)
 
-Our online exchange platform is designed for an intuitive user experience, allowing you to execute instant swaps with ease. We support multiple languages, including **(a)** English, Vietnamese, and Russian. For small swaps, no account is required; however, you can **(c)** sign up to significantly increase your daily transaction limits. The platform currently lists over 99 digital assets, which you can conveniently convert to either Bitcoin (BTC)—the hardest asset—or directly to Vietnamese Dong (VND), with various payment options available.
+Our online exchange platform is designed for an intuitive user experience, allowing you to execute instant swaps with ease. We support multiple languages, including **(a)** English, Vietnamese, and Russian. For small swaps, no account is required; however, you can **(c)** sign up to significantly increase your daily transaction limits. The platform currently lists over 99 digital assets, which you can conveniently convert to either Bitcoin (BTC), the hardest asset, or directly to Vietnamese Dong (VND), with various payment options available.
 
 ## Disclaimer
 
@@ -34,7 +34,7 @@ In the "You send" section – the big square with red VND icon, choose your pref
 
 ### Step 2: Choose Receiving Currency
 
-In the "You receive" section - the big square with Bitcoin logo, select BTC (Bitcoin blockchain/mainchain) — it’s usually the default or easy to find in the drop-down list.
+In the "You receive" section - the big square with Bitcoin logo, select BTC (Bitcoin blockchain/mainchain): it’s usually the default or easy to find in the drop-down list.
 
 ### Step 3: Enter VND Amount and Review Deal Details
 
@@ -80,7 +80,7 @@ Select one of 67 supported local banks from the dropdown list then fill in your 
 
 Click on the Swap button to show BitcoinVN's BTC deposit address and a QR code. Send exactly the specified BTC amount from your wallet to the address has been shown by scanning the QR code or copying the Bitcoin address.
 
-Allow time for confirmation (seconds on Lightning, minutes on-chain). The VND will be transferred to your bank account—usually within 1–2 hours during business hours. An email and order number will be issued for tracking.
+Allow time for confirmation (seconds on Lightning, minutes on-chain). The VND will be transferred to your bank account, usually within 1–2 hours during business hours. An email and order number will be issued for tracking.
 
 ## Conclusion
 

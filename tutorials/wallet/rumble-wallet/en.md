@@ -7,11 +7,11 @@ description: Join creators who defend freedom of speech through financial freedo
 
 You are probably familiar with [Rumble](https://rumble.com/), the online video platform founded in 2013, which has gradually established itself as an independent alternative to Big Tech. Known for its commitment to free speech and its goal of offering creators a space free from censorship and dependence on large centralized infrastructures, Rumble has built a complete ecosystem. Today, Rumble is taking a new step into the financial realm with the launch of [**Rumble Wallet**](https://wallet.rumble.com/), a wallet application developed in partnership with Tether.
 
-The ambition is clear: to combine freedom of speech with financial freedom. While Rumble promotes uncensored content distribution online, Rumble Wallet aims to provide creators and users with a fast, sovereign, non-custodial payment system. In practice, this means you retain full control over your private keys—and therefore your funds—without relying on a bank, payment processor, or third-party platform: fewer risks, lower fees, and no withdrawal delays.
+The ambition is clear: to combine freedom of speech with financial freedom. While Rumble promotes uncensored content distribution online, Rumble Wallet aims to provide creators and users with a fast, sovereign, non-custodial payment system. In practice, this means you retain full control over your private keys (and therefore your funds) without relying on a bank, payment processor, or third-party platform: fewer risks, lower fees, and no withdrawal delays.
 
 ## 1. What is Rumble Wallet?
 
-Rumble Wallet is a mobile wallet primarily designed for the *creator economy*—that is, for people who publish, stream, or share online content. While centralized platforms impose their own monetization models, Rumble Wallet introduces a direct approach: creators can enable a *Tipping Jar* and instantly receive payments from their audience. These revenues flow without intermediaries, directly from the fan to the creator, guaranteeing complete independence.
+Rumble Wallet is a mobile wallet primarily designed for the *creator economy*: that is, for people who publish, stream, or share online content. While centralized platforms impose their own monetization models, Rumble Wallet introduces a direct approach: creators can enable a *Tipping Jar* and instantly receive payments from their audience. These revenues flow without intermediaries, directly from the fan to the creator, guaranteeing complete independence.
 
 Beyond content creators, Rumble Wallet is also an excellent solution for any Bitcoin user. It currently supports three cryptocurrencies available across multiple networks: Bitcoin, USDT, and XAUT (*Tether Gold*). The application also integrates a swap feature, allowing users to easily exchange between these different assets without ever leaving Rumble Wallet.
 
@@ -41,7 +41,7 @@ Once you’ve made your choice, click "*Proceed*".
 
 ![Image](assets/fr/04.webp)
 
-Be careful: if you choose the manual backup method, you are solely responsible for securing this phrase. It grants full access to your funds, and anyone who has it can steal them—even without access to your phone or Rumble account. If you chose this method, click "*Reveal Seed Phrase*" to display your phrase. Make sure no one is watching during this step.
+Be careful: if you choose the manual backup method, you are solely responsible for securing this phrase. It grants full access to your funds, and anyone who has it can steal them, even without access to your phone or Rumble account. If you chose this method, click "*Reveal Seed Phrase*" to display your phrase. Make sure no one is watching during this step.
 
 ![Image](assets/fr/05.webp)
 
@@ -243,16 +243,16 @@ If you wish to send the tip using another Bitcoin wallet, click "*Tip with anoth
 
 ## 8. Receiving Tips from Rumble
 
-Are you a content creator on Rumble? You can now accept tips from your fans in BTC, USDT, and XAUT through Rumble Wallet. To do so, simply create a wallet on Rumble Wallet using your Rumble account, as explained in step 3 of this tutorial. Once your account is set up, click on the "*Enable Tip Jars*" button — that’s it! The "*Tip*" button will automatically appear on your Rumble profile and below your videos.
+Are you a content creator on Rumble? You can now accept tips from your fans in BTC, USDT, and XAUT through Rumble Wallet. To do so, simply create a wallet on Rumble Wallet using your Rumble account, as explained in step 3 of this tutorial. Once your account is set up, click on the "*Enable Tip Jars*" button: that’s it! The "*Tip*" button will automatically appear on your Rumble profile and below your videos.
 
 From Rumble Wallet, click on your "*Tip Jar*" account to view the tips you’ve received.
 
 ![Image](assets/fr/47.webp)
 
-From within Rumble Wallet, you can then exchange these tips for fiat currency through MoonPay, convert them into other cryptocurrencies, transfer them to another external wallet, or simply keep them safely here — since you alone control this wallet.
+From within Rumble Wallet, you can then exchange these tips for fiat currency through MoonPay, convert them into other cryptocurrencies, transfer them to another external wallet, or simply keep them safely here, since you alone control this wallet.
 
 You now know everything about Rumble Wallet!
 
-Owning a self-custodial wallet like Rumble Wallet is an essential step, but it’s only the beginning of your Bitcoin journey. To go further, gain independence, actively participate in the network, and strengthen your privacy, you should also run your own Bitcoin node. Not sure where to start? We’ve prepared a complete and free course that guides you step by step — from choosing your hardware and software to maintaining your first Bitcoin node.
+Owning a self-custodial wallet like Rumble Wallet is an essential step, but it’s only the beginning of your Bitcoin journey. To go further, gain independence, actively participate in the network, and strengthen your privacy, you should also run your own Bitcoin node. Not sure where to start? We’ve prepared a complete and free course that guides you step by step, from choosing your hardware and software to maintaining your first Bitcoin node.
 
 https://planb.academy/courses/3cd9cb94-82e8-417a-9c5a-02afc2589426

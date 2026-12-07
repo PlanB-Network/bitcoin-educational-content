@@ -43,7 +43,7 @@ If you'd like to build Bisq from source, here are directions (https://github.com
 ![3 Things You Should Do Right After Installing Bisq](https://youtu.be/JSwMcQAT_CA)
 ![Tour of Bisq](https://youtu.be/HDkzUl9wibc)
 
-With Bisq, you're in total control of your funds and your data. This means you retain unparalleled sovereignty, but it also means no one can help you if you lose something important—so it's critical that you do proper backups before using Bisq to trade.
+With Bisq, you're in total control of your funds and your data. This means you retain unparalleled sovereignty, but it also means no one can help you if you lose something important, so it's critical that you do proper backups before using Bisq to trade.
 
 We've also prepared a short tour of the Bisq interface so you can make the most of it.
 
@@ -58,7 +58,7 @@ your data directory. (https://bisq.wiki/Backing_up_application_data)
 ![Create an Altcoin Payment Account on Bisq](https://youtu.be/33UTotkxw_0)
 ![All About Account Limits on Bisq (Fiat Only)](https://youtu.be/TP5Zh6IJPVo)
 
-In order to trade bitcoin on Bisq, you've got to set up some way to send or receive other funds. Bisq only handles the bitcoin side of a trade—the other side is handled through fiat payment services (banks, money orders, cash) or altcoin wallets.
+In order to trade bitcoin on Bisq, you've got to set up some way to send or receive other funds. Bisq only handles the bitcoin side of a trade: the other side is handled through fiat payment services (banks, money orders, cash) or altcoin wallets.
 
 Not sure which kind of payment account to set up? There's a full list of payment methods on the wiki (https://bisq.wiki/Payment_methods). If you'll be trading fiat, please make sure you see the account limits video or read this article on the wiki.(https://bisq.wiki/Account_limits)
 
@@ -79,7 +79,7 @@ See trading fees here(https://bisq.wiki/Trading_fees).
 
 You'll notice offer makers pay a lot less. Note that there's a mobile app for iOS and Android you can use to get notifications for new offers and action items on open trades. To see both sides of a Bisq trade at the same time, side-by-side, be sure to check out our Bird's Eye View of a Bisq Trade video.
 
-That's it—the bare essentials of getting started with Bisq.
+That's it: the bare essentials of getting started with Bisq.
 
 ## Step by step guide ofr trade
 

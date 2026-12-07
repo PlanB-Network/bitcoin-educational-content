@@ -448,7 +448,7 @@ Programvaren har flerspråklig funksjonalitet for å tilpasse seg et internasjon
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

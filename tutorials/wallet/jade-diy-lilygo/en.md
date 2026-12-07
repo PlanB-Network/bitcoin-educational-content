@@ -26,7 +26,7 @@ This 2-hour workshop teaches beginners to build a functional Bitcoin hardware wa
 
 ### Philosophy
 
-Building your own signing device isn't just about saving money—it's about understanding the technology protecting your Bitcoin. This workshop embraces "security through understanding" over black-box trust. By sourcing components, flashing open-source firmware, and generating entropy themselves, students reduce supply chain risk while learning to evaluate security claims critically. The goal is informed autonomy: students should understand both the power and limitations of their DIY device compared to hardened commercial alternatives.
+Building your own signing device isn't just about saving money: it's about understanding the technology protecting your Bitcoin. This workshop embraces "security through understanding" over black-box trust. By sourcing components, flashing open-source firmware, and generating entropy themselves, students reduce supply chain risk while learning to evaluate security claims critically. The goal is informed autonomy: students should understand both the power and limitations of their DIY device compared to hardened commercial alternatives.
 
 ---
 
@@ -68,12 +68,12 @@ On the other hand a cold wallet, or hardware wallet, is a device that creates an
 
 Hardware wallets exist to solve a fundamental problem: how do you sign Bitcoin transactions without exposing your private keys to an internet-connected computer that could be compromised by malware or remote attackers? The core threat model assumes your everyday laptop or phone is potentially hostile. A hardware wallet creates an isolated environment where private keys never leave the device, and transaction signing happens in a secure element or microcontroller that only communicates the signature back to the host computer, not the key itself. Even if your computer is completely compromised, an attacker can't steal your Bitcoin without physical access to the device and your PIN.
 
-However, hardware wallets introduce their own threats. You must trust the manufacturer hasn't introduced backdoors, the supply chain hasn't been tampered with, and the random number generation is truly random. Physical attackers might extract keys through side-channel attacks or chip manipulation, and someone with temporary access could modify your device. Building your own hardware wallet helps you understand these tradeoffs—you'll make decisions about secure elements versus general-purpose microcontrollers, how to verify transactions on a display, and how to protect against both remote and physical threats. The goal isn't perfect security, but understanding which threats you're protecting against and which ones remain.
+However, hardware wallets introduce their own threats. You must trust the manufacturer hasn't introduced backdoors, the supply chain hasn't been tampered with, and the random number generation is truly random. Physical attackers might extract keys through side-channel attacks or chip manipulation, and someone with temporary access could modify your device. Building your own hardware wallet helps you understand these tradeoffs: you'll make decisions about secure elements versus general-purpose microcontrollers, how to verify transactions on a display, and how to protect against both remote and physical threats. The goal isn't perfect security, but understanding which threats you're protecting against and which ones remain.
 
 ### Key Concepts
 
 - **Entropy and seed phrases:** Your wallet is only as safe as the randomness that births it. We will mix the device's random number generator with human-friendly tricks like dice rolls, convert that entropy into a 12- or 24-word [BIP39 phrase](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki), and leave the room with a written or metal backup you trust.
-- **Seed phrase hygiene:** Treat the seed like master keys to your savings. Never type the words into a phone or computer—keyloggers, screenshots, and cloud backups can leak it forever. Keep the phrase offline, store it somewhere only you can access, and practice reading it back aloud before you leave.
+- **Seed phrase hygiene:** Treat the seed like master keys to your savings. Never type the words into a phone or computer: keyloggers, screenshots, and cloud backups can leak it forever. Keep the phrase offline, store it somewhere only you can access, and practice reading it back aloud before you leave.
 - **Secure element + microcontroller:** Think of the secure element as the vault and the microcontroller as the brains. The secure element guards private keys with tamper resistance, while the microcontroller handles the screen, buttons, and firmware logic. Note that the hardware wallets we are building today do not have a secure element. This doesn't mean it's insecure, just that it has one less level of protection.
 - **Trusting firmware:** Firmware is the invisible operating system of the wallet. Always download from tagged releases, check the published hash, and understand that reproducible builds let multiple people compile the same code and arrive at the exact same binary. If the checksum does not match, you do not sign.
 
@@ -91,8 +91,8 @@ Today, we'll be flashing their firmware onto a $15 hardware instead.
 
 ![image](assets/fr/03.webp)
 
-- **LilyGO T-Display (16MB with shell, model K164)** — [Order direct from LilyGO](https://lilygo.cc/products/t-display?srsltid=AfmBOornob5U3FzZifuSwBBOdeXKcdPDqkYEnAVYKBLdzl0BPyNglGBR) for about $15. This ESP32 board provides the display, buttons, and USB interface that mirror Blockstream's Jade Plus. The onboard ESP32 also includes Wi-Fi and Bluetooth radios; we'll ship firmware that keeps them disabled, but they shape your threat model because malicious code could switch them back on.
-- **USB-C cable** — Bring a data-capable cable so you can flash firmware and power the board straight from your laptop (totally fine for class use).
+- **LilyGO T-Display (16MB with shell, model K164)**: [Order direct from LilyGO](https://lilygo.cc/products/t-display?srsltid=AfmBOornob5U3FzZifuSwBBOdeXKcdPDqkYEnAVYKBLdzl0BPyNglGBR) for about $15. This ESP32 board provides the display, buttons, and USB interface that mirror Blockstream's Jade Plus. The onboard ESP32 also includes Wi-Fi and Bluetooth radios; we'll ship firmware that keeps them disabled, but they shape your threat model because malicious code could switch them back on.
+- **USB-C cable**: Bring a data-capable cable so you can flash firmware and power the board straight from your laptop (totally fine for class use).
 
 ### Why Build Your Own Hardware Wallet?
 
@@ -155,7 +155,7 @@ The easiest way to flash a ESP32
 
 ![image](assets/fr/09.webp)
 
-- Open the dropdown menu (it likely defaults to `M5Stack Core2`) and select your development board — for this class, pick `LILYGO T-Display`.  
+- Open the dropdown menu (it likely defaults to `M5Stack Core2`) and select your development board: for this class, pick `LILYGO T-Display`.  
 
 ![image](assets/fr/10.webp)
 
@@ -201,7 +201,7 @@ Once the firmware is successfully flashed, your LilyGO T-Display is now a fully 
 - Double-check each word as you write it
 - Never photograph the seed phrase with your phone
 - Never type the words into any computer or phone
-- Keep your seed phrase private—don't share your screen or show others
+- Keep your seed phrase private: don't share your screen or show others
 
 - **Verify your seed phrase:** After writing down all 12 words, the device will ask you to confirm several words from the phrase to ensure you recorded them correctly. Use the buttons to select the correct word for each prompt.
 
@@ -231,7 +231,7 @@ If you want to test your device quickly with a mobile device:
 - Plug your Jade into your phone using a USB-C to USB-C cable (or USB-C to Lightning adapter for iPhone 15+)
 - Follow the on-screen prompts to connect and create your first wallet
 
-**Note about Liquid:** The Blockstream Green app supports both Bitcoin and Liquid (a Bitcoin sidechain). If you're using Liquid features, you may be prompted to "Export master blinding key"—this allows the app to see transaction amounts on the Liquid network, which are otherwise confidential. For this workshop, you can skip Liquid features and focus on standard Bitcoin transactions.
+**Note about Liquid:** The Blockstream Green app supports both Bitcoin and Liquid (a Bitcoin sidechain). If you're using Liquid features, you may be prompted to "Export master blinding key": this allows the app to see transaction amounts on the Liquid network, which are otherwise confidential. For this workshop, you can skip Liquid features and focus on standard Bitcoin transactions.
 
 #### Option 2: Sparrow Wallet (Recommended for Workshop)
 
@@ -251,7 +251,7 @@ Sparrow Wallet is a powerful desktop application that gives you granular control
 - Sparrow should automatically detect your plugged-in Jade device
 - If prompted, confirm the connection on the Jade display by pressing both buttons
 - Select your desired script type:
-	- **Native Segwit (P2WPKH):** Recommended for beginners—lowest fees, widest compatibility with modern wallets
+	- **Native Segwit (P2WPKH):** Recommended for beginners, lowest fees, widest compatibility with modern wallets
 	- **Nested Segwit (P2SH-P2WPKH):** For compatibility with older services
 	- **Taproot (P2TR):** Most advanced, offers best privacy and lowest fees, but requires cutting-edge wallet support
 - Click **Import Keystore** to complete the connection
@@ -281,7 +281,7 @@ For this workshop, using a **Public Electrum Server** is perfectly fine for test
 
 Blockstream Green is the software to finish setting up the JadeDIY and it must be with the desktop version
 
-- Get the official Blockstream application — this is the link to it from their website. When you're there click [Download now](https://blockstream.com/app/).
+- Get the official Blockstream application: this is the link to it from their website. When you're there click [Download now](https://blockstream.com/app/).
 
 ![image](assets/fr/12.webp)
 
@@ -289,7 +289,7 @@ Blockstream Green is the software to finish setting up the JadeDIY and it must b
 
 ![image](assets/fr/13.webp)
 
-- You might have to give admin rights to run the installer. Once you do, a window will pop up that should look like the following picture — click **Next**.
+- You might have to give admin rights to run the installer. Once you do, a window will pop up that should look like the following picture: click **Next**.
 
 ![image](assets/fr/14.webp)
 
@@ -313,7 +313,7 @@ Blockstream Green is the software to finish setting up the JadeDIY and it must b
 
 ![image](assets/fr/19.webp)
 
-- When it finishes, a new page will appear — click **Finish**.
+- When it finishes, a new page will appear: click **Finish**.
 
 ![image](assets/fr/20.webp)
 
@@ -321,13 +321,13 @@ Blockstream Green is the software to finish setting up the JadeDIY and it must b
 
 ![image](assets/fr/21.webp)
 
-- Once you find it, click to launch — a splash screen should appear.
+- Once you find it, click to launch: a splash screen should appear.
 
 ### Verifying Your Setup
 
 Once connected to Sparrow (or another wallet application):
 
-- **Check your addresses:** Sparrow will display receiving addresses derived from your seed phrase. You can verify an address on your Jade device by going to the "Receive" tab in Sparrow and clicking "Display Address"—the address should appear on both your computer screen and the Jade display.
+- **Check your addresses:** Sparrow will display receiving addresses derived from your seed phrase. You can verify an address on your Jade device by going to the "Receive" tab in Sparrow and clicking "Display Address": the address should appear on both your computer screen and the Jade display.
 
 - **Generate a receiving address:** Click the **Receive** tab in Sparrow and copy your first Bitcoin receiving address. 
 

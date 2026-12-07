@@ -448,7 +448,7 @@ O software oferece uma capacidade multilingue para se adaptar a um público inte
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

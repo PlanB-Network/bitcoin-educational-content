@@ -448,7 +448,7 @@ be-BOP은 가장 인기 있는 온라인 결제 플랫폼 중 하나인 **Stripe
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

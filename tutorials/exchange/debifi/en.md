@@ -28,7 +28,7 @@ In practice, this means that neither Debifi nor an individual lender can spend y
 ## Advantages of Debifi
 
 
-With Debifi, you get Bitcoin-backed loans that are over-collateralized and secured on-chain. Your funds stay safe with multisignature wallets, 2FA, and total control over your Bitcoin — you hold your keys, you keep your coins. Borrow in a range of stablecoins or fiat options, at competitive rates, and global liquidity.
+With Debifi, you get Bitcoin-backed loans that are over-collateralized and secured on-chain. Your funds stay safe with multisignature wallets, 2FA, and total control over your Bitcoin: you hold your keys, you keep your coins. Borrow in a range of stablecoins or fiat options, at competitive rates, and global liquidity.
 
 
 Here's a quick comparison between a Debifi loan and a traditional bank loan:
@@ -291,10 +291,10 @@ Repayment schedules are flexible and designed to accommodate the borrower’s ne
 
 Given Bitcoin’s volatility, loans include a clearly defined margin call policy. A margin call occurs when the LTV rises due to a decline in collateral value. Debifi notifies the borrower by email and through the app, allowing them to add collateral or repay part of the loan.
 
-75% LTV — First alert  
-80% LTV — Second alert  
-85% LTV — Final alert  
-90% LTV — Collateral is liquidated
+75% LTV: First alert  
+80% LTV: Second alert  
+85% LTV: Final alert  
+90% LTV: Collateral is liquidated
 
 
 ### Launching the loan process
@@ -445,7 +445,7 @@ Congratulations! You've finalized the process.
 ## Best practices and safety
 
 
-Whatever your objectives or motivations—financing a project, acquiring property, buying bitcoins, etc.—exercise great caution before taking out a loan backed by Bitcoin. Take the time to assess your decision carefully, as Bitcoin remains a volatile asset. **A sharp drop in its price could result in the forced liquidation of your bitcoins.**
+Whatever your objectives or motivations (financing a project, acquiring property, buying bitcoins, etc.), exercise great caution before taking out a loan backed by Bitcoin. Take the time to assess your decision carefully, as Bitcoin remains a volatile asset. **A sharp drop in its price could result in the forced liquidation of your bitcoins.**
 
 
 Monitor your loan-to-collateral (LTV) ratio. Set up alerts (BTC price, LTV) if possible. Don't let your ratio approach 90%. If in doubt, increase collateral or repay early.

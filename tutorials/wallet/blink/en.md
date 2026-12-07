@@ -15,7 +15,7 @@ description: Complete Blink Wallet Tutorial - Send, Receive, and Use Bitcoin wit
 
 Forget everything you think you know about Bitcoin wallets being complicated. Blink is the iPhone of Bitcoin wallets.
 
-Formerly known as Bitcoin Beach Wallet, Blink is a user-friendly mobile app that brings Bitcoin to everyone—anywhere in the world. It was originally [built for the Bitcoin Beach community](https://bitcoinmagazine.com/business/bitcoin-beach-wallet-renamed-to-blink) in El Salvador, and it’s now helping people across the globe send, receive, and use Bitcoin effortlessly.
+Formerly known as Bitcoin Beach Wallet, Blink is a user-friendly mobile app that brings Bitcoin to everyone, anywhere in the world. It was originally [built for the Bitcoin Beach community](https://bitcoinmagazine.com/business/bitcoin-beach-wallet-renamed-to-blink) in El Salvador, and it’s now helping people across the globe send, receive, and use Bitcoin effortlessly.
 
 Whether you’re new to Bitcoin or a seasoned user, this guide walks you through everything you need to know to get started.
 

@@ -448,7 +448,7 @@ Phần mềm cung cấp khả năng đa ngôn ngữ để phù hợp với đố
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

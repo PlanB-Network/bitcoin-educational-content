@@ -448,7 +448,7 @@ Tarkvara pakub mitmekeelsust, et kohaneda rahvusvahelise publikuga ja parandada 
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

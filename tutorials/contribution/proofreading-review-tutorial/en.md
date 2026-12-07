@@ -8,7 +8,7 @@ description: How can you participate in the proofreading/review of educational c
 
 If you want to proofread or review content for Plan ₿ Academy, join [our Telegram group](https://t.me/PlanBNetwork_ContentBuilder) dedicated to contributions. Introduce yourself briefly, then specify the content you’d like to review, and the language. Make your corrections on a working branch and submit a PR once your review is complete.
 
-If you didn’t understand the part above, don’t worry—this tutorial is for you!
+If you didn’t understand the part above, don’t worry: this tutorial is for you!
 
 ---
 

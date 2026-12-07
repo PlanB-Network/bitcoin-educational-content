@@ -138,7 +138,7 @@ After installation, simply run the following command in your terminal:
 pear
 ```
 
-At first launch, Pears will connect to the peer-to-peer network to download the necessary components. This process doesn’t rely on any central server — the files are retrieved directly from other peers.
+At first launch, Pears will connect to the peer-to-peer network to download the necessary components. This process doesn’t rely on any central server: the files are retrieved directly from other peers.
 
 ![Image](assets/fr/10.webp)
 
@@ -252,7 +252,7 @@ If everything went well, you should see the Pears CLI help menu with the list of
 
 ### 3.7. Test Pears with Keet
 
-To verify that Pears is fully operational, you can launch an existing P2P application available on the network, such as Keet — the open-source messaging and video conferencing software developed by Holepunch.
+To verify that Pears is fully operational, you can launch an existing P2P application available on the network, such as Keet: the open-source messaging and video conferencing software developed by Holepunch.
 
 ```bash
 pear run pear://keet
@@ -343,7 +343,7 @@ After installation, simply run the following command in your terminal:
 pear
 ```
 
-At first launch, Pears connects to the peer-to-peer network to download the necessary components. This process doesn’t require any central server — files are retrieved directly from other peers.
+At first launch, Pears connects to the peer-to-peer network to download the necessary components. This process doesn’t require any central server: files are retrieved directly from other peers.
 
 Once the download is complete, rerun the command to verify that everything works:
 
@@ -375,7 +375,7 @@ pear run pear://k9cawqdsan3bkobkigesuyfeqjcasi49ikjaru5cipap835t7nwy
 
 ![Image](assets/fr/13.webp)
 
-Once loading is complete, Plan ₿ Academy will open within your Pears environment, ready to be used just like the original website — but without any dependence on a central server.
+Once loading is complete, Plan ₿ Academy will open within your Pears environment, ready to be used just like the original website, but without any dependence on a central server.
 
 ![Image](assets/fr/14.webp)
 
@@ -393,6 +393,6 @@ pear seed pear://k9cawqdsan3bkobkigesuyfeqjcasi49ikjaru5cipap835t7nwy
 
 As long as this command remains active, your device will participate in distributing the application’s files. If you close the terminal, the sharing process stops.
 
-To continue seeding after a restart, you can run the command in the background or create a system service — for example, a systemd service on Linux, a LaunchAgent on macOS, or a scheduled task on Windows. These methods ensure that the Plan ₿ Academy application automatically resumes seeding at system startup.
+To continue seeding after a restart, you can run the command in the background or create a system service, for example, a systemd service on Linux, a LaunchAgent on macOS, or a scheduled task on Windows. These methods ensure that the Plan ₿ Academy application automatically resumes seeding at system startup.
 
 Thank you for contributing to the decentralized distribution of Plan ₿ Academy on Pears and helping make Bitcoin education truly censorship-resistant!

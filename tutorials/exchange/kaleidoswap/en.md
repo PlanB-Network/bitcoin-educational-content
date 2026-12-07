@@ -51,7 +51,7 @@ Connect to a remote RGB Lightning Node (self-hosted on a VPS or a hosted provide
 
 ![Remote Node Setup Screen](assets/en/03.webp)
 
-**KaleidoSwap is designed to empower self-custody.** We strongly recommend running your own node—either locally (Option 1) or by self-hosting a remote node—to fully leverage the censorship-resistant properties of Bitcoin and RGB.
+**KaleidoSwap is designed to empower self-custody.** We strongly recommend running your own node, either locally (Option 1) or by self-hosting a remote node, to fully leverage the censorship-resistant properties of Bitcoin and RGB.
 
 ## Creating a Wallet
 

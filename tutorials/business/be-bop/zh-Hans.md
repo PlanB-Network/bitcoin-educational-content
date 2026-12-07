@@ -448,7 +448,7 @@ be-BOP还与**Stripe**完全集成，后者是最流行的在线支付平台之�
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

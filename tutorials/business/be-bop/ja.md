@@ -448,7 +448,7 @@ be-BOPは、最も人気のあるオンライン決済プラットフォーム�
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

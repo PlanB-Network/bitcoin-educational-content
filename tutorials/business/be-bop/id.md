@@ -448,7 +448,7 @@ Perangkat lunak ini menawarkan kemampuan multibahasa untuk beradaptasi dengan au
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

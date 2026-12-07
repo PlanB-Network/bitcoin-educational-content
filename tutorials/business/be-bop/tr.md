@@ -448,7 +448,7 @@ Yazılım, uluslararası bir kitleye uyum sağlamak ve kullanıcı deneyimini ge
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

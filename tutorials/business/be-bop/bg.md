@@ -448,7 +448,7 @@ be-BOP предлага и пълна интеграция с **Stripe**, едн
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

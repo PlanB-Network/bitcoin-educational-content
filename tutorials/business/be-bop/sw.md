@@ -448,7 +448,7 @@ Programu hutoa uwezo wa lugha nyingi kukabiliana na hadhira ya kimataifa na kubo
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

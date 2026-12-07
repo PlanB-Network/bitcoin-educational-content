@@ -448,7 +448,7 @@ Ohjelmistossa on monikielisyysominaisuudet, jotta se soveltuu kansainväliselle 
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

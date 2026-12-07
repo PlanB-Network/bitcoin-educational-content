@@ -102,7 +102,7 @@ Review your details and tap `Create offer`. Your offer now appears in the `Offer
 
 ![image](assets/en/07.webp) 
 
-*Note: As a buyer on Bisq Easy, you don't need reputation—this is the key advantage. Sellers bear the reputation requirement and risk, which is why they charge premiums. Your offer simply needs to be priced attractively enough for reputable sellers to consider.*
+*Note: As a buyer on Bisq Easy, you don't need reputation; this is the key advantage. Sellers bear the reputation requirement and risk, which is why they charge premiums. Your offer simply needs to be priced attractively enough for reputable sellers to consider.*
 
 Once published, wait in the `Offerbook` section. When a seller takes your offer, you'll receive a notification. Open the trade in `Open Trades`, where the seller and you able to exchange your payment details. Send your Bitcoin address or Lightning invoice to the seller. After sending fiat, confirm payment. Once the seller confirms receipt, they'll release the Bitcoins to complete the trade.
 

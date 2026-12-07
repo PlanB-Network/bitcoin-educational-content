@@ -1,0 +1,24 @@
+id: 2b2c2801-f158-415d-84ed-d797f66a2e03
+start_date: 2026-10-12 14:00:00
+end_date: 2026-10-15 21:00:00
+timezone: America/New_York
+address_city_country: Atlanta, USA
+address_line_2: Georgia Tech Exhibition Hall
+address_line_3: 
+name: TABConf 8
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  TABConf 8 is a technical Bitcoin conference for protocol and application developers, billed as the final TABConf. Monday and Tuesday are Builder Days with hands-on workshops, followed by two days of main-stage sessions on Wednesday and Thursday. It aims to be a forum for developers to collaborate, debate and build on Bitcoin.
+language:
+  - en
+links:
+  website: https://8.tabconf.com
+  replay_url: 
+  live_url: 
+tags:
+  - development
+  - protocols
+  - deep-dive

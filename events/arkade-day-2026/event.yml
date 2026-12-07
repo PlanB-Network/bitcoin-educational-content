@@ -1,0 +1,24 @@
+id: 59d21b92-e006-4fc9-beee-d76f470856d4
+start_date: 2026-10-21 07:30:00
+end_date: 2026-10-21 17:30:00
+timezone: Europe/Zurich
+address_city_country: Lugano, Switzerland
+address_line_2: Lugano Arte e Cultura, Piazza Bernardino Luini 6
+address_line_3: 
+name: Arkade Day 2026
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  Arkade Day, presented by Ark Labs, brings together executives, capital allocators, developers and product teams working on Bitcoin financial products and infrastructure. The morning Capital Sessions cover Bitcoin in corporate and institutional finance, followed by an afternoon Builder Lab. It is held during Lugano's Plan B Forum week.
+language:
+  - en
+links:
+  website: https://luma.com/4usxgzkv
+  replay_url: 
+  live_url: 
+tags:
+  - finance
+  - business
+  - innovation

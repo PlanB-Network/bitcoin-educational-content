@@ -1,0 +1,26 @@
+id: 544bc975-f7ef-4d36-8a71-f57777c58dd1
+start_date: 2026-11-27 00:00:00
+end_date: 2026-11-28 23:00:00
+timezone: Africa/Dakar
+address_city_country: Dakar, Senegal
+address_line_2: SEANEMA - Cinema du Sea Plaza
+address_line_3: 
+name: Dakar Bitcoin Days IV
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  Dakar Bitcoin Days is a forum on technological innovation, now in its fourth edition. Day 1 covers institutional approaches to crypto-assets and Day 2 cross-border decentralised payments. Content is offered in French, English and Wolof.
+language:
+  - fr
+  - en
+  - wo
+links:
+  website: https://dakarbitcoindays.com/
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - regulation
+  - use-case

@@ -1,0 +1,24 @@
+id: 263f2f83-a9a9-4d5c-98ac-403fa1127bcc
+start_date: 2026-10-30 23:00:00
+end_date: 2026-11-01 17:00:00
+timezone: Europe/Paris
+address_city_country: Paris, France
+address_line_2: Espace Dubail (Sat), Chez Ginette (Sun)
+address_line_3: 
+name: "BCE#3 - Bitcoin: Comprendre l'Essentiel (Paris)"
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  BCE#3, the 'Bitcoin White Paper Day', is a two-day set of French-language Bitcoin talks organised by the BIP-21 association. Saturday is an accessible overview centred on Satoshi's white paper, held at Espace Dubail; Sunday goes into more technical topics at Chez Ginette. Raffles for sats are held during the event.
+language:
+  - fr
+links:
+  website: https://bce-bip21.fr/
+  replay_url: 
+  live_url: 
+tags:
+  - easy-explain
+  - guides
+  - adoption

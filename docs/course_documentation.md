@@ -2,11 +2,11 @@
 
 A course is a structured educational content designed to extensively teach a specific subject matter. In this documentation, we outline the required formatting that all courses must respect -- adhering to these formatting guidelines ensures consistency and clarity across all courses as well as it allows a smoother and more efficient translation and proofreading process.
 
-The name of folder for any course represents its unique identifier known as the course ID. It is essential that the course ID follows specific rules which are detailed in this [documentation page](./course-id-rules.md).
+The name of folder for any course represents its unique identifier known as the course ID. It is essential that the course ID follows specific rules which are detailed in this [documentation page](./course_ID_rules.md).
 
 This folder has a specific structure that is extensively detailed in the next section.
 
-You can find complete specifications about courses in the [Plan ₿ Academy Template Repo](/PBN-template-repo/courses/) folder with full examples of folder and files structure and extensive comments inside all files to understand how to properly format your course.
+You can find complete specifications about courses in the [Plan ₿ Academy Template Repo](./PBN-template-repo/courses/) folder with full examples of folder and files structure and extensive comments inside all files to understand how to properly format your course.
 
 # Course Folder Structure
 
@@ -24,9 +24,10 @@ courses/
 	  │   │   └── image2.webp     - Spanish version of image2
 	  │   ├── thumbnail.webp      - BTC101's thumbnail
 	  │   └── ..                  - Indicates additional language-specific folders
-	  ├── course.yaml             - English version of the main documentation file
+	  ├── course.yml              - English version of the main documentation file
 	  ├── en.md                   - English version of the btc101 course content
 	  ├── es.md                   - Spanish version of the btc101 course content
+	  ├── sources/sources.yml     - Evidence for the course's quotes, figures and dates (see course_sources.md)
 	  └── ..                      - Indicates language-specific course files
 ```
 
@@ -133,7 +134,7 @@ These are the rules for properly formatting course content:
 
 #### Chapter ID
 
-The **Chapter ID** is a unique identifier for each chapter. This ID is a simply three words from the BIP39 wordlist. You can either generate these ids by yourself by following this [tutorial](./how-to-generate-a-bip39-id.md) or ask to one the PlanB reviewers to do it for you. This ID will allow you to link your chapter with questions present in the [quizz folder](#quizz-folder) of your course, but also let you re-order your chapters after the first publication without breaking our database for Plan ₿ Academy website.
+The **Chapter ID** is a unique identifier for each chapter. This ID is a simply three words from the BIP39 wordlist. You can either generate these ids by yourself by following this [tutorial](./planb-uid.md) or ask to one the PlanB reviewers to do it for you. This ID will allow you to link your chapter with questions present in the [quizz folder](#quizz-folder) of your course, but also let you re-order your chapters after the first publication without breaking our database for Plan ₿ Academy website.
 
 ## Assets course folder
 

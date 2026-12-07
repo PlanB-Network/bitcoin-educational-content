@@ -1,0 +1,24 @@
+id: dfafc74d-385b-4f5c-9754-8daa5bb92b02
+start_date: 2027-05-05 22:00:00
+end_date: 2027-05-08 21:00:00
+timezone: Europe/Prague
+address_city_country: Prague, Czech Republic
+address_line_2: 
+address_line_3: 
+name: BTC Prague 2027
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  BTC Prague is Europe's largest Bitcoin event, with over 250 speakers and 100 companies expected. It combines conference stages with a two-day expo, and runs again in May 2027. Side events take place across the city during the same week.
+language:
+  - en
+links:
+  website: https://btcprague.com/
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - business
+  - development

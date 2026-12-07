@@ -1,0 +1,24 @@
+id: b50a2e48-b234-487c-9fbd-5f0e32d194e0
+start_date: 2027-06-24 22:00:00
+end_date: 2027-06-26 21:00:00
+timezone: Europe/Zurich
+address_city_country: Neuchâtel, Switzerland
+address_line_2: Coworking Blockchain Neuchâtel, rue St-Maurice 9
+address_line_3: 
+name: Le Paradigme Bitcoin 2027
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  Le Paradigme Bitcoin is the French-language Bitcoin event of French-speaking Switzerland, held in Neuchâtel since 2022. Two days of expert talks, a privacy-focused session, hands-on workshops and networking for all levels. The 2027 edition is open for early-bird tickets.
+language:
+  - fr
+links:
+  website: https://leparadigmebitcoin.ch/
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - privacy
+  - easy-explain

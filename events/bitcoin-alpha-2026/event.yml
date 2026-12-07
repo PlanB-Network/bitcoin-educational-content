@@ -1,0 +1,24 @@
+id: 4636951c-bba4-40c9-a121-4289ecc1a32e
+start_date: 2026-10-15 07:00:00
+end_date: 2026-10-18 06:00:00
+timezone: America/Los_Angeles
+address_city_country: Santa Monica, USA
+address_line_2: Hotel Casa del Mar
+address_line_3: 
+name: Bitcoin Alpha 2026
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  Bitcoin Alpha is a private, invite-only gathering of up to 200 long-term Bitcoin holders, founders, fund managers and family offices. It runs as an unconference with sessions led by participants, a pitch session and side events. There are no stages, keynotes or press, and attendance is by invitation or application.
+language:
+  - en
+links:
+  website: https://bitcoinalpha.org/
+  replay_url: 
+  live_url: 
+tags:
+  - investment
+  - business
+  - finance

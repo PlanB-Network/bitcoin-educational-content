@@ -1,0 +1,25 @@
+id: e4eafa30-d476-4646-a247-391d092b726f
+start_date: 2027-01-29 06:00:00
+end_date: 2027-01-31 05:00:00
+timezone: America/El_Salvador
+address_city_country: San Salvador, El Salvador
+address_line_2: Sheraton Presidente San Salvador Hotel and Museo de Arte de El Salvador
+address_line_3: 
+name: Plan B Forum El Salvador 2027
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  Plan B Forum El Salvador is a two-day Bitcoin conference in San Salvador on nation-state adoption, economics, financial freedom and freedom of speech. It features keynotes, panels, workshops, a Bitcoin art gallery and exhibition floors. Venues are the Sheraton Presidente hotel and the Museo de Arte de El Salvador.
+language:
+  - en
+  - es
+links:
+  website: https://planb.sv/
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - regulation
+  - future-outlook

@@ -1,0 +1,24 @@
+id: 83906a5a-0fc2-463f-b528-5659b5a22413
+start_date: 2027-09-30 22:00:00
+end_date: 2027-10-03 21:00:00
+timezone: Europe/Madrid
+address_city_country: Madrid, Spain
+address_line_2: Espacio Pablo VI, Paseo Juan XXIII 3
+address_line_3: 
+name: Watch Out, Bitcoin! 2027 (WOB 6)
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  Watch Out, Bitcoin! is a Spanish-language, Bitcoin-only conference held every October in Madrid. It runs over three days, with a practical workshop day followed by talks and panels. The 2027 edition is at Espacio Pablo VI.
+language:
+  - es
+links:
+  website: https://wobitcoin.org/
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - self-sovereignty
+  - guides

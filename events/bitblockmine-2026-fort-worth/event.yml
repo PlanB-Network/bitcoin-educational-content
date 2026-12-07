@@ -1,0 +1,24 @@
+id: 2a2c1475-535c-4341-9996-c8e62f2f86da
+start_date: 2026-11-20 15:00:00
+end_date: 2026-11-22 00:00:00
+timezone: America/Chicago
+address_city_country: Fort Worth, USA
+address_line_2: Fort Worth Stockyard Events Center, 2507 Rodeo Plaza
+address_line_3: 
+name: BitBlockMine 2026 Fort Worth
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  BitBlockMine is a new Bitcoin mining conference from the BitBlockBoom team, held at the Fort Worth Stockyards. Over two days it offers expert-led sessions and discussions on the future of Bitcoin mining for miners, builders and innovators.
+language:
+  - en
+links:
+  website: https://www.bitblockmine.com/
+  replay_url: 
+  live_url: 
+tags:
+  - mining
+  - business
+  - innovation

@@ -1,0 +1,9 @@
+question: "Où pouvez-vous découvrir la collection de billets numérisés ?"
+answer: "Dans le Bitcoin Educational Toolkit"
+wrong_answers:
+  - "Dans le code source de Bitcoin Core"
+  - "Dans un musée à Berlin"
+  - "Dans le livre blanc de Bitcoin"
+explanation: >-
+  Le chapitre renvoie à la collection numérisée dans le Bitcoin Educational Toolkit.
+reviewed: false

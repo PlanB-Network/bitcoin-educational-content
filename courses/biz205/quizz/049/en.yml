@@ -1,0 +1,11 @@
+question: What mistake have many businesses made when adopting blockchain technology?
+answer: Using it where a simpler centralized system would suffice
+wrong_answers:
+- Refusing to use it in banking and finance
+- Choosing the MIT license instead of a proprietary one
+- Building it without any consensus mechanism
+explanation: >-
+  Many businesses rushed to adopt blockchain without understanding its
+  limitations. Some applied it where simpler, centralized systems would be
+  enough, missing the real value that decentralization can bring.
+reviewed: false

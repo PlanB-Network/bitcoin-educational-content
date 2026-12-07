@@ -1,9 +1,9 @@
-question: What steps must be completed before UmbrelOS can be installed?
+question: What step must be completed before umbrelOS can be installed?
 answer: Create a bootable USB key with the image
 wrong_answers:
-  - Compile Bitcoin core source code
-  - Formate the blockchain
+  - Compile Bitcoin Core source code
+  - Format the blockchain
   - Create an account on umbrel.com
 explanation: |
-  Installation begins by preparing a bootable USB key with UmbrelOS via Balena Etcher.
+  Installation begins by preparing a bootable USB key with umbrelOS via balenaEtcher.
 reviewed: true

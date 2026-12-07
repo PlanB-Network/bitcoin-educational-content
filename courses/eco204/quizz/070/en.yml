@@ -1,0 +1,9 @@
+question: "Which set of countries is named among the origins of the banknotes in the grid?"
+answer: "Germany, Hungary and Zimbabwe"
+wrong_answers:
+  - "Japan, Canada and Chile"
+  - "France, Spain and Norway"
+  - "Australia, India and Egypt"
+explanation: >-
+  The image caption mentions banknotes from Germany, Hungary, Zimbabwe and other countries.
+reviewed: false

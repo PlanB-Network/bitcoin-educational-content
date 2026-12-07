@@ -1,0 +1,11 @@
+question: Which file extension do JavaScript program files usually have?
+answer: '`.js`'
+wrong_answers:
+- '`.java`'
+- '`.jsx`'
+- '`.node`'
+explanation: >-
+  JavaScript programs are text files whose names usually end with the `.js`
+  extension, like `my_script.js` or `main.js`. These files are then executed
+  by a runtime such as NodeJS.
+reviewed: false

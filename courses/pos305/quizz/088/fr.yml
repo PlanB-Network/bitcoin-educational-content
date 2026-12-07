@@ -1,0 +1,9 @@
+question: "Quel terme fait partie des quatre termes clés de la révision du vocabulaire ?"
+answer: "Difficulty Target"
+wrong_answers:
+  - "Block Reward"
+  - "Longest Chain"
+  - "Change"
+explanation: >-
+  Les quatre termes clés sont Node, Mempool, Difficulty Target et Block. Les autres termes proposés font partie des termes supplémentaires discutés en groupe.
+reviewed: false

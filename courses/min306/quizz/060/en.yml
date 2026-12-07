@@ -1,0 +1,11 @@
+question: "What is KiCad?"
+answer: "An open-source PCB design and routing tool"
+wrong_answers:
+  - "A firmware flasher for ESP32 boards"
+  - "A Bitcoin mining pool software"
+  - "A 3D printer slicer for enclosures"
+explanation: >-
+  KiCad lets users place components on virtual boards and route the traces
+  connecting them. Being fully open source, it allows modifying and learning
+  from existing designs without licensing restrictions.
+reviewed: false

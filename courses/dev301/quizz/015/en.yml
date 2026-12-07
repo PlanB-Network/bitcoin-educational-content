@@ -1,0 +1,10 @@
+question: With one byte per color, how many bits does an RGB pixel use?
+answer: '24'
+wrong_answers:
+- '8'
+- '16'
+- '32'
+explanation: >-
+  RGB stores an intensity for red, green and blue. A common choice is one byte
+  per color, so a pixel occupies 8 + 8 + 8 = 24 bits.
+reviewed: false

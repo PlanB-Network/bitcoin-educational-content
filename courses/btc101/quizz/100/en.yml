@@ -1,4 +1,4 @@
-question: What is the role of a notary in the context of Bitcoin inheritance?
+question: What is the role of an estate attorney in the context of Bitcoin inheritance?
 answer: They ensure tax compliance.
 wrong_answers:
   - They manage your bitcoins after your death.
@@ -6,6 +6,6 @@ wrong_answers:
   - They secure your bitcoins in a safe.
 explanation: |
   In the context of Bitcoin inheritance, it is important to
-  discuss the inheritance of bitcoins with a notary to ensure
+  discuss the inheritance of bitcoins with an estate attorney to ensure
   tax compliance.
 reviewed: false

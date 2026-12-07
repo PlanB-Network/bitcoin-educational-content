@@ -1,0 +1,11 @@
+question: What does `fetch()` return in NodeJS?
+answer: A Promise that resolves to a `Response` object
+wrong_answers:
+- The response body as a string
+- A JSON object directly
+- A stream of buffers
+explanation: >-
+  `fetch()` takes a URL and makes an HTTP request. It returns a Promise
+  resolving to a `Response` object, whose body can then be read, for example
+  as a string with `response.text()`.
+reviewed: false

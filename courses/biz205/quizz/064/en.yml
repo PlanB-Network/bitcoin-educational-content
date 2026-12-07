@@ -1,0 +1,13 @@
+question: Which practical challenge of the Lightning Network does the lecture mention?
+answer: Nodes must be online to receive payments
+wrong_answers:
+- Every payment must wait for six block confirmations
+- Channels can only be opened between exchanges
+- Payments cannot be smaller than one bitcoin
+explanation: >-
+  Despite its improvements, the Lightning Network has challenges, such as the
+  requirement for nodes to be online to receive payments and the complexity of
+  channel management. Future developments such as client-side validation, RGB
+  and Taproot Assets aim to improve scalability, privacy and functionality
+  further.
+reviewed: false

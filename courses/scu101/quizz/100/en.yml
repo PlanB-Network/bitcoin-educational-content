@@ -1,0 +1,12 @@
+question: "For an encrypted Bitwarden export, the tutorial suggests keeping the USB stick at home and giving a paper copy of its password to a trusted friend. Why split them this way?"
+answer: "A thief of the USB stick cannot decrypt it, and the friend cannot read it without the stick"
+wrong_answers:
+  - "The friend can restore the vault online without needing the USB stick"
+  - "Bitwarden refuses to export a vault unless two people hold the password"
+  - "The USB stick decrypts itself automatically if the friend is nearby"
+explanation: >-
+  The export is encrypted with a password different from the master password.
+  Keeping the medium and the decryption password in separate places means that
+  stealing either one is not enough to read your credentials, while you can
+  still recover them yourself, independently of Bitwarden's servers.
+reviewed: false

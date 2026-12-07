@@ -1,0 +1,11 @@
+question: "Why must the screws holding the 3D adapter parts not be overtightened?"
+answer: "The part could deform and a screw could touch a capacitor"
+wrong_answers:
+  - "The fans would stop spinning because of the pressure"
+  - "The miner's case would no longer close properly"
+  - "The screws could cut the Ethernet cable behind them"
+explanation: >-
+  The adapters are screwed in until the screw head is flush with the 3D part.
+  Tightening too much could deform the part and bring one of the screws into
+  contact with a capacitor.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "How does the course run a second, independent Elements instance named e2?"
+answer: "By starting it with a different datadir, giving it its own blockchain copy and config"
+wrong_answers:
+  - "By running elementsd twice with the same datadir"
+  - "By creating a second wallet inside e1"
+  - "By connecting e1 to the Liquid main network"
+explanation: >-
+  Running the same commands with another datadir value starts a separate
+  instance with its own blockchain and config settings. With e1 and e2, the
+  course can transact assets between nodes and verify blinding across a local
+  network.
+reviewed: false

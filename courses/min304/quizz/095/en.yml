@@ -1,0 +1,11 @@
+question: "What result should you notice after replacing the main fans?"
+answer: "The miner makes much less noise"
+wrong_answers:
+  - "The miner produces much more hashrate"
+  - "The miner uses much more electricity"
+  - "The miner no longer needs a mining pool"
+explanation: >-
+  Replacing the fans changes the whole mechanical part of the miner, and the
+  main aim is to reduce noise so it can be used as a heater at home. Because
+  the new fans dissipate less heat, the performance is reduced in software.
+reviewed: false

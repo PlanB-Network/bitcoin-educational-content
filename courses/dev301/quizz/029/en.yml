@@ -1,0 +1,12 @@
+question: What is the main trade-off of a RISC architecture like ARM compared with x86?
+answer: It has fewer instructions, which can make software harder to write, but it is cheaper and uses less energy
+wrong_answers:
+- It has more instructions, which makes it faster but more expensive
+- It cannot run operating systems, but it is easier to program
+- It uses more energy, but it can run any program faster
+explanation: >-
+  ARM is a Reduced Instruction Set Computer, with a limited set of
+  instructions, which can make software harder to write and optimise. It is
+  cheaper to produce and consumes less energy, which suits smartphones and
+  long-lasting laptops; x86 is CISC and uses more energy.
+reviewed: false

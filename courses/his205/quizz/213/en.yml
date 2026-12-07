@@ -1,0 +1,12 @@
+question: What problem of voluntary insurance does the chapter link to the rise of the welfare state?
+answer: Adverse selection, as the sick subscribe while the healthy stay out
+wrong_answers:
+- Moral hazard, as insured people take more risks
+- The Cantillon effect, as insurers gain first from new money
+- Gresham's law, as bad policies drive out good ones
+explanation: >-
+  In a voluntary system, healthy people see little reason to pay, while those
+  who know they are sick have strong reasons to subscribe. The risk pool
+  becomes unsustainable. Making insurance compulsory rebalances it, and states
+  took on that role, leading to the modern welfare state.
+reviewed: false

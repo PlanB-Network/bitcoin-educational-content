@@ -1,0 +1,12 @@
+question: "What does the course mean by the \"reduced oversight\" of stablecoins?"
+answer: "Being cash-like, they involve fewer intermediaries, giving more freedom to move money"
+wrong_answers:
+  - "Their issuers are not subject to any law in any country"
+  - "Their reserves are never audited by anyone"
+  - "Their blockchains cannot be observed by the public"
+explanation: >-
+  Fiat currencies are subject to many regulations and restrictions.
+  Stablecoins are cash-like, so far fewer intermediaries are involved in a
+  transaction, which gives users greater freedom to direct their money where
+  they see fit, with less red tape.
+reviewed: false

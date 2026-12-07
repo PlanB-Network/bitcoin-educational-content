@@ -1,0 +1,11 @@
+question: "Which ASIC chip does the Bitaxe Max use?"
+answer: "The BM1397, from Bitmain's S17 series"
+wrong_answers:
+  - "The BM1366, from Bitmain's S19 series"
+  - "The BM1387, from Bitmain's S9 series"
+  - "The BM1368, from Bitmain's S21 series"
+explanation: >-
+  The Bitaxe Max is the first-generation implementation of the Bitaxe concept.
+  It uses the BM1397 chip originally developed for Bitmain's S17 miners and
+  delivers an estimated 300 to 400 gigahashes per second.
+reviewed: false

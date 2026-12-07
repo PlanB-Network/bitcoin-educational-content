@@ -1,0 +1,12 @@
+question: "Why does a home miner join a mining pool instead of mining alone?"
+answer: "Pooling hashrate gives a regular share of rewards instead of a very unlikely chance of finding a block"
+wrong_answers:
+  - "Pools allow a miner to skip the difficulty adjustment"
+  - "Pools pay the electricity bill of their members"
+  - "Solo mining is forbidden for machines like the Antminer S9"
+explanation: >-
+  Alone, a miner is only rewarded when it finds a block, competing against
+  every miner in the world. An S9 would need on average at least 471 years to
+  find a block. A pool combines the computing power of thousands of miners and
+  shares rewards according to each one's contribution.
+reviewed: false

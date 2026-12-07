@@ -1,0 +1,11 @@
+question: How does the course present Telegram's Aggressive Anti-Spam feature?
+answer: As an optional extra layer that automatically deletes suspicious messages
+wrong_answers:
+- As a mandatory setting for every public Bitcoin group
+- As a feature that blocks all new members for a full day
+- As a paid feature reserved for supergroups
+explanation: >-
+  Within the Administrators section, Aggressive Anti-Spam automatically
+  deletes suspicious messages. The course notes it is not always necessary but
+  can add an extra layer of protection, alongside member approval.
+reviewed: false

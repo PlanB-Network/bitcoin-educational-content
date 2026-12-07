@@ -1,0 +1,11 @@
+question: "Which nodes can issue their own assets on an Elements network?"
+answer: "Any node on the network"
+wrong_answers:
+  - "Only the Block Signers"
+  - "Only the node that created the chain"
+  - "Only nodes approved by the Watchmen"
+explanation: >-
+  Issued Assets let multiple asset types be issued and transferred between
+  participants, and any node can issue its own assets. They may represent
+  vouchers, coupons, currencies, bonds, shares and similar items.
+reviewed: false

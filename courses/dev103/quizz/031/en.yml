@@ -1,0 +1,11 @@
+question: 'Given `const cat = { name: "Whiskers", age: 3 }`, which line throws an error?'
+answer: '`cat = 5`'
+wrong_answers:
+- '`cat.age = 5`'
+- '`cat.name = "Tom"`'
+- '`console.log(cat.age)`'
+explanation: >-
+  `const` does not stop you from changing the data an object contains. It only
+  stops you from reassigning the whole variable, so `cat = 5` throws an error
+  while changing a property works.
+reviewed: false

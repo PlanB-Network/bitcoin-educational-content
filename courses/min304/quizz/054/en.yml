@@ -1,0 +1,13 @@
+question: "Why does the radiator/server model face problems that a Bitcoin miner used as a heater does not?"
+answer: "Server demand is unrelated to heating needs, whereas a miner can be switched on or off at any time without harming the network"
+wrong_answers:
+  - "Servers produce less heat per kilowatt than miners do"
+  - "Servers need cold weather to work, whereas miners work in any climate"
+  - "Servers cannot be placed in homes because they make too much noise"
+explanation: >-
+  Companies placing servers in homes cannot use their computing power
+  flexibly, since server demand does not follow heating needs, and home
+  bandwidth is limited. Bitcoin's difficulty adjusts to the total hashrate, so
+  a miner can be turned on or off at any moment without affecting the network,
+  and is still rewarded for its share, however small.
+reviewed: false

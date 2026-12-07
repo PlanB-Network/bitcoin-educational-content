@@ -1,0 +1,11 @@
+question: What is the cost of relying heavily on swap memory?
+answer: Programs become slow, since storage is much slower to read and write than RAM
+wrong_answers:
+- Data in swap is lost when the computer restarts
+- Swap disables the virtual memory of every process
+- Swap stops the computer from hibernating
+explanation: >-
+  Swap reserves part of the storage device as extra memory when RAM is getting
+  full, so the system keeps running. But storage is much slower than RAM, so
+  constant swapping makes programs slow and unresponsive.
+reviewed: false

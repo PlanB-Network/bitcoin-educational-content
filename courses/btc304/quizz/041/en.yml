@@ -1,0 +1,11 @@
+question: What does the bot's /rules command do?
+answer: It displays the community guidelines
+wrong_answers:
+- It bans members who break the rules
+- It lists the community's social networks
+- It shares the link to join the group
+explanation: >-
+  The /rules command displays your community guidelines so that any member can
+  read them at any time. Other commands like /link and /networks share the
+  group link and social networks.
+reviewed: false

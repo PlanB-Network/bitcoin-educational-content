@@ -1,0 +1,11 @@
+question: According to Adam Gibson, why does running your own node improve privacy?
+answer: You do not rely on external nodes that could track your transactions and balance
+wrong_answers:
+- Your node hides your transactions from the blockchain
+- Your node encrypts every transaction you send
+- Your node changes your addresses automatically
+explanation: >-
+  Running your own node means you verify transactions yourself and do not
+  depend on external nodes. Those third-party nodes could compromise your
+  privacy by tracking your transactions and wallet balance.
+reviewed: false

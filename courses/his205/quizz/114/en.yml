@@ -1,0 +1,13 @@
+question: How does the monetary premium proposal reconcile debt-money and commodity-money theories?
+answer: It explains the value of both by monetary demand, while accepting that their emergence differs
+wrong_answers:
+- It shows that gold's value comes only from its industrial use
+- It proves that all money was first imposed by an authority
+- It treats fiat money as a commodity whose use value is paper
+explanation: >-
+  In terms of value, gold and fiat are not fundamentally different: most of
+  gold's value is monetary premium, and fiat's use value is just zero.
+  Emergence still differs: Mises' regression theorem says use value can start
+  monetization, while debt-money is imposed. The monetary premium unifies the
+  explanation of value, not of origin.
+reviewed: false

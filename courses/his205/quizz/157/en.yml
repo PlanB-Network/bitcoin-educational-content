@@ -1,0 +1,12 @@
+question: Why did Aurelian's reform accelerate inflation instead of stopping it?
+answer: He re-marked existing low-purity coins with a higher face value, artificially raising their nominal value
+wrong_answers:
+- He doubled the silver content of new coins, causing a shortage of metal
+- He abolished all price controls set by earlier emperors
+- He replaced silver coins with gold, which ordinary people could not use
+explanation: >-
+  Aurelian recalled existing low-purity coins and stamped them with a new
+  mark, XXI, indicating a higher face value. Fixing the value of existing
+  coins at a higher level was itself inflationary. Inflation jumped to about
+  20% a year, from around 3 to 4% before.
+reviewed: false

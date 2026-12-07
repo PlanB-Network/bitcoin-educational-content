@@ -1,0 +1,11 @@
+question: What can you suggest to a municipal library that has no books on Bitcoin?
+answer: Acquiring a few books from a pre-selected list
+wrong_answers:
+- Hosting the community's meetups every month
+- Removing books that criticize Bitcoin
+- Accepting bitcoin for its late fees
+explanation: >-
+  You can visit local municipal libraries. If they have Bitcoin books, ask
+  about round tables; if not, suggest they acquire a few books from a
+  pre-selected list, with Konsensus Network as a source of inspiration.
+reviewed: false

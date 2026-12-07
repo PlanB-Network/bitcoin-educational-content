@@ -1,0 +1,11 @@
+question: How are payments routed privately across several Lightning nodes?
+answer: With onion routing, using encrypted packets sent through multiple nodes
+wrong_answers:
+- By broadcasting the full route to all nodes
+- By sending each payment through a single central hub
+- By publishing the payment on-chain before routing
+explanation: >-
+  Lightning payments use onion routing: the sender creates encrypted packets
+  that travel through multiple nodes, each only seeing what it needs. HTLCs
+  secure the payment along the way.
+reviewed: false

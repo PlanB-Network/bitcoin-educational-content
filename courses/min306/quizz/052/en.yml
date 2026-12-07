@@ -1,0 +1,11 @@
+question: "Low power draw with a very low requested voltage, such as 100 millivolts, points to which component?"
+answer: "The U9 buck converter"
+wrong_answers:
+  - "The ESP32 microcontroller"
+  - "The Wi-Fi antenna"
+  - "The fan controller"
+explanation: >-
+  When the ASIC does not receive adequate voltage, the problem typically lies
+  with U9, the buck converter that provides the precise voltage regulation the
+  ASIC needs.
+reviewed: false

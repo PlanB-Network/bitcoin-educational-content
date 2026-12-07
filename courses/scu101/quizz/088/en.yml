@@ -1,0 +1,12 @@
+question: "What advantage does Authy offer over Google Authenticator or Microsoft Authenticator, according to the tutorial?"
+answer: "It can synchronize your 2FA tokens across several devices and keep an encrypted backup"
+wrong_answers:
+  - "It uses a different protocol from TOTP that cannot be intercepted"
+  - "It sends the 6-digit codes by SMS so that no app is needed"
+  - "It works on accounts that do not support two-factor authentication"
+explanation: >-
+  All these apps use the same TOTP protocol, so they work in a similar way.
+  Authy stands out because it can synchronize your tokens across multiple
+  devices and store an encrypted backup online, so losing or changing your
+  phone does not mean losing access to your codes.
+reviewed: false

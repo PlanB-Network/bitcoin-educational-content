@@ -1,0 +1,11 @@
+question: "For a single-chip device, which boot log message confirms the mining hardware is connected?"
+answer: "detected one ASIC chip"
+wrong_answers:
+  - "Welcome to the pool"
+  - "ASIC voltage set to 5 volts"
+  - "Wi-Fi password accepted"
+explanation: >-
+  After the welcome message and initialization steps, the ASIC detection
+  message is one of the most important indicators. For a single-chip device it
+  should report that one ASIC chip was detected.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "After changing the fan and frequency settings in AxeOS, nothing seems different. What is missing?"
+answer: "Saving the settings and restarting the device"
+wrong_answers:
+  - "Running a factory flash to apply them"
+  - "Reconnecting the device to the Wi-Fi network"
+  - "Waiting for the pool to approve the change"
+explanation: >-
+  All configuration changes in AxeOS require saving and a device restart to
+  take effect. This avoids partial configuration states that could affect
+  mining performance.
+reviewed: false

@@ -1,0 +1,10 @@
+question: How many bits does a byte contain in modern computers?
+answer: '8'
+wrong_answers:
+- '4'
+- '16'
+- '10'
+explanation: >-
+  There was a lot of debate about how many bits a byte should contain, but
+  modern technology has converged on 8 bits per byte.
+reviewed: false

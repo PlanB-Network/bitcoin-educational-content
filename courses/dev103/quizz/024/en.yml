@@ -1,0 +1,12 @@
+question: In `for (let i = 0; i < 3; i = i + 1)`, what does the third part `i = i + 1` do?
+answer: It runs after each execution of the block, increasing the counter
+wrong_answers:
+- It runs once before the loop starts
+- It is the condition checked before each execution
+- It runs only when the loop ends
+explanation: >-
+  A bounded loop takes three parts separated by semicolons: a declaration that
+  runs first, a condition that must be true for the block to run, and code
+  that runs after each execution of the block. Here the counter grows by 1
+  each time until `i < 3` becomes false.
+reviewed: false

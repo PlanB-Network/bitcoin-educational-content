@@ -1,0 +1,11 @@
+question: In the airport pickup example, what security function does the shared secret code serve?
+answer: It authenticates both parties and prevents imposters
+wrong_answers:
+- It encrypts the passenger's luggage information
+- It proves the driver has a valid license
+- It speeds up passport control
+explanation: >-
+  The driver and passenger share a secret code agreed in advance. Exchanging
+  it authenticates them to each other, a simple but effective measure that
+  stops an imposter from deceiving either party.
+reviewed: false

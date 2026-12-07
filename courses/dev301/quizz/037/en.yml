@@ -1,0 +1,11 @@
+question: What are the small programs run mostly on GPUs called?
+answer: Shaders
+wrong_answers:
+- Drivers
+- Kernels
+- Opcodes
+explanation: >-
+  GPUs are used mostly to execute small programs called shaders, written in
+  shader languages such as HLSL or GLSL and then compiled and passed to the
+  graphics card's driver.
+reviewed: false

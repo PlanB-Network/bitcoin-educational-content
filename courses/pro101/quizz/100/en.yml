@@ -1,0 +1,9 @@
+question: "Who gives insight into Joinmarket in this chapter?"
+answer: "Adam Gibson"
+wrong_answers:
+  - "Satoshi Nakamoto"
+  - "Andreas Antonopoulos"
+  - "Hal Finney"
+explanation: >-
+  The chapter is a talk by Adam Gibson on Joinmarket.
+reviewed: false

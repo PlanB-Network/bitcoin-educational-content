@@ -1,0 +1,11 @@
+question: "For which kind of asset is reissuing or destroying amounts likely to be needed?"
+answer: "An asset without a fixed supply, such as gold held in a vault"
+wrong_answers:
+  - "An asset with a fixed supply cap"
+  - "The fee asset of the network only"
+  - "An asset that was issued blinded"
+explanation: >-
+  When an asset represents something whose quantity changes, such as gold
+  moving in and out of a vault, its supply must be adjusted. Reissuance and
+  destruction keep the on-chain supply in line with the underlying asset.
+reviewed: false

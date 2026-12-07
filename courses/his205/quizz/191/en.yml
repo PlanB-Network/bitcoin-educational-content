@@ -1,0 +1,12 @@
+question: What did Executive Order 6102 of 1933 do in the United States?
+answer: It seized privately held gold and gold certificates
+wrong_answers:
+- It created the Federal Reserve System
+- It ended the convertibility of dollars for foreign central banks
+- It fixed the gold price at $20.67 an ounce for the first time
+explanation: >-
+  Executive Order 6102 led to the seizure of all privately held gold and gold
+  certificates, exchanged at $20.67 per ounce. Holding gold became illegal,
+  with heavy prison sentences. The Federal Reserve dates from 1913, and the
+  end of convertibility for central banks from 1971.
+reviewed: false

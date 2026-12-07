@@ -1,0 +1,11 @@
+question: Why does the same virtual address in two processes usually not reach the same physical memory?
+answer: The kernel gives each process its own page tables, so the MMU maps its addresses differently
+wrong_answers:
+- Each process runs on a separate physical CPU
+- The kernel copies all memory between processes on every switch
+- Virtual addresses are randomly reassigned at every instruction
+explanation: >-
+  When the kernel schedules a process, it loads that process's page-table root
+  into the MMU. The same virtual address can then point to different physical
+  pages, or to nothing, which isolates processes from each other.
+reviewed: false

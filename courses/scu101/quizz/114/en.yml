@@ -1,0 +1,12 @@
+question: "According to the interview, what are security vulnerabilities often the result of?"
+answer: "Human negligence, such as default passwords like \"admin\""
+wrong_answers:
+  - "Highly sophisticated attacks by state agencies"
+  - "Hardware defects in recent computers"
+  - "The use of open-source software"
+explanation: >-
+  The interview stresses that sophisticated attacks are not always necessary.
+  Simple practices, such as keeping default passwords like "admin" or writing
+  administrator passwords in source code, are enough to compromise security.
+  Many vulnerabilities come from human negligence.
+reviewed: false

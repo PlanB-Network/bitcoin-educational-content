@@ -1,0 +1,11 @@
+question: "What was the consequence of coin clipping?"
+answer: "It reduced the precious metal in coins while keeping their face value, an early form of currency devaluation"
+wrong_answers:
+  - "It made coins easier to carry over long distances"
+  - "It allowed coins to be divided into smaller units for small purchases"
+  - "It made it impossible to counterfeit coins"
+explanation: >-
+  Individuals and governments clipped portions of coins to reduce their weight
+  of precious metal while trying to keep their original face value. This led
+  to the first form of currency devaluation, leading to inflation.
+reviewed: false

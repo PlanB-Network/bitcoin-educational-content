@@ -1,0 +1,11 @@
+question: "Why would you add a trading partner's universe to your federation?"
+answer: "To access the asset data and proofs needed to complete transfers with them"
+wrong_answers:
+  - "To let them spend your assets without your signature"
+  - "To merge both nodes' Lightning channels into one"
+  - "To avoid paying any on-chain fee on future trades"
+explanation: >-
+  Asset exchanges are a common use case where each party needs the other's
+  asset data for verification and transfers. Connecting to the partner's
+  universe gives access to the relevant asset data and proofs.
+reviewed: false

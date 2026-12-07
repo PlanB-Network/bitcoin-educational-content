@@ -1,0 +1,11 @@
+question: What makes the Genesis Block unique among Bitcoin blocks?
+answer: It has no predecessor
+wrong_answers:
+- It contains no transactions
+- It was mined without proof-of-work
+- It stores the full UTXO set
+explanation: >-
+  Each block has a header containing data such as the previous block's hash,
+  linking it to the chain. The Genesis Block is the first block, so it has no
+  predecessor to reference.
+reviewed: false

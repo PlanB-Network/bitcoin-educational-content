@@ -1,0 +1,11 @@
+question: How do you get only the arguments the user passed to your script?
+answer: '`process.argv.slice(2)`'
+wrong_answers:
+- '`process.argv.slice(1)`'
+- '`process.argv[2]`'
+- '`process.args()`'
+explanation: >-
+  Since the first two items of `process.argv` are the Node path and the script
+  path, slicing from index 2 keeps only the user's arguments. `process.argv`
+  is a normal array, so `.slice()` works on it.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Which repository inspired the approach of the Run LITD repository?"
+answer: "Alex Bosworth's Run LND repository"
+wrong_answers:
+  - "The Polar project repository"
+  - "The Bitcoin Core repository"
+  - "The Lightning Terminal web repository"
+explanation: >-
+  The approach draws on established methodologies, particularly Alex
+  Bosworth's Run LND repository. It gives detailed instructions for specific
+  setups, such as full archival nodes with external blockchain storage.
+reviewed: false

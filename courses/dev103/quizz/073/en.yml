@@ -1,0 +1,10 @@
+question: After `mySet.add(1)`, `mySet.add(2)` and `mySet.add(2)`, how many values does the set hold?
+answer: '2'
+wrong_answers:
+- '3'
+- '1'
+- 0, because a duplicate causes an error
+explanation: >-
+  A `Set` stores values only, and each value must be unique. Adding 2 a second
+  time is simply ignored, so the set keeps the values 1 and 2.
+reviewed: false

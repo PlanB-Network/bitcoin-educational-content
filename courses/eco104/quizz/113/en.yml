@@ -1,0 +1,12 @@
+question: "Why does a lack of property rights make it hard for women to start businesses or access credit?"
+answer: "Without owning land or other assets, they have no collateral to offer"
+wrong_answers:
+  - "Banks only lend to people who already have a business"
+  - "Property owners are banned from borrowing money"
+  - "Credit can only be obtained with bitcoin as collateral"
+explanation: >-
+  There are still 75 nations where women do not have property rights, limiting
+  their ability to own land or other assets. Without such assets, they have no
+  collateral, which makes starting a business or obtaining credit very
+  difficult.
+reviewed: false

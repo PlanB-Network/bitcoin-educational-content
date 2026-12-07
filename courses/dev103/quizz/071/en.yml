@@ -1,0 +1,11 @@
+question: Which method adds an entry to a `Map`?
+answer: '`myMap.set(key, value)`'
+wrong_answers:
+- '`myMap.add(key, value)`'
+- '`myMap.push(key, value)`'
+- '`myMap.put(key, value)`'
+explanation: >-
+  Entries are added to a map with `set(key, value)` and read back with
+  `get(key)`. The `has`, `delete` and `clear` methods check for, remove and
+  empty the entries.
+reviewed: false

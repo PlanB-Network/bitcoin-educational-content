@@ -1,0 +1,12 @@
+question: Why is the claim that bitcoin is not a monnaie because it is not a national currency a semantic error?
+answer: It confuses monnaie as national currency with monnaie in the broad sense of money
+wrong_answers:
+- It confuses monnaie with devise, which only applies to foreign units
+- It confuses monnaie with argent, which only means banknotes
+- It confuses the euro with the currencies it replaced
+explanation: >-
+  French monnaie can mean both a national currency and money in general.
+  Arguing that bitcoin is not monnaie because no state issues it mixes the two
+  senses. In the broader sense, bitcoin functions as a medium of exchange and
+  can be considered money.
+reviewed: false

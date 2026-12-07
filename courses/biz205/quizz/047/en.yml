@@ -1,0 +1,12 @@
+question: What misconception about proof-of-stake does the lecture point out?
+answer: That it is inherently cheaper than proof-of-work, when both incur costs to secure the network
+wrong_answers:
+- That it is more decentralized because anyone can mine with a laptop
+- That it was invented before proof-of-work
+- That it uses no cryptography at all
+explanation: >-
+  Many assume proof-of-stake is inherently cheaper than proof-of-work. The
+  lecture points out that both mechanisms incur energy costs, which are
+  essential for maintaining network security, so this has to be understood to
+  judge their long-term viability.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Que cette session vise-t-elle à vous faire comprendre ?"
+answer: "La mission, les produits et l'écosystème de Breez"
+wrong_answers:
+  - "Comment miner un bloc Bitcoin"
+  - "Comment configurer un portefeuille matériel"
+  - "Comment faire tourner un nœud Bitcoin complet"
+explanation: >-
+  La session présente Breez : sa mission, ses produits et son écosystème.
+reviewed: false

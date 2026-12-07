@@ -1,0 +1,12 @@
+question: "Why does native asset issuance on Liquid avoid a major weakness of EVM-based chains?"
+answer: "Assets are handled by the protocol, so there is no smart contract to audit for each asset"
+wrong_answers:
+  - "Each asset gets its own separate blockchain"
+  - "Assets can only be issued by Blockstream"
+  - "Issued assets cannot be transferred between users"
+explanation: >-
+  On Liquid, issuance and transfers are handled natively, so any wallet that
+  supports one asset supports all of them. This removes the need to audit a
+  new smart contract for every asset, a recurring pain point on EVM-based
+  chains.
+reviewed: false

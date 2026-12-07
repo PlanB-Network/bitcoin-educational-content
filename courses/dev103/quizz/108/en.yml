@@ -1,0 +1,11 @@
+question: Why could JavaScript in the browser not easily access the file system?
+answer: Browsers run code from many sources, so they are sandboxed from the operating system
+wrong_answers:
+- JavaScript had no way to represent text data
+- The V8 engine was only available on Linux
+- File access was reserved for Java applets by law
+explanation: >-
+  Browsers execute code fetched from millions of sources and can easily meet
+  malware, so they are sandboxed from the rest of the operating system. This
+  limited what kind of applications JavaScript could build.
+reviewed: false

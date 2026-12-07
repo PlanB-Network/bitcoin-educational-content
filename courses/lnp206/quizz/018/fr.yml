@@ -1,0 +1,9 @@
+question: "Quelle est la dernière étape de la configuration de l'environnement ?"
+answer: "Vérifier la configuration du SDK"
+wrong_answers:
+  - "Cloner le dépôt"
+  - "Installer les dépendances"
+  - "Écrire le premier paiement"
+explanation: >-
+  La liste se termine par la vérification de la configuration du SDK, après le clonage, l'installation des dépendances et la configuration de l'environnement.
+reviewed: false

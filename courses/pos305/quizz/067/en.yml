@@ -1,0 +1,11 @@
+question: "Why does BTCPay Server warn against using the Pay Button for e-commerce?"
+answer: "The user can modify order-relevant information, so the Greenfield API should be used instead"
+wrong_answers:
+  - "The Pay Button can only receive Lightning payments"
+  - "The Pay Button cannot be embedded in a website"
+  - "The Pay Button charges an extra fee per order"
+explanation: >-
+  The Pay Button is meant for tips and donations. Because users can tamper
+  with order-relevant data, e-commerce should rely on the Greenfield API, and
+  a separate store is recommended before using the button.
+reviewed: false

@@ -5,5 +5,5 @@ wrong_answers:
   - Lack of aggregation
   - Excessive size of signatures
 explanation: |
-  SegWit corrected the malleability of ECDSA signatures, enabling uses such as the Lightning Network.
+  SegWit neutralized the effect of ECDSA signature malleability on the transaction identifier for SegWit inputs, enabling uses such as the Lightning Network.
 reviewed: false

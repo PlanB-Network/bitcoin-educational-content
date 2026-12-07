@@ -1,0 +1,11 @@
+question: What are signals best used for?
+answer: Simple control events, like asking a process to stop or pause
+wrong_answers:
+- Transferring large amounts of data
+- Sharing memory pages between processes
+- Storing messages until a receiver reads them
+explanation: >-
+  A signal is an asynchronous event delivered by the kernel, such as the
+  interruption sent when you press Ctrl+C. Signals are small and limited,
+  meant to interrupt normal execution rather than carry bulk data.
+reviewed: false

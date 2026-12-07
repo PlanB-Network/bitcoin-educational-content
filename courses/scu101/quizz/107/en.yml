@@ -1,0 +1,12 @@
+question: "What does the 3-2-1 backup strategy consist of?"
+answer: "Three copies of your files, on at least two types of media, with at least one copy offsite"
+wrong_answers:
+  - "Three passwords, two encryption keys and one recovery email"
+  - "Three cloud providers, two computers and one encrypted USB stick at home"
+  - "Three backups a day, kept for two weeks, on one external hard drive"
+explanation: >-
+  The 3-2-1 strategy means keeping three copies of your files, saved on at
+  least two different types of media, with at least one copy kept outside your
+  home or business. The offsite copy protects against local disasters such as
+  fires or floods.
+reviewed: false

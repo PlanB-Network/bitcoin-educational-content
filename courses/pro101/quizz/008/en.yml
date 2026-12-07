@@ -1,0 +1,11 @@
+question: What trade-off do Simplified Payment Verification (SPV) nodes make compared to full nodes?
+answer: They allow lighter participation at the cost of some security
+wrong_answers:
+- They offer more security but require more storage
+- They mine blocks but do not relay transactions
+- They store the full chain but skip signature checks
+explanation: >-
+  Running a full node is essential for decentralization and security. SPV
+  nodes let users participate with fewer resources, but they give up some of
+  the security that full validation provides.
+reviewed: false

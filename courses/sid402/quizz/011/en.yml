@@ -1,0 +1,11 @@
+question: "Which program sends RPC commands to elementsd from the command line?"
+answer: "elements-cli"
+wrong_answers:
+  - "elements-qt"
+  - "elementsd"
+  - "bitcoind"
+explanation: >-
+  elements-cli is the client that sends Remote Procedure Call commands to
+  elementsd. It can query balances, examine transactions or blocks and
+  broadcast new transactions.
+reviewed: false

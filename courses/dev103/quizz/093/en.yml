@@ -1,0 +1,11 @@
+question: What is the main advantage of async/await over chaining `.then()` calls?
+answer: Asynchronous code can be written top to bottom, like a regular step-by-step program
+wrong_answers:
+- It makes asynchronous operations finish faster
+- It removes the need for Promises entirely
+- It runs every step in parallel
+explanation: >-
+  async/await lets you write asynchronous code that looks like synchronous
+  code. The `process` function awaits each step in turn and reads like a
+  normal program, while still behaving asynchronously.
+reviewed: false

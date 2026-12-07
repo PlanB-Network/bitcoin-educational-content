@@ -1,0 +1,12 @@
+question: "A cash payment cannot be cancelled once made, just as a Bitcoin transaction cannot be altered once recorded. Which characteristic is this, and which function of money does it support?"
+answer: "Immutability, which supports money's role as a store of value"
+wrong_answers:
+  - "Portability, which supports money's role as a medium of exchange"
+  - "Fungibility, which supports money's role as a unit of account"
+  - "Divisibility, which supports money's role as a unit of account"
+explanation: >-
+  The course lists durability, scarcity and immutability as the
+  characteristics of a store of value. Immutability means a transaction cannot
+  be reversed or altered once made, so the value of the money is not subject
+  to arbitrary changes or manipulations.
+reviewed: false

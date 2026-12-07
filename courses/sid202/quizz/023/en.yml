@@ -1,0 +1,11 @@
+question: "After importing e2's private key into e1, why can e1 still not see the transaction amounts?"
+answer: "Viewing amounts requires the blinding key, which is separate from the private key"
+wrong_answers:
+  - "Private keys cannot be imported between nodes"
+  - "e1 must first wait for 101 confirmations"
+  - "The amounts are deleted once the transaction confirms"
+explanation: >-
+  Even with e2's private key, e1 shows 0 as the amount because it lacks the
+  blinding key. Only after e2 exports its blinding key with dumpblindingkey
+  and e1 imports it does the real value appear.
+reviewed: false

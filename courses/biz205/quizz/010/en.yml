@@ -1,0 +1,12 @@
+question: What concept did coinage introduce into monetary systems?
+answer: Delegated verification of a metal's purity and weight
+wrong_answers:
+- The ability to create money without any metal
+- Interest paid on deposits held in temples
+- Anonymous transfers between distant cities
+explanation: >-
+  With coinage, individuals no longer had to check the purity and weight of
+  gold themselves. Trusted entities such as temples and governments stamped
+  coins to certify their authenticity, which the chapter calls delegated
+  verification.
+reviewed: false

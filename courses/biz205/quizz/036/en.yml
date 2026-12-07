@@ -1,0 +1,12 @@
+question: Why do maximalists consider altcoins unnecessary even when they claim innovations?
+answer: Any real innovation could be implemented on Bitcoin without a separate token
+wrong_answers:
+- Altcoins innovate too slowly to ever catch up with Bitcoin
+- Altcoins are illegal in most countries
+- Altcoins cannot run on the internet's TCP/IP protocol
+explanation: >-
+  Maximalists view altcoins as clones of Bitcoin or scams that enrich their
+  creators. They argue that any innovation altcoins claim to bring could be
+  better implemented on Bitcoin's existing infrastructure, without creating a
+  new token.
+reviewed: false

@@ -1,0 +1,10 @@
+question: Who signed Executive Order 6102, and when?
+answer: Franklin Roosevelt, on April 5, 1933
+wrong_answers:
+- Herbert Hoover, on October 29, 1929
+- Richard Nixon, on August 15, 1971
+- Woodrow Wilson, on December 23, 1913
+explanation: >-
+  On April 5, 1933, Franklin Roosevelt, the 32nd President of the United
+  States, signed Executive Order 6102.
+reviewed: false

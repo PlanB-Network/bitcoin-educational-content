@@ -1,0 +1,11 @@
+question: How does the course recommend setting the date of the first meetup?
+answer: Create a poll about ten days ahead with several days and times
+wrong_answers:
+- Pick the date yourself and announce it the day before
+- Use the same date as the nearest community's meetup
+- Wait for a bar to propose a date that suits it
+explanation: >-
+  Rather than picking the date alone, a poll about ten days in advance with
+  several options lets you use the votes to maximize attendance. It also
+  builds excitement and makes the best use of your time.
+reviewed: false

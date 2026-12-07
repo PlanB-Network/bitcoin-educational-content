@@ -1,0 +1,12 @@
+question: What does glibc provide to user-space programs on Linux?
+answer: Basic building blocks like I/O, memory allocation and wrappers around system calls
+wrong_answers:
+- The kernel's process scheduler
+- The bootloader's menu of kernels
+- The file system's on-disk format
+explanation: >-
+  glibc, the GNU C library, provides input and output functions, memory
+  allocation, string handling and thin wrappers around system calls. Almost
+  every user-space program depends on it, so it is one of the first shared
+  libraries loaded.
+reviewed: false

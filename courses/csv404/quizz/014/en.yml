@@ -1,0 +1,13 @@
+question: "In the Universe model, what is a federation from the point of view of a client?"
+answer: "A set of trusted universe servers from which it accepts asset information and proofs"
+wrong_answers:
+  - "A single central server that validates every Taproot asset transfer"
+  - "A group of miners that agree to include asset transactions in blocks"
+  - "A list of Lightning channels that can route Taproot assets"
+explanation: >-
+  Each client defines its own federation, the universe servers it trusts for
+  asset information and proof data. Federation members periodically
+  synchronize newly created assets and completed transfers, which brings
+  redundancy and better data availability while letting users choose their
+  sources.
+reviewed: false

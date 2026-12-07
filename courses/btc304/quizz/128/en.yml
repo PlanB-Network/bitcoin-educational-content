@@ -1,0 +1,11 @@
+question: How many stickers does the course suggest ordering at first?
+answer: Around 100
+wrong_answers:
+- Around 10
+- Around 1,000
+- Around 5,000
+explanation: >-
+  A thousand stickers may cost 100 to 250 euros and is a lot to hand out. It
+  is usually better to start with around 100 to make sure you can distribute
+  them all.
+reviewed: false

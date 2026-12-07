@@ -1,0 +1,11 @@
+question: "What does a WIFI/Ethernet bridge do in this setup?"
+answer: "It picks up the Wi-Fi signal from your router and passes it to the ASIC through an Ethernet cable"
+wrong_answers:
+  - "It converts the ASIC's power supply from 220V to 12V"
+  - "It encrypts the connection between the ASIC and the mining pool"
+  - "It lets several ASICs share the same hashboards"
+explanation: >-
+  The bridge retrieves the Wi-Fi signal from your router and transmits it to
+  the ASIC via Ethernet. This way the ASIC can be connected to the network
+  through Wi-Fi, without running a cable all the way to the router.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Which parameter makes an Elements chain require a multisignature to create valid blocks?"
+answer: "signblockscript"
+wrong_answers:
+  - "fedpegscript"
+  - "validatepegin"
+  - "assetdir"
+explanation: >-
+  The signblockscript parameter sets how many federation members must sign a
+  proposed block. It can be added to the config file or passed to the node at
+  startup.
+reviewed: false

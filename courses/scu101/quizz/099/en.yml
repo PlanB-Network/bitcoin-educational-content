@@ -1,0 +1,12 @@
+question: "In KeePass, what happens to a password you copy by double-clicking on it?"
+answer: "It stays in the clipboard for a short time, 12 seconds by default, then is cleared"
+wrong_answers:
+  - "It is automatically sent to the website you visited last"
+  - "It is permanently saved in a text file on your desktop"
+  - "It is deleted from the database to prevent reuse"
+explanation: >-
+  Double-clicking a password in KeePass copies it to the clipboard for 12
+  seconds by default, giving you time to paste it on the website. The
+  clipboard is then cleared, so the password does not linger; this duration
+  can be adjusted in the security options.
+reviewed: false

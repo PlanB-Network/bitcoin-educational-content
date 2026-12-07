@@ -1,0 +1,9 @@
+question: "À quelle date se tient le cours sur le SDK Breez Nodeless ?"
+answer: "Le 6 décembre 2025"
+wrong_answers:
+  - "Le 6 décembre 2024"
+  - "Le 6 novembre 2025"
+  - "Le 6 janvier 2026"
+explanation: >-
+  Les informations pratiques indiquent le 6 décembre 2025, de 10h00 à 15h00.
+reviewed: false

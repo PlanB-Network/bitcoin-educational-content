@@ -1,0 +1,11 @@
+question: "In a federated peg-out, what happens to the asset on the sidechain when funds are released on the main chain?"
+answer: "The corresponding amount is destroyed on the sidechain"
+wrong_answers:
+  - "It is frozen until the user pegs in again"
+  - "It is sent to the Watchmen as a fee"
+  - "It remains on the sidechain as a backup"
+explanation: >-
+  For a peg-out, Watchmen verify the sidechain transaction and a threshold of
+  them sign the main chain transaction. The corresponding sidechain amount is
+  destroyed, keeping the total supply consistent across both chains.
+reviewed: false

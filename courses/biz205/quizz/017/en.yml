@@ -1,0 +1,12 @@
+question: Why does proof-of-work deter attackers from altering a past block?
+answer: They would have to redo the proof-of-work for all subsequent blocks
+wrong_answers:
+- They would need the private key of every miner on the network
+- They would have to obtain approval from the developers
+- They would need to decrypt every transaction in the block
+explanation: >-
+  Proof-of-work requires miners to spend energy to solve a hash puzzle for
+  each block. Changing any part of the chain would require recalculating the
+  proof-of-work for every block that follows, which the chapter describes as
+  computationally impossible.
+reviewed: false

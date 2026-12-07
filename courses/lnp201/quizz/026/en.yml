@@ -1,4 +1,4 @@
-question: Which channel closing method is the most economical and fast?
+question: Which channel closing method is the fastest and most economical?
 answer: Cooperative closure
 wrong_answers:
   - Forced closure

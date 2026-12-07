@@ -1,0 +1,11 @@
+question: "What problem does USDt solve for Esther's HR agency in Nigeria?"
+answer: "Paying people in many countries without needing to use each one's national currency"
+wrong_answers:
+  - "Paying Nigerian taxes faster than through banks"
+  - "Hiring employees without checking their identity"
+  - "Avoiding the need to pay salaries every month"
+explanation: >-
+  The agency pays many people in different countries and cannot pay each of
+  them in their national currency. With USDt, it can pay everyone wherever
+  they work, and each person can exchange the USDt themselves when they want.
+reviewed: false

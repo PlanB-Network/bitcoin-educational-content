@@ -1,0 +1,11 @@
+question: "How must a Bitaxe be connected to enter bootloader mode for flashing?"
+answer: "Hold the boot button, then connect the USB-C cable"
+wrong_answers:
+  - "Connect the USB-C cable, then press the boot button twice"
+  - "Connect the power supply, then unplug the fan"
+  - "Press the reset button while the device is mining"
+explanation: >-
+  Pressing and holding the boot button before plugging in the USB-C cable puts
+  the device in bootloader mode. Plugging the cable first starts the device
+  normally and the installer cannot communicate with it.
+reviewed: false

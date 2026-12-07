@@ -3,7 +3,7 @@ answer: To host your publications locally
 wrong_answers:
   - To check Bitcoin transactions
   - To create Nostr channels with your contacts
-  - To create local backup of Nostr blockchain 
+  - To create a local backup of the Nostr blockchain
 explanation: |
   A Nostr relay on Umbrel enables data to be hosted locally, guaranteeing availability and sovereignty.
 reviewed: true

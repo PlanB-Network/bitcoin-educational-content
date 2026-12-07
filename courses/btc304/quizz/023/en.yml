@@ -1,0 +1,12 @@
+question: What key tip does the course give for working with AI image generators?
+answer: Use precise, detailed prompts, since clearer instructions give better results
+wrong_answers:
+- Use one-word prompts so the AI can be as creative as possible
+- Always keep the first result to avoid wasting time
+- Avoid naming landmarks, since AI tools cannot draw them
+explanation: >-
+  AI may not produce what you envision on the first try, so patience is
+  needed. The clearer and more detailed your instructions, the better the
+  results. If you are still not satisfied, many bitcoiners experienced with
+  design or AI will help.
+reviewed: false

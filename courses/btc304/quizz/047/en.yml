@@ -1,0 +1,10 @@
+question: What is the main downside of TediCross?
+answer: It is not easy to install and needs a command prompt kept running on your computer
+wrong_answers:
+- It is a paid service that charges for every message forwarded
+- It only forwards messages from Telegram to Discord
+- It requires every member to create a separate account
+explanation: >-
+  TediCross is not the easiest tool to install. A command prompt must stay
+  open on your computer for the bot to work, and occasional errors may occur.
+reviewed: false

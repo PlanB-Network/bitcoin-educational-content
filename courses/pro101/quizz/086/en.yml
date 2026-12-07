@@ -1,0 +1,12 @@
+question: Why is the separation between Layer 1 and Layer 2 a challenge for Lightning users?
+answer: Opening and closing channels requires on-chain transactions with on-chain fees and possible delays
+wrong_answers:
+- Lightning payments must be confirmed by miners one by one
+- Layer 2 wallets cannot show on-chain balances
+- Layer 1 transactions are not allowed in Lightning wallets
+explanation: >-
+  Opening and closing channels are on-chain operations, so users pay on-chain
+  fees and can face delays when the network is congested. Many users struggle
+  to understand when they are using the base layer and when they are using
+  Lightning.
+reviewed: false

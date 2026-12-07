@@ -1,0 +1,12 @@
+question: "Why was Bitcoin a solution for paying the women working with Roya Mahboob?"
+answer: "Holding bitcoin does not require a bank account, only an internet connection"
+wrong_answers:
+  - "Bitcoin was the official currency of Afghanistan at the time"
+  - "Afghan banks offered special bitcoin accounts for women"
+  - "Bitcoin payments were approved by male guardians automatically"
+explanation: >-
+  Legal barriers prevented many women from working and opening bank accounts.
+  Since bitcoin can be held and used by anyone with an internet connection,
+  without a traditional bank account, it gave these women access to financial
+  services.
+reviewed: false

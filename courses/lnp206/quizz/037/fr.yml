@@ -1,0 +1,9 @@
+question: "Pour qui les guides de contribution mentionnés sont-ils conçus ?"
+answer: "Les débutants"
+wrong_answers:
+  - "Uniquement les mainteneurs principaux"
+  - "Uniquement les employés de Breez"
+  - "Uniquement les fabricants de matériel"
+explanation: >-
+  Les ressources comprennent un guide de contribution pour les débutants.
+reviewed: false

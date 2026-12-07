@@ -1,0 +1,11 @@
+question: How was the word blockchain often misused in the early stages, according to the lecture?
+answer: As an excuse to give legitimacy to projects that did not need it
+wrong_answers:
+- As a technical name for Bitcoin's mining hardware
+- As a legal term to avoid financial regulation
+- As a synonym for a central bank database
+explanation: >-
+  In the early stages, blockchain was often used as an excuse to gain
+  legitimacy for projects that did not require it. As the industry matures, it
+  is being applied in more meaningful ways.
+reviewed: false

@@ -1,0 +1,11 @@
+question: Where does the word `tty` come from?
+answer: Teletypewriter, the typewriter-like machines used as early terminals
+wrong_answers:
+- Terminal Type, a setting of the shell
+- Text Transfer Utility, an early file tool
+- Time To Yield, a scheduler term
+explanation: >-
+  Early terminals were typewriter-like machines that printed output on paper.
+  They later became video terminals, but Unix kept the name tty, from
+  teletypewriter.
+reviewed: false

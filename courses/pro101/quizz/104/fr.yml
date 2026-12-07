@@ -1,0 +1,9 @@
+question: "Que montre la seconde partie de l'intervention ?"
+answer: "Comment faire tourner Joinmarket sur Signet"
+wrong_answers:
+  - "Comment miner un bloc sur le mainnet"
+  - "Comment ouvrir un canal Lightning"
+  - "Comment auditer Bitcoin Core"
+explanation: >-
+  Dans la seconde partie, l'intervenant montre comment faire tourner Joinmarket sur Signet.
+reviewed: false

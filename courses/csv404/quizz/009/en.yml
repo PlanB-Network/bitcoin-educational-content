@@ -1,0 +1,12 @@
+question: "In a transfer, the sender has shared the genesis bootstrap info key and the amount. What happens next?"
+answer: "The recipient generates a Taproot Asset address specific to that asset and amount"
+wrong_answers:
+  - "The sender broadcasts the transfer to the recipient's Bitcoin address"
+  - "The recipient publishes a regular Bitcoin address for the sender to pay"
+  - "The sender mints a new asset that the recipient can claim later"
+explanation: >-
+  Unlike Bitcoin addresses, Taproot Asset addresses are generated for a
+  particular asset and amount. The recipient uses the genesis bootstrap info
+  and the amount to create that address, then the sender executes the transfer
+  with assets send and both sides can check balances with assets list.
+reviewed: false

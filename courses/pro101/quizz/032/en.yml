@@ -1,0 +1,11 @@
+question: How are Bitcoin Core developers often funded, according to the lecture?
+answer: Through grants, donations and sponsorships from organizations that benefit from the project
+wrong_answers:
+- Through license fees paid by every node operator
+- Through a share of every block reward
+- Through sales of Bitcoin Core subscriptions
+explanation: >-
+  Open-source projects often rely on alternative funding models. Bitcoin Core
+  developers are frequently funded by grants, donations and sponsorships,
+  which lets them improve the software without commercial constraints.
+reviewed: false

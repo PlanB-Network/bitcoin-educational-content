@@ -1,0 +1,11 @@
+question: Why does dereferencing a null pointer usually crash immediately on modern systems?
+answer: Address zero is intentionally left unmapped in user space
+wrong_answers:
+- The CPU has no register able to hold zero
+- Zero is reserved for the kernel's code
+- The heap always starts at address zero
+explanation: >-
+  On most modern systems address zero is left unmapped in user space, so
+  reading or writing through a null pointer causes an immediate crash, often
+  reported as a segmentation fault.
+reviewed: false

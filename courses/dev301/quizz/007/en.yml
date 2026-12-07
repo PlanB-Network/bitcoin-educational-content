@@ -1,0 +1,11 @@
+question: What range of values can a signed byte store?
+answer: -128 to 127
+wrong_answers:
+- 0 to 255
+- -255 to 255
+- -127 to 128
+explanation: >-
+  A byte has 256 possible states. Unsigned integers use all of them for the
+  value, giving 0 to 255, while signed integers dedicate a bit to the sign and
+  split the states between negative and positive, giving -128 to 127.
+reviewed: false

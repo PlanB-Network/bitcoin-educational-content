@@ -1,0 +1,11 @@
+question: On what problem does the security of elliptic curve cryptography rely?
+answer: The difficulty of solving the discrete logarithm problem
+wrong_answers:
+- The difficulty of factoring large prime numbers
+- The secrecy of the curve's parameters
+- The speed of the SHA-256 function
+explanation: >-
+  Elliptic curves are used in public key cryptography for their efficiency and
+  security. That security rests on the difficulty of solving the discrete
+  logarithm problem.
+reviewed: false

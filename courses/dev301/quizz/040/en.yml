@@ -1,0 +1,11 @@
+question: What is the first code that runs when you press a computer's power button?
+answer: The motherboard firmware, such as BIOS or UEFI
+wrong_answers:
+- The Linux kernel
+- The bootloader, such as GRUB
+- The init system
+explanation: >-
+  When you press the power button, the firmware on the motherboard runs first:
+  BIOS on older machines, UEFI on newer ones. It performs a quick hardware
+  check, initialises basic hardware, and chooses a device to boot from.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "Once the transfer is confirmed, what must the two users do to reconcile their balances?"
+answer: "Nothing, both nodes update their balances automatically"
+wrong_answers:
+  - "Bob must import the proofs by hand into his wallet"
+  - "Alice must burn the sent amount from her own balance"
+  - "Both must resync their nodes from the genesis block"
+explanation: >-
+  Following confirmation, both nodes update their balances without manual
+  intervention: Alice's balance drops by the amount sent and Bob receives the
+  tokens. The universe system keeps working in the background to keep the
+  federated nodes synchronized.
+reviewed: false

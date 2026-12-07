@@ -1,0 +1,12 @@
+question: Why is backing up Lightning channels harder than backing up an on-chain wallet?
+answer: Channels are stateful, and an outdated backup can lead to loss of funds or penalization
+wrong_answers:
+- Channels use a different seed phrase for every payment
+- Channel backups must be stored by the counterparty
+- Channels cannot be backed up while they are open
+explanation: >-
+  Lightning channels change with each transaction, so backups must stay up to
+  date. Restoring an outdated state can cause loss of funds or penalization,
+  which is why solutions like automatic backups and Static Channel Backups
+  have been developed.
+reviewed: false

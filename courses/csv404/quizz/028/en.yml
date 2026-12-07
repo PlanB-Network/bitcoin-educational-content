@@ -1,0 +1,11 @@
+question: "Which command gives a quick health check of all services running inside LitD?"
+answer: "litcli status"
+wrong_answers:
+  - "tapcli assets list"
+  - "lncli create"
+  - "litcli universe sync"
+explanation: >-
+  The litcli status command provides an overview of all running services and
+  their current state. Each service can then be tested further with its own
+  CLI, for example checking assets and universe connectivity with tapcli.
+reviewed: false

@@ -1,0 +1,10 @@
+question: What does writing `async` before a function do to its return value?
+answer: It automatically wraps the return value in a Promise
+wrong_answers:
+- It makes the function return immediately with `undefined`
+- It converts the return value to a string
+- It makes the function run in a separate file
+explanation: >-
+  An `async` function always returns a Promise. Returning `"hello"` gives
+  `Promise { 'hello' }`, and you can get the value with `.then()` or `await`.
+reviewed: false

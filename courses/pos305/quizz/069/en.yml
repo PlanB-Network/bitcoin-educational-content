@@ -1,0 +1,11 @@
+question: "By default, which invoices count toward a crowdfund's goal?"
+answer: "Only invoices created with the crowdfund"
+wrong_answers:
+  - "All invoices of the store"
+  - "Only invoices paid over Lightning"
+  - "Only invoices above the goal currency's minimum"
+explanation: >-
+  Standard crowdfund behavior only counts invoices created through the
+  crowdfund toward its goal. The store owner can change this so that all
+  invoices in the store count toward the crowdfund.
+reviewed: false

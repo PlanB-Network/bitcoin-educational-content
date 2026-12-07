@@ -1,0 +1,12 @@
+question: "How did the Women's Annex Foundation allow Afghan women to earn money?"
+answer: "By creating content such as blogs and videos, paid in bitcoin"
+wrong_answers:
+  - "By mining bitcoin on computers provided by the foundation"
+  - "By receiving loans from Afghan banks guaranteed by the foundation"
+  - "By selling handicrafts paid in US dollar cash"
+explanation: >-
+  The Women's Annex Foundation gave women in Afghanistan the opportunity to
+  create blogs, videos and social media posts shared with a global audience.
+  They were paid in bitcoin for their work, something previously impossible
+  for women shut out of the financial system.
+reviewed: false

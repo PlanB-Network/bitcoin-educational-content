@@ -1,0 +1,11 @@
+question: What is Meetup.com mainly useful for, according to the course?
+answer: Gaining visibility outside the Bitcoin ecosystem, although it is paid
+wrong_answers:
+- Offering members free end-to-end encrypted messaging
+- Collecting ticket payments automatically over Lightning
+- Filtering spam in the community's Telegram group
+explanation: >-
+  Meetup.com is paid but used by about 30% of French meetups and nearly all
+  Canadian ones. Its value is to increase visibility beyond people already in
+  the Bitcoin ecosystem.
+reviewed: false

@@ -1,5 +1,5 @@
 question: What does the absence of a mnemonic phrase in a wallet indicate?
-answer: It indicates that the wallet is not secure for long-term storage of Bitcoin.
+answer: It indicates that the wallet is not secure for long-term storage of bitcoin.
 wrong_answers:
   - It indicates that the wallet is fully secure and does not require any backup.
   - It means that the wallet can hold many different bonds.

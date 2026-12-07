@@ -1,0 +1,9 @@
+question: "What is the aim of this session?"
+answer: "To show how to stay updated and contribute to the Breez ecosystem"
+wrong_answers:
+  - "To teach Bitcoin mining"
+  - "To sell Breez products"
+  - "To grade the participants"
+explanation: >-
+  The session explains how to stay updated and contribute to the Breez ecosystem.
+reviewed: false

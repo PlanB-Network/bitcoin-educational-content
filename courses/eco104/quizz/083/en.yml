@@ -1,0 +1,12 @@
+question: "What does the course say about the track record of purely algorithmic stablecoins?"
+answer: "None has yet succeeded in the market"
+wrong_answers:
+  - "They are the most widely used type of stablecoin"
+  - "They have never lost their peg since their creation"
+  - "They are the only stablecoins backed by gold"
+explanation: >-
+  Algorithmic stablecoins rely on a set of rules or algorithms to maintain
+  their value, unlike fiat-backed and commodity-backed stablecoins, which hold
+  reserves. The course notes that no purely algorithmic stablecoin has yet
+  succeeded in the market.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Which kind of help is available during the challenge?"
+answer: "Instructor support for questions and debugging"
+wrong_answers:
+  - "An automatic solution generator"
+  - "A paid consulting service"
+  - "None, you work alone"
+explanation: >-
+  Instructor support is available for questions and debugging.
+reviewed: false

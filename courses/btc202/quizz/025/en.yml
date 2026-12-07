@@ -1,7 +1,7 @@
 question: When is a pruned node a problem for a wallet?
 answer: When restoring an old wallet
 wrong_answers:
-  - When creating a new reception address
+  - When creating a new receiving address
   - When sending a recent transaction
   - When selecting the fee amount
 explanation: |

@@ -1,0 +1,12 @@
+question: "If you are not confident in your electrical skills, how does the guide suggest powering the Vonet bridge?"
+answer: "Use its USB connector with a smartphone-type charger rather than wiring a jack to the 12V output"
+wrong_answers:
+  - "Connect it to the yellow wire of the new power supply fan"
+  - "Power it from one of the hashboard data cables"
+  - "Plug it into the Ethernet port of the control board"
+explanation: >-
+  Someone knowledgeable in electricity can add a female 5.5mm jack to the
+  power supply's 12V output to power the bridge directly. If you are unsure of
+  your skills, the guide recommends a USB charger instead, to avoid any risk
+  of short circuit or electrical damage.
+reviewed: false

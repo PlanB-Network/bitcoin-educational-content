@@ -1,0 +1,13 @@
+question: "What problem does the course raise with the question \"What about the 49%?\""
+answer: "A large part of the population can end up with no representation at all"
+wrong_answers:
+  - "Elections cannot be held when turnout falls below half of voters"
+  - "Half of all elected officials are chosen by the ruling minority"
+  - "Most laws are passed by less than half of the parliament"
+explanation: >-
+  If 51% elect a candidate who implements his program on everyone, the
+  remaining 49% are not represented. In plurality systems, and counting
+  non-voters, the unrepresented can exceed half the population. A system in
+  which so large a portion gets no representation is hard to call people's
+  rule.
+reviewed: false

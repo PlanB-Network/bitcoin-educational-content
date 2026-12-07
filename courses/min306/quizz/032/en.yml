@@ -1,0 +1,13 @@
+question: "Why is pure solo mining usually impractical for miners with large investments?"
+answer: "The extreme variance makes it nearly impossible to cover electricity and recover costs"
+wrong_answers:
+  - "Solo miners are not allowed to include transaction fees"
+  - "Solo mining blocks are rejected by most nodes"
+  - "Solo mining requires a special license"
+explanation: >-
+  In solo mining, the chance of finding a block is proportional to one's share
+  of network hash rate, so months or years can pass without reward. Pools give
+  steady income, which is why most miners with significant capital choose
+  pooled mining. Public Pool keeps the solo variance but provides
+  infrastructure and zero fees.
+reviewed: false

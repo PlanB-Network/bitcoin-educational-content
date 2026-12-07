@@ -1,0 +1,11 @@
+question: "Why are houses not practical as a medium of exchange, even though they hold value?"
+answer: "They are large and immovable, so they cannot be easily exchanged"
+wrong_answers:
+  - "They are not scarce enough to hold their value"
+  - "They cannot be measured in any unit of account"
+  - "They lose all their value as soon as they are sold"
+explanation: >-
+  For money to serve as a medium of exchange, it must be easily exchanged. Any
+  asset can technically be used as money, but larger and immovable assets like
+  houses are not practical to trade goods and services with.
+reviewed: false

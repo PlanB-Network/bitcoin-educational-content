@@ -1,0 +1,12 @@
+question: What does the Dunbar number describe in the context of Neolithic exchanges?
+answer: The scale of about 150 people within which exchanges can rely on direct personal trust
+wrong_answers:
+- The minimum population needed for a village to start using money
+- The number of goods a community could barter on a single market day
+- The maximum distance at which obsidian was traded between villages
+explanation: >-
+  Within communities, anthropologists favor a gift and counter-gift economy
+  with informal credit based on interpersonal trust. The Dunbar number, about
+  150 people, is the maximum for maintaining such direct relationships. Within
+  that scale, deferred exchanges can work without any market mechanism.
+reviewed: false

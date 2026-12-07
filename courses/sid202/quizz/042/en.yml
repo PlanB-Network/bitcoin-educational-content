@@ -1,0 +1,11 @@
+question: "Why must blocks be mature before a peg-in can be accepted?"
+answer: "To protect against main chain reorganizations that could inflate the pegged supply"
+wrong_answers:
+  - "To give the Watchmen time to sign each block"
+  - "To let the sidechain download the Bitcoin blockchain"
+  - "To reduce the fee of the peg-in transaction"
+explanation: >-
+  Short reorganizations of Bitcoin's tip are normal under proof of work.
+  Requiring enough depth prevents the sidechain from accepting a peg-in that
+  could disappear, which would inflate the pegged asset supply.
+reviewed: false

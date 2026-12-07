@@ -1,0 +1,12 @@
+question: "With the rebase method, what does an algorithmic stablecoin do when its price rises above $1?"
+answer: "It increases the supply of tokens, reducing the price of each token"
+wrong_answers:
+  - "It decreases the supply of tokens, raising the price of each token"
+  - "It buys gold to back the extra value"
+  - "It freezes all transfers until the price falls"
+explanation: >-
+  A rebase stablecoin adjusts its supply automatically to target a $1 price.
+  Above $1, it increases supply to bring the price down; below $1, it tries to
+  decrease supply to bring the price up. Reducing supply without hurting
+  demand is not trivial, which makes these designs fragile.
+reviewed: false

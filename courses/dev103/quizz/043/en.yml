@@ -1,0 +1,11 @@
+question: What does the term type coercion describe?
+answer: JavaScript automatically converting a value from one type to another
+wrong_answers:
+- A variable being forced to stay constant
+- A function checking the type of its arguments
+- An error raised when two types are mixed
+explanation: >-
+  Because JavaScript is weakly typed, it automatically converts values when it
+  thinks it is needed, for example strings into numbers or booleans into
+  numbers. This is convenient but often leads to confusing results.
+reviewed: false

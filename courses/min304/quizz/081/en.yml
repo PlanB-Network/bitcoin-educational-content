@@ -1,0 +1,11 @@
+question: "After the installation, how do you log into the BraiinsOS+ interface?"
+answer: "Enter the miner's IP address in a browser, with username root and no password"
+wrong_answers:
+  - "Open the BOS toolbox and enter the Bitmain default password root"
+  - "Scan a QR code shown on the miner's control board"
+  - "Log in with the account created on the mining pool's website"
+explanation: >-
+  After a few moments the Antminer restarts and the BraiinsOS+ interface
+  becomes accessible at its IP address, typed directly in the browser's
+  address bar. The default username is root and there is no default password.
+reviewed: false

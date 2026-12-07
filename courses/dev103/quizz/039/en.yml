@@ -1,0 +1,11 @@
+question: When does the code in a `finally` block run?
+answer: Always, whether an error occurred or not
+wrong_answers:
+- Only when no error occurred
+- Only when the `catch` block throws again
+- Only when the error message is empty
+explanation: >-
+  `finally` holds code that always runs after `try` and `catch`, whether there
+  was an error or not. In the example, its message is printed after the caught
+  error is logged.
+reviewed: false

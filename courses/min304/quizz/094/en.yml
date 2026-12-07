@@ -1,0 +1,11 @@
+question: "In which direction must the airflow of the main fans go?"
+answer: "From the Ethernet port side to the other side of the miner"
+wrong_answers:
+  - "From the other side towards the Ethernet port side"
+  - "Both fans blowing towards the centre of the miner"
+  - "Both fans blowing outwards from the centre of the miner"
+explanation: >-
+  The arrows on the sides of the fans show the direction of airflow. The guide
+  asks you to go from the Ethernet port side to the other side, so that both
+  fans push air through the miner in the same direction.
+reviewed: false

@@ -1,0 +1,12 @@
+question: From what does fiat money derive its value, according to the chapter?
+answer: Solely from a government decree
+wrong_answers:
+- From the gold held in central bank vaults
+- From the energy spent to produce it
+- From the market demand for exported goods
+explanation: >-
+  Paper money first represented a claim on stored commodities, but governments
+  eventually issued it without any commodity backing. Fiat money therefore
+  derives its value solely from a government decree rather than from any
+  intrinsic value.
+reviewed: false

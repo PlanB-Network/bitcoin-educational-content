@@ -1,0 +1,11 @@
+question: What makes a function a higher-order function?
+answer: It takes a function as input and/or returns a function as output
+wrong_answers:
+- It is declared inside a class
+- It calls itself repeatedly
+- It is written with the arrow syntax
+explanation: >-
+  A higher-order function works with other functions, like `runTwice(action)`,
+  which calls the function it receives, or `makeGreeter`, which returns a new
+  function. `map`, `filter` and `reduce` are higher-order functions too.
+reviewed: false

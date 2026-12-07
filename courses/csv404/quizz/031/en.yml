@@ -1,0 +1,11 @@
+question: "What does the tapcli universe sync command do?"
+answer: "It updates the local universe with the latest asset data from connected universes"
+wrong_answers:
+  - "It deletes the universes that have been inactive for a while"
+  - "It mints the assets discovered on the connected universes"
+  - "It synchronizes the Bitcoin blockchain with the LND node"
+explanation: >-
+  Periodic synchronization ensures the local universe holds the most recent
+  asset data from the universes it is connected to. This matters particularly
+  in active trading, where up-to-date asset data is needed for transfers.
+reviewed: false

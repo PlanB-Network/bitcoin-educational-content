@@ -1,0 +1,11 @@
+question: "You want to use your own domain for BTCPay Server on LunaNode. What must you also do?"
+answer: "Add an A record pointing the domain to the server"
+wrong_answers:
+  - "Buy the domain through LunaNode only"
+  - "Disable Lightning during installation"
+  - "Choose Testnet instead of Mainnet"
+explanation: >-
+  If you already own a domain, you must add the DNS A record on it for BTCPay
+  Server. Without a domain, you can use the LunaNode-provided one and change
+  it later in the BTCPay Server settings.
+reviewed: false

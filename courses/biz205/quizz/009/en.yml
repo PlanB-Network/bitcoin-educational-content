@@ -1,0 +1,12 @@
+question: Why does the chapter say Bitcoin is not yet widely used as a unit of account?
+answer: Its volatility currently prevents it
+wrong_answers:
+- Its supply is too large to price goods
+- Its transactions cannot be recorded publicly
+- Its units cannot be divided into small amounts
+explanation: >-
+  Fiat currencies have historically served as the reference for pricing goods
+  and services. Bitcoin's volatility currently prevents it from being widely
+  used this way, although some economists argue it could become a global unit
+  of account as adoption grows and volatility decreases.
+reviewed: false

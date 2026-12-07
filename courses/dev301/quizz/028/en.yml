@@ -1,0 +1,12 @@
+question: What would be lost if the CPU never checked for interrupts?
+answer: Programs could not react to external input, such as a key press
+wrong_answers:
+- The CPU could no longer perform arithmetic
+- Data could no longer be stored in registers
+- The clock would stop synchronising the components
+explanation: >-
+  Before each new cycle, the control unit checks for interrupts, signals from
+  hardware that something happened. Without them the CPU would run a program
+  top to bottom with no external input; with them, a key press can be
+  dispatched to the program that handles it.
+reviewed: false

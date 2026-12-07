@@ -1,0 +1,12 @@
+question: "How can Bitcoin mining help with flare gas from oil extraction?"
+answer: "Miners can use the gas to generate electricity instead of burning it off, reducing emissions"
+wrong_answers:
+  - "Miners capture the gas and sell it back to oil companies"
+  - "Miners store the gas in batteries to power the grid"
+  - "Miners pay oil companies to stop extracting oil"
+explanation: >-
+  Flare gas is a byproduct of oil extraction that is usually burned off
+  because capturing it is too costly, releasing methane and other gases.
+  Engineers have found ways to turn it into electricity for Bitcoin miners,
+  creating a new revenue stream and reducing emissions.
+reviewed: false

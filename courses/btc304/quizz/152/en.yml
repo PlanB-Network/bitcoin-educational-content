@@ -1,0 +1,10 @@
+question: From what order size can you propose a custom design to Swiss Bitcoin Pay?
+answer: More than 50 cards
+wrong_answers:
+- More than 5 cards
+- More than 500 cards
+- More than 5,000 cards
+explanation: >-
+  For orders of more than 50 NFC cards, you can contact the company to propose
+  a custom design for the front of the card.
+reviewed: false

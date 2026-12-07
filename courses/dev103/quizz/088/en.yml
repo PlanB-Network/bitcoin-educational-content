@@ -1,0 +1,11 @@
+question: Why are chained `.then()` calls easier to work with than nested callbacks?
+answer: Each step waits for the previous one without nesting, so the code is more readable
+wrong_answers:
+- They run all the steps at the same time
+- They remove the need for `setTimeout`
+- They make errors impossible
+explanation: >-
+  Each `.then()` waits for the step before it to finish, so a sequence of
+  asynchronous steps is written as a flat chain. This is more readable and
+  easier to debug than callback hell.
+reviewed: false

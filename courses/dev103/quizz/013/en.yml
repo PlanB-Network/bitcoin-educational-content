@@ -1,0 +1,11 @@
+question: When does the `&&` operator return `true`?
+answer: Only when both values are `true`
+wrong_answers:
+- When at least one of the values is `true`
+- When both values are `false`
+- When the two values are different
+explanation: >-
+  `&&` means "and": it returns `true` only if both values are `true`, and
+  `false` otherwise. The "or" operator `||` returns `true` when at least one
+  value is `true`.
+reviewed: false

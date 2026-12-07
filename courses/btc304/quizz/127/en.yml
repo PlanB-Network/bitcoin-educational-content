@@ -1,0 +1,11 @@
+question: Why use rich black (30% cyan, magenta and yellow plus 100% black) instead of 100% black alone?
+answer: 100% black alone can print as a grayish tone
+wrong_answers:
+- Pure black ink is forbidden by most printers
+- Rich black is cheaper to print in large quantities
+- Pure black fades quickly in sunlight
+explanation: >-
+  For a deep black, printers use quad black: 30% cyan, 30% magenta, 30% yellow
+  and 100% black. Using only 100% black can give a grayish tone. Printers
+  often check this, but it is worth knowing.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "What is used to clean flux residue off the board after soldering?"
+answer: "Isopropanol and a brush such as an old toothbrush"
+wrong_answers:
+  - "Water and dish soap"
+  - "Thermal paste and a cloth"
+  - "Electrical tape"
+explanation: >-
+  Isopropanol applied from a squeeze bottle with a dedicated brush removes
+  flux residue and paste remnants. A clean board also makes it easier to
+  inspect the solder joints.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Quel rôle est abordé dans cette session ?"
+answer: "Le rôle du SDK Nodeless"
+wrong_answers:
+  - "Le rôle des mineurs dans le consensus"
+  - "Le rôle des plateformes d'échange dans la formation des prix"
+  - "Le rôle des portefeuilles matériels dans la sécurité"
+explanation: >-
+  L'un des sujets abordés est le rôle que joue le SDK Nodeless dans l'écosystème Breez.
+reviewed: false

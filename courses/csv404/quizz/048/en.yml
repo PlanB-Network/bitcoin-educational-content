@@ -1,0 +1,12 @@
+question: "Why do balances not change right after the send command?"
+answer: "The nodes wait for the transaction to be confirmed on-chain"
+wrong_answers:
+  - "The universe server has to approve the transfer manually"
+  - "The receiver must accept the transfer with a second command"
+  - "The asset must first be converted into bitcoin"
+explanation: >-
+  Balances are updated only once the transaction is recorded on the Bitcoin
+  blockchain, typically one or more blocks after inclusion. Until then the
+  transfer stays pending, a security feature that protects against various
+  attack vectors.
+reviewed: false

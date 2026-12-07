@@ -1,0 +1,11 @@
+question: What has caused significant financial losses in historical signature implementations, according to the lecture?
+answer: Nonce reuse
+wrong_answers:
+- Using too long private keys
+- Hashing transactions twice
+- Publishing public keys
+explanation: >-
+  The lecture points to historical examples of significant losses due to nonce
+  reuse in signatures. Generating unique nonces is crucial, and using trusted
+  libraries like libsecp256k1 helps ensure robust cryptographic operations.
+reviewed: false

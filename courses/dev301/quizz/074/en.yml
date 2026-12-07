@@ -1,0 +1,12 @@
+question: How does an arena allocator simplify memory management?
+answer: Related objects with the same lifetime are allocated from one chunk and released together
+wrong_answers:
+- Every object gets its own separate heap
+- Objects are moved to the stack when they are small
+- Memory is never freed until the computer restarts
+explanation: >-
+  Instead of allocating and freeing each object independently, an arena
+  allocates many related objects from one big chunk and releases them all at
+  once. This reduces individual frees and fragmentation, and makes it harder
+  to leak a single object.
+reviewed: false

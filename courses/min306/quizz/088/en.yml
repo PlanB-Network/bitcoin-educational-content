@@ -1,0 +1,11 @@
+question: "How do you unlock custom frequency and voltage fields in the web interface?"
+answer: "By appending ?OC to the device's web interface URL"
+wrong_answers:
+  - "By holding the boot button for ten seconds"
+  - "By flashing a factory file"
+  - "By enabling Swarm mode"
+explanation: >-
+  Adding ?OC to the URL enables the advanced overclocking interface with
+  manual input fields. It comes with warnings about the risks of operating
+  outside designed parameters.
+reviewed: false

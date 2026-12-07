@@ -1,0 +1,11 @@
+question: Which threat to hardware wallets does the lecture say must be mitigated during their distribution?
+answer: Supply chain attacks
+wrong_answers:
+- Mining attacks
+- Fee sniping
+- Address reuse
+explanation: >-
+  Hardware wallets like Ledger and Trezor offer robust security but must keep
+  evolving. Supply chain attacks threaten their integrity during production
+  and distribution, so rigorous security measures and transparency are needed.
+reviewed: false

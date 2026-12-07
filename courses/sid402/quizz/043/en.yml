@@ -1,0 +1,11 @@
+question: "Why do both nodes initially show the same balance of NewAsset?"
+answer: "The initial coins are anyone-can-spend outputs that any node can claim"
+wrong_answers:
+  - "Each node received its own million units"
+  - "The nodes share a single wallet file"
+  - "The balance is mirrored from the Bitcoin chain"
+explanation: >-
+  Initial coins and reissuance tokens are created as anyone-can-spend outputs.
+  The first node claims them by sending them to its own address, after which
+  the second node's balance shows zero.
+reviewed: false

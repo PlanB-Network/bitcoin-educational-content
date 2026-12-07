@@ -1,0 +1,11 @@
+question: "Why can the logos and button colors of a BTCPay Server login page differ between hosts?"
+answer: "Because it is open-source software that hosts can white-label"
+wrong_answers:
+  - "Because each country has its own official version"
+  - "Because colors change with the Bitcoin network difficulty"
+  - "Because only the demo environment uses the default branding"
+explanation: >-
+  BTCPay Server is open-source software, so its logos and colors can be
+  changed. A third-party host can even white-label the software and change its
+  entire look.
+reviewed: false

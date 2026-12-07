@@ -1,0 +1,11 @@
+question: "What is the purpose of a \"Hidden VeraCrypt Volume\"?"
+answer: "To deny the existence of part of your data if someone forces you to decrypt the device"
+wrong_answers:
+  - "To make the drive invisible to the operating system's file explorer"
+  - "To store the encryption key on a separate USB stick"
+  - "To encrypt the drive without needing a password"
+explanation: >-
+  A hidden volume is created inside a standard VeraCrypt volume. Under
+  coercion, you can decrypt only the standard part to satisfy the aggressor
+  without revealing the hidden part, whose existence you can deny.
+reviewed: false

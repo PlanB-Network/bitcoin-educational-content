@@ -1,0 +1,12 @@
+question: What is the purpose of BOLT 7 gossip messages such as node and channel announcements?
+answer: To discover and maintain the network topology
+wrong_answers:
+- To negotiate fees for closing a channel
+- To encrypt messages between two peers
+- To create invoices for receiving payments
+explanation: >-
+  Network discovery evolved from IRC to the protocol defined by BOLT 7. Its
+  gossip messages, such as node announcements, channel announcements and
+  channel updates, let nodes discover and keep track of the network topology
+  needed for routing.
+reviewed: false

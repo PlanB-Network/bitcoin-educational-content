@@ -1,0 +1,11 @@
+question: "When creating a webhook, what must you copy from BTCPay Server and provide on the receiving endpoint?"
+answer: "The webhook secret shown under the payload URL"
+wrong_answers:
+  - "The store's extended public key"
+  - "The administrator's API password"
+  - "The seed phrase of the hot wallet"
+explanation: >-
+  Webhooks let BTCPay Server send HTTP events about the store to other servers
+  or e-commerce integrations. When creating one, you paste the payload URL,
+  then copy the webhook secret shown below it and provide it on the endpoint.
+reviewed: false

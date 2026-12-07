@@ -1,0 +1,12 @@
+question: "What problem do scaling factors solve in the price oracle?"
+answer: "They prevent precision loss in the internal calculations"
+wrong_answers:
+  - "They limit how many quotes a client can request"
+  - "They convert the stablecoin into euros"
+  - "They set the fee that the edge node charges"
+explanation: >-
+  Decimal display handles user-facing precision, while scaling factors work at
+  the computational level. They make internal numbers larger during
+  processing, which avoids the precision loss that floating-point arithmetic
+  could cause.
+reviewed: false

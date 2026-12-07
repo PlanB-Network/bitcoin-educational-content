@@ -1,0 +1,13 @@
+question: In the futuristic Bitcoin London logo example, what was done when the first results were not realistic enough?
+answer: The request was refined with a follow-up prompt asking for a more realistic version
+wrong_answers:
+- The author switched to a paid AI tool for better quality
+- The logo was redrawn by hand in Canva from the AI draft
+- The author restarted with an entirely different landmark
+explanation: >-
+  The first prompt asked Copilot for a futuristic Bitcoin logo with London
+  Bridge and Big Ben. Since the four results were not realistic enough, a
+  follow-up prompt asked to make the fourth one much more realistic, which
+  gave a great result. Refining iteratively is how you get the most out of AI
+  tools.
+reviewed: false

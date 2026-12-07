@@ -1,0 +1,11 @@
+question: Why do waiting processes not compete for the CPU?
+answer: They cannot make progress until what they wait for happens, so the scheduler chooses among runnable ones
+wrong_answers:
+- They have already finished running
+- They run on a separate dedicated core
+- They are paused permanently by the kernel
+explanation: >-
+  A process waiting for disk data, a network packet, a timer or a lock cannot
+  progress right now. The scheduler mainly chooses between runnable processes;
+  waiting ones compete again once their event occurs.
+reviewed: false

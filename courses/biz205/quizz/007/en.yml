@@ -1,0 +1,12 @@
+question: Which Austrian economist advocated the denationalization of money, laying intellectual groundwork for Bitcoin?
+answer: Friedrich von Hayek
+wrong_answers:
+- Carl Menger
+- Ludwig von Mises
+- Aristotle
+explanation: >-
+  Hayek argued that money should be separated from government control to
+  prevent inflation and preserve individual liberty. Menger is presented as
+  the founder of Austrian economics and the theorist of marginal utility,
+  while Mises is associated with the regression theorem.
+reviewed: false

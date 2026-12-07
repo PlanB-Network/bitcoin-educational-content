@@ -1,0 +1,12 @@
+question: "When connecting the new Noctua fan to the power supply without an adapter, what happens to its yellow wire?"
+answer: "It is cut flush, because the speed control it provides is not used here"
+wrong_answers:
+  - "It is connected to the red wire to double the fan speed"
+  - "It is connected to the black wire to ground the fan"
+  - "It is plugged into the Ethernet port to report the fan speed"
+explanation: >-
+  The new fan has three wires, including a yellow wire for speed control that
+  is not used in this case. Without the special adapter, you cut the cables,
+  connect black to black and red to red with an electrician's sugar, and cut
+  the yellow wire flush.
+reviewed: false

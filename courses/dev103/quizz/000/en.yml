@@ -1,0 +1,11 @@
+question: What is a JavaScript runtime?
+answer: A program that executes JavaScript files
+wrong_answers:
+- A text editor used to write JavaScript files
+- A file extension used for JavaScript code
+- A website that hosts JavaScript libraries
+explanation: >-
+  A JavaScript program is a collection of text files containing commands, and
+  a runtime is the special program that executes those files. NodeJS is the
+  most common JavaScript runtime.
+reviewed: false

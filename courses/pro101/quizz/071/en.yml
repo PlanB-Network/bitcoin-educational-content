@@ -1,0 +1,12 @@
+question: What was the main drawback of routing payments through centralized payment processors?
+answer: Users had to trust them, with risks of scams, censorship and privacy infringement
+wrong_answers:
+- They required every user to run a mining node
+- They could only route payments of fixed amounts
+- They made payments slower than on-chain transactions
+explanation: >-
+  Centralized hops reduce the need for direct channels but bring security
+  issues, trust concerns, privacy infringement, potential scams, censorship
+  and reliability problems. Relying on them goes against the ethos of
+  decentralization.
+reviewed: false

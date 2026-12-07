@@ -1,0 +1,12 @@
+question: "How do you make the new Noctua connectors fit the miner's fan sockets?"
+answer: "Carefully cut the small plastic tabs on the connectors with a cutter"
+wrong_answers:
+  - "Solder the fan wires directly onto the control board"
+  - "Use an electrician's sugar to join them to the old wires"
+  - "Plug them into the power supply instead of the control board"
+explanation: >-
+  For the main fans, the Noctua connectors do not match the original ones, but
+  you only need to cut the small plastic tabs with a cutter so that they fit
+  on the miner. This differs from the power supply fan, where the wires are
+  joined with an electrician's sugar.
+reviewed: false

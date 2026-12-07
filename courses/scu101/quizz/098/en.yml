@@ -1,0 +1,12 @@
+question: "What security trade-off comes with a password manager's browser extension?"
+answer: "It makes filling in logins very convenient but can open new attack vectors"
+wrong_answers:
+  - "It removes the need for a master password but slows down synchronization"
+  - "It encrypts the vault twice but prevents saving new accounts"
+  - "It blocks phishing sites completely but only works in Firefox"
+explanation: >-
+  The extension can automatically save new passwords and fill in login fields,
+  which is very convenient. However, it can also open new attack vectors,
+  which is why some cybersecurity experts advise against using such extensions
+  and prefer copying and pasting passwords manually.
+reviewed: false

@@ -1,0 +1,11 @@
+question: What does the root switch performed at the end of the initramfs stage mean?
+answer: From then on "/" refers to the real persistent filesystem instead of the temporary one in RAM
+wrong_answers:
+- The system switches from the root user to a normal user
+- The bootloader hands control back to the firmware
+- The kernel moves itself from RAM to the disk
+explanation: >-
+  Once the initramfs has located and mounted the real root filesystem, it
+  tells the kernel that "/" should now refer to that filesystem. It then
+  executes the real init program from the new root, and its work is done.
+reviewed: false

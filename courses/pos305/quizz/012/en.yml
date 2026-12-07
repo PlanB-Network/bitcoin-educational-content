@@ -1,0 +1,11 @@
+question: "An administrator adds a user without setting a password, and SMTP is configured on the server. What happens next?"
+answer: "The user receives an email with an invitation link to set their own password"
+wrong_answers:
+  - "The account is created with an empty password that anyone can use"
+  - "The account stays disabled until the administrator restarts the server"
+  - "BTCPay Server generates a random password and shows it on the login page"
+explanation: >-
+  When the administrator does not set a password and SMTP has been configured,
+  BTCPay Server sends the user an invitation email. The user follows the link
+  to create the account and choose a password themselves.
+reviewed: false

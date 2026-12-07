@@ -1,0 +1,11 @@
+question: Which two maps does btcmap.org provide?
+answer: A map of businesses accepting Bitcoin and a map of communities
+wrong_answers:
+- A map of Bitcoin nodes and a map of mining farms
+- A map of Bitcoin ATMs and a map of exchanges
+- A map of Lightning channels and a map of routing nodes
+explanation: >-
+  Btcmap.org offers two maps updated daily: the world map of businesses
+  accepting Bitcoin and the world communities map. Bitcoiners check them to
+  meet people or find places to spend their sats.
+reviewed: false

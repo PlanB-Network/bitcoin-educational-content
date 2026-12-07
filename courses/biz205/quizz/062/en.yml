@@ -1,0 +1,11 @@
+question: What does the example of Red Hat demonstrate about open-source software?
+answer: Open source can be profitable through service-based business models
+wrong_answers:
+- Open source only survives with government funding
+- Open source projects must eventually become closed source
+- Open source licenses prevent any commercial use
+explanation: >-
+  Open-source business models range from OpenCore to SaaS and marketplaces.
+  Red Hat is cited as a company that proved open source can be both
+  sustainable and lucrative through service-based models.
+reviewed: false

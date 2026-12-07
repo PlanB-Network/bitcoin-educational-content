@@ -1,0 +1,9 @@
+question: "What is reviewed in this session?"
+answer: "The complete solution"
+wrong_answers:
+  - "Only the first payment"
+  - "The course reviews and ratings"
+  - "The course logistics"
+explanation: >-
+  The session is a review of the complete solution and a discussion.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "Which HTTP method does the endpoint that lists a node's assets use?"
+answer: "GET, with no parameters beyond authentication"
+wrong_answers:
+  - "POST, with the asset ID in the body"
+  - "PUT, with the node's public key"
+  - "DELETE, with the amount to list"
+explanation: >-
+  The assets endpoint /taproot-assets/assets accepts GET requests and returns
+  information about all assets held by the node. It needs no parameters beyond
+  authentication, which makes it good for exploring the API and checking node
+  state.
+reviewed: false

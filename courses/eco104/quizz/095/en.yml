@@ -1,0 +1,12 @@
+question: "According to the course, what share of $100 sent to Tonga through Western Union is lost to fees and exchange rate?"
+answer: "More than 21%"
+wrong_answers:
+  - "About 2%"
+  - "About 5%"
+  - "About 45%"
+explanation: >-
+  Sending $100 to Tonga costs $12.61 in fees plus $8.60 lost to an
+  unfavourable exchange rate, more than 21% of the amount. Since remittances
+  made up 45.5% of Tonga's GDP in 2021, these fees represent a large loss for
+  Tongan families.
+reviewed: false

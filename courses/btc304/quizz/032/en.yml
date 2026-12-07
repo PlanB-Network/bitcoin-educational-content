@@ -1,0 +1,11 @@
+question: What is a Telegram supergroup?
+answer: A Telegram group with topics, or sub-channels, inside it
+wrong_answers:
+- A group that merges the communities of several cities
+- A channel with comment threads switched on
+- A paid Telegram group with extra admin tools
+explanation: >-
+  A supergroup is essentially a Telegram group containing topics, such as
+  Important Information, General, or specific subjects like mining. Topics
+  help organize discussions as the group grows.
+reviewed: false

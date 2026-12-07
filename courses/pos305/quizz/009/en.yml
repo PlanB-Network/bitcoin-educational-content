@@ -1,0 +1,12 @@
+question: "Which element of real Bitcoin is deliberately left out of the classroom exercise for simplicity?"
+answer: "Proof of Work, replaced by random selection of the computer that proposes the block"
+wrong_answers:
+  - "Digital signatures, replaced by verbal agreement"
+  - "The ledger, replaced by the merchant's own records"
+  - "Transaction broadcasting, replaced by direct delivery to the merchant"
+explanation: >-
+  The exercise ignores the Proof of Work component and simply picks a random
+  computer to propose the next block. As an optional advanced variant,
+  computers can roll dice until a predefined outcome occurs to simulate
+  mining.
+reviewed: false

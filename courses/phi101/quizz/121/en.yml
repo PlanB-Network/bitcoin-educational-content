@@ -1,0 +1,13 @@
+question: "In 1941, which widely held belief did George Orwell say had been proven false?"
+answer: "That losing economic freedom would leave intellectual freedom untouched"
+wrong_answers:
+  - "That free capitalism would survive the rise of centralized economies"
+  - "That state capitalism would bring an end to poverty and unemployment"
+  - "That individuals would remain free to choose their work under socialism"
+explanation: >-
+  Orwell observed that it had never been imagined that the disappearance of
+  economic freedom could affect intellectual freedom. Socialism was seen as
+  liberalism with a moral component, in which the state would run economic
+  life without interfering in private intellectual life. He stated that these
+  views had been proven false.
+reviewed: false

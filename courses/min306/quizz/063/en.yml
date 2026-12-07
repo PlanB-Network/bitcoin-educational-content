@@ -1,0 +1,11 @@
+question: "Which kind of source image works best for a silkscreen logo?"
+answer: "A high-contrast design"
+wrong_answers:
+  - "A full-color photograph"
+  - "A gradient with soft shading"
+  - "A very small low-resolution icon"
+explanation: >-
+  The logo is printed by the silkscreen process used in PCB manufacturing.
+  High-contrast designs translate well to this process, and the choice of
+  front or back silkscreen layer also matters.
+reviewed: false

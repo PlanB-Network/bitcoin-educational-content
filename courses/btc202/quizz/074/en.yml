@@ -1,7 +1,7 @@
 question: What data structure summarizes the transactions in a block?
 answer: The Merkle tree
 wrong_answers:
-  - The Hash UTXO table
+  - The UTXO hash table
   - The peers.dat file
   - The assumeutxo register
 explanation: |

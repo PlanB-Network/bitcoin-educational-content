@@ -1,0 +1,11 @@
+question: What does the process scheduler decide?
+answer: Which process runs on which CPU core, and for how long
+wrong_answers:
+- Which files each process can open
+- Which physical memory page each address maps to
+- Which network packets are allowed through
+explanation: >-
+  The scheduler divides CPU time into small slices and performs context
+  switches, saving the CPU state of the running process and restoring another
+  one. This lets many processes share a few cores.
+reviewed: false

@@ -1,0 +1,13 @@
+question: "What major question remains open for password alternatives such as passkeys, according to the interview?"
+answer: "Their availability if the provider that hosts them fails"
+wrong_answers:
+  - "Their inability to work with biometrics or a PIN"
+  - "Their requirement to reuse the same password on every site"
+  - "Their dependence on SMS messages for every login"
+explanation: >-
+  Passkeys combine encrypted random keys with a local factor such as
+  biometrics or a PIN, and remove the need for passwords. But a major question
+  remains: what happens if the provider fails. The interview suggests that the
+  big Internet companies should propose systems that guarantee this
+  availability.
+reviewed: false

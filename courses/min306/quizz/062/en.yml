@@ -1,0 +1,11 @@
+question: "Which tool turns a logo image into a footprint that can be placed on the PCB?"
+answer: "The image converter"
+wrong_answers:
+  - "The design rule checker"
+  - "The Gerber generator"
+  - "The 3D viewer"
+explanation: >-
+  The image converter transforms standard image files into footprints. Sizing
+  in millimeters matters so the logo stays legible after manufacturing without
+  interfering with components.
+reviewed: false

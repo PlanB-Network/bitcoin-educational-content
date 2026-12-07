@@ -1,0 +1,11 @@
+question: "What does the benchmark need as a parameter to run?"
+answer: "The IP address of the Bitaxe"
+wrong_answers:
+  - "The Bitcoin address of the pool"
+  - "The serial number of the ASIC"
+  - "The Wi-Fi password of the router"
+explanation: >-
+  Running the benchmark is a single Python command with the Bitaxe's IP
+  address. The tool connects to the miner's web interface and starts testing
+  settings.
+reviewed: false

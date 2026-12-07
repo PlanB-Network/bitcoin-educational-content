@@ -1,0 +1,11 @@
+question: In France, where may stickers be placed in public spaces?
+answer: Only on official public notice boards
+wrong_answers:
+- On any street sign in the city center
+- On public transport, with no restriction
+- Anywhere, as long as they are removable
+explanation: >-
+  Local regulations must be checked before placing stickers. In France, they
+  may only go on official public notice boards. Placing them elsewhere, such
+  as on a stop sign, leads to removal and possibly a fine.
+reviewed: false

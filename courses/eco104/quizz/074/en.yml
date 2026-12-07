@@ -1,0 +1,12 @@
+question: "According to the course, which event was Bitcoin created in response to?"
+answer: "The 2008 Global Financial Crisis"
+wrong_answers:
+  - "The Nixon Shock of 1971"
+  - "The collapse of E-gold"
+  - "The 2015 Greek bankruptcy"
+explanation: >-
+  Satoshi Nakamoto created Bitcoin in response to the 2008 Global Financial
+  Crisis and the distrust it caused in traditional banks and
+  government-controlled currencies. The message embedded in the first block
+  refers to a second bailout for banks.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "When reseating an ASIC that sits unevenly, where should pressure be applied?"
+answer: "Only on the labeled edges of the chip, never on the central die"
+wrong_answers:
+  - "On the central die, to flatten the chip"
+  - "On the solder pads around the chip"
+  - "On the stencil placed above the chip"
+explanation: >-
+  Excess paste can make the ASIC sit unevenly. After letting it cool
+  completely, reheat it while pressing gently only on the labeled edges, since
+  the central die is sensitive to mechanical stress.
+reviewed: false

@@ -1,0 +1,10 @@
+question: What is the largest unsigned integer one byte can represent?
+answer: '255'
+wrong_answers:
+- '256'
+- '127'
+- '128'
+explanation: >-
+  Each bit has twice the value of the next one, from 128 down to 1. Setting
+  all 8 bits to 1 (`11111111`) gives 128 + 64 + 32 + 16 + 8 + 4 + 2 + 1 = 255.
+reviewed: false

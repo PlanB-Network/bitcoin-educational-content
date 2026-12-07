@@ -1,0 +1,12 @@
+question: What is the purpose of checking Bitcoin Core with GPG and SHA-256 after downloading it?
+answer: To verify the package is authentic and has not been altered
+wrong_answers:
+- To compress the files before installing them
+- To generate the node's first private key
+- To register the node on the Bitcoin network
+explanation: >-
+  After downloading Bitcoin Core from the official website, its authenticity
+  is verified with cryptographic tools: GPG for signatures and SHA-256
+  checksums for the file's integrity. This ensures the installation package is
+  genuine before it is run.
+reviewed: false

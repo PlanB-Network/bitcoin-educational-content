@@ -1,0 +1,13 @@
+question: "Why does using a VPN not make you anonymous on the Internet?"
+answer: "The VPN provider can see all your traffic, so you must trust it"
+wrong_answers:
+  - "The VPN shows your real IP address to every site you visit"
+  - "The VPN only encrypts traffic on public Wi-Fi networks"
+  - "The VPN shares your browsing history with your Internet provider"
+explanation: >-
+  A VPN redirects your traffic through an encrypted tunnel to its server,
+  hiding your IP address from the sites you visit and your activity from your
+  Internet provider. But the risk of observation is shifted to the VPN
+  provider, which can see all your traffic, so using a VPN requires trusting
+  it.
+reviewed: false

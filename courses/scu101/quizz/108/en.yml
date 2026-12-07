@@ -1,0 +1,12 @@
+question: "In the tutorial's setup, how does the Proton Drive desktop software help fulfil the 3-2-1 strategy?"
+answer: "It keeps synchronized copies on your computer and on Proton's servers, covering two media and one offsite"
+wrong_answers:
+  - "It creates three copies of each file on Proton's servers in different countries"
+  - "It copies your files automatically onto every USB stick you plug in"
+  - "It encrypts your hard drive so that the local copy counts as offsite"
+explanation: >-
+  The software synchronizes selected local files with Proton Drive, so you get
+  one copy on your computer and another on Proton's servers. This covers two
+  types of media and the offsite copy; you only need to add a third copy, for
+  example on an external drive.
+reviewed: false

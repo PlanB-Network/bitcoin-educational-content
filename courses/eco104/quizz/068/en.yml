@@ -1,0 +1,13 @@
+question: "For people with limited savings who cannot bear bitcoin's volatility, what part of Bitcoin does the course say can still help them?"
+answer: "The network, whose payment rails work for anyone with a mobile phone and an internet connection"
+wrong_answers:
+  - "The asset, because its short-term price is guaranteed to rise"
+  - "The mining reward, which is shared among all users"
+  - "The developers, who refund losses caused by volatility"
+explanation: >-
+  The course recognises that the volatility of bitcoin the asset may not suit
+  short-term value storage or people with small savings. Bitcoin the network
+  still plays a crucial role: its payment rails let anyone with a mobile phone
+  and internet connection make digital transactions, including low-cost value
+  streaming.
+reviewed: false

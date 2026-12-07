@@ -1,0 +1,11 @@
+question: What does blockchain analysis show about Bitcoin's use in crime, according to the lecture?
+answer: Only a small percentage of transactions are linked to crime, less than in traditional finance
+wrong_answers:
+- Most transactions are linked to crime, but this is declining
+- Crime cannot be measured because transactions are invisible
+- Criminal use is identical to that of cash
+explanation: >-
+  Critics often say Bitcoin is a tool for criminals. The lecture counters that
+  blockchain analysis shows only a small percentage of transactions are linked
+  to crime, while traditional financial systems see far more criminal use.
+reviewed: false

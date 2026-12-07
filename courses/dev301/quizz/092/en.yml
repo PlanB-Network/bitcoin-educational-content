@@ -1,0 +1,11 @@
+question: How do the shell operators `>` and `>>` differ?
+answer: '`>` sends output to a file, `>>` appends to it'
+wrong_answers:
+- '`>` redirects standard error, `>>` redirects standard output'
+- '`>` reads a file into a program, `>>` writes to it'
+- '`>` runs in the background, `>>` runs in the foreground'
+explanation: >-
+  Instead of the terminal, output can go to a file with `>`, or be appended
+  with `>>`. `<` feeds a file into a program and `2>` redirects standard
+  error. All of this rearranges the program's standard descriptors.
+reviewed: false

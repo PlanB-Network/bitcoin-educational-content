@@ -1,0 +1,9 @@
+question: "Qu'inclut l'exploration du projet ?"
+answer: "Une présentation pas à pas de l'architecture de l'application"
+wrong_answers:
+  - "Un démontage de matériel"
+  - "Un audit de sécurité par un cabinet externe"
+  - "Une analyse de marché"
+explanation: >-
+  L'exploration du projet commence par une présentation pas à pas de l'architecture de l'application.
+reviewed: false

@@ -1,4 +1,4 @@
-question: What was the name of the graphic interface developed for the main software by Wladimir van der Laan in 2011?
+question: What was the name of the graphical interface developed for the main software by Wladimir van der Laan in 2011?
 answer: Bitcoin-Qt
 wrong_answers:
   - wxWindows-Bitcoin

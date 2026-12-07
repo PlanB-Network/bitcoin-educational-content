@@ -1,0 +1,12 @@
+question: Which event in 1974 helped turn software into a commercial asset?
+answer: The introduction of software copyrights
+wrong_answers:
+- The release of the Linux kernel
+- The founding of the Open Source Initiative
+- The publication of the GNU Manifesto
+explanation: >-
+  In the late 1960s the industry recognized the business potential of
+  software, and software copyrights were introduced in 1974. This made
+  software a valuable asset and led companies such as AT&T to commercialize
+  Unix, which provoked resistance from the hacker community.
+reviewed: false

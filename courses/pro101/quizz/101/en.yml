@@ -1,0 +1,9 @@
+question: "What kind of implementation is Joinmarket, according to the chapter?"
+answer: "A CoinJoin implementation"
+wrong_answers:
+  - "A Lightning node implementation"
+  - "A mining pool protocol"
+  - "A hardware wallet firmware"
+explanation: >-
+  Joinmarket is presented as a CoinJoin implementation.
+reviewed: false

@@ -1,0 +1,11 @@
+question: What does the suggested mining workshop present?
+answer: The different types of hardware, from CPU and GPU to ASIC, Nerdminer and Bitaxe
+wrong_answers:
+- The different mining pools and how to choose the most profitable
+- The tax rules that apply to mining income
+- The steps to build a mining farm in a garage
+explanation: >-
+  The mining workshop presents different types of mining hardware: CPU, GPU,
+  FPGA, ASIC, Nerdminer and Bitaxe. Seeing them side by side helps members
+  understand how mining evolved.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Quel est l'objectif de cette session ?"
+answer: "Mettre en place le matériel de cours interactif"
+wrong_answers:
+  - "Passer l'examen final"
+  - "Revoir la solution"
+  - "Discuter de la mission de Breez"
+explanation: >-
+  La session consiste à préparer votre environnement, c'est-à-dire à mettre en place le matériel de cours interactif.
+reviewed: false

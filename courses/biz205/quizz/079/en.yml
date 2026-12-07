@@ -1,0 +1,12 @@
+question: Why does the lecture recommend using existing solutions such as LNBits or ZBD early on?
+answer: They accelerate development so founders can prove their concept before building proprietary technology
+wrong_answers:
+- They are required by regulators for any Lightning business
+- They remove the need for any open-source license
+- They guarantee funding from Bitcoin investors
+explanation: >-
+  Understanding Bitcoin's technical layers helps startups decide where to
+  innovate. Building on existing solutions like LNBits or ZBD speeds up
+  development and lets entrepreneurs prove their concept before investing in
+  their own technology.
+reviewed: false

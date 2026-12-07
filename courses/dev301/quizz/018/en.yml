@@ -1,0 +1,12 @@
+question: Why does an IPv4 packet header contain a header length field?
+answer: Because the options field is variable, so the header can be 20 to 60 bytes long
+wrong_answers:
+- Because the version field can change the header size
+- Because the payload is always the same size
+- Because the checksum needs to know the source address size
+explanation: >-
+  All header fields have a fixed size summing to 20 bytes, except options,
+  which can take 0 to 40 bytes. The header length field tells the receiver
+  where the header ends, so it does not parse part of the payload as header or
+  the reverse.
+reviewed: false

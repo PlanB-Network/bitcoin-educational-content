@@ -1,0 +1,10 @@
+question: What does `process.platform` give you?
+answer: The operating system platform, such as `win32`, `linux` or `darwin`
+wrong_answers:
+- The version of NodeJS installed
+- The path of the script being run
+- The number of arguments passed to the script
+explanation: >-
+  `process.platform` returns a string naming the operating system platform,
+  like `win32` for Windows, `linux`, or `darwin` for Mac.
+reviewed: false

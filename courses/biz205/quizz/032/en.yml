@@ -1,0 +1,11 @@
+question: What does setting Bitcoin Core up as a system service achieve?
+answer: It starts automatically on boot, ensuring continuous uptime
+wrong_answers:
+- It runs the node with full administrator rights
+- It hides the node from other machines on the network
+- It lets the node run without a configuration file
+explanation: >-
+  Configuring Bitcoin Core as a system service makes it start automatically
+  when the machine boots. This keeps the node running continuously without
+  manual restarts.
+reviewed: false

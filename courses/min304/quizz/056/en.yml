@@ -1,0 +1,12 @@
+question: "Which two problems make a factory Antminer unsuitable as a home heater?"
+answer: "Excessive noise and lack of adjustment"
+wrong_answers:
+  - "Too little heat output and high weight"
+  - "Incompatibility with household outlets and Wi-Fi"
+  - "Short lifespan and lack of a display screen"
+explanation: >-
+  Straight out of the factory, a miner is too noisy and cannot be adjusted
+  like a heater. Both problems can be solved through hardware modifications,
+  such as quieter fans, and software modifications that allow the miner to be
+  configured and automated much like a modern electric heater.
+reviewed: false

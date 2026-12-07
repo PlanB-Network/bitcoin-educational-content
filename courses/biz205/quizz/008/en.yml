@@ -1,0 +1,12 @@
+question: What idea introduced by Carl Menger helps explain why an intangible asset like Bitcoin can hold value?
+answer: Value is determined by the subjective preferences of individuals, not intrinsic to goods
+wrong_answers:
+- Value is set by the amount of labor needed to produce a good
+- Value comes from the backing of a government decree
+- Value depends only on the physical weight of the asset
+explanation: >-
+  Menger introduced the theory of marginal utility, in which the value of
+  goods is not intrinsic but determined by individuals' subjective
+  preferences. The chapter uses this to explain why Bitcoin, like gold, can
+  retain value even though it is intangible.
+reviewed: false

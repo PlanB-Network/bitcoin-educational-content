@@ -1,0 +1,11 @@
+question: "What does the third parameter of issueasset control?"
+answer: "Whether the issuance is blinded or unblinded"
+wrong_answers:
+  - "The label given to the asset"
+  - "The number of decimal places"
+  - "The node allowed to reissue"
+explanation: >-
+  issueasset takes the amount to create, the number of reissuance tokens, and
+  whether the issuance is blinded. Setting it to false makes an unblinded
+  issuance whose amounts other nodes can see once aware of the transaction.
+reviewed: false

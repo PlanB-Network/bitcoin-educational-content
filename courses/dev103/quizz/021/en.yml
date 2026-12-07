@@ -1,0 +1,11 @@
+question: What happens if you print a `const` variable outside the block where it was declared?
+answer: You get a ReferenceError because the variable does not exist outside the block
+wrong_answers:
+- It prints `undefined`
+- It prints the last value it had inside the block
+- It prints `null`
+explanation: >-
+  Variables declared with `let` or `const` inside a block exist only in that
+  block. Using them outside raises an error such as `ReferenceError: message
+  is not defined`.
+reviewed: false

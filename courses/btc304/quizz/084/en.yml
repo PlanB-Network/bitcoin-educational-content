@@ -1,0 +1,12 @@
+question: What problem comes from holding every meetup of a country on the same day?
+answer: It stops bitcoiners attending nearby communities and raises security concerns
+wrong_answers:
+- It forces venues across the country to raise their prices
+- It is penalized by Twitter's ranking algorithm
+- It makes speakers unavailable for most communities
+explanation: >-
+  In France most meetups take place on the first Wednesday of the month, which
+  helps build a habit. But this creates a centralization problem: bitcoiners
+  cannot attend nearby events, and it can raise security concerns. Talking
+  with neighboring organizers helps find a good arrangement.
+reviewed: false

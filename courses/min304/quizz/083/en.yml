@@ -1,0 +1,11 @@
+question: "In which unit does the BraiinsOS+ dashboard express the miner's estimated efficiency?"
+answer: "W/THs, watts per terahash per second"
+wrong_answers:
+  - "TH/s, terahashes per second"
+  - "RPM, rotations per minute"
+  - "kWh per day"
+explanation: >-
+  The dashboard shows an estimated efficiency in W/THs, meaning the power used
+  for each terahash per second of hashrate. TH/s measures the hashrate itself,
+  and RPM measures fan speed.
+reviewed: false

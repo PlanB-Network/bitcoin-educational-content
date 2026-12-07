@@ -1,0 +1,12 @@
+question: What does the init system do once it takes over the boot process?
+answer: It mounts remaining filesystems, brings up networking, starts services and spawns login processes
+wrong_answers:
+- It loads the kernel image and decompresses it
+- It chooses the boot device and runs the hardware check
+- It unpacks the initramfs archive into RAM
+explanation: >-
+  The init system is the first long-lived user-space process and starts and
+  supervises all other services. It mounts the remaining filesystems, brings
+  up networking, starts background services and eventually spawns login
+  processes.
+reviewed: false

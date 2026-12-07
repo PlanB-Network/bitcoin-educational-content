@@ -1,0 +1,11 @@
+question: What happens when JavaScript runs `user.name` while `user` is `undefined`, and nothing handles the error?
+answer: A TypeError is raised and the program stops running
+wrong_answers:
+- It prints `undefined` and continues
+- It creates an empty `user` object
+- It prints `null` and continues
+explanation: >-
+  Reading a property from `undefined` raises `TypeError: Cannot read
+  properties of undefined`. When this kind of error happens, the program stops
+  unless code was written to catch and handle it.
+reviewed: false

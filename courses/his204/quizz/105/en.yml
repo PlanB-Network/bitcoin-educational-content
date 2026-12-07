@@ -1,0 +1,8 @@
+question: 'How did Jean-Baptiste Say and Frédéric Bastiat differ in the way they carried 18th-century liberal ideas into the 19th century?'
+answer: 'Say gave them a rigorous scientific expression in his Treatise on Political Economy, while Bastiat popularized them through tales, novels and amusing short stories'
+wrong_answers:
+  - 'Bastiat gave them a rigorous scientific expression in a Treatise on Political Economy, while Say popularized them through tales and short stories'
+  - 'Say merely translated the Physiocrats'' works, while Bastiat wrote the first complete treatise on economics'
+  - 'Say restricted them to agriculture, while Bastiat extended them to international trade'
+explanation: |
+  The conclusion describes two ways of passing the torch: Say gave these ideas a scientific expression through his Treatise on Political Economy, while Bastiat skillfully popularized them through tales, novels and amusing short stories.

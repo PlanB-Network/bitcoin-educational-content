@@ -1,4 +1,4 @@
-question: What is the central question to ask yourself when choosing a Bitcoin wallet, in terms of self custody?
+question: What is the central question to ask yourself when choosing a Bitcoin wallet, in terms of self-custody?
 answer: Are you the owner of the funds or do you leave control of your money to a third party?
 wrong_answers:
   - Is the wallet secured with a passphrase?
@@ -8,5 +8,5 @@ explanation: |
   When choosing a Bitcoin wallet, the central question is:
   are you the owner of the funds or do you leave control of
   your money to a third party? This is because the holder of
-  the private key is the owner of the Bitcoins.
+  the private key is the owner of the bitcoins.
 reviewed: true

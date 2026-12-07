@@ -1,0 +1,11 @@
+question: "What is the main drawback of creating a hot wallet in BTCPay Server?"
+answer: "Its recovery seed is stored on the server, where anyone with admin control could fetch it"
+wrong_answers:
+  - "It cannot receive on-chain payments"
+  - "It disables Payjoin for the store"
+  - "It requires a hardware wallet to sign each payment"
+explanation: >-
+  A hot wallet enables features such as Payjoin or Liquid. However, its
+  recovery seed lives on the server, so a malicious admin or attacker could
+  gain access to current and future funds.
+reviewed: false

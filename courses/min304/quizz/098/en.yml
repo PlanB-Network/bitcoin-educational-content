@@ -1,0 +1,12 @@
+question: "Why is the \"Score\" reward system of Braiins Pool not ideal for a miner used as a heater?"
+answer: "It rewards miners who mine for extended periods, while a heater may run only a few minutes at a time"
+wrong_answers:
+  - "It only pays rewards in other cryptocurrencies than bitcoin"
+  - "It requires the miner to run the Braiins Pool software instead of BraiinsOS+"
+  - "It pays every share equally, even when no block is found"
+explanation: >-
+  Score includes an uptime factor expressed as a "scoring hashrate", which
+  encourages long, continuous mining. A heating system may be switched on for
+  only a few minutes, so a system that pays an equal reward for each
+  contribution suits it better.
+reviewed: false

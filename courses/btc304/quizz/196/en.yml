@@ -1,0 +1,11 @@
+question: What helps avoid conflicts when moderating crowded channels?
+answer: A clear set of rules that is easily accessible in the channels
+wrong_answers:
+- Banning every new member who posts a link
+- Closing the channels to new members for good
+- Letting members moderate each other freely
+explanation: >-
+  More people means more bots, scams and moderation. A clear, accessible set
+  of rules you can refer to helps avoid conflicts, as with Bitcoin Lille's
+  open-source rulebook.
+reviewed: false

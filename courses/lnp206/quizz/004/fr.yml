@@ -1,0 +1,9 @@
+question: "À quelle adresse écrire pour toute question ou préoccupation sur le cours ?"
+answer: "education@planb.network"
+wrong_answers:
+  - "support@breez.technology"
+  - "hello@planb.academy"
+  - "info@lugano.ch"
+explanation: >-
+  Les informations pratiques indiquent education@planb.network comme contact pour toute question ou préoccupation.
+reviewed: false

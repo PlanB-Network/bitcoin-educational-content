@@ -1,0 +1,11 @@
+question: "What did Heloisa Passos save by being paid in USDt rather than through Brazilian banks?"
+answer: "High bank charges on international remittances and the waiting time of SWIFT clearing"
+wrong_answers:
+  - "Income taxes on her salary from Brazilian companies"
+  - "The cost of buying a hardware wallet"
+  - "The fees of converting bitcoin into gold"
+explanation: >-
+  Working remotely for international companies, Heloisa paid high rates to
+  national banks on every international remittance and waited about 24 hours
+  for SWIFT clearing. Being paid in USDt saved her both time and money.
+reviewed: false

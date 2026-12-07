@@ -1,0 +1,12 @@
+question: "In which country did Mercedes focus on helping women entrepreneurs set up their businesses to accept Bitcoin payments?"
+answer: "Argentina"
+wrong_answers:
+  - "Venezuela"
+  - "Mozambique"
+  - "Mexico"
+explanation: >-
+  Mercedes worked in several countries. In Argentina, she focused on guiding
+  women entrepreneurs to accept Bitcoin payments. In Venezuela, she introduced
+  Bitcoin to protect savings from hyperinflation; in Mozambique, she helped
+  rural women learn about it; and in Mexico she teaches women to use wallets.
+reviewed: false

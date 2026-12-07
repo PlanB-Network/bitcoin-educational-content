@@ -1,0 +1,11 @@
+question: "What does the efficiency metric on the AxeOS dashboard measure?"
+answer: "The ratio between hash rate and power consumption"
+wrong_answers:
+  - "The share of the block reward the device has earned"
+  - "The percentage of time the device was online"
+  - "The ratio of accepted to rejected shares"
+explanation: >-
+  The efficiency metric relates the device's hash rate to its power
+  consumption. It gives insight into power performance and helps optimize the
+  operation.
+reviewed: false

@@ -1,0 +1,11 @@
+question: Where does the word cuneiform come from?
+answer: From the Latin cuneus, meaning wedge, after the shape of the stylus marks
+wrong_answers:
+- From the Greek kyneos, meaning clay, after the tablets used
+- From the Sumerian kunu, meaning scribe, after the writers
+- From the Latin cuneus, meaning count, after its use in accounting
+explanation: >-
+  Cuneiform comes from the Latin cuneus, wedge. Scribes pressed a wedge-shaped
+  reed stylus into moist clay tablets. The name describes the shape of the
+  signs, not the material or the purpose.
+reviewed: false

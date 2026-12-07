@@ -1,0 +1,11 @@
+question: "Which parameters does a POST to the addresses endpoint require?"
+answer: "The asset ID and the amount to receive"
+wrong_answers:
+  - "The sender's macaroon and the fee rate"
+  - "The receiver's seed and the asset name"
+  - "The transaction ID and the output index"
+explanation: >-
+  Address generation is done by the receiving node through the /addresses
+  endpoint. It takes the asset ID and the desired amount, and returns an
+  encoded address the sender uses to build the transfer.
+reviewed: false

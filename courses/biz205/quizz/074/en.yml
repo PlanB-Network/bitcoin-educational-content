@@ -1,0 +1,12 @@
+question: Why does Bitcoin's lack of intermediaries make tax and AML laws harder to enforce?
+answer: Traditional enforcement relies on intermediaries that Bitcoin does not require
+wrong_answers:
+- Bitcoin transactions are fully anonymous and leave no record
+- Bitcoin is not recognized as an asset in any country
+- Courts cannot seize property in digital form
+explanation: >-
+  Laws like taxation and AML are usually enforced through intermediaries such
+  as banks. Bitcoin is pseudonymous and moves across borders without them, so
+  these traditional mechanisms face serious challenges and jurisdictions
+  struggle to harmonize rules.
+reviewed: false

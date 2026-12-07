@@ -1,0 +1,12 @@
+question: Which solution does the chapter present as the answer to Bitcoin's limited transaction throughput?
+answer: Second-layer solutions like the Lightning Network that move transactions off-chain
+wrong_answers:
+- Raising the 21 million supply cap to increase liquidity
+- Replacing proof-of-work with a central validator
+- Limiting Bitcoin to large transactions between banks
+explanation: >-
+  The network processes a limited number of transactions per second and fees
+  rise when it is busy. Second-layer solutions like the Lightning Network move
+  transactions off-chain, reducing the load on the main blockchain while
+  keeping its security.
+reviewed: false

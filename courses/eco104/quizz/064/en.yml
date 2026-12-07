@@ -1,0 +1,12 @@
+question: "In the course, what is the difference between \"bitcoin\" with a lowercase b and \"Bitcoin\" with an uppercase B?"
+answer: "Lowercase refers to the asset, uppercase refers to the network"
+wrong_answers:
+  - "Lowercase refers to the network, uppercase refers to the asset"
+  - "Lowercase refers to fractions of a coin, uppercase to whole coins"
+  - "Lowercase refers to Lightning, uppercase to the base layer"
+explanation: >-
+  Bitcoin, like fiat, has two components. The asset, bitcoin with a lowercase
+  b, is what we hold in our wallet. The network, Bitcoin with an uppercase B,
+  is the set of rails that allows anyone to send, verify or confirm
+  transactions.
+reviewed: false

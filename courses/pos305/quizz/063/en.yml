@@ -1,0 +1,11 @@
+question: "What is the idea behind a pull payment?"
+answer: "The sender lets the receiver pull the funds when the receiver chooses"
+wrong_answers:
+  - "The receiver pushes an invoice that the sender must pay at once"
+  - "The miner pulls fees from both parties"
+  - "The exchange pulls the payment from the merchant's bank"
+explanation: >-
+  In a push payment, the sender initiates the transfer to the receiver's
+  address. A pull payment reverses the roles, enabling use cases such as
+  refunds, subscriptions, salaries and batched withdrawals.
+reviewed: false

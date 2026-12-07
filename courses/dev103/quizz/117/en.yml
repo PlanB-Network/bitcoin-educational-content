@@ -1,0 +1,11 @@
+question: Which keywords do ES modules use to share code between files?
+answer: '`export` and `import`'
+wrong_answers:
+- '`module.exports` and `require`'
+- '`public` and `include`'
+- '`share` and `load`'
+explanation: >-
+  ES modules were developed for the browser and later added to Node. They use
+  `export`, which can be placed directly on a declaration, and `import { name
+  } from "./file.mjs"`.
+reviewed: false

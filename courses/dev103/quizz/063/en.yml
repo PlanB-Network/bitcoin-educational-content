@@ -1,0 +1,10 @@
+question: What does `Symbol("label") === Symbol("label")` return?
+answer: '`false`'
+wrong_answers:
+- '`true`'
+- '`"label"`'
+- '`undefined`'
+explanation: >-
+  Every symbol you create is unique, even when two are created with the same
+  description string. Comparing them therefore gives `false`.
+reviewed: false

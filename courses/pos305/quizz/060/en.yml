@@ -1,0 +1,11 @@
+question: "Why do BTCPay Server invoices have an expiration time?"
+answer: "They lock the exchange rate for a set time, protecting the receiver from price swings"
+wrong_answers:
+  - "Because unpaid invoices take up space on the blockchain"
+  - "Because addresses can only be used for one hour"
+  - "Because miners reject old invoices"
+explanation: >-
+  An invoice must be paid within a defined time interval at a fixed exchange
+  rate. The expiration limits how long that rate is locked, protecting the
+  receiver from price fluctuations.
+reviewed: false

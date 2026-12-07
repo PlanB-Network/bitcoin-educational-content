@@ -1,0 +1,11 @@
+question: Why was JavaScript originally added to web browsers like Netscape Navigator?
+answer: To make web pages interactive with code running directly in the browser
+wrong_answers:
+- To replace HTML as the language of web pages
+- To run servers that host websites
+- To compile Java applets into binaries
+explanation: >-
+  JavaScript started as a simple language designed to make web pages
+  interactive. In the 1990s browsers added it so developers could write code
+  that runs directly in the browser.
+reviewed: false

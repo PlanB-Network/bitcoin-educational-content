@@ -1,0 +1,12 @@
+question: "Why was the Vonets VAP11G-300 selected as the WIFI/Ethernet bridge?"
+answer: "It retrieves the Wi-Fi signal from your router and passes it to the miner over Ethernet without creating a subnet"
+wrong_answers:
+  - "It replaces the router and creates a separate network for the miner"
+  - "It increases the hashrate by giving the miner a faster connection"
+  - "It powers the miner's fans through its Ethernet cable"
+explanation: >-
+  The bridge lets you connect the Antminer through Wi-Fi instead of running an
+  Ethernet cable. The Vonets model was chosen because it easily picks up the
+  Wi-Fi signal of your Internet box and transmits it to the miner via Ethernet
+  without creating a subnet.
+reviewed: false

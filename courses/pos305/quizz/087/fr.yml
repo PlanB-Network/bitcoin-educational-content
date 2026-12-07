@@ -1,0 +1,9 @@
+question: "Lequel de ces termes devez-vous définir dans la révision du vocabulaire ?"
+answer: "Mempool"
+wrong_answers:
+  - "Taproot"
+  - "Phrase de récupération"
+  - "Canal de paiement"
+explanation: >-
+  La révision du vocabulaire demande de définir Node, Mempool, Difficulty Target et Block.
+reviewed: false

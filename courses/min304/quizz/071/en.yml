@@ -1,0 +1,11 @@
+question: "Once the bridge is connected to the ASIC, how do you reach the ASIC's interface?"
+answer: "In the same way as if it were plugged directly into the router by Ethernet"
+wrong_answers:
+  - "Only through a special Vonets mobile application"
+  - "Only by connecting a screen and keyboard to the ASIC"
+  - "Only from a computer plugged into the bridge's USB port"
+explanation: >-
+  The bridge is transparent for the ASIC: once it is connected, you access the
+  ASIC's interface exactly as you would if it were directly connected to your
+  router with an Ethernet cable.
+reviewed: false

@@ -1,0 +1,11 @@
+question: What does the GNU General Public License (GPL), introduced in 1989, require?
+answer: That derivative works remain open and accessible
+wrong_answers:
+- That software be sold only through approved vendors
+- That source code be kept secret after release
+- That users pay a fee for each modification
+explanation: >-
+  The GPL enforces the principles of the Free Software Definition. It requires
+  that derivative works remain open and accessible, so the freedoms granted by
+  the original software carry over to modified versions.
+reviewed: false

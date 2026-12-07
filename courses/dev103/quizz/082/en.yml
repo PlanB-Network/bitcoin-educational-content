@@ -1,0 +1,11 @@
+question: What is a callback?
+answer: A function given to another function so it can be called later
+wrong_answers:
+- A function that calls itself
+- A value returned by `setTimeout`
+- An error raised by a slow operation
+explanation: >-
+  A callback is a function passed to another function, which calls it once its
+  work is done. In `doubleNumbers(input, callback)`, the callback receives the
+  doubled array after the delay.
+reviewed: false

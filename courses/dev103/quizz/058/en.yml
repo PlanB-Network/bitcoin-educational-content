@@ -1,0 +1,11 @@
+question: With a `set fullName(input)` method that splits its input, what does `user.fullName = "John Smith"` do?
+answer: It runs the setter, which updates `firstName` and `lastName`
+wrong_answers:
+- It creates a new `fullName` property and ignores the setter
+- It throws an error because `fullName` is a method
+- It replaces the getter with the string
+explanation: >-
+  A setter runs when a value is assigned to the property. Here it splits the
+  input on spaces and stores the parts in `firstName` and `lastName`, so a
+  simple assignment triggers logic that updates other properties.
+reviewed: false

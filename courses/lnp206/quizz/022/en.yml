@@ -1,0 +1,9 @@
+question: "What does the project exploration include?"
+answer: "An application architecture walkthrough"
+wrong_answers:
+  - "A hardware teardown"
+  - "A security audit by an outside firm"
+  - "A market analysis"
+explanation: >-
+  The project exploration starts with a walkthrough of the application architecture.
+reviewed: false

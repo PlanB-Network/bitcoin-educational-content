@@ -1,0 +1,11 @@
+question: "Which Point of Sale style is a solution for a shop that cannot always show its products digitally?"
+answer: "Print display, a printable product list with QR codes"
+wrong_answers:
+  - "Keypad only"
+  - "Product list with a cart"
+  - "Product list"
+explanation: >-
+  The print display style creates a printable product list with QR codes. It
+  works as an offline store when the product list cannot be displayed
+  digitally.
+reviewed: false

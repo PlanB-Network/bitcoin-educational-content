@@ -1,0 +1,12 @@
+question: Why do CPU manufacturers keep machine code separate from internal microcode?
+answer: So they can patch how the CPU behaves with updates that change the translation to microcode
+wrong_answers:
+- So that programs can run without an operating system
+- So that the CPU can run two programs on one core
+- So that assembly code is no longer needed
+explanation: >-
+  During decode, machine code is converted into microcode, the CPU's internal
+  format. Keeping them separate gives manufacturers control over the
+  processor: an update can change the translation, for example to improve
+  security or performance.
+reviewed: false

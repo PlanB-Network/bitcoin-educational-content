@@ -1,0 +1,10 @@
+question: Where is the home directory of the `root` user?
+answer: '`/root`, kept separate from `/home` on purpose'
+wrong_answers:
+- '`/home/root`'
+- '`/etc/root`'
+- '`/`, the root of the tree'
+explanation: >-
+  Each normal user typically gets `/home/<name>`, but the administrator's home
+  directory is `/root`, separate from `/home` on purpose.
+reviewed: false

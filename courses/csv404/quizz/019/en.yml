@@ -1,0 +1,12 @@
+question: "A TAPD 0.3 build from source fails with compilation errors. Which requirement should be checked first?"
+answer: "That Go is version 1.21 or later"
+wrong_answers:
+  - "That LND has been started in integrated mode"
+  - "That Bitcoin Core runs on mainnet rather than testnet"
+  - "That the TAPD data directory has been deleted"
+explanation: >-
+  Installing TAPD from source requires Go 1.21 or later, since earlier
+  versions may cause compilation errors or compatibility issues. Go version
+  compatibility is listed among the most frequent installation problems,
+  together with incorrect file paths and permission issues.
+reviewed: false

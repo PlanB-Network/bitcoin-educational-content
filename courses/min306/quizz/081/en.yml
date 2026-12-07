@@ -1,0 +1,11 @@
+question: "What does the benchmark tool do when temperatures approach its 66 °C safety threshold?"
+answer: "It reduces the settings to keep the device thermally stable"
+wrong_answers:
+  - "It shuts down the Bitaxe permanently"
+  - "It increases the fan voltage beyond its limit"
+  - "It ignores the temperature to find the maximum hash rate"
+explanation: >-
+  The tool prioritizes safe operation over maximum performance. When
+  temperatures near 66 °C it backs off the settings, protecting long-term
+  hardware reliability.
+reviewed: false

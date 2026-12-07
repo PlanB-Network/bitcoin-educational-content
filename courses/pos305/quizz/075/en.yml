@@ -1,0 +1,10 @@
+question: "What does Voltage offer new users when they sign up?"
+answer: "A 7-day free trial"
+wrong_answers:
+  - "A free domain name for one year"
+  - "A free hardware wallet"
+  - "Free hosting for life"
+explanation: >-
+  When creating an account on Voltage.cloud, you can sign up for a 7-day free
+  trial, either from the Sign Up button or the trial button on the homepage.
+reviewed: false

@@ -1,4 +1,4 @@
-question: What is the purpose of Labels in Silent Payments?
+question: What is the purpose of labels in Silent Payments?
 answer: To use multiple different static addresses without unreasonably increasing the scanning workload.
 wrong_answers:
   - To encrypt Silent Payments transactions to hide the real recipient of the transaction.

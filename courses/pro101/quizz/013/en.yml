@@ -1,0 +1,12 @@
+question: How does the lecture characterize most cryptocurrencies other than Bitcoin?
+answer: Often centrally controlled and designed mainly to enrich the companies behind them
+wrong_answers:
+- Decentralized improvements that will eventually replace Bitcoin
+- Government projects aimed at modernizing payments
+- Technical tests run by Bitcoin developers
+explanation: >-
+  Bitcoin was created solely to provide decentralized, censorship-resistant
+  money. In contrast, the lecture describes shitcoins as often centrally
+  controlled and existing mainly to enrich their creators through predatory
+  practices, pump-and-dump schemes or scams.
+reviewed: false

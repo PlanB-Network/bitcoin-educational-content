@@ -1,0 +1,9 @@
+question: "How does the session end its list of topics?"
+answer: "With a Q&A session"
+wrong_answers:
+  - "With a coding exam"
+  - "With a new challenge"
+  - "With a group photo"
+explanation: >-
+  The last item on the list of topics is a Q&A session.
+reviewed: false

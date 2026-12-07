@@ -1,0 +1,12 @@
+question: "What does adding a universe to your federation mean?"
+answer: "Adding it to your node's collection of trusted universes for sharing asset data"
+wrong_answers:
+  - "Registering your node as a miner of Taproot asset transactions"
+  - "Merging your node's wallet with the other universe's wallet"
+  - "Opening a Lightning channel with the node hosting the universe"
+explanation: >-
+  Each TAPD node includes its own universe data store. Adding another node's
+  universe and sharing data with it is called adding a universe to your
+  federation, the node's set of trusted universe connections for accessing and
+  synchronizing asset data.
+reviewed: false

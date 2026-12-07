@@ -1,0 +1,11 @@
+question: "Which minimum LND version does the chapter require to run TAPD version 0.3?"
+answer: "LND 0.17"
+wrong_answers:
+  - "LND 0.10"
+  - "LND 0.15"
+  - "LND 0.21"
+explanation: >-
+  The Lightning Network Daemon must be version 0.17 or greater to support TAPD
+  0.3. Earlier versions lack the features and compatibility needed for proper
+  operation, alongside a synchronized Bitcoin Core node.
+reviewed: false

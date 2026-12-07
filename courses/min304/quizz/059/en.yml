@@ -1,0 +1,13 @@
+question: "When buying a used S9 in person, how can you check that it works and is reachable on the network?"
+answer: "Have it switched on, plug in an Ethernet cable and open its login interface from a browser on the same local network"
+wrong_answers:
+  - "Ask the seller for a screenshot of the miner's earnings over the last month"
+  - "Weigh the machine to confirm that all three hashboards are inside"
+  - "Connect it to a smartphone by Bluetooth and read its serial number"
+explanation: >-
+  The guide recommends asking the seller to turn the machine on, then
+  connecting it with an Ethernet cable and accessing the Bitmain login
+  interface through a browser on the same local network, at an address of the
+  form 192.168.x.x found on the router. On the dashboard you can then see the
+  status of each hashboard and check the fans.
+reviewed: false

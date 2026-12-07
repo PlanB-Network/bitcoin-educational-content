@@ -1,0 +1,11 @@
+question: Which problem typically leads a community to convert its group into a supergroup?
+answer: With hundreds of members, conversations get chaotic and announcements are missed
+wrong_answers:
+- Telegram caps regular groups at fifty members
+- Regular Telegram groups cannot pin any message
+- Regular Telegram groups cannot run polls
+explanation: >-
+  As a group grows into hundreds of members, conversations become chaotic and
+  members miss key announcements like the next meetup date. Pinning messages,
+  using Discord or converting to a supergroup are the solutions offered.
+reviewed: false

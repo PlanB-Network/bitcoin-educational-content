@@ -1,0 +1,11 @@
+question: What does `const result = 2 + 3 * 4` store in `result`?
+answer: '14'
+wrong_answers:
+- '20'
+- '24'
+- '9'
+explanation: >-
+  As in regular math, multiplication happens before addition, so 3 * 4 = 12 is
+  computed first and then 2 is added. Parentheses, as in `(2 + 3) * 4`, would
+  change the order and give 20.
+reviewed: false

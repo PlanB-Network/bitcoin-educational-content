@@ -1,0 +1,11 @@
+question: What does running `npm install picocolors` do?
+answer: It downloads the package into `node_modules`, adds it to `dependencies` and updates `package-lock.json`
+wrong_answers:
+- It copies the package source into `index.js`
+- It installs the package globally without changing the project
+- It only adds the package name to `package.json`
+explanation: >-
+  NPM downloads the package and stores it in the `node_modules/` subfolder. It
+  also adds an entry under `dependencies` in `package.json` and updates the
+  `package-lock.json` file.
+reviewed: false

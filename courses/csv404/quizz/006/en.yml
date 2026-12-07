@@ -1,0 +1,12 @@
+question: "Which two binaries does the installation from source produce in this early version of the client?"
+answer: "taro-d, the daemon, and taro-cli, the command-line tool"
+wrong_answers:
+  - "lnd, the daemon, and lncli, the command-line tool"
+  - "litd, the daemon, and litcli, the command-line tool"
+  - "bitcoind, the daemon, and bitcoin-cli, the command-line tool"
+explanation: >-
+  Running make install in the cloned repository compiles the Go source code
+  and places two binaries in the Go path. taro-d is the Taproot Asset daemon
+  and taro-cli is the command-line interface used to mint, list and send
+  assets.
+reviewed: false

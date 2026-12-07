@@ -1,0 +1,11 @@
+question: What kind of energy do Bitcoin miners often use, according to the chapter's response to environmental criticism?
+answer: Energy that would otherwise go unused, such as stranded or flared gas
+wrong_answers:
+- Energy bought at peak hours from national grids
+- Energy reserved for hospitals during shortages
+- Energy imported from coal plants in other countries
+explanation: >-
+  The chapter argues that energy consumption is not bad in itself. Much of
+  Bitcoin's energy is renewable or otherwise wasted, since miners often use
+  sources that would go unused, such as stranded or flared natural gas.
+reviewed: false

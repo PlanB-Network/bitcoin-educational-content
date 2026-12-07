@@ -1,0 +1,11 @@
+question: "How should the \"Reset\" button be used to restore the S9 to factory settings?"
+answer: "Press it for 5 seconds, then release it"
+wrong_answers:
+  - "Press it briefly three times in a row"
+  - "Hold it for one minute while unplugging the miner"
+  - "Hold it while the miner is switched off, then power it on"
+explanation: >-
+  Two minutes after turning on the miner, press the "Reset" button for 5
+  seconds and then release it. The miner then restores itself to factory
+  settings.
+reviewed: false

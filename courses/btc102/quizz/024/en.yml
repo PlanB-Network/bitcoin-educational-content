@@ -1,9 +1,9 @@
-question: How did Barack Obama describe Bitcoin?
-answer: A Swiss bank in your pocket
+question: What image did Barack Obama use in 2016 for unbreakable encryption, an image that fits Bitcoin?
+answer: A Swiss bank account in your pocket
 wrong_answers:
   - Digital gold
   - A highly speculative asset
   - A decentralized currency
 explanation: |
-  Barack Obama once referred to Bitcoin as "a Swiss bank in your pocket." Indeed, Bitcoin offers the same opportunities to everyone, regardless of status, and allows for confidential transactions.
+  In 2016, Barack Obama warned that with unbreakable encryption, "everybody is walking around with a Swiss bank account in their pocket." Bitcoin makes that image real: it offers the same opportunities to everyone, regardless of status, and allows for confidential transactions.
 reviewed: false

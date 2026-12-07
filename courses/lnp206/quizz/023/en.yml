@@ -1,0 +1,9 @@
+question: "Which of these is part of the project exploration?"
+answer: "Identifying incomplete components"
+wrong_answers:
+  - "Choosing a company name"
+  - "Setting up a Lightning node"
+  - "Writing the final exam"
+explanation: >-
+  The exploration includes reviewing the existing implementation and identifying incomplete components.
+reviewed: false

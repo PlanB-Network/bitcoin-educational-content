@@ -1,0 +1,11 @@
+question: Why can no single user process hog the CPU forever under Linux?
+answer: Linux uses preemptive multitasking, where a timer lets the kernel stop a process when its time slice ends
+wrong_answers:
+- Linux uses cooperative multitasking, where every process must yield
+- Each process is limited to one instruction per cycle
+- The CPU refuses to run a process longer than one second
+explanation: >-
+  In cooperative multitasking a buggy program that never yields can freeze the
+  system. Linux uses preemptive multitasking: the kernel sets up a timer and
+  can forcibly stop a process when its slice is over, then run another one.
+reviewed: false

@@ -1,0 +1,12 @@
+question: Why can a monetary premium persist on gold or bitcoin but not on most goods?
+answer: Their supply cannot be readily increased, so rising monetary demand raises the price instead
+wrong_answers:
+- Their price is fixed by central banks and cannot change
+- Their production costs fall as demand for them rises
+- Their holders are legally barred from selling them
+explanation: >-
+  For a sufficiently scarce good, extra demand cannot be met by extra
+  production, so the price is what adjusts. Gold supply is hard to raise, and
+  bitcoin's new supply is fixed by a pre-programmed algorithm. This keeps the
+  good scarce enough for its monetary premium to last.
+reviewed: false

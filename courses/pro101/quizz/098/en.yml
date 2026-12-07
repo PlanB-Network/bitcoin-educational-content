@@ -1,0 +1,11 @@
+question: How does the Lightning auction model avoid the need for refunds?
+answer: The server keeps bids pending, rejecting lower ones, until the auction ends
+wrong_answers:
+- Every bidder is paid back on-chain after the auction
+- Only the winning bidder is allowed to send a payment
+- Bids are paid into a multisig controlled by all bidders
+explanation: >-
+  In the auction model, the server holds the highest bid and rejects lower
+  bids, keeping payments pending until the auction concludes. Since losing
+  bids are never settled, there is nothing to refund.
+reviewed: false

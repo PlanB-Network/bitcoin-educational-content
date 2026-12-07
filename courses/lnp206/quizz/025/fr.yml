@@ -1,0 +1,9 @@
+question: "Quelle est votre mission dans cette session ?"
+answer: "Compléter les parties inachevées de Bitcoin Wars"
+wrong_answers:
+  - "Écrire un nouveau SDK de zéro"
+  - "Passer en revue une solution terminée"
+  - "Présenter le cours aux autres"
+explanation: >-
+  La mission consiste à compléter les parties inachevées de Bitcoin Wars.
+reviewed: false

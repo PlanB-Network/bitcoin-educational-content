@@ -1,0 +1,12 @@
+question: Which country adopted Bitcoin as legal tender in 2021, according to the chapter?
+answer: El Salvador
+wrong_answers:
+- Panama
+- Argentina
+- Honduras
+explanation: >-
+  The chapter notes that El Salvador adopted Bitcoin as legal tender in 2021.
+  This makes the claim that bitcoin cannot be monnaie because it is not a
+  national currency factually tenuous. The broader point is semantic: legal
+  status does not define money.
+reviewed: false

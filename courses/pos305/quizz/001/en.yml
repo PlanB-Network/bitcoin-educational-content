@@ -1,0 +1,11 @@
+question: "What does the acronym FOSS stand for?"
+answer: "Free and Open-Source Software"
+wrong_answers:
+  - "Federated Open Settlement System"
+  - "Full Online Store Server"
+  - "Free Online Sovereign Storage"
+explanation: >-
+  FOSS stands for Free and Open-Source Software. Free refers to terms that let
+  anyone copy, modify and distribute the software, and open source refers to
+  openly sharing the source code so the public can contribute and improve it.
+reviewed: false

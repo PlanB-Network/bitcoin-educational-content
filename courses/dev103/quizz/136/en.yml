@@ -1,0 +1,11 @@
+question: With an `EventEmitter`, how do you run code when a `"greet"` event happens?
+answer: Register a callback with `emitter.on("greet", ...)`
+wrong_answers:
+- Call `emitter.greet()` directly
+- Write `await emitter("greet")`
+- Use `emitter.listen("greet")` once the event has passed
+explanation: >-
+  `.on()` registers a listener for an event type, and `.emit()` triggers that
+  event. When `emitter.emit("greet")` is called, every callback registered for
+  `"greet"` runs, receiving any data passed with the event.
+reviewed: false

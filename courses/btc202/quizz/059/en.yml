@@ -5,5 +5,5 @@ wrong_answers:
   - Using a VPN
   - Exposing an Electrum server
 explanation: |
-  Exposing the RPC port unencrypted presents a major security risk. Tor or VPN is preferable.
+  Exposing the RPC port unencrypted presents a major security risk. Tor or a VPN is preferable.
 reviewed: true

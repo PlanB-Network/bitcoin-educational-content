@@ -1,0 +1,11 @@
+question: What is a key difference between sockets and pipes?
+answer: Sockets are typically two-way, while pipes are one-way
+wrong_answers:
+- Sockets only work on one machine, pipes work across networks
+- Sockets store data on disk, pipes do not
+- Sockets cannot be read with normal read operations
+explanation: >-
+  A pipe has a write end and a read end. Sockets are usually two-way: each
+  side can read and write. Unix domain sockets serve local processes and
+  network sockets use TCP or UDP across machines.
+reviewed: false

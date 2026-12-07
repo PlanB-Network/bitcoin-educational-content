@@ -1,0 +1,12 @@
+question: "Who can destroy an amount of an issued asset with destroyamount?"
+answer: "Anyone holding at least that amount of the asset"
+wrong_answers:
+  - "Only holders of the reissuance token"
+  - "Only the node that issued the asset"
+  - "Only a threshold of Block Signers"
+explanation: >-
+  Destruction is not governed by the reissuance token: any holder of the
+  amount can destroy it. Holding any amount of a reissuance token, however,
+  grants the right to issue more, so access to tokens must be controlled
+  carefully.
+reviewed: false

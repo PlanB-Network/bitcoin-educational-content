@@ -1,0 +1,12 @@
+question: "Why is a hot wallet especially risky on a BTCPay Server running in a hosted environment?"
+answer: "The private keys are stored on the instance, where anyone accessing it could steal funds"
+wrong_answers:
+  - "Hosted servers cannot generate new addresses for hot wallets"
+  - "Hot wallets on hosted servers cannot sign Lightning payments"
+  - "Hosting providers charge a fee on every hot wallet transaction"
+explanation: >-
+  In BTCPay Server, a hot wallet keeps its private keys on the server
+  instance. In a hosted environment, you should take this into account and
+  preferably avoid hot wallets, while self-owned hardware lowers the risk
+  without removing it.
+reviewed: false

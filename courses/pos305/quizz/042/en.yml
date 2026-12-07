@@ -1,0 +1,12 @@
+question: "Which tasks belong to managing a Lightning node as a server administrator?"
+answer: "Managing liquidity, peers and channels, and backing up channel states"
+wrong_answers:
+  - "Choosing the store's default fiat currency"
+  - "Approving each customer account"
+  - "Setting the invoice expiration timer"
+explanation: >-
+  Managing a Lightning node involves handling transactions, inbound and
+  outbound liquidity, peers, channel fees and status, frequent channel state
+  backups and routing reports. This is done as standard with RTL on an LND
+  implementation.
+reviewed: false

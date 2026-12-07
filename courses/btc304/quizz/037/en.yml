@@ -1,0 +1,11 @@
+question: Why should you write a clear description for your Telegram group?
+answer: It is the first thing potential members will see
+wrong_answers:
+- Telegram requires one before members can be invited
+- It is copied automatically onto btcmap.org
+- It replaces the need to pin important messages
+explanation: >-
+  The description is the first thing potential members see. A good one gives
+  the meetup schedule, the venue and links to the community's other social
+  networks.
+reviewed: false

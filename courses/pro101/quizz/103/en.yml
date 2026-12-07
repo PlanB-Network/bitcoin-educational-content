@@ -1,0 +1,9 @@
+question: "How does Joinmarket facilitate transactions, according to the chapter?"
+answer: "Collaborative, trustless and anonymous"
+wrong_answers:
+  - "Centralized, custodial and public"
+  - "Reversible, insured and regulated"
+  - "Slow, manual and expensive"
+explanation: >-
+  Adam Gibson explains that Joinmarket facilitates collaborative, trustless and anonymous transactions.
+reviewed: false

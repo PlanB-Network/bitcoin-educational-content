@@ -1,5 +1,5 @@
 question: What is the advantage of a dedicated laptop over a mini-PC?
-answer: Its battery acts as an inverter
+answer: Its battery acts as a UPS
 wrong_answers:
   - It's quieter
   - It lasts longer

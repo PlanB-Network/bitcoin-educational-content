@@ -1,0 +1,12 @@
+question: "What is the Lightning Network?"
+answer: "A layer two built on top of Bitcoin that allows near-instant transactions with minimal fees"
+wrong_answers:
+  - "A faster blockchain that replaced Bitcoin's base layer"
+  - "A payment card network run by Visa and Mastercard"
+  - "A mining pool that confirms transactions in seconds"
+explanation: >-
+  Lightning is a layer two scaling solution built on Bitcoin's layer one. It
+  enables near-instant transactions for fractions of a cent, making
+  microtransactions and small purchases possible, which is why many people in
+  El Salvador use it for everyday payments.
+reviewed: false

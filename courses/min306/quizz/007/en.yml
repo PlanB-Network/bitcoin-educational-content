@@ -1,0 +1,11 @@
+question: "What power supply voltage does the Bitaxe platform require?"
+answer: "A strict 5 volts"
+wrong_answers:
+  - "A strict 12 volts"
+  - "Anything between 5 and 24 volts"
+  - "A strict 1.2 volts"
+explanation: >-
+  The Bitaxe operates on a strict 5-volt requirement, so choosing the right
+  power supply matters for safety and longevity. Applying an incorrect voltage
+  can permanently damage the device.
+reviewed: false

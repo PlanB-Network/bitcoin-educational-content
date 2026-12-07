@@ -1,0 +1,12 @@
+question: Why do miners sometimes mine empty blocks, according to the lecture?
+answer: 'Timing: they start the next block before having the full list of transactions'
+wrong_answers:
+- 'Malice: they try to stop the network from processing payments'
+- 'Fees: empty blocks pay a higher reward'
+- 'Rules: every tenth block must be empty'
+explanation: >-
+  Miners may not yet have the full list of transactions when they start
+  working on the next block, so they mine an empty one first to save time.
+  Malicious empty-block mining is possible but has not been observed, and
+  empty blocks still extend the chain and add security.
+reviewed: false

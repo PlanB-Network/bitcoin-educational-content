@@ -1,0 +1,12 @@
+question: "What is notable about the fee for sending USDt on blockchains such as Tron or Ethereum?"
+answer: "It stays the same whether you send $5 or $10,000"
+wrong_answers:
+  - "It is a fixed percentage of the amount sent"
+  - "It is paid by the recipient rather than the sender"
+  - "It doubles for transfers made across borders"
+explanation: >-
+  USDt moves on blockchain rails without banks or transfer services. Over the
+  last year, the average fees were $1.02 on Ethereum and $0.000005 on Tron,
+  and the fee does not depend on the amount sent. This makes remittances far
+  cheaper than traditional services.
+reviewed: false

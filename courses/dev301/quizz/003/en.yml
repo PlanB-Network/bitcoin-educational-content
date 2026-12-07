@@ -1,0 +1,11 @@
+question: Since a movie and a program are both just sequences of bytes, how does software know what a binary sequence represents?
+answer: It tags the data with context, such as file extensions or a type system
+wrong_answers:
+- Each byte contains a hidden label naming its format
+- Movies use 7-bit bytes and programs use 8-bit bytes
+- The CPU guesses the format from the file size
+explanation: >-
+  Binary in itself is very hard to decipher, so software gives it context. At
+  the OS level, files have extensions like `.txt` or `.exe`, and programming
+  languages use a type system telling the compiler what each value is.
+reviewed: false

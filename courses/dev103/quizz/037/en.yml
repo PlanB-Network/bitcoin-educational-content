@@ -1,0 +1,11 @@
+question: Inside a `try` block, what happens to the lines after the one that causes an error?
+answer: They are skipped and execution jumps to the `catch` block
+wrong_answers:
+- They still run before the `catch` block
+- They run after the `catch` block finishes
+- They run again once the error is fixed
+explanation: >-
+  The code in `try` is attempted first. As soon as an error occurs, JavaScript
+  jumps to the `catch` block and skips the rest of the `try` block, which is
+  why `End of the block` is never printed in the example.
+reviewed: false

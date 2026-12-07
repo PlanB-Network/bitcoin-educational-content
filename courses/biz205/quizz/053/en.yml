@@ -1,0 +1,12 @@
+question: What was the focus of Breez's assignment?
+answer: Market research on how P2P technologies could benefit from its SDK
+wrong_answers:
+- Designing a new hardware wallet for Lightning users
+- Analyzing bank attitudes towards Bitcoin custody
+- Building a community for a tokenization protocol
+explanation: >-
+  Breez is known for non-custodial mobile wallets with Lightning Network
+  integration. Its assignment asked groups to conduct market research
+  identifying how P2P technologies could benefit from its software development
+  kit (SDK).
+reviewed: false

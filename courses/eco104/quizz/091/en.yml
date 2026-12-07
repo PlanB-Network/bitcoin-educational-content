@@ -1,0 +1,12 @@
+question: "Which major algorithmic stablecoin lost about 99.5% of its value in May 2022?"
+answer: "TerraUSD (UST)"
+wrong_answers:
+  - "USDC"
+  - "Tether Gold (XAUt)"
+  - "bitUSD"
+explanation: >-
+  In May 2022, traders exploited a vulnerability in TerraUSD (UST), whose
+  value fell from $18.7 billion to under $100 million within a month.
+  Algorithmic stablecoins rely on complex rules and are prone to technical and
+  financial vulnerabilities.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Which endpoint and method are used to burn assets through the REST API?"
+answer: "A POST request to the taproot-assets/burn endpoint"
+wrong_answers:
+  - "A GET request to the taproot-assets/assets endpoint"
+  - "A DELETE request to the addresses endpoint"
+  - "A PUT request to the universe/federation endpoint"
+explanation: >-
+  The burn uses the taproot-assets/burn endpoint with a POST request. It needs
+  the asset ID of the target asset, taken from the list assets call, and the
+  quantity to destroy.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Which three parameters does the store creation wizard require before creating the store?"
+answer: "A store name, a default currency and a preferred price source"
+wrong_answers:
+  - "A store name, a hardware wallet and a domain name"
+  - "A default currency, an email server and a Lightning node"
+  - "A price source, a seed phrase and an admin password"
+explanation: >-
+  Creating a store asks for a name, a default currency (fiat, Bitcoin or sats)
+  and a preferred price source for exchange rates. After clicking Create,
+  BTCPay Server builds the store's dashboard and the wizard continues.
+reviewed: false

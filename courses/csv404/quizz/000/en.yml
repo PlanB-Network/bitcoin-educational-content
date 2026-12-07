@@ -1,0 +1,11 @@
+question: "What was the original name of the Taproot Asset protocol?"
+answer: "Taro, for Taproot Asset Representation Overlay"
+wrong_answers:
+  - "Tapd, for Taproot Asset Protocol Daemon"
+  - "RGB, for Really Good Bitcoin assets"
+  - "Liquid, for Lightning Asset Issuance Daemon"
+explanation: >-
+  Taproot Asset was originally called Taro, short for Taproot Asset
+  Representation Overlay. It is a Taproot-powered protocol for issuing assets
+  on the Bitcoin blockchain and transferring them over the Lightning Network.
+reviewed: false

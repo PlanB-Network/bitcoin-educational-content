@@ -1,0 +1,11 @@
+question: "What should you expect when installing a major new version of Polar?"
+answer: "You may need to recreate your existing networks, so document them first"
+wrong_answers:
+  - "All your networks are migrated to mainnet automatically"
+  - "Your TAPD nodes are converted into LitD nodes"
+  - "Your nodes keep running the old version until deleted"
+explanation: >-
+  Newer Polar versions sometimes introduce changes incompatible with previous
+  network configurations. The chapter advises planning for this by documenting
+  the current network setup before a major update.
+reviewed: false

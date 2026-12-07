@@ -1,0 +1,12 @@
+question: Why does the chapter see fractional reserve banking as a source of systemic risk?
+answer: Banks lend more than they hold in reserves, which can lead to insolvency in a crisis
+wrong_answers:
+- Banks must keep all deposits in gold, which limits lending during a crisis
+- Banks are forbidden from creating money, so liquidity disappears in a crisis
+- Banks hold reserves abroad, which can be seized during a crisis
+explanation: >-
+  Fractional reserve banking means lending out more money than banks hold in
+  reserves. It lets banks create money and increase liquidity, but it
+  introduces systemic risks that can lead to insolvency during financial
+  crises.
+reviewed: false

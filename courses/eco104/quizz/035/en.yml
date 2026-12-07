@@ -1,0 +1,11 @@
+question: "Which characteristic of money means that every unit is interchangeable with any other unit?"
+answer: "Fungibility"
+wrong_answers:
+  - "Divisibility"
+  - "Portability"
+  - "Durability"
+explanation: >-
+  Money is fungible when every unit is uniform and identical, whatever its
+  origin or owner: a genuine $10 bill is worth the same as any other $10 bill.
+  Fungibility is what allows money to work as a common unit of account.
+reviewed: false

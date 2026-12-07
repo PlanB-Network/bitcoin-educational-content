@@ -1,0 +1,11 @@
+question: What risk do alternative node implementations such as btcd or LibBitcoin carry?
+answer: Deviating from established consensus rules can lead to forks or inconsistencies
+wrong_answers:
+- They cannot connect to Bitcoin Core nodes
+- They require a license fee
+- They can only be used on testnet
+explanation: >-
+  Alternative implementations must reproduce the exact validation rules. Any
+  deviation can lead to forks or inconsistencies, which the Bitcoin Kernel
+  project seeks to mitigate by centralizing consensus code.
+reviewed: false

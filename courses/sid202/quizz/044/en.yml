@@ -1,0 +1,11 @@
+question: "Why should the delay between getpeginaddress and claimpegin be kept short?"
+answer: "Peg-in addresses are not long-term durable and should not be reused"
+wrong_answers:
+  - "The bitcoin sent to them is returned after one hour"
+  - "The address changes every time a block is signed"
+  - "The sidechain deletes unclaimed funds after 101 blocks"
+explanation: >-
+  The course warns that peg-in addresses are not durable and should not be
+  reused. Since getpeginaddress also adds a secret to the wallet, backing up
+  the wallet file should be part of node management.
+reviewed: false

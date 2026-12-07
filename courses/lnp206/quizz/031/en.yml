@@ -1,0 +1,9 @@
+question: "Which implementation is walked through?"
+answer: "The reference implementation"
+wrong_answers:
+  - "Each participant's private wallet"
+  - "An unrelated mobile game"
+  - "A competitor's SDK"
+explanation: >-
+  The session includes a walkthrough of the reference implementation.
+reviewed: false

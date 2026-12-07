@@ -1,0 +1,12 @@
+question: What is seigniorage?
+answer: The profit made by issuing currency at a value higher than its production cost
+wrong_answers:
+- The fee banks charge for storing gold on behalf of clients
+- The interest a central bank pays to commercial banks
+- The tax collected on transactions made in foreign currency
+explanation: >-
+  Seigniorage is the profit governments make by issuing currency at a value
+  higher than the cost of producing it. The chapter presents it as one of the
+  practices that led to the debasement of money, where real value falls while
+  nominal value stays the same.
+reviewed: false

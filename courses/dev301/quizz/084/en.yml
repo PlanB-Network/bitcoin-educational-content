@@ -1,0 +1,12 @@
+question: Why can the fork and exec model create a security problem?
+answer: The child inherits all open file descriptors by default, so a new program may gain access to sensitive files or sockets
+wrong_answers:
+- Exec always runs the new program as root
+- Fork deletes the parent's permissions
+- The child can read the parent's password from memory after exec
+explanation: >-
+  Fork duplicates almost everything, including open descriptors, and exec
+  keeps them. If the parent forgets to close or mark sensitive descriptors as
+  not inherited, the new program gets access to them; `posix_spawn` helps
+  avoid such accidental inheritance.
+reviewed: false

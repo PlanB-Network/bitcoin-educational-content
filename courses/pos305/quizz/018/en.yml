@@ -1,0 +1,11 @@
+question: "What problem does two-factor authentication address on a BTCPay Server account?"
+answer: "It limits the consequences of a stolen password by requiring a second step"
+wrong_answers:
+  - "It replaces the password so users no longer need one"
+  - "It protects the seed phrase stored on a hardware wallet"
+  - "It prevents the server from being indexed by search engines"
+explanation: >-
+  With 2FA, logging in with a username and password is not enough: a second
+  step must be completed. A thief who obtains the password alone therefore
+  cannot access the account.
+reviewed: false

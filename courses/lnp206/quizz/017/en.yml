@@ -1,0 +1,9 @@
+question: "What do you do right after cloning the repository?"
+answer: "Install dependencies"
+wrong_answers:
+  - "Delete the SDK"
+  - "Publish a release"
+  - "Open a Lightning channel"
+explanation: >-
+  After cloning the repository, the list continues with installing dependencies, configuring the development environment and verifying the SDK setup.
+reviewed: false

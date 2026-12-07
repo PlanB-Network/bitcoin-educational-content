@@ -1,0 +1,12 @@
+question: What is the benefit of building drivers as kernel modules?
+answer: Drivers can be loaded, removed or updated in the running kernel without rebooting or rebuilding a huge kernel image
+wrong_answers:
+- Modules run in their own isolated process for safety
+- Modules run with fewer privileges than the kernel
+- Modules let user programs access the hardware directly
+explanation: >-
+  A kernel module is code that can be loaded into or removed from the running
+  kernel. Once loaded it runs with full kernel privileges, and this modularity
+  lets Linux support many devices and lets developers update drivers without
+  rebooting.
+reviewed: false

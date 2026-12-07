@@ -1,0 +1,10 @@
+question: Why should the permission to add users be restricted?
+answer: It helps prevent bot invasions
+wrong_answers:
+- It keeps the group hidden from search
+- It avoids Telegram's daily invitation limit
+- It lets admins check the age of members
+explanation: >-
+  If any member can add users, bots can be added in bulk. Restricting this
+  permission is one of the recommended settings to protect the group.
+reviewed: false

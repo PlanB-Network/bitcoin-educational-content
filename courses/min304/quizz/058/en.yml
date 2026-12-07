@@ -1,0 +1,12 @@
+question: "Which component of the Antminer S9 contains the chips that produce the hashing power?"
+answer: "The hashboards"
+wrong_answers:
+  - "The control board"
+  - "The power supply"
+  - "The data cables"
+explanation: >-
+  The S9 has three hashboards that hold the hashing chips. The control board,
+  with its SD card slot, Ethernet port and connectors, is the brain of the
+  machine, while the power supply and data cables feed and connect the
+  hashboards.
+reviewed: false

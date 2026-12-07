@@ -1,0 +1,11 @@
+question: "Why create a Python virtual environment before installing the benchmark's requirements?"
+answer: "To isolate the tool's dependencies from the system's Python installation"
+wrong_answers:
+  - "To run the tool directly on the Bitaxe"
+  - "To encrypt the connection to the miner"
+  - "To make the benchmark finish faster"
+explanation: >-
+  A virtual environment keeps the tool's libraries separate from other Python
+  applications. This prevents conflicts and ensures consistent operation once
+  the requirements file is installed.
+reviewed: false

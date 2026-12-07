@@ -1,0 +1,10 @@
+question: "Where do you find BTCPay Server on an Umbrel node?"
+answer: "In the Umbrel App Store"
+wrong_answers:
+  - "On the LunaNode launcher"
+  - "In the Voltage dashboard"
+  - "In the BTCPay Server Vault"
+explanation: >-
+  After the Umbrel node has fully synced the Bitcoin blockchain, you go to the
+  Umbrel App Store and search for BTCPay Server under Apps.
+reviewed: false

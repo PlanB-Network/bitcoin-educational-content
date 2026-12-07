@@ -1,0 +1,12 @@
+question: According to Rikki, why can people in authoritarian regimes rely on Bitcoin to transact?
+answer: Its uncensorable nature means their funds cannot easily be frozen or confiscated
+wrong_answers:
+- Its price is pegged to the U.S. dollar, protecting savings
+- It is issued by an international body outside national control
+- Its transactions are reversible if a government seizes funds
+explanation: >-
+  In authoritarian regimes, financial repression is common. Bitcoin's
+  uncensorable nature lets people transact without fear of their funds being
+  frozen or confiscated, which is why Rikki presents it as a tool to protect
+  human rights.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "Why do exchanges and wallets often wait for three to six additional blocks before crediting a bitcoin deposit?"
+answer: "The likelihood of a transaction being reversed decreases with each new block added"
+wrong_answers:
+  - "Miners need six blocks to calculate the transaction fee"
+  - "Nodes only download the blockchain every six blocks"
+  - "Bitcoin rules forbid spending coins received in the last six blocks"
+explanation: >-
+  Even after confirmation, a transaction could in theory be reversed if nodes
+  reject blocks. With each block added afterwards, that likelihood decreases
+  exponentially. Waiting for several subsequent blocks gives exchanges and
+  wallets confidence that the funds are settled.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Why must you add credit to a new LunaNode account?"
+answer: "To cover the server space and hosting costs"
+wrong_answers:
+  - "To buy the BTCPay Server licence"
+  - "To fund the store's hot wallet"
+  - "To pay for the domain name registration"
+explanation: >-
+  After verifying the account, LunaNode offers to top up the balance. This
+  credit pays for server space and hosting, which the course estimates at
+  about $10 to $20 per month with BTCPay Server.
+reviewed: false

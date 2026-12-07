@@ -1,0 +1,11 @@
+question: "The toolbox scan does not detect your Antminer even though it is on the network. What is the likely cause and the simplest fix?"
+answer: "The Antminer has a password, so you reset it and scan again"
+wrong_answers:
+  - "The Antminer is on 5 GHz Wi-Fi, so you move it to a cable"
+  - "The toolbox only works on Linux, so you change computer"
+  - "The Antminer is already mining, so you remove its pool first"
+explanation: >-
+  If the Antminer has a password, detection by the toolbox will not work. The
+  simplest solution is to reset the machine to factory settings. A reset is
+  also the recommended step if the installation itself fails.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "Roughly what share of people worldwide are considered unbanked?"
+answer: "About one quarter, well over one billion people"
+wrong_answers:
+  - "About one percent, a few million people"
+  - "About half, around four billion people"
+  - "About three quarters, around six billion people"
+explanation: >-
+  One quarter of individuals globally are unbanked, which means well over one
+  billion people cannot transact digitally or save securely. Stablecoins and
+  Bitcoin only require an internet connection, which can give them access to
+  digital money.
+reviewed: false

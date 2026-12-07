@@ -1,0 +1,12 @@
+question: "What does the building.md file in the hardware repository explain?"
+answer: "How to produce the boards: PCB design tools, sending files to manufacturers and validating PCBs"
+wrong_answers:
+  - "How to configure the Wi-Fi and pool settings of a Bitaxe"
+  - "How to join the OSMU Discord and get verified"
+  - "How to sell Bitaxe devices as a certified reseller"
+explanation: >-
+  The hardware design repository includes building.md with step-by-step
+  production instructions. It covers the software tools for PCB design,
+  sending files to manufacturers and receiving and validating the boards, so
+  individuals can manufacture their own devices.
+reviewed: false

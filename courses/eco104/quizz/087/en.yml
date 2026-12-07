@@ -1,0 +1,12 @@
+question: "How does Tether address doubts about whether its USDt is fully backed?"
+answer: "It publishes quarterly reserve reports performed by the accounting firm BDO"
+wrong_answers:
+  - "It lets anyone mine new USDt to check the supply"
+  - "It stores its reserves directly on the Bitcoin blockchain"
+  - "It guarantees deposits through the FDIC"
+explanation: >-
+  Critics question whether Tether holds enough US dollars to back all the USDt
+  in circulation. To increase transparency, Tether releases quarterly reserve
+  reports performed by the international accounting firm BDO, detailing its
+  reserves.
+reviewed: false

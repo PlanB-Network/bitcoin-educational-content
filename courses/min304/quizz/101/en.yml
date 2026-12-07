@@ -1,0 +1,12 @@
+question: "Why can a high on-chain minimum withdrawal amount be a problem for a miner used for heating?"
+answer: "Part of the rewards can stay locked if you do not mine enough during the winter, and fees eat into each withdrawal"
+wrong_answers:
+  - "The pool automatically confiscates rewards that are not withdrawn each month"
+  - "A high minimum forces the miner to run at full power all year"
+  - "On-chain withdrawals reveal the miner's IP address to the pool"
+explanation: >-
+  Braiins Pool and Linecoin require 100,000 sats before you can withdraw, and
+  Braiins pays on-chain, so some sats are lost in transaction fees. A heater
+  only mines when heating is needed, so it may not reach that threshold, and
+  part of the reward could remain locked.
+reviewed: false

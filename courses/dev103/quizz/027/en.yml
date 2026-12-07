@@ -1,0 +1,11 @@
+question: With `function sayHelloTo(friend)`, what happens when you call `sayHelloTo("Sam")`?
+answer: The value `"Sam"` takes the place of `friend` inside the function
+wrong_answers:
+- '`friend` is renamed to `Sam` everywhere in the program'
+- The function ignores the value because `friend` is already defined
+- The function returns the string `"friend"`
+explanation: >-
+  Arguments are inputs to a function. The value you pass in the call replaces
+  the argument variable inside the function body, so the function prints
+  `Hello Sam!`.
+reviewed: false

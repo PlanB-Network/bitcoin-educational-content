@@ -1,0 +1,12 @@
+question: "When is it appropriate to use the flag that skips the burn confirmation?"
+answer: "In carefully controlled, well-tested automated workflows"
+wrong_answers:
+  - "Whenever the amount to burn is small"
+  - "Whenever the node runs on mainnet"
+  - "Whenever the asset ID was copied from the asset list"
+explanation: >-
+  The bypass flag helps scripted operations, where an interactive prompt would
+  block. Because it removes the main safety mechanism against accidental
+  destruction, it should only be used in controlled environments with well-
+  tested processes.
+reviewed: false

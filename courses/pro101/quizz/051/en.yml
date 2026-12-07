@@ -1,0 +1,11 @@
+question: Where are bitcoins actually recorded in the chainstate?
+answer: In UTXOs, the outputs of transactions that have not been spent
+wrong_answers:
+- In addresses, each holding a running balance
+- In wallets, stored on the node's disk
+- In the mempool, until they are spent
+explanation: >-
+  Coins are not stored in addresses but in UTXOs, the unspent outputs of
+  transactions. The chainstate keeps, for each UTXO, its txid, output index,
+  the block it is in and whether it comes from a coinbase.
+reviewed: false

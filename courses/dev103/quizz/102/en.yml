@@ -1,0 +1,11 @@
+question: Starting from `let score = 10`, what is `score` after `score += 5` then `score *= 2`?
+answer: '30'
+wrong_answers:
+- '20'
+- '25'
+- '15'
+explanation: >-
+  `+=` adds and assigns, so `score` becomes 15. `*=` multiplies and assigns,
+  so it then becomes 30. These operators update a variable using its own
+  value.
+reviewed: false

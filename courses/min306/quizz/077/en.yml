@@ -1,0 +1,11 @@
+question: "What does the choice of PCB color affect?"
+answer: "Only the appearance, with possible cost or lead time differences"
+wrong_answers:
+  - "The electrical performance of the board"
+  - "The maximum hash rate of the ASIC"
+  - "The thickness of the copper layers"
+explanation: >-
+  Green is the traditional and cheapest option, with alternatives like blue,
+  red, yellow, purple and black. Color is purely aesthetic and does not affect
+  electrical performance.
+reviewed: false

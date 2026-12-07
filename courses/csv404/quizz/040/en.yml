@@ -1,0 +1,11 @@
+question: "In which languages does the TAPD API documentation give examples for each call?"
+answer: "JavaScript and Python"
+wrong_answers:
+  - "Rust and Go"
+  - "Java and C++"
+  - "Ruby and PHP"
+explanation: >-
+  The documentation at lightning.engineering covers both gRPC and REST and
+  gives practical examples in JavaScript and Python for each API call. Its
+  structure mirrors the CLI functionality, which eases moving between the two.
+reviewed: false

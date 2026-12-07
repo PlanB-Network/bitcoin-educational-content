@@ -1,0 +1,9 @@
+question: "Quel sujet vous aide à éviter des erreurs dans votre propre code ?"
+answer: "Les pièges courants à éviter"
+wrong_answers:
+  - "L'histoire de Breez"
+  - "L'horaire de la réunion"
+  - "L'adresse de la salle"
+explanation: >-
+  La session couvre les pièges courants à éviter, avec les bonnes pratiques et modèles.
+reviewed: false

@@ -1,0 +1,11 @@
+question: In what order did mining hardware evolve?
+answer: CPU, GPU, FPGA, then ASIC
+wrong_answers:
+- GPU, CPU, ASIC, then FPGA
+- CPU, FPGA, GPU, then ASIC
+- FPGA, CPU, GPU, then ASIC
+explanation: >-
+  Mining started on regular CPUs, then moved to GPUs, which made CPUs
+  obsolete. FPGAs offered better performance and efficiency than GPUs, and
+  ASICs, designed specifically for mining, represent the peak of efficiency.
+reviewed: false

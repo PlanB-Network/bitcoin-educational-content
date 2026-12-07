@@ -1,0 +1,11 @@
+question: Why can the sync API of `fs`, like `readFileSync`, slow down a server?
+answer: It blocks the program until the operation finishes
+wrong_answers:
+- It reads files one character at a time
+- It writes a backup copy of every file
+- It must download each file before reading it
+explanation: >-
+  Sync methods block the program: the next line does not run until the
+  operation is complete. That is fine for small scripts but can slow things
+  down with big files or on a server.
+reviewed: false

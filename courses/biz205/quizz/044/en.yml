@@ -1,0 +1,13 @@
+question: How does the chapter explain the blunt, so-called toxic communication style of the Bitcoin community?
+answer: It comes from the desire to protect Bitcoin's principles through rigorous scrutiny
+wrong_answers:
+- It is a marketing strategy to attract new investors
+- It results from most Bitcoiners being anonymous miners
+- It was introduced by exchanges to discourage altcoins
+explanation: >-
+  The chapter links the community's harsh style to its cypherpunk roots, which
+  prioritized privacy, security and ideological purity. In open-source
+  culture, rigorous scrutiny and direct communication protect a project's
+  integrity, and many Bitcoiners believe this keeps Bitcoin free from dilution
+  by corporate or governmental interests.
+reviewed: false

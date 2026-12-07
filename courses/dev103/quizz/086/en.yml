@@ -1,0 +1,11 @@
+question: When creating a Promise, which function do you call when the operation succeeds?
+answer: '`resolve`'
+wrong_answers:
+- '`reject`'
+- '`then`'
+- '`catch`'
+explanation: >-
+  The function passed to `new Promise` receives `resolve`, called when
+  everything is successful, and `reject`, called if something goes wrong. The
+  value passed to `resolve` is sent to `.then()`.
+reviewed: false

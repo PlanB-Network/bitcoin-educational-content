@@ -1,0 +1,12 @@
+question: Which institution, founded in Stockholm in 1668, is described as the world's first true central bank?
+answer: The Riksens Ständers Bank
+wrong_answers:
+- The Bank of Amsterdam
+- The Bank of England
+- The Banque Générale
+explanation: >-
+  After the failure of Stockholms Banco, the Riksens Ständers Bank was founded
+  in Stockholm in 1668. It is described as the world's first true central
+  bank. It too suffered crises in 1709 and 1715, linked to the abuse of
+  banknotes to finance the kingdom's wars.
+reviewed: false

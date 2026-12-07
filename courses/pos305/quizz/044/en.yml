@@ -1,0 +1,12 @@
+question: "What rule does the course give for using a custodial Lightning solution such as Alby?"
+answer: "Never trust it with more value than you are willing to lose"
+wrong_answers:
+  - "Only use it if it holds your seed phrase"
+  - "Always use it instead of the internal node"
+  - "Connect it only after disabling LNURL"
+explanation: >-
+  Connecting Alby simply requires pasting its wallet connection credentials
+  into BTCPay Server and testing the connection. Since a custodian holds the
+  funds, the course warns never to trust it with more value than you are
+  willing to lose.
+reviewed: false

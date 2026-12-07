@@ -1,0 +1,11 @@
+question: "What should you never store in a password manager, according to the tutorials?"
+answer: "The mnemonic phrase of a Bitcoin wallet"
+wrong_answers:
+  - "The password of your email account"
+  - "The login of a video game platform"
+  - "The account ID of a VPN service"
+explanation: >-
+  A password manager is great for storing passwords, but the mnemonic phrase
+  of a Bitcoin wallet should never go in it. A mnemonic phrase should be saved
+  exclusively in a physical format, such as on paper or metal.
+reviewed: false

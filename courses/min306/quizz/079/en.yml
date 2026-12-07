@@ -1,0 +1,12 @@
+question: "Why is manufacturer assembly often not the practical choice for a Bitaxe?"
+answer: "Many specialized mining components are not readily available through assembly services"
+wrong_answers:
+  - "Manufacturers are not allowed to assemble mining hardware"
+  - "Assembled boards cannot be flashed with AxeOS"
+  - "Assembly requires ordering at least 1,000 boards"
+explanation: >-
+  Component availability, cost and the educational value of self-assembly all
+  weigh on the decision. Specialized components for Bitcoin mining may not be
+  stocked by standard assembly services, so sourcing parts and assembling by
+  hand is often more practical.
+reviewed: false

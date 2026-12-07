@@ -1,0 +1,12 @@
+question: "Why can several Elements nodes run on the same machine?"
+answer: "Because each node can be configured with its own startup parameters or config file"
+wrong_answers:
+  - "Because all nodes share a single copy of the blockchain"
+  - "Because elementsd automatically splits itself into threads"
+  - "Because nodes on one machine skip validation"
+explanation: >-
+  Elements nodes are configured through startup parameters or a configuration
+  file, so several instances can run side by side. Each keeps its own
+  blockchain copy and mempool and listens for RPC requests on different ports,
+  which is handy for local test networks.
+reviewed: false

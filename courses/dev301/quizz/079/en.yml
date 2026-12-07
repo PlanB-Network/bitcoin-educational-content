@@ -1,0 +1,12 @@
+question: What is a drawback of treating everything as a file?
+answer: It can hide differences in latency, blocking or errors between disks, terminals and sockets
+wrong_answers:
+- It prevents programs from reading regular files
+- It requires every device to be a block device
+- It makes the shell unable to use pipes
+explanation: >-
+  Some resources do not behave naturally like byte streams, and treating a
+  disk file, a terminal and a network socket as interchangeable can encourage
+  code that ignores latency, blocking behaviour or error modes. Unix keeps a
+  uniform core but exposes extra APIs for special cases.
+reviewed: false

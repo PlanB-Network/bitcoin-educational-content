@@ -1,0 +1,11 @@
+question: Which limitations of traditional Lightning invoices do newer protocols try to overcome?
+answer: They are typically single-use and can be impractical as large QR codes
+wrong_answers:
+- They expire after one block and cannot include an amount
+- They reveal the sender's private key
+- They can only be paid by custodial wallets
+explanation: >-
+  Traditional invoices are typically used for one transaction only, and large
+  invoices are hard to handle as QR codes. Protocols such as LNURL and BOLT 12
+  emerged to address these limitations.
+reviewed: false

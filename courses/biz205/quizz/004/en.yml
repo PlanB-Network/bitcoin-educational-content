@@ -1,0 +1,12 @@
+question: Which organizations are named as supporting the Plan ₿ Academy initiative?
+answer: Fulgur Ventures and Tether
+wrong_answers:
+- Bitfinex and Breez
+- Blockstream and Lipa
+- Fulgur Ventures and the Swiss central bank
+explanation: >-
+  The lecture presents Plan ₿ Academy as an initiative supported by Fulgur
+  Ventures and Tether. It aims to develop Bitcoin education globally, covering
+  the technical aspects of Bitcoin, its history and the business side of
+  running Bitcoin ventures.
+reviewed: false

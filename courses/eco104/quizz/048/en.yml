@@ -1,0 +1,13 @@
+question: "According to the course, how does interest rate manipulation distort the boom and bust cycle?"
+answer: "Expansions last longer with more debt, while contractions become more severe"
+wrong_answers:
+  - "Expansions and contractions disappear and the economy grows steadily"
+  - "Expansions become shorter while contractions become milder"
+  - "Contractions are replaced by long periods of deflation"
+explanation: >-
+  Interest rates normally signal economic risk. When they are suppressed,
+  borrowing and speculative bubbles grow, prolonging expansions and increasing
+  debt; abrupt rate rises to fight inflation then cause instability. The
+  resulting contractions are more severe and hit hardest those at the bottom
+  of the social ladder.
+reviewed: false

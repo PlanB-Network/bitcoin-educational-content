@@ -1,0 +1,11 @@
+question: "After you release the reset button, what do you need to do to finish the reset?"
+answer: "Nothing: the miner restores its factory settings within about 4 minutes and restarts by itself"
+wrong_answers:
+  - "Unplug the miner and plug it back in to apply the reset"
+  - "Log into the interface and confirm the reset within 4 minutes"
+  - "Insert an SD card with the factory firmware before it restarts"
+explanation: >-
+  Once the button has been held for 5 seconds and released, the miner is
+  restored to factory settings within 4 minutes and restarts automatically.
+  There is no need to turn it off.
+reviewed: false

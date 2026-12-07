@@ -1,0 +1,11 @@
+question: When an arrow function has a single parameter and a single line, what can you leave out?
+answer: The parentheses around the parameter, the braces and the `return` keyword
+wrong_answers:
+- The arrow `=>` and the parameter name
+- The parameter name and the braces
+- The `const` keyword and the arrow `=>`
+explanation: >-
+  Arrow functions use `=>` instead of the `function` keyword. With only one
+  line you can skip the braces and `return`, and with only one parameter you
+  can skip the parentheses, as in `const greet = name => ...`.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "What is the purpose of adding a network fee to invoices paid in several transactions?"
+answer: "To cover the extra cost of moving many small payments later"
+wrong_answers:
+  - "To pay the BTCPay Server developers"
+  - "To speed up Lightning payments"
+  - "To convert the invoice into fiat currency"
+explanation: >-
+  A customer who pays an invoice in many small parts leaves the merchant with
+  many inputs that cost more to move later. The additional network fee
+  protects merchants from this, though it should be communicated so customers
+  do not feel overcharged.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Why does an Elements node run as a daemon?"
+answer: "So it keeps participating in the network in the background without a logged-in user"
+wrong_answers:
+  - "So it can mine blocks with proof of work"
+  - "So it can run only when a wallet is open"
+  - "So it can share its data directory with other nodes"
+explanation: >-
+  A daemon is a background service that needs no direct control from a logged-
+  in user. elementsd can therefore keep exchanging and validating data even
+  when no one is interacting with it.
+reviewed: false

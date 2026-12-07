@@ -1,0 +1,11 @@
+question: What is the main difference between `undefined` and `null`?
+answer: '`undefined` is set automatically when nothing was assigned, while `null` is set on purpose to mean empty'
+wrong_answers:
+- '`null` is set automatically when nothing was assigned, while `undefined` is set on purpose'
+- '`undefined` is used for numbers and `null` for strings'
+- '`null` causes an error when printed, while `undefined` does not'
+explanation: >-
+  `undefined` means no value was assigned, and JavaScript produces it
+  automatically, for example for a missing array index. `null` means nothing
+  is here and it was done on purpose: you set it yourself.
+reviewed: false

@@ -1,0 +1,12 @@
+question: Which cognitive bias does the lecture say many new entrepreneurs fall victim to when judging the Bitcoin market?
+answer: The Dunning-Kruger effect
+wrong_answers:
+- The sunk cost fallacy
+- Confirmation bias
+- The anchoring effect
+explanation: >-
+  Many new entrepreneurs overestimate their knowledge of the Bitcoin market,
+  which the lecture links to the Dunning-Kruger effect. The remedy is to
+  understand the typical journey of Bitcoiners, from skepticism to discovery
+  to dedicated use.
+reviewed: false

@@ -1,0 +1,12 @@
+question: What did the Scottish clergy invent when founding Scottish Widows?
+answer: Actuarial calculations, to know how many contributors were needed to cover deaths
+wrong_answers:
+- Fractional reserve lending, to support widows with borrowed money
+- Promissory notes, to pay widows over several years
+- Joint-stock companies, to share the risk of shipping
+explanation: >-
+  Scottish priests found that one year of support for widows and children was
+  not enough. They invented actuarial calculations to determine how many
+  contributors were needed, given premature deaths. Each priest paid a set
+  amount, and the fund supported his family until it was self-sufficient.
+reviewed: false

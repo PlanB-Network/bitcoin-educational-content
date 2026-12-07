@@ -1,0 +1,11 @@
+question: Under Augustus, how many silver denarii was one gold aureus worth?
+answer: 25 denarii
+wrong_answers:
+- 10 denarii
+- 12 denarii
+- 100 denarii
+explanation: >-
+  Augustus reformed the monetary system and brought lasting stability. One
+  gold aureus was worth 25 silver denarii, and one denarius was worth 4 bronze
+  sestertii. This stability lasted through the first century AD.
+reviewed: false

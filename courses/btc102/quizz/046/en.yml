@@ -1,9 +1,9 @@
 question: What tool allows you to monitor your wallet without exposing your private keys?
-answer: Watch-only Wallet
+answer: Watch-only wallet
 wrong_answers:
-  - Hot Wallet
-  - Lightning Wallet
-  - Custodial Wallet
+  - Hot wallet
+  - Lightning wallet
+  - Custodial wallet
 explanation: |
   A watch-only wallet uses only public keys to display balances and transactions, without risking exposure of private keys.
 reviewed: false

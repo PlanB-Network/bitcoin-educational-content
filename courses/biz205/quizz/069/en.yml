@@ -1,0 +1,12 @@
+question: What future security challenge does the lecture associate with diminishing block rewards?
+answer: Transaction fees must become sufficient to pay for the network's security
+wrong_answers:
+- Miners will be able to create more than 21 million bitcoins
+- Nodes will stop verifying old transactions
+- Halvings will make transactions slower
+explanation: >-
+  As block rewards decrease with each halving, Bitcoin's security model relies
+  more on transaction fees to compensate miners. Ensuring sufficient fees is
+  crucial as the last halving approaches, alongside risks like hashrate
+  concentration and quantum computing.
+reviewed: false

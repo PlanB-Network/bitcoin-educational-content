@@ -1,0 +1,12 @@
+question: Which property links these alternative tools to the spirit of Bitcoin?
+answer: Being censorship-resistant and resilient by design
+wrong_answers:
+- Being fast and free for every member to use
+- Being popular among the youngest community members
+- Being owned and run by a Bitcoin company
+explanation: >-
+  These protocols are decentralized and encrypted, so no single company can
+  censor or shut down your community's space. The course asks what could be
+  more in line with Bitcoin than being censorship-resistant and resilient by
+  design.
+reviewed: false

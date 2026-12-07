@@ -7,6 +7,6 @@ wrong_answers:
 explanation: |
   The main advantage of Bitcoin over other forms of currency
   is that it offers an excellent store of value due to its
-  strictly limited supply and its lack of trusted party. This
+  strictly limited supply and its lack of a trusted third party. This
   makes it a good choice for long-term savings.
 reviewed: true

@@ -1,0 +1,12 @@
+question: Why did hand minting coins one at a time help to limit inflation?
+answer: It restricted how many coins an authority could produce, even when coins were diluted
+wrong_answers:
+- It made coins so costly to produce that the state stopped debasing them
+- It guaranteed that every coin had the exact same weight of metal
+- It let merchants refuse any coin that was not perfectly round
+explanation: >-
+  Coins were often diluted to increase production, especially in the Roman
+  period. But striking coins individually limited mass production. This
+  constraint on volume contributed to inflation control despite significant
+  devaluations.
+reviewed: false

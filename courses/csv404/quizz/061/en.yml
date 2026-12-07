@@ -1,0 +1,11 @@
+question: "What happens if an API burn request does not include the confirmation parameter?"
+answer: "The API rejects the request"
+wrong_answers:
+  - "The API burns the assets after a short delay"
+  - "The API burns only half of the requested amount"
+  - "The API asks the user on the command line"
+explanation: >-
+  The confirmation flag makes developers consciously acknowledge that the
+  operation is irreversible. Without it the API refuses the burn, which adds a
+  layer of protection against accidental destruction.
+reviewed: false

@@ -1,0 +1,12 @@
+question: What limitation of basic payment channels motivates routing through intermediaries?
+answer: A user can only pay the person she has a channel with, unless she opens channels with everyone
+wrong_answers:
+- Channels can only be used once before closing
+- Channels cannot hold more than a small amount
+- Channels require a bank to open them
+explanation: >-
+  In a basic payment channel, Alice can transact with Bob but not with Charlie
+  unless she opens a separate channel with him. Opening a direct channel with
+  everyone is impractical, so payments need to be routed through
+  intermediaries.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "According to the course, why does open-source software tend to succeed in adoption better than proprietary software?"
+answer: "It attracts users who contribute to software they already use and derive value from"
+wrong_answers:
+  - "It is always funded by large companies that market it widely"
+  - "It forbids anyone from modifying the code, which keeps it stable"
+  - "It is sold at a lower price than proprietary alternatives"
+explanation: >-
+  Open-source projects attract experienced users who are enthusiastic about
+  improving the software they rely on. These contributors form a community
+  around it, which the course presents as the reason FOSS proves more
+  successful in adoption than proprietary software.
+reviewed: false

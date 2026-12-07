@@ -1,0 +1,12 @@
+question: "Why does the course say the halving exerts upward pressure on bitcoin's price every four years?"
+answer: "It halves the mining reward, so miners' revenue drops unless the price doubles"
+wrong_answers:
+  - "It doubles the number of bitcoin that can ever be created"
+  - "It forces exchanges to stop selling bitcoin for a year"
+  - "It halves the transaction fees paid by users"
+explanation: >-
+  Roughly every four years, the halving cuts the mining reward in half,
+  slashing miners' nominal revenue unless the price of bitcoin doubles. This
+  feature has led Bitcoin to be described as "number go up" technology and
+  explains volatile price movements around these events.
+reviewed: false

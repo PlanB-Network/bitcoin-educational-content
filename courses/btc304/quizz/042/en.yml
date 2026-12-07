@@ -1,0 +1,11 @@
+question: What is the purpose of the bot's anti-flood protection?
+answer: To prevent members from spamming the chat with messages
+wrong_answers:
+- To limit the size of files that members can upload
+- To block members who leave and rejoin repeatedly
+- To stop admins from posting too often in the group
+explanation: >-
+  Anti-flood protection prevents message spam, where one account floods the
+  conversation. It works alongside anti-spam filtering of suspicious messages
+  and accounts.
+reviewed: false

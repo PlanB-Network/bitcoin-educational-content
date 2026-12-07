@@ -1,0 +1,12 @@
+question: "During an update install, the installer asks whether to erase the device. What should you do and why?"
+answer: "Decline it, since erasing removes the configuration file the device needs"
+wrong_answers:
+  - "Accept it, since updates require a clean flash memory"
+  - "Accept it, since the settings are restored from the pool"
+  - "Decline it, since erasing permanently destroys the ASIC"
+explanation: >-
+  An update install is meant to keep user settings such as Wi-Fi credentials
+  and Bitcoin addresses. Accepting the erase removes the configuration file
+  and can leave the device non-functional until reconfigured, though it is not
+  permanently damaged.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "How is the SDK explored in this session?"
+answer: "Through live code examples"
+wrong_answers:
+  - "Through a slideshow only"
+  - "Through a written exam"
+  - "Through a video recording"
+explanation: >-
+  The session is a deep dive into the SDK through live code examples.
+reviewed: false

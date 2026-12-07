@@ -1,0 +1,11 @@
+question: What is a method?
+answer: A function that is part of an object
+wrong_answers:
+- A property that holds a number
+- A class that has no constructor
+- A variable declared with `const`
+explanation: >-
+  Objects can contain data and functions that operate on that data. When a
+  function is put into an object, it is called a method, like `log` in the
+  `console` object.
+reviewed: false

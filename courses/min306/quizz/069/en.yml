@@ -1,0 +1,11 @@
+question: "How is the human-readable config.csv turned into data that can go into a factory file?"
+answer: "With ESP-IDF's NVS partition generator, which outputs a binary for flash storage"
+wrong_answers:
+  - "With npm run build, which compiles it into the web interface"
+  - "With KiCad's image converter, which turns it into a footprint"
+  - "With idf.py monitor, which sends it over the serial port"
+explanation: >-
+  The nvs-partition-gen.py script from ESP-IDF converts config.csv into a
+  binary configuration file. A merge script such as merge-bin-with-config.sh
+  then combines it with the firmware binaries into a factory file.
+reviewed: false

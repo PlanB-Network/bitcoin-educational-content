@@ -1,0 +1,11 @@
+question: What does the bitwise AND (`&`) of two numbers return?
+answer: A value with 1 only in the bits that are 1 in both numbers
+wrong_answers:
+- A value with 1 in the bits that are 1 in either number
+- A value with 1 in the bits that differ between the numbers
+- The arithmetic sum of the two numbers
+explanation: >-
+  Bitwise AND compares two numbers bit by bit and sets to 1 only the bits that
+  were 1 in both. With 6 (`00000110`) and 4 (`00000100`), only the bit worth 4
+  is shared, so `6 & 4 == 4`.
+reviewed: false

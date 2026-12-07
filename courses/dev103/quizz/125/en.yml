@@ -1,0 +1,11 @@
+question: Which of these is a job of a package manager?
+answer: Making sure everyone on a team has the same versions of the packages
+wrong_answers:
+- Compiling JavaScript into native binaries
+- Hosting the project's web server
+- Checking the code for syntax errors
+explanation: >-
+  A package manager downloads packages, keeps track of which packages the
+  project needs, and makes sure everyone on the team uses the same versions.
+  NPM, the Node Package Manager, is installed automatically with NodeJS.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "What is the role of the ESP microcontroller on a Bitaxe?"
+answer: "It is the interface between the user and the ASIC, controlling its operating parameters"
+wrong_answers:
+  - "It is the chip that computes the SHA-256 hashes"
+  - "It stores a full copy of the Bitcoin blockchain"
+  - "It converts the 5-volt input into the ASIC voltage"
+explanation: >-
+  The ESP microcontroller runs software developed by the OSMU community and
+  controls the ASIC through serial lines etched on the board. It also handles
+  power management, temperature monitoring and the display showing
+  temperature, hash rate and IP address.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "What distinguishes central bank digital currencies (CBDCs) from the fiat currencies we are used to?"
+answer: "They give the issuer total visibility into all transactions and control over who can use the currency"
+wrong_answers:
+  - "They have a fixed supply that no government can change"
+  - "They are backed by gold held in central bank vaults"
+  - "They can be used without any connection to a bank"
+explanation: >-
+  CBDCs are a wholly centralised and programmable version of fiat currency.
+  The issuer can see every transaction and decide who can and cannot use the
+  currency, which raises risks such as arbitrary account freezes or time
+  limits on money to promote consumption.
+reviewed: false

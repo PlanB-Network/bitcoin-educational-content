@@ -1,0 +1,12 @@
+question: "Why check out a specific release tag after cloning the TAPD repository?"
+answer: "The development branch may contain unstable or experimental features"
+wrong_answers:
+  - "The development branch cannot be compiled with make install"
+  - "Release tags are the only versions that work on testnet"
+  - "Checking out a tag deletes the experimental files from the disk"
+explanation: >-
+  The chapter recommends checking out the specific version to install rather
+  than building the development branch. Version 0.3.0 is used as a stable
+  release with full mainnet compatibility, while the development branch may
+  carry unstable code.
+reviewed: false

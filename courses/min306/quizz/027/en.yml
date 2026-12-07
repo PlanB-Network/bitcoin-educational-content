@@ -1,0 +1,11 @@
+question: "What must never be committed to a public repository?"
+answer: "Sensitive information such as passwords or API tokens"
+wrong_answers:
+  - "Comments explaining the code"
+  - "Configuration files with default values"
+  - "Documentation files in Markdown"
+explanation: >-
+  Anything committed to a public repository becomes accessible to anyone with
+  access to it. The chapter's rules are to never publish untested code and
+  never commit passwords, API tokens or personal credentials.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "Why does the interview recommend apps such as Aegis Authenticator for one-time passwords, rather than relying on Google Authenticator's backup?"
+answer: "Trust in backing up the seeds on a Google account remains limited"
+wrong_answers:
+  - "Google Authenticator cannot generate codes without an Internet connection"
+  - "Aegis Authenticator generates codes that never expire"
+  - "Google Authenticator does not support the TOTP protocol"
+explanation: >-
+  Google Authenticator allows exporting the seeds of authentication codes, but
+  backing them up on a Google account requires a trust the interview considers
+  limited. Open-source apps such as Aegis Authenticator allow autonomous generation and
+  storage of OTP codes on your own mobile device.
+reviewed: false

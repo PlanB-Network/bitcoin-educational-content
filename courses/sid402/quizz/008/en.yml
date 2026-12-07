@@ -1,0 +1,11 @@
+question: "What incentive replaces block rewards in a strong federation?"
+answer: "Productive participation toward the shared goal of a functioning network"
+wrong_answers:
+  - "A fee paid by Blockstream to each signer"
+  - "A token reward for each pre-commitment"
+  - "A share of every issued asset"
+explanation: >-
+  The federated model removes the profit-driven mining incentive of block
+  rewards. Participants are instead incentivized to keep the network operating
+  in a way that benefits all of them.
+reviewed: false

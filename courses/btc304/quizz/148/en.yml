@@ -1,0 +1,11 @@
+question: If someone decides to push the legal boundaries with posters, what does the course say to leave off?
+answer: Any identifying information, such as the meetup name or Twitter handle
+wrong_answers:
+- The Bitcoin logo, which attracts attention
+- Any QR code linking to Bitcoin resources
+- The date of printing at the bottom
+explanation: >-
+  If you hope not to be caught in the act, avoid including identifying details
+  such as your meetup name or @Twitter on the posters, so they cannot be
+  linked to your community.
+reviewed: false

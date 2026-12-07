@@ -1,0 +1,12 @@
+question: Why might the author of a package used by many people choose not to commit `package-lock.json`?
+answer: So that NPM can install the latest versions allowed by the ranges in `package.json`
+wrong_answers:
+- Because the lock file contains private passwords
+- Because NPM refuses to publish packages with a lock file
+- Because the lock file makes installation slower
+explanation: >-
+  A lock file pins exact versions, which makes a project reproducible on other
+  machines. For a package used by many people, leaving it out means NPM only
+  sees `package.json` and can install the latest versions that its ranges
+  allow.
+reviewed: false

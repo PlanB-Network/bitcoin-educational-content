@@ -1,0 +1,11 @@
+question: "What does a factory installation do to a device's settings?"
+answer: "It erases them all, including Wi-Fi credentials and Bitcoin address"
+wrong_answers:
+  - "It keeps them and only updates the firmware"
+  - "It copies them to the web installer"
+  - "It keeps the Wi-Fi settings but resets the pool"
+explanation: >-
+  A factory installation fully erases firmware and configuration and runs
+  self-tests like at manufacturing. The user must then reconnect to the
+  device's default Wi-Fi network and reconfigure everything.
+reviewed: false

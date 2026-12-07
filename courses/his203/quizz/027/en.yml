@@ -1,7 +1,7 @@
-question: What problem did the deterministic wallet concept solve formalized by developer Gregory Maxwell in June 2011?
+question: What problem did the deterministic wallet concept, formalized by developer Gregory Maxwell in June 2011, solve?
 answer: The need for regular backups of private keys to secure bitcoins
 wrong_answers:
-  - The risk of piracy associated with storing bitcoins on an Internet-connected device
+  - The risk of theft associated with storing bitcoins on an Internet-connected device
   - Vulnerability to brute force attacks due to the low entropy of random number generators
   - The inability to reuse the account on another device
 explanation: |

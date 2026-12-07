@@ -1,4 +1,4 @@
-question: Which self-hosting applications can be installed via Umbrel?
+question: Which self-hosting application can be installed via Umbrel?
 answer: Nextcloud
 wrong_answers:
   - Google Drive

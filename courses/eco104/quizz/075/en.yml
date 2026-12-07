@@ -1,0 +1,11 @@
+question: "To how many decimal places can one bitcoin be divided?"
+answer: "Eight, the smallest unit being a satoshi"
+wrong_answers:
+  - "Two, like most fiat currencies"
+  - "Four, the smallest unit being a cent"
+  - "Sixteen, the smallest unit being a bit"
+explanation: >-
+  Each bitcoin is divisible up to eight decimal places, and the smallest unit
+  is called a satoshi, worth a fraction of a cent. This extreme divisibility
+  makes bitcoin adaptable to transactions of any size.
+reviewed: false

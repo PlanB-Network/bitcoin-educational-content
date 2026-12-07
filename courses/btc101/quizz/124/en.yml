@@ -1,7 +1,7 @@
 question: What is the role of a Bitcoin node in the Bitcoin network?
 answer: It validates new blocks and included transactions.
 wrong_answers:
-  - It creates new Bitcoins and puts them in the blocks.
+  - It creates new bitcoins and puts them in the blocks.
   - It regulates the price of Bitcoin.
   - It manages the Bitcoin network.
 explanation: |

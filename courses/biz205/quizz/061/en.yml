@@ -1,0 +1,11 @@
+question: Who founded the Free Software Foundation in the 1980s?
+answer: Richard Stallman
+wrong_answers:
+- Linus Torvalds
+- Eric Hughes
+- Nick Szabo
+explanation: >-
+  Richard Stallman championed the free software counter-movement to
+  proprietary software and founded the Free Software Foundation in the 1980s.
+  The FSF advocated the freedom to study, modify and distribute code.
+reviewed: false

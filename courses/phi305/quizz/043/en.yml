@@ -1,9 +1,9 @@
-question: Who said "Evil is nothing"?
+question: Who taught that no one does evil voluntarily?
 answer: Socrates.
 wrong_answers:
-  - Leibnitz.
+  - Leibniz.
   - Spinoza.
   - Descartes.
 explanation: |
-  "Evil is nothing" is an idea attributed to Socrates and taken up in philosophical tradition. For Socrates, evil comes from ignorance; no one does evil voluntarily if he truly knows what is good.
+  In Plato's Protagoras (345d-e), Socrates says that "no wise man [...] will allow that any human being errs voluntarily, or voluntarily does evil and dishonourable actions". For Socrates, evil comes from ignorance; no one does evil voluntarily if he truly knows what is good.
 reviewed: false

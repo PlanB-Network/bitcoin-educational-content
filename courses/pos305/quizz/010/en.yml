@@ -1,0 +1,11 @@
+question: "Why might a server administrator disable account creation on the BTCPay Server login screen?"
+answer: "For security reasons, so strangers cannot create accounts on the instance"
+wrong_answers:
+  - "To speed up the synchronization of the blockchain"
+  - "Because accounts can only be created through the mobile app"
+  - "To force users to pay a subscription before signing up"
+explanation: >-
+  The login screen offers both 'Login' and 'Create your account', but
+  administrators may disable new account creation for security reasons. They
+  can still add users themselves from the server settings.
+reviewed: false

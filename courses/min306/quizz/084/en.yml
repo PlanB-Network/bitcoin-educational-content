@@ -1,0 +1,11 @@
+question: "You already know your Bitaxe runs well at higher frequencies. How can you shorten the benchmark?"
+answer: "Pass custom starting voltage and frequency arguments"
+wrong_answers:
+  - "Edit the JSON results file before running"
+  - "Disable the temperature monitoring"
+  - "Run the tool on two computers at once"
+explanation: >-
+  Command-line arguments let you set custom starting voltages and frequencies.
+  Starting at elevated settings instead of the conservative defaults of about
+  1.15 volts and 500 MHz targets the optimization.
+reviewed: false

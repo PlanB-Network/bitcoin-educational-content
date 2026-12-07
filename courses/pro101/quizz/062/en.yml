@@ -1,0 +1,11 @@
+question: What can a watch-only wallet do?
+answer: Receive bitcoin and monitor the balance, without being able to spend
+wrong_answers:
+- Spend bitcoin without exposing the private keys online
+- Sign transactions offline for a hot wallet
+- Mine bitcoin using only public keys
+explanation: >-
+  Watch-only wallets contain only public keys. They let users generate
+  addresses, receive bitcoin and monitor their balance, but they cannot spend
+  because they hold no private keys.
+reviewed: false

@@ -1,0 +1,13 @@
+question: Which country is given as an alternative to state insurance monopolies?
+answer: Switzerland, with private mutual insurers and private hospitals
+wrong_answers:
+- Canada, with private health and unemployment insurers
+- France, with competing regional health funds
+- Sweden, with insurance run by the central bank
+explanation: >-
+  Canada and France are cited as countries where the state took control of
+  several types of insurance. Switzerland offers relatively universal services
+  through private mutual insurers and private hospitals, where people choose
+  their insurer and coverage. This shows a privately operated system is
+  feasible.
+reviewed: false

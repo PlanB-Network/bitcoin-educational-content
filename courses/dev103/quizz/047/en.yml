@@ -1,0 +1,11 @@
+question: After `const list2 = list1` and `list2.push(4)`, why does `list1` also contain 4?
+answer: Both variables refer to the same array in memory
+wrong_answers:
+- '`push` adds the item to every array in the program'
+- '`const` arrays are copied every time they change'
+- '`list1` was declared after `list2`'
+explanation: >-
+  Assigning an array to another variable does not copy it; both variables
+  point to the same object. A change made through one name is visible through
+  the other.
+reviewed: false

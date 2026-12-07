@@ -1,0 +1,9 @@
+question: "Quelle activité ne fait PAS partie de la mission ?"
+answer: "Revoir la solution de référence avec le groupe"
+wrong_answers:
+  - "Ajouter la gestion des erreurs"
+  - "Compléter les flux de paiement"
+  - "Tester votre implémentation"
+explanation: >-
+  La revue de la solution de référence a lieu lors de la session suivante, pas pendant le défi lui-même.
+reviewed: false

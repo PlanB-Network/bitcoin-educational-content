@@ -1,0 +1,12 @@
+question: What is the key difference between a permissive license like MIT and a copyleft license like GPL?
+answer: GPL requires derivative works to be open source, while MIT allows more flexible use including commercialization
+wrong_answers:
+- MIT forbids commercial use, while GPL allows it
+- GPL is for hardware, while MIT is for software
+- MIT requires derivative works to be open source, while GPL does not
+explanation: >-
+  Permissive licenses like MIT allow flexible use of the code, including
+  commercialization in closed products. Copyleft licenses like GPL ensure that
+  any derivative work must also be open source, which keeps improvements in
+  the commons.
+reviewed: false

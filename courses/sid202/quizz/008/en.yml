@@ -1,0 +1,11 @@
+question: "Why will a Strong Federation never be subject to multi-block reorganizations?"
+answer: "Its block generation is not probabilistic and relies on a fixed set of signers"
+wrong_answers:
+  - "Its blocks contain more transactions than Bitcoin blocks"
+  - "Its nodes delete old blocks after each round"
+  - "Its miners use a faster hash function"
+explanation: >-
+  Blocks are produced by a known set of signers in a round-robin, not by
+  probabilistic mining. This rules out multi-block reorganizations and
+  significantly reduces the time needed to confirm transactions.
+reviewed: false

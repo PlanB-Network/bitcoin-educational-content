@@ -1,0 +1,11 @@
+question: "Why can a federated peg script not be added to an existing non-pegged chain?"
+answer: "It forms part of the sidechain's consensus rules, set at initialization"
+wrong_answers:
+  - "It requires a different version of Bitcoin Core"
+  - "It would reveal the private keys of the watchmen"
+  - "It can only be stored in the Bitcoin genesis block"
+explanation: >-
+  Because the fedpegscript is a consensus rule, it must be in place when the
+  chain is initialized. Existing chain data must therefore be wiped before
+  starting a new chain with the script.
+reviewed: false

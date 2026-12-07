@@ -1,0 +1,11 @@
+question: "Why is controlling access to reissuance tokens critical in an asset-based system?"
+answer: "Whoever holds one can inflate the asset's supply without limit"
+wrong_answers:
+  - "Tokens expire if they are moved too often"
+  - "Losing a token destroys all the asset's units"
+  - "Tokens reveal the blinding keys of every holder"
+explanation: >-
+  A reissuance token, even a fraction of one, grants the power to mint
+  additional units. Proper security and governance around who holds tokens are
+  therefore essential when designing systems on Elements.
+reviewed: false

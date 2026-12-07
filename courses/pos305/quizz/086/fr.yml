@@ -1,0 +1,9 @@
+question: "Que devez-vous décrire après avoir discuté des simplifications excessives ?"
+answer: "Ce que fait le véritable système Bitcoin, plus en détail"
+wrong_answers:
+  - "Comment investir dans Bitcoin"
+  - "Comment une banque compense les paiements"
+  - "Comment construire un portefeuille personnalisé"
+explanation: >-
+  On vous demande de discuter des simplifications excessives et de décrire plus en détail ce que fait le véritable système Bitcoin.
+reviewed: false

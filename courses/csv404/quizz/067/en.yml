@@ -1,0 +1,12 @@
+question: "During a binary update, what should happen to directories such as .lnd and .tapd?"
+answer: "They stay untouched, since only the program files are replaced"
+wrong_answers:
+  - "They are deleted so the new version starts clean"
+  - "They are moved into /usr/local/bin with the binaries"
+  - "They are overwritten by the new release archive"
+explanation: >-
+  Data directories hold blockchain data, channel information, wallet files and
+  other operational data. The separation between binaries and data is
+  fundamental: program files are replaced during updates, while data
+  directories are left alone unless you intend to start fresh.
+reviewed: false

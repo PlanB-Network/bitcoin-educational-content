@@ -1,0 +1,11 @@
+question: In `const doubled = await doubleNumbers(numbers)`, what is stored in `doubled`?
+answer: The value the Promise resolves with, here the doubled array
+wrong_answers:
+- The Promise object itself
+- '`undefined` until the next line runs'
+- A callback function
+explanation: >-
+  `await` waits until the Promise is done and gives you its result. So
+  `doubled` holds the resolved array, which can be passed directly to the next
+  step as a regular value.
+reviewed: false

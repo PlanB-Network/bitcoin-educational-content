@@ -1,0 +1,11 @@
+question: How can you maximize the visibility of an announcement?
+answer: Pin it on Telegram and Twitter and use an @everyone mention on Discord
+wrong_answers:
+- Post it only once and then delete older messages
+- Send it as a private message to each member one by one
+- Put the details only in the group description
+explanation: >-
+  Pinning the announcement on Telegram and Twitter keeps it visible to
+  everyone, and an @everyone mention on Discord notifies all members. A
+  dedicated visual, such as a Canva poster, also helps.
+reviewed: false

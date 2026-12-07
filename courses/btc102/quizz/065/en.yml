@@ -1,0 +1,12 @@
+question: "According to the course, what does the logarithmic price curve of bitcoin make clear?"
+answer: "We never know exactly where we are in the market cycles"
+wrong_answers:
+  - "Bitcoin's price cycles have now come to an end"
+  - "Each new cycle peaks exactly four years after the last"
+  - "Corrections become smaller and less frequent over time"
+explanation: >-
+  Looking at the logarithmic price curve, the course concludes that we never
+  know exactly where we are in the cycles. A reader may be at the start of a
+  new growth phase or in the middle of a bear market, and the cycles continue
+  with spectacular highs and sometimes brutal corrections.
+reviewed: false

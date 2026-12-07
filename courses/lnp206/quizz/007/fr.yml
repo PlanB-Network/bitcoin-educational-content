@@ -1,0 +1,9 @@
+question: "Quelle vision fait partie des sujets abordés ?"
+answer: "La vision pour l'adoption de Lightning"
+wrong_answers:
+  - "La vision du remplacement du système bancaire"
+  - "La vision d'un nouveau matériel de minage"
+  - "La vision d'un fork de la couche 1 de Bitcoin"
+explanation: >-
+  Les sujets comprennent la mission et la vision pour l'adoption de Lightning.
+reviewed: false

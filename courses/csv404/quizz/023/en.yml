@@ -1,0 +1,11 @@
+question: "Why must the nodes be funded before minting assets in Polar?"
+answer: "Asset minting requires an on-chain Bitcoin transaction"
+wrong_answers:
+  - "Each asset must be backed one to one by satoshis"
+  - "Universe servers charge a fee to register new assets"
+  - "TAPD refuses to start on a node with an empty wallet"
+explanation: >-
+  Minting embeds asset data into a Bitcoin transaction, which must be paid for
+  on-chain. Polar provides built-in funding mechanisms that generate the
+  necessary bitcoin balances for development.
+reviewed: false

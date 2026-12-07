@@ -1,0 +1,9 @@
+question: "Où se tient le cours ?"
+answer: "À l'Expo Room Plan ₿ Network, via Motta 7a"
+wrong_answers:
+  - "Dans un bureau de Breez à Tel Aviv"
+  - "En ligne, dans une visioconférence"
+  - "Au siège de Plan ₿ Academy à Paris"
+explanation: >-
+  Les informations pratiques précisent que le cours se tient à l'Expo Room Plan ₿ Network, via Motta 7a.
+reviewed: false

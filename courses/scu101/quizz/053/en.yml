@@ -1,12 +1,13 @@
-question: Why is biometric data considered less secure than the combination of knowledge and possession for 2FA?
+question: Biometrics is less secure than the combination of knowledge and possession for 2FA. How should biometric data be handled?
 answer: Biometric data should remain on the authentication device and not be disclosed online.
 wrong_answers:
-  - Biometric data is easier to extract even if kept offline on the authentication device.
-  - Biometric data is both harder to remember and use when using an authentication device.
-  - Biometric data tools are more expensive to implement and therefore not cost effective compared to other solutions.
+  - It should be backed up with an online provider in case the device is lost.
+  - It should be shared with each website to speed up logins.
+  - It should replace both your passwords and your second factor on every website.
 explanation: |
-  Biometric data is less secure because it should remain on
-  the authentication device and not be disclosed online. If
-  it is disclosed online, it can be stolen and used for
-  unauthorized access.
+  Biometrics can serve as a substitute, but it is less secure
+  than knowledge plus possession. Biometric data should
+  remain on the authentication device and not be disclosed
+  online: if it is disclosed, it can be stolen, and unlike a
+  password, it cannot be changed.
 reviewed: true

@@ -1,11 +1,11 @@
-question: What is Dollar Cost Average?
+question: What is Dollar Cost Averaging?
 answer: Buying small amounts of Bitcoin at regular intervals.
 wrong_answers:
   - Buying a large amount of Bitcoin at once.
   - Buying Bitcoin only when the price drops.
   - Buying Bitcoin only when the price rises.
 explanation: |
-  The course text explains that the Dollar Cost Average
+  The course text explains that the Dollar Cost Averaging
   technique involves buying small amounts of Bitcoin at
   regular intervals. This method levels out the price
   fluctuations over time and ensures continuous growth in the

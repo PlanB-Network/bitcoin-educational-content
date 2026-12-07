@@ -1,0 +1,13 @@
+question: "What key difference does the course identify between hierarchy in commercial organizations and in political organizations?"
+answer: "Companies openly acknowledge their hierarchy, while political organizations mask it behind democratic myths"
+wrong_answers:
+  - "Companies hide their hierarchy, while political organizations make it fully transparent"
+  - "Companies have no ruling minority, while political organizations always have one"
+  - "Companies are run by elected leaders, while political organizations are run by owners"
+explanation: >-
+  In a corporation, who directs and who executes is explicit and transparent.
+  Political organizations instead proclaim collective decision-making while a
+  small group decides. This gap between the official story and reality creates
+  a permanent stress, since the lower ranks must constantly be convinced that
+  the organization is democratic.
+reviewed: false

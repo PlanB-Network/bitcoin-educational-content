@@ -1,0 +1,12 @@
+question: "Instead of putting Alice's and Bob's universes in each other's federation, what alternative setup does the chapter mention?"
+answer: "Both nodes connecting to a shared public universe server"
+wrong_answers:
+  - "Alice emailing the genesis data to Bob before each transfer"
+  - "Bob minting a copy of the asset on his own node"
+  - "Both nodes opening a direct Lightning channel"
+explanation: >-
+  The fundamental requirement is that the receiving node has complete asset
+  information before the transfer. Mutual federation provides this
+  automatically, and connecting both nodes to a shared public universe server
+  achieves the same goal.
+reviewed: false

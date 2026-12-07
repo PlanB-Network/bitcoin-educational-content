@@ -1,0 +1,11 @@
+question: What is callback hell?
+answer: Code that becomes hard to read because many callbacks are nested inside each other
+wrong_answers:
+- A callback that is called more than once
+- An error raised when a callback is missing
+- A loop of timers that never stops
+explanation: >-
+  When several steps must run one after another with callbacks, each step is
+  nested inside the previous one, which is messy and hard to read. Promises
+  were created to fix this style.
+reviewed: false

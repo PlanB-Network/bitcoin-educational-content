@@ -1,0 +1,12 @@
+question: "A company wants an auditor to verify its holdings without exposing them to the whole network. What does it give the auditor?"
+answer: "The blinding keys of the relevant addresses"
+wrong_answers:
+  - "Its private keys"
+  - "Its wallet passphrase"
+  - "The unconfidential addresses only"
+explanation: >-
+  Exporting a blinding key with dumpblindingkey and importing it with
+  importblindingkey reveals amounts and asset IDs to that party only. This
+  selective disclosure suits auditors while the rest of the network still sees
+  nothing.
+reviewed: false

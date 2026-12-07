@@ -1,0 +1,11 @@
+question: "What does a miner use as the username to connect to Public Pool?"
+answer: "Their Bitcoin address, optionally followed by a dot and a worker name"
+wrong_answers:
+  - "An email address registered on the pool's website"
+  - "The serial number of the mining device"
+  - "A username assigned by the pool after sign-up"
+explanation: >-
+  Connecting to Public Pool only requires the stratum connection details and a
+  Bitcoin address as the username. An optional worker name can be added after
+  a dot to organize several devices.
+reviewed: false

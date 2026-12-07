@@ -1,0 +1,11 @@
+question: How can multipart payments help in the Lightning Network?
+answer: Splitting a large payment into smaller parts eases liquidity and pathfinding issues
+wrong_answers:
+- Combining small payments into one lowers on-chain fees
+- Sending the same payment twice guarantees delivery
+- Paying several invoices at once removes the need for routing
+explanation: >-
+  Pathfinding algorithms are often suboptimal and rely on trial and error.
+  Breaking a larger payment into smaller parts can alleviate liquidity and
+  pathfinding problems, making payments smoother.
+reviewed: false

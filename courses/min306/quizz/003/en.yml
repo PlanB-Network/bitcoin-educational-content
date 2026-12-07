@@ -1,0 +1,11 @@
+question: "What made the third prototype in May 2022 a milestone?"
+answer: "It was the first working design, a two-chip board using BM1387 chips from Antminer S9 units"
+wrong_answers:
+  - "It was the first board to use a solar panel as its only power source"
+  - "It was the first Bitaxe sold in stores by Bitmain"
+  - "It was the first miner to reach one terahash per second"
+explanation: >-
+  After two failed iterations of the day miner, the third iteration worked
+  using two BM1387 chips harvested from Antminer S9 units. This success gave
+  birth to the Bitaxe name, inspired by a pickaxe for Bitcoin mining.
+reviewed: false

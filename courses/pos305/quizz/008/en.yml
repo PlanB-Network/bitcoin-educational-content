@@ -1,0 +1,12 @@
+question: "What happens if the randomly chosen computer tries to change the ledger in its block?"
+answer: "The other computers reject the block because they hold the full history and notice the change"
+wrong_answers:
+  - "The change is accepted because that computer was chosen fairly"
+  - "The merchant must approve the change before it is final"
+  - "The customer receives a refund from the cheating computer"
+explanation: >-
+  Every other computer keeps a complete copy of the transaction history and
+  checks new blocks against its rules. A modified ledger violates those rules,
+  so the block is rejected, the cheating computer gets no reward and none of
+  its transactions are finalized.
+reviewed: false

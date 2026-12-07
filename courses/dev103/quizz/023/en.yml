@@ -1,0 +1,11 @@
+question: Which loop is recommended to go through the values of an array?
+answer: '`for ... of`'
+wrong_answers:
+- '`for ... in`'
+- A labelled block
+- '`while (true)`'
+explanation: >-
+  `for ... of` runs the block once for each element of the array, with a
+  variable taking each value in turn. `for ... in` loops over the keys or
+  indexes, so for arrays `for ... of` is simpler and cleaner.
+reviewed: false

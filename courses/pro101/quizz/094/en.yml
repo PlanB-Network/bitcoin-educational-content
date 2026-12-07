@@ -1,0 +1,12 @@
+question: What does the new mechanism for invalidating old channel states without the penalty mechanism depend on?
+answer: SIGHASH_ANYPREVOUT, which requires a Bitcoin soft fork
+wrong_answers:
+- Splicing, which is already deployed
+- BOLT 12 offers
+- Dual-funded channels
+explanation: >-
+  The lecture describes a mechanism that invalidates old channel states
+  without relying on penalties. It depends on SIGHASH_ANYPREVOUT, a feature
+  that requires a soft fork, and promises simpler channel management and
+  improved security.
+reviewed: false

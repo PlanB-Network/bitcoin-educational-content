@@ -1,0 +1,11 @@
+question: "Which website serves as the central hub linking to all Bitaxe resources?"
+answer: "Bitaxe.org"
+wrong_answers:
+  - "osmu.wiki"
+  - "public-pool.io"
+  - "github.com/bitaxe-legit"
+explanation: >-
+  Bitaxe.org is the first point of reference for Bitaxe devices and other OSMU
+  projects. It provides current, verified links to the essential resources and
+  avoids relying on outdated unofficial sources.
+reviewed: false

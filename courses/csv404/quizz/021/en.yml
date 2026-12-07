@@ -1,0 +1,11 @@
+question: "Why must the Polar network contain LND nodes to use TAPD?"
+answer: "TAPD requires LND as its underlying Lightning implementation"
+wrong_answers:
+  - "LND is the only node that can run in Docker"
+  - "Polar cannot start without at least two LND nodes running mainnet"
+  - "LND stores the Taproot asset proofs instead of TAPD"
+explanation: >-
+  TAPD specifically requires LND as its Lightning implementation, so each TAPD
+  node is paired with an LND node. The topology also needs at least one
+  Bitcoin Core backend for all blockchain operations.
+reviewed: false

@@ -1,0 +1,11 @@
+question: How does the IRS classify Bitcoin for tax purposes in the United States?
+answer: As property, subject to capital gains tax
+wrong_answers:
+- As a foreign currency
+- As a security
+- As legal tender
+explanation: >-
+  In the U.S., the IRS treats Bitcoin as property, so transactions are subject
+  to capital gains tax. The CFTC treats it as a commodity, and the SEC has
+  maintained that Bitcoin is not a security.
+reviewed: false

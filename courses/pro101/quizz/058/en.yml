@@ -1,0 +1,11 @@
+question: Why does the lecture recommend libraries like rust-bitcoin or BDK for consensus-critical applications?
+answer: Writing your own parser is educational but risky in production
+wrong_answers:
+- Custom parsers are forbidden by Bitcoin's license
+- These libraries are the only ones that can read legacy blocks
+- They remove the need to validate transactions
+explanation: >-
+  Implementing your own block parser is a good learning exercise. For
+  consensus-critical applications, however, existing well-vetted libraries
+  help avoid bugs and ensure security.
+reviewed: false

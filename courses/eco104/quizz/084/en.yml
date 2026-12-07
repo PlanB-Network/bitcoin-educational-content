@@ -1,0 +1,12 @@
+question: "Which project introduced the first stablecoin, called bitUSD?"
+answer: "Bitshares"
+wrong_answers:
+  - "NuBits"
+  - "Mastercoin"
+  - "Bitfinex"
+explanation: >-
+  Bitshares launched bitUSD in 2014, designed so that one bitUSD always equals
+  one US dollar. NuBits also launched in 2014 but used supply and demand
+  mechanics. The concept itself had been proposed in 2012 by the Mastercoin
+  project.
+reviewed: false

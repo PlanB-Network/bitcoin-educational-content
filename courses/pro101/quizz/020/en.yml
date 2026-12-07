@@ -1,0 +1,11 @@
+question: What trade-off do custodial wallets such as Wallet of Satoshi illustrate?
+answer: Better usability at a significant cost to security and privacy
+wrong_answers:
+- Better privacy at a significant cost to usability
+- Lower fees at the cost of slower payments
+- Stronger security at the cost of higher fees
+explanation: >-
+  Efforts to improve usability often come at the expense of security and
+  privacy. Custodial wallets like Wallet of Satoshi provide an accessible
+  interface but compromise significantly on security and privacy.
+reviewed: false

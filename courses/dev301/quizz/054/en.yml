@@ -1,0 +1,11 @@
+question: Which file system integrates volume management features, such as storage pools and snapshots?
+answer: Btrfs
+wrong_answers:
+- ext4
+- XFS
+- procfs
+explanation: >-
+  Some modern file systems integrate volume management directly. Btrfs can
+  manage several devices as one storage pool and provide subvolumes and
+  snapshots, so a separate tool like LVM is not necessarily needed.
+reviewed: false

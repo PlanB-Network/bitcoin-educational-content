@@ -1,0 +1,11 @@
+question: "Why run KiCad's design rule checking after modifying the Bitaxe PCB?"
+answer: "To make sure changes keep electrical and manufacturing compatibility"
+wrong_answers:
+  - "To compute the hash rate of the modified board"
+  - "To upload the design to a manufacturer automatically"
+  - "To generate the firmware for the new board"
+explanation: >-
+  Design rule checking and verification tools catch common design errors
+  before manufacturing. They ensure modifications stay electrically and
+  manufacturably sound while teaching industry standards.
+reviewed: false

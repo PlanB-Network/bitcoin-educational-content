@@ -1,0 +1,9 @@
+question: "What is the goal of this session?"
+answer: "Setting up the interactive lesson material"
+wrong_answers:
+  - "Taking the final exam"
+  - "Reviewing the solution"
+  - "Discussing Breez's mission"
+explanation: >-
+  The session is about preparing your environment, that is, setting up the interactive lesson material.
+reviewed: false

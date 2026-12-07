@@ -1,0 +1,11 @@
+question: "What allows the client to make RPC calls to the right daemon when several instances run on one machine?"
+answer: "Both use the same datadir, so they share a configuration file"
+wrong_answers:
+  - "Each daemon uses a different elements-cli binary"
+  - "The client scans all ports until one responds"
+  - "The daemons register with the Elements website"
+explanation: >-
+  The datadir tells the daemon and the client where their configuration lives,
+  and the daemon where to store its blockchain. Different datadir values let
+  several independent instances, such as e1 and e2, coexist.
+reviewed: false

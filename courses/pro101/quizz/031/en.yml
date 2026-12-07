@@ -1,0 +1,11 @@
+question: What did the GNU Project lack before Linus Torvalds created Linux in 1991?
+answer: A kernel
+wrong_answers:
+- A license
+- A compiler
+- A graphical interface
+explanation: >-
+  Stallman's GNU Project provided many components of a free Unix-like
+  operating system but lacked a kernel. Torvalds' Linux kernel filled the gap,
+  resulting in the free operating system known as GNU/Linux.
+reviewed: false

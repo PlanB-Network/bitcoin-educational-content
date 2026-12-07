@@ -1,0 +1,11 @@
+question: 'What does `const updated = { ...user, age: 31 }` do when `user` is `{ name: "Alice", age: 30 }`?'
+answer: It creates a new object with name Alice and age 31, leaving `user` unchanged
+wrong_answers:
+- It changes `user.age` to 31
+- It creates an object with two `age` properties
+- It creates an array containing `user` and 31
+explanation: >-
+  The spread syntax copies the properties of `user` into a new object, and the
+  later `age: 31` overrides the copied value. This is useful to update objects
+  without changing the original.
+reviewed: false

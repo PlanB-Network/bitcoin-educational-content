@@ -1,0 +1,9 @@
+question: "What kind of application is walked through during the session?"
+answer: "A complete example application"
+wrong_answers:
+  - "A single empty file"
+  - "A hardware wallet firmware"
+  - "A mining dashboard"
+explanation: >-
+  The instructors walk through a complete example application, examining each method in context.
+reviewed: false

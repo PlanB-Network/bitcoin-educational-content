@@ -1,0 +1,12 @@
+question: "You decide to use only the web version of ProtonMail. What practice does the tutorial recommend to reduce the risk of phishing?"
+answer: "Bookmark the official login page and always access it from that bookmark"
+wrong_answers:
+  - "Search for \"ProtonMail login\" in a search engine each time you connect"
+  - "Click on the login links received in emails that appear to come from Proton"
+  - "Disable two-factor authentication so the login page loads without delay"
+explanation: >-
+  Phishing relies on fake pages that imitate the real login page. By
+  bookmarking the official address and always using that bookmark, you avoid
+  landing on a fraudulent copy reached through a search result or a link in an
+  email.
+reviewed: false

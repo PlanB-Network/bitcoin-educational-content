@@ -1,0 +1,11 @@
+question: What causes a stack overflow?
+answer: Using more stack space than its fixed limit, for example through very deep recursion
+wrong_answers:
+- Freeing the same heap block twice
+- Writing to the text segment
+- Running out of disk space for swap
+explanation: >-
+  The stack has a fixed maximum size set by the system or runtime. A function
+  calling itself too many times, or very large local variables, can exceed
+  that limit and crash the program with a stack overflow.
+reviewed: false

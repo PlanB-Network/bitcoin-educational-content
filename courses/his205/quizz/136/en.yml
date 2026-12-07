@@ -1,0 +1,11 @@
+question: What role does MMT give to taxes?
+answer: Removing money from the economy to control demand and inflation
+wrong_answers:
+- Financing public spending directly, as in a household budget
+- Repaying the national debt held by foreign countries
+- Backing the currency with tax receipts held at the central bank
+explanation: >-
+  In MMT, taxes and borrowing do not directly finance spending. Taxes remove
+  money from the economy, offsetting new money creation and preventing
+  inflation. They also maintain demand for the national currency.
+reviewed: false

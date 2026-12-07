@@ -1,0 +1,12 @@
+question: Why was the Bank of England founded in 1694?
+answer: The government desperately needed funds for its war against France
+wrong_answers:
+- Goldsmiths asked for a public vault to store their gold
+- Merchants wanted a bank to trade VOC shares
+- Parliament wanted to replace the pound with a new currency
+explanation: >-
+  In 17th-century England, goldsmiths stored gold and silver and issued
+  receipts. When the Crown needed massive financing for the war against
+  France, the London business community partnered with the government. The
+  Bank of England was born from that need.
+reviewed: false

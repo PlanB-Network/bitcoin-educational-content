@@ -1,0 +1,11 @@
+question: "What does a peg-in actually do?"
+answer: "Locks funds in a multisignature address on the main chain and creates the same amount on the sidechain"
+wrong_answers:
+  - "Moves the Bitcoin blockchain onto the sidechain"
+  - "Destroys bitcoin on the main chain forever"
+  - "Copies an Elements block into a Bitcoin block"
+explanation: >-
+  Moving into the sidechain means the funds are locked in a multi-signature
+  address on the main chain. A corresponding amount of the asset is then
+  created on the Elements sidechain.
+reviewed: false

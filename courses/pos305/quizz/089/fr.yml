@@ -1,0 +1,9 @@
+question: "Quel terme est discuté en groupe comme terme supplémentaire plutôt que défini comme terme clé ?"
+answer: "Byzantine Generals' Problem"
+wrong_answers:
+  - "Mempool"
+  - "Node"
+  - "Difficulty Target"
+explanation: >-
+  Byzantine Generals' Problem fait partie des termes supplémentaires discutés en groupe, tandis que Node, Mempool, Difficulty Target et Block sont les termes clés à définir.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Besides the product suite, which element of Breez is presented?"
+answer: "Its partner ecosystem and integrations"
+wrong_answers:
+  - "Its mining pool"
+  - "Its stablecoin"
+  - "Its hardware wallet"
+explanation: >-
+  The topics list an overview of the Breez product suite, and also the partner ecosystem and integrations.
+reviewed: false

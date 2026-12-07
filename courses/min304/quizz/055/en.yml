@@ -1,0 +1,13 @@
+question: "Why does spreading miners across many households strengthen the Bitcoin network?"
+answer: "It distributes the hashrate so that no state can easily seize or control it"
+wrong_answers:
+  - "It increases the block reward paid to every miner on the network"
+  - "It lowers the mining difficulty so that blocks are found faster"
+  - "It reduces the number of nodes needed to validate transactions"
+explanation: >-
+  Economies of scale push mining toward large industrial farms, and an actor
+  with more than 51% of the hashrate could more easily censor transactions.
+  Centralized farms can be seized by a government, whereas miners distributed
+  in thousands or millions of households are very difficult for a state to
+  take control of.
+reviewed: false

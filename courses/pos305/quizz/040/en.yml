@@ -1,0 +1,11 @@
+question: "Why can a store owner who is not an administrator not use the internal Lightning node by default?"
+answer: "To protect the server owner from losing their funds"
+wrong_answers:
+  - "Because the internal node only supports testnet"
+  - "Because Lightning requires a separate paid licence"
+  - "Because store owners can only accept on-chain payments"
+explanation: >-
+  The internal Lightning node belongs to the server administrator, and its
+  funds are the administrator's. By default, non-admin users must connect an
+  external node, such as their own node or a custodial solution like Alby.
+reviewed: false

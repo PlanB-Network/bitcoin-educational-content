@@ -1,0 +1,12 @@
+question: "What system was agreed at Bretton Woods at the end of World War II?"
+answer: "The US dollar was pegged to gold and other currencies were pegged to the dollar"
+wrong_answers:
+  - "All currencies were pegged directly to gold in their own countries"
+  - "Gold was abandoned and all currencies became fiat"
+  - "The US dollar was pegged to a basket of European currencies"
+explanation: >-
+  At Bretton Woods, global leaders decided that the US would peg its dollar to
+  gold and the rest of the world would peg its currency to the dollar. Much of
+  the world's gold then flowed to the US for safekeeping, depleting other
+  countries' reserves.
+reviewed: false

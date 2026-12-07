@@ -1,0 +1,11 @@
+question: "Does e2 need a whole reissuance token to reissue the asset?"
+answer: "No, any fraction of the token is enough"
+wrong_answers:
+  - "Yes, exactly one full token is required"
+  - "Yes, it needs at least half the token supply"
+  - "No, but it must hold more of the asset than e1"
+explanation: >-
+  Reissuance tokens behave like any other asset and can be split into smaller
+  denominations. In the course, e1 sends only 0.1 of the token to e2, which is
+  enough for e2 to reissue 500 units.
+reviewed: false

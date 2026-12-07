@@ -1,0 +1,12 @@
+question: "The US total debt-to-GDP ratio is about 241%. With an average interest of 3% and average GDP growth of 3.13%, what does the course conclude?"
+answer: "Even with balanced budgets, the debt would still grow by about 4.1% per year"
+wrong_answers:
+  - "The debt would be repaid within ten years at current growth"
+  - "The debt would stay stable because growth matches the interest"
+  - "The debt would shrink by about 4.1% per year without deficits"
+explanation: >-
+  Servicing the interest alone (3% times 241%) would require 7.23% annual
+  growth, far above the 3.13% average. The 4.1% gap means the debt keeps
+  growing even if deficits stop, which pushes those in power to print more
+  money and creates a debt spiral.
+reviewed: false

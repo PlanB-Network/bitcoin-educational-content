@@ -1,0 +1,11 @@
+question: What can an async generator do that a normal generator cannot?
+answer: Use `await` inside its body, for example to wait between values
+wrong_answers:
+- Yield more than one value
+- Be used with `.next()`
+- Be declared inside a class
+explanation: >-
+  The difference with a normal generator is that you can use `await` inside an
+  async generator. `generateSlowNumbers` awaits a one-second delay before each
+  `yield`.
+reviewed: false

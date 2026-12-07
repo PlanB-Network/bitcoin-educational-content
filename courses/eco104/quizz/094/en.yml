@@ -1,0 +1,12 @@
+question: "In the course's story, why does Adanna choose USDt rather than bitcoin for her money?"
+answer: "With modest savings and immediate needs, bitcoin's volatility is not a feasible option for her"
+wrong_answers:
+  - "Bitcoin is banned in her village"
+  - "USDt pays her interest on her savings"
+  - "Bitcoin cannot be used without a bank account"
+explanation: >-
+  Adanna recognises the merits of Bitcoin, but its volatility is a hurdle
+  given her modest savings and immediate financial challenges. USDt lets her
+  hold US dollars, a far more stable currency than the CFA franc, self-custody
+  her money and transact without a bank.
+reviewed: false

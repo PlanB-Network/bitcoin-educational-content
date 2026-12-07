@@ -1,0 +1,11 @@
+question: "Which RPC merges the individual block signatures into a single signed block?"
+answer: "combineblocksigs"
+wrong_answers:
+  - "signblock"
+  - "getnewblockhex"
+  - "submitblock"
+explanation: >-
+  After each node signs the proposed block with signblock, the signatures are
+  merged into one signed block. The output contains the new hex and a complete
+  field showing whether all required signatures are present.
+reviewed: false

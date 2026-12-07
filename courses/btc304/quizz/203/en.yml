@@ -1,0 +1,11 @@
+question: What happens if no one else has access when the organizer leaves?
+answer: Others must rebuild from scratch with forked groups, which is slow and demoralizing
+wrong_answers:
+- The platforms automatically transfer the accounts to active members
+- The community continues normally without any change
+- The accounts are handed to the nearest community
+explanation: >-
+  Without access, it is nearly impossible for anyone else to take over.
+  Rebuilding by creating forked groups is slow, exhausting and often
+  demoralizing.
+reviewed: false

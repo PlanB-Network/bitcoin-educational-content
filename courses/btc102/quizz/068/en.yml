@@ -1,0 +1,13 @@
+question: "For someone whose current Bitcoin strategy is working and whose main goal is to safeguard their savings, what does the course recommend?"
+answer: "Keep stacking sats regularly and maintaining good security practices"
+wrong_answers:
+  - "Sell part of the holdings to lock in gains before the next cycle"
+  - "Move all savings to an exchange to simplify management"
+  - "Stop learning, since the course covers everything there is to know"
+explanation: >-
+  The first direction suggested is to keep up the momentum: if the strategy
+  works, keep stacking sats regularly and maintain best practices for
+  security. There is no need to go further if the main goal is to safeguard
+  bitcoin savings, while observing the ecosystem and strengthening the setup
+  as needed.
+reviewed: false

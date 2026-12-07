@@ -1,0 +1,10 @@
+question: Which block header field holds the target threshold for a valid block hash?
+answer: Bits
+wrong_answers:
+- Nonce
+- Version
+- Timestamp
+explanation: >-
+  The bits field encodes the target threshold a block hash must be below. The
+  nonce is the value miners adjust to reach a hash below that target.
+reviewed: false

@@ -1,0 +1,12 @@
+question: Which problem does Segregated Witness (SegWit) address, besides increasing the effective block size?
+answer: Transaction malleability
+wrong_answers:
+- The 21 million supply cap
+- Mining centralization
+- The lack of a scripting language
+explanation: >-
+  SegWit separates signature data from transaction data. This fixes
+  transaction malleability and increases the effective block size, while
+  Taproot later improved privacy and enabled more complex contracts through
+  MAST.
+reviewed: false

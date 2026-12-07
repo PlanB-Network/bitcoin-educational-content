@@ -1,0 +1,9 @@
+question: "Quelle tâche liée au SDK fait partie de la mission ?"
+answer: "Implémenter les méthodes manquantes du SDK"
+wrong_answers:
+  - "Supprimer toutes les méthodes du SDK"
+  - "Renommer le SDK"
+  - "Traduire la documentation du SDK"
+explanation: >-
+  La liste de la mission commence par l'implémentation des méthodes manquantes du SDK, puis compléter les flux de paiement, ajouter la gestion des erreurs et tester.
+reviewed: false

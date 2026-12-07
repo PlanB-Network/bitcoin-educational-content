@@ -3,7 +3,7 @@ answer: To confirm the authenticity of the site.
 wrong_answers:
   - To ensure no scam can happen, but only when connected via a public Wi-Fi network.
   - To partially block online advertisements.
-  - To ensure that no malicious entity is impersonating the website.
+  - To encrypt the passwords stored on the website's server.
 explanation: |
   Verifying the site's public key using a certificate system
   is important to confirm the site's authenticity. This

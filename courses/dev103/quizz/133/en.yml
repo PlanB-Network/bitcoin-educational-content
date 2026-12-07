@@ -1,0 +1,12 @@
+question: In `http.createServer((req, res) => {...})`, when does the callback run?
+answer: Every time a client connects and sends a request
+wrong_answers:
+- Once, when the server starts
+- Only when the server stops
+- Every second while the server runs
+explanation: >-
+  The callback passed to `http.createServer()` is executed for every request.
+  It sets the response, for example `res.statusCode = 200` and
+  `res.end("...")`, while `server.listen(3000)` starts the server on port
+  3000.
+reviewed: false

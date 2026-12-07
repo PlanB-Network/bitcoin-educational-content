@@ -1,0 +1,11 @@
+question: What should you do before choosing your communication channels?
+answer: Look at what nearby communities use, for example on btcmap.org
+wrong_answers:
+- Pick the platform with the most users worldwide
+- Open accounts on every available platform at once
+- Ask a platform for an official partnership
+explanation: >-
+  Habits differ by region: Czech communities often use Matrix, Swiss ones
+  Telegram, Twitter and a website. Looking at nearby communities on btcmap.org
+  shows which platforms are most popular in your area.
+reviewed: false

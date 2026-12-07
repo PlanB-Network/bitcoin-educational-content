@@ -1,0 +1,11 @@
+question: "Why does the store wizard ask for a preferred price source?"
+answer: "To compare Bitcoin's price with the fiat currency and display the correct exchange rate"
+wrong_answers:
+  - "To choose which mining pool confirms the store's payments"
+  - "To decide which exchange will hold the store's funds"
+  - "To set the network fee paid on every transaction"
+explanation: >-
+  The store needs an up-to-date Bitcoin price against its fiat currency to
+  display correct amounts. In the demo, the default Kraken exchange is kept,
+  and BTCPay Server uses the Kraken API to check exchange rates.
+reviewed: false

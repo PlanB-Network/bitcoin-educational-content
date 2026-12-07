@@ -1,0 +1,11 @@
+question: "E1 sends an asset to E2 using E1's label. Under which name does E2 see it after confirmation?"
+answer: "Under the label E2 has assigned to that asset"
+wrong_answers:
+  - "Under E1's label, carried in the transaction"
+  - "Always under the hex identifier"
+  - "Under the name bitcoin"
+explanation: >-
+  Labels are only a local shorthand mapped to the asset hex. The sender uses
+  its own label in sendtoaddress, and the receiving wallet displays the asset
+  under whatever label it has assigned.
+reviewed: false

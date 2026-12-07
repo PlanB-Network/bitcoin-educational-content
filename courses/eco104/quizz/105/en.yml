@@ -1,0 +1,12 @@
+question: "According to the course, why is judging bitcoin's volatility in fiat terms misleading?"
+answer: "Much of the volatility reflects the instability of the fiat unit used to measure it"
+wrong_answers:
+  - "Bitcoin's price is set by the Federal Reserve every day"
+  - "Bitcoin's supply changes every time its price moves"
+  - "Fiat currencies never change in value, so any movement is bitcoin's"
+explanation: >-
+  Bitcoin is valued in fiat currencies whose supply central banks can expand
+  or contract. Quantitative easing pushes asset prices up and tightening pulls
+  them down, creating a whipsaw effect. Measuring bitcoin against such a unit
+  largely highlights the volatility of fiat itself.
+reviewed: false

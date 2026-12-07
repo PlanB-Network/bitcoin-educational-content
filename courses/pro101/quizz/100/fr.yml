@@ -1,0 +1,9 @@
+question: "Qui présente Joinmarket dans ce chapitre ?"
+answer: "Adam Gibson"
+wrong_answers:
+  - "Satoshi Nakamoto"
+  - "Andreas Antonopoulos"
+  - "Hal Finney"
+explanation: >-
+  Le chapitre est une intervention d'Adam Gibson sur Joinmarket.
+reviewed: false

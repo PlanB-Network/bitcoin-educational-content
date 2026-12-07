@@ -1,0 +1,11 @@
+question: Why is listing your community on btcmap.org essential?
+answer: It is the global reference that many bitcoiners check, at home or when traveling
+wrong_answers:
+- It is required by law before holding a public meetup
+- It automatically creates a Telegram group for the community
+- It is the only site that lets members pay in Lightning
+explanation: >-
+  Many bitcoiners check btcmap.org regularly, whether traveling or in daily
+  life, to meet people or spend sats. As the global reference, a listing there
+  is essential for visibility.
+reviewed: false

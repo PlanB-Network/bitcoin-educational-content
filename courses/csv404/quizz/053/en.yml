@@ -1,0 +1,12 @@
+question: "Why must the admin macaroon used by the scripts be stored securely?"
+answer: "It gives full access to the node's functionality"
+wrong_answers:
+  - "It holds the bitcoin that pays the transfer fees"
+  - "It contains the list of the node's universe peers"
+  - "It is needed to read the blockchain on testnet"
+explanation: >-
+  Authentication and authorization go through macaroon files and TLS
+  certificates distributed to the client applications. The admin macaroon
+  provides full access to the node, so it must be stored and transmitted
+  securely.
+reviewed: false

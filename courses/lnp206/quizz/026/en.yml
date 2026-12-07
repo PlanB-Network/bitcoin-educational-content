@@ -1,0 +1,9 @@
+question: "At what pace do you work through the challenges?"
+answer: "At your own pace"
+wrong_answers:
+  - "At a pace fixed by a timer"
+  - "Only in pairs, at the instructor's pace"
+  - "In a single sitting without breaks"
+explanation: >-
+  You work through the challenges at your own pace, with instructor support available.
+reviewed: false

@@ -1,0 +1,12 @@
+question: In which order does the course's merchant onboarding approach go?
+answer: Ask to pay, explain simply, demonstrate, support, then connect merchants
+wrong_answers:
+- Demonstrate, ask to pay, connect merchants, explain, then support
+- Connect merchants, demonstrate, ask to pay, support, then explain
+- Explain simply, connect merchants, ask to pay, support, then demonstrate
+explanation: >-
+  The course proceeds step by step: ask to pay in Bitcoin every time, offer a
+  short explanation with a flyer, arrange a demonstration when they show
+  interest, support them once they accept, and finally connect local merchants
+  together.
+reviewed: false

@@ -1,0 +1,11 @@
+question: In which year did Florence first mint the gold florin?
+answer: '1252'
+wrong_answers:
+- '1270'
+- '1347'
+- '1492'
+explanation: >-
+  The florin of Florence, first minted in 1252, was the first major gold coin
+  in Europe since the fall of Rome. It held about 3.5 grams of pure gold and
+  stayed unchanged for four centuries. Venice followed with the ducat in 1270.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Outre la gamme de produits, quel autre élément de Breez est présenté ?"
+answer: "Son écosystème de partenaires et ses intégrations"
+wrong_answers:
+  - "Son pool de minage"
+  - "Son stablecoin"
+  - "Son portefeuille matériel"
+explanation: >-
+  Les sujets comprennent un aperçu de la gamme de produits Breez, ainsi que l'écosystème de partenaires et les intégrations.
+reviewed: false

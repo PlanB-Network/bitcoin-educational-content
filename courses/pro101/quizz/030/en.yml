@@ -1,0 +1,12 @@
+question: What property of software, compared with hardware, explains why open source thrives in software?
+answer: It can be copied and distributed at virtually no cost
+wrong_answers:
+- It never needs maintenance once written
+- It is not protected by any law
+- It can only be written by large companies
+explanation: >-
+  Hardware requires physical materials and manufacturing to replicate, while
+  software can be copied and distributed at virtually no cost. This ease of
+  replication is why open-source software thrives more than open-source
+  hardware.
+reviewed: false

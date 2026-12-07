@@ -1,0 +1,11 @@
+question: What is Audacity used for in podcast creation?
+answer: Recording and editing audio, adjusting levels and adding effects
+wrong_answers:
+- Hosting the podcast and distributing it to listeners
+- Selling podcast episodes for sats
+- Designing the podcast's cover image
+explanation: >-
+  Audacity is free and lets you adjust audio levels, add effects like fades
+  and enhance clarity during editing. It makes it straightforward to record a
+  professional-quality podcast.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "Which historical problems of most forms of money does Bitcoin address, according to the closing remarks?"
+answer: "Being centralised and prone to debasement"
+wrong_answers:
+  - "Being too heavy and too easy to counterfeit"
+  - "Being too scarce and too hard to divide"
+  - "Being too slow and too expensive to store"
+explanation: >-
+  The closing remarks describe most forms of money as centralised and prone to
+  debasement. Bitcoin offers a decentralised digital base layer built around
+  supply scarcity, which puts governance in the hands of users and offers
+  long-term potential for increased purchasing power.
+reviewed: false

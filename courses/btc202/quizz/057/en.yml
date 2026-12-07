@@ -1,4 +1,4 @@
-question: Which Sparrow wallet server option corresponds to the RPC connection?
+question: Which Sparrow Wallet server option corresponds to the RPC connection?
 answer: Bitcoin Core
 wrong_answers:
   - Public Server

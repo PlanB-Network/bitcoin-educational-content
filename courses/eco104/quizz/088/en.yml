@@ -1,0 +1,12 @@
+question: "Why did Tether start offering USDt on blockchains other than Bitcoin?"
+answer: "As the market grew, on-chain scalability issues with the Omni metaprotocol on Bitcoin became apparent"
+wrong_answers:
+  - "Bitcoin's developers banned stablecoins from the blockchain"
+  - "Other blockchains offered a fixed supply that Bitcoin lacked"
+  - "Regulators required each stablecoin to use a single blockchain"
+explanation: >-
+  USDt was first issued on the Bitcoin blockchain using the Omni metaprotocol.
+  As the market grew and scalability issues appeared, Tether added versions on
+  Ethereum, Tron, Algorand and others. Research is now underway to bring its
+  stablecoins back on top of Bitcoin through RGB and Pear Credit.
+reviewed: false

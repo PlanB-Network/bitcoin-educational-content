@@ -1,0 +1,11 @@
+question: What is the main drawback of managing many communication channels?
+answer: More time spent moderating, posting and keeping them active
+wrong_answers:
+- Members lose access to the older channels
+- Each platform limits a community to a single account
+- Btcmap.org stops listing communities with many channels
+explanation: >-
+  Platforms such as Matrix, Keet, Signal, Facebook, Instagram and LinkedIn can
+  also be used. But the more channels you manage, the more time you spend
+  moderating, posting and keeping them alive.
+reviewed: false

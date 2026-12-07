@@ -1,0 +1,11 @@
+question: How many BOLTs define the Lightning Network protocol, according to the lecture?
+answer: '10'
+wrong_answers:
+- '3'
+- '21'
+- '50'
+explanation: >-
+  The lecture says the Lightning Network protocol is defined through 10 BOLTs
+  (Basis of Lightning Technology), agreed upon at a conference in Milan. They
+  serve as the foundation for the various Lightning implementations.
+reviewed: false

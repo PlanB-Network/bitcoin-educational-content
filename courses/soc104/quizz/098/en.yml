@@ -5,5 +5,5 @@ wrong_answers:
   - "Because governments had already banned all forms of anonymous transactions and only a new technology could circumvent these laws"
   - "Because traditional banks refused to serve certain populations, making a universally accessible digital payment system an economic necessity"
 explanation: >-
-  The cypherpunk manifesto states that confidentiality in an open society requires anonymous transaction systems. Until the digital age, cash served as the primary system of this type. But in a digital society where cash is disappearing, a digital currency with the same properties of anonymity must be invented. This vision directly anticipated what Bitcoin would achieve.
+  The cypherpunk manifesto states that confidentiality in an open society requires anonymous transaction systems. Until the digital age, cash served as the primary system of this type. The cypherpunks concluded that, in a digital society where cash is disappearing, a digital currency with the same properties of anonymity must be invented. This vision directly anticipated what Bitcoin would achieve.
 reviewed: false

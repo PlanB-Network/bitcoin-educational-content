@@ -1,0 +1,11 @@
+question: What does the Unix philosophy in userland recommend?
+answer: Small programs that each do one job well and can be connected together
+wrong_answers:
+- One large program that handles every task
+- Programs that store all data in binary formats
+- Graphical programs that replace the shell
+explanation: >-
+  Unix was built by a small team on weak machines. Its philosophy is to write
+  small programs that do one job well, read and write simple formats, often
+  plain text, and can be chained with pipes and redirection.
+reviewed: false

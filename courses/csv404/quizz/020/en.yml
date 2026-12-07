@@ -1,0 +1,12 @@
+question: "What must be installed on the machine before Polar can run?"
+answer: "Docker"
+wrong_answers:
+  - "Bitcoin Core on mainnet"
+  - "A Lightning hardware wallet"
+  - "An Electrum server"
+explanation: >-
+  Polar is a Docker-based application that simulates Bitcoin and Lightning
+  networks locally. It works on Mac, Windows and Linux, and the first network
+  startup can take several minutes while Docker downloads the container
+  images.
+reviewed: false

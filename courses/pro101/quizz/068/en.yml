@@ -1,0 +1,12 @@
+question: Besides efficiency, which issue of Bitcoin do payment channels help address, according to the lecture?
+answer: Privacy, since payments are not visible on the public blockchain
+wrong_answers:
+- The fixed supply of 21 million coins
+- The difficulty adjustment
+- The need for private keys
+explanation: >-
+  The public nature of the blockchain makes all transactions visible to
+  everyone. By keeping payments off-chain and recording only the channel's
+  opening and closing, payment channels improve privacy as well as speed and
+  cost.
+reviewed: false

@@ -3,7 +3,7 @@ answer: Dollar-Cost Averaging
 wrong_answers:
   - Day trading
   - Arbitrage
-  - Lump-Sum
+  - Lump-sum
 explanation: |
   DCA involves investing a fixed amount regularly to reduce the impact of market volatility on one's portfolio.
 reviewed: false

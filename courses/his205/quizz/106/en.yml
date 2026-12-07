@@ -1,0 +1,12 @@
+question: What does a high stock-to-flow ratio indicate about a commodity?
+answer: New production is small compared with existing stock, so supply is hard to increase much
+wrong_answers:
+- The commodity is consumed by industry as fast as it is mined
+- The commodity's total quantity on Earth is very small
+- The commodity's price has risen faster than its production
+explanation: >-
+  The stock-to-flow ratio compares the existing stock to annual production.
+  Scarcity is less about total quantity than about the difficulty of
+  significantly increasing the stock. Gold's yearly mining adds only about 1
+  to 3% to its large hoarded stock.
+reviewed: false

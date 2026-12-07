@@ -1,0 +1,9 @@
+question: "Why does the session examine each method in context?"
+answer: "To discuss real-world implementation patterns"
+wrong_answers:
+  - "To avoid writing any code"
+  - "To replace the SDK documentation"
+  - "To test participants' memory"
+explanation: >-
+  Each method is examined in context so that real-world implementation patterns can be discussed.
+reviewed: false

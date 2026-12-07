@@ -1,0 +1,12 @@
+question: Why does the author reject the analogy between a banknote and a coat check ticket?
+answer: A coat check ticket is a claim on a specific object, while money is accepted to acquire any good
+wrong_answers:
+- A coat check ticket is made of paper, while banknotes are made of metal
+- A coat check ticket can be refused, while banknotes cannot be counterfeited
+- A coat check ticket has no issuer, while banknotes are issued by a bank
+explanation: >-
+  The coat check ticket is a specific claim on one particular coat and is not
+  a generally accepted means of payment. Money is a universal medium that can
+  buy any good or service. As Testart and Rist put it, money is a claim
+  without a specific object.
+reviewed: false

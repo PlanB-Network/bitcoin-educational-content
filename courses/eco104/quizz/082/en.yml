@@ -1,0 +1,12 @@
+question: "What is the key distinction between USDt and a fiat currency like the US dollar?"
+answer: "USDt is not issued by any government and works across borders without allegiance to any nation"
+wrong_answers:
+  - "USDt has a fixed supply of 21 million units"
+  - "USDt is not pegged to the value of any asset"
+  - "USDt can only be used inside the United States"
+explanation: >-
+  USDt keeps a peg to the US dollar but is not a government-issued currency
+  and has no allegiance to any nation. This jurisdictional indifference means
+  anyone with an internet connection can obtain it, which is especially useful
+  in countries where accessing dollars is difficult.
+reviewed: false

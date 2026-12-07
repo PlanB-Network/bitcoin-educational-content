@@ -1,0 +1,12 @@
+question: "Why does Loc, a cafe owner in Vietnam, accept Tether?"
+answer: "To take payments from foreign customers who lack local currency or bank accounts"
+wrong_answers:
+  - "To pay his suppliers in Russia without fees"
+  - "To protect his savings from the devaluation of the Bolivar"
+  - "To receive his salary from international companies"
+explanation: >-
+  Loc's cafe serves young customers and tourists. Tether gives him a
+  convenient way to accept payments from foreign customers who do not have
+  local currency or bank accounts, bridging the currency gap for his
+  international patrons.
+reviewed: false

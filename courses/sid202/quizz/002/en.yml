@@ -1,0 +1,12 @@
+question: "Why can Elements serve as a testbed for changes to the Bitcoin protocol?"
+answer: "Because it is built upon and extends Bitcoin's codebase"
+wrong_answers:
+  - "Because it uses proof of work exactly like Bitcoin"
+  - "Because every Elements block is also a Bitcoin block"
+  - "Because Bitcoin nodes must validate Elements blocks"
+explanation: >-
+  Elements builds on Bitcoin's codebase, which lets developers familiar with
+  the bitcoind API quickly create working blockchains. This shared base also
+  makes Elements a natural place to test changes to the Bitcoin protocol
+  itself.
+reviewed: false

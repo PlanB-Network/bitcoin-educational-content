@@ -1,0 +1,11 @@
+question: Which is Testart's benchmark example of a payment without counterparty?
+answer: Paying taxes
+wrong_answers:
+- Buying bread at a market
+- Lending grain until harvest
+- Trading textiles for silver
+explanation: >-
+  A payment without counterparty is not made to obtain a good in return. Taxes
+  are the benchmark example, along with fines and reparations for damage.
+  Buying bread or trading textiles are exchanges, and lending creates a debt.
+reviewed: false

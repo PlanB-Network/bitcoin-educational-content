@@ -1,0 +1,11 @@
+question: "Why can some configuration parameters not be changed after a chain is initialized?"
+answer: "They form part of the network's consensus rules fixed at initialization"
+wrong_answers:
+  - "They are stored on the Bitcoin main chain"
+  - "They are encrypted with the node's private key"
+  - "They are read only by the graphical wallet"
+explanation: >-
+  Many parameters, such as the block signing threshold or the peg script, are
+  consensus rules applied by every node. Some can change later, but others
+  must remain fixed once used to initialize the chain.
+reviewed: false

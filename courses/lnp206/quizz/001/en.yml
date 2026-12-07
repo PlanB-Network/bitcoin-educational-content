@@ -1,0 +1,9 @@
+question: "Where will the course be held?"
+answer: "At the Expo Room Plan ₿ Network, via Motta 7a"
+wrong_answers:
+  - "At a Breez office in Tel Aviv"
+  - "Online, in a video call"
+  - "At the Plan ₿ Academy headquarters in Paris"
+explanation: >-
+  The logistics state that the course is held at the Expo Room Plan ₿ Network, via Motta 7a.
+reviewed: false

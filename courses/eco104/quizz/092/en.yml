@@ -1,0 +1,11 @@
+question: "What does Tether hold for each Tether Gold (XAUt) token issued?"
+answer: "One troy fine ounce of gold"
+wrong_answers:
+  - "One US dollar in cash"
+  - "One gram of gold and one dollar"
+  - "One bitcoin"
+explanation: >-
+  XAUt is a commodity-backed stablecoin: Tether holds one troy fine ounce of
+  gold for each token, so its price follows the price of gold. Holders can
+  track the gold holdings and redeem their tokens for gold.
+reviewed: false

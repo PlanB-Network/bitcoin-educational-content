@@ -1,0 +1,11 @@
+question: With static linking, where is the library code a program needs?
+answer: Bundled inside the final executable
+wrong_answers:
+- In separate files loaded at run time
+- On a remote server fetched when needed
+- In the kernel's memory
+explanation: >-
+  With a static library, the build toolchain bundles the needed library code
+  into a single self-contained executable. At run time the kernel only has to
+  load that one file.
+reviewed: false

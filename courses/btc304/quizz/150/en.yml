@@ -1,0 +1,10 @@
+question: Which standard should personalized NFC cards for Lightning payments be compatible with?
+answer: BoltCard
+wrong_answers:
+- BIP39
+- NIP-05
+- PSBT
+explanation: >-
+  The course suggests creating personalized NFC cards for Lightning payments
+  compatible with the BoltCard standard, with Swiss Bitcoin Pay as a partner.
+reviewed: false

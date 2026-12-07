@@ -1,0 +1,9 @@
+question: "Quelle tâche ne fait PAS partie de la configuration de l'environnement ?"
+answer: "Déployer un nœud Lightning"
+wrong_answers:
+  - "Configurer l'environnement de développement"
+  - "Installer les dépendances"
+  - "Vérifier la configuration du SDK"
+explanation: >-
+  La configuration consiste à cloner le dépôt, installer les dépendances, configurer l'environnement de développement et vérifier la configuration du SDK. Aucun déploiement de nœud n'est impliqué.
+reviewed: false

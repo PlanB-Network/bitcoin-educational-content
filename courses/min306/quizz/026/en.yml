@@ -1,0 +1,11 @@
+question: "Which extension is needed in Visual Studio Code to work on ESP32-based projects like the Bitaxe firmware?"
+answer: "ESP-IDF"
+wrong_answers:
+  - "PlatformIO for AVR"
+  - "Arduino Uno Toolkit"
+  - "KiCad Bridge"
+explanation: >-
+  For embedded projects targeting ESP32 microcontrollers, the ESP-IDF
+  extension is required with a compatible version. Setup involves choosing the
+  ESP-IDF version, configuring tool paths and the development environment.
+reviewed: false

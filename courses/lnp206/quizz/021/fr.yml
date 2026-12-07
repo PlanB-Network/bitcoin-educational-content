@@ -1,0 +1,9 @@
+question: "Que faites-vous du code source avant de relever les défis ?"
+answer: "Vous l'explorez ensemble avec les formateurs"
+wrong_answers:
+  - "Vous le réécrivez entièrement"
+  - "Vous l'ignorez"
+  - "Vous le téléversez sur un serveur"
+explanation: >-
+  Le code source est exploré ensemble avant que vous ne releviez les défis d'implémentation.
+reviewed: false

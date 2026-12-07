@@ -1,0 +1,11 @@
+question: "What does the Sync fork button do?"
+answer: "It pulls the latest changes from the original repository into your fork"
+wrong_answers:
+  - "It pushes your changes into the original repository"
+  - "It deletes your fork and creates a new one"
+  - "It merges every open pull request"
+explanation: >-
+  Your fork keeps track of the upstream repository and shows whether it is
+  commits ahead or behind. Sync fork brings in the upstream changes, which
+  also helps reduce conflicts before opening a pull request.
+reviewed: false

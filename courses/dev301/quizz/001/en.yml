@@ -1,0 +1,11 @@
+question: Why do computers use a unit with two states rather than three or more?
+answer: A two-state unit is easier to implement in hardware
+wrong_answers:
+- Two states can hold more information than three
+- Three-state units were never invented
+- Two states are required by the HTML format
+explanation: >-
+  The bit was chosen because a two-state unit is easier to implement in
+  hardware than a unit with 3, 4 or 5 states. Since one bit holds little
+  information, bits are grouped into bigger blocks like bytes.
+reviewed: false

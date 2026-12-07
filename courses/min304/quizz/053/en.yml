@@ -1,0 +1,12 @@
+question: "Why does an electronic board such as an ASIC turn the electricity it uses into heat?"
+answer: "The electrical resistance of its components causes losses that generate heat, the Joule effect"
+wrong_answers:
+  - "Its chips burn a small amount of fuel each time they compute a hash"
+  - "Its fans compress the air inside the case, which raises its temperature"
+  - "Its power supply deliberately converts surplus electricity into heat"
+explanation: >-
+  A computer does not consume energy to perform calculations as such: it needs
+  energy to flow through its components to function. The electrical resistance
+  of those components produces losses that appear as heat, known as the Joule
+  effect.
+reviewed: false

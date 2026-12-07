@@ -1,0 +1,11 @@
+question: Which naming pattern did the German Einundzwanzig initiative inspire?
+answer: Einundzwanzig [CITY], where the word means 21
+wrong_answers:
+- Satoshi Spritz [CITY], after a local drink
+- Bitcoin [CITY] meetup, as on Telegram
+- '[CITY] Sats Club, after the smallest unit'
+explanation: >-
+  In Germany, the Einundzwanzig initiative, meaning 21, inspired names like
+  Einundzwanzig [CITY]. In France most communities use Bitcoin [CITY], while
+  Italy's Satoshi Spritz network uses Satoshi Spritz [CITY].
+reviewed: false

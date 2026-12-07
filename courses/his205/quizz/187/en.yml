@@ -1,0 +1,12 @@
+question: How did the Bank of Amsterdam gradually take control of the currency?
+answer: It forbade moneychangers to keep coins overnight and made them deposit coins in its vaults
+wrong_answers:
+- It bought all the silver mines supplying the Dutch mints
+- It issued banknotes that replaced coins by law
+- It lent freely to merchants at zero interest
+explanation: >-
+  Founded in 1609, the Bank of Amsterdam took control of coin custody and
+  convertibility. It prohibited private banknotes and required moneychangers
+  to deposit their coins at the end of each day. International trade was then
+  settled in scriptural money on its books.
+reviewed: false

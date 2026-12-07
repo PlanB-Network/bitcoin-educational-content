@@ -1,0 +1,11 @@
+question: What do the permissions `-rwxr-x---` mean?
+answer: 'A regular file: the owner can read, write and execute, the group can read and execute, others have no access'
+wrong_answers:
+- 'A directory: everyone can read, write and execute'
+- 'A regular file: the owner can only read, the group can write, others can execute'
+- 'A symbolic link: only the root user can open it'
+explanation: >-
+  The first character gives the type, `-` for a regular file. Then come three
+  groups of flags: `rwx` for the owner, `r-x` for the group and `---` for
+  others, where a dash means the permission is not granted.
+reviewed: false

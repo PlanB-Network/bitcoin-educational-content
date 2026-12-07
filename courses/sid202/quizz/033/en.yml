@@ -1,0 +1,10 @@
+question: "What happens to the reissuance token when it is used to reissue an asset?"
+answer: "It is not consumed and stays in the wallet"
+wrong_answers:
+  - "It is destroyed and must be recreated"
+  - "It is sent back to the original issuer"
+  - "It is converted into the reissued asset"
+explanation: >-
+  After e2 reissues the asset, its wallet still holds the token. The token is
+  not consumed by reissuance, so it can be used again.
+reviewed: false

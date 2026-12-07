@@ -1,0 +1,11 @@
+question: "What is the detailed response returned by the burn operation useful for?"
+answer: "Record keeping and audit of the burn"
+wrong_answers:
+  - "Reversing the burn if needed later"
+  - "Minting the burned amount again"
+  - "Paying the on-chain fees of the burn"
+explanation: >-
+  The burn response includes the burned quantity, transaction details and
+  metadata. It gives full visibility into the operation and supports record
+  keeping and audit, consistent with the other TAPD API responses.
+reviewed: false

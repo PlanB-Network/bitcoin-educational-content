@@ -1,0 +1,11 @@
+question: What concern does the course raise about Telegram?
+answer: It is not known as the most secure or privacy-focused messaging app
+wrong_answers:
+- It cannot host groups of more than two hundred members
+- It does not allow public invitation links for groups
+- It bans groups that discuss Bitcoin
+explanation: >-
+  Telegram and Twitter are the most widely used tools for Bitcoin communities
+  in Europe. However, Telegram is not known for being the most secure or
+  privacy-focused app, which is why alternatives are worth exploring.
+reviewed: false

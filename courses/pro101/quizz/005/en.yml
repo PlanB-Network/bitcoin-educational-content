@@ -1,0 +1,11 @@
+question: What was Adam Back's Hashcash designed to prevent?
+answer: Email spam and denial-of-service attacks
+wrong_answers:
+- Double spending of digital coins
+- Theft of private keys
+- Inflation of digital currencies
+explanation: >-
+  Hashcash is a proof-of-work system that required senders to complete
+  computational tasks, making spam and denial-of-service attacks costly. This
+  proof-of-work concept became a cornerstone of Bitcoin's security.
+reviewed: false

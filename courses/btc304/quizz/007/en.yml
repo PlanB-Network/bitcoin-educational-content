@@ -1,0 +1,11 @@
+question: Which website can you check to see if a Bitcoin meetup already exists near you?
+answer: btcmap.org
+wrong_answers:
+- mempool.space
+- coinmarketcap.com
+- github.com
+explanation: >-
+  Btcmap.org lists most Bitcoin communities and meetups worldwide on its
+  communities map. Checking it before starting lets you discover whether a
+  group already exists in your city or nearby.
+reviewed: false

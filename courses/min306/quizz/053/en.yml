@@ -1,0 +1,11 @@
+question: "What do \"ASIC results\" entries in the AxeOS logs confirm?"
+answer: "The ASIC is powered, processing work and returning results"
+wrong_answers:
+  - "The device has found a block"
+  - "The pool has paid the miner"
+  - "The firmware is up to date"
+explanation: >-
+  ASIC results in the logs show the chip is communicating with the control
+  system and returning work. This indicates it is properly soldered and
+  connected to the control circuitry.
+reviewed: false

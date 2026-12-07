@@ -1,0 +1,10 @@
+question: What is the purpose of a flyer aimed at merchants?
+answer: Introducing Bitcoin as a payment method
+wrong_answers:
+- Asking merchants to sponsor the meetup
+- Listing the community's members
+- Advertising mining hardware for sale
+explanation: >-
+  Flyers can target merchants, event attendees or beginners. For merchants,
+  the goal is to introduce Bitcoin as a payment method.
+reviewed: false

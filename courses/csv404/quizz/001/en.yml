@@ -1,0 +1,12 @@
+question: "How many on-chain transactions are needed to create Taproot assets?"
+answer: "A single Taproot transaction, with no theoretical limit on the number of assets"
+wrong_answers:
+  - "One transaction per asset, each with its own Taproot output"
+  - "Two transactions: one to commit the assets and one to reveal them"
+  - "One transaction per block until the full supply has been issued"
+explanation: >-
+  Taproot assets are nested inside a Bitcoin Taproot UTXO, so creating them
+  requires only a single on-chain Taproot transaction. There is no theoretical
+  limit to the number of assets created in that one transaction, and it looks
+  like an ordinary Taproot transaction to outside observers.
+reviewed: false

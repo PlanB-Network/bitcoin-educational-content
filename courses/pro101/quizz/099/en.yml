@@ -1,0 +1,11 @@
+question: How can the pre-image of a Lightning payment be used beyond settling the payment?
+answer: As an access key to unlock content or services
+wrong_answers:
+- As a seed to generate new wallets
+- As a signature for on-chain transactions
+- As a channel backup
+explanation: >-
+  The pre-image is the value used to unlock an HTLC. Beyond this role, the
+  lecture explains that pre-images of payments can serve as access keys to
+  unlock content or services, adding further utility to the Lightning Network.
+reviewed: false

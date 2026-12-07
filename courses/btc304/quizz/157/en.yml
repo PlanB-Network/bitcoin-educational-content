@@ -1,0 +1,11 @@
+question: What do WordPress plug-ins bring to a community website?
+answer: They expand the site's features without requiring coding skills
+wrong_answers:
+- They make the site free from any hosting costs
+- They translate every page into all languages
+- They protect the site from all censorship
+explanation: >-
+  WordPress supports a wide range of plug-ins, some paid but of high quality,
+  that significantly expand a site's capabilities without coding skills. The
+  premium Uncode theme is one example.
+reviewed: false

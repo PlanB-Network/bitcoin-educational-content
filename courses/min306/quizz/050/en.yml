@@ -1,0 +1,11 @@
+question: "What power consumption is normal for a Bitaxe Ultra or Supra in standard operation?"
+answer: "Between 10 and 17 watts"
+wrong_answers:
+  - "Between 1 and 3 watts"
+  - "Between 50 and 80 watts"
+  - "Between 100 and 150 watts"
+explanation: >-
+  Power consumption is the first diagnostic indicator in AxeOS. Normal devices
+  draw 10 to 17 watts, and a reading below 3 watts signals a fundamental
+  problem with the ASIC or its supporting circuitry.
+reviewed: false

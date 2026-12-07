@@ -1,0 +1,12 @@
+question: "Why do best practices advise against connecting to every available universe?"
+answer: "It could overwhelm the node and create security exposure"
+wrong_answers:
+  - "It would make the node's assets visible on the blockchain"
+  - "It would merge all asset supplies into a single group key"
+  - "It would force the node to mint every discovered asset"
+explanation: >-
+  A curated federation serving specific needs is preferred. Connecting to
+  every universe could overwhelm the node and create security exposure, so
+  federations should be reviewed periodically and inactive or irrelevant
+  connections removed.
+reviewed: false

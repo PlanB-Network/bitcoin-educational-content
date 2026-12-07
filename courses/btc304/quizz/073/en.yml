@@ -1,0 +1,11 @@
+question: Why are Meetup and Orangepillapp not recommended when launching a community?
+answer: They are not free
+wrong_answers:
+- They are only used in Canada
+- They require identity verification
+- They only list very large events
+explanation: >-
+  Meetup costs around 8 euros a month and Orangepillapp 50,000 sats a year or
+  200,000 sats for life. They can increase visibility, but because they are
+  not free, they are not recommended at launch.
+reviewed: false

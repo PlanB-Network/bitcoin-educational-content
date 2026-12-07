@@ -1,0 +1,13 @@
+question: "How does a password manager help with digital inheritance, according to the interview?"
+answer: "It gathers all digital secrets in one place, making them easier to transmit and to identify open accounts"
+wrong_answers:
+  - "It automatically deletes all accounts when the owner stops logging in"
+  - "It sends the passwords to the owner's email contacts after a set period"
+  - "It converts the accounts into a single shared family account"
+explanation: >-
+  The interview raises the question of passing on passwords after a person's
+  death. A password manager stores all digital secrets securely in one place
+  and lets the heirs identify every open account and manage its closure or
+  transfer. The master password can be written on paper and kept in a
+  concealed, secure place.
+reviewed: false

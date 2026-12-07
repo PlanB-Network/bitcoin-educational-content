@@ -1,0 +1,12 @@
+question: "Why does the chapter warn against cheap solder pastes with a very low melting point?"
+answer: "Nearby joints can melt again when heating adjacent areas, moving components"
+wrong_answers:
+  - "They do not conduct electricity once cooled"
+  - "They damage the soldering iron tip"
+  - "They cannot be cleaned with isopropanol"
+explanation: >-
+  With low-quality pastes, previously soldered joints can become fluid again
+  when adjacent areas are heated. This causes component displacement and poor
+  connections, which is why a quality paste such as ChipQuik TS391SNL50 is
+  recommended.
+reviewed: false

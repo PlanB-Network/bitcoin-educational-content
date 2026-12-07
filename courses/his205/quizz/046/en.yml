@@ -1,0 +1,12 @@
+question: How did ancient Chinese coins differ from Western coins?
+answer: They were cast rather than minted, and bore no effigy of a sovereign
+wrong_answers:
+- They were made of gold and stamped with the emperor's face
+- They were minted from electrum like the first Lydian coins
+- They were made of silver and weighed at each transaction
+explanation: >-
+  Chinese coinage was primarily metallic but cast rather than struck, and it
+  did not show a ruler's effigy. The state did not even hold a monopoly on
+  issuance for a long time. Acceptance rested on collective trust rather than
+  official marks.
+reviewed: false

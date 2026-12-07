@@ -1,0 +1,12 @@
+question: "How does the course properly define inflation?"
+answer: "An increase in the money supply"
+wrong_answers:
+  - "An increase in the price of goods"
+  - "A decrease in wages and employment"
+  - "A decrease in the interest rate"
+explanation: >-
+  Inflation, properly defined, is the increase in the money supply: more money
+  chasing the same goods. Price rises follow as a consequence. Through the
+  Cantillon effect, this new money benefits those who touch it first, making
+  inflation a regressive tax.
+reviewed: false

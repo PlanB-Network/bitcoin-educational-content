@@ -1,0 +1,11 @@
+question: "What is the default asset named when defaultpeggedassetname is not set?"
+answer: "bitcoin"
+wrong_answers:
+  - "elements"
+  - "liquid"
+  - "newasset"
+explanation: >-
+  defaultpeggedassetname applies a label to the default asset across all
+  nodes. Without this setting, the default asset is automatically named
+  bitcoin.
+reviewed: false

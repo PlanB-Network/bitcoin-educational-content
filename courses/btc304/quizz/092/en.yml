@@ -1,0 +1,11 @@
+question: Why check registrations the day before the meetup?
+answer: To tell the venue the final expected number of participants
+wrong_answers:
+- To remove people who registered without paying
+- To publish the list of attendees on social media
+- To decide whether to hold the meetup at all
+explanation: >-
+  The day before, or two days before, you check registrations and update the
+  venue with the final expected number. This lets the venue prepare for your
+  group.
+reviewed: false

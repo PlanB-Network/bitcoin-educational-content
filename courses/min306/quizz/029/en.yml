@@ -1,0 +1,12 @@
+question: "Your pull request is declined by the maintainers. What attitude does the chapter recommend?"
+answer: "Treat it as feedback to learn from and refine the approach"
+wrong_answers:
+  - "Fork the project and stop contributing to the original"
+  - "Resubmit the same pull request until it is accepted"
+  - "Open an issue to complain about the review"
+explanation: >-
+  Pull requests can be declined for many reasons, such as misalignment with
+  project goals, insufficient testing or alternative solutions already in
+  progress. Rejection is a chance to learn from feedback and possibly propose
+  a better solution.
+reviewed: false

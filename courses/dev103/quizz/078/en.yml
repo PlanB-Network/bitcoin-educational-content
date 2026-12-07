@@ -1,0 +1,11 @@
+question: What must a class define to be usable in a `for...of` loop?
+answer: A `[Symbol.iterator]()` method that returns an object with a `next()` method
+wrong_answers:
+- A `length` property and numbered keys
+- A `static` method called `loop`
+- A constructor that returns an array
+explanation: >-
+  `Symbol.iterator` is the built-in key that tells JavaScript an object can be
+  iterated. The `Range` class implements `[Symbol.iterator]()`, returning an
+  object whose `next()` gives each number and then `{ done: true }`.
+reviewed: false

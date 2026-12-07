@@ -1,0 +1,11 @@
+question: "Which command opens the serial log of a Bitaxe from the ESP-IDF terminal?"
+answer: "idf.py monitor"
+wrong_answers:
+  - "idf.py flash"
+  - "npm run build"
+  - "git pull"
+explanation: >-
+  idf.py monitor scans the available COM ports and establishes UART
+  communication with the ESP32 on the Bitaxe. The terminal then shows the boot
+  sequence and operational logs.
+reviewed: false

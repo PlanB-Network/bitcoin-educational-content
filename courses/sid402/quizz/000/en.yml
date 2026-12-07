@@ -1,0 +1,11 @@
+question: "How many of the 15 functionaries' signatures does a Liquid block need to be valid?"
+answer: "11"
+wrong_answers:
+  - "8"
+  - "13"
+  - "15"
+explanation: >-
+  The Liquid federation reaches consensus by requiring 11 out of 15 signatures
+  for a block to be valid. Every minute, one functionary proposes a block in a
+  round-robin, and the others validate and sign it.
+reviewed: false

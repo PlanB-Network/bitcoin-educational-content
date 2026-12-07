@@ -1,0 +1,11 @@
+question: What originally motivated dynamic linking?
+answer: Limited memory and storage, since one shared copy of a library saves space
+wrong_answers:
+- The need to run programs written in different languages
+- Faster compilation of large programs
+- Better security against malware
+explanation: >-
+  Early systems had very limited memory and storage. Instead of a copy of the
+  same library inside every program, one copy could be stored on disk and
+  mapped into many processes, which is why dynamic linking is common on Linux.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Why does installing the 140mm Noctua fans require an extra part?"
+answer: "The S9 is built for 120mm fans, so a 140mm to 120mm adapter is needed"
+wrong_answers:
+  - "The fans run on 24V and need a voltage converter"
+  - "The fans need a dedicated controller board to start"
+  - "The fans must be mounted outside the case on a separate stand"
+explanation: >-
+  The selected fans are 140mm, while the S9's mounting is for 120mm fans. A
+  3D-printed 140mm to 120mm adapter is used to fit them, along with 140mm
+  protective grilles.
+reviewed: false

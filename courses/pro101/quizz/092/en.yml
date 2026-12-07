@@ -1,0 +1,11 @@
+question: How do PTLCs improve privacy compared with HTLCs?
+answer: They replace shared secrets with public keys, reducing payment correlation
+wrong_answers:
+- They encrypt the amount of each payment on-chain
+- They route every payment through a single node
+- They remove time locks from payments
+explanation: >-
+  PTLCs are presented as an improvement over HTLCs. They use Schnorr
+  signatures and replace shared secrets with public keys, which reduces the
+  potential for payment correlation and misuse.
+reviewed: false

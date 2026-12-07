@@ -1,0 +1,12 @@
+question: "In what order should you proceed once the bridge has been configured?"
+answer: "Reboot the bridge, wait for it to join the router, then connect its Ethernet cable to the ASIC and power the ASIC"
+wrong_answers:
+  - "Power the ASIC first, then configure the bridge through the ASIC's interface"
+  - "Connect the bridge to the ASIC, then enter the Wi-Fi password in the ASIC's dashboard"
+  - "Plug the bridge into the router by cable, then move it next to the ASIC"
+explanation: >-
+  After applying the settings, you reboot the bridge, which takes a few
+  minutes, and check that it appears on your router. Once it is connected, you
+  plug the Ethernet cable from the bridge into the ASIC and then plug the ASIC
+  into the power outlet.
+reviewed: false

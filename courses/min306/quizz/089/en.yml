@@ -1,0 +1,11 @@
+question: "At stock settings, a device's ASIC already runs above 65 °C. What should you do before overclocking?"
+answer: "Add cooling hardware first, as it is mandatory in this case"
+wrong_answers:
+  - "Raise the frequency in 10 to 15 MHz steps right away"
+  - "Lower the core voltage to 1 volt and overclock"
+  - "Disable the fan to reduce noise while testing"
+explanation: >-
+  The baseline should keep the ASIC and voltage regulator below 60 °C. If the
+  ASIC is above 65 °C, or the regulator at 70 to 80 °C, at stock settings,
+  extra cooling is mandatory before any overclocking.
+reviewed: false

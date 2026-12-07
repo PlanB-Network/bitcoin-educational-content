@@ -1,0 +1,9 @@
+question: "Which task is NOT part of the environment setup?"
+answer: "Deploying a Lightning node"
+wrong_answers:
+  - "Configuring the development environment"
+  - "Installing dependencies"
+  - "Verifying the SDK setup"
+explanation: >-
+  The setup consists of cloning the repository, installing dependencies, configuring the development environment and verifying the SDK setup. No node deployment is involved.
+reviewed: false

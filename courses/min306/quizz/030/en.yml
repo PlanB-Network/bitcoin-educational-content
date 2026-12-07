@@ -1,0 +1,11 @@
+question: "What fee does Public Pool charge when a miner finds a block?"
+answer: "No fee at all"
+wrong_answers:
+  - "1% of the block reward"
+  - "3% of the block reward"
+  - "Only the transaction fees"
+explanation: >-
+  Public Pool has a zero-fee structure: a miner who finds a block keeps the
+  full block reward and all transaction fees. Traditional pools typically
+  charge between 1 and 3 percent.
+reviewed: false

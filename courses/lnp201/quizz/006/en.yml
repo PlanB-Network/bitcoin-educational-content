@@ -1,5 +1,5 @@
 question: What is a UTXO in the context of Bitcoin?
-answer: A piece of unspent bitcoins associated with a script
+answer: A piece of unspent bitcoin associated with a script
 wrong_answers:
   - A fully confirmed transaction on the blockchain
   - A public key that generates Bitcoin addresses

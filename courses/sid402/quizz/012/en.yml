@@ -1,0 +1,11 @@
+question: "How can configuration settings be given to an Elements node at startup?"
+answer: "Through the elements.conf file or as command-line parameters"
+wrong_answers:
+  - "Only through an RPC call after the node has started"
+  - "Only by editing the source code and rebuilding"
+  - "Through a setting stored on the Bitcoin main chain"
+explanation: >-
+  Configuration settings can be loaded from the elements.conf file or passed
+  directly as command-line parameters. Both customize how the node runs,
+  validates data, connects to peers and initializes its blockchain.
+reviewed: false

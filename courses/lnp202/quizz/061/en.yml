@@ -1,0 +1,12 @@
+question: "Why is allocating too much capital to your Lightning node one of the most common pitfalls?"
+answer: "The node is less secure than a hardware wallet and its backups remain imperfect"
+wrong_answers:
+  - "Channels with large amounts are rejected by most peers on the network"
+  - "Large balances make routing fees too high for your own payments"
+  - "Umbrel limits the total amount a single node can hold in channels"
+explanation: >-
+  The course warns that a Lightning node is much less secure than a hardware
+  wallet. The availability of funds committed to channels also relies on
+  backup mechanisms that remain imperfect, so only amounts you can afford to
+  lose in the event of a problem should be placed on the node.
+reviewed: false

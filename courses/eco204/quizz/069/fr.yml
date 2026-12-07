@@ -1,0 +1,9 @@
+question: "Environ combien de billets la grille du chapitre montre-t-elle ?"
+answer: "Environ quarante"
+wrong_answers:
+  - "Environ cinq"
+  - "Environ quatre cents"
+  - "Environ quatre mille"
+explanation: >-
+  La grille montre environ quarante billets issus d'hyperinflations historiques.
+reviewed: false

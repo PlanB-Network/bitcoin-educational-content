@@ -1,0 +1,11 @@
+question: "What role does the asset ID play in transfer operations?"
+answer: "It is the primary reference identifying which asset is transferred"
+wrong_answers:
+  - "It is the private key that authorizes spending the asset"
+  - "It is the address where the receiver gets the asset"
+  - "It is the transaction ID of the transfer on the blockchain"
+explanation: >-
+  Each asset carries unique identifying information, including an asset ID
+  that serves as the primary reference for all transfer operations. Bob uses
+  it to state which asset he wishes to receive when creating his address.
+reviewed: false

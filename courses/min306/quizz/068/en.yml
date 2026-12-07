@@ -1,0 +1,11 @@
+question: "What is the advantage of a factory file with embedded configuration?"
+answer: "Devices are ready to flash with consistent settings, without manual setup"
+wrong_answers:
+  - "The firmware runs twice as fast as a normal build"
+  - "The device no longer needs Wi-Fi to mine"
+  - "The ASIC frequency is unlocked beyond its limits"
+explanation: >-
+  Factory files embed configuration settings directly into the firmware
+  binary. This is valuable for large-scale deployments, where consistent
+  configuration across many devices matters.
+reviewed: false

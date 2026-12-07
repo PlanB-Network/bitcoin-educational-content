@@ -1,0 +1,11 @@
+question: "Why is the version number shown in the bottom right corner of the interface useful?"
+answer: "It is a reference when troubleshooting the instance"
+wrong_answers:
+  - "It shows how many stores remain available"
+  - "It indicates the current Bitcoin block height"
+  - "It is the store ID needed to create invoices"
+explanation: >-
+  The instance's current version is displayed in the bottom right of the
+  BTCPay Server interface. Knowing the exact version helps when
+  troubleshooting problems.
+reviewed: false

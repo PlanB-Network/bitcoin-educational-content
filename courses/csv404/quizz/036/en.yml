@@ -1,0 +1,11 @@
+question: "In a CLI transfer, who creates the address used for the transfer?"
+answer: "The receiver, Bob, with tapcli address new and the asset ID and amount"
+wrong_answers:
+  - "The sender, Alice, with tapcli assets send and Bob's node key"
+  - "The universe server, which assigns an address to each asset"
+  - "The sender, Alice, with lncli newaddress on her LND node"
+explanation: >-
+  The transfer starts with Bob generating an address that contains everything
+  Alice needs. The command tapcli address new takes the asset ID of the asset
+  he wants to receive and the amount.
+reviewed: false

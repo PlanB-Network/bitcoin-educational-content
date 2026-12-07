@@ -1,0 +1,11 @@
+question: "Which three problems of blockchain users does Elements aim to solve?"
+answer: "Transaction latency, lack of privacy and risks to fungibility"
+wrong_answers:
+  - "High electricity use, slow sync and large blocks"
+  - "Key loss, phishing and exchange hacks"
+  - "Network splits, fee spikes and dust attacks"
+explanation: >-
+  Elements targets transaction latency, insufficient privacy and risks to
+  asset fungibility. It addresses them with federated block signing and
+  confidential transactions.
+reviewed: false

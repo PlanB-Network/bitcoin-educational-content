@@ -1,0 +1,11 @@
+question: "What is the most critical prerequisite for running the Taproot Asset client?"
+answer: "A connection to a Lightning Network Daemon (LND) node"
+wrong_answers:
+  - "A synchronized Electrum server on the same machine"
+  - "An account with a Universe federation operator"
+  - "A hardware wallet holding the asset issuance key"
+explanation: >-
+  Taproot Asset operates as a layer built on top of the Lightning Network
+  infrastructure, so it must connect to an LND node. A remote LND node is
+  possible, but the simplest approach is a node running on the same machine.
+reviewed: false

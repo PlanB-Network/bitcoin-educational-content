@@ -1,0 +1,11 @@
+question: "Why might you need to reset your Antminer S9 before installing BraiinsOS+?"
+answer: "To restore it to its factory settings"
+wrong_answers:
+  - "To update the firmware of the power supply"
+  - "To increase the clock frequency of the hashboards"
+  - "To erase the mining pool's record of past shares"
+explanation: >-
+  Before installing BraiinsOS+, it may be necessary to reset the S9 so that it
+  returns to its factory settings. This clears any changes, such as a
+  password, left by a previous configuration.
+reviewed: false

@@ -1,0 +1,10 @@
+question: Which alternative communication protocols does the course mention?
+answer: Simplex and Element
+wrong_answers:
+- WhatsApp and Messenger
+- Slack and Microsoft Teams
+- Facebook and Instagram
+explanation: >-
+  The course plans tutorials on Simplex and Element. They are decentralized,
+  encrypted and highly customizable communication tools.
+reviewed: false

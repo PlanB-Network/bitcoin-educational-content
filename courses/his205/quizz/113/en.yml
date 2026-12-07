@@ -1,0 +1,12 @@
+question: Where does fiat currency get almost all of its value, according to the chapter?
+answer: From an authority premium, supported by legal tender status and the need to pay taxes
+wrong_answers:
+- From its use value as paper for heating or writing
+- From the gold that central banks keep in their vaults
+- From the interest it earns while held in bank accounts
+explanation: >-
+  Paper money has practically no use value, apart from extreme cases like
+  heating in the Weimar Republic. Its value comes from the authority premium.
+  Legal tender status and the obligation to pay taxes in it create a baseline
+  demand.
+reviewed: false

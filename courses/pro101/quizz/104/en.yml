@@ -1,0 +1,9 @@
+question: "What does the second part of the talk demonstrate?"
+answer: "How to run Joinmarket in Signet"
+wrong_answers:
+  - "How to mine a block on mainnet"
+  - "How to open a Lightning channel"
+  - "How to audit Bitcoin Core"
+explanation: >-
+  In the second part, the speaker shows how to run Joinmarket in Signet.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "What did David Chaum's \"blinded signatures\" make possible?"
+answer: "Cryptographically signing a message without knowing its content"
+wrong_answers:
+  - "Sending emails that cannot be marked as spam"
+  - "Transferring the ownership of gold electronically"
+  - "Sharing files directly between users without a server"
+explanation: >-
+  In the early 1980s, David Chaum's work on blinded signatures enabled signing
+  a message without knowing its content, ensuring privacy in digital
+  transactions. He then conceptualised Ecash, an anonymous electronic cash
+  system later implemented through his company Digicash.
+reviewed: false

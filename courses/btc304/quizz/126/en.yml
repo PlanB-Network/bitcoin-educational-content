@@ -1,0 +1,11 @@
+question: Why use a vector file rather than a raster image for stickers?
+answer: It gives higher print quality
+wrong_answers:
+- It makes the stickers cheaper to print
+- It lets stickers be printed in black and white
+- It makes the stickers waterproof
+explanation: >-
+  A vector file scales without losing sharpness, so it gives higher print
+  quality than a raster image. It is one of the tips to follow before
+  ordering.
+reviewed: false

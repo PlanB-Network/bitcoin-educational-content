@@ -1,0 +1,11 @@
+question: "In federated block signing, what must happen before Block Signers actually sign a candidate block?"
+answer: "A threshold of signers must pre-commit to signing it"
+wrong_answers:
+  - "The block must be mined with proof of work"
+  - "Watchmen must confirm a peg-in in the block"
+  - "The block must be confirmed on the Bitcoin main chain"
+explanation: >-
+  Signers propose candidate blocks in a round-robin, then each signals its
+  intent by pre-committing. If the pre-commitment threshold is met they sign,
+  and if the signature threshold is met the block is accepted and broadcast.
+reviewed: false

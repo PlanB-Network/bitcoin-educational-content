@@ -1,4 +1,4 @@
-question: Which cryptographers created the RSA cryptosystem in 1978?
+question: Which cryptographers created the RSA cryptosystem in 1977?
 answer: Ronald Rivest, Adi Shamir, and Leonard Adleman
 wrong_answers:
   - Whitfield Diffie, Martin Hellman, and Ralph Merkle

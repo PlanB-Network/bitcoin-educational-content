@@ -1,0 +1,11 @@
+question: "What is the difference between the private key and the blinding key in Elements?"
+answer: "The private key controls spending, the blinding key controls visibility"
+wrong_answers:
+  - "The private key hides amounts, the blinding key signs transactions"
+  - "Both control spending, but only one is backed up"
+  - "The blinding key is derived from the transaction fee"
+explanation: >-
+  Even after importing the sender's private key, an observer still sees zero
+  amounts and ranges. Spending authority and information visibility are
+  separate in Elements, and only the blinding key reveals the details.
+reviewed: false

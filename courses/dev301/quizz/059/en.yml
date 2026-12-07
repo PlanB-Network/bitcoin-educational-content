@@ -1,0 +1,12 @@
+question: In a program's startup sequence, what runs right before the program's `main` function?
+answer: The C runtime, which sets up arguments, environment and initial data
+wrong_answers:
+- The bootloader
+- The initramfs
+- The process scheduler's first time slice
+explanation: >-
+  The kernel loads the executable, reads its ELF headers and starts the
+  dynamic linker, which loads the needed libraries. Control then goes to the C
+  runtime entry point, which sets up the environment and only then calls
+  `main`.
+reviewed: false

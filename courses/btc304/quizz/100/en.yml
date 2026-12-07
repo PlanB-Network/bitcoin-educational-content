@@ -1,0 +1,11 @@
+question: What should you offer before leaving the venue at the end of the meetup?
+answer: To lend a hand to the staff, for example by gathering the glasses
+wrong_answers:
+- To pay the bill for every participant
+- To leave stickers on every table in the bar
+- To book the same table for every future month
+explanation: >-
+  When the meetup ends, it is cleanup time for the venue staff. Offering to
+  help, even just by gathering glasses on one table, is a simple courtesy that
+  builds a good relationship.
+reviewed: false

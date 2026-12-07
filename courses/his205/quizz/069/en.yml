@@ -1,0 +1,12 @@
+question: How do economists track debasement for modern paper money, compared with metal coins?
+answer: They watch the growth of the circulating money supply instead of the precious metal content
+wrong_answers:
+- They measure the weight of the banknotes printed each year
+- They track the price of gold held by central banks
+- They count the number of counterfeit notes seized
+explanation: >-
+  For metal coins, a falling percentage of precious metal reveals debasement.
+  For paper money, an increasing money supply is the signal. Both measure the
+  same thing: creating more units from the same real resources lowers the
+  value of each unit.
+reviewed: false

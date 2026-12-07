@@ -1,0 +1,11 @@
+question: "Why are stencils valuable when soldering ASICs?"
+answer: "They apply solder paste with consistent thickness and placement"
+wrong_answers:
+  - "They protect the ASIC from heat during soldering"
+  - "They replace the need for a hot air station"
+  - "They hold the ASIC in place while it cools"
+explanation: >-
+  Stencils are precision-cut templates that make paste application fast and
+  accurate for complex chips. They reduce the time needed and improve
+  reliability compared to hand placement.
+reviewed: false

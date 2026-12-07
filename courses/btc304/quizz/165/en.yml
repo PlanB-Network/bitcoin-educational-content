@@ -1,0 +1,10 @@
+question: Which podcast platform supports Lightning donations?
+answer: Fountain
+wrong_answers:
+- Deezer
+- Soundcloud
+- Spotify
+explanation: >-
+  Fountain is listed among popular podcast platforms for its support of
+  Lightning donations.
+reviewed: false

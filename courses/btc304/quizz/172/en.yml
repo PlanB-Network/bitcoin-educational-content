@@ -1,0 +1,10 @@
+question: How could event badges reward the most active members?
+answer: Each badge collected counts as one ticket in an annual raffle
+wrong_answers:
+- Each badge can be exchanged for sats at the bar
+- Each badge grants a vote on the community's budget
+- Each badge gives a discount on the next event
+explanation: >-
+  An annual raffle can use badges as entry tickets: a member who attends all
+  12 meetups of the year would have 12 tickets.
+reviewed: false

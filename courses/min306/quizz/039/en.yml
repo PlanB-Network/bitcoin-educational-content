@@ -1,0 +1,11 @@
+question: "You want miners outside your home network to reach your pool. What does this require, and at what cost?"
+answer: "Port forwarding on the router, which adds security risks to weigh"
+wrong_answers:
+  - "A new Umbrel license, which adds a monthly fee"
+  - "A static Bitcoin address, which reduces privacy"
+  - "A second Bitcoin node, which doubles storage needs"
+explanation: >-
+  For accessibility beyond the local network, port forwarding on the router
+  may be needed. This introduces additional security considerations, so the
+  risks and benefits must be evaluated carefully.
+reviewed: false

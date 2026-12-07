@@ -1,0 +1,12 @@
+question: "Why should you save the recovery codes that some websites provide after you activate 2FA?"
+answer: "They let you access the account if you lose access to your 2FA app"
+wrong_answers:
+  - "They are needed every time you log in, in addition to the 6-digit code"
+  - "They allow you to log in without entering your password"
+  - "They are used to generate new codes when the app is offline"
+explanation: >-
+  Recovery codes are a fallback: if you lose your phone or no longer have
+  access to your 2FA app, they let you get back into your account. They should
+  therefore be kept in a safe place, just like any other secret that gives
+  access to the account.
+reviewed: false

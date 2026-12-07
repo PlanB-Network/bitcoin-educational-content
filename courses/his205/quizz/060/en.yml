@@ -1,0 +1,12 @@
+question: What were the first Lydian coins made of?
+answer: Electrum, a natural alloy of gold and silver
+wrong_answers:
+- Bronze, an alloy of copper and tin
+- Pure silver from the mines of Laurion
+- Pure gold refined in temple workshops
+explanation: >-
+  The first Western coins, around 650 to 600 BC, were made of electrum, a
+  natural alloy of gold and silver with amber-like reflections. They were
+  crude, often just a stamped lump of metal marked with punches. Some were
+  found in the Temple of Artemis at Ephesus.
+reviewed: false

@@ -1,0 +1,11 @@
+question: Why is receiving payments while offline a challenge in Lightning?
+answer: Both payer and payee must be online to complete a payment
+wrong_answers:
+- Offline nodes lose their channels after one hour
+- Payments to offline nodes are sent on-chain instead
+- Offline nodes cannot generate private keys
+explanation: >-
+  Unlike Bitcoin's base layer, Lightning requires both parties to be online to
+  complete a payment. Workarounds include custodial wallets or intermediaries,
+  and research into offline payment vouchers is ongoing.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Lequel de ces sujets ne figure PAS parmi ceux de cette session ?"
+answer: "Comment écrire un nœud Lightning de zéro"
+wrong_answers:
+  - "Aperçu de la gamme de produits Breez"
+  - "Écosystème de partenaires et intégrations"
+  - "Le rôle du SDK Nodeless"
+explanation: >-
+  Les sujets listés sont la gamme de produits, la mission et la vision, l'écosystème de partenaires et le rôle du SDK Nodeless. Écrire un nœud de zéro n'en fait pas partie.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Que revoit-on dans cette session ?"
+answer: "La solution complète"
+wrong_answers:
+  - "Uniquement le premier paiement"
+  - "Les avis et notes du cours"
+  - "Les informations pratiques du cours"
+explanation: >-
+  La session est une revue de la solution complète suivie d'une discussion.
+reviewed: false

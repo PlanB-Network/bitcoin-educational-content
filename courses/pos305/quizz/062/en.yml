@@ -1,0 +1,11 @@
+question: "What is the main use of a Payment Request compared with a regular invoice?"
+answer: "A long-lived invoice paid at the exchange rate in effect when each payment is made"
+wrong_answers:
+  - "An invoice that can only be paid over Lightning"
+  - "An invoice that never generates a new address"
+  - "An invoice that the customer must approve before it is created"
+explanation: >-
+  Payment Requests are long-lived invoices that can be paid in parts, using
+  the exchange rate at the time of payment. A new address is generated each
+  time the payer clicks pay, so addresses are never reused.
+reviewed: false

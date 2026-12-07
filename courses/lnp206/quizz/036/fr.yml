@@ -1,0 +1,9 @@
+question: "Quelle ressource est listée en premier ?"
+answer: "La documentation officielle du SDK"
+wrong_answers:
+  - "Un catalogue de formations payantes"
+  - "Une boutique de matériel"
+  - "Une plateforme de trading"
+explanation: >-
+  La liste des ressources commence par la documentation officielle du SDK.
+reviewed: false

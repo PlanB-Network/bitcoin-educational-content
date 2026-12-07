@@ -5,5 +5,5 @@ wrong_answers:
   - SHA512
   - HASH256
 explanation: |
-  The checksum of a mnemonic phrase is calculated by applying a simple SHA256 hash on the entropy.
+  The checksum of a mnemonic phrase is calculated by applying a single SHA256 hash on the entropy.
 reviewed: false

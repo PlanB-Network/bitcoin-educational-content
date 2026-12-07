@@ -1,0 +1,10 @@
+question: What is a bit?
+answer: The smallest unit of binary code, with two possible states, 0 and 1
+wrong_answers:
+- A group of 8 binary digits
+- A file extension for binary data
+- The smallest unit of text in a document
+explanation: >-
+  The binary digit, or bit, is the smallest unit of binary code. Its goal is
+  to hold state, and it has only two possible states, represented as 0 and 1.
+reviewed: false

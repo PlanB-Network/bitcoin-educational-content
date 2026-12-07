@@ -1,0 +1,12 @@
+question: Where is Simplicity live today, after its activation in July 2025?
+answer: On the Liquid Network, after years of formal verification and development.
+wrong_answers:
+- On the Bitcoin main chain, through a soft fork that followed Taproot.
+- On the Lightning Network, as a new scripting layer for payment channels.
+- On a dedicated Simplicity sidechain built separately from Liquid.
+explanation: The chapter explains that Simplicity, first envisioned by Dr. Russell
+  O'Connor around 2012 and detailed in his 2017 paper, was activated on the Liquid
+  Network in July 2025 after years of formal verification and development. It is
+  a Bitcoin-native smart contract language, but its live deployment today is on
+  Liquid.
+reviewed: false

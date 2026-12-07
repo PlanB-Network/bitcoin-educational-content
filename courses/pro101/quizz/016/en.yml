@@ -1,0 +1,11 @@
+question: Why is verifying binaries described as critical in a production environment, even though it was skipped in class to save time?
+answer: It ensures the downloaded software has not been tampered with
+wrong_answers:
+- It makes the software run faster on a virtual machine
+- It is required to connect to testnet
+- It registers the node with the Bitcoin network
+explanation: >-
+  In the C-Lightning session, binary verification was skipped only to save
+  time. Checking file hashes and GPG signatures ensures no tampering has
+  occurred, which is essential before running software that handles funds.
+reviewed: false

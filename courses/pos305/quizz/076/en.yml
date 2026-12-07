@@ -1,0 +1,11 @@
+question: "On Voltage, what do you create before the BTCPay Server instance in this guide?"
+answer: "A Lightning node"
+wrong_answers:
+  - "A LunaNode API key"
+  - "An Umbrel app store account"
+  - "A hardware wallet"
+explanation: >-
+  Since the guide also covers Lightning, on Voltage you first choose a
+  Lightning implementation and create a Lightning node. You then create the
+  BTCPay Server instance and enable Lightning with that node.
+reviewed: false

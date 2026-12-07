@@ -1,0 +1,11 @@
+question: "In the classroom exercise, which participants replace the bank in the Bitcoin scenario?"
+answer: "Students playing computers that act as Bitcoin nodes and miners"
+wrong_answers:
+  - "A second merchant who checks the customer's balance"
+  - "A payment processor that charges a small fee"
+  - "The customer, who validates their own payment"
+explanation: >-
+  In the Bitcoin scenario, the bank is replaced by seven to nine students
+  playing computers. Each holds a complete record of past transactions and
+  follows the same rules for verifying and propagating transactions.
+reviewed: false

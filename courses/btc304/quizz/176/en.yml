@@ -1,0 +1,11 @@
+question: What should be the purpose of the family's visit to the community?
+answer: 'Educational: to learn how Bitcoin works and later control the funds themselves'
+wrong_answers:
+- 'Practical: to have the community move the funds for them'
+- 'Financial: to sell the bitcoin to members at a good price'
+- 'Legal: to get the community to certify the inheritance'
+explanation: >-
+  The family should understand that their visit is educational. They come to
+  learn how Bitcoin works so they can later take sovereign control of the
+  funds.
+reviewed: false

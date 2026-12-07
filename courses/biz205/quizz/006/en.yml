@@ -1,0 +1,12 @@
+question: What problem of barter does money solve by acting as an intermediary in trade?
+answer: The double coincidence of wants
+wrong_answers:
+- The lack of a central authority
+- The high cost of transporting gold
+- The need to record every trade in a ledger
+explanation: >-
+  In a barter system, trade only happens when each party wants exactly what
+  the other has, which is called the double coincidence of wants. Money
+  removes this constraint by acting as an intermediary, so people can trade
+  freely without a direct exchange of goods.
+reviewed: false

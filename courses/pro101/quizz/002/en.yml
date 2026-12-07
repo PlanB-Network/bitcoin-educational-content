@@ -1,0 +1,12 @@
+question: Which two intellectual traditions did Satoshi Nakamoto combine when creating Bitcoin, according to the lecture?
+answer: Cypherpunk ideals of privacy and Austrian principles of sound money
+wrong_answers:
+- Keynesian demand management and central bank independence
+- Marxist critique of capital and cooperative banking
+- Monetarism and the gold exchange standard
+explanation: >-
+  The Cypherpunks, such as Eric Hughes and Tim May, promoted privacy and
+  freedom through cryptography. Austrian economists like Mises and Hayek
+  argued that sound money should be scarce and durable, and Bitcoin merges
+  these two sets of ideas.
+reviewed: false

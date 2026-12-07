@@ -1,0 +1,11 @@
+question: "Right after the batch creation step of a mint, the asset is not yet on the blockchain. Why?"
+answer: "Batch creation only prepares the data and commitments, and finalization embeds them in a transaction"
+wrong_answers:
+  - "Batch creation sends the asset to a Universe server, which publishes it later"
+  - "The asset waits for another node to sign it before it can exist"
+  - "The asset stays off-chain until it is first transferred over Lightning"
+explanation: >-
+  Minting has two phases. Batch creation prepares the data structures and
+  cryptographic commitments without committing them to the blockchain, and
+  batch finalization embeds the prepared asset data into Bitcoin transactions.
+reviewed: false

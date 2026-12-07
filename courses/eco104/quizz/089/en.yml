@@ -1,0 +1,13 @@
+question: "Why did USDC temporarily lose its peg and fall to $0.88 in March 2023?"
+answer: "Its issuer Circle had part of its reserves at Silicon Valley Bank, which collapsed"
+wrong_answers:
+  - "Its algorithm created too many tokens after a bug"
+  - "Its gold reserves were found to be missing"
+  - "Its blockchain stopped working for several weeks"
+explanation: >-
+  Circle had kept part of USDC's reserves at Silicon Valley Bank. When the
+  bank collapsed, holders sold out of fear that Circle could not honour
+  redemptions. The Federal Reserve and FDIC guaranteed the bank's deposits, so
+  USDC recovered, but the episode shows the risk of relying on financial
+  institutions to hold reserves.
+reviewed: false

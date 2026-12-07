@@ -1,0 +1,11 @@
+question: In a one-byte bitfield recording 6 yes-or-no requirements for an apartment, what are the 2 remaining bits?
+answer: Unused bits whose value does not matter
+wrong_answers:
+- Bits that store the price of the apartment
+- Copies of the first two bitflags
+- A sign bit and a parity bit
+explanation: >-
+  Each requirement uses one bit, a bitflag, set to 1 if the feature is present
+  and 0 if it is missing. With 6 requirements and 8 bits in a byte, the last
+  two bits are left unused.
+reviewed: false

@@ -1,0 +1,11 @@
+question: Which terminal command runs the program stored in `main.js` with NodeJS?
+answer: '`node main.js`'
+wrong_answers:
+- '`run main.js`'
+- '`js main.js`'
+- '`console.log main.js`'
+explanation: >-
+  A NodeJS program is executed from a terminal by calling the `node` command
+  followed by the file name. Running `node main.js` executes the commands in
+  that file, for example printing hello world to the console.
+reviewed: false

@@ -1,0 +1,10 @@
+question: "Which type of Lightning node does the guide say is enough for its purposes on Voltage?"
+answer: "A Lite Node"
+wrong_answers:
+  - "A Standard Node with full archival data"
+  - "A Core Lightning node"
+  - "An LNBank node"
+explanation: >-
+  Voltage offers several kinds of Lightning nodes, unlike LunaNode. For the
+  intent of the guide, a Lite Node will suffice.
+reviewed: false

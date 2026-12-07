@@ -1,0 +1,11 @@
+question: How does a hosting service differ from self-mining?
+answer: The hosting provider manages the infrastructure for a fee, while self-miners manage their own hardware
+wrong_answers:
+- Hosting services keep all block rewards, while self-miners share them
+- Hosting services mine without electricity costs
+- Self-miners must join a pool, while hosted miners cannot
+explanation: >-
+  Self-miners own and manage their hardware and receive rewards directly.
+  Hosting services provide infrastructure management for a fee, and mining
+  pools combine computational power to give participants more stable income.
+reviewed: false

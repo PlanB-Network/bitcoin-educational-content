@@ -1,0 +1,11 @@
+question: What does a miner adjust while searching for a valid block hash?
+answer: The nonce
+wrong_answers:
+- The previous block's hash
+- The Genesis Block
+- The mempool size
+explanation: >-
+  Miners compete to find a hash meeting the required condition, described as
+  having a specific number of leading zeros. They do this by changing the
+  nonce value until a valid hash is found.
+reviewed: false

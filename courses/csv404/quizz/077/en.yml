@@ -1,0 +1,10 @@
+question: "With a decimal display of six for a US dollar stablecoin, how is one dollar represented internally?"
+answer: "As 1,000,000 base units"
+wrong_answers:
+  - "As 100 base units"
+  - "As 1,000 base units"
+  - "As 100,000,000 base units"
+explanation: >-
+  A decimal display of six means one displayed dollar equals one million base
+  units. This lets users send precise amounts, including fractions of cents.
+reviewed: false

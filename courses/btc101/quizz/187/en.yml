@@ -1,11 +1,11 @@
 question: What is one tool for accepting Bitcoin for large organizations or passionate Bitcoin enthusiasts?
-answer: BTCpay Server.
+answer: BTCPay Server.
 wrong_answers:
   - Bitcoin Wallet.
   - Bitcoin Exchange.
-  - BTCpay Mining.
+  - BTCPay Mining.
 explanation: |
-  BTCpay Server is a tool for accepting Bitcoin for large
+  BTCPay Server is a tool for accepting Bitcoin for large
   structures or passionate bitcoiners. Other solutions
   include OpenNode for simple online businesses and Swiss
   Bitcoin Pay for amateur merchants.

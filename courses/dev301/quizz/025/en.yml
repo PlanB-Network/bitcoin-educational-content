@@ -1,0 +1,12 @@
+question: What are CPU registers?
+answer: The fastest memory cells available to the CPU, small but very quick to read and write
+wrong_answers:
+- Slots on the motherboard for extra memory
+- Files that list the programs installed
+- The cables linking the CPU to the GPU
+explanation: >-
+  Data received by the CPU is temporarily stored in registers, mostly 64 bits
+  each on modern 64-bit CPUs. They are relatively expensive and small, but can
+  be read and written very fast. Like RAM, they are volatile: their content is
+  lost when the power is off.
+reviewed: false

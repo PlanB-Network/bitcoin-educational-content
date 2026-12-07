@@ -1,0 +1,11 @@
+question: Why does the lecture recommend creating a dedicated user to run the Bitcoin node?
+answer: To isolate the node from other system processes for added security
+wrong_answers:
+- To let several people share the node's wallet
+- To speed up the initial block download
+- To give the node permission to mine blocks
+explanation: >-
+  The first configuration step is to create a dedicated user for running
+  Bitcoin Core. Isolating the node from other system processes limits what can
+  go wrong if another part of the system is compromised.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Quel ensemble de pays est cité parmi les origines des billets de la grille ?"
+answer: "L'Allemagne, la Hongrie et le Zimbabwe"
+wrong_answers:
+  - "Le Japon, le Canada et le Chili"
+  - "La France, l'Espagne et la Norvège"
+  - "L'Australie, l'Inde et l'Égypte"
+explanation: >-
+  La légende de l'image mentionne des billets d'Allemagne, de Hongrie, du Zimbabwe et d'autres pays.
+reviewed: false

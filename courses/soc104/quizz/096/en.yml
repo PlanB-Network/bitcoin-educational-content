@@ -5,5 +5,5 @@ wrong_answers:
   - "Julian Assange and Edward Snowden, who used the list to coordinate government whistleblowing activities"
   - "Phil Zimmermann and Bruce Schneier, who designed the list as a tool for distributing encryption software"
 explanation: >-
-  In 1992, Tim May and Eric Hughes launched the first Cypherpunk mailing list. This platform quickly became the movement's nerve center, bringing together developers, cryptographers, and advocates of digital freedom. It was on this same list that Satoshi Nakamoto would later share the Bitcoin White Paper for the first time in 2008.
+  In 1992, Tim May and Eric Hughes launched the first Cypherpunk mailing list. This platform quickly became the movement's nerve center, bringing together developers, cryptographers, and advocates of digital freedom. It was on a related list, the Cryptography mailing list, that Satoshi Nakamoto would later share the Bitcoin White Paper for the first time in 2008.
 reviewed: false

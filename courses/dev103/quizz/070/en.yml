@@ -1,0 +1,11 @@
+question: What does a JavaScript `Map` store?
+answer: A collection of key-value pairs whose keys can be any value
+wrong_answers:
+- A list of unique values without keys
+- A list of values accessed only by numeric index
+- A collection of key-value pairs whose keys must be strings
+explanation: >-
+  A `Map` is a collection of key-value pairs like an object, but its keys can
+  be any value, such as a string, a number or even an object. It also
+  preserves the order of its items and has built-in methods.
+reviewed: false

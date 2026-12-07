@@ -1,4 +1,4 @@
-question: When is the first time that Bitcoin was used to purchase physical goods?
+question: When was the first time that Bitcoin was used to purchase physical goods?
 answer: When Laszlo Hanyecz bought 2 pizzas for 10,000 BTC.
 wrong_answers:
   - When Hal Finney bought a car for 100,000 BTC.
@@ -7,5 +7,5 @@ wrong_answers:
 explanation: |
   The first time that Bitcoin was used to purchase physical
   goods was when Laszlo Hanyecz bought 2 pizzas for 10,000
-  BTC, on 2010/05/22 which now known as Pizza Day
+  BTC, on May 22, 2010, now known as Pizza Day.
 reviewed: true

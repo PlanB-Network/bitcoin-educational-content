@@ -1,0 +1,12 @@
+question: "Why does the interview mention package managers such as NuGet and Chocolatey?"
+answer: "They allow downloading open-source software outside the Microsoft Store while avoiding malicious attacks"
+wrong_answers:
+  - "They encrypt DNS queries so the Internet provider cannot see them"
+  - "They generate one-time passwords for two-factor authentication"
+  - "They block intrusive advertisements on every website"
+explanation: >-
+  The interview recommends package managers such as NuGet and Chocolatey as a
+  way to download open-source software outside the Microsoft Store. Using such
+  a tool helps avoid malicious attacks linked to downloading software from
+  unreliable sources.
+reviewed: false

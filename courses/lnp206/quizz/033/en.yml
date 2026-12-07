@@ -1,0 +1,9 @@
+question: "Which topic helps you avoid mistakes in your own code?"
+answer: "Common pitfalls to avoid"
+wrong_answers:
+  - "The history of Breez"
+  - "The meeting schedule"
+  - "The room's address"
+explanation: >-
+  The session covers common pitfalls to avoid, alongside best practices and patterns.
+reviewed: false

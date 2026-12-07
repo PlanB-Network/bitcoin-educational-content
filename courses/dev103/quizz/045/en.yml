@@ -1,0 +1,10 @@
+question: After `let a = 5`, `let b = a` and `b = 10`, what is the value of `a`?
+answer: '5'
+wrong_answers:
+- '10'
+- '15'
+- '`undefined`'
+explanation: >-
+  Numbers are primitives, which are passed by value. `b` received a copy of 5,
+  independent of `a`, so changing `b` has no effect on `a`.
+reviewed: false

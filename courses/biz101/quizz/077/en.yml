@@ -1,0 +1,12 @@
+question: "How should a business account for the fees charged when converting bitcoin payments into euros?"
+answer: "As an expense deducted from the revenue recorded"
+wrong_answers:
+  - "As a reduction of the bitcoin held on the balance sheet"
+  - "As an unrealized loss disclosed in the financial notes"
+  - "As revenue earned by the payment processor on its behalf"
+explanation: >-
+  In the bakery examples, the total sales are recorded as revenue and the
+  conversion fees (1.5% of the converted amount) are deducted as an expense.
+  For example, €25 of sales with €0.375 of fees leaves €24.625 of net euros
+  received.
+reviewed: false

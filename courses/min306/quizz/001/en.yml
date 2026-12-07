@@ -1,0 +1,12 @@
+question: "Which gap in the market pushed Skot to start the Bitaxe project?"
+answer: "Mining hardware had become fully proprietary and closed-source with ASICs"
+wrong_answers:
+  - "No ASIC chip could run on less than 1,000 watts"
+  - "Mining pools refused connections from home miners"
+  - "FPGA miners had become cheaper than any ASIC"
+explanation: >-
+  In the early days, FPGA mining designs were openly available, but the
+  arrival of ASICs moved the industry toward proprietary solutions. Skot, with
+  a background in open source software, wanted Bitcoin's open source nature to
+  extend to its mining hardware.
+reviewed: false

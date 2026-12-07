@@ -1,0 +1,12 @@
+question: "Why must you remember to save the KeePass database after adding new entries?"
+answer: "KeePass works like a text document, so unsaved additions are lost when you close it"
+wrong_answers:
+  - "KeePass deletes entries that are not synchronized with an online server"
+  - "KeePass requires saving to generate the passwords of new entries"
+  - "KeePass only encrypts entries once they are printed on the emergency sheet"
+explanation: >-
+  KeePass behaves a bit like a text document: changes are written to the
+  encrypted database file only when you save it, with the save icon or Ctrl+S.
+  If you close the software without saving, the new credentials you added are
+  lost.
+reviewed: false

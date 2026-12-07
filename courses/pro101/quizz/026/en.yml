@@ -1,0 +1,12 @@
+question: What historical example does the lecture use to illustrate reliability engineering?
+answer: An 18th-century bridge whose steel quality determined its dependability
+wrong_answers:
+- A medieval castle built to resist sieges
+- A 20th-century bank vault protected by a time lock
+- An early telegraph line exposed to spies
+explanation: >-
+  The lecture describes the construction of an 18th-century bridge, where the
+  composition and manufacturing of the steel critically influenced
+  reliability. Engineers used probability and statistics and looked for single
+  points of failure.
+reviewed: false

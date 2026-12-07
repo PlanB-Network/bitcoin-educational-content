@@ -1,0 +1,11 @@
+question: "Where on the BraiinsOS+ dashboard can you check whether autotuning is running?"
+answer: "In the Tuner Status section"
+wrong_answers:
+  - "In the Pools section"
+  - "In the fan speed section"
+  - "In the hashboard voltage section"
+explanation: >-
+  The dashboard gives details on active mining pools in the Pools section and
+  the status of autotuning in the Tuner Status section. Autotuning adjusts
+  chip frequencies to improve performance.
+reviewed: false

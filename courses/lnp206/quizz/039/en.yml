@@ -1,0 +1,9 @@
+question: "Which resource helps you decide what to study after the course?"
+answer: "Further learning paths"
+wrong_answers:
+  - "The room's address"
+  - "The reference solution"
+  - "The environment setup guide"
+explanation: >-
+  Further learning paths are listed among the resources so that you can keep going after the course.
+reviewed: false

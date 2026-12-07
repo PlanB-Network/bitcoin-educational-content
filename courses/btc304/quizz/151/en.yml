@@ -1,0 +1,10 @@
+question: Which company does the course suggest as a partner for NFC cards?
+answer: Swiss Bitcoin Pay
+wrong_answers:
+- Konsensus Network
+- Canva
+- Meetup
+explanation: >-
+  Swiss Bitcoin Pay offers standard card designs on its website and can
+  produce custom designs for larger orders.
+reviewed: false

@@ -1,0 +1,12 @@
+question: How does the kernel treat a partition such as `/dev/sda1`?
+answer: As if it were its own block device
+wrong_answers:
+- As a folder inside the root filesystem
+- As a file stored on another partition
+- As a logical volume spread over several disks
+explanation: >-
+  A partition is a contiguous range of blocks marked for separate use,
+  described in a partition table near the beginning of the disk. Each
+  partition is treated by the kernel as its own block device, so `/dev/sda1`
+  and `/dev/sda2` are separate regions of `/dev/sda`.
+reviewed: false

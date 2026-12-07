@@ -1,0 +1,11 @@
+question: "Which hardware configuration does the chapter recommend for a home mining pool?"
+answer: "A mini PC with an Intel N100 processor and at least 1 TB of NVMe storage"
+wrong_answers:
+  - "A Raspberry Pi Zero with a 64 GB SD card"
+  - "A gaming PC with two graphics cards"
+  - "A Bitaxe connected to a USB hard drive"
+explanation: >-
+  A mini PC balances performance, cost and power consumption. The Intel N100
+  provides enough computing power for pool operations, and the NVMe drive must
+  hold the Bitcoin blockchain.
+reviewed: false

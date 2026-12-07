@@ -1,0 +1,12 @@
+question: Why did Roman prices not react immediately to each debasement?
+answer: Wages and prices were sticky and slow to adjust, until a threshold triggered a sharp rise
+wrong_answers:
+- The state fixed all prices by law until the 4th century
+- Merchants could not tell debased coins from good ones
+- Most trade was done in gold, which was never debased
+explanation: >-
+  Reducing metal content while keeping face value temporarily increased the
+  state's resources. Because of stickiness, prices and wages adapted slowly.
+  Past a certain threshold, prices rose sharply to match the real value of the
+  coins.
+reviewed: false

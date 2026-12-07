@@ -1,0 +1,15 @@
+question: Where do the ideas, definitions and proofs of this course come from?
+answer: From Dr. Russell O'Connor's five-article series "Delving Simplicity", reorganized
+  into a progressive learning path.
+wrong_answers:
+- From the Simplicity DEX documentation, rewritten into a course by the Liquid developers.
+- From the official Simplicity specification, written as a single paper in 2017
+  by Blockstream.
+- From original research by the course team, building on Gentzen's sequent calculus
+  alone.
+explanation: The chapter explains that the original "Delving Simplicity" series
+  by Dr. O'Connor is structured as five technical articles, published on the Delving
+  Bitcoin forum. This course reorganizes and annotates that material into a progressive
+  learning path with quizzes; the ideas, definitions and proofs are his, and only
+  the format was adapted for structured education.
+reviewed: false

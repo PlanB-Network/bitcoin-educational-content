@@ -1,0 +1,11 @@
+question: How do you handle a Promise that was rejected?
+answer: With `.catch()`, which receives the value passed to `reject`
+wrong_answers:
+- With `.then()`, which handles both success and failure
+- With a `finally` keyword before the Promise
+- By calling `resolve` again
+explanation: >-
+  `.then()` only handles success, so on a rejected promise its function does
+  not run. `.catch()` receives the value passed to `reject()`, like `Caught an
+  error: Something went wrong`.
+reviewed: false

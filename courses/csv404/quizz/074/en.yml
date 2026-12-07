@@ -1,0 +1,11 @@
+question: "Which network does the chapter consider ideal for development and testing?"
+answer: "Signet"
+wrong_answers:
+  - "Mainnet"
+  - "Regtest"
+  - "Liquid"
+explanation: >-
+  The Bitcoin daemon script lets the user choose between mainnet, testnet and
+  signet. Signet closely mimics mainnet behavior while using test coins that
+  have no real value.
+reviewed: false

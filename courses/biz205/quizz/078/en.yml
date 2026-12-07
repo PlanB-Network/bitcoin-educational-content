@@ -1,0 +1,13 @@
+question: What does the example of mempool.space illustrate about open-source projects?
+answer: They can succeed without a traditional business plan, through community engagement and contributions
+wrong_answers:
+- They must sell their code to a large company to survive
+- They only succeed when funded by an ICO
+- They cannot accept payments in bitcoin
+explanation: >-
+  Bitcoin offers alternative revenue streams for open-source projects, such as
+  micropayments, streaming payments and tipping. Mempool.space shows that a
+  project can evolve without a traditional business plan, focusing on
+  community engagement, contributions and gradually building sustainable
+  funding.
+reviewed: false

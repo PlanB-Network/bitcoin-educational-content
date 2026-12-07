@@ -1,0 +1,12 @@
+question: How does the lecture distinguish Bitcoin from blockchain?
+answer: Bitcoin is a digital currency, while blockchain is the technology that powers it
+wrong_answers:
+- Bitcoin is the technology, while blockchain is the currency it produces
+- They are two names for the same system
+- Blockchain is a faster version of Bitcoin
+explanation: >-
+  A frequent misconception is that Bitcoin and blockchain are the same.
+  Bitcoin is a digital currency, and blockchain is the technology recording
+  its transactions, which brings trade-offs like slower speeds and higher
+  costs.
+reviewed: false

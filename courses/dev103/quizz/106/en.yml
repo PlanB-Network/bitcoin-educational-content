@@ -1,0 +1,12 @@
+question: What role was JavaScript originally meant to play next to Java?
+answer: Java was the core language for websites, with JavaScript for minor tasks
+wrong_answers:
+- JavaScript was the core language, with Java for minor tasks
+- JavaScript was meant to replace Java on servers
+- Both were meant to run only outside the browser
+explanation: >-
+  The original idea was to make websites with Java applets and use JavaScript
+  just for minor stuff. People preferred JavaScript and applets had security
+  issues, so Java was dropped and JavaScript became the standard for web
+  development.
+reviewed: false

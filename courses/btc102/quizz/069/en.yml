@@ -1,0 +1,12 @@
+question: "How can learners help Plan ₿ Academy educate others, according to the course?"
+answer: "By proofreading and translating its open-source content hosted on GitHub"
+wrong_answers:
+  - "By buying a paid membership that funds new course production"
+  - "By recording video courses that are sold on the platform"
+  - "By running a node that stores the academy's course files"
+explanation: >-
+  All Plan ₿ Academy educational content is open-source and hosted on GitHub.
+  The course invites contributors to help proofread and translate it into
+  various languages, in exchange for a few sats, and to join the contributors'
+  Telegram group.
+reviewed: false

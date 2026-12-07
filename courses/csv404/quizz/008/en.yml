@@ -1,0 +1,12 @@
+question: "Which two LND files must the Taproot Asset daemon know about to talk to the LND node?"
+answer: "The admin macaroon and the TLS certificate"
+wrong_answers:
+  - "The wallet seed and the channel backup file"
+  - "The node alias and the public key of the node"
+  - "The bitcoind cookie file and the peers list"
+explanation: >-
+  The admin macaroon provides the authentication credentials to access LND's
+  administrative functions. The TLS certificate ensures secure communication
+  between Taproot Asset and LND. The daemon also needs the network type and
+  the address and port where LND listens.
+reviewed: false

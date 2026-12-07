@@ -1,0 +1,12 @@
+question: "What does a PSBT allow when spending from BTCPay Server?"
+answer: "Building an unsigned transaction that a compatible wallet signs before it is broadcast"
+wrong_answers:
+  - "Sending bitcoin without paying any network fee"
+  - "Spending from a store without any private key"
+  - "Converting on-chain bitcoin into Lightning funds"
+explanation: >-
+  A PSBT is created with inputs and outputs but no signatures. It is imported
+  into a compatible wallet for inspection and signing, then imported back into
+  BTCPay Server, which produces the final transaction that you verify and
+  broadcast.
+reviewed: false

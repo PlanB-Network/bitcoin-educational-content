@@ -1,0 +1,11 @@
+question: Why would you wrap code in a `try...catch` block?
+answer: To let the program keep going instead of crashing when an error occurs
+wrong_answers:
+- To make the code run faster
+- To declare variables that cannot be changed
+- To repeat the code until it succeeds
+explanation: >-
+  Without handling, an error crashes the program or makes it behave
+  unpredictably. `try...catch` catches the error, so you can print or handle
+  it and let the program continue.
+reviewed: false

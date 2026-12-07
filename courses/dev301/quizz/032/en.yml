@@ -1,0 +1,11 @@
+question: What does the MMU do?
+answer: It translates a process's virtual addresses into physical addresses using page tables
+wrong_answers:
+- It decides which program runs on which core
+- It compresses memory pages to save space
+- It copies data from the SSD into the cache
+explanation: >-
+  Each process runs in its own virtual address space. The Memory Management
+  Unit translates virtual addresses to physical ones using the page tables the
+  kernel set up for that process; touching an unmapped address raises a fault.
+reviewed: false

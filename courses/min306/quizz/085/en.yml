@@ -1,0 +1,11 @@
+question: "Which component benefits most from an extra heatsink when overclocking?"
+answer: "The buck converter on the back of the board, near the large coil"
+wrong_answers:
+  - "The ESP32 controller"
+  - "The USB-C connector"
+  - "The display screen"
+explanation: >-
+  The buck converter, often called the TPS, steps 5 volts down to about 1.2
+  volts for the ASIC and gets very hot. A small adhesive heatsink on it gives
+  more overclocking headroom and improves efficiency.
+reviewed: false

@@ -1,0 +1,12 @@
+question: In a payment from Alice to Eric through Bob, Carol and Diana, what lets each intermediary claim its funds?
+answer: Presenting the secret R whose hash locks the payment
+wrong_answers:
+- A signature from Eric approving each hop
+- A confirmation from a miner for each hop
+- A payment from Alice sent directly to each intermediary
+explanation: >-
+  Alice locks the payment with the hash of a secret R, and each intermediary
+  creates a similar contract with the next one, with diminishing time locks
+  and amounts. Each participant can only claim funds by presenting the correct
+  secret, which ties all hops together.
+reviewed: false

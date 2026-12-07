@@ -1,0 +1,11 @@
+question: "Why must many configuration parameters be applied identically across all nodes at startup?"
+answer: "Because they form part of the network's consensus rules"
+wrong_answers:
+  - "Because nodes refuse to connect to peers with a different port"
+  - "Because the datadir must be the same on every machine"
+  - "Because elements-cli only reads one shared file"
+explanation: >-
+  Parameters such as the block signing threshold or the peg script are
+  consensus rules. Some can change after a chain is initialized, but others
+  must stay fixed once used to initialize the chain.
+reviewed: false

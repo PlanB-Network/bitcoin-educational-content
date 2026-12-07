@@ -1,0 +1,11 @@
+question: "What limitation applies to a student who follows this course alone rather than in a classroom?"
+answer: "The environments labeled DEMO will not be available to them"
+wrong_answers:
+  - "They cannot install BTCPay Server on any server"
+  - "They cannot create a Bitcoin wallet in BTCPay Server"
+  - "They must first obtain approval from the BTCPay Server Foundation"
+explanation: >-
+  In a classroom, the teacher provides demo environments, a hosted server and
+  possibly a domain name. Students completing the course independently must be
+  aware that the environments labeled DEMO will not be available to them.
+reviewed: false

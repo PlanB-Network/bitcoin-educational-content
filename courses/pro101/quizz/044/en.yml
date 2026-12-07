@@ -1,0 +1,12 @@
+question: How was Check-Lock-Time-Verify (CLTV) introduced as a soft fork?
+answer: By giving new restrictive meaning to an opcode that previously did nothing
+wrong_answers:
+- By adding a new field to every block header
+- By raising the maximum number of signatures per transaction
+- By changing how miners are rewarded
+explanation: >-
+  CLTV makes transactions valid only after a certain time, which is useful for
+  payment channels and backup keys. It tightened the rules by using an opcode
+  that previously did nothing, which is why it could be deployed as a soft
+  fork.
+reviewed: false

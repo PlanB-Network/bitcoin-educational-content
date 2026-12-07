@@ -1,0 +1,11 @@
+question: What is a block in JavaScript?
+answer: A piece of code surrounded by curly braces `{}`
+wrong_answers:
+- A piece of code surrounded by round brackets `()`
+- A single line ending with a semicolon
+- A file that contains several functions
+explanation: >-
+  A block is code surrounded by curly braces. Variables declared with `let` or
+  `const` inside a block exist only inside that block, which lets you isolate
+  portions of code.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Which of the following is NOT listed among the topics of this session?"
+answer: "How to write a Lightning node from scratch"
+wrong_answers:
+  - "Breez product suite overview"
+  - "Partner ecosystem and integrations"
+  - "The role of the Nodeless SDK"
+explanation: >-
+  The topics listed are the product suite, the mission and vision, the partner ecosystem and the role of the Nodeless SDK. Writing a node from scratch is not among them.
+reviewed: false

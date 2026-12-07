@@ -1,0 +1,11 @@
+question: What advantage does logical volume management have over plain partitions?
+answer: Volumes can grow, shrink or move across disks without the file system needing to know
+wrong_answers:
+- It makes the disk physically faster
+- It removes the need for a file system
+- It stores data directly in RAM
+explanation: >-
+  Plain partitions are fixed slices that are risky to change. A volume manager
+  such as LVM groups devices into a pool and carves out virtual block devices
+  that can be resized, moved or spread over several disks transparently.
+reviewed: false

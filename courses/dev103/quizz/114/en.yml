@@ -1,0 +1,11 @@
+question: What kind of program needs access to command line arguments?
+answer: A CLI, or command line interface
+wrong_answers:
+- A web page running in a browser
+- A CSS style sheet
+- A database table
+explanation: >-
+  NodeJS allows you to build CLIs, programs used from the terminal. Having
+  access to the arguments the user passes is fundamental to develop such
+  command-line applications.
+reviewed: false

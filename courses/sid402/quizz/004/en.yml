@@ -1,0 +1,12 @@
+question: "What happens to the UTXOs of Liquid's peg wallet if they are not moved for 4,032 blocks?"
+answer: "They become spendable by emergency keys with a 2-of-3 signature"
+wrong_answers:
+  - "They are automatically sent back to the users"
+  - "They are burned to protect the network"
+  - "They become spendable by any single functionary"
+explanation: >-
+  The peg wallet is an 11-of-15 multisig with a recovery path: after 4,032
+  blocks, about four weeks, emergency keys can spend with 2 of 3 signatures.
+  To prevent this, the federation constantly sweeps these UTXOs, which is what
+  most collected fees pay for.
+reviewed: false

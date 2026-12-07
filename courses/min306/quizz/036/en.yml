@@ -1,0 +1,11 @@
+question: "Why is the storage requirement so important for running a pool?"
+answer: "The pool needs a fully synchronized Bitcoin node and its blockchain data"
+wrong_answers:
+  - "The pool stores every share submitted by miners forever"
+  - "The pool needs space to cache miners' firmware updates"
+  - "The storage is used to hold the pool's bitcoin rewards"
+explanation: >-
+  Running a mining pool requires a fully synchronized Bitcoin node. A fast
+  one-terabyte NVMe drive supports blockchain synchronization and ongoing
+  transaction processing.
+reviewed: false

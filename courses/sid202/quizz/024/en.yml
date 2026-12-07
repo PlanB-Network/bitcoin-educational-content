@@ -1,0 +1,11 @@
+question: "What do range proofs allow in Confidential Transactions?"
+answer: "Proving that an amount lies within a given range without revealing it"
+wrong_answers:
+  - "Proving that a block was signed by a threshold of signers"
+  - "Proving that a peg-in transaction is in a Bitcoin block"
+  - "Proving the identity of the sender to an auditor"
+explanation: >-
+  Range proofs show that an asset amount is held within a given range without
+  exposing the actual amount. Together with selectively shared blinding keys,
+  for example with an auditor, they combine privacy and verifiability.
+reviewed: false

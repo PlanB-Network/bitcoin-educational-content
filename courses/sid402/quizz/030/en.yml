@@ -1,0 +1,11 @@
+question: "Which parameter defines the conditions a block must satisfy to be valid under federated signing?"
+answer: "signBlockScript"
+wrong_answers:
+  - "fedpegscript"
+  - "validatepegin"
+  - "defaultpeggedassetname"
+explanation: >-
+  The signBlockScript parameter, set in the config file or at startup, defines
+  the cryptographic conditions for a valid block. In the tutorial, it requires
+  two signatures from two nodes.
+reviewed: false

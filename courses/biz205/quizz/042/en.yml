@@ -1,0 +1,12 @@
+question: Why does the chapter argue that Bitcoin is less ideal for criminals than often claimed?
+answer: Every transaction is recorded on a public ledger that law enforcement can trace
+wrong_answers:
+- Exchanges block every transaction linked to a crime
+- Transactions above a certain amount are reversible
+- Miners refuse to include suspicious transactions
+explanation: >-
+  Bitcoin transactions are recorded on the blockchain, a public ledger that
+  allows funds to be tracked. Law enforcement has traced and seized illicit
+  bitcoin in many cases, while cash in fiat currencies remains anonymous and
+  is still the most used for large-scale crime.
+reviewed: false

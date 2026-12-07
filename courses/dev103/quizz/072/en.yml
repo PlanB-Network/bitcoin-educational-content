@@ -1,0 +1,11 @@
+question: Why can a `Map` be preferable to a plain object for a large collection of values?
+answer: Accessing values in a large map usually performs much better
+wrong_answers:
+- A map uses no memory until a value is read
+- A map automatically sorts its values alphabetically
+- A map can be modified even when declared with `const`
+explanation: >-
+  Maps are suited to managing large collections because accessing values on a
+  large map usually gives much better performance than on a large object. They
+  also accept keys of any type.
+reviewed: false

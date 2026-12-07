@@ -1,0 +1,11 @@
+question: "How many stores can a BTCPay Server account create?"
+answer: "An unlimited number"
+wrong_answers:
+  - "Only one per account"
+  - "Up to three on the free tier"
+  - "One per connected wallet only"
+explanation: >-
+  BTCPay Server accounts can create an unlimited number of stores. Each store
+  is a separate wallet or home, separated from other stores on the same
+  installation.
+reviewed: false

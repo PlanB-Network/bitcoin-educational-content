@@ -1,0 +1,12 @@
+question: "Why did Skot think mining ASICs would pair well with solar panels?"
+answer: "ASICs are low-voltage DC devices, like the output of solar panels"
+wrong_answers:
+  - "ASICs need no cooling when they run outdoors"
+  - "Solar panels produce exactly the frequency ASICs run at"
+  - "ASICs store energy during the day for use at night"
+explanation: >-
+  While building solar-powered gateways for remote data collection in Africa,
+  Skot realized that Bitcoin mining ASICs are fundamentally low-voltage DC
+  devices. They would therefore pair naturally with solar panels, which led to
+  the idea of an independent solar-powered miner.
+reviewed: false

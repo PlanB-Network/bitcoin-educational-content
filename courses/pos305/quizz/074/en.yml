@@ -1,0 +1,11 @@
+question: "When should you consider an m4 plan instead of an m2 plan on LunaNode?"
+answer: "When more than just Bitcoin is selected as currency"
+wrong_answers:
+  - "When you want to use Core Lightning instead of LND"
+  - "When you skip the accelerated blockchain sync"
+  - "When you deploy on Testnet"
+explanation: >-
+  LunaNode offers several virtual machine plans with different prices and
+  specifications. An m2 plan suffices for the guide's Bitcoin-only setup, but
+  if more than just Bitcoin is selected, at least an m4 should be considered.
+reviewed: false

@@ -1,0 +1,13 @@
+question: "How did Robert Michels demonstrate the iron law of oligarchy empirically?"
+answer: "By studying Germany's SPD, a large party formally committed to internal democracy"
+wrong_answers:
+  - "By comparing the royal courts of several European monarchies"
+  - "By studying the management of large private companies in Italy"
+  - "By analyzing voting records of the Athenian assembly"
+explanation: >-
+  Michels studied the SPD, the largest political party in Germany and one
+  formally committed to internal democracy. He showed that as organizations
+  grow, decision-making shifts to a small minority whose interests diverge
+  from the majority's. Even a party that proclaims collective decision-making
+  ends up run by a few.
+reviewed: false

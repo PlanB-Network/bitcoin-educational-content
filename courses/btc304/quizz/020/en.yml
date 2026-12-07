@@ -1,0 +1,11 @@
+question: Why is Canva recommended for creating community visuals?
+answer: It is free, easy to use and offers many templates to duplicate and customize
+wrong_answers:
+- It is the only tool that exports images in Telegram formats
+- It generates a complete logo automatically from a city name
+- It is open-source software that only works offline
+explanation: >-
+  Canva is free, easy to use and popular for its large library of pre-designed
+  templates. You can duplicate them and customize them in a few clicks to make
+  logos, posters and banners.
+reviewed: false

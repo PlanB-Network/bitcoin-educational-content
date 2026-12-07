@@ -1,0 +1,11 @@
+question: "On a typical home network, what IP range does the guide enter in the toolbox scan to find the Antminer?"
+answer: "192.168.1.0/24"
+wrong_answers:
+  - "10.0.0.0/8"
+  - "127.0.0.1/32"
+  - "255.255.255.0/24"
+explanation: >-
+  On home networks, addresses usually range from 192.168.1.1 to 192.168.1.255,
+  so the guide enters "192.168.1.0/24" in the IP range field. If your network
+  uses different addresses, you change this range accordingly.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "About how many transactions per second can Bitcoin's base layer process?"
+answer: "Between seven and ten"
+wrong_answers:
+  - "About 1,700"
+  - "About 24,000"
+  - "Between one hundred and two hundred"
+explanation: >-
+  Because blocks have a maximum size, Bitcoin's blockchain can process roughly
+  seven to ten transactions per second. Visa and Mastercard handle about
+  1,700, but the course argues that the base layer is not trying to compete
+  with them directly.
+reviewed: false

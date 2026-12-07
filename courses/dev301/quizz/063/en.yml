@@ -1,0 +1,11 @@
+question: Which of these is stored in a Linux `task_struct`?
+answer: The table of open file descriptors of the process
+wrong_answers:
+- The source code of the program
+- The partition table of the disk
+- The contents of the initramfs
+explanation: >-
+  `task_struct` is the kernel's record for a running task. It holds the PID,
+  the scheduling state and priority, links to the memory description, the
+  table of open file descriptors, credentials and signal state.
+reviewed: false

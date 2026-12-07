@@ -1,0 +1,12 @@
+question: How are wallets like Breez classified in the custody and liquidity matrix, compared with Wallet of Satoshi?
+answer: Breez is non-custodial, while Wallet of Satoshi is custodial with automatic liquidity management
+wrong_answers:
+- Breez is custodial, while Wallet of Satoshi is non-custodial
+- Both are custodial but only Breez manages liquidity
+- Both are non-custodial but only Wallet of Satoshi is open source
+explanation: >-
+  The matrix classifies wallets by who holds the keys and who manages
+  liquidity. Wallet of Satoshi is fully custodial and handles liquidity
+  automatically, while Breez and OBW are non-custodial, with users holding
+  their keys.
+reviewed: false

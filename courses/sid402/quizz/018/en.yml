@@ -1,0 +1,10 @@
+question: "Why does the fee output of a confidential transaction stay non-confidential?"
+answer: "Network fees must be verifiable by all participants"
+wrong_answers:
+  - "The fee is paid to Blockstream"
+  - "Fees are too small to blind"
+  - "The fee output belongs to the receiver"
+explanation: >-
+  Every output except the fee is blinded. The fee remains non-confidential
+  because all network participants must be able to verify it.
+reviewed: false

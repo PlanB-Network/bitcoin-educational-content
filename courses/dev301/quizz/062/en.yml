@@ -1,0 +1,11 @@
+question: What is a zombie process?
+answer: An exited process whose minimal record is kept so its exit status can be collected
+wrong_answers:
+- A process that runs forever and cannot be stopped
+- A process that uses all available memory
+- A process that was started without a parent
+explanation: >-
+  A zombie no longer runs and does not keep its full memory; it is bookkeeping
+  kept by the kernel until its exit status is collected. Reaping removes that
+  record, usually done by the parent, or by PID 1 as fallback.
+reviewed: false

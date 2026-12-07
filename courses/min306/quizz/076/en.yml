@@ -1,0 +1,11 @@
+question: "How are the Gerber files usually sent to the manufacturer?"
+answer: "Compressed into a ZIP archive and uploaded"
+wrong_answers:
+  - "Printed and mailed on paper"
+  - "Pasted as text in an email"
+  - "Converted into a single image file"
+explanation: >-
+  The generated Gerber files are compressed into a ZIP archive, the standard
+  format expected by most manufacturers. This also ensures no file is lost or
+  corrupted during upload.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Which versions does the chapter recommend for a production TAPD node?"
+answer: "Stable releases"
+wrong_answers:
+  - "Release candidates"
+  - "The development branch"
+  - "Any tag older than one year"
+explanation: >-
+  Production nodes should use stable releases tested for reliability. Release
+  candidates and development branches suit development and testing nodes,
+  where they help find issues and test new features.
+reviewed: false

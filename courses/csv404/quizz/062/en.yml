@@ -1,0 +1,12 @@
+question: "Which credentials does the local machine need to call the burn API on a remote node?"
+answer: "Copies of the node's admin macaroon and TLS certificate"
+wrong_answers:
+  - "The node's seed phrase and wallet password"
+  - "The universe server's private key"
+  - "The miner's coinbase address"
+explanation: >-
+  The macaroon provides the authentication token and the TLS certificate
+  encrypts the communication between the local script and the remote node.
+  Together they ensure only authorized users can perform sensitive operations
+  like burning.
+reviewed: false

@@ -1,0 +1,11 @@
+question: With `doubleNumbers`, then `filterBigNumbers` keeping numbers above 3, then `sumNumbers`, what is the final result for the input `[1, 2, 3]`?
+answer: '10'
+wrong_answers:
+- '12'
+- '6'
+- '16'
+explanation: >-
+  Doubling gives [2, 4, 6], filtering out anything less than or equal to 3
+  gives [4, 6], and summing gives 4 + 6 = 10, which is printed at the end of
+  the chain.
+reviewed: false

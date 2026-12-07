@@ -1,0 +1,12 @@
+question: Why can 32-bit floats give `251000.093750` when computing `251000.0 + 0.1`?
+answer: A finite number of bits cannot cover every real number, so the closest approximation is returned
+wrong_answers:
+- The CPU rounds every float to two decimal places
+- Floats only store integers and drop the fractional part
+- The addition overflows and wraps around
+explanation: >-
+  Floating point formats try to represent an infinite range of real numbers
+  with a finite resource of 4 or 8 bytes. Many values cannot be represented
+  exactly, so the encoding gives the closest approximation, which can behave
+  in counter-intuitive ways.
+reviewed: false

@@ -1,0 +1,11 @@
+question: What is a process?
+answer: A running instance of a program
+wrong_answers:
+- A file containing machine code
+- A library shared between programs
+- A partition of the disk
+explanation: >-
+  A process is a running instance of a program. Running the same program twice
+  usually gives two separate processes that start from the same executable but
+  do not share the same state. Each has a PID assigned by the kernel.
+reviewed: false

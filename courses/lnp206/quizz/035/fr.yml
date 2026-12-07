@@ -1,0 +1,9 @@
+question: "Quel est l'objectif de cette session ?"
+answer: "Montrer comment rester informé et contribuer à l'écosystème Breez"
+wrong_answers:
+  - "Enseigner le minage de Bitcoin"
+  - "Vendre des produits Breez"
+  - "Noter les participants"
+explanation: >-
+  La session explique comment rester informé et contribuer à l'écosystème Breez.
+reviewed: false

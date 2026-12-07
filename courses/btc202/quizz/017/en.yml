@@ -1,9 +1,9 @@
 question: Which two components have been distributed with Bitcoin Core since version 0.5?
-answer: Bitcoin-qt and bitcoind
+answer: bitcoin-qt and bitcoind
 wrong_answers:
-  - bitcoin-cli and Bitcoin-gui
-  - Bitcoin-Miner and Bitcoin-Wallet
-  - Bitcoin-core and Bitcoin-node
+  - bitcoin-cli and bitcoin-gui
+  - bitcoin-miner and bitcoin-wallet
+  - bitcoin-core and bitcoin-node
 explanation: |
-  Since version 0.5, Bitcoin Core includes a graphical interface (Bitcoin-qt) and a command-line interface (bitcoind).
+  Since version 0.5, Bitcoin Core includes a graphical interface (bitcoin-qt) and a command-line interface (bitcoind).
 reviewed: true

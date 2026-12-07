@@ -1,0 +1,11 @@
+question: Why does the lecture call Bitcoin's on-chain transaction model inherently inefficient?
+answer: Every node must validate and record each transaction broadcast to the entire network
+wrong_answers:
+- Only one miner can validate transactions at a time
+- Transactions must be approved by a central server
+- Each transaction is stored only on the sender's node
+explanation: >-
+  Bitcoin broadcasts transactions across the entire network, and every node
+  must validate them. This consumes resources and bandwidth, causing delays,
+  higher fees and bottlenecks when transaction volumes are high.
+reviewed: false

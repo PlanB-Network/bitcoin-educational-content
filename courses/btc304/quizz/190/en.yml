@@ -1,0 +1,11 @@
+question: Which French community is given as an example of regularly contacting local media?
+answer: Breizh Bitcoin
+wrong_answers:
+- Bitcoin Lille
+- Bitcoin Marseille
+- Bitcoin Paris
+explanation: >-
+  Breizh Bitcoin regularly contacts its local media to announce events, invite
+  journalists to visit Bitcoin-friendly businesses, and share event dates for
+  local listings.
+reviewed: false

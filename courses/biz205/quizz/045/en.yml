@@ -1,0 +1,11 @@
+question: How many members does each student group have in the business projects phase?
+answer: Three
+wrong_answers:
+- Two
+- Five
+- Seven
+explanation: >-
+  Each group consists of three members. This size encourages collaboration,
+  ensures every member participates actively and allows efficient
+  decision-making.
+reviewed: false

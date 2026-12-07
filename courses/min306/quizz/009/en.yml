@@ -1,0 +1,11 @@
+question: "What does the philosophy \"if it hashes, it hashes\" mean for Bitaxe owners?"
+answer: "Keep using a working device, since new versions mostly improve production, not performance"
+wrong_answers:
+  - "Replace the device whenever a new board version comes out"
+  - "Only devices above one terahash are worth running"
+  - "Any device that stops hashing should be recycled"
+explanation: >-
+  Bitaxe version updates typically focus on manufacturability and usability,
+  such as moving from micro-USB to USB-C. Existing users therefore face no
+  obsolescence pressure and are encouraged to maintain and run their devices.
+reviewed: false

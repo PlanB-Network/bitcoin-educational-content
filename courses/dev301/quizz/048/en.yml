@@ -1,0 +1,11 @@
+question: What is a system call?
+answer: A controlled entry point through which a program asks the kernel to do a privileged operation
+wrong_answers:
+- A function a program calls inside its own code
+- A message sent from one computer to another
+- A hardware signal sent by the keyboard
+explanation: >-
+  User programs do not call kernel functions directly. They use system calls
+  to ask the kernel to perform operations they cannot do themselves, such as
+  opening a file, creating a process or configuring a network interface.
+reviewed: false

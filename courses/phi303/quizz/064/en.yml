@@ -1,0 +1,12 @@
+question: "What does Arrow's impossibility theorem show, as presented in the course?"
+answer: "Collective preferences cannot be aggregated consistently, as outcomes depend on the options offered"
+wrong_answers:
+  - "First-past-the-post systems always end in a duopoly of two parties"
+  - "Majorities always choose the option preferred by most individuals"
+  - "Voters can never be informed enough to make a rational choice"
+explanation: >-
+  Arrow's impossibility theorem holds that there is never a clean, obvious
+  social choice between A and B: the outcome depends on which alternatives are
+  on the menu. Collective preference cannot be aggregated consistently, which
+  is a structural limit of any voting system.
+reviewed: false

@@ -1,4 +1,4 @@
-question: What secures the UTXOs on Bitcoin?
+question: How are UTXOs secured on Bitcoin?
 answer: Through scripts that define the spending conditions.
 wrong_answers:
   - Through periodic verification by miners.

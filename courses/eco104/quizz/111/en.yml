@@ -1,0 +1,12 @@
+question: "Besides financial independence, what did Bitcoin give back to women in Afghanistan, according to the course?"
+answer: "Their dignity, by letting them control their money without a male guardian"
+wrong_answers:
+  - "Their right to vote in national elections"
+  - "Their access to public schools and universities"
+  - "Their ability to own land registered by the state"
+explanation: >-
+  Because Bitcoin is decentralised, women could take control of their
+  financial lives without needing a male guardian. In a country where women
+  are often treated as second-class citizens, the course presents this as a
+  restoration of their dignity.
+reviewed: false

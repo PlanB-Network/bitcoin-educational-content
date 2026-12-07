@@ -1,0 +1,11 @@
+question: "What does running Elements as a sidechain make possible?"
+answer: "Verifiable transfer of assets between different blockchains"
+wrong_answers:
+  - "Mining Bitcoin blocks with less energy"
+  - "Changing Bitcoin's consensus rules directly"
+  - "Removing transaction fees on the main chain"
+explanation: >-
+  An Elements blockchain can be pegged to another chain, such as Bitcoin, and
+  run as a sidechain. This enables assets to be verifiably transferred between
+  the two chains while working around some properties of the main chain.
+reviewed: false

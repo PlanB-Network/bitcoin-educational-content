@@ -1,0 +1,11 @@
+question: What does LNURL make possible, according to the lecture?
+answer: Dynamic invoice creation, fiat denomination and Lightning addresses
+wrong_answers:
+- Asset transfers such as tokens over Lightning
+- Onion messaging for receiver privacy
+- Channels shared between more than two parties
+explanation: >-
+  LNURL simplifies invoice generation by creating invoices dynamically,
+  supporting fiat denomination and enabling Lightning addresses. Asset
+  transfers are the domain of RGB, and onion messaging is used by BOLT 12.
+reviewed: false

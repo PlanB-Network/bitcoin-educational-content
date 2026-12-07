@@ -1,0 +1,10 @@
+question: In NodeJS, what makes a directory a package?
+answer: It contains a `package.json` file
+wrong_answers:
+- It contains a `node_modules` folder
+- It contains an `index.js` file
+- It has been published online
+explanation: >-
+  A package is just a directory with a `package.json` file in it. Running `npm
+  init`, or `npm init -y` to accept the defaults, creates this file.
+reviewed: false

@@ -1,0 +1,12 @@
+question: In a generator function declared with `function*`, what does `yield` do?
+answer: It gives back a value and pauses the function until the next `.next()` call
+wrong_answers:
+- It ends the function and returns its final value
+- It skips to the next iteration of a loop
+- It waits for a Promise to resolve
+explanation: >-
+  Generator functions make it easier to create iterators. Each `yield`
+  produces a value and pauses the function until `.next()` is called again;
+  when no `yield` remains, `.next()` returns `{ value: undefined, done: true
+  }`.
+reviewed: false

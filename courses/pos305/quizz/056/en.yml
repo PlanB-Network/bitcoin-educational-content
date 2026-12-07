@@ -1,0 +1,10 @@
+question: "What does the Clean action in the Maintenance tab do?"
+answer: "Frees up space by removing leftover Docker images and temporary files"
+wrong_answers:
+  - "Deletes all expired invoices"
+  - "Resets the server to factory settings"
+  - "Removes inactive user accounts"
+explanation: >-
+  BTCPay Server runs with Docker components, and updates can leave behind
+  Docker images and temp files. Running the Clean script frees up that space.
+reviewed: false

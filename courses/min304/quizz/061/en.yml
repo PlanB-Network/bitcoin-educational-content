@@ -1,0 +1,12 @@
+question: "What can you learn by disassembling a used miner before buying it?"
+answer: "How much dust has built up, and so how well the machine has been maintained"
+wrong_answers:
+  - "How many blocks the machine has found since it was built"
+  - "Which mining pool the machine has earned the most from"
+  - "Whether the machine was bought from Bitmain or a reseller"
+explanation: >-
+  Miners generate a lot of dust and need regular maintenance. Opening the
+  machine, which takes more time and some tools, lets you inspect the
+  hashboards and see the dust accumulation, which reflects the quality of past
+  maintenance. The guide sums up the approach as "Don't trust, verify."
+reviewed: false

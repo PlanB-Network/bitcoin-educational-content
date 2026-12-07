@@ -1,0 +1,11 @@
+question: "What is the purpose of the \"Disable Hotspot\" option when configuring the Vonet bridge?"
+answer: "To stop the bridge from also extending your Wi-Fi network"
+wrong_answers:
+  - "To prevent the miner from connecting to the mining pool"
+  - "To turn off the bridge's Ethernet port while it reboots"
+  - "To hide your router's Wi-Fi network from other devices"
+explanation: >-
+  The bridge can also act as a repeater that extends your Wi-Fi network. If
+  you do not want it to do so, you check the "Disable Hotspot" box; otherwise
+  you leave it unchecked.
+reviewed: false

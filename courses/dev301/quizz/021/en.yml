@@ -1,0 +1,11 @@
+question: What is the difference between an NMOS and a PMOS transistor?
+answer: NMOS lets A be 1 when B is 1, while PMOS makes A be 1 when B is 0
+wrong_answers:
+- NMOS stores data, while PMOS computes data
+- NMOS is used in CPUs, while PMOS is only used in GPUs
+- NMOS works with low voltage, while PMOS needs no current
+explanation: >-
+  A transistor alters the voltage of a current A based on the value of a
+  current B. NMOS transistors let A be 1 if B is also 1, while PMOS
+  transistors make A be 1 if B is 0.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Why is KiCad's 3D viewer helpful when opening the Bitaxe design?"
+answer: "It shows the physical layout of the finished board, making placement easier to understand"
+wrong_answers:
+  - "It checks the design for electrical errors"
+  - "It converts the design into Gerber files"
+  - "It simulates the hash rate of the board"
+explanation: >-
+  A complex PCB view with many traces and layers can be overwhelming. The 3D
+  viewer turns it into a realistic visualization of the manufactured product,
+  making component placement and spatial relationships easier to grasp.
+reviewed: false

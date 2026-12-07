@@ -1,0 +1,13 @@
+question: "Which factors does the course expect to naturally draw more people toward Bitcoin over time?"
+answer: "Global crises and inflation eroding the purchasing power of fiat currencies"
+wrong_answers:
+  - "Rising transaction fees on traditional banking networks"
+  - "Government programs that subsidize bitcoin purchases"
+  - "The end of price volatility as the market matures"
+explanation: >-
+  The course argues that as global crises continue and inflation erodes the
+  purchasing power of fiat currencies, Bitcoin will naturally attract people
+  seeking financial freedom and individual sovereignty. This dynamic
+  strengthens Bitcoin and draws new talent to improve its protocol, scaling
+  layers and everyday use.
+reviewed: false

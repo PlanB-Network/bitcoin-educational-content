@@ -1,0 +1,12 @@
+question: Which centralization pressure does the lecture associate with Bitcoin's need for consensus among many nodes?
+answer: Mining power becoming concentrated in the hands of a few large entities
+wrong_answers:
+- Developers gaining the power to change the supply
+- Exchanges controlling who can run a node
+- Governments assigning blocks to licensed miners
+explanation: >-
+  The lecture argues that decentralization, while a core strength, also
+  creates challenges. The need for consensus among numerous nodes can lead to
+  centralization pressures, with mining power concentrating in a few large
+  entities.
+reviewed: false

@@ -1,0 +1,10 @@
+question: "When setting up the Lightning node on Umbrel, what are you shown and asked to verify?"
+answer: "24 recovery words for the Lightning node"
+wrong_answers:
+  - "A 6-digit 2FA code"
+  - "The API ID of the node"
+  - "The node's IP address"
+explanation: >-
+  Setting up a new Lightning node shows 24 words for recovering it. You write
+  them down, store them securely, and Umbrel asks you to verify them.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Selon le chapitre, quel type d'implémentation est Joinmarket ?"
+answer: "Une implémentation de CoinJoin"
+wrong_answers:
+  - "Une implémentation de nœud Lightning"
+  - "Un protocole de pool de minage"
+  - "Un micrologiciel de portefeuille matériel"
+explanation: >-
+  Joinmarket est présenté comme une implémentation de CoinJoin.
+reviewed: false

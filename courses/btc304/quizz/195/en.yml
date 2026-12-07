@@ -1,0 +1,11 @@
+question: What happened at block 840,000 according to the course?
+answer: Bitcoin entered its fourth era
+wrong_answers:
+- Bitcoin entered its third era
+- Bitcoin entered its fifth era
+- Bitcoin's supply cap was reached
+explanation: >-
+  The course notes that when Bitcoin entered its fourth era at block 840,000,
+  more and more people began to see it as a technological, financial and
+  social revolution.
+reviewed: false

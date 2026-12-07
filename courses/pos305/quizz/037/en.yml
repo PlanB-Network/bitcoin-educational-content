@@ -1,0 +1,12 @@
+question: "Why can an external wallet fail to show payments received by BTCPay Server after many unpaid invoices?"
+answer: "Its gap limit, typically 20 unused addresses, stops it from tracking later addresses"
+wrong_answers:
+  - "External wallets cannot read SegWit addresses"
+  - "BTCPay Server encrypts invoice addresses from other wallets"
+  - "Paid invoices are only visible after 100 confirmations"
+explanation: >-
+  BTCPay Server generates a new address for every invoice. After 20
+  consecutive unpaid invoices, many external wallets stop looking further, so
+  later payments are not shown; BTCPay Server's internal wallet uses a much
+  higher gap limit.
+reviewed: false

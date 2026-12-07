@@ -5,5 +5,5 @@ wrong_answers:
   - txindex
   - notxindex
 explanation: |
-  Assumeutxo loads a snapshot of the UTXO set to get the node up and running quickly, while rebuilding the complete UTXO set in the background.
+  AssumeUTXO loads a snapshot of the UTXO set to get the node up and running quickly, while rebuilding the complete UTXO set in the background.
 reviewed: true

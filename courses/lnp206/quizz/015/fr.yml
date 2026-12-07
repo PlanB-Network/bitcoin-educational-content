@@ -1,0 +1,9 @@
+question: "Quel dépôt clonez-vous dans cette session ?"
+answer: "Le dépôt Bitcoin Wars"
+wrong_answers:
+  - "Le dépôt Bitcoin Core"
+  - "Le dépôt du site web de Breez"
+  - "Le dépôt des spécifications Lightning"
+explanation: >-
+  La première étape listée est de cloner le dépôt Bitcoin Wars.
+reviewed: false

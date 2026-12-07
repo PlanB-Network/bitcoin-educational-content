@@ -1,0 +1,11 @@
+question: "Why must the newly created wallets be rescanned after starting the standalone chain?"
+answer: "They were created after initialization and must discover the existing unspent outputs"
+wrong_answers:
+  - "To unblind the initial coins"
+  - "To download the Bitcoin blockchain"
+  - "To assign labels to the default asset"
+explanation: >-
+  The initial coins exist from chain initialization, before the wallets were
+  created. Rescanning lets the wallets find these outputs, after which both
+  nodes show one million NewAsset and two reissuance tokens.
+reviewed: false

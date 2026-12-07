@@ -1,0 +1,12 @@
+question: What risk do multisig setups and Shamir Secret Sharing address?
+answer: A single point of failure in the control of private keys
+wrong_answers:
+- The trustworthiness of the hardware wallet vendor
+- The leak of the user's IP address to explorers
+- The creation of dust UTXOs when paying
+explanation: >-
+  Shamir Secret Sharing and multi-signature setups distribute control of
+  private keys among several parties. This prevents a single exposed or lost
+  key from causing the loss of funds, which is the single point of failure the
+  lecture warns against.
+reviewed: false

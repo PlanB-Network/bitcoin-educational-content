@@ -1,0 +1,11 @@
+question: "Which components does the BTCPay Server app on Umbrel require?"
+answer: "A Bitcoin node and a Lightning node"
+wrong_answers:
+  - "A Lightning node and a Voltage account"
+  - "A hardware wallet and a domain name"
+  - "A Tor node and an email server"
+explanation: >-
+  The app details show that BTCPay Server needs a Bitcoin and a Lightning node
+  to run properly. If the Lightning Node is not installed yet, you install it
+  first.
+reviewed: false

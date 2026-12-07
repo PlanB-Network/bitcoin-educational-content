@@ -1,0 +1,12 @@
+question: What was the critical change in Aurelian's reform regarding gold?
+answer: It cut the fixed rate of 25 denarii per aureus, so gold floated while silver coins collapsed
+wrong_answers:
+- It fixed a new rate of 50 denarii per aureus to support silver
+- It banned private ownership of gold coins
+- It replaced the aureus with a new silver coin of equal value
+explanation: >-
+  Before the reform, debased denarii could still be exchanged for aureus at
+  the official rate of 25 to 1. Aurelian removed that link. Gold coins began
+  to fluctuate freely, protecting those who held them, while the rest of the
+  monetary system lost value.
+reviewed: false

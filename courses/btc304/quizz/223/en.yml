@@ -1,0 +1,10 @@
+question: Among the roughly sixty French communities and meetups, how many have association status?
+answer: Almost a dozen
+wrong_answers:
+- Almost all of them
+- Only one
+- About half
+explanation: >-
+  In France, of the roughly sixty communities and meetups, almost a dozen have
+  an association status.
+reviewed: false

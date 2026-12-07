@@ -1,0 +1,12 @@
+question: "Which risks of stablecoins do the closing remarks highlight?"
+answer: "Fiat currencies lose value in the long run and most stablecoins require trusting a third-party issuer"
+wrong_answers:
+  - "Stablecoins have a fixed supply that limits their use"
+  - "Stablecoins can only be used in authoritarian countries"
+  - "Stablecoins are too volatile for daily payments"
+explanation: >-
+  Stablecoins are not without risk. Fiat currencies, to which most are pegged,
+  have proven to lose value over time, and most stablecoins rely on
+  third-party issuers that must be trusted. This is why thorough due diligence
+  is needed before storing wealth in them.
+reviewed: false

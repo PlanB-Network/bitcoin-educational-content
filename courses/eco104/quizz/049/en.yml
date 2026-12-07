@@ -1,0 +1,12 @@
+question: "Which function of money means that goods and services are priced in it, allowing easy comparison of their worth?"
+answer: "Unit of account"
+wrong_answers:
+  - "Store of value"
+  - "Medium of exchange"
+  - "Legal tender"
+explanation: >-
+  A unit of account is a standard measurement for the prices of goods and
+  services. When items are priced in the same money, their relative worth can
+  be compared easily. Store of value and medium of exchange are the two other
+  functions of money.
+reviewed: false

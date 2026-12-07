@@ -1,0 +1,13 @@
+question: "What trade-off comes with adding a phone number or a second email address as a recovery method for your mailbox?"
+answer: "It helps you regain access if you forget your password, but gives an attacker another way in"
+wrong_answers:
+  - "It makes the mailbox faster to load, but disables end-to-end encryption"
+  - "It replaces the need for a password, but makes 2FA impossible to activate"
+  - "It protects against phishing, but prevents you from changing your password later"
+explanation: >-
+  A recovery method is extra security for you if you forget your password, but
+  it also increases the attack surface: a hacker gets an additional
+  opportunity to break into the account. If you choose not to use one, you
+  must keep a secure copy of your password, otherwise losing it means losing
+  access to the mailbox.
+reviewed: false

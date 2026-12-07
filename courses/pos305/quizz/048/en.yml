@@ -1,0 +1,11 @@
+question: "How does the Crowdfund tile differ from the Point of Sale tile?"
+answer: "It shows top perks instead of top items sold"
+wrong_answers:
+  - "It only shows on-chain balances"
+  - "It hides recent invoices"
+  - "It cannot be managed from the Dashboard"
+explanation: >-
+  Both tiles show performance and offer quick buttons to manage the app and
+  view recent invoices. The Point of Sale tile lists the top items sold, while
+  the Crowdfund tile lists the top perks.
+reviewed: false

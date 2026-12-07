@@ -1,0 +1,13 @@
+question: "A freelancer is paid 0.1 BTC for €3,000 of work and keeps it. At year-end, bitcoin is worth €35,000. How is the €500 difference treated?"
+answer: "As an unrealized gain disclosed in the notes, not included in profit or loss"
+wrong_answers:
+  - "As additional revenue added to the €3,000 recognized for the service"
+  - "As a realized gain included in the income statement for the year"
+  - "As a liability owed to the client because the price moved"
+explanation: >-
+  The freelancer records €3,000 of revenue at the time of service. At
+  year-end, the 0.1 BTC is valued at €3,500 on the balance sheet, giving a
+  €500 unrealized gain. Unrealized gains are tracked and disclosed in the
+  financial notes but are not included in the profit and loss statement until
+  the bitcoin is sold.
+reviewed: false

@@ -1,7 +1,7 @@
 question: Who was Immanuel Kant?
 answer: A German philosopher of the Enlightenment.
 wrong_answers:
-  - An English philosopher and disciple of Newton
+  - An English philosopher and disciple of Newton.
   - A 17th-century philosopher.
   - A Christian philosopher.
 explanation: |

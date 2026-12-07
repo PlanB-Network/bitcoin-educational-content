@@ -1,0 +1,11 @@
+question: "Why does the Bitaxe target solo mining even though finding a block is statistically unlikely?"
+answer: "For its educational value and to encourage individual participation in Bitcoin's security"
+wrong_answers:
+  - "Because pools refuse devices below one terahash"
+  - "Because solo mining pays a fixed daily reward"
+  - "Because the Bitaxe firmware cannot connect to pools"
+explanation: >-
+  With its hash rate, a Bitaxe will rarely find a block. Solo mining still
+  helps users understand proof of work and increases miner diversity, which
+  supports the network's decentralization.
+reviewed: false

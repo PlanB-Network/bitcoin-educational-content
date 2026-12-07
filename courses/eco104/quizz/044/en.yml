@@ -1,0 +1,12 @@
+question: "In the pizza analogy, what does doubling the money supply correspond to?"
+answer: "Cutting the same pizza into more, smaller slices"
+wrong_answers:
+  - "Baking a second pizza of the same size"
+  - "Adding more toppings to the same pizza"
+  - "Sharing the pizza with half as many people"
+explanation: >-
+  Doubling the money supply does not double the pizza: it cuts the existing
+  slices in half. There is no additional pizza, just more slices, each
+  smaller. Printing money creates no value and devalues the money already in
+  existence.
+reviewed: false

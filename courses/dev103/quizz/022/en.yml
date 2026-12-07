@@ -1,0 +1,10 @@
+question: Inside a `while` loop, what does `continue` do?
+answer: It skips the rest of the block and goes to the next iteration
+wrong_answers:
+- It stops the loop entirely
+- It restarts the loop from its first iteration
+- It pauses the loop until a condition becomes true
+explanation: >-
+  `continue` skips the remaining lines of the current pass and moves on to the
+  next iteration of the loop. `break`, by contrast, stops the loop early.
+reviewed: false

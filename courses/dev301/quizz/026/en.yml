@@ -1,0 +1,11 @@
+question: In the CPU cycle, what happens during the fetch phase?
+answer: The control unit gets the instruction at the address in the program counter and advances the counter
+wrong_answers:
+- The instruction is converted into microcode
+- The microcode is executed in parallel
+- Interrupts from other components are checked
+explanation: >-
+  The program counter holds the address of the next instruction. During fetch,
+  the control unit gets the instruction from that address and updates the
+  counter to point to the next one. Decode and execute follow.
+reviewed: false

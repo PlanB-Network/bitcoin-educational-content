@@ -1,0 +1,11 @@
+question: "In the hardware project, what do tags usually correspond to?"
+answer: "Specific model numbers or hardware revisions"
+wrong_answers:
+  - "The names of contributors to each file"
+  - "Open issues waiting for a fix"
+  - "Pull requests that have been rejected"
+explanation: >-
+  Tags mark specific points in a project's history that represent versions or
+  milestones. In a hardware project they often match model numbers or hardware
+  revisions, while releases are more common in software projects.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "Before clicking the update button in the Maintenance tab, what are administrators advised to do?"
+answer: "Read the release notes published through BTCPay Server's official channels"
+wrong_answers:
+  - "Delete all Docker containers manually"
+  - "Disable two-factor authentication for all users"
+  - "Move all funds to an exchange"
+explanation: >-
+  Updating is the most important maintenance action, as the community releases
+  new versions often. Clicking update makes the server check GitHub, update
+  and restart, but administrators should first read the release notes from the
+  official channels.
+reviewed: false

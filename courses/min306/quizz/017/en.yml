@@ -1,0 +1,11 @@
+question: "What problem does the Swarm feature of AxeOS solve?"
+answer: "Managing several Bitaxe devices without remembering each IP address"
+wrong_answers:
+  - "Combining several Bitaxe devices into one solo miner"
+  - "Sharing a device's hash rate with other users"
+  - "Updating the firmware of devices from other brands"
+explanation: >-
+  Swarm lets you add devices by their IP address and control them from one
+  dashboard. You can change pool settings, restart devices and adjust
+  frequencies across several miners at once or one by one.
+reviewed: false

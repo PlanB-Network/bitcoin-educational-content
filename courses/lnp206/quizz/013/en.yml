@@ -1,0 +1,9 @@
+question: "What is discussed alongside error handling?"
+answer: "Best practices"
+wrong_answers:
+  - "Tax reporting"
+  - "Marketing strategy"
+  - "Hardware sourcing"
+explanation: >-
+  The topic reads error handling and best practices.
+reviewed: false

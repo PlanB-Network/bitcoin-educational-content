@@ -1,0 +1,11 @@
+question: What hardware typically performs Bitcoin mining today?
+answer: ASICs, Application Specific Integrated Circuits
+wrong_answers:
+- Standard laptop CPUs
+- Graphics cards in gaming PCs
+- Smartphone processors
+explanation: >-
+  Mining involves solving computational problems using SHA-256 hash functions,
+  typically with ASICs. The shift from early CPU-based mining to specialized
+  ASICs industrialized the process, making it capital and energy intensive.
+reviewed: false

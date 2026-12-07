@@ -1,0 +1,11 @@
+question: "After e1 labels an asset with the assetdir parameter, what does e2 see for that asset?"
+answer: "No label from e1, since asset labels are local to each node"
+wrong_answers:
+  - "The same label, broadcast with the next block"
+  - "An error until it restarts with the same label"
+  - "The label only if the issuance was unblinded"
+explanation: >-
+  assetdir maps an asset's hex to a human-readable label on the node that sets
+  it. Other nodes only recognize the hex, and e2 can even assign a different
+  label to the same asset.
+reviewed: false

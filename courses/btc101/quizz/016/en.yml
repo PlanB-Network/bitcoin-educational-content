@@ -2,7 +2,7 @@ question: What is the role of money as a communication tool?
 answer: It allows value communication across space and time and without the need to trust a counterparty.
 wrong_answers:
   - It allows value communication across space only and without the need to trust a counterparty.
-  - It allows value communication across time only and without the need to trust trust a counterparty.
+  - It allows value communication across time only and without the need to trust a counterparty.
   - It allows value communication across space and time and with the need to trust a counterparty.
 explanation: |
   Money as a communication tool allows communication across

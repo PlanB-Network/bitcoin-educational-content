@@ -1,0 +1,11 @@
+question: "What does the federated peg script define?"
+answer: "Which federation members are authorized to perform peg-in and peg-out"
+wrong_answers:
+  - "Which nodes are allowed to sign blocks"
+  - "Which assets can be issued on the chain"
+  - "Which addresses must be blinded"
+explanation: >-
+  The fedpegscript lists the public keys of the functionaries authorized to
+  move assets in and out of the sidechain. These Watchmen monitor both chains
+  and act on valid peg transactions.
+reviewed: false

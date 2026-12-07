@@ -1,0 +1,11 @@
+question: "In what time window after the miner starts can the reset method be applied?"
+answer: "Between 2 and 10 minutes after the miner starts"
+wrong_answers:
+  - "Within the first 30 seconds after the miner starts"
+  - "Only after the miner has run for at least one hour"
+  - "At any time, even while the miner is switched off"
+explanation: >-
+  The reset method can be applied between 2 minutes and 10 minutes after the
+  miner starts. The guide suggests waiting 2 minutes after turning the miner
+  on before pressing the button.
+reviewed: false

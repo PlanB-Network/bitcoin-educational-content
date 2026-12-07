@@ -1,0 +1,12 @@
+question: "In the exercise, why can a customer without enough bitcoin not create a valid payment?"
+answer: "Unlocking and ownership are the same thing, and nodes reject improperly signed transactions"
+wrong_answers:
+  - "The merchant checks the customer's bank account before accepting"
+  - "Miners refuse to include payments under a minimum amount"
+  - "The customer's wallet automatically blocks payments above a limit"
+explanation: >-
+  Spending requires a proper signature, which only the owner of the funds can
+  produce. Since computers verify that each transaction is properly signed and
+  funded, a transaction that does not meet those rules is rejected and not
+  propagated.
+reviewed: false

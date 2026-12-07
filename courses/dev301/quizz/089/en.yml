@@ -1,0 +1,11 @@
+question: Why are semaphores usually used together with shared memory?
+answer: Shared memory is fast but gives no coordination, so semaphores prevent races and order access
+wrong_answers:
+- Semaphores make shared memory faster by compressing it
+- Shared memory cannot be created without a semaphore file
+- Semaphores copy the shared memory to each process
+explanation: >-
+  Shared memory maps the same physical pages into several processes, avoiding
+  copies through the kernel. But simultaneous writes need rules: a semaphore,
+  a kernel-managed counter, can act as a lock or signal that data is ready.
+reviewed: false

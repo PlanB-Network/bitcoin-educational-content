@@ -1,0 +1,11 @@
+question: Why does firmware make modern hardware more flexible?
+answer: It decouples part of the behaviour from the physical design, so it can be changed by overwriting the firmware
+wrong_answers:
+- It lets a component be plugged into any motherboard
+- It removes the need for a CPU to orchestrate components
+- It makes components immune to security bugs
+explanation: >-
+  Since some functionality lives in firmware, you can change the behaviour of
+  a piece of hardware without modifying the hardware itself. For example, an
+  update can fix a security bug by disabling an easily exploitable function.
+reviewed: false

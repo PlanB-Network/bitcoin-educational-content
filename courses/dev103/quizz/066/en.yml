@@ -1,0 +1,11 @@
+question: What are `console.time` and `console.timeEnd` used for?
+answer: Measuring how long a piece of code takes to run
+wrong_answers:
+- Printing the current date and time
+- Pausing the program for a set time
+- Scheduling code to run later
+explanation: >-
+  `console.time("timer")` starts a timer and `console.timeEnd("timer")` stops
+  it and prints the elapsed time, such as `timer: 2.379ms`. It is useful for
+  simple performance testing.
+reviewed: false

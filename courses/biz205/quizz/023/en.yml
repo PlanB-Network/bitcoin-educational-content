@@ -1,0 +1,12 @@
+question: Why does the growth of data each node must store raise a centralization concern?
+answer: Only large, resource-rich participants might be able to afford running nodes
+wrong_answers:
+- Miners would be able to change the supply cap more easily
+- Transactions would become fully anonymous and impossible to audit
+- Nodes would have to trust a single company to store the data
+explanation: >-
+  Every participant stores the UTXO set and the transaction history keeps
+  growing as the network expands. If storage requirements grow too much, only
+  large, resource-rich participants could run nodes, which would erode
+  decentralization.
+reviewed: false

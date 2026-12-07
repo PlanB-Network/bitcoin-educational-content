@@ -1,0 +1,12 @@
+question: "For 1 kW of electricity consumed, how much heat does an electric radiator produce compared with a Bitcoin miner?"
+answer: "Both produce 1 kW of heat"
+wrong_answers:
+  - "The radiator produces 1 kW, the miner about half as much"
+  - "The miner produces 1 kW, the radiator about twice as much"
+  - "Modern radiators produce more than 1 kW, miners less"
+explanation: >-
+  An electric radiator turns 1 kW of electricity into 1 kW of heat, no more,
+  no less. A miner also produces 1 kW of heat for every 1 kW consumed, because
+  the energy flowing through its components is lost as heat through the Joule
+  effect. The difference is that the miner also earns bitcoins.
+reviewed: false

@@ -1,0 +1,10 @@
+question: Which directory holds system-wide configuration files?
+answer: '`/etc`'
+wrong_answers:
+- '`/var`'
+- '`/opt`'
+- '`/srv`'
+explanation: >-
+  `/etc` contains system-wide configuration, usually plain text files that
+  control how services and programs behave on that machine.
+reviewed: false

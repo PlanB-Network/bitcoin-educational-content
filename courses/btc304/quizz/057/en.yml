@@ -1,0 +1,11 @@
+question: Why do some communities also open a NOSTR profile?
+answer: To stay ahead of possible censorship or restrictions
+wrong_answers:
+- To reach a larger audience than on Twitter
+- Because Twitter forbids accounts for communities
+- Because NOSTR is required to appear on btcmap.org
+explanation: >-
+  Opening a NOSTR profile is a way to anticipate possible censorship or
+  restrictions on centralized platforms. The FREE Madeira collective is given
+  as an example.
+reviewed: false

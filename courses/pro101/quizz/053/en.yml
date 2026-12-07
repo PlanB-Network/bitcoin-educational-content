@@ -1,0 +1,12 @@
+question: What is an isolation attack on a Bitcoin node?
+answer: Tricking the node into connecting to a limited set of peers to feed it incorrect data
+wrong_answers:
+- Disconnecting the node from the internet to stop it mining
+- Flooding the node's mempool with low-fee transactions
+- Stealing the node's wallet file through its RPC interface
+explanation: >-
+  In an isolation attack, a node is tricked into connecting only to a limited
+  set of peers controlled by the attacker, who can then feed it incorrect
+  data. Connecting to a diverse set of peers and verifying all received data
+  protects against it.
+reviewed: false

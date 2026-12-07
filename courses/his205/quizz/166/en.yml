@@ -1,0 +1,12 @@
+question: What do buried hoards of Roman coins in amphorae reveal about behavior during devaluation?
+answer: People deposited their best coins first and gradually added more debased ones
+wrong_answers:
+- People buried only debased coins and spent the good ones
+- People buried coins only after the end of each war
+- People mixed coins randomly to hide their value from thieves
+explanation: >-
+  Stratification analysis shows that the highest-quality coins were placed at
+  the bottom of the hoards, with more debased coins added over time. This
+  reflects Gresham's law: good money is hoarded, bad money is spent. These
+  hoards bear witness to an attempt to preserve value in uncertain times.
+reviewed: false

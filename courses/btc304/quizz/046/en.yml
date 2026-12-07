@@ -1,0 +1,11 @@
+question: What does the open-source bot TediCross do?
+answer: It forwards messages between a Discord channel and a Telegram group, both ways
+wrong_answers:
+- It provides a ready-made Discord template for Bitcoin communities
+- It filters spam and fake accounts in Telegram groups
+- It schedules the community's posts on Twitter in advance
+explanation: >-
+  TediCross automatically forwards messages from a Discord text channel to a
+  Telegram group or supergroup topic, and vice versa. Members can then follow
+  Telegram conversations from Discord, saving everyone time.
+reviewed: false

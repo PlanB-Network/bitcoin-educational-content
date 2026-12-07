@@ -1,0 +1,11 @@
+question: Which signature scheme, specified in BIP 340, is currently used in Bitcoin alongside ECDSA?
+answer: Schnorr signatures
+wrong_answers:
+- RSA signatures
+- Lamport signatures
+- BLS signatures
+explanation: >-
+  Signature schemes evolved from identity protocols to schemes like Schnorr
+  signatures, which Bitcoin now uses through BIP 340. Implementing them
+  securely requires knowledge of elliptic curves and finite field arithmetic.
+reviewed: false

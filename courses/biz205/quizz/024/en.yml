@@ -1,0 +1,12 @@
+question: How do sidechains differ from the Lightning Network as second-layer solutions?
+answer: They are separate blockchains for experimenting with new features without risking the main chain
+wrong_answers:
+- They are payment channels that settle only when they are closed
+- They are upgrades that change the rules of the main blockchain
+- They are mining pools that share rewards among members
+explanation: >-
+  The Lightning Network lets users transact off-chain and only record results
+  on the main chain when necessary. Sidechains are separate blockchains
+  running alongside Bitcoin, allowing experimentation with new features
+  without compromising the main blockchain's security.
+reviewed: false

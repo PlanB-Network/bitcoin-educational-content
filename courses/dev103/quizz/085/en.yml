@@ -1,0 +1,10 @@
+question: What does a `Promise` represent?
+answer: A value that will be ready in the future
+wrong_answers:
+- A value that can never change
+- A function that runs immediately
+- A list of callbacks to run in order
+explanation: >-
+  A Promise is a built-in object representing a value that will be ready
+  later. It is created with `new Promise((resolve, reject) => ...)`.
+reviewed: false

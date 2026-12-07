@@ -1,0 +1,11 @@
+question: "What are the steps to run Elements from its source code?"
+answer: "Clone the code, install its dependencies, then build the daemon and client"
+wrong_answers:
+  - "Download a binary, register an API key, then sync with Bitcoin"
+  - "Install the website, enable Tor, then generate a seed"
+  - "Request access from Blockstream, then compile the wallet"
+explanation: >-
+  Elements is open source and hosted on GitHub. To run it, you clone the
+  source code, install any dependencies, and build the daemon and client
+  executables, after which the software can be configured and run.
+reviewed: false

@@ -1,0 +1,11 @@
+question: What does a user need in order to receive a Lightning payment?
+answer: Inbound liquidity, meaning another node has allocated balance to their channel
+wrong_answers:
+- Outbound liquidity in at least two channels
+- An on-chain confirmation of the payment
+- A custodial account with an exchange
+explanation: >-
+  To receive payments, a user needs inbound liquidity, which means another
+  node must allocate part of its balance to the channel. To send, the user
+  needs outbound liquidity.
+reviewed: false

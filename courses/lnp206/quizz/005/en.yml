@@ -1,0 +1,9 @@
+question: "What does this session aim to help you understand?"
+answer: "Breez's mission, products, and ecosystem"
+wrong_answers:
+  - "How to mine a Bitcoin block"
+  - "How to set up a hardware wallet"
+  - "How to run a full Bitcoin node"
+explanation: >-
+  The session introduces Breez: its mission, its products, and its ecosystem.
+reviewed: false

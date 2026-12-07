@@ -1,0 +1,11 @@
+question: What is a symbolic link?
+answer: A tiny file whose contents are another path, which the kernel follows when it is opened
+wrong_answers:
+- A full copy of a file kept in sync with the original
+- A device file that represents a disk
+- A directory that can only contain one file
+explanation: >-
+  Symlinks let the same file appear in several places of the tree without
+  copying its contents. When you open one, the kernel silently follows the
+  path stored inside it and opens the target.
+reviewed: false

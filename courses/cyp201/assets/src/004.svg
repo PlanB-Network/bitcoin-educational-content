@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="544" viewBox="0 0 1280 544" data-also="050">
+  <!-- cyp201 004 (also published as 050): BIP32 master key derivation.
+       Text: only "output" is translated (data-t). Protocol constants and math symbols are drawn as is.
+       BIP32: I = HMAC-SHA512(Key = "Bitcoin seed", Data = S), lower-case s. -->
+  <style>
+    text { font-family: Rubik, sans-serif; font-weight: 900; fill: #FFFFFF; }
+    .k { font-style: italic; }
+    .arrow { stroke: #000000; stroke-width: 5; fill: none; marker-end: url(#head); }
+  </style>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto">
+      <path d="M1 1 L8 5 L1 9" fill="none" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <!-- inputs -->
+  <rect x="137" y="62" width="217" height="68" rx="6" fill="#000000"/>
+  <text id="seed-s" x="245.5" y="105" font-size="26" text-anchor="middle" class="k">s</text>
+  <rect x="926" y="62" width="217" height="68" rx="6" fill="#000000"/>
+  <text id="bitcoin-seed" x="1034.5" y="105" font-size="25" text-anchor="middle" class="k" data-font="keep">“Bitcoin seed”</text>
+  <rect x="446" y="31" width="388" height="130" fill="#000000"/>
+  <text id="hmac" x="640" y="107" font-size="31" text-anchor="middle" data-font="keep">HMAC-SHA512</text>
+  <path class="arrow" d="M355 96 H440"/>
+  <path class="arrow" d="M926 96 H840"/>
+  <path class="arrow" d="M640 161 V254"/>
+  <!-- output -->
+  <rect x="473" y="261" width="334" height="67" rx="5" fill="#FF5C00"/>
+  <text data-t="output" data-w="310" x="640" y="303" font-size="23" text-anchor="middle">output (512 bits)</text>
+  <path class="arrow" d="M640 330 L433 441"/>
+  <path class="arrow" d="M640 330 L848 441"/>
+  <text id="left-half" x="535" y="392" font-size="21" text-anchor="middle" transform="rotate(-28 535 385)" style="fill:#000000" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">:256</text>
+  <text id="right-half" x="745" y="392" font-size="21" text-anchor="middle" transform="rotate(28 745 385)" style="fill:#000000" stroke="#FFFFFF" stroke-width="8" paint-order="stroke">256:</text>
+  <!-- results -->
+  <rect x="255" y="445" width="216" height="68" rx="5" fill="#FF5C00"/>
+  <text id="k-m" x="363" y="489" font-size="26" text-anchor="middle" class="k">k<tspan font-size="17" dy="5">M</tspan></text>
+  <rect x="808" y="445" width="218" height="68" rx="5" fill="#FF5C00"/>
+  <text id="c-m" x="917" y="489" font-size="26" text-anchor="middle" class="k">C<tspan font-size="17" dy="5">M</tspan></text>
+</svg>

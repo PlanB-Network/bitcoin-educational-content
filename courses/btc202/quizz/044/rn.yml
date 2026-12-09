@@ -1,7 +1,7 @@
 question: Ni ubuhinga ubuhe Umbrel ikoresha mu gutandukanya no gucunga ibikorwa vyayo?
 answer: Docker containers
 wrong_answers:
-   - VirtualBox virtual machines
+  - VirtualBox virtual machines
   - Bash scripts
   - Kubernetes clusters
 explanation: |

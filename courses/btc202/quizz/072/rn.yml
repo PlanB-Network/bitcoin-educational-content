@@ -1,7 +1,7 @@
-question:Ni ubuhe buryo bushobora gukoreshwa kugira ngo node yikoreze snapshot ya UTXO set bityo iba ishobora gukoreshwa vuba?
+question: Ni ubuhe buryo bushobora gukoreshwa kugira ngo node yikoreze snapshot ya UTXO set bityo iba ishobora gukoreshwa vuba?
 answer: assumeutxo
 wrong_answers:
- - assumechainstate
+  - assumechainstate
   - txindex
   - notxindex
 explanation: |

@@ -399,7 +399,7 @@ Bitcoin의 두 가지 주요 가치 제안은 통화 주권(발행과 보유를 
 
 
 
-첫 번째 해결책은 Lightning을 기본적으로 사용하지 않고 [아토믹 스왑](https://planb.academy/resources/glossary/atomic-swap)을 내장한 Bitcoin 또는 [Liquid](https://planb.academy/resources/glossary/liquid-network) wallet을 사용하는 것입니다. 예를 들어, Aqua 또는 Bull Bitcoin Wallet 애플리케이션은 이 방법을 사용하여 라이트닝 노드를 직접 운영하지 않고도 자체 보관 상태를 유지하면서 라이트닝 인보이스를 결제할 수 있습니다.
+첫 번째 해결책은 Lightning을 기본적으로 사용하지 않고 [아토믹 스왑](https://planb.academy/resources/glossary/atomic-swap)을 내장한 Bitcoin 또는 [Liquid](https://planb.academy/resources/glossary/liquid-network) wallet을 사용하는 것입니다. 예를 들어, Aqua 또는 BULL Wallet 애플리케이션은 이 방법을 사용하여 라이트닝 노드를 직접 운영하지 않고도 자체 보관 상태를 유지하면서 라이트닝 인보이스를 결제할 수 있습니다.
 
 
 
@@ -415,7 +415,9 @@ Bitcoin의 두 가지 주요 가치 제안은 통화 주권(발행과 보유를 
 
 
 
-이러한 유형의 기능을 제공하는 대부분의 포트폴리오는 스왑의 기술적 부분을 위해 [Boltz](https://boltz.exchange/)에 의존합니다.
+이러한 유형의 기능을 제공하는 대부분의 포트폴리오는 스왑의 기술적 부분을 위해 Boltz에 의존합니다.
+
+> **참고 (2026년 10월):** Boltz는 2026년 8월 3일에 모든 스왑을 중단했으며, 웹사이트는 오프라인 상태입니다. Boltz에 의존하는 지갑은 이 기능을 더 이상 제공하지 않을 수 있습니다.
 
 
 

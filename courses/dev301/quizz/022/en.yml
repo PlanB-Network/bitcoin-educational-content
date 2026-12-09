@@ -1,0 +1,11 @@
+question: What are logic gates built from?
+answer: Combinations of transistors
+wrong_answers:
+- Microcontrollers and firmware
+- Memory cells and buses
+- Graphics shaders
+explanation: >-
+  By combining transistors, it is possible to build small circuits called
+  logic gates that work as logical operators. An AND gate outputs 1 only if
+  both its inputs are 1.
+reviewed: false

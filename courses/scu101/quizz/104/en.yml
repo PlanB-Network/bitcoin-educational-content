@@ -1,0 +1,12 @@
+question: "How do IVPN and Mullvad charge for their service, unlike mainstream VPN providers?"
+answer: "You buy a period of access time once, then return to buy more when it ends"
+wrong_answers:
+  - "You pay a monthly subscription renewed automatically from your bank card"
+  - "You pay per gigabyte of data that goes through their servers"
+  - "You use it for free in exchange for viewing advertisements"
+explanation: >-
+  Both providers sell access time rather than a recurring automatic
+  subscription. You pay once, for example in bitcoin, for the chosen
+  duration, and when it ends you go back to their website to add more time.
+  Your account is identified only by an account number.
+reviewed: false

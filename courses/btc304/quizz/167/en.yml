@@ -1,0 +1,11 @@
+question: How does Spotify for Podcasters make multi-platform publishing easier?
+answer: You upload once and it generates an RSS feed for other platforms
+wrong_answers:
+- It copies the podcast to every platform without any feed
+- It converts the audio podcast into a video automatically
+- It translates each episode into several languages
+explanation: >-
+  Spotify for Podcasters lets you upload your podcast once and generates an
+  RSS feed for the other platforms. This avoids repeating the full upload work
+  for each.
+reviewed: false

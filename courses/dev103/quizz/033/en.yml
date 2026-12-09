@@ -1,0 +1,11 @@
+question: Why is it better for performance to list all properties in the class constructor rather than adding them after creation?
+answer: Engines like V8 run faster when objects keep the same set of properties
+wrong_answers:
+- Properties added later are not visible to methods
+- Adding properties after creation deletes the existing ones
+- The constructor stores properties on disk instead of in memory
+explanation: >-
+  JavaScript engines like V8 optimize objects whose shape stays stable. Adding
+  or removing properties after creation can slow things down, so in bigger
+  programs it is better to declare the shape up front in the constructor.
+reviewed: false

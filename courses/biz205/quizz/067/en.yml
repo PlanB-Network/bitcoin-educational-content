@@ -1,0 +1,11 @@
+question: How often does Bitcoin's halving occur?
+answer: About every four years
+wrong_answers:
+- Every year
+- Every ten years
+- Whenever miners vote for it
+explanation: >-
+  The halving cycle occurs about every four years and affects Bitcoin's
+  supply-demand balance. Historically, post-halving periods have shown notable
+  price gains.
+reviewed: false

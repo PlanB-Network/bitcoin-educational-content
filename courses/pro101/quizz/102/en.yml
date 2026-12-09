@@ -1,0 +1,9 @@
+question: "Which two properties does Joinmarket enhance?"
+answer: "Privacy and fungibility"
+wrong_answers:
+  - "Speed and storage"
+  - "Mining difficulty and block size"
+  - "Scalability and decentralization of mining"
+explanation: >-
+  Joinmarket enhances Bitcoin's privacy and fungibility.
+reviewed: false

@@ -1,0 +1,11 @@
+question: Why is a Telegram channel not recommended for a community?
+answer: It is a one-way broadcast tool where members cannot freely chat
+wrong_answers:
+- It cannot hold more than a few dozen members
+- It cannot display a logo or a description
+- It can only be managed from the desktop app
+explanation: >-
+  A channel works as a broadcast tool for admins: members can only react with
+  emojis or comment in separate threads, which fragments conversations. Since
+  communities need interaction and collaboration, a group is a better fit.
+reviewed: false

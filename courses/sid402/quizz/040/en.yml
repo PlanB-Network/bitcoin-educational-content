@@ -1,0 +1,10 @@
+question: "Why set validatePegin to zero for a standalone chain?"
+answer: "So Elements stops checking a Bitcoin chain for peg-in validation"
+wrong_answers:
+  - "So the chain cannot issue new assets"
+  - "So transactions are no longer blinded"
+  - "So the node stops signing blocks"
+explanation: >-
+  A standalone Elements chain has no link to Bitcoin. Setting validatePegin to
+  zero tells Elements not to validate peg-ins from another blockchain.
+reviewed: false

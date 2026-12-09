@@ -1,0 +1,12 @@
+question: Which king produced the English silver penny around 765, which stayed almost unchanged for 500 years?
+answer: King Offa of Mercia
+wrong_answers:
+- King Alfred of Wessex
+- King William the Conqueror
+- King Henry I of England
+explanation: >-
+  Coinage revived in England with the silver penny of King Offa of Mercia
+  around 765. This currency remained virtually unchanged for 500 years.
+  William the Conqueror and Henry I appear later, in the story of protecting
+  or debasing the penny.
+reviewed: false

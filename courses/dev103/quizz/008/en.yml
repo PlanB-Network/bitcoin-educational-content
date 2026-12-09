@@ -1,0 +1,11 @@
+question: Why is it considered best practice to declare values with `const` unless you plan to change them?
+answer: It prevents the value from being reassigned by mistake, making large programs more predictable
+wrong_answers:
+- It makes the program use less memory than `let`
+- It is required for variables that hold strings
+- It lets the value be changed from any file
+explanation: >-
+  A `const` variable cannot be reassigned, so trying to change it raises a
+  TypeError. In big programs this restriction reduces the chance of changing a
+  value by mistake and makes the program more deterministic.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "In the command issueasset 100 1 false, what does the 1 specify?"
+answer: "The number of reissuance tokens to create"
+wrong_answers:
+  - "The number of blocks to wait before issuing"
+  - "The number of decimal places of the asset"
+  - "The number of nodes allowed to hold the asset"
+explanation: >-
+  issueasset takes the amount to issue, the number of tokens to create (used
+  to reissue more of the asset) and whether the issuance is blinded. Here, 100
+  units are issued with 1 reissuance token, unblinded.
+reviewed: false

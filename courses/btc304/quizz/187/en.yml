@@ -1,0 +1,11 @@
+question: How does Swiss Bitcoin Pay address a merchant's need to pay suppliers?
+answer: It can automatically convert BTC to fiat daily
+wrong_answers:
+- It lends fiat to merchants against their bitcoin
+- It pays suppliers directly in bitcoin
+- It forbids merchants from keeping any bitcoin
+explanation: >-
+  Merchants still need fiat to pay suppliers. Swiss Bitcoin Pay can
+  automatically convert BTC to fiat daily, while letting them keep a
+  percentage in BTC if they wish.
+reviewed: false

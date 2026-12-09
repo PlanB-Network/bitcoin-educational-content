@@ -1,0 +1,12 @@
+question: "Which member of the cypherpunk mailing list reached out to Satoshi Nakamoto and became involved in Bitcoin's development?"
+answer: "Hal Finney"
+wrong_answers:
+  - "Timothy May"
+  - "Julian Assange"
+  - "John Gilmore"
+explanation: >-
+  When Satoshi shared the Bitcoin white paper with the cypherpunk mailing list
+  in 2008, most members showed little interest. Hal Finney reached out to
+  Satoshi, and his involvement proved to be a turning point that led more
+  people to support the project.
+reviewed: false

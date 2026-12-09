@@ -1,0 +1,9 @@
+question: "Qu'est-ce que Bitcoin Wars ?"
+answer: "Une expérience d'apprentissage ludique qui illustre les paiements Lightning en action"
+wrong_answers:
+  - "Une compétition de minage entre pays"
+  - "Un simulateur de trading"
+  - "Un banc d'essai de portefeuilles matériels"
+explanation: >-
+  Bitcoin Wars est décrit comme une expérience d'apprentissage ludique qui illustre les paiements Lightning en action.
+reviewed: false

@@ -1,0 +1,11 @@
+question: Which three primary bottlenecks do miners face, according to the speaker?
+answer: Hardware availability, energy access and capital
+wrong_answers:
+- Software licenses, internet speed and regulation
+- Pool fees, block size and network difficulty
+- Labor costs, cooling and transaction volume
+explanation: >-
+  The speaker names hardware availability, energy access and the capital
+  needed to sustain operations as the three primary bottlenecks. ASIC scarcity
+  during high demand leads to long waits and inflated prices.
+reviewed: false

@@ -1,0 +1,11 @@
+question: What share of global electricity consumption does the lecture attribute to Bitcoin mining?
+answer: Less than 1%
+wrong_answers:
+- About 5%
+- About 10%
+- More than 20%
+explanation: >-
+  The lecture states that Bitcoin mining accounts for less than 1% of global
+  electricity consumption. It adds that mining often taps into unused or
+  renewable energy sources, making it greener than often portrayed.
+reviewed: false

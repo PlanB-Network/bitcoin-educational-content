@@ -1,0 +1,12 @@
+question: What does the course say about switching between a regular group and a supergroup?
+answer: 'It is easily reversible: add a topic to convert, delete all but General to go back'
+wrong_answers:
+- It is permanent once the first topic has been created in the group
+- It can only be done on a computer with the Telegram+ app
+- It requires creating a new group and inviting every member again
+explanation: >-
+  There is no strict rule for when to switch, since it depends on members'
+  needs. The switch is easy in both directions: creating a topic converts the
+  group into a supergroup, and deleting all topics except General returns it
+  to a regular group.
+reviewed: false

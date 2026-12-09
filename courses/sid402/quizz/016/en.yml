@@ -1,0 +1,11 @@
+question: "What does an observing node see instead of the asset ID in someone else's confidential transaction?"
+answer: "An asset commitment"
+wrong_answers:
+  - "The asset's human-readable label"
+  - "The issuer's public key"
+  - "A blank field"
+explanation: >-
+  An outside node using getrawtransaction and decoderawtransaction can see
+  that a transaction occurred. The values appear only as ranges and the asset
+  ID is replaced by an asset commitment.
+reviewed: false

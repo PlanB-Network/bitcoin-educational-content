@@ -1,0 +1,11 @@
+question: "How can E2 be made to see the details of an issuance created by E1?"
+answer: "Import the issuance output address into E2 as a watched address"
+wrong_answers:
+  - "Restart E2 with the same label as E1"
+  - "Ask E1 to reissue the asset"
+  - "Generate 101 blocks on E2"
+explanation: >-
+  Issuance awareness does not spread automatically. You retrieve the issuance
+  transaction on E1, identify the receiving address and import it into E2 with
+  importaddress, after which E2 sees the issuance and its amount if unblinded.
+reviewed: false

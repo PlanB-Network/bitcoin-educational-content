@@ -1,0 +1,11 @@
+question: "How can community members improve the osmu.wiki documentation?"
+answer: "By editing pages and submitting changes through GitHub, which are reviewed"
+wrong_answers:
+  - "By posting corrections in the Discord subscriber area"
+  - "By paying a fee to the OSMU foundation"
+  - "By emailing changes to Skot directly"
+explanation: >-
+  The wiki is open source and integrated with GitHub, so users can edit pages,
+  submit corrections and add information. Submitted changes go through a
+  review process, which keeps quality under control.
+reviewed: false

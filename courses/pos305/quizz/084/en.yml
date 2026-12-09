@@ -1,0 +1,12 @@
+question: "By default, from where can the BTCPay Server store installed on an Umbrel node accept Lightning payments?"
+answer: "The local network, unless the node is exposed to the public"
+wrong_answers:
+  - "Anywhere on the internet, without extra setup"
+  - "Only from other Umbrel nodes"
+  - "Only from wallets hosted on Voltage"
+explanation: >-
+  Following the steps lets you accept Lightning payments to your store on your
+  local network, which also suits a restaurant or business. Connecting the
+  store to a public website requires an advanced step that exposes the Umbrel
+  node to the public.
+reviewed: false

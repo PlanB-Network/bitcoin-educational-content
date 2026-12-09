@@ -1,0 +1,12 @@
+question: "What is the mempool?"
+answer: "A waiting room for transactions that are ready to be added to the blockchain"
+wrong_answers:
+  - "The reserve of bitcoin that has not yet been mined"
+  - "The list of nodes allowed to validate transactions"
+  - "The database of all wallet addresses ever created"
+explanation: >-
+  Once a transaction is broadcast and its validity confirmed by nodes, it
+  enters the mempool, a list of pending transactions much like those on a
+  credit card statement. From there, miners pick transactions to bundle into a
+  new block.
+reviewed: false

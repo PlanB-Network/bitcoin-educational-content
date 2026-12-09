@@ -1,0 +1,11 @@
+question: How could the contents of a clay ball holding small counter-stones be verified?
+answer: By breaking it open and checking that the inner count matched the number on the surface
+wrong_answers:
+- By weighing it against a standard silver shekel
+- By asking the temple scribe who had sealed it to read it aloud
+- By comparing its seal with a copy kept in the palace archives
+explanation: >-
+  The surface of the clay ball carried a seal and a number for the quantity of
+  goods. Inside were small counter-stones. Breaking the ball open validated
+  that the internal count matched the external record.
+reviewed: false

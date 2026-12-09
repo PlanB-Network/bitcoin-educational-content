@@ -1,0 +1,12 @@
+question: What role does Specter Desktop play in the lecture's setup?
+answer: An interface connected to the node for managing keys, addresses and multisig transactions
+wrong_answers:
+- A hardware device that stores the private keys offline
+- A replacement for Bitcoin Core that needs no blockchain
+- A web service that hosts the node in the cloud
+explanation: >-
+  Specter Desktop is installed after the node is running and connects to it.
+  It acts as the interface for managing keys, addresses and transactions, and
+  supports multisig configurations with hardware wallets such as Jade holding
+  the private keys.
+reviewed: false

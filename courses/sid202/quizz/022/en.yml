@@ -1,0 +1,11 @@
+question: "When a third node looks at a confidential transaction's outputs, which value can it actually see?"
+answer: "The transaction fee, which is always unblinded"
+wrong_answers:
+  - "The amount sent to the receiver"
+  - "The change amount returned to the sender"
+  - "The asset type of every output"
+explanation: >-
+  The receiving and change outputs show only blinded ranges and commitments.
+  The fee output is the only one with a visible value, as the fee is always
+  unblinded in Elements.
+reviewed: false

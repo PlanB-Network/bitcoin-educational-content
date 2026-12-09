@@ -1,0 +1,11 @@
+question: What was Hashcash, created by Adam Back, originally designed to do?
+answer: Prevent email spam by requiring proof-of-work
+wrong_answers:
+- Pay merchants anonymously over the internet
+- Store digital gold in a decentralized ledger
+- Encrypt emails between cypherpunks
+explanation: >-
+  Hashcash was designed to fight email spam by requiring a proof-of-work to
+  send messages. It was not widely adopted for this original purpose, but its
+  proof-of-work idea was later adapted by Bitcoin to secure transactions.
+reviewed: false

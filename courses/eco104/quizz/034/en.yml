@@ -1,0 +1,12 @@
+question: "Why does the course describe money as a kind of battery?"
+answer: "Money stores the time and energy spent to obtain it, to be used at a later date"
+wrong_answers:
+  - "Money loses its charge every year and must be replaced"
+  - "Money is produced by power plants owned by central banks"
+  - "Money can only be spent when connected to an electronic network"
+explanation: >-
+  For the average person, money is obtained either by spending time and energy
+  working or by trading goods that someone spent time and energy creating.
+  Money is therefore a store of time and energy, like a battery, and the
+  evolution of money can be seen as a search for the most efficient battery.
+reviewed: false

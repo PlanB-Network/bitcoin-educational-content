@@ -1,0 +1,11 @@
+question: "What is Elements?"
+answer: "An open-source, sidechain-capable blockchain platform built on Bitcoin's codebase"
+wrong_answers:
+  - "A closed-source wallet for storing Liquid assets"
+  - "A mining pool dedicated to sidechains"
+  - "A Lightning Network implementation written by Blockstream"
+explanation: >-
+  Elements is an open-source, sidechain-capable blockchain platform. It
+  extends Bitcoin's codebase with features such as Confidential Transactions
+  and Issued Assets, and can run as a sidechain or a standalone blockchain.
+reviewed: false

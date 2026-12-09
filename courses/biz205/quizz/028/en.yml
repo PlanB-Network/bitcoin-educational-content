@@ -1,0 +1,11 @@
+question: Why is BIP32 described as particularly useful for businesses?
+answer: It derives a tree of keys from a master seed, allowing segmented wallets per client
+wrong_answers:
+- It lets several companies share one private key safely
+- It removes transaction fees for business payments
+- It lets a business reverse payments sent by mistake
+explanation: >-
+  BIP32 creates a hierarchical tree of keys from a master seed, with unlimited
+  depth. A business can therefore segment wallets for different clients
+  without generating and backing up new independent keys each time.
+reviewed: false

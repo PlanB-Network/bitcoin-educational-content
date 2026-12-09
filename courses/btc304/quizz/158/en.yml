@@ -1,0 +1,10 @@
+question: What can you do later with the WordPress site once it is running?
+answer: Buy your own domain name or host it on your own server
+wrong_answers:
+- Turn it into a Telegram group for members
+- Merge it with other communities' sites
+- Convert it into a paid subscription service
+explanation: >-
+  The free site is a starting point. Later, you can purchase your own domain
+  name or even host the site on your own server.
+reviewed: false

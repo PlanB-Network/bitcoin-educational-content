@@ -1,0 +1,12 @@
+question: How did the Greeks improve on the punched blobs of metal used as early coins?
+answer: They made round coins hammered by hand on both sides
+wrong_answers:
+- They cast coins in molds with a square hole
+- They struck coins with a screw press
+- They printed values on thin sheets of metal
+explanation: >-
+  The first coins were blobs of electrum, then gold and silver, marked with a
+  punch. The Greeks refined this by taking a smooth, flat piece of metal and
+  hammering it by hand with an engraved design. Screw presses came only at the
+  end of the Middle Ages.
+reviewed: false

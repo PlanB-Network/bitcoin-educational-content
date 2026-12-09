@@ -3,7 +3,7 @@ answer: Enterprise VPNs are more expensive and complex, while consumer VPNs are 
 wrong_answers:
   - Enterprise VPNs are usually more secure than consumer VPNs, which are always more expensive.
   - Consumer VPNs are always more expensive than enterprise VPNs due to the economic scale that the latter can access.
-  - Due to their more exigent target audience, enterprise VPNs always encrypt data, while consumer VPNs don't.
+  - Due to their more demanding target audience, enterprise VPNs always encrypt data, while consumer VPNs don't.
 explanation: |
   Enterprise VPNs are designed for businesses and are
   typically more expensive and complex to set up and manage.

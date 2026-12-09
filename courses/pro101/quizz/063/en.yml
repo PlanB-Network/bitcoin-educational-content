@@ -1,0 +1,12 @@
+question: Why was the Bitcoin Development Kit (BDK) created?
+answer: All wallets share similar functions, so rewriting wallet logic each time is inefficient
+wrong_answers:
+- Bitcoin Core does not support wallets at all
+- Wallets needed a custodial service to hold keys
+- Rust was the only language able to sign transactions
+explanation: >-
+  Every wallet receives, sends and displays a balance, and acts as a keychain
+  that monitors the chain and builds transactions. Since this logic is shared,
+  BDK provides it as a library built on Rust Bitcoin, with bindings for
+  Kotlin, Swift and Python.
+reviewed: false

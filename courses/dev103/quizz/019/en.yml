@@ -1,0 +1,11 @@
+question: Why would a program start with `let winner = null`?
+answer: To say that a value is expected later but is not ready yet
+wrong_answers:
+- To delete the variable `winner` from memory
+- To make `winner` a constant that cannot change
+- To make `winner` an empty array
+explanation: >-
+  `null` is useful when you want to express that there should be something
+  there later, but right now it is empty. The variable is declared with `let`
+  so that it can later be reassigned, for example to `"Alice"`.
+reviewed: false

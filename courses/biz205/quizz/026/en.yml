@@ -1,0 +1,12 @@
+question: How did the 2013 Android SecureRandom bug allow attackers to steal bitcoin?
+answer: Weak nonces in signatures let attackers recover the private keys
+wrong_answers:
+- It exposed the wallet's seed phrase in the phone's logs
+- It sent transactions to addresses controlled by the attacker
+- It disabled the wallet's PIN, giving access to anyone
+explanation: >-
+  The bug in Android's SecureRandom function produced weak nonces when signing
+  transactions. Attackers could recover private keys from those signatures in
+  wallets such as Bitcoin Wallet and Mycelium, showing how poor randomness can
+  compromise keys even after they were generated safely.
+reviewed: false

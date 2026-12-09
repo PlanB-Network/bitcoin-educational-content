@@ -1,0 +1,12 @@
+question: "Why must Bob's node sync with the universe before receiving an asset Alice minted?"
+answer: "Alice's node has the genesis and proof data from minting, Bob's node does not"
+wrong_answers:
+  - "Bob's node must buy the asset from the universe first"
+  - "The universe needs to approve Bob as a new holder"
+  - "Bob's node must mint an empty copy of the asset first"
+explanation: >-
+  When Alice mints assets, her node automatically holds all asset information,
+  including the genesis transaction data and proofs. Bob's node must acquire
+  this information through universe synchronization before it can take part in
+  transfers.
+reviewed: false

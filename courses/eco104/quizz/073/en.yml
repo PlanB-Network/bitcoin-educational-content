@@ -1,0 +1,11 @@
+question: "Besides contributing to the network, what personal benefit does running your own node provide?"
+answer: "It lets you verify your own transactions and balances, minimising trust and improving privacy"
+wrong_answers:
+  - "It earns you newly created bitcoin for every block you verify"
+  - "It allows you to reverse transactions sent by mistake"
+  - "It removes the need to back up your seed phrase"
+explanation: >-
+  Running a node lets you verify the blockchain and have a say in new updates.
+  It also minimises trust and enhances privacy, because you can verify your
+  own transactions and balances yourself instead of relying on a third party.
+reviewed: false

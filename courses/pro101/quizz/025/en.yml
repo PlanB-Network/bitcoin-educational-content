@@ -1,0 +1,12 @@
+question: What fundamentally distinguishes security from reliability, according to the lecture?
+answer: Security deals with intentional attacks, while reliability deals with random failures
+wrong_answers:
+- Security deals with hardware, while reliability deals with software
+- Security uses statistics, while reliability uses cryptography
+- Security is about speed, while reliability is about cost
+explanation: >-
+  Reliability engineering addresses the likelihood of failures due to random
+  events, often with statistical methods. Security must consider deliberate
+  and intelligent attacks, which requires a multi-layered strategy called
+  defense in depth.
+reviewed: false

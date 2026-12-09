@@ -1,0 +1,11 @@
+question: "A node receives 0.1 of a reissuance token. What can it do?"
+answer: "Reissue any amount of the associated asset"
+wrong_answers:
+  - "Reissue at most 10 percent of the supply"
+  - "Nothing until it holds a full token"
+  - "Only destroy amounts of the asset"
+explanation: >-
+  Reissuance tokens can be subdivided like any asset, and any fractional
+  amount grants reissuance capabilities. A node holding 0.1 of the token has
+  full authority to reissue the asset.
+reviewed: false

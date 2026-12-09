@@ -1,0 +1,11 @@
+question: What pro tip does the course give when configuring a bot's moderation features?
+answer: Avoid over-restricting the conversation
+wrong_answers:
+- Turn on every available feature right away
+- Let the bot handle moderation without human admins
+- Restrict posting to admins during the first month
+explanation: >-
+  The bot offers countless features to secure the group. The course still
+  warns not to over-restrict conversation, since a community needs members to
+  talk freely.
+reviewed: false

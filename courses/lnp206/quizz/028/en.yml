@@ -1,0 +1,9 @@
+question: "Which SDK-related task is part of the mission?"
+answer: "Implementing the missing SDK methods"
+wrong_answers:
+  - "Removing all SDK methods"
+  - "Renaming the SDK"
+  - "Translating the SDK documentation"
+explanation: >-
+  The mission list starts with implementing the missing SDK methods, then completing payment flows, adding error handling and testing.
+reviewed: false

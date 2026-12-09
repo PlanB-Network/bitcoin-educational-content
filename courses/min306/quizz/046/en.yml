@@ -1,0 +1,11 @@
+question: "Which tool is used to remove a solder bridge between adjacent pins?"
+answer: "Desoldering wick, a copper braid that absorbs solder when heated"
+wrong_answers:
+  - "Electrical tape placed between the pins"
+  - "A stencil pressed onto the pins"
+  - "A second layer of solder paste"
+explanation: >-
+  Desoldering wick absorbs excess solder when heated and drawn across the
+  bridged pins. A PCB holder or articulated clamp keeps the component steady,
+  and several passes may be needed.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "What is underclocking an ASIC?"
+answer: "Reducing the clock frequency of its chips below their nominal frequency"
+wrong_answers:
+  - "Increasing the clock frequency to raise the hashrate"
+  - "Replacing its chips with newer, more efficient ones"
+  - "Running it only at night, when electricity is cheaper"
+explanation: >-
+  Underclocking reduces the clock frequency of an integrated circuit below its
+  nominal frequency, whereas overclocking increases it to raise the hashrate.
+  Braiins OS+ supports both, as well as autotuning.
+reviewed: false

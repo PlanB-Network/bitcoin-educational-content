@@ -1,0 +1,12 @@
+question: "In a simple payment, one output is exactly 70,000 sats and the other is 22,962 sats. What does the round amount heuristic suggest?"
+answer: "The round output is likely the payment and the other output the change"
+wrong_answers:
+  - "The round output is likely the change returned to the sender"
+  - "Both outputs likely belong to the recipient of the payment"
+  - "The transaction is likely a consolidation of the sender's UTXOs"
+explanation: >-
+  The round amount heuristic suggests that the UTXO with a round amount in BTC
+  units is most likely the payment, so by elimination the other output is the
+  change. In the exercise, this agreed with the script type heuristic, even
+  though the largest output heuristic pointed the other way.
+reviewed: false

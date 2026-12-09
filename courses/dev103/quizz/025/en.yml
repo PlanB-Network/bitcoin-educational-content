@@ -1,0 +1,11 @@
+question: What is the main purpose of functions?
+answer: To group code under a name so it can be reused whenever needed
+wrong_answers:
+- To store a list of values
+- To make a variable constant
+- To comment out code that should not run
+explanation: >-
+  As programs grow you often want to reuse pieces of code. Functions group
+  code together, give it a name, and let you run it whenever you want by
+  calling it.
+reviewed: false

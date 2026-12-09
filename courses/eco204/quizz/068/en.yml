@@ -1,0 +1,9 @@
+question: "What do the banknotes in the collection come from?"
+answer: "Historical hyperinflations"
+wrong_answers:
+  - "Ancient Roman coinage"
+  - "Modern central bank digital currencies"
+  - "Bitcoin-backed tokens"
+explanation: >-
+  The image shows banknotes from historical hyperinflations.
+reviewed: false

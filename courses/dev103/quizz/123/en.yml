@@ -1,0 +1,10 @@
+question: How do you load the Promise-based version of the `fs` API?
+answer: '`const fs = require("fs").promises`'
+wrong_answers:
+- '`const fs = require("fs-promise")`'
+- '`const fs = await require("fs")`'
+- '`const fs = require("fs").sync`'
+explanation: >-
+  The Promise-based API is available as the `promises` property of the `fs`
+  module. It works with `.then()` and with `async/await`.
+reviewed: false

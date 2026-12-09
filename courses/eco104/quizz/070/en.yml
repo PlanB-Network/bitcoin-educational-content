@@ -1,0 +1,13 @@
+question: "Why does the course compare Bitcoin's base layer to a container ship rather than a store checkout?"
+answer: "It is meant for less frequent, high-value settlement rather than many small, fast payments"
+wrong_answers:
+  - "It is slower than every other payment system in existence"
+  - "It can only be used to buy physical goods shipped abroad"
+  - "It charges fees based on the weight of the transaction"
+explanation: >-
+  A container ship handles infrequent bulk transactions, while a checkout
+  handles many small, frequent ones. Bitcoin's base layer offers trustless,
+  permissionless transactions with final settlement, like a layer one system,
+  while speed and convenience for small payments are provided by layers built
+  on top.
+reviewed: false

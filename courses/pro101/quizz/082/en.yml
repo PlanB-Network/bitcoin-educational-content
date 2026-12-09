@@ -1,0 +1,11 @@
+question: What service do Liquidity Service Providers (LSPs) offer Lightning users?
+answer: Help managing channel liquidity, often for a fee
+wrong_answers:
+- Mining blocks for Lightning users
+- Holding users' seed phrases as backups
+- Converting bitcoin into fiat currency
+explanation: >-
+  Channels can become unbalanced, with funds concentrated on one side, and
+  routing needs good connectivity. LSPs help users manage liquidity, often for
+  a fee, so that their channels keep working smoothly.
+reviewed: false

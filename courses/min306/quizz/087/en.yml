@@ -1,0 +1,11 @@
+question: "What happens if you connect two fans to the two fan headers of a Bitaxe?"
+answer: "The firmware gets conflicting RPM signals, since there is only one fan controller"
+wrong_answers:
+  - "Both fans are controlled independently at full precision"
+  - "The device refuses to boot"
+  - "The ASIC frequency doubles automatically"
+explanation: >-
+  The Bitaxe has two fan headers but only one fan controller. Two fans will
+  work but may cause unpredictable fan control because the firmware receives
+  conflicting RPM signals.
+reviewed: false

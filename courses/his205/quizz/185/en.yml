@@ -1,0 +1,12 @@
+question: Why is Stockholms Banco, founded by Johan Palmstruch in 1657, considered the birth of fractional reserve banking?
+answer: It was authorized to lend more than its metal reserves
+wrong_answers:
+- It was the first bank to issue coins stamped by the king
+- It was the first bank to pay interest on deposits
+- It was the first bank to hold only government debt
+explanation: >-
+  Stockholms Banco was allowed to lend beyond the metal it held in reserve,
+  which is the principle of fractional reserve banking. Excessive banknote
+  issuance led to panic and a run on the bank in 1663. Sweden then founded the
+  Riksens Ständers Bank in 1668.
+reviewed: false

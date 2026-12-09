@@ -1,0 +1,11 @@
+question: "What must be changed on a miner to make it mine on your home pool?"
+answer: "Its pool address, replaced with the local IP address and the pool's port"
+wrong_answers:
+  - "Its firmware, replaced with the Umbrel firmware"
+  - "Its Bitcoin address, replaced with Umbrel's address"
+  - "Its frequency, lowered to match the pool's speed"
+explanation: >-
+  Connecting a miner means pointing its pool settings to your local
+  infrastructure using the local IP and the port assigned during installation.
+  This redirects its work from external pools to your own pool.
+reviewed: false

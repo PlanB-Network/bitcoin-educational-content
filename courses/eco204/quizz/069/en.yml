@@ -1,0 +1,9 @@
+question: "Roughly how many banknotes does the grid in the chapter show?"
+answer: "About forty"
+wrong_answers:
+  - "About five"
+  - "About four hundred"
+  - "About four thousand"
+explanation: >-
+  The grid shows about forty banknotes from historical hyperinflations.
+reviewed: false

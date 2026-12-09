@@ -1,0 +1,11 @@
+question: What does the course suggest as a good starting point for designing a logo?
+answer: Incorporating a landmark or symbol of your city
+wrong_answers:
+- Using the official Bitcoin logo with no changes
+- Copying the logo of the country's largest community
+- Choosing abstract shapes with no local reference
+explanation: >-
+  A landmark or city symbol makes the logo instantly local: the Eiffel Tower
+  in Paris, the citadel in Lille, Big Ben in London. French examples include
+  Notre-Dame-de-la-Garde in Marseille and the ermine in Saint-Malo.
+reviewed: false

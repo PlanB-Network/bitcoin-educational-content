@@ -1,0 +1,11 @@
+question: How does the lecture's parser recognize a coinbase transaction's input?
+answer: Its previous output txid is all zeros and its index is 0xFFFFFFFF
+wrong_answers:
+- Its signature script is empty
+- Its value is exactly the block subsidy
+- It is the last transaction in the block
+explanation: >-
+  A coinbase transaction is the first transaction in a block and claims the
+  block reward, so it spends no real previous output. In the parser, its
+  outpoint is identified by a txid of all zeros and a vout of 0xFFFFFFFF.
+reviewed: false

@@ -1,0 +1,11 @@
+question: What does remote (inbound) liquidity determine for a Lightning user?
+answer: How much bitcoin the user can receive through their channels
+wrong_answers:
+- How much bitcoin the user can send
+- How many channels the user can open
+- How much the user earns from routing
+explanation: >-
+  Local, or outbound, liquidity is what a user can send from their channels.
+  Remote, or inbound, liquidity is what they can receive, which is equally
+  important so that others can pay them.
+reviewed: false

@@ -1,0 +1,12 @@
+question: In Lyn Alden's Broken Money, what is money fundamentally?
+answer: An accounting register, or ledger
+wrong_answers:
+- A commodity valued for its industrial use
+- A debt owed by the state to its citizens
+- A token valued for its metal content
+explanation: >-
+  Alden writes that money is fundamentally an accounting register. Commodity
+  money is a register governed by nature, bank money one governed by
+  nation-states, and open-source money one governed by its users. This ledger
+  view unifies credit and commodity theories.
+reviewed: false

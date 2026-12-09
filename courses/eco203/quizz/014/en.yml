@@ -1,9 +1,9 @@
-question: How is Say's Law articulated according to Jean-Baptiste Say and Bastiat?
-answer: Goods and services are exchanged for goods and services
+question: How did Jean-Baptiste Say sum up the idea behind Say's Law?
+answer: Once the exchanges are over, products have been paid for with products
 wrong_answers:
   - Supply creates its own demand
   - The more goods are produced, the more they are consumed
   - Demand determines supply
 explanation: |
-  Say's Law states that the production of goods enables mutual exchanges, thus valuing the market economy.
+  Say writes that money only serves for a moment: in the end, products are paid for with products, so production opens outlets for other products.
 reviewed: false

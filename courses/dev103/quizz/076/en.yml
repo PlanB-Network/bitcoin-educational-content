@@ -1,0 +1,11 @@
+question: Which method returns both the keys and the values of an object, ready to loop over?
+answer: '`Object.entries()`'
+wrong_answers:
+- '`Object.keys()`'
+- '`Object.values()`'
+- '`Object.iterator()`'
+explanation: >-
+  `Object.keys()` returns the keys and `Object.values()` returns the values.
+  `Object.entries()` returns key-value pairs, which you can destructure in a
+  loop like `for (const [key, value] of entries)`.
+reviewed: false

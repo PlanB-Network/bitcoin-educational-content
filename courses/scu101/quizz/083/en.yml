@@ -1,0 +1,12 @@
+question: "What does end-to-end encryption mean for a ProtonMail user?"
+answer: "Only the sender and the recipient can read the content of the emails"
+wrong_answers:
+  - "Only ProtonMail staff can read emails, to filter out spam"
+  - "Emails are encrypted only while they travel between servers"
+  - "Emails are encrypted only when the user activates a paid option"
+explanation: >-
+  With end-to-end encryption, only the sender and the recipient can read the
+  content of the emails; in theory, even ProtonMail cannot access them. This
+  encryption is applied automatically, so the user needs no specific technical
+  skills to benefit from it.
+reviewed: false

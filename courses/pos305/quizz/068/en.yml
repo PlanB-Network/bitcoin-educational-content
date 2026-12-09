@@ -1,0 +1,11 @@
+question: "Why should a crowdfund stay non-public while it is being built?"
+answer: "To test it and check the theme before the outside world can see it"
+wrong_answers:
+  - "Because public crowdfunds cannot be edited"
+  - "Because perks are deleted when it goes public"
+  - "Because public crowdfunds require a hot wallet"
+explanation: >-
+  The Make Crowdfund Public toggle makes the crowdfund visible to the outside
+  world. Keeping it off while building lets the owner test it and check that
+  the theme is applied correctly.
+reviewed: false

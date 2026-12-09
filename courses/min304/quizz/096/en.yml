@@ -1,0 +1,11 @@
+question: "Only four spare screws are left to attach the two 140mm grilles. What does the guide suggest?"
+answer: "Use two screws per grille in opposite corners, or buy similar screws at a hardware store"
+wrong_answers:
+  - "Leave the grilles off, since they are only decorative"
+  - "Glue the grilles onto the fans with the white glue from the power supply"
+  - "Take two screws back from the power supply case"
+explanation: >-
+  The grilles are attached with the screws left over from the power supply fan
+  box. There are only four, but two per grille in opposite corners is enough,
+  and similar screws can be found in a hardware store if needed.
+reviewed: false

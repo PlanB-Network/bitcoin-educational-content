@@ -1,0 +1,12 @@
+question: What is the difference between money and currency in English, according to the chapter?
+answer: Money is the broad concept, while currency is a specific national unit in common use
+wrong_answers:
+- Money means coins, while currency means banknotes
+- Money is issued by banks, while currency is issued by states
+- Money means foreign units, while currency means domestic ones
+explanation: >-
+  In English, money refers to the broad concept of a medium of exchange.
+  Currency refers to the specific system of money in use, particularly for a
+  country. French monnaie covers both meanings, which causes confusion in
+  translation.
+reviewed: false

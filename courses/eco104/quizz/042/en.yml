@@ -1,0 +1,12 @@
+question: "What was the Nixon Shock?"
+answer: "The moment the US stopped allowing dollars to be redeemed for gold"
+wrong_answers:
+  - "The creation of the first central bank digital currency"
+  - "The agreement at Bretton Woods to peg currencies to the dollar"
+  - "The first time a government printed paper money"
+explanation: >-
+  In the late 1960s and early 1970s, the US expanded its money supply to fund
+  the war in Vietnam. France demanded its gold back, causing a rush for gold,
+  and since the US had printed far more dollars than it had gold, it dropped
+  the peg. From then on, dollars could no longer be redeemed for gold.
+reviewed: false

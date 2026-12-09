@@ -1,0 +1,11 @@
+question: What role do watchtowers play in the Lightning Network?
+answer: They monitor the blockchain for old channel states and publish penalty transactions
+wrong_answers:
+- They route payments for users who are offline
+- They provide inbound liquidity to new users
+- They store users' seed phrases
+explanation: >-
+  Watchtowers are third parties that watch the blockchain for old channel
+  states being broadcast. If a breach is detected, they publish penalty
+  transactions, which deters misbehavior but raises privacy concerns.
+reviewed: false

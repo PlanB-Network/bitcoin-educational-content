@@ -1,0 +1,11 @@
+question: "Which problem of proof-of-work block production do Signed Blocks remove?"
+answer: "The large block time variance caused by its random Poisson distribution"
+wrong_answers:
+  - "The need for nodes to store the full blockchain"
+  - "The need for transaction signatures"
+  - "The ability to issue new assets"
+explanation: >-
+  Proof-of-work block times vary widely because mining follows a random
+  Poisson distribution. Elements uses a Strong Federation of Block Signers who
+  create blocks in a reliable and timely manner, removing this latency.
+reviewed: false

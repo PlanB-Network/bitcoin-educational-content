@@ -1,0 +1,10 @@
+question: What is the value of `6 | 3`?
+answer: '7'
+wrong_answers:
+- '2'
+- '9'
+- '5'
+explanation: >-
+  Bitwise OR sets to 1 every bit that is 1 in either number. 6 is `00000110`
+  and 3 is `00000011`, so the result is `00000111`, which is 7.
+reviewed: false

@@ -1,0 +1,10 @@
+question: What do `Math.floor(4.9)` and `Math.ceil(4.1)` return?
+answer: 4 and 5
+wrong_answers:
+- 5 and 4
+- 4 and 4
+- 5 and 5
+explanation: >-
+  `Math.floor` rounds down to the nearest integer and `Math.ceil` rounds up to
+  the nearest integer. So 4.9 goes down to 4 and 4.1 goes up to 5.
+reviewed: false

@@ -1,0 +1,12 @@
+question: Why did the term open source gain prominence in the late 1990s?
+answer: It was a more commercially palatable alternative to free software
+wrong_answers:
+- It was required by the new software copyright laws
+- It referred only to software written by governments
+- It replaced the GPL as the only accepted license
+explanation: >-
+  By the late 1990s, open source was adopted as a more commercially palatable
+  term than free software. Together with milestones like Netscape releasing
+  the Mozilla source code, this led to the Open Source Initiative and
+  highlighted the practical benefits of open-source software.
+reviewed: false

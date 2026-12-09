@@ -1,0 +1,11 @@
+question: With `const age = 30`, what does `` `Next year I will be ${age + 1}` `` produce?
+answer: '`Next year I will be 31`'
+wrong_answers:
+- '`Next year I will be ${age + 1}`'
+- '`Next year I will be 301`'
+- '`Next year I will be age + 1`'
+explanation: >-
+  Strings declared with backticks support interpolation: any expression inside
+  `${...}` is evaluated and inserted into the string. Here `age + 1` is
+  computed as 31.
+reviewed: false

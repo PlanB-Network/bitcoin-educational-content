@@ -1,0 +1,11 @@
+question: "Which browser is recommended for the Bitaxe web installer?"
+answer: "Chrome"
+wrong_answers:
+  - "Firefox"
+  - "Brave"
+  - "Safari"
+explanation: >-
+  The installer relies on the Web Serial API to talk to the device over USB.
+  Chrome provides full support, while the chapter states that Brave and
+  Firefox lack the necessary support.
+reviewed: false

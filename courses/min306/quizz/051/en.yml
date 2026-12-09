@@ -1,0 +1,11 @@
+question: "AxeOS shows an ASIC voltage of exactly 1.2 volts and a power draw below 3 watts. What does this suggest?"
+answer: "A soldering problem on the ASIC or a failed ASIC"
+wrong_answers:
+  - "A faulty buck converter U9"
+  - "A wrong pool address in the settings"
+  - "A fan connected to the wrong header"
+explanation: >-
+  With 1.2 volts measured, power reaches the chip location, but the chip
+  itself is not working. This combination points to an ASIC soldering problem
+  or a dead ASIC, and a physical inspection of the die can reveal cracks.
+reviewed: false

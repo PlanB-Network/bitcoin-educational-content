@@ -1,0 +1,11 @@
+question: If a presentation is planned, when should chairs be brought in?
+answer: Just before the talk, keeping a standing layout for the rest of the evening
+wrong_answers:
+- At the very start, so everyone stays seated all evening
+- After the talk, so people can rest while chatting
+- Never, since talks should always be given standing
+explanation: >-
+  The standing layout favors interactions for most of the evening. Bringing
+  chairs in just before the presentation lets people sit and focus during the
+  talk only.
+reviewed: false

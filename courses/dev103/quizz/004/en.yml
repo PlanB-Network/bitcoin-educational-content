@@ -1,0 +1,11 @@
+question: What does `console.log(16, 8, 1993)` print?
+answer: '`16 8 1993`'
+wrong_answers:
+- '`16,8,1993`'
+- '`[16, 8, 1993]`'
+- '`2017`'
+explanation: >-
+  `console.log` prints whatever arguments you pass to it inside the round
+  brackets. When several arguments are passed, it prints them one after the
+  other separated by spaces, so the output is `16 8 1993`.
+reviewed: false

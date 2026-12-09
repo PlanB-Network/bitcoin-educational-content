@@ -1,0 +1,10 @@
+question: What does a type tell you in JavaScript?
+answer: What kind of data a value is
+wrong_answers:
+- How much memory a variable uses
+- Which file a value comes from
+- How many times a value can be changed
+explanation: >-
+  A type describes the kind of data a value is. The basic types introduced are
+  numbers, strings and booleans, each with its own operations.
+reviewed: false

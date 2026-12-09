@@ -1,0 +1,9 @@
+question: "Depuis quelle section de la plateforme Plan ₿ Academy la collection est-elle aussi accessible ?"
+answer: "La section Ressources"
+wrong_answers:
+  - "La section Événements"
+  - "La section Cours"
+  - "La section Professeurs"
+explanation: >-
+  La collection est aussi accessible depuis la section Ressources de la plateforme Plan ₿ Academy.
+reviewed: false

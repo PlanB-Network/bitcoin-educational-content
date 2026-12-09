@@ -1,0 +1,9 @@
+question: "Que faites-vous juste après avoir cloné le dépôt ?"
+answer: "Installer les dépendances"
+wrong_answers:
+  - "Supprimer le SDK"
+  - "Publier une version"
+  - "Ouvrir un canal Lightning"
+explanation: >-
+  Après le clonage du dépôt, la liste continue avec l'installation des dépendances, la configuration de l'environnement de développement et la vérification de la configuration du SDK.
+reviewed: false

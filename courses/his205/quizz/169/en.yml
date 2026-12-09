@@ -1,0 +1,11 @@
+question: Which French word derives from the Roman solidus?
+answer: Sou
+wrong_answers:
+- Denier
+- Livre
+- Franc
+explanation: >-
+  The solidus survived in Byzantium until the 11th century. In the West, its
+  memory persists in the French word sou, derived from solidus. The chapter
+  calls it a linguistic testimony to a lost monetary grandeur.
+reviewed: false

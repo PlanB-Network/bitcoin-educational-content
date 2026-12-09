@@ -1,0 +1,12 @@
+question: "Which parameter sets the network interfaces on which TAPD accepts REST API connections?"
+answer: "restlisten"
+wrong_answers:
+  - "rpcbind"
+  - "universe.federation"
+  - "tlsextraip"
+explanation: >-
+  Working with universes through the API requires configuring the TAPD REST
+  interface. The restlisten parameter specifies which network interfaces
+  accept API connections, with macaroons for permissions and TLS for
+  encryption.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "Why does the tutorial see Proton's subscription business model as reassuring?"
+answer: "It suggests the company is funded without needing to exploit its users' data"
+wrong_answers:
+  - "It guarantees that the free version has no storage limits"
+  - "It allows Proton to avoid Swiss data protection laws"
+  - "It means every account is audited by independent experts"
+explanation: >-
+  Proton finances itself through paid subscriptions, which indicates that it
+  does not need to make money from its users' personal data. An entirely free
+  service raises the question of whether users' data is being used for profit,
+  which is why a paid model is seen as preferable.
+reviewed: false

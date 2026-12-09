@@ -1,0 +1,9 @@
+question: "Comment le SDK est-il exploré dans cette session ?"
+answer: "À travers des exemples de code en direct"
+wrong_answers:
+  - "Uniquement avec un diaporama"
+  - "Par un examen écrit"
+  - "Par un enregistrement vidéo"
+explanation: >-
+  La session est une plongée approfondie dans le SDK à travers des exemples de code en direct.
+reviewed: false

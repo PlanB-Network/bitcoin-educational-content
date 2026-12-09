@@ -1,0 +1,11 @@
+question: "What was Tether's USDt mainly used for at the beginning?"
+answer: "Moving funds between exchanges without converting back to fiat currency"
+wrong_answers:
+  - "Paying salaries in countries with high inflation"
+  - "Buying gold stored in Swiss vaults"
+  - "Funding the development of the Lightning Network"
+explanation: >-
+  Initially, traders used Tether to move funds between exchanges without
+  needing to convert to fiat currency. As more people adopted it, it gained
+  its own momentum and became the most widely used stablecoin in the world.
+reviewed: false

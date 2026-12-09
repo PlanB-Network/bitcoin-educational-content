@@ -1,0 +1,11 @@
+question: "Why does the tutorial start the nodes with evbparams set to dynafed:0:::?"
+answer: "To disable Dynamic Federations, which would complicate block creation"
+wrong_answers:
+  - "To enable proof-of-work mining"
+  - "To allow peg-ins from Bitcoin"
+  - "To raise the maximum block size"
+explanation: >-
+  The evbparams parameter set to dynafed:0::: disables Dynamic Federations for
+  the tutorial. Both nodes must be started with identical parameters so they
+  share the same consensus rules.
+reviewed: false

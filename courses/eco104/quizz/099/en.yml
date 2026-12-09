@@ -1,0 +1,12 @@
+question: "How does the daily volume of USDt compare with Visa and Mastercard, according to the course?"
+answer: "About 50% more US dollars move daily on USDt than on Visa and Mastercard combined"
+wrong_answers:
+  - "USDt moves about one tenth of the volume of Visa alone"
+  - "USDt moves exactly the same volume as Mastercard"
+  - "USDt moves more than Visa but less than Mastercard"
+explanation: >-
+  Tether processes over $30 billion daily, while Mastercard and Visa process
+  on average $8.1 billion and $12 billion per day. This means roughly 50% more
+  US dollars are transacted daily on USDt than on Visa and Mastercard
+  combined.
+reviewed: false

@@ -5,5 +5,5 @@ wrong_answers:
   - toronly=1
   - net=tor
 explanation: |
-  The onlynet=onion option restricts all outgoing connections to the Tor network, while listenonion=1 only lets you listen in on incoming Tor connections.
+  The onlynet=onion option restricts all outgoing connections to the Tor network, while listenonion=1 only lets you accept incoming Tor connections.
 reviewed: true

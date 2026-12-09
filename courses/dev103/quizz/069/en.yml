@@ -1,0 +1,11 @@
+question: What does `Math.pow(2, 3)` return?
+answer: '8'
+wrong_answers:
+- '6'
+- '9'
+- '5'
+explanation: >-
+  `Math.pow(a, b)` gives `a` to the power of `b`, so 2 to the power of 3 is 2
+  × 2 × 2 = 8. `Math.sqrt(n)` is the related method that gives the square
+  root.
+reviewed: false

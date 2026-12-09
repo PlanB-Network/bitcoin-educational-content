@@ -1,0 +1,11 @@
+question: What does `await wait(2000)` do inside an async function?
+answer: It pauses that function until the promise resolves after 2 seconds, then continues
+wrong_answers:
+- It blocks the whole computer for 2 seconds
+- It runs the rest of the function first, then waits
+- It cancels the function if it takes more than 2 seconds
+explanation: >-
+  You can think of `await` as "pause here until the promise is done, then
+  continue". The `wait` function returns a Promise resolved by `setTimeout`,
+  so the next line runs after 2 seconds.
+reviewed: false

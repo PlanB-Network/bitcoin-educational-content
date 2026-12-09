@@ -1,0 +1,11 @@
+question: "Why does the guide replace the original Antminer software with BraiinsOS+?"
+answer: "The original software is limited, while BraiinsOS+ offers more features such as changing the machine's power"
+wrong_answers:
+  - "The original software cannot connect to a mining pool"
+  - "BraiinsOS+ is required for the S9 to accept a Wi-Fi bridge"
+  - "BraiinsOS+ removes the need for a mining pool account"
+explanation: >-
+  The software installed by Bitmain is limited in functionality. BraiinsOS+,
+  developed by the first Bitcoin mining pool, offers more features, notably
+  the ability to modify the machine's power, which this project needs.
+reviewed: false

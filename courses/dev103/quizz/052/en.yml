@@ -1,0 +1,10 @@
+question: In `function logAll(...items)`, what does `items` contain when you call `logAll(1, 2, 3)`?
+answer: The array `[1, 2, 3]`
+wrong_answers:
+- Only the first argument, 1
+- The sum of the arguments, 6
+- Only the last argument, 3
+explanation: >-
+  Writing `...` before a parameter gathers all the arguments passed into an
+  array. This is useful when a function takes a flexible number of arguments.
+reviewed: false

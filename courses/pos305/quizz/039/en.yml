@@ -1,0 +1,12 @@
+question: "What happens to the private keys when BTCPay Server creates a new watch-only wallet?"
+answer: "They are shown once as a seed phrase, then wiped from the server after the user confirms the backup"
+wrong_answers:
+  - "They are kept encrypted on the server for future signing"
+  - "They are sent to the BTCPay Server Foundation for safekeeping"
+  - "They are never generated, since only an xpub is created"
+explanation: >-
+  For a watch-only wallet, BTCPay Server generates the keys once and displays
+  the seed phrase. After the user confirms having written it down, the private
+  keys are wiped, and spending later requires BTCPay Server Vault, a PSBT or
+  the seed itself.
+reviewed: false

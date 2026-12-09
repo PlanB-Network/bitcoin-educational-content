@@ -1,0 +1,11 @@
+question: How do you declare a private property in a JavaScript class?
+answer: By writing `#` before the property name
+wrong_answers:
+- By writing `private` before the property name
+- By writing `_` before the property name
+- By declaring it with `const` inside the constructor
+explanation: >-
+  A property whose name starts with `#`, like `#age`, is private: it can only
+  be accessed from inside the class. Reading `alice.#age` from outside throws
+  an error, while a method like `getAge()` can return it.
+reviewed: false

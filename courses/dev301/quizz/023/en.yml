@@ -1,0 +1,11 @@
+question: What is firmware?
+answer: The basic programming of a hardware component, sitting between hardware and regular software
+wrong_answers:
+- The physical casing that protects a component
+- The operating system's graphical interface
+- A cable connecting components to the CPU
+explanation: >-
+  Firmware is the most fundamental form of programming a hardware component
+  holds, usually distributed by its producer. It is stored in memory cells and
+  often run by a microcontroller inside the component.
+reviewed: false

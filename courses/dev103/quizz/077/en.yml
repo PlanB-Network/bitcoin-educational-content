@@ -1,0 +1,11 @@
+question: What does each call to an iterator's `.next()` return?
+answer: An object with a `value` and a `done` boolean
+wrong_answers:
+- The next value only, or `null` at the end
+- An array of all remaining values
+- The index of the next item
+explanation: >-
+  Every call to `.next()` gives an object with two keys: `value`, the current
+  item, and `done`, which tells you if the iteration is over. At the end it
+  returns `{ value: undefined, done: true }`.
+reviewed: false

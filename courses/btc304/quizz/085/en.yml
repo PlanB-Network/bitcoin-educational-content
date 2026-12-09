@@ -1,0 +1,11 @@
+question: Where should the venue for your community's events be located?
+answer: In your community's city
+wrong_answers:
+- Near the organizer's own home
+- In the capital of your country
+- Wherever the cheapest bar can be found
+explanation: >-
+  Finding a venue is often not easy, and it is essential that it be located in
+  your community's city. Accessibility by public transport, by car and parking
+  are among the first criteria.
+reviewed: false

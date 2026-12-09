@@ -1,0 +1,12 @@
+question: How did cuneiform become able to write names phonetically?
+answer: Through the rebus principle, using a sign for its sound to write a similar-sounding word
+wrong_answers:
+- Through an alphabet of letters borrowed from Egyptian hieroglyphs
+- Through adding a number next to each pictogram to indicate its sound
+- Through drawing a small portrait of each person mentioned on a tablet
+explanation: >-
+  Early cuneiform was pictographic, so it could represent an ox or wheat but
+  not a name. With the rebus principle, a sign for an object could be used for
+  its phonetic value to write a word that sounded similar. This let scribes
+  build names and complex concepts phonetically.
+reviewed: false

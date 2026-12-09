@@ -1,0 +1,11 @@
+question: When you run `node my_script.js alpha beta`, what are the first two items of `process.argv`?
+answer: The path to Node and the path to the script
+wrong_answers:
+- '`alpha` and `beta`'
+- The script name and the current directory
+- The platform name and the Node version
+explanation: >-
+  `process.argv` always starts with the Node path and the script path. The
+  extra words passed after the script name, here `alpha` and `beta`, come
+  after those two.
+reviewed: false

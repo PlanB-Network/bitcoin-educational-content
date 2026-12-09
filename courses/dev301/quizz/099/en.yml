@@ -1,0 +1,11 @@
+question: What is the `/opt` directory typically used for?
+answer: Optional third-party or vendor software that does not follow the normal `/usr` layout
+wrong_answers:
+- Temporary files cleaned on reboot
+- Mount points for removable media
+- Runtime state created since boot
+explanation: >-
+  `/opt` holds optional vendor software, often large self-contained packages
+  that do not follow the usual `/usr` layout. Temporary files go in `/tmp`,
+  removable media often in `/media`, and runtime state in `/run`.
+reviewed: false

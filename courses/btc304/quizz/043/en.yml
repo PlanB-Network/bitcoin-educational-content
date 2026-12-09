@@ -1,0 +1,11 @@
+question: Which option keeps the bot's welcome messages from cluttering the conversation?
+answer: Automatic deletion of the welcome message after a few minutes
+wrong_answers:
+- Sending the welcome message only once a day as a digest
+- Pinning the welcome message at the top of the group
+- Posting the welcome message only in the group description
+explanation: >-
+  The bot can send customizable automatic welcome messages to new members. An
+  optional auto-delete removes them after a few minutes, so the conversation
+  stays readable.
+reviewed: false

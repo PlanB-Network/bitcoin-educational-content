@@ -1,0 +1,12 @@
+question: Which economist addressed the question of banknotes as money with his theory of monetary substitutes?
+answer: Ludwig von Mises
+wrong_answers:
+- David Ricardo
+- Karl Marx
+- Frédéric Bastiat
+explanation: >-
+  Commodity-money theorists often say only the gold in the vault is money.
+  Critics see no paradox in calling both the gold and the representative
+  banknote money. Ludwig von Mises addressed this with his theory of monetary
+  substitutes.
+reviewed: false

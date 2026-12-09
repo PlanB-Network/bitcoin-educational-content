@@ -1,0 +1,11 @@
+question: What does pruning the blockchain with a setting like prune=550 achieve?
+answer: It reduces storage by keeping only the most recent blocks
+wrong_answers:
+- It speeds up mining by skipping old blocks
+- It deletes transactions that are not yours
+- It disables validation of new blocks
+explanation: >-
+  Pruning reduces Bitcoin Core's storage requirements by keeping only the most
+  recent blocks. It is ideal when disk space is limited, and it was used in
+  the lecture to run the node with minimal disk usage.
+reviewed: false

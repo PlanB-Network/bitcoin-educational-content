@@ -1,0 +1,11 @@
+question: What does a vertex shader do in a videogame?
+answer: It computes new positions for the vertices of the shapes on screen
+wrong_answers:
+- It assigns a new color to each pixel
+- It compresses video frames for streaming
+- It loads textures from the disk
+explanation: >-
+  Vertex shaders render the shapes of the environment by taking the vertices
+  of every item on screen and calculating their next positions. Rotating a
+  triangle means returning a new position for each of its three vertices.
+reviewed: false

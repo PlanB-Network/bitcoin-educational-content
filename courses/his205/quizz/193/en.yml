@@ -1,0 +1,12 @@
+question: What did President Nixon do in 1971?
+answer: He unilaterally severed the link between the dollar and gold
+wrong_answers:
+- He signed the Bretton Woods Agreement
+- He legalized private gold ownership
+- He created the Federal Reserve
+explanation: >-
+  Under Bretton Woods, dollars were not redeemable in gold for the public but
+  remained exchangeable for gold by other central banks. As countries such as
+  France and Germany sought to repatriate their gold, Nixon cut the link in
+  1971. Gold then rose from $35 to over $800 as it floated.
+reviewed: false

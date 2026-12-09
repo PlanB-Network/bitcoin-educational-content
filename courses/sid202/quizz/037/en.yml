@@ -1,0 +1,11 @@
+question: "Why must the chain be wiped before using signblockscript?"
+answer: "The script is a consensus rule set at chain initialization and cannot be added later"
+wrong_answers:
+  - "Because signblockscript deletes all wallets automatically"
+  - "Because the old blocks were signed with proof of work"
+  - "Because Bitcoin nodes require a new genesis block"
+explanation: >-
+  The block signing script is part of the network's consensus rules and must
+  be set on-chain when the chain is initialized. That is why the course saves
+  keys and the redeem script, wipes the data and restarts the nodes.
+reviewed: false

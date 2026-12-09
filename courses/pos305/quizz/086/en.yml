@@ -1,0 +1,9 @@
+question: "What should you describe after discussing the oversimplifications?"
+answer: "What the actual Bitcoin system does in more detail"
+wrong_answers:
+  - "How to invest in Bitcoin"
+  - "How a bank clears payments"
+  - "How to build a custom wallet"
+explanation: >-
+  You are asked to discuss the oversimplifications and describe what the actual Bitcoin system does in more detail.
+reviewed: false

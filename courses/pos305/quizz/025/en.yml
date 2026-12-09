@@ -1,0 +1,11 @@
+question: "Why does BTCPay Server generate a new address for each payment?"
+answer: "To avoid address reuse, which makes tracking your payment history easy"
+wrong_answers:
+  - "To reduce the transaction fees of each payment"
+  - "Because each address can only receive one satoshi"
+  - "To make the blockchain synchronize faster"
+explanation: >-
+  Reusing the same public key or address makes it very easy to trace your
+  entire payment history. Treating addresses as one-time-use vouchers, as
+  BTCPay Server does by default, significantly improves privacy.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "What does Replace-By-Fee (RBF) allow you to do?"
+answer: "Replace an unconfirmed transaction, for example with a higher fee rate"
+wrong_answers:
+  - "Cancel a transaction that already has six confirmations"
+  - "Pay the network fee in a fiat currency"
+  - "Split a payment between Lightning and on-chain"
+explanation: >-
+  RBF lets you replace a previously broadcast transaction while it is still
+  unconfirmed. A higher fee rate moves it up the mining priority queue, and
+  once the replacement confirms, the original becomes invalid.
+reviewed: false

@@ -1,0 +1,11 @@
+question: What does synchronous code mean?
+answer: Code that runs one line at a time, in order
+wrong_answers:
+- Code that runs several lines at the same time
+- Code that only runs after a timer
+- Code that runs inside a browser only
+explanation: >-
+  Synchronous code runs one line at a time in order. Concurrency changes that
+  order so the program does not have to pause while waiting for slow things
+  like timers, user input or reading files.
+reviewed: false

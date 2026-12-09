@@ -1,0 +1,11 @@
+question: Inside a method, what does the keyword `this` refer to?
+answer: The object the method is called on
+wrong_answers:
+- The class that was defined last
+- The global scope of the file
+- The first argument of the method
+explanation: >-
+  Methods use the data of their object through `this`. In `cat.speak()`,
+  `this.name` reads the `name` of the `cat` object, and for class instances it
+  refers to the specific instance the method is called on.
+reviewed: false

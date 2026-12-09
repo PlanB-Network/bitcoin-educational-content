@@ -1,0 +1,12 @@
+question: "What is the difference between the Tor network and Tor Browser?"
+answer: "The network is the relay infrastructure, the browser is the software that uses it to browse the web"
+wrong_answers:
+  - "The network is a search engine, the browser is a VPN provider"
+  - "The network is reserved for Bitcoin nodes, the browser for websites"
+  - "They are two names for the same piece of software"
+explanation: >-
+  The Tor network is a global infrastructure of relay servers that anonymizes
+  traffic through onion routing. Tor Browser is a modified version of Firefox
+  configured to connect to this network for web browsing. Other software, such
+  as a Bitcoin node, can also use the Tor network.
+reviewed: false

@@ -1,0 +1,11 @@
+question: What is the name of the attendance badge concept used on other blockchains?
+answer: POAP, for Proof Of Attendance Protocol
+wrong_answers:
+- PoW, for Proof of Work
+- NFC, for Near Field Communication
+- PSBT, for Partially Signed Transaction
+explanation: >-
+  The idea is a badge that can only be obtained at a specific event. On other
+  blockchains, this concept exists under the name POAP, Proof Of Attendance
+  Protocol.
+reviewed: false

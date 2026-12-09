@@ -1,0 +1,12 @@
+question: "Why does Dubraska, who runs a breakfast delivery business in Caracas, keep her business funds in USDt?"
+answer: "The constant devaluation of the Bolivar would prevent her from planning her food purchases ahead"
+wrong_answers:
+  - "Venezuelan banks refuse accounts to delivery businesses"
+  - "Her customers only pay in bitcoin, which she converts"
+  - "USDt lets her avoid paying her suppliers"
+explanation: >-
+  Dubraska uses USDt as a solution to the problem of physical cash and to
+  protect her savings. If she held her business accounts in Venezuelan
+  Bolivars, their constant devaluation would make it impossible to plan ahead
+  for sourcing food.
+reviewed: false

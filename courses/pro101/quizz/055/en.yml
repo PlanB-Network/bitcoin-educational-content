@@ -1,0 +1,11 @@
+question: How many bytes of a block, forming the block header, are hashed during mining?
+answer: The first 80 bytes
+wrong_answers:
+- The first 32 bytes
+- The whole block
+- The first 256 bytes
+explanation: >-
+  Only the block header is hashed during mining, and it comprises the first 80
+  bytes of the block. It contains the version, previous block hash, Merkle
+  root, timestamp, bits and nonce.
+reviewed: false

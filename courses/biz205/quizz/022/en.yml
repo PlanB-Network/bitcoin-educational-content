@@ -1,0 +1,12 @@
+question: What would an attacker need to carry out a 51% attack?
+answer: Control of more than half of the network's computational power
+wrong_answers:
+- Ownership of more than half of all bitcoins in circulation
+- Control of more than half of the nodes by number
+- The private keys of more than half of all users
+explanation: >-
+  A 51% attack requires controlling more than half of the network's
+  computational power to manipulate the blockchain. The cost of acquiring and
+  maintaining that much computing power makes such attacks nearly impossible
+  under normal circumstances.
+reviewed: false

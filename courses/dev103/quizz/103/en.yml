@@ -1,0 +1,11 @@
+question: With `const colors = ["red", "green", "blue"]`, what does `const [,, third] = colors` store in `third`?
+answer: '`"blue"`'
+wrong_answers:
+- '`"red"`'
+- '`"green"`'
+- '`undefined`'
+explanation: >-
+  Array destructuring assigns array items to variables by position. The two
+  empty slots skip the first two items, so `third` receives the third one,
+  "blue".
+reviewed: false

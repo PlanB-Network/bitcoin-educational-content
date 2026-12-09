@@ -1,0 +1,11 @@
+question: How do GPU cores compare with CPU cores?
+answer: GPUs have thousands of small cores for simple operations, CPUs have a few powerful cores
+wrong_answers:
+- GPUs have a few powerful cores, CPUs have thousands of small ones
+- Both have the same cores but GPUs run at a higher clock
+- GPUs have no cores and use firmware instead
+explanation: >-
+  CPUs have a few powerful cores to handle very different tasks. GPUs have
+  thousands of small cores that can only execute simple operations like
+  arithmetic, which suits computing many pixels or vertices at once.
+reviewed: false

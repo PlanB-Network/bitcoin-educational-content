@@ -1,0 +1,11 @@
+question: Which multi-function bot does the course use for Telegram groups?
+answer: '@GroupHelpBot'
+wrong_answers:
+- '@BotFather'
+- '@TediCross'
+- '@SpamWatchBot'
+explanation: >-
+  The course recommends @GroupHelpBot to expand a group's features and
+  moderation. It offers rules and link commands, anti-spam, anti-flood,
+  welcome messages and much more.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Which wallet format does Bitcoin Core still generate instead of a BIP39 seed phrase?"
+answer: "A wallet.dat file that must be stored in a secure offline location"
+wrong_answers:
+  - "An xpub printed on a paper card"
+  - "A PSBT file signed by a hardware wallet"
+  - "A Base58 private key shown on screen"
+explanation: >-
+  Most wallets use BIP39 to generate the seed phrase, but consensus on its use
+  has not been reached within Bitcoin Core. Bitcoin Core still generates a
+  wallet.dat file, which needs to be stored in a secure offline location.
+reviewed: false

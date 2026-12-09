@@ -1,0 +1,11 @@
+question: When TediCross runs into an error, what usually fixes it?
+answer: Restarting the bot
+wrong_answers:
+- Reinstalling Discord on the computer
+- Recreating the Telegram group
+- Removing the bot from the Discord server
+explanation: >-
+  Occasional errors may occur with TediCross. The course explains that fixing
+  them is simple: just restart the bot, and most of the time everything goes
+  back to normal.
+reviewed: false

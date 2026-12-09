@@ -1,0 +1,10 @@
+question: On which date does the course suggest a restaurant night for Pizza Day?
+answer: May 22
+wrong_answers:
+- January 3
+- October 31
+- January 11
+explanation: >-
+  Bitcoin Pizza Day is celebrated on May 22, and a restaurant night is one of
+  the side events suggested to bring the community together during the year.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "In the course, what do aliases such as e1-cli stand for?"
+answer: "The full elements-cli path with a specific datadir value"
+wrong_answers:
+  - "A separate Elements fork for testing"
+  - "A remote node hosted by Blockstream"
+  - "A wallet name inside a single node"
+explanation: >-
+  Aliases are typographic shortcuts that expand to the full command, including
+  the path to the executable and a datadir parameter. They make the many
+  commands of the course shorter to read.
+reviewed: false

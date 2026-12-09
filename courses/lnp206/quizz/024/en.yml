@@ -1,0 +1,9 @@
+question: "What is the purpose of this session in the flow of the course?"
+answer: "To prepare you for the implementation challenges that follow"
+wrong_answers:
+  - "To replace the hands-on challenge"
+  - "To present the reference solution"
+  - "To close the course with reviews"
+explanation: >-
+  The codebase is explored so that you understand the challenge ahead before you tackle the implementation challenges.
+reviewed: false

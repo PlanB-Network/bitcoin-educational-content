@@ -1,0 +1,11 @@
+question: What is BusyBox?
+answer: A single small executable that provides many core utility commands for minimal systems
+wrong_answers:
+- The GNU project's set of feature-rich core utilities
+- A graphical file manager for Linux
+- A tool to create archive files
+explanation: >-
+  On many Linux systems, core utilities come from the GNU project. BusyBox
+  takes a different approach: it implements many of the same command names in
+  one small executable aimed at minimal systems.
+reviewed: false

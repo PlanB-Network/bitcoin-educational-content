@@ -1,0 +1,12 @@
+question: Which three functions of money are recognized in classical economic theory?
+answer: Store of value, medium of exchange and unit of account
+wrong_answers:
+- Store of value, means of production and unit of debt
+- Medium of exchange, tax payment and legal tender
+- Unit of account, source of credit and measure of labor
+explanation: >-
+  Classical economic theory recognizes three functions of money. It must
+  retain value over time (store of value), facilitate trade by removing the
+  inefficiencies of barter (medium of exchange), and provide a consistent
+  measure for comparing prices (unit of account).
+reviewed: false

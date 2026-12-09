@@ -1,0 +1,12 @@
+question: What is the main limitation of symmetric cryptography described in the chapter?
+answer: The same key must be shared through a secure channel
+wrong_answers:
+- It cannot encrypt messages longer than one block
+- It requires a public key that anyone can read
+- It needs a central server to verify every message
+explanation: >-
+  Symmetric cryptography uses the same key for encryption and decryption, so
+  the key must be exchanged through a secure channel. Asymmetric cryptography,
+  introduced in the 1970s, removed this need by giving each user a public and
+  a private key.
+reviewed: false

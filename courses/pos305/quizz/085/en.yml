@@ -1,0 +1,9 @@
+question: "What is the topic of the classroom discussion in this knowledge assessment?"
+answer: "Oversimplifications made in the classroom exercise under the second scenario"
+wrong_answers:
+  - "The price history of Bitcoin"
+  - "How to install BTCPay Server"
+  - "The legal status of Bitcoin"
+explanation: >-
+  The discussion concerns the oversimplifications in the classroom exercise under the second scenario.
+reviewed: false

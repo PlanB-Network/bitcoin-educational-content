@@ -1,0 +1,11 @@
+question: What do soft forks do to Bitcoin's existing rules?
+answer: They tighten them, making some previously valid transactions invalid
+wrong_answers:
+- They loosen them, allowing new types of transactions
+- They reset them to Satoshi's original version
+- They suspend them until miners vote
+explanation: >-
+  Soft forks tighten the rules, so some transactions that were valid become
+  invalid. Hard forks loosen the rules and allow new types of transactions,
+  which non-upgraded nodes do not accept.
+reviewed: false

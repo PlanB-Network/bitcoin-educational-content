@@ -1,0 +1,12 @@
+question: Which concept was born from the banking holiday declared during the panic described in the chapter?
+answer: The lender of last resort
+wrong_answers:
+- Fractional reserve banking
+- Deposit insurance
+- The gold exchange standard
+explanation: >-
+  Holders of private notes tried to convert them into Bank of England notes
+  and then into gold, but reserves were insufficient. To avoid a default on
+  gold redemption, a banking holiday was declared. This gave rise to the
+  concept of the lender of last resort.
+reviewed: false

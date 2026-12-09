@@ -1,0 +1,11 @@
+question: Why might you need the `.mjs` extension when using ES modules in NodeJS?
+answer: Depending on the Node version, it marks the file as an ES module instead of CommonJS
+wrong_answers:
+- Because `.js` files cannot contain functions
+- Because `.mjs` files run faster than `.js` files
+- Because `.mjs` is required for files using `require()`
+explanation: >-
+  CommonJS was Node's original module system and ES modules were added later.
+  Depending on the Node version, you might have to use `.mjs` instead of `.js`
+  for files that use `export` and `import`.
+reviewed: false

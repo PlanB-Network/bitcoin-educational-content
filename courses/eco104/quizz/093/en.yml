@@ -1,0 +1,12 @@
+question: "What trade-off does XAUt involve compared with holding physical gold?"
+answer: "More convenience, divisibility and liquidity in exchange for more counterparty risk"
+wrong_answers:
+  - "Lower storage fees in exchange for losing the right to redeem gold"
+  - "A fixed price in exchange for being unable to sell it"
+  - "Full decentralisation in exchange for slower transfers"
+explanation: >-
+  XAUt is easier to trade and store, allows fractional ownership such as
+  1/1000th of an ounce, and is more liquid than physical gold. In exchange, it
+  relies on a centralised issuer, which adds counterparty risk, and a small
+  fee covers the cost of storing the gold.
+reviewed: false

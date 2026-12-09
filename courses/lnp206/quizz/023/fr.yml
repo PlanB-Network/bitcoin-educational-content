@@ -1,0 +1,9 @@
+question: "Lequel de ces éléments fait partie de l'exploration du projet ?"
+answer: "Identifier les composants incomplets"
+wrong_answers:
+  - "Choisir un nom d'entreprise"
+  - "Configurer un nœud Lightning"
+  - "Rédiger l'examen final"
+explanation: >-
+  L'exploration comprend la revue de l'implémentation existante et l'identification des composants incomplets.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "What does the receiving node do before updating its asset balance after a transfer?"
+answer: "It waits for on-chain confirmation and validates the associated proof data"
+wrong_answers:
+  - "It asks the sender to sign a receipt for the transfer"
+  - "It mints new units matching the amount received"
+  - "It queries a price oracle to value the incoming asset"
+explanation: >-
+  The receiving node monitors the blockchain for confirmation of the
+  transaction and validates the associated proof data before updating its
+  internal asset records. This ensures transfers are irreversibly committed
+  before appearing in balances.
+reviewed: false

@@ -1,0 +1,11 @@
+question: If a process writes "hello" and then "world" into a pipe, what does the reader receive?
+answer: A stream of bytes that may arrive in chunks not matching the two writes
+wrong_answers:
+- Exactly two separate messages, "hello" and "world"
+- Only the last write, "world"
+- The two words in reverse order
+explanation: >-
+  Pipes are one-way byte streams that keep order but do not preserve message
+  boundaries. Message queues, by contrast, keep each message as a separate
+  unit.
+reviewed: false

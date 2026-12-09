@@ -1,0 +1,13 @@
+question: "Why, according to James Burnham, is it so difficult for people to reason scientifically about politics?"
+answer: "Because political decisions affect our lives indirectly, in mechanism and in time"
+wrong_answers:
+  - "Because political information is kept secret by law in most countries"
+  - "Because only experts are allowed to vote on economic matters"
+  - "Because political effects are immediate and too fast to analyze"
+explanation: >-
+  Burnham noted that it is exceedingly difficult for men to be scientific or
+  logical about social and political problems. The reason is structural: a
+  tariff or an interest-rate change never debits your account directly, and
+  its effects arrive with delay. Even educated people struggle to reason about
+  causes so removed from their effects.
+reviewed: false

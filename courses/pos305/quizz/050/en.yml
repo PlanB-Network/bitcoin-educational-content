@@ -1,0 +1,11 @@
+question: "Who can view the Server settings, as opposed to the Store settings?"
+answer: "Only server administrators"
+wrong_answers:
+  - "Any store owner"
+  - "Any customer of the store"
+  - "Any user with a guest role"
+explanation: >-
+  BTCPay Server has store-specific settings, found below the Dashboard in the
+  menu, and server settings, found at the bottom of the menu. Server settings
+  can only be viewed by server administrators.
+reviewed: false

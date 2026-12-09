@@ -1,0 +1,11 @@
+question: How does NodeJS usually treat each JavaScript file?
+answer: As a separate module with its own scope
+wrong_answers:
+- As part of one global scope shared by all files
+- As a class that must be instantiated
+- As a library installed from the internet
+explanation: >-
+  Runtimes like NodeJS treat each file as a separate module, like a box with
+  its own private space. Variables and functions declared in one module do not
+  interfere with other modules unless they are exported.
+reviewed: false

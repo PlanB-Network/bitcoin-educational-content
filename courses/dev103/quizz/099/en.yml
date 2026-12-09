@@ -1,0 +1,11 @@
+question: Which method lets a custom class be iterated with `for await...of`?
+answer: '`[Symbol.asyncIterator]()`'
+wrong_answers:
+- '`[Symbol.iterator]()`'
+- '`async next()` defined as static'
+- '`[Symbol.await]()`'
+explanation: >-
+  Just as `Symbol.iterator` makes an object iterable, `Symbol.asyncIterator`
+  makes it iterable asynchronously. The `DelayedNumbers` class defines `async
+  *[Symbol.asyncIterator]()` and yields each number after a delay.
+reviewed: false

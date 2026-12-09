@@ -1,0 +1,11 @@
+question: What does the course advise about the number of social networks to manage?
+answer: Focus on the most relevant ones, since each extra network takes more time
+wrong_answers:
+- Open an account on every network to maximize reach
+- Use only a Facebook page to reach a local audience
+- Switch to a different network every few months
+explanation: >-
+  Facebook or LinkedIn can be useful, but the more channels and networks you
+  manage, the more time it requires. It is often better to focus on the most
+  relevant ones, and Twitter and NOSTR are great options to start.
+reviewed: false

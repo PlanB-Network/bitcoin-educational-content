@@ -1,0 +1,11 @@
+question: Where can you find open-source Bitcoin flyers?
+answer: In the Bitcoin Teaching Toolbox on Plan B
+wrong_answers:
+- In the btcmap.org merchant map
+- In the Telegram bot settings
+- In local newspapers' event listings
+explanation: >-
+  Several flyers are already available as open source in the Bitcoin Teaching
+  Toolbox, and more will be added over time. One example is a sourced flyer
+  giving 21 reasons to use Bitcoin.
+reviewed: false

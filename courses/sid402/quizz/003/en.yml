@@ -1,0 +1,11 @@
+question: "Why can Liquid offer two-minute finality, with blocks never reorganized once buried by one block?"
+answer: "Each HSM will never sign a block below the last block it has signed"
+wrong_answers:
+  - "Bitcoin miners confirm every Liquid block"
+  - "Liquid blocks are mined with more hash power than Bitcoin"
+  - "Functionaries vote again on each block after two minutes"
+explanation: >-
+  Finality comes from the HSM security model: a device never signs a block
+  below its last signed block. The federation cannot collude to change this
+  without modifying the HSMs, which is as hard as extracting the keys.
+reviewed: false

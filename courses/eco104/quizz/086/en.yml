@@ -1,0 +1,12 @@
+question: "What were Tether and Bitfinex accused of in 2017?"
+answer: "Issuing USDt without matching dollars to artificially inflate the price of bitcoin"
+wrong_answers:
+  - "Freezing the funds of customers who criticised them"
+  - "Secretly mining bitcoin with customers' deposits"
+  - "Selling customers' personal data to governments"
+explanation: >-
+  The accusation was that new USDt was issued without the corresponding US
+  dollars, increasing supply that was allegedly used to push up the bitcoin
+  price. Tether denied it, and an independent audit in 2017 found no evidence
+  of price manipulation attempts.
+reviewed: false

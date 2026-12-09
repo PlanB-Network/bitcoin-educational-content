@@ -1,0 +1,11 @@
+question: "What should the Issues section of a repository be used for?"
+answer: "Reporting real technical problems, with steps to reproduce them"
+wrong_answers:
+  - "Asking general questions about how to buy a device"
+  - "Chatting with the community about mining news"
+  - "Proposing code changes for merging"
+explanation: >-
+  Issues are meant for legitimate technical problems such as malfunctions,
+  unexpected behavior or improvements, documented with circumstances and
+  reproduction steps. General questions belong in Discussions or on Discord.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "What must be configured on each TAPD instance for API-based transfers between nodes?"
+answer: "Accepting incoming REST connections on its port, with the firewall allowing them"
+wrong_answers:
+  - "Disabling TLS so that scripts can connect without certificates"
+  - "Opening a Lightning channel between the two TAPD nodes"
+  - "Running both nodes on the same machine as the Python script"
+explanation: >-
+  Nodes need proper network connectivity with firewall rules allowing REST API
+  traffic on the designated ports. Each TAPD instance must also be configured,
+  through its configuration file, to accept incoming connections on its REST
+  port.
+reviewed: false

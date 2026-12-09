@@ -1,0 +1,11 @@
+question: What is a block device in Linux?
+answer: A generic abstraction for storage that is read and written in fixed-size blocks
+wrong_answers:
+- A device that blocks unauthorised access to files
+- A partition reserved for the kernel
+- A network card that sends data in packets
+explanation: >-
+  The kernel wraps physical storage in a block device, something read and
+  written in fixed-size blocks. The same kernel code can work with many disks
+  and SSDs, which appear in user space under `/dev`, like `/dev/sda`.
+reviewed: false

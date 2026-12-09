@@ -1,0 +1,11 @@
+question: Where should you put links when tweeting?
+answer: In the first comment rather than in the main tweet
+wrong_answers:
+- In the main tweet, before any other text
+- Inside the hashtag used for the tweet
+- In the account name for that day
+explanation: >-
+  The course advises avoiding links in the main tweet and adding them in the
+  first comment instead. This is one of the tips drawn from Twitter's ranking
+  algorithm to boost visibility.
+reviewed: false

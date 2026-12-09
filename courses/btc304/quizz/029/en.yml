@@ -1,0 +1,12 @@
+question: What does the course advise a new French community to start with?
+answer: A Telegram group and a Twitter account, adding platforms and delegating as it grows
+wrong_answers:
+- Every major platform at once, to maximize reach from day one
+- A website and a Discord server, then Telegram once members ask
+- A Meetup.com page only, since it brings the most newcomers
+explanation: >-
+  Since Telegram and Twitter dominate among French meetups, starting with a
+  Telegram group and a Twitter account covers most bitcoiners. As the
+  community grows, more platforms can be added and moderation delegated to
+  trusted members, keeping the workload manageable.
+reviewed: false

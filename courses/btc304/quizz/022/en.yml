@@ -1,0 +1,11 @@
+question: What logo size is usually appropriate for most platforms?
+answer: 512 x 512 pixels
+wrong_answers:
+- 1500 x 500 pixels
+- 960 x 540 pixels
+- 1200 x 628 pixels
+explanation: >-
+  The course's table shows that Telegram, Discord and Facebook use 512 x 512
+  logos, so this size is usually appropriate. Banner sizes vary from one
+  platform to another, and A4 is the standard print format for posters.
+reviewed: false

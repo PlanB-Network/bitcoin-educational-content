@@ -1,0 +1,9 @@
+question: "Which repository do you clone in this session?"
+answer: "The Bitcoin Wars repository"
+wrong_answers:
+  - "The Bitcoin Core repository"
+  - "The Breez website repository"
+  - "The Lightning specification repository"
+explanation: >-
+  The first step listed is to clone the Bitcoin Wars repository.
+reviewed: false

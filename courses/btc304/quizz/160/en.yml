@@ -1,0 +1,11 @@
+question: What drawback of YouTube does the course point out?
+answer: It is widely used but not censorship-resistant
+wrong_answers:
+- It cannot host videos longer than ten minutes
+- It does not allow videos about Bitcoin
+- It charges creators for each upload
+explanation: >-
+  YouTube is the most widely used platform, but it is not
+  censorship-resistant. Alternatives like Odysee and PeerTube offer more
+  resilience.
+reviewed: false

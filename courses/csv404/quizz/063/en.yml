@@ -1,0 +1,12 @@
+question: "An application queries the asset list right after a successful burn call and still sees the old balance. Why?"
+answer: "The burn transaction is still pending until it is confirmed on-chain"
+wrong_answers:
+  - "The burn failed and must be sent again"
+  - "The API caches balances for one day"
+  - "The universe has not approved the burn yet"
+explanation: >-
+  The new balance only appears once the burn is confirmed on the blockchain.
+  Until then the transaction is broadcast but not in a confirmed block, so
+  applications must account for this delay when coordinating operations or
+  showing balances.
+reviewed: false

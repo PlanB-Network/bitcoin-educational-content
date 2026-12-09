@@ -1,0 +1,12 @@
+question: Which country does the speaker contrast with France as offering cheaper electricity for miners?
+answer: El Salvador
+wrong_answers:
+- Germany
+- Japan
+- Switzerland
+explanation: >-
+  Electricity cost is one of the most significant factors in mining
+  profitability. The speaker notes that electricity can be relatively
+  expensive in France compared to countries like El Salvador, where lower
+  costs give miners a competitive edge.
+reviewed: false

@@ -1,0 +1,11 @@
+question: Why would you make a property private?
+answer: To prevent it from being changed by accident from outside the class
+wrong_answers:
+- To make the object faster to create
+- To share it between all objects of the class
+- To allow it to be read with bracket notation
+explanation: >-
+  Private properties can only be accessed from inside the class, so outside
+  code cannot modify them directly. This helps prevent accidental changes,
+  while methods of the class can still read them.
+reviewed: false

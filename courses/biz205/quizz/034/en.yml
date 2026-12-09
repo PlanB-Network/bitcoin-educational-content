@@ -1,0 +1,11 @@
+question: In the group exercise, which scenario do participants simulate to test their multisig setup?
+answer: Recovering the wallet after one key is lost
+wrong_answers:
+- Mining a block with the group's combined hashrate
+- Opening a Lightning channel between two groups
+- Converting the multisig wallet into a single-key wallet
+explanation: >-
+  Each group creates multisig wallets, validates transactions and simulates
+  the recovery process when a key is lost. The exercise emphasizes backups,
+  redundancy and teamwork, mirroring professional Bitcoin operations.
+reviewed: false

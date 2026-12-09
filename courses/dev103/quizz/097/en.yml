@@ -1,0 +1,10 @@
+question: How do you declare an async generator function?
+answer: With `async function*`
+wrong_answers:
+- With `function async*`
+- With `await function*`
+- With `async yield function`
+explanation: >-
+  An async generator looks like a regular generator declared with `function*`,
+  but with `async` before it. Its body can then use both `yield` and `await`.
+reviewed: false

@@ -1,0 +1,11 @@
+question: What first step did the Bitcoin White Paper in France's Book Boxes project require?
+answer: Collecting the geolocation of all book boxes in the country
+wrong_answers:
+- Getting permission from every town hall in France
+- Raising funds to build new book boxes
+- Translating the booklet into several languages
+explanation: >-
+  To carry out the project, participants first had to collect the location of
+  all book boxes in the country, using several databases and local press
+  articles. The booklet was then placed in dozens of book boxes.
+reviewed: false

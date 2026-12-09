@@ -1,0 +1,12 @@
+question: After the Bank of England's monopoly, what was the layered structure of English money?
+answer: Gold at the base, Bank of England notes redeemable in gold, then private bank notes redeemable only in Bank of England notes
+wrong_answers:
+- Private bank notes at the base, then Bank of England notes, then gold coins on top
+- Gold coins and private bank notes both redeemable directly in silver
+- Bank of England notes at the base, redeemable in private bank shares
+explanation: >-
+  Before, private banks could issue notes redeemable directly in gold. After
+  the Bank of England gained its monopoly, private notes could only be
+  exchanged for Bank of England notes, which were themselves redeemable in
+  gold. This third layer marks another stage in the state's takeover of money.
+reviewed: false

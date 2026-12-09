@@ -1,0 +1,11 @@
+question: Why do companies such as IBM, Red Hat and Intel contribute to Linux development?
+answer: Their products and services depend on a robust and secure operating system
+wrong_answers:
+- They are legally required to by the GPL
+- They own the Linux trademark and collect royalties
+- They want to replace Linux with proprietary software
+explanation: >-
+  Many companies contribute code, money and resources to Linux because their
+  own products depend on it. Supporting the shared operating system is in
+  their interest, which helps sustain the open-source project.
+reviewed: false

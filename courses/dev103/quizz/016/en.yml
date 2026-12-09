@@ -1,0 +1,10 @@
+question: Which values can be stored in a JavaScript array?
+answer: Values of any type, even mixed in the same array
+wrong_answers:
+- Only numbers
+- Only values of one single type
+- Only strings and numbers
+explanation: >-
+  An array can hold anything, not just numbers. For example `["apple", 42,
+  true]` mixes a string, a number and a boolean in one array.
+reviewed: false

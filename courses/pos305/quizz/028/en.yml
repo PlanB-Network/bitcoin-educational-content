@@ -1,0 +1,11 @@
+question: "Why should you never share your xpub with untrusted parties?"
+answer: "It can derive all your public keys and reveals your past and future transaction history"
+wrong_answers:
+  - "It lets anyone spend the funds in your wallet"
+  - "It contains your seed phrase in encoded form"
+  - "It allows anyone to change your wallet's passphrase"
+explanation: >-
+  An extended public key is used to derive the many public keys of an HD
+  wallet. Because it reveals the records of your entire history, past and
+  future, sharing it with untrusted parties destroys your privacy.
+reviewed: false

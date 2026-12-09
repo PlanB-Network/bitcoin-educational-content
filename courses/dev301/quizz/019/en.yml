@@ -1,0 +1,11 @@
+question: What is the difference between the header and the payload of a network packet?
+answer: The header is metadata describing the packet, the payload is the data being transmitted
+wrong_answers:
+- The header is the data, the payload is the checksum
+- The header is encrypted, the payload is not
+- The header is sent after the payload
+explanation: >-
+  A packet is divided into a header, metadata describing the packet and how to
+  handle it, and a payload, the actual data. In IPv4 every field except the
+  last one forms the header.
+reviewed: false

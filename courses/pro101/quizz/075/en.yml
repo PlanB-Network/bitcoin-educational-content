@@ -1,0 +1,11 @@
+question: Which analogy does the lecture use to explain a Lightning channel?
+answer: A bar tab settled at the end of the night
+wrong_answers:
+- A savings account that earns interest
+- A bank transfer that takes days to clear
+- A gift card that can only be used once
+explanation: >-
+  With a bar tab, you order drinks without paying each time and settle the
+  total at the end. Similarly, a Lightning channel allows many off-chain
+  payments that are only settled on-chain when the channel is closed.
+reviewed: false

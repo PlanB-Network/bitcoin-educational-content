@@ -1,0 +1,10 @@
+question: In `setTimeout(fn, 2000)`, what does `2000` mean?
+answer: 2000 milliseconds, that is 2 seconds
+wrong_answers:
+- 2000 seconds
+- 2000 repetitions of the function
+- 2000 microseconds
+explanation: >-
+  The second argument of `setTimeout` is a delay in milliseconds. 2000
+  milliseconds is 2 seconds, after which the function is run.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Which parameter tells a standalone Elements node not to validate peg-ins?"
+answer: "validatepegin=0"
+wrong_answers:
+  - "initialfreecoins=0"
+  - "defaultpeggedassetname=0"
+  - "signblockscript=0"
+explanation: >-
+  A standalone blockchain does not need to check peg-in or peg-out
+  transactions. With validatepegin=0, the node does not need to run Bitcoin
+  software or store the Bitcoin blockchain.
+reviewed: false

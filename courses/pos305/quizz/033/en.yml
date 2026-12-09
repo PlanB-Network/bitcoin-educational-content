@@ -1,0 +1,11 @@
+question: "For which use is cold storage most suitable?"
+answer: "Large amounts of bitcoin that are not meant to be spent often"
+wrong_answers:
+  - "Daily small payments at a point of sale"
+  - "Receiving tips through a website button"
+  - "Paying Lightning invoices instantly"
+explanation: >-
+  Cold storage isolates the keys from the internet, reducing the risk of
+  malware, spyware and SIM swaps. Because its setup is more complex, it is
+  best suited for large amounts that will not be spent often.
+reviewed: false

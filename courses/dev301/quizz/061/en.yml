@@ -1,0 +1,11 @@
+question: What happens to child processes still running when their parent exits?
+answer: They keep running as orphans and the kernel re-parents them, usually to PID 1
+wrong_answers:
+- They are stopped immediately by the kernel
+- They become zombies and stop executing
+- They are attached to the next process created
+explanation: >-
+  Children do not stop automatically when their parent exits. They become
+  orphans, and the kernel assigns them a new parent, usually PID 1, so the
+  process tree stays connected.
+reviewed: false

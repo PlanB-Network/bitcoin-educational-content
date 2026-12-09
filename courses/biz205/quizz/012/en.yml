@@ -1,0 +1,12 @@
+question: What do legal tender laws force citizens to do?
+answer: Accept government-issued money for transactions
+wrong_answers:
+- Hold a minimum amount of gold in reserve
+- Report every cash payment to a central bank
+- Exchange their banknotes for coins on request
+explanation: >-
+  The move to fiat was accompanied by legal tender laws, which force citizens
+  to accept government-issued cash in transactions. Combined with the power to
+  print at will, this led to inflation and the erosion of the currency's
+  value.
+reviewed: false

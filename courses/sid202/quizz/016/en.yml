@@ -1,0 +1,11 @@
+question: "What does the datadir parameter specify?"
+answer: "The location of the config files and, for the daemon, where it stores the blockchain"
+wrong_answers:
+  - "The asset used to pay transaction fees"
+  - "The port on which the node mines blocks"
+  - "The number of signatures required per block"
+explanation: >-
+  The datadir parameter points both daemon and client to the same config
+  files, so the client can make RPC calls to the daemon. For the daemon, it is
+  also where its copy of the blockchain is stored.
+reviewed: false

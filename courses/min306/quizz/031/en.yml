@@ -1,0 +1,11 @@
+question: "How does Public Pool distribute the reward of a block?"
+answer: "The miner who found the block keeps 100% of it"
+wrong_answers:
+  - "It is shared among all connected miners by hash rate"
+  - "It is shared equally among all connected miners"
+  - "It is split between the miner and the pool operator"
+explanation: >-
+  Public Pool is a solo mining pool: unlike conventional pools, rewards are
+  not shared when another participant finds a block. The miner who mines a
+  block retains the whole reward.
+reviewed: false

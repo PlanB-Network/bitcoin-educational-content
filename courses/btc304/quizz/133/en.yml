@@ -1,0 +1,11 @@
+question: If the community has no funds, how can members still benefit from the publisher's discount?
+answer: An organizer collects orders, places one bulk order and distributes the books
+wrong_answers:
+- Each member orders one book alone using the community's name
+- The community borrows money from the venue to buy books
+- Members wait until the community founds an association
+explanation: >-
+  Without funds, one organizer can collect members' orders and place a bulk
+  order at the reduced price. The books are distributed at the next meetup,
+  with payment collected via Lightning at that time.
+reviewed: false

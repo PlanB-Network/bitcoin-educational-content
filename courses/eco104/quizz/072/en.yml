@@ -1,0 +1,12 @@
+question: "If you do not practise full self-custody, how does the course suggest treating exchanges and mobile wallets?"
+answer: "Like a physical wallet, keeping only the amount you would carry day to day"
+wrong_answers:
+  - "Like a savings account, keeping most of your bitcoin there"
+  - "Like a bank vault, since they are insured against hacks"
+  - "Like a backup, storing a copy of your seed phrase there"
+explanation: >-
+  The course suggests using exchanges to buy bitcoin, mobile wallets for
+  everyday transactions and hardware wallets for long-term savings. Exchanges
+  and mobile wallets should hold only what you would carry in your everyday
+  wallet, while the hardware wallet acts as the savings account.
+reviewed: false

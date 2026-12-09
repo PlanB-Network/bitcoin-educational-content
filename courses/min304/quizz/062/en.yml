@@ -1,0 +1,12 @@
+question: "Why are the original fans of the Antminer S9 replaced in this project?"
+answer: "They are too noisy for a machine used as a home heater"
+wrong_answers:
+  - "They consume more power than the hashboards themselves"
+  - "They are not compatible with the BraiinsOS+ software"
+  - "They blow air in the wrong direction for heating a room"
+explanation: >-
+  The original fans make the S9 far too loud to be used as a heater. The team
+  tested several Noctua models and chose the NF-A14 iPPC-2000 PWM as the best
+  compromise, able to support up to 1200 W of heating at a theoretical noise
+  level of 31 dB.
+reviewed: false

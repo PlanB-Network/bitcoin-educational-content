@@ -1,0 +1,12 @@
+question: "According to the course, what would a 10% inflation rate, as in Europe in October 2022, mean over ten years?"
+answer: "A loss of about 61.5% of purchasing power"
+wrong_answers:
+  - "A loss of about 10% of purchasing power"
+  - "A loss of about 100% of purchasing power"
+  - "A gain in purchasing power if prices are stable afterwards"
+explanation: >-
+  Inflation compounds over time: 10% a year for ten years erases about 61.5%
+  of purchasing power. It hits hardest low-income families, retirees on fixed
+  incomes and those with limited access to financial services, which is why
+  stablecoins pegged to the dollar or gold can help.
+reviewed: false

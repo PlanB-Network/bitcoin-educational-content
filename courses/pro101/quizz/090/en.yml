@@ -1,0 +1,12 @@
+question: What do dual-funded channels change compared to traditional Lightning channels?
+answer: Both parties contribute to the channel's liquidity instead of only one
+wrong_answers:
+- The channel is funded by a third-party LSP
+- The channel can be used on two blockchains
+- The channel is closed automatically after two payments
+explanation: >-
+  Traditionally, a Lightning channel is funded by one party. Dual-funded
+  channels let both parties contribute liquidity, giving more flexibility in
+  both sending and receiving capacity, but they require upfront communication
+  and new protocols.
+reviewed: false

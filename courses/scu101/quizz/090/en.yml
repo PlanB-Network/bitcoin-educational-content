@@ -1,0 +1,12 @@
+question: "Which two types of authentication factors does a physical security key combine with a password?"
+answer: "Proof of knowledge (the password) and proof of possession (the key)"
+wrong_answers:
+  - "Proof of identity (an ID card) and proof of location (GPS)"
+  - "Proof of knowledge (the password) and proof of inheritance (biometrics)"
+  - "Proof of possession (the phone) and proof of residence (an address)"
+explanation: >-
+  When logging in, you enter the password you know and then insert the
+  physical key and press its button. Even if someone steals your password,
+  they cannot access the account without physically possessing the key, which
+  is what makes this method effective.
+reviewed: false

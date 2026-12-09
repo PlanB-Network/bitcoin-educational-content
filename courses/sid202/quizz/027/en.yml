@@ -1,0 +1,11 @@
+question: "Why does e2 not see the asset that e1 just issued when it runs listissuances?"
+answer: "e2 is not watching the address to which the new asset was sent"
+wrong_answers:
+  - "The issuance is still waiting for 101 confirmations"
+  - "Issued assets are only visible to Block Signers"
+  - "e2 must reissue the asset before seeing it"
+explanation: >-
+  Both nodes share the same blockchain, but e2 is unaware of the address that
+  received the issuance. Importing that address into e2 with importaddress
+  makes the issuance appear in its list.
+reviewed: false

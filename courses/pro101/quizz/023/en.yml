@@ -1,0 +1,11 @@
+question: Why do traditional 12-word backup phrases fall short for Lightning users?
+answer: They do not accommodate off-chain protocols like the Lightning Network
+wrong_answers:
+- They are too short to protect against brute force
+- They cannot be written down on paper
+- They only work with custodial wallets
+explanation: >-
+  The lecture explains that 12-word backup phrases work for basic Bitcoin use
+  but fall short for off-chain protocols like Lightning. Future backup
+  standards need to evolve so users can safely manage assets across layers.
+reviewed: false

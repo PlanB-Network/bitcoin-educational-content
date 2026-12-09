@@ -1,0 +1,11 @@
+question: "While testing a used S9, the default credentials (root / root) are rejected. What does the guide say you will need to do?"
+answer: "Reset the machine to its factory settings"
+wrong_answers:
+  - "Buy a new control board before using the machine"
+  - "Ask the previous owner's mining pool to unlock it"
+  - "Install a different operating system from an SD card first"
+explanation: >-
+  The guide asks you to check that the default credentials, username root and
+  password root, work. If they do not, the machine will need to be reset,
+  which restores it to factory settings.
+reviewed: false

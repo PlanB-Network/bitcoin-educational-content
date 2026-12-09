@@ -1,0 +1,11 @@
+question: What should a member advise their family about in case of their death?
+answer: Never to share private keys or bring physical wallets to a meetup
+wrong_answers:
+- To bring all hardware wallets to the next meetup
+- To give the private keys to the meetup organizer
+- To sell all the bitcoin before contacting anyone
+explanation: >-
+  A clear procedure should ensure the deceased already told their family never
+  to share private keys or bring physical wallets to a meetup. This protects
+  the funds from theft.
+reviewed: false

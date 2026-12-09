@@ -1,0 +1,11 @@
+question: What is the `fs` module used for in NodeJS?
+answer: Working with files and directories, such as reading, writing and deleting them
+wrong_answers:
+- Formatting strings for display
+- Fetching data from web servers
+- Measuring the speed of functions
+explanation: >-
+  `fs`, short for file system, is part of the NodeJS standard library. It lets
+  you read, write, delete and rename files and directories, after loading it
+  with `require("fs")`.
+reviewed: false

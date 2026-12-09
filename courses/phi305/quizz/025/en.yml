@@ -1,9 +1,9 @@
 question: Did René Descartes believe in Free Will?
-answer: Never.
+answer: Yes.
 wrong_answers:
   - For adults only.
   - Only if we'd studied philosophy.
-  - Under certain conditions.
+  - Never.
 explanation: |
-  René Descartes never believed in free will. He maintained that all our actions are determined by prior causes, although he tried to preserve some form of freedom of the will.
+  René Descartes defended free will: for him, the will is so free that it cannot be constrained, and human beings can have absolute power over their actions and passions. This is precisely the "absolute power" of the will that Spinoza criticizes.
 reviewed: false

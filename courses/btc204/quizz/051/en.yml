@@ -5,5 +5,5 @@ wrong_answers:
   - They limit the number of possible transactions.
   - They are less anonymous.
 explanation: |
-  In exchange for foregoing the notification transaction, the receiver must scan all Bitcoin transactions that comply with the standard in an attempt to find payments addressed to them.
+  In exchange for forgoing the notification transaction, the receiver must scan all Bitcoin transactions that comply with the standard in an attempt to find payments addressed to them.
 reviewed: true

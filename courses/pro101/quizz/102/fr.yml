@@ -1,0 +1,9 @@
+question: "Quelles deux propriétés Joinmarket améliore-t-il ?"
+answer: "La confidentialité et la fongibilité"
+wrong_answers:
+  - "La vitesse et le stockage"
+  - "La difficulté de minage et la taille des blocs"
+  - "La scalabilité et la décentralisation du minage"
+explanation: >-
+  Joinmarket améliore la confidentialité et la fongibilité de Bitcoin.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "What is the Dashboard in BTCPay Server?"
+answer: "The main entry point after logging in, giving an overview of the store"
+wrong_answers:
+  - "The page where the server software is updated"
+  - "The checkout page shown to customers"
+  - "The settings page reserved for the administrator"
+explanation: >-
+  Every BTCPay Server opens on the Dashboard after login. It shows the store's
+  performance, the wallet's current balance and the transactions from the last
+  7 days.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Your router offers a 2.4 GHz and a 5 GHz Wi-Fi network. Which one should the Vonet bridge be connected to?"
+answer: "The 2.4 GHz network, because the bridge only works on that frequency"
+wrong_answers:
+  - "The 5 GHz network, because it offers more bandwidth for mining"
+  - "Either one, because the bridge switches between them automatically"
+  - "Neither, because the bridge must be plugged into the router by cable"
+explanation: >-
+  The Vonet bridge only works on the 2.4 GHz frequency. Since routers usually
+  offer two networks, one at 2.4 GHz and one at 5 GHz, you need to select the
+  2.4 GHz network in the setup wizard.
+reviewed: false

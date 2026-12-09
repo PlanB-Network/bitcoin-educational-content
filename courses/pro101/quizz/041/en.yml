@@ -1,0 +1,11 @@
+question: What did the 2010 overflow bug fix, implemented as a soft fork, prevent?
+answer: The creation of money out of thin air
+wrong_answers:
+- The reuse of addresses
+- The mining of empty blocks
+- Transactions larger than one megabyte
+explanation: >-
+  The overflow bug of 2010 was a critical flaw that allowed money to be
+  created out of thin air. It was fixed with a soft fork, an early example of
+  Bitcoin's governance in action.
+reviewed: false

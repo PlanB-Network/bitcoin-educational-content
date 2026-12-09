@@ -1,0 +1,11 @@
+question: "Which safety mechanism does tapcli provide before burning assets?"
+answer: "An interactive confirmation prompt warning that the operation is permanent"
+wrong_answers:
+  - "A 24-hour delay during which the burn can be cancelled"
+  - "A copy of the burned assets kept in the universe"
+  - "A mandatory second signature from another node"
+explanation: >-
+  When a burn command is executed, the CLI shows a confirmation dialog
+  explaining that the operation is permanent and asks for explicit consent. It
+  is the final checkpoint against costly mistakes.
+reviewed: false

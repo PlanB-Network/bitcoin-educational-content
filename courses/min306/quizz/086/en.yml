@@ -1,0 +1,11 @@
+question: "Why should you avoid putting a heatsink near the ESP32?"
+answer: "It can interfere with the nearby Wi-Fi antenna"
+wrong_answers:
+  - "The ESP32 must stay hot to work"
+  - "It blocks the boot button"
+  - "It makes the fan spin backwards"
+explanation: >-
+  The ESP32 produces little heat on its own and warms mainly from nearby
+  components. A heatsink nearby can degrade the adjacent Wi-Fi antenna's
+  signal, so cooling should target the power and ASIC areas.
+reviewed: false

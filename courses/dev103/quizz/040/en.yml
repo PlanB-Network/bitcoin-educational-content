@@ -1,0 +1,11 @@
+question: Why should modern JavaScript code use `let` or `const` instead of `var`?
+answer: Because `var` ignores block scope, which can cause unexpected behaviour
+wrong_answers:
+- Because `var` cannot hold strings
+- Because `var` variables cannot be reassigned
+- Because `var` only works inside functions
+explanation: >-
+  A variable declared with `var` inside a block is still available throughout
+  the entire function or file, since `var` ignores block scope. This can lead
+  to unexpected behaviour in larger programs.
+reviewed: false

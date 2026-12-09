@@ -1,0 +1,11 @@
+question: Which of these is a valid variable identifier in JavaScript?
+answer: '`$total_2`'
+wrong_answers:
+- '`2total`'
+- '`total-2`'
+- '`total 2`'
+explanation: >-
+  Identifiers can contain letters, underscores, the dollar sign and numbers,
+  but the first character cannot be a number. `$total_2` follows these rules,
+  while a leading digit, a hyphen or a space are not allowed.
+reviewed: false

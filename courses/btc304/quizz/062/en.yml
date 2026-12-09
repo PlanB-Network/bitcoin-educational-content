@@ -1,0 +1,11 @@
+question: Among likes, retweets and replies from your community, which does Twitter's ranking algorithm weigh most?
+answer: Replies
+wrong_answers:
+- Likes
+- Retweets
+- They all weigh the same
+explanation: >-
+  According to the course's study of Twitter's open-source ranking algorithm,
+  a like weighs 0.5, a retweet 1 and a reply 27. Replying yourself to people
+  who respond to your tweets weighs even more, 75.
+reviewed: false

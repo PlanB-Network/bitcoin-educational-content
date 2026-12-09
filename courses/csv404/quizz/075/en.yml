@@ -1,0 +1,12 @@
+question: "What does an edge node do in the Taproot Assets ecosystem?"
+answer: "It converts between asset channels and bitcoin channels on Lightning"
+wrong_answers:
+  - "It mints stablecoins on behalf of its users"
+  - "It stores every Taproot asset proof in a public archive"
+  - "It mines blocks that include Taproot asset transactions"
+explanation: >-
+  An edge node maintains, for example, a stablecoin channel with Alice and a
+  regular bitcoin channel with Bob. Alice can pay Bob's invoice with
+  stablecoins, and the edge node forwards the equivalent bitcoin over
+  Lightning.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Which role is discussed in this session?"
+answer: "The role of the Nodeless SDK"
+wrong_answers:
+  - "The role of miners in consensus"
+  - "The role of exchanges in price discovery"
+  - "The role of hardware wallets in security"
+explanation: >-
+  One of the topics covered is the role the Nodeless SDK plays in the Breez ecosystem.
+reviewed: false

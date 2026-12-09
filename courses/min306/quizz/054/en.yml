@@ -1,0 +1,11 @@
+question: "1.2 volts is present at the ASIC pins and the die shows no damage, yet the ASIC does not work. What is the next step?"
+answer: "Replace the ASIC chip, then check U2 if problems persist"
+wrong_answers:
+  - "Resolder the fan connector"
+  - "Reflash the firmware with a factory file"
+  - "Replace the power supply with a 12-volt unit"
+explanation: >-
+  If voltage reaches the pins and there is no visible damage, replacing the
+  ASIC is the next logical step. If problems persist after replacement, U2,
+  which drives the ASIC, is the final element in the troubleshooting sequence.
+reviewed: false

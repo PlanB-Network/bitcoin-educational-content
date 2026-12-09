@@ -1,0 +1,11 @@
+question: What happens when `JSON.parse()` receives a string that is not valid JSON?
+answer: It throws an error
+wrong_answers:
+- It returns `undefined`
+- It returns an empty object
+- It returns the string unchanged
+explanation: >-
+  `JSON.parse()` converts JSON text into a JavaScript object, but it throws an
+  error if the string is not valid JSON. You have to make sure the string is
+  properly formatted.
+reviewed: false

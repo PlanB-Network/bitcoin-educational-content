@@ -1,0 +1,11 @@
+question: Why is the mempool described as not part of consensus?
+answer: It is each node's own list of unconfirmed candidate transactions, kept in RAM
+wrong_answers:
+- It is stored permanently in every block
+- It is controlled by miners rather than nodes
+- It only contains transactions that are already confirmed
+explanation: >-
+  The mempool is a list of unconfirmed candidate transactions held by each
+  node, stored in RAM for quick access. Since each node keeps its own, it is
+  not part of consensus, unlike the blocks and the UTXO set.
+reviewed: false

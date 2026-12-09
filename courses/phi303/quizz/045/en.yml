@@ -1,0 +1,13 @@
+question: "Why does the course use taxation as an example that democracy does not guarantee freedom?"
+answer: "It is imposed on individuals, and refusing to pay it leads to prison"
+wrong_answers:
+  - "It is decided directly by citizens in each national referendum"
+  - "It only applies to those who voted for the governing party"
+  - "It is paid voluntarily by citizens who accept the social contract"
+explanation: >-
+  The course defines freedom as the absence of coercion, in particular state
+  coercion. Even if one accepts taxation as part of a social contract, it is
+  imposed and refusing it leads to prison. This shows that democratic systems
+  can infringe on individual liberties, so democracy and freedom are not the
+  same thing.
+reviewed: false

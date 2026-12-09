@@ -1,0 +1,10 @@
+question: "In listissuances, how is a reissuance distinguished from the original issuance?"
+answer: "Its IsReissuance field is true"
+wrong_answers:
+  - "It has a different asset ID"
+  - "It shows a negative amount"
+  - "It has no transaction ID"
+explanation: >-
+  listissuances shows the full history of issuances. Original issuances show
+  the IsReissuance field as false, while later reissuances show it as true.
+reviewed: false

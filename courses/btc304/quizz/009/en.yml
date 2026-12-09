@@ -1,0 +1,12 @@
+question: Why does the course generally favor joining a nearby community over founding a new one?
+answer: Splitting nearby communities can create competition and reduce each one's impact
+wrong_answers:
+- Bitcoin rules forbid two communities in the same city
+- Btcmap.org only accepts one community per city
+- A newer community cannot legally hold meetups
+explanation: >-
+  Anyone is free to start a community, but joining forces often makes more
+  sense. Creating a brand-new community where one already exists can
+  unintentionally create competition and dilute the impact of both. Forking
+  remains an option if an older community no longer aligns with your values.
+reviewed: false

@@ -1,0 +1,11 @@
+question: Why does the lecture say a 256-bit cryptographic key provides security?
+answer: Brute-forcing it is infeasible
+wrong_answers:
+- It is stored offline by default
+- It changes automatically every day
+- It can only be used by miners
+explanation: >-
+  Unlike reliability, security deals with intentional threats. A 256-bit key
+  provides a mathematical guarantee of security because trying every possible
+  key is infeasible.
+reviewed: false

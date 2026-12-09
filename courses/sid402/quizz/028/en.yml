@@ -1,0 +1,11 @@
+question: "Is a reissuance token needed to destroy amounts of an asset?"
+answer: "No, any holder can destroy part of their own holdings"
+wrong_answers:
+  - "Yes, destruction always requires the token"
+  - "Only if the asset was issued blinded"
+  - "Only for the default asset"
+explanation: >-
+  Unlike reissuance, destruction is not governed by the reissuance token. Any
+  holder can destroy portions of their holdings with destroyamount, an
+  irreversible operation.
+reviewed: false

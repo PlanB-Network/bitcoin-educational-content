@@ -1,0 +1,10 @@
+question: For an 8-bit unsigned integer, what is `~13`?
+answer: '242'
+wrong_answers:
+- '-13'
+- '243'
+- '14'
+explanation: >-
+  Bitwise NOT inverts all the bits. 13 is `00001101`, so its inversion is
+  `11110010`, which is 242 for the `uint8_t` type.
+reviewed: false

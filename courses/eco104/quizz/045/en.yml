@@ -1,0 +1,12 @@
+question: "In the course's car example, you save $5,000 a year for a $15,000 car. With 10% annual inflation, how long does it take instead of three years?"
+answer: "About 4.5 years, 50% more time"
+wrong_answers:
+  - "Exactly 3 years, since savings grow with inflation"
+  - "About 3.3 years, 10% more time"
+  - "About 10 years, more than three times longer"
+explanation: >-
+  Without inflation, three years of saving $5,000 is enough. With 10%
+  inflation, the car costs $19,965 after three years and $21,961 a year later,
+  so it takes about 4.5 years, 50% more time, assuming income and savings stay
+  the same.
+reviewed: false

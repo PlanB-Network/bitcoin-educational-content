@@ -5,6 +5,6 @@ wrong_answers:
   - 100,000 nodes.
   - 500,000 nodes.
 explanation: >-
-  As of September 2023, there are approximately 45,000 nodes distributed
+  As of September 2023, there were approximately 45,000 nodes distributed
   across the globe.
 reviewed: true

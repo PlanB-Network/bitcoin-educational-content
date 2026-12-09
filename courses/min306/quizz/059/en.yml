@@ -1,0 +1,12 @@
+question: "A device makes an audible noise and keeps crashing, without a clear error in the logs. What does this usually indicate?"
+answer: "Soldering problems such as bridges or weak joints"
+wrong_answers:
+  - "A pool that rejects too many shares"
+  - "An outdated version of Visual Studio Code"
+  - "A Bitcoin address that is too long"
+explanation: >-
+  Audible noise typically indicates soldering problems like bridges between
+  pins or inadequate joints. Such mechanical issues may not produce specific
+  log entries, but they cause unstable conditions that show up as repeated
+  crashes and restarts.
+reviewed: false

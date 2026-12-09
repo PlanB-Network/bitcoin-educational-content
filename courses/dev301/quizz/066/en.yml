@@ -1,0 +1,11 @@
+question: Why does the BSS region help keep executable files small?
+answer: Only its size is recorded, and the memory is filled with zeros when the program loads
+wrong_answers:
+- It compresses all global variables in the file
+- It stores variables on the heap instead of in the file
+- It removes unused functions from the program
+explanation: >-
+  Uninitialised or zero-initialised globals still need to start as zero bits,
+  but storing many zeros in the binary would be wasteful. The executable
+  records only the size of BSS, and the loader fills that memory with zeros.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "What does the integrated mode setting in lit.conf tell LitD?"
+answer: "To manage all services internally rather than connecting to external instances"
+wrong_answers:
+  - "To run the node on mainnet and testnet at the same time"
+  - "To accept connections only from integrated hardware wallets"
+  - "To share its wallet with other LitD nodes on the network"
+explanation: >-
+  Integrated mode makes LitD run and manage LND, TAPD and the other services
+  itself. Without it, LitD would connect to separately running external
+  instances of those services.
+reviewed: false

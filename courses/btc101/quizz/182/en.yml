@@ -1,4 +1,4 @@
-question: how does Bitcoin solve the Byzantine Generals' Problem?
+question: How does Bitcoin solve the Byzantine Generals' Problem?
 answer: Through the use of a blockchain based on Proof of Work with a floating difficulty.
 wrong_answers:
   - Through the use of digital signatures.

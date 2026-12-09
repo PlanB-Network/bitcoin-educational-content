@@ -1,0 +1,11 @@
+question: "What does the \"skip batch\" option do when minting an asset?"
+answer: "It processes the mint immediately instead of waiting to group several mint requests"
+wrong_answers:
+  - "It skips the on-chain transaction and keeps the asset off-chain"
+  - "It mints the asset without registering it in any Universe"
+  - "It creates the asset without assigning it a name or supply"
+explanation: >-
+  By default, mint requests can be grouped together into a batch. The skip
+  batch option tells Taproot Asset to process the minting operation right
+  away, after which the assets list command shows the new holdings.
+reviewed: false

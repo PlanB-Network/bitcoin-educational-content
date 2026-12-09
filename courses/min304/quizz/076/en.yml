@@ -1,0 +1,11 @@
+question: "You press the reset button 30 seconds after switching on the S9 and nothing happens. What is the likely reason?"
+answer: "The method only works from 2 minutes after the miner starts"
+wrong_answers:
+  - "The button must be pressed while the miner is unplugged"
+  - "The S9 can only be reset from its web interface"
+  - "The miner must first be connected to a mining pool"
+explanation: >-
+  The reset method applies between 2 and 10 minutes after the miner starts.
+  Pressing the button after only 30 seconds falls outside that window, so you
+  should wait until 2 minutes have passed and press it for 5 seconds.
+reviewed: false

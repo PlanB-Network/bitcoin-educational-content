@@ -1,0 +1,11 @@
+question: Which listings does the course consider more than enough for a new French community?
+answer: btcmap.org, BitcoinerEvents and Bitcoin.fr
+wrong_answers:
+- Meetup.com, Orangepillapp and btcmap.org
+- btcmap.org alone, without any other site
+- Meetup.com, Bitcoin.fr and Facebook events
+explanation: >-
+  Btcmap.org is the global reference and BitcoinerEvents lets you post events.
+  In France, Bitcoin.fr lists dozens of Bitcoin events each month. Starting
+  with these free listings is more than enough, while paid platforms can wait.
+reviewed: false

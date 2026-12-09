@@ -1,0 +1,11 @@
+question: "Which two families of 2FA methods does BTCPay Server support?"
+answer: "Authenticator apps, and security devices such as FIDO2 or LNURL Auth"
+wrong_answers:
+  - "SMS codes, and email confirmation links"
+  - "Hardware wallets, and seed phrase verification"
+  - "Fingerprint scans, and recovery questions"
+explanation: >-
+  BTCPay Server supports app-based 2FA with authenticators such as Authy,
+  Google or Microsoft Authenticator. It also supports security devices using
+  FIDO2 or LNURL Auth.
+reviewed: false

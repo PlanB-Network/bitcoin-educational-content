@@ -1,0 +1,11 @@
+question: For a community named Bitcoin [CITY], which Twitter handle is appropriate?
+answer: '@Bitcoin[CITY]'
+wrong_answers:
+- '@OfficialBTCNews'
+- '@[YourFirstName]'
+- '@CryptoMeetups'
+explanation: >-
+  The @ handle defines your identity and makes you easy to find. If the
+  community's name is Bitcoin [CITY], choosing @Bitcoin[CITY] keeps the name
+  and the handle consistent.
+reviewed: false

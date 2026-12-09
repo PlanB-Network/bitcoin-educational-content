@@ -1,0 +1,12 @@
+question: "For whom do Tether's stablecoins offer a valuable solution, according to the closing remarks?"
+answer: "People facing economic challenges, authoritarian regimes or a lack of stable currencies and banking"
+wrong_answers:
+  - "Only institutional investors managing large portfolios"
+  - "Only miners who need to pay their electricity bills"
+  - "Only residents of the United States with bank accounts"
+explanation: >-
+  Stablecoins give anyone the means to access more stable currencies, make
+  digital payments and move wealth across borders. The closing remarks name
+  those facing economic challenges, living under authoritarian regimes, or
+  lacking stable currencies or traditional banking.
+reviewed: false

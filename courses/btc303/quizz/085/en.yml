@@ -1,0 +1,13 @@
+question: "Output consolidation slightly increases the total amount of blockchain data. How does it still contribute to inward scaling?"
+answer: "It shrinks the UTXO set, since more UTXOs are spent than created"
+wrong_answers:
+  - "It reduces the number of blocks that full nodes must download"
+  - "It lowers the difficulty that miners need to reach for each block"
+  - "It removes old transactions from the blockchain once they are merged"
+explanation: >-
+  Output consolidation combines multiple outputs into a single one, ideally
+  during periods of low demand for block space. The UTXO set, the database
+  that tracks who owns which coins, shrinks because more UTXOs are spent than
+  created, which eases the burden on full nodes. It does, however, reveal that
+  the consolidated outputs belong to the same wallet.
+reviewed: false

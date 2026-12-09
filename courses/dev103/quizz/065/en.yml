@@ -1,0 +1,11 @@
+question: Which `console` method displays an array of objects as a table?
+answer: '`console.table`'
+wrong_answers:
+- '`console.log`'
+- '`console.warn`'
+- '`console.time`'
+explanation: >-
+  `console.table` displays an array or object as a table with one row per
+  entry, which helps visualise structured data. `console.warn` and
+  `console.error` print warning and error messages.
+reviewed: false

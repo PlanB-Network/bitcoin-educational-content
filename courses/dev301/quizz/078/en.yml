@@ -1,0 +1,12 @@
+question: Is the data sent through a named pipe (FIFO) stored on disk?
+answer: No, the entry is only a meeting point and the kernel transports the bytes between processes
+wrong_answers:
+- Yes, the data is saved permanently like a regular file
+- Yes, but only until the computer reboots
+- No, the data is sent over the network instead
+explanation: >-
+  A named pipe appears in the filesystem with a path, but nothing is
+  permanently stored there. One process opens it for writing, another for
+  reading, and the kernel carries the bytes between them in first in, first
+  out order.
+reviewed: false

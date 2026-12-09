@@ -1,0 +1,13 @@
+question: "Why does compromising your mailbox give an attacker access to many of your other accounts?"
+answer: "The \"forgot password\" function of other services sends reset links to your email"
+wrong_answers:
+  - "Email providers share your passwords with the other services you use"
+  - "Your mailbox stores a copy of the passwords of all your accounts"
+  - "Other services automatically log you in once your email is open"
+explanation: >-
+  The email address is often used as the unique identifier of your online
+  identity. An attacker who controls your mailbox can use the "forgot
+  password" function of your other services, such as social networks or bank
+  accounts, to reset their passwords. This is why securing the mailbox comes
+  first.
+reviewed: false

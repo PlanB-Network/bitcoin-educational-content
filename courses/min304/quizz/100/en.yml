@@ -1,0 +1,12 @@
+question: "What is the main drawback of NiceHash mentioned in the guide?"
+answer: "It directs your hashrate to the most profitable blockchain, so it may not contribute to Bitcoin"
+wrong_answers:
+  - "Its minimum withdrawal is 100,000 sats, paid only on-chain"
+  - "It pays only miners who run continuously for several days"
+  - "It requires a Paynym to withdraw rewards"
+explanation: >-
+  NiceHash allows Lightning withdrawals with minimal fees and a low 2000-sat
+  minimum. However, it uses its hashrate for the most profitable blockchain
+  without really giving control to the user, so your machine may not
+  necessarily contribute to the Bitcoin hashrate.
+reviewed: false

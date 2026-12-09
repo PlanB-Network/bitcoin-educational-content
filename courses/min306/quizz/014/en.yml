@@ -1,0 +1,12 @@
+question: "Why does the Bitaxe legit list use non-affiliate links?"
+answer: "So that recommendations rest on legitimacy and contribution, not on financial incentives"
+wrong_answers:
+  - "Because affiliate links are blocked in most countries"
+  - "So that vendors can change their prices without notice"
+  - "Because only Bitmain is allowed to sell Bitaxe devices"
+explanation: >-
+  The legit list helps buyers avoid fraudulent sellers, such as unauthorized
+  pre-orders of unreleased products. It shows whether each vendor contributes
+  back to OSMU, and using non-affiliate links keeps the recommendations
+  unbiased.
+reviewed: false

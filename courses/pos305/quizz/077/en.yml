@@ -1,0 +1,10 @@
+question: "What happens if you lose the password set when creating your Voltage Lightning node?"
+answer: "You lose access to your backups, and Voltage cannot recover it"
+wrong_answers:
+  - "Voltage emails you a reset link"
+  - "The node is deleted and recreated automatically"
+  - "Nothing, since the password is only cosmetic"
+explanation: >-
+  The node password must be secured carefully. If it is lost, you lose access
+  to your backups, and Voltage cannot recover it for you.
+reviewed: false

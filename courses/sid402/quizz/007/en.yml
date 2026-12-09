@@ -1,0 +1,12 @@
+question: "How does Elements replace the dynamic set of block producers found in Bitcoin?"
+answer: "With a known set of signers operating under a multi-signature scheme"
+wrong_answers:
+  - "With a single trusted server that produces every block"
+  - "With a lottery among all wallet users"
+  - "With a faster proof-of-work algorithm"
+explanation: >-
+  Bitcoin extends its chain when any member of a dynamic group demonstrates
+  proof of work, which causes latency. Elements uses a known set under a
+  multi-signature scheme, increasing speed while all parties still validate
+  the history.
+reviewed: false

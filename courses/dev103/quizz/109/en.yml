@@ -1,0 +1,11 @@
+question: What did NodeJS, published by Ryan Dahl in 2009, make possible?
+answer: Running the V8 engine outside the browser, directly on the operating system
+wrong_answers:
+- Running Java applets inside the browser
+- Writing web pages without HTML
+- Compiling JavaScript into C code
+explanation: >-
+  NodeJS is a runtime that lets you use the V8 engine outside the browser. It
+  adds features for server-side and command-line programs, such as creating
+  web servers, reading and writing files, or automating tasks.
+reviewed: false

@@ -1,0 +1,12 @@
+question: How does the V8 engine speed up JavaScript compared with a traditional virtual machine?
+answer: It is a just-in-time compiler that compiles parts of the code to native binaries on the fly
+wrong_answers:
+- It translates JavaScript into Java before running it
+- It runs JavaScript directly on the CPU without any engine
+- It removes features from the language to make it smaller
+explanation: >-
+  Older engines were mostly traditional virtual machines running the code. V8,
+  released by Google in 2008, is a JIT compiler that compiles parts of the
+  code as native binaries while the program runs, bringing performance closer
+  to low level languages.
+reviewed: false

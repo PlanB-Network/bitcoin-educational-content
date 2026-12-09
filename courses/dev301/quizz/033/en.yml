@@ -1,0 +1,12 @@
+question: What is memory mapped I/O?
+answer: Mapping some virtual addresses to hardware components, so writing to them sends instructions to the device
+wrong_answers:
+- Copying the contents of RAM to disk when memory is full
+- Storing a program's code in the CPU cache
+- Giving every process access to all physical memory
+explanation: >-
+  Some virtual addresses are not mapped to RAM but to other components, such
+  as the GPU's memory. A program writes to them like normal addresses, which
+  sends instructions to the device, so the kernel controls hardware access by
+  managing which addresses each program can use.
+reviewed: false

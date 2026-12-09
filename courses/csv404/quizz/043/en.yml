@@ -1,0 +1,12 @@
+question: "Which issues should error handling cover in a production application doing API transfers?"
+answer: "Network failures, authentication issues and blockchain-related delays"
+wrong_answers:
+  - "Seed phrase loss, channel closures and miner censorship"
+  - "Asset inflation, double minting and expired invoices"
+  - "Price changes, exchange rates and oracle downtime"
+explanation: >-
+  The chapter lists network failures, authentication issues and blockchain-
+  related delays for error handling. Production deployments should also manage
+  macaroons and certificates carefully and add monitoring and logging of
+  transfers.
+reviewed: false

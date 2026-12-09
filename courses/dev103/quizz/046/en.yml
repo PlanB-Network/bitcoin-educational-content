@@ -1,0 +1,11 @@
+question: Which of these values is passed by reference in JavaScript?
+answer: An array
+wrong_answers:
+- A string
+- A boolean
+- '`null`'
+explanation: >-
+  Primitive types such as numbers, strings, booleans, `null` and `undefined`
+  are copied. Objects are passed by reference, and arrays are objects, so two
+  variables can point to the same array.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Which detail must you check when ordering the replacement Noctua fans?"
+answer: "That they are the 12V version"
+wrong_answers:
+  - "That they are the 220V version"
+  - "That they include a built-in temperature display"
+  - "That they use the same connectors as the original fans"
+explanation: >-
+  The guide insists on choosing the 12V version of both the main fans and the
+  power supply fan. The Noctua connectors differ from the original ones, which
+  is why connector adapters are also needed.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Par quoi la liste des sujets de la session se termine-t-elle ?"
+answer: "Par une séance de questions-réponses"
+wrong_answers:
+  - "Par un examen de code"
+  - "Par un nouveau défi"
+  - "Par une photo de groupe"
+explanation: >-
+  Le dernier élément de la liste des sujets est une séance de questions-réponses.
+reviewed: false

@@ -1,0 +1,13 @@
+question: "Which of these challenges does the course say Bitcoin still faces?"
+answer: "Regulation, privacy, broader adoption and developing a circular economy"
+wrong_answers:
+  - "Running out of new blocks to produce within the next decade"
+  - "A lack of wallets and infrastructure for everyday users"
+  - "Its continued status as a fringe experiment ignored by institutions"
+explanation: >-
+  The course lists regulation, privacy, broader adoption and the development
+  of a circular economy as remaining challenges. It also notes that wallets
+  and infrastructure keep improving and that Bitcoin is no longer seen as a
+  fringe experiment, but as a serious asset class embraced by institutions and
+  millions of individuals.
+reviewed: false

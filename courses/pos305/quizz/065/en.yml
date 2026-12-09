@@ -1,0 +1,11 @@
+question: "Which three default apps turn BTCPay Server into an e-commerce payment gateway?"
+answer: "Point of Sale, Crowdfund and Pay Button"
+wrong_answers:
+  - "Wallet, Vault and RTL"
+  - "Invoices, Payouts and Webhooks"
+  - "Forms, Roles and Emails"
+explanation: >-
+  BTCPay Server comes with a standard set of plugins: a Point of Sale, a
+  Crowdfund platform and a Pay Button. Together they make it an easy-to-deploy
+  payment solution.
+reviewed: false

@@ -1,0 +1,12 @@
+question: Which concept did banking in Italy and Antwerp introduce through discounting?
+answer: The time value of money
+wrong_answers:
+- The double coincidence of wants
+- The stock-to-flow ratio
+- The monetary premium
+explanation: >-
+  Banking developments in Italy and Antwerp introduced the time value of
+  money, or discounting. This made possible promissory notes: a promise to
+  repay a principal plus interest at a future date. Such notes could be sold
+  before their term.
+reviewed: false

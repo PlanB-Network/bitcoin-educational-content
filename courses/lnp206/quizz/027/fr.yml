@@ -1,0 +1,9 @@
+question: "Quel type d'aide est disponible pendant le défi ?"
+answer: "Le soutien du formateur pour les questions et le débogage"
+wrong_answers:
+  - "Un générateur de solution automatique"
+  - "Un service de conseil payant"
+  - "Aucune, vous travaillez seul"
+explanation: >-
+  Le soutien du formateur est disponible pour vos questions et le débogage.
+reviewed: false

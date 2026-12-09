@@ -1,0 +1,12 @@
+question: "Alice pays Dan a Lightning USD Taproot asset through Bob and Carol. Which channels must hold the asset?"
+answer: "Only the channels at the endpoints of the payment, on Alice's and Dan's side"
+wrong_answers:
+  - "Every channel along the route, including those of Bob and Carol"
+  - "Only the channels of the intermediate routing nodes Bob and Carol"
+  - "None of them, since the asset is converted to bitcoin before routing"
+explanation: >-
+  To send a Taproot asset over Lightning, the sending and receiving nodes need
+  Taproot Asset-enabled channels holding that asset. The intermediate channels
+  in the route do not need to hold the asset or even know about it, so a
+  payment can cross many ordinary Lightning nodes.
+reviewed: false

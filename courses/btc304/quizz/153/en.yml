@@ -1,0 +1,10 @@
+question: Which part of a custom NFC card can the community design?
+answer: The front, while the reverse side stays standardized
+wrong_answers:
+- The reverse, while the front stays standardized
+- Both sides, with no standard elements at all
+- Neither side, only the card's color
+explanation: >-
+  The community can propose a custom design for the front of the card. The
+  reverse side remains standardized.
+reviewed: false

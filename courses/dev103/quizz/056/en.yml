@@ -1,0 +1,11 @@
+question: What does it mean for a property to be `static`?
+answer: It belongs to the class itself and is shared by all its objects
+wrong_answers:
+- It cannot be changed after creation
+- It is copied into each new object
+- It is only visible inside the constructor
+explanation: >-
+  A `static` property lives on the class rather than on each instance. In the
+  example, every `new User()` increments the shared `User.counter`, so after
+  two objects it is 2.
+reviewed: false

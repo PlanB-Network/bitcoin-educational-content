@@ -1,0 +1,12 @@
+question: "Why did Mercedes introduce Bitcoin to women in Venezuela?"
+answer: "To help them protect their savings from crippling hyperinflation"
+wrong_answers:
+  - "To help them pay taxes to the Venezuelan government"
+  - "To let them borrow dollars from US banks"
+  - "To replace the need for an internet connection"
+explanation: >-
+  Venezuela suffers from hyperinflation that has left many women struggling to
+  provide for their families. Mercedes introduced Bitcoin as a more stable
+  alternative so they could protect their savings and keep access to essential
+  goods and services.
+reviewed: false

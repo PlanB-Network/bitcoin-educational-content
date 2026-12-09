@@ -1,0 +1,13 @@
+question: "When you use Tor Browser to visit a \".onion\" hidden service rather than a regular \".com\" website, what changes?"
+answer: "The traffic stays within the Tor network, without going through an exit node"
+wrong_answers:
+  - "The traffic leaves the Tor network immediately to reach the clearnet faster"
+  - "The traffic is routed through a single relay instead of several"
+  - "The traffic is no longer encrypted because the site is already hidden"
+explanation: >-
+  To reach a regular website, your traffic passes through several Tor nodes
+  and then an exit node that communicates with the site on the clearnet. With
+  a ".onion" hidden service, all the traffic remains within the Tor network,
+  with no exit node, which protects the privacy of both the user and the
+  destination server.
+reviewed: false

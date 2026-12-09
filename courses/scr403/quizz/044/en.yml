@@ -1,0 +1,16 @@
+question: Which set of primitives makes up the deliberately minimal core of Simplicity?
+answer: Three type formers (unit, sum, product) and nine combinators, with no loops,
+  no recursion and no dynamic memory.
+wrong_answers:
+- Nine type formers and three combinators, with bounded loops allowed for transaction
+  validation.
+- A Turing-complete instruction set like Solidity, restricted only by a gas limit
+  on each execution.
+- The Bitcoin Script opcodes plus recursion, so that SHA-256 can be written as a
+  short loop.
+explanation: 'Unlike Ethereum''s Solidity, which is Turing-complete and high-level,
+  Simplicity is intentionally minimal: three type formers (unit, sum, product),
+  nine combinators, and no loops, no recursion, no dynamic memory. From these primitives
+  alone, any computation needed for transaction validation can be built, from boolean
+  logic to full SHA-256 hashing.'
+reviewed: false

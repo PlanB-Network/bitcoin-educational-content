@@ -1,0 +1,11 @@
+question: "What does the buck converter U9 do on the Bitaxe?"
+answer: "It converts 5 volts to 1.2 volts for the ASIC chip"
+wrong_answers:
+  - "It converts 1.2 volts to 5 volts for the fan"
+  - "It drives the display of the Bitaxe"
+  - "It stores the firmware of the ESP32"
+explanation: >-
+  U9 provides the ASIC's supply voltage by stepping 5 volts down to 1.2 volts.
+  Its five small connections make it prone to soldering problems, either too
+  little paste or bridges.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Which invoice status means the invoice was paid in full and has enough confirmations?"
+answer: "Settled"
+wrong_answers:
+  - "Processing"
+  - "New"
+  - "Expired (paidLate)"
+explanation: >-
+  Settled means the invoice was paid in full and received the number of
+  confirmations required in the store settings, so the order can be fulfilled.
+  Processing means paid in full but still waiting for enough confirmations.
+reviewed: false

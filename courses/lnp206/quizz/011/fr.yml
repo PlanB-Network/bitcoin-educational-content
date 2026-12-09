@@ -1,0 +1,9 @@
+question: "Quel type d'application est passé en revue pendant la session ?"
+answer: "Une application d'exemple complète"
+wrong_answers:
+  - "Un unique fichier vide"
+  - "Le micrologiciel d'un portefeuille matériel"
+  - "Un tableau de bord de minage"
+explanation: >-
+  Les formateurs passent en revue une application d'exemple complète, en examinant chaque méthode dans son contexte.
+reviewed: false

@@ -1,0 +1,13 @@
+question: "Why is it recommended to choose a VPN provider that requires no personal data and accepts bitcoin?"
+answer: "If the provider is compromised or seized, your traffic cannot easily be linked to your identity"
+wrong_answers:
+  - "Bitcoin payments make the VPN connection faster and more stable"
+  - "Providers that accept bitcoin are legally required to keep no logs"
+  - "It allows the provider to verify your identity without an email address"
+explanation: >-
+  Since the VPN provider can observe your traffic, any personal data it holds,
+  such as your email, phone number or card details, makes it easier to
+  associate that traffic with you in the event of a compromise or a legal
+  seizure. A provider that asks for nothing and accepts anonymous payments
+  reduces that risk.
+reviewed: false

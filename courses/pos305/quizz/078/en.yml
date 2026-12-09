@@ -1,0 +1,11 @@
+question: "Why does the new BTCPay Server on Voltage already show Lightning as enabled?"
+answer: "Lightning was linked to the instance during its creation"
+wrong_answers:
+  - "Voltage only supports Lightning payments"
+  - "The store owner enabled it from RTL"
+  - "BTCPay Server enables Lightning on every new instance"
+explanation: >-
+  When creating the BTCPay Server on Voltage, you enable Lightning and select
+  the node created in the previous step. The instance therefore opens with
+  Lightning already enabled.
+reviewed: false

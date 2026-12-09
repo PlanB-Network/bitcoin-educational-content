@@ -1,0 +1,12 @@
+question: "Why does scarcity make money a better store of value?"
+answer: "If there is too much of a currency, it tends to lose value, while a limited supply helps it keep its purchasing power"
+wrong_answers:
+  - "Scarce money is easier to carry and transport from one place to another"
+  - "Scarce money can be divided into smaller units more easily"
+  - "Scarce money cannot be reversed once a transaction has been made"
+explanation: >-
+  Scarcity means a limited available supply. Like a limited edition item, a
+  scarce currency is more likely to hold its value over time, whereas an
+  abundant currency can decrease in value. This makes scarcity important for a
+  store of value.
+reviewed: false

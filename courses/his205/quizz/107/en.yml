@@ -1,0 +1,12 @@
+question: Why is rhodium, though rarer than gold, not suitable to emerge as money?
+answer: It is consumed by industry as quickly as it is mined, so its stock-to-flow ratio is low
+wrong_answers:
+- It cannot be divided into small units without losing value
+- It is too heavy to be carried in everyday payments
+- It is produced only by a few states that control its supply
+explanation: >-
+  Rhodium is rarer than gold, but industry consumes it about as fast as it is
+  produced. Its stock stays low, so a small rise in new supply could double
+  it. Gold, hoarded as a store of value, would take over 50 years to double at
+  current production.
+reviewed: false

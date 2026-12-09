@@ -1,0 +1,12 @@
+question: What happened to Bitcoin's hashrate after China banned mining in 2021?
+answer: It dropped by about 50% over two weeks
+wrong_answers:
+- It rose by 50% as miners moved
+- It stayed stable because pools adapted instantly
+- It fell to zero for a month
+explanation: >-
+  When China banned mining in 2021, mining companies there lost access to
+  energy. The lecture uses this as an example of the energy bottleneck, which
+  caused a 50% drop in hashrate over two weeks and redistributed mining power
+  across regions.
+reviewed: false

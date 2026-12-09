@@ -1,0 +1,12 @@
+question: "What advantage do native SegWit addresses starting with bc1 offer over the other address types described?"
+answer: "A better fee structure"
+wrong_answers:
+  - "Compatibility with every exchange's deposit system"
+  - "Case-sensitive encoding for extra security"
+  - "The ability to receive testnet coins"
+explanation: >-
+  Native SegWit addresses use Bech32 encoding, only allow lowercase letters
+  and offer a better fee structure than the other mentioned addresses. Nested
+  SegWit addresses starting with 3 also save some fees, but less than native
+  SegWit.
+reviewed: false

@@ -1,0 +1,11 @@
+question: Why does working on the current element of an array as much as possible before moving on help performance?
+answer: The data stays in the CPU cache, avoiding cache misses that force a fetch from RAM
+wrong_answers:
+- It moves the array from RAM into the SSD
+- It lets the CPU skip the fetch phase
+- It prevents the array from being swapped out
+explanation: >-
+  Accessing the same data repeatedly or nearby data makes it more likely to
+  stay in cache. Jumping all over a data structure makes the CPU's predictions
+  fail and causes more cache misses, which force it to fetch data from RAM.
+reviewed: false

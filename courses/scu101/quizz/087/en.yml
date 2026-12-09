@@ -1,0 +1,12 @@
+question: "How often does a TOTP app such as Authy generate a new 6-digit code?"
+answer: "Every 30 seconds"
+wrong_answers:
+  - "Every 24 hours"
+  - "Every time you restart the phone"
+  - "Every 10 minutes"
+explanation: >-
+  TOTP apps such as Authy generate a new 6-digit code every 30 seconds.
+  Because each code expires so quickly, an attacker who steals or intercepts
+  one can only use it during a very short window, and has very little time to
+  try to guess it by brute force.
+reviewed: false

@@ -1,0 +1,11 @@
+question: When the Java virtual machine parses a method's instructions, what does it do right after reading an opcode?
+answer: It determines how many bytes of arguments that opcode expects
+wrong_answers:
+- It executes the next opcode in parallel
+- It reads the whole constants segment again
+- It checks the file's magic number
+explanation: >-
+  Java opcodes are unsigned 8-bit integers, and each expects a certain number
+  of argument bytes. The VM reads an opcode, knows how many bytes it expects,
+  reads them, executes it, and repeats until the end of the instructions.
+reviewed: false

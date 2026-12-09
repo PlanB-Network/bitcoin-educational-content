@@ -1,0 +1,11 @@
+question: "What is the asymmetric relationship between a sidechain and its main chain?"
+answer: "The sidechain knows the main chain, but the main chain has no awareness of the sidechain"
+wrong_answers:
+  - "The main chain validates every sidechain block"
+  - "Both chains share the same blocks"
+  - "The sidechain cannot read the main chain's history"
+explanation: >-
+  A sidechain maintains full awareness of the main chain's history, while the
+  main chain needs none of the sidechain. This lets sidechains innovate
+  without waiting for main chain protocol changes.
+reviewed: false

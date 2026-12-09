@@ -1,0 +1,12 @@
+question: According to commodity-money theory, what is a banknote redeemable in gold?
+answer: Credit, a claim on the underlying commodity rather than money itself
+wrong_answers:
+- Money in its purest form, superior to gold
+- A form of barter between the bank and its client
+- A tax receipt issued by the state
+explanation: >-
+  In this theory, money is fundamentally a commodity such as gold. Any
+  substitute representing it, like a bill redeemable in gold, is merely
+  credit. The theory was developed by classical economists such as Smith and
+  Ricardo and taken up by Marx.
+reviewed: false

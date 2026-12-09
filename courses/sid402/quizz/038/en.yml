@@ -1,0 +1,11 @@
+question: "Which two pieces of information does claimpegin require?"
+answer: "The raw Bitcoin transaction and a transaction output proof"
+wrong_answers:
+  - "The peg-in address and the watchmen's signatures"
+  - "The sidechain block hash and the asset ID"
+  - "The private key and the blinding key"
+explanation: >-
+  Once the peg-in transaction is buried under enough Bitcoin blocks, the claim
+  uses the raw transaction and its transaction output proof. After the claim
+  is confirmed by a new block, the funds appear in the claiming wallet.
+reviewed: false

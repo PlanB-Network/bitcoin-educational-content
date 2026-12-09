@@ -1,4 +1,4 @@
-question: What method is used to protect the on-chain traceability of transactions?
+question: What method is used to limit the on-chain traceability of transactions?
 answer: Using coinjoin and payjoin techniques
 wrong_answers:
   - Reusing the same receiving address

@@ -1,7 +1,7 @@
 question: Which software combines both full node and wallet functions?
 answer: Bitcoin Core
 wrong_answers:
-  - Sparrow wallet
+  - Sparrow Wallet
   - Ashigaru
   - Wallet of Satoshi
 explanation: |

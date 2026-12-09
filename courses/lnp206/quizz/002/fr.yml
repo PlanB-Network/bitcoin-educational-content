@@ -1,0 +1,9 @@
+question: "Quel logiciel doit être installé sur votre ordinateur portable avant le cours ?"
+answer: "Git"
+wrong_answers:
+  - "Docker"
+  - "Un nœud Lightning"
+  - "Une application de portefeuille matériel"
+explanation: >-
+  Les prérequis demandent un ordinateur portable avec Git installé. Aucun nœud Lightning n'est requis, puisque le SDK fonctionne sans nœud.
+reviewed: false

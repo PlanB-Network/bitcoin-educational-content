@@ -1,0 +1,12 @@
+question: According to the chapter, what does Bitcoin represent in this history of violence and the state?
+answer: A currency freed from the state, protected by cryptography against physical force
+wrong_answers:
+- A new tool for states to tax mobile workers
+- A digital version of the gold standard managed by central banks
+- A payment system run by large technology companies
+explanation: >-
+  The microprocessor, the Internet and asymmetric cryptography are shifting
+  the balance again. Bitcoin is presented as the culmination of this logic:
+  money separated from the state and protected by a cryptographic shield.
+  Wealth becomes defensible against physical force.
+reviewed: false

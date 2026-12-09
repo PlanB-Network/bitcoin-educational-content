@@ -1,0 +1,12 @@
+question: What did the EU's Fifth Anti-Money Laundering Directive (AMLD5) require of crypto exchanges and wallet providers?
+answer: Performing KYC checks and reporting suspicious transactions
+wrong_answers:
+- Holding all customer funds in cold storage
+- Paying VAT on every Bitcoin transaction
+- Registering every customer address with the ECB
+explanation: >-
+  AMLD5 extended anti-money laundering rules to cryptocurrency exchanges and
+  wallet providers. They must perform Know Your Customer checks and report
+  suspicious transactions, with the aim of preventing money laundering and
+  terrorist financing.
+reviewed: false

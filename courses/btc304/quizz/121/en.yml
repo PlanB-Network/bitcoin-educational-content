@@ -1,0 +1,11 @@
+question: Which Bitcoin protocol event can be celebrated with an evening or a weekend?
+answer: The next halving
+wrong_answers:
+- The next difficulty adjustment
+- The next soft fork vote
+- The next mempool spike
+explanation: >-
+  Among the side events, the course suggests an evening or weekend to
+  celebrate the next halving. It is a milestone the whole community can gather
+  around.
+reviewed: false

@@ -1,0 +1,10 @@
+question: With `function sayHello(name = "friend")`, what does `sayHello()` print?
+answer: '`Hello, friend!`'
+wrong_answers:
+- '`Hello, undefined!`'
+- '`Hello, !`'
+- An error, because an argument is missing
+explanation: >-
+  `name = "friend"` is a default parameter. When no argument is passed, the
+  default value is used, so the function prints `Hello, friend!`.
+reviewed: false

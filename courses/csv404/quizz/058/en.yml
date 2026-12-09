@@ -1,0 +1,11 @@
+question: "Why must the asset ID be copied precisely before a burn?"
+answer: "It uniquely identifies the asset batch that the burn will destroy"
+wrong_answers:
+  - "It is the password needed to unlock the wallet"
+  - "It sets how many confirmations the burn will wait for"
+  - "It decides which universe will record the burn"
+explanation: >-
+  The asset ID is the critical identifier that ensures the burn targets the
+  correct asset. Checking the inventory first and copying the ID exactly
+  avoids destroying the wrong asset.
+reviewed: false

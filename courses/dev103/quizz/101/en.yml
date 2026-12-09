@@ -1,0 +1,11 @@
+question: 'With `isMorning` set to `false`, what does `const message = isMorning ? "Good morning" : "Hello"` store?'
+answer: '`"Hello"`'
+wrong_answers:
+- '`"Good morning"`'
+- '`false`'
+- '`undefined`'
+explanation: >-
+  The ternary operator follows `condition ? valueIfTrue : valueIfFalse`. Since
+  the condition is false, the value after the colon, "Hello", is used. It is
+  best kept for simple decisions.
+reviewed: false

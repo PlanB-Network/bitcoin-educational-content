@@ -1,0 +1,12 @@
+question: "Which dashboard tiles only appear when Lightning is enabled on the store?"
+answer: "Lightning Balance and Lightning Services"
+wrong_answers:
+  - "Wallet balance and Recent transactions"
+  - "Recent Invoices and Transaction activity"
+  - "Point of Sale and Crowdfund"
+explanation: >-
+  The Lightning Balance tile shows channel balances, liquidity and on-chain
+  funds of the node, and the Lightning Services tile gives quick access to
+  tools such as Ride the Lightning. Both are only visible when Lightning is
+  active.
+reviewed: false

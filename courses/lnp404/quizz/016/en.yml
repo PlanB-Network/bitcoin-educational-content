@@ -1,8 +1,8 @@
-question: What specific baseline value does Lightning Labs recommend for base_fee_msat when configuring Auto-Fees, and why is this value strategically important?
-answer: 2,500 millisatoshis because it provides algorithmic headroom for both upward and downward fee adjustments
+question: What default fee setting does Lightning Labs suggest in lnd.conf before enabling Auto-Fees, and why?
+answer: A high fee rate, bitcoin.feerate=2500 (2,500 ppm), so fees can be lowered later without a channel being depleted without adequate compensation
 wrong_answers:
-  - 1,000 millisatoshis because it minimizes initial routing costs while maximizing traffic volume
-  - 5,000 millisatoshis because it ensures maximum revenue capture during high-demand periods
-  - 500 millisatoshis because it creates the lowest possible barrier to entry for routing payments
+  - A base fee of 1,000 millisatoshis (bitcoin.basefee=1000), because the algorithm only works from LND's default base fee
+  - A minimal fee rate, bitcoin.feerate=1 (1 ppm), so the algorithm can raise fees as soon as traffic appears
+  - A zero base fee and zero fee rate, so the algorithm discovers the market price of liquidity from scratch
 explanation: |
-  Lightning Labs specifically recommends 2,500 millisatoshis as the baseline because this middle-ground value gives the Auto-Fees algorithm necessary flexibility to adjust fees in both directions without immediately hitting floor or ceiling constraints. This strategic positioning allows the system to respond effectively to both demand surges (by increasing fees) and demand slumps (by decreasing fees) without being constrained by overly high or low starting points.
+  The Lightning Labs Autofees documentation advises setting default high fee rates, with a suggested value of bitcoin.feerate=2500 in lnd.conf. This is a proportional fee rate in parts per million of the forwarded amount, not a base fee in millisatoshis. Starting high gives the algorithm headroom: it can lower fees step by step toward the price that keeps traffic flowing, without the risk of a channel being drained at an underpriced rate in the meantime.

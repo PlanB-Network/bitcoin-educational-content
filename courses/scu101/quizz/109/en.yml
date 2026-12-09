@@ -1,0 +1,12 @@
+question: "Why is it advisable to encrypt the USB stick or external drive that holds your third backup copy?"
+answer: "Its only protection otherwise is physical possession, so a thief could read everything"
+wrong_answers:
+  - "Encryption makes the drive large enough to store the whole cloud"
+  - "Unencrypted drives cannot be read by Proton Drive"
+  - "Encryption is needed for the drive to count as a different type of media"
+explanation: >-
+  Your computer is protected by a password and your cloud account by a strong
+  password and 2FA, but a physical backup medium is only protected by
+  possession. If a burglar steals it, they can access all your data, unless it
+  is encrypted and requires a password to decrypt.
+reviewed: false

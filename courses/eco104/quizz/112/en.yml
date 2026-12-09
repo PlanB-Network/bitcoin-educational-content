@@ -1,0 +1,12 @@
+question: "What is the Digital Citizen Fund founded by Roya Mahboob?"
+answer: "A non-profit that empowers women and children in developing countries through technology"
+wrong_answers:
+  - "A bitcoin exchange reserved for Afghan women"
+  - "A government fund that pays unemployment benefits"
+  - "A mining company that heats schools with ASICs"
+explanation: >-
+  After founding the Afghan Citadel Software Company in 2010, Roya Mahboob
+  started the Digital Citizen Fund, a non-profit organisation that works to
+  empower women and children in developing countries through technology. She
+  integrated Bitcoin into this work.
+reviewed: false

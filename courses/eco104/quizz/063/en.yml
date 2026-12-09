@@ -1,0 +1,12 @@
+question: "What happens if a miner adds a block containing transactions that break the rules?"
+answer: "Nodes reject the block and the miner loses the mining reward"
+wrong_answers:
+  - "The block is accepted but the miner pays a fine"
+  - "Developers manually remove the faulty transactions"
+  - "The transactions are moved back to the sender's bank"
+explanation: >-
+  After a block is added, nodes verify that the miner did its job correctly
+  and that the transactions meet the rules. A block that fails this check is
+  rejected and the miner loses the reward, which gives miners a strong
+  incentive to play by the rules.
+reviewed: false

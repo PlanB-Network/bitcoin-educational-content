@@ -1,0 +1,12 @@
+question: "When you send an international wire transfer, how does it usually reach the recipient's bank?"
+answer: "Through the SWIFT network via correspondent or intermediary banks"
+wrong_answers:
+  - "Directly through the Bitcoin blockchain"
+  - "Through the Visa or Mastercard card network"
+  - "Through the central bank of the recipient's country only"
+explanation: >-
+  Your bank may not connect directly with the recipient's bank, so the
+  transaction information goes through the SWIFT network using correspondent
+  or intermediary banks, which then contact the recipient's bank. A wire
+  transfer thus touches four or more third parties.
+reviewed: false

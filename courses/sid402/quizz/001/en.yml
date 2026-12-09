@@ -1,0 +1,12 @@
+question: "What is Blockstream's relationship with the Liquid Federation?"
+answer: "It is the technical provider of software and hardware, without direct control of the network"
+wrong_answers:
+  - "It owns the network and operates all functionaries"
+  - "It is one of the 15 functionaries with veto power"
+  - "It only runs the block explorer and has no technical role"
+explanation: >-
+  Blockstream supplies the Liquid Federation with software and hardware but
+  has no direct access to or control over the network. Each operator keeps
+  independent access to their own functionality, separating the technology
+  provider from the network operators.
+reviewed: false

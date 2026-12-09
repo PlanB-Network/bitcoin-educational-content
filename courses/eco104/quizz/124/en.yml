@@ -1,0 +1,12 @@
+question: "What is the paramount takeaway of the course, according to its closing remarks?"
+answer: "Understanding the distinction between Bitcoin and stablecoins and the value each brings"
+wrong_answers:
+  - "Bitcoin and stablecoins are interchangeable ways to save"
+  - "Stablecoins will soon replace Bitcoin entirely"
+  - "Fiat currencies remain the best long-term store of value"
+explanation: >-
+  The closing remarks stress that the key lesson is recognising the unique
+  value propositions of Bitcoin and stablecoins. Stablecoins give access to
+  more stable currencies and digital payments, while Bitcoin offers long-term
+  potential for increased purchasing power.
+reviewed: false

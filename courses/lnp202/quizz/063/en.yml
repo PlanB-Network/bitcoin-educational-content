@@ -1,0 +1,12 @@
+question: "What approach does the course recommend for managing your channels over time?"
+answer: "Keep useful channels, close inactive or unstable ones and reallocate capital gradually"
+wrong_answers:
+  - "Keep every channel open forever to preserve your node's reputation"
+  - "Open as many channels as possible with the largest nodes only"
+  - "Close all channels regularly and reopen them with new peers"
+explanation: >-
+  The course recommends a pragmatic approach: keep the channels that are
+  useful to you, close those that are permanently inactive or associated with
+  unstable peers, and gradually reallocate your capital toward a more robust
+  topology.
+reviewed: false

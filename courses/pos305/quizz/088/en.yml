@@ -1,0 +1,9 @@
+question: "Which term is among the four key terms of the vocabulary review?"
+answer: "Difficulty Target"
+wrong_answers:
+  - "Block Reward"
+  - "Longest Chain"
+  - "Change"
+explanation: >-
+  The four key terms are Node, Mempool, Difficulty Target and Block. The other proposed terms belong to the additional terms discussed as a group.
+reviewed: false

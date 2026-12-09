@@ -1,0 +1,10 @@
+question: What do you need to do before using a built-in module such as `os` or `fs`?
+answer: Nothing to install, it comes with NodeJS and is loaded with `require()`
+wrong_answers:
+- Download it with a separate installer
+- Write it yourself in a new file
+- Enable it with `"use strict"`
+explanation: >-
+  Built-in modules form the standard library of NodeJS. You do not have to
+  install them; you just load them, as in `const os = require("os")`.
+reviewed: false

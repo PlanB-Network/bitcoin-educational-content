@@ -1,0 +1,11 @@
+question: In `fs.readFile("example.txt", "utf8", (err, data) => {...})`, what does NodeJS do while the file is being read?
+answer: It moves on and runs other code, then calls the callback when the read is done
+wrong_answers:
+- It pauses all other code until the read is done
+- It reads the file twice to check for errors
+- It skips the callback if the file is large
+explanation: >-
+  The callback API is non-blocking. NodeJS starts reading and keeps executing
+  other code; when reading finishes, the callback runs with `err` set if there
+  was an error, or `data` holding the contents.
+reviewed: false

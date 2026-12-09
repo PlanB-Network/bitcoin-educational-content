@@ -1,0 +1,11 @@
+question: "How long can the initial blockchain synchronization of a new BTCPay Server node take?"
+answer: "From a few hours to a few days, depending on the infrastructure"
+wrong_answers:
+  - "Always less than ten minutes"
+  - "Exactly one week on every server"
+  - "It does not need to sync at all"
+explanation: >-
+  A new BTCPay Server node starts by synchronizing the Bitcoin blockchain.
+  Depending on the infrastructure it runs on, this can range from a few hours
+  to a few days.
+reviewed: false

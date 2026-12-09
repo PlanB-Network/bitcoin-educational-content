@@ -1,0 +1,11 @@
+question: "What does the server-wide email setup make available on the login page?"
+answer: "Password recovery"
+wrong_answers:
+  - "Two-factor authentication"
+  - "Hardware wallet login"
+  - "Automatic account approval"
+explanation: >-
+  The server-wide email settings look like the store email settings but cover
+  more events. Once configured, they make password recovery available on the
+  BTCPay Server login screen.
+reviewed: false

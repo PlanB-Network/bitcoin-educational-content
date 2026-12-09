@@ -1,0 +1,12 @@
+question: According to the network effects argument, what would a competitor need in order to displace Bitcoin?
+answer: A dramatically better alternative, which maximalists say no altcoin has offered
+wrong_answers:
+- A larger marketing budget than Bitcoin companies
+- A faster block time than Bitcoin's ten minutes
+- Support from a major central bank
+explanation: >-
+  As more people use Bitcoin, its utility grows, reinforcing its position.
+  Once a network reaches critical mass, competitors can only displace it with
+  a dramatically better alternative, and maximalists argue that no altcoin has
+  offered improvements significant enough.
+reviewed: false

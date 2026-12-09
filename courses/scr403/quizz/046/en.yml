@@ -1,0 +1,16 @@
+question: What is the main goal of this course, as stated in the orientation chapter?
+answer: To understand the philosophical and technical choices behind Simplicity's
+  design, not to write Simplicity programs.
+wrong_answers:
+- To learn to write and deploy SimplicityHL contracts step by step on the Liquid
+  testnet.
+- To compare Simplicity with Solidity in order to port Ethereum contracts to Liquid.
+- To audit the live Simplicity DEX contracts and find vulnerabilities in their code.
+explanation: 'The chapter is explicit: this is not a hands-on coding tutorial, and
+  readers who want to write programs are pointed to simplicity-lang.org, the GitHub
+  repository and the Blockstream blog. The course is about why the language was
+  designed this way: why only nine combinators, why no recursion, and why its type
+  system connects to Gentzen''s sequent calculus. In its own words, it is about
+  understanding why the engine was built this way rather than learning to drive
+  the car.'
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Which of these contributors was the first merchant to use BTCPay Server?"
+answer: "astupidmoose"
+wrong_answers:
+  - "r0ckstardev"
+  - "MrKukks"
+  - "Pavlenex"
+explanation: >-
+  After Nicolas Dorier started building, others joined the effort, the most
+  recognizable being r0ckstardev, MrKukks and Pavlenex. The first merchant to
+  use the software was astupidmoose.
+reviewed: false

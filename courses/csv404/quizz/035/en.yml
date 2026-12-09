@@ -1,0 +1,12 @@
+question: "Why must Alice and Bob take part in the same universe federation before a transfer?"
+answer: "Without shared asset information, Bob's node could not request and validate the transfer"
+wrong_answers:
+  - "The federation pays the on-chain fees for the transfer"
+  - "The federation signs the transfer on behalf of Alice"
+  - "The federation converts the asset into bitcoin during the transfer"
+explanation: >-
+  The universe system lets nodes share asset metadata and stay synchronized on
+  available assets. Without it, the receiving node would lack the information
+  needed to properly request and validate incoming transfers, and Alice would
+  have to communicate the asset details by hand.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "What does the tapcli assets transfers command show?"
+answer: "Data about the node's transfers, including status, proofs and transaction details"
+wrong_answers:
+  - "The list of universes the node is federated with"
+  - "The total supply of every asset in the universe"
+  - "The fee rate the node will pay for the next transfer"
+explanation: >-
+  The tapcli assets transfers command gives comprehensive data about all of a
+  node's transfers. It is useful for troubleshooting and for monitoring node
+  activity.
+reviewed: false

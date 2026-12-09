@@ -1,0 +1,11 @@
+question: "Which takes precedence when a value is set both in elements.conf and on the command line?"
+answer: "The command-line argument"
+wrong_answers:
+  - "The value in elements.conf"
+  - "Whichever was set first"
+  - "Neither, the node refuses to start"
+explanation: >-
+  Configuration can come from elements.conf or command-line arguments.
+  Command-line arguments override values in the configuration file, which is
+  handy when testing configurations.
+reviewed: false

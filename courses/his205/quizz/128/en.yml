@@ -1,0 +1,12 @@
+question: Why does Testart say that all exchange implies payment but not all payment implies exchange?
+answer: Payment fulfills an obligation, and some obligations, like fines, are not created by receiving a good
+wrong_answers:
+- Every payment is a loan, and loans are not exchanges
+- Exchange only happens with coins, while payment can use any good
+- Payment requires a state, while exchange can happen without one
+explanation: >-
+  In an exchange, receiving a good creates an obligation to provide the
+  counterpart, and payment fulfills it. But obligations can also come from law
+  or harm, as with taxes, fines or wergeld. Those payments extinguish a
+  liability without acquiring anything in return.
+reviewed: false

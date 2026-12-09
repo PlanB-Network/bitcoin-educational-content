@@ -1,0 +1,12 @@
+question: "In the traditional banking scenario, what does the bank do with the $25 payment?"
+answer: "Deducts $25 from Alice, credits $24 to Bob and keeps $1 for the service"
+wrong_answers:
+  - "Sends the full $25 to Bob and charges Alice a separate fee"
+  - "Holds the $25 until the item is delivered to the customer"
+  - "Converts the $25 into bitcoin before crediting Bob"
+explanation: >-
+  The bank checks that Alice has enough balance, deducts $25 from her account,
+  adds $24 to Bob's account and takes $1 for the service. The exercise uses
+  this to show that the bank takes a cut, collects data on both parties and
+  must be trusted with custody.
+reviewed: false

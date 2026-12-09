@@ -1,0 +1,10 @@
+question: Which collective is given as an example of a community with a NOSTR profile?
+answer: FREE Madeira
+wrong_answers:
+- Bitcoin Lille
+- Breizh Bitcoin
+- Satoshi Spritz
+explanation: >-
+  The course shows the FREE Madeira collective's NOSTR profile as an example.
+  It opened one to stay ahead of possible censorship or restrictions.
+reviewed: false

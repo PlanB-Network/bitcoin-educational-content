@@ -1,0 +1,12 @@
+question: "What example does the course give of transactions being blocked for political reasons in the traditional financial network?"
+answer: "Bank accounts of people who donated to the 2022 trucker rally in Canada were frozen"
+wrong_answers:
+  - "Credit cards were cancelled for people who travelled abroad in 2022"
+  - "Wire transfers were limited to $67 a day in the United States in 2022"
+  - "All SWIFT payments to Canada were suspended for a year"
+explanation: >-
+  During the trucker rally in Canada in early 2022, some individuals who
+  donated had their bank accounts frozen by decree. The course presents this
+  as a red flag: regulatory bodies overseeing financial rails can block
+  transactions or seize assets of people with differing views.
+reviewed: false

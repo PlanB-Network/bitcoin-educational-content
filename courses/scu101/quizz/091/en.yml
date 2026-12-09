@@ -1,0 +1,12 @@
+question: "When choosing a physical security key, what should you check first according to the tutorial?"
+answer: "That it supports at least the OTP, FIDO2 and U2F protocols"
+wrong_answers:
+  - "That it stores a copy of all your passwords on its internal memory"
+  - "That it is sold by the same company as your email provider"
+  - "That it requires an online account to be activated"
+explanation: >-
+  The first criterion is the protocols the device supports, and the tutorial
+  advises at least OTP, FIDO2 and U2F. After that, you check compatibility
+  with your operating system, the type of connector your devices have (USB-C,
+  NFC, Bluetooth), and other features such as resistance or size.
+reviewed: false

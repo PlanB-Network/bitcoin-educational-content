@@ -1,0 +1,11 @@
+question: "How did Skot work out the footprint of Bitmain's chips without any datasheet?"
+answer: "By examining chips under a microscope, measuring pin pitch and scanning them"
+wrong_answers:
+  - "By buying the official specifications from Bitmain"
+  - "By reading the firmware of an Antminer S9"
+  - "By copying an open FPGA bitstream design"
+explanation: >-
+  Bitmain's ASIC chips had no public documentation. Skot reverse-engineered
+  them with microscopes, calipers and scans, and the first two prototypes
+  failed because of incorrect footprint calculations.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Pourquoi la session examine-t-elle chaque méthode dans son contexte ?"
+answer: "Pour discuter des modèles d'implémentation utilisés en conditions réelles"
+wrong_answers:
+  - "Pour éviter d'écrire du code"
+  - "Pour remplacer la documentation du SDK"
+  - "Pour tester la mémoire des participants"
+explanation: >-
+  Chaque méthode est examinée dans son contexte afin de discuter des modèles d'implémentation utilisés en conditions réelles.
+reviewed: false

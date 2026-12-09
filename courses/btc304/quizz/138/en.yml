@@ -1,0 +1,11 @@
+question: Why did the book box initiative use a booklet rather than the white paper alone?
+answer: The white paper is often too complex for newcomers
+wrong_answers:
+- The white paper cannot legally be printed
+- The white paper is too long to fit in a book box
+- The white paper exists only in English
+explanation: >-
+  Leaving the white paper is symbolic but often too complex for newcomers. The
+  booklet added an accessible, well-sourced introduction to Bitcoin before the
+  white paper translated into French.
+reviewed: false

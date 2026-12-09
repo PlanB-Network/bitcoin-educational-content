@@ -1,0 +1,12 @@
+question: "Why does the course insist that third-party demo hosts should only be used for training?"
+answer: "They are not suitable production environments for a real business"
+wrong_answers:
+  - "They only work on Bitcoin testnet and cannot receive payments"
+  - "They delete every account after 24 hours"
+  - "They are not allowed to run the official BTCPay Server code"
+explanation: >-
+  The directory of third-party hosts is useful to introduce Bitcoin and BTCPay
+  Server, but the course strongly advises against using them as production
+  environments. An account created there should only serve demonstration and
+  training purposes, never business.
+reviewed: false

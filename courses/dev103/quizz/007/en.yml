@@ -1,0 +1,11 @@
+question: After `let age = 25` and `let Age = 20`, what does `console.log(age)` print?
+answer: '25'
+wrong_answers:
+- '20'
+- '45'
+- An error, because the name is already used
+explanation: >-
+  Identifiers are case-sensitive, so `age` and `Age` are two completely
+  separate variables. Printing `age` therefore shows the value 25 that was
+  stored in it.
+reviewed: false

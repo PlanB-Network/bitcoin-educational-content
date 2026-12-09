@@ -1,0 +1,11 @@
+question: Which privacy settings does the course recommend for the community's Twitter account?
+answer: Keep the account public but disable location tracking and data sharing
+wrong_answers:
+- Make the account private and accept followers one by one
+- Hide the account from search so only members can find it
+- Turn on location so newcomers can locate the meetup
+explanation: >-
+  The account should stay public and findable by everyone, since its role is
+  visibility. Location tracking and data sharing with other entities should,
+  however, be disabled in the privacy settings.
+reviewed: false

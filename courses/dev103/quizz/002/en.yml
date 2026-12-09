@@ -1,0 +1,11 @@
+question: Why can a program written for NodeJS on Windows usually run on a friend's Mac?
+answer: Because NodeJS is available on Windows, Linux and MacOS, so the same files run on all of them
+wrong_answers:
+- Because NodeJS compiles the program into a separate binary for each operating system
+- Because JavaScript files are converted to MacOS format when they are copied
+- Because MacOS includes a Windows emulator that runs NodeJS programs
+explanation: >-
+  NodeJS exists for all three major operating systems, so the JavaScript files
+  you write can be executed on any of them, barring some edge cases. You can
+  write a program on a Windows PC and a friend can run it on a Mac.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "How did gold warehouses covertly create the first fractional reserve banking system?"
+answer: "Seeing that customers rarely withdrew their gold, they issued receipts with no gold behind them"
+wrong_answers:
+  - "They refused to return gold to customers who asked for it"
+  - "They melted customers' gold into coins of lower purity"
+  - "They charged customers a fee for storing their gold"
+explanation: >-
+  Depositors received paper receipts that could be traded like gold. Because
+  customers rarely came back to withdraw their gold, warehouses began issuing
+  receipts with no gold backing. Issuers then held only a fraction of deposits
+  as reserves, which is the principle of fractional reserve banking.
+reviewed: false

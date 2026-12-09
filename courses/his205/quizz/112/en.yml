@@ -1,0 +1,12 @@
+question: Why does a stamped gold coin often have more purchasing power than an equivalent piece of gold?
+answer: 'The authority premium: its guaranteed purity and weight spare users from weighing and assaying'
+wrong_answers:
+- The coin contains more gold than the piece of the same weight
+- The coin is legal tender and must be accepted for taxes
+- The coin is rarer because fewer coins than ingots exist
+explanation: >-
+  On top of use value and the monetary premium, the stamped coin carries an
+  authority premium. Standardization simplifies exchange because nobody needs
+  to weigh or test the metal. The guarantee adds utility, and the cost of
+  production is reflected in the higher price.
+reviewed: false

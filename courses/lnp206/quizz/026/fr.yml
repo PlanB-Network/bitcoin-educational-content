@@ -1,0 +1,9 @@
+question: "À quel rythme travaillez-vous sur les défis ?"
+answer: "À votre propre rythme"
+wrong_answers:
+  - "À un rythme imposé par un minuteur"
+  - "Uniquement en binôme, au rythme du formateur"
+  - "D'une traite et sans pause"
+explanation: >-
+  Vous travaillez sur les défis à votre propre rythme, avec le soutien du formateur.
+reviewed: false

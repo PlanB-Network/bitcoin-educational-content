@@ -1,0 +1,10 @@
+question: "What is needed to reissue more of an existing asset?"
+answer: "Holding the asset's reissuance token"
+wrong_answers:
+  - "Being the node that first issued the asset"
+  - "A signature from every Block Signer"
+  - "Destroying the same amount of another asset"
+explanation: >-
+  Reissuing requires ownership of the reissuance token created alongside the
+  asset. It does not matter which node originally issued the asset.
+reviewed: false

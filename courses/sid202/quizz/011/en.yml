@@ -1,0 +1,11 @@
+question: "What is elements-cli used for?"
+answer: "Sending RPC commands to elementsd from the command line"
+wrong_answers:
+  - "Compiling the Elements source code"
+  - "Hosting the elementsproject.org website"
+  - "Mining blocks with proof of work"
+explanation: >-
+  elements-cli is a client program that sends Remote Procedure Call commands
+  to elementsd. It can query a wallet balance, view transaction or block data,
+  or broadcast a transaction, just like bitcoin-cli with bitcoind.
+reviewed: false

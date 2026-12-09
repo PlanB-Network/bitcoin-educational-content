@@ -1,0 +1,11 @@
+question: What does splicing allow?
+answer: Adding or removing funds from a channel without closing it
+wrong_answers:
+- Merging two Lightning nodes into one
+- Splitting a payment among several routes
+- Restoring a channel from a backup
+explanation: >-
+  Splicing allows modifications to a channel's balance without closing it.
+  Developers see it as a way to abstract Layer 1 and Layer 2 interactions for
+  users.
+reviewed: false

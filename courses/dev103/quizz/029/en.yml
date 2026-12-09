@@ -1,0 +1,10 @@
+question: What value do you get when you store the result of a function that returns nothing?
+answer: '`undefined`'
+wrong_answers:
+- '`null`'
+- '`0`'
+- An empty string
+explanation: >-
+  A function such as `function doesNothing () {}` has no `return`. Its return
+  value is `undefined`, which is what gets printed when you store and log it.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "How is Public Pool installed on Umbrel?"
+answer: "From the Umbrel app store, searching for public pool and installing it in a few clicks"
+wrong_answers:
+  - "By compiling the source code on the mini PC with make install"
+  - "By flashing a factory file to the mini PC"
+  - "By copying a Docker image from a Bitaxe"
+explanation: >-
+  Umbrel's app store model allows installing services with simple point-and-
+  click operations. The installer automatically connects Public Pool to the
+  underlying Bitcoin node.
+reviewed: false

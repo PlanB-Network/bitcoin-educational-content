@@ -1,0 +1,11 @@
+question: "How should the new power supply fan be oriented when installing it?"
+answer: "With the airflow arrow on its side pointing towards the inside of the case"
+wrong_answers:
+  - "With the airflow arrow pointing towards the outside of the case"
+  - "With the label facing outwards, whatever the arrow shows"
+  - "With the cables at the top so they stay away from the components"
+explanation: >-
+  Each fan has an arrow on one side showing the direction of airflow. For the
+  power supply fan, the guide asks you to position it so that the arrow points
+  towards the inside of the case.
+reviewed: false

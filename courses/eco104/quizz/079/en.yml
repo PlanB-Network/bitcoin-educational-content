@@ -1,0 +1,12 @@
+question: "According to the course, roughly what share of the year is the average bank open?"
+answer: "About 24%, around 2,100 hours out of 8,760"
+wrong_answers:
+  - "About 50%, around 4,380 hours out of 8,760"
+  - "About 75%, around 6,570 hours out of 8,760"
+  - "About 10%, around 876 hours out of 8,760"
+explanation: >-
+  A typical bank opens from 10 am to 5 pm Monday to Saturday and closes on
+  Sundays and public holidays, about 2,100 hours a year, only 24% of the time.
+  Bitcoin and stablecoins, by contrast, can be used 24 hours a day, 365 days a
+  year.
+reviewed: false

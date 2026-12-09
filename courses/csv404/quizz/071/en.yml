@@ -1,0 +1,11 @@
+question: "What are the automated Run LITD scripts designed for?"
+answer: "Letting developers spin up testing environments quickly"
+wrong_answers:
+  - "Running production nodes without any review"
+  - "Mining blocks on signet for test coins"
+  - "Migrating a node from LND to LitD automatically"
+explanation: >-
+  The repository and its scripts are meant for developers who need test
+  environments fast. They should not be blindly trusted for production, which
+  requires reviewing security, backups and every configuration parameter.
+reviewed: false

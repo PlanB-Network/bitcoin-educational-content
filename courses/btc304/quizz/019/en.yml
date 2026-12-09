@@ -1,0 +1,12 @@
+question: How does the course describe the link between a community's identity and its country?
+answer: It is tied to its hometown yet connected to its country's broader identity
+wrong_answers:
+- It should stay fully separate from the other communities of its country
+- It must follow a single national logo imposed on every group
+- It should reuse the name of the country's capital community
+explanation: >-
+  Each country tends to have its own naming trends, such as Bitcoin [CITY] in
+  France or Einundzwanzig [CITY] in Germany. Each community therefore has its
+  own identity, linked to its hometown, while remaining connected to the
+  broader identity of its country.
+reviewed: false

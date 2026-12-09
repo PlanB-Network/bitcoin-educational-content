@@ -1,0 +1,11 @@
+question: "Can e1 send its new asset to e2 before e2 is aware of the issuance?"
+answer: "Yes, the asset would show as a balance in e2's wallet"
+wrong_answers:
+  - "No, the transaction would be rejected by e2"
+  - "No, assets can only move after a reissuance"
+  - "Yes, but only if the asset is blinded"
+explanation: >-
+  Even if e2 cannot see the issuance itself, e1 can still send it some of the
+  asset. It then appears as an available balance in e2's wallet, although e2
+  does not know about the original issuance.
+reviewed: false

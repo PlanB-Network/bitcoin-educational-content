@@ -1,9 +1,9 @@
-question: What is the main advantage of using a password manager?
-answer: It helps you create strong passwords and remember them, so you don't have to.
+question: What is the main difference between HOTP and TOTP one-time passwords?
+answer: TOTP codes are derived from the current time, while HOTP codes are derived from a counter.
 wrong_answers:
-  - It automatically logs you into your online accounts.
-  - It protects your computer from viruses.
-  - It stores all your passwords in one place, making them easier to find.
+  - HOTP codes are sent by SMS, while TOTP codes are generated on your device.
+  - TOTP codes can be reused several times, while HOTP codes can be used only once.
+  - HOTP works only with a hardware key, while TOTP works only in a mobile app.
 explanation: |
-  A password manager helps you create and remember strong passwords so you don't have to. It stores all your passwords in a secure way and generates strong passwords for you.
+  Both are one-time passwords computed from a key shared between your device and the service, and each value can be used only once. The difference lies in how the code is generated: TOTP is time-based, while HOTP is counter-based.
 reviewed: true

@@ -1,0 +1,12 @@
+question: How does a process get its environment variables?
+answer: It starts with a copy of its parent's environment, which it can change for its children
+wrong_answers:
+- It reads them from the kernel's task scheduler
+- It downloads them from the internet at start-up
+- It always starts with an empty environment
+explanation: >-
+  Environment variables are key/value strings the OS attaches to a process at
+  start, like `PATH` or `HOME`. They are inherited by default, so a process
+  starts with a copy of its parent's environment and can add, remove or change
+  variables for its children.
+reviewed: false

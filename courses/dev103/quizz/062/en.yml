@@ -1,0 +1,11 @@
+question: 'With `const key = "language"`, what does `const config = { [key]: "JavaScript" }` create?'
+answer: An object with a `language` property set to "JavaScript"
+wrong_answers:
+- An object with a `key` property set to "JavaScript"
+- An array containing "language" and "JavaScript"
+- An error, because keys cannot use variables
+explanation: >-
+  This is a computed property: the expression inside the square brackets is
+  evaluated, and the result is used as the key. So `config.language` returns
+  "JavaScript".
+reviewed: false

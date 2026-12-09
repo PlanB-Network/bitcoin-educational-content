@@ -1,0 +1,12 @@
+question: "Why do manufacturers not ship their machines with chip-level autotuning?"
+answer: "Customers want consistent, predictable performance, and autotuning is complex to develop"
+wrong_answers:
+  - "Autotuning is forbidden by the Bitcoin protocol"
+  - "Autotuning reduces the hashrate of every machine"
+  - "Autotuning only works on machines older than the S9"
+explanation: >-
+  Autotuning creates variance between machines, which is undesirable because
+  customers want to know exactly what they are getting. It also requires
+  considerable development resources. Third-party software such as Braiins OS+
+  provides it instead.
+reviewed: false

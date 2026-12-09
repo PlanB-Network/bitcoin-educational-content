@@ -1,0 +1,11 @@
+question: "How is a Bitcoin address obtained from a public key?"
+answer: "By applying a hashing algorithm to the public key"
+wrong_answers:
+  - "By encrypting the public key with the seed phrase"
+  - "By adding the current block height to the public key"
+  - "By signing the public key with the private key"
+explanation: >-
+  An address is derived from the public key through a hashing algorithm.
+  Addresses are generally shorter than public keys, and most wallets display
+  addresses rather than public keys.
+reviewed: false

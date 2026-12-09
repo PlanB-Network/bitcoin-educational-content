@@ -1,0 +1,11 @@
+question: What is the result of `[1, 2, 3, 4, 5].map(n => n * 2).filter(n => n > 3).reduce((a, b) => a + b)`?
+answer: '28'
+wrong_answers:
+- '30'
+- '24'
+- '15'
+explanation: >-
+  `map` doubles each entry to get [2, 4, 6, 8, 10], `filter` keeps the entries
+  bigger than 3 to get [4, 6, 8, 10], and `reduce` adds them: 4 + 6 + 8 + 10 =
+  28.
+reviewed: false

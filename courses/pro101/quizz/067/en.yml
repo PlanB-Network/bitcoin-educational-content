@@ -1,0 +1,11 @@
+question: What can a party do if the other side tries to cheat in a payment channel?
+answer: Broadcast the latest state of the channel to the blockchain
+wrong_answers:
+- Ask the miners to reverse the cheating transaction
+- Report the channel to a central arbitrator
+- Delete the channel and recreate it with new keys
+explanation: >-
+  Even though payments happen off-chain, they can still be enforced on-chain.
+  If there is a dispute or an attempt to cheat, the latest state can be
+  broadcast to the blockchain so that funds are allocated as agreed.
+reviewed: false

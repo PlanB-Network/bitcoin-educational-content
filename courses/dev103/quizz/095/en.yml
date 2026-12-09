@@ -1,0 +1,11 @@
+question: When are async iterators useful?
+answer: When values arrive over time and you want to handle them one at a time as they come
+wrong_answers:
+- When all values are already in memory
+- When you need to sort an array quickly
+- When a loop must run exactly ten times
+explanation: >-
+  Async iterators let you loop over things that arrive asynchronously, like
+  chat messages, lines from a file or chunks of a large download. They give a
+  clean `for` loop that works with delayed data.
+reviewed: false

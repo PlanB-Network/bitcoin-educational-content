@@ -1,0 +1,12 @@
+question: In which year did Richard Stallman launch the GNU Project?
+answer: '1983'
+wrong_answers:
+- '1974'
+- '1991'
+- '1998'
+explanation: >-
+  Stallman launched the GNU Project in 1983 in response to the
+  commercialization of software, then published the GNU Manifesto in 1985.
+  These efforts laid the groundwork for the Free Software Movement and the
+  Free Software Foundation.
+reviewed: false

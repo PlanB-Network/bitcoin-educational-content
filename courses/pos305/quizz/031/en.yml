@@ -1,0 +1,11 @@
+question: "What is the main weakness of a hot wallet?"
+answer: "Being always online makes it more vulnerable to hackers and malware"
+wrong_answers:
+  - "It cannot receive bitcoin from exchanges"
+  - "It requires a hardware device for every transaction"
+  - "It can only store small amounts by design"
+explanation: >-
+  Hot wallets are the most convenient way to use Bitcoin because they are
+  always connected to the internet. That constant connection is also their
+  weakness, exposing them to attacks by hackers or malware on the device.
+reviewed: false

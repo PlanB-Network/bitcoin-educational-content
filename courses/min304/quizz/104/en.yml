@@ -1,0 +1,13 @@
+question: "What does autotuning do differently from the manufacturer's default settings?"
+answer: "It finds the optimal frequency for each chip instead of applying one frequency to all chips"
+wrong_answers:
+  - "It raises every chip to the same maximum frequency"
+  - "It switches the miner off when the bitcoin price falls"
+  - "It changes the mining pool depending on the time of day"
+explanation: >-
+  Silicon chips vary slightly in their electrical properties. Manufacturers
+  use a single frequency suited to average chips for the whole machine.
+  Autotuning evaluates each chip separately, giving higher frequencies to
+  better chips and lower ones to weaker chips, which yields more hashrate per
+  watt.
+reviewed: false

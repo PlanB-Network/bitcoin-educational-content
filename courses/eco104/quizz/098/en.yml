@@ -1,0 +1,13 @@
+question: "Why does self-custody of stablecoins not completely remove centralised oversight?"
+answer: "Most stablecoins are issued by centralised companies on centralised blockchains such as Ethereum and Tron"
+wrong_answers:
+  - "Self-custody wallets must be registered with a central bank"
+  - "Stablecoins can only be stored on exchange accounts"
+  - "Every stablecoin transfer requires the issuer's signature"
+explanation: >-
+  Self-custody lets you control your funds without a bank, so you are not
+  waiting for transactions to clear or worrying about a frozen bank account.
+  But most stablecoins, including Tether's, are issued by centralised
+  companies and run on centralised blockchains, so users still place a level
+  of trust in them.
+reviewed: false

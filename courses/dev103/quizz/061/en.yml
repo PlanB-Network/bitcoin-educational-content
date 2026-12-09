@@ -1,0 +1,11 @@
+question: When should you use bracket notation such as `user[key]` to access a property?
+answer: When the property name is not known in advance, for example stored in a variable
+wrong_answers:
+- When the property is private
+- When the value is a number
+- When the object was created by a class
+explanation: >-
+  Bracket notation accepts any expression that gives the key, so you can read
+  or write a property whose name comes from a variable or user input.
+  `user["name"]` and `user[key]` with `key = "name"` both return Alice.
+reviewed: false

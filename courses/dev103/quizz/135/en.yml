@@ -1,0 +1,11 @@
+question: What is a Buffer in NodeJS?
+answer: A fixed-size container for raw bytes of binary data
+wrong_answers:
+- A queue of events waiting to run
+- A text file stored in memory
+- A list of network connections
+explanation: >-
+  A buffer is an object used to work with binary data. `Buffer.from("hello")`
+  shows the bytes as hexadecimal values like `68 65 6c 6c 6f`, and
+  `toString()` converts them back to text.
+reviewed: false

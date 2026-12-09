@@ -1,0 +1,12 @@
+question: "What does the Hide Sensitive Info toggle do?"
+answer: "It hides all the values displayed in BTCPay Server from people looking at your screen"
+wrong_answers:
+  - "It encrypts the database of the server"
+  - "It removes the store from search engine results"
+  - "It deletes the transaction history after each session"
+explanation: >-
+  Hide Sensitive Info is a quick layer of security for working in public
+  spaces. When it is on, all values in BTCPay Server are hidden, so someone
+  looking over your shoulder can no longer see the amounts you are dealing
+  with.
+reviewed: false

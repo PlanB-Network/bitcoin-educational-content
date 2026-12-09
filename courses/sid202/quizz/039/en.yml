@@ -1,0 +1,11 @@
+question: "How do e1 and e2 sign the proposed block in the course?"
+answer: "Each signs the original block hex independently, then the signatures are combined"
+wrong_answers:
+  - "e2 signs the output produced by e1's signature"
+  - "e1 signs, then sends the block to e2 to mine"
+  - "Only one node signs, and the other validates"
+explanation: >-
+  e2 does not sign the result of e1's signature: both sign the proposed block
+  hex on their own. combineblocksigs then merges them, returning a signed
+  block with a complete status that either node can submit.
+reviewed: false

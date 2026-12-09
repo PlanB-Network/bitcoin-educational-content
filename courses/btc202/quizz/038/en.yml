@@ -5,5 +5,5 @@ wrong_answers:
   - Because it consumes too little energy and risks exploding
   - Because it is incompatible with Bitcoin Core
 explanation: |
-  Mechanical discs limit performance, significantly lengthen IBD, and wear out quickly under node load.
+  Mechanical disks limit performance, significantly lengthen IBD, and wear out quickly under node load.
 reviewed: true

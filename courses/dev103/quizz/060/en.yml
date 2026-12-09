@@ -1,0 +1,11 @@
+question: 'In `const user = { name: "Alice", age: 30 }`, what are `name` and `age`?'
+answer: The keys of the object
+wrong_answers:
+- The values of the object
+- The methods of the object
+- The indexes of an array
+explanation: >-
+  Every property in an object has a key, also called a property name, and a
+  value. Here `name` and `age` are the keys, and "Alice" and 30 are their
+  values.
+reviewed: false

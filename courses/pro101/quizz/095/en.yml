@@ -1,0 +1,11 @@
+question: What does Keysend enable in the Lightning Network?
+answer: Sender-initiated payments without the recipient first generating an invoice
+wrong_answers:
+- Payments that are settled directly on-chain
+- Invoices that can be reused indefinitely
+- Payments that can be refunded by the sender
+explanation: >-
+  Traditional Lightning payments require prior communication so the recipient
+  can produce an invoice. Keysend lets the sender initiate a payment without
+  an invoice, streamlining the process.
+reviewed: false

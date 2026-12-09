@@ -1,0 +1,11 @@
+question: Why would a small miner join a mining pool?
+answer: To combine computational power and earn more stable income
+wrong_answers:
+- To avoid paying for electricity
+- To receive a larger share of each block reward than its hashrate justifies
+- To avoid buying specialized hardware
+explanation: >-
+  Mining pools pool the computational power of their participants, which
+  increases the likelihood of earning rewards. Rewards are then shared, giving
+  participants a steadier income stream than mining alone.
+reviewed: false

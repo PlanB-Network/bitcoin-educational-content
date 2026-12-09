@@ -1,0 +1,10 @@
+question: Which deposit is given as an example for borrowing a book at a meetup?
+answer: 21,000 satoshis via Lightning
+wrong_answers:
+- 2,100 satoshis on-chain
+- 210,000 satoshis on-chain
+- 21 euros in cash
+explanation: >-
+  A loan can be arranged with the book's owner in exchange for a deposit, for
+  example 21,000 satoshis via Lightning.
+reviewed: false

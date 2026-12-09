@@ -1,0 +1,11 @@
+question: "What advantage does LunaNode offer compared with Voltage?"
+answer: "Full access to your own virtual private server, giving more control"
+wrong_answers:
+  - "A free 7-day trial with no payment"
+  - "A Lightning node created before BTCPay Server"
+  - "Automatic hosting in the US West region"
+explanation: >-
+  With LunaNode you gain full access to your Virtual Private Server, which
+  gives more control over the server. Voltage instead provides managed nodes
+  created from its dashboard.
+reviewed: false

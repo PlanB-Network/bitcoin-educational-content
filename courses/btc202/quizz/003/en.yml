@@ -1,7 +1,7 @@
 question: According to Eric Voskuil in the book Cryptoeconomics, what is Bitcoin's security based on?
 answer: On individuals
 wrong_answers:
-  - On blockchain
+  - On the blockchain
   - On hash power
   - On cryptography
 explanation: |

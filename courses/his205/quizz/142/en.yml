@@ -1,0 +1,12 @@
+question: Which playwright described the devaluation of the Athenian drachma, illustrating what we now call Gresham's Law?
+answer: Aristophanes, in The Frogs
+wrong_answers:
+- Sophocles, in Antigone
+- Euripides, in Medea
+- Aeschylus, in The Persians
+explanation: >-
+  In 405 BC, Aristophanes' The Frogs describes the devaluation of the silver
+  drachma and the appearance of inferior bronze coins. This illustrates
+  Gresham's Law: bad money drives out good money. Sophocles' Antigone
+  criticizes money as a source of corruption, a different theme.
+reviewed: false

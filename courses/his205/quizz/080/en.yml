@@ -1,0 +1,12 @@
+question: In Adam Smith's classical theory, what problem of barter did money solve?
+answer: The double coincidence of wants
+wrong_answers:
+- The lack of written contracts
+- The absence of a central bank
+- The scarcity of precious metals
+explanation: >-
+  In direct barter, each person must have exactly what the other wants. Smith
+  argued that certain commodities such as salt, precious metals and livestock
+  came to be accepted by all as intermediate means of exchange. Money thus
+  spontaneously appeared to make exchanges smoother.
+reviewed: false

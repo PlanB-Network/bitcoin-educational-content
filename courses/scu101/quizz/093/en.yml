@@ -1,0 +1,12 @@
+question: "What are the two main risks attached to the master password of a password manager?"
+answer: "Loss, which locks you out of everything, and compromise, which gives an attacker everything"
+wrong_answers:
+  - "Expiry, which deletes the vault, and duplication, which slows down the manager"
+  - "Synchronization, which leaks it online, and length, which makes it hard to type"
+  - "Sharing, which is required by law, and rotation, which must be done every week"
+explanation: >-
+  The master password gives access to all the other passwords. If you lose it,
+  you can no longer access any of your credentials; if it is stolen, the
+  attacker can access all your accounts. A paper backup kept in a safe place
+  addresses loss, and a long random password addresses compromise.
+reviewed: false

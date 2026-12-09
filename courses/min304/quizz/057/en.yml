@@ -1,0 +1,12 @@
+question: "Why is the Antminer S9 still a good choice for this heater project despite being outdated?"
+answer: "It was produced in large quantities, spare parts are easy to find and it is affordable second-hand"
+wrong_answers:
+  - "It is more energy efficient than the Antminer S19"
+  - "Professional resellers still offer it with a full warranty"
+  - "It is the only ASIC that runs on a household power supply"
+explanation: >-
+  The S9, sold by Bitmain since 2016, is less efficient than newer machines
+  such as the S19, which makes it cheap on the used market. Because it was
+  produced in large quantities, spare parts are readily available in many
+  regions, and it is well suited to the modifications in this project.
+reviewed: false

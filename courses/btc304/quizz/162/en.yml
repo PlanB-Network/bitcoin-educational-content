@@ -1,0 +1,10 @@
+question: What does PeerTube let you do?
+answer: Host your own video platform, though it is more complex to set up
+wrong_answers:
+- Stream live events only, without storing videos
+- Earn sats automatically for every view
+- Publish videos without any internet connection
+explanation: >-
+  PeerTube lets you host your own video platform. It gives more control, but
+  it is more complex to set up than YouTube or Odysee.
+reviewed: false

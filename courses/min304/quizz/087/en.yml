@@ -1,0 +1,12 @@
+question: "Why must BraiinsOS+, or other software able to reduce performance, be installed before replacing the fans?"
+answer: "The quieter replacement fans dissipate less heat, so the machine's power must be lowered"
+wrong_answers:
+  - "The original firmware refuses to start when it detects new fans"
+  - "BraiinsOS+ is needed to power the fans through the Ethernet port"
+  - "The fans can only be calibrated from the BraiinsOS+ interface"
+explanation: >-
+  To reduce noise, the project installs less powerful fans that can dissipate
+  less heat. The miner must therefore run software that can reduce its
+  performance, otherwise the hardware would produce more heat than the new
+  fans can remove.
+reviewed: false

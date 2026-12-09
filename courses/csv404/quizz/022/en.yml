@@ -1,0 +1,11 @@
+question: "Why enable auto-mining in Polar when testing asset minting?"
+answer: "Minting needs blockchain confirmations, and auto-mining removes manual block generation"
+wrong_answers:
+  - "Auto-mining gives the nodes real bitcoin to pay fees on mainnet"
+  - "Auto-mining is required to open Lightning channels between Docker containers"
+  - "Auto-mining creates the Taproot assets without any transaction"
+explanation: >-
+  Asset minting needs blockchain confirmations to complete. Auto-mining
+  generates blocks automatically, so the developer does not have to mine
+  blocks by hand during development and testing.
+reviewed: false

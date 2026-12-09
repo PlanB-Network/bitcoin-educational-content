@@ -1,0 +1,11 @@
+question: Why does the lecture recommend physical backups such as paper or steel plaques for keys?
+answer: Digital backups can be hacked and are difficult to erase
+wrong_answers:
+- Physical backups can be restored without any software
+- Digital backups are not accepted by most wallets
+- Physical backups automatically update when keys change
+explanation: >-
+  Keys must always be backed up to protect against device failure or theft.
+  The lecture favors physical methods like paper or steel plaques because
+  digital backups are vulnerable to hacking and hard to erase completely.
+reviewed: false

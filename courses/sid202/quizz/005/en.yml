@@ -1,0 +1,11 @@
+question: "What are the two roles a functionary can fulfill in a Strong Federation?"
+answer: "Block Signers and Watchmen"
+wrong_answers:
+  - "Miners and Validators"
+  - "Issuers and Auditors"
+  - "Relayers and Archivers"
+explanation: >-
+  Functionaries are mutually distrusting participants in a Strong Federation.
+  Block Signers produce blocks, while Watchmen handle the transfer of assets
+  into and out of a sidechain.
+reviewed: false

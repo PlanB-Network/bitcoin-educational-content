@@ -1,0 +1,11 @@
+question: Which term did Satoshi use in his early code for Bitcoin's chronological ordering of transactions?
+answer: Time chain
+wrong_answers:
+- Hash ledger
+- Block registry
+- Proof chain ledger
+explanation: >-
+  Satoshi never called the system a blockchain. He spoke of a proof-of-work
+  chain or chain of blocks, and in his early code he used the term time chain
+  for the way Bitcoin orders transactions in time.
+reviewed: false

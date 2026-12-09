@@ -1,0 +1,11 @@
+question: Why can Discord be an alternative to a Telegram supergroup?
+answer: It offers specific text and voice rooms that members can mute
+wrong_answers:
+- It is more private than any other messaging application
+- It needs no configuration at all when it is created
+- It translates members' messages automatically
+explanation: >-
+  Discord lets you create specific text and voice chat rooms, and members can
+  mute the channels that do not interest them. This helps when a growing
+  supergroup becomes too complex and active members lose interest.
+reviewed: false

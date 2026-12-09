@@ -3,7 +3,7 @@ answer: They are not supposed to resell user connection data, due to GDPR regula
 wrong_answers:
   - They provide faster internet speeds than American providers.
   - They often allow users to bypass geographical restrictions.
-  - They block online advertisements if you have been identified as an European citizen.
+  - They block online advertisements if you have been identified as a European citizen.
 explanation: |
   In the European Union, data protection is regulated by the
   General Data Protection Regulation (GDPR). Therefore,

@@ -1,0 +1,12 @@
+question: Where can the `await` keyword be used, as described for this code?
+answer: Inside an `async` function, or at the top level of an ES module
+wrong_answers:
+- Only inside a `try` block
+- Only inside a class constructor
+- Anywhere in any function
+explanation: >-
+  `await` waits until a Promise is done and gives its result. In regular code
+  it can only be used inside an async function, which is why the example wraps
+  it in `async function greetAndLog()`; ES modules also allow it at the top
+  level.
+reviewed: false

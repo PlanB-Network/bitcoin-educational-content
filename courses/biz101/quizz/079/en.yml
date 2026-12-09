@@ -1,0 +1,12 @@
+question: "A bakery sells €50 of pastries for bitcoin, converts half into euros and keeps the other half. What amount does it record as revenue?"
+answer: "€50, the total value of the sale"
+wrong_answers:
+  - "€25, the part converted into euros"
+  - "€24.625, the net euros received after fees"
+  - "€25, the value of the bitcoin retained"
+explanation: >-
+  Total sales are recorded as revenue regardless of what is done with the
+  bitcoin afterward, so the bakery records €50. The 1.5% fee on the €25
+  converted (€0.375) is deducted as an expense, and the 62,500 satoshis
+  retained appear on the balance sheet as a digital asset.
+reviewed: false

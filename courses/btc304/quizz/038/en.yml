@@ -1,0 +1,11 @@
+question: What does enabling the Approve new members setting protect the group against?
+answer: Spam attacks by thousands of fake accounts
+wrong_answers:
+- Members leaving the group without notice
+- Admins deleting messages by mistake
+- Strangers reading the group's public description
+explanation: >-
+  Some Bitcoin Telegram groups have been targeted by thousands of fake
+  accounts designed to spam or disrupt the community. Requiring approval for
+  new members can save the group from such an attack.
+reviewed: false

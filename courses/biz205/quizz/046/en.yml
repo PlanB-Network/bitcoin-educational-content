@@ -1,0 +1,11 @@
+question: What is the maximum number of submissions accepted per project assignment?
+answer: Seven
+wrong_answers:
+- Three
+- Five
+- Ten
+explanation: >-
+  Groups have about two months to complete their project and submit it to
+  mentors for review. A maximum of seven submissions is accepted per
+  assignment, which adds a competitive element.
+reviewed: false

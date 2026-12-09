@@ -1,0 +1,12 @@
+question: "What happened to the Argentine peso between 2012 and 2022, according to the course?"
+answer: "It lost 97% of its purchasing power"
+wrong_answers:
+  - "It doubled its purchasing power"
+  - "It was replaced by the US dollar"
+  - "It lost 10% of its purchasing power"
+explanation: >-
+  The course uses the Argentine peso, which lost 97% of its purchasing power
+  between 2012 and 2022, to show why stablecoins matter. A stablecoin like
+  USDt provides a relatively stable digital store of value compared with such
+  volatile fiat currencies.
+reviewed: false

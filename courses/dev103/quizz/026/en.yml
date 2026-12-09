@@ -1,0 +1,11 @@
+question: What does declaring a function with the `function` keyword do on its own?
+answer: It defines the function but does not run its code
+wrong_answers:
+- It runs the code once immediately
+- It runs the code in a loop
+- It prints the function's name
+explanation: >-
+  A declaration only defines the function. Its code runs when you call it by
+  writing its name followed by parentheses, and you can call it as many times
+  as you want.
+reviewed: false

@@ -1,0 +1,12 @@
+question: How does proof-of-work protect Bitcoin against Sybil attacks?
+answer: Influence requires real computational effort, not just many fake identities
+wrong_answers:
+- Each node must register a verified identity before joining
+- Votes are weighted by the number of nodes a participant runs
+- A central server filters out suspicious nodes
+explanation: >-
+  In a Sybil attack, an attacker creates many fake identities to take control
+  of a network. Because proof-of-work ties influence to expended resources
+  such as electricity and computing power, creating fake nodes gives no
+  advantage and a takeover becomes economically impractical.
+reviewed: false

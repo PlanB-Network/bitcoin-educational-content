@@ -1,0 +1,12 @@
+question: Which signature algorithm, a form of asymmetric cryptography, does Bitcoin use extensively?
+answer: ECDSA
+wrong_answers:
+- AES
+- RSA
+- SHA-256
+explanation: >-
+  Bitcoin extensively uses the Elliptic Curve Digital Signature Algorithm
+  (ECDSA), which relies on a public and private key pair. The private key must
+  stay secret and is used to sign transactions, while SHA-256 is a hash
+  function rather than a signature scheme.
+reviewed: false

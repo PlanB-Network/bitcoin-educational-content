@@ -1,0 +1,11 @@
+question: "What should a good pull request description explain?"
+answer: "The problem addressed, how it was solved and its possible impact on the project"
+wrong_answers:
+  - "Only the list of files that were changed"
+  - "The contributor's résumé and experience"
+  - "The time spent writing the code"
+explanation: >-
+  The description is the chance to communicate the purpose, scope and impact
+  of the changes. This matters especially for complex changes that are not
+  obvious from the code differences alone.
+reviewed: false

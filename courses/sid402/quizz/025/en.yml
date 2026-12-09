@@ -1,0 +1,11 @@
+question: "What determines whether a node can reissue an asset?"
+answer: "Whether it holds the asset's reissuance token"
+wrong_answers:
+  - "Whether it issued the asset originally"
+  - "Whether it is a Block Signer"
+  - "Whether it holds the largest balance of the asset"
+explanation: >-
+  It does not matter which node originally issued the asset. The reissuance
+  token acts as a permission mechanism, and only wallets holding it can
+  reissue.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "What is the role of a virtual PSBT (vPSBT) in Taproot Assets?"
+answer: "Coordinating asset-level operations between Taproot Assets daemons"
+wrong_answers:
+  - "Broadcasting the final Bitcoin transaction to the mempool"
+  - "Storing the seed phrase of the Taproot Assets wallet"
+  - "Replacing the Lightning invoice in asset payments"
+explanation: >-
+  Virtual PSBTs extend the standard PSBT format to coordinate asset-level
+  operations between daemons. They keep the familiar PSBT structure while
+  adding custom fields for asset data such as Merkle tree updates, proof
+  information and asset commitment details.
+reviewed: false

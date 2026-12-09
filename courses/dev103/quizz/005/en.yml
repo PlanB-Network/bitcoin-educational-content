@@ -1,0 +1,11 @@
+question: What is a variable, as described for JavaScript?
+answer: A named box that stores a piece of data so it can be retrieved later by its name
+wrong_answers:
+- A command that prints data to the console
+- A file that contains the commands of a program
+- A special program that executes JavaScript code
+explanation: >-
+  Variables associate a piece of data with a specific name, so the program can
+  retrieve that data later using the name. In JavaScript they are declared
+  with keywords such as `let` and `const`.
+reviewed: false

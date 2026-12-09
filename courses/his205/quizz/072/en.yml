@@ -1,0 +1,11 @@
+question: Why were medieval coins made wider and thinner?
+answer: It made it easier to test their sound, which indicated their purity
+wrong_answers:
+- It saved silver by using less metal for the same value
+- It made them easier to string together for accounting
+- It made clipping impossible because the edges were too thin
+explanation: >-
+  Spreading silver out produced a distinct frequency when the coin was struck.
+  People could validate a coin's purity simply by listening to it. The chapter
+  links this practice to the origin of the term sound money.
+reviewed: false

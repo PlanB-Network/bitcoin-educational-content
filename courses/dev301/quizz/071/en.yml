@@ -1,0 +1,11 @@
+question: Why is a use-after-free bug often dangerous rather than simply crashing?
+answer: The allocator may have reused the block, so the stale pointer now reads or writes a different object
+wrong_answers:
+- Freed memory is always sent to the disk
+- The kernel restarts the program automatically
+- Freed memory becomes executable code
+explanation: >-
+  After `free`, the allocator can reuse the block for something else. A stale
+  pointer then aliases a different object, causing impossible behaviour, data
+  corruption or security vulnerabilities instead of a clean crash.
+reviewed: false

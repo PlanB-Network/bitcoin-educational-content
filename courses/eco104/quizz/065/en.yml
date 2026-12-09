@@ -1,0 +1,12 @@
+question: "What is the difference between monetary policy and fiscal policy?"
+answer: "Monetary policy is the central bank managing interest rates and money supply; fiscal policy is government taxation and spending"
+wrong_answers:
+  - "Monetary policy is government taxation; fiscal policy is the central bank printing money"
+  - "Monetary policy covers bank wire transfers; fiscal policy covers card payments"
+  - "Monetary policy is set by miners; fiscal policy is set by nodes"
+explanation: >-
+  Central banks oversee monetary policy, managing interest rates and the total
+  money supply. Governments oversee fiscal policy, through taxation and
+  spending such as stimulus checks. Both can create inflation and lower
+  purchasing power, and citizens must trust those making the decisions.
+reviewed: false

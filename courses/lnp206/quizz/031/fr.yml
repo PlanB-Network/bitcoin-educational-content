@@ -1,0 +1,9 @@
+question: "Quelle implémentation est présentée pas à pas ?"
+answer: "L'implémentation de référence"
+wrong_answers:
+  - "Le portefeuille privé de chaque participant"
+  - "Un jeu mobile sans rapport"
+  - "Le SDK d'un concurrent"
+explanation: >-
+  La session comprend une présentation pas à pas de l'implémentation de référence.
+reviewed: false

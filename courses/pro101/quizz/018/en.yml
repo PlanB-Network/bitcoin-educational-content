@@ -1,0 +1,11 @@
+question: Why does the lecture recommend backing up the HSM secret of a C-Lightning node?
+answer: It is needed to recover funds
+wrong_answers:
+- It speeds up synchronization with Bitcoin Core
+- It is required to enable Tor
+- It stores the node's routing fees
+explanation: >-
+  During C-Lightning configuration, the lecture instructs backing up the HSM
+  secret for fund recovery. Keeping this backup is what makes recovery
+  possible if the node's data is lost.
+reviewed: false

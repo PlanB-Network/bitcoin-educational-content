@@ -1,0 +1,14 @@
+question: "What was the Speedy Trial proposal used to activate Taproot?"
+answer: "A shorter signaling period for miners to lock in activation, or fail fast"
+wrong_answers:
+  - "A rule enforcing Taproot at a fixed date whatever miners signaled"
+  - "A test network where Taproot ran for a year before mainnet activation"
+  - "A vote among full nodes that required 51% approval to activate"
+explanation: >-
+  Speedy Trial, proposed by David Harding and Russel O'Connor, entailed a
+  comparatively short signaling period for miners to lock in activation of
+  Taproot, or fail fast. If activated during that window, Taproot would be
+  deployed about 6 months later. It resolved a long dispute between those who
+  wanted a failed upgrade and those who wanted to enforce the rules no matter
+  what.
+reviewed: false

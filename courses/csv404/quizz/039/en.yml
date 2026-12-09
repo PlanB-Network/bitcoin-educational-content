@@ -1,0 +1,11 @@
+question: "Why do the proofs sent to Bob's node remove the need for Bob to trust Alice?"
+answer: "Bob can verify them mathematically and independently confirm the transfer"
+wrong_answers:
+  - "They are signed by the universe operator, whom Bob trusts"
+  - "They include Alice's private key so Bob can check her funds"
+  - "They lock the asset until Alice confirms the transfer by email"
+explanation: >-
+  After the send, Alice's node transmits cryptographic proofs to Bob's node.
+  Rather than requiring trust between parties, these proofs can be verified
+  independently by any participant, which keeps Bitcoin's trustless nature.
+reviewed: false

@@ -1,5 +1,5 @@
 question: What is a valid hash in the context of block mining in the Bitcoin network?
-answer: A unique fingerprint associated with the block, composed of 256 characters.
+answer: A unique fingerprint associated with the block, composed of 256 bits.
 wrong_answers:
   - A unique code used to access the block.
   - A unique password required to mine the block.
@@ -7,6 +7,7 @@ wrong_answers:
 explanation: |
   In the context of block mining in the Bitcoin network, a
   valid hash is a unique fingerprint associated with the
-  block, composed of 256 characters. The validity of this
-  hash depends on the difficulty of the Bitcoin network.
+  block, composed of 256 bits (64 hexadecimal characters).
+  The validity of this hash depends on the difficulty of
+  the Bitcoin network.
 reviewed: true

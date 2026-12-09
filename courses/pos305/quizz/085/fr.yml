@@ -1,0 +1,9 @@
+question: "Quel est le sujet de la discussion en classe de cette évaluation des connaissances ?"
+answer: "Les simplifications excessives de l'exercice en classe dans le second scénario"
+wrong_answers:
+  - "L'historique du prix de Bitcoin"
+  - "L'installation de BTCPay Server"
+  - "Le statut juridique de Bitcoin"
+explanation: >-
+  La discussion porte sur les simplifications excessives de l'exercice en classe dans le second scénario.
+reviewed: false

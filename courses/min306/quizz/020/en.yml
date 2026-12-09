@@ -1,0 +1,11 @@
+question: "What is the purpose of the Fork button on a GitHub repository?"
+answer: "Creating a personal copy of the repository"
+wrong_answers:
+  - "Receiving notifications about repository updates"
+  - "Endorsing the repository like a thumbs up"
+  - "Reporting a bug to the maintainers"
+explanation: >-
+  A fork is your own copy of a repository. The Watch button sends
+  notifications about updates and the Star button works as a community
+  endorsement.
+reviewed: false

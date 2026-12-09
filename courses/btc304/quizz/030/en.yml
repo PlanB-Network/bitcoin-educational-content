@@ -1,0 +1,11 @@
+question: Which Telegram format does the course strongly recommend starting with?
+answer: A Telegram group, which can later be converted into a supergroup
+wrong_answers:
+- A Telegram channel, which can later be turned into a group
+- A Telegram supergroup with several topics from day one
+- A channel and a group running side by side from the start
+explanation: >-
+  A Telegram group lets members chat and reply to each other in one shared
+  conversation, which suits a community. If needed, it can later be converted
+  into a supergroup.
+reviewed: false

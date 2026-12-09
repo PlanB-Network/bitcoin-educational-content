@@ -1,0 +1,11 @@
+question: What does syntax sugar mean?
+answer: A shorter or easier way of writing something without changing what it does
+wrong_answers:
+- A feature that makes code run faster
+- A way of adding comments inside code
+- A library that adds new types to JavaScript
+explanation: >-
+  Syntax sugar is a nicer way to say the same thing. The ternary operator,
+  assignment shortcuts, destructuring and spread syntax all let you write
+  cleaner and shorter code with the same meaning.
+reviewed: false

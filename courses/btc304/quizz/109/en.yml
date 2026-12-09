@@ -1,0 +1,12 @@
+question: Which question about the event experience does the course suggest reviewing?
+answer: Whether the discussions were too technical for beginners
+wrong_answers:
+- Whether attendees bought bitcoin during the evening
+- Whether the bitcoin price rose during the event
+- Whether the meetup gained followers on Twitter
+explanation: >-
+  The course suggests reviewing the overall experience: was the venue pleasant
+  and accessible, why did some registrants not come, and were discussions too
+  technical for beginners. These answers help make the meetup open and
+  inclusive.
+reviewed: false

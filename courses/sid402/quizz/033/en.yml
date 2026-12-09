@@ -1,0 +1,11 @@
+question: "Why must the saved private keys be imported after restarting the chain with the signing script?"
+answer: "The new wallets do not know the keys needed to sign blocks"
+wrong_answers:
+  - "The keys must be published on the blockchain"
+  - "Importing them unblinds past transactions"
+  - "They are required to run the generate command"
+explanation: >-
+  Wiping the chain also deleted the wallet data, so the new wallets have no
+  knowledge of the keys generated earlier. Importing them with importprivkey
+  lets each node sign the proposed blocks.
+reviewed: false

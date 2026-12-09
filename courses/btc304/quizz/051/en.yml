@@ -1,0 +1,11 @@
+question: Why are tools like Simplex and Element worth considering?
+answer: They offer more privacy and protect against censorship or shutdown of your group
+wrong_answers:
+- They have more active users than Telegram worldwide
+- They are free while Telegram charges for groups
+- They include a built-in Bitcoin wallet for every member
+explanation: >-
+  Like the NOSTR social network, these tools provide greater privacy. They
+  also safeguard against censorship or the arbitrary shutdown of your Telegram
+  group, which fits Bitcoin's spirit of resilience.
+reviewed: false

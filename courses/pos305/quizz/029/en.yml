@@ -1,0 +1,11 @@
+question: "Which encoding makes legacy addresses starting with 1 case-sensitive?"
+answer: "Base58"
+wrong_answers:
+  - "Bech32"
+  - "Hexadecimal"
+  - "SEC format"
+explanation: >-
+  Legacy P2PKH addresses use Base58 encoding, which makes them case-sensitive.
+  P2SH addresses starting with 3 also use Base58, while native SegWit
+  addresses use Bech32 and only allow lowercase letters.
+reviewed: false

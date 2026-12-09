@@ -1,0 +1,11 @@
+question: According to Modern Monetary Theory, what is the real limit to government spending?
+answer: Inflation
+wrong_answers:
+- The budget deficit
+- The level of public debt
+- The size of gold reserves
+explanation: >-
+  MMT holds that a state issuing its own sovereign currency can always create
+  more money. Its real limit is inflation, not the deficit or the public debt.
+  Spending must therefore be adjusted to the real resources available.
+reviewed: false

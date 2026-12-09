@@ -1,7 +1,7 @@
-question: Which mining cooperative briefly exceeded the 50% network hash rate in the summer of 2011?
+question: Which mining cooperative briefly exceeded 50% of the network hash rate in the summer of 2011?
 answer: Deepbit
 wrong_answers:
-  - Deepbit
+  - BTC Guild
   - Slush's Pool
   - GHash.io
 explanation: |

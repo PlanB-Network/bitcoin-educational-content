@@ -1,0 +1,13 @@
+question: "What are the two essential principles for passwords that a password manager makes easy to apply?"
+answer: "Each password must be unique and strong"
+wrong_answers:
+  - "Each password must be short and easy to remember"
+  - "Each password must contain your name and be changed daily"
+  - "Each password must be shared with a trusted person and written down"
+explanation: >-
+  The first principle is not to reuse passwords, so that a compromised
+  password cannot open your other accounts. The second is strength: passwords
+  must be long, random and varied to resist brute force. Since nobody can
+  memorize many such passwords, a password manager generates and stores them
+  for you.
+reviewed: false

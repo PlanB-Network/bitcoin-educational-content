@@ -1,0 +1,10 @@
+question: What role does the deposit play for both the owner and the borrower?
+answer: It covers the owner's risk of loss and gives the borrower a reason to return
+wrong_answers:
+- It pays the owner a rental fee and gives the borrower ownership
+- It funds the community library and replaces the book's price
+- It proves the borrower's identity and lets the owner track them
+explanation: >-
+  For the owner, the deposit helps cover potential loss or theft. For the
+  borrower, it is an incentive to come back to a future meetup to retrieve it.
+reviewed: false

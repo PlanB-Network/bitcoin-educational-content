@@ -1,0 +1,12 @@
+question: "After a burn has been confirmed on-chain, how can the burned assets be recovered?"
+answer: "They cannot be recovered by any means"
+wrong_answers:
+  - "By re-minting them with the same asset ID"
+  - "By restoring the node from its seed phrase"
+  - "By asking the universe server to reverse the burn"
+explanation: >-
+  A burn is recorded in an on-chain Bitcoin transaction and cannot be
+  reversed. This finality is why users should double-check asset IDs,
+  quantities and intentions before confirming, and verify the new balance
+  afterwards.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Qu'aborde-t-on à propos des différentes solutions ?"
+answer: "Les différentes approches"
+wrong_answers:
+  - "Quelle approche est illégale"
+  - "Qui a fini le premier"
+  - "Quelle approche coûte de l'argent"
+explanation: >-
+  Les différentes approches de la solution sont discutées, ainsi que les bonnes pratiques et modèles.
+reviewed: false

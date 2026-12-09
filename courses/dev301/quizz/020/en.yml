@@ -1,0 +1,10 @@
+question: In a computer's electrical circuits, how is a bit with value 1 represented?
+answer: By a current with higher voltage
+wrong_answers:
+- By a current with low voltage
+- By the absence of any transistor
+- By a magnetic field reversing direction
+explanation: >-
+  A modern computer is a system of many tiny electric currents. A low-voltage
+  current is considered to carry a 0 and a higher-voltage current a 1.
+reviewed: false

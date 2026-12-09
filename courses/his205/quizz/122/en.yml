@@ -1,0 +1,11 @@
+question: For most goods, what normally happens when their price rises?
+answer: Producers increase supply to capture the gains, which pushes the price back down
+wrong_answers:
+- Producers reduce supply to keep the price high
+- Consumers buy more because they expect further increases
+- The state fixes a maximum price to protect buyers
+explanation: >-
+  Standard market mechanisms make higher prices draw in more production, and
+  lower prices reduce it. This supply response keeps prices relatively stable.
+  It also erodes any monetary premium on goods whose supply can easily expand.
+reviewed: false

@@ -1,0 +1,12 @@
+question: How is a Merkle tree built?
+answer: Data items are hashed in pairs, and the hashes are combined repeatedly into one root hash
+wrong_answers:
+- All data items are concatenated and hashed once
+- Each data item is signed with a different private key
+- Data items are encrypted and stored in a list
+explanation: >-
+  In a Merkle tree, items are hashed in pairs and the resulting hashes are
+  combined iteratively until a single root hash remains. This enables
+  efficient verification of large data sets, used for example by SPV clients
+  and in Taproot.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "The internal Lightning connection fails. What should be checked first?"
+answer: "That the on-chain node is fully synced and the internal Lightning node is enabled"
+wrong_answers:
+  - "That the store has at least one Point of Sale app"
+  - "That two-factor authentication is turned off"
+  - "That the store currency is set to sats"
+explanation: >-
+  If connecting the internal node fails, confirm that the Bitcoin on-chain
+  node is fully synchronized and that the internal Lightning node is enabled
+  in the Lightning settings. Restarting the server or reading the
+  troubleshooting documentation are next steps.
+reviewed: false

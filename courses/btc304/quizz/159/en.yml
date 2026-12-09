@@ -1,0 +1,11 @@
+question: What trade-off does the course see in simpler CMS platforms compared with WordPress?
+answer: They are easier for beginners but far less customizable
+wrong_answers:
+- They are more customizable but far harder to use
+- They are free but cannot display any images
+- They are faster but cannot publish any articles
+explanation: >-
+  Other CMS platforms exist, some with simpler, more beginner-friendly
+  interfaces. But they are usually far less customizable, which is why
+  WordPress is generally the best starting point.
+reviewed: false

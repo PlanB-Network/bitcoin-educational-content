@@ -1,0 +1,9 @@
+question: "Selon le chapitre, comment Joinmarket facilite-t-il les transactions ?"
+answer: "De manière collaborative, sans confiance et anonyme"
+wrong_answers:
+  - "De manière centralisée, dépositaire et publique"
+  - "De manière réversible, assurée et réglementée"
+  - "De manière lente, manuelle et coûteuse"
+explanation: >-
+  Adam Gibson explique que Joinmarket facilite des transactions collaboratives, sans confiance et anonymes.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "After calling signblock, what should you check before combining signatures?"
+answer: "That the returned public key matches the one taken from the node's address"
+wrong_answers:
+  - "That the block count has increased by one"
+  - "That the generate command still works"
+  - "That the fee output is blinded"
+explanation: >-
+  signblock returns a JSON object with the public key used and the signature.
+  Verifying that this key matches the one extracted from the node's address
+  ensures the correct key is being used.
+reviewed: false

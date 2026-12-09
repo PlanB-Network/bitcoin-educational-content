@@ -1,0 +1,12 @@
+question: Which aspect of Lightning does BOLT 2 cover?
+answer: The channel lifecycle, from establishment to normal operation and settlement
+wrong_answers:
+- The encoding of invoices in Bech32
+- The discovery of the network through gossip
+- The format of messages using TLV
+explanation: >-
+  BOLT 2 covers the channel lifecycle: opening the channel and creating the
+  funding transaction, updating its state with HTLCs and commitment and
+  revocation messages, and finally closing it. BOLT 1 covers message
+  formatting, BOLT 7 gossip and BOLT 11 invoices.
+reviewed: false

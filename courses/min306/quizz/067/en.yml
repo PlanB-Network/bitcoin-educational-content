@@ -1,0 +1,11 @@
+question: "What must be built before compiling the main ESP-Miner firmware?"
+answer: "The AxeOS web interface, with npm install and npm run build"
+wrong_answers:
+  - "The Gerber files of the Bitaxe PCB"
+  - "The Public Pool Docker image"
+  - "The Umbrel app store package"
+explanation: >-
+  The AxeOS web interface is a Node.js application that is compiled
+  separately. Its optimized web assets are embedded into the ESP32 firmware,
+  so this step must succeed before the main build.
+reviewed: false

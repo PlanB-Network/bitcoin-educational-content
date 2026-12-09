@@ -1,0 +1,9 @@
+question: "Which term is discussed as an additional term in a group, rather than defined as a key term?"
+answer: "Byzantine Generals' Problem"
+wrong_answers:
+  - "Mempool"
+  - "Node"
+  - "Difficulty Target"
+explanation: >-
+  Byzantine Generals' Problem belongs to the additional terms discussed as a group, while Node, Mempool, Difficulty Target and Block are the key terms to define.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "Why run tapcli stop before stopping the systemd service when updating from source?"
+answer: "It shuts the daemon down gracefully, finishing pending work and closing databases"
+wrong_answers:
+  - "It downloads the new version of TAPD before stopping"
+  - "It removes the old binary from the Go directory"
+  - "It disables the service so it never restarts"
+explanation: >-
+  tapcli stop gracefully shuts down the daemon, letting it complete pending
+  operations and close database connections properly. Stopping the systemd
+  service afterwards ensures the process is fully terminated before pulling
+  and compiling the new version.
+reviewed: false

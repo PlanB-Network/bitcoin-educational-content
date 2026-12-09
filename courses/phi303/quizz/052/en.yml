@@ -1,0 +1,13 @@
+question: "Why does a ruling minority that grows detached from the majority shift its effort from improving public opinion to influencing it?"
+answer: "Because their interests diverge too much for good governance alone to win approval"
+wrong_answers:
+  - "Because influencing opinion is required by democratic constitutions"
+  - "Because the majority asks to be told what to think by its leaders"
+  - "Because improving opinion is forbidden during election campaigns"
+explanation: >-
+  A ruling minority can keep opinion on its side either by improving it,
+  through good governance, or by influencing it, through propaganda,
+  censorship and disinformation. As the minority becomes more detached from
+  the majority, their interests diverge too much and improving opinion becomes
+  harder, so the effort shifts toward influencing it.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "What must you do before opening the power supply to replace its fan?"
+answer: "Unplug the miner to avoid any risk of electrocution"
+wrong_answers:
+  - "Run the miner at full power for ten minutes"
+  - "Reset the miner to its factory settings"
+  - "Disconnect the Vonet bridge from the router"
+explanation: >-
+  The guide insists that the miner be unplugged before starting any work on
+  the power supply. Modifications to an electronic device present electrical
+  risks, and this precaution avoids electrocution.
+reviewed: false

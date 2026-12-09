@@ -1,0 +1,11 @@
+question: Which loop consumes the values of an async generator?
+answer: '`for await...of`'
+wrong_answers:
+- '`for...in`'
+- '`while await`'
+- '`for async...of`'
+explanation: >-
+  Values produced by an async generator are consumed with `for await...of`.
+  Each value is processed as it becomes available, and the code after the loop
+  runs once the generator is finished.
+reviewed: false

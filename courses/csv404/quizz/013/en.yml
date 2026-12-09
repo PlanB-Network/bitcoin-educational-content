@@ -1,0 +1,13 @@
+question: "Once the asset-level changes are agreed, what does the anchor PSBT do, and why does it help developers?"
+answer: "It builds the real Bitcoin transaction carrying the new commitments, reusing existing PSBT code"
+wrong_answers:
+  - "It replaces the Bitcoin transaction entirely, removing the need for signatures"
+  - "It stores the asset proofs on the Universe server instead of on-chain"
+  - "It encrypts the virtual PSBT so that only the receiver can read it"
+explanation: >-
+  After coordination through virtual PSBTs, the parties must anchor their
+  asset changes on the blockchain. The anchor PSBT is a standard PSBT that
+  coordinates the Bitcoin transaction containing the new asset commitments, so
+  all parties can sign it. Developers can therefore reuse their existing
+  Bitcoin transaction handling code.
+reviewed: false

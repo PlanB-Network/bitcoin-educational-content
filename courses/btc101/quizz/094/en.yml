@@ -5,7 +5,7 @@ wrong_answers:
   - Writing your mnemonic phrase on a whiteboard.
   - Sharing your mnemonic phrase with a trusted friend.
 explanation: |
-  The standard method of backing up the private key in a
+  The standard method of restoring the private key in a
   Bitcoin wallet is by entering your mnemonic phrase into any
   wallet software. This allows you to restore your wallet.
 reviewed: false

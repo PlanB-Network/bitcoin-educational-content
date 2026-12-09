@@ -1,0 +1,11 @@
+question: "Why use an automated benchmarking tool instead of testing settings by hand?"
+answer: "Manually testing every combination of settings would be impractical"
+wrong_answers:
+  - "Manual changes void the Bitaxe warranty"
+  - "AxeOS does not allow changing settings by hand"
+  - "The tool increases the block reward"
+explanation: >-
+  The Bitaxe offers many configuration parameters that interact. The Bitaxe
+  Hashrate Benchmark automates testing combinations of frequency and voltage
+  while monitoring performance and temperature.
+reviewed: false

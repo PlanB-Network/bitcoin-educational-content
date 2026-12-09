@@ -1,0 +1,12 @@
+question: By lowering the gold content of coins while keeping their nominal value, what does an issuing authority achieve?
+answer: It creates more monetary units from the same quantity of metal, increasing the money supply
+wrong_answers:
+- It reduces the money supply and pushes prices down
+- It raises the value of each coin by making it lighter to carry
+- It prevents clipping by making the coins less worth cutting
+explanation: >-
+  Debasement keeps the face value while reducing the precious metal in each
+  coin. The same stock of gold then yields more coins, which increases the
+  money supply. For the market, coinage brings standardization; for the
+  authority, it is a tool of economic control.
+reviewed: false

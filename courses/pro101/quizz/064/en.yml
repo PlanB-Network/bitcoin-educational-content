@@ -1,0 +1,11 @@
+question: What do descriptors describe in wallet software like BDK?
+answer: How to derive Bitcoin scripts and addresses from keys
+wrong_answers:
+- How to split a transaction among several signers
+- How to connect a wallet to an Electrum server
+- How to encrypt a wallet file on disk
+explanation: >-
+  Descriptors describe how scripts and addresses are derived from keys,
+  allowing more flexible wallet functionality. In BDK, a wallet is initialized
+  with descriptors, while PSBT is the format used to gather signatures.
+reviewed: false

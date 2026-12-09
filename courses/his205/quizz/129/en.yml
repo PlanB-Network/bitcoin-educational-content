@@ -1,0 +1,12 @@
+question: Which economist attacked the means of payment function of money in his 1892 article Geld?
+answer: Carl Menger
+wrong_answers:
+- Karl Knies
+- Charles Gide
+- Adam Smith
+explanation: >-
+  Karl Knies developed the theme of transfers that are not exchanges, such as
+  wergeld and taxes. Carl Menger attacked this fourth function in his 1892
+  article Geld. Charles Gide is quoted on legal tender as the privilege of
+  money.
+reviewed: false

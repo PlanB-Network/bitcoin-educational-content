@@ -1,0 +1,12 @@
+question: "According to Montesquieu, what does the average person lack for politics?"
+answer: "The time, the interest and the competence"
+wrong_answers:
+  - "The right to vote and to be elected"
+  - "The money to fund political campaigns"
+  - "The freedom to express political opinions"
+explanation: >-
+  In The Spirit of the Laws (1748), Montesquieu observed that the average
+  person lacks the time, the interest and the competence for politics. This is
+  a standing danger for any democratic system, since it lets representatives
+  take the law into their own hands unwatched.
+reviewed: false

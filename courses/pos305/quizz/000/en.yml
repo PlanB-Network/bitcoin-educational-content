@@ -1,0 +1,12 @@
+question: "Who is the lead developer behind BTCPay Server, who promised to make a project that broke his trust obsolete?"
+answer: "Nicolas Dorier"
+wrong_answers:
+  - "Alekos Filini"
+  - "Pavlenex"
+  - "astupidmoose"
+explanation: >-
+  BTCPay Server was born when its lead developer, Nicolas Dorier, felt a
+  project in the space had broken the values of transparency and trust. He
+  promised to make it obsolete, and years later BTCPay Server keeps working
+  toward that goal as fully open-source software.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "What should an administrator who sets a standard password for a new user recommend to that user?"
+answer: "Change the password before using the account"
+wrong_answers:
+  - "Share the password with other store staff"
+  - "Write the password on the seed phrase card"
+  - "Never log in from a mobile device"
+explanation: >-
+  An administrator creating an account needs the user's email address and can
+  set a standard password. For security reasons, the administrator should tell
+  the user to change this password before using the account.
+reviewed: false

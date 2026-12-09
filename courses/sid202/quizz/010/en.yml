@@ -1,0 +1,11 @@
+question: "What is elementsd?"
+answer: "The Elements node software, which runs as a daemon in the background"
+wrong_answers:
+  - "The graphical wallet used to view assets"
+  - "The website hosting Elements tutorials"
+  - "The command used to issue a new asset"
+explanation: >-
+  The Elements node software is called elementsd and runs as a daemon, a
+  program working in the background without direct user intervention. It
+  connects to other nodes to exchange and validate transaction and block data.
+reviewed: false

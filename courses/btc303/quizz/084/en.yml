@@ -1,0 +1,13 @@
+question: "What does inward scaling refer to in Bitcoin?"
+answer: "Optimizing existing algorithms to do more within the current limits of the system"
+wrong_answers:
+  - "Increasing the block size so that each block can hold more transactions"
+  - "Splitting the blockchain into shards that are validated by separate nodes"
+  - "Moving payments onto second layers so they never touch the blockchain"
+explanation: >-
+  Inward scaling translates into "do more with less": the ongoing work by
+  developers to optimize the algorithms already in place. Benchmarks show, for
+  example, that a full sync took 3452 minutes with Bitcoin Core 0.8 against
+  396 minutes with version 0.22, a roughly 10x improvement due to inward
+  scaling.
+reviewed: false

@@ -1,9 +1,9 @@
-question: Who wrote "Nothing happens in nature that can be attributed to a vice existing in it"?
+question: Who wrote "Nothing comes to pass in nature, which can be set down to a flaw therein"?
 answer: Spinoza.
 wrong_answers:
   - Descartes.
   - Newton.
-  - Saint-Augustin.
+  - Saint Augustine.
 explanation: |
-  It was Spinoza who wrote: "Nothing happens in nature that can be attributed to a vice existing in it". This phrase expresses the idea that nature is perfect in its kind, and that defects are merely human judgments.
+  It was Spinoza who wrote, in the preface to Part III of the Ethics: "Nothing comes to pass in nature, which can be set down to a flaw therein". This phrase expresses the idea that nature is perfect in its kind, and that defects are merely human judgments.
 reviewed: false

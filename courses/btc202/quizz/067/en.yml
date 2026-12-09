@@ -5,5 +5,5 @@ wrong_answers:
   - seed and public IP address
   - seed and 2FA
 explanation: |
-  Restoring a Lightning node requires both seed and SCB (Static Channel Backup), without which channel funds cannot be recovered.
+  Restoring a Lightning node requires both the seed and the SCB (Static Channel Backup), without which channel funds cannot be recovered.
 reviewed: true

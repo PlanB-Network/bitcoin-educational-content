@@ -1,0 +1,11 @@
+question: "What happens if initialreissuancetokens is omitted when starting a standalone chain?"
+answer: "The default asset can never be reissued later"
+wrong_answers:
+  - "The chain refuses to start"
+  - "Each node receives one reissuance token automatically"
+  - "The default asset is named bitcoin"
+explanation: >-
+  Reissuance tokens are the only way to create more of the default asset. If
+  the parameter is omitted or set to zero, the default asset cannot be
+  reissued, which is the intended choice for a fixed supply.
+reviewed: false

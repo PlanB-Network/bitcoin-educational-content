@@ -1,0 +1,11 @@
+question: "How does Bob's encoded TAPD address reach Alice?"
+answer: "Outside the TAPD protocol, typically at the application layer"
+wrong_answers:
+  - "Through the Universe server, which forwards it automatically"
+  - "Inside a Lightning invoice sent by Bob's LND node"
+  - "Through an OP_RETURN output published on the blockchain"
+explanation: >-
+  The transmission of the address from Bob to Alice happens outside the TAPD
+  protocol, usually at the application layer. This keeps communication
+  flexible while the cryptographic operations stay standardized.
+reviewed: false

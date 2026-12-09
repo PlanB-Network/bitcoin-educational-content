@@ -1,0 +1,11 @@
+question: "Why does the tutorial advise against adding a hint for your Bitwarden master password?"
+answer: "A hint does not reliably help you recover it and can help attackers guess it"
+wrong_answers:
+  - "A hint automatically disables the two-factor authentication of the account"
+  - "A hint is stored unencrypted on your computer's desktop"
+  - "A hint forces Bitwarden to shorten your master password"
+explanation: >-
+  A hint is not a dependable way to recover a lost master password, and it may
+  give attackers information to guess or brute force it. The general rule is
+  to avoid any public clue about the master password.
+reviewed: false

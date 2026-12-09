@@ -1,0 +1,11 @@
+question: Why adopt free and open-source software such as the Framasoft suite?
+answer: To reduce reliance on centralized platforms and resist censorship or bans
+wrong_answers:
+- To get better integration with Twitter and Telegram
+- To save on the cost of paid Meetup subscriptions
+- To let members mine bitcoin from their browsers
+explanation: >-
+  Free and open-source software reduces reliance on centralized platforms and
+  adds resilience against potential state censorship or Bitcoin bans.
+  Encrypted tools also protect members' privacy.
+reviewed: false

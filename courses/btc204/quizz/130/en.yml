@@ -1,0 +1,12 @@
+question: "Why does the course use a classic block explorer such as Mempool.space for its chain analysis exercises instead of OXT.me?"
+answer: "OXT.me is no longer available since the arrest of the Samourai Wallet creators"
+wrong_answers:
+  - "OXT.me only displays transactions that are older than one year"
+  - "OXT.me requires a paid subscription to analyze transactions"
+  - "OXT.me cannot display multisig transactions or P2SH scripts"
+explanation: >-
+  A professional chain analysis tool would be preferable for these exercises.
+  However, OXT.me, the only free analysis tool, is no longer available since
+  the arrest of the creators of Samourai Wallet. The course therefore uses a
+  classic block explorer, recommending Mempool.space for its many features.
+reviewed: false

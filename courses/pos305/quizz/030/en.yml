@@ -1,0 +1,11 @@
+question: "Why must a seed phrase of 12 to 24 words be backed up carefully?"
+answer: "Those words are the only way to recover access to the wallet"
+wrong_answers:
+  - "They are needed to connect the wallet to the internet"
+  - "They must be typed in for every payment received"
+  - "They expire after a year and must be renewed"
+explanation: >-
+  An HD wallet generates all of its addresses deterministically from one seed.
+  The list of mnemonic words is therefore the only way to recover the wallet,
+  and anyone who accesses it can move the funds.
+reviewed: false

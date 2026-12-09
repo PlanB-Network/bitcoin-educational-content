@@ -1,0 +1,11 @@
+question: "Which ESP-IDF version does the chapter now recommend for building ESP-Miner, and why?"
+answer: "Version 5.3 Beta 1, because 5.1.3 caused build issues"
+wrong_answers:
+  - "Version 5.1.3, because 5.3 is not yet released"
+  - "Version 4.4, because newer versions drop ESP32 support"
+  - "Version 6.0, because it adds Bitaxe drivers"
+explanation: >-
+  Version 5.1.3 was previously recommended, but practical experience showed it
+  could cause build problems. ESP-IDF 5.3 Beta 1 resolves these issues, and is
+  selected through the Express installation option.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "What does Mercedes do for women in Mexico?"
+answer: "She teaches them to set up and use digital wallets so they can control their money"
+wrong_answers:
+  - "She lends them money in pesos at low interest rates"
+  - "She helps them open accounts at traditional banks"
+  - "She trains them to become Bitcoin miners"
+explanation: >-
+  In Mexico, where drug-related violence and economic instability
+  disproportionately affect women, Mercedes teaches women to set up and use
+  digital wallets. Having more control over their money helps them break free
+  from cycles of poverty and crime.
+reviewed: false

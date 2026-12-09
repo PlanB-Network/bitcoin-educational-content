@@ -1,0 +1,12 @@
+question: What made the private keys of some blockchain.info browser wallets vulnerable in 2013-2014?
+answer: A flawed random number generator produced keys with low entropy
+wrong_answers:
+- The wallet stored all private keys unencrypted on its servers
+- Users shared the same seed phrase by default
+- The wallet sent private keys in clear text by email
+explanation: >-
+  A flaw in the random number generator of blockchain.info's browser-based
+  wallets sometimes generated weak keys with low entropy. Hackers could
+  predict and brute force these keys, which shows why secure entropy sources
+  matter when generating private keys.
+reviewed: false

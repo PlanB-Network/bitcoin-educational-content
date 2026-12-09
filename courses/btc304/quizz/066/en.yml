@@ -1,0 +1,10 @@
+question: Which historic tweet does the course suggest retweeting?
+answer: Hal Finney's Running Bitcoin tweet from January 11, 2009
+wrong_answers:
+- Satoshi Nakamoto's announcement of the white paper
+- Laszlo Hanyecz's photo of the two pizzas
+- The first tweet of the Bitcoin Core account
+explanation: >-
+  The course suggests following key accounts that promote Bitcoin and
+  retweeting Hal Finney's famous Running Bitcoin tweet from January 11, 2009.
+reviewed: false

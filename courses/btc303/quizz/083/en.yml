@@ -1,0 +1,12 @@
+question: "Why is a Sybil attack not effective at influencing consensus on the Bitcoin network?"
+answer: "Bitcoin never votes by counting nodes, but through computing power"
+wrong_answers:
+  - "Bitcoin nodes must register their identity before joining the network"
+  - "Bitcoin Core limits each IP address to running a single node"
+  - "Bitcoin only accepts connections from nodes run by known miners"
+explanation: >-
+  Bitcoin never uses a count of nodes for anything: there is no voting through
+  nodes or other numerable entities, but rather through computing power.
+  Running many nodes therefore gives no extra weight, although isolating a
+  node can still help in other attacks such as eclipse attacks.
+reviewed: false

@@ -1,0 +1,12 @@
+question: How does Pay-Per-Share (PPS) differ from proportional rewards in a mining pool?
+answer: PPS pays for each valid share even if the pool finds no block, while proportional depends on the pool finding a block
+wrong_answers:
+- PPS pays only the miner who finds the block, while proportional pays everyone
+- PPS pays by electricity used, while proportional pays by hardware owned
+- PPS is used for solo mining, while proportional is used in pools
+explanation: >-
+  With Pay-Per-Share, miners are paid for each valid share they submit,
+  regardless of whether the pool finds a block. With proportional rewards,
+  payment depends on the pool mining a block and is split according to each
+  miner's contribution to the pool's hashrate.
+reviewed: false

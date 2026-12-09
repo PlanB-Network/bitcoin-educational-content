@@ -1,0 +1,12 @@
+question: "What is Tether's primary purpose, according to the course?"
+answer: "To enhance Bitcoin adoption by bridging traditional finance and the digital world of Bitcoin"
+wrong_answers:
+  - "To replace the US dollar as the world's reserve currency"
+  - "To issue a national currency for countries without a central bank"
+  - "To compete with Bitcoin as the main store of value"
+explanation: >-
+  Tether describes itself as a disruptor of the conventional financial system.
+  Its primary purpose is to enhance Bitcoin adoption by offering stablecoins
+  that bridge the traditional financial world and Bitcoin. It also invests in
+  Bitcoin mining, education, payment infrastructure and research.
+reviewed: false

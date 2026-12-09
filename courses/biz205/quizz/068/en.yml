@@ -1,0 +1,12 @@
+question: Why does the lecture say the predictive power of models like stock-to-flow is limited?
+answer: As they become widely adopted, they can alter the market dynamics they try to predict
+wrong_answers:
+- They ignore the 21 million supply cap
+- They are based only on mining difficulty
+- They can only be applied to gold
+explanation: >-
+  Market inefficiencies and collective behavior limit models like
+  stock-to-flow. Their recursive nature means that once widely adopted, they
+  change market dynamics themselves, so the lecture recommends also using
+  adoption metrics such as user count and transaction volume.
+reviewed: false

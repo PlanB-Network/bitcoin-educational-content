@@ -1,0 +1,12 @@
+question: Which country became the first to adopt Bitcoin as legal tender, in 2021?
+answer: El Salvador
+wrong_answers:
+- Switzerland
+- Germany
+- New Zealand
+explanation: >-
+  El Salvador adopted Bitcoin as legal tender in 2021, allowing it to be used
+  for everyday transactions alongside the U.S. dollar. The decision sparked
+  global debate about its impact on the economy, financial stability and
+  sovereignty.
+reviewed: false

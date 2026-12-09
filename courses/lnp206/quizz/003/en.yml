@@ -1,0 +1,9 @@
+question: "What level of programming knowledge is required?"
+answer: "Basic knowledge, in any language"
+wrong_answers:
+  - "Advanced knowledge of Rust"
+  - "Professional experience with Lightning"
+  - "No programming knowledge at all"
+explanation: >-
+  The prerequisites ask only for basic programming knowledge in any language, plus a text editor or IDE.
+reviewed: false

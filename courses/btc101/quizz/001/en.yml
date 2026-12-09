@@ -5,5 +5,5 @@ wrong_answers:
   - To let rich people pay more.
   - To exclude governments from the network.
 explanation: |
-  Fees are essential to create a free market for including transactions in blocks. In fact, a block has a size of 1 MB (which was expanded to 4MB after the Segwit update), so the number of transactions that can be "inserted" in a block is limited to a few thousand transactions per block.
+  Fees are essential to create a free market for including transactions in blocks. In fact, a block was limited to 1 MB (a limit replaced by 4 million weight units, about 4MB at most, with the SegWit update), so the number of transactions that can be "inserted" in a block is limited to a few thousand transactions per block.
 reviewed: true

@@ -1,0 +1,9 @@
+question: "What is discussed about different solutions?"
+answer: "Different approaches"
+wrong_answers:
+  - "Which approach is illegal"
+  - "Who finished first"
+  - "Which approach costs money"
+explanation: >-
+  Different approaches to the solution are discussed, along with best practices and patterns.
+reviewed: false

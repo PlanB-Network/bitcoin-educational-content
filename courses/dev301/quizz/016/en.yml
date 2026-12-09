@@ -1,0 +1,11 @@
+question: How does run-length encoding (RLE) save space?
+answer: It stores a repeated sequence as a length followed by the repeated element
+wrong_answers:
+- It removes every second pixel of the image
+- It replaces colors with shorter color names
+- It stores only the first and last pixel of each row
+explanation: >-
+  In RLE, a repeating sequence is represented as length plus element. A run of
+  64 identical pixels taking 192 bytes can be written with 4 bytes: one for
+  the count and three for the color.
+reviewed: false

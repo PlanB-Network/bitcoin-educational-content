@@ -1,0 +1,11 @@
+question: "Why are the functionaries handling peg-ins and peg-outs called watchmen?"
+answer: "They monitor both chains for valid peg transactions and act on them"
+wrong_answers:
+  - "They watch over the HSM rooms physically"
+  - "They observe the mempool to block spam"
+  - "They watch for new asset issuances"
+explanation: >-
+  The federated peg script defines which federation members can perform peg
+  operations. These functionaries continuously monitor the main chain and
+  sidechain and take action when valid peg transactions appear.
+reviewed: false

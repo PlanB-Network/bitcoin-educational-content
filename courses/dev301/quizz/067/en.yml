@@ -1,0 +1,11 @@
+question: When do you need heap memory instead of stack memory?
+answer: When data must survive after the function that created it returns
+wrong_answers:
+- When data is only used inside a single function
+- When the data is a global constant
+- When the program has no functions
+explanation: >-
+  Stack space is automatically reclaimed when a function returns. Heap memory,
+  requested with `malloc` and given back with `free`, stays valid until
+  explicitly freed, for example for a data structure returned to the caller.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "What parameter usually holds the Bitcoin address where rewards go?"
+answer: "The stratum user setting"
+wrong_answers:
+  - "The SSID setting"
+  - "The board version setting"
+  - "The frequency setting"
+explanation: >-
+  In the configuration, the stratum user typically corresponds to the Bitcoin
+  address receiving mining rewards. Other parameters cover Wi-Fi credentials,
+  pool URL and port, frequency, voltage and ASIC type.
+reviewed: false

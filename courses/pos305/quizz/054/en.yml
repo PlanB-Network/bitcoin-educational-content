@@ -1,0 +1,12 @@
+question: "Why can the on-chain payout processor only be configured on a store with a hot wallet?"
+answer: "Without a hot wallet, BTCPay Server does not hold the keys needed to send payouts automatically"
+wrong_answers:
+  - "Because watch-only wallets cannot receive any payment"
+  - "Because on-chain payouts require a Lightning node"
+  - "Because hot wallets are the only ones with labels"
+explanation: >-
+  Payout processors automate batched payouts, on-chain or over Lightning.
+  Automatic on-chain sending requires signing, so if no hot wallet is
+  connected, BTCPay Server does not have the wallet keys and cannot process
+  payouts automatically.
+reviewed: false

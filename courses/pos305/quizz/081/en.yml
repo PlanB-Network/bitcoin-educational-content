@@ -1,0 +1,10 @@
+question: "What must the Umbrel node complete before installing BTCPay Server?"
+answer: "A full sync with the Bitcoin blockchain"
+wrong_answers:
+  - "A connection to a Voltage account"
+  - "A payment for the app licence"
+  - "A manual Docker update"
+explanation: >-
+  The guide starts once the Umbrel node has fully synced with the Bitcoin
+  blockchain. Only then do you open the App Store to install BTCPay Server.
+reviewed: false

@@ -1,0 +1,11 @@
+question: What does BOLT 12 improve compared with BOLT 11 invoices?
+answer: It introduces reusable invoices and works without HTTP or web servers
+wrong_answers:
+- It encodes invoices in QR codes for the first time
+- It allows invoices to be paid on-chain only
+- It removes the need for any payment hash
+explanation: >-
+  BOLT 11 invoices are single-use. BOLT 12 introduces reusable invoices and
+  automates the process within the Lightning Network itself, eliminating the
+  need for HTTP and web servers.
+reviewed: false

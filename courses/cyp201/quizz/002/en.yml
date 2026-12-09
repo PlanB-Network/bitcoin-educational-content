@@ -5,5 +5,5 @@ wrong_answers:
   - Second preimage resistance
   - Length
 explanation: |
-  A small change in the input results in a radical change in the hash, this is what is called the avalanche effect.
+  A small change in the input results in a radical change in the hash; this is what is called the avalanche effect.
 reviewed: false

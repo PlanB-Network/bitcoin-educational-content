@@ -1,4 +1,4 @@
-question: What does an extended public key allow to derive?
+question: What does an extended public key allow you to derive?
 answer: Only normal child public keys
 wrong_answers:
   - Only normal child private keys

@@ -1,0 +1,11 @@
+question: What does `JSON.stringify(user)` do?
+answer: It converts a JavaScript object into a JSON string
+wrong_answers:
+- It converts a JSON string into an object
+- It checks whether an object is valid
+- It sends the object to a server
+explanation: >-
+  JSON, JavaScript Object Notation, is a text format that looks like
+  JavaScript objects. `JSON.stringify()` turns an object into a JSON string,
+  and `JSON.parse()` does the reverse.
+reviewed: false

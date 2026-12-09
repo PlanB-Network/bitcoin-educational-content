@@ -1,4 +1,4 @@
-question: What is the status of Bitcoin in El Salvador?
+question: What status did El Salvador give Bitcoin in 2021?
 answer: Legal tender.
 wrong_answers:
   - Criminalized.
@@ -9,5 +9,5 @@ explanation: |
   and criminalized the use of Bitcoin, adding to the
   complexity of Bitcoin adoption based on cultures, eras, and
   nations. However, El Salvador was brave enough to adopt it
-  as a legal tender.
+  as legal tender in 2021 (a status it removed in January 2025).
 reviewed: true

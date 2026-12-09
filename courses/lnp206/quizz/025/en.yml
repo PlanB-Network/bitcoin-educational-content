@@ -1,0 +1,9 @@
+question: "What is your mission in this session?"
+answer: "Complete the incomplete parts of Bitcoin Wars"
+wrong_answers:
+  - "Write a new SDK from scratch"
+  - "Review a finished solution"
+  - "Present the course to others"
+explanation: >-
+  The mission is to complete the incomplete parts of Bitcoin Wars.
+reviewed: false

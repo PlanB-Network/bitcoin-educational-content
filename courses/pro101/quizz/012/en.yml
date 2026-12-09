@@ -1,0 +1,11 @@
+question: What does fungibility mean for Bitcoin, according to the lecture?
+answer: Every unit is interchangeable and equal, regardless of its history
+wrong_answers:
+- Every unit can be divided into smaller units
+- Every unit is tied to a known owner
+- Every unit can be converted into gold on demand
+explanation: >-
+  Fungibility is the property of money where each unit is interchangeable with
+  another and holds equal value. For Bitcoin, it means every coin is equal
+  regardless of its history, which makes it a reliable and fair form of money.
+reviewed: false

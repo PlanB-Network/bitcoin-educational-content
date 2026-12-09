@@ -1,0 +1,11 @@
+question: "Why does the license shown in a repository's About section matter?"
+answer: "Public code can only be used and distributed according to its license"
+wrong_answers:
+  - "It decides who is allowed to view the repository"
+  - "It sets the price for downloading the files"
+  - "It lists the people who wrote the code"
+explanation: >-
+  Public repositories are accessible to everyone, but their content can only
+  be used and distributed in compliance with the license. The Bitaxe hardware
+  project, for example, is released under the GPL 3.0 license.
+reviewed: false

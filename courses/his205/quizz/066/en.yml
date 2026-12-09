@@ -1,0 +1,12 @@
+question: Why is a minted gold coin worth more on the market than the same weight of raw gold?
+answer: The official stamp certifies weight and quality, so merchants no longer need to test the metal
+wrong_answers:
+- Minted gold contains more pure gold than raw gold of the same weight
+- The state forbids the use of raw gold in any payment
+- Minted coins can be melted down more easily than raw gold
+explanation: >-
+  Without a certification authority, traders face counterfeits, clipping and
+  weight manipulation. The stamp guarantees weight and quality, so merchants
+  can skip chemical or resonance tests. This premium is the market price of
+  certification.
+reviewed: false

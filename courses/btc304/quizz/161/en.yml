@@ -1,0 +1,10 @@
+question: What characterizes Odysee according to the course?
+answer: It is less popular but decentralized through peer-to-peer technology
+wrong_answers:
+- It is the most popular platform but fully centralized
+- It is a paid platform reserved for professional creators
+- It only hosts audio content, not video
+explanation: >-
+  Odysee is less popular than YouTube, but it is decentralized through
+  peer-to-peer technology, which makes it more resistant to censorship.
+reviewed: false

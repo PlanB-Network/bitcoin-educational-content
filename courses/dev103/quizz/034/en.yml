@@ -1,0 +1,12 @@
+question: In a class `Car extends Vehicle` with its own constructor, what must that constructor do to set up the inherited part?
+answer: Call `super()` to run the parent class constructor
+wrong_answers:
+- Call `new Vehicle()` and copy its properties
+- Use `instanceof` to check the parent class
+- Redefine every method of `Vehicle`
+explanation: >-
+  With `extends`, a class inherits properties and methods from another. If the
+  subclass writes its own constructor, it must call `super()`, passing the
+  needed arguments, to run the parent's constructor before adding its own
+  properties.
+reviewed: false

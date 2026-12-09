@@ -1,0 +1,11 @@
+question: "Does switching the BTCPay Server interface to dark mode change the customer-facing pages?"
+answer: "No, customer pages follow the customer's own light or dark preference"
+wrong_answers:
+  - "Yes, customers always see the theme chosen by the store owner"
+  - "Yes, but only for invoices paid over Lightning"
+  - "No, customer pages are always displayed in light mode"
+explanation: >-
+  The light or dark mode chosen by a user only affects their own BTCPay Server
+  interface. Customer-facing pages use the customer's preferred settings
+  regarding dark or light mode.
+reviewed: false

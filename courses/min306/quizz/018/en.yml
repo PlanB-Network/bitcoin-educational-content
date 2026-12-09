@@ -1,0 +1,11 @@
+question: "How should the pool URL be entered in the stratum settings of AxeOS?"
+answer: "Without the protocol prefix or port number, which go in separate fields"
+wrong_answers:
+  - "With the full stratum+tcp:// prefix and port appended"
+  - "As the pool's IP address followed by the Bitcoin address"
+  - "As a QR code scanned from the pool's website"
+explanation: >-
+  AxeOS expects the stratum URL alone, while the port is handled in a separate
+  field. The stratum user can be a Bitcoin address for solo mining or a
+  username for pool mining, optionally with a device identifier appended.
+reviewed: false

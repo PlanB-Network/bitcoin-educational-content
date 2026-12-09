@@ -1,0 +1,11 @@
+question: How do Unix processes exchange data by default?
+answer: Through channels set up by the kernel, since they cannot reach into each other's memory
+wrong_answers:
+- By reading each other's memory directly
+- By writing to the same CPU registers
+- By sharing the same process ID
+explanation: >-
+  Processes are isolated by default. When they need to coordinate, they ask
+  the kernel for a communication channel; one writes, another reads, and the
+  kernel handles buffering, permissions and waking up readers and writers.
+reviewed: false

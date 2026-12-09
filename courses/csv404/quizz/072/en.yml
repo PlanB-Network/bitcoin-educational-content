@@ -1,0 +1,11 @@
+question: "What does the first stage of the setup do?"
+answer: "Creates a sudo user, disables root login and password authentication, and sets SSH keys"
+wrong_answers:
+  - "Installs Bitcoin Core and generates the RPC connection string"
+  - "Compiles LitD and creates its systemd service"
+  - "Creates the Lightning wallet and its seed phrase"
+explanation: >-
+  The first script focuses on basic server security and user configuration. It
+  needs root access because it modifies system-level settings, then disables
+  root login for later sessions.
+reviewed: false

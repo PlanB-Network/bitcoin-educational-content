@@ -1,0 +1,11 @@
+question: "Why is a confidential address so long?"
+answer: "It includes the public blinding key"
+wrong_answers:
+  - "It contains the full transaction history"
+  - "It includes the private key in encrypted form"
+  - "It repeats the address twice as a checksum"
+explanation: >-
+  The confidential_key property shown by getaddressinfo is the public blinding
+  key. It is added to the confidential address itself, which is why
+  confidential addresses are so long.
+reviewed: false

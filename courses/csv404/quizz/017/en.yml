@@ -1,0 +1,10 @@
+question: "Which two binaries does make install create for TAPD?"
+answer: "tapd, the daemon, and tapcli, the command-line interface"
+wrong_answers:
+  - "tapd, the daemon, and lncli, the command-line interface"
+  - "litd, the daemon, and tapcli, the command-line interface"
+  - "taprootd, the daemon, and taprootcli, the command-line interface"
+explanation: >-
+  The Makefile compiles the source and installs two primary binaries, tapd and
+  tapcli. They land in the Go binary directory, typically $HOME/go/bin/.
+reviewed: false

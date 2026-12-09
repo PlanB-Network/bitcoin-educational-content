@@ -1,0 +1,9 @@
+question: "Qu'aborde-t-on en même temps que la gestion des erreurs ?"
+answer: "Les bonnes pratiques"
+wrong_answers:
+  - "La déclaration fiscale"
+  - "La stratégie marketing"
+  - "L'approvisionnement en matériel"
+explanation: >-
+  Le sujet est la gestion des erreurs et les bonnes pratiques.
+reviewed: false

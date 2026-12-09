@@ -1,0 +1,12 @@
+question: "What barrier to entry does the course acknowledge for bitcoin?"
+answer: "Its short-term volatility can be a barrier for people with limited capital"
+wrong_answers:
+  - "Its supply can be expanded by governments in a crisis"
+  - "It can only be bought by accredited investors"
+  - "It requires a bank account in a developed country"
+explanation: >-
+  The course recognises that bitcoin's short-term volatility may be a barrier
+  for people with limited capital. For those who can take a long-term view,
+  however, it presents bitcoin's capacity for long-term wealth accumulation as
+  remarkable.
+reviewed: false

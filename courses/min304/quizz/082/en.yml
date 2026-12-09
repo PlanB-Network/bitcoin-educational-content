@@ -1,0 +1,12 @@
+question: "What does the BraiinsOS+ Dashboard mainly show?"
+answer: "The real-time performance of the machine, such as temperature, hashrate and status"
+wrong_answers:
+  - "The list of transactions included in the last block found"
+  - "The account balances of all miners in the pool"
+  - "The history of firmware versions installed on the miner"
+explanation: >-
+  The Dashboard is the first page you see after logging in. It shows the
+  real-time performance of the machine, with three graphs for temperature,
+  hashrate and overall status, along with figures such as the real hashrate,
+  average chip temperature, efficiency and power consumption.
+reviewed: false

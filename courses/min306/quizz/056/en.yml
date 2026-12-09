@@ -1,0 +1,11 @@
+question: "Why is USB serial debugging especially useful for a device that reboots often?"
+answer: "It captures all logs continuously, so nothing is lost during restarts"
+wrong_answers:
+  - "It prevents the device from rebooting while connected"
+  - "It speeds up the ASIC while debugging"
+  - "It replaces the need for a power supply"
+explanation: >-
+  Web interfaces can lose data when the device disconnects during a restart. A
+  direct serial connection keeps capturing the boot sequences and errors,
+  which helps spot patterns in failures.
+reviewed: false

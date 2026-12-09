@@ -1,0 +1,11 @@
+question: Which two platforms dominate among Bitcoin communities in France, Germany and Italy?
+answer: Telegram and Twitter
+wrong_answers:
+- Matrix and Signal
+- Discord and Facebook
+- WhatsApp and Instagram
+explanation: >-
+  In France, Germany and Italy, Telegram and Twitter have become the standard
+  platforms for Bitcoin communities. Over 90% of French meetups use Telegram
+  and about 70% use Twitter.
+reviewed: false

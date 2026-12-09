@@ -1,0 +1,11 @@
+question: "Which services does installing TAPD through Lightning Terminal (LitD) bring together?"
+answer: "LND, TAPD, Loop, Pool and Faraday"
+wrong_answers:
+  - "Bitcoin Core, Electrum, LND and TAPD"
+  - "Core Lightning, Eclair, LND and TAPD"
+  - "Polar, Docker, LND and TAPD"
+explanation: >-
+  LitD runs several Lightning Labs services in one integrated environment:
+  LND, the Taproot Assets daemon, Loop, Pool and Faraday. This avoids managing
+  separate installations and configurations for each service.
+reviewed: false

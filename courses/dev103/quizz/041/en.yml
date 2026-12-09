@@ -1,0 +1,11 @@
+question: Without strict mode, what happens when a function runs `user = "Alice"` without declaring `user`?
+answer: A new global variable `user` is silently created
+wrong_answers:
+- A ReferenceError stops the program
+- The assignment is ignored
+- A local variable is created that disappears after the function
+explanation: >-
+  JavaScript lets you assign to an undeclared variable, which silently creates
+  a global variable. This can come from a simple typo and lead to bugs that
+  are hard to track down.
+reviewed: false

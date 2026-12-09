@@ -1,0 +1,12 @@
+question: What is the job of the initramfs during boot?
+answer: To prepare the real root filesystem, for example by loading drivers or unlocking encrypted volumes
+wrong_answers:
+- To replace the kernel with a smaller version
+- To store the user's files until the disk is ready
+- To run the POST hardware test
+explanation: >-
+  The initramfs is a small archive unpacked into RAM as a temporary filesystem
+  with a minimal user space. It bridges the generic kernel and the real
+  storage setup: it loads drivers, scans disks or unlocks encrypted volumes,
+  then switches to the real root filesystem.
+reviewed: false

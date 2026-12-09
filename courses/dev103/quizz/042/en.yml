@@ -1,0 +1,11 @@
+question: What does `console.log("5" + 1)` print?
+answer: '`51`'
+wrong_answers:
+- '`6`'
+- '`4`'
+- An error
+explanation: >-
+  JavaScript is weakly typed and converts values automatically, which is
+  called type coercion. With `+` and a string, the number is turned into a
+  string and the two are joined, giving `"51"`, while `"5" - 1` gives 4.
+reviewed: false

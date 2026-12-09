@@ -1,0 +1,12 @@
+question: "How does the Request for Quote (RFQ) process work?"
+answer: "The payer asks the edge node for a quote based on its oracle and accepts or rejects it"
+wrong_answers:
+  - "The payee sets the exchange rate in the invoice and the payer must accept it"
+  - "Miners vote on the exchange rate in each block"
+  - "The universe federation publishes one rate per day"
+explanation: >-
+  Alice initiates an RFQ to the edge node, which consults its price oracle to
+  compute the current rate from bitcoin's market price and the asset's
+  valuation. The edge node returns a precise quote that Alice can accept or
+  reject.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "What kind of starting material is among the resources?"
+answer: "Example projects and templates"
+wrong_answers:
+  - "Private keys"
+  - "Mining contracts"
+  - "Exam answers"
+explanation: >-
+  Example projects and templates are listed among the resources.
+reviewed: false

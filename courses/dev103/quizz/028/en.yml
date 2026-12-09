@@ -1,0 +1,11 @@
+question: What happens to code written after a `return` in the same function block?
+answer: It does not run, because the function stops once a value is returned
+wrong_answers:
+- It runs after the value is returned
+- It runs only if the returned value is `undefined`
+- It runs the next time the function is called
+explanation: >-
+  Once a value is returned, the function stops and anything after `return` in
+  that block does not happen. In the example, `console.log("this never runs")`
+  is skipped.
+reviewed: false

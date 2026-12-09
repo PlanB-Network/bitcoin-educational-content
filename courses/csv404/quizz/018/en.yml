@@ -1,0 +1,11 @@
+question: "When creating a systemd service for TAPD, which ordering matters most?"
+answer: "TAPD must start only after LND is fully operational"
+wrong_answers:
+  - "TAPD must start before Bitcoin Core to prepare the chain"
+  - "LND must start only after TAPD has opened its API"
+  - "TAPD and LND must start at exactly the same moment"
+explanation: >-
+  TAPD depends on LND's API services, so the service must start only after LND
+  is fully up. A reasonable startup delay after LND initialization also helps
+  prevent race conditions during boot or service restarts.
+reviewed: false

@@ -1,0 +1,10 @@
+question: What should you understand before getting into street postering?
+answer: Your country's laws on posting
+wrong_answers:
+- The opening hours of local shops
+- The price of bitcoin that week
+- The colors of your city's flag
+explanation: >-
+  Laws vary by country. In France, posters may only be placed on public
+  billboards, and elsewhere it may be fully prohibited and fined.
+reviewed: false

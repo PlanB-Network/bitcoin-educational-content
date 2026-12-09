@@ -1,0 +1,10 @@
+question: Why is it wise to stop regular members from sending files in the Telegram group?
+answer: To avoid the spread of potential viruses
+wrong_answers:
+- To save storage space on Telegram's servers
+- To keep the group under Telegram's size limit
+- To stop members from sharing meetup photos
+explanation: >-
+  Experience shows it is best to limit some member permissions. Blocking file
+  sending protects members from potential viruses shared in the group.
+reviewed: false

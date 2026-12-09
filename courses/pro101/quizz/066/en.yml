@@ -1,0 +1,11 @@
+question: Which events of a payment channel are recorded on the blockchain?
+answer: Only the opening and closing of the channel
+wrong_answers:
+- Every payment made in the channel
+- Only payments above a minimum amount
+- Only the payments made by the channel's opener
+explanation: >-
+  Parties open a payment channel and conduct numerous transactions between
+  themselves off-chain. Only the opening and the closing are recorded on the
+  blockchain, which greatly improves efficiency and privacy.
+reviewed: false

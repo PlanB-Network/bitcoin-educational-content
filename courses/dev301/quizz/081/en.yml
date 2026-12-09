@@ -1,0 +1,11 @@
+question: On a directory, what does the execute (`x`) permission control?
+answer: Whether you can enter the directory when the kernel walks through a path
+wrong_answers:
+- Whether you can list the names it contains
+- Whether you can create or remove entries in it
+- Whether programs inside it can run
+explanation: >-
+  For directories the letters change meaning: read lets you list entries,
+  write lets you create or remove entries, and execute lets you enter the
+  directory while resolving a path such as /home/alice/file.txt.
+reviewed: false

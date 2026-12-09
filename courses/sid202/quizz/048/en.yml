@@ -1,0 +1,10 @@
+question: "Why does e1 send all the initial newasset coins to its own address after initialization?"
+answer: "The initial issuance is anyone-can-spend, so e1 claims it to remove e2's access"
+wrong_answers:
+  - "To pay the fee for the genesis block"
+  - "To unblind the initial coins"
+  - "To register the asset label with e2"
+explanation: >-
+  The initial coins and reissuance tokens are created as anyone-can-spend
+  outputs. Sending them to an e1 address makes e1 their sole holder.
+reviewed: false

@@ -1,0 +1,11 @@
+question: What distinctive task do Lightning wallets require compared to on-chain Bitcoin wallets?
+answer: Managing liquidity in channels
+wrong_answers:
+- Managing private keys
+- Choosing between SegWit and Taproot
+- Verifying mining difficulty
+explanation: >-
+  Both kinds of wallets must manage private keys. Lightning wallets add the
+  need to manage liquidity, balancing local and remote liquidity in channels
+  so payments can be sent, received and routed.
+reviewed: false

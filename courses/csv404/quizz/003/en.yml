@@ -1,0 +1,13 @@
+question: "What guarantee does the \"Sum\" part of the MerkleSum Sparse Merkle Tree provide?"
+answer: "Validators can check from the root sum that the assets have not been inflated"
+wrong_answers:
+  - "Validators can check that every asset has the same value in bitcoin"
+  - "Each leaf proves the identity of the owner of the asset"
+  - "Fees are summed and paid automatically to the miner"
+explanation: >-
+  In a Merkle Sum Tree each leaf holds an asset quantity and each internal
+  node carries the sum of its subtree, so the root holds the total of all
+  assets. By examining that root sum, validators can verify efficiently that
+  no assets were artificially created, without examining every individual
+  asset.
+reviewed: false

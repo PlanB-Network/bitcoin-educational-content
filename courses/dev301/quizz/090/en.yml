@@ -1,0 +1,11 @@
+question: What does the shell command `A | B` do?
+answer: It connects A's standard output to B's standard input
+wrong_answers:
+- It runs A, then runs B only if A fails
+- It saves the output of A into a file named B
+- It runs A and B with the same arguments
+explanation: >-
+  A pipe connects the standard output of one program to the standard input of
+  another. The shell starts both and creates the pipe, and neither program
+  needs special support: they just read input and write output.
+reviewed: false

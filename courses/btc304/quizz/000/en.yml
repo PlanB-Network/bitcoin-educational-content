@@ -1,0 +1,12 @@
+question: How does the course distinguish a Bitcoin meetup from a Bitcoin community?
+answer: A meetup is an event organized by and for a community, with a specific purpose
+wrong_answers:
+- A meetup is an online group that later grows into a community
+- A meetup is a community that has passed a hundred members
+- A meetup is a paid event run by a company of the ecosystem
+explanation: >-
+  A community is a group of people who share a common passion and communicate
+  regularly. A meetup is an event organized by and for this community, with a
+  specific purpose. Meetups typically take place once a community already
+  exists.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "For whom are the contribution guidelines mentioned?"
+answer: "Beginners"
+wrong_answers:
+  - "Only core maintainers"
+  - "Only Breez employees"
+  - "Only hardware manufacturers"
+explanation: >-
+  The resources include contribution guidelines for beginners.
+reviewed: false

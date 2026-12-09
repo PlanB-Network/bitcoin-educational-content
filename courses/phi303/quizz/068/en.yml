@@ -1,0 +1,13 @@
+question: "What recurring concern appears in the Mont Pelerin Society's meeting minutes from the 1950s to the 1970s?"
+answer: "That democratic legislatures disrupt free markets"
+wrong_answers:
+  - "That free markets threaten democratic elections"
+  - "That central banks should control all prices"
+  - "That authoritarian regimes grow economies faster"
+explanation: >-
+  The Mont Pelerin Society, founded around Hayek in 1947, gathered much of the
+  economic elite. Its published minutes show a recurring concern that
+  democratic legislatures disrupt free markets. Its members admired democracy
+  and wanted no authoritarian alternative, yet found themselves asking how the
+  people could be restricted so that free markets could function.
+reviewed: false

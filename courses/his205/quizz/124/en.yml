@@ -1,0 +1,12 @@
+question: What sets the supply of new bitcoins, according to the chapter?
+answer: A pre-programmed algorithm that does not respond to market signals
+wrong_answers:
+- The number of miners active on the network
+- A committee of developers voting each year
+- The price of bitcoin on the main exchanges
+explanation: >-
+  The supply of new bitcoins is fixed by a pre-programmed algorithm and cannot
+  be altered in response to demand. When demand rises, the price rises. This
+  predictable, unchangeable supply is what makes bitcoin scarce in the
+  monetary sense.
+reviewed: false

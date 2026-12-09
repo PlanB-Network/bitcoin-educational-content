@@ -1,0 +1,13 @@
+question: "Which comparison does the course use to show that democracy and liberty should not be equated?"
+answer: "China allows considerable economic liberty, while some Western democracies are reducing freedoms"
+wrong_answers:
+  - "Ancient Athens had more economic liberty than any modern Western democracy"
+  - "Monarchies always granted more freedom of expression than modern democracies"
+  - "Asian democracies protect economic liberty better than Western dictatorships"
+explanation: >-
+  We tend to use democracy and liberty almost interchangeably, yet they are
+  different concepts. China, officially a communist dictatorship, allows
+  considerable economic liberty, while in democracies such as the UK, France
+  or Germany freedom of expression and economic freedom are being reduced. The
+  course concludes that we cannot be so quick to equate the two.
+reviewed: false

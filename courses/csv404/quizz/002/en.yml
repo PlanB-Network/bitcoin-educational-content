@@ -1,0 +1,13 @@
+question: "Why does Taproot Asset use a Sparse Merkle Tree rather than a plain Merkle tree?"
+answer: "To prove that an asset is absent from the tree after it has been spent"
+wrong_answers:
+  - "To make the tree smaller by removing all empty branches"
+  - "To let anyone read every asset balance stored in the tree"
+  - "To avoid hashing the asset data with SHA-256"
+explanation: >-
+  Spending a Taproot asset requires proving that ownership was properly
+  relinquished, which means proving the absence of data. In a Sparse Merkle
+  Tree each object sits at a leaf defined by the binary expression of its
+  SHA-256 digest, so the protocol can show that the asset is no longer at its
+  expected location without revealing the whole tree.
+reviewed: false

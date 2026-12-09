@@ -1,0 +1,9 @@
+question: "Quel est le rôle de cette session dans le déroulement du cours ?"
+answer: "Vous préparer aux défis d'implémentation qui suivent"
+wrong_answers:
+  - "Remplacer le défi pratique"
+  - "Présenter la solution de référence"
+  - "Clore le cours avec les avis"
+explanation: >-
+  Le code source est exploré afin que vous compreniez le défi à venir avant de relever les défis d'implémentation.
+reviewed: false

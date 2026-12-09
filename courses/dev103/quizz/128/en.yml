@@ -1,0 +1,12 @@
+question: What does `package-lock.json` record that `package.json` does not?
+answer: The exact versions of every package and their sub-dependencies
+wrong_answers:
+- The name and description of the project
+- The scripts you can run with npm
+- The licence of the project
+explanation: >-
+  `package.json` gives a version range for each dependency, so it is flexible.
+  `package-lock.json` freezes the exact versions of every package and
+  sub-dependency so that everyone installing the project gets the same working
+  setup.
+reviewed: false

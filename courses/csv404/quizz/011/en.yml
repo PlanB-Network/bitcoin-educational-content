@@ -1,0 +1,12 @@
+question: "Why does disabling emission, the default behaviour, matter to holders of an asset?"
+answer: "The supply is permanently capped, so the issuer makes a credible commitment on supply"
+wrong_answers:
+  - "Holders can mint new units themselves whenever they need"
+  - "The asset can only be transferred on-chain and never over Lightning"
+  - "The asset must be burned before it can be sent to another node"
+explanation: >-
+  When emission is disabled, the minting process creates an asset with a
+  permanently capped supply. This lets asset creators make credible
+  commitments about supply limitations, since no later tranche can join the
+  asset.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Which of these terms must you define in the vocabulary review?"
+answer: "Mempool"
+wrong_answers:
+  - "Taproot"
+  - "Seed phrase"
+  - "Payment channel"
+explanation: >-
+  The vocabulary review asks to define Node, Mempool, Difficulty Target and Block.
+reviewed: false

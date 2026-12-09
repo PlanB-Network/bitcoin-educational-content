@@ -1,0 +1,11 @@
+question: "Which tool comes standard with BTCPay Server's LND setup for managing the Lightning node?"
+answer: "Ride The Lightning (RTL)"
+wrong_answers:
+  - "BTCPay Server Vault"
+  - "Sparrow Wallet"
+  - "Electrum"
+explanation: >-
+  With a standard LND implementation, Ride The Lightning is the node
+  management tool. Administrators reach it from the Lightning Services tile on
+  the dashboard or from the Lightning wallet menu.
+reviewed: false

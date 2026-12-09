@@ -1,0 +1,12 @@
+question: "Which role in the Bitcoin network is responsible for ordering and confirming transactions?"
+answer: "Miners"
+wrong_answers:
+  - "Nodes"
+  - "Developers"
+  - "Exchanges"
+explanation: >-
+  Bitcoin divides its tasks into three roles: nodes verify transactions and
+  enforce the rules, miners order and confirm transactions, and developers
+  keep the network up to date and propose upgrades. Miners compete through
+  hashing and are rewarded with new bitcoin and transaction fees.
+reviewed: false

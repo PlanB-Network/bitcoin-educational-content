@@ -5,5 +5,5 @@ wrong_answers:
   - It forces the recreation of a channel later
   - It prevents the use of the revocation key
 explanation: |
-  Forced closure is less desirable because it includes a time lock, which slows down the process, and the fees may be inappropriate since they were set at the time of the channel's creation.
+  Forced closure is less desirable because it includes a timelock, which slows down the process, and the fees may be inappropriate since they were set when the commitment transaction was created.
 reviewed: true

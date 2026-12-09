@@ -1,0 +1,11 @@
+question: "What does claimpegin need to claim the funds on the sidechain?"
+answer: "The raw Bitcoin transaction and a proof that it is in a confirmed block"
+wrong_answers:
+  - "The private keys of all Watchmen"
+  - "The sidechain's genesis block hash"
+  - "A signature from the receiving Bitcoin wallet"
+explanation: >-
+  After the peg-in transaction is confirmed, gettxoutproof provides the Merkle
+  proof and getrawtransaction the raw data. With both, the Elements node
+  claims the peg-in funds.
+reviewed: false

@@ -1,9 +1,9 @@
-question: Which Bitcoin.conf parameter limits the size of mempool in MB?
+question: Which bitcoin.conf parameter limits the size of the mempool in MB?
 answer: maxmempool
 wrong_answers:
   - totalmempool
   - mempoolexpiry
   - mempoolsize
 explanation: |
-  maxmempool sets the maximum size of the Mempool (300 MB by default). When it's full, less profitable transactions are expelled.
+  maxmempool sets the maximum size of the mempool (300 MB by default). When it's full, less profitable transactions are expelled.
 reviewed: true

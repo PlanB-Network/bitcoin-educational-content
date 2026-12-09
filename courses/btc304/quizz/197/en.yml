@@ -1,0 +1,11 @@
+question: If the number of meetup attendees becomes overwhelming, what options does the course suggest?
+answer: Require registration, or hold several meetups each month by level
+wrong_answers:
+- Raise the entry fee until fewer people come
+- Stop announcing meetups on social networks
+- Accept only people invited by existing members
+explanation: >-
+  For future meetups, you can require participants to register, via the Meetup
+  app or a simple form. Or you can hold several meetups each month, for
+  example beginner, intermediate and advanced.
+reviewed: false

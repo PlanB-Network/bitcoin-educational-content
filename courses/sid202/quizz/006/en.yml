@@ -1,0 +1,11 @@
+question: "Which role is only required when Elements runs as a sidechain?"
+answer: "Watchmen"
+wrong_answers:
+  - "Block Signers"
+  - "Full nodes"
+  - "Wallet users"
+explanation: >-
+  Block Signers are needed in both sidechain and standalone modes. Watchmen
+  are only required in a sidechain setup, where they perform peg-ins and peg-
+  outs.
+reviewed: false

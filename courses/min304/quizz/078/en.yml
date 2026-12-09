@@ -1,0 +1,11 @@
+question: "What is the BOS toolbox used for in this guide?"
+answer: "Finding the miner's IP address on the network and installing BraiinsOS+ on its memory"
+wrong_answers:
+  - "Monitoring the miner's earnings in the mining pool"
+  - "Flashing a new firmware onto the Vonet bridge"
+  - "Measuring the noise level of the new fans"
+explanation: >-
+  The BOS toolbox, run from a computer, can scan the local network to find the
+  Antminer's IP address and then install BraiinsOS+ directly on the miner's
+  memory, replacing the original operating system.
+reviewed: false

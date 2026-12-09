@@ -1,0 +1,11 @@
+question: "Which command shows all the issuances a node is aware of?"
+answer: "listissuances"
+wrong_answers:
+  - "getwalletinfo"
+  - "issueasset"
+  - "getaddressinfo"
+explanation: >-
+  listissuances lists every issuance a node knows about, including the initial
+  bitcoin issuance set up with the network. It is used to compare what each
+  node sees before and after a new issuance.
+reviewed: false

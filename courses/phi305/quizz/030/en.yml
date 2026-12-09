@@ -1,9 +1,9 @@
-question: Who says that "man is not an empire within an empire"?
+question: Who says that man is not "a kingdom within a kingdom"?
 answer: Spinoza.
 wrong_answers:
   - Descartes.
   - Einstein.
-  - Saint-Augustin.
+  - Saint Augustine.
 explanation: |
-  It was Spinoza who asserted that "man is not an empire within an empire". This phrase expresses the idea that man is not separate from nature, but an integral part of it, subject to the same laws.
+  It was Spinoza who, in the preface to Part III of the Ethics, criticized those who "conceive man to be situated in nature as a kingdom within a kingdom" (Latin: imperium in imperio). This phrase expresses the idea that man is not separate from nature, but an integral part of it, subject to the same laws.
 reviewed: false

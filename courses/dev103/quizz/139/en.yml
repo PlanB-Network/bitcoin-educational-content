@@ -1,0 +1,11 @@
+question: When writing chunks manually with `.write()`, what should you do if it returns `false`?
+answer: Pause the readable stream and resume it on the writable's `drain` event
+wrong_answers:
+- Write the same chunk again immediately
+- Close the writable stream with `.end()`
+- Convert the chunk to a string and retry
+explanation: >-
+  A `false` return means the writable stream cannot keep up, which is
+  backpressure. You pause reading and resume when the writable emits `drain`.
+  The `.pipe()` method handles this automatically.
+reviewed: false

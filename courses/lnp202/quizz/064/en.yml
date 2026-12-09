@@ -1,0 +1,12 @@
+question: "Why does the course advise staying attentive to new Lightning tools after completing it?"
+answer: "Lightning evolves quickly and new tools may be more powerful or practical"
+wrong_answers:
+  - "The tools presented in the course will stop working within a year"
+  - "Umbrel requires users to install every new application it offers"
+  - "Older Lightning tools are no longer compatible with LND nodes"
+explanation: >-
+  Lightning is a particularly dynamic field: every year new and relevant tools
+  emerge and many new applications appear on Umbrel. Keeping abreast of these
+  developments may help you discover solutions that are more powerful or more
+  practical than those presented in the course.
+reviewed: false

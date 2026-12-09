@@ -1,11 +1,12 @@
 question: What is the advantage of one-time passwords (HOTP and TOTP) over SMS for 2FA?
-answer: They require cryptographic calculation and are stored locally rather than in memory.
+answer: They require cryptographic calculation and are generated locally on your device, while SMS can be intercepted.
 wrong_answers:
-  - They require cryptographic calculations and are stored in memory rather than locally.
-  - They do not require cryptographic calculations and are stored locally and in memory.
+  - They are sent over the phone network like SMS, but in encrypted form.
+  - They do not require any calculation and can be reused several times.
   - They are easier to remember and faster to type in.
 explanation: |
   One-time passwords (HOTP and TOTP) are safer than SMS
   because they require cryptographic calculation and are
-  stored locally rather than in memory.
+  generated locally on your device, so there is no message
+  for an attacker to intercept, unlike SMS.
 reviewed: true

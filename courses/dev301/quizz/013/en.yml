@@ -1,0 +1,11 @@
+question: Which bitwise operator flips a bit regardless of its current value when used with a mask?
+answer: XOR (`^`)
+wrong_answers:
+- AND (`&`)
+- OR (`|`)
+- NOT (`~`) with a mask
+explanation: >-
+  XOR sets to 1 the bits that differ between its operands. Applying a mask
+  with XOR flips the masked bit: running the same toggle twice turns air
+  conditioning on, then off again.
+reviewed: false

@@ -1,0 +1,11 @@
+question: How do you write a comment that spans several lines in JavaScript?
+answer: Between `/*` and `*/`
+wrong_answers:
+- Between `<!--` and `-->`
+- After a `#` at the start of the block
+- Between two `//` markers
+explanation: >-
+  Single-line comments start with `//`, while multi-line comments are written
+  between `/*` and `*/`. Comments are ignored when the program runs and are
+  there to explain the code to humans.
+reviewed: false

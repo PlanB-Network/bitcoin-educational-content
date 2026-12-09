@@ -1,0 +1,11 @@
+question: Why does the lecture say too much flexibility in the Bitcoin protocol can be a problem?
+answer: It can become an attack vector that threatens decentralization
+wrong_answers:
+- It makes transactions too cheap for miners to profit
+- It forces every user to upgrade their wallet
+- It prevents Layer 2 solutions from working
+explanation: >-
+  Flexibility is needed to improve privacy, security and scalability. However,
+  too much flexibility can become a vulnerability, potentially serving as an
+  attack vector and threatening the network's decentralization.
+reviewed: false

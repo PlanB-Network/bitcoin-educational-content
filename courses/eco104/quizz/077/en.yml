@@ -1,0 +1,12 @@
+question: "Why have many people in El Salvador used the Lightning Network rather than Bitcoin's base layer for everyday payments?"
+answer: "Lightning offers almost instant transactions for a fraction of a cent"
+wrong_answers:
+  - "The base layer is not allowed by Salvadoran law"
+  - "Lightning payments are backed by US dollars"
+  - "The base layer cannot process payments under $1,000"
+explanation: >-
+  Since El Salvador adopted bitcoin as legal tender, many people use Lightning
+  because it allows almost instantaneous transactions at a fraction of a cent.
+  This suits merchants and individuals better than the higher fees and slower
+  times of on-chain transactions.
+reviewed: false

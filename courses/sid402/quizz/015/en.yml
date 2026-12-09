@@ -1,0 +1,11 @@
+question: "What makes a confidential address longer than a standard address?"
+answer: "An embedded public blinding key"
+wrong_answers:
+  - "An embedded copy of the private key"
+  - "A list of all past transactions"
+  - "A second checksum for security"
+explanation: >-
+  The confidential key property shown by getaddressinfo is a public blinding
+  key embedded in the address. This explains why confidential addresses are so
+  much longer than non-confidential ones.
+reviewed: false

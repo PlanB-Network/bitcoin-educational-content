@@ -1,0 +1,12 @@
+question: What historical parallel is used to explain the maximalist view that Bitcoin will dominate?
+answer: TCP/IP winning the Protocol Wars over more bureaucratic models like OSI
+wrong_answers:
+- The euro replacing national currencies in Europe
+- VHS beating Betamax in the videotape market
+- The dollar replacing gold in the Bretton Woods system
+explanation: >-
+  During the Protocol Wars of the 1970s to 1990s, the simpler, decentralized
+  TCP/IP prevailed over bureaucratic models like OSI. Maximalists argue that
+  Bitcoin's simplicity and decentralization will likewise make it the standard
+  for decentralized money.
+reviewed: false

@@ -1,0 +1,11 @@
+question: What does running a node in blocksonly mode achieve?
+answer: It minimizes bandwidth by processing blocks and ignoring unconfirmed transactions
+wrong_answers:
+- It stores only block headers to save disk space
+- It mines blocks without relaying transactions
+- It disables validation of old blocks
+explanation: >-
+  Some components of Bitcoin Core can be removed. Running a blocksonly node
+  removes the mempool's role: the node processes only blocks and ignores
+  transactions, which reduces bandwidth usage.
+reviewed: false

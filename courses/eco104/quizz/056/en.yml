@@ -1,0 +1,12 @@
+question: "Why was E-gold forced to shut down?"
+answer: "It faced regulatory challenges and issues with money laundering and fraud"
+wrong_answers:
+  - "Its users could not transfer funds across borders"
+  - "Its founders lost the private keys to its gold reserves"
+  - "It was replaced by Bitcoin when Bitcoin launched"
+explanation: >-
+  Launched in 1996, E-gold let millions of users transfer gold ownership
+  electronically and move funds across borders. It faced regulatory challenges
+  and illegal activities such as money laundering and fraud, and was forced to
+  shut down. Its lessons served future innovators.
+reviewed: false

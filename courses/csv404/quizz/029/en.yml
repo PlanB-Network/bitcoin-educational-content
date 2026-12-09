@@ -1,0 +1,11 @@
+question: "In the systemd service file for LitD, why should the service start after BitcoinD?"
+answer: "So that the Bitcoin backend is available when LitD initializes"
+wrong_answers:
+  - "So that BitcoinD can download the LitD binaries at boot"
+  - "So that LitD can create the BitcoinD wallet first"
+  - "So that BitcoinD can unlock the LitD wallet automatically"
+explanation: >-
+  LitD relies on its Bitcoin backend, configured with the BitcoinD RPC host,
+  port, username and password. Declaring the dependency makes systemd start
+  BitcoinD first, then LitD, and restart LitD on failure.
+reviewed: false

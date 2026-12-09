@@ -1,0 +1,11 @@
+question: In the routing example, what does the server answer for a path it does not handle?
+answer: Status code 404 with the text "Not Found"
+wrong_answers:
+- Status code 200 with the home page
+- Status code 500 with an error message
+- No response, the connection stays open
+explanation: >-
+  The server checks `req.url` to handle `/` and `/about`. For any other path
+  it sets `res.statusCode = 404` to signal that the requested page is missing
+  and ends the response with "Not Found".
+reviewed: false

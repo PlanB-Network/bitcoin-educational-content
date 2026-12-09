@@ -1,0 +1,11 @@
+question: What feature makes C-Lightning (Core Lightning) stand out, according to the lecture?
+answer: A modular architecture customizable through plugins
+wrong_answers:
+- A built-in custodial service for beginners
+- A graphical interface that requires no configuration
+- An integrated mining module
+explanation: >-
+  C-Lightning stands out for its modular, developer-friendly architecture.
+  Plugins let users add or remove features, for example for payment
+  processing, dynamic routing fees or automated channel management.
+reviewed: false

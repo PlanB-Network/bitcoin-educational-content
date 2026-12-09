@@ -1,0 +1,11 @@
+question: "What does the Latin word \"fiat\" mean?"
+answer: "Let it be done"
+wrong_answers:
+  - "Backed by gold"
+  - "Trust in God"
+  - "Value for all"
+explanation: >-
+  "Fiat" means "let it be done" and refers to the state's authority to declare
+  a currency legal tender. A fiat currency is not backed by a physical
+  commodity; its value comes from the government's decree and our faith in it.
+reviewed: false

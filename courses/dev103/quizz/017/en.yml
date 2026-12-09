@@ -1,0 +1,11 @@
+question: What do you get when you read `colors[3]` from `const colors = ["red", "green", "blue"]`?
+answer: '`undefined`'
+wrong_answers:
+- '`null`'
+- '`"blue"`'
+- '`0`'
+explanation: >-
+  The array has items only at indexes 0, 1 and 2. Accessing an index that does
+  not exist gives `undefined`, the special value meaning no value was
+  assigned.
+reviewed: false

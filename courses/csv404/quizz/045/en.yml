@@ -1,0 +1,11 @@
+question: "Which command does Alice run to send assets once she has Bob's encoded address?"
+answer: "tapcli assets send --addr with the encoded address"
+wrong_answers:
+  - "tapcli address new --asset_id with Bob's asset ID"
+  - "tapcli assets burn with the asset ID and amount"
+  - "tapcli universe sync with Bob's node address"
+explanation: >-
+  With Bob's address, Alice runs tapcli assets send --addr. Her node then
+  builds and broadcasts the on-chain transaction, generates the proofs and
+  coordinates with the network behind a simple command.
+reviewed: false

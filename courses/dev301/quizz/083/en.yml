@@ -1,0 +1,11 @@
+question: How does the shell redirect a program's output to a file?
+answer: It opens the file and makes that descriptor become the child's descriptor 1 before the program starts
+wrong_answers:
+- It edits the program so it writes to the file
+- It copies the terminal output into the file after the program ends
+- It asks the program to open the file itself
+explanation: >-
+  Redirection is just the shell rearranging the standard descriptors before
+  starting the program. The child still writes to descriptor 1 and does not
+  need to know whether it leads to a terminal or a file.
+reviewed: false

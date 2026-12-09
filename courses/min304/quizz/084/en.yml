@@ -1,0 +1,11 @@
+question: "How is the fan speed displayed on the BraiinsOS+ dashboard?"
+answer: "As a percentage of the maximum speed and in rotations per minute"
+wrong_answers:
+  - "As a temperature in degrees Celsius"
+  - "As a noise level in decibels"
+  - "As a power draw in watts"
+explanation: >-
+  Below the main figures, the dashboard shows the fan speed both as a
+  percentage of the maximum speed and as the number of rotations per minute.
+  This is useful to monitor the quieter fans installed later.
+reviewed: false

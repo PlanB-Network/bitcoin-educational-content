@@ -1,0 +1,11 @@
+question: "Why do group keys matter for stablecoins in the price oracle and invoices?"
+answer: "Several minting rounds create different asset IDs that must be treated as equivalent"
+wrong_answers:
+  - "Group keys hide the asset amount from the edge node"
+  - "Group keys let the oracle set a different price for each holder"
+  - "Group keys are required to burn a stablecoin"
+explanation: >-
+  A stablecoin minted over several rounds ends up with several asset IDs.
+  Declaring support by group key lets the oracle and the invoice treat all
+  these IDs as one fungible asset family.
+reviewed: false

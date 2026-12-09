@@ -1,0 +1,11 @@
+question: When does a `get` method such as `get fullName()` run?
+answer: When code reads the `fullName` property
+wrong_answers:
+- When the object is created
+- When code assigns a value to `fullName`
+- When the object is printed with `console.table`
+explanation: >-
+  A getter runs when you read the property, so `user.fullName` looks like a
+  normal property but actually runs code that builds the full name from
+  `firstName` and `lastName`.
+reviewed: false

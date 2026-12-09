@@ -1,0 +1,9 @@
+question: "What is the last step of the environment setup?"
+answer: "Verify the SDK setup"
+wrong_answers:
+  - "Clone the repository"
+  - "Install dependencies"
+  - "Write the first payment"
+explanation: >-
+  The list ends with verifying the SDK setup, after cloning, installing dependencies and configuring the environment.
+reviewed: false

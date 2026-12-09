@@ -1,0 +1,9 @@
+question: "Where can you discover the scanned banknote collection?"
+answer: "In the Bitcoin Educational Toolkit"
+wrong_answers:
+  - "In the Bitcoin Core source code"
+  - "In a museum in Berlin"
+  - "In the Bitcoin white paper"
+explanation: >-
+  The chapter points to the scanned collection in the Bitcoin Educational Toolkit.
+reviewed: false

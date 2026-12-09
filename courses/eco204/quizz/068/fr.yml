@@ -1,0 +1,9 @@
+question: "De quoi proviennent les billets de la collection ?"
+answer: "D'hyperinflations historiques"
+wrong_answers:
+  - "De la monnaie de la Rome antique"
+  - "De monnaies numériques de banque centrale modernes"
+  - "De jetons adossés à Bitcoin"
+explanation: >-
+  L'image montre des billets issus d'hyperinflations historiques.
+reviewed: false

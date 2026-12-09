@@ -1,0 +1,9 @@
+question: "Quel niveau de connaissances en programmation est requis ?"
+answer: "Des connaissances de base, dans n'importe quel langage"
+wrong_answers:
+  - "Une connaissance avancée de Rust"
+  - "Une expérience professionnelle de Lightning"
+  - "Aucune connaissance en programmation"
+explanation: >-
+  Les prérequis demandent seulement des connaissances de base en programmation, dans n'importe quel langage, ainsi qu'un éditeur de texte ou un IDE.
+reviewed: false

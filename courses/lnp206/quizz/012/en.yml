@@ -1,0 +1,9 @@
+question: "Which topic is part of what you will learn in this session?"
+answer: "Payment flows and invoice handling"
+wrong_answers:
+  - "Designing ASIC chips"
+  - "Writing consensus rules"
+  - "Managing a mining farm"
+explanation: >-
+  Payment flows and invoice handling are among the topics listed for the session.
+reviewed: false

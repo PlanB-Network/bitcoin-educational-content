@@ -1,0 +1,11 @@
+question: When is it better to organize the first meetup?
+answer: Once there are a few active members in the channels, such as a few dozen
+wrong_answers:
+- On the very day the community's channels are created
+- Only after the community has passed five hundred members
+- Only after the community has existed for a full year
+explanation: >-
+  A meetup can be launched a few weeks after creating the community, but a
+  small group means there is a chance no one shows up. It is better to wait
+  for a few active members, for example a few dozen.
+reviewed: false

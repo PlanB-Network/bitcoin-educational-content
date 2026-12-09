@@ -1,0 +1,9 @@
+question: "Quel sujet fait partie de ce que vous apprendrez dans cette session ?"
+answer: "Les flux de paiement et la gestion des factures"
+wrong_answers:
+  - "La conception de puces ASIC"
+  - "L'écriture des règles de consensus"
+  - "La gestion d'une ferme de minage"
+explanation: >-
+  Les flux de paiement et la gestion des factures figurent parmi les sujets de la session.
+reviewed: false

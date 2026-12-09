@@ -1,0 +1,11 @@
+question: What does the course's WordPress tutorial let you build in about 30 minutes?
+answer: A free site with a customizable homepage, articles and embedded media
+wrong_answers:
+- A paid online shop with a Lightning payment system
+- A mobile app for the community's members
+- A private forum hosted on your own node
+explanation: >-
+  The tutorial shows how to create a free WordPress site in about 30 minutes.
+  You can set up a customizable homepage, publish articles and embed YouTube
+  videos, images or PDFs.
+reviewed: false

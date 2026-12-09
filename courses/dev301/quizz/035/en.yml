@@ -1,0 +1,11 @@
+question: What kind of work is a GPU designed for?
+answer: Running many small, similar operations in parallel
+wrong_answers:
+- Running a few very different tasks one after another
+- Storing files long-term
+- Booting the operating system
+explanation: >-
+  Images have millions of pixels that can all be computed with the same steps
+  at the same time. A GPU runs the same task across many data points, while a
+  CPU is optimised for a few very different tasks.
+reviewed: false

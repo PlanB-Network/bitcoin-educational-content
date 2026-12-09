@@ -1,0 +1,12 @@
+question: "What is the key difference in approach between KeePass and Bitwarden?"
+answer: "KeePass stores an encrypted database locally, while Bitwarden syncs your passwords through online servers"
+wrong_answers:
+  - "KeePass is a paid service, while Bitwarden is only available as a browser extension"
+  - "KeePass syncs across devices automatically, while Bitwarden works only offline"
+  - "KeePass stores passwords unencrypted, while Bitwarden uses end-to-end encryption"
+explanation: >-
+  KeePass is software installed on your computer that, without plugins, does
+  not communicate with the Internet: it encrypts your database locally.
+  Bitwarden allows synchronization across multiple devices, which requires
+  storing your encrypted passwords on an online server.
+reviewed: false

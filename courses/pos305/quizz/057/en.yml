@@ -1,0 +1,11 @@
+question: "Why is the policy 'Allow non-admins to use the internal Lightning node' dangerous?"
+answer: "Store owners would be spending the administrator's own Lightning funds"
+wrong_answers:
+  - "It disables Lightning for the administrator"
+  - "It exposes the seed phrase of every on-chain wallet"
+  - "It lets customers create accounts without email"
+explanation: >-
+  This policy lets store owners use the server administrator's Lightning node,
+  and therefore the administrator's funds. The course warns that it is not a
+  solution for giving users access to Lightning.
+reviewed: false

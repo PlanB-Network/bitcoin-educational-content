@@ -1,0 +1,10 @@
+question: "When are tweezers with a bent tip most useful?"
+answer: "For positioning extremely small components"
+wrong_answers:
+  - "For holding the board while it cools"
+  - "For cutting electrical tape"
+  - "For spreading thermal paste"
+explanation: >-
+  Straight-tip tweezers handle most SMD components in a Bitaxe kit. Bent-tip
+  tweezers excel with very small components that need precise positioning.
+reviewed: false

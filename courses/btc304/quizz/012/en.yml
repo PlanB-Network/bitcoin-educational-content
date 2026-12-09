@@ -1,0 +1,11 @@
+question: What will your community's first physical event most likely be, and what is its main purpose?
+answer: A meetup, to bring together the bitcoiners in your area
+wrong_answers:
+- A conference, to attract the attention of local media
+- A workshop, to teach members how to install a node
+- A fundraiser, to finance the community's future projects
+explanation: >-
+  The first event will likely be a meetup whose main purpose is to bring
+  together bitcoiners in your area. Later, meetups can be built in many ways,
+  for example by combining networking with an educational presentation.
+reviewed: false

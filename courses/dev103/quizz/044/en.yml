@@ -1,0 +1,12 @@
+question: What does adding `"use strict"` at the top of a file do?
+answer: It turns some silent errors into real errors, such as assigning to an undeclared variable
+wrong_answers:
+- It forces every variable to be declared with `const`
+- It disables type coercion completely
+- It prevents the use of classes and objects
+explanation: >-
+  Strict mode makes some silent mistakes raise errors, so `name = "Alice"`
+  without a declaration throws a ReferenceError instead of creating a global
+  variable. It also disables some outdated features, helping you catch bugs
+  earlier.
+reviewed: false

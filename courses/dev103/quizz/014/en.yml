@@ -1,0 +1,11 @@
+question: What kind of value does a comparison such as `10 >= 5` or `a !== b` always produce?
+answer: A boolean
+wrong_answers:
+- A number
+- A string
+- An array
+explanation: >-
+  Comparison operators like `>`, `<`, `===`, `!==`, `>=` and `<=` always
+  return a boolean, `true` or `false`. These results are combined with logic
+  operators to build the conditions that drive a program.
+reviewed: false

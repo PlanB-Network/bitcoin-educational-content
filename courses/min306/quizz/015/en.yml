@@ -1,0 +1,11 @@
+question: "What does the best difficulty indicator in AxeOS record?"
+answer: "The highest difficulty share the device has ever found"
+wrong_answers:
+  - "The difficulty of the current Bitcoin network"
+  - "The average difficulty of shares over the last hour"
+  - "The difficulty target set by the mining pool"
+explanation: >-
+  Best difficulty preserves the highest difficulty share ever found by the
+  device. It survives reboots and updates and only resets after a complete
+  factory flash.
+reviewed: false

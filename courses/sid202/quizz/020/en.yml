@@ -1,0 +1,11 @@
+question: "Are new addresses generated with getnewaddress confidential in Elements?"
+answer: "Yes, every new address is confidential by default"
+wrong_answers:
+  - "No, confidentiality must be enabled per transaction"
+  - "Only if the node runs as a sidechain"
+  - "Only for addresses holding issued assets"
+explanation: >-
+  All addresses in Elements are blinded by default using Confidential
+  Transactions. Using a non-confidential transaction remains possible through
+  the associated unconfidential address.
+reviewed: false

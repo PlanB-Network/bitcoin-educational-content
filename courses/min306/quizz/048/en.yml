@@ -1,0 +1,11 @@
+question: "U9 looks properly soldered but does not output 1.2 volts. What is the likely cause and fix?"
+answer: "Insufficient solder paste: remove it, add a little paste and reinstall it"
+wrong_answers:
+  - "A faulty ASIC: replace the ASIC chip first"
+  - "Too much flux: clean the board with isopropanol"
+  - "A wrong firmware: reflash the device"
+explanation: >-
+  When U9 fails to output 1.2 volts despite looking fine, the chapter points
+  to insufficient solder paste. Adding a small amount of paste and reheating
+  lets it flow under the component by capillary action.
+reviewed: false

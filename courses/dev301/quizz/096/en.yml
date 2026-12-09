@@ -1,0 +1,10 @@
+question: What kind of data is stored in `/var`?
+answer: Variable data that changes while the system runs, such as logs and caches
+wrong_answers:
+- The kernel image and bootloader files
+- Read-only programs installed by the system
+- Personal files of each user
+explanation: >-
+  `/var` holds data that changes while the system runs: logs, caches,
+  databases and queues. Logs, for example, live in `/var/log`.
+reviewed: false

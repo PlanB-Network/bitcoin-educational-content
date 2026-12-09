@@ -1,0 +1,11 @@
+question: Which type of stream changes the data as it flows through, for example to compress it?
+answer: A transform stream
+wrong_answers:
+- A readable stream
+- A writable stream
+- A buffer stream
+explanation: >-
+  NodeJS has readable, writable, duplex and transform streams. A transform
+  stream is a duplex stream that modifies the data passing through it, like
+  `zlib.createGzip()` compressing a file.
+reviewed: false

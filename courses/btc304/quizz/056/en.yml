@@ -1,0 +1,11 @@
+question: Which social network does the course strongly recommend creating an account on?
+answer: Twitter (X), where a large part of the Bitcoin community gathers
+wrong_answers:
+- LinkedIn, where most professional bitcoiners are found
+- Facebook, where local groups are the most active
+- Instagram, where visuals reach the most people
+explanation: >-
+  Twitter has become almost synonymous with Bitcoin conversation online. It is
+  far from perfect, but a large portion of the community currently gathers
+  there.
+reviewed: false

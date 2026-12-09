@@ -1,0 +1,11 @@
+question: "What happens when emission is enabled during the initial minting of an asset?"
+answer: "The asset joins an asset group that can receive future tranches with the same group ID"
+wrong_answers:
+  - "The asset is immediately sent to every node of the Universe federation"
+  - "The asset supply is permanently capped at the amount minted"
+  - "The asset is converted into bitcoin at each new minting round"
+explanation: >-
+  Asset groups allow fungible assets to be created across several minting
+  rounds or tranches. With emission enabled, the resulting asset belongs to a
+  group, and each later minting operation shares the same group ID.
+reviewed: false

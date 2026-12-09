@@ -1,0 +1,9 @@
+question: "Quelle ressource vous aide à choisir quoi étudier après le cours ?"
+answer: "Des parcours d'apprentissage complémentaires"
+wrong_answers:
+  - "L'adresse de la salle"
+  - "La solution de référence"
+  - "Le guide de configuration de l'environnement"
+explanation: >-
+  Des parcours d'apprentissage complémentaires figurent parmi les ressources pour poursuivre après le cours.
+reviewed: false

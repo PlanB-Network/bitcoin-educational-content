@@ -1,0 +1,11 @@
+question: If `PATH` is `/usr/local/bin:/usr/bin:/bin` and both `/usr/bin` and `/bin` contain `mytool`, which one runs when you type `mytool`?
+answer: '`/usr/bin/mytool`, because it appears earlier in PATH'
+wrong_answers:
+- '`/bin/mytool`, because it is the most essential'
+- Both, one after the other
+- Neither, because the name is ambiguous
+explanation: >-
+  For a command that is not a shell built-in and has no slash, the shell
+  searches the PATH directories in order and the first executable match wins.
+  `/usr/local/bin` has no `mytool`, so `/usr/bin/mytool` runs.
+reviewed: false

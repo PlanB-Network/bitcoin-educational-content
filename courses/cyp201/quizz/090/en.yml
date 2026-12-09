@@ -1,0 +1,13 @@
+question: "Why does Bitcoin's cryptography define its elliptic curve over a finite field of integers modulo p rather than over the real numbers?"
+answer: "To avoid rounding errors and make every calculation exact and reproducible"
+wrong_answers:
+  - "To make the curve symmetric with respect to the x-axis"
+  - "To let the curve be drawn as a smooth, continuous line"
+  - "To reduce the size of public keys to a few bytes"
+explanation: >-
+  Elliptic curves over the real numbers are subject to inaccuracies caused by
+  rounding errors in computer calculations, and these errors accumulate over
+  many operations. Working only with integers modulo a large prime p ensures
+  perfect accuracy and reproducibility of the results. The curve then becomes
+  a discrete set of points rather than a continuous line.
+reviewed: false

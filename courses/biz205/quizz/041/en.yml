@@ -1,0 +1,13 @@
+question: To which systems does the chapter compare Bitcoin's energy consumption?
+answer: The banking sector's infrastructure and the U.S. military that underpins the financial system
+wrong_answers:
+- The airline industry and international shipping
+- Video streaming platforms and social networks
+- Gold mining and jewelry production
+explanation: >-
+  The chapter compares Bitcoin's energy use with the traditional financial
+  system: the banking sector with its ATMs, branches and data centers, and the
+  U.S. military, described as underpinning the global financial system. In
+  that comparison, it presents Bitcoin as a more efficient way to secure and
+  transfer wealth.
+reviewed: false

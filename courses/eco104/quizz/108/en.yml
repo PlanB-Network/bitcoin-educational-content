@@ -1,0 +1,13 @@
+question: "If the blockchain on which you hold USDt fails after a major hack, what can Tether do?"
+answer: "Let holders prove ownership with their private keys, burn the old tokens and reissue them on a working chain"
+wrong_answers:
+  - "Nothing, because the dollars backing USDt are stored on that chain"
+  - "Reverse every transaction made in the last year on that chain"
+  - "Convert the tokens automatically into bitcoin"
+explanation: >-
+  The dollars backing USDt are held in Tether's reserves, not on the transport
+  layer. Most disruptions are temporary, but after a major failure Tether can
+  set up a staging website where holders prove ownership with their private
+  keys, then burn the non-functioning tokens and reissue them on a functioning
+  chain.
+reviewed: false

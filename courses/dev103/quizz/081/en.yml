@@ -1,0 +1,11 @@
+question: 'In what order does this code print: `console.log("Start")`, then `setTimeout(() => console.log("Later"), 2000)`, then `console.log("End")`?'
+answer: Start, End, Later
+wrong_answers:
+- Start, Later, End
+- Later, Start, End
+- End, Start, Later
+explanation: >-
+  `setTimeout` does not block the rest of the code. It schedules the function
+  to run after 2000 milliseconds and immediately moves on, so `End` is printed
+  before `Later`.
+reviewed: false

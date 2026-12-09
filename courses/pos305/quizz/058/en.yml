@@ -1,0 +1,11 @@
+question: "What is the difference between a server-wide custom role and a store custom role?"
+answer: "A server-wide role applies across multiple stores"
+wrong_answers:
+  - "A server-wide role has no permissions at all"
+  - "A store role can only be assigned to administrators"
+  - "A server-wide role can be renamed at any time"
+explanation: >-
+  Both kinds of custom roles hold a similar set of permissions. Roles created
+  in the server settings are server-wide, marked with a tag, and apply to
+  multiple stores.
+reviewed: false

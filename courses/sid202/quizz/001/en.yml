@@ -1,0 +1,11 @@
+question: "In Elements, what does blinding hide in a transaction?"
+answer: "The amount and type of asset being transferred"
+wrong_answers:
+  - "The sender's and receiver's addresses"
+  - "The time at which the block was signed"
+  - "The number of inputs and outputs"
+explanation: >-
+  Blinding cryptographically hides the amount and type of asset transferred
+  from everyone except the participants. They can reveal these details to
+  others by sharing the blinding key.
+reviewed: false

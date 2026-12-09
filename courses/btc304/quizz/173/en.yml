@@ -1,0 +1,10 @@
+question: In the traditional approach, what do participants write on their badge?
+answer: Their first name or nickname and why they are attending
+wrong_answers:
+- Their Twitter handle and their bitcoin address
+- Their profession and their employer's name
+- Their age and the city where they live
+explanation: >-
+  In a more traditional approach, participants write their first name or
+  nickname on a badge, along with the reason they are attending.
+reviewed: false

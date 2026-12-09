@@ -1,0 +1,11 @@
+question: "What is the main drawback of budget hot air rework stations in the $30 to $50 range?"
+answer: "Inconsistent reliability, with some units failing prematurely"
+wrong_answers:
+  - "They cannot reach temperatures above 200 °C"
+  - "They only work with lead-free solder"
+  - "They need a separate vacuum pump to operate"
+explanation: >-
+  Entry-level stations can work well at 355 °C and lower their temperature
+  when the handpiece is docked. However their reliability is inconsistent, so
+  higher-quality equipment gives better long-term value for serious work.
+reviewed: false

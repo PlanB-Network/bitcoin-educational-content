@@ -1,0 +1,10 @@
+question: "Under what condition can elements-qt be used instead of elementsd for the course's operations?"
+answer: "When its server option is enabled"
+wrong_answers:
+  - "When it runs on Windows only"
+  - "When the chain is a sidechain"
+  - "When no wallet is loaded"
+explanation: >-
+  The course refers to the daemon version, but everything could also be done
+  with elements-qt. This requires enabling its server option.
+reviewed: false

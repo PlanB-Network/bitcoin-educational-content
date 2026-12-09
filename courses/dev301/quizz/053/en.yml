@@ -1,0 +1,12 @@
+question: What is the role of a file system driver such as ext4?
+answer: It turns requests on files and directories into block reads and writes following its on-disk format
+wrong_answers:
+- It divides the disk into partitions
+- It translates virtual addresses into physical ones
+- It sends commands to the disk's microcontroller
+explanation: >-
+  A file system driver uses a block device and defines its own on-disk format.
+  When the kernel asks to create, remove or update files, it translates those
+  requests into sequences of block reads and writes, hiding the layout behind
+  directories and files.
+reviewed: false

@@ -1,0 +1,11 @@
+question: About how many transactions per second can Bitcoin's base layer handle, according to the lecture?
+answer: About seven
+wrong_answers:
+- About seventy
+- About seven hundred
+- About seven thousand
+explanation: >-
+  With a capacity of only about seven transactions per second, Bitcoin
+  compares poorly to payment systems like Visa or MasterCard. This limitation
+  is what the Lightning Network addresses with off-chain payment channels.
+reviewed: false

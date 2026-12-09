@@ -1,0 +1,12 @@
+question: "A transaction spends one input from a P2WPKH address and creates one P2SH output and one P2WPKH output. Using the same-script-type heuristic, which output is most likely the change?"
+answer: "The P2WPKH output, since it matches the script type of the input"
+wrong_answers:
+  - "The P2SH output, since it differs from the script type of the input"
+  - "The output with the smaller amount, whatever its script type"
+  - "Neither output, since the heuristic only applies to multisig inputs"
+explanation: >-
+  The heuristic of reusing the same script type assumes that the change
+  returns to a script of the same type as the input. In the simple payment
+  exercises, the input and output 1 are both P2WPKH while output 0 is P2SH, so
+  output 0 is likely the payment and output 1 the change.
+reviewed: false

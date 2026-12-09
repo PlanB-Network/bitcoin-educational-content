@@ -1,0 +1,11 @@
+question: How do you turn off one bit of a bitfield while keeping the others unchanged?
+answer: AND the bitfield with a mask that has all bits set to 1 except that bit
+wrong_answers:
+- OR the bitfield with a mask that has only that bit set
+- XOR the bitfield with a mask that has all bits set
+- AND the bitfield with a mask that has only that bit set
+explanation: >-
+  A mask like `11011111` keeps every bit that was 1 in the bitfield, since AND
+  with 1 preserves a bit, while AND with the single 0 forces that bit to 0. To
+  turn a bit on, you OR with a mask that has only that bit set.
+reviewed: false

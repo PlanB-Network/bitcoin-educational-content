@@ -1,0 +1,11 @@
+question: "Which details does the dashboard give for each individual hashboard?"
+answer: "The average temperature of the board and its chips, plus the voltage and frequency"
+wrong_answers:
+  - "The number of blocks it has found and its share of the pool reward"
+  - "Its purchase date, serial number and warranty status"
+  - "The Wi-Fi signal strength and IP address it uses"
+explanation: >-
+  Further down the dashboard there is a detailed view of each hashboard, with
+  the average temperature of the board and of the chips it contains, as well
+  as its voltage and frequency. These are the values that tuning acts on.
+reviewed: false

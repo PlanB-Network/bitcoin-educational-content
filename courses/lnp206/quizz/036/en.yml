@@ -1,0 +1,9 @@
+question: "Which resource is listed first?"
+answer: "The official SDK documentation"
+wrong_answers:
+  - "A paid training catalog"
+  - "A hardware store"
+  - "A trading platform"
+explanation: >-
+  The resource list starts with the official SDK documentation.
+reviewed: false

@@ -1,0 +1,11 @@
+question: Why is it important to remember that objects are passed by reference?
+answer: A function you expect to leave its arguments alone may actually modify the original object
+wrong_answers:
+- Objects passed to functions are deleted after the call
+- Functions cannot read objects passed by reference
+- Reference passing makes objects immutable
+explanation: >-
+  A function receiving an object gets access to the original, not a copy, so
+  it can modify it, like `rename` changing `person.name`. Forgetting this can
+  make code behave differently from what you expect.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Which two pieces of LunaNode credentials does the BTCPay Server launcher ask for?"
+answer: "The API key and the API ID"
+wrong_answers:
+  - "The account email and password"
+  - "The SSH key and the domain name"
+  - "The seed phrase and the xpub"
+explanation: >-
+  You create API credentials in the LunaNode dashboard, which come in two
+  parts: the API key and the API ID. The launcher at launchbtcpay.lunanode.com
+  needs both to create the server on your behalf.
+reviewed: false

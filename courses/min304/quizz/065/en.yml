@@ -1,0 +1,11 @@
+question: "What does the optional smart plug add to the modified Antminer?"
+answer: "Turning it on or off from a smartphone and monitoring its power consumption"
+wrong_answers:
+  - "Automatic switching to the most profitable mining pool"
+  - "Lower noise by limiting the speed of the fans"
+  - "A backup battery that keeps it mining during power cuts"
+explanation: >-
+  A smart plug such as the tested ANTELA 16A model lets you control the miner
+  remotely from a smartphone app and view its daily and monthly power
+  consumption. It connects directly to your router via Wi-Fi.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "Why do the tutorials recommend raising the length of generated passwords to 40 characters?"
+answer: "The manager remembers and pastes them for you, so extra length costs nothing and adds security"
+wrong_answers:
+  - "Most websites refuse passwords shorter than 40 characters"
+  - "Longer passwords make the password manager open faster"
+  - "A 40-character password no longer needs two-factor authentication"
+explanation: >-
+  Bitwarden generates 14-character passwords by default, which may be
+  insufficient. Since the manager stores the passwords and you copy and paste
+  them rather than typing them, using very long passwords makes no difference
+  to you, while their security is greatly enhanced.
+reviewed: false

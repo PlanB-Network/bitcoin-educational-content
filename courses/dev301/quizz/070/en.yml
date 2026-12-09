@@ -1,0 +1,11 @@
+question: What does memory safety mean?
+answer: A program only reads and writes memory it owns, and only while that memory is valid
+wrong_answers:
+- A program never uses more than a fixed amount of memory
+- A program encrypts all its data in memory
+- A program stores its data on disk rather than in RAM
+explanation: >-
+  Memory safety means the program only touches memory it actually owns and
+  only while it is valid. Memory bugs break this assumption, leading at best
+  to a crash and at worst to silent corruption or exposure of sensitive data.
+reviewed: false

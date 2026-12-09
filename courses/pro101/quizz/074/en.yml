@@ -1,0 +1,11 @@
+question: Why might a sender open more channels, according to the lecture?
+answer: To reduce the number of hops, which add latency, fees and unreliability
+wrong_answers:
+- To increase the fees earned from routing
+- To avoid using HTLCs for her payments
+- To make her node invisible to the network
+explanation: >-
+  More hops in a payment route increase latency, fees and the chance of
+  failure. Opening multiple channels can reduce the number of hops needed for
+  routing and improve overall efficiency.
+reviewed: false

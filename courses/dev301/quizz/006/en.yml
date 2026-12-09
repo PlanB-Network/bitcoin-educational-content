@@ -1,0 +1,10 @@
+question: Which integer does the byte `01100100` represent?
+answer: '100'
+wrong_answers:
+- '64'
+- '36'
+- '200'
+explanation: >-
+  The bits set to 1 carry the values 64, 32 and 4. Adding them gives 64 + 32 +
+  4 = 100.
+reviewed: false

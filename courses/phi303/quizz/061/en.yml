@@ -1,0 +1,12 @@
+question: "Before the 20th century, roughly how large was state spending in Western countries?"
+answer: "Below 10% of GDP, often near 5%"
+wrong_answers:
+  - "Around 25% of GDP, rising in wartime"
+  - "Above 40% of GDP, as it is today"
+  - "Close to 0%, since states raised no taxes"
+explanation: >-
+  Before the 20th century, state spending in Western countries ran below 10%
+  of GDP, often near 5%. The modern state began its climb exactly when
+  universal male suffrage, followed by women's suffrage, arrived in the late
+  19th and early 20th century.
+reviewed: false

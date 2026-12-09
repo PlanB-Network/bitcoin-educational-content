@@ -1,0 +1,11 @@
+question: Why was a Promise-based API added to `fs` alongside the callback API?
+answer: Nested callbacks get messy when many file operations are chained
+wrong_answers:
+- Callbacks could not report errors
+- The callback API blocked the program
+- Callbacks only worked with small files
+explanation: >-
+  The callback API does not block the program, which suits servers and big
+  tasks, but chaining many operations means nesting callbacks. The Promise API
+  lets you write the same steps with `.then()` or `await` in a cleaner way.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Why must the time between generating a peg-in address and claiming it be minimized?"
+answer: "Peg-in addresses are not designed for long-term use and should not be reused"
+wrong_answers:
+  - "The address is deleted after one Bitcoin block"
+  - "The watchmen change their keys every hour"
+  - "Unclaimed funds are returned to the sender"
+explanation: >-
+  getPeginAddress creates a main chain P2SH address and a claim script, but
+  these addresses are not durable. Since the command also adds a secret to the
+  wallet, wallet backups should be part of node management.
+reviewed: false

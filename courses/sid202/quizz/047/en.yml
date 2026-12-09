@@ -1,0 +1,11 @@
+question: "Why does initialreissuancetokens=200000000 create two whole tokens?"
+answer: "Amounts are given in the smallest unit, like satoshis"
+wrong_answers:
+  - "Each node receives one hundred million tokens"
+  - "The value is divided by the number of nodes"
+  - "Two hundred million is the maximum token supply"
+explanation: >-
+  initialfreecoins and initialreissuancetokens are expressed in the equivalent
+  of Bitcoin's satoshi unit. Two hundred million of these units therefore
+  equal two whole reissuance tokens.
+reviewed: false

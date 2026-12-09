@@ -1,0 +1,9 @@
+question: "What do you do with the codebase before tackling the challenges?"
+answer: "Explore it together with the instructors"
+wrong_answers:
+  - "Rewrite it entirely"
+  - "Ignore it"
+  - "Upload it to a server"
+explanation: >-
+  The codebase is explored together before you tackle the implementation challenges.
+reviewed: false

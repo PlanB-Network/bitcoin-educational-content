@@ -1,0 +1,12 @@
+question: What does the linker do when a dynamically linked program starts?
+answer: It locates the required library files, loads them into memory and connects the program's references to them
+wrong_answers:
+- It compiles the program's source code
+- It copies the libraries into the executable file
+- It checks the program for memory leaks
+explanation: >-
+  A dynamically linked executable only contains references to libraries. When
+  it starts, the linker finds the right library files, loads them and connects
+  the references; if libraries are missing or incompatible, the program cannot
+  start correctly.
+reviewed: false

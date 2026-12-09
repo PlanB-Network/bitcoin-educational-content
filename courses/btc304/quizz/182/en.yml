@@ -1,0 +1,11 @@
+question: What does the course advise during a Q&A session or panel discussion?
+answer: Keep an open mind, simplify when needed, and sometimes reply later
+wrong_answers:
+- Answer every objection in full detail, however long it takes
+- Avoid answering questions that challenge Bitcoin
+- Refuse any simplification to stay perfectly accurate
+explanation: >-
+  Keeping an open mind and knowing when to simplify matters, especially in
+  Q&A. It is not about giving up principles: sometimes it is best to reply
+  later or let it go so the discussion keeps moving.
+reviewed: false

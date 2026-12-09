@@ -1,0 +1,11 @@
+question: How did timestamping election results in Guatemala help protect the election?
+answer: It provided tamper-evident proof of the results' authenticity
+wrong_answers:
+- It allowed citizens to vote online with bitcoin
+- It hid the results until all votes were counted
+- It replaced election officials with automated software
+explanation: >-
+  Election officials used cryptographic timestamping of the results. This
+  provided tamper-evident proof of authenticity, deterring manipulators who
+  had significant financial incentives to alter the outcome.
+reviewed: false

@@ -1,0 +1,12 @@
+question: "What is a branch used for in a project such as the Bitaxe hardware repository?"
+answer: "Keeping separate development tracks or hardware variants without mixing them"
+wrong_answers:
+  - "Storing backups of the repository on another server"
+  - "Listing the contributors who have commit rights"
+  - "Publishing the official release notes"
+explanation: >-
+  A branch is a copy or modified version of the main codebase where specific
+  features or variants can be developed. The hardware project uses branches
+  for different hardware versions, while the master branch is typically the
+  default and most stable.
+reviewed: false

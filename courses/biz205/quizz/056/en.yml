@@ -1,0 +1,11 @@
+question: Roughly what share of Bitcoin mining does the lecture say is powered by sustainable energy sources?
+answer: About 60%
+wrong_answers:
+- About 10%
+- About 30%
+- About 95%
+explanation: >-
+  The lecture states that approximately 60% of Bitcoin mining is now powered
+  by sustainable sources such as hydroelectric and geothermal energy. A graph
+  shows Bitcoin Mining Council members leading with 63.1%.
+reviewed: false

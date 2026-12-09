@@ -1,0 +1,13 @@
+question: "Which clues led the course to conclude that the first funds received by Loïc were withdrawn from an exchange platform?"
+answer: "A 2-of-3 multisig input, massive address reuse and near-daily activity"
+wrong_answers:
+  - "A single input, a single output and a round amount sent to Loïc"
+  - "A P2WPKH input reused only once and activity limited to weekends"
+  - "A consolidation of five inputs at a time of low transaction fees"
+explanation: >-
+  The transaction had one input and 51 outputs, a grouped spending model
+  typical of high economic activity. Its input was secured by a P2SH 2-of-3
+  multisig script, its address was reused in over 220,000 transactions, and it
+  showed almost daily activity around the clock, all characteristic of an
+  exchange platform.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Who should you contact by email for questions or concerns about the course?"
+answer: "education@planb.network"
+wrong_answers:
+  - "support@breez.technology"
+  - "hello@planb.academy"
+  - "info@lugano.ch"
+explanation: >-
+  The logistics section gives education@planb.network as the contact for questions or concerns.
+reviewed: false

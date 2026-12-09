@@ -1,0 +1,11 @@
+question: "When sending reissuance tokens on the standalone chain, why must the asset ID be added to sendtoaddress?"
+answer: "Only the default asset can be sent without specifying the asset"
+wrong_answers:
+  - "Reissuance tokens use a different address format"
+  - "The tokens are blinded by default"
+  - "The asset ID pays the fee for the token"
+explanation: >-
+  NewAsset is the chain's default asset, so sending it only needs an address
+  and an amount. For any other asset, including the reissuance tokens, the
+  asset ID must be provided to identify what is transferred.
+reviewed: false

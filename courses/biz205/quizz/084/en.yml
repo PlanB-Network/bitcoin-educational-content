@@ -1,0 +1,11 @@
+question: How does FLOSS enhance security, according to the lecture?
+answer: Community contributions and transparency allow the code to be continuously scrutinized and improved
+wrong_answers:
+- Keeping the source code secret hides vulnerabilities from attackers
+- A single company certifies every release
+- Users are not allowed to modify the code
+explanation: >-
+  FLOSS allows continuous code improvement through community contributions.
+  Its transparency means security and quality are constantly scrutinized and
+  improved, which also prevents monopolistic control, as in Bitcoin.
+reviewed: false

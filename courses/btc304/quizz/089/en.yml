@@ -1,0 +1,12 @@
+question: Why is it often best not to require a Bitcoin-accepting venue from the start?
+answer: Onboarding a merchant brings many refusals, so it suits an established community
+wrong_answers:
+- Venues that accept Bitcoin are not allowed to host groups
+- Btcmap.org does not list bars or restaurants that accept it
+- Accepting Bitcoin forces a venue to close on meetup nights
+explanation: >-
+  Some communities only want venues that accept Bitcoin, which is
+  understandable. If none suits you, onboarding new merchants means expecting
+  many discouraging refusals. It is better considered once the community is
+  established and has enough firepower.
+reviewed: false

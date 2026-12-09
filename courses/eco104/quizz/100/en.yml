@@ -1,0 +1,13 @@
+question: "Why did E-gold in the 1990s fail where XAUt has succeeded, according to the course?"
+answer: "E-gold was highly centralised and lacked transparency, which raised doubts about its gold backing"
+wrong_answers:
+  - "E-gold was backed by silver instead of gold"
+  - "E-gold could not be transferred across borders"
+  - "E-gold had a fixed supply that could not grow with demand"
+explanation: >-
+  E-gold's operations and reserves were centralised and opaque, so doubts
+  arose about its real gold backing, and it struggled for recognition in an
+  immature market. It then faced regulatory and legal problems. XAUt benefits
+  from better regulatory frameworks, lessons from past failures and greater
+  transparency.
+reviewed: false

@@ -1,0 +1,11 @@
+question: Why does the course suggest also registering handles like @Bitcoin_[CITY] or @[CITY]Bitcoin?
+answer: To reduce the chances of someone impersonating the community
+wrong_answers:
+- Because Twitter requires a backup handle for each account
+- To post the same tweets in several languages
+- To double the visibility of each tweet in the feed
+explanation: >-
+  Even if @Bitcoin[CITY] is unique and yours, fake or copycat accounts can
+  appear. Registering close variants in advance greatly reduces the chances of
+  impersonation.
+reviewed: false

@@ -1,0 +1,13 @@
+question: "A transaction has 5 inputs and a single output. Applying the CIOH, what can be assumed?"
+answer: "All inputs and the output likely belong to one entity consolidating its UTXOs"
+wrong_answers:
+  - "Each input likely belongs to a different user taking part in a coinjoin"
+  - "The output likely belongs to a merchant paid by five different customers"
+  - "The inputs likely come from an exchange distributing funds to its clients"
+explanation: >-
+  The Common Input Ownership Heuristic (CIOH) assumes that all inputs of a
+  transaction belong to the same entity. With 5 inputs and a single output,
+  the output likely belongs to that same entity as well, which suggests a
+  consolidation of UTXOs, probably made to take advantage of low transaction
+  fees and reduce future costs.
+reviewed: false

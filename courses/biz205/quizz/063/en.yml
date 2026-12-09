@@ -1,0 +1,12 @@
+question: Which two approaches to Bitcoin's scalability does the lecture contrast?
+answer: Increasing the block size, as Bitcoin Cash did, or optimizing with SegWit and Lightning
+wrong_answers:
+- Shortening block time or raising the supply cap
+- Switching to proof-of-stake or merging with sidechains
+- Centralizing validation or limiting the number of users
+explanation: >-
+  One approach increases the block size, as seen with Bitcoin Cash. The other
+  optimizes transactions with solutions like SegWit and the Lightning Network,
+  enhancing scalability without altering the core protocol, and this second
+  approach has been more widely adopted.
+reviewed: false

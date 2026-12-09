@@ -1,0 +1,12 @@
+question: "Why do central banks have an incentive to suppress interest rates when debt levels are high?"
+answer: "Lower rates reduce debt service payments, while higher rates could push many sectors into default"
+wrong_answers:
+  - "Lower rates reduce the amount of money in circulation"
+  - "Lower rates make it harder for governments to borrow"
+  - "Lower rates bring the currency back to a gold standard"
+explanation: >-
+  Given the debt burden, lower interest rates mean lower debt service
+  payments. If rates rose, many sectors could not service their interest and
+  would default. But suppressing rates makes capital easier to obtain, which
+  encourages more borrowing and worsens the debt burden.
+reviewed: false

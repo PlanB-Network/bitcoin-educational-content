@@ -1,0 +1,12 @@
+question: "What cost saving did AsicBoost bring miners when it appeared in 2018?"
+answer: "About 13%, by modifying the firmware running on their devices"
+wrong_answers:
+  - "About 50%, by halving the electricity used by the fans"
+  - "About 1%, by reducing the size of each block"
+  - "About 90%, by removing the need for hashboards"
+explanation: >-
+  Before 2018, miners could gain an edge only through cheaper electricity or
+  more efficient hardware. AsicBoost, a firmware advance, let them reduce
+  their costs by about 13%. Autotuning is a newer advance that offers an even
+  greater advantage.
+reviewed: false

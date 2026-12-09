@@ -1,0 +1,11 @@
+question: Why do programmers often write binary data in hexadecimal?
+answer: Each group of 4 bits becomes one symbol, making long binary strings easier to read and compare
+wrong_answers:
+- Hexadecimal uses less memory than binary on disk
+- Computers can only process hexadecimal data
+- Hexadecimal hides the data from other programs
+explanation: >-
+  Long strings of 0s and 1s are hard for humans to read. Hexadecimal uses 16
+  symbols, 0 to 9 and a to f, each standing for 4 bits, so `11000000 00110001
+  00011010 01101011` becomes `c031 1a6b`.
+reviewed: false

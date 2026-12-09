@@ -1,0 +1,10 @@
+question: What is the current state of POAP-style badges on Bitcoin?
+answer: There is currently no free way to implement them
+wrong_answers:
+- They are built into every Lightning wallet
+- They are issued automatically by btcmap.org
+- They are free but limited to ten per event
+explanation: >-
+  The course notes that although the concept exists on other blockchains,
+  there is currently no free way of implementing such badges on Bitcoin.
+reviewed: false

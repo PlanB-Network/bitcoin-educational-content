@@ -1,0 +1,11 @@
+question: What is the role of a bootloader such as GRUB?
+answer: To present kernels and boot options, load the chosen kernel into memory and hand control to it
+wrong_answers:
+- To check that the RAM and CPU work before anything else
+- To mount every filesystem and start background services
+- To decompress the kernel once it is running
+explanation: >-
+  The firmware loads the bootloader from the chosen boot device. The
+  bootloader presents possible kernels and boot options, loads the chosen
+  Linux kernel image into memory, and transfers control to it.
+reviewed: false

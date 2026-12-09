@@ -1,0 +1,14 @@
+question: What is the Simplicity DEX described in this chapter?
+answer: An oracle-free options marketplace on Liquid where users trade call options
+  on L-BTC with USDt as collateral.
+wrong_answers:
+- A Lightning-based exchange where users swap bitcoin for stablecoins without opening
+  channels.
+- A prediction market on Liquid where users bet on future block heights with L-BTC.
+- A centralized order book run by Blockstream that settles trades with Simplicity
+  scripts.
+explanation: 'The chapter presents the Simplicity DEX as the most notable application
+  running on Liquid today: an oracle-free options marketplace where users trade
+  call options on L-BTC using USDt as collateral, the underlying contract also supporting
+  puts. Prediction markets are a different project, Deadcat by Resolvr.'
+reviewed: false

@@ -1,0 +1,12 @@
+question: Which hash function property means it is hard to find any two different inputs with the same output?
+answer: Collision resistance
+wrong_answers:
+- Pre-image resistance
+- Fixed-length output
+- Efficiency
+explanation: >-
+  Pre-image resistance protects against recovering the input from the output,
+  and second pre-image resistance against finding another input matching a
+  given one. Collision resistance means it is improbable to find any two
+  different inputs that yield the same hash.
+reviewed: false

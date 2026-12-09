@@ -1,0 +1,12 @@
+question: Why are memory leaks a bigger problem in long-running programs than in short ones?
+answer: Leaked memory accumulates until the process slows down, swaps or is killed, while short programs release it at exit
+wrong_answers:
+- Long programs cannot use the stack
+- Short programs never allocate heap memory
+- Leaks only occur after a program has run for a day
+explanation: >-
+  A leak is heap memory never freed and no longer referenced. In short-lived
+  programs the OS reclaims it at exit, but in long-running ones leaks pile up:
+  memory usage grows, performance drops, swapping occurs and the process can
+  be killed.
+reviewed: false

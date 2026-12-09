@@ -1,0 +1,11 @@
+question: "A payment reaches an invoice you archived earlier. What does BTCPay Server do?"
+answer: "It still detects the payment, with a paidLate status"
+wrong_answers:
+  - "It rejects the payment and returns it automatically"
+  - "It ignores the payment because archived invoices are deleted"
+  - "It reopens the invoice as New"
+explanation: >-
+  Archiving only hides invoices from view; it does not delete them. A payment
+  to an archived invoice is still detected by BTCPay Server and shows the
+  paidLate status.
+reviewed: false

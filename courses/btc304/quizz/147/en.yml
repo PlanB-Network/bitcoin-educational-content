@@ -1,0 +1,11 @@
+question: Why is a professional printer recommended over a personal one for posters?
+answer: Home prints bleed and degrade outdoors; pros use outdoor adhesive paper
+wrong_answers:
+- Personal printers cannot print the Bitcoin logo
+- Professional printers are always cheaper per poster
+- Personal printers cannot print in color
+explanation: >-
+  Printing on a personal printer usually leads to ink bleeding and rapid
+  deterioration outdoors. A professional printer can use special self-adhesive
+  paper designed for outdoor use, ensuring quality and durability.
+reviewed: false

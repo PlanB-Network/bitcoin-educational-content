@@ -1,0 +1,11 @@
+question: "What problem does the setting 'Consider the invoice paid even if the paid amount is X% less than expected' solve?"
+answer: "Exchange wallets that deduct a small fee, leaving invoices partially paid"
+wrong_answers:
+  - "Customers who pay twice the same invoice"
+  - "Invoices that expire before the customer pays"
+  - "Lightning payments that fail to route"
+explanation: >-
+  When a customer pays directly from an exchange wallet, the exchange takes a
+  small fee and the invoice is marked as paid partially. Setting an accepted
+  percentage lets the merchant treat such slight underpayments as paid.
+reviewed: false

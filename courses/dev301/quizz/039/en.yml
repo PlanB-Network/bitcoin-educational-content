@@ -1,0 +1,11 @@
+question: What does a pixel shader take as input and return?
+answer: The position of a pixel on screen, returning a new color for it
+wrong_answers:
+- A list of vertices, returning their new positions
+- A video file, returning its compressed version
+- A shader program, returning machine code
+explanation: >-
+  Pixel shaders render colors: they take the position of each pixel and return
+  its color, for example in RGB format. Because this is done for many pixels
+  at once, the GPU's many cores are well suited for it.
+reviewed: false

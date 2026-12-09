@@ -1,0 +1,11 @@
+question: "E1 labels an asset jamestoken and E2 labels the same asset strangetoken. What happens?"
+answer: "Both labels work, each on its own node"
+wrong_answers:
+  - "E2's label overrides E1's after the next block"
+  - "The network rejects the second label"
+  - "Both nodes switch to the hex identifier only"
+explanation: >-
+  Asset labels are entirely local to each node, set with the assetdir argument
+  or in elements.conf. Different nodes can label the same asset hex
+  differently without affecting each other.
+reviewed: false

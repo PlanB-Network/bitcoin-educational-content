@@ -1,0 +1,11 @@
+question: "Which file format is the industry standard for sending a PCB design to a manufacturer?"
+answer: "Gerber files"
+wrong_answers:
+  - "STL files"
+  - "PDF schematics"
+  - "CSV files"
+explanation: >-
+  Gerber files contain the data needed to fabricate a PCB, including copper
+  layers, solder mask and drill holes. KiCad generates them from the
+  fabrication outputs of the PCB editor.
+reviewed: false

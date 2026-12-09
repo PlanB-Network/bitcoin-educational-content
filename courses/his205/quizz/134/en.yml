@@ -1,0 +1,12 @@
+question: According to Testart, what makes money much more than credit?
+answer: Its anonymity, since credit is a claim on a particular party while money is a claim on no specific object
+wrong_answers:
+- Its backing by gold, since credit is backed only by promises
+- Its interest, since credit pays nothing to its holder
+- Its physical form, since credit exists only in writing
+explanation: >-
+  Testart answers Bastiat's image of a voucher on society as an immense
+  bazaar. Money is not a claim on a particular store, and there is no such
+  thing as an anonymous claim. The anonymity of money, and therefore its
+  generality, is what makes it so powerful.
+reviewed: false

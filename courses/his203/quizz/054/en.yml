@@ -1,7 +1,7 @@
 question: Which payment standard was registered with IANA in September 2012 by software architect Dave Thaler?
 answer: BIP 21 URI scheme
 wrong_answers:
-  - BIP 32 hierarchical deterministic portfolios
+  - BIP 32 hierarchical deterministic wallets
   - BIP 70 payment protocol
   - BIP 47 reusable payment codes
 explanation: |

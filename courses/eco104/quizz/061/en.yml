@@ -1,0 +1,13 @@
+question: "How does Bitcoin's consensus differ from a simple majority vote when a change is proposed?"
+answer: "Those who disagree can keep the old version or launch a new token, and the market decides which is more valuable"
+wrong_answers:
+  - "Developers decide alone and nodes must install the new version"
+  - "Miners vote, and the majority's choice applies to everyone"
+  - "A change is adopted automatically after a fixed waiting period"
+explanation: >-
+  Nodes adopt or reject changes by upgrading their software or keeping the old
+  version. The majority does not necessarily rule: dissenters can launch a new
+  Bitcoin-derived token, and through buying and selling the community shows
+  which version it values more. This makes manipulation by any group
+  difficult.
+reviewed: false

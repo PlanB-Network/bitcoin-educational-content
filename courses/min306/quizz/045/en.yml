@@ -1,0 +1,11 @@
+question: "What should you always do before soldering MOSFETs Q1 and Q2?"
+answer: "Check their orientation against the board's pad layout"
+wrong_answers:
+  - "Coat them with thermal paste"
+  - "Heat them to 350 °C for a minute"
+  - "Bend their pins to fit the pads"
+explanation: >-
+  Q1 and Q2 carry a dot marking and have one large pad and three smaller ones.
+  Comparing the component's markers with the board's pad arrangement before
+  soldering avoids having to desolder and reinstall them.
+reviewed: false

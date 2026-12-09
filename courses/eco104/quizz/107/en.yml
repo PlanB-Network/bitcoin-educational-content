@@ -1,0 +1,12 @@
+question: "Why do stablecoin issuers often hold treasury bills rather than only cash in a bank?"
+answer: "Bank deposits are only insured up to $250,000, while treasuries can be kept off-balance sheet and returned to customers if the bank fails"
+wrong_answers:
+  - "Treasury bills are the only assets allowed by blockchain rules"
+  - "Cash cannot be converted into stablecoins on an exchange"
+  - "Treasury bills never change in value under any circumstances"
+explanation: >-
+  Cash held at a bank is at risk if the bank fails, since the FDIC only
+  insures up to $250,000. Treasury bills generate a yield and can be held as
+  off-balance sheet securities, protecting the funds in a bank bankruptcy. The
+  Circle and Silicon Valley Bank episode in 2023 illustrated this risk.
+reviewed: false

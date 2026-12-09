@@ -1,0 +1,11 @@
+question: "Why order a stencil along with the Bitaxe PCB?"
+answer: "It makes solder paste application accurate on fine-pitch parts like the ASIC"
+wrong_answers:
+  - "It protects the board during shipping"
+  - "It replaces the solder mask layer"
+  - "It lets the manufacturer test the board"
+explanation: >-
+  A stencil is a precision-cut aluminum template with openings matching the
+  solder pads. Its thickness deposits the right amount of paste, which turns a
+  tedious manual step into a quick and reliable one.
+reviewed: false

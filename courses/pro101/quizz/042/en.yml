@@ -1,0 +1,12 @@
+question: Which future issue does the lecture say will likely require a hard fork?
+answer: The Year 2106 problem
+wrong_answers:
+- The block size debate
+- The overflow bug
+- Full RBF
+explanation: >-
+  The Year 2106 problem will likely require a hard fork so that Bitcoin
+  continues functioning beyond that date. By contrast, the overflow bug was
+  fixed by a soft fork and Full RBF changed transaction replacement without
+  changing consensus rules.
+reviewed: false

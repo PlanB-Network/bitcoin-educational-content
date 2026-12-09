@@ -1,0 +1,12 @@
+question: Around which date did Rome introduce the silver denarius?
+answer: 212 BC
+wrong_answers:
+- 269 BC
+- 46 BC
+- 146 BC
+explanation: >-
+  Rome introduced the silver denarius around 212 BC, in the middle of the
+  Second Punic War. It remained the dominant currency for almost 450 years.
+  The year 269 BC marks the first regular silver issue, and 46 BC the gold
+  aureus.
+reviewed: false

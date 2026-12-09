@@ -2,7 +2,7 @@ question: If we observe a transaction with 1 UTXO in input and 43 UTXOs in outpu
 answer: A batched spend
 wrong_answers:
   - A consolidation
-  - A simplified payment
+  - A simple payment
   - A collaborative transaction
 explanation: |
   The interpretation of this pattern is that we are dealing with a batched spend. This structure enables entities, such as exchange platforms, to save on fees by consolidating their expenses into a single transaction.

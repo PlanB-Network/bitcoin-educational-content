@@ -1,0 +1,11 @@
+question: Which order runs from the fastest to the slowest type of memory?
+answer: Registers, CPU caches, RAM, storage
+wrong_answers:
+- CPU caches, registers, storage, RAM
+- RAM, registers, CPU caches, storage
+- Storage, RAM, CPU caches, registers
+explanation: >-
+  This is the memory hierarchy: registers are fastest and most expensive, then
+  the L1, L2 and L3 caches, then RAM, and finally storage units like SSDs and
+  HDDs, which are the slowest and cheapest.
+reviewed: false

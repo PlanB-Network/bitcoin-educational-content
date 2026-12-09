@@ -1,4 +1,4 @@
-question: Which elliptical curve is used in the Bitcoin protocol?
+question: Which elliptic curve is used in the Bitcoin protocol?
 answer: secp256k1
 wrong_answers:
   - secp256r1

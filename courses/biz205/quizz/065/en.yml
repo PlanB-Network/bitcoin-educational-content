@@ -1,0 +1,11 @@
+question: Which allocation range to Bitcoin does the lecture describe as a typical balanced portfolio allocation?
+answer: Between 0.5% and 3%
+wrong_answers:
+- Between 10% and 20%
+- Between 25% and 50%
+- Exactly 1% for every investor
+explanation: >-
+  Integrating Bitcoin into a portfolio means weighing its risk and return. The
+  lecture describes a balanced allocation, typically between 0.5% and 3%,
+  which can improve performance by optimizing the Sharpe ratio.
+reviewed: false

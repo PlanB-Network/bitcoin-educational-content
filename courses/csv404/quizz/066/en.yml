@@ -1,0 +1,11 @@
+question: "Before replacing TAPD binaries, what must you do first?"
+answer: "Stop the related services"
+wrong_answers:
+  - "Delete the .tapd data directory"
+  - "Uninstall Bitcoin Core"
+  - "Close all Lightning channels"
+explanation: >-
+  Stopping the services, for example with systemd, ensures no process is
+  accessing the files about to be replaced. This prevents corruption and
+  conflicts during the update.
+reviewed: false

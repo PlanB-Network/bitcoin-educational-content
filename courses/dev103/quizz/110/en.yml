@@ -1,0 +1,11 @@
+question: Which built-in NodeJS object represents the currently running program?
+answer: '`process`'
+wrong_answers:
+- '`console`'
+- '`module`'
+- '`os`'
+explanation: >-
+  `process` represents the current running program. You can use it to inspect
+  the environment and the current working directory, read command line
+  arguments, or exit the program.
+reviewed: false

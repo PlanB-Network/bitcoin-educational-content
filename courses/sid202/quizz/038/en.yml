@@ -1,0 +1,11 @@
+question: "Why does submitting the proposed block without signatures fail?"
+answer: "The block proof is invalid because 2 of the required 2 parties have not signed"
+wrong_answers:
+  - "The block hex is too short to be valid"
+  - "The nodes are still running dynafed"
+  - "The block contains no transactions"
+explanation: >-
+  Once the chain enforces the 2-of-2 signblockscript, an unsigned block does
+  not meet its requirements. Each node signs the block, the signatures are
+  combined, and only then is the block accepted.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Which command proposes a new block that still needs to be signed?"
+answer: "getnewblockhex"
+wrong_answers:
+  - "submitblock"
+  - "combineblocksigs"
+  - "generate"
+explanation: >-
+  getnewblockhex returns the hex of a proposed block without adding it to the
+  chain. The block count stays unchanged until the block is signed, combined
+  and submitted.
+reviewed: false

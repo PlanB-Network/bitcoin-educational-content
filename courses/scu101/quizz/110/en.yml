@@ -1,0 +1,12 @@
+question: "Why does the VeraCrypt tutorial prefer a password manager to a paper copy for storing the password of an encrypted USB stick?"
+answer: "A burglar who steals the stick will not find the password, and a compromised manager is useless without the stick"
+wrong_answers:
+  - "Paper copies cannot hold passwords longer than 20 characters"
+  - "VeraCrypt can read the password directly from the password manager"
+  - "A password manager makes the encrypted stick readable without software"
+explanation: >-
+  In a burglary, a paper copy might be stolen along with the stick, whereas a
+  password in a manager cannot be found by the thief. Conversely, if the
+  password manager is compromised, the attacker still needs physical access to
+  the device. The two secrets are kept apart.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "How does Public Pool fund its operations without charging fees?"
+answer: "Through vendor affiliate earnings from the SOLO discount code, half kept, half paid to top miners"
+wrong_answers:
+  - "Through donations required from every connected miner"
+  - "Through advertising shown in the pool's interface"
+  - "Through a small cut of the transaction fees"
+explanation: >-
+  Purchases from partner vendors with the code SOLO generate affiliate
+  earnings. Fifty percent supports Public Pool's costs and fifty percent
+  rewards the miners with the highest difficulty shares each month.
+reviewed: false

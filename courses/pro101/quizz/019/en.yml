@@ -1,0 +1,12 @@
+question: Why does the lecture distinguish the security of the Ledger device from the company behind it?
+answer: The device is considered secure, but the company faced controversies about user data privacy
+wrong_answers:
+- The company is secure, but the device uses outdated chips
+- The device only works with custodial wallets
+- The company refuses to support multisig setups
+explanation: >-
+  The Ledger device is celebrated for its robust security, but the company has
+  faced scrutiny over user data privacy. Understanding the distinction helps
+  users make an informed choice, and combining different hardware wallets in a
+  multisig diversifies the risk.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "Which technology, developed by Adam Back in 1997 to combat email spam, did Bitcoin draw heavily from?"
+answer: "Hashcash"
+wrong_answers:
+  - "BitTorrent"
+  - "Ecash"
+  - "E-gold"
+explanation: >-
+  Hashcash was developed by the cypherpunk Adam Back in 1997 to fight email
+  spam, and Bitcoin draws heavily from it. BitTorrent was created by Bram
+  Cohen, Ecash by David Chaum and E-gold by Douglas Jackson and Barry Downey.
+reviewed: false

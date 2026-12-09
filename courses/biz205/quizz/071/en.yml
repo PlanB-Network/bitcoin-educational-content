@@ -1,0 +1,11 @@
+question: Why did the European Court of Justice rule in 2015 that Bitcoin transactions are exempt from VAT?
+answer: Bitcoin should be treated as a means of payment rather than a good or service
+wrong_answers:
+- Bitcoin is a security already taxed elsewhere
+- Bitcoin transactions cannot be traced to a country
+- Bitcoin is legal tender in all EU member states
+explanation: >-
+  The ECJ ruled in 2015 that Bitcoin transactions are exempt from VAT because
+  Bitcoin should be treated as a means of payment, not as a good or service.
+  Like currency exchanges, they therefore fall outside VAT.
+reviewed: false

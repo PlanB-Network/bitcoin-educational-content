@@ -1,0 +1,12 @@
+question: "Which of these tasks belongs to the regular maintenance rhythm of a Lightning node described in the course?"
+answer: "Periodically checking that backups and the watchtower configuration are still active"
+wrong_answers:
+  - "Reinstalling the node from scratch every month to clear old channel data"
+  - "Closing and reopening every channel each week to refresh liquidity"
+  - "Disabling Umbrel updates so the node configuration never changes"
+explanation: >-
+  Once set up, the node should enter a maintenance rhythm: monitoring uptime,
+  synchronization, channel status and payment failures, applying the stable
+  updates offered by Umbrel, and periodically checking that backups and the
+  watchtower configuration are still active.
+reviewed: false

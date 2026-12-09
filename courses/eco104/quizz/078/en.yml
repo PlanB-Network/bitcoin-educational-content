@@ -1,0 +1,12 @@
+question: "What do the Mt. Gox, QuadrigaCX, FTX and Celsius cases illustrate, according to the course?"
+answer: "Leaving your bitcoin with a custodian exposes you to losing it through hacks or insolvency"
+wrong_answers:
+  - "Hardware wallets can be hacked remotely through the internet"
+  - "Bitcoin's blockchain can be rewritten by large companies"
+  - "Self-custody is too complex to be practised safely"
+explanation: >-
+  With a custodial wallet, a third party holds your keys and therefore
+  controls your funds. If it is hacked, becomes insolvent or shuts down, you
+  can lose your bitcoin, as customers of these companies did. The course
+  concludes that self-custody is crucial, especially for savings.
+reviewed: false

@@ -1,0 +1,11 @@
+question: "What is the trade-off of using Neutrino instead of BitcoinD as the backend?"
+answer: "No full node is needed, but privacy and verification guarantees are weaker"
+wrong_answers:
+  - "Sync is slower, but the node gains stronger privacy guarantees"
+  - "Fees are lower, but assets can no longer be sent over Lightning"
+  - "Setup is harder, but the node verifies every block itself"
+explanation: >-
+  Neutrino is a lighter-weight backend that uses compact block filters, so no
+  full Bitcoin node is required. The chapter notes that this comes with trade-
+  offs in terms of privacy and verification guarantees.
+reviewed: false

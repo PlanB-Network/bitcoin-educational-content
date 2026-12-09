@@ -1,0 +1,12 @@
+question: What is the monetary premium based on?
+answer: Confidence that someone will accept the currency later at a comparable price
+wrong_answers:
+- The cost of producing the currency's physical form
+- The amount of gold held in reserve by the issuer
+- The interest rate paid on the currency by banks
+explanation: >-
+  The monetary premium is the part of an asset's value that comes from demand
+  for its monetary use. It rests on the confidence that someone will exchange
+  the currency in the future for a comparable price. It applies to clay
+  tablets, coins, banknotes and bitcoin alike.
+reviewed: false

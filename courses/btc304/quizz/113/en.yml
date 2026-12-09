@@ -1,0 +1,10 @@
+question: How can you contribute your own project ideas to the course?
+answer: By making a Pull Request on GitHub
+wrong_answers:
+- By sending an email to a local newspaper
+- By posting the idea in a Twitter poll
+- By filling in a form on btcmap.org
+explanation: >-
+  The course offers a non-exhaustive list of ideas and invites readers to
+  contribute their own by making a Pull Request on GitHub.
+reviewed: false

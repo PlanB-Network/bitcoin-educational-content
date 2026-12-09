@@ -1,0 +1,11 @@
+question: What does atomicity guarantee in a payment routed with HTLCs?
+answer: The payment either fully completes or does not occur at all
+wrong_answers:
+- The payment always takes the shortest route
+- The payment is confirmed in the next block
+- The payment cannot be traced by intermediaries
+explanation: >-
+  HTLCs combine hash locks and time locks so that a routed payment is atomic.
+  It either completes along the whole path or fails entirely, protecting
+  participants against partial fund losses.
+reviewed: false

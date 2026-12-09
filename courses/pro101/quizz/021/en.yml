@@ -1,0 +1,12 @@
+question: How does privacy by omission differ from privacy by obfuscation?
+answer: It reduces on-chain information instead of adding data to hide what matters
+wrong_answers:
+- It adds fake transactions instead of encrypting real ones
+- It relies on a trusted mixer instead of cryptography
+- It hides amounts but publishes all addresses
+explanation: >-
+  Privacy by obfuscation, used by Monero and Zcash, adds information to
+  obscure the relevant data, which can complicate the network. Privacy by
+  omission, as in the Lightning Network, reduces on-chain information and can
+  improve both privacy and scalability.
+reviewed: false

@@ -1,0 +1,9 @@
+question: "Which vision is part of the topics covered?"
+answer: "The vision for Lightning adoption"
+wrong_answers:
+  - "The vision for replacing the banking system"
+  - "The vision for a new mining hardware"
+  - "The vision for a Bitcoin layer-one fork"
+explanation: >-
+  The topics include the mission and vision for Lightning adoption.
+reviewed: false

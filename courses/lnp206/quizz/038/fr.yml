@@ -1,0 +1,9 @@
+question: "Quel type de matériel de départ figure parmi les ressources ?"
+answer: "Des exemples de projets et des modèles"
+wrong_answers:
+  - "Des clés privées"
+  - "Des contrats de minage"
+  - "Les réponses de l'examen"
+explanation: >-
+  Des exemples de projets et des modèles figurent parmi les ressources.
+reviewed: false

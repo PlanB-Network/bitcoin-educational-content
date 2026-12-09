@@ -1,0 +1,12 @@
+question: How does Saifedean Ammous define money in The Bitcoin Standard?
+answer: Something acquired not to be used or consumed, but to be exchanged later for other goods
+wrong_answers:
+- A good whose value is guaranteed by the state that issues it
+- A commodity with a high industrial use value
+- A recognition of debt between members of a society
+explanation: >-
+  Ammous defines money as something you own or acquire, not to be used or
+  consumed for its own sake, but to be exchanged later for goods or services
+  you may need. Money's value thus stems from its exchangeability. The other
+  options describe state, commodity or debt theories.
+reviewed: false

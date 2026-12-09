@@ -1,0 +1,11 @@
+question: In which languages is Bitcoin Core written and tested?
+answer: Written in C++ with tests in Python
+wrong_answers:
+- Written in Rust with tests in Go
+- Written in Python with tests in C++
+- Written in Go with tests in JavaScript
+explanation: >-
+  Bitcoin Core is the most widely used full node implementation, usable
+  through a CLI or a GUI. Daniela Brozzoni notes that it is written in C++
+  with tests in Python.
+reviewed: false

@@ -1,0 +1,11 @@
+question: Why can a Symbol key be useful in an object that users will customise later?
+answer: A Symbol key cannot clash with a string key of the same name, so it is not overwritten
+wrong_answers:
+- A Symbol key makes the object read-only
+- A Symbol key is hidden from `console.log`
+- A Symbol key is copied when the object is passed to a function
+explanation: >-
+  If a user later adds a `name` property, a string key `name` would be
+  overwritten. With a Symbol as key, the original value is preserved next to
+  the new string key, as `{ name: 'Jimmy', [Symbol(name)]: 'John' }` shows.
+reviewed: false

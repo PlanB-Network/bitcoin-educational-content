@@ -1,0 +1,11 @@
+question: Why use a stream to read a very large file?
+answer: To process it piece by piece without loading it all into memory at once
+wrong_answers:
+- To read the file faster by skipping some parts
+- To lock the file so no other program can use it
+- To convert the file to JSON automatically
+explanation: >-
+  Loading everything into memory at once could be slow or crash the program if
+  the data is too big. A stream lets you read data one piece at a time, like
+  drinking through a straw, emitting `data` events for each chunk.
+reviewed: false

@@ -1,0 +1,11 @@
+question: At which index does the first item of a JavaScript array sit?
+answer: '0'
+wrong_answers:
+- '1'
+- '-1'
+- It depends on the array length
+explanation: >-
+  The index is the position of an item in the array, and it starts from 0. In
+  `["red", "green", "blue"]`, `colors[0]` is `"red"` and `colors[2]` is
+  `"blue"`.
+reviewed: false

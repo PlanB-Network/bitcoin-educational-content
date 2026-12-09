@@ -1,0 +1,12 @@
+question: In what order do communities and meetups usually appear?
+answer: The community comes first, and meetups later complement it
+wrong_answers:
+- The meetup comes first and later grows into a community
+- Both must be launched on the same day to succeed
+- The meetup replaces the community once it becomes regular
+explanation: >-
+  Meetups usually come after a community is established and serve to
+  complement it. The course therefore assumes that before launching a meetup,
+  you have already connected with a few interested people. In other words, the
+  community already exists when the first meetup is held.
+reviewed: false

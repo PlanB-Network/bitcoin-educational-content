@@ -1,0 +1,9 @@
+question: "Which software must be installed on your laptop before the course?"
+answer: "Git"
+wrong_answers:
+  - "Docker"
+  - "A Lightning node"
+  - "A hardware wallet app"
+explanation: >-
+  The prerequisites list a laptop with Git installed. No Lightning node is needed, since the SDK works without one.
+reviewed: false

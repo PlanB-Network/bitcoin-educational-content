@@ -1,0 +1,11 @@
+question: How was the block size debate resolved, according to the lecture?
+answer: With SegWit, a soft fork that increased the effective block size and enabled the Lightning Network
+wrong_answers:
+- With a hard fork that doubled the block size for everyone
+- With a vote of the Bitcoin Core maintainers
+- With a court ruling in the Craig Wright lawsuits
+explanation: >-
+  The block size debate was about whether to increase Bitcoin's block size. It
+  was resolved with SegWit, a soft fork that increased the effective block
+  size and enabled the Lightning Network.
+reviewed: false

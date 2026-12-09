@@ -1,0 +1,13 @@
+question: "According to the course, where should most of your sats be kept once your Lightning node is running?"
+answer: "On an onchain hardware wallet"
+wrong_answers:
+  - "In your Lightning node's channels"
+  - "On your node's onchain wallet"
+  - "In a custodial Lightning wallet"
+explanation: >-
+  A Lightning node is much less secure than a hardware wallet, and the
+  availability of funds committed to channels relies on backup mechanisms that
+  remain imperfect. The course therefore recommends keeping only reasonable
+  amounts on the node, which you can afford to lose, and always keeping the
+  majority of your sats on an onchain hardware wallet.
+reviewed: false

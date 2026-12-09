@@ -1,0 +1,9 @@
+question: "Which activity is NOT part of the mission?"
+answer: "Reviewing the reference solution with the group"
+wrong_answers:
+  - "Adding error handling"
+  - "Completing payment flows"
+  - "Testing your implementation"
+explanation: >-
+  Reviewing the reference solution happens in the next session, not during the challenge itself.
+reviewed: false

@@ -1,0 +1,11 @@
+question: In the CommonJS system, how do you export and import code?
+answer: Export with `module.exports` and import with `require()`
+wrong_answers:
+- Export with `export` and import with `import`
+- Export with `return` and import with `include()`
+- Export with `public` and import with `load()`
+explanation: >-
+  CommonJS, the module system initially adopted by NodeJS, shares code by
+  assigning it to `module.exports`. Another file loads it with `require()` and
+  the file's path, such as `require("./greeting.js")`.
+reviewed: false

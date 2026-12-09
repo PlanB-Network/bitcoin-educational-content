@@ -1,0 +1,12 @@
+question: Why is the text segment, holding a program's instructions, usually not writable?
+answer: To prevent accidental or malicious overwriting of the instructions while the program runs
+wrong_answers:
+- Because instructions are stored on the disk only
+- Because the CPU cannot read writable memory
+- To make the program start faster
+explanation: >-
+  The text or code region is mapped as readable and executable but not
+  writable. This protects the instructions from being overwritten, and it also
+  allows the same physical pages to be shared by processes running the same
+  executable.
+reviewed: false

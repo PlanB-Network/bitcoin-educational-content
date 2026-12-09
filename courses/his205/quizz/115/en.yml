@@ -1,0 +1,12 @@
+question: In French, what does the word devise designate?
+answer: A foreign currency, the currency of another country
+wrong_answers:
+- Small change received in a transaction
+- A person's entire wealth in bank accounts
+- The general concept of money
+explanation: >-
+  A devise is necessarily the currency of another country. A French speaker
+  would call the pound sterling the devise of the United Kingdom, but the euro
+  their monnaie. English has no single word with this exclusively foreign
+  meaning.
+reviewed: false

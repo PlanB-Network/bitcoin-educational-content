@@ -1,0 +1,12 @@
+question: Which factors drive mining profitability, according to the lecture?
+answer: Electricity costs, equipment efficiency and market conditions
+wrong_answers:
+- The number of transactions each miner sends
+- The size of the miner's bitcoin holdings
+- The location of the nearest exchange
+explanation: >-
+  Mining involves heavy capital expenditures (CAPEX) and operating expenses
+  (OPEX). Profitability depends on electricity costs, equipment efficiency and
+  market conditions, and the cyclical bull and bear markets require strategic
+  investment.
+reviewed: false

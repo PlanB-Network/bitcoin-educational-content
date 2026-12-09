@@ -7,5 +7,5 @@ wrong_answers:
 explanation: |
   If your private key is revealed to a third party, the
   associated funds are no longer secure, because the private
-  key allows them to access to your funds.
+  key allows them to access your funds.
 reviewed: true

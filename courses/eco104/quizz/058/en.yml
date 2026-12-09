@@ -1,0 +1,12 @@
+question: "According to the course, why can Satoshi Nakamoto's anonymity be seen as a strength for Bitcoin?"
+answer: "It keeps the focus on the technology rather than on a cult of personality"
+wrong_answers:
+  - "It allows Satoshi to change Bitcoin's rules without being noticed"
+  - "It guarantees that the 21 million supply can never be audited"
+  - "It proves that Bitcoin was created by a government agency"
+explanation: >-
+  Satoshi's decision to remain anonymous underscores the principles of
+  decentralisation and individual freedom behind Bitcoin's design. With no
+  known leader, attention stays on the technology and its potential impact
+  rather than on a person.
+reviewed: false

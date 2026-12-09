@@ -1,0 +1,11 @@
+question: "What is the most common failure mode seen in the serial logs?"
+answer: "I2C communication errors with specific integrated circuits"
+wrong_answers:
+  - "Pool authentication errors"
+  - "Bitcoin address format errors"
+  - "Disk full errors on the ESP32"
+explanation: >-
+  Hardware failures often show up as I2C communication errors with specific
+  chips on the board, with ESP_ERROR_CHECK failed messages and timeouts.
+  Similar signatures exist for the EMC2101 temperature and fan control chip.
+reviewed: false

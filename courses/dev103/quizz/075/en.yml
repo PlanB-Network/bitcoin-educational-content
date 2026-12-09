@@ -1,0 +1,11 @@
+question: What happens if you loop over a plain object with `for...of`?
+answer: You get a TypeError, because plain objects are not iterable
+wrong_answers:
+- It loops over the object's keys
+- It loops over the object's values
+- It loops over key-value pairs
+explanation: >-
+  Unlike arrays or maps, plain objects do not have a built-in iterator, so
+  `for...of` raises `TypeError: user is not iterable`. Methods like
+  `Object.keys()` give an array you can loop over instead.
+reviewed: false

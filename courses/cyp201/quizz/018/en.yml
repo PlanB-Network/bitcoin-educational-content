@@ -1,4 +1,4 @@
-question: Why was the elliptical curve secp256r1 not used in Bitcoin?
+question: Why was the elliptic curve secp256r1 not used in Bitcoin?
 answer: Potentially to avoid a backdoor
 wrong_answers:
   - Because it is too slow

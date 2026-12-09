@@ -1,0 +1,8 @@
+question: 'Which 18th-century thinker insisted that money should never be manipulated for political aims, since letting the State manage money as it pleases paves the way for financial and economic disorder?'
+answer: 'Richard Cantillon'
+wrong_answers:
+  - 'Vincent de Gournay'
+  - 'The Marquis d''Argenson'
+  - 'Condillac'
+explanation: |
+  Among the six principles recalled in the conclusion, Cantillon's is that money must never be manipulated for political aims: allowing the State to manage money as it pleases leads to immense financial and economic disorder.

@@ -1,0 +1,12 @@
+question: What distinguishes a character device from a block device?
+answer: A character device is used as an in-order stream of bytes, a block device as an array of fixed-size blocks
+wrong_answers:
+- A character device stores text, a block device stores images
+- A character device is on disk, a block device is in RAM
+- A character device is read-only, a block device is writable
+explanation: >-
+  Character devices, like keyboards or serial ports, are read and written as a
+  stream with no jumping to a position. Block devices, like disks and
+  partitions, are treated as arrays of equally sized blocks on which a
+  filesystem is layered.
+reviewed: false

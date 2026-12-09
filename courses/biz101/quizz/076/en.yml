@@ -1,0 +1,12 @@
+question: "A bakery accepts bitcoin but immediately converts every payment into euros. How do these bitcoin payments appear on its balance sheet?"
+answer: "No bitcoin holdings appear, since every amount was converted immediately"
+wrong_answers:
+  - "The bitcoin received appears as a digital asset at its purchase value"
+  - "The bitcoin received appears as a liability until it is converted"
+  - "Only the conversion fees appear, recorded as a digital asset"
+explanation: >-
+  When a business converts all bitcoin received into euros right away, it
+  never holds any bitcoin. It records the total sales as revenue and deducts
+  the conversion fees as an expense. Because nothing was retained, no bitcoin
+  holdings appear on its balance sheet.
+reviewed: false

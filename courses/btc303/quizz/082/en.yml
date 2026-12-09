@@ -1,0 +1,12 @@
+question: "What is a Sybil attack?"
+answer: "A single entity controls multiple nodes and uses them to appear as many entities"
+wrong_answers:
+  - "A miner withholds valid blocks to later publish a longer competing chain"
+  - "An attacker spends the same coins twice in two conflicting transactions"
+  - "A developer merges malicious code without review from other maintainers"
+explanation: >-
+  A Sybil attack occurs whenever a single entity controls multiple nodes in a
+  network and uses them to appear as multiple entities. An attacker filling
+  the network with its own clients could, for instance, isolate a node so that
+  it only connects to attacker nodes.
+reviewed: false

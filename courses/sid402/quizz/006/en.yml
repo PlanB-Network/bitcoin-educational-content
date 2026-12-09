@@ -1,0 +1,11 @@
+question: "Who proposed the Strong Federations consensus model used by Elements?"
+answer: "Blockstream"
+wrong_answers:
+  - "Satoshi Nakamoto"
+  - "The Bitcoin Core maintainers"
+  - "The Liquid functionaries"
+explanation: >-
+  The consensus model underlying Elements, called strong federations, was
+  proposed by Blockstream. It replaces proof of work with the collective
+  actions of mutually distrusting functionaries.
+reviewed: false

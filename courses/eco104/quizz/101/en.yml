@@ -1,0 +1,12 @@
+question: "How can a user buy bitcoin without moving funds through a bank, thanks to stablecoins?"
+answer: "Buy USDt on an exchange, then use it to purchase bitcoin directly"
+wrong_answers:
+  - "Ask Tether to mine bitcoin on their behalf"
+  - "Convert XAUt into bitcoin at a gold dealer"
+  - "Send a wire transfer through the SWIFT network"
+explanation: >-
+  Before stablecoins, getting in and out of bitcoin meant finding a
+  counterparty or a Bitcoin-friendly bank. With USDt, a user can buy the
+  stablecoin on an exchange and use it to buy bitcoin, or sell bitcoin for
+  USDt, without returning to traditional banking rails.
+reviewed: false

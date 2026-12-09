@@ -1,0 +1,11 @@
+question: Why can Bitcoin offer diversification benefits in a portfolio despite its volatility?
+answer: It has a low correlation with traditional assets like bonds and equities
+wrong_answers:
+- Its price always rises when stocks fall
+- It pays a fixed yield like a bond
+- Its price is guaranteed by ETF issuers
+explanation: >-
+  Bitcoin's low correlation with traditional assets such as bonds and equities
+  means it does not move in step with them. This brings diversification
+  benefits even though Bitcoin itself is volatile.
+reviewed: false

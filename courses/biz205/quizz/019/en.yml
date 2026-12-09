@@ -1,0 +1,12 @@
+question: What limited Hal Finney's reusable proof-of-work (RPoW) system, and how did Bitcoin overcome it?
+answer: It relied on a central server, which Bitcoin replaced with a ledger that all participants verify
+wrong_answers:
+- It had no way to transfer tokens, which Bitcoin solved with digital signatures
+- It used too much energy, which Bitcoin solved by removing proof-of-work
+- It was closed source, which Bitcoin solved by publishing its code
+explanation: >-
+  RPoW allowed proof-of-work tokens to be passed from person to person like
+  cash, but a central server verified the transactions. Bitcoin combined the
+  idea of reusable proof-of-work with a decentralized ledger, the blockchain,
+  in which every participant verifies transactions independently.
+reviewed: false

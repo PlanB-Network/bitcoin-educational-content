@@ -1,0 +1,11 @@
+question: "Why are the actions of a Strong Federation member split between two distinct roles?"
+answer: "To enhance security and limit the damage an attacker can cause"
+wrong_answers:
+  - "To double the number of blocks produced per minute"
+  - "To let each member earn two block rewards"
+  - "To allow Bitcoin miners to join the federation"
+explanation: >-
+  Separating block signing from peg management means that compromising one
+  role does not give control over everything. This split is designed to
+  enhance security and limit the damage an attacker can cause.
+reviewed: false

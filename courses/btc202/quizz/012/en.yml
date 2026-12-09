@@ -5,5 +5,5 @@ wrong_answers:
   - Creating Bitcoin addresses for users
   - Storing private keys for wallets
 explanation: |
-  A miner selects transactions from mempool and builds a candidate block, which miner attempts to validate by proof of work.
+  A miner selects transactions from the mempool and builds a candidate block, which it attempts to validate by proof of work.
 reviewed: true

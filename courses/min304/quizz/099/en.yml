@@ -1,0 +1,11 @@
+question: "What is the difference between PPS and FPPS reward systems?"
+answer: "FPPS also shares the transaction fees included in the block, not just the coinbase reward"
+wrong_answers:
+  - "PPS pays only when the pool finds a block, FPPS pays every hour"
+  - "PPS pays in Lightning, FPPS pays only on-chain"
+  - "FPPS rewards uptime, PPS rewards only the largest miners"
+explanation: >-
+  With PPS (pay-per-share), the miner receives a reward for each valid share.
+  FPPS (Full Pay Per Share) is a variant that divides not only the coinbase
+  reward but also the transaction fees included in the block.
+reviewed: false

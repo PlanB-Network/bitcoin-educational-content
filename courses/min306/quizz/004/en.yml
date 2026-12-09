@@ -1,0 +1,12 @@
+question: "Why does Skot's goal of one million one-terahash miners matter for Bitcoin?"
+answer: "It would spread an exahash of hash rate across home miners, reducing centralization risk"
+wrong_answers:
+  - "It would let one company control enough hash rate to secure the network"
+  - "It would replace the need for mining pools with a single global pool"
+  - "It would raise the block reward paid to small miners"
+explanation: >-
+  One million miners of one terahash each would add an exahash of distributed
+  mining power. Spreading hash rate across countless home miners makes the
+  network more resilient against pressure on large pools and industrial
+  operations, which could face government pressure or regulatory capture.
+reviewed: false

@@ -1,0 +1,11 @@
+question: Which keyword do you use to raise an error manually?
+answer: '`throw`'
+wrong_answers:
+- '`catch`'
+- '`finally`'
+- '`return`'
+explanation: >-
+  `throw new Error("message")` raises an error on purpose and immediately
+  stops the program unless it is caught. It is useful to enforce rules, like
+  refusing to divide by zero.
+reviewed: false

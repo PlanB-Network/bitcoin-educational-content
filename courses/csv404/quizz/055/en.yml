@@ -1,0 +1,11 @@
+question: "Which two parameters does the tapcli assets burn command require?"
+answer: "The asset ID and the amount to burn"
+wrong_answers:
+  - "The asset name and the receiver's address"
+  - "The group key and the universe address"
+  - "The transaction ID and the fee rate"
+explanation: >-
+  The burn command follows the pattern tapcli assets burn [asset-id] [amount].
+  The asset ID targets the right asset and the amount sets the exact quantity
+  to destroy.
+reviewed: false

@@ -1,0 +1,11 @@
+question: Why does the course advise keeping a local backup of your videos on a hard drive?
+answer: In case Bitcoin is ever banned or censored
+wrong_answers:
+- Because YouTube deletes videos after one year
+- Because local files load faster during meetups
+- Because platforms require a backup before upload
+explanation: >-
+  If Bitcoin is ever banned or censored, videos on centralized platforms could
+  disappear. Keeping a local backup on a hard drive ensures your content
+  survives.
+reviewed: false

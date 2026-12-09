@@ -1,0 +1,11 @@
+question: "Why must SSH keys be set up correctly before running the server preparation script?"
+answer: "The script disables password authentication, so without keys you could be locked out"
+wrong_answers:
+  - "The script uses the SSH key to sign the Bitcoin Core binaries"
+  - "The script sends the SSH key to the universe federation"
+  - "The script derives the wallet seed from the SSH key"
+explanation: >-
+  The preparation script disables root login and password authentication and
+  relies on SSH key-based access. It asks for the public keys of the new user,
+  one per line, so a missing or wrong key would cut off access to the server.
+reviewed: false

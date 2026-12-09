@@ -1,0 +1,11 @@
+question: A function receives a number argument and adds 1 to it. What happens to the original variable passed in?
+answer: It does not change, because the function only received a copy
+wrong_answers:
+- It increases by 1
+- It becomes `undefined`
+- It becomes a reference to the function
+explanation: >-
+  Primitives are copied when passed to a function, so the function cannot
+  change the original. In the `plusOne` example, `number` is still 5 after the
+  call.
+reviewed: false

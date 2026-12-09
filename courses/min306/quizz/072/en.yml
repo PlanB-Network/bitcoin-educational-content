@@ -1,0 +1,11 @@
+question: "When flashing a Bitaxe version 205 or above, what is needed besides the USB cable?"
+answer: "Its regular external power supply"
+wrong_answers:
+  - "A second USB cable to the fan header"
+  - "A Wi-Fi connection to the pool"
+  - "Nothing, USB power is enough"
+explanation: >-
+  Versions 204 and below can be flashed on USB power alone. From version 205,
+  devices cannot draw enough power through USB, so their standard power supply
+  must be connected or the installation can fail.
+reviewed: false

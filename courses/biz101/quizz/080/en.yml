@@ -1,0 +1,12 @@
+question: "A business owner bought bitcoin three times for a total cost of €10,000 and sells half of it. What method is used in the example to compute the cost of the bitcoin sold?"
+answer: "The weighted average price of all the bitcoin purchased"
+wrong_answers:
+  - "The price paid for the first bitcoin purchased"
+  - "The price paid for the most recent bitcoin purchased"
+  - "The market price of bitcoin on the day of the sale"
+explanation: >-
+  The example uses a weighted average cost basis: the total cost of €10,000
+  divided by the 0.3867 BTC held gives €25,850 per bitcoin. The 0.19335 BTC
+  sold therefore has a cost of about €4,999, which is deducted from the €7,734
+  of sale proceeds to give a realized gain of €2,735.
+reviewed: false

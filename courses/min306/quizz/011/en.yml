@@ -1,0 +1,12 @@
+question: "Which repository holds all the code of the Bitaxe firmware?"
+answer: "ESP-Miner"
+wrong_answers:
+  - "AxeOS-Hardware"
+  - "Bitaxe-Flasher"
+  - "Public-Pool"
+explanation: >-
+  The ESP-Miner repository on GitHub contains every line of code written for
+  the Bitaxe firmware. Its documentation covers hardware requirements,
+  configuration options and recommended values, for both binary users and
+  developers building from source.
+reviewed: false

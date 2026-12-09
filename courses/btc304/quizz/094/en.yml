@@ -1,0 +1,11 @@
+question: In which order does the checklist before a meetup go?
+answer: Confirm the venue, announce, remind, then update the venue
+wrong_answers:
+- Announce, confirm the venue, update the venue, then remind
+- Remind, announce, confirm the venue, then update the venue
+- Update the venue, announce, confirm the venue, then remind
+explanation: >-
+  The course's checklist starts with confirming and reserving the venue. Then
+  you announce the event 7 to 10 days before, remind your audience 2 to 3 days
+  before, and finally give the venue the final number the day before.
+reviewed: false

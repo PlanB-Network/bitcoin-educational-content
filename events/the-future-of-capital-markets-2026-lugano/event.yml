@@ -1,0 +1,24 @@
+id: 43704efd-a2c6-4dd0-af23-e768ede8749c
+start_date: 2026-10-22 07:00:00
+end_date: 2026-10-22 17:00:00
+timezone: Europe/Zurich
+address_city_country: Lugano, Switzerland
+address_line_2: Lugano Arte e Cultura, Piazza Bernardino Luini 6
+address_line_3: 
+name: The Future Of Capital Markets 2026 Lugano
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  A one-day summit hosted by Bitfinex Securities and Blockstream Capital Partners on regulated, Bitcoin-native capital markets. Regulators, issuers and investors discuss institutional adoption, tokenised securities and Bitcoin treasury companies. It takes place the day before Lugano's Plan B Forum.
+language:
+  - en
+links:
+  website: https://thefutureofcapitalmarkets.com/
+  replay_url: 
+  live_url: 
+tags:
+  - finance
+  - regulation
+  - investment

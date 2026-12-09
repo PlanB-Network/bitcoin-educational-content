@@ -1,0 +1,24 @@
+id: 8578f8b4-2685-4d52-b2c0-3308f141d460
+start_date: 2027-04-23 08:00:00
+end_date: 2027-04-25 15:00:00
+timezone: Europe/Zurich
+address_city_country: Kreuzlingen, Switzerland
+address_line_2: Sport- und Kulturzentrum Dreispitz, Pestalozzistrasse 17
+address_line_3: 
+name: Swiss Bitcoin Conference 2027
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  The Swiss Bitcoin Conference is a Bitcoin-only education event on Lake Constance for the German-speaking region. The 5th edition offers talks, panels, workshops and an exhibition, and is a fiat-free zone. All talks and panels are held in German.
+language:
+  - de
+links:
+  website: https://swiss-bitcoin-conference.com/
+  replay_url: 
+  live_url: 
+tags:
+  - guides
+  - adoption
+  - self-sovereignty

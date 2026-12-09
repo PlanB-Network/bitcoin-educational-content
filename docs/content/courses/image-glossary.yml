@@ -1,0 +1,29 @@
+# Image glossary, read by the image renderer and its gate (see image-sources.md).
+# A course can add its own terms in courses/<id>/assets/src/glossary.yml (same shape).
+
+# keep: never translated and never broken across two lines. If the English string holds the term,
+# every language must hold it exactly as written (case included).
+keep:
+  - "Bitcoin seed"      # BIP32 HMAC key, lower-case s
+  - "HMAC-SHA512"
+  - "HMAC-SHA256"
+  - "SHA-256"
+  - "SHA-512"
+  - "RIPEMD-160"
+  - "secp256k1"
+  - "BIP32"
+  - "BIP39"
+  - "BIP44"
+  - "P2PKH"
+  - "P2WPKH"
+  - "P2TR"
+  - "xpub"
+  - "zpub"
+
+# nobreak: may be translated, but never broken across two lines. "*" applies to every language.
+nobreak:
+  "*":
+    - "Bitcoin"
+    - "Lightning Network"
+  th:
+    - "บิตคอยน์"

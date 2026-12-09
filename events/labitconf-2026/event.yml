@@ -1,0 +1,24 @@
+id: f66a0942-a9b5-44db-a35c-cec9ebc98d04
+start_date: 2026-10-30 03:00:00
+end_date: 2026-11-01 02:00:00
+timezone: America/Argentina/Buenos_Aires
+address_city_country: Buenos Aires, Argentina
+address_line_2: Costa Salguero
+address_line_3: 
+name: LABITCONF 2026
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  LABITCONF is a Latin American conference on Bitcoin, blockchain and AI that has run since 2013. The 2026 edition runs two days at Costa Salguero with talks across six stages, an exhibitor area and a Halloween-themed party on 31 October. Tickets include general and business tiers.
+language:
+  - es
+links:
+  website: https://www.labitconf.com/
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - business
+  - innovation

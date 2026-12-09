@@ -1,0 +1,24 @@
+id: 80e2b66f-6abe-4377-8061-92591d4cb9f5
+start_date: 2026-11-05 01:00:00
+end_date: 2026-11-06 14:00:00
+timezone: Asia/Seoul
+address_city_country: Seoul, South Korea
+address_line_2: Community House Masil
+address_line_3: 
+name: bitcoin++ Seoul, privacy edition
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  bitcoin++ Seoul is the first Korean edition of the technical bitcoin++ conference series, focused on privacy when transacting with bitcoin. It has two stages over two days with 29 accepted speakers, plus a hackathon. Doors open at 10:00 on day one.
+language:
+  - en
+links:
+  website: https://btcpp.dev/conf/seoul
+  replay_url: 
+  live_url: 
+tags:
+  - privacy
+  - development
+  - protocols

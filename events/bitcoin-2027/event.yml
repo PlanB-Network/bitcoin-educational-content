@@ -1,0 +1,24 @@
+id: d481647d-a988-4570-a7b8-b2b08ca882f3
+start_date: 2027-07-15 05:00:00
+end_date: 2027-07-18 04:00:00
+timezone: America/Chicago
+address_city_country: Nashville, USA
+address_line_2: Music City Center
+address_line_3: 
+name: Bitcoin 2027
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  Bitcoin 2027 is the annual Bitcoin Conference, returning to Nashville for three days of keynotes, builders, founders and policy talks. It is run by BTC Inc. and held at the Music City Center. A Pro Day on July 15 is included with the three-day pass.
+language:
+  - en
+links:
+  website: https://conference.b.tc
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - business
+  - regulation

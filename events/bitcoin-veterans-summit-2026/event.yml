@@ -1,0 +1,24 @@
+id: 33a83e18-33e3-43e8-abd1-c7118aea1f8e
+start_date: 2026-11-09 14:00:00
+end_date: 2026-11-11 05:00:00
+timezone: America/Chicago
+address_city_country: Nashville, USA
+address_line_2: "Bitcoin Park, 1910 21st Ave S (Day 2: 7 Echo Training Grounds, Dover TN)"
+address_line_3: 
+name: Bitcoin Veterans Summit 2026
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  The third annual Bitcoin Veterans Summit brings veterans and civilians together for Bitcoin panels and workshops on security, privacy, mining and the future of money. Day 1 is the conference at Bitcoin Park in Nashville; Day 2 is the BV Range Games in Dover, Tennessee. No military background is required to attend.
+language:
+  - en
+links:
+  website: https://bitcoinveterans.org/summit2026/
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - personal-security
+  - self-sovereignty

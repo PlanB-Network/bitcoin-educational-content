@@ -1,0 +1,24 @@
+id: 5703170e-5aea-4127-bc90-6c45c2d535fd
+start_date: 2026-11-19 15:00:00
+end_date: 2026-11-21 00:00:00
+timezone: America/El_Salvador
+address_city_country: El Zonte, El Salvador
+address_line_2: Bitcoin Beach
+address_line_3: 
+name: Global Bitcoin Circular Economies Summit 2026
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  A summit of community leaders, merchants, educators and builders running Bitcoin circular economies across Latin America, Africa and Asia. It is hosted in El Zonte, where the first Bitcoin circular economy began, by Bitcoin Beach and the Federation of Bitcoin Circular Economies. This year it opens to the public for the first time.
+language:
+  - en
+links:
+  website: https://www.bitcoinbeach.com/
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - use-case
+  - case-studies

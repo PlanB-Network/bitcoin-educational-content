@@ -1,0 +1,24 @@
+id: 577d42b0-489f-41e5-a2f3-6aeb6f545c22
+start_date: 2027-03-22 05:00:00
+end_date: 2027-03-25 04:00:00
+timezone: America/Chicago
+address_city_country: Irving, USA
+address_line_2: Irving Convention Center (Dallas area)
+address_line_3: 
+name: Mining Disrupt 2027
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  Mining Disrupt is a Bitcoin mining expo, held jointly with Intelligence Disrupt to connect Bitcoin mining, AI infrastructure and HPC. The 2027 edition is at the Irving Convention Center near Dallas. It includes an expo floor, talks and sponsor booths.
+language:
+  - en
+links:
+  website: https://miningdisrupt.com/
+  replay_url: 
+  live_url: 
+tags:
+  - mining
+  - business
+  - innovation

@@ -1,0 +1,24 @@
+id: 37271629-f3c3-4c02-8912-19c9ef9d7637
+start_date: 2027-05-27 22:00:00
+end_date: 2027-05-29 21:00:00
+timezone: Europe/Amsterdam
+address_city_country: Arnhem, Netherlands
+address_line_2: 
+address_line_3: 
+name: Adopting Bitcoin Arnhem 2027
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  Adopting Bitcoin Arnhem is part of the Adopting Bitcoin series on using bitcoin as money, held in the Netherlands' longest-running local bitcoin economy. It brings Bitcoiners and the Bitcoin-curious together to learn and drive real-world adoption. The edition is held once every three years.
+language:
+  - en
+links:
+  website: https://nl27.adoptingbitcoin.org/
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - use-case
+  - case-studies

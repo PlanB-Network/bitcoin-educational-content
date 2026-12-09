@@ -1,0 +1,24 @@
+id: 6d2d75da-e8ef-467c-8ed0-cc86faf6ccbe
+start_date: 2026-10-16 08:30:00
+end_date: 2026-10-18 10:00:00
+timezone: Australia/Perth
+address_city_country: Busselton, Australia
+address_line_2: Shelter Brewery, 11 Foreshore Parade
+address_line_3: 
+name: Busselton Bitcoin WA 2026
+type: meetup
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  A weekend of Bitcoin talks, workshops, education and socialising in Western Australia, organised by the Bitcoin Perth community. It opens on Friday with a jetty walk and a welcome dinner, followed by two days of sessions including beginner talks at Shelter Brewery. The event is free and not ticketed.
+language:
+  - en
+links:
+  website: https://www.meetup.com/bitcoin-perth/events/312122343/
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - guides
+  - use-case

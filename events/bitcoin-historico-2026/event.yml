@@ -1,0 +1,25 @@
+id: 119f64e8-09b6-49d7-aa1a-e79fa6d2b391
+start_date: 2026-11-11 06:00:00
+end_date: 2026-11-13 05:00:00
+timezone: America/El_Salvador
+address_city_country: San Salvador, El Salvador
+address_line_2: Centro Histórico (National Palace, National Theater, BINAES, Plaza Gerardo Barrios)
+address_line_3: 
+name: Bitcoin Histórico 2026
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  Bitcoin Histórico is a two-day conference organised by El Salvador's National Bitcoin Office and CUBO+, held in San Salvador's historic centre. Keynotes are live-streamed to giant screens on Plaza Gerardo Barrios, with talks, workshops and immersive activities at several landmarks. The main language is English, with Spanish translation for key sessions.
+language:
+  - en
+  - es
+links:
+  website: https://bitcoinhistorico.com
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - regulation
+  - use-case

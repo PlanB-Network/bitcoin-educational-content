@@ -1,0 +1,24 @@
+id: 10ff1c99-eb4d-437b-8472-46a146cc6bd8
+start_date: 2026-11-19 00:00:00
+end_date: 2026-11-22 23:00:00
+timezone: Europe/London
+address_city_country: Manchester, United Kingdom
+address_line_2: The Pendulum Hotel
+address_line_3: 
+name: Bitfest 2026
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  Bitfest is a four-day Bitcoin festival in Manchester combining talks, workshops, an expo, art, cinema, gaming, live music, Nostr and freedom technology. Its main venue is the Pendulum Hotel, with events at nearby venues. It follows an inaugural 2025 edition.
+language:
+  - en
+links:
+  website: https://bitfest.uk/
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - self-sovereignty
+  - user-friendly

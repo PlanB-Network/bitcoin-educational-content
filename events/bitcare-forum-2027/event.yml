@@ -1,0 +1,24 @@
+id: 9512bb70-a607-474a-bdcc-cbbfba0651b3
+start_date: 2027-05-14 22:00:00
+end_date: 2027-05-15 21:00:00
+timezone: Europe/Rome
+address_city_country: Brescia, Italy
+address_line_2: 
+address_line_3: 
+name: Bitcare Forum 2027
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  Bitcare Forum is an Italian-language live show about Bitcoin, held in Brescia. The 2027 edition takes place on 15 May 2027. The site lists speakers from the Italian and international Bitcoin community.
+language:
+  - it
+links:
+  website: https://bitcareforum.it/
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - easy-explain
+  - guides

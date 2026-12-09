@@ -1,0 +1,25 @@
+id: ac409e43-3700-4b70-9534-778750125407
+start_date: 2026-10-30 22:00:00
+end_date: 2026-11-01 21:00:00
+timezone: Europe/Sofia
+address_city_country: Sofia, Bulgaria
+address_line_2: Inter Expo Center
+address_line_3: 
+name: BTC Balkans 2026
+type: conference
+book_online: false
+book_in_person: false
+price_dollars: 0
+description: |
+  A community-run Bitcoin conference in the Balkans with talks, panels and practical workshops for developers, educators and beginners. The two days cover Bitcoin as technology, money, self-custody and business. It is held at the Inter Expo Center in Sofia.
+language:
+  - en
+  - bg
+links:
+  website: https://www.btcbalkans.com/
+  replay_url: 
+  live_url: 
+tags:
+  - adoption
+  - self-sovereignty
+  - guides

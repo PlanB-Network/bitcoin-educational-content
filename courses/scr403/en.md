@@ -24,16 +24,20 @@ The course follows Dr. O'Connor's articles through the three fundamental ways of
 
 <chapterId>cdcc40b6-c985-45b4-9bee-6f931e984476</chapterId>
 
-Welcome to SCR403 — Delving Into Simplicity!
+### Welcome
+
+Welcome to SCR403: Delving Into Simplicity!
 
 This course is based on the **"Delving Simplicity"** article series written by [Dr. Russell O'Connor](https://r6.ca/), an Infrastructure Tech Developer at [Blockstream](https://blockstream.com/) and the creator of Simplicity. The original articles were published on the [Delving Bitcoin](https://delvingbitcoin.org/u/roconnor-blockstream/summary) forum and form the primary source material for this course. We are grateful for his pioneering work, which made this educational content possible.
 
 ### What you will learn
 
-This course explores the design philosophy and mathematical foundations behind Simplicity, the next-generation scripting language activated on the [Liquid Network](https://blockstream.com/press-releases/2025-07-31-blockstream-launches-simplicity/) in July 2025. It follows the complete five-part article series and is structured in two main content sections:
-
-1. **Foundations of Simplicity** — Why blockchain computation demands a fundamentally different language, the three ways to combine operations (sequential, parallel, conditional), and the nine core combinators that form a mathematically complete language
-2. **From Data Types to Programs** — Building boolean logic, arithmetic, and SHA-256 from first principles; understanding the Failure and Reader side effects that enable blockchain interaction; and learning how programs are committed to Taproot addresses via Commitment Merkle Roots and redeemed with witness data
+- **Understand why blockchain computation needs a fundamentally different language**, and why Simplicity deliberately has no loops, no recursion, and no dynamic memory.
+- **Combine computations in the three fundamental ways**: sequential, parallel, and conditional.
+- **Master the nine core combinators** and see why they form a mathematically complete language.
+- **Build data types from first principles**, from boolean logic and arithmetic up to SHA-256.
+- **Understand the Failure and Reader side effects** that let a Simplicity program interact with the blockchain.
+- **Follow how a program is committed to a Taproot address** through its Commitment Merkle Root, and how it is redeemed with witness data.
 
 ### Prerequisites
 
@@ -45,11 +49,22 @@ This is an **expert-level** course (approximately 10 hours). You should be comfo
 ### Key resources
 
 - **Original articles**: ["Delving Simplicity"](https://delvingbitcoin.org/u/roconnor-blockstream/summary) by Dr. Russell O'Connor on Delving Bitcoin
-- **Simplicity repository**: [BlockstreamResearch/simplicity](https://github.com/BlockstreamResearch/simplicity) — source code and Rocq formal proofs
-- **Official website**: [simplicity-lang.org](https://simplicity-lang.org/) — documentation and SimplicityHL reference
-- **Blockstream blog**: [Simplicity on GitHub](https://blog.blockstream.com/en-simplicity-github/) — technical overview
+- **Simplicity repository**: [BlockstreamResearch/simplicity](https://github.com/BlockstreamResearch/simplicity): source code and Rocq formal proofs
+- **Official website**: [simplicity-lang.org](https://simplicity-lang.org/): documentation and SimplicityHL reference
+- **Blockstream blog**: [Simplicity on GitHub](https://blog.blockstream.com/en-simplicity-github/): technical overview
+
+### Curriculum
+
+This course explores the design philosophy and mathematical foundations behind Simplicity, the next-generation scripting language activated on the [Liquid Network](https://blockstream.com/press-releases/2025-07-31-blockstream-launches-simplicity/) in July 2025. It follows the complete five-part article series and is structured in two main content sections:
+
+1. **Foundations of Simplicity**: Why blockchain computation demands a fundamentally different language, the three ways to combine operations (sequential, parallel, conditional), and the nine core combinators that form a mathematically complete language
+2. **From Data Types to Programs**: Building boolean logic, arithmetic, and SHA-256 from first principles; understanding the Failure and Reader side effects that enable blockchain interaction; and learning how programs are committed to Taproot addresses via Commitment Merkle Roots and redeemed with witness data
 
 Ready to dive into one of the most elegant pieces of Bitcoin engineering? Let's go!
+
+### About the course author
+
+**[Dr. Russell O'Connor](https://planb.academy/professors/russell-oconnor)** is an Infrastructure Tech Developer at Blockstream and the creator of Simplicity. He holds a Ph.D. in Science from Radboud University Nijmegen and a bachelor's degree in Pure Mathematics and Computer Science from the University of Waterloo. His work at Blockstream Research has contributed to landmark Bitcoin innovations, including Taproot. This course follows his "Delving Simplicity" article series.
 
 ## What is Simplicity?
 
@@ -72,11 +87,11 @@ From just these primitives, you can build any computation you need for transacti
 
 Simplicity is already powering real applications on the Liquid Network. The most notable is the [Simplicity DEX](https://docs.simplicity-lang.org/use-cases/simplicity-dex/), an oracle-free options marketplace where users trade call options on L-BTC using USDt as collateral (the underlying contract also supports puts). Other live Simplicity projects include [Swaption](https://swaption.io/) by SideSwap (options) and the open-source [Deadcat](https://github.com/Resolvr-io/deadcat) by Resolvr (prediction markets). Beyond DeFi, Simplicity enables advanced spending conditions such as vaults, covenants, and complex multisig schemes that would be impossible or unsafe in Bitcoin Script.
 
-### What this course is — and isn't
+### What this course is, and isn't
 
 This is **not** a hands-on coding tutorial. You won't write Simplicity programs here. If you're looking for that, check out:
-- [simplicity-lang.org](https://simplicity-lang.org/) — official documentation and the SimplicityHL high-level language
-- The [Simplicity GitHub repository](https://github.com/BlockstreamResearch/simplicity) — reference implementation, examples, and Rocq proofs
+- [simplicity-lang.org](https://simplicity-lang.org/): official documentation and the SimplicityHL high-level language
+- The [Simplicity GitHub repository](https://github.com/BlockstreamResearch/simplicity): reference implementation, examples, and Rocq proofs
 - The [Blockstream blog post](https://blog.blockstream.com/en-simplicity-github/) on getting started
 
 What this course **is** about: the **philosophical and technical choices** behind Simplicity's design. Why was this language created this way? Why only nine combinators? Why no recursion? Why does it matter that the type system connects to Gentzen's sequent calculus?
@@ -203,7 +218,7 @@ Product types `A × B` contain value pairs written as `⟨a, b⟩` or `(a, b)`. 
 
 ### Core Simplicity Expressions
 
-Operations are denoted as `f : A ⊢ B`, meaning input type `A` and output type `B`. Simplicity is "first-order" — it lacks function types.
+Operations are denoted as `f : A ⊢ B`, meaning input type `A` and output type `B`. Simplicity is "first-order": it lacks function types.
 
 ### Two Basic Operations
 
@@ -252,7 +267,7 @@ case f g : (A + B) × C ⊢ D
 ⟦case f g⟧⟨σᴿ(b), c⟩ = ⟦g⟧⟨b, c⟩
 ```
 
-Why does conditional composition take this shape — a sum paired with a shared environment `C` — rather than a simpler `copair f g : A + B ⊢ C` that merely picks a branch? Because a bare `copair` cannot express **distribution**: the function `dist : (A + B) × C ⊢ A × C + B × C` that pushes a shared input into whichever branch is taken. By building the environment `C` directly into `case`, Simplicity obtains conditional composition *and* distribution from a single combinator — one of the key design decisions that keeps the core language down to nine combinators.
+Why does conditional composition take this shape (a sum paired with a shared environment `C`) rather than a simpler `copair f g : A + B ⊢ C` that merely picks a branch? Because a bare `copair` cannot express **distribution**: the function `dist : (A + B) × C ⊢ A × C + B × C` that pushes a shared input into whichever branch is taken. By building the environment `C` directly into `case`, Simplicity obtains conditional composition *and* distribution from a single combinator, one of the key design decisions that keeps the core language down to nine combinators.
 
 ### Four More Combinators
 
@@ -310,7 +325,7 @@ In total, Simplicity has exactly nine core combinators:
 
 ### Simplicity and the Sequent Calculus
 
-Simplicity's design derives from the conjunctive-disjunctive fragment of Gentzen's sequent calculus. More precisely, it is a variant of the *functional interpretation* of the sequent calculus, which is itself analogous to the Curry-Howard correspondence between natural deduction and the lambda calculus. The combinator rules exhibit "smaller types in premises than conclusions," enabling the Bit Machine — Simplicity's abstract stack machine interpreter — to minimize data copying during execution.
+Simplicity's design derives from the conjunctive-disjunctive fragment of Gentzen's sequent calculus. More precisely, it is a variant of the *functional interpretation* of the sequent calculus, which is itself analogous to the Curry-Howard correspondence between natural deduction and the lambda calculus. The combinator rules exhibit "smaller types in premises than conclusions," enabling the Bit Machine (Simplicity's abstract stack machine interpreter) to minimize data copying during execution.
 
 ### Values are not Expressions
 
@@ -318,7 +333,7 @@ Simplicity expressions denote operations, not values. The notation `scribe b : A
 
 ### Simplicity's Completeness Theorem
 
-With all nine combinators in hand, how do we know we aren't missing something — that these nine really are enough? The Simplicity Completeness theorem answers this: for any function between (finite) Simplicity types, some Simplicity expression denotes it. The proof is constructive — it shows how to build the expression:
+With all nine combinators in hand, how do we know we aren't missing something, and that these nine really are enough? The Simplicity Completeness theorem answers this: for any function between (finite) Simplicity types, some Simplicity expression denotes it. The proof is constructive: it shows how to build the expression:
 
 1. **Decompose the input**: Using nested `case` expressions, fully decompose any input of any type into its constituent bits
 2. **Build a lookup table**: For each possible input, use `scribe` to produce the corresponding output
@@ -340,7 +355,7 @@ Simplicity's core language includes a type system and combinators enabling any f
 
 <chapterId>9981ae62-ae50-4770-adf2-b253d1e08de3</chapterId>
 
-In the previous chapters, we showed how Simplicity's core set of combinators are enough to implement any finite pure computation. This chapter shows how to build practical data structures and computations from these primitives — the same way computers are built from logic gates.
+In the previous chapters, we showed how Simplicity's core set of combinators are enough to implement any finite pure computation. This chapter shows how to build practical data structures and computations from these primitives, the same way computers are built from logic gates.
 
 ### Boolean Logic
 
@@ -486,7 +501,7 @@ full-adder-n ≔ zip-accum-right-n full-adder : (𝟚ⁿ × 𝟚ⁿ) × 𝟚 ⊢
 
 #### SHA-256
 
-By recursively defining arithmetic operations on multi-bit words — subtraction, multiplication, division — and bit-wise logical operations such as logical AND, OR, XOR, and repeatedly combining these, even SHA-256's block compression function can be built:
+By recursively defining arithmetic operations on multi-bit words (subtraction, multiplication, division) and bit-wise logical operations such as logical AND, OR, XOR, and repeatedly combining these, even SHA-256's block compression function can be built:
 
 ```
 sha256-hash-block ≔ … : 𝟚²⁵⁶ × 𝟚⁵¹² ⊢ 𝟚²⁵⁶
@@ -553,7 +568,7 @@ Raw Simplicity becomes difficult to follow beyond certain complexity levels. End
 
 ### Conclusion
 
-This chapter showed how to build logical operations from bits. From these, bit-level arithmetic emerged, enabling reasoning about execution. Vector types were developed, demonstrating iteration over multi-bit words for arithmetic definition. Continuing, cryptographic operations like SHA-256 and Schnorr signature validation can be defined using Simplicity combinators alone — all actually defined using Simplicity.
+This chapter showed how to build logical operations from bits. From these, bit-level arithmetic emerged, enabling reasoning about execution. Vector types were developed, demonstrating iteration over multi-bit words for arithmetic definition. Continuing, cryptographic operations like SHA-256 and Schnorr signature validation can be defined using Simplicity combinators alone: all actually defined using Simplicity.
 
 This chapter isn't a comprehensive guide to all possible data types and operations buildable in Simplicity, but illustrates achieving practical functionality within Simplicity's constraints. Despite finitely bounded types, useful vectors, buffer types, and operations iterating over these structures can be defined.
 
@@ -694,7 +709,7 @@ A Simplicity program is defined as a Simplicity expression of type `𝟙 ⊢ �
 
 ### Commitment Merkle Root
 
-Rather than storing complete programs on-chain, Bitcoin employs commitments — a practice extending from Pay-to-Script-Hash (P2SH). Simplicity uses a Commitment Merkle Root (CMR).
+Rather than storing complete programs on-chain, Bitcoin employs commitments, a practice extending from Pay-to-Script-Hash (P2SH). Simplicity uses a Commitment Merkle Root (CMR).
 
 Each combinator receives a SHA-256 tag derived from the pattern: `Simplicity␟Commitment␟[identifier]`, where `␟` represents ASCII code 31 (the unit separator).
 
@@ -728,7 +743,7 @@ A Simplicity expression is then recursively hashed into a 256-bit CMR by computi
 
 Binary combinators (`comp`, `pair`, `case`) concatenate the CMRs of both children; unary combinators (`take`, `drop`, `injl`, `injr`) concatenate their single child's CMR after 32 bytes of `0x00` padding; and the nullary leaves (`iden`, `unit`) hash their tag alone. Two conventions keep this cheap to compute: SHA-256 midstates are used so that **each expression requires at most one call to the SHA-256 compression function** (assuming the midstate up to the constant tags is precomputed), and the one-argument constructors prefix their argument with 32 bytes of `0x00` padding, which allows for a little extra precomputation for implementations that want it.
 
-For the `unit` combinator — a nullary constructor with no argument sub-expressions — this rule specialises to `#ᶜ(unit) = SHA-256-midstate(tag_unit ∥ tag_unit)`, where `tag_unit = SHA-256(Simplicity␟Commitment␟unit)` (the tag is fed in twice). The resulting CMR for the trivial `unit` program is:
+For the `unit` combinator (a nullary constructor with no argument sub-expressions), this rule specialises to `#ᶜ(unit) = SHA-256-midstate(tag_unit ∥ tag_unit)`, where `tag_unit = SHA-256(Simplicity␟Commitment␟unit)` (the tag is fed in twice). The resulting CMR for the trivial `unit` program is:
 
 ```
 0xc40a10263f7436b4160acbef1c36fba4be4d95df181a968afeab5eac247adff7
@@ -745,7 +760,7 @@ Addresses employ BIP-0341's Taproot mechanism with CMRs committed under TapLeaf 
 3. Converting to bech32m format
 4. Adding appropriate checksums
 
-When no key-spend path is desired, the internal public key is set to a **NUMS** ("Nothing-Up-My-Sleeve") point: a curve point deliberately chosen so that nobody knows its discrete logarithm — in other words, a point with no corresponding private key. Because no one can ever produce a signature for it, the key-spend path is provably unusable, and the output can be spent *only* through the committed Simplicity script path. In a real application, this NUMS point should be randomized as recommended by BIP-0341, so that outputs with no key-spend path are indistinguishable from ordinary Taproot outputs (a privacy benefit).
+When no key-spend path is desired, the internal public key is set to a **NUMS** ("Nothing-Up-My-Sleeve") point: a curve point deliberately chosen so that nobody knows its discrete logarithm, in other words, a point with no corresponding private key. Because no one can ever produce a signature for it, the key-spend path is provably unusable, and the output can be spent *only* through the committed Simplicity script path. In a real application, this NUMS point should be randomized as recommended by BIP-0341, so that outputs with no key-spend path are indistinguishable from ordinary Taproot outputs (a privacy benefit).
 
 #### From Simplicity to Address
 
@@ -790,7 +805,7 @@ t = hash_TapTweak/elements(internal_pk ∥ 0x44cc38311ec7e5dfb7b573baf38449496ec
 tex1p9jcvyzkdwdqtf49kta4xpc5g35xkfcexwfsl8v70w2gwttelncyshxjk56
 ```
 
-That was a lot of work — but much of it is mandated by Taproot itself, not by Simplicity.
+That was a lot of work, but much of it is mandated by Taproot itself, not by Simplicity.
 
 ### Witness Expressions
 
@@ -802,9 +817,9 @@ A new combinator type addresses the absence of input to Simplicity programs: the
 witness w : A ⊢ B
 ```
 
-The witness expression's semantics is straightforward: it ignores its input and simply returns the value `w` (which may be of any Simplicity type), i.e. `⟦witness w⟧(a) = w`. This adds **no new expressiveness** — by the completeness theorem, Simplicity can already build any such constant function (recall the `scribe` macro from the previous chapters). The point of the `witness` combinator lies entirely in its **CMR**: the value `w` is **excluded** from the expression's CMR, so the address can be computed before `w` is known, and `w` is supplied at redemption time.
+The witness expression's semantics is straightforward: it ignores its input and simply returns the value `w` (which may be of any Simplicity type), i.e. `⟦witness w⟧(a) = w`. This adds **no new expressiveness**: by the completeness theorem, Simplicity can already build any such constant function (recall the `scribe` macro from the previous chapters). The point of the `witness` combinator lies entirely in its **CMR**: the value `w` is **excluded** from the expression's CMR, so the address can be computed before `w` is known, and `w` is supplied at redemption time.
 
-This design choice supports pruning — unexecuted conditional branches needn't be revealed on-chain, including their associated witness expressions. When a branch is pruned, the verifier only needs the CMR of the pruned subtree, not its actual content.
+This design choice supports pruning: unexecuted conditional branches needn't be revealed on-chain, including their associated witness expressions. When a branch is pruned, the verifier only needs the CMR of the pruned subtree, not its actual content.
 
 ### Witness Values
 

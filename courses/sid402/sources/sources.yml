@@ -1,0 +1,205 @@
+# sources.yml — sid402 · format: docs/course_sources.md
+
+# --- Liquid Architecture and Governance Model ---
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "Elements can synchronize a Bitcoin node up until the Taproot activation in November 2021"
+  affirmation: "Elements can sync the Bitcoin chain up to the Taproot activation in November 2021."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Cette phrase n'est ni dans le BIP 341 ni dans la documentation Elements/Liquid consultée. Elle ressemble à un commentaire de cours. Taproot s'est activé sur Bitcoin en novembre 2021. Liquid l'a activé à part, au bloc 1 663 200."
+  sources:
+    - titre: "BIP 341: Taproot: SegWit version 1 spending rules"
+      auteur: "Bitcoin Improvement Proposals"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki"
+      type: primaire
+    - titre: "Taproot activation (Wikipedia)"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Bitcoin_Core#Taproot"
+      type: secondaire
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "stem from Taproot being activated separately on Liquid, after Bitcoin"
+  affirmation: "Taproot was developed first in Liquid/Elements before Bitcoin."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Texte adouci (avant : « stem from Taproot being developed first in Liquid before being ported to Bitcoin »). Selon Blockstream (2021), Taproot a été repris de Bitcoin Core dans Elements et activé sur Liquid après Bitcoin. Aucune source trouvée. Selon Blockstream (2021), Taproot a au contraire été repris de Bitcoin Core dans Elements, et Liquid l'a activé après Bitcoin. L'affirmation contredit donc les sources primaires."
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "Approximately 80 percent of the Elements code comes directly from Bitcoin Core"
+  affirmation: "80-90% of Elements code comes from Bitcoin Core."
+  statut: corrigee
+  avant: "Approximately 80 to 90 percent of the Elements code"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. La documentation Liquid dit « roughly 80% » de recouvrement avec Bitcoin Core. La documentation officielle dit « environ 80 % » de code commun avec Bitcoin Core, pas « 80 à 90 % »."
+  sources:
+    - titre: "Elements vs Liquid"
+      auteur: "Liquid Network / Blockstream"
+      date: ""
+      url: "https://docs.liquid.net/docs/elements-vs-liquid"
+      reference: "Elements has historically maintained roughly 80% codebase overlap with Bitcoin Core, although the exact percentage varies by release."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "with Segwit having been tested within Elements before its Bitcoin deployment"
+  affirmation: "SegWit and Taproot were tested in Elements before deployment on Bitcoin."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Texte adouci (avant : « with both Segwit and Taproot being analyzed within Elements before their Bitcoin deployment »). Segwit existait dans Elements Alpha (2015) ; Taproot a été activé sur Liquid après Bitcoin. Aucune source primaire trouvée. Segwit existait bien dans Elements Alpha (2015) avant Bitcoin. Mais Taproot a été repris de Bitcoin Core et activé sur Liquid après Bitcoin."
+  sources:
+    - titre: "Elements Project"
+      auteur: "Elements Project / Blockstream"
+      url: "https://elementsproject.org/"
+      type: primaire
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "requiring 11 out of 15 signatures for block validity"
+  affirmation: "Liquid blocks need 11 of 15 functionary signatures, with a new block every minute."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : la FAQ décrit le 11 sur 15 pour les peg-ins et peg-outs ; la doc technique dit que les blocs sont signés par au moins deux tiers des signataires. La FAQ décrit un multisig 11 sur 15 pour les peg-ins et peg-outs, pas pour valider les blocs. La doc technique dit que les blocs doivent être signés par au moins deux tiers des signataires."
+  sources:
+    - titre: "How does the Liquid Federation's multisig work?"
+      auteur: "Blockstream"
+      date: ""
+      url: "https://help.blockstream.com/liquid-network/faqs/how-does-the-liquid-federations-multisig-work"
+      reference: "The Liquid Federation uses an 11-of-15 multisig wallet to process peg-ins and peg-outs"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "roughly ten times bigger than non-confidential transactions"
+  affirmation: "Confidential transactions were roughly ten times larger than non-confidential ones."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : même sens (billet Blockstream sur l'ELIP 200). Même sens, formulation différente. La source est un billet de blog Blockstream sur l'ELIP 200, pas elementsproject.org."
+  sources:
+    - titre: "Confidentiality Made Affordable: ELIP 200 Unlocks Up to 90% Lower Fees on Liquid"
+      auteur: "Blockstream"
+      date: ""
+      url: "https://blog.blockstream.com/confidentiality-made-affordable-elip-200-unlocks-up-to-90-lower-fees-on-liquid/"
+      reference: "Typically, CT are about ten times larger than regular, unblinded transactions in Elements."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "Recent protocol improvements through the Elements Improvement Proposal process have implemented discount CT"
+  affirmation: "Discount CT lets confidential transactions cost the same as non-confidential ones in Liquid fees."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : « discount CT » est bien l'ELIP 200. La réduction de frais sur les transactions confidentielles (« discount CT ») est bien l'ELIP 200. Mais la phrase citée est une reformulation, pas un texte de Blockstream."
+  sources:
+    - titre: "Confidentiality Made Affordable: ELIP 200 Unlocks Up to 90% Lower Fees on Liquid"
+      auteur: "Blockstream"
+      date: ""
+      url: "https://blog.blockstream.com/confidentiality-made-affordable-elip-200-unlocks-up-to-90-lower-fees-on-liquid/"
+      reference: "Under the new fee policy change in ELIP 200, CT weight and virtual size are discounted"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "after 102 blocks can claim the equivalent LBTC within Liquid"
+  affirmation: "Peg-ins require 102 confirmations."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : sens identique, formulation différente. Sens identique, formulation différente."
+  sources:
+    - titre: "What is a Liquid peg-in?"
+      auteur: "Blockstream"
+      date: ""
+      url: "https://help.blockstream.com/liquid-network/faqs/what-is-a-liquid-peg-in"
+      reference: "After 102 confirmations, the equal amount in LBTC can be claimed on the Liquid sidechain."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "The 102-block requirement is slightly above the 100 confirmations Bitcoin miners must wait before spending their mining rewards"
+  affirmation: "Bitcoin miners must wait 102 confirmations before spending mining rewards."
+  statut: corrigee
+  avant: "mirrors the same number of confirmations Bitcoin miners must wait"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Bitcoin Core : COINBASE_MATURITY = 100, pas 102. Le code de Bitcoin Core fixe la maturité des récompenses de minage à 100 blocs, pas 102. La phrase sur les 102 blocs n'est pas dans cette source."
+  sources:
+    - titre: "src/consensus/consensus.h"
+      auteur: "Bitcoin Core developers"
+      date: ""
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/consensus/consensus.h"
+      reference: "/** Coinbase transaction outputs can only be spent after this number of new blocks (network rule) */ inline constexpr int COINBASE_MATURITY = 100;"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "Federation members form a superset of the 15 functionaries"
+  affirmation: "The Liquid federation members are a superset of the 15 functionaries."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Introuvable sous cette forme. La doc technique de Liquid distingue bien les membres de la fédération et les 15 fonctionnaires. Mais elle n'emploie pas le mot « superset »."
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "the membership board deciding who can join, the oversight board handling internal controls and decision-making processes, and the technology board"
+  affirmation: "Liquid governance has three boards: membership, oversight, technology."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : les trois conseils (Membership, Oversight, Technology) existent ; le détail de leurs rôles est paraphrasé. Les trois conseils existent : Membership, Oversight et Technology Board, de 5 sièges chacun. La description citée paraphrase leurs rôles. L'extrait provient d'un résumé de recherche, la page n'a pas été lue en entier."
+  sources:
+    - titre: "Liquid Network Governance"
+      auteur: "Liquid Federation / Blockstream"
+      date: ""
+      url: "https://liquid.net/governance"
+      reference: "The Technology Board oversees the prioritization of new features and develops a technical roadmap for the network alongside Blockstream."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "Elements Improvement Proposal process, modeled after Bitcoin's BIP system"
+  affirmation: "Elements changes follow the Elements Improvement Proposal (EIP) process modeled after BIPs."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le dépôt des ELIP existe et suit le modèle des BIP. Mais la phrase exacte n'a pas été vérifiée dans le dépôt."
+  sources:
+    - titre: "Elements Improvement Proposals"
+      auteur: "Elements Project"
+      url: "https://github.com/ElementsProject/ELIPs"
+      type: primaire
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "though in over three million blocks this has never occurred"
+  affirmation: "Liquid has produced over three million blocks without a reorg."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source pour « over three million blocks ». En 2020, Blockstream écrivait que les clés de secours n'avaient jamais été utilisées, après un incident où un timelock avait expiré pendant 40 minutes."
+  sources:
+    - titre: "Liquid block explorer"
+      auteur: "Blockstream"
+      url: "https://liquid.network"
+      type: primaire
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "after 4,032 blocks, approximately four weeks, the UTXOs become spendable by emergency keys through a two out of three signature"
+  affirmation: "After 4,032 blocks the peg wallet UTXOs become spendable by emergency keys (2-of-3)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : 4 032 blocs (28 jours) confirmés ; le seuil 2 sur 3 n'est pas dans la FAQ (doc : « three emergency keys »). Le délai de 4 032 blocs (28 jours) est confirmé. Le seuil de 2 sur 3 des clés de secours n'est pas dans la FAQ, qui dit seulement « multisig model (but no timelocks) ». La doc parle de « three emergency keys »."
+  sources:
+    - titre: "How does the Liquid Federation's multisig work?"
+      auteur: "Blockstream"
+      date: ""
+      url: "https://help.blockstream.com/liquid-network/faqs/how-does-the-liquid-federations-multisig-work"
+      reference: "Upon peg-in, a timelock of 4,032 blocks (28 days) is set for each UTXO."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "the nearly 3,800 Bitcoin currently on the network"
+  affirmation: "Nearly 3,800 BTC are locked in Liquid."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ce chiffre change avec le temps et n'a pas été trouvé dans une source datée. Les réserves de Liquid se lisent en direct sur liquid.network."
+  sources:
+    - titre: "Liquid reserve audit"
+      auteur: "Blockstream"
+      url: "https://liquid.network"
+      type: primaire
+
+- chapitre: "Liquid Architecture and Governance Model"
+  passage: "around three and a half Bitcoin"
+  affirmation: "Fees collected on Liquid amount to about 3.5 BTC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Le contexte manque pour identifier la source."
+
+# --- Block Production, Node Signing, Signatures ---
+- chapitre: "Block Production, Node Signing, Signatures"
+  passage: "A value of 2000 accommodates the larger signature data required for multi-signature blocks"
+  affirmation: "con_max_block_sig_size should be set to 2000 for federated block signing."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source pour une valeur de 2000. Le tutoriel Elements (elementsproject.org) donne con_max_block_sig_size=214 pour des blocs multisignatures."
+  sources:
+    - titre: "Elements Project"
+      auteur: "Elements Project / Blockstream"
+      url: "https://elementsproject.org/"
+      type: primaire

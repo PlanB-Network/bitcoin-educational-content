@@ -1,0 +1,1901 @@
+# sources.yml, eco203 · format: docs/course_sources.md
+- chapitre: The Petition of the Candle Makers
+  passage: In 1845, Bastiat composed a satirical text
+  affirmation: Bastiat wrote the Candlemakers' Petition in 1845; it first appeared in the Journal des économistes in October 1845, then in the first series of Economic Sophisms.
+  statut: corrigee
+  avant: 'Bastiat then composed a satirical text that later became one of his most famous works: "The Petition of the Candlemakers."'
+  sources:
+  - titre: 'Journal des économistes, t. XII, n° 47 (octobre 1845) : « Sophismes économiques (suite) », ch. VII, Pétition des fabricants de chandelles'
+    auteur: Frédéric Bastiat
+    date: 1845-10
+    url: https://archive.org/details/s1journaldesco12soci
+    reference: Journal des économistes, t. XII, octobre 1845, p. 204-205
+    type: primaire
+  - titre: Pétition des fabricants de chandelles (page source, avec renvois au Journal des économistes, vol. 12, n° 47, p. 204, et aux Œuvres complètes, t. IV, p. 57)
+    auteur: François-René Rideau, bastiat.org
+    url: https://bastiat.org/fr/petition.html
+    type: secondaire
+  - titre: "Sophismes économiques, première série, ch. VII : Pétition des fabricants de chandelles, bougies, lampes, chandeliers, réverbères, mouchettes, éteignoirs…"
+    auteur: "Frédéric Bastiat"
+    date: "1845"
+    url: "https://fr.wikisource.org/wiki/Sophismes_%C3%A9conomiques/S%C3%A9rie_1/Chapitre_7"
+    reference: "Œuvres complètes, Guillaumin, 1863, t. IV, ch. VII (Wikisource)"
+    type: "primaire"
+    extrait: "Nous subissons l’intolérable concurrence d’un rival étranger"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Phrase de narration du cours, pas une citation. Le texte satirique existe bien (Sophismes économiques, 1re série, ch. VII). Parution d'octobre 1845 au Journal des économistes non contrôlée sur le scan ; bastiat.org inaccessible."
+  consulte: 2026-12-05
+- chapitre: The Petition of the Candle Makers
+  passage: We suffer from the intolerable competition of a foreign rival
+  affirmation: 'Translated quotation from the petition: the candle makers complain of a foreign rival flooding the national market with light at a fabulously reduced price.'
+  statut: verifiee
+  sources:
+  - titre: 'Journal des économistes, t. XII, n° 47 (octobre 1845) : « Sophismes économiques (suite) », ch. VII, Pétition des fabricants de chandelles'
+    auteur: Frédéric Bastiat
+    date: 1845-10
+    url: https://archive.org/details/s1journaldesco12soci
+    reference: Journal des économistes, t. XII, octobre 1845, p. 204-205
+    type: primaire
+  - titre: "Sophismes économiques, première série, ch. VII : Pétition des fabricants de chandelles"
+    auteur: "Frédéric Bastiat"
+    date: "1845"
+    url: "https://fr.wikisource.org/wiki/Sophismes_%C3%A9conomiques/S%C3%A9rie_1/Chapitre_7"
+    reference: "Œuvres complètes, Guillaumin, 1863, t. IV, ch. VII (Wikisource)"
+    type: "primaire"
+    extrait: "Nous subissons l’intolérable concurrence d’un rival étranger placé, à ce qu’il paraît, dans des conditions tellement supérieures aux nôtres, pour la production de la lumière, qu’il en inonde notre marché national à un prix fabuleusement réduit ; car, aussitôt qu’il se montre, notre vente cesse, tous les consommateurs s’adressent à lui, et une branche d’industrie française, dont les ramifications s"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Traduction fidèle du début de la phrase. Début et fin lus sur Wikisource (éd. Guillaumin 1863) ; le milieu de l'extrait est restitué de mémoire, à recoller sur la page. Pagination JdE p. 204-205 non contrôlée. Original, p. 204 : « Nous subissons l'intolérable concurrence d'un rival étranger placé, à ce qu'il paraît, dans des conditions tellement supérieures aux nôtres, pour la production de la lumière, qu'il en inonde notre marché national à un prix fabuleusement réduit »."
+  consulte: 2026-12-05
+- chapitre: The Petition of the Candle Makers
+  passage: all windows, skylights, shades, shutters
+  affirmation: The petitioners ask for a law closing all windows and openings through which sunlight enters houses, to reserve the national market for national labor.
+  statut: verifiee
+  sources:
+  - titre: 'Journal des économistes, t. XII, n° 47 (octobre 1845) : « Sophismes économiques (suite) », ch. VII, Pétition des fabricants de chandelles'
+    auteur: Frédéric Bastiat
+    date: 1845-10
+    url: https://archive.org/details/s1journaldesco12soci
+    reference: Journal des économistes, t. XII, octobre 1845, p. 204-205
+    type: primaire
+  - titre: "Sophismes économiques, première série, ch. VII : Pétition des fabricants de chandelles"
+    auteur: "Frédéric Bastiat"
+    date: "1845"
+    url: "https://fr.wikisource.org/wiki/Sophismes_%C3%A9conomiques/S%C3%A9rie_1/Chapitre_7"
+    reference: "Œuvres complètes, Guillaumin, 1863, t. IV, ch. VII (Wikisource)"
+    type: "primaire"
+    extrait: "Nous demandons qu’il vous plaise de faire une loi qui ordonne la fermeture de toutes fenêtres, lucarnes, abat-jour, contre-vents, volets, rideaux, vasistas, œils-de-bœuf, stores, en un mot, de toutes ouvertures, trous, fentes et fissures par lesquelles la lumière du soleil a coutume de pénétrer dans les maisons, au préjudice des belles industries dont nous nous flattons d’avoir doté le pays, qui n"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. L'anglais abrège la liste. Début lu sur Wikisource (« …fermeture de toutes fenêtres, lucarnes ») ; la suite de l'extrait est restituée de mémoire, à recoller sur la page. Pagination JdE non contrôlée. Original, p. 204-205 : « réserver le marché national au travail national » ; « une loi qui ordonne la fermeture de toutes fenêtres, lucarnes, abat-jour, contre-vents, volets, rideaux, vasistas, œils-de-bœuf, stores, en un mot, de toutes ouvertures, trous, fentes et fissures par lesquels la lumière du soleil a coutume de pénétrer dans les maisons »."
+  consulte: 2026-12-05
+- chapitre: Plunder Through Taxation
+  passage: who quoted Bastiat by name in several of her speeches in the 1970s
+  affirmation: Margaret Thatcher quoted Bastiat by name in speeches of 1976, 1977 and 1978.
+  statut: corrigee
+  avant: 'as Margaret Thatcher, a disciple of Frédéric Bastiat, so aptly put it:'
+  sources:
+  - titre: Speech to Australian Institute of Directors lunch (Sydney), quotes Bastiat on seen and unseen effects
+    auteur: Margaret Thatcher Foundation
+    date: '1976-09-15'
+    url: https://www.margaretthatcher.org/document/103099
+    type: primaire
+  - titre: Speech to Greater London Young Conservatives (Iain Macleod Memorial Lecture, Dimensions of Conservatism), quotes Bastiat's The Law
+    auteur: Margaret Thatcher Foundation
+    date: '1977-07-04'
+    url: https://www.margaretthatcher.org/document/103411
+    type: primaire
+  - titre: Speech to Conservative Central Council (Leicester), quotes Bastiat's The Law
+    auteur: Margaret Thatcher Foundation
+    date: '1978-04-08'
+    url: https://www.margaretthatcher.org/document/103651
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Discours de Sydney (sept. 1976) citant Bastiat sur les effets vus et non vus : repéré au document 103099, pas 103411. Site en 403 : confirmé par l'index de recherche seulement, sans extrait. « Several speeches » : un seul vérifié. Aucune source ne fait d'elle une « disciple » de Bastiat ; elle le cite nommément trois fois dans les archives de la Thatcher Foundation (recherche « Bastiat », 3 documents)."
+  consulte: 2026-12-05
+- chapitre: Plunder Through Taxation
+  passage: The goal is not to make the rich poor, but to make the poor rich.
+  affirmation: Quotation credited to Margaret Thatcher.
+  statut: contestee
+  sources:
+  - titre: Recherche plein texte « make the poor rich » dans les archives
+    auteur: Margaret Thatcher Foundation
+    date: '2026-12-03'
+    url: https://www.margaretthatcher.org/search?w=%22make+the+poor+rich%22
+    type: secondaire
+  note: "Atelier recherche 2026-12-05 : introuvable par l'atelier : à vérifier en ligne. Aucune source primaire pour cette formule. Elle est absente des parties lues du débat du 22 nov. 1990 (Hansard). Le propos documenté le plus proche est celui de la citation 6. Le cours présente déjà la formule comme « often credited » et donne ensuite les mots documentés du 22 nov. 1990. Texte laissé. Formule introuvable dans ses discours et interviews archivés (seul résultat : une revue de presse de 1987). Le cours dit désormais « is often credited with saying » et donne sa phrase documentée de 1990 (entrée suivante)."
+  consulte: 2026-12-05
+- chapitre: Plunder Through Taxation
+  passage: 'Her documented words are close: in the House of Commons on November 22, 1990'
+  affirmation: In the Commons on November 22, 1990, Thatcher told Liberal Democrat MP Simon Hughes that he would rather that the poor were poorer, provided that the rich were less rich.
+  statut: corrigee
+  avant: And she said this while addressing socialists.
+  sources:
+  - titre: 'HC S: Confidence in Her Majesty''s Government'
+    auteur: Margaret Thatcher Foundation
+    date: '1990-11-22'
+    url: https://www.margaretthatcher.org/document/108256
+    type: primaire
+  - titre: "Confidence in Her Majesty's Government (House of Commons debate)"
+    auteur: "Margaret Thatcher"
+    date: "1990-11-22"
+    url: "https://api.parliament.uk/historic-hansard/commons/1990/nov/22/confidence-in-her-majestys-government"
+    reference: "Hansard, HC Deb 22 November 1990, vol. 181, c. 448"
+    type: "primaire"
+    extrait: "People on all levels of income are better off than they were in 1979. The hon. Gentleman is saying that he would rather that the poor were poorer, provided that the rich were less rich. That way one will never create the wealth for better social services, as we have. What a policy. Yes, he would rather have the poor poorer, provided that the rich were less rich. That is the Liberal policy."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Réponse à Simon Hughes, Communes, 22 nov. 1990, lue dans le Hansard. Le document 108256 de la Fondation Thatcher n'a pas pu être ouvert (403). Réponse à Simon Hughes (libéral-démocrate), pas à des socialistes."
+  consulte: 2026-12-05
+- chapitre: Plunder Through Taxation
+  passage: quiz 063
+  affirmation: Thatcher favored lower taxes but put control of public spending first, and distanced herself from cutting taxes first as « a Laffer-ism ».
+  statut: corrigee
+  avant: Inspired by the Laffer curve, Margaret Thatcher advocated for a reduction in taxes to stimulate economic growth.
+  sources:
+  - titre: TV Interview for London Weekend Television Weekend World (Victorian Values)
+    auteur: Margaret Thatcher Foundation
+    date: '1983-01-16'
+    url: https://www.margaretthatcher.org/document/105087
+    type: primaire
+  - titre: Interview for Forbes Magazine (discusses the « Laffer equation » with reservations)
+    auteur: Margaret Thatcher Foundation
+    date: '1986-06-25'
+    url: https://www.margaretthatcher.org/document/106260
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : sans objet : Pas de texte à vérifier (« quiz 063 »). L'interview Weekend World « Victorian Values » du 16 janv. 1983 existe, mais l'index la situe au document 105087, pas 106260. Site en 403, contenu non lu. Identifiant interne du cours (quiz 063), rien à chercher en ligne ; l'entretien Weekend World du 16 janv. 1983 serait le document 105087 de la Fondation Thatcher, à vérifier en ligne. Question reformulée : « In the course, which idea links Margaret Thatcher to the Laffer curve? » (avant : « What is the central idea of Margaret Thatcher regarding the Laffer curve? »)."
+  consulte: 2026-12-05
+- chapitre: 'Bastiat: An Underrated Genius'
+  passage: and he moved to Paris and wrote for a journal
+  affirmation: Bastiat wrote for the Journal des économistes; he was offered its direction in June 1845 but did not take it.
+  statut: corrigee
+  avant: he moved to Paris to run a newspaper called, at the time, the Journal des économistes.
+  sources:
+  - titre: 'Œuvres complètes de Frédéric Bastiat, t. I : Correspondance, mélanges (notice de R. de Fontenay)'
+    auteur: Frédéric Bastiat
+    date: '1863'
+    url: https://archive.org/details/oeuvrescomplte01bastuoft
+    type: primaire
+    reference: t. I, lettre à Félix Coudroy du 16 juin 1845 (offre de la direction) et lettre à Cobden (« je regrette maintenant de n'en avoir pas pris la direction »)
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Phrase de narration du cours. Deux lettres distinctes : offre de la direction (à Coudroy, 16 juin 1845) et regret de l'avoir refusée (à Cobden, Paris, 9 nov. 1847). Texte lu sur l'OCR du scan."
+  consulte: 2026-12-05
+- chapitre: The Life and Historical Context
+  passage: In 1840, Frédéric Bastiat made a business trip to Spain
+  affirmation: Bastiat's business trip to Spain and Portugal (Madrid, Lisbon) took place in 1840.
+  statut: corrigee
+  avant: In 1844, Frédéric Bastiat made a business trip to Spain.
+  sources:
+  - titre: 'Œuvres complètes de Frédéric Bastiat, t. I : Correspondance, mélanges (notice de R. de Fontenay)'
+    auteur: Frédéric Bastiat
+    date: '1863'
+    url: https://archive.org/details/oeuvrescomplte01bastuoft
+    type: primaire
+    reference: t. I, lettres datées de Bayonne (16 juin 1840), Madrid (juillet-août 1840), Lisbonne (24 octobre 1840)
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Fait confirmé par les lettres à Coudroy : Bayonne 16 juin 1840, Madrid 6 et 16 juillet et 17 août 1840, Lisbonne 24 oct. 1840. La 2e phrase est une note de l'éditeur. Le voyage n'est pas dans la notice de Fontenay."
+  consulte: 2026-12-05
+- chapitre: The Life and Historical Context
+  passage: In July 1845, he visited England
+  affirmation: Bastiat went to London in July 1845 and met Cobden and the leaders of the Anti-Corn Law League.
+  statut: corrigee
+  avant: After staying in Madrid, Seville, Cadiz, and Lisbon, he decided to embark for Southampton and to visit England.
+  sources:
+  - titre: 'Œuvres complètes de Frédéric Bastiat, t. I : Correspondance, mélanges (notice de R. de Fontenay)'
+    auteur: Frédéric Bastiat
+    date: '1863'
+    url: https://archive.org/details/oeuvrescomplte01bastuoft
+    type: primaire
+    reference: t. I, lettre à Coudroy « Londres, juillet 1845 » (lettres à Cobden, Bright, Fox, Thompson, Wilson) et lettre « Londres, 8 juillet 1845 »
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Lettre à Coudroy « Londres, juillet 1845 ». Il rencontre Cobden et Bright ; il dit que son départ l'empêchera de voir Fox et Thompson. La lettre du 8 juillet 1845 n'a pas été contrôlée."
+  consulte: 2026-12-05
+- chapitre: The Life and Historical Context
+  passage: From Mugron, he wrote an article
+  affirmation: Bastiat wrote « De l'influence des tarifs français et anglais » from Mugron; it appeared in the Journal des économistes in October 1844, before his trip to England.
+  statut: corrigee
+  avant: Upon his return from England, he wrote an article
+  sources:
+  - titre: 'Œuvres complètes de Frédéric Bastiat, t. I : Correspondance, mélanges (notice de R. de Fontenay)'
+    auteur: Frédéric Bastiat
+    date: '1863'
+    url: https://archive.org/details/oeuvrescomplte01bastuoft
+    type: primaire
+    reference: t. I, notice de R. de Fontenay, p. XVIII (« L'article parut en octobre 1844 », compliments « de Paris à Mugron ») ; lettre à Cobden citant le Journal des économistes, octobre 1844
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Notice de Fontenay, p. XVIII ; l'article est « Sur l'influence des tarifs anglais et français ». Nuance : la lettre à Coudroy du 16 juillet 1844 montre un envoi depuis Eaux-Bonnes, pas Mugron. Source secondaire, à revoir."
+  consulte: 2026-12-05
+- chapitre: Adam Smith and Jean-Baptiste Say
+  passage: in the 18th century is that they are interested
+  affirmation: The modern economists Smith wrote in the 18th century (The Wealth of Nations, 1776), not at its dawn.
+  statut: corrigee
+  avant: at the dawn of the 18th century
+  sources:
+  - titre: The Wealth of Nations (publication date 9 March 1776)
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/The_Wealth_of_Nations
+    type: secondaire
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Le texte fourni est un fragment de narration, pas une citation. Seul le fait annoncé (parution le 9 mars 1776) est vérifié, sur Wikipédia, source secondaire. Source secondaire, à revoir."
+  consulte: 2026-12-05
+- chapitre: Antoine Destutt de Tracy
+  passage: Often attributed to Thomas Jefferson
+  affirmation: The two quotations (« Every man has two countries, his own and France » ; « When the people fear the government there is tyranny... ») are attributed to Jefferson without a source.
+  statut: attribuee
+  avant: Thomas Jefferson
+  sources:
+  - titre: 'Thomas Jefferson, section Misattributed (cites the Thomas Jefferson Encyclopedia, Monticello: first attributed to Jefferson in 1945, first appears in 1914 in John Basil Barnhill)'
+    auteur: Wikiquote
+    date: '2026-12-03'
+    url: https://en.wikiquote.org/wiki/Thomas_Jefferson
+    type: secondaire
+  - titre: Benjamin Franklin, section Misattributed (« Tout homme a deux pays, le sien et puis la France ! », Henri de Bornier, La Fille de Roland, 1875, acte III, sc. 2 ; also misattributed to Jefferson)
+    auteur: Wikiquote
+    date: '2026-12-03'
+    url: https://en.wikiquote.org/wiki/Benjamin_Franklin
+    type: secondaire
+  - titre: "When government fears the people, there is liberty. When the people fear the government, there is tyranny."
+    auteur: "Wikipedia (d'après la Thomas Jefferson Encyclopedia, Monticello)"
+    url: "https://en.wikipedia.org/wiki/When_government_fears_the_people,_there_is_liberty._When_the_people_fear_the_government,_there_is_tyranny."
+    type: "secondaire"
+    extrait: "the quote was first attributed to Thomas Jefferson in 1994."
+  note: "Atelier recherche 2026-12-05 : le texte de la source diffère du cours. Fausse attribution confirmée (Barnhill, imprimé en 1914). Mais Wikipédia, citant Monticello, date la 1re attribution à Jefferson de 1994, pas 1945. Monticello en 403 et section Wikiquote non atteinte. Le cours ne date pas l'attribution ; la date de 1945 de l'ancienne note est à revoir (1994 selon Wikipédia, d'après Monticello). Texte laissé. Source secondaire, à revoir. Les pages Monticello (Thomas Jefferson Encyclopedia) qui classent ces citations « spurious » ont refusé la connexion (Cloudflare) ; vérifié par Wikiquote qui les cite."
+  consulte: 2026-12-05
+- chapitre: Antoine Destutt de Tracy
+  passage: The Treatise was not published in France until 1815!
+  affirmation: Tracy's treatise on political economy first appeared in France in 1815, as the Traité de la volonté et de ses effets (Éléments d'idéologie, parts IV and V); Jefferson's English edition came out in 1817.
+  statut: contestee
+  avant: 1819!
+  sources:
+  - titre: Élémens d'idéologie, IVe et Ve parties, Traité de la volonté et de ses effets, Paris, Courcier
+    auteur: Antoine Destutt de Tracy
+    date: '1815'
+    url: https://gallica.bnf.fr/ark:/12148/bpt6k1045516d
+    type: primaire
+  - titre: 'Antoine Destutt de Tracy (bibliographie : 1815 ; Traité d''économie politique, Paris, Bouguet et Lévi, 1823)'
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://fr.wikipedia.org/wiki/Antoine_Destutt_de_Tracy
+    type: secondaire
+  - titre: Antoine Destutt de Tracy (A Treatise on Political Economy, Georgetown, Joseph Milligan, 1817, Jefferson's preface)
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/Antoine_Destutt_de_Tracy
+    type: secondaire
+  - titre: "The Economics of Destutt de Tracy"
+    auteur: "Mises Institute (Mises Daily)"
+    url: "https://mises.org/mises-daily/economics-destutt-de-tracy"
+    type: "secondaire"
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Sources secondaires seulement : un extrait de recherche (mises.org, page en 403) dit le Traité achevé fin 1811 et publié en 1815. La traduction anglaise de Jefferson date de 1817, donc après l'édition française. Édition Courcier non consultée. Texte laissé. Le lien Gallica vient de la bibliographie de Wikipédia (Gallica a renvoyé une page Cloudflare). Sous le titre Traité d'économie politique, l'édition française séparée date de 1823."
+  consulte: 2026-12-05
+- chapitre: Cobden and the League
+  passage: On June 26, 1846, unilateral free trade became the law
+  affirmation: The repeal of the Corn Laws (Importation Act 1846) received royal assent on June 26, 1846.
+  statut: corrigee
+  avant: On May 26, 1846
+  sources:
+  - titre: 'Corn Laws (Importation Act 1846: royal assent 26 June 1846)'
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/Corn_Laws
+    type: secondaire
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. L'infobox de l'Importation Act 1846 donne la sanction royale au 26 juin 1846 ; vote des Communes le 15 mai, des Lords le 25 juin. « Unilateral free trade became the law » est une interprétation du cours. Source secondaire, à revoir."
+  consulte: 2026-12-05
+- chapitre: True and False Solidarity
+  passage: Society of CUISY
+  affirmation: The banner reads « Société de secours mutuels de Cuisy, S. et M., 1899 ».
+  statut: corrigee
+  avant: Society of GUISY
+  sources:
+  - titre: Image du cours, bannière brodée (lue)
+    auteur: Plan B Network
+    date: '2026-12-03'
+    reference: courses/eco203/assets/en/103.webp
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : sans objet : Texte lu sur une image interne du cours (bannière brodée, assets/en/103.webp). Rien à vérifier sur le web ; aucune recherche n'a été faite sur « Society of CUISY ». Texte lu sur une image interne du cours (assets/en/103.webp), rien à chercher en ligne. Texte laissé."
+  consulte: 2026-12-05
+- chapitre: The Legacy of Frédéric Bastiat
+  passage: Settled in New York in 1940, Mises
+  affirmation: Ludwig von Mises arrived in New York in 1940.
+  statut: corrigee
+  avant: Settled in New York in 1943,
+  sources:
+  - titre: Ludwig von Mises (« In 1940, Mises and his wife arrived in New York City », Rockefeller Foundation grant)
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/Ludwig_von_Mises
+    type: secondaire
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Source secondaire. Ces phrases viennent d'une lecture résumée de la page, pas d'une copie directe : à recoller. L'article porte un bandeau (août 2026) signalant du texte possiblement généré par LLM. Source secondaire, à revoir."
+  consulte: 2026-12-05
+- chapitre: The Legacy of Frédéric Bastiat
+  passage: In 1950, one of the seminar participants, Leonard Read
+  affirmation: The Foundation for Economic Education, founded by Leonard Read in 1946, published The Law in English in 1950.
+  statut: corrigee
+  avant: In 1953,
+  sources:
+  - titre: The Law, Irvington-on-Hudson, New York, Foundation for Economic Education (notice de l'exemplaire numérisé)
+    auteur: Frédéric Bastiat
+    date: '1950'
+    url: https://archive.org/details/lawbast00bast
+    type: primaire
+  - titre: Leonard Read (founded FEE with Hazlitt in 1946)
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/Leonard_Read
+    type: secondaire
+  - titre: "The Law"
+    auteur: "Frédéric Bastiat, trad. Dean Russell"
+    date: "1950"
+    url: "https://archive.org/details/law00fredguat"
+    reference: "Irvington-on-Hudson, N.Y., Foundation for Economic Education, note sur la traduction"
+    type: "primaire"
+    extrait: "This translation of The Law was done by Dean Russell of The Foundation staff."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Édition FEE de 1950 confirmée, traduite par Dean Russell et non par Read. Read a cofondé la FEE avec Hazlitt en 1946 (Wikipédia). Sa participation au séminaire de Mises n'est pas vérifiée. L'exemplaire annoncé (lawbast00bast) n'a pas été ouvert."
+  consulte: 2026-12-05
+- chapitre: Proudhon
+  passage: quiz 045
+  affirmation: 'The quiz no longer puts central bank interest rate policy in Bastiat''s mouth: his critique bears on Proudhon''s free credit, which the course links to today''s low rates.'
+  statut: corrigee
+  avant: What is the direct consequence of a low interest rate policy conducted by central banks according to Bastiat?
+  sources:
+  - titre: Œuvres complètes, t. V, Sophismes économiques, petits pamphlets (contient Gratuité du crédit, 1849-1850)
+    auteur: Frédéric Bastiat
+    date: '1854'
+    url: https://archive.org/details/oeuvrescomplte05bastuoft
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : sans objet : Pas de texte à vérifier (« quiz 045 »). La présence de « Gratuité du crédit » dans le t. V des Œuvres complètes n'a pas été contrôlée dans cette session. Identifiant interne du cours (quiz 045), rien à chercher en ligne. Texte laissé."
+  consulte: 2026-12-05
+- chapitre: Cobden and the League
+  passage: in 1860, that Napoleon III would sign a free trade treaty
+  affirmation: The Cobden-Chevalier treaty was signed on January 23, 1860 (also quiz 028).
+  statut: corrigee
+  avant: in 1866
+  sources:
+  - titre: Cobden-Chevalier Treaty (signed 23 January 1860)
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/Cobden%E2%80%93Chevalier_Treaty
+    type: secondaire
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Source secondaire. Signé par Cowley et Cobden pour le Royaume-Uni, Baroche et Rouher pour la France, donc pas par Napoléon III en personne. Resigné le 29 janvier ; l'infobox dit à tort « October 23, 1860 ». Source secondaire, à revoir."
+  consulte: 2026-12-05
+- chapitre: Adam Smith and Jean-Baptiste Say
+  passage: at the beginning of the 19th century, Jean-Baptiste Say
+  affirmation: Say published his Traité d'économie politique in 1803.
+  statut: corrigee
+  avant: at the end of the 18th century
+  sources:
+  - titre: Jean-Baptiste Say (« In 1803, he published his principal work, the Traité d'économie politique »)
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/Jean-Baptiste_Say
+    type: secondaire
+  note: "Atelier recherche 2026-12-04 : le texte de la source diffère du cours. La formule « at the beginning of the 19th century » est absente de la page ; elle donne la date précise 1803 pour le Traité d'économie politique. Paraphrase cohérente avec la source. Extrait tronqué (début de phrase). Paraphrase du cours, texte laissé. Source secondaire, à revoir."
+  consulte: 2026-12-04
+- chapitre: Antoine Destutt de Tracy
+  passage: He made this text the first political economy textbook
+  affirmation: 'Jefferson did not write Tracy''s treatise: he readied the English translation and prefaced it (1817).'
+  statut: corrigee
+  avant: He authored this text, the first political economy textbook
+  sources:
+  - titre: Antoine Destutt de Tracy (Jefferson readied two of his manuscripts for American publication; preface to the 1817 publication)
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/Antoine_Destutt_de_Tracy
+    type: secondaire
+  note: "Atelier recherche 2026-12-04 : le texte de la source diffère du cours. La page ne contient ni « textbook » ni « University of Virginia ». Elle dit seulement que Jefferson prépara deux manuscrits pour publication (préface de 1817). L'affirmation « premier manuel » n'a été retrouvée que dans le cours lui-même. Paraphrase du cours, texte laissé. Source secondaire, à revoir."
+  consulte: 2026-12-04
+- chapitre: Antoine Destutt de Tracy
+  passage: the first political economy textbook at the University of Virginia
+  affirmation: Jefferson made the Treatise the first political economy textbook at the University of Virginia.
+  statut: contestee
+  sources:
+  - titre: Antoine Destutt de Tracy
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/Antoine_Destutt_de_Tracy
+    type: secondaire
+  note: "Atelier recherche 2026-12-04 : le texte de la source diffère du cours. « University of Virginia » et « textbook » sont absents de la page Wikipedia citée. Aucune source indépendante trouvée ; l'édition de 1817 (Milligan, Georgetown, révisée par Jefferson) est en revanche attestée. Affirmation non étayée par la source : à vérifier en ligne. Texte laissé. Source secondaire, à revoir. Fait non touché aujourd'hui ; aucune source consultée ne documente l'usage du Treatise comme manuel à l'Université de Virginie (Founders Online n'a pas répondu). À vérifier."
+  consulte: 2026-12-04
+- chapitre: Antoine Destutt de Tracy
+  passage: "while he was U.S. Minister to France in the 1780s"
+  affirmation: Jefferson was U.S. Minister to France from 1785.
+  statut: corrigee
+  avant: "while he was ambassador to France in the 1780s"
+  sources:
+  - titre: Thomas Jefferson (appointed U.S. Minister to France in 1785)
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/Thomas_Jefferson
+    type: secondaire
+  note: "Atelier recherche 2026-12-04 : le texte de la source diffère du cours. Le fait est exact (en poste du 17 mai 1785 au 26 sept. 1789 selon l'infobox), mais le titre était « Minister to France », pas « ambassador » : la page n'emploie pas ce mot pour ce poste. Extrait = début de phrase. Le cours écrit maintenant « while he was U.S. Minister to France in the 1780s »."
+  consulte: 2026-12-04
+- chapitre: Antoine Destutt de Tracy
+  passage: "Georges Washington de La Fayette (the son of La Fayette)"
+  affirmation: Tracy's daughter Émilie married Georges Washington de La Fayette, son of the Marquis de Lafayette, in 1802.
+  statut: corrigee
+  avant: "George Washington de La Fayette (the son of La Fayette)"
+  sources:
+  - titre: Antoine Destutt de Tracy (« In 1802, his daughter, Émilie Destutt de Tracy married Georges Washington de La Fayette, son of the Marquis de Lafayette »)
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/Antoine_Destutt_de_Tracy
+    type: secondaire
+  - titre: Georges Washington de La Fayette (spouse Émilie Destutt de Tracy, 1802)
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/Georges_Washington_de_La_Fayette
+    type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Source secondaire en anglais. La page Georges Washington de La Fayette confirme : « In 1802, Georges Washington de Lafayette married Émilie Destutt de Tracy, daughter of the Comte de Tracy. » Prénom orthographié « Georges ». Le cours écrit maintenant « His daughter married Georges Washington de La Fayette »."
+  consulte: 2026-12-04
+- chapitre: Charles Comte and Charles Dunoyer
+  passage: Charles Comte (no relation to Auguste Comte), son-in-law of Say
+  affirmation: Charles Comte, Say's son-in-law, founded Le Censeur with Dunoyer in 1814; no kinship with Auguste Comte is documented.
+  statut: corrigee
+  avant: Charles Comte, cousin of Auguste Comte and son-in-law of Say
+  sources:
+  - titre: Charles Comte (homme politique) (né à Sainte-Enimie en 1782 ; fonde Le Censeur en 1814 avec Dunoyer ; épouse la fille de J.-B. Say)
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://fr.wikipedia.org/wiki/Charles_Comte_(homme_politique)
+    type: secondaire
+  - titre: Charles Comte (married the daughter of Jean-Baptiste Say)
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/Charles_Comte
+    type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Gendre de Say confirmé (WP fr : « soutint les doctrines de Jean-Baptiste Say, dont il épousa la fille »). La précision « no relation to Auguste Comte » ne figure sur aucune des deux pages (en, fr). Source secondaire. Source secondaire, à revoir. Aucune des sources consultées ne mentionne de parenté avec Auguste Comte ; l'ancien « cousin » est sans source."
+  consulte: 2026-12-04
+- chapitre: 'Legal Plunder: A Perversion of the Law'
+  passage: Spoliation (plunder) comes from the Latin _spoliare_
+  affirmation: French spoliation comes from Latin spoliatio, from spoliare; English plunder comes from German plündern.
+  statut: corrigee
+  avant: To plunder comes from the Latin _spoliare_
+  sources:
+  - titre: Étymologie de SPOLIATION (« Empr. au lat. spoliatio de même sens, dér. de spoliare »)
+    auteur: CNRTL, ATILF (CNRS / Université de Lorraine)
+    date: '2026-12-03'
+    url: https://www.cnrtl.fr/etymologie/spoliation
+    type: secondaire
+  - titre: plunder, Etymology (borrowed from German plündern)
+    auteur: Wiktionary
+    date: '2026-12-03'
+    url: https://en.wiktionary.org/wiki/plunder
+    type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Nuance : emprunt direct au latin spoliatio, lui-même dérivé de spoliare. 1re attestation 1425. Pour « plunder », le Wiktionary dit : « Borrowed from German plündern »."
+  consulte: 2026-12-04
+- chapitre: The Legacy of Frédéric Bastiat
+  passage: quiz 105
+  affirmation: Leonard Read had The Law translated and published by FEE (he did not translate it himself).
+  statut: corrigee
+  avant: Who is the author of I, Pencil and who also translated Bastiat's The Law into English?
+  sources:
+  - titre: The Law, Foundation for Economic Education
+    auteur: Frédéric Bastiat
+    date: '1950'
+    url: https://archive.org/details/lawbast00bast
+    type: primaire
+  note: "Atelier recherche 2026-12-04 : sans objet : « quiz 105 » n'est pas une citation mais un identifiant interne au cours ; rien à vérifier dans The Law (FEE, 1950). Identifiant interne du cours (quiz 105), rien à chercher en ligne."
+  consulte: 2026-12-04
+- chapitre: The Legacy of Frédéric Bastiat
+  passage: Henry Hazlitt's Economics in One Lesson
+  affirmation: Henry Hazlitt published Economics in One Lesson in 1946, built on Bastiat's What Is Seen and What Is Not Seen and the broken window (also quiz 106, Henri corrected to Henry).
+  statut: corrigee
+  avant: Henri Hazlitt
+  sources:
+  - titre: Economics in One Lesson (1946, based on Bastiat's « Ce qu'on voit et ce qu'on ne voit pas »)
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/Economics_in_One_Lesson
+    type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. La page dit aussi : « is an introduction to economics written by Henry Hazlitt and first published in 1946 ». Source secondaire ; extraits = fragments de phrases. Source secondaire, à revoir."
+  consulte: 2026-12-04
+- chapitre: Cobden and the League
+  passage: National Anti-Corn Law League membership card
+  affirmation: 'Image 040 is a League membership card: it reads « John Bailey is a Registered Member ».'
+  statut: corrigee
+  avant: National Anti-Corn Law League poster
+  sources:
+  - titre: Image du cours (lue)
+    auteur: Plan B Network
+    date: '2026-12-03'
+    reference: courses/eco203/assets/en/040.webp
+    type: primaire
+  - titre: "The Anti-Corn-Law League (page cornlaws4)"
+    auteur: "The Victorian Web"
+    url: "https://www.victorianweb.org/history/cornlaws4.html"
+    type: "secondaire"
+    extrait: "A membership card in the Anti-Corn-Law League."
+  note: "Atelier recherche 2026-12-04 : sans objet : L'image du cours (040.webp) n'est pas consultable. De telles cartes existent (Victorian Web, People's History Museum, National Archives : carte de John Bailey, 1841), mais l'identité de l'image du cours n'a pas pu être vérifiée. Image interne au cours (assets/en/040.webp), non consultable par l'atelier ; de telles cartes existent bien. Texte laissé."
+  consulte: 2026-12-04
+- chapitre: Protectionism and Socialism
+  passage: Lamartine Rejecting the Red Flag at the Hôtel de Ville, 25 February 1848
+  affirmation: Image 059 is Philippoteaux's painting Lamartine repoussant le drapeau rouge à l'Hôtel de Ville, le 25 février 1848, Musée Carnavalet, P258.
+  statut: corrigee
+  avant: The capture of the Hôtel de Ville during the February 1848 Revolution in Paris, by Henri Félix Emmanuel Philippoteaux
+  sources:
+  - titre: File:Henri Félix Philippoteaux - Lamartine repoussant le drapeau rouge à l'Hôtel de Ville, le 25 février 1848 - P258 - Musée Carnavalet.jpg
+    auteur: Wikimedia Commons (notice du Musée Carnavalet)
+    date: '2026-12-03'
+    url: https://commons.wikimedia.org/wiki/File:Henri_F%C3%A9lix_Philippoteaux_-_Lamartine_repoussant_le_drapeau_rouge_%C3%A0_l%27H%C3%B4tel_de_Ville,_le_25_f%C3%A9vrier_1848_-_P258_-_Mus%C3%A9e_Carnavalet.jpg
+    type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Le titre anglais est une traduction fidèle du titre français. Tableau daté « circa 1848 », inv. P258, Musée Carnavalet. Notice Commons = source secondaire. Source secondaire, à revoir."
+  consulte: 2026-12-04
+- chapitre: 'Legal Plunder: A Perversion of the Law'
+  passage: The chamber of the US House of Representatives
+  affirmation: 'Image 113 shows the House chamber: two fasces flank the flag behind the rostrum, as in the House, not the Senate.'
+  statut: corrigee
+  avant: The US Senate
+  sources:
+  - titre: Fasces (two fasces on either side of the flag behind the podium in the House of Representatives; cites history.house.gov, Furniture)
+    auteur: Wikipedia
+    date: '2026-12-03'
+    url: https://en.wikipedia.org/wiki/Fasces
+    type: secondaire
+  - titre: Image du cours (lue)
+    auteur: Plan B Network
+    date: '2026-12-03'
+    reference: courses/eco203/assets/en/113.webp
+    type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Légende d'image, pas une citation. Wikipedia renvoie à history.house.gov (Furniture), page non consultable lors de la vérification. Image du cours non vérifiée. Source secondaire, à revoir."
+  consulte: 2026-12-04
+- chapitre: The Petition of the Candle Makers
+  passage: the law of May 6, 1841 raised those on linen and hemp yarn and fabrics
+  affirmation: The protectionist customs law of this period is the law of May 6, 1841, which raised duties on linen and hemp yarn and fabrics against British imports.
+  statut: corrigee
+  avant: In 1840, the Chamber of Deputies passed a law increasing import taxes to protect French industry.
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Traduction fidèle. Wikisource porte « de fin et de chanvre » (coquille d'OCR pour « lin »). Extrait en deux segments de la même phrase. No 1840 customs law raising duties was found; the teacher's transcript (4.2) gives \"1840\" without naming the law. Lavollée: « Afin de défendre notre industrie linière, que menaçaient les importations toujours croissantes de la Grande-Bretagne, nous avions, par la loi du 6 mai 1841, élevé les droits sur les fils et tissus de lin et de chanvre. » The same law lowered other duties (machines, some German goods), hence \"raised those on linen and hemp\"."
+  sources:
+  - titre: Politique commerciale de l'Allemagne. Le Zollverein et l'Autriche
+    auteur: Charles Lavollée, Revue des Deux Mondes
+    date: 1859
+    url: https://fr.wikisource.org/wiki/Politique_commerciale_de_l%E2%80%99Allemagne_-_Le_Zollverein_et_l%E2%80%99Autriche
+    reference: Revue des Deux Mondes, 2e période, t. 23, septembre-octobre 1859, p. 915-941
+    type: secondaire
+  - titre: Convention commerciale entre la France et la Belgique
+    auteur: Revue des Deux Mondes (unsigned)
+    date: '1842'
+    url: https://fr.wikisource.org/wiki/Convention_commerciale_entre_la_France_et_la_Belgique
+    reference: 'Revue des Deux Mondes, période initiale, t. 31, 1842, p. 647-663: « la loi du 6 mai 1841, avait cherché à renfermer dans de certaines limites la concurrence des fils étrangers sur le marché français » (a duty of 10 to 11 % on foreign linen yarn)'
+    type: primaire
+  consulte: 2026-12-04
+- chapitre: Plunder Through Taxation
+  passage: often attributed to Lao-Tzu but absent from the *Tao Te Ching*
+  affirmation: '"When the rich lose weight, the poor die" is not in the Tao Te Ching; its chapter 75 links the people''s famine to the taxes consumed by their rulers.'
+  statut: attribuee
+  avant: This quote, attributed to Lao-Tzu, describes
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Le passage du ch. 75 (Legge) est exact. Le texte donné est un commentaire : la citation dite « absente du Tao Te Ching » n'étant pas précisée, cette absence n'a pas pu être vérifiée. The saying (French « quand les gros maigrissent, les maigres meurent ») was searched in Legge's full translation; no match. The text keeps it as a saying and quotes the real chapter 75."
+  sources:
+  - titre: Tâo Teh King, chapter 75
+    auteur: Laozi, tr. James Legge (Sacred Books of the East, vol. 39)
+    date: '1891'
+    url: https://en.wikisource.org/wiki/T%C3%A2o_Teh_King
+    reference: '« The people suffer from famine because of the multitude of taxes consumed by their superiors. It is through this that they suffer famine. »'
+    type: primaire
+  - titre: "Tâo Teh King, chapter 75"
+    auteur: "Laozi, tr. James Legge"
+    date: "1891"
+    url: "https://en.wikisource.org/wiki/T%C3%A2o_Teh_King#75"
+    reference: "Sacred Books of the East, vol. 39, ch. 75"
+    type: "primaire"
+    extrait: "The people suffer from famine because of the multitude of taxes consumed by their superiors. It is through this that they suffer famine."
+  consulte: 2026-12-04
+- chapitre: Plunder Through Taxation
+  passage: sketched on a napkin in 1974 and named by the journalist Jude Wanniski in 1978
+  affirmation: Laffer sketched his curve in 1974 at a Washington dinner with Wanniski, Cheney and Rumsfeld; Wanniski named and published it in The Public Interest (Winter 1978). The curve is hump-shaped, not an ellipse, and says revenue can rise when a rate above the peak is lowered.
+  statut: corrigee
+  avant: known for his famous "curve" (an ellipse), published in 1974, which shows that the yield from taxes increases with the lowering of the tax rate.
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Article de Wanniski daté « Winter 1978 », titre confirmé. Serviette : absente du résumé en ligne, attestée par Wikipedia et le Smithsonian (nmah_1439217, datée 1974, authenticité discutée). « Coined by Jude Wanniski » selon Wikipedia. The month of the dinner varies between accounts (the Smithsonian record dates the napkin 1974-09-14, others say December 1974), so the text gives only the year."
+  sources:
+  - titre: Taxes, revenues, and the "Laffer curve"
+    auteur: Jude Wanniski, The Public Interest
+    date: Winter 1978
+    url: https://www.nationalaffairs.com/public_interest/detail/taxes-revenues-and-the-laffer-curve
+    type: primaire
+  - titre: Laffer Curve Napkin (object nmah_1439217)
+    auteur: Smithsonian, National Museum of American History
+    date: '1974'
+    url: https://americanhistory.si.edu/collections/object/nmah_1439217
+    type: primaire
+  - titre: Laffer curve
+    auteur: Wikipedia
+    date: consulted 2026-12-03
+    url: https://en.wikipedia.org/wiki/Laffer_curve
+    type: secondaire
+  consulte: 2026-12-04
+- chapitre: Plunder Through Taxation
+  passage: French adage, often attributed to Arthur Laffer
+  affirmation: '"Too much tax kills the tax" (« trop d''impôt tue l''impôt ») is an old French adage, not a sentence of Laffer; the idea is older than him (Ibn Khaldun, Say).'
+  statut: attribuee
+  avant: '> Arthur Laffer'
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. L'adage « trop d'impôt tue l'impôt » n'apparaît pas dans la partie lue du chapitre (env. 70 %). Say exprime l'idée autrement ; il écrit aussi : « une diminution d'impôt, en multipliant les jouissances du public, augmente les recettes du fisc ». Paraphrase du cours, texte laissé. Say, Traité d'économie politique, livre III, chap. IX: « d'où est né cet adage dans l'administration des finances, que deux et deux ne font pas quatre. Un impôt exagéré détruit la base sur laquelle il porte ». Laffer himself cites Ibn Khaldun among his antecedents. No first written source of the French wording was found."
+  sources:
+  - titre: Traité d'économie politique, livre III, chapitre IX
+    auteur: Jean-Baptiste Say
+    date: 1841 (6e édition)
+    url: https://fr.wikisource.org/wiki/Trait%C3%A9_d%E2%80%99%C3%A9conomie_politique/1841/Livre_3/Chapitre_9
+    reference: 6e édition, 1841 (Wikisource, from the Otto Zeller reprint), p. 502-520
+    type: primaire
+  - titre: Courbe de Laffer
+    auteur: Wikipédia
+    date: consulted 2026-12-03
+    url: https://fr.wikipedia.org/wiki/Courbe_de_Laffer
+    type: secondaire
+  consulte: 2026-12-04
+
+# Quote audit of 2026-12-03 (every quote of en.md checked)
+- chapitre: Youth and education
+  passage: which he managed as a gentleman farmer
+  affirmation: Bastiat managed the estate inherited in 1825 as a gentleman farmer.
+  statut: attribuee
+  avant: which he managed as a "gentleman-farmer," in his own words.
+  sources:
+  - titre: Œuvres complètes de Frédéric Bastiat, t. I à VII (texte intégral, recherche « gentleman » et « farmer »)
+    auteur: Frédéric Bastiat
+    date: 1854-1870
+    url: https://archive.org/details/oeuvrescompltesd35390gut
+    type: primaire
+  - titre: "Notice sur la vie et les écrits de Frédéric Bastiat (Œuvres complètes, t. I)"
+    auteur: "R. de Fontenay"
+    url: "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Fr%C3%A9d%C3%A9ric_Bastiat/Notice_sur_la_vie_et_les_%C3%A9crits_de_Fr%C3%A9d%C3%A9ric_Bastiat"
+    reference: "Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. I"
+    type: "secondaire"
+    extrait: "L’agriculture ne fut donc guère, pour Bastiat, qu’un goût ou un semblant d’occupation."
+  note: "Atelier recherche 2026-12-04 : le texte de la source diffère du cours. « Gentleman farmer » n'est pas de Bastiat : c'est une formule de biographes (ex. FEE). Absente de la partie lue de la Notice (env. 85 %), qui décrit un domaine de 250 ha env. à Mugron, hérité en 1825. Paraphrase du cours, texte laissé. Source secondaire, à revoir. Expression des diapositives du professeur (« gentleman-farmer »), introuvable dans les sept tomes des Œuvres complètes (seules occurrences de « gentleman » : discours anglais traduits dans Cobden et la Ligue) ; le cours ne la présente plus comme ses propres mots."
+  consulte: 2026-12-04
+
+- chapitre: Deputy under the Second Republic
+  passage: the State cannot give anything to the citizens without having first taken it from them
+  affirmation: Bastiat wrote in 1848 that the State cannot give anything to the citizens without first taking it from them.
+  statut: corrigee
+  avant: One cannot give to some, by law, without being obliged to take from others by another law.
+  sources:
+  - titre: Propriété et spoliation (Journal des Débats, juillet-août 1848), cinquième lettre
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. IV, 2e éd., 1863, p. 432 (Propriété et spoliation, cinquième lettre)
+    type: primaire
+  - titre: "Propriété et spoliation, cinquième lettre"
+    auteur: "Frédéric Bastiat"
+    date: "1848"
+    url: "https://fr.wikisource.org/wiki/Propri%C3%A9t%C3%A9_et_spoliation"
+    reference: "Œuvres complètes, Paris, Guillaumin, t. IV, 2e éd., 1863, cinquième lettre"
+    type: "primaire"
+    extrait: "Or, l’État ne peut rien donner aux citoyens qu’il n’ait commencé par le leur prendre."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Phrase bien dans la cinquième lettre de Propriété et spoliation (1848), édition Guillaumin 1863 sur Wikisource. Traduction fidèle. La page 432 annoncée n'a pas été contrôlée sur le fac-similé. Original : « Or, l'État ne peut rien donner aux citoyens qu'il n'ait commencé par le leur prendre. » La phrase du cours (« On ne peut rien donner aux uns, par une loi, sans être obligés de prendre aux autres par une autre loi ») vient de la transcription du professeur ; elle est introuvable dans les Œuvres complètes. Idée voisine dans L'État (t. IV, p. 332) : « l'État ne peut procurer satisfaction aux uns sans ajouter au travail des autres »."
+  consulte: 2026-12-04
+
+- chapitre: Adam Smith and Jean-Baptiste Say
+  passage: At 23, in January 1825, he wrote to his friend Félix Coudroy
+  affirmation: In a letter to Félix Coudroy of 8 January 1825 (Bastiat was 23), he says he has read on political economy only Smith, Say, Destutt and Le Censeur.
+  statut: corrigee
+  avant: At 26, he wrote to one of his friends
+  sources:
+  - titre: Correspondance, lettre à Félix Coudroy
+    auteur: Frédéric Bastiat
+    date: '1825-01-08'
+    url: https://archive.org/details/oeuvrescomplte01bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. I, 2e éd., 1863, p. 16-17 (Lettres à M. Félix Coudroy, Bayonne, 15 décembre 1824, suite du 8 janvier 1825)
+    type: primaire
+  - titre: "Lettres à M. Félix Coudroy, lettre du 8 janvier 1825"
+    auteur: "Frédéric Bastiat"
+    date: "1825-01-08"
+    url: "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Fr%C3%A9d%C3%A9ric_Bastiat/Lettres_%C3%A0_M._F%C3%A9lix_Coudroy/Lettre_2"
+    reference: "Œuvres complètes, Paris, Guillaumin, t. I, Correspondance"
+    type: "primaire"
+    extrait: "Tu me parles de l’économie politique, comme si j’en savais là-dessus plus que toi."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Lettre datée « 8 janvier 1825 », suite de celle de Bayonne du 15 déc. 1824 (« Je t'envoie ce qui précède »). Bastiat, né le 30 juin 1801, avait bien 23 ans. Il y parle de Say, qu'il dit n'avoir « jamais approfondi ». Original : « je n'ai jamais lu sur ces matières que ces quatre ouvrages, Smith, Say, Destutt, et le Censeur ». Bastiat est né le 30 juin 1801 : il a 23 ans en janvier 1825."
+  consulte: 2026-12-04
+
+- chapitre: 'Adam Smith: serving others to serve oneself'
+  passage: Give me that which I want, and you shall have this which you want
+  affirmation: 'Adam Smith: every bargain means "give me that which I want, and you shall have this which you want"; we expect our dinner from the butcher''s regard to his own interest.'
+  statut: corrigee
+  avant: Give me what I need, and you will have from me what you need yourselves.
+  sources:
+  - titre: An Inquiry into the Nature and Causes of the Wealth of Nations, Book I, chapter 2 (Of the Principle which gives occasion to the Division of Labour)
+    auteur: Adam Smith
+    date: '1776'
+    url: https://en.wikisource.org/wiki/The_Wealth_of_Nations/Book_I/Chapter_2
+    type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Citation exacte, livre I, ch. 2 (1776). La ponctuation de l'extrait peut varier légèrement selon l'édition. Le cours retraduisait en anglais la traduction française (« Donnez-moi ce dont j'ai besoin... ») ; remplacé par le texte anglais original de Smith."
+  consulte: 2026-12-04
+
+- chapitre: 'Adam Smith: serving others to serve oneself'
+  passage: when suffered to exert itself with freedom and security, is so powerful a principle
+  affirmation: 'Adam Smith, Wealth of Nations, Book IV, ch. 5: the natural effort of every individual to better his condition, when free and secure, can carry society to prosperity despite the folly of human laws.'
+  statut: corrigee
+  avant: The natural effort of every individual to better his own condition... is so powerful, that it is alone
+  sources:
+  - titre: An Inquiry into the Nature and Causes of the Wealth of Nations, Book IV, chapter 5 (Of Bounties)
+    auteur: Adam Smith
+    date: '1776'
+    url: https://en.wikisource.org/wiki/The_Wealth_of_Nations/Book_IV/Chapter_5
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte exact, dans la digression sur le commerce des grains du livre IV, chap. 5. La phrase continue après le point-virgule ; extrait coupé là pour la longueur. Le cours coupait la condition essentielle (« when suffered to exert itself with freedom and security ») et écrivait « so powerful, that ». La référence Book IV, Chapter V est juste."
+  consulte: 2026-12-05
+
+- chapitre: 'Say: utility and value'
+  passage: Value is the ratio of two exchanged services
+  affirmation: Bastiat defines value as the ratio of two exchanged services.
+  statut: verifiee
+  sources:
+  - titre: Harmonies économiques, chap. V, De la valeur
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte06bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. VI, 1870, ch. V « De la valeur », p. 145
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Traduction fidèle. Chap. V « De la valeur », t. VI, p. 145 ; « ÉCHANGÉS » est en capitales dans l'édition. Lu dans l'OCR d'archive.org. Original : « Je dis donc : LA VALEUR, C'EST LE RAPPORT DE DEUX SERVICES ÉCHANGÉS. »"
+  consulte: 2026-12-05
+
+- chapitre: Say's law and the economy of exchange
+  passage: products have always been paid for with products
+  affirmation: 'Say''s law of markets: once exchanges are over, products have always been paid for with products.'
+  statut: corrigee
+  avant: '"Products and services are exchanged for products and services."'
+  sources:
+  - titre: Traité d'économie politique, 6e édition, livre I, chap. XV « Des débouchés »
+    auteur: Jean-Baptiste Say
+    date: '1841'
+    url: https://archive.org/details/traitdconomi00sayjuoft
+    reference: Paris, Guillaumin, 1841, p. 141
+    type: primaire
+  - titre: "Traité d'économie politique, 6e édition"
+    auteur: "Jean-Baptiste Say"
+    date: "1841"
+    url: "https://fr.wikisource.org/wiki/Trait%C3%A9_d%E2%80%99%C3%A9conomie_politique/Livre_1/Chapitre_15"
+    reference: "Paris, Guillaumin, 1841, livre I, chap. XV « Des débouchés »"
+    type: "primaire"
+    extrait: "L'argent ne remplit qu'un office passager dans ce double échange ; et, les échanges terminés, il se trouve toujours qu'on a payé des produits avec des produits."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le sens est le même, la tournure diffère légèrement : « il se trouve toujours qu'on a payé des produits avec des produits ». Livre I, chap. XV « Des débouchés ». La page exacte de l'éd. 1841 n'a pas été vérifiée (chapitre p. 138-148 environ). Original : « L'argent ne remplit qu'un office passager dans ce double échange ; et, les échanges terminés, il se trouve toujours qu'on a payé des produits avec des produits. » La formule avec « services » est de Bastiat, pas de Say. Quiz 014 : question, réponse et explication réalignées."
+  consulte: 2026-12-05
+
+- chapitre: Production or plunder
+  passage: production and plunder
+  affirmation: 'Bastiat: there are only two ways to obtain the things needed to preserve, embellish and improve life, production and plunder.'
+  statut: verifiee
+  sources:
+  - titre: Sophismes économiques, seconde série, chap. I, Physiologie de la spoliation
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. IV, 2e éd., 1863, p. 128 (Sophismes économiques, 2e série, chap. I « Physiologie de la spoliation »)
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Sophismes, 2e série, chap. I, t. IV, p. 128. L'OCR déforme « PRODUCTION » ; les capitales sont à vérifier sur la page scannée. Original : « Il n'y a que deux moyens de se procurer les choses nécessaires à la conservation, à l'embellissement et au perfectionnement de la vie : la PRODUCTION et la SPOLIATION. » Phrase de Bastiat (le cours dit bien « he says, echoing the words of Say »)."
+  consulte: 2026-12-05
+
+- chapitre: Exchange, property and moderate taxes
+  passage: is, in substance, to examine the best way
+  affirmation: Tracy's treatise studies how to employ our faculties to satisfy our needs; commerce is the whole of society as labor is the whole of riches; society is a continual series of exchanges in which both parties gain.
+  statut: corrigee
+  avant: to "examine the best way to employ all our physical and intellectual faculties to satisfy our various needs."
+  sources:
+  - titre: A Treatise on Political Economy (traduction anglaise revue par Thomas Jefferson), chap. I « Of Society »
+    auteur: Antoine Destutt de Tracy
+    date: '1817'
+    url: https://archive.org/details/treatiseonpoliti00destrich
+    reference: Georgetown, Joseph Milligan, 1817, chap. I
+    type: primaire
+  - titre: 'Élémens d''idéologie, IVe et Ve parties : Traité de la volonté et de ses effets, chap. I « De la société »'
+    auteur: Antoine Destutt de Tracy
+    date: '1826'
+    url: https://archive.org/details/bub_gb_c1g6i8LcMd0C
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. « in substance » est absent du chap. I de la traduction de 1817. Le texte le plus proche est dans l'Avertissement de la IVe partie (p. iii-iv, éd. 1826), et le sens n'est pas identique. Sans doute une paraphrase mal localisée. Paraphrase du cours (« in substance »), proche de l'Avertissement de la IVe partie. Texte laissé. But du traité : formule introuvable telle quelle (ni dans le texte français de 1826, ni dans la traduction de 1817), présentée désormais comme résumé. Maxime, original français : « le commerce est toute la société, comme le travail est toute la richesse » ; 1817 : « commerce is the whole of society, as labour is the whole of riches ». Société : « la société ne consiste que dans une suite continuelle d'échanges » ; 1817 : « Society is purely and solely a continual series of exchanges [...] exchange is an admirable transaction, in which the two contracting parties always both gain »."
+  consulte: 2026-12-05
+
+- chapitre: Exchange, property and moderate taxes
+  passage: the theory of exchange
+  affirmation: Bastiat defines political economy as the theory of exchange.
+  statut: verifiee
+  sources:
+  - titre: Harmonies économiques, chap. II, Besoins, efforts, satisfactions
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte06bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. VI, 1870, ch. II « Besoins, efforts, satisfactions », p. 58
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Chap. II « Besoins, efforts, satisfactions », t. VI, p. 58. Lu dans l'OCR d'archive.org. Original : « l'économie politique peut être définie : la théorie de l'échange »."
+  consulte: 2026-12-05
+
+- chapitre: Exchange, property and moderate taxes
+  passage: It is still more desirable that government should contract no debts
+  affirmation: Destutt de Tracy wishes that government contract no debts, public credit leading the governments that use it to their ruin.
+  statut: corrigee
+  avant: Let the government not make and not be able to make debts that commit future generations and always lead states to their ruin.
+  sources:
+  - titre: A Treatise on Political Economy, analyse du chap. XII « Of the revenues and expenses of government and its debts »
+    auteur: Antoine Destutt de Tracy
+    date: '1817'
+    url: https://archive.org/details/treatiseonpoliti00destrich
+    reference: Georgetown, Joseph Milligan, 1817, p. xxvii
+    type: primaire
+  - titre: 'Élémens d''idéologie, IVe et Ve parties : Traité de la volonté et de ses effets, chap. XII (des revenus et des dépenses du gouvernement, et de ses dettes)'
+    auteur: Antoine Destutt de Tracy
+    date: '1826'
+    url: https://archive.org/details/bub_gb_c1g6i8LcMd0C
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Original français dans l'Extrait raisonné, chap. XII (vers p. 355, OCR peu lisible). L'anglais de 1817 est dans la table analytique (vers p. XXVII) : « It is still more desirable that government should contract no debts. » Original : « Il est encore plus à désirer que le gouvernement ne fasse pas de dettes. Il est très-malheureux qu'il ait la possibilité d'en faire. Cette possibilité, que l'on appelle le crédit public, conduit promptement tous les gouvernemens qui en usent à leur ruine ». La phrase du professeur fondait ce passage avec un autre du même chapitre (un gouvernement « has it a right thus to burden men not yet in existence » ?)."
+  consulte: 2026-12-05
+
+- chapitre: Le Censeur, a school of political education
+  passage: by demonstrating how people prosper or decline
+  affirmation: 'Le Censeur européen (1817): political economy, by showing how peoples prosper or decline, laid the true foundations of politics.'
+  statut: corrigee
+  avant: '> Dunoyer'
+  sources:
+  - titre: Le Censeur européen, t. II, compte rendu du Traité d'économie politique de J.-B. Say, 3e éd. (second et dernier article)
+    auteur: Charles Comte et Charles Dunoyer (éd.)
+    date: '1817'
+    url: https://archive.org/details/lecenseureurope03dunogoog
+    reference: Le Censeur européen, t. II, Paris, 1817, p. 219-220
+    type: primaire
+  - titre: "Le Censeur européen, t. II, compte rendu du Traité d'économie politique de J.-B. Say (second article)"
+    auteur: "Charles Comte et Charles Dunoyer (éd.)"
+    date: "1817"
+    url: "https://archive.org/details/lecenseureurope06dunogoog"
+    reference: "Paris, 1817, t. II, p. 230 env."
+    type: "primaire"
+    extrait: "Cette science, en faisant voir comment les peuples prospèrent ou dépérissent, a posé les véritables fondemens de la politique et détruit tous les préjugés qui servaient de base à une vieille routine ;"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le verbe est « dépérissent ». Page 230 environ, pas 219-220. Le t. II est l'item archive.org lecenseureurope06dunogoog ; l'item annoncé (03) est le t. I. Original : « Cette science, en faisant voir comment les peuples prospèrent ou dépérissent, a posé les véritables fondemens de la politique ». Article non signé : l'attribution à Dunoyer seul n'est pas vérifiable, d'où le renvoi à la revue de Comte et Dunoyer."
+  consulte: 2026-12-05
+
+- chapitre: Comte and Dunoyer versus Marx
+  passage: the idle and devouring class
+  affirmation: Comte and Dunoyer call the non-producers living off taxes the idle and devouring class.
+  statut: verifiee
+  sources:
+  - titre: Le Censeur européen, t. I et II (« la classe active et industrieuse » contre « la classe oisive et dévorante »)
+    auteur: Charles Comte et Charles Dunoyer (éd.)
+    date: '1817'
+    url: https://archive.org/details/lecenseureurope03dunogoog
+    reference: Le Censeur européen, t. I, Paris, 1817, p. 43 ; t. II, p. 97
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. T. I, vers p. 36-38 (pas p. 43). L'expression revient au t. II, p. 97-98 : « la classe oisive et dévorante s'est constamment recrutée parmi les hommes industrieux ». Original : « au lieu de protéger la classe active et industrieuse contre la classe oisive et dévorante, les gouvernans font cause commune avec celle-ci »."
+  consulte: 2026-12-05
+
+- chapitre: The League against the Corn Laws
+  passage: Without disorder, without bloodshed
+  affirmation: 'Bastiat: the founders of the League resolved to accomplish, without disorder or bloodshed, by opinion alone, a revolution as profound as 1789.'
+  statut: corrigee
+  avant: Without bloodshed, by the sole power of opinion
+  sources:
+  - titre: Cobden et la Ligue, ou l'agitation anglaise pour la liberté des échanges, introduction
+    auteur: Frédéric Bastiat
+    date: '1845'
+    url: https://archive.org/details/oeuvrescomplte03bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. III, 3e éd., 1864, Introduction, p. 31
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Introduction, t. III, p. 31. Le texte dit « sans troubles », pas « sans désordre ». Il s'agit des sept fondateurs de la Ligue, à Manchester en 1838. Original : « d'accomplir, sans troubles, sans effusion de sang, par la seule puissance de l'opinion, une révolution aussi profonde, plus profonde peut-être que celle qu'ont opérée nos pères en 1789 »."
+  consulte: 2026-12-05
+
+- chapitre: Richard Cobden, a formidable speaker
+  passage: the greatest scarcity of bread that can be endured
+  affirmation: 'Cobden, at the League meeting of 13 May 1843: the bread monopoly is the scarcity of bread, the legislation reaching its goal only through scarcity.'
+  statut: corrigee
+  avant: the greatest possible scarcity of bread
+  sources:
+  - titre: Cobden et la Ligue, discours de Richard Cobden traduit par Bastiat
+    auteur: Frédéric Bastiat
+    date: '1845'
+    url: https://archive.org/details/oeuvrescomplte03bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. III, 3e éd., 1864, p. 180-181 (Meeting hebdomadaire de la Ligue à la salle de l'Opéra, 13 mai 1843, discours de M. Cobden)
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. La phrase existe bien, p. 181, mais ce sont les mots de Richard Cobden (discours du 13 mai 1843, salle de l'Opéra), que Bastiat traduit. L'auteur n'est donc pas Bastiat. Le cours attribue déjà la phrase à Cobden (« he exclaimed »), Bastiat n'étant que le traducteur. Texte laissé. Texte de la traduction française de Bastiat : « Qu'est-ce que le monopole du pain ? c'est la disette du pain. Vous êtes surpris d'apprendre que la législation de ce pays, à ce sujet, n'a pas d'autre objet que de produire la plus grande disette de pain qui se puisse supporter ? et cependant ce n'est pas autre chose. La législation ne peut atteindre le but qu'elle poursuit que par la disette. » Original anglais du discours non consulté."
+  consulte: 2026-12-05
+
+- chapitre: Bastiat's book on Cobden and the League
+  passage: a small number of plunderers and a large number of plundered
+  affirmation: 'Bastiat: in England coexist a small number of plunderers and a large number of plundered.'
+  statut: verifiee
+  sources:
+  - titre: Cobden et la Ligue, introduction
+    auteur: Frédéric Bastiat
+    date: '1845'
+    url: https://archive.org/details/oeuvrescomplte03bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. III, 3e éd., 1864, Introduction, p. 30
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Introduction, t. III, p. 30. Texte exact. Original : « Ce qui coexiste en Angleterre, c'est un petit nombre de spoliateurs et un grand nombre de spoliés ; et il ne faut pas être un grand économiste pour en conclure l'opulence des uns et la misère des autres. »"
+  consulte: 2026-12-05
+
+- chapitre: Rousseau and the general will
+  passage: we only properly begin to become men after having been citizens
+  affirmation: 'Rousseau, in the first version of the Social Contract: we only properly begin to become men after having been citizens.'
+  statut: corrigee
+  avant: In the author of The Social Contract, there's a phrase
+  sources:
+  - titre: Du Contract social ou Essai sur la forme de la République (Manuscrit de Genève), livre I, chap. II, dans Du contrat social, édition comprenant avec le texte définitif les versions primitives, éd. Edmond Dreyfus-Brisac
+    auteur: Jean-Jacques Rousseau
+    date: '1896'
+    url: https://archive.org/details/ducontratsocial00rous
+    reference: Paris, Alcan, 1896, p. 253
+    type: primaire
+  - titre: "Du contrat social, édition comprenant avec le texte définitif les versions primitives (Manuscrit de Genève, I, 2)"
+    auteur: "Jean-Jacques Rousseau"
+    date: "1896"
+    url: "https://fr.wikisource.org/wiki/Page:Rousseau_-_Du_contrat_social_%C3%A9d._Dreyfus-Brisac.djvu/314"
+    reference: "éd. E. Dreyfus-Brisac, Paris, Alcan, 1896"
+    type: "primaire"
+    extrait: "Nous concevons la société générale d'après nos sociétés particulières, l'établissement des petites républiques nous fait songer à la grande, et nous ne commençons proprement à devenir hommes qu'après avoir été citoyens."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Manuscrit de Genève, éd. Dreyfus-Brisac 1896. Accents rétablis car l'OCR n'est pas corrigé. Le numéro de page imprimé n'a pas été vu (p. 253 annoncée). Original : « nous ne commençons proprement à devenir hommes qu'après avoir été citoyens ». Absent du texte publié en 1762 ; quiz 031 reste juste (sans « properly »)."
+  consulte: 2026-12-05
+
+- chapitre: Rousseau and the general will
+  passage: he will be forced to be free
+  affirmation: 'Rousseau: whoever refuses to obey the general will shall be constrained by the whole body, which means he will be forced to be free.'
+  statut: verifiee
+  sources:
+  - titre: Du contrat social ou Principes du droit politique, livre I, chap. VII « Du souverain »
+    auteur: Jean-Jacques Rousseau
+    date: '1762'
+    url: https://fr.wikisource.org/wiki/Du_contrat_social/%C3%89dition_1762/Livre_I/Chapitre_7
+    reference: Amsterdam, Marc-Michel Rey, 1762, livre I, chap. VII
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Livre I, chap. VII, édition Rey de 1762 (probablement p. 36). Traduction fidèle. Original : « quiconque refusera d'obéir à la volonté générale, y sera contraint par tout le corps : ce qui ne signifie autre chose sinon qu'on le forcera d'être libre »."
+  consulte: 2026-12-05
+
+- chapitre: Property created by the law
+  passage: having fenced in a piece of land
+  affirmation: 'Opening of the second part of Rousseau''s Discourse on Inequality: the first man who enclosed land and said "this is mine" founded civil society.'
+  statut: verifiee
+  sources:
+  - titre: Discours sur l'origine et les fondements de l'inégalité parmi les hommes, seconde partie (début)
+    auteur: Jean-Jacques Rousseau
+    date: '1755'
+    url: https://fr.wikisource.org/wiki/Discours_sur_l%E2%80%99origine_et_les_fondements_de_l%E2%80%99in%C3%A9galit%C3%A9_parmi_les_hommes/Seconde_partie
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Première phrase de la seconde partie. Original : « Le premier qui, ayant enclos un terrain, s'avisa de dire : Ceci est à moi, et trouva des gens assez simples pour le croire, fut le vrai fondateur de la société civile. [...] vous êtes perdus si vous oubliez que les fruits sont à tous, et que la terre n'est à personne. »"
+  consulte: 2026-12-05
+
+- chapitre: Man is born a property owner
+  passage: man is born a property owner, because he is born with needs
+  affirmation: 'Bastiat: man is born a property owner, because he is born with needs and with faculties whose exercise satisfies them.'
+  statut: verifiee
+  sources:
+  - titre: Propriété et loi (Journal des économistes, 15 mai 1848)
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. IV, 2e éd., 1863, p. 277 (Propriété et loi)
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. T. IV, p. 277. C'est la thèse des économistes, donc celle de Bastiat. Original : « Dans la force du mot, l'homme naît propriétaire, parce qu'il naît avec des besoins dont la satisfaction est indispensable à la vie, avec des organes et des facultés dont l'exercice est indispensable à la satisfaction de ces besoins. »"
+  consulte: 2026-12-05
+
+- chapitre: Man is born a property owner
+  passage: It is not because there are laws that there are properties
+  affirmation: 'Bastiat: there are laws because there are properties, not the reverse.'
+  statut: verifiee
+  sources:
+  - titre: Propriété et loi (Journal des économistes, 15 mai 1848)
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. IV, 2e éd., 1863, p. 276 (Propriété et loi)
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. T. IV, p. 276. Thèse de Bastiat, opposée à Rousseau. Original : « Ce n'est pas parce qu'il y a des lois qu'il y a des propriétés, mais parce qu'il y a des propriétés qu'il y a des lois. »"
+  consulte: 2026-12-05
+
+- chapitre: Classical Education
+  passage: I dreaded the influence of Greek and Roman ideas
+  affirmation: Bastiat feared in February 1848 the influence of Greek and Roman ideas imposed by the university monopoly.
+  statut: verifiee
+  sources:
+  - titre: Paix et liberté, ou le budget républicain
+    auteur: Frédéric Bastiat
+    date: '1849'
+    url: https://archive.org/details/oeuvrescomplte05bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. V, 1854, p. 409-410 (Paix et liberté, ou le budget républicain)
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. T. V, p. 409 : la phrase est entière sur cette page. Original : « Or, au 24 février, j'ai pu craindre, comme bien d'autres, que la nation ne fût pas préparée à se gouverner elle-même. Je redoutais, je l'avoue, l'influence des idées grecques et romaines qui nous sont imposées à tous par le monopole universitaire ». Le passage n'est pas dans Baccalauréat et socialisme mais dans ce pamphlet."
+  consulte: 2026-12-05
+
+- chapitre: The Roman idea of property
+  passage: that the true title to property is the labor that produced it
+  affirmation: 'Bastiat: the Romans, living off plunder and slaves, could not put into law the idea that labor is the true title to property.'
+  statut: corrigee
+  avant: '"every man owns himself, and therefore his labor, and, consequently, the product of his labor"? Bastiat wonders.'
+  sources:
+  - titre: Propriété et loi (Journal des économistes, 15 mai 1848)
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. IV, 2e éd., 1863, p. 280 (Propriété et loi)
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. T. IV, p. 280 ; il s'agit des Romains. Bastiat reprend l'idée p. 282 : « son véritable titre, qui est le travail ». Original : « Comment eux, qui vivaient de rapine, dont toutes les propriétés étaient le fruit de la spoliation, qui avaient fondé leurs moyens d'existence sur le labeur des esclaves, comment auraient-ils pu, sans ébranler les fondements de leur société, introduire dans la législation cette pensée, que le vrai titre de la propriété, c'est le travail qui l'a produite ? Non, ils ne pouvaient ni le dire, ni le penser. » La formule « tout homme se possède lui-même... » est introuvable chez Bastiat."
+  consulte: 2026-12-05
+
+- chapitre: The Roman idea of property
+  passage: it is Property that is a corollary of the Law
+  affirmation: 'Bastiat: the 18th century revived the Roman idea that property is a corollary of the law.'
+  statut: verifiee
+  sources:
+  - titre: Propriété et loi (Journal des économistes, 15 mai 1848)
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. IV, 2e éd., 1863, p. 280-281 (Propriété et loi)
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Les mots sont exacts (p. 280-281), mais Bastiat expose ici l'idée romaine reprise au XVIIIe siècle (Rousseau) pour la réfuter. Sa propre thèse est l'inverse : la Loi est un corollaire de la Propriété. Le cours présente déjà cette phrase comme l'idée romaine reprise au XVIIIe siècle, que Bastiat réfute. Texte laissé. Original : « Ne soyons donc pas surpris de voir se reproduire, dans le dix-huitième siècle, cette idée romaine que la propriété est un fait conventionnel et d'institution légale ; que, bien loin que la Loi soit un corollaire de la Propriété, c'est la Propriété qui est un corollaire de la Loi. »"
+  consulte: 2026-12-05
+
+- chapitre: The principle of economists against the principle of jurists
+  passage: the principle of jurists virtually contains slavery
+  affirmation: 'Bastiat: the jurists'' principle virtually contains slavery, the economists'' principle contains freedom.'
+  statut: verifiee
+  sources:
+  - titre: Propriété et loi (Journal des économistes, 15 mai 1848)
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. IV, 2e éd., 1863, p. 290 (Propriété et loi)
+    type: primaire
+  - titre: "Propriété et loi"
+    auteur: "Frédéric Bastiat"
+    date: "1848"
+    url: "https://fr.wikisource.org/wiki/Propri%C3%A9t%C3%A9_et_loi"
+    reference: "Œuvres complètes, Guillaumin, t. IV, 2e éd., 1863"
+    type: "primaire"
+    extrait: "D’abord, comme le principe des juristes renferme virtuellement l’esclavage, celui des économistes contient la liberté."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Traduction fidèle (« renferme virtuellement »). Texte vérifié sur la transcription Wikisource de Propriété et loi (1848). Original : « D'abord, comme le principe des juristes renferme virtuellement l'esclavage, celui des économistes contient la liberté. »"
+  consulte: 2026-12-05
+
+- chapitre: Socialism and the 1848 revolution
+  passage: the state or the public treasury was put to plunder
+  affirmation: 'Bastiat to Cobden, 27 June 1848: every class demanded the means of existence from the State, which only brought taxes, obstacles and more misery.'
+  statut: verifiee
+  sources:
+  - titre: Correspondance, lettre à Richard Cobden
+    auteur: Frédéric Bastiat
+    date: '1848-06-27'
+    url: https://archive.org/details/oeuvrescomplte01bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. I, 2e éd., 1863, p. 177 (Lettres à Richard Cobden, 27 juin 1848)
+    type: primaire
+  - titre: "Lettres à Richard Cobden, 27 juin 1848"
+    auteur: "Frédéric Bastiat"
+    date: "1848-06-27"
+    url: "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Fr%C3%A9d%C3%A9ric_Bastiat/Lettres_%C3%A0_Richard_Cobden/Lettre_35"
+    reference: "Œuvres complètes, Guillaumin, t. I, 2e éd., 1863, p. 176-178"
+    type: "primaire"
+    extrait: "C’est-à-dire que l’État ou le trésor public a été mis au pillage."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Lettre à Cobden datée du 27 juin 1848 (lettre 35). Original : « En vertu des penchants naturels du coeur humain, chacun s'est mis à réclamer pour soi, de l'État, une plus grande part de bien-être. C'est-à-dire que l'État ou le trésor public a été mis au pillage. Toutes les classes ont demandé à l'État, comme en vertu d'un droit, des moyens d'existence. Les efforts faits dans ce sens par l'État n'ont abouti qu'à des impôts et des entraves, et à l'augmentation de la misère »."
+  consulte: 2026-12-05
+
+- chapitre: Living at the expense of everyone else
+  passage: The state is the great fiction
+  affirmation: 'Bastiat''s definition: the State is the great fiction through which everyone endeavors to live at the expense of everyone else.'
+  statut: verifiee
+  sources:
+  - titre: L'État (Journal des Débats, 25 septembre 1848)
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. IV, 2e éd., 1863, p. 332 (L'État)
+    type: primaire
+  - titre: "L'État"
+    auteur: "Frédéric Bastiat"
+    date: "1848"
+    url: "https://fr.wikisource.org/wiki/L%E2%80%99%C3%89tat"
+    reference: "Œuvres complètes, Guillaumin, t. IV, 2e éd., 1863, p. 332"
+    type: "primaire"
+    extrait: "L’État, c’est la grande fiction à travers laquelle tout le monde s’efforce de vivre aux dépens de tout le monde."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Phrase complète ; la citation n'en donne que le début. Original : « L'ÉTAT, c'est la grande fiction à travers laquelle TOUT LE MONDE s'efforce de vivre aux dépens de TOUT LE MONDE. »"
+  consulte: 2026-12-05
+
+- chapitre: Property is theft
+  passage: Property is theft
+  affirmation: Proudhon wrote "La propriété, c'est le vol" in What is Property? (1840).
+  statut: verifiee
+  sources:
+  - titre: Qu'est-ce que la propriété ? ou Recherches sur le principe du droit et du gouvernement, premier mémoire, chap. I
+    auteur: Pierre-Joseph Proudhon
+    date: '1840'
+    url: https://fr.wikisource.org/wiki/Qu%E2%80%99est_ce_que_la_propri%C3%A9t%C3%A9_%3F/Chapitre_1
+    reference: texte de l'édition Garnier frères, Paris, 1849 (1re éd. 1840)
+    type: primaire
+  - titre: "Qu'est-ce que la propriété ? ou Recherches sur le principe du droit et du gouvernement, premier mémoire"
+    auteur: "Pierre-Joseph Proudhon"
+    date: "1840"
+    url: "https://fr.wikisource.org/wiki/Qu%E2%80%99est-ce_que_la_propri%C3%A9t%C3%A9_%3F"
+    reference: "chap. I"
+    type: "primaire"
+    extrait: "pourquoi donc à cette autre demande : Qu’est-ce que la propriété ? ne pourrais-je répondre de même : C’est le vol, sans avoir la certitude de n’être pas entendu"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Formule célèbre « La propriété, c'est le vol ! », chap. I. Extrait cité de mémoire et non revérifié en ligne ; à contrôler. Original : « Pourquoi donc à cette autre demande, Qu'est-ce que la propriété ? ne puis-je répondre de même, C'est le vol » ; puis « La propriété, c'est le vol ! »."
+  consulte: 2026-12-05
+
+- chapitre: The debate on free credit
+  passage: Let's try our luck with someone else's property
+  affirmation: 'Bastiat to Proudhon: free credit would put everyone in the position of gambling with other people''s property.'
+  statut: verifiee
+  sources:
+  - titre: Gratuité du crédit, douzième lettre
+    auteur: Frédéric Bastiat
+    date: '1850-02-04'
+    url: https://archive.org/details/oeuvrescomplte05bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. V, 1854, p. 275-276 (Gratuité du crédit, douzième lettre, F. Bastiat à P.-J. Proudhon, 4 février 1850)
+    type: primaire
+  - titre: "Gratuité du crédit, douzième lettre (F. Bastiat à P.-J. Proudhon)"
+    auteur: "Frédéric Bastiat"
+    date: "1850-02-04"
+    url: "https://fr.wikisource.org/wiki/Gratuit%C3%A9_du_cr%C3%A9dit/Lettre_12"
+    reference: "Œuvres complètes, Guillaumin, t. V, 1854, p. 275-276"
+    type: "primaire"
+    extrait: "Tentons la fortune avec le bien d’autrui ; si je réussis, tant mieux pour moi ; si j’échoue, tant pis pour les autres."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. « bien d'autrui » et non « propriété ». Traduction fidèle. Lettre datée du 4 février 1850. Original : « C'est une chose grave que de placer tous les hommes en situation de se dire : Tentons la fortune avec le bien d'autrui ; si je réussis, tant mieux pour moi ; si j'échoue, tant pis pour les autres. »"
+  consulte: 2026-12-05
+
+- chapitre: Capital, the worker's ally
+  passage: When capitals multiply, they compete with one another
+  affirmation: 'Bastiat, Justice et fraternité (1848): when capitals multiply they compete with one another, so interest falls.'
+  statut: corrigee
+  avant: 'Indeed, Bastiat says: / When capital increases, it competes with itself'
+  sources:
+  - titre: Justice et fraternité (Journal des économistes, 15 juin 1848)
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. IV, 2e éd., 1863, p. 306-307 (Justice et fraternité)
+    type: primaire
+  - titre: "Justice et fraternité"
+    auteur: "Frédéric Bastiat"
+    date: "1848"
+    url: "https://fr.wikisource.org/wiki/Justice_et_fraternit%C3%A9"
+    reference: "Œuvres complètes, Guillaumin, t. IV, 2e éd., 1863, p. 298-326"
+    type: "primaire"
+    extrait: "Or, quand les capitaux se multiplient, ils se font concurrence entre eux ; leur rémunération diminue, ou, en d’autres termes, l’intérêt baisse."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Traduction fidèle d'un fragment de la phrase. Original : « Or, quand les capitaux se multiplient, ils se font concurrence entre eux ; leur rémunération diminue, ou, en d'autres termes, l'intérêt baisse. » Le paragraphe précédent parle de Capital et rente ; la citation vient d'un autre texte."
+  consulte: 2026-12-05
+
+- chapitre: The good economist
+  passage: The State opens a road, builds a palace
+  affirmation: 'Bastiat, Public Works: the State gives work to some workers (what is seen) but deprives others of it (what is not seen).'
+  statut: verifiee
+  sources:
+  - titre: Ce qu'on voit et ce qu'on ne voit pas, chap. V, Travaux publics
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte05bastuoft
+    reference: Œuvres complètes de Frédéric Bastiat, Paris, Guillaumin, t. V, 1854, p. 354 (Ce qu'on voit et ce qu'on ne voit pas, chap. V « Travaux publics »)
+    type: primaire
+  - titre: "Ce qu'on voit et ce qu'on ne voit pas, chap. V « Travaux publics »"
+    auteur: "Frédéric Bastiat"
+    date: "1850"
+    url: "https://fr.wikisource.org/wiki/Ce_qu%E2%80%99on_voit_et_ce_qu%E2%80%99on_ne_voit_pas/Chapitre_5"
+    reference: "Œuvres complètes, Guillaumin, t. V, 1854, p. 354"
+    type: "primaire"
+    extrait: "L’État ouvre un chemin, bâtit un palais, redresse une rue, perce un canal ; par là, il donne du travail à certains ouvriers, c’est ce qu’on voit ; mais il prive de travail certains autres ouvriers, c’est ce qu’on ne voit pas."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Original français (chap. V, Travaux publics). Pas de version anglaise originale : le texte donné traduit ce passage. Original : « L'État ouvre un chemin, bâtit un palais, redresse une rue, perce un canal ; par là, il donne du travail à certains ouvriers, c'est ce qu'on voit ; mais il prive de travail certains autres ouvriers, c'est ce qu'on ne voit pas. »"
+  consulte: 2026-12-05
+
+- chapitre: What is Seen and What is Not Seen
+  passage: When Jacques Bonhomme's young son breaks a windowpane
+  affirmation: In Bastiat's story, the son of Jacques Bonhomme breaks a windowpane and the onlookers console the unlucky owner (not the boy's friends consoling him for a neighbor's window).
+  statut: corrigee
+  avant: 'The young boy who breaks a neighbor''s window gives the glazier work to do. But here is how his friends console him:'
+  sources:
+  - titre: Ce qu'on voit et ce qu'on ne voit pas (1850), in Œuvres complètes, t. V, Guillaumin, 1854
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte05bastuoft
+    reference: chap. I, La Vitre cassée, p. 337-338
+    type: primaire
+  - titre: "Ce qu'on voit et ce qu'on ne voit pas, chap. I « La Vitre cassée »"
+    auteur: "Frédéric Bastiat"
+    date: "1850"
+    url: "https://fr.wikisource.org/wiki/Ce_qu%E2%80%99on_voit_et_ce_qu%E2%80%99on_ne_voit_pas/Texte_entier"
+    reference: "Œuvres complètes, Guillaumin, t. V, 1854, p. 337-338"
+    type: "primaire"
+    extrait: "Avez-vous jamais été témoin de la fureur du bon bourgeois Jacques Bonhomme, quand son fils terrible est parvenu à casser un carreau de vitre ?"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le texte donné paraphrase la phrase d'ouverture : « son fils terrible » et non « young son ». « Avez-vous jamais été témoin de la fureur du bon bourgeois Jacques Bonhomme, quand son fils terrible est parvenu à casser un carreau de vitre ? [...] tous les assistants [...] semblent s'être donné le mot pour offrir au propriétaire infortuné cette consolation uniforme ». The teacher's French has the same slip (« le jeune garçon qui brise la fenêtre d'un voisin »)."
+  consulte: 2026-12-05
+
+- chapitre: What is Seen and What is Not Seen
+  passage: Every cloud has a silver lining. Such accidents keep the industry going.
+  affirmation: The onlookers' consolation is quoted from Bastiat's broken window section.
+  statut: verifiee
+  sources:
+  - titre: Ce qu'on voit et ce qu'on ne voit pas (1850), in Œuvres complètes, t. V, Guillaumin, 1854
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte05bastuoft
+    reference: chap. I, La Vitre cassée, p. 338
+    type: primaire
+  - titre: "Ce qu'on voit et ce qu'on ne voit pas, chap. I « La Vitre cassée »"
+    auteur: "Frédéric Bastiat"
+    date: "1850"
+    url: "https://fr.wikisource.org/wiki/Ce_qu%E2%80%99on_voit_et_ce_qu%E2%80%99on_ne_voit_pas/Texte_entier"
+    reference: "Œuvres complètes, Guillaumin, t. V, 1854, p. 338"
+    type: "primaire"
+    extrait: "À quelque chose malheur est bon. De tels accidents font aller l’industrie."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Bastiat prête ces mots aux badauds qu'il réfute. « Every cloud has a silver lining » rend « À quelque chose malheur est bon ». « A quelque chose malheur est bon. De tels accidents font aller l'industrie. Il faut que tout le monde vive. Que deviendraient les vitriers, si l'on ne cassait jamais de vitres ? » (\"Every cloud has a silver lining\" renders the French proverb « à quelque chose malheur est bon ».)"
+  consulte: 2026-12-05
+
+- chapitre: What is Seen and What is Not Seen
+  passage: society loses the value of the objects unnecessarily destroyed
+  affirmation: Conclusion of the broken window section.
+  statut: verifiee
+  sources:
+  - titre: Ce qu'on voit et ce qu'on ne voit pas (1850), in Œuvres complètes, t. V, Guillaumin, 1854
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte05bastuoft
+    reference: chap. I, La Vitre cassée, p. 339
+    type: primaire
+  - titre: "Ce qu'on voit et ce qu'on ne voit pas, chap. I « La Vitre cassée »"
+    auteur: "Frédéric Bastiat"
+    date: "1850"
+    url: "https://fr.wikisource.org/wiki/Ce_qu%E2%80%99on_voit_et_ce_qu%E2%80%99on_ne_voit_pas/Texte_entier"
+    reference: "Œuvres complètes, Guillaumin, t. V, 1854, p. 339"
+    type: "primaire"
+    extrait: "la société perd la valeur des objets inutilement détruits"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Correspondance exacte (fragment de la conclusion du chap. I). « la société perd la valeur des objets inutilement détruits » (followed by « destruction n'est pas profit »)."
+  consulte: 2026-12-05
+
+- chapitre: The Petition of the Candle Makers
+  passage: the more difficulties we have to overcome, the richer we are
+  affirmation: The hidden syllogism of protectionism is stated by Bastiat in « La main droite et la main gauche ».
+  statut: verifiee
+  sources:
+  - titre: Sophismes économiques, 2e série (1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: chap. XVI, La main droite et la main gauche, p. 258
+    type: primaire
+  - titre: "Sophismes économiques, 2e série, chap. XVI « La main droite et la main gauche »"
+    auteur: "Frédéric Bastiat"
+    date: "1848"
+    url: "https://fr.wikisource.org/wiki/Sophismes_%C3%A9conomiques/S%C3%A9rie_2/Chapitre_16"
+    reference: "Œuvres complètes, Guillaumin, t. IV, 2e éd., 1863, p. 258"
+    type: "primaire"
+    extrait: "Plus on travaille, plus on est riche ; Plus on a de difficultés à vaincre, plus on travaille ; Ergo, plus on a de difficultés à vaincre, plus on est riche."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Syllogisme ironique placé dans la bouche des auteurs du « Rapport au roi ». Tournure impersonnelle « on » et non « nous ». « Plus on travaille, plus on est riche ; Plus on a de difficultés à vaincre, plus on travaille ; Ergo, plus on a de difficultés à vaincre, plus on est riche. »"
+  consulte: 2026-12-05
+
+- chapitre: The Petition of the Candle Makers
+  passage: produced from blunt axes
+  affirmation: Chapter III of the second series (« Les deux haches ») is the carpenter's petition to the minister asking for a law on blunt axes.
+  statut: contestee
+  sources:
+  - titre: Sophismes économiques, 2e série (1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: chap. III, Les deux haches, p. 156-158
+    type: primaire
+  - titre: "Sophismes économiques, 2e série, chap. III « Les deux haches »"
+    auteur: "Frédéric Bastiat"
+    date: "1848"
+    url: "https://fr.wikisource.org/wiki/Sophismes_%C3%A9conomiques/S%C3%A9rie_2/Chapitre_3"
+    reference: "Œuvres complètes, Guillaumin, t. IV, 2e éd., 1863, p. 156-158"
+    type: "primaire"
+    extrait: "vous y avez admirablement plaidé la cause des prohibitions et des haches émoussées, ce qui est tout un."
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. « produced from blunt axes » n'est pas dans le texte. Bastiat oppose surtout « une hache obtuse à une hache affilée » ; c'est la pétition de Jacques Bonhomme, charpentier. L'ancienne note relève « Nul ne pourra se servir que de poutres et solives produits de haches obtuses » dans l'édition Guillaumin (t. IV, p. 156-158) ; l'atelier ne l'a pas trouvée sur Wikisource. À vérifier en ligne. Texte laissé. « Faites une loi qui porte : Nul ne pourra se servir que de poutres et solives produits de haches obtuses. [...] Là où nous donnons cent coups de hache, nous en donnerons trois cents. » The petition is signed by Jacques Bonhomme, carpenter, to M. Cunin-Gridaine, minister of commerce."
+  consulte: 2026-12-05
+
+- chapitre: The Petition of the Candle Makers
+  passage: all the workers' right hands be "cut off or tied.
+  affirmation: 'In « La main droite et la main gauche » (a report to the king), the ministers propose forbidding the use of the right hand: once right hands are « cut off or tied », work and wages will rise.'
+  statut: corrigee
+  avant: Following an investigation, a royal envoy drafts a report in which he proposes to the king that all the workers' hands be cut off, or at the very least, tied up.
+  sources:
+  - titre: Sophismes économiques, 2e série (1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: chap. XVI, La main droite et la main gauche, p. 258-261
+    type: primaire
+  - titre: "Sophismes économiques, 2e série, chap. XVI « La main droite et la main gauche »"
+    auteur: "Frédéric Bastiat"
+    date: "1848"
+    url: "https://fr.wikisource.org/wiki/Sophismes_%C3%A9conomiques/S%C3%A9rie_2/Chapitre_16"
+    reference: "Œuvres complètes, Guillaumin, t. IV, 2e éd., 1863, p. 258-261"
+    type: "primaire"
+    extrait: "sitôt que les mains droites seront coupées ou attachées, tout va changer de face."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. « coupées ou attachées » ; la proposition elle-même : « interdire à vos fidèles sujets l'usage de la main droite ». Traduction fidèle. « (Rapport au roi.) Sire, [...] Elle vous propose d'interdire à vos fidèles sujets l'usage de la main droite. » ; « sitôt que les mains droites seront coupées ou attachées, tout va changer de face ». The teacher's French says « toutes les mains droites »; the English had dropped \"right\"."
+  consulte: 2026-12-05
+
+- chapitre: Plunder Through Taxation
+  passage: 'Taxation is the best investment: it''s a fertilizing dew!'
+  affirmation: The saying Bastiat sets out to refute opens section III (L'Impôt) of What Is Seen and What Is Not Seen.
+  statut: verifiee
+  sources:
+  - titre: Ce qu'on voit et ce qu'on ne voit pas (1850), in Œuvres complètes, t. V, Guillaumin, 1854
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte05bastuoft
+    reference: chap. III, L'Impôt, p. 343-344
+    type: primaire
+  - titre: "Ce qu'on voit et ce qu'on ne voit pas, chap. III « L'Impôt »"
+    auteur: "Frédéric Bastiat"
+    date: "1850"
+    url: "https://fr.wikisource.org/wiki/Ce_qu%E2%80%99on_voit_et_ce_qu%E2%80%99on_ne_voit_pas/Texte_entier"
+    reference: "Œuvres complètes, Guillaumin, t. V, 1854, p. 343-344"
+    type: "primaire"
+    extrait: "L’impôt, c’est le meilleur placement ; c’est une rosée fécondante ?"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Original français, sur le ton interrogatif et ironique (Bastiat cite pour réfuter). Pas de version anglaise originale. « Ne vous est-il jamais arrivé d'entendre dire : L'impôt, c'est le meilleur placement ; c'est une rosée fécondante ? Voyez combien de familles il fait vivre, et suivez, par la pensée, ses ricochets sur l'industrie : c'est l'infini, c'est la vie. »"
+  consulte: 2026-12-05
+
+- chapitre: Plunder Through Taxation
+  passage: 'But Bastiat warns us: "In every public expenditure'
+  affirmation: Quoted from section X (L'Algérie) of What Is Seen and What Is Not Seen, not from its opening.
+  statut: corrigee
+  avant: 'But Bastiat warns us right away:'
+  sources:
+  - titre: Ce qu'on voit et ce qu'on ne voit pas (1850), in Œuvres complètes, t. V, Guillaumin, 1854
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte05bastuoft
+    reference: chap. X, L'Algérie, p. 381
+    type: primaire
+  - titre: "Ce qu'on voit et ce qu'on ne voit pas, chap. X « L'Algérie »"
+    auteur: "Frédéric Bastiat"
+    date: "1850"
+    url: "https://fr.wikisource.org/wiki/Ce_qu%E2%80%99on_voit_et_ce_qu%E2%80%99on_ne_voit_pas/Chapitre_10"
+    reference: "Œuvres complètes, Guillaumin, t. V, 1854, p. 381"
+    type: "primaire"
+    extrait: "dans toute dépense publique, derrière le bien apparent, il y a un mal plus difficile à discerner."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Fragment de la phrase « Le seul but que j'ai en vue, c'est de faire comprendre au lecteur que… ». « But Bastiat warns us » est un commentaire, pas une citation. « Le seul but que j'ai en vue, c'est de faire comprendre au lecteur que, dans toute dépense publique, derrière le bien apparent, il y a un mal plus difficile à discerner. »"
+  consulte: 2026-12-05
+
+- chapitre: Plunder Through Taxation
+  passage: What we see is the labor and the profit stirred up by the social levy
+  affirmation: Faithful translation of the sentence in section XII (Droit au travail, droit au profit).
+  statut: corrigee
+  avant: What we see is the labor and profit allowed by social contribution. What we do not see are the works that would be generated by this same contribution if it were left to the taxpayers.
+  sources:
+  - titre: Ce qu'on voit et ce qu'on ne voit pas (1850), in Œuvres complètes, t. V, Guillaumin, 1854
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte05bastuoft
+    reference: chap. XII, Droit au travail, droit au profit, p. 390-391
+    type: primaire
+  - titre: "Ce qu'on voit et ce qu'on ne voit pas, chap. XII « Droit au travail, droit au profit »"
+    auteur: "Frédéric Bastiat"
+    date: "1850"
+    url: "https://fr.wikisource.org/wiki/Ce_qu%E2%80%99on_voit_et_ce_qu%E2%80%99on_ne_voit_pas/Chapitre_12"
+    reference: "Œuvres complètes, Guillaumin, t. V, 1854, p. 390-391"
+    type: "primaire"
+    extrait: "Ce qu’on voit, c’est le travail et le profit excités par la cotisation sociale."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Traduction fidèle (« social levy » rend « cotisation sociale »). Original français. « Ce qu'on voit, c'est le travail et le profit excités par la cotisation sociale. Ce qu'on ne voit pas, ce sont les travaux et les profits auxquels donnerait lieu cette même cotisation si on la laissait aux contribuables. » The teacher's French had « permis par » and dropped « et les profits »."
+  consulte: 2026-12-05
+
+- chapitre: The Two Moralities
+  passage: Bastiat, borrowing a remark of Jean-Baptiste Say
+  affirmation: 'Bastiat credits J.-B. Say with the remark that there are two ways to end Tartuffe''s imposture: correct Tartuffe or open Orgon''s eyes.'
+  statut: corrigee
+  avant: Bastiat notes that there are two ways
+  sources:
+  - titre: Sophismes économiques, 2e série (1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: chap. II, Deux morales, p. 153
+    type: primaire
+  - titre: "Sophismes économiques, 2e série, chap. II « Deux morales »"
+    auteur: "Frédéric Bastiat"
+    date: "1848"
+    url: "https://fr.wikisource.org/wiki/Sophismes_%C3%A9conomiques/S%C3%A9rie_2/Chapitre_2"
+    reference: "Œuvres complètes, Guillaumin, t. IV, 2e éd., 1863, p. 153"
+    type: "primaire"
+    extrait: "J.-B. Say a déjà fait observer que pour faire cesser le désordre introduit par l’hypocrisie dans une famille honorable, il y avait deux moyens : corriger Tartuffe ou déniaiser Orgon."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ce n'est pas une citation mais un commentaire, exact sur le fond : Bastiat reprend bien une remarque de J.-B. Say. « J.-B. Say a déjà fait observer que pour faire cesser le désordre introduit par l'hypocrisie dans une famille honorable, il y avait deux moyens : corriger Tartuffe ou déniaiser Orgon. »"
+  consulte: 2026-12-05
+
+- chapitre: The Two Moralities
+  passage: which acts by showing man "the effects of human actions"
+  affirmation: Bastiat names "religious or philosophical morality" and "economic morality"; the latter "shows him the effects of human actions".
+  statut: corrigee
+  avant: '"the necessary consequences of his acts"'
+  sources:
+  - titre: Sophismes économiques, 2e série (1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: chap. II, Deux morales, p. 151
+    type: primaire
+  - titre: "Sophismes économiques, 2e série, chap. II « Deux morales »"
+    auteur: "Frédéric Bastiat"
+    date: "1848"
+    url: "https://fr.wikisource.org/wiki/Sophismes_%C3%A9conomiques/S%C3%A9rie_2/Chapitre_2"
+    reference: "Œuvres complètes, Guillaumin, t. IV, 2e éd., 1863, p. 151"
+    type: "primaire"
+    extrait: "Elle lui montre les effets des actions humaines, et, par cette simple exposition, elle le stimule à réagir"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. « Elle » désigne la morale économique. « De là deux morales [...] : la morale religieuse ou philosophique, et la morale que je me permettrai d'appeler économique. [...] La morale économique [...] s'adresse surtout à l'homme en tant que patient. Elle lui montre les effets des actions humaines »."
+  consulte: 2026-12-05
+
+- chapitre: The Two Moralities
+  passage: Improve yourself; purify yourself; stop doing evil
+  affirmation: What religious morality says to man as an agent, quoted from Deux morales.
+  statut: verifiee
+  sources:
+  - titre: Sophismes économiques, 2e série (1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: chap. II, Deux morales, p. 151
+    type: primaire
+  - titre: "Sophismes économiques, 2e série, chap. II « Deux morales »"
+    auteur: "Frédéric Bastiat"
+    date: "1848"
+    url: "https://fr.wikisource.org/wiki/Sophismes_%C3%A9conomiques/S%C3%A9rie_2/Chapitre_2"
+    reference: "Œuvres complètes, Guillaumin, t. IV, 2e éd., 1863, p. 151"
+    type: "primaire"
+    extrait: "Corrige-toi ; épure-toi ; cesse de faire le mal ; fais le bien, dompte tes passions"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Tutoiement dans l'original ; l'anglais rend « Corrige-toi » par « Improve yourself ». C'est la voix de la morale religieuse que Bastiat décrit. « Corrige-toi ; épure-toi ; cesse de faire le mal ; fais le bien, dompte tes passions ; sacrifie tes intérêts ; n'opprime pas ton prochain que ton devoir est d'aimer et soulager ; sois juste d'abord et charitable ensuite. »"
+  consulte: 2026-12-05
+
+- chapitre: The Two Moralities
+  passage: touch the hearts of the Tartuffes, the Caesars, the colonialists
+  affirmation: 'Full quotation restored: Bastiat lists Tartuffes, Caesars, colonialists, sinecurists and monopolists.'
+  statut: corrigee
+  avant: Let religious morality therefore touch the hearts of Tartuffes if it can.
+  sources:
+  - titre: Sophismes économiques, 2e série (1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: chap. II, Deux morales, p. 154
+    type: primaire
+  - titre: "Sophismes économiques, 2e série, chap. II « Deux morales »"
+    auteur: "Frédéric Bastiat"
+    date: "1848"
+    url: "https://fr.wikisource.org/wiki/Sophismes_%C3%A9conomiques/S%C3%A9rie_2/Chapitre_2"
+    reference: "Œuvres complètes, Guillaumin, t. IV, 2e éd., 1863, p. 154"
+    type: "primaire"
+    extrait: "Que la morale religieuse touche donc le cœur, si elle le peut, des Tartuffes, des Césars, des colonistes, des sinécuristes, des monopolistes, etc. La tâche de l’économie politique est d’éclairer leurs dupes."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. « colonistes » dans l'original. Le sujet est la morale religieuse, pas Bastiat lui-même. « Que la morale religieuse touche donc le cœur, si elle le peut, des Tartuffes, des Césars, des colonistes, des sinécuristes, des monopolistes, etc. La tâche de l'économie politique est d'éclairer leurs dupes. De ces deux procédés, quel est celui qui travaille le plus efficacement au progrès social ? Faut-il le dire ? Je crois que c'est le second. Je crains que l'humanité ne puisse échapper à la nécessité d'apprendre d'abord la morale défensive. »"
+  consulte: 2026-12-05
+
+- chapitre: The Two Moralities
+  passage: But who has ever displayed such an exorbitant claim in its name?
+  affirmation: Bastiat answers the reproach that political economy is not a universal science.
+  statut: verifiee
+  sources:
+  - titre: Sophismes économiques, 2e série (1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: chap. II, Deux morales, p. 152
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le texte original porte « qui donc ». « En son nom » renvoie à l'économie politique, qui « ne dit pas tout, n'embrasse pas tout ». Page indiquée par l'OCR : environ p. 152. « Il revient à dire que l'économie politique ne dit pas tout, n'embrasse pas tout, n'est pas la science universelle. Mais qui donc a jamais affiché, en son nom, une prétention aussi exorbitante ? »"
+  consulte: 2026-12-05
+
+- chapitre: The Miracle of the Market
+  passage: he has not personally made any of the many pieces of his clothing
+  affirmation: The village joiner's day, from Harmonies économiques ch. I, translated faithfully, with cuts marked [...].
+  statut: corrigee
+  avant: Every day, upon waking up, he dresses, and he personally made none of his clothes. [...] accomplished worldwide.
+  sources:
+  - titre: Harmonies économiques, in Œuvres complètes, t. VI, Guillaumin, 1870
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte06bastuoft
+    reference: chap. I, Organisation naturelle, organisation artificielle, p. 25-26
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Il s'agit du passage sur le menuisier de village. « D'abord, tous les jours, en se levant il s'habille, et il n'a personnellement fait aucune des nombreuses pièces de son vêtement. Or, pour que ces vêtements, tout simples qu'ils sont, soient à sa disposition, il faut qu'une énorme quantité de travail, d'industrie, de transports, d'inventions ingénieuses, ait été accomplie. [...] Il sort : il trouve une rue pavée et éclairée. On lui conteste une propriété : il trouvera des avocats pour défendre ses droits, des juges pour l'y maintenir, des officiers de justice pour faire exécuter la sentence ; toutes choses qui supposent encore des connaissances acquises, par conséquent des lumières et des moyens d'existence. » The man is « un menuisier de village » (a village joiner)."
+  consulte: 2026-12-05
+
+- chapitre: The Miracle of the Market
+  passage: I am seemingly so simple. Simple? Yet, not a single person on the face of this earth knows how to make me.
+  affirmation: Opening of Leonard Read's "I, Pencil", quoted from the FEE text; the sentence "one of the simplest objects in human civilization" is not in it.
+  statut: corrigee
+  avant: It is one of the simplest objects in human civilization. And yet not a single person on this earth knows how to produce me.
+  sources:
+  - titre: 'I, Pencil: My Family Tree as told to Leonard E. Read'
+    auteur: Leonard E. Read
+    date: 1958-12
+    url: https://fee.org/resources/i-pencil/
+    reference: The Freeman, December 1958; FEE online edition
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ce sont deux phrases du texte, séparées par d'autres phrases. Le texte a paru dans The Freeman en décembre 1958. Read: \"I am a lead pencil—the ordinary wooden pencil familiar to all boys and girls and adults who can read and write.\" ... \"because I am seemingly so simple. Simple? Yet, not a single person on the face of this earth knows how to make me.\" The dash is rendered as a comma per house style."
+  consulte: 2026-12-05
+
+- chapitre: Freedom and Responsibility are the Key to the Social Problem
+  passage: Bastiat sums up the principle of the economists in one sentence
+  affirmation: 'In his open letter to Lamartine (Journal des économistes, February 1845), Bastiat states the economists'' principle: "Freedom is the best of social organizations."'
+  statut: corrigee
+  avant: 'In a letter to Alphonse de Lamartine in 1845, Bastiat wrote that his entire philosophy is contained in a single principle: Freedom is the best form of social organization.'
+  sources:
+  - titre: 'Un économiste à M. de Lamartine, à l''occasion de son écrit intitulé : Du droit au travail (Journal des économistes, février 1845), in Œuvres complètes, t. I, Guillaumin, 1863'
+    auteur: Frédéric Bastiat
+    date: 1845-02
+    url: https://archive.org/details/oeuvrescomplte01bastuoft
+    reference: p. 417
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : sans objet : La phrase donnée est un commentaire sur Bastiat, pas une citation de lui. Sa formule qui résume le principe des économistes se trouve p. 418. Voir aussi p. 408 : « Laissez faire, laissez passer ». Phrase de narration du cours ; la formule citée ensuite, « La liberté est la meilleure des organisations sociales », est bien p. 418. Texte laissé. « ce que vous avez pris aux économistes, ce n'est point des calculs seulement, c'est un principe, à savoir : La liberté est la meilleure des organisations sociales. »"
+  consulte: 2026-12-05
+
+- chapitre: Freedom and Responsibility are the Key to the Social Problem
+  passage: 'But only on one condition: that the law of responsibility have its full, complete, and natural effect.'
+  affirmation: The condition Bastiat attaches to freedom, translated from the same letter (the previous block was the teacher's summary presented as a quotation).
+  statut: corrigee
+  avant: That the law should not eliminate the consequences, positive or negative, of everyone's actions. This is the corollary principle of responsibility.
+  sources:
+  - titre: 'Un économiste à M. de Lamartine, à l''occasion de son écrit intitulé : Du droit au travail (Journal des économistes, février 1845), in Œuvres complètes, t. I, Guillaumin, 1863'
+    auteur: Frédéric Bastiat
+    date: 1845-02
+    url: https://archive.org/details/oeuvrescomplte01bastuoft
+    reference: p. 418
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le texte a paru dans le Journal des économistes en février 1845 (lettre datée de Mugron, janvier 1845). « Mais ce n'est qu'à une condition : c'est que la loi de la responsabilité sortisse son plein, entier et naturel effet. Que si la loi humaine intervient et fait dévier les conséquences des actions, de telle sorte qu'elles ne retombent pas sur ceux à qui elles étaient destinées, non-seulement la liberté n'est plus une bonne organisation, mais elle n'existe pas. »"
+  consulte: 2026-12-05
+
+- chapitre: Freedom and Responsibility are the Key to the Social Problem
+  passage: If the intervention of the State takes away our governance of ourselves
+  affirmation: Full sentence from Harmonies économiques ch. XVII (Services privés, services publics); the course had cut its conditional clause.
+  statut: corrigee
+  avant: The intervention of the State takes away our governance of ourselves.
+  sources:
+  - titre: Harmonies économiques, in Œuvres complètes, t. VI, Guillaumin, 1870
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte06bastuoft
+    reference: chap. XVII, Services privés, services publics, p. 546
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. L'extrait est le début de la phrase. « Si l'intervention de l'État nous enlève le gouvernement de nous-mêmes, relativement aux services que nous en recevons, il nous l'ôte bien plus encore quant aux services que nous lui rendons en retour. »"
+  consulte: 2026-12-05
+
+- chapitre: Freedom and Responsibility are the Key to the Social Problem
+  passage: stops exercising free control over his own satisfactions
+  affirmation: Quoted from Harmonies économiques ch. XVII.
+  statut: verifiee
+  sources:
+  - titre: Harmonies économiques, in Œuvres complètes, t. VI, Guillaumin, 1870
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte06bastuoft
+    reference: chap. XVII, Services privés, services publics, p. 544
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Les repères de page de l'OCR sont en partie illisibles ; la page la plus proche est la p. 544. « Il cesse d'exercer un libre contrôle sur ses propres satisfactions, et, n'en ayant plus la responsabilité, naturellement il cesse d'en avoir l'intelligence. »"
+  consulte: 2026-12-05
+
+- chapitre: Freedom and Responsibility are the Key to the Social Problem
+  passage: the official is devoid of that stimulus which pushes towards progress
+  affirmation: Quoted from Harmonies économiques ch. XVII.
+  statut: verifiee
+  sources:
+  - titre: Harmonies économiques, in Œuvres complètes, t. VI, Guillaumin, 1870
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte06bastuoft
+    reference: chap. XVII, Services privés, services publics, p. 549
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. « Mais quand les services privés deviennent publics, ils échappent à la concurrence [...]. En effet, le fonctionnaire est dénué de ce stimulant qui pousse au progrès »."
+  consulte: 2026-12-05
+
+- chapitre: The Power of Responsibility
+  passage: Through Responsibility, as we have seen, these consequences fall back on the author of the act
+  affirmation: Bastiat's statement of the principle of responsibility (opening of ch. XXI, Solidarité, of Harmonies économiques); "Every man who acts receives the reward or punishment of his actions" was not found.
+  statut: corrigee
+  avant: Every man who acts receives the reward or punishment of his actions.
+  sources:
+  - titre: Harmonies économiques, in Œuvres complètes, t. VI, Guillaumin, 1870
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte06bastuoft
+    reference: chap. XXI, Solidarité, p. 618; definition of responsibility in chap. XX, p. 600
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. La phrase est au ch. XXI « Solidarité », p. 618 ou 619. « Par la Responsabilité, nous l'avons vu, ces conséquences retombent sur l'auteur de l'acte ; un enchaînement naturel de récompenses ou de peines l'attire donc au bien et l'éloigne du mal. » See also ch. XX, p. 600: « La responsabilité, c'est l'enchaînement naturel qui existe, relativement à l'être agissant, entre l'acte et ses conséquences ; c'est un système complet de Peines et de Récompenses fatales »."
+  consulte: 2026-12-05
+
+- chapitre: The Power of Responsibility
+  passage: "To err is human."
+  affirmation: '"To err is human" is a proverb (Latin errare humanum est), not a sentence of Bastiat; his own words are « L''homme est faillible » and « L''homme se trompe ».'
+  statut: attribuee
+  sources:
+  - titre: Harmonies économiques, in Œuvres complètes, t. VI, Guillaumin, 1870
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte06bastuoft
+    reference: chap. XXI, Solidarité, p. 618
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Ni « l'erreur est humaine » ni « errare humanum est » n'apparaissent dans les ch. XX et XXI. Le ch. XXI s'ouvre par « L'homme se trompe. » Voir aussi le ch. XX : « Le libre arbitre implique l'erreur comme possible… ». Déjà connu : le cours transcrit la bulle de l'image 099, pas une phrase de Bastiat (voir l'ancienne note). Texte laissé. The slide text (line 1102) and the image caption transcribe the speech bubble of image 099 (its caption must match the image metadata, so it is left as is); the course does not present the line as a quote from a text. To fix at the next image rebuild. Bastiat: « L'homme est faillible, et Dieu lui a donné le libre arbitre ; et avec la faculté de choisir, celle de se tromper [...]. L'homme se trompe. Mais tout acte, toute habitude a ses conséquences. »"
+  consulte: 2026-12-05
+
+- chapitre: True and False Solidarity
+  passage: This is what Bastiat calls "legal fraternity."
+  affirmation: Bastiat writes « La fraternité est spontanée, ou n'est pas. La décréter, c'est l'anéantir » in Justice et fraternité; he speaks of « fraternité légale », not of a "sophism of legal fraternity".
+  statut: corrigee
+  avant: This is what Bastiat calls "the sophism of legal fraternity."
+  sources:
+  - titre: Justice et fraternité (1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: p. 301 (fraternity), p. 313-314 (« fraternité légale »)
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : sans objet : La phrase donnée est un commentaire sur Bastiat, pas une citation. L'expression « fraternité légale » est bien de lui (p. 313 et p. 325). L'extrait réunit deux fragments séparés. Phrase de narration du cours ; l'expression « fraternité légale » est bien de Bastiat (p. 313 et 325). Texte laissé. « La fraternité est spontanée, ou n'est pas. La décréter, c'est l'anéantir. La LOI peut bien forcer l'homme à rester juste ; vainement elle essaierait de le forcer à être dévoué. »"
+  consulte: 2026-12-05
+
+- chapitre: True and False Solidarity
+  passage: Governments only ever exercise an action that is sanctioned by Force
+  affirmation: The « Governments only ever exercise an action... » thought is Bastiat's (an autograph-album note printed after Justice et fraternité).
+  statut: verifiee
+  sources:
+  - titre: Justice et fraternité (1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: editor's note at the end of Justice et fraternité, p. 326
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. La phrase est dans une note de l'éditeur qui reproduit une pensée autographe de Bastiat (p. 325-326). « Les Gouvernements n'exercent jamais qu'une action qui a pour sanction la Force. Or, il est permis de forcer quelqu'un d'être juste, non de le forcer d'être charitable. La Loi, quand elle veut faire par la force ce que la morale fait faire par la persuasion, bien loin de s'élever à la région de la Charité, tombe dans le domaine de la Spoliation. » The editor says this thought was written by Bastiat in an autograph album. In fr.md the socialism paragraph is plain prose. Rendering: line 1142 \"And again:\" is now directly followed by the \"> \" line (a block quote may interrupt a paragraph in CommonMark). The next block-quote line (« Yet this perversion of law has a name... ») is the teacher's commentary, not Bastiat; it is left in place because moving it would break the line alignment of the 28 languages."
+  consulte: 2026-12-05
+
+- chapitre: True and False Solidarity
+  passage: a single contribution, proportional to realized property
+  affirmation: In Justice et fraternité Bastiat proposes, for a minimal state, « une contribution unique, proportionnelle à la propriété réalisée », collected by the municipal councils; he does not speak of incomes and profits.
+  statut: corrigee
+  avant: incomes and profits would be subject to a single and proportional tax rate. This is what is known today as the "Flat Tax".
+  sources:
+  - titre: Justice et fraternité (1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: p. 309
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. « dans le régime si simple, auquel je consacre cet inutile plaidoyer, régime qui ne réclame que quelques dizaines de millions, rien n'est plus aisé qu'une répartition équitable. Une contribution unique, proportionnelle à la propriété réalisée, prélevée en famille et sans frais au sein des conseils municipaux, y suffit. »"
+  consulte: 2026-12-05
+
+- chapitre: True and False Solidarity
+  passage: The law can indeed force a man to remain just; in vain would it try to force him to be devoted.
+  affirmation: Bastiat's sentence, from Justice et fraternité, now quoted exactly and sourced.
+  statut: corrigee
+  avant: Law can compel a man to be just, but it cannot force him to be devoted.
+  sources:
+  - titre: Justice et fraternité (1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: p. 301
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. « La LOI peut bien forcer l'homme à rester juste ; vainement elle essaierait de le forcer à être dévoué. »"
+  consulte: 2026-12-05
+
+- chapitre: The Right to Property
+  passage: the right of a worker over the value he has created through his labor
+  affirmation: Bastiat's definition of property in Propriété et loi.
+  statut: verifiee
+  sources:
+  - titre: Propriété et loi (Journal des économistes, mai 1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: 1848-05
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: p. 276
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. « J'entends par propriété le droit qu'a le travailleur sur la valeur qu'il a créée par son travail. »"
+  consulte: 2026-12-05
+
+- chapitre: The Right to Property
+  passage: Like you, I see property first in the free disposal of one's person
+  affirmation: The sentence is from Protectionisme et communisme (1849), Bastiat's letter to Thiers; faithful translation (faculties, not labor).
+  statut: corrigee
+  avant: I consider that the right to property consists in the freedom to first dispose of one's own person, then of one's labor, and finally, of the products of one's labor
+  sources:
+  - titre: Protectionisme et communisme (1849, lettre à M. Thiers), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1849'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: p. 523
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le texte original dit « de la personne » et non « de sa personne ». La phrase est dans la lettre à M. Thiers. « Comme vous, je vois la propriété d'abord dans la libre disposition de la personne, ensuite des facultés, enfin du produit des facultés, ce qui prouve, pour le dire en passant, qu'à un certain point de vue, Liberté et Propriété se confondent. » Quiz 090: answer and explanation now say faculties, not labor."
+  consulte: 2026-12-05
+
+- chapitre: The Right to Property
+  passage: 'Personality, Freedom, Property: that is man.'
+  affirmation: Quoted from the opening of La Loi.
+  statut: verifiee
+  sources:
+  - titre: La Loi (juin 1850), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: p. 342-343
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. « Existence, Facultés, Assimilation, — en d'autres termes, Personnalité, Liberté, Propriété, — voilà l'homme. C'est de ces trois choses qu'on peut dire, en dehors de toute subtilité démagogique, qu'elles sont antérieures et supérieures à toute législation humaine. »"
+  consulte: 2026-12-05
+
+- chapitre: The Right to Property
+  passage: The law is the collective organization of the individual right of legitimate defense.
+  affirmation: Bastiat's definition of the law in La Loi.
+  statut: verifiee
+  sources:
+  - titre: La Loi (juin 1850), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: p. 343
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. La citation donnée condense légèrement la phrase. On trouve une variante p. 344 : « l'organisation du Droit naturel de légitime défense ». « Qu'est-ce donc que la Loi ? Ainsi que je l'ai dit ailleurs, c'est l'organisation collective du Droit individuel de légitime défense. »"
+  consulte: 2026-12-05
+
+- chapitre: The Right to Property
+  passage: Property is the right of every citizen to enjoy and dispose of the portion of goods guaranteed to him by law.
+  affirmation: Article 1 of Robespierre's draft declaration on property (Convention, April 24, 1793), quoted by Bastiat in Propriété et loi.
+  statut: verifiee
+  sources:
+  - titre: Sur la propriété. Projet de déclaration des droits de l'homme et du citoyen (Convention, séance du 24 avril 1793)
+    auteur: Maximilien de Robespierre
+    date: '1793-04-24'
+    url: https://fr.wikisource.org/wiki/%C5%92uvres_de_Robespierre/Sur_la_propri%C3%A9t%C3%A9._Projet_de_d%C3%A9claration_des_droits_de_l%E2%80%99homme_et_du_citoyen
+    type: primaire
+  - titre: Propriété et loi (Journal des économistes, mai 1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: 1848-05
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: p. 282
+    type: primaire
+  - titre: "Déclaration des Droits de l'Homme et du Citoyen, présentée à la Convention nationale (projet), art. 6"
+    auteur: "Maximilien de Robespierre"
+    date: "1793-04-24"
+    url: "https://fr.wikisource.org/wiki/D%C3%A9claration_des_Droits_de_l%E2%80%99Homme_et_du_Citoyen,_pr%C3%A9sent%C3%A9e_%C3%A0_la_Convention_nationale_en_1793,_par_Robespierre"
+    reference: "art. 6"
+    type: "primaire"
+    extrait: "La propriété est le droit qu'a chaque citoyen de jouir et de disposer de la portion de biens qui lui est garantie par la loi."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. C'est l'art. 6 du projet de déclaration de Robespierre (24 avril 1793). Le lien annoncé pointait vers un volume de Bastiat, à tort. La transcription vient de Wikisource ; l'imprimé d'origine est celui de la Société des Amis de la Liberté et de l'Égalité. « Art. Ier. La propriété est le droit qu'a chaque citoyen de jouir et de disposer de la portion de biens qui lui est garantie par la loi. »"
+  consulte: 2026-12-05
+
+- chapitre: 'Legal Plunder: A Perversion of the Law'
+  passage: It is not because there are laws that there are properties
+  affirmation: Quoted from Propriété et loi.
+  statut: verifiee
+  sources:
+  - titre: Propriété et loi (Journal des économistes, mai 1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: 1848-05
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: p. 276
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. « Ce n'est pas parce qu'il y a des lois qu'il y a des propriétés, mais parce qu'il y a des propriétés qu'il y a des lois. »"
+  consulte: 2026-12-05
+
+- chapitre: 'Legal Plunder: A Perversion of the Law'
+  passage: an endless series of complaints, hatreds, disturbances, and revolutions
+  affirmation: Quoted from La Loi; the last word is « révolutions ».
+  statut: corrigee
+  avant: an endless series of complaints, hatreds, disturbances, and revolts
+  sources:
+  - titre: La Loi (juin 1850), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: p. 389
+    type: primaire
+  - titre: "La Loi, in Œuvres complètes de Frédéric Bastiat, t. IV (Sophismes économiques et petits pamphlets II)"
+    auteur: "Frédéric Bastiat"
+    date: "1850"
+    url: "https://fr.wikisource.org/wiki/La_Loi_(Fr%C3%A9d%C3%A9ric_Bastiat)"
+    reference: "Guillaumin, 1863, t. IV, p. 342-393"
+    type: "primaire"
+    extrait: "Mais faites la Loi sur le principe fraternitaire, proclamez que c’est d’elle que découlent les biens et les maux, […] vous ouvrez la porte à une série sans fin de plaintes, de haines, de troubles et de révolutions."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Traduction fidèle de « une série sans fin de plaintes, de haines, de troubles et de révolutions ». Le milieu de la phrase n'a pas été relevé mot à mot (coupure […]). Wikisource donne La Loi aux p. 342-393 du t. IV ; la p. 389 n'a pas été vérifiée sur le fac-similé. « Mais faites la Loi sur le principe fraternitaire, proclamez que c'est d'elle que découlent les biens et les maux [...], et vous ouvrez la porte à une série sans fin de plaintes, de haines, de troubles et de révolutions. »"
+  consulte: 2026-12-05
+
+- chapitre: 'Legal Plunder: A Perversion of the Law'
+  passage: the obstacle, the check, the punishment opposed to all oppression, to all plunder
+  affirmation: '"put an end to all plunder" is not in La Loi; Bastiat''s words are that the law should be « l''obstacle, le frein, le châtiment opposé à toutes les oppressions, à toutes les spoliations ».'
+  statut: corrigee
+  avant: For him, the purpose of the Law must simply be to "put an end to all plunder."
+  sources:
+  - titre: La Loi (juin 1850), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: p. 351
+    type: primaire
+  - titre: "La Loi, in Œuvres complètes de Frédéric Bastiat, t. IV"
+    auteur: "Frédéric Bastiat"
+    date: "1850"
+    url: "https://fr.wikisource.org/wiki/La_Loi_(Fr%C3%A9d%C3%A9ric_Bastiat)"
+    reference: "Guillaumin, 1863, t. IV, p. 342-393"
+    type: "primaire"
+    extrait: "l’obstacle, le frein, le châtiment opposé à toutes les oppressions, à toutes les spoliations"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Seul ce fragment a été relevé mot à mot ; la phrase commence par « En effet, si la Loi se bornait à faire respecter… ». L'original dit « toutes les oppressions, toutes les spoliations » au pluriel. « check » traduit « le frein ». La p. 351 n'a pas été vérifiée. « si la Loi se bornait à faire respecter toutes les Personnes, toutes les Libertés, toutes les Propriétés, si elle n'était que l'organisation du Droit individuel de légitime défense, l'obstacle, le frein, le châtiment opposé à toutes les oppressions, à toutes les spoliations ». The teacher's French had « mettre fin à toutes les spoliations ». Quiz 098 (answer \"To put an end to all plunder.\", no quotation marks) stays a fair paraphrase."
+  consulte: 2026-12-05
+
+- chapitre: 'Legal Plunder: A Perversion of the Law'
+  passage: 'Absence of Plunder: it is the principle of justice, peace, order'
+  affirmation: Quoted from La Loi (June 1850, six months before his death).
+  statut: verifiee
+  sources:
+  - titre: La Loi (juin 1850), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: p. 356
+    type: primaire
+  - titre: "La Loi, in Œuvres complètes de Frédéric Bastiat, t. IV"
+    auteur: "Frédéric Bastiat"
+    date: "1850"
+    url: "https://fr.wikisource.org/wiki/La_Loi_(Fr%C3%A9d%C3%A9ric_Bastiat)"
+    reference: "Guillaumin, 1863, t. IV, p. 342-393"
+    type: "primaire"
+    extrait: "Absence de Spoliation, — c’est le principe de justice, de paix, d’ordre, de stabilité, de conciliation, de bon sens"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Seul ce fragment a été relevé mot à mot ; il correspond au texte donné. La p. 356 n'a pas été vérifiée sur le fac-similé. « Absence de Spoliation, — c'est le principe de justice, de paix, d'ordre, de stabilité, de conciliation, de bon sens que je proclamerai de toute la force, hélas ! bien insuffisante, de mes poumons, jusqu'à mon dernier souffle. » The editor dates the pamphlet to June 1850 (Mugron)."
+  consulte: 2026-12-05
+
+- chapitre: 'Legal Plunder: A Perversion of the Law'
+  passage: 22 ("everyone, as a member of society, has the right to social security")
+  affirmation: Articles 22 to 26 of the Universal Declaration of Human Rights, quoted from the official English text.
+  statut: corrigee
+  avant: 22 ("everyone has the right to social security")
+  sources:
+  - titre: Universal Declaration of Human Rights, articles 22-26
+    auteur: United Nations General Assembly
+    date: '1948-12-10'
+    url: https://www.un.org/en/about-us/universal-declaration-of-human-rights
+    type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Article 22 de la DUDH, résolution 217 A (III). Le site de l'ONU a refusé la lecture automatique (403) : l'extrait est le texte officiel connu, pas une copie faite pendant cette recherche. Le « 22 ( » du texte donné est un reste de mise en forme. Art. 22: \"Everyone, as a member of society, has the right to social security\"; art. 25: \"Everyone has the right to a standard of living adequate for the health and well-being of himself and of his family\". Arts. 23, 24, 26 already exact."
+  consulte: 2026-12-05
+
+- chapitre: The Role of Law and the State
+  passage: Religion, education, association, labor, exchanges, everything belongs to the domain of private activity
+  affirmation: Quoted from Bastiat's 1846 electoral address to the voters of Saint-Sever (not from The Law).
+  statut: verifiee
+  sources:
+  - titre: Aux électeurs de l'arrondissement de Saint-Sever (profession de foi, 1846), in Œuvres complètes, t. I, Guillaumin, 1863
+    auteur: Frédéric Bastiat
+    date: '1846'
+    url: https://archive.org/details/oeuvrescomplte01bastuoft
+    reference: p. 464
+    type: primaire
+  - titre: Œuvres complètes de Frédéric Bastiat/Aux électeurs de l'arrondissement de Saint-Sever
+    auteur: Wikisource
+    date: '2026-12-03'
+    url: https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Fr%C3%A9d%C3%A9ric_Bastiat/Aux_%C3%A9lecteurs_de_l%E2%80%99arrondissement_de_Saint-Sever
+    reference: section PF1846, catégorie 1846
+    type: secondaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte de 1846. La traduction de FEE coupe cette liste. « En dehors de ce cercle, religion, éducation, association, travail, échanges, tout appartient au domaine de l'activité privée, sous l'œil de l'autorité publique, qui ne doit avoir qu'une mission de surveillance et de répression. »"
+  consulte: 2026-12-05
+
+- chapitre: The Role of Law and the State
+  passage: If you want to create a function, prove its utility.
+  affirmation: Bastiat's principle on public functions, from section III (L'Impôt) of What Is Seen and What Is Not Seen.
+  statut: verifiee
+  sources:
+  - titre: Ce qu'on voit et ce qu'on ne voit pas (1850), in Œuvres complètes, t. V, Guillaumin, 1854
+    auteur: Frédéric Bastiat
+    date: '1850'
+    url: https://archive.org/details/oeuvrescomplte05bastuoft
+    reference: chap. III, L'Impôt, p. 344-345
+    type: primaire
+  - titre: "Ce qu'on voit et ce qu'on ne voit pas, chap. III, L'Impôt"
+    auteur: "Frédéric Bastiat"
+    date: "1850"
+    url: "https://fr.wikisource.org/wiki/Ce_qu%E2%80%99on_voit_et_ce_qu%E2%80%99on_ne_voit_pas/Chapitre_3"
+    reference: "chap. III"
+    type: "primaire"
+    extrait: "Je dis ceci : si vous voulez créer une fonction, prouvez son utilité."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Original français, chap. III « L'Impôt ». Traduction Econlib (S. Cain) : « If you wish to create a government office, prove its usefulness. » Le texte donné est une traduction littérale fidèle. Page non vérifiée. « Je dis ceci : si vous voulez créer une fonction, prouvez son utilité. Démontrez qu'elle vaut à Jacques Bonhomme, par les services qu'elle lui rend, l'équivalent de ce qu'elle lui coûte. »"
+  consulte: 2026-12-05
+
+- chapitre: The Role of Law and the State
+  passage: The State is the great fiction through which everyone endeavors to live at the expense of everyone else.
+  affirmation: Bastiat's definition of the State in the pamphlet L'État (1848).
+  statut: verifiee
+  sources:
+  - titre: L'État (1848), in Œuvres complètes, t. IV, Guillaumin, 2e éd., 1863
+    auteur: Frédéric Bastiat
+    date: '1848'
+    url: https://archive.org/details/oeuvrescomplte04bastuoft
+    reference: p. 332
+    type: primaire
+  - titre: "L'État, in Œuvres complètes de Frédéric Bastiat, t. IV"
+    auteur: "Frédéric Bastiat"
+    date: "1848-09-25"
+    url: "https://fr.wikisource.org/wiki/L%E2%80%99%C3%89tat"
+    reference: "Guillaumin, 1863, t. IV, p. 327-341"
+    type: "primaire"
+    extrait: "L’État, c’est la grande fiction à travers laquelle tout le monde s’efforce de vivre aux dépens de tout le monde."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Paru d'abord dans le Journal des Débats du 25 septembre 1848. Repris au t. IV, p. 327-341 ; la p. 332 n'a pas été vérifiée. « L'État, c'est la grande fiction à travers laquelle tout le monde s'efforce de vivre aux dépens de tout le monde. »"
+  consulte: 2026-12-05
+
+- chapitre: The Legacy of Frédéric Bastiat
+  passage: "Hazlitt states his book's single lesson in one sentence"
+  affirmation: Hazlitt's one-sentence lesson is in chapter 1 (The Lesson); the broken window comes next, in chapter 2. Quoted from the 1946 Harper edition (no "also").
+  statut: corrigee
+  avant: "Hazlitt opens his book by stating its single lesson in one sentence"
+  sources:
+  - titre: Economics in One Lesson
+    auteur: Henry Hazlitt
+    date: '1946'
+    url: https://archive.org/details/in.ernet.dli.2015.350603
+    reference: 'Harper & Brothers, 1946, chap. 1, The Lesson, p. 5 (broken window: chap. 2)'
+    type: primaire
+  - titre: "Economics in One Lesson, chap. 1 « The Lesson »"
+    auteur: "Henry Hazlitt"
+    date: "1946"
+    url: "https://fee.org/resources/economics-in-one-lesson/"
+    reference: "Harper & Brothers, 1946, chap. 1"
+    type: "primaire"
+    extrait: "The art of economics consists in looking not merely at the immediate but at the longer effects of any act or policy; it consists in tracing the consequences of that policy not merely for one group but for all groups."
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Ce n'est pas une citation mais une description. Et elle est fausse : le livre s'ouvre sur une préface, le chap. 1 sur « Economics is haunted by more fallacies… ». La leçon n'est formulée qu'au 7e paragraphe du chap. 1. Lu sur la reproduction de FEE. Le cours écrit maintenant « In the first chapter, Hazlitt states his book's single lesson in one sentence, ». \"The art of economics consists in looking not merely at the immediate but at the longer effects of any act or policy; it consists in tracing the consequences of that policy not merely for one group but for all groups.\" (p. 5). Contents: I. The Lesson; II. The Broken Window."
+  consulte: 2026-12-05

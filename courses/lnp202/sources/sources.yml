@@ -1,0 +1,156 @@
+# sources.yml — lnp202 · format: docs/course_sources.md
+
+# --- Why run your own Lightning node? ---
+- chapitre: "Why run your own Lightning node?"
+  passage: "What is needed is an electronic payment system based on cryptographic proof instead of trust"
+  affirmation: "Quotation from the Bitcoin white paper (section 1)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte exact, section 1 (Introduction) du livre blanc publié le 31 octobre 2008 ; la citation est tronquée avant « allowing any two willing parties… »."
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      reference: "p. 1, section 1 « Introduction » — « What is needed is an electronic payment system based on cryptographic proof instead of trust, allowing any two willing parties to transact directly with each other without the need for a trusted th... »"
+      type: primaire
+      archive: "https://web.archive.org/web/2014/https://bitcoin.org/bitcoin.pdf"
+  consulte: 2026-12-05
+
+# --- Choosing the solution that fits your use case ---
+- chapitre: "Choosing the solution that fits your use case"
+  passage: "Aqua or BULL Wallet applications use this method"
+  affirmation: "Aqua and BULL Wallet hold funds on-chain or on Liquid and pay Lightning through atomic swaps."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ce n'est pas une citation de Jan3 : c'est une phrase écrite par l'auteur du cours, qui cite Aqua et Bull Wallet comme exemples. Aucune source de Jan3 ne contient ce texte."
+  sources:
+    - titre: "Aqua wallet"
+      auteur: "Jan3"
+      url: "https://aquawallet.io/"
+      type: primaire
+    - titre: "Bull Bitcoin wallet"
+      auteur: "Bull Bitcoin"
+      url: "https://wallet.bullbitcoin.com/"
+      type: primaire
+- chapitre: "Choosing the solution that fits your use case"
+  passage: "Most wallets offering this type of functionality rely on [Boltz]"
+  affirmation: "Most swap-based wallets rely on Boltz for submarine swaps."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase écrite par l'auteur du cours au sujet de Boltz. Ce n'est pas une déclaration publiée par Boltz."
+  sources:
+    - titre: "Boltz"
+      auteur: "Boltz"
+      url: "https://boltz.exchange/"
+      type: primaire
+- chapitre: "Choosing the solution that fits your use case"
+  passage: "Phoenix Wallet pioneered this model and remains a benchmark"
+  affirmation: "Phoenix Wallet pioneered Lightning nodes embedded in a mobile application."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est l'avis de l'auteur du cours sur Phoenix, et non une citation d'ACINQ. Aucune source primaire trouvée."
+  sources:
+    - titre: "Phoenix wallet"
+      auteur: "ACINQ"
+      url: "https://phoenix.acinq.co/"
+      type: primaire
+- chapitre: "Choosing the solution that fits your use case"
+  passage: "Wallet of Satoshi in its self-custodial mode"
+  affirmation: "Wallet of Satoshi offers a self-custodial mode."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Simple fragment de phrase du cours. Ce n'est pas une citation de Wallet of Satoshi."
+  sources:
+    - titre: "Wallet of Satoshi"
+      auteur: "Wallet of Satoshi"
+      url: "https://www.walletofsatoshi.com/"
+      type: primaire
+
+# --- Understanding what a Lightning node is ---
+- chapitre: "Understanding what a Lightning node is"
+  passage: "(e.g. Wallet of Satoshi)"
+  affirmation: "Wallet of Satoshi is an example of a custodial Lightning service (in its default mode)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Exemple placé entre parenthèses dans le cours. Ce n'est pas une citation."
+  sources: []
+
+# --- Backing up your Lightning node ---
+- chapitre: "Backing up your Lightning node"
+  passage: "you receive a 24-word seed. This is a LND-specific format called \"*aezeed*\". It's not a classic seed BIP39"
+  affirmation: "LND uses a 24-word seed in its own \"aezeed\" format, not BIP39."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : le README d'aezeed décrit une phrase mnémonique de 24 mots propre à LND, présentée comme un schéma qui comble les manques de BIP 39 (versionnage, date de naissance) ; « not a classic BIP39 seed » est la formulation du cours."
+  sources:
+    - titre: "aezeed: Cipher seed scheme (README)"
+      auteur: "Lightning Labs / LND"
+      date: "2018"
+      url: "https://github.com/lightningnetwork/lnd/blob/master/aezeed/README.md"
+      reference: "lnd/aezeed/README.md — « We'll then take this cipher text (the _CipherSeed_) and encode that using a 24-word mnemonic. »"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Watchtowers: role and setup ---
+- chapitre: "Watchtowers: role and setup"
+  passage: "the watchtower service offered jointly by LN+ and Voltage"
+  affirmation: "LN+ and Voltage jointly offer a public watchtower for LND."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase écrite par l'auteur du cours sur le service de watchtower de LN+ et Voltage. Ce n'est pas une citation de LN+."
+  sources:
+    - titre: "Lightning Network+ watchtower"
+      auteur: "LN+"
+      url: "https://lightningnetwork.plus/"
+      type: primaire
+
+# --- Obtaining inbound liquidity ---
+- chapitre: "Obtaining inbound liquidity"
+  passage: "recommend is Amboss's "
+  affirmation: "Amboss Magma is a marketplace for buying inbound liquidity."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment de phrase du cours (une recommandation de l'auteur). Ce n'est pas une citation d'Amboss."
+  sources:
+    - titre: "Amboss Magma"
+      auteur: "Amboss"
+      url: "https://amboss.space/magma"
+      type: primaire
+- chapitre: "Obtaining inbound liquidity"
+  passage: "but version 2 has greatly simplified the experience"
+  affirmation: "Magma has a version 2 that simplified buying liquidity (matching a request with the best offer)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Commentaire de l'auteur du cours sur Magma v2. Aucune source d'Amboss ne contient ce texte."
+  sources:
+    - titre: "Amboss Magma"
+      auteur: "Amboss"
+      url: "https://amboss.space/magma"
+      type: primaire
+- chapitre: "Obtaining inbound liquidity"
+  passage: "After six onchain confirmations, your channel with inbound liquidity is up and running."
+  affirmation: "A Magma channel becomes usable after six on-chain confirmations."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Instruction écrite par l'auteur du cours. Aucune source d'Amboss ne contient cette phrase."
+  sources:
+    - titre: "Amboss Magma"
+      auteur: "Amboss"
+      url: "https://amboss.space/magma"
+      type: primaire
+- chapitre: "Obtaining inbound liquidity"
+  passage: "there is a platform dedicated to this type of circular opening: [Lightning Network +]"
+  affirmation: "Lightning Network+ (LN+) organises circular channel-opening swaps among at least three participants."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase écrite par l'auteur du cours qui présente LN+. Ce n'est pas une citation de LN+."
+  sources:
+    - titre: "Lightning Network+"
+      auteur: "LN+"
+      url: "https://lightningnetwork.plus/"
+      type: primaire
+- chapitre: "Obtaining inbound liquidity"
+  passage: "Alby Go mobile application"
+  affirmation: "Alby Go is an NWC-compatible mobile application (alongside Zeus)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Simple nom de produit (l'application Alby Go). Ce n'est pas une citation."
+  sources:
+    - titre: "Alby Go"
+      auteur: "Alby"
+      url: "https://albygo.com/"
+      type: primaire
+- chapitre: "Obtaining inbound liquidity"
+  passage: "enter `8080`"
+  affirmation: "Umbrel LND REST API listens on port 8080 (Tailscale address used)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Instruction technique du cours (un numéro de port). Ce n'est pas une citation."
+  sources: []

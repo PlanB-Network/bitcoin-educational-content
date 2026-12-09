@@ -1,0 +1,188 @@
+# sources.yml — btc304 · format: docs/course_sources.md
+
+# --- Introduction ---
+- chapitre: "Introduction"
+  passage: "between January 1, 2018 and January 1, 2024, the number of transactions on Bitcoin's main layer is estimated to have"
+  affirmation: "Between 1 January 2018 and 1 January 2024 the number of transactions on the Bitcoin main layer increased by 66.2%."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Début de phrase tiré du cours, sans auteur. Aucune source ne donne cette estimation du nombre de transactions on-chain du 01/01/2018 au 01/01/2024."
+  sources: []
+- chapitre: "Introduction"
+  passage: "rose by 1,212%"
+  affirmation: "Between August 2021 and August 2023 the number of public transactions on the Lightning Network rose by 1,212%."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Morceau du chiffre de la citation 1. Aucune source vérifiable pour la hausse de 1 212 %."
+  sources: []
+- chapitre: "Introduction"
+  passage: "Since 2009, Bitcoin has grown relentlessly."
+  affirmation: "Bitcoin has existed since 2009 (genesis block, 3 January 2009)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Bloc genèse du 3 janvier 2009 confirmé (message du Times) ; « Since 2009, Bitcoin has grown relentlessly » est la formule du cours."
+  sources:
+    - titre: "Bitcoin genesis block (bloc 0), coinbase"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-01-03"
+      url: "https://mempool.space/block/000000000019d6689c085ae165831e934ff763ae46a2a6c172b3f1b60a8ce26f"
+      reference: "Bloc 0, transaction coinbase — « The Times 03/Jan/2009 Chancellor on brink of second bailout for banks »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Introduction"
+  passage: "particularly during 2017-2018 and 2020-2021"
+  affirmation: "Speculative cryptocurrency market growth peaks occurred in 2017-2018 and 2020-2021."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Morceau de phrase du cours, sans source identifiable."
+  sources: []
+- chapitre: "Introduction"
+  passage: "transactions in blocks 1 to 210,000, and in 2023 started writing"
+  affirmation: "The author ProfEduStream analysed blocks 1 to 210,000 and started writing the \"Bitcoin Blockchain Fun Facts\" articles in 2023."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Morceau de phrase du cours (blocs 1 à 210 000, projet commencé en 2023). Je n'ai pas trouvé de source."
+  sources: []
+
+# --- Creating communication channels for your Bitcoin community ---
+- chapitre: "Creating communication channels for your Bitcoin community"
+  passage: "over 90% of French meet-ups use it"
+  affirmation: "Over 90% of French Bitcoin meet-ups use Telegram."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Statistique interne au cours sur les meet-ups français. Aucune source publiée trouvée."
+  sources: []
+- chapitre: "Creating communication channels for your Bitcoin community"
+  passage: "It is used by ~70% of French meet-ups."
+  affirmation: "About 70% of French meet-ups use Twitter (X)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Statistique interne au cours (~70 %). Aucune source publiée trouvée."
+  sources: []
+- chapitre: "Creating communication channels for your Bitcoin community"
+  passage: "(by ~30% of French meet-ups and nearly all Canadian ones)"
+  affirmation: "About 30% of French meet-ups and nearly all Canadian ones use Meetup.com."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Statistique interne au cours (~30 % des meet-ups français, presque tous les canadiens). Aucune source trouvée."
+  sources: []
+- chapitre: "Creating communication channels for your Bitcoin community"
+  passage: "~30% also have a website; ~10% run Discord servers or NOSTR accounts."
+  affirmation: "About 30% of French meet-ups have a website and about 10% run Discord servers or NOSTR accounts."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Statistique interne au cours (site web, Discord, NOSTR). Aucune source trouvée."
+  sources: []
+
+# --- Launch your social networks ---
+- chapitre: "Launch your social networks"
+  passage: "\"Running Bitcoin\" tweet from January 11, 2009"
+  affirmation: "Hal Finney posted the tweet \"Running bitcoin\" on 11 January 2009."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le tweet de @halfin existe : 10 janvier 2009 heure du Pacifique, soit le 11 janvier 2009 en UTC. Le texte donné décrit le tweet, ce n'est pas une citation. L'identifiant du statut n'a pas pu être vérifié."
+  sources:
+    - titre: "Running bitcoin"
+      auteur: "Hal Finney (@halfin)"
+      date: "2009-01-11"
+      url: "https://twitter.com/halfin/status/1110302988"
+      reference: "« Running bitcoin »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Launch your social networks"
+  passage: "It cost around 8€ a month (or around 90€ a year)"
+  affirmation: "Meetup.com costs around 8 euros per month (about 90 euros per year) for organisers."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Les tarifs Meetup changent souvent et selon la région. Je n'ai pas trouvé de source datée confirmant environ 8 €/mois ou 90 €/an."
+  sources:
+    - titre: "Meetup pricing"
+      auteur: "Meetup"
+      url: "https://www.meetup.com/pro/"
+      type: primaire
+
+# --- Organize a Bitcoin meet-up ---
+- chapitre: "Organize a Bitcoin meet-up"
+  passage: " in 2022)."
+  affirmation: "The \"ambassadors\" initiative that encouraged first-Wednesday meet-ups in France was launched by DecouvreBitcoin in 2022."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Morceau sans contenu à vérifier."
+  sources: []
+
+# --- Examples of projects and initiatives ---
+- chapitre: "Examples of projects and initiatives"
+  passage: "In France, during the summer of 2023, meet-up organizers worked on"
+  affirmation: "French meet-up organisers worked on an annual progression in the summer of 2023, producing a 2023-2024 progression."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Morceau de phrase du cours sur les organisateurs français à l'été 2023. Aucune source trouvée."
+  sources: []
+- chapitre: "Examples of projects and initiatives"
+  passage: "use 30% cyan, 30% magenta, 30% yellow, and 100% black"
+  affirmation: "Rich black (\"quad black\") printing uses 30% C, 30% M, 30% Y and 100% K."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : L'article Wikipedia « Rich black » donne d'autres mélanges : 60/40/40/100 (typique) et 70/35/40/100 (cool black). Le 30/30/30/100 vient de l'imprimeur Mixam, pas de Wikipedia."
+  sources:
+    - titre: "Rich black"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Rich_black"
+      type: secondaire
+- chapitre: "Examples of projects and initiatives"
+  passage: "1,000 stickers may cost between 100€ and 250€"
+  affirmation: "1,000 stickers cost between 100 and 250 euros, and up to 30% less through the cited marketer."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Estimation de prix propre au cours. Aucune source trouvée."
+  sources: []
+- chapitre: "Examples of projects and initiatives"
+  passage: "has been offering international Bitcoin meet-ups and communities a 15% to 35% discount"
+  affirmation: "Konsensus Network has offered meet-ups a 15% to 35% discount on books (orders of three or more) since late 2023."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Konsensus Network existe (éditeur de livres Bitcoin), mais je n'ai trouvé aucune source pour une remise de 15 à 35 % aux meet-ups."
+  sources:
+    - titre: "Konsensus Network"
+      auteur: "Konsensus Network"
+      url: "https://konsensus.network/"
+      type: primaire
+- chapitre: "Examples of projects and initiatives"
+  passage: "In 2023, the **\"Bitcoin White Paper in France's Book Boxes**\" initiative was launched."
+  affirmation: "The \"Bitcoin White Paper in France's Book Boxes\" initiative was launched in 2023."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Initiative de 2023 (livre blanc dans les boîtes à livres) : aucune source indépendante trouvée."
+  sources: []
+- chapitre: "Examples of projects and initiatives"
+  passage: "Released in 2021, it has been viewed"
+  affirmation: "The documentary series \"Le mystère Satoshi\" (Rémi Forte) was released in 2021 and viewed several million times on YouTube."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le documentaire existe : Rémi Forte, ARTE, 2021, diffusé le 17 novembre. Le nombre de vues n'a pas pu être vérifié, et la phrase est un morceau du cours."
+  sources:
+    - titre: "Le mystère Satoshi, aux origines du Bitcoin"
+      auteur: "Rémi Forte (ARTE)"
+      date: "2021"
+      type: primaire
+- chapitre: "Examples of projects and initiatives"
+  passage: "this cost was around €250 per screening, or €120 per screening"
+  affirmation: "In 2023 ARTE France screening rights cost about 250 euros per screening, or 120 euros if at least five meetups screened it."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Coût des projections propre au cours. Aucune source trouvée."
+  sources: []
+- chapitre: "Examples of projects and initiatives"
+  passage: "During the week of March 4, 2024, it was screened simultaneously at around a dozen meetups"
+  affirmation: "The documentary \"Stranded\" was screened at about a dozen French meetups in the week of 4 March 2024."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Projections simultanées de la semaine du 4 mars 2024 : aucune source publique trouvée."
+  sources: []
+- chapitre: "Examples of projects and initiatives"
+  passage: "Costs less than the 2-3% fees charged by traditional payment networks."
+  affirmation: "Traditional payment networks charge fees of 2-3%."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ce n'est pas une citation : c'est une phrase de cours générique (les frais de 2 à 3 % des réseaux de cartes), sans auteur. Aucune source primaire précise ne permet de l'attribuer."
+  sources: []
+
+# --- Anticipating the future ---
+- chapitre: "Anticipating the future"
+  passage: "On April 5, 1933, Franklin Roosevelt, the 32nd President of the United States of America, signed **Executive Order 6102**"
+  affirmation: "Franklin D. Roosevelt, 32nd US President, signed Executive Order 6102 on 5 April 1933, prohibiting private holding of gold coins, bullion and certificates."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : ordre exécutif 6102 signé le 5 avril 1933, interdisant la thésaurisation de pièces, lingots et certificats d'or ; amendé par l'EO 6111, révoqué par l'EO 6260 (28 août 1933)."
+  sources:
+    - titre: "Executive Order 6102—Forbidding the Hoarding of Gold Coin, Gold Bullion and Gold Certificates"
+      auteur: "Franklin D. Roosevelt"
+      date: "1933-04-05"
+      url: "https://www.presidency.ucsb.edu/documents/executive-order-6102-forbidding-the-hoarding-gold-coin-gold-bullion-and-gold-certificates"
+      reference: "The American Presidency Project (G. Peters, J. T. Woolley), UCSB — « I, Franklin D. Roosevelt, President of the United States of America, do declare that said national emergency still continues to exist and pursuant to said section do hereby prohibit the hoarding of... »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Anticipating the future"
+  passage: "Great Depression (stock market crash of 1929)"
+  affirmation: "The Great Depression is associated with the stock market crash of 1929."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ce n'est pas une citation : c'est un intitulé historique générique (la Grande Dépression et le krach de 1929), sans auteur ni source à attribuer."
+  sources: []

@@ -23,6 +23,8 @@ With presentations by industry experts, the course covers topics such as Liquid 
 
 <chapterId>3192ee7d-255b-4c4f-ba18-e08c5ab98577</chapterId>
 
+### Welcome
+
 Welcome to the Liquid Bootcamp, a comprehensive training designed to equip you with the knowledge and skills to effectively leverage the Liquid Network and the Elements project. This course offers a comprehensive exploration of Liquid's distinctive features, including Confidential Transactions, asset issuance, and its federated network architecture, while also introducing the foundational concepts of Elements, the software that powers Liquid.
 
 Throughout the boot camp, you will explore the practical applications of the Liquid Network, from setting up and operating nodes to understanding its use in Bitcoin's capital markets and tokenization. With presentations from industry experts, you will also gain insights into advanced topics like HTLCs, the Breez SDK, and the Blockstream AMP project.
@@ -31,7 +33,32 @@ This bootcamp was originally conducted as an in-person event, following a struct
 
 This journey is structured to accommodate participants with varying levels of expertise, offering a blend of theoretical knowledge and hands-on experience. By the end of this boot camp, you will have a solid understanding of Liquid's architecture, its integration with Bitcoin, and how to utilize its innovative features to build and optimize financial solutions.
 
-Dive into the world of the Liquid sidechain and unleash its full potential right now!
+### What you will learn
+
+By the end of this course, you will be able to:
+
+- **Explain Liquid's architecture**: describe how its 15 functionaries produce and sign blocks, how the Dynamic Federation evolves without a hard fork, and how Hardware Security Modules protect the keys.
+- **Understand the two-way peg**: follow how BTC moves into Liquid through a peg-in and back to Bitcoin through a peg-out controlled by Peg-out Authorization Keys.
+- **Work with Elements**: understand the relationship between Elements and Liquid, issue native assets, and interact with a node through its JSON-RPC interface in regtest mode.
+- **Grasp Confidential Transactions**: understand how Pedersen Commitments, Range Proofs and blinding keys hide amounts and asset types while keeping the ledger verifiable.
+- **Swap across Bitcoin's layers**: understand how HTLCs, Taproot and MuSig2 enable atomic swaps between Liquid, Lightning and the Bitcoin mainchain.
+- **Assess Liquid for capital markets**: understand tokenization, regulated assets with Blockstream AMP, and real-world use cases such as Mayfell.
+- **Build with Liquid tools**: understand the role of the Liquid Wallet Kit and use the Breez Liquid SDK to send and receive Lightning payments from a Liquid wallet.
+
+### Curriculum
+
+The course is organized into two parts:
+
+**Part 1, Fundamentals.** We start with the architecture of the Liquid Network and the fundamentals of Elements, the software that powers it. We then see how Liquid connects with the other layers of Bitcoin through HTLCs and swaps, take a broader look at the Liquid Network, and explore its ecosystem and its use in capital markets, before discovering Blockstream AMP and the Liquid wallet ecosystem.
+
+**Part 2, Technical.** We dive into the Breez Liquid SDK, a self-custodial toolkit that relies on submarine swaps to let a Liquid wallet send and receive Lightning payments and move funds to the Bitcoin mainchain.
+
+Dive into the world of the Liquid sidechain and unleash its full potential right now! Let's begin.
+
+### About the course author
+
+**[Pablo Greco](https://planb.academy/professors/pablo-greco)** is a Bitcoin engineer specializing in Liquid, who leads the Liquid department at Blockstream. Pablo Greco is passionate about building innovative solutions within the Blockstream ecosystem. You can follow Pablo Greco on [X](https://x.com/pablosgreco).
+
 # Fundamentals
 
 <partId>6dd86449-c0f7-4e51-9252-5f135cf019df</partId>
@@ -52,12 +79,12 @@ The federation is dynamic. Through the Dynamic Federation (Dynafed) protocol, th
 
 ### Confidential Transactions and Asset Management
 
-A defining feature of Liquid is its native support for Confidential Transactions (CT) and multiple assets. On the main Bitcoin chain, all transaction details—sender, receiver, and amount—are public. In Liquid, CT uses cryptographic commitments to hide the asset type and amount from the public ledger while still allowing the network to verify that the transaction is valid (i.e., no [inflation](https://planb.academy/resources/glossary/inflation) occurred). Only the participants holding the blinding keys can view the specific values, offering a level of commercial privacy essential for institutions moving large positions.
+A defining feature of Liquid is its native support for Confidential Transactions (CT) and multiple assets. On the main Bitcoin chain, all transaction details (sender, receiver, and amount) are public. In Liquid, CT uses cryptographic commitments to hide the asset type and amount from the public ledger while still allowing the network to verify that the transaction is valid (i.e., no [inflation](https://planb.academy/resources/glossary/inflation) occurred). Only the participants holding the blinding keys can view the specific values, offering a level of commercial privacy essential for institutions moving large positions.
 
 Liquid treats all assets as "native" citizens of the [blockchain](https://planb.academy/resources/glossary/blockchain). This includes Liquid Bitcoin (LBTC), stablecoins like USDT, and security tokens. Issuing an asset does not require complex smart contracts; it is a basic function of the protocol.
 
 #### Regulated Assets and AMP
-For assets requiring compliance, such as security tokens, Liquid employs the Blockstream Asset Management Platform (AMP). This introduces a permissioned layer where transactions require a second signature from an authorization server. This allows issuers to enforce rules—such as Whitelisting or KYC requirements—on a granular level, combining the efficiency of a blockchain with the regulatory controls of traditional finance.
+For assets requiring compliance, such as security tokens, Liquid employs the Blockstream Asset Management Platform (AMP). This introduces a permissioned layer where transactions require a second signature from an authorization server. This allows issuers to enforce rules (such as Whitelisting or KYC requirements) on a granular level, combining the efficiency of a blockchain with the regulatory controls of traditional finance.
 
 ### The Two-Way Peg and Security Infrastructure
 
@@ -76,7 +103,7 @@ Security is enforced strictly through hardware. Functionaries do not keep [priva
 
 ### Elements: The Foundation of Liquid
 
-Elements is an open-source, blockchain platform derived from the Bitcoin Core codebase. It extends Bitcoin’s functionality by enabling sidechains—independent blockchains that can transfer assets to and from Bitcoin. While Bitcoin Core powers the Bitcoin network, Elements is the software engine behind the Liquid Network and other custom sidechains.
+Elements is an open-source, blockchain platform derived from the Bitcoin Core codebase. It extends Bitcoin’s functionality by enabling sidechains: independent blockchains that can transfer assets to and from Bitcoin. While Bitcoin Core powers the Bitcoin network, Elements is the software engine behind the Liquid Network and other custom sidechains.
 
 The relationship is straightforward: Liquid is a specific "instance" of an Elements sidechain, configured for production use with a federated consensus model. Developers familiar with Bitcoin will find Elements intuitive, as it retains the same RPC (Remote Procedure Call) interface and command-line structure (`elements-cli`, `elements-d`, `elements-qt`). The key difference lies in the configuration: setting `chain=liquidv1` connects a [node](https://planb.academy/resources/glossary/node) to the main Liquid network, while `chain=elementsregtest` spins up a local regression testing environment where developers can generate blocks instantly and test without external dependencies.
 
@@ -104,7 +131,7 @@ Interacting with an Elements node is primarily done through its JSON-RPC interfa
 * **Commands:** Standard Bitcoin commands like `getblockchaininfo` are available, alongside Elements-specific commands like `dumpblindingkey` (for auditing CTs) or `pegin` (for moving BTC into the sidechain).
 * **Aliases:** To manage multiple nodes (e.g., a "sender" and "receiver" for testing), developers often use shell aliases like `e1-cli` and `e2-cli` pointing to different data directories, simulating a [peer-to-peer](https://planb.academy/resources/glossary/peertopeer-p2p) network on a single machine.
 
-This architecture empowers developers to build sophisticated financial applications—such as securities platforms or private payment gateways—using the robust and familiar tooling of the Bitcoin ecosystem.
+This architecture empowers developers to build sophisticated financial applications (such as securities platforms or private payment gateways), using the robust and familiar tooling of the Bitcoin ecosystem.
 
 ## Connecting Bitcoin Layers
 
@@ -147,7 +174,7 @@ For end-users, this complexity is entirely abstracted. Modern [wallets](https://
 
 ### Liquid Network Architecture and Consensus
 
-The Liquid Network operates as a federated sidechain built upon the **Elements** codebase. While Elements—a fork of Bitcoin Core—provides the software foundation, Liquid is the production network implementation. Unlike Bitcoin's Proof-of-Work, which relies on competitive [mining](https://planb.academy/resources/glossary/mining), Liquid utilizes a **Federated Consensus** model.
+The Liquid Network operates as a federated sidechain built upon the **Elements** codebase. While Elements (a fork of Bitcoin Core), provides the software foundation, Liquid is the production network implementation. Unlike Bitcoin's Proof-of-Work, which relies on competitive [mining](https://planb.academy/resources/glossary/mining), Liquid utilizes a **Federated Consensus** model.
 
 The network is maintained by fifteen globally distributed "functionaries." These entities operate specialized servers that perform two critical roles:
 1.  **Block Production:** Functionaries take turns creating blocks in a deterministic round-robin schedule, generating a new block exactly every minute.
@@ -162,7 +189,7 @@ Liquid’s defining feature is the default use of **Confidential Transactions (C
 To ensure that a user cannot print money (e.g., by sending negative amounts), Liquid employs **Pedersen Commitments** and **Range Proofs**. These cryptographic primitives allow the network to verify that *Inputs = Outputs + Fees* and that all values are positive integers, without ever revealing the specific numbers to the public ledger. Only the participants holding the blinding keys can view the decrypted data.
 
 #### Asset Issuance
-Liquid treats all assets as "native." Whether it is Liquid Bitcoin (L-BTC), a stablecoin like USDT, or a security token, they all share the same architecture. Issuing an asset requires no smart contracts—only a simple RPC call.
+Liquid treats all assets as "native." Whether it is Liquid Bitcoin (L-BTC), a stablecoin like USDT, or a security token, they all share the same architecture. Issuing an asset requires no smart contracts: only a simple RPC call.
 * **Unregulated Assets:** Can be issued permissionlessly by anyone.
 * **Regulated Assets:** Utilizing the Blockstream Asset Management Platform (AMP), issuers can enforce compliance rules (like KYC/AML) by requiring a second signature from an authorization server before an asset can be moved.
 
@@ -193,7 +220,7 @@ The ecosystem is driven by the **Liquid Federation**, a consortium of ~73 compan
 
 ### The Tokenization of Real-World Assets (RWA)
 
-The core business case for Liquid is "Tokenization"—representing real-world value (stocks, bonds, mining contracts) as digital tokens on the blockchain. This offers three primary advantages:
+The core business case for Liquid is "Tokenization", representing real-world value (stocks, bonds, mining contracts) as digital tokens on the blockchain. This offers three primary advantages:
 1.  **24/7 Global Markets:** Removing banking hours and geographic restrictions.
 2.  **Operational Efficiency:** Eliminating reconciliation errors through a shared, immutable ledger.
 3.  **Atomic Settlement:** Reducing counterparty risk by ensuring delivery happens simultaneously with payment.
@@ -207,9 +234,9 @@ This infrastructure is live today. Platforms like **Stalker** provide end-to-end
 
 ### Real-World Success: The Mayfell Case Study
 
-The most compelling proof of Liquid's utility comes from **Mayfell** in Mexico. In a market where traditional financing relies on paper promissory notes—which are prone to loss, fraud, and slow processing—Mayfell moved the entire infrastructure to Liquid.
+The most compelling proof of Liquid's utility comes from **Mayfell** in Mexico. In a market where traditional financing relies on paper promissory notes (which are prone to loss, fraud, and slow processing) Mayfell moved the entire infrastructure to Liquid.
 
-* **Scale:** Over 25,000 promissory notes issued, representing **$1.5 billion+** in value.
+* **Scale:** Over 25,000 promissory notes issued, representing **$1 billion+** in value.
 * **Privacy:** Using Liquid's Confidential Transactions, the loan amounts are visible only to the lender and borrower, preserving commercial privacy while allowing auditors to verify the integrity of the ledger.
 * **Impact:** By connecting non-bank lenders to global capital markets via blockchain, Mayfell reduced costs and expanded access to credit for Mexican SMEs, demonstrating that Liquid’s value proposition extends far beyond speculative trading.
 
@@ -232,7 +259,7 @@ For developers, this ecosystem offers a clear opportunity: building the tools (d
 
 Blockstream AMP (Asset Management Platform) serves as a critical infrastructure layer on the Liquid Network, designed specifically for issuers of regulated digital securities and stablecoins. While Liquid provides a permissionless base layer with native asset issuance, regulated entities often require strict oversight and compliance capabilities. AMP bridges this gap by introducing a permissioned control layer over specific assets without sacrificing the privacy benefits of Liquid’s Confidential Transactions.
 
-The platform’s core value proposition rests on two primary capabilities: comprehensive issuer visibility and transaction authorization. Unlike standard Liquid assets where amounts and types are blinded to everyone but the participants, AMP assets allow the issuer to maintain a completely unblinded audit trail. This transparency is essential for regulatory reporting and internal audits. Furthermore, AMP enforces a strict authorization model through a co-signing mechanism. Every transfer of an AMP asset requires a signature from the AMP server. This allows issuers to enforce complex rules off-chain—such as freezing accounts, whitelisting accredited investors, or imposing transfer limits—effectively acting as a centralized gatekeeper within a decentralized network.
+The platform’s core value proposition rests on two primary capabilities: comprehensive issuer visibility and transaction authorization. Unlike standard Liquid assets where amounts and types are blinded to everyone but the participants, AMP assets allow the issuer to maintain a completely unblinded audit trail. This transparency is essential for regulatory reporting and internal audits. Furthermore, AMP enforces a strict authorization model through a co-signing mechanism. Every transfer of an AMP asset requires a signature from the AMP server. This allows issuers to enforce complex rules off-chain (such as freezing accounts, whitelisting accredited investors, or imposing transfer limits) effectively acting as a centralized gatekeeper within a decentralized network.
 
 #### Operational Trade-offs
 This architecture introduces specific trade-offs. The system relies on the AMP server’s availability; if the server acts as a co-signer and goes offline, asset liquidity pauses. Additionally, while user-to-user privacy is maintained, investors must accept that the issuer has full visibility into their holdings. This model is ideal for compliant security tokens but unsuitable for censorship-resistant [cryptocurrencies](https://planb.academy/resources/glossary/cryptocurrency).
@@ -249,7 +276,7 @@ For developers, this evolution means moving away from proprietary SDKs toward st
 
 Building applications on Liquid requires navigating a more complex stack than standard Bitcoin development due to features like native assets and Confidential Transactions. The ecosystem is supported by a layered architecture: low-level libraries like `secp256k1-zkp` handle cryptographic primitives, while higher-level toolkits manage wallet logic.
 
-Historically, the Green Development Kit (GDK) provided a comprehensive but rigid solution. The modern alternative is the Liquid Wallet Kit (LWK), which offers a modular approach. LWK separates concerns into distinct crates—handling descriptors, signing, and hardware communication independently—giving developers the flexibility to build custom solutions without the overhead of a monolithic library.
+Historically, the Green Development Kit (GDK) provided a comprehensive but rigid solution. The modern alternative is the Liquid Wallet Kit (LWK), which offers a modular approach. LWK separates concerns into distinct crates (handling descriptors, signing, and hardware communication independently), giving developers the flexibility to build custom solutions without the overhead of a monolithic library.
 
 #### Handling Confidential Transactions
 The most distinct challenge in this ecosystem is managing the blinding lifecycle. In Liquid, transaction outputs are encrypted using Elliptic Curve Diffie-Hellman (ECDH) key exchange. A sender uses the receiver's blinding public key to encrypt asset amounts and types, generating a range proof that verifies the transaction's validity without revealing values.

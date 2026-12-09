@@ -1,0 +1,650 @@
+# sources.yml — btc101 · format: docs/course_sources.md
+
+- chapitre: "The Prehistory of Bitcoin"
+  passage: "written by Timothy C. May in 1988"
+  affirmation: "The Crypto Anarchist Manifesto was written by Timothy C. May in 1988."
+  statut: corrigee
+  avant: "written by Timothy C. May in 1992,"
+  sources:
+    - titre: "The Crypto Anarchist Manifesto (cypherpunks list post: \"It dates back to mid-1988\")"
+      auteur: "Timothy C. May"
+      date: "1992"
+      url: "https://www.activism.net/cypherpunk/crypto-anarchy.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Message du 22 nov. 1992 où May présente le manifeste : il date de mi-1988 et fut distribué à « Crypto '88 ». Extrait en fragments (phrase d'introduction non recopiée en entier). Archive non vérifiée. 1992 is the year May read it at the founding cypherpunks meeting; the text itself dates from mid-1988."
+  consulte: 2026-12-04
+
+- chapitre: "Fiduciary currencies"
+  passage: "the dollar has lost 96% of its value in 100 years"
+  affirmation: "The US dollar lost 96% of its purchasing power in 100 years (1913-2013)."
+  statut: corrigee
+  avant: "the dollar has lost 98% of its value in 100 years"
+  sources:
+    - titre: "Consumer Price Index, 1913-"
+      auteur: "Federal Reserve Bank of Minneapolis (BLS CPI-U series)"
+      date: "consulted 2026-12-03"
+      url: "https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Chiffre dérivé, absent tel quel de la table. 1913→2013 : 1 − 9,9/233,0 = 95,8 % (≈ 96 %). Sur les 100 dernières années (1925→2025) : 94,6 %. 1913→2026 (estimation) : 97,0 %. CPI-U annual average 9.9 (1913) and 233.0 (2013): 1 - 9.9/233.0 = 95.8%, rounded to 96%."
+  consulte: 2026-12-04
+
+- chapitre: "Hyperinflation"
+  passage: "the Rentenmark, backed by a mortgage on German agricultural and industrial land"
+  affirmation: "The Rentenmark was backed by a mortgage on German agricultural and industrial land."
+  statut: corrigee
+  avant: "the authorities created a new currency, backed by the debts of Germany, France, and England, and guaranteed by German land."
+  sources:
+    - titre: "Rentenmark"
+      auteur: "Wikipedia"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Rentenmark"
+      type: secondaire
+    - titre: "Two Types of Inflation, Two Types of Currency Reform: The German Currency Miracles of 1923 and 1948"
+      auteur: "Otto Pfleiderer"
+      date: "1979"
+      reference: "Zeitschrift für die gesamte Staatswissenschaft, 1979 (reference cited by Wikipedia, note 5; not consulted directly)"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Source secondaire seulement. Wikipédia dit « land used for agriculture and business » (et non « industrial »). Sa note 5 renvoie à Pfleiderer 1979, ZgS 135(3), p. 352-364 (JSTOR 40750148), non consulté. Source secondaire, à revoir."
+  consulte: 2026-12-04
+
+- chapitre: "Hyperinflation"
+  passage: "100 quintillion pengő note (100,000,000,000,000,000,000) in 1946"
+  affirmation: "The last pengő banknote put into circulation, in 1946, was 100 quintillion (10^20) pengő."
+  statut: corrigee
+  avant: "a 100 million billion Pengo (100,000,000,000,000,000) in 1946."
+  sources:
+    - titre: "Hungarian pengő (\"The largest denomination produced was 100 million b.-P (100 quintillion or 10^20 P). Notes of one milliard b.-P were printed but never issued.\")"
+      auteur: "Wikipedia"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Hungarian_peng%C5%91"
+      type: secondaire
+    - titre: "The Hungarian Hyperinflation and Stabilization of 1945-1946"
+      auteur: "William A. Bomberger, Gail E. Makinen"
+      date: "1983"
+      reference: "Journal of Political Economy 91(5), 1983 (reference cited by Wikipedia, note 10; not consulted directly)"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Source secondaire seulement. 10^20 = 100 000 000 000 000 000 000, exact. Derniers billets émis le 11 juillet 1946 selon la page. L'article de Bomberger & Makinen (JPE 91(5), 1983, p. 801-824) n'a pas été consulté. Source secondaire, à revoir."
+  consulte: 2026-12-04
+
+- chapitre: "Hyperinflation"
+  passage: "Zimbabwe, 2007-2008"
+  affirmation: "Zimbabwe's hyperinflation peaked in mid-November 2008 at a rate equivalent to 98% per day (prices doubling about every 24.7 hours)."
+  statut: corrigee
+  avant: "In Zimbabwe, 2007. (quiz 046 answer)"
+  sources:
+    - titre: "Hyperinflation (Zimbabwe: peak monthly rate 79.6 billion percent, equivalent to a 98% daily rate, mid-November 2008)"
+      auteur: "Wikipedia"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Hyperinflation"
+      type: secondaire
+    - titre: "On the Measurement of Zimbabwe's Hyperinflation"
+      auteur: "Steve H. Hanke, Alex K. F. Kwok"
+      date: "2009"
+      reference: "Cato Journal, Vol. 29, No. 2 (Spring/Summer 2009) (reference cited by Wikipedia; the Cato site refused the download)"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Source secondaire seulement. Wikipédia cite Hanke & Kwok, « On the Measurement of Zimbabwe's Hyperinflation », Cato Journal 29(2), 2009, p. 353-364. Cet article n'a pas pu être lu (cato.org, SSRN et JHU répondent 403). Source secondaire, à revoir. Fix in quiz 046 only (answer and explanation 2007 -> 2008); en.md keeps the 2007-2008 period heading, which is right."
+  consulte: 2026-12-04
+
+- chapitre: "21 million bitcoins"
+  passage: "in 2022, approximately 19.2 million bitcoins were in circulation"
+  affirmation: "About 19.2 million bitcoins were in circulation in 2022."
+  statut: corrigee
+  avant: "in 2022, approximately 18.5 million bitcoins were in circulation"
+  sources:
+    - titre: "Bitcoin Core, src/validation.cpp, GetBlockSubsidy (50 BTC halved every nSubsidyHalvingInterval blocks)"
+      auteur: "Bitcoin Core"
+      date: "master, consulted 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/validation.cpp"
+      type: primaire
+    - titre: "Bitcoin Core, src/kernel/chainparams.cpp (nSubsidyHalvingInterval = 210000)"
+      auteur: "Bitcoin Core"
+      date: "master, consulted 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp"
+      type: primaire
+    - titre: "mempool.space API, block at timestamp 2022-12-31 (height 769,786)"
+      auteur: "mempool.space"
+      date: "consulted 2026-12-03"
+      url: "https://mempool.space/api/v1/mining/blocks/timestamp/1672531200"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Chiffre dérivé, pas une phrase de la source. Dernier bloc de 2022 selon mempool.space : hauteur 769 786 (2022-12-31T23:30:31Z). Calcul à partir de GetBlockSubsidy : 19 248 669 BTC, soit ≈ 19,2 millions. Computed from the subsidy schedule: about 19.25 million BTC issued at height 769,786 (end of 2022); 18.5 million was the 2020 figure."
+  consulte: 2026-12-04
+
+- chapitre: "21 million bitcoins"
+  passage: "by 2025, there will be around 19.8 million bitcoins, representing around 94%"
+  affirmation: "By 2025 about 19.8 million bitcoins, around 94% of the total supply, are in circulation."
+  statut: corrigee
+  avant: "by 2025, there will be around 19.5 million bitcoins, representing around the 93%"
+  sources:
+    - titre: "Bitcoin Core, src/validation.cpp, GetBlockSubsidy"
+      auteur: "Bitcoin Core"
+      date: "master, consulted 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/validation.cpp"
+      type: primaire
+    - titre: "mempool.space API, block at timestamp 2024-12-31 (height 877,258)"
+      auteur: "mempool.space"
+      date: "consulted 2026-12-03"
+      url: "https://mempool.space/api/v1/mining/blocks/timestamp/1735689600"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Chiffre dérivé. À la hauteur 877 258 (fin 2024), GetBlockSubsidy donne 19 687 500 + 37 259 × 3,125 = 19 803 934 BTC, soit 94,3 % de 21 millions. Cohérent avec « 19,8 millions, environ 94 % ». Computed from the subsidy schedule: 19.80 million BTC at height 877,258 (start of 2025) = 94.3% of 21 million; about 19.97 million by the end of 2025."
+  consulte: 2026-12-04
+
+- chapitre: "21 million bitcoins"
+  passage: "by 2037, this figure will reach 20.8 million"
+  affirmation: "About 20.8 million bitcoins will have been issued by 2037."
+  statut: corrigee
+  avant: "by 2037, this figure will reach 20.4 million"
+  sources:
+    - titre: "Bitcoin Core, src/validation.cpp, GetBlockSubsidy"
+      auteur: "Bitcoin Core"
+      date: "master, consulted 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/validation.cpp"
+      type: primaire
+    - titre: "mempool.space API, block at timestamp 2025-12-31 (height 930,340)"
+      auteur: "mempool.space"
+      date: "consulted 2026-12-03"
+      url: "https://mempool.space/api/v1/mining/blocks/timestamp/1767225600"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Projection dérivée. Fin 2025 : hauteur 930 340 (mempool.space). Le 7e halving (bloc 1 470 000, vers 2036) porte l'offre à 20 835 937 BTC ; début 2037 : ≈ 20,85 M. « 20,8 millions » est un arrondi par défaut, cohérent. Projection: from height 930,340 (1 Jan 2026) at 144 blocks/day, about height 1,508,900 on 1 Jan 2037, after the 2036 halving (height 1,470,000): about 20.85 million BTC. 20.4 million is already reached around 2028."
+  consulte: 2026-12-04
+
+- chapitre: "21 million bitcoins"
+  passage: "you will learn how to do this easily in PRO101"
+  affirmation: "The gettxoutsetinfo command is taught in the PRO101 course."
+  statut: corrigee
+  avant: "you will learn how to do this easily in LNP201)."
+  sources:
+    - titre: "PRO101 Bitcoin Development Fundamentals, chapter \"Node Components in Bitcoin\" (bitcoin-cli gettxoutsetinfo)"
+      auteur: "Plan B Network"
+      date: "consulted 2026-12-03"
+      reference: "courses/pro101/en.md in this repository (gettxoutsetinfo appears twice; zero times in courses/lnp201/en.md)"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Renvoi interne, pas une citation. PRO101 (branche dev) contient bien la commande, 1 occurrence trouvée (et non 2), chapitre « Node Components in Bitcoin ». Le BTC101 de la branche dev dit encore « in LNP201 »."
+  consulte: 2026-12-04
+
+- chapitre: "What are Bitcoin wallets?"
+  passage: "since 2013, the private key can be represented by a simple list of 12 or 24 words"
+  affirmation: "Mnemonic phrases (BIP39) date from 2013."
+  statut: corrigee
+  avant: "since 2017, the private key can be represented by a simple list of 12 or 24 words"
+  sources:
+    - titre: "BIP 39: Mnemonic code for generating deterministic keys (Assigned: 2013-09-10)"
+      auteur: "Marek Palatinus, Pavol Rusnak, Aaron Voisine, Sean Bowe"
+      date: "2013-09-10"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. En-tête du BIP 39 : « Assigned: 2013-09-10 », auteurs conformes. La table donne 12 mots (128 bits) à 24 mots (256 bits), mais aussi 15, 18 et 21. La phrase mnémonique encode une graine (seed), pas une clé privée unique. Same fix in quiz 068 explanation."
+  consulte: 2026-12-04
+
+- chapitre: "What are Bitcoin wallets?"
+  passage: "2 raised to the power of 128 (12 words) or 256 (24 words)"
+  affirmation: "Guessing a 12-word phrase is a 1 in 2^128 chance; 2^256 applies to 24 words."
+  statut: corrigee
+  avant: "finding the \"right\" number between 1 and 2 raised to the power of 256, which is almost equivalent to finding the \"right\" atom in the Universe."
+  sources:
+    - titre: "BIP 39, table ENT/CS/MS: 128 bits of entropy for 12 words, 256 bits for 24 words"
+      auteur: "Marek Palatinus, Pavol Rusnak, Aaron Voisine, Sean Bowe"
+      date: "2013-09-10"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Table ENT/CS/MS du BIP 39 : ENT 128, CS 4, 12 mots ; ENT 256, CS 8, 24 mots. Donc 2^128 et 2^256 combinaisons. La formulation « 2 raised to the power of… » est dérivée, pas dans le BIP."
+  consulte: 2026-12-04
+
+- chapitre: "Launching Bitcoin"
+  passage: "through an email sent to the Cryptography Mailing List"
+  affirmation: "Satoshi announced the white paper on the Cryptography Mailing List (metzdowd.com) on October 31, 2008."
+  statut: corrigee
+  avant: "through an email sent to the mailing list of the cypherpunks,"
+  sources:
+    - titre: "Bitcoin P2P e-cash paper"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-October/014810.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Message « Bitcoin P2P e-cash paper » de Satoshi Nakamoto (satoshi at vistomail.com) à la Cryptography Mailing List, daté « Fri Oct 31 14:10:00 EDT 2008 ». Same fix in quiz 107 explanation."
+  consulte: 2026-12-04
+
+- chapitre: "Launching Bitcoin"
+  passage: "\"The Times 03/Jan/2009 Chancellor on brink of second bailout for banks.\""
+  affirmation: "The genesis block text reads \"The Times 03/Jan/2009 Chancellor on brink of second bailout for banks\"."
+  statut: corrigee
+  avant: "\"03/jan/2009 Chancellor on brink of second bailout for banks.\""
+  sources:
+    - titre: "Bitcoin Core, src/kernel/chainparams.cpp, CreateGenesisBlock (pszTimestamp)"
+      auteur: "Bitcoin Core"
+      date: "master, consulted 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/kernel/chainparams.cpp"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Texte identique. Seule différence : la chaîne du code n'a pas de point final (le point de la citation est à sortir des guillemets). Same fix in quiz 111 (answer and explanation)."
+  consulte: 2026-12-04
+
+- chapitre: "Launching Bitcoin"
+  passage: "On January 8, 2009, Satoshi announced the release of Bitcoin version 0.1.0"
+  affirmation: "Bitcoin v0.1 was announced on January 8, 2009."
+  statut: corrigee
+  avant: "On January 9, 2009, Satoshi announced the release of Bitcoin version 0.1.0."
+  sources:
+    - titre: "Bitcoin v0.1 released (Cryptography Mailing List, Thu Jan 8 14:27:40 EST 2009)"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-01-08"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Date et auteur confirmés. Le sujet dit « v0.1 » ; « 0.1.0 » n'apparaît que dans le nom du fichier à télécharger (bitcoin-0.1.0.rar). Extrait en fragments (1er paragraphe non recopié en entier). The announcement email is dated Thursday January 8, 2009, 14:27 EST."
+  consulte: 2026-12-04
+
+- chapitre: "Launching Bitcoin"
+  passage: "On May 22, 2010, Laszlo Hanyecz made history by buying two pizzas for 10,000 BTC"
+  affirmation: "Laszlo Hanyecz bought two pizzas for 10,000 BTC on May 22, 2010 (his offer was posted on May 18)."
+  statut: corrigee
+  avant: "On May 22, 2010, Laszlo Hanyecz made history by offering to buy two pizzas for 10.000 BTC"
+  sources:
+    - titre: "Pizza for bitcoins? (offer May 18, 2010; \"I just want to report that I successfully traded 10,000 bitcoins for pizza\", May 22, 2010)"
+      auteur: "Laszlo Hanyecz (laszlo), BitcoinTalk"
+      date: "2010-05-18 / 2010-05-22"
+      url: "https://bitcointalk.org/index.php?topic=137.0"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Offre de laszlo datée « May 18, 2010, 12:35:20 AM » ; confirmation de l'échange datée « May 22, 2010, 07:17:26 PM » (message n° 11). « Two pizzas » : l'offre dit « a couple of pizzas ». Quiz 113 explanation dated the same way (May 22, 2010). 10.000 -> 10,000 is a number-format fix, not a fact."
+  consulte: 2026-12-04
+
+- chapitre: "Launching Bitcoin"
+  passage: "his last forum post dates from December 12, 2010"
+  affirmation: "Satoshi's last public forum post is dated December 12, 2010."
+  statut: corrigee
+  avant: "Satoshi decided to distance himself by announcing his departure in a forum post on December 12, 2010."
+  sources:
+    - titre: "Added some DoS limits, removed safe mode (0.3.19), BitcoinTalk, Dec 12, 2010 18:22:33 UTC (last entry of the forum posts index)"
+      auteur: "Satoshi Nakamoto (archive: Satoshi Nakamoto Institute)"
+      date: "2010-12-12"
+      url: "https://satoshi.nakamotoinstitute.org/posts/bitcointalk/543/"
+      type: primaire
+    - titre: "Original thread on BitcoinTalk"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-12-12"
+      url: "https://bitcointalk.org/index.php?topic=2228.msg29479#msg29479"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Message de satoshi daté du 12 déc. 2010, 18:22:33 (édité le 13 déc.). Que ce soit le dernier de l'index du Satoshi Nakamoto Institute (n° 543) vient d'un résumé automatique de la page, pas d'une lecture mot à mot. The post is a release note, not a departure announcement. Index checked at https://satoshi.nakamotoinstitute.org/posts/ (no forum post after this one)."
+  consulte: 2026-12-04
+
+- chapitre: "Bitcoin Transactions"
+  passage: "a block was limited to 1 MB (a limit replaced by 4 million weight units, about 4MB at most"
+  affirmation: "SegWit replaced the 1 MB block size limit with a 4,000,000 weight unit limit (about 4 MB at most)."
+  statut: corrigee
+  avant: "a block has a size of 1 MB (which was expanded to 4MB after the SegWit update)"
+  sources:
+    - titre: "BIP 141: Segregated Witness (Consensus layer), \"The new rule is block weight ≤ 4,000,000\""
+      auteur: "Eric Lombrozo, Johnson Lau, Pieter Wuille"
+      date: "2015-12-21"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Conforme. En-tête du BIP 141 : « Assigned: 2015-12-21 », auteurs Lombrozo, Lau, Wuille. « About 4MB at most » est une déduction : c'est le maximum théorique pour un bloc presque entièrement fait de données témoin. Same fix in quiz 001 explanation."
+  consulte: 2026-12-04
+
+- chapitre: "Bitcoin Transactions"
+  passage: "composed of 256 bits, or 64 hexadecimal characters"
+  affirmation: "A block hash is a 256-bit value (64 hexadecimal characters)."
+  statut: corrigee
+  avant: "composed of 256 characters."
+  sources:
+    - titre: "FIPS 180-4 Secure Hash Standard (\"The final result of SHA-256 is a 256-bit message digest\")"
+      auteur: "NIST"
+      date: "2015-08"
+      url: "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.180-4.pdf"
+      type: primaire
+    - titre: "Bitcoin Core, src/primitives/block.h (uint256 GetHash; uint256 = base_blob<256>)"
+      auteur: "Bitcoin Core"
+      date: "master, consulted 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/primitives/block.h"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. 256 bits = 64 caractères hexadécimaux (déduction). La phrase annoncée de FIPS 180-4 § 6.2 n'a pas pu être relue : le PDF du NIST est illisible par l'outil. Date d'août 2015 confirmée sur csrc.nist.gov. Extrait tiré de block.h. Same fix in quiz 127 (answer and explanation)."
+  consulte: 2026-12-04
+
+- chapitre: "Bitcoin Nodes"
+  passage: "the blockchain was about 660GB in 2025"
+  affirmation: "The blockchain weighed about 660 GB in 2025."
+  statut: corrigee
+  avant: "the blockchain is about 500GB."
+  sources:
+    - titre: "Blockchain Size (MB): 660,245 MB on 2025-05-20; 627,550 MB on 2025-01-04; 709,641 MB on 2025-12-29"
+      auteur: "Blockchain.com"
+      date: "consulted 2026-12-03"
+      url: "https://www.blockchain.com/explorer/charts/blocks-size"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Données lues via api.blockchain.info/charts/blocks-size. 627 550 Mo le 2025-01-04, 660 245 Mo le 2025-05-20, 709 641 Mo le 2025-12-29. « About 660GB » vaut pour mi-2025 ; l'année va de ≈ 628 à ≈ 710 Go. Data read from the chart's API (https://api.blockchain.info/charts/blocks-size?timespan=all&format=json). 660 GB is the mid-2025 value; the chain went from about 628 to 710 GB over 2025. Aligned with quiz 133."
+  consulte: 2026-12-04
+
+- chapitre: "Bitcoin Nodes"
+  passage: "running a Bitcoin node would require a 66TB hard disk"
+  affirmation: "With blocks 100 times larger, a node would need about 66 TB of disk (100 × 660 GB)."
+  statut: corrigee
+  avant: "running a Bitcoin node would require a 50TB hard disk"
+  sources:
+    - titre: "Blockchain Size (MB), 660,245 MB on 2025-05-20"
+      auteur: "Blockchain.com"
+      date: "consulted 2026-12-03"
+      url: "https://www.blockchain.com/explorer/charts/blocks-size"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. La source donne ≈ 660 Go (660 245 Mo au 2025-05-20), pas 66 To. 66 To est une extrapolation ×100 (scénario hypothétique du cours), absente de la source. Le BTC101 de la branche dev écrit encore « 50TB hard disk ». Paraphrase du cours, texte laissé. Arithmetic on the course's own 660 GB figure (commit b54bdb1932); the old 50 TB was 100 × 500 GB."
+  consulte: 2026-12-04
+
+- chapitre: "Miners"
+  passage: "As of 2025, the hashrate surpasses 800 EH/s, which is 800 billion billion attempts per second"
+  affirmation: "In 2025 the Bitcoin network hashrate exceeded 800 EH/s (8 × 10^20 hashes per second)."
+  statut: corrigee
+  avant: "Today the hashrate surpasses 500 TH/s, which is 500,000 billion attempts per second!"
+  sources:
+    - titre: "mempool.space API, network hashrate history (daily averages 2025: about 700-1,000 EH/s early in the year, over 1,000 EH/s from autumn)"
+      auteur: "mempool.space"
+      date: "consulted 2026-12-03"
+      url: "https://mempool.space/api/v1/mining/hashrate/all"
+      type: secondaire
+    - titre: "mempool.space API – mining hashrate history (endpoint /api/v1/mining/hashrate/3y)"
+      auteur: "mempool.space"
+      date: "2026-12-04"
+      url: "https://mempool.space/api/v1/mining/hashrate/3y"
+      reference: "champ hashrates[].avgHashrate, entrées 2025"
+      type: "primaire"
+      extrait: "avgHashrate: 702814374704922200000 (2025-01-01) ; 846066958753570400000 (2025-04-01) ; 841752789541992700000 (2025-07-01)"
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Donnée chiffrée, pas une phrase. Lu dans l'API : ~703 EH/s au 01/01/2025, ~846 en avril, ~842 en juillet ; creux ~677 (fév.), pic ~1039 (avr.). Automne 2025 (>1000 EH/s) non lu directement. Endpoint /all trop volumineux, lu via /3y. 500 TH/s was off by a factor of more than a million. 800 EH/s is a safe floor for most of 2025."
+  consulte: 2026-12-04
+
+- chapitre: "Miners"
+  passage: "the hash of the previous block, the version used, and the Merkle root of the block's transactions"
+  affirmation: "A block header contains the previous block's hash and the Merkle root of the block's own transactions."
+  statut: corrigee
+  avant: "the number of the last block, the version used, and the Merkle Root of the previous transactions."
+  sources:
+    - titre: "Bitcoin Core, src/primitives/block.h, CBlockHeader (nVersion, hashPrevBlock, hashMerkleRoot, nTime, nBits, nNonce)"
+      auteur: "Bitcoin Core"
+      date: "master, consulted 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/primitives/block.h"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Paraphrase fidèle du code : l'en-tête contient bien la version, le hash du bloc précédent et la racine de Merkle (plus nTime, nBits, nNonce). Lu sur la branche master le 2026-12-04."
+  consulte: 2026-12-04
+
+- chapitre: "Bitcoin Never Sleeps!"
+  passage: "Then again in 2020-2021, the market experienced another speculative bubble that drove the price of Bitcoin above $60,000"
+  affirmation: "The bubble that took bitcoin to about $60,000 ran over 2020-2021."
+  statut: corrigee
+  avant: "Then again in 2020-2021, the market experienced another speculative bubble that drove the price of Bitcoin to $60,000"
+  sources:
+    - titre: "History of bitcoin, price table (above $60,000 on 10 April 2021; $64,800 on 14 April 2021; $66,975 on 20 October 2021)"
+      auteur: "Wikipedia"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/History_of_bitcoin"
+      type: secondaire
+    - titre: "Bitcoin is back above $60,000 as Coinbase gets ready for public debut"
+      auteur: "CNN"
+      date: "2021-04-12"
+      reference: "CNN, 12 April 2021 (reference cited by Wikipedia; not consulted directly)"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : le texte de la source diffère du cours. Wikipédia ne parle pas de « bulle spéculative » pour 2020-2021 (le mot n'apparaît que pour 2013 et 2018) et donne des sommets au-dessus de 60 000 $ (64 800 puis 66 975). Lignes du tableau obtenues via un résumé de la page, pas copiées mot à mot. Le cours écrit maintenant « drove the price of Bitcoin above $60,000 »."
+  consulte: 2026-12-04
+
+- chapitre: "Obtaining Bitcoins by Working"
+  passage: "or FinCEN (Financial Crimes Enforcement Network) in the U.S.A."
+  affirmation: "In the US, bitcoin exchange platforms are money transmitters that must register with FinCEN."
+  statut: corrigee
+  avant: "or the Securities & Exchange Commission (SEC) in the U.S.A."
+  sources:
+    - titre: "FIN-2013-G001: Application of FinCEN's Regulations to Persons Administering, Exchanging, or Using Virtual Currencies"
+      auteur: "FinCEN, US Department of the Treasury"
+      date: "2013-03-18"
+      url: "https://www.fincen.gov/resources/statutes-regulations/guidance/application-fincens-regulations-persons-administering"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Le texte cité ne fait que nommer FinCEN ; le document FIN-2013-G001 existe bien, daté du 18 mars 2013. Extrait tronqué : seul le début de la première phrase a été lu mot à mot. An exchanger is an MSB (money transmitter), subject to MSB registration, reporting and recordkeeping."
+  consulte: 2026-12-04
+
+- chapitre: "Obtaining Bitcoins by Working"
+  passage: "El Salvador, where Bitcoin became legal tender in 2021"
+  affirmation: "El Salvador made bitcoin legal tender in 2021 (law in force on September 7, 2021) and removed that status in early 2025."
+  statut: corrigee
+  avant: "El Salvador has taken the bold step of adopting Bitcoin in its entirety, declaring it as a legal tender. (quiz 203, undated); What is the status of Bitcoin in El Salvador? (quiz 209, undated)"
+  sources:
+    - titre: "Bitcoin in El Salvador (Bitcoin Law voted June 9, 2021, in force September 7, 2021; \"In February 2025, bitcoin was rescinded as legal tender\")"
+      auteur: "Wikipedia"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Bitcoin_in_El_Salvador"
+      type: secondaire
+    - titre: "Bitcoin is no longer legal tender in El Salvador"
+      auteur: "Digital Watch Observatory (DiploFoundation)"
+      date: "2025-02-07"
+      url: "https://dig.watch/updates/bitcoin-is-no-longer-legal-tender-in-el-salvador"
+      type: secondaire
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Loi votée le 9 juin 2021, en vigueur le 7 septembre 2021. La page ajoute : « In February 2025, bitcoin was rescinded as legal tender in El Salvador. » Source secondaire seulement ; la page dig.watch n'a pas été lue. Source secondaire, à revoir. Fix in quizzes 203 and 209 only (dated 2021); en.md already said 2021. Quiz 209 and en.md say the status was removed in January 2025: the Legislative Assembly vote was on January 29, 2025, but the sources consulted only say \"February 2025\"; no primary source (Asamblea Legislativa decree) fetched."
+  consulte: 2026-12-04
+
+- chapitre: "The Lightning Network: paying in bitcoin quickly, with low fees"
+  passage: "the block size limit (4 million weight units since SegWit)"
+  affirmation: "Since SegWit the block limit is 4 million weight units."
+  statut: corrigee
+  avant: "the block size limit of 1 MB"
+  sources:
+    - titre: "BIP 141: Segregated Witness (Consensus layer), \"block weight ≤ 4,000,000\""
+      auteur: "Eric Lombrozo, Johnson Lau, Pieter Wuille"
+      date: "2015-12-21"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Le BIP définit aussi : « Block weight is defined as Base size * 3 + Total size ». L'en-tête actuel indique « Assigned: 2015-12-21 » (pas de champ « Created »)."
+  consulte: 2026-12-04
+
+- chapitre: "Red Pill or Blue Pill?"
+  passage: "There are 1.4 billion adults in the world without a bank account"
+  affirmation: "About 1.4 billion adults worldwide are unbanked (Global Findex 2021)."
+  statut: corrigee
+  avant: "There are 2.4 billion people in the world without a bank account"
+  sources:
+    - titre: "The Global Findex Database 2021: Financial Inclusion, Digital Payments, and Resilience in the Age of COVID-19 (\"Globally, about 1.4 billion adults are still unbanked\")"
+      auteur: "Asli Demirgüç-Kunt, Leora Klapper, Dorothe Singer, Saniya Ansar (World Bank)"
+      date: "2022"
+      url: "https://openknowledge.worldbank.org/handle/10986/37578"
+      type: primaire
+    - titre: "The Global Findex Database 2021 identifies opportunities for increasing financial inclusion"
+      auteur: "Asli Demirgüç-Kunt, Leora Klapper, Dorothe Singer, Saniya Ansar"
+      date: "2022-07-05"
+      url: "https://blogs.worldbank.org/en/allaboutfinance/global-findex-database-2021-identifies-opportunities-increasing-financial-inclusion"
+      reference: "World Bank Blogs, All About Finance, premier paragraphe"
+      type: "primaire"
+      extrait: "Yet 1.4 billion adults remain unbanked."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Chiffre confirmé dans un billet des quatre auteurs du rapport (5 juillet 2022). Le rapport lui-même (openknowledge.worldbank.org/handle/10986/37578) renvoie une erreur 403 : la phrase exacte « Globally, about 1.4 billion adults are still unbanked » n'a pas été vérifiée. Same fix in quiz 245 explanation."
+  consulte: 2026-12-04
+
+- chapitre: "Red Pill or Blue Pill?"
+  passage: "with RGB, or \"Really Good for Bitcoin\", as its developers joke"
+  affirmation: "RGB's joke backronym is \"Really Good for Bitcoin\"."
+  statut: corrigee
+  avant: "with RGB, or \"Really Good Bitcoin\")"
+  sources:
+    - titre: "What does 'RGB' stand for? (\"Also, it stands for 'Really Good for Bitcoin'\")"
+      auteur: "RGB FAQ"
+      date: "consulted 2026-12-03"
+      url: "https://www.rgbfaq.com/faq/what-does-rgb-stand-for"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. La FAQ explique que le nom vient de « better version of Colored Coins » et ajoute, sur le ton de la plaisanterie, qu'il veut aussi dire « Really Good for Bitcoin ». Extrait partiel (guillemets dépareillés dans la page), réponse complète non recopiée."
+  consulte: 2026-12-04
+
+- chapitre: "The Prehistory of Bitcoin"
+  passage: "We cannot expect governments, corporations, or other large, faceless organizations to grant us privacy [...]"
+  affirmation: "Eric Hughes's A Cypherpunk's Manifesto (1993) says privacy must be defended by individuals themselves."
+  statut: verifiee
+  sources:
+    - titre: "A Cypherpunk's Manifesto"
+      auteur: "Eric Hughes"
+      date: "1993-03-09"
+      url: "https://www.activism.net/cypherpunk/manifesto.html"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Phrase exacte ; la citation coupe la fin (« out of their beneficence »). Daté du 9 mars 1993 sur la page. Mot pour mot. Le [...] coupe « out of their beneficence » et plusieurs phrases ; « We must defend our own privacy if we expect to have any » est exact."
+
+- chapitre: "The Prehistory of Bitcoin"
+  passage: "\"We have no elected government, nor are we likely to have one\""
+  affirmation: "John Perry Barlow's Declaration of the Independence of Cyberspace (1996) says cyberspace has no elected government."
+  statut: verifiee
+  sources:
+    - titre: "A Declaration of the Independence of Cyberspace"
+      auteur: "John Perry Barlow"
+      date: "1996-02-08"
+      url: "https://www.eff.org/cyberspace-independence"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Phrase exacte, début de phrase. Texte signé à Davos, Suisse, le 8 février 1996. Début exact de la phrase (suite : « so I address you with no greater authority than that with which liberty itself always speaks »)."
+
+- chapitre: "Fiduciary currencies"
+  passage: "\"Those who cannot remember the past are condemned to repeat it,\" said George Santayana."
+  affirmation: "George Santayana wrote that those who cannot remember the past are condemned to repeat it."
+  statut: verifiee
+  sources:
+    - titre: "The Life of Reason, or the Phases of Human Progress, vol. I: Reason in Common Sense"
+      auteur: "George Santayana"
+      date: "1905"
+      reference: "New York, Charles Scribner's Sons, 1905, ch. XII « Flux and Constancy in Human Nature », p. 284"
+      url: "https://archive.org/details/lifereasonorpha02santgoog"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Phrase exacte, p. 284, ch. XII, sous-titre « Continuity necessary to progress ». Lu dans le texte OCR du scan Google (tirage Scribner's 1906, copyright 1905). Mot pour mot dans l'édition 1905 numérisée (p. 284). Santayana l'a écrit, pas « dit » ; formulation laissée."
+
+- chapitre: "Fiduciary currencies"
+  passage: "I don't believe that we shall ever have a good money again before we take the thing out of the hands of government"
+  affirmation: "In a 1984 interview, F. A. Hayek said good money would only return through some sly roundabout way governments cannot stop."
+  statut: corrigee
+  avant: "\"I don't believe that we should ever have a good money again, before we take the thing out of the hands of the government. If we can't take them violently out of the hands of the government, all we can do is by some sly or roundabout way introduce something they can't stop.\""
+  sources:
+    - titre: "F. A. Hayek on Monetary Policy, the Gold Standard, Deficits, Inflation, and John Maynard Keynes (interview with James U. Blanchard III, 1984), video at 19:23"
+      auteur: "Friedrich A. Hayek"
+      date: "1984 (uploaded by Libertarianism.org, 2015-04-29)"
+      url: "https://www.youtube.com/watch?v=EYhEDxFwFRU&t=1163s"
+      type: primaire
+    - titre: "Friedrich Hayek (Wikiquote), transcription of the 1984 Blanchard video"
+      auteur: "Wikiquote"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikiquote.org/wiki/Friedrich_Hayek"
+      type: secondaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Vérifié seulement via Wikiquote (source secondaire, lue par résumé), qui renvoie à l'entretien vidéo de 1984 avec James U. Blanchard III, à 19:23 : https://www.youtube.com/watch?v=EYhEDxFwFRU&t=1163s. Vidéo non visionnée. La phrase se poursuit après la virgule. Source secondaire, à revoir. Citation orale, absente de la transcription écrite (Cato Policy Report, mai-juin 1984). Le cours avait une version retouchée (« should », « If we can't », « sly or roundabout ») ; remplacée par la transcription de la vidéo (Wikiquote). Vidéo non écoutée ici : à confirmer à l'oreille. Même correction dans le quiz 003."
+
+- chapitre: "Launching Bitcoin"
+  passage: "We can win a major battle in the arms race and gain a"
+  affirmation: "Satoshi Nakamoto wrote that Bitcoin could win a major battle in the arms race and gain a new territory of freedom for several years."
+  statut: verifiee
+  sources:
+    - titre: "Re: Bitcoin P2P e-cash paper (Cryptography Mailing List)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-11-06"
+      url: "https://satoshi.nakamotoinstitute.org/emails/cryptography/4/"
+      type: primaire
+    - titre: "Archive of the Cryptography Mailing List, November 2008"
+      auteur: "metzdowd.com"
+      date: "2008-11-06"
+      url: "http://www.metzdowd.com/pipermail/cryptography/2008-November/014823.html"
+      type: primaire
+    - titre: "Bitcoin P2P e-cash paper (Cryptography Mailing List)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-11-06"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014823.html"
+      reference: "metzdowd.com pipermail, message 014823"
+      type: "primaire"
+      extrait: "Yes, but we can win a major battle in the arms race and gain a new territory of freedom for several years."
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Citation tronquée après « gain a » ; la phrase complète est dans l'archive de la liste (jeu. 6 nov. 2008, 15:15:40 EST = 20:15:40 UTC). Texte identique sur satoshi.nakamotoinstitute.org/emails/cryptography/4/. Texte exact ; l'original commence par « Yes, but we can win… » (réponse à « You will not find a solution to political problems in cryptography »). Guillemet ouvrant droit harmonisé en guillemet courbe. Aussi mauvaise réponse du quiz 111."
+
+- chapitre: "Launching Bitcoin"
+  passage: "Governments are good at cutting off the heads of a centrally"
+  affirmation: "Satoshi Nakamoto wrote that governments can shut down centrally controlled networks like Napster but not pure P2P networks."
+  statut: verifiee
+  sources:
+    - titre: "Re: Bitcoin P2P e-cash paper (Cryptography Mailing List)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-11-06"
+      url: "https://satoshi.nakamotoinstitute.org/emails/cryptography/4/"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Citation tronquée après « centrally ». L'original porte la faute « a centrally controlled networks » (sic). Même message que la citation 13, 6 novembre 2008, 20:15:40 UTC. Mot pour mot, même courriel que la citation précédente ; la faute d'origine « a centrally controlled networks » est conservée. Aussi mauvaise réponse du quiz 111."
+
+- chapitre: "Launching Bitcoin"
+  passage: "The root problem with conventional currency is all the trust that’s required to make it work."
+  affirmation: "Satoshi Nakamoto wrote that the root problem with conventional currency is all the trust required to make it work."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin open source implementation of P2P currency (P2P Foundation forum)"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-02-11"
+      url: "https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Phrase exacte, première phrase du paragraphe. Message daté du 11 février 2009, 22:27:00 UTC, sur le forum P2P Foundation. Mot pour mot (apostrophes typographiques seulement) ; la citation s'arrête avant « We have to trust them with our privacy… »."
+
+- chapitre: "Launching Bitcoin"
+  passage: "Finney even immortalized this step by tweeting, 'Running bitcoin'."
+  affirmation: "Hal Finney tweeted \"Running bitcoin\"."
+  statut: contestee
+  sources:
+    - titre: "Running bitcoin [tweet]"
+      auteur: "Hal Finney (@halfin)"
+      date: "2009-01-11 03:33 UTC"
+      url: "https://x.com/halfin/status/1110302988"
+      type: primaire
+    - titre: "Running bitcoin [tweet], repris dans « Crypto community celebrates tenth anniversary of Hal Finney's Running Bitcoin tweet »"
+      auteur: "Hal Finney (@halfin)"
+      date: "2009-01-11"
+      url: "https://beincrypto.com/crypto-community-celebrates-tenth-anniversary-of-hal-finneys-running-bitcoin-tweet"
+      type: "secondaire"
+      extrait: "Running bitcoin"
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Tweet de deux mots, daté du 11 janvier 2009 dans les copies intégrées (10 janvier selon certains articles). Confirmé seulement par des sources secondaires ; le lien x.com/halfin/status/1110302988 et son identifiant n'ont pas pu être vérifiés. Source secondaire, à revoir. Texte exact (vérifié via l'oEmbed de X) ; 11 janvier 2009 en UTC, soit le soir du 10 janvier en Californie. Aussi dans le quiz 108."
+
+- chapitre: "Hyper-bitcoinization"
+  passage: "I think that the Internet is going to be one of the major forces for reducing the role of government."
+  affirmation: "In 1999 Milton Friedman predicted a reliable e-cash transferring funds on the Internet without A knowing B or B knowing A."
+  statut: contestee
+  sources:
+    - titre: "Milton Friedman interview, National Taxpayers Union Foundation, 1999 (video, widely circulated as « Milton Friedman predicts Bitcoin »)"
+      auteur: "Milton Friedman"
+      date: "1999"
+      url: "https://www.youtube.com/watch?v=0bgKAHwBpuM"
+      type: secondaire
+    - titre: "How Milton Friedman Predicted Bitcoin In 1999"
+      auteur: "Ray Hennessey (Entrepreneur.com, repris par NBC News)"
+      date: "2014-01-20"
+      url: "https://www.nbcnews.com/id/wbna54124787"
+      type: "secondaire"
+      extrait: "the major forces reducing the role of government"
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : vérification douteuse : à vérifier en ligne. Entretien de 1999 (NTU/F) attesté par la presse, mais la phrase exacte n'a été trouvée dans aucune source lue : NBC (20/01/2014) n'en cite qu'un fragment, Cointelegraph seulement la phrase sur l'e-cash. Vidéo YouTube illisible, Cato en 403. Texte laissé. Citation orale, connue par des extraits vidéo repostés ; pas de transcription officielle ni de copie de l'éditeur trouvée, vidéo non écoutée ici. Formulation laissée (celle qui circule) ; le lien est un repost, pas la source d'origine. Aussi le quiz 207 (paraphrase)."
+
+- chapitre: "Red Pill or Blue Pill?"
+  passage: "you wake up in your bed and believe whatever you want to believe"
+  affirmation: "In The Matrix, Morpheus offers Neo the blue pill or the red pill."
+  statut: corrigee
+  avant: "\"You take the blue pill, the story ends, you wake up in your bed, and you believe whatever you want to believe."
+  sources:
+    - titre: "The Matrix (film)"
+      auteur: "Lana and Lilly Wachowski (writers and directors), Warner Bros."
+      date: "1999"
+      reference: "Dialogue of Morpheus (Laurence Fishburne), red pill scene"
+      type: primaire
+    - titre: "The Matrix (film) (Wikiquote), transcription of the dialogue"
+      auteur: "Wikiquote"
+      date: "consulted 2026-12-03"
+      url: "https://en.wikiquote.org/wiki/The_Matrix_(film)"
+      type: secondaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Réplique de Morpheus, scène des pilules, section « Dialogue » de Wikiquote (didascalies retirées). Vérifié seulement par cette transcription secondaire ; le film (1999) n'a pas été consulté. Source secondaire, à revoir. Le cours mêlait le dialogue du film et le scénario (« You wake in your bed and you believe… », imsdb.com). Aligné sur la réplique du film : « you wake up in your bed and believe whatever you want to believe ». Le reste est exact."
+
+- chapitre: "Fiduciary currencies"
+  passage: "wrote George Santayana"
+  affirmation: "Santayana wrote « Those who cannot remember the past are condemned to repeat it »."
+  statut: corrigee
+  avant: "said George Santayana"
+  sources:
+    - titre: "The Life of Reason, vol. 1: Reason in Common Sense, p. 284"
+      auteur: "George Santayana"
+      date: "1905"
+      url: "https://www.gutenberg.org/ebooks/15000"
+      type: primaire
+    - titre: "The Life of Reason, or the Phases of Human Progress, vol. I: Reason in Common Sense"
+      auteur: "George Santayana"
+      date: "1905"
+      url: "https://archive.org/details/lifereasonorpha02santgoog"
+      reference: "New York, Charles Scribner's Sons, ch. XII « Flux and Constancy in Human Nature », p. 284"
+      type: "primaire"
+      extrait: "Those who cannot remember the past are condemned to repeat it."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Simple formule d'attribution : la phrase visée est bien de Santayana, p. 284 (voir citation 11). Gutenberg (ebook 15000) renvoyait une erreur 503 ; vérifié sur le scan archive.org (tirage Scribner's 1906, copyright 1905)."
+  consulte: 2026-12-04

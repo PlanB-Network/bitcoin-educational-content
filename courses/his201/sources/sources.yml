@@ -1,0 +1,2575 @@
+# sources.yml — his201 · format: docs/course_sources.md
+- chapitre: "Course overview"
+  passage: "which corresponds to the West Coast time zone (Pacific Time, UTC-8 / UTC-7)"
+  affirmation: "January 9 at 2:54 AM UTC is January 8 at 6:54 PM in Pacific Time (UTC-8), the West Coast time zone."
+  statut: corrigee
+  avant: "which corresponds to the East Coast time zone (Pacific Time, UTC-8 / UTC-7)"
+  sources:
+    - titre: "15 U.S. Code § 261, Standard time; establishment of zones"
+      auteur: "United States Code (Legal Information Institute, Cornell)"
+      date: "en vigueur"
+      url: "https://www.law.cornell.edu/uscode/text/15/261"
+      type: primaire
+    - titre: "15 U.S. Code § 263, Designation of zones"
+      auteur: "United States Code (Legal Information Institute, Cornell)"
+      date: "en vigueur"
+      url: "https://www.law.cornell.edu/uscode/text/15/263"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le § 263 appelle la 5e zone « Pacific standard time ». La loi dit « retarded 8 hours » et n'écrit ni « UTC-8 » ni « UTC-7 » : l'heure d'été relève du § 260a. La phrase du cours est une glose. Glose du cours, conforme à la loi (Pacific standard time, UTC − 8 ; UTC − 7 en heure d'été). Texte laissé. § 261 : la cinquième zone = UTC retardé de 8 heures ; § 263 : la cinquième zone s'appelle Pacific standard time (côte Ouest)."
+
+- chapitre: "eCash: Chaumian Digital Cash"
+  passage: "which made calculating an image (forward direction) very easy and obtaining a pre-image (reverse direction) very difficult"
+  affirmation: "A one-way function makes computing the image easy and finding a pre-image computationally hard."
+  statut: corrigee
+  avant: "which made calculating an image (forward direction) and obtaining a pre-image (reverse direction) very difficult"
+  sources:
+    - titre: "New Directions in Cryptography"
+      auteur: "Whitfield Diffie, Martin E. Hellman"
+      date: "1976-11"
+      url: "https://ee.stanford.edu/~hellman/publications/24.pdf"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Paraphrase du cours : les termes « image » et « pre-image » ne sont pas dans l'article. PDF scanné illisible ici : extrait cité de mémoire, à vérifier p. 649. Paraphrase du cours, fidèle à la définition de Diffie et Hellman. Texte laissé. Définition p. 649 : « it is easy to compute the corresponding value f(x), yet ... computationally infeasible to solve the equation y = f(x) »."
+
+- chapitre: "eCash: Chaumian Digital Cash"
+  passage: "a doctoral student at the University of California, Berkeley"
+  affirmation: "David Chaum was a doctoral student at the University of California, Berkeley."
+  statut: corrigee
+  avant: "a doctoral student at the University of Berkeley"
+  sources:
+    - titre: "David Chaum"
+      auteur: "Wikipedia"
+      date: "consulté 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/David_Chaum"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : le texte de la source diffère du cours. Wikipédia dit qu'il obtint son doctorat à Berkeley en 1982 (thèse de 1982) ; elle ne dit pas « doctoral student ». Le sens est compatible. Source secondaire. Doctorat à Berkeley en 1982 : compatible. Source secondaire, à revoir. Texte laissé. Wikipedia : doctorat en informatique, University of California, Berkeley, 1982 ; thèse « Computer Systems Established, Maintained, and Trusted by Mutually Suspicious Groups »."
+
+- chapitre: "eCash: Chaumian Digital Cash"
+  passage: "titled \"[Blind Signatures](https://planb.academy/resources/glossary/blind-signature) for Untraceable Payments\""
+  affirmation: "Chaum's 1982 paper is titled \"Blind Signatures for Untraceable Payments\"."
+  statut: corrigee
+  avant: "titled \"[Blind Signature](https://planb.academy/resources/glossary/blind-signature) for Untraceable Payments\""
+  sources:
+    - titre: "Blind Signatures for Untraceable Payments, in Advances in Cryptology: Proceedings of Crypto 82"
+      auteur: "David Chaum (Springer)"
+      date: "1983"
+      url: "https://link.springer.com/chapter/10.1007/978-1-4757-0602-4_18"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le titre est exact. Chapitre des actes de Crypto '82 (Springer, 1983), pp. 199–203. La page Springer exige une connexion : détails bibliographiques repris de la citation de Wikipédia. Le PDF lié dans en.md (sceweb.sce.uhcl.edu) ne répondait pas le 03/12 ; titre vérifié sur la notice de l'éditeur."
+
+- chapitre: "eCash: Chaumian Digital Cash"
+  passage: "Which cryptographers created the RSA cryptosystem in 1977?"
+  affirmation: "RSA was designed in 1977 (quiz 001, aligned on en.md \"designed in 1977\")."
+  statut: corrigee
+  avant: "Which cryptographers created the RSA cryptosystem in 1978?"
+  sources:
+    - titre: "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems"
+      auteur: "R. L. Rivest, A. Shamir, L. Adleman"
+      date: "1978-02 (Received April 4, 1977)"
+      url: "https://people.csail.mit.edu/rivest/Rsapaper.pdf"
+      type: primaire
+    - titre: "Mathematical Games: A new kind of cipher that would take millions of years to break (Scientific American)"
+      auteur: "Martin Gardner"
+      date: "1977-08"
+      url: "https://simson.net/ref/1977/Gardner_RSA.pdf"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le texte est une question de quiz, pas une citation. L'article de Rivest, Shamir et Adleman a été reçu le 4 avril 1977 et publié en février 1978. Le lien annoncé (simson.net) pointe vers la chronique de Martin Gardner, pas vers l'article. Question de quiz ; l'article RSA a été reçu le 4 avril 1977. Texte laissé. Quiz 001 seulement (question). Article reçu le 4 avril 1977, publié en 1978 : 1977 est la date de conception."
+
+- chapitre: "Private Digital Currencies"
+  passage: "To enforce these restrictions, the federal government created an agency in 1865: the Secret Service."
+  affirmation: "The Secret Service was created by the federal government in 1865 (July 5, 1865, after Lincoln's death on April 15)."
+  statut: corrigee
+  avant: "To enforce these restrictions, Abraham Lincoln founded a government agency in 1865: the Secret Service."
+  sources:
+    - titre: "Our History"
+      auteur: "United States Secret Service"
+      date: "consulté 2026-12-03"
+      url: "https://www.secretservice.gov/about/history"
+      type: primaire
+    - titre: "United States Secret Service"
+      auteur: "Wikipedia"
+      date: "consulté 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/United_States_Secret_Service"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. La date de 1865 est confirmée. La source parle de lutte contre la contrefaçon, pas de « faire respecter ces restrictions ». La phrase suivante du cours donne bien la lutte contre la contrefaçon comme mission initiale. Texte laissé. Site officiel : « established in 1865 as a bureau in the Treasury Department » ; Wikipedia : formed July 5, 1865."
+
+- chapitre: "Private Digital Currencies"
+  passage: "Liberty Reserve greatly benefited from the decline of e-gold after the indictment of Douglas Jackson and his associates in April 2007."
+  affirmation: "e-gold was indicted in April 2007 and declined afterwards; it only shut down in 2009."
+  statut: contestee
+  avant: "Liberty Reserve greatly benefited from the shutdown of e-gold in April 2007 following the indictment of Douglas Jackson and his associates."
+  sources:
+    - titre: "Digital Currency Business E-Gold Indicted for Money Laundering and Illegal Money Transmitting"
+      auteur: "U.S. Department of Justice"
+      date: "2007-04-27"
+      url: "https://www.justice.gov/archive/opa/pr/2007/April/07_crm_301.html"
+      type: primaire
+    - titre: "E-gold"
+      auteur: "Wikipedia"
+      date: "consulté 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/E-gold"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le communiqué du 27/04/2007 annonce l'inculpation d'E-Gold et de Douglas L. Jackson, Reid A. Jackson et Barry K. Downey. Il ne parle pas de Liberty Reserve. Page en 403 : extrait limité au titre. L'inculpation d'avril 2007 est confirmée ; le lien avec l'essor de Liberty Reserve reste à vérifier en ligne. Texte laissé. Wikipedia : transferts suspendus en 2009 (réf. Kim Zetter, « Bullion and Bandits », Wired, 9 juin 2009). Cohérent avec en.md plus haut (fermeture en novembre 2009)."
+
+- chapitre: "Decentralized Models Before Nakamoto"
+  passage: "Haber and Stornetta founded their own company, Surety Technologies, in 1994 to fully dedicate themselves to their idea, and from 1995 it published cryptographic fingerprints"
+  affirmation: "Haber and Stornetta co-founded Surety in 1994; its hashes have appeared in the New York Times since 1995."
+  statut: corrigee
+  avant: "Haber and Stornetta implemented their idea by publishing cryptographic fingerprints (resulting from hashing the useful data) in the classified ads of the New York Times in 1992. They then founded their own company, Surety Technologies, in 1994"
+  sources:
+    - titre: "The World's Oldest Blockchain Has Been Hiding in the New York Times Since 1995"
+      auteur: "Daniel Oberhaus, Vice"
+      date: "2018-08-27"
+      url: "https://www.vice.com/en/article/j5nzx4/what-was-the-first-blockchain"
+      type: secondaire
+    - titre: "Stuart Haber"
+      auteur: "Wikipedia"
+      date: "consulté 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Stuart_Haber"
+      type: secondaire
+    - titre: "Linked timestamping"
+      auteur: "Wikipedia"
+      date: "consulté 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Linked_timestamping"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : le texte de la source diffère du cours. L'article n'écrit pas « 1994 » : la date découle seulement de « 14 years before Bitcoin ». Il ne dit pas non plus « fully dedicate ». Source secondaire, à revoir : l'année 1994 n'y est que déduite. Texte laissé. Aussi quiz 013 (explication : 1992 → 1995). Vice : hash publié chaque semaine depuis 1995 ; Wikipedia : Surety co-fondée en 1994, premier service commercial en janvier 1995."
+
+- chapitre: "Decentralized Models Before Nakamoto"
+  passage: "Hashcash required a proof of work for each email sent, which was supposed to limit spam."
+  affirmation: "Hashcash puts the proof of work on the sender of each email (quiz 015)."
+  statut: contestee
+  avant: "Hashcash required a proof of work for each email received, which was supposed to limit spam."
+  sources:
+    - titre: "Hashcash"
+      auteur: "Adam Back, hashcash.org"
+      date: "consulté 2026-12-03"
+      url: "http://www.hashcash.org/"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. hashcash.org est inaccessible (erreur TLS) : seul Wikipédia, source secondaire, a été lu. Le fait est exact. Source primaire : Adam Back, « Hashcash – A Denial of Service Counter-Measure » (2002 ; proposé en 1997). Texte laissé. Quiz 015 seulement. « a proof-of-work which takes a parameterizable amount of work to compute for the sender »."
+
+- chapitre: "Presentation to the World"
+  passage: "an organization founded in 2005 that studies the impact of peer-to-peer infrastructures on society"
+  affirmation: "The P2P Foundation was founded in 2005."
+  statut: corrigee
+  avant: "an organization founded in 2007 that studies the impact of peer-to-peer infrastructures on society"
+  sources:
+    - titre: "P2P Foundation Wiki: About"
+      auteur: "P2P Foundation"
+      date: "consulté 2026-12-03"
+      url: "https://wiki.p2pfoundation.net/P2P_Foundation"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Page en 403 : extrait tiré de l'aperçu du moteur de recherche. Activité depuis 2005 confirmée. La fondation se décrit comme vouée au plaidoyer et à la recherche sur les « dynamiques P2P orientées communs », pas aux « infrastructures ». Formulation du cours ; la date de 2005 est confirmée. Texte laissé. « Since 2005, the P2P Foundation has been researching... » ; « In 2005, Bauwens founded the P2P Foundation » (George Dafermos, cité sur la même page)."
+
+- chapitre: "Presentation to the World"
+  passage: "Mike Hearn first heard about Bitcoin on the Ripple Google Group in April 2009."
+  affirmation: "It was Mike Hearn (not Ryan Fugger) who learned about Bitcoin on the Ripple users Google Group in April 2009 (quiz 031)."
+  statut: contestee
+  avant: "Ryan Fugger first heard about Bitcoin on his Google Group project in April 2009."
+  sources:
+    - titre: "bitcoin (thread on the rippleusers Google Group, Mike Hearn's reply of 13 April 2009)"
+      auteur: "Charles N. Wyble, Mike Hearn et al."
+      date: "2009-03 / 2009-04-13"
+      url: "https://groups.google.com/g/rippleusers/c/1GsQzGv9Y14"
+      type: primaire
+    - titre: "Satoshi emails, thread 1"
+      auteur: "Mike Hearn"
+      date: "2009-04-12"
+      url: "https://plan99.net/~mike/satoshi-emails/thread1.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Charles Wyble poste le lien bitcoin.org le 04/03/2009, mais le fil ne contient aucun message de Hearn. Le premier courriel de Hearn à Satoshi (12/04/2009, plan99.net) cite Ripple sans dire où il a découvert Bitcoin. Le fil de Wyble (mars 2009) existe, mais rien ne montre que Hearn y a découvert Bitcoin : à vérifier en ligne. Texte laissé. Quiz 031 seulement ; en.md disait déjà Hearn. Le premier courriel de Hearn à Satoshi parle de Ripple."
+
+- chapitre: "The Bootstrapping of Cryptocurrency"
+  passage: "\"The bitcoin system turns out to be socially useful and valuable, so that node operators feel that they are making a beneficial contribution to the world by their efforts"
+  affirmation: "Hal Finney's quote (point 3 of his 13 November 2008 message to the Cryptography mailing list) restored."
+  statut: corrigee
+  avant: "(citation absente : la prose de l'auteur sur le mouvement libertarien était mise en bloc de citation après « by writing: »)"
+  sources:
+    - titre: "Re: Bitcoin P2P e-cash paper"
+      auteur: "Hal Finney, Cryptography mailing list (metzdowd.com)"
+      date: "2008-11-13"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014848.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Point 3 d'une liste numérotée dans la réponse de Hal Finney, 13/11/2008. Citation vérifiée mot pour mot (l'archive écrit \"@Home\" avec des guillemets doubles, en.md avec des simples à l'intérieur de la citation). Ce n'est ni « Bitcoin and me » (2013) ni le tweet « Running bitcoin »."
+
+- chapitre: "Graphics Cards, Pizzas, and Free Bitcoins"
+  passage: "which required the network to perform about 4.3 billion calculations on average to mine a block"
+  affirmation: "At difficulty 1, the network as a whole needs about 2^32 ≈ 4.3 billion hashes on average per block."
+  statut: corrigee
+  avant: "which required all nodes to perform about 4.3 billion calculations to mine a block"
+  sources:
+    - titre: "Difficulty"
+      auteur: "Bitcoin Wiki"
+      date: "consulté 2026-12-03"
+      url: "https://en.bitcoin.it/wiki/Difficulty"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : le texte de la source diffère du cours. Le wiki ne donne que la formule : « 4,3 milliards » (≈2^32 pour D=1) est un calcul du cours. Calcul exact du cours : 2^32 ≈ 4,3 milliards à la difficulté 1. Texte laissé. Hachages attendus = D × 2^48 / 0xffff ≈ D × 2^32 ; à D = 1 ≈ 4,295 milliards, pour tout le réseau."
+
+- chapitre: "Graphics Cards, Pizzas, and Free Bitcoins"
+  passage: "Gavin Andresen, a 44-year-old developer born in Australia who [acquired](https://gavinthink.blogspot.com/2007/06/seven-years-ago-today.html) U.S. nationality in 2004"
+  affirmation: "Gavin Andresen, born in Australia, became a U.S. citizen in 2004."
+  statut: verifiee
+  sources:
+    - titre: "Three years ago today..."
+      auteur: "Gavin Andresen, GavinThink"
+      date: "2007-06-14"
+      url: "https://gavinthink.blogspot.com/2007/06/seven-years-ago-today.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Naissance en Australie et naturalisation le 14/06/2004 confirmées. L'âge (44 ans) n'est pas dans la source. Le billet s'intitule « Three years ago today... », malgré l'URL. L'âge (44 ans) reste un calcul ; le billet s'intitule en réalité « Three years ago today... ». Texte laissé. Billet du 14 juin 2007 : « Three years ago today I took the Oath of Citizenship in Boston. I was born in Melbourne, Australia » → juin 2004."
+
+- chapitre: "Presentation to the World"
+  passage: "An interface update in 2011 revealed his age: 35 years old"
+  affirmation: "Satoshi's P2P Foundation profile showed age 35 in early 2011 and gave a birth date of April 5, 1975."
+  statut: contestee
+  sources:
+    - titre: "Satoshi Nakamoto's Page, P2P Foundation (capture du 17 mars 2011 : « 35, Male, Japan »)"
+      auteur: "P2P Foundation (Internet Archive)"
+      date: "2011-03-17"
+      url: "http://web.archive.org/web/20110317060514/http://p2pfoundation.ning.com:80/profile/SatoshiNakamoto"
+      type: primaire
+    - titre: "Satoshi Nakamoto's Page, P2P Foundation (capture du 20 mai 2011 : « 36, Male, Japan »)"
+      auteur: "P2P Foundation (Internet Archive)"
+      date: "2011-05-20"
+      url: "http://web.archive.org/web/20110520234103/http://p2pfoundation.ning.com/profile/SatoshiNakamoto"
+      type: primaire
+    - titre: "Satoshi Nakamoto"
+      auteur: "Wikipedia"
+      date: "consulté 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/Satoshi_Nakamoto"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Capture du 17/03/2011 non vérifiée (archive.org inaccessible ici). Wikipédia cite une capture de 2012 (37 ans, né le 5/04/1975), ce qui donne bien 35 ans en mars 2011. Rien ne lie l'âge à une « mise à jour d'interface ». Texte laissé. 35 ans en mars 2011, 36 ans en mai 2011 : cohérent avec un anniversaire au 5 avril 1975. Wikipedia : date de naissance donnée sur le profil, 5 April 1975. Le fil Reddit de 2014 cité par en.md n'a pas pu être lu (403)."
+
+- chapitre: "The First Technical Issues"
+  passage: "Satoshi rushes to include the fix in the software ([v0.3.5](https://bitcointalk.org/index.php?topic=626.msg6451#msg6451), quickly followed by v0.3.6)"
+  affirmation: "The 1 RETURN bug (CVE-2010-5141) was first fixed in v0.3.5, then v0.3.6 followed."
+  statut: corrigee
+  avant: "Satoshi rushes to include the fix in the software ([v0.3.6](https://bitcointalk.org/index.php?topic=626.msg6451#msg6451))"
+  sources:
+    - titre: "CVE-2010-5141"
+      auteur: "NIST National Vulnerability Database"
+      date: "consulté 2026-12-03"
+      url: "https://nvd.nist.gov/vuln/detail/CVE-2010-5141"
+      type: primaire
+    - titre: "Common Vulnerabilities and Exposures"
+      auteur: "Bitcoin Wiki"
+      date: "consulté 2026-12-03"
+      url: "https://en.bitcoin.it/wiki/Common_Vulnerabilities_and_Exposures"
+      type: secondaire
+    - titre: "*** ALERT *** Upgrade to 0.3.6"
+      auteur: "Satoshi Nakamoto, bitcointalk"
+      date: "2010-07-29"
+      url: "https://bitcointalk.org/index.php?topic=626.msg6451#msg6451"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Message de Satoshi du 29/07/2010, titre modifié ensuite en 0.3.6 : seules les réponses citent la version initiale 0.3.5. La description NVD de CVE-2010-5141 n'a pas pu être lue (page en JavaScript). Le message a d'abord annoncé la 0.3.5, comme le dit le cours. Texte laissé. NVD : « wxBitcoin and bitcoind before 0.3.5 ... spend bitcoins owned by other users » ; le wiki : correctif dans 0.3.5. NVD lu via son API JSON. Le lien posé sur « v0.3.5 » mène à l'alerte 0.3.6 (fil 626), pas à une annonce 0.3.5 : étiquette et lien ne correspondent pas tout à fait."
+
+- chapitre: "The First Technical Issues"
+  passage: "This extraordinarily high issuance exploited an integer overflow vulnerability"
+  affirmation: "The value overflow incident of August 15, 2010 exploited an integer overflow (CVE-2010-5139)."
+  statut: corrigee
+  avant: "This extraordinarily high issuance exploited a memory overflow vulnerability"
+  sources:
+    - titre: "CVE-2010-5139"
+      auteur: "NIST National Vulnerability Database"
+      date: "consulté 2026-12-03"
+      url: "https://nvd.nist.gov/vuln/detail/CVE-2010-5139"
+      type: primaire
+    - titre: "Value overflow incident"
+      auteur: "Bitcoin Wiki"
+      date: "consulté 2026-12-03"
+      url: "https://en.bitcoin.it/wiki/Value_overflow_incident"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : le texte de la source diffère du cours. Le dépassement d'entier est confirmé (la vérification des transactions ne gérait pas les sorties trop grandes). « Extraordinarily high issuance » est une formule du cours. Page NVD CVE-2010-5139 illisible ici. Formule du cours ; le dépassement d'entier est confirmé. Texte laissé. NVD : « Integer overflow in wxBitcoin and bitcoind before 0.3.11 »."
+
+- chapitre: "The Digital Gold Rush"
+  passage: "This model is based on the partial proofs of work produced by the miners (called \"shares\")."
+  affirmation: "Slush's cooperative mining shared the reward in proportion to contributed work, measured by shares; pay-per-share is a later, different scheme."
+  statut: corrigee
+  avant: "This model is based on the partial proofs of work produced by the miners (pay-per-share)."
+  sources:
+    - titre: "Cooperative mining"
+      auteur: "Marek Palatinus (slush), bitcoin.org forum (Internet Archive)"
+      date: "2010-11-27"
+      url: "https://web.archive.org/web/20101206144824/http://www.bitcoin.org/smf/index.php?topic=1976.0"
+      type: primaire
+    - titre: "Pooled mining"
+      auteur: "Bitcoin Wiki"
+      date: "consulté 2026-12-03"
+      url: "https://en.bitcoin.it/wiki/Pooled_mining"
+      type: secondaire
+    - titre: "Cooperative mining"
+      auteur: "Marek Palatinus (slush)"
+      date: "2010-11-27"
+      url: "https://bitcointalk.org/index.php?topic=1976.0"
+      reference: "Bitcoin Forum, topic 1976"
+      type: "primaire"
+      extrait: "This was succesfully solved by letting miners calculate proof-of-work."
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le premier message de slush (27/11/2010) ne contient pas le mot « shares ». Le Bitcoin Wiki (Pooled mining) définit : « A share is awarded by the mining pool to the clients who present a valid proof of work ». « shares » est le terme usuel des pools (Bitcoin Wiki) ; le cours ne prête pas le mot à slush. Texte laissé. Slush : « you do not get full reward ... but only proportional part, which you calculate ». Wiki : le pool de slush est à score sur les shares ; le Pay-per-Share a été décrit d'abord par BitPenny."
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "an American venture capital fund backed by the CIA"
+  affirmation: "In-Q-Tel is an independent not-for-profit investment firm set up by the CIA, not managed by it."
+  statut: corrigee
+  avant: "an American venture capital fund managed by the CIA"
+  sources:
+    - titre: "About IQT"
+      auteur: "In-Q-Tel"
+      date: "consulté 2026-12-03"
+      url: "https://www.iqt.org/about"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. IQT se présente comme une société d'investissement stratégique à but non lucratif créée par la CIA. Sa FAQ précise : « It's not a government entity nor a part of the CIA ». « Venture capital fund backed by » n'est pas sa formulation. « backed by » reste juste (IQT est financé par la CIA) ; le cours ne dit pas qu'elle la gère. Texte laissé. « Set up in 1999 by the CIA as an independent, not-for-profit strategic investment firm »."
+
+- chapitre: "The Blossoming of the Ecosystem"
+  passage: "This organization, co-founded in 1990 by Mitch Kapor, John Gilmore, and John Perry Barlow"
+  affirmation: "The EFF was founded in 1990 (quiz 067, aligned on en.md)."
+  statut: corrigee
+  avant: "This organization, co-founded in 1900 by Mitch Kapor, John Gilmore, and John Perry Barlow"
+  sources:
+    - titre: "A History of Protecting Freedom Where Law and Technology Collide"
+      auteur: "Electronic Frontier Foundation"
+      date: "consulté 2026-12-03"
+      url: "https://www.eff.org/about/history"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Date et trois fondateurs confirmés (avec l'aide de Steve Wozniak). Quiz 067 seulement (explication). « founded in July of 1990 »."
+
+- chapitre: "The Community Taking Over"
+  passage: "Here is a [snapshot](https://web.archive.org/web/20101205135648/http://www.bitcoin.org/) from December 5:"
+  affirmation: "The bitcoin.org snapshot link now points to the December 5, 2010 capture that the text announces."
+  statut: corrigee
+  avant: "Here is a [snapshot](https://web.archive.org/web/20101110005546/http://www.bitcoin.org/) from December 5:"
+  sources:
+    - titre: "bitcoin.org, capture du 5 décembre 2010"
+      auteur: "Internet Archive"
+      date: "2010-12-05"
+      url: "https://web.archive.org/web/20101205135648/http://www.bitcoin.org/"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : sans objet : Phrase rédactionnelle du cours (légende du lien), pas une citation de bitcoin.org. Capture du 5 décembre 2010 non lisible ici (archive.org inaccessible) ; contenu non vérifié. Légende de lien du cours ; l'URL d'archive porte bien la date du 5 décembre 2010 (20101205135648). Texte laissé. Capture vérifiée dans l'index CDX (20101205135648, statut 200) ; l'ancien lien menait à une capture du 10 novembre 2010."
+
+# --- Audit des citations (en.md et quiz anglais) ---
+
+- chapitre: "eCash: Chaumian Digital Cash"
+  passage: "brought the cost of high grade cryptographic devices down"
+  affirmation: "Diffie et Hellman ouvrent leur article de 1976 en annonçant une révolution en cryptographie."
+  statut: corrigee
+  avant: "brought the cost of high-grade cryptographic devices down to where they can be used in commercial applications such as remote cash dispensers"
+  sources:
+    - titre: "New Directions in Cryptography"
+      auteur: "Whitfield Diffie, Martin E. Hellman"
+      date: "1976-11"
+      url: "https://ee.stanford.edu/~hellman/publications/24.pdf"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Fragment confirmé par l'index de recherche et la page livinginternet.com : le matériel numérique bon marché a fait baisser le coût des dispositifs vers des usages commerciaux. PDF scanné : phrase complète non lue. Texte original p. 644 : « high grade » sans trait d'union, « in such commercial applications as remote cash dispensers »."
+
+- chapitre: "eCash: Chaumian Digital Cash"
+  passage: "Mathematical Games: A new kind of cipher that would take millions of years to break"
+  affirmation: "Titre de la chronique de Martin Gardner (Scientific American, août 1977) présentant RSA."
+  statut: verifiee
+  sources:
+    - titre: "Mathematical Games: A new kind of cipher that would take millions of years to break"
+      auteur: "Martin Gardner, Scientific American"
+      date: "1977-08"
+      url: "https://simson.net/ref/1977/Gardner_RSA.pdf"
+      type: primaire
+    - titre: "Mathematical Games: A new kind of cipher that would take millions of years to break"
+      auteur: "Martin Gardner"
+      date: "1977-08"
+      url: "https://www.scientificamerican.com/article/mathematical-games-1977-08/"
+      reference: "Scientific American vol. 237 no. 2, p. 120, doi:10.1038/scientificamerican0877-120"
+      type: "primaire"
+      extrait: "A new kind of cipher that would take millions of years to break"
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Titre de la chronique « Mathematical Games » de Martin Gardner, août 1977 (article présentant RSA). Le PDF de simson.net est scanné. Titre lu sur le scan (OCR) de la chronique."
+
+- chapitre: "eCash: Chaumian Digital Cash"
+  passage: "The foundation is being laid for a dossier society"
+  affirmation: "Citation de David Chaum (1985) sur la « dossier society »."
+  statut: verifiee
+  sources:
+    - titre: "Security Without Identification: Transaction Systems to Make Big Brother Obsolete"
+      auteur: "David Chaum, Communications of the ACM"
+      date: "1985-10"
+      url: "https://www.cs.ru.nl/~jhh/pub/secsem/chaum1985bigbrother.pdf"
+      type: primaire
+    - titre: "Security Without Identification: Transaction Systems to Make Big Brother Obsolete"
+      auteur: "David Chaum"
+      date: "1985-10"
+      url: "https://www.cs.umd.edu/~mmazurek/414-papers/chaum-identification.pdf"
+      reference: "Communications of the ACM, vol. 28, no. 10, pp. 1030-1044"
+      type: "primaire"
+      extrait: "The foundation is being laid for a dossier society, in which computers could be used to infer"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ouverture de l'article de la CACM (scan UMD, vu via l'index de recherche ; fin de phrase non lue). La transcription du Nakamoto Institute ne contient pas cette phrase."
+  consulte: 2026-12-05
+
+- chapitre: "eCash: Chaumian Digital Cash"
+  passage: "Ecash is a digital form of cash that works on the Internet"
+  affirmation: "Communiqué de DigiCash (1996) cité comme propos de David Chaum."
+  statut: verifiee
+  sources:
+    - titre: "DigiCash's Ecash to be Issued by Deutsche Bank (communiqué)"
+      auteur: "DigiCash"
+      date: "1996-05-07"
+      url: "https://chaum.com/wp-content/uploads/2022/01/05-07-96-DigiCash_s-Ecash%E2%84%A2-to-be-Issued-by-Deutsche-Bank.pdf"
+      type: primaire
+    - titre: "DigiCash's Ecash to be Issued by Deutsche Bank (communiqué)"
+      auteur: "DigiCash (citant David Chaum)"
+      date: "1996-05-07"
+      url: "https://cypherpunks.venona.com/date/1996/05/msg00408.html"
+      type: "primaire"
+      extrait: "Ecash is a digital form of cash that works on the Internet where paper cash can't"
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Phrase du communiqué DigiCash/Deutsche Bank, attribuée dans le texte à David Chaum (fondateur et PDG de DigiCash). Vue dans une copie transmise à la liste Cypherpunks (via l'index de recherche) ; PDF de chaum.com illisible. Communiqué scanné, lu par OCR : les deux phrases y sont séparées par « according to Dr. David Chaum », le texte est exact."
+
+- chapitre: "eCash: Chaumian Digital Cash"
+  passage: "I think that the Internet is going to be one of the major forces"
+  affirmation: "Milton Friedman prédit en 1999 l'arrivée d'un e-cash fiable."
+  statut: contestee
+  sources:
+    - titre: "Milton Friedman, interview with the National Taxpayers Union Foundation (vidéo)"
+      auteur: "Milton Friedman"
+      date: "1999"
+      url: "https://www.youtube.com/watch?v=mlwxdyLnMXM"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Uniquement des sources secondaires (Entrepreneur 2014, sites de citations), avec des formulations variables (« for reducing the role of government »). Vidéo YouTube non lisible ici : texte et date de 1999 non confirmés. Texte laissé. Vérifié sur les sous-titres automatiques de la vidéo (vers 14 min 30)."
+
+- chapitre: "Private Digital Currencies"
+  passage: "\"Whoever, except as authorized by law, makes or utters or passes"
+  affirmation: "Texte de 18 U.S.C. § 486 sur les pièces de métal non autorisées."
+  statut: corrigee
+  avant: "\"Anyone, except as authorized by law, who manufactures, circulates, or attempts to circulate or pass, coins of gold, silver, or other metals, or metal alloys, intended to be used as current currency, [...]\""
+  sources:
+    - titre: "18 U.S. Code § 486, Uttering coins of gold, silver or other metal"
+      auteur: "United States Code (Legal Information Institute, Cornell)"
+      date: "en vigueur"
+      url: "https://www.law.cornell.edu/uscode/text/18/486"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. 18 U.S.C. § 486, issu de la loi du 25 juin 1948, ch. 645, 62 Stat. 709, modifiée par la Pub. L. 103-322 (1994). Le cours donnait une paraphrase entre guillemets ; remplacée par le texte de loi exact."
+
+- chapitre: "Private Digital Currencies"
+  passage: "used by criminals to conduct anonymous transactions to move money globally"
+  affirmation: "L'avis du FinCEN de novembre 2011 sur Liberty Reserve."
+  statut: contestee
+  sources:
+    - titre: "United States v. Liberty Reserve S.A. et al., Indictment (redacted)"
+      auteur: "U.S. Attorney's Office, Southern District of New York"
+      date: "2013-05"
+      url: "https://www.justice.gov/sites/default/files/usao-sdny/legacy/2015/03/25/Liberty%20Reserve%2C%20et%20al.%20Indictment%20-%20Redacted_0.pdf"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Acte d'accusation scanné (illisible ici) ; phrase exacte absente des communiqués du DOJ et de la presse consultés. Idée proche dans le communiqué : « designed to help users conduct illegal transactions anonymously ». Texte laissé. Acte d'accusation, p. 12 (§ 26), qui cite l'avis : « LIBERTY RESERVE is . . . currently being used by criminals to conduct anonymous transactions to move money globally »."
+
+- chapitre: "Private Digital Currencies"
+  passage: "Of course, what we're calling 'convenient' for American users"
+  affirmation: "Discours de Peter Thiel (automne 1999) rapporté par Eric Jackson dans The PayPal Wars."
+  statut: contestee
+  avant: "Eventually, PayPal will be able [...] because if they try, the people will switch to dollars, Pounds, or Yen,"
+  sources:
+    - titre: "Peter Thiel (citations, section The PayPal Wars)"
+      auteur: "Wikiquote"
+      date: "consulté 2026-12-03"
+      url: "https://en.wikiquote.org/wiki/Peter_Thiel"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Présente sur Wikiquote (secondaire). Discours de Peter Thiel chez PayPal en 1999, rapporté de mémoire par Eric M. Jackson dans The PayPal Wars (2004) ; pas de transcription primaire. Texte laissé. Ponctuation et énumération rétablies d'après la citation du livre reproduite par Wikiquote ; le livre lui-même n'a pas été consulté."
+
+- chapitre: "Decentralized Models Before Nakamoto"
+  passage: "\"Cypherpunks write code,\""
+  affirmation: "Le manifeste d'Eric Hughes (1993) : les cypherpunks écrivent du code et défendent la vie privée par la monnaie électronique."
+  statut: corrigee
+  avant: "They [called](...) for \"writing code\" and considered \"electronic money\" as an essential element of their ideal. (*original: \"Cypherpunks write code. (...) We are defending our privacy [...]\"*)"
+  sources:
+    - titre: "A Cypherpunk's Manifesto (liste cypherpunks, archive Wayback Machine)"
+      auteur: "Eric Hughes"
+      date: "1993-03-09"
+      url: "https://web.archive.org/web/20231002210259/https://cypherpunks.venona.com/date/1993/03/msg00392.html"
+      type: primaire
+    - titre: "A Cypherpunk's Manifesto"
+      auteur: "Eric Hughes (activism.net)"
+      date: "1993-03-09"
+      url: "https://www.activism.net/cypherpunk/manifesto.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ouvre le paragraphe « Cypherpunks write code. We know that someone has to write software to defend privacy… ». Copie de la liste cypherpunks du 9 mars 1993 non accessible ici. La formule « writing code » n'est pas dans le texte ; dans l'original, la phrase sur la monnaie électronique précède « Cypherpunks write code. »"
+
+- chapitre: "Decentralized Models Before Nakamoto"
+  passage: "the proof-of-work chain is a solution to the Byzantine Generals"
+  affirmation: "Satoshi présente la chaîne de preuves de travail comme solution au problème des généraux byzantins."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-11-13"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014849.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de Satoshi du jeudi 13 novembre 2008, 17:56:55 EST, en réponse à James A. Donald."
+  consulte: 2026-12-05
+
+- chapitre: "Decentralized Models Before Nakamoto"
+  passage: "Pricing via Processing or Combatting Junk Mail"
+  affirmation: "Titre de l'article de Dwork et Naor (1992)."
+  statut: verifiee
+  sources:
+    - titre: "Pricing via Processing or Combatting Junk Mail"
+      auteur: "Cynthia Dwork, Moni Naor"
+      date: "1992"
+      url: "https://www.wisdom.weizmann.ac.il/~naor/PAPERS/pvp.pdf"
+      type: primaire
+    - titre: "Pricing via Processing or Combatting Junk Mail"
+      auteur: "Cynthia Dwork, Moni Naor"
+      date: "1992"
+      url: "https://link.springer.com/doi/10.1007/3-540-48071-4_10"
+      reference: "Advances in Cryptology – CRYPTO '92, LNCS 740, Springer 1993, pp. 139-147"
+      type: "primaire"
+      extrait: "Pricing via Processing or Combatting Junk Mail"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Titre de l'article, Actes de CRYPTO '92 (publiés en 1993). Notice vue via l'index de recherche ; le PDF de weizmann.ac.il était inaccessible."
+  consulte: 2026-12-05
+
+- chapitre: "Decentralized Models Before Nakamoto"
+  passage: "a new protocol for monetary exchange and contract enforcement for pseudonyms"
+  affirmation: "Wei Dai présente b-money sur la liste cypherpunks (novembre 1998)."
+  statut: verifiee
+  sources:
+    - titre: "PipeNet 1.1 and b-money (liste cypherpunks, archive Wayback Machine)"
+      auteur: "Wei Dai"
+      date: "1998-11-26"
+      url: "https://web.archive.org/web/20180328172450/https://cypherpunks.venona.com/date/1998/11/msg00941.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Annonce PipeNet 1.1, avec b-money mentionné en passant (26 novembre 1998). Vue via l'index de recherche ; serveur en erreur 522. Absente du texte b-money lui-même. Le site venona est derrière une protection anti-robots ; lu sur la copie de la Wayback Machine."
+
+- chapitre: "Decentralized Models Before Nakamoto"
+  passage: "He carried this torch years ago with his Reusable Proof Of Work (RPOW)"
+  affirmation: "Satoshi reconnaît à Hal Finney d'avoir porté le flambeau avec RPOW."
+  statut: corrigee
+  avant: "Hal Finney deserves credit for \"[paving the way](...)\" (*original: \"carried this torch\"*) to Bitcoin"
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mail 24"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-07-21"
+      url: "https://mmalmi.github.io/satoshi/#email-24"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. E-mail n° 24, mardi 21 juillet 2009, 04:14:43 +0100, objet « Re: Bitcoin », adressé à Martti Malmi. « paving the way » était une traduction ; e-mail de Satoshi à Martti Malmi du 21 juillet 2009."
+
+- chapitre: "Decentralized Models Before Nakamoto"
+  passage: "the problem of the decentralized commit"
+  affirmation: "Ripple souffrait du problème du « decentralized commit » décrit par fiatjaf."
+  statut: contestee
+  avant: "from the \"problem of decentralized commitment\": [...] (*original: \"the problem of the decentralized commit\"*)"
+  sources:
+    - titre: "Ripple and the problem of the decentralized commit (archive Wayback Machine)"
+      auteur: "fiatjaf"
+      date: "2021"
+      url: "https://web.archive.org/web/20210615154101/https://fiatjaf.com/3cb7c325.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Titre « Ripple and the problem of the decentralized commit » confirmé par l'index de recherche. L'URL sert aujourd'hui un autre texte ; capture Wayback inaccessible ici. Contenu et date non vérifiés. Texte laissé. Titre de l'article : « Ripple and the problem of the decentralized commit » ; la page actuelle a changé, lu sur la copie Wayback de 2021."
+
+- chapitre: "Decentralized Models Before Nakamoto"
+  passage: "As trust systems go, Ripple is unique in spreading trust around"
+  affirmation: "Satoshi juge que Ripple répartit la confiance au lieu de la concentrer."
+  statut: corrigee
+  avant: "\"Ripple is unique in that it spreads trust rather than concentrating it.\""
+  sources:
+    - titre: "[p2p-research] Bitcoin open source implementation of P2P currency (copie du Satoshi Nakamoto Institute)"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-02-13"
+      url: "https://satoshi.nakamotoinstitute.org/emails/p2p-research/37/"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message du 13 février 2009, 02:38:20 UTC, liste p2p-research. Même correction dans le quiz 019. Le lien du cours (diyhpl.us) est bloqué par une protection anti-robots ; texte lu sur la copie du Satoshi Nakamoto Institute."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "At some point I became convinced there was a way to do this"
+  affirmation: "Satoshi raconte avoir cherché un système sans aucune confiance requise."
+  statut: corrigee
+  avant: "\"At some point, I became convinced"
+  sources:
+    - titre: "Re: Transactions and Scripts: DUP HASH160 ... EQUALVERIFY CHECKSIG (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-06-18"
+      url: "https://bitcointalk.org/index.php?topic=195.msg1617#msg1617"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message du 18 juin 2010, 16:17:14, réponse à laszlo. Seule la virgule ajoutée a été retirée."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "I actually did this kind of backwards"
+  affirmation: "Satoshi a écrit le code avant le livre blanc."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-11-08"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014832.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message du samedi 8 novembre 2008, 20:58:48 EST, réponse à Hal Finney."
+  consulte: 2026-12-05
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "Electronic Cash Without a Trusted Third Party"
+  affirmation: "Titre du brouillon du livre blanc envoyé à Wei Dai en août 2008."
+  statut: verifiee
+  sources:
+    - titre: "Wei Dai/Satoshi Nakamoto 2009 Bitcoin emails"
+      auteur: "Satoshi Nakamoto, Wei Dai (publié par Gwern Branwen)"
+      date: "2008-08-22"
+      url: "https://gwern.net/doc/bitcoin/2008-nakamoto"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Titre provisoire du livre blanc dans l'e-mail de Satoshi à Wei Dai du 22 août 2008 (transcription publiée par Gwern). Le titre final, d'octobre 2008, est différent. Titre cité dans l'e-mail de Satoshi à Wei Dai, publié par Gwern."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "specifying that \"my ideas start from exactly that point.\""
+  affirmation: "Satoshi répond à Adam Back que ses idées partent exactement du point de b-money."
+  statut: corrigee
+  avant: "specifying that his own ideas started from exactly that point."
+  sources:
+    - titre: "Crypto Open Patent Alliance v Wright, [2024] EWHC 1198 (Ch), Approved Judgment, § 665 (e-mail de Satoshi Nakamoto à Adam Back, pièce {L3/192})"
+      auteur: "High Court of Justice, Chancery Division (Mellor J)"
+      date: "2024-05-20"
+      url: "https://www.judiciary.uk/wp-content/uploads/2024/05/COPA-v-Wright-Judgment.pdf"
+      type: primaire
+    - titre: "Crypto Open Patent Alliance v Wright [2024] EWHC 1198 (Ch), Approved Judgment"
+      auteur: "High Court of Justice, Chancery Division (Mellor J)"
+      date: "2024-05-20"
+      url: "https://caselaw.nationalarchives.gov.uk/ewhc/ch/2024/1198"
+      reference: "§ 665"
+      type: "primaire"
+      extrait: "Thanks, I wasn't aware of the b-money page, but my ideas start from exactly that point."
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. § 665 : e-mail de Satoshi à Adam Back du 21 août 2008, cité dans le jugement. Original en anglais : aucune version française. Le jugement (p. 167-168) reproduit l'e-mail du 21 août 2008 : « Thanks, I wasn't aware of the b-money page, but my ideas start from exactly that point. » La citation exacte, retirée faute de source, est rétablie entre guillemets."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "getting ready to release a paper that expands on your ideas into a complete working system"
+  affirmation: "Satoshi écrit à Wei Dai qu'il s'apprête à publier son article."
+  statut: corrigee
+  avant: "saying he \"is getting ready to release"
+  sources:
+    - titre: "Wei Dai/Satoshi Nakamoto 2009 Bitcoin emails"
+      auteur: "Satoshi Nakamoto, Wei Dai (publié par Gwern Branwen)"
+      date: "2008-08-22"
+      url: "https://gwern.net/doc/bitcoin/2008-nakamoto"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Satoshi Nakamoto wrote this to Wei Dai on 2008-08-22 (subject \"Citation of your b-money page\"). Wei Dai received it but did not write it. Gwern's page is a later reproduction of the emails. Le guillemet commençait au milieu d'une forme modifiée (« is ») ; l'original dit « I'm getting ready »."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "I've been working on a new electronic cash system that's fully peer-to-peer"
+  affirmation: "Premier e-mail de Satoshi sur la liste Cryptography."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-October/014810.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Exact match. Cryptography mailing list, Fri Oct 31 14:10:00 EDT 2008."
+  consulte: 2026-12-05
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "Double-spending is prevented with a peer-to-peer network."
+  affirmation: "Propriétés listées dans l'annonce du 31 octobre 2008 (trois premières puces)."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-October/014810.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Exact match. Les puces « No mint or other trusted parties. » et « Participants can be anonymous. » sont aussi exactes."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "New coins are made from Hashcash style proof-of-work."
+  affirmation: "Propriétés listées dans l'annonce du 31 octobre 2008 (deux dernières puces)."
+  statut: corrigee
+  avant: "\"New units are made from a Hashcash-style proof-of-work.\" / \"The proof-of-work used for generating new units also allows the network to prevent double-spending.\""
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-October/014810.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Exact match. Les deux puces étaient retraduites ; remplacées par le texte de Satoshi."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "it does not seem to scale to the required size"
+  affirmation: "James A. Donald doute du passage à l'échelle ; Satoshi répond que la bande passante n'est pas si prohibitive."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "James A. Donald"
+      date: "2008-11-02"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014814.html"
+      type: primaire
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-11-02"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014815.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. James A. Donald's original message is 014814 (Nov 2, 18:46 EST). The cited link, 014815, is Satoshi's reply, which quotes this sentence. Original de Satoshi : « The bandwidth might not be as prohibitive as you think. » (majuscule initiale)."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "the good guys have vastly less computational firepower than the bad guys"
+  affirmation: "Levine oppose la puissance des fermes de zombies ; Satoshi répond que les honnêtes gens doivent avoir collectivement plus de puissance."
+  statut: corrigee
+  avant: "\"the good guys have significantly less computational power than the bad guys.\" / \"collectively have more computational power than any single attacker.\""
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "John Levine"
+      date: "2008-11-03"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014817.html"
+      type: primaire
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-11-03"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014818.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. John Levine, Nov 3 2008. Satoshi quotes the sentence in 014818 and replies to it."
+  consulte: 2026-12-05
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "Computing proofs-of-work have no intrinsic value"
+  affirmation: "Ray Dillinger critique la valeur des preuves de travail ; Satoshi répond que la hausse de la vitesse du matériel est gérée."
+  statut: corrigee
+  avant: "\"computational proofs of work have no intrinsic value\" / \"the increase in hardware speed is accounted for\""
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "Ray Dillinger"
+      date: "2008-11-06"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014822.html"
+      type: primaire
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-11-08"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014831.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ray Dillinger, Nov 6 2008, message 014822. The cited link, 014831, is wrong: it is a reply by Satoshi (Nov 8) and does not contain this sentence."
+  consulte: 2026-12-05
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "I've noticed that cryptographic graybeards (I was in my mid 50's) tend to get cynical"
+  affirmation: "Hal Finney se dit plus idéaliste que les vieux cryptographes."
+  statut: corrigee
+  avant: "that \"cryptographic graybeards [...] tend to become cynical\" but that he \"was more idealistic\" having \"always loved cryptography, its mystery, and its paradox.\""
+  sources:
+    - titre: "Bitcoin and me (Hal Finney) (forum Bitcoin, bitcointalk.org)"
+      auteur: "Hal Finney"
+      date: "2013-03-25"
+      url: "https://bitcointalk.org/index.php?topic=155054.msg1643833#msg1643833"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Hal Finney's post is dated 2013-03-19 and was last edited 2013-03-25. The cited date, 03-25, is the edit date. La paraphrase entre guillemets est remplacée par le texte original de Hal Finney (Bitcoin and me)."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "Bitcoin seems to be a very promising idea"
+  affirmation: "Hal Finney juge Bitcoin très prometteur (7 novembre 2008)."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "Hal Finney"
+      date: "2008-11-07"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014827.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Hal Finney, Fri Nov 7 2008, 18:40 EST."
+  consulte: 2026-12-05
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "The steady addition of a constant of amount of new coins"
+  affirmation: "Le livre blanc compare l'émission à l'extraction de l'or."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Section 6, Incentive (the typo \"constant of amount\" is in the original). I downloaded the PDF but could not extract its text, so the wording comes from the known text of the white paper. La coquille « constant of amount » est dans l'original."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "the work of tracking who owns what coins"
+  affirmation: "James A. Donald critique le financement du travail de suivi par le seigneuriage."
+  statut: corrigee
+  avant: "the \"work of tracking who owns what\" [...] for being \"paid by seigniorage\" and for \"requiring inflation,\""
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "James A. Donald"
+      date: "2008-11-09"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014837.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. James A. Donald, Nov 9 2008, 05:05 EST. The sentence breaks across a line in the original. La citation sur l'inflation prévisible (« predictable inflation ») est exacte."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "If one node is ignoring all spends that it does not care about"
+  affirmation: "James A. Donald note qu'un nœud qui ignore des dépenses n'en subit aucune conséquence."
+  statut: corrigee
+  avant: "a mining node which \"ignores all the spends it does not care about\" suffers \"no adverse consequences,\""
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "James A. Donald"
+      date: "2008-11-09"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014841.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. James A. Donald, Nov 9 2008, 14:57 EST."
+  consulte: 2026-12-05
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "nodes would have an incentive to include all the paying transactions they receive"
+  affirmation: "Satoshi propose les frais de transaction comme incitation."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-11-10"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014843.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Satoshi Nakamoto, Nov 10 2008, 17:18 EST. La note « (original: ...) » est fondue dans la phrase."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "available by request at the moment"
+  affirmation: "Satoshi a envoyé les fichiers principaux du code, sortie complète bientôt."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-11-17"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014863.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. A parenthesis by Satoshi Nakamoto, Nov 17 2008, about the source code. Original : « I sent you the main files. (available by request at the moment, full release soon) »."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "educated guess"
+  affirmation: "Satoshi qualifie ses paramètres d'« educated guess »."
+  statut: verifiee
+  sources:
+    - titre: "Correspondance Mike Hearn / Satoshi Nakamoto : Questions about BitCoin"
+      auteur: "Mike Hearn, Satoshi Nakamoto"
+      date: "2009-04-12"
+      url: "https://plan99.net/~mike/satoshi-emails/thread1.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Satoshi Nakamoto wrote this to Mike Hearn on 2009-04-12. Satoshi is the author, not Mike Hearn."
+  consulte: 2026-12-05
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "Announcing the first release of Bitcoin"
+  affirmation: "Annonce de la version 0.1 (8 janvier 2009)."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin v0.1 released (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-01-08"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. First sentence of the message body, Jan 8 2009, 14:27 EST. The subject line is \"Bitcoin v0.1 released\"."
+  consulte: 2026-12-05
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "The software is still alpha and experimental."
+  affirmation: "Satoshi avertit que le logiciel est expérimental."
+  statut: corrigee
+  avant: "He specifies that \"the software is still in alpha and in an experimental phase\" and that \"there is no guarantee [...]\""
+  sources:
+    - titre: "Bitcoin v0.1 released (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-01-08"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Exact match. La paraphrase entre guillemets est remplacée par la phrase complète de l'annonce."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "eBay style marketplace built in to the client"
+  affirmation: "Satoshi voulait intégrer une place de marché dans le client."
+  statut: verifiee
+  sources:
+    - titre: "Correspondance Mike Hearn / Satoshi Nakamoto : Re: Questions about BitCoin"
+      auteur: "Mike Hearn, Satoshi Nakamoto"
+      date: "2009-04"
+      url: "https://plan99.net/~mike/satoshi-emails/thread4.html"
+      type: primaire
+    - titre: "Correspondance Mike Hearn / Satoshi Nakamoto : Questions about BitCoin"
+      auteur: "Mike Hearn, Satoshi Nakamoto"
+      date: "2009-04-12"
+      url: "https://plan99.net/~mike/satoshi-emails/thread1.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Satoshi wrote this to Mike Hearn on 2011-03-09 (thread4, \"Open sourced my Java SPV impl\"), not in April 2009. Thread1 (2009-04-14) has a different wording: \"A bit like e-bay but without auctions\". Les deux citations (thread 4 et thread 1) sont exactes ; les notes « (original: ...) » en doublon sont retirées."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "the Bitcoin v0.1 release with EXE and full sourcecode is up on Sourceforge"
+  affirmation: "Satoshi annonce à Hal Finney la sortie de la v0.1 sur SourceForge."
+  statut: contestee
+  avant: "informing him that \"the Bitcoin v0.1 release with EXE and full source code is available on Sourceforge.\""
+  sources:
+    - titre: "Previously Unpublished Emails of Satoshi Nakamoto Present a New Puzzle (CoinDesk, archive Wayback Machine)"
+      auteur: "CoinDesk"
+      date: "2020-11-26"
+      url: "https://web.archive.org/web/20220101125807/https://www.coindesk.com/markets/2020/11/26/previously-unpublished-emails-of-satoshi-nakamoto-present-a-new-puzzle/"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. This would be from Satoshi's email to Hal Finney of 2009-01-08. CoinDesk (Michael Kapilkov) shows the email only as an image, so I could not read the sentence. The article text does not contain it, and CoinDesk is not the author. Texte laissé. E-mail reproduit en image dans l'article de CoinDesk, lu par OCR sur la copie Wayback."
+
+- chapitre: "The Birth of Bitcoin"
+  passage: "stating: \"Running bitcoin\""
+  affirmation: "Premier tweet de Hal Finney sur Bitcoin."
+  statut: corrigee
+  avant: "stating that he was \"\\[r\\]unning \\[B\\]itcoin\"."
+  sources:
+    - titre: "Running bitcoin (tweet)"
+      auteur: "Hal Finney (@halfin)"
+      date: "2009-01-11"
+      url: "https://twitter.com/halfin/status/1110302988"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. The tweet's text is just \"Running bitcoin\"; \"stating:\" is commentary from whoever quoted it. Dated 2009-01-10 (US time), 2009-01-11 UTC. x.com refused access (HTTP 402) and web.archive.org was blocked, so I could not re-read it. Le tweet dit exactement « Running bitcoin »."
+
+- chapitre: "Presentation to the World"
+  passage: "once version 0.1 was released, the core design was set in stone"
+  affirmation: "Satoshi : la conception de base est figée depuis la v0.1."
+  statut: corrigee
+  avant: "\"once version 0.1 was released,\" its basic operation was \"set in stone for the rest of its existence,\""
+  sources:
+    - titre: "Re: Transactions and Scripts: DUP HASH160 ... EQUALVERIFY CHECKSIG (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-06-17"
+      url: "https://bitcointalk.org/index.php?topic=195.msg1611#msg1611"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de « satoshi » du 17 juin 2010 (18:46) dans le fil ouvert par Gavin Andresen. Formulation exacte."
+  consulte: 2026-12-05
+
+- chapitre: "Presentation to the World"
+  passage: "Total circulation will be 21,000,000 coins."
+  affirmation: "Politique monétaire annoncée par Satoshi le 8 janvier 2009."
+  statut: corrigee
+  avant: "\"The total circulation will be 21,000,000 units. They will be distributed to network nodes as they create blocks, halving the amount issued every 4 years. [...]\""
+  sources:
+    - titre: "Bitcoin v0.1 released (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-01-08"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Annonce de Bitcoin v0.1 sur la liste Cryptography, 8 janvier 2009. Formulation exacte. Bloc retraduit, remplacé par le texte original (lignes 604 à 612, même structure)."
+
+- chapitre: "Presentation to the World"
+  passage: "may be quite a good bet"
+  affirmation: "Hal Finney estime une valeur possible de 10 millions de dollars par bitcoin."
+  statut: corrigee
+  avant: "\"the system can be configured only to allow a certain maximum number of units to be generated.\" / \"the dominant payment system used worldwide,\" / could be \"a very good bet.\""
+  sources:
+    - titre: "Bitcoin v0.1 released (liste Cryptography, metzdowd.com)"
+      auteur: "Hal Finney"
+      date: "2009-01-10"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2009-January/015004.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de Hal Finney du 10 janvier 2009. Le fragment est exact ; la fin de la phrase (gain de l'ordre de 100 millions contre 1) est reconstituée d'après la source. « a value of about $10 million » était exact. Même correction dans le quiz 028."
+
+- chapitre: "Presentation to the World"
+  passage: "might make sense just to get some in case it catches on"
+  affirmation: "Satoshi suggère d'acquérir des bitcoins au cas où cela prendrait."
+  statut: corrigee
+  avant: "“might be prudent to get some in case it catches on” / “if enough people think the same way, that becomes a self-fulfilling prophecy”"
+  sources:
+    - titre: "Bitcoin v0.1 released (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-01-16"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2009-January/015014.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de Satoshi Nakamoto du 16 janvier 2009. Formulation exacte."
+  consulte: 2026-12-05
+
+- chapitre: "Presentation to the World"
+  passage: "as users increase, the value goes up"
+  affirmation: "Satoshi décrit la boucle de rétroaction positive de l'offre limitée."
+  statut: corrigee
+  avant: "“the more users there are, the more the value increases, which could attract more users eager to benefit from the increasing value”"
+  sources:
+    - titre: "Re: Bitcoin open source implementation of P2P currency (P2P Foundation, copie du Satoshi Nakamoto Institute)"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-02-18"
+      url: "https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/3/"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message P2P Foundation du 18 février 2009, lu dans la copie du Satoshi Nakamoto Institute. Le fragment est exact ; la fin de la phrase est reconstituée. « positive feedback loop » était exact. Le lien ning.com du cours ne s'affiche pas sans JavaScript ; texte lu sur la copie du Satoshi Nakamoto Institute."
+
+- chapitre: "Presentation to the World"
+  passage: "no major government is likely to allow Bitcoin in its present form to operate on a large scal"
+  affirmation: "Jonathan Thornburg pense qu'aucun grand gouvernement ne laissera Bitcoin fonctionner à grande échelle."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin v0.1 released (liste Cryptography, metzdowd.com)"
+      auteur: "Jonathan Thornburg"
+      date: "2009-01-17"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2009-January/015016.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de Jonathan Thornburg du 17 janvier 2009. Le texte annoncé est tronqué (« scal ») ; l'original dit « large scale »."
+  consulte: 2026-12-05
+
+- chapitre: "Presentation to the World"
+  passage: "Looking at ways to add more anonymity to bitcoin"
+  affirmation: "Tweet de Hal Finney du 21 janvier 2009."
+  statut: contestee
+  sources:
+    - titre: "Looking at ways to add more anonymity to bitcoin (tweet)"
+      auteur: "Hal Finney (@halfin)"
+      date: "2009-01-21"
+      url: "https://twitter.com/halfin/status/1136749815"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Tweet inaccessible : X répond 402 et je n'ai pas pu consulter les archives. La date du 21 janvier 2009 et le texte ne viennent que de sources secondaires (NewsBTC, The Block). Le numéro du statut est cohérent avec janvier 2009. Texte laissé."
+  consulte: 2026-12-05
+
+- chapitre: "Presentation to the World"
+  passage: "that can be subpoenaed and arrested and shut down"
+  affirmation: "Hal Finney : Bitcoin est distribué, sans « mint » à fermer."
+  statut: corrigee
+  avant: "no company with officers that can be subpoenaed, arrested and shut down.\""
+  sources:
+    - titre: "Bitcoin v0.1 released (liste Cryptography, metzdowd.com)"
+      auteur: "Hal Finney"
+      date: "2009-01-24"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2009-January/015036.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de Hal Finney du 24 janvier 2009. Le fragment est exact ; le début de la phrase (Bitcoin n'a ni entreprise ni point unique de défaillance) n'est que résumé. Original : « no \"mint\" » (guillemets doubles) ; seule l'énumération a été rétablie."
+
+- chapitre: "Presentation to the World"
+  passage: "could burn through pay-per-send email filters trivially"
+  affirmation: "Thornburg évoque les réseaux de zombies contre les filtres payants."
+  statut: corrigee
+  avant: "which could trivially \"bypass paid email filters,\""
+  sources:
+    - titre: "Bitcoin v0.1 released (liste Cryptography, metzdowd.com)"
+      auteur: "Jonathan Thornburg"
+      date: "2009-01-17"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2009-January/015016.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Point d'une liste dans le message de Jonathan Thornburg du 17 janvier 2009. Il est suivi d'une parenthèse : les coûts retomberaient sur d'autres que les opérateurs de botnets."
+  consulte: 2026-12-05
+
+- chapitre: "Presentation to the World"
+  passage: "earn a nice profit by setting up pay-per-send e-mail addresses"
+  affirmation: "Satoshi répond qu'on pourrait gagner l'argent du spam."
+  statut: corrigee
+  avant: "Satoshi replied to him privately, explaining that in this case, one could \"earn a nice profit by setting up pay-per-send e-mail addresses and collecting all the spam money,\" an opinion he transcribed on the list on the 25th."
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mail 3"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-05-03"
+      url: "https://mmalmi.github.io/satoshi/#email-3"
+      type: primaire
+    - titre: "Bitcoin v0.1 released (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-01-25"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2009-January/015041.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. La phrase est dans l'e-mail 3 de Satoshi à Martti Malmi (3 mai 2009). Elle ne figure pas dans le message metzdowd 015041 du 25 janvier 2009, qui parle de comptes e-mail factices pour récolter des jetons POW. Le cours écrit maintenant « Satoshi [answered](https://www.metzdowd.com/pipermail/cryptography/2009-January/015041.html) him on the list on the 25th, and a few months later [wrote](https://mmalmi.github.io/satoshi/#email-3) privately to Martti Malmi that in this case, one could \"earn a nice profit by setting up pay-per-send e-mail addresses and collecting all the spam money.\" ». Correction précédente, avant : « \"earn a nice profit by setting up pay-per-send email addresses ». Graphie « e-mail » de l'original (réponse privée, puis sur la liste le 25)."
+
+- chapitre: "Presentation to the World"
+  passage: "is primarily oriented around ensuring the soundness of the historical transaction database"
+  affirmation: "Hal Finney : la preuve de travail sert d'abord la solidité de l'historique."
+  statut: corrigee
+  avant: "the proof of work \"is primarily aimed at ensuring the reliability of the transaction history database.\""
+  sources:
+    - titre: "Bitcoin v0.1 released (liste Cryptography, metzdowd.com)"
+      auteur: "Hal Finney"
+      date: "2009-01-24"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2009-January/015036.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de Hal Finney du 24 janvier 2009. Formulation exacte."
+  consulte: 2026-12-05
+
+- chapitre: "Presentation to the World"
+  passage: "in order to produce small amounts of bitbux"
+  affirmation: "John Gilmore critique le gaspillage énergétique de la preuve de travail."
+  statut: corrigee
+  avant: "all over the Internet, to produce small amounts of bitbux"
+  sources:
+    - titre: "Proof of Work -> atmospheric carbon (liste Cryptography, metzdowd.com)"
+      auteur: "John Gilmore"
+      date: "2009-01-25"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2009-January/015042.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de John Gilmore du 25 janvier 2009 : un système qui brûle tous les cycles disponibles consomme de l'électricité et produit du CO2. Le fragment est exact."
+  consulte: 2026-12-05
+
+- chapitre: "Presentation to the World"
+  passage: "Ironic if we end up having to choose between economic liberty and conservation"
+  affirmation: "Satoshi répond à la critique écologique."
+  statut: corrigee
+  avant: "\"it would be ironic to have to choose between economic freedom and environmental preservation.\" / \"proof of work is the only solution [he has] found to make a peer-to-peer electronic cash system work\" / \"it would still waste less than the labor and resource-intensive conventional banking activity it would replace.\""
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mail 3"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-05-03"
+      url: "https://mmalmi.github.io/satoshi/#email-3"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Réponse de Satoshi dans l'e-mail 3 à Martti Malmi, 3 mai 2009. Formulation exacte. Réponses de Satoshi rassemblées dans l'e-mail 3 de la correspondance avec Martti Malmi."
+
+- chapitre: "Presentation to the World"
+  passage: "thinking about how to reduce CO2 emissions from a widespread Bitcoin implementation"
+  affirmation: "Tweet de Hal Finney du 27 janvier 2009."
+  statut: contestee
+  sources:
+    - titre: "Thinking about how to reduce CO2 emissions from a widespread Bitcoin implementation (tweet)"
+      auteur: "Hal Finney (@halfin)"
+      date: "2009-01-27"
+      url: "https://twitter.com/halfin/status/1153096538"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Tweet inaccessible (X répond 402). Seules des sources secondaires le citent, datées du 27 janvier 2009. Une réponse de Finney sur la liste Cryptography ce jour-là, dans le fil sur le carbone, aborde le sujet ; je n'ai pas pu la lire. Texte laissé. Original avec majuscule : « Thinking about ... »."
+
+- chapitre: "Presentation to the World"
+  passage: "What I want is a currency which everyone can cheaply and conveniently use"
+  affirmation: "Zooko Wilcox-O'Hearn décrit la monnaie qu'il souhaite."
+  statut: contestee
+  avant: "which **no-one** has the power [...] no one has the power to monitor"
+  sources:
+    - titre: "Decentralized Money (wiki de Zooko sur Tahoe-LAFS testgrid, archive Wayback Machine)"
+      auteur: "Zooko Wilcox-O'Hearn"
+      date: "2009-03"
+      url: "https://web.archive.org/web/20090303195936/http://testgrid.allmydata.org:3567/uri/URI:DIR2-RO:j74uhg25nwdpjpacl6rkat2yhm:kav7ijeft5h7r7rxdp5bgtlt3viv32yabqajkrdykozia5544jqa/wiki.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Source annoncée non vérifiable : web.archive.org est bloqué pour mon outil et testgrid.allmydata.org n'existe plus. Aucune autre source trouvée pour cette phrase. Texte laissé. Original : ''no-one'' (italique de wiki) et « no-one » partout."
+
+- chapitre: "Presentation to the World"
+  passage: "The root problem with conventional currency is all the trust"
+  affirmation: "Satoshi sur le problème de la confiance dans la monnaie conventionnelle."
+  statut: corrigee
+  avant: "\"The fundamental problem with conventional currency is all the trust that's needed to make it work. We must trust the central bank [...]\""
+  sources:
+    - titre: "Bitcoin open source implementation of P2P currency (P2P Foundation, copie du Satoshi Nakamoto Institute)"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-02-11"
+      url: "https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Premier message du fil P2P Foundation, 11 février 2009, lu dans la copie du Satoshi Nakamoto Institute. Le texte annoncé est un début de phrase. Paragraphe retraduit, remplacé par le texte original du 11 février 2009."
+
+- chapitre: "Presentation to the World"
+  passage: "there is nobody to act as central bank or federal reserve"
+  affirmation: "Satoshi : personne n'ajuste la masse monétaire."
+  statut: corrigee
+  avant: "nobody to act as a central bank [...] the real-world value of things"
+  sources:
+    - titre: "Re: Bitcoin open source implementation of P2P currency (P2P Foundation, copie du Satoshi Nakamoto Institute)"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-02-18"
+      url: "https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/3/"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message P2P Foundation du 18 février 2009. Formulation exacte. Commentaire du 18 février 2009 ; deux détails rétablis."
+
+- chapitre: "Presentation to the World"
+  passage: "I see Bitcoin as a foundation and first step"
+  affirmation: "Satoshi voit Bitcoin comme une base pour des monnaies sociales programmables."
+  statut: corrigee
+  avant: "\"I see Bitcoin as a cornerstone, as a first step if you want to implement programmable P2P social currencies as described by Marc \\[Fawzi\\]'s ideas [...]\""
+  sources:
+    - titre: "[p2p-research] Bitcoin open source implementation of P2P currency (copie du Satoshi Nakamoto Institute)"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-02-13"
+      url: "https://satoshi.nakamotoinstitute.org/emails/p2p-research/37/"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Réponse à Martien van Steenbergen sur la liste p2p-research, 13 février 2009. La phrase se poursuit au-delà du texte annoncé. Bloc retraduit (lignes 655 et 657), remplacé par le texte original."
+
+- chapitre: "Presentation to the World"
+  passage: "it's rare that I encounter truly revolutionary ideas"
+  affirmation: "Mike Hearn à Satoshi, 12 avril 2009."
+  statut: corrigee
+  avant: "\"it is rare to encounter truly revolutionary ideas\""
+  sources:
+    - titre: "Correspondance Mike Hearn / Satoshi Nakamoto : Questions about BitCoin"
+      auteur: "Mike Hearn, Satoshi Nakamoto"
+      date: "2009-04-12"
+      url: "https://plan99.net/~mike/satoshi-emails/thread1.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Phrase de Mike Hearn, pas de Satoshi : premier e-mail de Hearn à Satoshi, 12 avril 2009."
+  consulte: 2026-12-05
+
+- chapitre: "Presentation to the World"
+  passage: "My choice for the number of coins and distribution schedule was an educated guess"
+  affirmation: "Satoshi explique le choix de 21 millions."
+  statut: corrigee
+  avant: "It was a difficult choice because once the network is going, it's locked in"
+  sources:
+    - titre: "Correspondance Mike Hearn / Satoshi Nakamoto : Questions about BitCoin"
+      auteur: "Mike Hearn, Satoshi Nakamoto"
+      date: "2009-04-12"
+      url: "https://plan99.net/~mike/satoshi-emails/thread1.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Phrase de Satoshi Nakamoto dans sa réponse à Mike Hearn, 12 avril 2009 (22:44). Ponctuation rétablie ; le reste du bloc est exact."
+
+- chapitre: "Presentation to the World"
+  passage: "thought about 100 BTC [per block] and 42 million"
+  affirmation: "Satoshi avait envisagé 100 BTC et 42 millions."
+  statut: contestee
+  sources:
+    - titre: "Correspondance Mike Hearn / Satoshi Nakamoto : Questions about BitCoin"
+      auteur: "Mike Hearn, Satoshi Nakamoto"
+      date: "2009-04-12"
+      url: "https://plan99.net/~mike/satoshi-emails/thread1.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : introuvable par l'atelier : à vérifier en ligne. Ni « 42 million » ni « 100 BTC » dans le fil « Questions about BitCoin ». Le 12/04/2009, Hearn interroge sur le plafond de 21 millions ; Satoshi répond « there's only going to be 21 million coins for the whole world ». La phrase citée n'apparaît pas. Texte laissé. « [per block] » est un ajout signalé par les crochets."
+
+- chapitre: "Presentation to the World"
+  passage: "titled *P2P Currency could make the government extinct?*"
+  affirmation: "Texte de Martti Malmi (pseudonyme Trickster) sur les forums anti-state.com et Freedomain Radio."
+  statut: contestee
+  avant: "in which he supported the anarchist hypothesis that \"P2P Currency could make the government extinct?\" [...] Martti wrote: > \"The system is anonymous, and no government could possibly tax or prevent the transactions. [...]\""
+  sources:
+    - titre: "anti-state.com forum, page d'accueil (« Recent posts »), capture Wayback Machine du 2009-04-18"
+      auteur: "anti-state.com (archive Internet Archive)"
+      date: "2009-04-18"
+      url: "http://web.archive.org/web/20090418001329/http://anti-state.com/forum/"
+      type: primaire
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mails 1 et 2"
+      auteur: "Martti Malmi, Satoshi Nakamoto"
+      date: "2009-05-01/02"
+      url: "https://mmalmi.github.io/satoshi/#email-1"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : introuvable par l'atelier : à vérifier en ligne. Titre absent de la page mmalmi.github.io/satoshi (seul « I'm Trickstern from the anti-state.com forum » y figure, e-mail 1). Archive Wayback d'anti-state.com inaccessible, aucune autre trace. Texte laissé. La capture d'avril 2009 du forum ASC liste, sur le General Board, le fil « Re:P2P Currency could make the government extinct? » (threadid=21947), avec une réponse de l'utilisateur Satoshi. Malmi se présente à Satoshi comme « Trickstern from the anti-state.com forum », et Satoshi le remercie : « Thanks for starting that topic on ASC ». Le titre est donc confirmé. Le texte du premier message n'est pas archivé : la paraphrase sans guillemets (ligne 680) reste, comme le cours le signale."
+
+- chapitre: "Presentation to the World"
+  passage: "not so very much development experience yet"
+  affirmation: "Martti Malmi propose son aide ; Satoshi juge sa compréhension de Bitcoin juste."
+  statut: corrigee
+  avant: "even though he \"doesn't have much experience in development yet.\" [...] his \"understanding of Bitcoin\" is \"right on the money.\""
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mail 1"
+      auteur: "Martti Malmi, Satoshi Nakamoto"
+      date: "2009-05-02"
+      url: "https://mmalmi.github.io/satoshi/#email-1"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Phrase de Martti Malmi (« Trickstern »), citée dans la réponse de Satoshi du 2009-05-02 (e-mail 1). « would like to help with Bitcoin » était exact."
+
+- chapitre: "Presentation to the World"
+  passage: "peer-to-peer network based anonymous digital currency"
+  affirmation: "Présentation de Bitcoin sur bitcoin.sourceforge.net (mai 2009)."
+  statut: contestee
+  avant: "an \"anonymous digital currency based on a peer-to-peer network\" that does not rely on \"any central authority to issue new money or to monitor transactions.\""
+  sources:
+    - titre: "Page d'accueil bitcoin.sourceforge.net (archive Wayback Machine)"
+      auteur: "Martti Malmi"
+      date: "2009-05-11"
+      url: "https://web.archive.org/web/20090511173000/http://bitcoin.sourceforge.net/"
+      type: primaire
+    - titre: "Cooperation among an anonymous group protected Bitcoin during failures of decentralization"
+      auteur: "arXiv 2206.02871"
+      url: "https://arxiv.org/pdf/2206.02871"
+      type: "secondaire"
+      extrait: "Bitcoin is a peer-to-peer network based anonymous digital currency."
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. La capture Wayback de bitcoin.sourceforge.net (2009-05-11) n'a pas pu être consultée. La formule n'est attestée que par une source secondaire (article arXiv). Texte laissé. Les puces des lignes 689 à 691 étaient retraduites et sont rétablies ; la puce de la ligne 688 était exacte. Apostrophes typographiques de l'original conservées."
+
+- chapitre: "Presentation to the World"
+  passage: "uncomfortable"
+  affirmation: "Satoshi est mal à l'aise avec le mot « investment »."
+  statut: verifiee
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mail 19"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-06-11"
+      url: "https://mmalmi.github.io/satoshi/#email-19"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. E-mail 19, Satoshi à Malmi, 11 juin 2009."
+  consulte: 2026-12-05
+
+- chapitre: "Presentation to the World"
+  passage: "On June 11, Satoshi"
+  affirmation: "Satoshi propose à Martti le mot « cryptocurrency » (11 juin 2009)."
+  statut: corrigee
+  avant: "On May 11, Satoshi [wrote](...) to Martti Malmi: [...] maybe it's a word we should use to describe Bitcoin"
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mail 19"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-06-11"
+      url: "https://mmalmi.github.io/satoshi/#email-19"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : sans objet : Ce n'est pas une citation mais une phrase de narration du cours. L'e-mail 19 de Satoshi est bien daté du 11 juin 2009. Phrase de narration du cours ; l'e-mail 19 de Satoshi est bien daté du 11 juin 2009. Texte laissé. L'e-mail 19 est daté du 11 juin 2009, pas du 11 mai ; citation (ligne 697) rétablie."
+
+- chapitre: "Presentation to the World"
+  passage: "The P2P Cryptocurrency"
+  affirmation: "Slogan proposé par Martti Malmi, repris dans l'annonce de la v0.3."
+  statut: verifiee
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mail 20"
+      auteur: "Martti Malmi"
+      date: "2009-06-12"
+      url: "https://mmalmi.github.io/satoshi/#email-20"
+      type: primaire
+    - titre: "Bitcoin 0.3 released! (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-07-06"
+      url: "https://bitcointalk.org/index.php?topic=238.msg2004#msg2004"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Malmi, e-mail 20 (2009-06-12) ; il la préfère à « The Digital P2P Cash ». Le 2010-07-06, Satoshi écrit « Announcing version 0.3 of Bitcoin, the P2P cryptocurrency! » (bitcointalk msg2004)."
+  consulte: 2026-12-05
+
+- chapitre: "Presentation to the World"
+  passage: "The new Bitcoin website/portal is up at bitcoin.sourceforge.net"
+  affirmation: "Annonce du nouveau site et de son forum."
+  statut: contestee
+  sources:
+    - titre: "bitcoin-list, archives de juin 2009 (archive Wayback Machine)"
+      auteur: "Martti Malmi"
+      date: "2009-06"
+      url: "https://web.archive.org/web/20131016004650/http://sourceforge.net/p/bitcoin/mailman/bitcoin-list/?viewmonth=200906"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : introuvable par l'atelier : à vérifier en ligne. Archive bitcoin-list de juin 2009 inaccessible (Wayback bloqué ; SourceForge renvoie la page du projet). Aucune autre trace de la phrase. Texte laissé. Message lu dans l'archive de la liste bitcoin-list (juin 2009)."
+
+- chapitre: "Presentation to the World"
+  passage: "we really should look for somewhere that freehosts full blown forum software"
+  affirmation: "Satoshi veut héberger un vrai logiciel de forum."
+  statut: verifiee
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mail 59"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-11-05"
+      url: "https://mmalmi.github.io/satoshi/#email-59"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. E-mail 59, objet « Forum », 2009-11-05. Également cité dans les e-mails 65 et 67. E-mail du 5 novembre 2009 (e-mail 59), comme l'indique le cours."
+
+- chapitre: "The Bootstrapping of Cryptocurrency"
+  passage: "One immediate problem with any new currency is how to value it"
+  affirmation: "Hal Finney sur la difficulté de valoriser une nouvelle monnaie."
+  statut: corrigee
+  avant: "\"One of the immediate problems with any new currency [...] a particular non-zero value for the units.\""
+  sources:
+    - titre: "Bitcoin v0.1 released (liste Cryptography, metzdowd.com)"
+      auteur: "Hal Finney"
+      date: "2009-01-10"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2009-January/015004.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Hal Finney, liste Cryptography, sam. 10 janv. 2009."
+  consulte: 2026-12-05
+
+- chapitre: "The Bootstrapping of Cryptocurrency"
+  passage: "\"spark\""
+  affirmation: "Satoshi : il faut une étincelle pour amorcer la valeur."
+  statut: verifiee
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mail 1"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-05-02"
+      url: "https://mmalmi.github.io/satoshi/#email-1"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. E-mail 1 de Satoshi, 2009-05-02. Passage recité dans l'e-mail 2."
+  consulte: 2026-12-05
+
+- chapitre: "The Bootstrapping of Cryptocurrency"
+  passage: "I tried the app yesterday"
+  affirmation: "Mike Hearn essaie le logiciel dès avril 2009."
+  statut: corrigee
+  avant: "to \"try the application\" on his computer [...] (*original: \"I tried the app\"*)"
+  sources:
+    - titre: "Correspondance Mike Hearn / Satoshi Nakamoto : Questions about BitCoin"
+      auteur: "Mike Hearn, Satoshi Nakamoto"
+      date: "2009-04-13"
+      url: "https://plan99.net/~mike/satoshi-emails/thread1.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Phrase de Mike Hearn seul, dans sa réponse du 13 avril 2009. « try the application » était une paraphrase ; les guillemets sont réservés aux mots de Hearn (13 avril 2009)."
+
+- chapitre: "The Bootstrapping of Cryptocurrency"
+  passage: "very attractive to the libertarian viewpoint if we can explain it properly"
+  affirmation: "Satoshi : l'argument plaît au point de vue libertarien."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (liste Cryptography, metzdowd.com)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-11-14"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014853.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Satoshi, liste Cryptography, 14 nov. 2008."
+  consulte: 2026-12-05
+
+- chapitre: "The Bootstrapping of Cryptocurrency"
+  passage: "Yes, I saw that message and was one of the other reasons I started up a node so quickly"
+  affirmation: "Dustin Trammell explique pourquoi il a lancé un nœud."
+  statut: contestee
+  avant: "\"This was one of the reasons that pushed me to start a node so quickly. [...] And if they're worth something one day...? That would be a bonus!\""
+  sources:
+    - titre: "Correspondance Dustin Trammell / Satoshi Nakamoto (archive zip publiée par Dustin Trammell)"
+      auteur: "Dustin Trammell"
+      date: "2009-01"
+      url: "https://www.dustintrammell.com/s/Satoshi_Nakamoto.zip"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : introuvable par l'atelier : à vérifier en ligne. Archive zip de Trammell non consultée (URL du billet de blog en 404). Aucune source en ligne trouvée pour la phrase, qui est en anglais malgré langue_attendue fr. Texte laissé."
+  consulte: 2026-12-05
+
+- chapitre: "The Bootstrapping of Cryptocurrency"
+  passage: "the gold standard of digital currency"
+  affirmation: "NewLibertyStandard présente Bitcoin comme « an economic revolution » et « the gold standard of digital currency »."
+  statut: contestee
+  sources:
+    - titre: "An Economic Revolution, New Liberty Standard (archive Wayback Machine)"
+      auteur: "NewLibertyStandard"
+      date: "2009-12-29"
+      url: "https://web.archive.org/web/20091229132559/http://newlibertystandard.wetpaint.com/"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : introuvable par l'atelier : à vérifier en ligne. Capture Wayback inaccessible. L'expression exacte est introuvable ; Blockworks parle seulement d'une formule devenue « the gold standard » du marché, ce qui est une paraphrase. Texte laissé. « An Economic Revolution » est le titre de la page."
+
+- chapitre: "The Bootstrapping of Cryptocurrency"
+  passage: "run a computer with high CPU for a year"
+  affirmation: "Méthode de calcul du taux de change de NewLibertyStandard."
+  statut: contestee
+  avant: "with high CPU usage for a year [...] multiplied by the average residential cost [...] $0.1136, all divided by 12 months, divided by"
+  sources:
+    - titre: "Exchange Rate, New Liberty Standard (archive Wayback Machine)"
+      auteur: "NewLibertyStandard"
+      date: "2009-12-29"
+      url: "https://web.archive.org/web/20091229132610/http://newlibertystandard.wetpaint.com/page/Exchange+Rate"
+      type: primaire
+    - titre: "From novelty to nostalgia: New Liberty Standard's crypto legacy"
+      auteur: "Blockworks"
+      url: "https://blockworks.com/news/new-liberty-standard-crypto-legacy"
+      type: "secondaire"
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Capture Wayback inaccessible. Blockworks (secondaire, page non lue directement) dit que NLS calculait l'électricité nécessaire pour faire tourner un ordinateur à forte charge CPU pendant un an. Formulation exacte non vérifiée. Texte laissé. Le doublon « the the » est dans l'original."
+
+- chapitre: "The Bootstrapping of Cryptocurrency"
+  passage: "It's encouraging to see more people taking an interest such as that NewLibertyStandard site"
+  affirmation: "Satoshi salue l'approche de NewLibertyStandard."
+  statut: verifiee
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mail 35"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-10-16"
+      url: "https://mmalmi.github.io/satoshi/#email-35"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. E-mail 35, objet « Re: Setup, Autorun, v0.1.6 », 2009-10-16. « [Bitcoin] » remplace « it » et est signalé par les crochets."
+
+- chapitre: "The Bootstrapping of Cryptocurrency"
+  passage: "I have had people buy bitcoins from me and sell bitcoins to me"
+  affirmation: "Appel de NewLibertyStandard à échanger des biens contre des bitcoins."
+  statut: corrigee
+  avant: "\"People have bought bitcoins from me and sold bitcoins to me. Supply and demand, even if they are low, already exist [...]\""
+  sources:
+    - titre: "New Exchange Service: \"BTC 2 PSC\" (titre actuel du fil) (forum Bitcoin, bitcointalk.org)"
+      auteur: "NewLibertyStandard"
+      date: "2010-01-19"
+      url: "https://bitcointalk.org/index.php?topic=15.msg111#msg111"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. NewLibertyStandard, 19 janv. 2010, fil « New Exchange Service: \"BTC 2 PSC\" ». Bloc retraduit, remplacé par l'original."
+
+- chapitre: "The Bootstrapping of Cryptocurrency"
+  passage: "the forum sure is taking off"
+  affirmation: "Satoshi constate le succès du forum."
+  statut: verifiee
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mail 153"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-02-07"
+      url: "https://mmalmi.github.io/satoshi/#email-153"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. E-mail 153, objet « JSON-RPC status », 2010-02-07."
+  consulte: 2026-12-05
+
+- chapitre: "The Bootstrapping of Cryptocurrency"
+  passage: "have been experimenting with account-based sites"
+  affirmation: "Satoshi juge acceptables les sites à compte pour de petites sommes."
+  statut: corrigee
+  avant: "\"[...] have been experimenting with account-based systems. You create an account on a website, keep your bitcoins there [...]\""
+  sources:
+    - titre: "Re: Ummmm... where did my bitcoins go? (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-05-18"
+      url: "https://bitcointalk.org/index.php?topic=125.msg1149#msg1149"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Satoshi, 18 mai 2010. Le sujet est celui des sites vekja.net et mybitcoin.com. Bloc retraduit, remplacé par l'original."
+
+- chapitre: "The Bootstrapping of Cryptocurrency"
+  passage: "As a thought experiment, imagine there was a base metal as scarce as gold"
+  affirmation: "L'expérience de pensée de Satoshi sur un métal aussi rare que l'or."
+  statut: corrigee
+  avant: "> and with one special, magical property: [...] If, for one reason or another, this metal acquired any value at all, then [...] Maybe collectors, or any random reason, could spark it.\""
+  sources:
+    - titre: "Re: Bitcoin does NOT violate Mises' Regression Theorem (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-08-27"
+      url: "https://bitcointalk.org/index.php?topic=583.msg11405#msg11405"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de satoshi daté du 2010-08-27 (modifié le jour même). La phrase continue, suivie d'une liste de propriétés."
+  consulte: 2026-12-05
+
+- chapitre: "Graphics Cards, Pizzas, and Free Bitcoins"
+  passage: "We should have a gentleman's agreement to postpone the GPU arms race"
+  affirmation: "Satoshi propose un « gentleman's agreement » contre la course aux GPU (12 décembre 2009)."
+  statut: corrigee
+  avant: "On December 19, 2009, he [stated](...) [...] It's much easier to get new users"
+  sources:
+    - titre: "Re: A few suggestions (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-12-12"
+      url: "https://bitcointalk.org/index.php?topic=12.msg54#msg54"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de satoshi daté du 2009-12-12. La citation donnée est le début de la phrase. La coquille « easer » est dans l'original. Le message est daté du 12 décembre 2009 (forum et Satoshi Nakamoto Institute) : date corrigée ligne 873."
+
+- chapitre: "Graphics Cards, Pizzas, and Free Bitcoins"
+  passage: "A big attraction to new users is that anyone with a computer can generate some free coins"
+  affirmation: "Satoshi demande à Laszlo de ralentir le minage sur GPU."
+  statut: contestee
+  avant: "but for now, it's still true [...] high-end GPU hardware [...] (...) [...] Moreover, the longer we can delay"
+  sources:
+    - titre: "Here's what Satoshi wrote to the man responsible for the first GPU mining (Reddit r/Bitcoin, archive Wayback Machine)"
+      auteur: "Laszlo Hanyecz"
+      date: "2015-05-22"
+      url: "https://web.archive.org/web/20170721143234/https://www.reddit.com/r/Bitcoin/comments/36vnmr/heres_what_satoshi_wrote_to_the_man_responsible/"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Source impossible à charger (archive et Reddit refusés). D'après le titre du fil, la phrase viendrait d'un e-mail privé de Satoshi à Laszlo (2010), non de Laszlo lui-même. Texte non vérifié, seules des sources secondaires le reprennent. Texte laissé. E-mail privé de Satoshi publié par Laszlo Hanyecz sur Reddit (source secondaire) ; « [...] » couvre la phrase sur la difficulté."
+
+- chapitre: "Graphics Cards, Pizzas, and Free Bitcoins"
+  passage: "I'll pay 10,000 bitcoins for a couple of pizzas.. like maybe 2 large ones"
+  affirmation: "L'offre de Laszlo Hanyecz pour deux pizzas."
+  statut: corrigee
+  avant: "a couple of pizzas... [...] (...)"
+  sources:
+    - titre: "Pizza for bitcoins? (forum Bitcoin, bitcointalk.org)"
+      auteur: "Laszlo Hanyecz"
+      date: "2010-05-18"
+      url: "https://bitcointalk.org/index.php?topic=137.msg1141#msg1141"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de laszlo daté du 2010-05-18, premier message du fil. La citation donnée est le début de la phrase. Ponctuation de l'original (« pizzas.. ») et omission notée [...]."
+
+- chapitre: "Graphics Cards, Pizzas, and Free Bitcoins"
+  passage: "Congratulations laszlo, a great milestone reached"
+  affirmation: "Martti Malmi (sirius) félicite Laszlo."
+  statut: corrigee
+  avant: "who writes that \"a big step has been taken.\""
+  sources:
+    - titre: "Re: Pizza for bitcoins? (forum Bitcoin, bitcointalk.org)"
+      auteur: "sirius (Martti Malmi)"
+      date: "2010-05-22"
+      url: "https://bitcointalk.org/index.php?topic=137.msg1196#msg1196"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de sirius daté du 2010-05-22 (suivi d'un smiley)."
+  consulte: 2026-12-05
+
+- chapitre: "Graphics Cards, Pizzas, and Free Bitcoins"
+  passage: "This is an open offer by the way.. I will trade 10,000 BTC"
+  affirmation: "Laszlo renouvelle son offre."
+  statut: corrigee
+  avant: "\"This is an open offer by the way... [...] as long as I have the funds.\""
+  sources:
+    - titre: "Re: Pizza for bitcoins? (forum Bitcoin, bitcointalk.org)"
+      auteur: "Laszlo Hanyecz"
+      date: "2010-06-12"
+      url: "https://bitcointalk.org/index.php?topic=137.msg1526#msg1526"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de laszlo daté du 2010-06-12. La phrase continue (« as long as I have the funds… »). Extrait tronqué. Ponctuation et parenthèse de l'original rétablies."
+
+- chapitre: "Graphics Cards, Pizzas, and Free Bitcoins"
+  passage: "really afford to keep doing it"
+  affirmation: "Laszlo arrête ses offres de pizzas."
+  statut: corrigee
+  avant: "couldn't really \"afford to keep doing this\" since he could no longer \"generate thousands of units per day.\""
+  sources:
+    - titre: "Re: Pizza for bitcoins? (forum Bitcoin, bitcointalk.org)"
+      auteur: "Laszlo Hanyecz"
+      date: "2010-08-04"
+      url: "https://bitcointalk.org/index.php?topic=137.msg7544#msg7544"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de laszlo daté du 2010-08-04. La phrase continue (« since I can't generate thousands of coins a day anymore »). La citation donnée n'est qu'un fragment. « Will this eventually become the world's first million-dollar pizza? » est exact."
+
+- chapitre: "Graphics Cards, Pizzas, and Free Bitcoins"
+  passage: "For my first Bitcoin coding project"
+  affirmation: "Gavin Andresen présente son robinet à bitcoins."
+  statut: corrigee
+  avant: "\"For my first Bitcoin programming project, I decided to do something that sounds really dumb: I created a website that distributes Bitcoins. (...) [...]\""
+  sources:
+    - titre: "Get 5 free bitcoins from freebitcoins.appspot.com (forum Bitcoin, bitcointalk.org)"
+      auteur: "Gavin Andresen"
+      date: "2010-06-11"
+      url: "https://bitcointalk.org/index.php?topic=183.msg1488#msg1488"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de Gavin Andresen daté du 2010-06-11, modifié en 2012."
+  consulte: 2026-12-05
+
+- chapitre: "Graphics Cards, Pizzas, and Free Bitcoins"
+  passage: "Excellent choice of a first project"
+  affirmation: "Satoshi félicite Gavin pour le robinet."
+  statut: corrigee
+  avant: "\"excellent choice for a first project\" [...] \"planned to do exactly the same thing if nobody else did it, so when"
+  sources:
+    - titre: "Re: Get 5 free bitcoins from freebitcoins.appspot.com (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-06-18"
+      url: "https://bitcointalk.org/index.php?topic=183.msg1620#msg1620"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de satoshi daté du 2010-06-18."
+  consulte: 2026-12-05
+
+- chapitre: "Graphics Cards, Pizzas, and Free Bitcoins"
+  passage: "complication is the enemy of security"
+  affirmation: "Gavin s'inquiète de la complexité du système de scripts."
+  statut: corrigee
+  avant: "(\"complexity is the enemy of security\")"
+  sources:
+    - titre: "Transactions and Scripts: DUP HASH160 ... EQUALVERIFY CHECKSIG (forum Bitcoin, bitcointalk.org)"
+      auteur: "Gavin Andresen"
+      date: "2010-06-17"
+      url: "https://bitcointalk.org/index.php?topic=195.msg1606#msg1606"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de Gavin Andresen daté du 2010-06-17."
+  consulte: 2026-12-05
+
+- chapitre: "Graphics Cards, Pizzas, and Free Bitcoins"
+  passage: "The nature of Bitcoin is such that once version 0.1 was released"
+  affirmation: "Satoshi explique la raison d'être de Script."
+  statut: verifiee
+  sources:
+    - titre: "Re: Transactions and Scripts: DUP HASH160 ... EQUALVERIFY CHECKSIG (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-06-17"
+      url: "https://bitcointalk.org/index.php?topic=195.msg1611#msg1611"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de satoshi daté du 2010-06-17. Seule l'omission « (...) » devient « [...] »."
+
+- chapitre: "Graphics Cards, Pizzas, and Free Bitcoins"
+  passage: "bitcoin kind of went dead"
+  affirmation: "James A. Donald juge que Bitcoin s'est essoufflé et manque d'utilisateurs."
+  statut: contestee
+  avant: "that \"Bitcoin \\[was\\] kind of dead.\" [...] Bitcoin needed \"an ecology of users to be useful,\" [...] (*original: \"Yes - bitcoin kind of went dead. [...]\"*)"
+  sources:
+    - titre: "bitcoin-list, archives de juin 2010 (archive Wayback Machine)"
+      auteur: "James A. Donald"
+      date: "2010-06-30"
+      url: "https://web.archive.org/web/20131016002646/http://sourceforge.net/p/bitcoin/mailman/bitcoin-list/?viewmonth=201006"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Archive de bitcoin-list impossible à charger (Wayback refusé, SourceForge renvoie la page du projet). Aucune autre source trouvée : ni le texte ni l'auteur n'ont pu être vérifiés. Texte laissé."
+  consulte: 2026-12-05
+
+- chapitre: "The Great Slashdotting"
+  passage: "Announcing version 0.3 of Bitcoin, the P2P cryptocurrency!"
+  affirmation: "Annonce de la version 0.3."
+  statut: corrigee
+  avant: "\"Here is version 0.3 of Bitcoin, the peer-to-peer cryptocurrency! [...]\""
+  sources:
+    - titre: "Bitcoin 0.3 released! (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-07-06"
+      url: "https://bitcointalk.org/index.php?topic=238.msg2004#msg2004"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de satoshi daté du 2010-07-06. Bloc retraduit, remplacé par l'original."
+
+- chapitre: "The Great Slashdotting"
+  passage: "Slashdot is good if we can get it"
+  affirmation: "Satoshi propose de viser Slashdot ; Martti Malmi approuve."
+  statut: corrigee
+  avant: "\"Slashdot is a good place if we can get it.\" / \"reaching Slashdot, with its millions of technically competent readers, would be awesome, perhaps the best thing one could imagine!\""
+  sources:
+    - titre: "Re: 0.3 almost ready (forum Bitcoin, bitcointalk.org)"
+      auteur: "teppy"
+      date: "2010-06-22"
+      url: "https://bitcointalk.org/index.php?topic=199.msg1662#msg1662"
+      type: primaire
+    - titre: "Re: 0.3 almost ready (forum Bitcoin, bitcointalk.org)"
+      auteur: "sirius (Martti Malmi)"
+      date: "2010-06-22"
+      url: "https://bitcointalk.org/index.php?topic=199.msg1664#msg1664"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de teppy daté du 2010-06-22. Dans msg1664, sirius ne fait que citer teppy : il n'en est pas l'auteur. La citation « try for some publicity » est exacte."
+
+- chapitre: "The Great Slashdotting"
+  passage: "How's this for a disruptive technology? Bitcoin is a buyer-anonymous"
+  affirmation: "Brouillon de présentation de Teppy pour Slashdot."
+  statut: verifiee
+  sources:
+    - titre: "Slashdot Submission for 1.0 (forum Bitcoin)"
+      auteur: "teppy"
+      date: "2010-07-05"
+      url: "https://web.archive.org/web/20101206144824/http://www.bitcoin.org/smf/index.php?topic=1976.0"
+      type: primaire
+    - titre: "Slashdot Submission for 1.0"
+      auteur: "teppy"
+      date: "2010-07-05"
+      url: "https://bitcointalk.org/index.php?topic=234.msg1969#msg1969"
+      reference: "bitcointalk.org, topic 234, msg1967 (cité dans msg1969)"
+      type: "primaire"
+      extrait: "Bitcoin is a buyer-anonymous, seller-anonymous cryptocurrency with no central bank, and no transaction fees."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Version d'origine du message de teppy (2010-07-05, 16:07), conservée dans une citation par Timo Y. (msg1969). Teppy a ensuite modifié son message, qui dit désormais « peer-to-peer network based digital currency »."
+  consulte: 2026-12-05
+
+- chapitre: "The Great Slashdotting"
+  passage: "I really appreciate the effort, but there are a lot of problems."
+  affirmation: "Satoshi critique le brouillon pour Slashdot."
+  statut: corrigee
+  avant: "He writes that he \"really appreciates the effort,\" but that \"there are a lot of problems,\" [...] does not \"certainly engage in that kind of provocation or claim\" [...] \"is not stable with respect to energy\" [...] \"highlight the 'anonymous' aspect\" [...] \"Writing a description of this thing for the general public is damn hard.\""
+  sources:
+    - titre: "Re: Slashdot Submission for 1.0 (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-07-05"
+      url: "https://bitcointalk.org/index.php?topic=234.msg1976#msg1976"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de satoshi daté du 2010-07-05, modifié le 2010-08-07. Lignes 979 à 991 du même message. La coquille « an such » est dans l'original."
+
+- chapitre: "The Great Slashdotting"
+  passage: "I think we should de-emphasize the anonymous angle"
+  affirmation: "Satoshi explique à Martti pourquoi minimiser l'anonymat."
+  statut: corrigee
+  avant: "\"I think we should de-emphasize the anonymous aspect. [...] Moreover, 'anonymous' sounds a bit suspect. I think the people who want anonymity will find out about it without us promoting it.\""
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mail 197"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-07-06"
+      url: "https://mmalmi.github.io/satoshi/#email-197"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. E-mail de Satoshi à Martti Malmi, objet « Anonymous, homepage changes. », daté du 2010-07-06 à 03:59 (+0100). Texte lu via un résumé de la page."
+  consulte: 2026-12-05
+
+- chapitre: "The Great Slashdotting"
+  passage: "How's this for a disruptive technology? Bitcoin is a peer-to-peer, network-based digital currency"
+  affirmation: "Texte publié sur Slashdot le 11 juillet 2010."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin Releases Version 0.3 (Slashdot)"
+      auteur: "Teppy, publié par kdawson"
+      date: "2010-07-11"
+      url: "https://news.slashdot.org/story/10/07/11/1747245/Bitcoin-Releases-Version-03"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Brève « Teppy writes », publiée sur Slashdot le 2010-07-11. Le nom de l'éditeur (kdawson) n'apparaît que dans les commentaires."
+  consulte: 2026-12-05
+
+- chapitre: "The Great Slashdotting"
+  passage: "I think Satoshi has done an amazingly fantastic job"
+  affirmation: "Gavin Andresen salue la tenue du réseau pendant le « slashdotting »."
+  statut: corrigee
+  avant: "\"I think Satoshi did a fantastic job: in the last two days when Bitcoin was 'slashdotted', I haven't heard of ANY issues [...]\""
+  sources:
+    - titre: "Re: Scalability (forum Bitcoin, bitcointalk.org)"
+      auteur: "Gavin Andresen"
+      date: "2010-07-14"
+      url: "https://bitcointalk.org/index.php?topic=286.msg2745#msg2745"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de Gavin Andresen daté du 2010-07-14. La phrase est tronquée en fin d'extrait."
+  consulte: 2026-12-05
+
+- chapitre: "The Great Slashdotting"
+  passage: "he decided to create an efficient marketplace"
+  affirmation: "Jed McCaleb décide de créer une place de marché efficace en réutilisant le domaine mtgox.com."
+  statut: contestee
+  avant: "he decided on a whim to create an efficient marketplace"
+  sources:
+    - titre: "The Inside Story of Mt. Gox, Bitcoin's $460 Million Disaster"
+      auteur: "Robert McMillan (Wired)"
+      date: "2014-03-03"
+      url: "https://www.wired.com/2014/03/bitcoin-exchange/"
+      type: secondaire
+    - titre: "New Bitcoin Exchange (mtgox.com) (forum Bitcoin, bitcointalk.org)"
+      auteur: "mtgox (Jed McCaleb)"
+      date: "2010-07-19"
+      url: "https://bitcointalk.org/index.php?topic=444.0"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Article de Wired impossible à charger, phrase non vérifiée. La seconde source annoncée (post de mtgox du 2010-07-18) dit seulement « Hi Everyone, I just put up a new bitcoin exchange. » et ne contient pas la phrase. Texte laissé. Aucune source consultée (annonce de McCaleb, Wired) ne dit « on a whim » : Wired écrit seulement « McCaleb decided to repurpose the domain as a bitcoin exchange ». La qualification « sur un coup de tête », non sourcée, est retirée de l'anglais."
+
+- chapitre: "The Great Slashdotting"
+  passage: "It is always online, automated, the site is faster and on dedicated hosting"
+  affirmation: "Jed McCaleb compare Mt. Gox à Bitcoin Market."
+  statut: corrigee
+  avant: "it was \"always online, automated,\" \"the site was faster and had dedicated hosting,\" and \"the interface was more user-friendly.\""
+  sources:
+    - titre: "New Bitcoin Exchange (mtgox.com) (forum Bitcoin, bitcointalk.org)"
+      auteur: "mtgox (Jed McCaleb)"
+      date: "2010-07-19"
+      url: "https://bitcointalk.org/index.php?topic=444.msg3891#msg3891"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message publié le 2010-07-18 à 02:53, modifié le 2010-07-19. Une citation de ce message plus loin dans le fil (msg3893) donne une version plus courte : « It is always online, the site is faster… »"
+  consulte: 2026-12-05
+
+- chapitre: "The First Technical Issues"
+  passage: "losing my mind there are so many things that need to be done"
+  affirmation: "Satoshi débordé après le « slashdotting »."
+  statut: verifiee
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mail 210"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-07-18"
+      url: "https://mmalmi.github.io/satoshi/#email-210"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. E-mail de Satoshi à Martti Malmi, 18 juillet 2010, objet « Re: Fwd: bitcoin hosting ». Lu dans l'archive publiée par Malmi, le destinataire."
+  consulte: 2026-12-05
+
+- chapitre: "The First Technical Issues"
+  passage: "in the code being the word \"expansion.\""
+  affirmation: "Satoshi ajoute les OP_NOP avec le seul commentaire « expansion »."
+  statut: verifiee
+  sources:
+    - titre: "reverted makefile.unix wx-config -- version 0.3.6 (commit 757f076, miroir GitHub du SVN SourceForge r119)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-07-29"
+      url: "https://github.com/bitcoin/bitcoin/commit/757f0769d8360ea043f469f3a35f6ec204740446.diff"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le code ne contient que le commentaire « // expansion », dans l'énumération opcodetype de script.h. La phrase donnée est un commentaire de rédacteur, pas un texte de Satoshi. Une autre ligne porte la faute « // expanson ». Le cours dit déjà que le seul commentaire est le mot « expansion » : conforme à « // expansion » dans script.h. Texte laissé. Le mot est le commentaire « // expansion » dans script.h (révision 119, v0.3.6) ; le message de commit dit autre chose, d'où la précision « in the code ». La page SourceForge est bloquée par une protection anti-robots ; diff lu sur le miroir GitHub."
+
+- chapitre: "The First Technical Issues"
+  passage: "value out"
+  affirmation: "Jeff Garzik signale un bloc étrange ; Satoshi conseille d'arrêter de miner."
+  statut: corrigee
+  avant: "the community on the forum about a \"strange block\"."
+  sources:
+    - titre: "Strange block 74638 (forum Bitcoin, bitcointalk.org)"
+      auteur: "Jeff Garzik (jgarzik)"
+      date: "2010-08-15"
+      url: "https://bitcointalk.org/index.php?topic=822.msg9474#msg9474"
+      type: primaire
+    - titre: "Re: overflow bug SERIOUS (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-08-15"
+      url: "https://bitcointalk.org/index.php?topic=823.msg9531#msg9531"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Écrit par jgarzik dans le premier message du fil, le 2010-08-15. L'expression n'apparaît pas dans le message de Satoshi msg9531. « stop generating » (Satoshi) est exact."
+
+- chapitre: "The First Technical Issues"
+  passage: "It looks like we overtook the bad chain somewhere around 74689"
+  affirmation: "Satoshi annonce que la bonne chaîne a repris le dessus."
+  statut: verifiee
+  sources:
+    - titre: "Re: overflow bug SERIOUS (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-08-16"
+      url: "https://bitcointalk.org/index.php?topic=823.msg9734#msg9734"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de Satoshi du 2010-08-16 à 12:59. Seule l'omission « (...) » devient « [...] »."
+
+- chapitre: "The First Technical Issues"
+  passage: "paranoid"
+  affirmation: "Satoshi qualifie de paranoïaques les craintes sur le système d'alerte."
+  statut: verifiee
+  sources:
+    - titre: "Re: Development of alert system (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-08-24"
+      url: "https://bitcointalk.org/index.php?topic=898.msg11074#msg11074"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Premier message du fil « Development of alert system », publié le 2010-08-24 et modifié le 2010-08-25. Le mot « paranoid » y figure deux fois."
+  consulte: 2026-12-05
+
+- chapitre: "The First Technical Issues"
+  passage: "Bitcoin can only handle 4,629 transactions per 10 minutes"
+  affirmation: "throughput puis theymos remarquent la limite de taille des blocs."
+  statut: corrigee
+  avant: "4,629 transactions every 10 minutes.\""
+  sources:
+    - titre: "Where is the separate discussion devoted to possible Bitcoin weaknesses. (titre actuel du fil) (forum Bitcoin, bitcointalk.org)"
+      auteur: "throughput"
+      date: "2010-08-12"
+      url: "https://bitcointalk.org/index.php?topic=788.msg8873#msg8873"
+      type: primaire
+    - titre: "Prioritized transactions, and tx fees (titre actuel du fil) (forum Bitcoin, bitcointalk.org)"
+      auteur: "theymos"
+      date: "2010-09-30"
+      url: "https://bitcointalk.org/index.php?topic=1314.msg14748#msg14748"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. La phrase est de theymos, pas de « throughput ». Elle date du 2010-09-30, pas du 2010-08-12, dans le fil « Prioritized transactions, and tx fees ». Le calcul suppose des blocs de 1 Mo et des transactions de 216 octets en moyenne. Le cours attribue déjà cette phrase à Theymos, le 30 septembre ; throughput n'est cité que pour le 12 août. Texte laissé. La citation de throughput (12 août 2010) est exacte."
+
+- chapitre: "The First Technical Issues"
+  passage: "How can we sell bitcoin to serious investors"
+  affirmation: "Jeff Garzik s'inquiète de la limite de 1 Mo et propose un correctif."
+  statut: contestee
+  avant: "how it is possible to \"sell bitcoin to serious investors, with built-in limitations like the 463 transactions per minute limit.\" [...] to \"match PayPal's average transaction rate.\" [...] \"applying this patch will make you incompatible with other Bitcoin clients.\""
+  sources:
+    - titre: "Prioritized transactions, and tx fees (titre actuel du fil) (forum Bitcoin, bitcointalk.org)"
+      auteur: "Jeff Garzik (jgarzik)"
+      date: "2010-09-30"
+      url: "https://bitcointalk.org/index.php?topic=1314.msg14750#msg14750"
+      type: primaire
+    - titre: "FED interference (titre actuel du fil) (forum Bitcoin, bitcointalk.org)"
+      auteur: "Jeff Garzik (jgarzik)"
+      date: "2010-10-03"
+      url: "https://bitcointalk.org/index.php?topic=1341.msg15107#msg15107"
+      type: primaire
+    - titre: "Re: [PATCH] increase block size limit (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-10-03"
+      url: "https://bitcointalk.org/index.php?topic=1347.msg15139#msg15139"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le message de jgarzik (2010-09-30) parle de passage à l'échelle, pas d'investisseurs. La phrase n'est ni dans les pages 1 et 2 du fil ni dans les résultats de recherche web. La seconde source annoncée (« FED interference ») est tronquée. L'atelier a lu le fil 1314 ; le cours tire cette phrase du fil 1341 (msg15107), non lu : à vérifier en ligne. Texte laissé. « much more concerned about scalability than government shutdown » et la réponse de Satoshi (« We can phase in a change later [...] ») sont exacts."
+
+- chapitre: "The Digital Gold Rush"
+  passage: "Thousands of users on the Internet are now mining for bitcoins in hopes of fortune"
+  affirmation: "Le blogueur jimbobway parle d'une ruée vers l'or numérique."
+  statut: corrigee
+  avant: "noting that \"thousands of internet users\" were mining bitcoins \"in hopes of fortune\" and that many of them were attempting \"to develop software and hardware tools to mine bitcoins more efficiently\" [...] (*original: [...]*)"
+  sources:
+    - titre: "Bitcoins: A New Digital Gold Rush (bitcoinblogger.com, archive Wayback Machine)"
+      auteur: "jimbobway"
+      date: "2010-08"
+      url: "https://web.archive.org/web/20100828094955/http://www.bitcoinblogger.com/2010/08/bitcoins-new-digital-gold-rush.html"
+      type: primaire
+    - titre: "Bitcoin Press Release: A New Digital Gold Rush"
+      auteur: "jimbobway"
+      date: "2010-08-06"
+      url: "https://bitcointalk.org/index.php?topic=733.msg7939#msg7939"
+      reference: "bitcointalk.org, topic 733, msg7939"
+      type: "primaire"
+      extrait: "Thousands of users on the Internet are now mining for bitcoins in hopes of fortune."
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Trouvée dans le premier message de jimbobway, le 2010-08-06, fil « Bitcoin Press Release: A New Digital Gold Rush ». Le billet de bitcoinblogger.com n'a pas pu être lu, car web.archive.org était inaccessible."
+  consulte: 2026-12-05
+
+- chapitre: "The Digital Gold Rush"
+  passage: "There is already 1 person with 20% of the hashing capability"
+  affirmation: "puddinpop puis theymos décrivent la part d'ArtForz dans le hachage."
+  statut: corrigee
+  avant: "that ArtForz has \"about 12 5770s using his OpenCL client\" and that he has \"more than 1 Ghash/s,\" giving him \"20% of the network's hash capacity.\" [...] \"has 20 to 30% of the network's computing power.\""
+  sources:
+    - titre: "Generating Bitcoins with your video card (OpenCL/CUDA) (forum Bitcoin, bitcointalk.org)"
+      auteur: "puddinpop"
+      date: "2010-09-02"
+      url: "https://bitcointalk.org/index.php?topic=133.msg11957#msg11957"
+      type: primaire
+    - titre: "Re: Version 0.3.13, please upgrade (forum Bitcoin, bitcointalk.org)"
+      auteur: "theymos"
+      date: "2010-10-03"
+      url: "https://bitcointalk.org/index.php?topic=1327.msg15118#msg15118"
+      type: primaire
+    - titre: "Re: Generating Bitcoins with your video card (OpenCL/CUDA)"
+      auteur: "puddinpop"
+      date: "2010-09-02"
+      url: "https://bitcointalk.org/index.php?topic=133.msg11953#msg11953"
+      reference: "bitcointalk.org, topic 133, msg11953"
+      type: "primaire"
+      extrait: "There is already 1 person with 20% of the hashing capability"
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de puddinpop du 2010-09-02 à 21:48, à l'adresse topic=133.msg11953. Le lien annoncé (topic 1327, msg15118) mène à un message de theymos sur ArtForz, « 20-30% ». « 20% of the hashing capability » vient d'un message antérieur de puddinpop dans le même fil."
+
+- chapitre: "The Digital Gold Rush"
+  passage: "If I were to receive a sizable donation, I might be willing to open source the code"
+  affirmation: "puddinpop évoque l'ouverture de son code contre un don."
+  statut: corrigee
+  avant: "that he would be \"perhaps willing to make the code open source\" if he received \"a significant donation.\""
+  sources:
+    - titre: "Generating Bitcoins with your video card (OpenCL/CUDA) (forum Bitcoin, bitcointalk.org)"
+      auteur: "puddinpop"
+      date: "2010-09-06"
+      url: "https://bitcointalk.org/index.php?topic=133.msg12107#msg12107"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de puddinpop du 2010-09-06."
+  consulte: 2026-12-05
+
+- chapitre: "The Digital Gold Rush"
+  passage: "OpenCL miner for the masses"
+  affirmation: "Titre du fil de m0mchil (POCLBM)."
+  statut: verifiee
+  sources:
+    - titre: "OpenCL miner for the masses (forum Bitcoin, archive Wayback Machine)"
+      auteur: "m0mchil"
+      date: "2010-10-01"
+      url: "https://web.archive.org/web/20101206143359/http://www.bitcoin.org/smf/index.php?topic=1334.0"
+      type: primaire
+    - titre: "OpenCL miner for the masses (titre actuel : python OpenCL bitcoin miner)"
+      auteur: "m0mchil"
+      date: "2010-10-01"
+      url: "https://bitcointalk.org/index.php?topic=1334.0"
+      reference: "bitcointalk.org, topic 1334"
+      type: "primaire"
+      extrait: "Re: OpenCL miner for the masses"
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Fil ouvert par m0mchil le 2010-10-01. Le premier message s'intitule aujourd'hui « python OpenCL bitcoin miner » (modifié en 2012), mais les réponses de 2010 portent l'objet « Re: OpenCL miner for the masses ». La page d'archive n'a pas pu être lue."
+  consulte: 2026-12-05
+
+- chapitre: "The Digital Gold Rush"
+  passage: "If non-local RPC is used it also enables multiple-miners-to-client arrangement"
+  affirmation: "m0mchil décrit l'apport de getwork."
+  statut: corrigee
+  avant: "“allows multiple miners to be mounted for one client.”"
+  sources:
+    - titre: "Re: [PATCH] JSON-RPC getwork (forum Bitcoin, bitcointalk.org)"
+      auteur: "m0mchil"
+      date: "2010-10-02"
+      url: "https://bitcointalk.org/index.php?topic=1333.msg14840#msg14840"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Publié le 2010-10-01 et modifié le 2010-10-02, dans le premier message du fil « [PATCH] JSON-RPC getwork ». « opens the way for external bitcoin miners » est exact."
+
+- chapitre: "The Blossoming of the Ecosystem"
+  passage: "I keep thinking about this great stuff"
+  affirmation: "Grondilu s'enthousiasme pour Bitcoin sur IRC."
+  statut: corrigee
+  avant: "\"\\[G\\]osh I can't sleep !"
+  sources:
+    - titre: "Journal IRC #bitcoin-dev du 2010-09-26 (bitcoinstats.com, archive Wayback Machine)"
+      auteur: "grondilu"
+      date: "2010-09-26"
+      url: "https://web.archive.org/web/20131201235643/http://www.bitcoinstats.com/irc/bitcoin-dev/logs/2010/09/26"
+      type: primaire
+    - titre: "Journal IRC #bitcoin-dev 2010-09-26"
+      auteur: "grondilu"
+      date: "2010-09-26"
+      url: "https://buildingbitcoin.org/bitcoin-dev/log-2010-09-26.html"
+      reference: "ligne 266"
+      type: "primaire"
+      extrait: "gosh I can't sleep !  I keep thinking about this great stuff."
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Journal IRC #bitcoin-dev, ligne 266, 2010-09-26 à 23:47:10, intervenant grondilu. Lu sur buildingbitcoin.org, car l'archive bitcoinstats était inaccessible. Minuscule de l'original rétablie ; « cyperspace » est bien la graphie d'origine."
+
+- chapitre: "The Blossoming of the Ecosystem"
+  passage: "Bitcoin is an electronic currency designed in 2009 by a certain Satoshi Nakamoto"
+  affirmation: "Article de LinuxFr présentant Bitcoin (traduit du français)."
+  statut: verifiee
+  sources:
+    - titre: "Connaissez-vous les bitcoins ? (LinuxFr.org, archive Wayback Machine)"
+      auteur: "grondilu"
+      date: "2010-09-30"
+      url: "https://web.archive.org/web/20101003105210/http://linuxfr.org/2010/09/30/27430.html"
+      type: primaire
+    - titre: "Connaissez-vous les bitcoins ?"
+      auteur: "grondilu"
+      date: "2010-09-30"
+      url: "https://linuxfr.org/news/connaissez-vous-les-bitcoins"
+      reference: "LinuxFr.org, dépêche"
+      type: "primaire"
+      extrait: "Bitcoin est une monnaie électronique conçue en 2009 par un certain Satoshi Nakamoto."
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. L'original est en français ; la citation anglaise en est une traduction fidèle. Dépêche LinuxFr de grondilu du 30 septembre 2010. Traduction fidèle du français : « Bitcoin est une monnaie électronique conçue en 2009 par un certain Satoshi Nakamoto. [...] »"
+
+- chapitre: "The Blossoming of the Ecosystem"
+  passage: "The EFF is definitely interested in recieving Bitcoins!"
+  affirmation: "BrightAnarchist relaie l'intérêt de l'EFF."
+  statut: corrigee
+  avant: "\"The EFF is definitely interested in receiving Bitcoins!\""
+  sources:
+    - titre: "Letter to the EFF (forum Bitcoin, bitcointalk.org)"
+      auteur: "BrightAnarchist"
+      date: "2010-09-13"
+      url: "https://bitcointalk.org/index.php?topic=804.msg12631#msg12631"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de BrightAnarchist du 2010-09-13. La faute « recieving » est dans l'original. La coquille « recieving » est dans l'original."
+
+- chapitre: "The Blossoming of the Ecosystem"
+  passage: "EFF is really important. We want to have a good relationship with them."
+  affirmation: "Satoshi tient à une bonne relation avec l'EFF."
+  statut: corrigee
+  avant: "\"The EFF is really important. We want to maintain good relations with them. We are the type of project they appreciate; [...]\""
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Gavin Andresen (archive de Martti Malmi), e-mail 254"
+      auteur: "Satoshi Nakamoto"
+      date: "2011-01-06"
+      url: "https://mmalmi.github.io/satoshi/#email-254"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. E-mail de Satoshi à Gavin Andresen, Martti Malmi en copie, 6 janvier 2011, objet « Re: Writing about BitCoin »."
+  consulte: 2026-12-05
+
+- chapitre: "The Blossoming of the Ecosystem"
+  passage: "To me it looks like an impressive job"
+  affirmation: "Hal Finney salue le code de Bitcoin."
+  statut: corrigee
+  avant: "\"This seems to me like an impressive job, although I wish there were more comments. [...]\""
+  sources:
+    - titre: "Re: minimalistic bitcoin client on D language? (forum Bitcoin, bitcointalk.org)"
+      auteur: "Hal Finney"
+      date: "2010-12-11"
+      url: "https://bitcointalk.org/index.php?topic=2188.msg29223#msg29223"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message du compte « Hal », signé Hal Finney, du 2010-12-11."
+  consulte: 2026-12-05
+
+- chapitre: "The Blossoming of the Ecosystem"
+  passage: "That means a lot coming from you, Hal. Thanks."
+  affirmation: "Réponse de Satoshi à Hal Finney."
+  statut: corrigee
+  avant: "\"That means a lot coming from you, Hal. Thank you.\""
+  sources:
+    - titre: "Re: minimalistic bitcoin client on D language? (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-12-11"
+      url: "https://bitcointalk.org/index.php?topic=2188.msg29259#msg29259"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de Satoshi du 2010-12-11 à 22:07."
+  consulte: 2026-12-05
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "Satoshi is the gatekeeper right now, all code flows through him"
+  affirmation: "Gavin Andresen décrit le rôle de Satoshi dans le développement."
+  statut: corrigee
+  avant: "he is the \"gatekeeper\": \"all code goes through him.\""
+  sources:
+    - titre: "Journal IRC #bitcoin-dev du 2010-09-27"
+      auteur: "gavinandresen"
+      date: "2010-09-27"
+      url: "https://buildingbitcoin.org/bitcoin-dev/log-2010-09-27.html#l-528"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Journal IRC #bitcoin-dev, ligne 528, 2010-09-27 à 16:51:17, intervenant gavinandresen, en réponse à Tritonio."
+  consulte: 2026-12-05
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "satoshi came up with magic numbers out of thin air"
+  affirmation: "Jeff Garzik sur la légitimité des choix de Satoshi."
+  statut: corrigee
+  avant: "\"Satoshi came up with magic numbers out of thin air, and we collectively support that direction. [...] The minute Satoshi does something crazy that is not supported by the community [...]\""
+  sources:
+    - titre: "Journal IRC #bitcoin-dev du 2010-11-19"
+      auteur: "jgarzik"
+      date: "2010-11-19"
+      url: "https://buildingbitcoin.org/bitcoin-dev/log-2010-11-19.html#l-1538"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ligne 1538 du journal IRC #bitcoin-dev, 2010-11-19 21:18:30. Texte identique ; la phrase se poursuit par « and we collectively support that leadership :) ». Minuscules et smiley de l'original rétablis."
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "I just wish I could convince him to switch to a more collaborative development model"
+  affirmation: "Gavin souhaite un développement plus collaboratif."
+  statut: corrigee
+  avant: "that he would like \"to be able to convince \\[Satoshi\\] to switch to a more collaborative development model.\" (*original: [...]*)"
+  sources:
+    - titre: "Journal IRC #bitcoin-dev du 2010-09-27"
+      auteur: "gavinandresen"
+      date: "2010-09-27"
+      url: "https://buildingbitcoin.org/bitcoin-dev/log-2010-09-27.html#l-522"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ligne 522, 2010-09-27 16:50:25. Texte identique."
+  consulte: 2026-12-05
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "I wanted to send a letter to Wikileaks about Bitcoin"
+  affirmation: "genjix veut proposer Bitcoin à WikiLeaks."
+  statut: verifiee
+  sources:
+    - titre: "Wikileaks contact info? (forum Bitcoin, bitcointalk.org)"
+      auteur: "genjix"
+      date: "2010-11-10"
+      url: "https://bitcointalk.org/index.php?topic=1735.msg21271#msg21271"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Début d'une phrase plus longue du premier message du fil (msg21271), 2010-11-10 12:49 ; la suite évoque les saisies passées de fonds de Wikileaks. Suivi de « Anyone know where to send a message to them? ». « [...] » remplace un lien."
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "not nocessarily good for Bitcoin"
+  affirmation: "Réactions de ShadowOfHarbringer et de creighto."
+  statut: corrigee
+  avant: "but not necessarily good for Bitcoin.\""
+  sources:
+    - titre: "Re: Wikileaks contact info? (forum Bitcoin, bitcointalk.org)"
+      auteur: "ShadowOfHarbringer"
+      date: "2010-11-10"
+      url: "https://bitcointalk.org/index.php?topic=1735.msg21283#msg21283"
+      type: primaire
+    - titre: "Re: Wikileaks contact info? (forum Bitcoin, bitcointalk.org)"
+      auteur: "creighto (MoonShadow)"
+      date: "2010-11-11"
+      url: "https://bitcointalk.org/index.php?topic=1735.msg21415#msg21415"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. msg21283, 2010-11-10 13:28. Coquille « nocessarily » d'origine. La phrase est reprise en citation par sturle (msg21292). La coquille « nocessarily » est dans l'original. Le message msg21415 s'affiche aujourd'hui sous le nom MoonShadow ; il est cité comme venant de creighto dans le fil en 2010."
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "they're trying to get other US banks do the same"
+  affirmation: "wumpus relaie le blocage de WikiLeaks par PayPal."
+  statut: corrigee
+  avant: "get other US banks to do the same."
+  sources:
+    - titre: "Re: Wikileaks contact info? (forum Bitcoin, bitcointalk.org)"
+      auteur: "wumpus (Wladimir van der Laan)"
+      date: "2010-12-04"
+      url: "https://bitcointalk.org/index.php?topic=1735.msg26737#msg26737"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. msg26737, 2010-12-04 08:47, publié sous le pseudo forum « laanwj » (Wladimir van der Laan ; « wumpus » est son pseudo IRC). Suivi de « This would be a great moment to open bitcoin donations. ». Construction de l'original rétablie."
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "Basically, bring it on."
+  affirmation: "Robert Horning veut encourager WikiLeaks à utiliser Bitcoin."
+  statut: verifiee
+  sources:
+    - titre: "Re: Wikileaks contact info? (message msg26876 cité par Satoshi) (forum Bitcoin, bitcointalk.org)"
+      auteur: "Robert S. Horning (RHorning)"
+      date: "2010-12-04"
+      url: "https://bitcointalk.org/index.php?topic=1735.msg26999#msg26999"
+      type: primaire
+    - titre: "Re: Wikileaks contact info? (bitcointalk.org)"
+      auteur: "RHorning (Robert S. Horning)"
+      date: "2010-12-04"
+      url: "https://bitcointalk.org/index.php?topic=1735.msg26876#msg26876"
+      reference: "msg26876"
+      type: "primaire"
+      extrait: "Basically, bring it on. Let's encourage Wikileaks to use Bitcoins and I'm willing to face any risk or fallout from that act."
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message original en anglais (msg26876, 2010-12-04 22:17), pas en français. Satoshi le cite dans msg26999. Message msg26876 du 4 décembre 2010, cité en entier dans la réponse de Satoshi (msg26999)."
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "No, don't 'bring it on'."
+  affirmation: "Satoshi s'oppose à la promotion auprès de WikiLeaks."
+  statut: verifiee
+  sources:
+    - titre: "Re: Wikileaks contact info? (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-12-05"
+      url: "https://bitcointalk.org/index.php?topic=1735.msg26999#msg26999"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. msg26999, 2010-12-05 09:08. Seule différence : des guillemets doubles dans l'original. L'original met « bring it on » entre guillemets doubles, rendus en simples à l'intérieur de la citation."
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "Could the Wikileaks Scandal Lead to New Virtual Currency?"
+  affirmation: "Titre de l'article de PC World."
+  statut: verifiee
+  sources:
+    - titre: "Could the Wikileaks Scandal Lead to New Virtual Currency?"
+      auteur: "Keir Thomas, PC World"
+      date: "2010-12-10"
+      url: "https://www.pcworld.com/article/499375/could_wikileaks_scandal_lead_to_new_virtual_currency.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Titre de l'article de Keir Thomas, PCWorld, 10 décembre 2010."
+  consulte: 2026-12-05
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "WikiLeaks has kicked the hornet's nest"
+  affirmation: "Satoshi sur l'attention apportée par WikiLeaks."
+  statut: verifiee
+  sources:
+    - titre: "Re: PC World Article on Bitcoin (forum Bitcoin, bitcointalk.org)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-12-11"
+      url: "https://bitcointalk.org/index.php?topic=2216.msg29280#msg29280"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. msg29280, 2010-12-11 23:39 (heure du forum)."
+  consulte: 2026-12-05
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "censorship-resistant digital currency"
+  affirmation: "L'EFF décrit Bitcoin comme une monnaie résistante à la censure."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin - a Step Toward Censorship-Resistant Digital Currency"
+      auteur: "Electronic Frontier Foundation"
+      date: "2011-01-20"
+      url: "https://www.eff.org/deeplinks/2011/01/bitcoin-step-toward-censorship-resistant"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Fin d'une phrase plus longue ; l'expression figure aussi dans le titre. Billet signé Rainey Reitman pour l'EFF, 20 janvier 2011."
+  consulte: 2026-12-05
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "Mind if I add you to the Project Developers list on the Contact page?"
+  affirmation: "Satoshi propose à Martti d'apparaître sur la page Contact."
+  statut: corrigee
+  avant: "asking if he could \"add him to the list of project developers on the contact page,\""
+  sources:
+    - titre: "Correspondance Satoshi Nakamoto / Martti Malmi, e-mail 245"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-12-07"
+      url: "https://mmalmi.github.io/satoshi/#email-245"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. E-mail 245, objet « Project Developers », Satoshi à Martti Malmi, Tue, 07 Dec 2010 15:38:28 +0000. Transcription publiée par Malmi lui-même."
+  consulte: 2026-12-05
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "And eventually, he pulled a fast one on me"
+  affirmation: "Gavin raconte comment Satoshi a retiré son adresse de la page Contact."
+  statut: corrigee
+  avant: "\"\\[Satoshi\\] ended up pulling a fast one on me by asking if he could put my email address on the bitcoin homepage"
+  sources:
+    - titre: "Gavin Andresen, Bitcoin Architect: Meet The Man Bringing You Bitcoin (And Getting Paid In It)"
+      auteur: "HuffPost UK"
+      date: "2013-04-16"
+      url: "https://www.huffingtonpost.co.uk/entry/gavin-andresen-bitcoin_n_3093316"
+      type: secondaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Propos de Gavin Andresen dans un entretien avec Bianca Bosker (16/04/2013). Satoshi lui avait demandé de mettre son e-mail sur la page d'accueil, puis a retiré le sien. Le début « And eventually, » n'a pas été relevé mot pour mot."
+  consulte: 2026-12-05
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "With Satoshi's blessing, and with great reluctance"
+  affirmation: "Gavin prend la gestion du projet."
+  statut: verifiee
+  sources:
+    - titre: "Development process straw-man (forum Bitcoin, bitcointalk.org)"
+      auteur: "Gavin Andresen"
+      date: "2010-12-19"
+      url: "https://bitcointalk.org/index.php?topic=2367.msg31651#msg31651"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message d'ouverture du fil, 2010-12-19 16:41."
+  consulte: 2026-12-05
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "I have been working on a Java implementation of the simplified payment verification"
+  affirmation: "Mike Hearn travaille sur BitCoinJ ; Satoshi lui annonce son départ."
+  statut: corrigee
+  avant: "on a \"Java implementation of simplified payment verification [...]\" [...] he had \"moved on to other things\" and that Bitcoin was \"in good hands with Gavin and the others.\""
+  sources:
+    - titre: "Correspondance Mike Hearn / Satoshi Nakamoto : Re: BitCoinJ"
+      auteur: "Mike Hearn, Satoshi Nakamoto"
+      date: "2010-12"
+      url: "https://plan99.net/~mike/satoshi-emails/thread3.html"
+      type: primaire
+    - titre: "Correspondance Mike Hearn / Satoshi Nakamoto : Re: Holding coins for an unlimited time"
+      auteur: "Mike Hearn, Satoshi Nakamoto"
+      date: "2011-04-23"
+      url: "https://plan99.net/~mike/satoshi-emails/thread5.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Écrit par Mike Hearn seul (pas Satoshi), premier e-mail du fil intitulé « More BitCoin questions », lundi 27 décembre 2010 à 20:21. Ce fil ne porte pas l'objet « Re: BitCoinJ » annoncé."
+  consulte: 2026-12-05
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "I wish you wouldn't keep talking about me as a mysterious shadowy figure"
+  affirmation: "Dernier e-mail connu de Satoshi à Gavin (26 avril 2011)."
+  statut: verifiee
+  sources:
+    - titre: "Eleven years ago today (archive Wayback Machine)"
+      auteur: "Gavin Andresen"
+      date: "2022-04-26"
+      url: "https://web.archive.org/web/20220426154120/https://gavinandresen.ninja/eleven-years-ago-today"
+      type: primaire
+    - titre: "Eleven years ago today (e-mail de Satoshi Nakamoto à Gavin Andresen, 2011-04-26)"
+      auteur: "Satoshi Nakamoto (cité par Gavin Andresen)"
+      date: "2011-04-26"
+      url: "https://satuser.gitbook.io/en-the-book-of-satoshi-by-phil-champagne-beta/70.-last-private-correspondence"
+      type: "secondaire"
+      extrait: "I wish you wouldn't keep talking about me as a mysterious shadowy figure"
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : le texte de la source diffère du cours. Auteur différent : la phrase est de Satoshi Nakamoto, dans son e-mail à Gavin du 26 avril 2011. Gavin ne fait que le citer dans son billet de 2022. L'archive web.archive.org n'a pas pu être consultée ; texte lu sur une copie secondaire. Le cours attribue déjà la phrase à Satoshi, dans son e-mail à Gavin du 26 avril 2011. Texte laissé. Source secondaire, à revoir. Le site gavinandresen.ninja ne répond plus ; lu sur la copie Wayback."
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "a mysterious, privacy-obsessed figure"
+  affirmation: "Forbes présente Satoshi comme une figure mystérieuse."
+  statut: verifiee
+  sources:
+    - titre: "Crypto Currency (Forbes)"
+      auteur: "Andy Greenberg, Forbes"
+      date: "2011-04-20"
+      url: "https://www.forbes.com/forbes/2011/0509/technology-psilocybin-bitcoins-gavin-andresen-crypto-currency.html"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Article publié le 20 avril 2011 (mis à jour le 13 mai 2011, numéro papier du 9 mai). La phrase continue : il a décrit la monnaie sur une liste de cryptographie fin 2008."
+  consulte: 2026-12-05
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "He had moved on to other things and would probably not be around in the future."
+  affirmation: "Derniers mots de Satoshi à Martti Malmi, selon Nathaniel Popper."
+  statut: contestee
+  avant: "> \"I've moved to other things and probably won't be around in the future.\" / > Digital Gold p. 81"
+  sources:
+    - titre: "Digital Gold"
+      auteur: "Nathaniel Popper"
+      date: "2015"
+      reference: "Nathaniel Popper, Digital Gold, Harper, 2015, p. 81 (non consulté)"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Livre non consultable en ligne (prêt restreint sur archive.org, Google Books bloqué). Phrase et page 81 non vérifiées ; elle semble paraphraser l'e-mail d'avril 2011 de Satoshi (« I've moved on to other things »). Texte laissé. Cet e-mail n'est pas dans la correspondance publiée par Martti Malmi ; seul le livre le rapporte. Paraphrase sans guillemets, avec la référence complète."
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "I hope that by talking directly to 'them'"
+  affirmation: "Gavin justifie sa visite à la CIA."
+  statut: contestee
+  sources:
+    - titre: "Eleven years ago today (archive Wayback Machine)"
+      auteur: "Gavin Andresen"
+      date: "2022-04-26"
+      url: "https://web.archive.org/web/20220426154120/https://gavinandresen.ninja/eleven-years-ago-today"
+      type: primaire
+    - titre: "Eleven years ago today"
+      auteur: "Gavin Andresen"
+      date: "2022-04-26"
+      url: "https://satuser.gitbook.io/en-the-book-of-satoshi-by-phil-champagne-beta/70.-last-private-correspondence"
+      type: "secondaire"
+      extrait: "I hope that by talking directly to"
+  note: "Atelier recherche 2026-12-05 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Réponse de Gavin à Satoshi (fin avril 2011) annonçant son exposé à la CIA, reproduite dans son billet de 2022. Archive Wayback inaccessible : lu sur une copie secondaire, phrase complète non relevée mot pour mot. Attribution Gavin/Satoshi à confirmer. Source secondaire, à revoir."
+  consulte: 2026-12-05
+
+- chapitre: "The Disappearance of Satoshi"
+  passage: "How do you find someone who has spent a lifetime covering his tracks?"
+  affirmation: "Hal Finney cite Man of Steel à propos de Satoshi."
+  statut: corrigee
+  avant: "For others, \\[an enigma,\\] a ghost, always somewhat apart. [...] What does the S stand for?\""
+  sources:
+    - titre: "Another *Potential* Identifying Piece of Evidence on Satoshi (forum Bitcoin, bitcointalk.org)"
+      auteur: "Hal Finney"
+      date: "2013-06-15"
+      url: "https://bitcointalk.org/index.php?topic=234330.msg2479328#msg2479328"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Phrase présente dans le message du compte « Hal » (15 juin 2013), mais c'est une citation : une réplique de Lois Lane (film Man of Steel, 2013). Hal Finney ne fait que la reprendre ; il n'en est pas l'auteur. Le cours dit déjà que Hal Finney partage une réplique du film Man of Steel. Texte laissé."
+  consulte: 2026-12-05
+
+- chapitre: "The Community Taking Over"
+  passage: "People worry an awful lot about rules and rule-making"
+  affirmation: "Jeff Garzik sur l'absence de plan de continuité."
+  statut: corrigee
+  avant: "Continuity of Government plan, here. [...] Trust in the community.\""
+  sources:
+    - titre: "Message de Jeff Garzik, fil 628 (forum Bitcoin, bitcointalk.org)"
+      auteur: "Jeff Garzik (jgarzik)"
+      date: "2010-07-30"
+      url: "https://bitcointalk.org/index.php?topic=628.msg6578#msg6578"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. msg6578, 2010-07-30 02:00 ; objet du message « Re: Implementation bug prior to 0.3.6 ». Les smileys « :) » de l'original (affichés en images) sont rétablis."
+
+- chapitre: "The Community Taking Over"
+  passage: "opening a thread titled \"Core Bitcoin Development Help Wanted\" to recruit contributors"
+  affirmation: "Gavin ouvre un fil pour recruter des développeurs (13 janvier 2011)."
+  statut: corrigee
+  avant: "by opening a thread to recruit contributors for core Bitcoin development."
+  sources:
+    - titre: "Core Bitcoin Development Help Wanted (forum Bitcoin, bitcointalk.org)"
+      auteur: "Gavin Andresen"
+      date: "2011-01-13"
+      url: "https://bitcointalk.org/index.php?topic=2772.0"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le texte décrit un fait, ce n'est pas une citation. Le fil « Core Bitcoin Development Help Wanted » a bien été ouvert par Gavin Andresen le 13/01/2011 à 21:40 ; il appelle à l'aide (« Don't ask permission, just jump in »). Fil ouvert par Gavin Andresen le 13 janvier 2011 à 21:40 dans Development & Technical Discussion, titre exact « Core Bitcoin Development Help Wanted » (retrouvé via l'index ninjastic.space du forum). Le titre est rétabli entre guillemets."
+
+- chapitre: "The Community Taking Over"
+  passage: "\"real name,\""
+  affirmation: "Mike Hearn propose que les contributeurs utilisent leur vrai nom."
+  statut: verifiee
+  sources:
+    - titre: "Real names (forum Bitcoin)"
+      auteur: "Mike Hearn"
+      date: "2011-05-19"
+      url: "https://bitcointalk.org/index.php?topic=8954.0"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message d'ouverture de Mike Hearn du 19/05/2011, modifié le 22/05/2011. La source dit « real name » sans guillemets."
+  consulte: 2026-12-05
+
+- chapitre: "The Community Taking Over"
+  passage: "a community-driven open source project"
+  affirmation: "Le site bitcoin.org de septembre 2011 décrit le logiciel."
+  statut: contestee
+  sources:
+    - titre: "bitcoin.org (archive Wayback Machine)"
+      auteur: "bitcoin.org"
+      date: "2011-10-15"
+      url: "https://web.archive.org/web/20111015033251/http://bitcoin.org/"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. L'outil n'a pas pu ouvrir la capture Wayback du 15/10/2011 et aucune autre copie n'a été trouvée. La recherche ne trouve pas la formule exacte sur bitcoin.org. Non vérifié. Texte laissé."
+  consulte: 2026-12-05
+
+- chapitre: "The Community Taking Over"
+  passage: "a less formal, more community-oriented wiki"
+  affirmation: "Mark Karpelès présente le wiki bitcoin.it."
+  statut: verifiee
+  sources:
+    - titre: "Journal IRC #bitcoin-dev du 2010-12-16"
+      auteur: "MT`AwAy (Mark Karpelès)"
+      date: "2010-12-16"
+      url: "https://buildingbitcoin.org/bitcoin-dev/log-2010-12-16.html#l-2848"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ligne 2848, juste après le lien de kiba vers en.bitcoin.it. Le texte vient d'un résumé de la page, pas d'une lecture mot à mot. Plus loin dans le log : « this new wiki is more community-oriented ». Sur IRC, MT`AwAy est Mark Karpelès (MagicalTux)."
+
+- chapitre: "The Community Taking Over"
+  passage: "someone trusted by Satoshi"
+  affirmation: "Martti Malmi : les domaines appartiennent à quelqu'un en qui Satoshi avait confiance."
+  statut: contestee
+  sources:
+    - titre: "I'm Martti Malmi, early bitcoin developer [...], AMA! (forum.bitcoin.com, archive Wayback Machine)"
+      auteur: "Martti Malmi"
+      date: "2015-11-18"
+      url: "https://web.archive.org/web/20210218214111/https://forum.bitcoin.com/ama-ask-me-anything/i-m-martti-malmi-early-bitcoin-developer-and-the-original-founder-of-the-bitcointalk-org-forums-ama-t2770.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. L'outil n'a pas pu ouvrir l'archive Wayback de l'AMA et la recherche web ne trouve pas la formule. Non vérifié. Texte laissé. Le forum.bitcoin.com renvoie aujourd'hui « 410 Gone » ; lu sur la copie Wayback."
+
+- chapitre: "The Community Taking Over"
+  passage: "avalanche of press interest in bitcoin"
+  affirmation: "Gavin constate l'afflux de la presse."
+  statut: corrigee
+  avant: "press interest in \\[B\\]itcoin,\""
+  sources:
+    - titre: "Public Relations (forum Bitcoin, bitcointalk.org)"
+      auteur: "Gavin Andresen"
+      date: "2011-05-19"
+      url: "https://bitcointalk.org/index.php?topic=8940.msg129623#msg129623"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message d'ouverture de Gavin Andresen, 19/05/2011 à 15:08. L'extrait ne donne que le début de la phrase. Minuscule de l'original rétablie."
+
+- chapitre: "The Community Taking Over"
+  passage: "the Napster of banking"
+  affirmation: "Rick Falkvinge voit dans ces systèmes le « Napster » de la banque."
+  statut: corrigee
+  avant: "[announced](...) \"putting all his savings into bitcoin\"!"
+  sources:
+    - titre: "With The Napster of Banking Round The Corner, Bring Out Your Popcorn"
+      auteur: "Rick Falkvinge"
+      date: "2011-05-11"
+      url: "https://falkvinge.net/2011/05/11/with-the-napster-of-banking-round-the-corner-bring-out-your-popcorn/"
+      type: primaire
+    - titre: "Why I'm Putting All My Savings Into Bitcoin"
+      auteur: "Rick Falkvinge"
+      date: "2011-05-29"
+      url: "https://falkvinge.net/2011/05/29/why-im-putting-all-my-savings-into-bitcoin/"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. L'expression est le titre de l'article du 11/05/2011, pas une phrase du corps. L'URL annoncée renvoie à un autre article (29/05/2011, « Why I'm Putting All My Savings Into Bitcoin »), qui renvoie au premier : « where I called this The Napster of Banking ». « the Napster of banking » vient du titre de son article du 11 mai ; « putting all his savings into bitcoin » était une paraphrase du titre du 29 mai, désormais cité exactement."
+
+- chapitre: "The Community Taking Over"
+  passage: "really lucky to be in at the beginning"
+  affirmation: "Hal Finney sur la chance d'être là au début."
+  statut: corrigee
+  avant: "\"really lucky to be at the beginning"
+  sources:
+    - titre: "Parity Party!!! (forum Bitcoin, bitcointalk.org)"
+      auteur: "Hal Finney"
+      date: "2011-01-11"
+      url: "https://bitcointalk.org/index.php?topic=2734.msg37307#msg37307"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message n° 5 de « Hal » (signé Hal Finney), 11/01/2011 à 21:17, fil « Parity Party!!! ». Le message est daté du 11 janvier 2011."
+
+- chapitre: "The Community Taking Over"
+  passage: "\"bubble\""
+  affirmation: "Un chroniqueur de Reuters parle de bulle le 27 mai 2011."
+  statut: contestee
+  sources:
+    - titre: "Virtual bitcoins are appealing but probably doomed (Reuters, archive Wayback Machine)"
+      auteur: "Reuters"
+      date: "2011-05-27"
+      url: "https://web.archive.org/web/20110530074512/http://blogs.reuters.com/columns/2011/05/27/virtual-bitcoins-are-appealing-but-probably-doomed/"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. L'outil n'a pu ouvrir ni l'archive Wayback ni blogs.reuters.com, et la recherche web ne trouve pas l'article. Le mot « bubble », le chroniqueur et la date du 27/05/2011 ne sont pas vérifiés. Texte laissé."
+  consulte: 2026-12-05

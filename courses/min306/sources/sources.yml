@@ -1,0 +1,358 @@
+# sources.yml — min306 · format: docs/course_sources.md
+
+# --- The History ---
+- chapitre: "The History"
+  passage: "This initial exposure to Bitcoin at approximately $20 per coin"
+  affirmation: "Skot first learned of Bitcoin via the Silk Road when the price was about $20 per coin."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Pas d'auteur ni de source. Aucune source primaire trouvée pour cette phrase."
+
+- chapitre: "The History"
+  passage: "the first two iterations of the \"day miner\" failing to function properly due to incorrect footprint calculations"
+  affirmation: "The first two Bitaxe prototypes failed due to incorrect footprint calculations."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. « day miner » et les deux premières versions ratées à cause d'un mauvais footprint : rien dans le README de skot/bitaxe, ni dans l'article de Bitcoin Magazine (2024-10-22)."
+  sources:
+    - titre: "Bitaxe project (hardware and firmware repositories)"
+      auteur: "Open Source Miners United / Skot (skot9000)"
+      url: "https://github.com/skot/bitaxe"
+      type: primaire
+
+- chapitre: "The History"
+  passage: "The breakthrough came with the third iteration in May 2022, when Skot successfully created a working two-chip design using BM1387 chips harvested from Antminer S9 units"
+  affirmation: "The third prototype in May 2022 was a working two-chip design using BM1387 chips from Antminer S9 units."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ni « mai 2022 », ni un design à deux puces BM1387 récupérées sur des S9 : rien dans le README de skot/bitaxe ni dans les articles consultés."
+  sources:
+    - titre: "Bitaxe project (hardware and firmware repositories)"
+      auteur: "Open Source Miners United / Skot (skot9000)"
+      url: "https://github.com/skot/bitaxe"
+      type: primaire
+
+- chapitre: "The History"
+  passage: "The ambitious goal of producing one million one-terahash miners would create an exahash of distributed mining power"
+  affirmation: "Skot's goal is one million 1 TH/s miners, totalling 1 EH/s."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. L'objectif d'un million de mineurs pour un exahash n'apparaît ni dans le README ni sur bitaxe.org. Seuls des calculs de blogs tiers existent."
+  sources:
+    - titre: "Bitaxe project (hardware and firmware repositories)"
+      auteur: "Open Source Miners United / Skot (skot9000)"
+      url: "https://github.com/skot/bitaxe"
+      type: primaire
+
+# --- What is the Bitaxe? ---
+- chapitre: "What is the Bitaxe?"
+  passage: "utilizing the BM1397 ASIC chip originally developed by Bitmain for their S17 mining series"
+  affirmation: "The Bitaxe Max uses the BM1397 ASIC from Bitmain's S17 series."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : le README confirme le BM1397 ; il ne cite pas la série S17. Le README confirme l'usage du BM1397 dans les premiers Bitaxe. Il ne cite pas la série S17."
+  sources:
+    - titre: "bitaxe (README)"
+      auteur: "Skot (skot9000)"
+      date: ""
+      url: "https://github.com/skot/bitaxe"
+      reference: "The BM1366 has a different footprint and pinout from the BM1397 and BM1387 in previous bitaxe."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "What is the Bitaxe?"
+  passage: "The Bitaxe Max delivers an estimated hash rate between 300 to 400 gigahashes per second"
+  affirmation: "The Bitaxe Max delivers an estimated 300-400 GH/s."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Le README ne donne aucun hashrate en GH/s pour le Bitaxe Max."
+  sources:
+    - titre: "Bitaxe project (hardware and firmware repositories)"
+      auteur: "Open Source Miners United / Skot (skot9000)"
+      url: "https://github.com/skot/bitaxe"
+      type: primaire
+
+- chapitre: "What is the Bitaxe?"
+  passage: "incorporating the more advanced BM1366 ASIC chip from Bitmain's S19 XP"
+  affirmation: "The Bitaxe Ultra uses the BM1366 ASIC from Bitmain's S19 series."
+  statut: corrigee
+  avant: "from Bitmain's S19 series"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Le README dit « the BM1366 ASIC from the S19XP ». La source dit « S19XP » (et S19k Pro), pas « S19 series ». Elle ne dit pas non plus « more advanced »."
+  sources:
+    - titre: "bitaxe (README)"
+      auteur: "Skot (skot9000)"
+      date: ""
+      url: "https://github.com/skot/bitaxe"
+      reference: "Ultra is the 3rd major revision of the bitaxe that now includes the BM1366 ASIC from the S19XP"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "What is the Bitaxe?"
+  passage: "developed by the Open Source Miners United (OSMU) community"
+  affirmation: "The Bitaxe firmware (ESP-Miner) is developed by the Open Source Miners United (OSMU) community."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : bitaxe.org cite OSMU mais n'écrit pas « developed by the OSMU community ». Le projet est attribué à Skot."
+  sources:
+    - titre: "Bitaxe"
+      auteur: "bitaxeorg"
+      date: ""
+      url: "https://bitaxe.org/"
+      reference: "Join the crew at the Open Source Miners United and stop dealing with proprietary closed source Bitcoin mining nonsense."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "What is the Bitaxe?"
+  passage: "The Bitaxe platform operates on a strict 5-volt power requirement"
+  affirmation: "Bitaxe boards require a 5 V power supply."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : le README confirme l'alimentation 5 V seulement. Le fait est confirmé (5 V uniquement), mais la formulation diffère."
+  sources:
+    - titre: "bitaxe (README)"
+      auteur: "Skot (skot9000)"
+      date: ""
+      url: "https://github.com/skot/bitaxe"
+      reference: "5V DC Only! Anything else will damage the Bitaxe."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "What is the Bitaxe?"
+  passage: "typically consuming between 5 to 25 watts depending on configuration"
+  affirmation: "Bitaxe boards typically consume between 5 and 25 W."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Le README dit 15 W, et recommande des alimentations de 25 W (5 V, 5 A). Aucune plage de 5 à 25 W."
+  sources:
+    - titre: "bitaxe (README)"
+      auteur: "Skot (skot9000)"
+      date: ""
+      url: "https://github.com/skot/bitaxe"
+      reference: "The Bitaxe needs 15W."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- What is AxeOS? ---
+- chapitre: "What is AxeOS?"
+  passage: "The default settings of 485 MHz frequency and 1200 mV core voltage"
+  affirmation: "AxeOS default settings are 485 MHz and 1200 mV core voltage."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : valeurs par défaut 485 MHz et 1200 mV confirmées dans le fichier de config d'ESP-Miner. Les valeurs par défaut 485 MHz et 1200 mV sont confirmées dans le fichier de config d'ESP-Miner. Ce sont des données, pas une phrase."
+  sources:
+    - titre: "ESP-Miner configs/config-204.csv"
+      auteur: "bitaxeorg"
+      date: ""
+      url: "https://raw.githubusercontent.com/bitaxeorg/ESP-Miner/master/configs/config-204.csv"
+      reference: "asicfrequency,data,u16,485\nasicvoltage,data,u16,1200"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Open-Source Contribution Overview ---
+- chapitre: "Open-Source Contribution Overview"
+  passage: "specifies the CERN-OHL-S-2.0 license"
+  affirmation: "The Bitaxe repository is licensed under GPL 3.0."
+  statut: corrigee
+  avant: "specifies the GPL 3.0 license"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Le dépôt matériel skot/bitaxe est sous CERN-OHL-S-2.0 ; GPL-3.0 est la licence du firmware ESP-Miner. Le firmware ESP-Miner est sous GPL-3.0. Le dépôt matériel skot/bitaxe est sous CERN-OHL-S-2.0, pas GPL."
+  sources:
+    - titre: "ESP-Miner"
+      auteur: "bitaxeorg"
+      date: ""
+      url: "https://github.com/bitaxeorg/ESP-Miner"
+      reference: "GPL-3.0 license"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Open-Source Contribution Overview"
+  passage: "the Supra 401 branch focuses on implementations using the S21 ASIC chip"
+  affirmation: "The Supra 401 branch of Bitaxe uses the Bitmain S21 ASIC chip."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : La source nomme la puce BM1368 de l'Antminer S21. Elle ne dit pas « S21 ASIC chip » et ne parle pas d'une branche « 401 »."
+  sources:
+    - titre: "bitaxeSupra (README)"
+      auteur: "bitaxeorg / Skot"
+      date: ""
+      url: "https://github.com/bitaxeorg/bitaxeSupra"
+      reference: "Supra is the 4th major revision of the bitaxe that now includes the BM1368 ASIC from the Antminer S21"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- What's Public-Pool? ---
+- chapitre: "What's Public-Pool?"
+  passage: "typically charge fees ranging from 1-3% of mining rewards"
+  affirmation: "Traditional pools typically charge fees of 1-3%."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Généralité sur les frais des pools, sans auteur ni source identifiée."
+
+- chapitre: "What's Public-Pool?"
+  passage: "(currently 3.125 BTC + fees)"
+  affirmation: "The current block subsidy is 3.125 BTC (since April 2024)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Wikipédia (redirigée vers « Bitcoin protocol ») parle de 3,125 BTC après le halving de 2024. La formulation « + fees » n'y est pas. Source secondaire."
+  sources:
+    - titre: "Bitcoin protocol"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bitcoin_network"
+      reference: "reduced the block reward to 3.125 bitcoins"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "What's Public-Pool?"
+  passage: "which was typically ranged between 1 to 2 PetaHash per second in 2024 and around 40 PH/s in November 2025"
+  affirmation: "Public Pool's total hashrate was typically 1-2 PH/s in 2024 and about 40 PH/s in November 2025."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. La page de Public Pool est rendue en JavaScript : aucun hashrate n'est lisible et rien ne confirme les chiffres cités."
+  sources:
+    - titre: "Public Pool"
+      auteur: "Public Pool"
+      url: "https://web.public-pool.io"
+      type: primaire
+
+# --- What tools to use? ---
+- chapitre: "What tools to use?"
+  passage: "budget stations in the $30-50 range"
+  affirmation: "Budget hot air rework stations cost $30-50."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source identifiée."
+
+# --- Fix solder issues ---
+- chapitre: "Fix solder issues"
+  passage: "converting 5 volts to 1.2 volts for the ASIC chip"
+  affirmation: "The buck converter U9 converts 5 V to 1.2 V for the ASIC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Le README parle d'un abaissement du 5 V sans citer 1,2 V. La tension du cœur est réglable de 0,04 à 2,4 V (1200 mV par défaut dans le firmware)."
+  sources:
+    - titre: "bitaxe (README)"
+      auteur: "Skot (skot9000)"
+      date: ""
+      url: "https://github.com/skot/bitaxe"
+      reference: "TI TPS40305 buck regulator steps down the 5V input to power the BM1366"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- How to debug your Bitaxe using AxeOS ---
+- chapitre: "How to debug your Bitaxe using AxeOS"
+  passage: "typically consume between 10 to 17 watts during standard operation"
+  affirmation: "Bitaxe Ultra and Supra typically consume 10-17 W in normal operation."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Le README donne 15 W, pas une plage de 10 à 17 W."
+  sources:
+    - titre: "bitaxe (README)"
+      auteur: "Skot (skot9000)"
+      date: ""
+      url: "https://github.com/skot/bitaxe"
+      reference: "The Bitaxe needs 15W."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "How to debug your Bitaxe using AxeOS"
+  passage: "combined with power consumption below 3 watts"
+  affirmation: "A 1.2 V ASIC reading combined with power below 3 W indicates a soldering problem."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucun contexte ni source identifiée."
+
+# --- How to debug using USB? ---
+- chapitre: "How to debug using USB?"
+  passage: "\"Welcome to the Bitaxe. Hack the planet\""
+  affirmation: "The Bitaxe boot log prints 'Welcome to the Bitaxe. Hack the planet'."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Le message de démarrage d'ESP-Miner est « Welcome to the bitaxe - FOSS || GTFO! » (master) et « Welcome to the bitaxe! » (v2.0.0). « Hack the planet » ne figure ni dans main.c, ni dans screen.c, ni dans display.c. Une version intermédiaire n'est pas exclue."
+  sources:
+    - titre: "ESP-Miner, main/main.c (app_main)"
+      auteur: "Open Source Miners United (bitaxeorg)"
+      date: ""
+      url: "https://github.com/bitaxeorg/ESP-Miner/blob/master/main/main.c"
+      reference: "ESP_LOGI(TAG, \"Welcome to the bitaxe - FOSS || GTFO!\");"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- How to create a factory file? ---
+- chapitre: "How to create a factory file?"
+  passage: "While version 5.1.3 was previously recommended"
+  affirmation: "ESP-IDF 5.1.3 was previously recommended for ESP-Miner builds, now 5.3."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Introuvable dans le README d'ESP-Miner et dans les fichiers du Web Flasher consultés (en.json, firmware_data.json, composants). Probable paraphrase d'un texte de cours."
+  sources:
+    - titre: "ESP-Miner firmware"
+      auteur: "Open Source Miners United"
+      url: "https://github.com/skot/ESP-Miner"
+      type: primaire
+
+# --- How to use the Bitaxe Web Flasher? ---
+- chapitre: "How to use the Bitaxe Web Flasher?"
+  passage: "Devices running version 204 or below can operate solely through USB power"
+  affirmation: "Bitaxe boards of version 204 or below can be flashed with USB power only; 205 and above need external power."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Introuvable dans le README de skot/bitaxe. Ce README précise « 5V DC Only! » et que l'USB-C sert à la programmation de l'ESP32. Le modèle Ultra 204 est alimenté par jack."
+  sources:
+    - titre: "Bitaxe project (hardware and firmware repositories)"
+      auteur: "Open Source Miners United / Skot (skot9000)"
+      url: "https://github.com/skot/bitaxe"
+      type: primaire
+
+- chapitre: "How to use the Bitaxe Web Flasher?"
+  passage: "The Bitaxe Superboard version 4.0.1 represents the most current firmware for Super model devices"
+  affirmation: "The Web Installer offers Bitaxe Superboard firmware version 4.0.1 (4.0.2 scheduled)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ni « Superboard » ni « 4.0.1 » ne figurent dans le README, les locales ou firmware_data.json du Web Flasher. Le seul modèle approchant est « Supra »."
+  sources:
+    - titre: "Bitaxe Web Flasher"
+      auteur: "Open Source Miners United"
+      url: "https://bitaxeorg.github.io/bitaxe-web-flasher/"
+      type: primaire
+
+# --- How to create and order the PCB? ---
+- chapitre: "How to create and order the PCB?"
+  passage: "JLCPCB and PCBWay being among the most popular choices"
+  affirmation: "JLCPCB and PCBWay are popular PCB manufacturers."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Le README cite JLCPCB et PCBWay (avec SeeedStudio) comme simples exemples. Il ne dit pas qu'ils font partie des choix les plus populaires."
+  sources:
+    - titre: "bitaxe — README (section Hardware)"
+      auteur: "Skot / Open Source Miners United"
+      date: ""
+      url: "https://github.com/skot/bitaxe"
+      reference: "Order PCBs from your favorite PCB shop, like JLCPCB, SeeedStudio, PCBWay"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Benchmark your Bitaxe ---
+- chapitre: "Benchmark your Bitaxe"
+  passage: "originally developed by WhiteyCookie and subsequently enhanced by mrv777"
+  affirmation: "The Bitaxe Hashrate Benchmark was originally developed by WhiteCookie and enhanced by mrv777, under GPLv3."
+  statut: corrigee
+  avant: "originally developed by WhiteCookie"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Le dépôt est un fork de WhiteyCookie/Bitaxe-Hashrate-Benchmark. Le dépôt est un fork de « WhiteyCookie », et non « WhiteCookie ». Le README ne contient pas la phrase de crédit citée. La seule attribution est la mention de fork sur la page GitHub."
+  sources:
+    - titre: "Bitaxe-Hashrate-Benchmark (page du dépôt GitHub)"
+      auteur: "mrv777"
+      date: ""
+      url: "https://github.com/mrv777/Bitaxe-Hashrate-Benchmark"
+      reference: "forked from WhiteyCookie/Bitaxe-Hashrate-Benchmark"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Benchmark your Bitaxe"
+  passage: "typically starting at 1.15 volts and 500 megahertz"
+  affirmation: "The benchmark tool starts at 1.15 V and 500 MHz and takes 30-40 minutes."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : 1,15 V et 500 MHz sont les valeurs par défaut des options en ligne de commande du benchmark. Les valeurs sont justes, mais il s'agit de valeurs par défaut des options en ligne de commande, en mV et en MHz. La phrase citée est une paraphrase."
+  sources:
+    - titre: "Bitaxe-Hashrate-Benchmark — README"
+      auteur: "mrv777"
+      date: ""
+      url: "https://github.com/mrv777/Bitaxe-Hashrate-Benchmark/blob/main/README.md"
+      reference: "-v, --voltage: Initial voltage in mV (default: 1150) / -f, --frequency: Initial frequency in MHz (default: 500)"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Overclock your Bitaxe ---
+- chapitre: "Overclock your Bitaxe"
+  passage: "the ASIC below 60"
+  affirmation: "Recommended operating temperatures: below 60 C for ASIC and voltage regulator; above 65 C (ASIC) or 70-80 C (regulator) requires extra cooling."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment sans source identifiable. Le README du benchmark de mrv777 donne une limite de 66 °C pour la puce et de 86 °C pour le régulateur de tension, pas 60."
+
+- chapitre: "Overclock your Bitaxe"
+  passage: "maintain conservative increment sizes of 10-15 MHz per adjustment step"
+  affirmation: "Overclocking increments of 10-15 MHz per step are recommended."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source trouvée. Le benchmark de mrv777 utilise des paliers de 25 MHz et de 20 mV, pas de 10 à 15 MHz."
+
+- chapitre: "Overclock your Bitaxe"
+  passage: "frequencies around 700 MHz with core voltages adjusted to 1.175V"
+  affirmation: "Advanced users reach about 700 MHz with 1.175 V."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source trouvée. Le README de mrv777 donne seulement comme exemple d'usage « -v 1175 -f 775 », soit 775 MHz et non 700."

@@ -36,21 +36,40 @@ The book was commissioned and funded by [Chaincode Labs](https://learning.chainc
 ## Course overview
 <chapterId>28b7256b-9cb0-463e-a82d-d732be86c98c</chapterId>
 
+### Welcome
+
 Welcome to this course BTC 303 about Bitcoin development philosophy.
 
 Bitcoin is more than just a cryptocurrency, it embodies a philosophical vision about decentralization, privacy, trustlessness, and resilience. This course is designed specifically for developers already familiar with Bitcoin’s technical foundations who now seek to deepen their understanding of the principles underpinning Bitcoin’s design and governance.
 
 Throughout this course, you'll gain clarity on the essential values and strategies that have guided Bitcoin’s evolution for over a decade. By exploring these themes in depth, you'll develop the critical perspective needed to evaluate and contribute to future developments with confidence.
 
-### Bitcoin’s Central Values
+### What you will learn
 
-What makes Bitcoin unique? This section reveals the foundational values at the heart of Bitcoin’s design. You'll explore **decentralization**, the cornerstone ensuring no single entity controls the network; **trustlessness**, the key to removing third-party reliance; **privacy**, essential for both individual freedom and system integrity; and **finite supply**, the coded guarantee of scarcity that shapes Bitcoin’s economic identity. Mastering these concepts will allow you to fully grasp Bitcoin's strengths and vulnerabilities.
+By the end of this course, you will be able to:
 
-### Bitcoin Governance
+- **Explain Bitcoin's central values**: decentralization (of miners and full nodes), neutrality, trustlessness, privacy, and finite supply, and why each one matters to the system.
+- **Reason about privacy and fungibility**: distinguish pseudonymity, blockchain and non-blockchain privacy, and weigh the measures that protect users.
+- **Understand how Bitcoin is upgraded**: the vocabulary of soft and hard forks, the historic upgrades, and the risks every change carries.
+- **Think like an adversary**: identify threats to the system, recognize how an attacker could sabotage the development process, and design with state-level adversaries in mind.
+- **Navigate open-source development**: software maintenance, permissionless and pseudonymous development, review, funding, and the culture of Bitcoin development.
+- **Evaluate scaling proposals and handle crises**: compare the scaling approaches in light of their history, and apply responsible disclosure when things go wrong.
 
-Navigating the complex governance landscape of Bitcoin requires more than technical expertise, it demands an understanding of Bitcoin’s unique approach to consensus and decision-making. In this section, you’ll dive into the mechanisms and philosophies behind critical processes like protocol upgrades, the necessity of adversarial thinking, the strength of open-source collaboration, the ongoing challenges of scaling, and the nuanced strategies required when things inevitably go wrong. Equipped with this knowledge, you'll be prepared not just to participate but to shape Bitcoin's future effectively and responsibly.
+### Curriculum
+
+The course is organized into two parts:
+
+**Part 1, Bitcoin central values.** What makes Bitcoin unique? This part reveals the foundational values at the heart of Bitcoin’s design. You'll explore **decentralization**, the cornerstone ensuring no single entity controls the network; **trustlessness**, the key to removing third-party reliance; **privacy**, essential for both individual freedom and system integrity; and **finite supply**, the coded guarantee of scarcity that shapes Bitcoin’s economic identity. Mastering these concepts will allow you to fully grasp Bitcoin's strengths and vulnerabilities.
+
+**Part 2, Bitcoin governance.** Navigating the complex governance landscape of Bitcoin requires more than technical expertise: it demands an understanding of Bitcoin’s unique approach to consensus and decision-making. In this part, you’ll dive into the mechanisms and philosophies behind critical processes like protocol upgrades, the necessity of adversarial thinking, the strength of open-source collaboration, the ongoing challenges of scaling, and the nuanced strategies required when things inevitably go wrong. Equipped with this knowledge, you'll be prepared not just to participate but to shape Bitcoin's future effectively and responsibly.
 
 Ready to take the next step in your Bitcoin journey? Let's begin!
+
+### About the course author
+
+**[Kalle Rosenbaum](https://planb.academy/professors/kalle-rosenbaum)** is the author of *Grokking Bitcoin* (Manning Publications) and a seasoned software developer. He has been working professionally on Bitcoin-related development since 2015. This course is adapted from his book *Bitcoin Development Philosophy*, co-authored with Linnéa Rosenbaum.
+
+**[Linnéa Rosenbaum](https://planb.academy/professors/linnea-rosenbaum)** holds a Ph.D. in Electronic Systems. She is the Swedish translator of *The Little Bitcoin Book* and co-translator of *The Bitcoin Standard*, and sits on the board of the Swedish Bitcoin Association. Her background is in firmware development, with a recent shift towards software development.
 
 
 
@@ -75,7 +94,7 @@ There are two major aspects of decentralization in Bitcoin: miner decentralizati
 
 Miner decentralization refers to the fact that [transaction](https://planb.academy/resources/glossary/transaction-tx) processing isn't performed nor coordinated by any central entity. Full node decentralization refers to the fact that validation of the [blocks](https://planb.academy/resources/glossary/block), i.e. the data that miners output, gets done at the edge of the network, ultimately by its users, and not by a few trusted authorities.
 
-![](assets/en/001.webp)
+![Illustration of glowing black boxes linked by cables in a dense web, an image of Bitcoin’s decentralized network of nodes](assets/en/001.webp)
 
 ### Miner decentralization
 
@@ -188,7 +207,7 @@ The way Bitcoin works through decentralization resembles the extraordinary colle
 
 She points out that many systems, either natural or artificial, can and do work without leaders, and they are powerful and resilient. Each individual only interacts with their immediate surroundings, but together they form something tremendous.
 
-![](assets/en/002.webp)
+![A large school of blue fish with yellow fins swimming together, none of them in the lead](assets/en/002.webp "Schools of fish have no leaders")
 
 No matter what you think about Bitcoin, its decentralized nature makes it difficult to control. Bitcoin exists, and there's nothing you can do about it. It's something to be studied, not debated.
 
@@ -204,7 +223,7 @@ Decentralized systems can be hard to wrap your head around, but there are some m
 <chapterId>0506ba61-16a3-543c-95fa-3f3e2dd64121</chapterId>
 
 
-![](assets/en/003.webp)
+![Illustration of a handshake between two men in suits, two lizards coiled around their clasped hands, opening the chapter on trustlessness](assets/en/003.webp)
 
 This chapter dissects the concept of trustlessness, what it means from a computer science perspective, and why Bitcoin has to be trustless to retain its value proposition. 
 We then talk about what it means to use Bitcoin in a trustless way, and what kind of guarantees a full node can and cannot give you. 
@@ -236,12 +255,12 @@ David Harding has authored [an article on the bitcoin.org website](https://bitco
 > 
 > Unfortunately, many users outsource their enforcement power. This leaves Bitcoin’s decentralization in a weakened state where a handful of miners can collude with a handful of banks and free services to change Bitcoin’s rules for all those non-verifying users who outsourced their power.
 > 
-> Unlike other wallets, Bitcoin Core does enforce the rules—so if the miners and banks change the rules for their non-verifying users, those users will be unable to pay full validation Bitcoin Core users like you.
+> Unlike other wallets, Bitcoin Core does enforce the rules, so if the miners and banks change the rules for their non-verifying users, those users will be unable to pay full validation Bitcoin Core users like you.
 
 
 He says that running a full node will help you verify every aspect of the blockchain without trusting anyone else, so as to ensure that the coins you receive from others are genuine. This is great, but there's one important thing that a full node can't help you with: it can't prevent double- spending through chain rewrites:
 
-> Note that although all programs—including Bitcoin Core—are vulnerable to chain rewrites, Bitcoin provides a defense mechanism: the more confirmations your transactions have, the safer you are. There is no known decentralized defense better than that.
+> Note that although all programs (including Bitcoin Core) are vulnerable to chain rewrites, Bitcoin provides a defense mechanism: the more confirmations your transactions have, the safer you are. There is no known decentralized defense better than that.
 
 No matter how advanced your software is, you still have to trust that the blocks containing your coins won't be rewritten. However, as pointed out by Harding, you can await a number of confirmations, after which you consider the probability of a chain rewrite small enough to be acceptable.
 
@@ -311,7 +330,7 @@ Without trustlessness, we can't have decentralizaion, because trust inevitebly i
 <chapterId>1b960afe-0008-589b-b2f4-007d60d264c6</chapterId>
 
 
-![](assets/en/004.webp)
+![Illustration of a face half dissolved into a wall of data blocks and symbols, opening the chapter on privacy](assets/en/004.webp)
 
 This chapter deals with how to keep your private financial information to yourself. It explains what privacy stands for in the context of Bitcoin, why it's important, and what it means to say that Bitcoin is pseudonymous. It also looks into how private data can leak, both on-chain and off-chain. 
 
@@ -368,7 +387,7 @@ Satoshi Nakamoto ponders over on-chain privacy in section 7 of his [Bitcoin whit
 
 The paper summarizes the main problems of blockchain privacy, namely address reuse and address clustering. The first is self-explaining, the latter refers to the ability to decide, with some level of certainty, that a set of different addresses belongs to the same user.
 
-![](assets/en/005.webp)
+![Diagram of two privacy leaks: reusing address A shows its owner holds at least 3 BTC; spending B and C together shows they share a wallet](assets/en/005.webp "Typical privacy leaks on the blockchain: address reuse and address clustering")
 
 Chris Belcher [wrote in great detail](https://en.bitcoin.it/Privacy#Blockchain_attacks_on_privacy) about the different kinds of privacy leaks that can happen on the Bitcoin blockchain. We recommend you read at least the first few subsections under "Blockchain attacks on privacy."
 
@@ -376,7 +395,7 @@ The takeaway is that privacy in Bitcoin isn't perfect. It requires a significant
 
 Another important aspect of privacy is that the measures you take to protect your own privacy affect other users as well. If you are sloppy with your own privacy, other people might experience reduced privacy, too. Gregory Maxwell explains this very plainly on the same Bitcoin Talk discussion [that we linked above](https://bitcointalk.org/index.php?topic=334316.msg3589252#msg3589252), and concludes with an example:
 
-> This actually works in practice, too... A nice whitehat hacker on IRC was playing around with brainwallet cracking and hit a phrase with ~250 BTC in it.  We were able to identify the owner from just the address alone, because they'd been paid by a Bitcoin service that reused addresses and he was able to talk them into giving up the users contact information. He actually got the user on the phone, they were shocked and confused— but grateful to not be out their coin.  A happy ending there. (This isn't the only example of it, by far ... but its one of the more fun ones).
+> This actually works in practice, too... A nice whitehat hacker on IRC was playing around with brainwallet cracking and hit a phrase with ~250 BTC in it.  We were able to identify the owner from just the address alone, because they'd been paid by a Bitcoin service that reused addresses and he was able to talk them into giving up the users contact information. He actually got the user on the phone, they were shocked and confused, but grateful to not be out their coin.  A happy ending there. (This isn't the only example of it, by far ... but its one of the more fun ones).
 
 In this case, it all went well thanks to the philanthropically-minded hacker, but don't count on that next time.
 
@@ -448,7 +467,7 @@ To mitigate the risks of having your personal data revealed is to not give it ou
 
 The article suggests you avoid using exchanges that require KYC/AML and instead trade in private, or use decentralized exchanges like [bisq](https://bisq.network/).
 
-https://planb.academy/en/tutorials/exchange/peer-to-peer/bisq-fe244bfa-dcc4-4522-8ec7-92223373ed04
+https://planb.academy/tutorials/exchange/peer-to-peer/bisq-v2-c1c6a702-6c16-4101-8b90-62c424017b80
 
 For more in-depth reading about countermeasures, refer to the previously mentioned [wiki article on privacy](https://en.bitcoin.it/wiki/Privacy#Methods_for_improving_privacy_.28non-blockchain.29), starting at "Methods for improving privacy (non-blockchain)".
 
@@ -463,7 +482,7 @@ To get decent privacy in Bitcoin, you have to take active measures, some of whic
 <chapterId>af125ba2-ef98-5905-8895-41a538fe5ea5</chapterId>
 
 
-![](assets/en/006.webp)
+![Hourglass with a bitcoin in its falling sand, before a clock face in a starlit desert, opening the chapter on finite supply](assets/en/006.webp)
 
 This chapter looks into the bitcoin supply limit of 21 million BTC, or how much is it actually? We talk about how this limit is enforced and what one can do to verify that it's being respected. Moreover, we take a peek into the crystal ball and discuss the dynamics that will come into play when the [block reward](https://planb.academy/resources/glossary/block-reward) shifts from subsidy-based to fee-based.
 
@@ -473,7 +492,7 @@ Let's start by looking at what the current consensus rules say about the supply 
 
 > If you sum all these numbers together, you get 20999999.9769 BTC.
 
-But due to a number of reasons -- such as early problems with [coinbase transactions](https://planb.academy/resources/glossary/coinbase-transaction), miners who unintentionally claim less than allowed, and loss of private keys -- that upper limit will never be reached. Wuille concludes:
+But due to a number of reasons: such as early problems with [coinbase transactions](https://planb.academy/resources/glossary/coinbase-transaction), miners who unintentionally claim less than allowed, and loss of private keys, that upper limit will never be reached. Wuille concludes:
 
 > This leaves us with 20999817.31308491 BTC (taking everything up to block 528333 into account)
 
@@ -513,7 +532,7 @@ When transaction fees are the main motivation for mining, the incentives shift. 
 
 > Fee sniping is a problem that may occur as Bitcoin’s subsidy continues to diminish and transaction fees begin to dominate Bitcoin’s block rewards. If transaction fees are all that matter, then a miner with `x` percent of the hash rate has a `x` percent chance of mining the next block, so the expected value to them of honestly mining is `x` percent of the [best feerate set of transactions](https://bitcoinops.org/en/newsletters/2021/06/02/#candidate-set-based-csb-block-template-construction) in their mempool.
 > 
-> Alternatively, a miner could dishonestly attempt to re-mine the previous block plus a wholly new block to extend the chain. This behavior is referred to as fee sniping, and the dishonest miner’s chance of succeeding at it if every other miner is honest is `(x/(1-x))^2`. Even though fee sniping has an overall lower probability of success than honest mining, attempting dishonest mining could be the more profitable choice if transactions in the previous block paid significantly higher feerates than the transactions currently in the mempool—a small chance at a large amount can be worth more than a large chance at a small amount.
+> Alternatively, a miner could dishonestly attempt to re-mine the previous block plus a wholly new block to extend the chain. This behavior is referred to as fee sniping, and the dishonest miner’s chance of succeeding at it if every other miner is honest is `(x/(1-x))^2`. Even though fee sniping has an overall lower probability of success than honest mining, attempting dishonest mining could be the more profitable choice if transactions in the previous block paid significantly higher feerates than the transactions currently in the mempool: a small chance at a large amount can be worth more than a large chance at a small amount.
 
 Throwing a wet blanket over our hopes for the future is the fact that if miners start conducting fee sniping, this will incentivize others to do the same, leaving even fewer honest miners. This could severely impair the overall security of Bitcoin. Harding goes on to list a few countermeasures that can be taken, such as relying on transaction time locks to restrict where in the blockchain the transaction may appear.
 
@@ -542,7 +561,7 @@ Whether the bitcoin supply will grow past 21 million we cannot say today, and th
 <chapterId>3ffa84d1-adfa-5fbc-9b13-384ea783fcdd</chapterId>
 
 
-![](assets/en/007.webp)
+![Tiny workers in orange overalls repair a giant circuit board around a chip, opening the chapter on upgrading](assets/en/007.webp)
 
 Upgrading Bitcoin in a safe way can be extremely difficult. Some changes take several years to roll out. In this chapter, we learn about the common vocabulary around upgrading Bitcoin, and explore some examples of historic upgrades to its protocol as well as the insights that we gained from them. Finally, we talk about chain splits and the risks and costs related to them.
 
@@ -578,7 +597,7 @@ Bitcoin is not the same today as it was when the genesis block was created. Seve
 
 He points out that, be it intentionally or not, this hard fork created opportunities for future soft forks, namely the Script operators ([opcodes](https://planb.academy/resources/glossary/opcodes)) OP_NOP1-OP_NOP10. We'll look more into this code change in cve-2010-5141. These opcodes have been used for two soft forks so far:
 - [BIP65](https://github.com/bitcoin/bips/blob/master/bip-0065.mediawiki) (OP_CHECKLOCKTIMEVERIFY)
-- [BIP113](https://github.com/bitcoin/bips/blob/master/bip-0112.mediawiki) (OP_SEQUENCEVERIFY).
+- [BIP112](https://github.com/bitcoin/bips/blob/master/bip-0112.mediawiki) (OP_CHECKSEQUENCEVERIFY).
 
 Lombrozo also provides an overview of the way upgrade mechanisms have evolved throughout the years, up until 2017. Since then, only one other major upgrade, [Taproot](https://planb.academy/resources/glossary/taproot), has been deployed. The long and somewhat chaotic process that led to its activation has helped us gain further insights on upgrading mechanisms in Bitcoin.
 
@@ -606,7 +625,7 @@ The UASF proposal is, in a nutshell, a "flag day" on which nodes start enforcing
 
 This idea caught a lot of interest, but didn't seem to reach near unanimous support, which caused concern for a potential chain split. The article by Aaron van Wirdum explains how this finally got resolved thanks to [BIP91](https://github.com/bitcoin/bips/blob/master/bip-0091.mediawiki), authored by James Hilliard:
 
-> Hilliard proposed a slightly complex but clever solution that would make everything compatible: Segregated Witness activation as proposed by the Bitcoin Core development team, the BIP148 UASF and the New York Agreement activation mechanism. His BIP91 could keep Bitcoin whole — at least throughout SegWit activation.
+> Hilliard proposed a slightly complex but clever solution that would make everything compatible: Segregated Witness activation as proposed by the Bitcoin Core development team, the BIP148 UASF and the New York Agreement activation mechanism. His BIP91 could keep Bitcoin whole: at least throughout SegWit activation.
 
 There were some more complicating factors involved (e.g. the so-called "New York Agreement"), that this BIP had to take into consideration. We encourage you to read Van Wirdum's full article to learn about the many interesting details in this story.
 
@@ -714,7 +733,7 @@ To keep Bitcoin in harmony, soft forks have proven to be the way forward, but th
 ## Adversarial thinking
 <chapterId>d4982f3d-4694-51cc-99be-28f54b03a2a2</chapterId>
 
-![](assets/en/008.webp)
+![Stone statue of a muscular figure straining before a giant bitcoin among rocks, opening the chapter on adversarial thinking](assets/en/008.webp)
 
 This chapter addresses *adversarial thinking*, a mindset that focuses on what could go wrong and how adversaries might act. We start out by discussing Bitcoin's security assumptions and security model, after which we explain how ordinary users can improve their self-sovereignty and Bitcoin's full [node](https://planb.academy/resources/glossary/node) decentralization by thinking adversarially. Then, we look into some actual threats to Bitcoin as well as into the adversary's mind. Lastly, we talk about the *axiom of resistance* which can help you understand why people are working on Bitcoin in the first place.
 
@@ -766,7 +785,7 @@ The above are examples of real threats that need to be taken care of.
 
 ### Simple Sabotage Field
 
-![](assets/en/009.webp)
+![Page stamped “Declassified” from the Simple Sabotage Field Manual: insist on channels, make long speeches, refer everything to committees…](assets/en/009.webp "Excerpt from the Simple Sabotage Field Manual")
 
 To better understand the adversary's mind, it might be helpful to get a glimpse into how they operate. A US government body named Office of Strategic Services, which operated during World War II and had among its purposes to conduct espionage, perform sabotage and spread propaganda, produced a [manual](https://www.gutenberg.org/ebooks/26184) for their personnel on how to properly sabotage the enemy. Its title was "Simple Sabotage Field Manual" and contained concrete tips on infiltrating the enemy to make their lives hard. The tips range from burning down warehouses to causing wear to drills in order to decrease the enemy's
 efficiency.
@@ -799,7 +818,7 @@ To keep Bitcoin safe you need to know its enemies and their incentives. Most of 
 <chapterId>427a160c-f893-5b2c-afba-7b24e71ba899</chapterId>
 
 
-![](assets/en/010.webp)
+![Blueprint-style illustration of people studying a huge pipe diagram labelled Bitcoin, opening the chapter on open source](assets/en/010.webp)
 
 Bitcoin is built using open source software. In this chapter we analyze what this means, how maintenance of the software works, and how open source software in Bitcoin allows for permissionless development. We dip our toes into *selection [cryptography](https://planb.academy/resources/glossary/cryptography)*, which deals with the selection and use of libraries in cryptographic systems. The chapter includes a section about Bitcoin's review process, followed by another one on the ways Bitcoin developers get funded. The last section talks about how Bitcoin's open source culture can look really weird from the outside, and why this perceived weirdness is really a sign of good health.
 
@@ -835,7 +854,7 @@ Bitcoin Core's source code is maintained in a [Git](https://planb.academy/resour
 
 Bitcoin and security expert Jameson Lopp explains this very well in a [blog post](https://blog.lopp.net/who-controls-bitcoin-core-/) titled "Who Controls Bitcoin Core?":
 
-> Bitcoin Core is a focal point for development of the Bitcoin protocol rather than a point of command and control. If it ceased to exist for any reason, a new focal point would emerge — the technical communications platform upon which it’s based (currently the GitHub repository) is a matter of convenience rather than one of definition / project integrity. In fact, we have already seen Bitcoin’s focal point for development change platforms and even names!
+> Bitcoin Core is a focal point for development of the Bitcoin protocol rather than a point of command and control. If it ceased to exist for any reason, a new focal point would emerge: the technical communications platform upon which it’s based (currently the GitHub repository) is a matter of convenience rather than one of definition / project integrity. In fact, we have already seen Bitcoin’s focal point for development change platforms and even names!
 
 He goes on to explain how Bitcoin Core's software is maintained and secured against malicious code changes. The general takeaway from this full article is summarized at its very end:
 
@@ -1004,7 +1023,7 @@ The development process around Bitcoin is radically open, which can make Bitcoin
 <chapterId>bb3f3924-202c-5cdd-b2e9-e0c1cab0e48e</chapterId>
 
 
-![](assets/en/011.webp)
+![Crowd of tiny people seen from above, gathered into a giant ₿ made of coins, opening the chapter on scaling](assets/en/011.webp)
 
 
 In this chapter, we explore how Bitcoin does and does not scale. We start by looking at how people have reasoned about scaling in the past. Then, the bulk of this chapter explains various approaches to scaling Bitcoin, specifically vertical, horizontal, inward, and layered scaling. Each description is followed by considerations over whether the approach interferes with Bitcoin's value proposition.
@@ -1105,7 +1124,7 @@ An approach that gets far too little appreciation is what we can call *inward sc
 
 The improvements that have been achieved through inward scaling are impressive, to say the least. To give you a general idea of the improvements over the years, Jameson Lopp [has run benchmark tests](https://blog.lopp.net/bitcoin-core-performance-evolution/) on blockchain synchronization, comparing many different versions of Bitcoin Core going back to version 0.8.
 
-![](assets/en/012.webp)
+![Bitcoin Core sync performance chart, versions 0.8 to 0.22: syncing to block 720,000 drops from about 3,400 minutes to under 400](assets/en/012.webp "Initial block download performance of Bitcoin Core versions 0.8 to 0.22 / Source: Jameson Lopp")
 
 In the graph above, you can see the initial block download performance of various versions of Bitcoin Core. On the Y-axis is the block height synced and on the X-axis is the time it took to sync to that height
 
@@ -1115,7 +1134,7 @@ The improvements could be categorized as either saving space (RAM, disk, bandwid
 
 A good example of computational improvement can be found in the [libsecp256k1](https://github.com/bitcoin-core/secp256k1) library, which, among other things, implements the cryptographic primitives needed to make and verify [digital signatures](https://planb.academy/resources/glossary/digital-signature). Pieter Wuille is one of the contributors to this library, and he wrote a [Twitter thread](https://twitter.com/pwuille/status/1450471673321381896) showcasing the performance improvements achieved through various pull requests.
 
-![](assets/en/013.webp)
+![Chart of libsecp256k1 ECDSA verification cost, 2015 to 2022: on both ARM64 and x86-64 it falls by almost half, mostly in 2020 and 2021](assets/en/013.webp "Performance of ECDSA signature verification in libsecp256k1 over time, on ARM64 and x86-64 / Source: Pieter Wuille")
 
 In the graph above, you can see the performance of signature verification over time, with significant pull requests marked on the timeline.
 
@@ -1124,7 +1143,7 @@ The graph shows the trend for two different 64-bit CPU types, namely ARM and x86
 There are also several good examples of space-saving improvements that contributed to performance enhancement. In a
 [Medium blog post](https://murchandamus.medium.com/2-of-3-multisig-inputs-using-pay-to-taproot-d5faf2312ba3) about Taproot's contribution to saving space, user Murch compares how much block space a 2-of-3 threshold signature would require, using Taproot in various ways as well as not using it at all. 
 
-![](assets/en/014.webp)
+![Size table: a Taproot key-path input (57.5 vB) is smaller than native SegWit single-sig (68.5) or 2-of-3 (104.5); a Taproot output is 43 B](assets/en/014.webp "Input and output sizes for single-sig and 2-of-3 spending, native SegWit compared with Taproot (P2TR) / Source: Murch")
 
 A 2-of-3 [multisig](https://planb.academy/resources/glossary/multisig) using native Segwit would require a total of 104.5+43 vB = 147.5 vB, whereas the most space-conservative use of Taproot would require only 57.5+43 vB = 100.5 vB in the standard use case. At worst and in rare cases, like when a standard signer is not available for some reason, Taproot would use 107.5+43 vB = 150.5 vB. You don't have to understand all the details, but this should give you an idea of how developers think about saving space - every little byte counts.
 
@@ -1132,15 +1151,11 @@ Apart from inward scaling in Bitcoin software, there are some ways in which user
 
 The idea with transaction batching is to combine multiple payments into one single transaction, instead of making one transaction per payment. This can save you a lot of fees, and at the same time reduce the block space load.
 
-![](assets/en/015.webp)
-
-Transaction batching combines multiple payments into a single transaction to save on fees.
+![Paying A, B and C separately takes six inputs and three changes; one batched transaction needs two inputs and one change: less data, cheaper](assets/en/015.webp "Transaction batching combines multiple payments into a single transaction to save on fees")
 
 Output consolidation refers to taking advantage of periods of low demand for block space to combine multiple outputs into a single output. This can reduce your fee cost later, when you'll need to make a payment while the demand for block space is high.
 
-![](assets/en/016.webp)
-
-Output consolidation: Melt your coins into one big coin when fees are low to save fees later.
+![Sketch: four coins are consolidated into one 13 BTC coin while fees are low, so a later payment at high fees spends a single input](assets/en/016.webp "Output consolidation: transform your coins into one big coin when fees are low to save fees later")
 
 It may not be obvious how output consolidation contributes to inward scaling. After all, the total amount of blockchain data is even slightly increased with this method. Nonetheless, the UTXO set, i.e. the database that keeps track of who owns which coins, shrinks because you spend more UTXOs than you create. This alleviates the burden for full nodes to maintain their UTXO sets.
 
@@ -1153,7 +1168,7 @@ The most impactful approach to scaling is probably layering. The general idea be
 
 A layered protocol begins with two or more people agreeing on a start transaction that's put on the blockchain, as illustrated in the below figure.
 
-![](assets/en/017.webp)
+![Sketch of a layer 2 protocol: it starts and stops with transactions on the Bitcoin blockchain, everything in between happens off-chain](assets/en/017.webp "A typical layer 2 protocol on top of the Bitcoin layer 1")
 
 How this start transaction is created varies between protocols, but a common theme is that the participants create an unsigned start transaction and a number of pre-signed punishment transactions, that spend the output of the start transaction in various ways. Subsequently, the start transaction is fully signed and published to the blockchain, and the punishment transactions can be fully signed and published to punish a misbehaving party. This incentivizes the participants to keep their promises so that the protocol can work in a trustless way.
 
@@ -1189,7 +1204,8 @@ We know today that Bitcoin doesn't scale well vertically ("buy bigger hardware")
 <chapterId>fe39c13c-310f-51fd-84ff-6b92dd01c9e7</chapterId>
 
 
-![](assets/en/018.webp)
+![Gravestone bearing a bitcoin in an autumn cemetery, opening the chapter on bugs and vulnerabilities](assets/en/018.webp)
+
  Bitcoin is built by people. People write the software, and people then run this software. When a security vulnerability or a severe bug is discovered - is there really a distinction between the two? - it's always discovered by people, flesh and blood. This chapter contemplates what people do, should, and shouldn't do when shit hits the fan. The first section explains the term *responsible disclosure*, which refers to how someone who discovers a vulnerability can act responsibly to help minimize the damage from it. The rest of the chapter takes you on a tour through some of the most severe vulnerabilities discovered over the years, and how they were handled by developers, miners, and users. Things were not as rigorous in Bitcoin's early childhood as they are today.
 
 ### Responsible disclosure
@@ -1442,7 +1458,7 @@ The full disclosure of this issue was published on July 28 2015 by Pieter Wuille
 
 The email further lays out the details about how the issue got discovered and more exactly what caused it. At the end, he submits a timeline of the events, and we will replay some of the most important ones here. Some of them have, as illustrated by figure above, already been described.
 
-![](assets/en/019.webp)
+![BIP66 timeline, July 2014 to July 2015: the vulnerability discovery, BIP66 activation and Wuille’s disclosure in black, the rest greyed](assets/en/019.webp "Timeline of the events surrounding BIP66. Items in black have been explained above")
 
 Here above, you can check the timeline of the events surrounding BIP66. Items in black have been explained above.
 
@@ -1470,7 +1486,7 @@ These events might give you the impression that Gregory Maxwell knew about the v
 
 Then, as proposed by Maxwell, BIP66 was created as a subset of BIP62 that specified only strict DER encoding. This BIP was apparently broadly accepted and deployed in July, albeit two blockchain splits ironically occurred due to *validationless mining*. These splits are discussed in the next section.
 
-![](assets/en/020.webp)
+![BIP66 timeline, July 2014 to July 2015, with every event in black except the chain splits of 4 July 2015, still greyed](assets/en/020.webp)
 
 A key takeaway from this is that BIPs should be more or less *atomic*, meaning that they should be complete enough to provide something useful or solve a specific problem, but small enough to allow for broad support among users. The more stuff you put into a BIP, the smaller the chance of acceptance.
 
@@ -1485,7 +1501,8 @@ The alert page instructed people to wait for 30 additional confirmations than th
 
 The split mentioned above occurred on 2015-07-04 at 02:10 UTC after block height [363730](https://mempool.space/block/000000000000000006a320d752b46b532ec0f3f815c5dae467aff5715a6e579e). This issue got resolved at 03:50 the same day, after 6 invalid blocks had been mined. Unfortunately, the same issue happened again the next day, i.e. on 2015-07-05 at 21:50, but this time the invalid branch only lasted 3 blocks.
 
-![](assets/en/021.webp)
+![Complete BIP66 timeline, July 2014 to July 2015, every event in black, from the change to BIP62 to the chain splits and Wuille’s disclosure](assets/en/021.webp)
+
  The events that led up to BIP66, its deployment, and the aftermath are a very good case study for how careful Bitcoin developers have to be. A few key takeaways from BIP66:
 
 - The balance between openness and not publishing a vulnerability is a delicate one.
@@ -1503,6 +1520,8 @@ We've looked at some of the more severe issues that's surfaced through the years
 
 ## Discussion Questions
 <chapterId>91462ca7-f09c-55da-a5b9-3e211de31da5</chapterId>
+
+### How to use these questions
 
 These discussion questions are not just a recap of the content in "Bitcoin development philosophy", they are meant to encourage you to research further so make sure to go out and explore.
 

@@ -17,7 +17,7 @@ How does Bitcoin or stablecoins fit into all this?
 
 If you answered yes to any of these questions, you're in the right place.
 
-Welcome to "Opting In To Change," where we delve beneath the surface of our monetary systems while looking at some available tools for creating positive change. As our world grapples with encroaching threats to freedoms and escalating human rights violations, this course attempts to offer a guiding light—an alternative system that restores control back into the hands of the individual.
+Welcome to "Opting In To Change," where we delve beneath the surface of our monetary systems while looking at some available tools for creating positive change. As our world grapples with encroaching threats to freedoms and escalating human rights violations, this course attempts to offer a guiding light: an alternative system that restores control back into the hands of the individual.
 
 If what you've just read has piqued your interest, we hope you'll join us on this educational journey.
 
@@ -42,11 +42,14 @@ This course has been sponsored by TETHER
 ## Course overview
 
 <chapterId>2eaf5947-8180-540e-9418-c40bf04e07ce</chapterId>
+
+### Welcome
+
 Welcome to the ECO104 course!
 
 **We live in a world where:**
 
-● A mere [20%](https://freedomhouse.org/sites/default/files/2022-02/FIW_2022_PDF_Booklet_Digital_Final_Web.pdf) of people reside in societies deemed "democratically free." Yet, even within this privileged fraction, human rights violations are increasingly commonplace— from frozen bank accounts to censorship. The remaining 80% find themselves grappling with the encroachment of authoritarian rule. Just two decades ago, nearly half of the world's population enjoyed the most basic freedoms.
+● A mere [20%](https://freedomhouse.org/sites/default/files/2022-02/FIW_2022_PDF_Booklet_Digital_Final_Web.pdf) of people reside in societies deemed "democratically free." Yet, even within this privileged fraction, human rights violations are increasingly commonplace: from frozen bank accounts to censorship. The remaining 80% find themselves grappling with the encroachment of authoritarian rule. Just two decades ago, nearly half of the world's population enjoyed the most basic freedoms.
 
 ● [1.4](https://www.worldbank.org/en/news/feature/2022/07/21/covid-19-boosted-the-adoption-of-digital-financial-services#:~:text=Globally%2C%20some%201.4%20billion%20adults,go%2C%20much%20more%20is%20needed.) billion adults worldwide remain unbanked, while countless others are restricted to limited banking services.
 
@@ -64,23 +67,36 @@ That said, this course isn't solely for those facing rampant inflation or limite
 
 With this in mind, our mission is to bring you up to the forefront of change in our current financial landscape, challenge the existing norms and offer alternative solutions. By delving into the history of money, demystifying Bitcoin, and exploring Tether and the world of stablecoins, we aim to inspire individuals to reimagine their financial future.
 
-**What to expect:**
+### What you will learn
 
-**Module 1: The Price of Progress - A Closer Look at Our Financial System**
-We begin our exploration by peering behind the curtains of our current financial system, where financial censorship, wealth inequality and inflation plague our daily lives. Through a brief history of money, we will look at how we found ourselves where we are, shedding light on some of the primary pain points we're all experiencing.
+By the end of this course, you will be able to:
 
-**Module 2: Financial Liberation - An Introduction to Bitcoin**
-This module will demystify Bitcoin, transcending the jargon to help you understand what differentiates Bitcoin from traditional fiat currencies. From how it works to how to use it, we guide you through the functionality and ways of interacting with Bitcoin.
+- **Trace the history of money**: what money is, what makes great money, and how we moved from barter and commodities to coined money, metal-backed paper currency, fiat currency, and cryptocurrencies.
+- **Identify the pain points of our financial system**: inflation, debt, wealth inequality, and boom and bust cycles.
+- **Explain how Bitcoin works**: its pioneers, its roles, a transaction from start to finish, and what makes it different from fiat.
+- **Interact with Bitcoin safely**: understand the asset versus the network, the layers of Bitcoin, and how to secure your bitcoin.
+- **Understand stablecoins and Tether**: their history, the fiat-backed, commodity-backed, and algorithmic models, and the advantages of Tether's offerings.
+- **Debunk common misconceptions**: answer the usual doubts about Bitcoin and stablecoins with real-world stories of people using them.
 
-**Module 3: Stability Amidst Chaos - An Introduction to Tether & the World of Stablecoins**
-In this module, we take a look under the hood of the leading stablecoin, Tether, exploring how this digital currency maintains its value and has the potential to give freedom to those facing an overbearing government, lack of financial services or rampant inflation.
+### Curriculum
 
-**Module 4: Overcoming Doubts - Debunking Common Misconceptions & Real-World Use Cases**
-To finish, we will challenge the common misconceptions surrounding Bitcoin and stablecoins and offer real-world use cases of individuals who have already embraced and are benefiting from these technologies.
+The course is organized into four parts:
 
-By the end of this course, you will not only have gained powerful knowledge and invaluable tools for navigating our complex financial landscape, but you will also better understand how Bitcoin and stablecoins, such as Tether, empower users by enabling them to opt into an alternative monetary system— one that prioritises the individual, giving anyone greater control of their financial situation. With this understanding, you will be better equipped to pursue financial freedom, personal empowerment, and liberation.
+**Part 1, The Price of Progress: A Closer Look at Our Financial System.** We begin our exploration by peering behind the curtains of our current financial system, where financial censorship, wealth inequality and inflation plague our daily lives. Through a brief history of money, we will look at how we found ourselves where we are, shedding light on some of the primary pain points we're all experiencing.
 
-We are excited to have you join us on this journey into the depths of our monetary system.
+**Part 2, Financial Liberation: An Introduction to Bitcoin.** This part will demystify Bitcoin, transcending the jargon to help you understand what differentiates Bitcoin from traditional fiat currencies. From how it works to how to use it, we guide you through the functionality and ways of interacting with Bitcoin.
+
+**Part 3, Stability Amidst Chaos: An Introduction to Tether and the World of Stablecoins.** In this part, we take a look under the hood of the leading stablecoin, Tether, exploring how this digital currency maintains its value and has the potential to give freedom to those facing an overbearing government, lack of financial services or rampant inflation.
+
+**Part 4, Overcoming Doubts: Debunking Common Misconceptions and Real-World Use Cases.** To finish, we will challenge the common misconceptions surrounding Bitcoin and stablecoins and offer real-world use cases of individuals who have already embraced and are benefiting from these technologies.
+
+By the end of this course, you will not only have gained powerful knowledge and invaluable tools for navigating our complex financial landscape, but you will also better understand how Bitcoin and stablecoins, such as Tether, empower users by enabling them to opt into an alternative monetary system: one that prioritises the individual, giving anyone greater control of their financial situation. With this understanding, you will be better equipped to pursue financial freedom, personal empowerment, and liberation.
+
+We are excited to have you join us on this journey into the depths of our monetary system. Let's begin!
+
+### About the course author
+
+**[Seb Bunney](https://planb.academy/professors/seb-bunney)** is the co-founder of Looking Glass and the author of *The Hidden Cost of Money*, exploring the world in search of understanding.
 
 # The Price of Progress - A Closer Look at Our Financial System
 
@@ -344,7 +360,7 @@ Before diving in, you may notice that we reference the US as you read the follow
 
 Inflation is an increase in consumer prices or a decline in the purchasing power of money due to monetary expansion. And it can be better understood as too many dollars chasing not enough goods, causing prices to rise.
 
-As mentioned earlier, a useful analogy for the money supply is a pizza. When central banks inject newly printed money into the economy, they are not creating more pizza. Instead, they are slicing the pizza into smaller pieces. This leads to the devaluation of our currency, meaning that the value of each slice—or dollar—decreases over time. As more money is pumped into the economy, inflation rises, and the purchasing power of the dollar decreases, leading to higher prices for goods and services.
+As mentioned earlier, a useful analogy for the money supply is a pizza. When central banks inject newly printed money into the economy, they are not creating more pizza. Instead, they are slicing the pizza into smaller pieces. This leads to the devaluation of our currency, meaning that the value of each slice (or dollar) decreases over time. As more money is pumped into the economy, inflation rises, and the purchasing power of the dollar decreases, leading to higher prices for goods and services.
 
 To give you an idea of the scale of money printing we are talking about, in the past decade alone, the amount of US dollars printed surpasses the total amount of US dollars printed throughout the entire history of the currency. That's right - more money was printed in the last ten years than in the previous two centuries combined! It's no wonder that the value of our money seems to be evaporating faster than a drop of water in the desert.
 
@@ -356,7 +372,7 @@ However, in such a scenario, we are failing to account for inflation. When we in
 
 Assuming our income and savings potential stay the same, after three years of 10% inflation, the car would now cost \$19,965. We’re now \$4,965 short, and by the time we save for another year and finally have the \$19,965, it now costs \$21,961. The car is quickly getting further and further out of reach.
 
-All in all, given zero inflation, it would take three years to save for a \$15,000 car if we’re able to save \$5,000 per year. However, with inflation at 10%, we now have to save for 4.5 years. That is 50% more time! 1.5 years of our life we won’t get back.
+All in all, given zero inflation, it would take three years to save for a \$15,000 car if we’re able to save \$5,000 per year. However, with inflation at 10%, we now have to save for 4.7 years. That is about 56% more time! 1.7 years of our life we won’t get back.
 
 If our salary does not increase with inflation, we are earning less money as time passes. This is because the cost of living is increasing, but our salary is staying the same. This leads to a decrease in our purchasing power, making it more difficult to afford the same standard of living as before.
 
@@ -374,7 +390,7 @@ However, this suppression of interest rates comes at a cost: It makes capital mo
 
 This balancing act isn’t going quite as planned…
 
-![image](assets/en/001.webp)
+![Chart, 1972 to 2022: US federal, household and corporate debt all grow much faster than GDP, federal debt the steepest since 2008.](assets/en/001.webp)
 
 Figure [Debt vs GDP](https://www.longtermtrends.net/us-debt-to-gdp/)
 
@@ -429,7 +445,7 @@ Figure: Performance by Asset Class ([Stocks](https://finance.yahoo.com/quote/%5E
 
 With this lagging of wages to asset prices, we have seen one of the greatest transfers of wealth from the lower class to the upper class in recent history
 
-![image](assets/en/002.webp)
+![FRED chart, 1990 to 2020: the top 1%’s share of US net worth rises from about 23% to 31%, overtaking the falling 50th–90th percentiles.](assets/en/002.webp)
 
 Figure: Share of Total [Net Worth](https://fred.stlouisfed.org/series/WFRBSN40188#0.)
 
@@ -506,12 +522,12 @@ The [Cypherpunks](https://planb.academy/resources/glossary/cypherpunks) are a gr
 
 One of the most notable outcomes of the Cypherpunks was the Cypherpunks mailing list, established in 1992. Through the list, individuals could share ideas and discuss cryptographic technologies, digital currency concepts, and privacy-focused initiatives. This led to the formation of a community of like-minded individuals, including developers, activists, and researchers.
 
-Today, the cypherpunks' visionary ideas continue to shape the evolution of our digital landscape, empowering individuals with greater control over their data and communications. One of their most significant legacies is Bitcoin, as it draws heavily from [Hashcash](https://planb.academy/resources/glossary/hashcash)— a technology developed by cypherpunk Adam Back in 1997 to combat email spam.
+Today, the cypherpunks' visionary ideas continue to shape the evolution of our digital landscape, empowering individuals with greater control over their data and communications. One of their most significant legacies is Bitcoin, as it draws heavily from [Hashcash](https://planb.academy/resources/glossary/hashcash): a technology developed by cypherpunk Adam Back in 1997 to combat email spam.
 
 Other notable Cypherpunks include:
 
 - **Timothy May:** Founding member of the Cypherpunks mailing list and wrote extensively on cryptography and privacy throughout the 90s and early 2000s. His writing laid the groundwork for discussions on digital privacy and electronic cash systems.
-- **Eric Huges:** Another founding member of the Cypherpunks and co-author of "A Cypherpunk's Manifesto," which emphasised the importance of privacy and anonymity in the digital age.
+- **Eric Hughes:** Another founding member of the Cypherpunks and author of "A Cypherpunk's Manifesto," which emphasised the importance of privacy and anonymity in the digital age.
 - **Whitfield Diffie and Martin Hellman:** Developed the concept of [public-key](https://planb.academy/resources/glossary/public-key) cryptography, revolutionising secure internet communication.
 - **Julian Assange:** Founder of WikiLeaks, which publishes classified and sensitive information to promote transparency and accountability.
 - **Bram Cohen:** Created BitTorrent, a [peer-to-peer](https://planb.academy/resources/glossary/peertopeer-p2p) file-sharing protocol that decentralised content distribution and enabled faster downloads.
@@ -523,7 +539,7 @@ Other notable Cypherpunks include:
 
 In the early 1980s, David Chaum revolutionised the world of digital currencies with his groundbreaking work on "[blinded signatures](https://planb.academy/resources/glossary/blind-signature)." This enabled cryptographically signing a message without knowing its content, ensuring privacy and security in digital transactions. In 1982, David Chaum conceptualised [Ecash](https://planb.academy/resources/glossary/ecash-david-chaum), an anonymous electronic cash system that used cryptography, which was later implemented through his corporation Digicash.
 
-Although Digicash was used as a micropayment system at one US bank from 1995 to 1998, Chaum eventually filed for bankruptcy. That said, his innovative ideas inspired others to explore digital currencies, paving the way for the development of modern cryptocurrencies, such as Bitcoin.
+Although Digicash was used as a micropayment system at one US bank from 1995 to 1998, the company eventually filed for bankruptcy. That said, his innovative ideas inspired others to explore digital currencies, paving the way for the development of modern cryptocurrencies, such as Bitcoin.
 
 #### E-gold
 
@@ -547,7 +563,7 @@ Satoshi Nakamoto emerged on the internet in 2008 with a revolutionary idea: peer
 
 However, after two years of working on the project, Satoshi vanished without a trace, with [his last credible communication](https://plan99.net/~mike/satoshi-emails/thread5.html) on April 23, 2011, where he stated that he had "moved on to other things."
 
-The mysterious disappearance of Satoshi Nakamoto has led to various theories about where he went. Some speculate that he felt he had accomplished what he set out to do, while others believe he became uncomfortable with the attention that Bitcoin was attracting. In December [2010](https://www.forbes.com/sites/andygreenberg/2010/12/07/visa-mastercard-move-to-choke-wikileaks/?sh=614d78052cad), when WikiLeaks was banned from using traditional payment methods, it turned to Bitcoin for funding. Satoshi's concerns about the increased attention on Bitcoin and the potential legal ramifications of creating a currency used to interfere with US geopolitical interests may have prompted him to step back. Alternatively, he may have shifted his focus to other projects, may still be contributing to Bitcoin under other names, or even passed away.
+The mysterious disappearance of Satoshi Nakamoto has led to various theories about where he went. Some speculate that he felt he had accomplished what he set out to do, while others believe he became uncomfortable with the attention that Bitcoin was attracting. In December [2010](https://www.forbes.com/sites/andygreenberg/2010/12/07/visa-mastercard-move-to-choke-wikileaks/?sh=614d78052cad), when WikiLeaks was banned from using traditional payment methods, it later turned to Bitcoin for funding. Satoshi's concerns about the increased attention on Bitcoin and the potential legal ramifications of creating a currency used to interfere with US geopolitical interests may have prompted him to step back. Alternatively, he may have shifted his focus to other projects, may still be contributing to Bitcoin under other names, or even passed away.
 
 Although we may not know who Satoshi is, we have a clearer picture of his intentions behind Bitcoin. He created Bitcoin as a response to the 2008 Global Financial Crisis and the resulting distrust around traditional banking systems and government-controlled currencies.
 
@@ -569,7 +585,7 @@ To summarise, Bitcoin has revolutionised the way we think about money and value.
 - **Peer-to-Peer:** Bitcoin allows individuals to send and receive payments directly without the need for intermediaries, such as banks or payment processors.
 - **Decentralised:** Bitcoin operates on a decentralised network, meaning there is no central authority or control over the currency.
 - **Secure:** Bitcoin transactions are secured using cryptography, making counterfeiting or [double-spending](https://planb.academy/resources/glossary/double-spending-attack) coins difficult.
-- **Limited in Supply & Divisible:** The supply of bitcoin is finite—with only 21 million coins in existence—while at the same time, it is divisible to eight decimal places, enabling transactions for a fraction of a cent. This scarcity is designed to give the currency value and prevent inflation.
+- **Limited in Supply & Divisible:** The supply of bitcoin is finite (with only 21 million coins in existence) while at the same time, it is divisible to eight decimal places, enabling transactions for a fraction of a cent. This scarcity is designed to give the currency value and prevent inflation.
 - **Psuedoanonymous:** While Bitcoin transactions are not completely anonymous, they offer a level of privacy and pseudonymity that traditional payment methods do not.
 
 These points combined mean that Bitcoin offers anybody financial privacy, security and the ability to transact globally with minimal fees and friction. Ultimately, Bitcoin is a powerful tool for those seeking greater economic freedom and autonomy. This is a game-changer for those looking for a secure savings vehicle, let alone living under authoritarian regimes, experiencing hyperinflation, fleeing war-torn countries, or remitting money back to loved ones overseas. As Bitcoin offers an affordable alternative to traditional money transfer methods, this leaves more money in the hands of those who need it most. With Bitcoin, anyone can become their own bank and take control of their own financial future.
@@ -646,7 +662,7 @@ Miners now take these pending transactions, bundle them up into a new block, and
 
 Once the transaction is confirmed, Bob should now be able to see the 0.00100000 bitcoin in his wallet. But it doesn't stop there. The nodes then verify that the miner has done their job correctly and that the transactions included in this new block meet the rules agreed upon by the nodes. If the block fails to do so, then the new block will be rejected, and the miner will lose their mining reward.
 
-_**Fun Fact:** Even after a Bitcoin transaction is confirmed, the possibility of reversal exists if nodes reject blocks. However, with each new block added to the blockchain post-transaction, the likelihood of reversal decreases exponentially. To enhance security, exchanges and wallets often place a hold on your bitcoin until several subsequent blocks are appended— usually three to six. This safeguards funds and guarantees transaction peace of mind._
+_**Fun Fact:** Even after a Bitcoin transaction is confirmed, the possibility of reversal exists if nodes reject blocks. However, with each new block added to the blockchain post-transaction, the likelihood of reversal decreases exponentially. To enhance security, exchanges and wallets often place a hold on your bitcoin until several subsequent blocks are appended: usually three to six. This safeguards funds and guarantees transaction peace of mind._
 
 **Conclusion**
 
@@ -822,7 +838,7 @@ There are also countless other custodial wallet solutions available for mobile d
 **Non-custodial wallets (a.k.a. self-custody)**
 Non-custodial wallets are a type of Bitcoin wallet where you are the sole custodian of your funds, meaning you have complete control over your [private keys](https://planb.academy/resources/glossary/private-key). Private keys are like a password to your wallet and are used to sign and authorise transactions. Without them, you cannot access or transfer your bitcoin.
 
-Non-custodial wallets offer a higher level of security and privacy over custodial wallets since you are the only one responsible for the safety of your funds. Examples of non-custodial wallets include [hardware wallets](https://planb.academy/resources/glossary/hardware-wallet) like [Coldcard](https://store.coinkite.com/store/coldcard) and [Trezor](https://trezor.io/), which are physical devices that store your private keys offline and provide an extra layer of security. Other popular non-custodial wallets are software wallets like [Sparrow](https://sparrowwallet.com/), [Electrum](https://electrum.org/#home), and [Blockstream Green](https://blockstream.com/green/), which can be downloaded and installed on your computer or mobile device.
+Non-custodial wallets offer a higher level of security and privacy over custodial wallets since you are the only one responsible for the safety of your funds. Examples of non-custodial wallets include [hardware wallets](https://planb.academy/resources/glossary/hardware-wallet) like a [BitBox02](https://planb.academy/tutorials/wallet/hardware/bitbox02-6af8940f-e19b-4008-8c83-81017032608c), a [Ledger](https://planb.academy/tutorials/wallet/hardware/ledger-nano-s-plus-75043cb3-2e8e-43e8-862d-ca243b8215a4), a [Trezor](https://trezor.io/) or a [Passport](https://planb.academy/tutorials/wallet/hardware/passport-74e53858-3fa2-43f9-b866-573297546236), which are physical devices that store your private keys offline and provide an extra layer of security. Other popular non-custodial wallets are software wallets like [Sparrow](https://sparrowwallet.com/) and [Electrum](https://electrum.org/#home), which can be downloaded and installed on your computer, or [Phoenix](https://planb.academy/tutorials/wallet/mobile/phoenix-0f681345-abff-4bdc-819c-4ae800129cdf) on your mobile device.
 
 *Although we cannot recommend a specific wallet, we highly advise taking control of your bitcoin through self-custody or collaborative custody, which involves selecting a wallet that suits your needs and preferences. It is essential to conduct thorough research before deciding on a wallet to ensure that it aligns with your security and usability requirements.*
 
@@ -890,6 +906,8 @@ Now that you went through the Module "An Examination of How We Got Here" you wil
 
 <chapterId>427a72b5-8af7-503e-bc45-bb8b95483993</chapterId>
 
+### Money in a digital age
+
 As previously discussed, money has been an essential part of humanity for thousands of years. It has helped us purchase goods and services, enabled us to trade with one another, and assisted us in storing wealth.
 
 But as society has evolved, our relationship with money has changed. From coins to paper currency and digital bank accounts to Bitcoin, our money has had to keep up with the times.
@@ -900,19 +918,23 @@ Given Bitcoin's digital nature, it is always open for business, running 24 hours
 
 It's easy to overlook these facts until you start crunching the numbers.
 
+### Why banking falls short
+
 First, [one-quarter](https://www.worldbank.org/en/publication/globalfindex) of individuals globally are considered unbanked. That means there are well over one billion individuals who cannot transact digitally, let alone save securely.
 
 And second, considering that there are 8760 hours a year and that the average bank only operates from 10 am to 5 pm Monday to Saturday and is closed on Sundays and public holidays, the average bank is only open for a mere 2100 hours a year. That's only 24% of the time!
 
 So, outside of the billions unable to access banking services and online banking services that do not require assistance, accessing money efficiently and timely remains a challenge for many.
 
-To make matters worse, unless we resort to cash, all of our funds are subject to the constraints of traditional banking. This presents a significant risk should our government impose overbearing banking reform, as was seen during the Greek government's 2015 bankruptcy.
+To make matters worse, unless we resort to cash, all of our funds are subject to the constraints of traditional banking. This presents a significant risk should our government impose overbearing banking reform, as was seen during the Greek government's 2015 capital controls.
 
 During this crisis, banks were closed, ATM withdrawals were limited to a mere \$67 per day, and after all that, the government still withdrew a significant [portion](https://cointelegraph.com/news/greek-banks-plan-for-bail-in-withdrawals-from-consumer-deposits) of individuals' bank deposits to fund their fiscal irresponsibility.
 
 While cash may provide a workaround to such a crisis, relying on physical currency in a world where digital transactions are a necessity is not a viable long-term solution.
 
 This begs the question: Given the friction with traditional banking and that bitcoin's short-term volatility can be seen as a hindrance for those with minimal savings, how can we securely transact in the digital age without facing these risks and limitations?
+
+### The case for a stable digital currency
 
 We need a currency tied to something of relative value, digitally native and available whenever we need it, regardless of the time or day of the week.
 
@@ -922,7 +944,7 @@ And this is where Tether comes in.
 
 In the ever-evolving landscape of fiat currencies, Tether has emerged as a pivotal player, driven by a vision to address the financial needs of the modern world. As traditional currencies continually struggle to keep pace with the demands of our rapidly changing global economy, and Bitcoin's short-term volatility makes it challenging for those who lack the capacity to save, the founders of Tether recognised an opportunity to bridge these worlds.
 
-Tether is "a disruptor to the conventional financial system and a trailblazer in the digital use of traditional currencies." Their primary purpose is to enhance Bitcoin adoption by bridging the traditional financial world to the digital world of Bitcoin. They achieve this through offering a variety of digital tokens, often called “stablecoins,” which hold value due to their tether—no pun intended—to physical-world assets. Tether also invests in Bitcoin mining, Bitcoin education, Bitcoin payment infrastructure, and advanced Bitcoin research and development.
+Tether is "a disruptor to the conventional financial system and a trailblazer in the digital use of traditional currencies." Their primary purpose is to enhance Bitcoin adoption by bridging the traditional financial world to the digital world of Bitcoin. They achieve this through offering a variety of digital tokens, often called “stablecoins,” which hold value due to their tether (no pun intended) to physical-world assets. Tether also invests in Bitcoin mining, Bitcoin education, Bitcoin payment infrastructure, and advanced Bitcoin research and development.
 
 #### What is a stablecoin?
 
@@ -956,6 +978,8 @@ _**Side Note:** Don't worry if some of these terms don't quite make sense. We wi
 
 <chapterId>174e2cab-ef14-5e14-99c8-8457b6fc5fee</chapterId>
 
+### From bitUSD to USDt
+
 Stablecoins have become a popular topic in the cryptocurrency world, offering a less volatile alternative in the short term to cryptocurrencies like Bitcoin. As detailed in the introduction to this module, stablecoins are digital assets that are pegged to a stable asset like fiat currency or precious metals, designed to maintain a stable value. Let's, therefore, explore the history of stablecoins and take a closer look at some of the first stablecoins, including Tether’s USDt, the most well-known and widely used stablecoin.
 
 _**Fun Fact:** At the time of writing, Tether's USDt averages \$20 billion in daily transaction volume. This surpasses bitcoin's recent daily volume of \$15 billion. Furthermore, USDt is sitting in third position for the largest market cap behind Bitcoin and Ethereum._
@@ -968,9 +992,11 @@ Despite these early attempts, it wasn't until Tether’s USDt was launched in 20
 
 Initially, Tether was primarily used by traders to move funds between exchanges without the need for conversion to fiat currency. However, as more people started to use Tether, it gained its own momentum and popularity. Today, Tether is the most widely used stablecoin globally, processing over \$30 billion daily. To put this number in perspective, [MasterCard](https://www.cardrates.com/advice/number-of-credit-card-transactions-per-day-year/#:~:text=4%20billion%20transactions%20were%20processed,a%20Japanese%20credit%20card%20company)) and [Visa](https://blog.unibulmerchantservices.com/processing-24000-visa-transactions-per-second-how-its-done/#:~:text=VisaNet%2C%20the%20card%20network's%20payment,24%2C000%20Visa%20transactions%20per%20second.) process, on [average](https://www.statista.com/statistics/279249/purchase-transactions-on-general-purpose-cards-worldwide/), \$8.1 billion and \$12 billion per day, respectively. Essentially, 50% more US dollars are transacted daily on USDt than Visa and Mastercard combined.
 
+### Controversy and resilience
+
 Despite its widespread use, Tether has not been immune to controversy. In 2017, Tether and BitFinex, both owned by iFinex Inc, were accused of artificially inflating the price of bitcoin. These accusations were related to the allegation that Tether and BitFinex were issuing new USDt tokens without having the corresponding amount of US dollars to back them up. This would increase the supply of USDt, which in turn was allegedly used to inflate the price of bitcoin artificially.
 
-Tether has consistently denied such allegations. In fact, an independent audit conducted in 2017 found no evidence of price manipulation attempts. Moreover, consider this: if Bitfinex intended to conjure USD seemingly from nowhere to boost bitcoin's value artificially and inflate its own worth, wouldn't it be more straightforward to do so privately and deniably within its own USD internal accounts, making detection more challenging compared to executing such actions on a public ledger like USDt?
+Tether has consistently denied such allegations. In fact, an independent review of its bank balances was carried out in 2017, though it did not examine price manipulation. Moreover, consider this: if Bitfinex intended to conjure USD seemingly from nowhere to boost bitcoin's value artificially and inflate its own worth, wouldn't it be more straightforward to do so privately and deniably within its own USD internal accounts, making detection more challenging compared to executing such actions on a public ledger like USDt?
 
 However, critics still question whether Tether has enough US dollars to back all the USDt in circulation. To address these concerns and increase transparency, Tether now releases quarterly reserve reports performed by the international accounting firm BDO. These reports provide detailed information about Tether's reserves. While some still have doubts about Tether's reserve practices, the company's efforts to improve transparency have helped to build trust with its users and the broader cryptocurrency community.
 
@@ -1037,7 +1063,7 @@ First, XAUt provides a more convenient and accessible way to invest in gold, as 
 
 Second, it allows for fractional ownership, making it easier for investors to purchase smaller amounts of gold.
 
-**Why might one want this?** In the physical world, buying a whole ounce of gold for \$1900 would be out of reach for many. But 1/1000th of an ounce of gold is now achievable through fractionalising the tokens. In the digital realm, a claim to a spec of gold dust is achievable— something infeasible in the physical realm.
+**Why might one want this?** In the physical world, buying a whole ounce of gold for \$1900 would be out of reach for many. But 1/1000th of an ounce of gold is now achievable through fractionalising the tokens. In the digital realm, a claim to a spec of gold dust is achievable, something infeasible in the physical realm.
 
 Lastly, XAUt is often more liquid than physical gold, which means it can be easily converted into fiat or bitcoin, enabling investors to quickly liquidate their holdings if needed.
 
@@ -1049,7 +1075,7 @@ Let's now have a look at the third form of stablecoin...
 
 An algorithmic stablecoin is the final type of stablecoin we'll discuss and, just like the others, is designed to maintain a stable value.
 
-Unlike other stablecoins backed by physical assets, algorithmic stablecoins use mathematical formulas or algorithms—often in conjunction with some assets—to regulate their supply in relation to demand to maintain price stability.
+Unlike other stablecoins backed by physical assets, algorithmic stablecoins use mathematical formulas or algorithms (often in conjunction with some assets) to regulate their supply in relation to demand to maintain price stability.
 
 For those unfamiliar with the term algorithm, you can think of an algorithm as simply a set of rules to be followed. This may sound confusing, so let's look at one type of algorithmic stability mechanism, called the rebase method, as an example.
 
@@ -1065,7 +1091,7 @@ In May 2022, some traders exploited a vulnerability in TerraUSD (UST), one of th
 
 With this in mind, while algorithmic stablecoins have gained attention for their potential to revolutionise the way we think about stable value in the digital world, it is important to note that they are still a relatively new concept and have been prone to bugs and vulnerabilities. As they are only partially, or at times, not backed by physical assets and rely heavily on developers and coding, as well as on delicate attempts at financial engineering, we recommend exercising caution and thoroughly researching before using any algorithmic stablecoins.
 
-In conclusion, stablecoins offer a bridge between the traditional world and Bitcoin, enabling different tradeoffs between sovereignty and practicality. While there are three primary types of stablecoins—ones backed by fiat currency, precious metals, or algorithms—fiat-backed stablecoins are by far the most popular.
+In conclusion, stablecoins offer a bridge between the traditional world and Bitcoin, enabling different tradeoffs between sovereignty and practicality. While there are three primary types of stablecoins (ones backed by fiat currency, precious metals, or algorithms), fiat-backed stablecoins are by far the most popular.
 
 While stablecoins are often considered safe due to their “stable” nature, it's important to remember that they are not entirely risk-free. Since stablecoins rely on centralised issuers, i.e., Tether, and financial institutions, there is a potential for loss. To mitigate these risks, it is crucial to thoroughly research different stablecoins before investing. By doing so, you can make informed decisions and minimise the potential for unexpected losses.
 
@@ -1073,7 +1099,9 @@ While stablecoins are often considered safe due to their “stable” nature, it
 
 <chapterId>a6806b45-b92e-5791-8f5f-804098a522b2</chapterId>
 
-Meet Adanna, a young woman living in a rural African village where the CFA Franc, which has lost a staggering [99.5%](https://bitcoinmagazine.com/culture/bitcoin-a-currency-of-decolonization) of its purchasing power over the last 70 years, is the only currency available— making saving, an impossibility.
+### Adanna's story
+
+Meet Adanna, a young woman living in a rural African village where the CFA Franc, which has lost a staggering [99.5%](https://bitcoinmagazine.com/culture/bitcoin-a-currency-of-decolonization) of its purchasing power over the last 70 years, is the only currency available, making saving, an impossibility.
 
 Adanna has always been intrigued by the idea of having control over her money, but it has remained an impossible dream until recently. The currency she uses is overseen by individuals who have shown not to have their people's best interests at heart, and her rural location limits her access to banking services. Consequently, Adanna has no choice but to rely on physical cash, leaving her vulnerable to theft and loss in addition to deterioration in purchasing power.
 
@@ -1085,6 +1113,8 @@ This is a game-changer for Adanna. With the ability to securely store and access
 
 As she continues to explore the possibilities of USDt, Adanna realises that this technology can potentially transform people's lives in similar situations. With USDt, everyone has access to financial freedom and security that has predominately been out of reach for so many.
 
+### Key benefits of stablecoins
+
 These are but two of the numerous benefits associated with stablecoins, like USDt:
 
 1. **Financial Choice:** Stablecoins offer a life-changing opportunity for individuals like Adanna who live in rural areas with limited access to reliable banking services. With a basic internet connection, individuals can use stablecoins to access currencies of their choice, such as the US dollar, and escape their quickly deteriorating local currency. This means they can have more control over their money without ever having to worry about currency instability.
@@ -1095,7 +1125,7 @@ These are but two of the numerous benefits associated with stablecoins, like USD
 
 Imagine for a second that you were born and raised in Tonga. But as much as you love your home country, at an early age, you realise that there are limited job opportunities in your local community. So, as soon as you move out, you decide to leave Tonga and move to a nation with a greater job opportunity pool. In doing so, you can now better support your family when sending a portion of your paycheque home.
 
-While this scenario may seem improbable, it is, in fact, a reality for billions around the world, especially those in Tonga. As of 2021, remittances—the act of sending money back to loved ones for support—accounted for an astonishing [45.5%](https://www.theglobaleconomy.com/Tonga/remittances_percent_GDP/#:~:text=Remittances%20as%20percent%20of%20GDP&text=The%20average%20value%20for%20Tonga,171%20countries%20is%205.66%20percent.) of Tonga's gross domestic product (GDP).
+While this scenario may seem improbable, it is, in fact, a reality for billions around the world, especially those in Tonga. As of 2021, remittances (the act of sending money back to loved ones for support), accounted for an astonishing [45.5%](https://www.theglobaleconomy.com/Tonga/remittances_percent_GDP/#:~:text=Remittances%20as%20percent%20of%20GDP&text=The%20average%20value%20for%20Tonga,171%20countries%20is%205.66%20percent.) of Tonga's gross domestic product (GDP).
 
 You're probably wondering: What's the problem here?
 
@@ -1118,7 +1148,7 @@ Here is a sample of how much Western Union [charges](https://web.archive.org/web
 
 Unlike traditional money transfer services, USDt is a digital currency that, for the purpose of transacting, moves upon the rails of blockchain. Since it does not require intermediaries such as banks or money transfer services, the fees are significantly lower. Additionally, as transactions are executed on a public blockchain, this ensures greater transparency as well as privacy. This means individuals can send money to their loved ones in other countries almost instantly, securely, and at a far lower cost.
 
-For example, USDt, which operates primarily on the Ethereum and Tron blockchains, has averaged [\$1.02](https://ycharts.com/indicators/ethereum_average_transaction_fee#:~:text=Ethereum%20Average%20Transaction%20Fee%20is,20.90%25%20from%20one%20year%20ago.) and [\$0.000005](https://bitpowr.com/blog/how-to-send-fee-less-tron-transactions) transaction fees, respectively, over the last year, regardless of the amount sent— the fee remains the same whether sending \$5 or \$10,000. And as we speak, developers are working on [stablecoins](https://www.coindesk.com/tech/2022/09/28/lightning-labs-releases-software-to-allow-bitcoin-developers-to-mint-and-transfer-assets-on-the-blockchain/) built on Bitcoin's Lightning network, which would see fees of around [\$0.0003](https://www.nasdaq.com/articles/the-state-of-lightning-network-adoption).
+For example, USDt, which operates primarily on the Ethereum and Tron blockchains, has averaged [\$1.02](https://ycharts.com/indicators/ethereum_average_transaction_fee#:~:text=Ethereum%20Average%20Transaction%20Fee%20is,20.90%25%20from%20one%20year%20ago.) and [\$0.000005](https://bitpowr.com/blog/how-to-send-fee-less-tron-transactions) transaction fees, respectively, over the last year, regardless of the amount sent: the fee remains the same whether sending \$5 or \$10,000. And as we speak, developers are working on [stablecoins](https://www.coindesk.com/tech/2022/09/28/lightning-labs-releases-software-to-allow-bitcoin-developers-to-mint-and-transfer-assets-on-the-blockchain/) built on Bitcoin's Lightning network, which would see fees of around [\$0.0003](https://www.nasdaq.com/articles/the-state-of-lightning-network-adoption).
 
 With USDt, Tongans, as well as all others who send money back to their families, can receive far more of their remittances, which can significantly improve their quality of life and contribute to the economic development of their country.
 
@@ -1128,11 +1158,9 @@ Let's look at how Tether’s stablecoin offerings offer stability to those livin
 
 As Adanna's story demonstrated, inflation is a painful reality for countless individuals worldwide, particularly those residing in nations with unstable economies. However, while significant inflation was once only a problem in developing nations, over the last two years, inflation rates have doubled in [37 out of 44](https://www.weforum.org/agenda/2022/06/inflation-stats-usa-and-world/) advanced economies. That means, as of October 2022, [81](https://www.visualcapitalist.com/mapped-which-countries-have-the-highest-inflation/) countries are now reporting double-digit inflation. That's nearly half of all inflation-reporting countries!
 
-To illustrate the effect of double-digit inflation, a 10% inflation rate, as experienced by Europe in October 2022, would mean a 61.5% loss of purchasing power over ten years.
+To illustrate the effect of double-digit inflation, a 10% inflation rate, close to the 10.6% experienced by the euro area in October 2022, would mean a 61.5% loss of purchasing power over ten years.
 
-![image](assets/en/003.webp)
-
-_**Figure:** Inflations Effect On Purchasing [Power](https://anilsaidso.gumroad.com/)_
+![Diagram: the higher the inflation rate, 2%, 5% or 10% a year, the faster purchasing power falls over the years.](assets/en/003.webp "Figure: Inflations Effect On Purchasing Power")
 
 Inflation not only leaves millions struggling to keep up with the rising costs of everyday goods and services, but it also erodes their purchasing power, making it increasingly difficult to save money for the future. Moreover, it often hits the most vulnerable the hardest, including low-income families, retirees on fixed incomes, and individuals with limited access to financial services.
 
@@ -1142,7 +1170,7 @@ As their stablecoins are pegged to the value of an underlying asset, such as the
 
 However, this begs the question: What about when currencies like the US are experiencing elevated inflation?
 
-On top of USDt pegged to the USD, Tether offers XAUt—backed by gold—offering an even more robust alternative for people looking to escape high inflation rates.
+On top of USDt pegged to the USD, Tether offers XAUt (backed by gold), offering an even more robust alternative for people looking to escape high inflation rates.
 
 Gold has been a trusted store of value for centuries, thanks to its scarcity and price stability. However, until recently, it was not possible to use gold as a means of digital payment. XAUt, backed by gold, solves this problem by providing a method of transacting in gold without the need for physical ownership. As a result, people can protect their purchasing power regardless of whether it's their currency or the USD experiencing high inflation.
 
@@ -1165,11 +1193,11 @@ Tether’s stablecoin offerings have revolutionised the world of finance by offe
 
 What do I mean by increased usability? Let's dive into some of the primary benefits and explore why their stablecoins uptake is growing rapidly.
 
-Firstly, **self-custody** allows us to take ownership of our money without relying on centralised banking services. This means we have complete control over our funds and can access them whenever we need to, without the need for a middleman. No more waiting for our bank to clear a transaction or worrying about our account being frozen for no reason— with stablecoins, we are in charge. That said, we haven't completely removed centralised oversight by taking self-custody. Most stablecoins, including Tether’s, are issued by centralised companies built upon centralised blockchains such as Ethereum and Tron. Therefore, we put an inherent level of trust in these companies and systems.
+Firstly, **self-custody** allows us to take ownership of our money without relying on centralised banking services. This means we have complete control over our funds and can access them whenever we need to, without the need for a middleman. No more waiting for our bank to clear a transaction or worrying about our account being frozen for no reason: with stablecoins, we are in charge. That said, we haven't completely removed centralised oversight by taking self-custody. Most stablecoins, including Tether’s, are issued by centralised companies built upon centralised blockchains such as Ethereum and Tron. Therefore, we put an inherent level of trust in these companies and systems.
 
-Secondly, given that stablecoins, such as USDt and XAUt, are **digital in nature**, we can transact digitally, 24/7. No more fretting about bank opening hours or delays caused by different time zones— with stablecoins, we can transact whenever it suits us, from wherever we are in the world.
+Secondly, given that stablecoins, such as USDt and XAUt, are **digital in nature**, we can transact digitally, 24/7. No more fretting about bank opening hours or delays caused by different time zones: with stablecoins, we can transact whenever it suits us, from wherever we are in the world.
 
-Reduced fees, as discussed above, are another major advantage of Tether’s stablecoins. Unlike traditional fiat currencies, USDt, as well as any of their other offerings, have fewer intermediaries involved in each transaction, which means we retain far more of our purchasing power— with stablecoins, we get to keep more of what we earn.
+Reduced fees, as discussed above, are another major advantage of Tether’s stablecoins. Unlike traditional fiat currencies, USDt, as well as any of their other offerings, have fewer intermediaries involved in each transaction, which means we retain far more of our purchasing power: with stablecoins, we get to keep more of what we earn.
 
 Finally, stablecoins offer **reduced oversight**, which means we have greater freedom to direct our money where we see fit. Unlike traditional fiat currencies, which are subject to all sorts of regulations and restrictions, stablecoins are cash-like, meaning far fewer intermediaries are involved in a transaction. This gives us greater freedom to move our money around more easily without having to worry about government oversight or red tape.
 
@@ -1315,7 +1343,7 @@ Secondly, Bitcoin is built on consensus, which means no matter who you are or wh
 
 Lastly, while there are thousands of other cryptocurrencies that offer different benefits, Bitcoin is not trying to be all things to all people. Instead, it is trying to do one thing incredibly well: to be a decentralised, trustless, and permissionless currency. And... it does this better than anyone else, as evidenced by its market cap, which is multiples of any other cryptocurrency.
 
-However, it should be noted that the landscape of "cryptocurrency" is often packed with buzzwords, many of which are rooted in ideas proposed, tested, and subsequently abandoned by OG cryptographers and Bitcoin developers. An array of examples highlights this trend: The now-hyped zero-knowledge (ZK) technology found its genesis in discussions by Satoshi himself in 2010 and Gregory Maxwell in 2013. Concepts like confidential transactions (CT) and bulletproof, now integral to Monero and Grin, were crafted and realised on two Bitcoin sidechains, Elements and Liquid. The notion of "braiding"—interweaving or linking multiple blockchain chains together to achieve certain benefits or functionalities—was originally proposed by Bitcoin developers as a potential solution to certain scalability and interoperability challenges and is now employed by Kaspa, Byteball, Nano, and Hedera. The origin of much "NFT" innovation traces back to Bitcoin's pioneering efforts in 2013/14/15. Even the widely-marketed "Proof of Stake," which gained prominence through Peercoin, Bitshares, NXT, and Ethereum, is a revived concept derived from Wei Dai's second b-money protocol, originally conceived in 1998—though Satoshi ultimately dismissed it, favouring Proof of Work. While delving into every detail isn't necessary, it's evident that the "innovation" underpinning many alternative coins finds its roots in the evolution of Bitcoin itself.
+However, it should be noted that the landscape of "cryptocurrency" is often packed with buzzwords, many of which are rooted in ideas proposed, tested, and subsequently abandoned by OG cryptographers and Bitcoin developers. An array of examples highlights this trend: The now-hyped zero-knowledge (ZK) technology was already being discussed in Bitcoin circles by Satoshi himself in 2010 and Gregory Maxwell in 2013. Concepts like confidential transactions (CT) and bulletproof, now integral to Monero and Grin, were crafted and realised on two Bitcoin sidechains, Elements and Liquid. The notion of "braiding" (interweaving or linking multiple blockchain chains together to achieve certain benefits or functionalities) was originally proposed by Bitcoin developers as a potential solution to certain scalability and interoperability challenges and is now employed by Kaspa, Byteball, Nano, and Hedera. The origin of much "NFT" innovation traces back to Bitcoin's pioneering efforts in 2013/14/15. Even the widely-marketed "Proof of Stake," which gained prominence through Peercoin, Bitshares, NXT, and Ethereum, is a revived concept derived from Wei Dai's second b-money protocol, originally conceived in 1998: though Satoshi ultimately dismissed it, favouring Proof of Work. While delving into every detail isn't necessary, it's evident that the "innovation" underpinning many alternative coins finds its roots in the evolution of Bitcoin itself.
 
 Therefore, once again, the argument that Bitcoin is obsolete is unfounded. It may not be perfect for everyone, but it continues to evolve and improve.
 
@@ -1408,9 +1436,7 @@ However, now energy producers have a way of capitalising on this stranded energy
 
 Lastly, Bitcoin miners are motivated to seek out inexpensive energy sources since their profits depend on the cost of energy. Consequently, they actively look for stranded energy or other forms of energy that would otherwise go unused. One notable example is flare gas, which is released when petroleum companies extract oil from the ground. Flare gas is a byproduct of this process and is typically burned off due to the high cost associated with capturing it. This practice, known as flaring, not only results in wasted energy but also releases methane and various other gases into the atmosphere.
 
-![image](assets/en/004.webp)
-
-_**Figure:** Flare [Gas](https://arstechnica.com/science/2022/09/oil-industry-flaring-less-effective-than-thought-study/)_
+![Photo of an oil field flaring gas: flames and black smoke rise from several stacks, the gas burned off as waste.](assets/en/004.webp "Figure: Flare Gas")
 
 However, with Bitcoin, engineers have devised a way to utilise this otherwise wasted natural gas by converting it into energy to power Bitcoin miners. This breakthrough not only provides an additional revenue stream for these companies but also has significant environmental benefits. By harnessing flare gas to generate electricity for Bitcoin mining, these companies can [reduce emissions](https://batcoinz.com/quantifying-the-impact-of-using-stranded-methane-on-the-bitcoin-network/) which would otherwise pollute the air we breathe. In essence, Bitcoin is carbon-negative in this scenario by offering a means to reduce emissions and make productive use of previously discarded energy sources.
 
@@ -1528,6 +1554,8 @@ Ultimately, the future of decentralised finance rests with those willing to vent
 
 <chapterId>0b6f7ce6-69be-5735-b34c-b1822ff23356</chapterId>
 
+### Barriers to financial access
+
 In today's globalised world, access to financial services is a critical component of economic participation and independence. Despite this, far too many individuals are still excluded from the traditional banking system, with women often bearing the brunt of this exclusion. Shockingly, although an unnecessary [one-quarter](https://www.worldbank.org/en/publication/globalfindex) of the global population remains unbanked, in countries like Saudi Arabia, [36.5%](https://www.11fs.com/article/financial-exclusion-and-the-gender-gap-in-the-middle-east#:~:text=In%20the%20last%20few%20years,63.5%25%20%2D%20a%20huge%20shift.) of women lack access to basic banking services, preventing them from fully participating in their country's economy and society.
 
 Here are just a few examples of the conditions that women around the world still endure today:
@@ -1543,13 +1571,15 @@ This lack of access to fundamental services makes it incredibly difficult for th
 
 Let's look at one such example of how Bitcoin has transformed women's lives...
 
+### Afghanistan and Bitcoin
+
 Afghanistan is a country that has been plagued by conflict for decades, and the situation for women in the country is particularly dire. The Taliban's oppressive regime, which ruled from 1996 to 2001, stripped women of their basic rights, including the right to education and the right to work. Even after the fall of the Taliban, women in Afghanistan continue to face significant challenges, including limited access to education and employment opportunities and a lack of financial independence.
 
 However, in recent years, Bitcoin has emerged as a powerful tool for financial empowerment, especially for women who are often marginalised. One individual who has taken advantage of Bitcoin's potential is [Roya Mahboob](https://twitter.com/royamahboob), an Afghan entrepreneur who has used the digital currency to help women in her country access financial services and regain their dignity.
 
 While the world watched in horror as the Taliban seized control of Afghanistan in [1996](https://bitcoinmagazine.com/culture/bitcoin-financial-freedom-in-afghanistan#:~:text=She%20and%20the%20women%20liked,privacy%20and%20peace%20of%20mind.%E2%80%9D), this young girl Roya was living in the heart of the conflict. At just seven years old, she found herself caught up in the turmoil and uncertainty of war as her hometown was invaded and occupied by the Taliban. Despite the danger and adversity she faced, on top of the fact that she was unable to go to school, Roya refused to be defeated. Instead, she turned to education as a way to overcome the limitations imposed upon her by her circumstances.
 
-![image](assets/en/005.webp)
+![Portrait of Roya Mahboob, Afghan entrepreneur, arms crossed, in a headscarf and a striped jacket.](assets/en/005.webp)
 
 **Figure:** [Roya Mahboob](https://www.forbes.com/sites/emilydrewry/2017/08/31/seat-of-power-episode-4-roya-mahboob-on-using-bitcoin-to-empower-women/?sh=df9cbbb59724)
 
@@ -1562,6 +1592,8 @@ This is where Bitcoin came in… Because holding bitcoin doesn't require the own
 Therefore, given its trustless, permissionless and decentralised characteristics, it provided a lifeline for these women who had previously been shut out of the traditional financial system.
 
 Roya Mahboob recognised this potential early on and began to incorporate it into her work with the Digital Citizen Fund. She saw that Bitcoin could provide a way for women in Afghanistan to access financial services and take control of their financial lives.
+
+### The Women's Annex Foundation
 
 One of the ways that Roya Mahboob has used Bitcoin is through a program called the Women's Annex Foundation. The Women's Annex Foundation is a platform that provides educational and employment opportunities for women in Afghanistan. It gives women the opportunity to create content such as blogs, videos, and social media posts. This content is then shared on the Women's Annex platform, enabling them to connect with a global audience and earn money in the form of bitcoin in exchange for their work. This is something that would have been previously impossible before the emergence of Bitcoin.
 Since its inception, the Women's Annex Foundation has been a tremendous success, helping countless women in Afghanistan to gain financial independence and take control of their financial lives. By earning bitcoin, these women can bypass traditional financial institutions and access financial services that would otherwise be unavailable to them.
@@ -1576,11 +1608,15 @@ Overall, Bitcoin has been a powerful tool for women's financial empowerment.
 
 <chapterId>dfa10b75-19f6-578a-9d14-a0a541806076</chapterId>
 
+### A life of activism
+
 Born in Mexico in 1949 into impoverished circumstances, Mercedes experienced the stark inequalities plaguing her society from an early age. Throughout her childhood, she faced numerous challenges, including government repression of student movements and unique struggles experienced by women living in poverty. Moreover, the vast gap between the rich and the poor, combined with limited access to quality education, trapped her family and countless others in poverty. Frustrated by these injustices, Mercedes gravitated toward Marxism (Communism), advocating for social change and economic reform.
 
 Despite holding strong Marxist beliefs, Mercedes eventually came to acknowledge the inherent constraints of these traditional systems when it came to power and wealth distribution. This realisation prompted her to look elsewhere, which is when she encountered Bitcoin and its potential to challenge the very financial systems she had long criticised. Motivated by the prospect of fostering financial liberation and empowerment, Mercedes redirected her energy toward advocating for the transformative potential of Bitcoin.
 
 In her native Mexico, where drug-related violence and economic instability disproportionately affect women, Mercedes works tirelessly to provide these individuals with access to bitcoin as a secure and alternative means of managing their finances. By teaching them how to set up and use digital wallets, she enables them to have more control over their money and break free from the traditional cycles of poverty and crime.
+
+### Bitcoin and women's empowerment
 
 Mercedes believes empowering women is the key to unlocking Bitcoin's full potential. By providing women globally with access to bitcoin and the necessary tools to understand and use it, she hopes to enable them to break free from poverty and oppression, creating a brighter future for themselves and their families.
 
@@ -1607,73 +1643,85 @@ Owner of A Cafe, Vietnam
 
 “At my cafe in Binh Thanh district, we cater to a young clientele and occasional tourists, offering a variety of beverages, including coffee, soft drinks, and cocktails. Tether has become our go-to solution for processing payments from foreign customers who lack local currency or bank accounts. While the sales through Tether may be small currently, it provides us with a convenient way to bridge the currency gap and accommodate our international patrons. Customers are often amazed by our openness to accepting cryptocurrency payments, leaving a lasting impression on their experience."
 
-![image](assets/en/006.webp)
+![Portrait of the retiree from Thailand whose testimony follows, seated in a café.](assets/en/006.webp)
+
 Parvinee Ratchaphokhinpiti
 Retired, Thailand
 
 “USDt revolutionised my international money transfers. As a retiree, I used to rely on slow bank wires. Thanks to USDt, I can now send money effortlessly through a digital asset exchange. Within 30 minutes, my sister received the funds. The time-saving benefits are invaluable, ensuring swift and hassle-free transactions.”
 
-![image](assets/en/007.webp)
+![Portrait of the piano teacher from Vietnam whose testimony follows, in a hat and glasses.](assets/en/007.webp)
+
 Jamie Tran
 Piano Teacher, Vietnam
 
 "Sending money to my relatives overseas has been a frequent necessity, yet the process of converting currencies at local exchanges proved to be both time-consuming and expensive. To address these challenges, I introduced my relatives to the convenience of using USDt. This simple shift has enabled our family to save significant time and money in our financial transactions. With USDt, we now enjoy streamlined overseas transfers, ensuring efficient and cost-effective support for our loved ones."
 
-![image](assets/en/008.webp)
+![Portrait of the Russian expat living in Vietnam whose testimony follows.](assets/en/008.webp)
+
 Roman
 Russian Expat living in Vietnam
 
 “Living in Vietnam, I frequently send Tether to my relatives and cousins in Russia. Transferring money overseas with Tether is hassle-free compared to using traditional banking methods. No bank visits, notarised documents, or explanations are required. With no sending limits, minimal fees, and fast transactions, funds are delivered within minutes.”
 
-![image](assets/en/009.webp)
+![Portrait of the Venezuelan audiovisual worker whose testimony follows, filming with a camera.](assets/en/009.webp)
+
 Luis Graterol
 Audiovisual, Venezuela
 
 “My name is Luis Graterol, and Tether helped me secure my savings in another way. In Venezuela, we suffer due to the high inflation, and Tether has helped a lot. Its usability is simple, and in many cases, you can make transactions without any fees. USDt makes my life easier! It also helps me educate and encourage its use in the audiovisual media; since I discovered its ease, I receive my payments by USDt, and I save the tedious local fiat that affects many of us!”
 
-![image](assets/en/010.webp)
+![Portrait of the Venezuelan breakfast delivery business owner whose testimony follows.](assets/en/010.webp)
+
 Dubraska Villanloga
 CEO Tu Cachapa Caricuao, Caracas, Venezuela
 
 “I’m from Venezuela and run a small breakfast delivery business. Tether USDt has been a viable solution for the problem of physical cash for me. USDt has also helped me with my savings because if I held my business accounts in the Venezuelan Bolivar, I could not have planned ahead with my sourcing of foods due to the constant devaluation”
 
-![image](assets/en/011.webp)
+![Portrait of the marketing and PR manager in Costa Rica whose testimony follows.](assets/en/011.webp)
+
 Marcela Romero
 Marketing and PR Manager, Guanacaste, Costa Rica
 
 “A few years ago, I moved to my husband's country. Due to the pandemic, I faced a unique migratory condition, resulting in a lengthy wait for residency or citizenship. For nearly three years, I lacked access to a bank account and couldn't work legally in the country. However, leveraging my online work capabilities and receiving my salary in USDt, I continued my career remotely with international companies. With Tether, I can instantly send money back home without high fees or delays. Tether has enabled me to pursue my professional goals and maintain financial independence despite government restrictions.”
 
-![image](assets/en/012.webp)
+![Portrait of the Venezuelan QA engineer living in Argentina whose testimony follows.](assets/en/012.webp)
+
 Simoneth Gomez
 QA Engineer, Venezuela, living in Argentina
 
 “Hi, my name is Simoneth Gomez. I'm from Venezuela, but I am currently living in Buenos Aires, where I work as a software quality analyst. When I came to Argentina, I had a distance of 12 km between my work and the place where I had to change money to send to my family in Venezuela. So I was introduced to USDt and started using it because instead of having to go that route for \$5 or \$10 on a bus, I was able to solve it from my desk in two minutes”
 
-![image](assets/en/013.webp)
+![Portrait of the Argentine psychologist whose testimony follows.](assets/en/013.webp)
+
 Carlos Caballero
 Psychologist, Argentina
 
 “Tether has been the solution that has allowed me to continue working in my profession during the years of the pandemic. The fact of being a currency anchored to the dollar allows it to have an international reference value. And its stability and security against the volatility of other cryptocurrencies is the main reason that led me to choose it.”
 
-![image](assets/en/014.webp)
+![Portrait of the Brazilian game studio CEO whose testimony follows, in a red jacket in an office.](assets/en/014.webp)
+
 Heloisa Passos
 CEO Sp4ce Games, Brazil
 
 "I have been working remotely for international companies for about five years now, and most of that time, I suffered with high interest rates from the national banks, which charge a large percentage rate for every international remittance made, in addition to the waiting time for clearing payments through the Swift system (about 24 hours). When I started receiving my salary in Tether, I realised how much time and money I started saving just by being paid in USDt."
 
-![image](assets/en/015.webp)
+![Portrait of the man from a Nigerian trading company whose testimony follows.](assets/en/015.webp)
+
 Samuel
 Trading Company, Nigeria
 
 “Using USDt has saved our business a lot of time because, as a Nigerian business getting USD requires going to our bank while spending valuable time filling out forms and queuing for hours to make withdrawals or transfers. With USDt, however, we can exchange it for local currency in less than 5 minutes and execute any transaction we might have.”
 
-![image](assets/en/016.webp)
+![Portrait of the Nigerian student whose testimony follows.](assets/en/016.webp)
+
 Joshua
 Student, Nigeria
 
 “Tether has helped me in numerous ways. Earning in Tether has helped me beat the tension of the rising inflation in the country, and it has helped me cut down on wasteful spending. Also, it helps my savings retain their value as I'm not badly affected by the devaluation of the Naira.”
 
-![image](assets/en/017.webp)
+![Portrait of the woman from a Nigerian HR agency whose testimony follows.](assets/en/017.webp)
+
 Esther
 HR Agency, Nigeria
 
@@ -1699,6 +1747,8 @@ Now that you went through the Module "Overcomming Doubts" you will have to test 
 
 <chapterId>2b27b4dd-10e1-56a7-978e-1e5085f9aaff</chapterId>
 
+### What you have learned
+
 Congratulations on making it to the end of the course! You've come a long way. Throughout this journey, we've delved into a wide array of topics, including:
 
 - The fascinating history of money.
@@ -1707,11 +1757,13 @@ Congratulations on making it to the end of the course! You've come a long way. T
 - Separating fact from fiction surrounding the many misconceptions associated with Bitcoin and Stablecoins.
 - Various real-life examples showcasing how these technologies are actively utilised in our dynamic and ever-changing world.
 
+### The key takeaway
+
 That said, if there were one paramount takeaway from this course, it would revolve around understanding the distinction between Bitcoin and stablecoins by recognising the unique value propositions each of these technologies brings to the table.
 
 Tether’s stablecoins offer a valuable solution for individuals facing economic challenges, living under authoritarian regimes, or lacking access to stable currencies or traditional banking systems. They provide anyone with the means to access more stable currencies, facilitate digital payments, and enable cross-border wealth mobility. However, it's essential to recognise that stablecoins are not without risks. Not only have fiat currencies proven to lose value in the long run, but most stablecoins rely on third-party issuers, necessitating inherent trust. This should not be taken lightly. It is, therefore, of utmost importance to conduct thorough due diligence before storing wealth in stablecoins.
 
-On the other hand, Bitcoin offers a solution to historical issues associated with most forms of money—centralised and prone to debasement—by offering the long-term potential for increased purchasing power through a decentralised digital base layer built around supply scarcity, which puts governance into the hands of the users. While bitcoin's short-term volatility may be a barrier to entry for people with limited capital, for those who have the capacity to look long-term, its ability to transform lives through long-term wealth accumulation is remarkable and unchallenged.
+On the other hand, Bitcoin offers a solution to historical issues associated with most forms of money (centralised and prone to debasement) by offering the long-term potential for increased purchasing power through a decentralised digital base layer built around supply scarcity, which puts governance into the hands of the users. While bitcoin's short-term volatility may be a barrier to entry for people with limited capital, for those who have the capacity to look long-term, its ability to transform lives through long-term wealth accumulation is remarkable and unchallenged.
 
 Throughout our journey together, our aim has been twofold: to provide you with a deeper understanding of how money holds the potential to shape the future and, more importantly, to empower you with the knowledge needed to make more informed decisions and participate with greater confidence in the global digital world. Hopefully, we have achieved these goals.
 
@@ -1729,6 +1781,11 @@ The Future is Bright!
 
 <chapterId>86e358bb-88f4-5d20-af53-93f0f3524590</chapterId>
 <isCourseReview>true</isCourseReview>
+
+## Final Exam
+
+<chapterId>1df239a1-8fa4-4d0b-b548-1cdc29f8b7e9</chapterId>
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 

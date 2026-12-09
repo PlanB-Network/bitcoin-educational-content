@@ -1,0 +1,188 @@
+# sources.yml — dev301 · format: docs/course_sources.md
+
+# --- Encoding numbers and text ---
+- chapitre: "Encoding numbers and text"
+  passage: "Most modern processors though (like x86 and most ARM chips) store numbers in memory with `little endianness`"
+  affirmation: "x86 and most ARM chips are little-endian."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. L'auteur est inconnu et aucune source primaire précise n'a été trouvée. Le fait lui-même est exact : x86 est little-endian, et ARM est bi-endian mais tourne presque toujours en little-endian. C'est une phrase de cours, pas une citation."
+
+- chapitre: "Encoding numbers and text"
+  passage: "Many software systems (like the TCP/IP internet protocols, the jpeg format, or the Java bytecode) use `big endianness`"
+  affirmation: "TCP/IP, JPEG and Java bytecode use big-endian."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : La RFC 1700 parle du big-endian pour les protocoles Internet seulement. Elle ne cite ni JPEG ni le bytecode Java : la phrase du cours est une paraphrase élargie. La RFC est obsolète (remplacée par la RFC 3232)."
+  sources:
+    - titre: "RFC 1700: Assigned Numbers"
+      auteur: "J. Reynolds, J. Postel (IETF)"
+      date: "1994-10"
+      url: "https://www.rfc-editor.org/rfc/rfc1700"
+      reference: "The convention in the documentation of Internet Protocols is to express numbers in decimal and to picture data in \"big-endian\" order."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Encoding numbers and text"
+  passage: "The first major text encoding standard was ASCII (American Standard Code for Information Interchange). It's a format in which text characters are stored using 7 bits, allowing for 128 (2^7) possible characters."
+  affirmation: "ASCII uses 7 bits for 128 characters."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Le fond est juste (7 bits, 128 caractères, publié sous ASA X3.4-1963). La formulation est celle du cours, et dire « premier grand standard » est une simplification. Seul Wikipédia (secondaire) a été consulté, pas le texte de la norme."
+  sources:
+    - titre: "ASCII"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/ASCII"
+      reference: "ASCII encodes each code-point as a value from 0 to 127 – storable as a seven-bit integer."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Encoding numbers and text"
+  passage: "The first 32 of the 128 characters were special \"control characters\", like \"End of Transmission\", and the remaining 96 were printable characters (95, plus the DEL control character)"
+  affirmation: "The first 32 of the 128 ASCII characters are control characters and the remaining 96 are printable."
+  statut: corrigee
+  avant: "and the remaining 96 were printable characters"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Wikipedia : 95 caractères imprimables, plus DEL (127) qui est un caractère de contrôle. Wikipédia donne 95 caractères imprimables et 33 de contrôle (les 32 premiers plus DEL), et non 96 imprimables. Dire « 96 » est inexact, car DEL (127) n'est pas imprimable."
+  sources:
+    - titre: "ASCII"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/ASCII"
+      reference: "Ninety-five code-points are printable, including digits 0 to 9, lowercase letters a to z, uppercase letters A to Z, and punctuation symbols."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Encoding numbers and text"
+  passage: "the capital letter `M` can be represented as `01001101`; the at symbol `@` is `01000000`"
+  affirmation: "In ASCII, 'M' is 01001101 (0x4D) and '@' is 01000000 (0x40)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : M = 01001101 et @ = 01000000 sont corrects ; 2^7 = 128 caractères. Texte laissé. Les valeurs sont exactes : M = 0x4D = 1001101 et @ = 0x40 = 1000000. Elles s'appuient sur la table de codes de Wikipédia (source secondaire). Je n'ai pas trouvé la phrase telle quelle, et l'écriture sur 8 bits est un ajout du cours."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "0x4D = 77 = 01001101 ; 0x40 = 64 = 01000000 (Python : format(ord('M'),'08b'), format(ord('@'),'08b'))"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Encoding numbers and text"
+  passage: "ASCII was developed during the 1960s"
+  affirmation: "ASCII was developed during the 1960s (first published 1963)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). La phrase du cours est un résumé fidèle : travaux commencés en 1961, publication ASA X3.4-1963, révision en 1967/1968."
+  sources:
+    - titre: "ASCII"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/ASCII"
+      reference: "Work on the ASCII standard began in May 1961, when IBM engineer Bob Bemer submitted a proposal... The first edition of the standard was published in 1963."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Encoding numbers and text"
+  passage: "The most common one is **UTF-8**, which is the one most web pages use."
+  affirmation: "UTF-8 is used by most web pages."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Chiffre relevé le 2026-12-05. La phrase du cours est une paraphrase qui reste fidèle."
+  sources:
+    - titre: "Usage statistics of character encodings for websites"
+      auteur: "W3Techs"
+      date: "2026-12-05"
+      url: "https://w3techs.com/technologies/overview/character_encoding"
+      reference: "UTF-8 is used by 99.1% of all the websites whose character encoding we know."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Encoding numbers and text"
+  passage: "from 1 to 4 bytes"
+  affirmation: "UTF-8 encodes code points in 1 to 4 bytes."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. La RFC dit « octets » là où le cours dit « bytes ». Le sens est le même."
+  sources:
+    - titre: "RFC 3629: UTF-8, a transformation format of ISO 10646"
+      auteur: "F. Yergeau (IETF)"
+      date: "2003-11"
+      url: "https://www.rfc-editor.org/rfc/rfc3629"
+      reference: "In UTF-8, characters from the U+0000..U+10FFFF range (the UTF-16 accessible range) are encoded using sequences of 1 to 4 octets."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Central Processing Unit ---
+- chapitre: "Central Processing Unit"
+  passage: "ARM is a *RISC* architecture (Reduced Instruction Set Computer)"
+  affirmation: "ARM is a RISC architecture while x86 is CISC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le fait est largement admis : Wikipédia range ARM parmi les architectures RISC (Advanced RISC Machines). Je n'ai pas vérifié la formulation exacte et je n'ai pas de source primaire. C'est une phrase de cours."
+  sources:
+    - titre: "Reduced instruction set computer (Wikipedia)"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Reduced_instruction_set_computer"
+      type: secondaire
+
+- chapitre: "Central Processing Unit"
+  passage: "*FASM* is one of the most used assemblers for x86"
+  affirmation: "FASM (flat assembler) is a widely used x86 assembler."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. flatassembler.net ne prétend nulle part que FASM est « l'un des plus utilisés ». Le site le décrit seulement comme « an open source assembly language compiler ». L'affirmation de popularité n'a pas de source."
+  sources:
+    - titre: "flat assembler"
+      auteur: "Tomasz Grysztar"
+      url: "https://flatassembler.net/"
+      type: primaire
+
+# --- Memory ---
+- chapitre: "Memory"
+  passage: "in x86 processors there's multiple **protection rings**, from ring 0 to ring 3"
+  affirmation: "x86 has protection rings 0 to 3."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le fait est exact : le SDM, vol. 3A, ch. 5, décrit 4 niveaux de privilège numérotés de 0 à 3, appelés « protection rings ». Je n'ai pas vérifié le texte exact du manuel lors de cette recherche."
+  sources:
+    - titre: "Intel 64 and IA-32 Architectures Software Developer's Manual, Vol. 3"
+      auteur: "Intel"
+      url: "https://www.intel.com/sdm"
+      type: primaire
+
+- chapitre: "Memory"
+  passage: "(commonly 4 KB, but other sizes exist)"
+  affirmation: "Memory pages are commonly 4 KB."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment générique sans auteur. Le fait est exact : les pages font en général 4 Ko, et il existe des huge pages de 2 Mo et de 1 Go."
+
+# --- System libraries ---
+- chapitre: "System libraries"
+  passage: "Glibc is an almost 40 years old piece of software"
+  affirmation: "glibc is almost 40 years old."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir Texte laissé : 1987 → 2026 = 39 ans : « almost 40 » est juste (source secondaire). Roland McGrath a lancé le projet à l'été 1987, soit 39 ans en 2026 : « almost 40 » est juste. La version 1.0 date de 1992."
+  sources:
+    - titre: "GNU C Library (Wikipedia)"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Glibc"
+      type: secondaire
+
+- chapitre: "System libraries"
+  passage: "the **musl** standard library, which is used in major Linux-derived projects like Alpine Linux"
+  affirmation: "musl is the C library used by Alpine Linux."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. La source officielle confirme qu'Alpine utilise musl. La phrase du cours est une paraphrase."
+  sources:
+    - titre: "About Alpine Linux"
+      auteur: "Alpine Linux"
+      date: ""
+      url: "https://alpinelinux.org/about/"
+      reference: "Alpine Linux is a security-oriented, lightweight Linux distribution based on musl libc and busybox."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- "Everything is a file" ---
+- chapitre: "\"Everything is a file\""
+  passage: "Unix started in the early 1970s at Bell Labs"
+  affirmation: "Unix was started in the early 1970s at Bell Labs."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Ritchie et Thompson datent la première version vers 1969-70, et non du « début des années 1970 ». La date est imprécise. Extrait cité de mémoire : je ne l'ai pas revérifié en ligne lors de cette recherche."
+  sources:
+    - titre: "The UNIX Time-Sharing System"
+      auteur: "Dennis M. Ritchie, Ken Thompson"
+      date: "1974-07"
+      url: "https://dl.acm.org/doi/10.1145/361011.361061"
+      reference: "There have been three versions of UNIX. The earliest version (circa 1969–70) ran on the Digital Equipment Corporation PDP-7 and -9 computers."
+      type: primaire
+  consulte: 2026-12-05

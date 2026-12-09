@@ -5,7 +5,7 @@ objectives:
 
   - Define the theoretical concepts needed to understand privacy issues
   - Identify and mitigate the risks associated with loss of confidentiality for Bitcoin users
-  - Using methods and tools to protect your privacy on Bitcoin
+  - Use methods and tools to protect your privacy on Bitcoin
   - Understand chain analysis methods and develop defense strategies
 
 ---
@@ -13,7 +13,7 @@ objectives:
 
 In a world where the confidentiality of financial transactions is gradually becoming a luxury, understanding and mastering the principles of privacy protection when using Bitcoin is essential. This course gives you all the keys, both theoretical and practical, to achieve this autonomously.
 
-Today, many companies specialize in blockchain analysis for Bitcoin. Their core business consists precisely in intruding into your private sphere, in order to compromise the confidentiality of your transactions. In reality, there is no such thing as a "right to privacy" in Bitcoin. It's up to you, the user, to assert your natural rights and protect the confidentiality of your transactions, because nobody else will do it for you.
+Today, many companies specialize in blockchain analysis for Bitcoin. Their core business consists precisely of intruding into your private sphere, in order to compromise the confidentiality of your transactions. In reality, there is no such thing as a "right to privacy" in Bitcoin. It's up to you, the user, to assert your natural rights and protect the confidentiality of your transactions, because nobody else will do it for you.
 
 The course is designed to be comprehensive and general. Each technical concept is covered in detail and supported by explanatory diagrams. The aim is to make the knowledge accessible to all. BTC204 is therefore accessible for beginners and intermediate users. The course also offers added value for more experienced bitcoiners, as we delve deeper into certain technical concepts that are often misunderstood.
 
@@ -29,6 +29,8 @@ Join us to transform your use of Bitcoin and become an informed user, capable of
 <chapterId>08ba1933-f393-4fb5-8279-777d874caedb</chapterId>
 
 :::video id=687fe126-56db-4fe2-aaac-e481bbb5d838:::
+
+### Welcome
 
 Welcome to the BTC204 course!
 
@@ -48,38 +50,48 @@ This course offers a comprehensive overview of the issues surrounding Bitcoin co
 
 The aim of this course is not to render you completely anonymous in your use of Bitcoin, but rather to equip you with the essential tools to protect your confidentiality according to your personal objectives. You'll have the freedom to choose from the concepts and tools presented to develop your own strategies, tailored to your specific goals and needs.
 
-**Section 1: Definitions and key concepts**
+### What you will learn
 
-To begin with, we will review the fundamental principles governing Bitcoin's operation, so that we can then calmly address the notions related to confidentiality. It's essential to master a few basic concepts, such as UTXO, receiving addresses, and scripting, before you can fully understand the concepts we'll cover in the following sections. We will also introduce Bitcoin's general confidentiality model, as imagined by Satoshi Nakamoto, which will enable us to grasp the associated stakes and risks.
+By the end of this course, you will be able to:
 
-![BTC204](assets/en/001.webp)
+- **Master the basics behind Bitcoin privacy**: the UTXO model, the structure of transactions, and the privacy model imagined by Satoshi Nakamoto.
+- **Think like a chain analyst**: recognize transaction patterns, apply internal and external heuristics, and put them into practice with a block explorer.
+- **Adopt the right everyday reflexes**: avoid address reuse, label your UTXOs, limit KYC exposure, choose your acquisition methods, and manage consolidation and the CIOH.
+- **Understand coinjoins in depth**: how they work, Zerolink and Chaumian coinjoins, the main implementations, Whirlpool, and how to calculate anonsets and entropy.
+- **Use other advanced privacy techniques**: payjoin, payment mini-coinjoins, ricochets, and secret transfers of ownership, along with their objectives and weaknesses.
+- **Protect your privacy beyond the blockchain**: on the P2P network, and with static address protocols such as BIP47 reusable payment codes and Silent Payments.
 
-**Section 2: Understanding and protecting against chain analysis**
+### Curriculum
 
-In the second section, we examine the techniques employed by blockchain analysis companies to track your activity on Bitcoin. Understanding these methods is crucial to strengthening your privacy protection. The aim of this section is to examine attackers' strategies in order to better understand the risks and prepare the ground for the techniques studied in the following sections. We will analyze transaction patterns, internal and external heuristics, and likely interpretations of these patterns. In addition to theory, we'll learn how to use a block explorer for chain analysis through practical examples and exercises.
+The course is organized into five parts:
 
-![BTC204](assets/en/002.webp)
+**Part 1, Definitions and key concepts.** To begin with, we will review the fundamental principles governing Bitcoin's operation, so that we can then calmly address the notions related to confidentiality. It's essential to master a few basic concepts, such as UTXO, receiving addresses, and scripting, before you can fully understand the concepts we'll cover in the following sections. We will also introduce Bitcoin's general confidentiality model, as imagined by Satoshi Nakamoto, which will enable us to grasp the associated stakes and risks.
 
-**Section 3: Mastering best practices to protect your privacy**
+![Diagram: the banking model hides identities and transactions from the public; in Bitcoin, transactions are public but cut off from identities.](assets/en/001.webp)
 
-In the third section of our course, we get down to the nitty-gritty: practice! The aim is to master all the essential best practices that should become natural reflexes for any Bitcoin user. We'll cover the use of blank addresses, tagging, consolidation, full node usage, as well as KYC and acquisition methods. The aim is to provide you with a comprehensive overview of the pitfalls to avoid in establishing a solid foundation for protecting privacy. For some of these practices, you will be guided to a specific tutorial on how to implement them.
+**Part 2, Understanding and protecting against chain analysis.** In the second section, we examine the techniques employed by blockchain analysis companies to track your activity on Bitcoin. Understanding these methods is crucial to strengthening your privacy protection. The aim of this section is to examine attackers' strategies in order to better understand the risks and prepare the ground for the techniques studied in the following sections. We will analyze transaction patterns, internal and external heuristics, and likely interpretations of these patterns. In addition to theory, we'll learn how to use a block explorer for chain analysis through practical examples and exercises.
 
-![BTC204](assets/en/003.webp)
+![Screenshot of Mempool.space, a transaction page: one input spread into many outputs, tagged as a batch payment, illustrating chain analysis.](assets/en/002.webp)
 
-**Section 4: Understanding coinjoin transactions**
+**Part 3, Mastering best practices to protect your privacy.** In the third section of our course, we get down to the nitty-gritty: practice! The aim is to master all the essential best practices that should become natural reflexes for any Bitcoin user. We'll cover the use of fresh addresses, tagging, consolidation, full node usage, as well as KYC and acquisition methods. The aim is to provide you with a comprehensive overview of the pitfalls to avoid in establishing a solid foundation for protecting privacy. For some of these practices, you will be guided to a specific tutorial on how to implement them.
 
-How can we talk about privacy on Bitcoin without mentioning coinjoins? In section 4, you'll find out all you need to know about this mixing method. You'll learn what coinjoins are, their history and objectives, as well as the different types of coinjoins that exist. Finally, for the more experienced user, we'll take a look at what anonsets and entropy are, and how to calculate them.
+![Diagram: four inputs owned in common merged into a single output, illustrating the common input ownership heuristic (CIOH).](assets/en/003.webp)
 
-![BTC204](assets/en/004.webp)
+**Part 4, Understanding coinjoin transactions.** How can we talk about privacy on Bitcoin without mentioning coinjoins? In section 4, you'll find out all you need to know about this mixing method. You'll learn what coinjoins are, their history and objectives, as well as the different types of coinjoins that exist. Finally, for the more experienced user, we'll take a look at what anonsets and entropy are, and how to calculate them.
 
-**Section 5: Understanding the challenges of other advanced confidentiality techniques**
+![Diagram: a coinjoin where Alice, Bob, Charles, David and Emma each put in 100,000 sats and get equal outputs whose owners can no longer be told apart.](assets/en/004.webp)
 
-In the fifth section, we'll take a look at all the other techniques available to protect your privacy on Bitcoin, apart from coinjoin. Over the years, developers have shown remarkable creativity in designing tools dedicated to privacy. We'll examine various methods, including PayJoin, collaborative transactions, Coin Swap, and Atomic Swap, detailing how they work, their objectives, and any potential weaknesses.
+**Part 5, Understanding the challenges of other advanced confidentiality techniques.** In the fifth section, we'll take a look at all the other techniques available to protect your privacy on Bitcoin, apart from coinjoin. Over the years, developers have shown remarkable creativity in designing tools dedicated to privacy. We'll examine various methods, including payjoin, collaborative transactions, Coin Swap, and Atomic Swap, detailing how they work, their objectives, and any potential weaknesses.
 
 We'll also look at privacy at the level of the network of nodes and transaction propagation. We'll also discuss the various protocols that have been proposed over the years to enhance user privacy on Bitcoin, including static address protocols.
 
-![BTC204](assets/en/005.webp)
+![Diagram: Silent Payments labels, Bob’s labeled key B m = hash(b scan, m)·G + B spend replaces B spend, so P0 and p0 are tied to label m.](assets/en/005.webp)
+
 Ready to explore the intricacies of privacy on Bitcoin? Let's go!
+
+### About the course author
+
+**[Loïc Morel](https://planb.academy/professors/loic-morel)** writes educational content about Bitcoin. Loïc is behind [Pandul](https://www.pandul.fr/), and you can also follow Loïc's work on [Twitter](https://twitter.com/Loic_Pandul) and on Nostr.
 
 # Definitions and key concepts
 
@@ -100,11 +112,11 @@ The Bitcoin protocol is based on the [UTXO](https://planb.academy/resources/glos
 
 This model differs profoundly from traditional banking systems, which rely on a mechanism of accounts and balances to track financial flows. Indeed, in the banking system, individual balances are maintained in accounts associated with a specific identity. For example, when you buy bread from a baker, your bank simply debits the purchase amount from your account, reducing your balance, while the baker's account is credited with the same amount, increasing its balance. In this system, there is no notion of a link between the money entering your account and the money leaving it, apart from transaction records.
 
-![BTC204](assets/en/006.webp)
+![Diagram: buying a baguette by bank transfer, the bank debits 2 euros from the customer’s account balance and credits the baker’s account.](assets/en/006.webp)
 
 Bitcoin works differently. The concept of an account does not exist, and monetary units are not managed through balances, but rather via UTXOs. A UTXO represents a specific quantity of bitcoins that has not yet been spent, thus forming a "piece of bitcoin", which can be large or small. For example, one UTXO could be worth `500 BTC` or simply `700 SATS`.
 
-**Reminder:** The [satoshi](https://planb.academy/resources/glossary/satoshi-sat), often abbreviated to sat, is Bitcoin's smallest unit, comparable to the centime in [fiat](https://planb.academy/resources/glossary/fiat) currencies.
+**Reminder:** The [satoshi](https://planb.academy/resources/glossary/satoshi-sat), often abbreviated to sat, is Bitcoin's smallest unit, comparable to the cent in [fiat](https://planb.academy/resources/glossary/fiat) currencies.
 
 ```plaintext
 1 BTC = 100 000 000 SATS
@@ -112,17 +124,17 @@ Bitcoin works differently. The concept of an account does not exist, and monetar
 
 Theoretically, one UTXO can represent any value in bitcoins, ranging from a sat to a theoretical maximum of around 21 million BTC. However, it is logically impossible to own all 21 million bitcoins, and there is a lower economic threshold called "[dust](https://planb.academy/resources/glossary/dust)", below which a UTXO is considered economically unprofitable to spend.
 
-**Did you know?** The largest UTXO ever created on Bitcoin had a value of `500,000 BTC`. It was created by the MtGox platform during a [consolidation](https://planb.academy/resources/glossary/consolidation) operation in November 2011: [29a3efd3ef04f9153d47a990bd7b048a4b2d213daaa5fb8ed670fb85f13bdbcf](https://mempool.space/tx/29a3efd3ef04f9153d47a990bd7b048a4b2d213daaa5fb8ed670fb85f13bdbcf)
+**Did you know?** The largest UTXO ever created on Bitcoin had a value of `500,000 BTC`. It was created by the Mt. Gox platform during a [consolidation](https://planb.academy/resources/glossary/consolidation) operation in November 2011: [29a3efd3ef04f9153d47a990bd7b048a4b2d213daaa5fb8ed670fb85f13bdbcf](https://mempool.space/tx/29a3efd3ef04f9153d47a990bd7b048a4b2d213daaa5fb8ed670fb85f13bdbcf)
 
 ### UTXOs and spending conditions
 
 UTXOs are the instruments of exchange on Bitcoin. Each transaction results in the consumption of UTXOs as inputs and the creation of new UTXOs as outputs. When a transaction is completed, the UTXOs used as inputs are considered "spent", and new UTXOs are generated and allocated to the recipients indicated in the transaction outputs. Thus, a UTXO simply represents an unspent transaction output, and therefore a quantity of bitcoins belonging to a user at a given time.
 
-![BTC204](assets/en/007.webp)
+![Diagram: a Bitcoin transaction spends a 210,000-sat UTXO as input and creates two output UTXOs of 100,000 and 110,000 sats for the recipients.](assets/en/007.webp)
 
 All UTXOs are secured by [scripts](https://planb.academy/resources/glossary/script) that define the conditions under which they can be spent. To consume a UTXO, a user must demonstrate to the network that they satisfy the conditions stipulated by the script securing that UTXO. Typically, UTXOs are protected by a [public key](https://planb.academy/resources/glossary/public-key) (or a [receiving address](https://planb.academy/resources/glossary/receiving-address) that represents this public key). To spend a UTXO associated with this public key, the user must prove that they hold the corresponding [private key](https://planb.academy/resources/glossary/private-key) by providing a [digital signature](https://planb.academy/resources/glossary/digital-signature) made with this key. This is why we say that your Bitcoin [wallet](https://planb.academy/resources/glossary/wallet) doesn't actually contain bitcoins, but stores your private keys, which in turn give you access to your UTXOs and, by extension, to the bitcoins they represent.
 
-![BTC204](assets/en/008.webp)
+![Diagram: a public key in a script locks a 210,000-sat UTXO; the matching private key signs to satisfy the script and unlock it.](assets/en/008.webp)
 
 Since there's no concept of an account in Bitcoin, a wallet's balance is simply the sum of the values of all the UTXOs it can spend. For example, if your Bitcoin wallet can spend the following 4 UTXOs:
 
@@ -135,7 +147,7 @@ Since there's no concept of an account in Bitcoin, a wallet's balance is simply 
 
 The total balance of your wallet would be `17 BTC`.
 
-![BTC204](assets/en/009.webp)
+![Diagram: a Bitcoin wallet holding four UTXOs of 2, 8, 5 and 2 BTC, whose sum, 17 BTC, is the wallet balance.](assets/en/009.webp)
 
 ## The structure of Bitcoin transactions
 
@@ -146,41 +158,41 @@ The total balance of your wallet would be `17 BTC`.
 
 ### Transaction inputs and outputs
 
-A Bitcoin transaction is an operation recorded on the [blockchain](https://planb.academy/resources/glossary/blockchain) that transfers ownership of Bitcoin from one person to another. More precisely, since we're on a UTXO model and there are no accounts, the transaction satisfies the spending conditions that secured one or more UTXOs, consumes them, and, equivalently, creates new UTXOs with new spending conditions. In short, a transaction moves bitcoins from a satisfied script to a new script designed to secure them.
+A Bitcoin transaction is an operation recorded on the [blockchain](https://planb.academy/resources/glossary/blockchain) that transfers ownership of bitcoins from one person to another. More precisely, since we're on a UTXO model and there are no accounts, the transaction satisfies the spending conditions that secured one or more UTXOs, consumes them, and, equivalently, creates new UTXOs with new spending conditions. In short, a transaction moves bitcoins from a satisfied script to a new script designed to secure them.
 
-![BTC204](assets/en/010.webp)
+![Diagram: a transaction satisfies the script of a 210,000-sat input and creates two outputs of 100,000 and 110,000 sats, each locked by a new script.](assets/en/010.webp)
 
 Each Bitcoin transaction, therefore, consists of one or more [inputs](https://planb.academy/resources/glossary/input) and one or more [outputs](https://planb.academy/resources/glossary/output). Inputs are UTXOs consumed by the transaction to generate outputs. Outputs are new UTXOs that can be used as inputs for future transactions.
 
-![BTC204](assets/en/011.webp)
+![Diagram: the 110,000-sat output of transaction 1 becomes the input of transaction 2, which splits it into 65,000 and 45,000 sats.](assets/en/011.webp)
 
-**Did you know?** Theoretically, a bitcoin transaction could have an infinite number of inputs and outputs. The only limit is the maximum [block](https://planb.academy/resources/glossary/block) size.
+**Did you know?** Theoretically, a Bitcoin transaction could have an infinite number of inputs and outputs. The only limit is the maximum [block](https://planb.academy/resources/glossary/block) size.
 
 Each input in a Bitcoin transaction refers to a previous unspent UTXO. To use a UTXO as an input, its holder must demonstrate that he/she is the rightful owner by validating the associated script, i.e., by satisfying the spending condition imposed. Generally speaking, this means providing a digital signature produced with the private key corresponding to the public key that initially secured this UTXO. The script, therefore, consists of verifying that the signature corresponds to the public key used when the funds were received.
 
-![BTC204](assets/en/012.webp)
+![Diagram: the 210,000-sat output of transaction 0 becomes the input of transaction 1, showing each input refers to a previous output.](assets/en/012.webp)
 
-Each output, in turn, specifies the amount of bitcoins to be transferred, as well as the recipient. The latter is defined by a new script, which usually blocks the newly created UTXO with a receiving address or a new public key.
+Each output, in turn, specifies the amount of bitcoins to be transferred, as well as the recipient. The latter is defined by a new script, which usually locks the newly created UTXO with a receiving address or a new public key.
 
 For a transaction to be considered valid according to the [consensus rules](https://planb.academy/resources/glossary/consensus-rules), total outputs must be less than or equal to total inputs. In other words, the sum of new UTXOs generated by the transaction must not exceed the sum of UTXOs consumed as inputs. This principle is logical: if you only have `500,000 SATS`, you can't make a purchase of `700,000 SATS`.
 
 ### Exchange and merging in a Bitcoin transaction
 
-The action of a Bitcoin transaction on UTXO can thus be compared to recasting a gold coin. Indeed, a UTXO is not divisible, but only fusible. This means that a user cannot simply divide a UTXO representing a certain amount of Bitcoin into several smaller UTXOs. He must consume it entirely in a transaction to create one or more new UTXOs of arbitrary values in outputs, which must be less than or equal to the initial value.
+The action of a Bitcoin transaction on UTXOs can thus be compared to recasting a gold coin. Indeed, a UTXO is not divisible, but only fusible. This means that a user cannot simply divide a UTXO representing a certain amount of bitcoins into several smaller UTXOs. He must consume it entirely in a transaction to create one or more new UTXOs of arbitrary values in outputs, which must be less than or equal to the initial value.
 
 This mechanism is similar to that of a gold coin. Let's say you own a 2-ounce coin and want to make a payment of 1 ounce, assuming the seller can't give you [change](https://planb.academy/resources/glossary/change). You would have to melt your coin and cast two new ones, each weighing 1 ounce.
 
-Bitcoin works in a similar way. Let's imagine that Alice has a UTXO of `10,000 SATS` and wishes to buy bread costing `4,000 SATS`. Alice will make a transaction with 1 UTXO of `10,000 SATS` as input, which she will consume in full, and 2 UTXOs of `4,000 SATS` and `6,000 SATS` as output. The UTXO of `4,000 SATS` will be sent to the baker in payment for the baguette, while the UTXO of `6,000 SATS` will return to Alice in the form of change. This UTXO, which returns to the original issuer of the transaction, is referred to as an "exchange" in Bitcoin jargon.
+Bitcoin works in a similar way. Let's imagine that Alice has a UTXO of `10,000 SATS` and wishes to buy bread costing `4,000 SATS`. Alice will make a transaction with 1 UTXO of `10,000 SATS` as input, which she will consume in full, and 2 UTXOs of `4,000 SATS` and `6,000 SATS` as output. The UTXO of `4,000 SATS` will be sent to the baker in payment for the baguette, while the UTXO of `6,000 SATS` will return to Alice in the form of change. This UTXO, which returns to the original issuer of the transaction, is referred to as "change" in Bitcoin jargon.
 
-![BTC204](assets/en/013.webp)
+![Diagram: Alice spends a 10,000-sat UTXO; 4,000 sats go to the baker for bread and 6,000 sats come back to her as change.](assets/en/013.webp)
 
-Now let's imagine that Alice doesn't have a single UTXO of `10,000 SATS`, but rather two UTXOs of `3,000 SATS` each. In this situation, neither of the UTXOs individually is sufficient to set the wand's `4,000 SATS`. Alice must therefore simultaneously use the 2 UTXOs of `3,000 SATS` as inputs to her transaction. In this way, the total amount of inputs will reach `6,000 SATS`, enabling her to satisfy the `4,000 SATS` payment to the baker. This method, in which several UTXOs are grouped together as inputs to a transaction, is often referred to as "merging".
+Now let's imagine that Alice doesn't have a single UTXO of `10,000 SATS`, but rather two UTXOs of `3,000 SATS` each. In this situation, neither of the UTXOs individually is sufficient to pay for the baguette's `4,000 SATS`. Alice must therefore simultaneously use the 2 UTXOs of `3,000 SATS` as inputs to her transaction. In this way, the total amount of inputs will reach `6,000 SATS`, enabling her to satisfy the `4,000 SATS` payment to the baker. This method, in which several UTXOs are grouped together as inputs to a transaction, is often referred to as "merging".
 
-![BTC204](assets/en/014.webp)
+![Diagram: Alice merges two 3,000-sat UTXOs as inputs to pay the baker 4,000 sats, with 2,000 sats returning to her as change.](assets/en/014.webp)
 
 ### Transaction fees
 
-Intuitively, one might think that transaction costs also represent the output of a transaction. But in reality, this is not the case. Transaction costs represent the difference between total inputs and total outputs. This means that, after using part of the value of the inputs to cover the desired outputs in a transaction, a certain sum of the inputs remains unused. This residual sum constitutes the transaction costs.
+Intuitively, one might think that transaction costs also represent an output of a transaction. But in reality, this is not the case. Transaction costs represent the difference between total inputs and total outputs. This means that, after using part of the value of the inputs to cover the desired outputs in a transaction, a certain sum of the inputs remains unused. This residual sum constitutes the transaction costs.
 
 ```plaintext
 Transaction fees = total inputs - total outputs
@@ -188,9 +200,9 @@ Transaction fees = total inputs - total outputs
 
 Let's take the example of Alice, who has a UTXO of `10,000 SATS` and wants to buy bread at `4,000 SATS`. Alice creates a transaction with her UTXO of `10,000 SATS` as input. She then generates an output of `4,000 SATS` for the baker to pay for the baguette. To encourage [miners](https://planb.academy/resources/glossary/miner) to integrate her transaction into a block, Alice allocates `200 SATS` in fees. She then creates a second output, the change, which will be returned to her, amounting to `5,800 SATS`.
 
-![BTC204](assets/en/015.webp)
+![Diagram: Alice’s 10,000-sat input pays the baker 4,000 sats and returns 5,800 sats as change; the missing 200 sats are the transaction fee.](assets/en/015.webp)
 
-Applying the fee formula, we see that there are indeed `200 SATS` left for minors:
+Applying the fee formula, we see that there are indeed `200 SATS` left for miners:
 
 ```plaintext
 Transaction fees = total inputs - total outputs
@@ -203,27 +215,27 @@ When a miner successfully validates a block, they are authorized to collect fees
 
 ### Creating UTXOs on Bitcoin
 
-If you've followed the previous paragraphs carefully, you'll now know that UTXOs can only be created by consuming other existing UTXOs. In this way, Bitcoin coins form a continuous chain. However, you may wonder how the first parts in this chain originated. This raises a problem similar to that of the chicken and the egg: where did these original UTXOs come from?
+If you've followed the previous paragraphs carefully, you'll now know that UTXOs can only be created by consuming other existing UTXOs. In this way, Bitcoin coins form a continuous chain. However, you may wonder how the first links in this chain originated. This raises a problem similar to that of the chicken and the egg: where did these original UTXOs come from?
 
-The answer is in the **transaction coinbase**.
+The answer is in the **coinbase transaction**.
 
-The coinbase is a specific type of Bitcoin transaction, unique to each block and always the first of its kind. It allows the miner who has found a valid [proof of work](https://planb.academy/resources/glossary/proof-of-work) to receive their block reward. This reward consists of two elements: **[block grant](https://planb.academy/resources/glossary/block-subsidy)** and **transaction fee**, as discussed in the previous section.
+The coinbase is a specific type of Bitcoin transaction, unique to each block and always the first in the block. It allows the miner who has found a valid [proof of work](https://planb.academy/resources/glossary/proof-of-work) to receive their block reward. This reward consists of two elements: **[block subsidy](https://planb.academy/resources/glossary/block-subsidy)** and **transaction fees**, as discussed in the previous section.
 
 The coinbase transaction is unique in that it is the only one capable of creating bitcoins ex nihilo, without the need to consume inputs to generate outputs. These newly created bitcoins are what we might refer to as "original UTXOs."
 
-![BTC204](assets/en/016.webp)
+![Diagram: a coinbase transaction has no input and one 4.24 BTC output, the block reward made of the block subsidy plus transaction fees.](assets/en/016.webp)
 
-Block-subsidized bitcoins are new BTC created from scratch, according to a pre-established [issuance schedule](https://planb.academy/resources/glossary/limite-demission) in the consensus rules. The block grant is halved every 210,000 blocks, approximately every four years, in a process known as "[halving](https://planb.academy/resources/glossary/halving)." Originally, 50 bitcoins were created with each subsidy; however, this amount has gradually decreased, and currently, it is 3.125 bitcoins per block.
+Block-subsidized bitcoins are new BTC created from scratch, according to a pre-established [issuance schedule](https://planb.academy/resources/glossary/limite-demission) in the consensus rules. The block subsidy is halved every 210,000 blocks, approximately every four years, in a process known as "[halving](https://planb.academy/resources/glossary/halving)." Originally, 50 bitcoins were created with each subsidy; however, this amount has gradually decreased, and currently, it is 3.125 bitcoins per block.
 
-As for transaction fees, although they also represent newly created BTC, they must not exceed the difference between the total inputs and outputs of all transactions in a block. We saw earlier that these fees represent the portion of inputs that is not used in transaction outputs. This portion is technically "lost" during the transaction, and the miner has the right to recreate this value in the form of one or more new UTXOs. This is a transfer of value between the transaction issuer and the miner who adds it to the blockchain.
+As for transaction fees, although they are also paid out in the new UTXOs of the coinbase, they must not exceed the difference between the total inputs and outputs of all transactions in a block. We saw earlier that these fees represent the portion of inputs that is not used in transaction outputs. This portion is technically "lost" during the transaction, and the miner has the right to recreate this value in the form of one or more new UTXOs. This is a transfer of value between the transaction issuer and the miner who adds it to the blockchain.
 
 **Did you know?** Bitcoins generated by a coinbase transaction are subject to a maturity period of 100 blocks, during which they cannot be spent by the miner. This rule is designed to avoid complications associated with the use of newly created bitcoins on a chain that could later become obsolete.
 
 ### The implications of the UTXO model
 
-Firstly, the UTXO model directly impacts Bitcoin's transaction fees. Since the capacity of each block is limited, miners favor transactions that offer the best fees in relation to the space they occupy in the block. Indeed, the more UTXOs a transaction includes in its inputs and outputs, the heavier it is, and therefore, it requires higher fees. This is one of the reasons why we often attempt to reduce the number of UTXOs in our wallet, which can also impact confidentiality —a subject we'll address in detail in the third part of this course.
+Firstly, the UTXO model directly impacts Bitcoin's transaction fees. Since the capacity of each block is limited, miners favor transactions that offer the best fees in relation to the space they occupy in the block. Indeed, the more UTXOs a transaction includes in its inputs and outputs, the heavier it is, and therefore, it requires higher fees. This is one of the reasons why we often attempt to reduce the number of UTXOs in our wallet, which can also impact confidentiality: a subject we'll address in detail in the third part of this course.
 
-Secondly, as mentioned in the previous sections, Bitcoin coins are essentially a chain of UTXOs. Each transaction thus creates a link between a past UTXO and a future UTXO. UTXOs, therefore, make it possible to explicitly follow the path of Bitcoins from their creation to their current expenditure. This transparency can be viewed positively, as it enables each user to ascertain the authenticity of the bitcoins received. However, it is also on this principle of traceability and auditability that [blockchain analysis](https://planb.academy/resources/glossary/chain-analysis) is based, a practice that compromises your confidentiality. We'll be taking an in-depth look at this practice in the second part of the course.
+Secondly, as mentioned in the previous sections, Bitcoin coins are essentially a chain of UTXOs. Each transaction thus creates a link between a past UTXO and a future UTXO. UTXOs, therefore, make it possible to explicitly follow the path of bitcoins from their creation to their current expenditure. This transparency can be viewed positively, as it enables each user to ascertain the authenticity of the bitcoins received. However, it is also on this principle of traceability and auditability that [blockchain analysis](https://planb.academy/resources/glossary/chain-analysis) is based, a practice that compromises your confidentiality. We'll be taking an in-depth look at this practice in the second part of the course.
 
 ## Bitcoin's privacy model
 
@@ -234,39 +246,39 @@ Secondly, as mentioned in the previous sections, Bitcoin coins are essentially a
 
 ### Money: authenticity, integrity, and double spending
 
-One of the functions of money is to solve the problem of the double coincidence of needs. In a system based on bartering, the completion of an exchange requires not only finding an individual who is willing to give away a good corresponding to my need, but also providing them with a good of equivalent value that satisfies their own need. Striking this balance is a complex matter.
+One of the functions of money is to solve the problem of the double coincidence of wants. In a system based on bartering, the completion of an exchange requires not only finding an individual who is willing to give away a good corresponding to my need, but also providing them with a good of equivalent value that satisfies their own need. Striking this balance is a complex matter.
 
-![BTC204](assets/en/017.webp)
+![Diagram: barter fails when one person offers milk for bread but the other does not want milk, the double coincidence of wants problem.](assets/en/017.webp)
 
 That's why we use money to move value in both space and time.
 
-![BTC204](assets/en/018.webp)
+![Diagram: money solves barter, one person buys bread with coins and another sells milk for coins.](assets/en/018.webp)
 
 For coinage to solve this problem, it is essential that the party providing a good or service is convinced of its ability to spend that sum at a later date. Thus, any rational individual wishing to accept a coin, whether digital or physical, will ensure that it meets two fundamental criteria:
 
 
-- **The UTXO must have integrity and authenticity.**
-- **and must not be double-spent.**
+- **The coin must have integrity and authenticity.**
+- **It must not be double-spent.**
 
-If you're using physical currency, it's the first characteristic that's the most complex to assert. At different periods in history, the integrity of metal coins has often been affected by practices such as trimming or piercing. In ancient Rome, for example, it was common practice for citizens to scrape the edges of gold coins to collect a small amount of precious metal, while saving them for future transactions. The intrinsic value of the coin was thus reduced, but its face value remained the same. This is one of the reasons why the edge of the coin was later fluted.
+If you're using physical currency, it's the first characteristic that's the most complex to ensure. At different periods in history, the integrity of metal coins has often been affected by practices such as trimming or piercing. In ancient Rome, for example, it was common practice for citizens to scrape the edges of gold coins to collect a small amount of precious metal, while saving them for future transactions. The intrinsic value of the coin was thus reduced, but its face value remained the same. This is one of the reasons why the edge of the coin was later fluted.
 
 Authenticity is also a difficult characteristic to verify on a physical monetary medium. Today's techniques for combating counterfeit currency are increasingly complex, forcing retailers to invest in costly verification systems.
 
 On the other hand, because of their nature, [double-spending](https://planb.academy/resources/glossary/double-spending-attack) is not a problem for physical currencies. If I give you a €10 bill, it irrevocably leaves my possession and enters yours, which naturally rules out any possibility of multiple spending of the monetary units it embodies. In short, I won't be able to spend this €10 bill again.
 
-![BTC204](assets/en/019.webp)
+![Diagram: handing over a 10-euro banknote moves it from the payer to the payee, so physical cash cannot be spent twice.](assets/en/019.webp)
 
 For digital currency, the difficulty is different. Ensuring the authenticity and integrity of a coin is often a simpler process. As we saw in the previous section, Bitcoin's UTXO model enables tracing a coin back to its origin, thereby verifying that it was indeed created by a miner in compliance with consensus rules.
 
 On the other hand, ensuring that there is no double-spending is more complex, since all digital goods are, in essence, information. Unlike physical goods, information is not divided up when it is exchanged, but spreads by multiplying. For example, if I send you a document by e-mail, it will be duplicated. You can't be sure that I've deleted the original document.
 
-![BTC204](assets/en/020.webp)
+![Diagram: sending a PDF file copies it, so both sender and receiver end up with it, showing why digital money risks double spending.](assets/en/020.webp)
 
 ### Preventing double-spending on Bitcoin
 
-The only way to avoid this duplication of a digital asset is to be aware of all exchanges on the system. In this way, we can determine who owns what and update each person's holdings accordingly based on the transactions carried out. This is what happens, for example, with scriptural money in the banking system. When you pay €10 to a merchant by credit card, the bank records the exchange and updates the account book.
+The only way to avoid this duplication of a digital asset is to be aware of all exchanges on the system. In this way, we can determine who owns what and update each person's holdings accordingly based on the transactions carried out. This is what happens, for example, with bank money in the banking system. When you pay €10 to a merchant by credit card, the bank records the exchange and updates the account book.
 
-![BTC204](assets/en/021.webp)
+![Diagram: a 10-euro card payment recorded by the bank, which debits the payer and credits the payee in its ledger.](assets/en/021.webp)
 
 On Bitcoin, double-spending is prevented in the same way. We seek to confirm the absence of a transaction that has already spent the coins in question. If the coins have never been used, then we can be sure that no double-spending will occur. This principle was described by [Satoshi Nakamoto](https://planb.academy/resources/glossary/nakamoto-satoshi) in the [White Paper](https://planb.academy/resources/glossary/white-paper) with the famous phrase:
 
@@ -280,21 +292,21 @@ It is precisely this public propagation of information that complicates the prot
 
 In the traditional system, your bank account is linked to your identity. The banker is able to know which bank account belongs to which customer, and which transactions are associated with it. However, this flow of information is cut off between the bank and the public domain. In other words, it is impossible to know the balance and transactions of a bank account belonging to another individual. Only the bank has access to this information.
 
-![BTC204](assets/en/022.webp)
+![Diagram: banking confidentiality model, identities and transactions flow to the bank and counterparty, with a barrier cutting off the public.](assets/en/022.webp)
 
 For example, your banker knows that you buy your baguette every morning from the local baker, but your neighbor is unaware of this transaction. In this way, the flow of information is accessible to the parties concerned, notably the bank, but remains inaccessible to outsiders.
 
-![BTC204](assets/en/023.webp)
+![Diagram: a customer pays the baker by card for bread; the banker can see the transaction but the neighbor cannot.](assets/en/023.webp)
 
 Due to the constraints on public propagation of transactions that we saw in the previous section, Bitcoin's confidentiality model cannot follow the banking system's model. In Bitcoin's case, since the flow of information cannot be broken between transactions and the public domain, **the privacy model relies on the separation between the user's identity and the transactions themselves**.
 
-![BTC204](assets/en/024.webp)
+![Diagram: the banking model hides identities and transactions from the public; in Bitcoin, transactions are public but cut off from identities.](assets/en/024.webp)
 
-For example, if you buy bread from the baker and pay in BTC, your neighbor, who has their own full node, can see your transaction go through, just as they can see all the other transactions in the system. However, if confidentiality principles are respected, he should not be able to link this specific transaction to your identity.
+For example, if you buy bread from the baker and pay in BTC, your neighbor, who has their own full node, can see your transaction go through, just as they can see all the other transactions in the system. However, if confidentiality principles are respected, they should not be able to link this specific transaction to your identity.
 
-![BTC204](assets/en/025.webp)
+![Diagram: a customer pays the baker in bitcoin; the neighbor sees the transaction between two keys but cannot link the keys to the customer.](assets/en/025.webp)
 
-But since Bitcoin transactions are made public, it is still possible to establish links between them to deduce information about the parties involved. This activity even constitutes a specialty in its own right, known as "blockchain analysis". In the next part of the course, I invite you to explore the fundamentals of blockchain analysis, so that you can understand how your bitcoins are traced and better defend yourself against them.
+But since Bitcoin transactions are made public, it is still possible to establish links between them to deduce information about the parties involved. This activity even constitutes a specialty in its own right, known as "blockchain analysis". In the next part of the course, I invite you to explore the fundamentals of blockchain analysis, so that you can understand how your bitcoins are traced and better defend yourself against it.
 
 # Understanding and protecting against chain analysis
 
@@ -319,35 +331,35 @@ In layman's terms, there are three main stages in chain analysis:
 
 3. **The deduction of assumptions**
 
-![BTC204](assets/en/026.webp)
+![Diagram: the three stages of chain analysis, observing the blockchain, identifying known features, and deducing hypotheses.](assets/en/026.webp)
 
-Blockchain analysis can be performed by anyone. All you need is access to the blockchain's public information via a full node to observe transaction movements and make hypotheses. There are also free tools that facilitate this analysis, such as [OXT.me](https://oxt.me/), which we'll explore in detail in the last two chapters of this section. However, the main risk to confidentiality comes from companies specializing in string analysis. These companies have taken blockchain analysis to an industrial scale and sell their services to financial institutions and governments. Among these companies, Chainalysis is surely the best known.
+Blockchain analysis can be performed by anyone. All you need is access to the blockchain's public information via a full node to observe transaction movements and make hypotheses. There are also free tools that facilitate this analysis, such as [OXT.me](https://oxt.me/), which we'll explore in detail in the last two chapters of this section. However, the main risk to confidentiality comes from companies specializing in chain analysis. These companies have taken blockchain analysis to an industrial scale and sell their services to financial institutions and governments. Among these companies, Chainalysis is surely the best known.
 
 ### Chain analysis objectives
 
 One of the aims of blockchain analysis is to group together various activities on Bitcoin in order to determine the uniqueness of the user who carried them out. Subsequently, it will be possible to attempt to link this cluster of activities to a real identity.
 
-![BTC204](assets/en/027.webp)
+![Diagram: a graph of bitcoin transactions where chain analysis links a path of coins, in orange, as one user’s activity.](assets/en/027.webp)
 
 Think back to the previous chapter. I explained why Bitcoin's privacy model was originally based on the separation of user identity from transactions. It would therefore be tempting to think that blockchain analysis is useless, since even if we manage to aggregate [on-chain](https://planb.academy/resources/glossary/onchain) activities, we can't associate them with a real identity.
 
-Theoretically, this statement is correct. In the first part of this course, we saw that cryptographic key pairs are used to establish conditions on UTXO. In essence, these key pairs divulge no information about the identity of their holders. So, even if we manage to group together the activities associated with different key pairs, this tells us nothing about the entity behind these activities.
+Theoretically, this statement is correct. In the first part of this course, we saw that cryptographic key pairs are used to establish conditions on UTXOs. In essence, these key pairs divulge no information about the identity of their holders. So, even if we manage to group together the activities associated with different key pairs, this tells us nothing about the entity behind these activities.
 
-![BTC204](assets/en/028.webp)
+![Diagram: a cluster of linked transactions tied to a set of keys, yet the user behind those keys remains unknown.](assets/en/028.webp)
 
-However, the practical reality is far more complex. There are numerous behaviors that can link a real identity to on-chain activity. In analysis, this is referred to as an entry point, and there are numerous them.
+However, the practical reality is far more complex. There are numerous behaviors that can link a real identity to on-chain activity. In analysis, this is referred to as an entry point, and there are many of them.
 
-The most common is [KYC](https://planb.academy/resources/glossary/kyc-know-your-customer) (*Know Your Customer*). If you withdraw your Bitcoins from a regulated platform to one of your personal receiving addresses, then some people are able to link your identity to that address. More broadly, an entry point can be any form of interaction between your real life and a Bitcoin transaction. For example, if you publish a receiving address on your social networks, this could be an entry point for analysis. If you make a payment in Bitcoins to your baker, he will be able to associate your face (part of your identity) with a Bitcoin address.
+The most common is [KYC](https://planb.academy/resources/glossary/kyc-know-your-customer) (*Know Your Customer*). If you withdraw your bitcoins from a regulated platform to one of your personal receiving addresses, then some people are able to link your identity to that address. More broadly, an entry point can be any form of interaction between your real life and a Bitcoin transaction. For example, if you publish a receiving address on your social networks, this could be an entry point for analysis. If you make a payment in bitcoins to your baker, he will be able to associate your face (part of your identity) with a Bitcoin address.
 
 These entry points are virtually unavoidable when using Bitcoin. Although we may seek to restrict their scope, they will always be present. That's why it's crucial to combine methods that aim to preserve your privacy. While maintaining a separation between your real identity and your transactions is an interesting approach, it remains insufficient today. Indeed, if all your on-chain activities can be grouped together, then even the smallest entry point is likely to compromise the single layer of confidentiality you've established.
 
-![BTC204](assets/en/029.webp)
+![Diagram: one transaction tied to Bob is an entry point that reveals him as the owner of the whole cluster of keys and transactions.](assets/en/029.webp)
 
 ### Defending yourself against chain analysis
 
 So we also need to be able to cope with blockchain analysis in our use of Bitcoin. By doing so, we can minimize the aggregation of our activities and limit the impact of an entry point on our privacy.
 
-![BTC204](assets/en/030.webp)
+![Diagram: broken links between transactions keep the entry point on a single key, so Bob is not tied to the rest of his activity.](assets/en/030.webp)
 
 What better way to counter blockchain analysis than to learn about the methods used in it? To enhance your Bitcoin privacy, it's essential to understand these methods. This will give you a better grasp of techniques such as [coinjoin](https://planb.academy/resources/glossary/coinjoin) or [payjoin](https://planb.academy/resources/glossary/payjoin) (techniques we'll look at in the final parts of the course), and reduce the mistakes you might make.
 
@@ -359,7 +371,7 @@ In this, we can draw an analogy with [cryptography](https://planb.academy/resour
 
 ### Chain analysis methods
 
-It's important to understand that string analysis is not an exact science. It relies on heuristics derived from previous observations or logical interpretations. These rules enable us to obtain fairly reliable results, albeit not with absolute precision. In other words, **chain analysis always involves a dimension of probability in the conclusions reached**. For example, it may be possible to estimate with varying degrees of certainty that two addresses belong to the same entity, but total certainty will always be out of reach.
+It's important to understand that chain analysis is not an exact science. It relies on heuristics derived from previous observations or logical interpretations. These rules enable us to obtain fairly reliable results, albeit not with absolute precision. In other words, **chain analysis always involves a dimension of probability in the conclusions reached**. For example, it may be possible to estimate with varying degrees of certainty that two addresses belong to the same entity, but total certainty will always be out of reach.
 
 The primary purpose of chain analysis is to aggregate various heuristics and minimize the risk of error. In a way, it's an accumulation of evidence that brings us closer to reality.
 
@@ -375,12 +387,12 @@ These famous heuristics can be grouped into different categories, which we will 
 The first two chain analysis heuristics were discovered by Satoshi Nakamoto himself. He talks about them in part 10 of Bitcoin's White Paper. They are:
 
 
-- [cIOH](https://planb.academy/resources/glossary/cioh) (*Common Input Ownership Heuristic*);
+- [CIOH](https://planb.academy/resources/glossary/cioh) (*Common Input Ownership Heuristic*);
 - and [address reuse](https://planb.academy/resources/glossary/address-reuse).
 
-![BTC204](assets/en/031.webp)
+![Excerpt from section 10 of the Bitcoin White Paper, highlighted: a new key pair per transaction, though multi-input transactions reveal a common owner.](assets/en/031.webp)
 
-Source: S. Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System", https://bitcoin.org/bitcoin.pdf, 2009.
+Source: S. Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System", https://bitcoin.org/bitcoin.pdf, 2008.
 
 We'll see what they are in the following chapters, but it's already interesting to note that these two heuristics still retain a preeminence in chain analysis today.
 
@@ -395,15 +407,15 @@ A transaction pattern is simply an overall model or structure of a typical trans
 
 In other words, we will only examine the number of UTXOs in inputs and the number of UTXOs in outputs, without delving into the more specific details or environment of the transaction. Based on the observed pattern, we can interpret the nature of the transaction. We will then examine the characteristics of its structure and derive an interpretation.
 
-![BTC204](assets/en/032.webp)
+![Diagram: three transactions with different numbers of inputs and outputs, whose structure alone hints at what they are.](assets/en/032.webp)
 
 In this section, we examine the main transaction models encountered in chain analysis together. For each model, I'll provide the likely interpretation of this structure, along with a concrete example.
 
-### Single shipment (or single payment)
+### Simple send (or simple payment)
 
 Let's start with a very common pattern, as it's the one that emerges in most Bitcoin payments. The simple payment model is characterized by the consumption of one or more UTXOs as inputs and the production of 2 UTXOs as outputs. This model, therefore, looks like this:
 
-![BTC204](assets/en/033.webp)
+![Diagram: the simple payment pattern, one input and two outputs, a payment and a change.](assets/en/033.webp)
 
 When we spot this transaction structure on the blockchain, we can already draw an interpretation. As its name suggests, this model indicates that we are in the presence of a sending or payment transaction. The user has consumed their own UTXO in inputs to satisfy the outputs of a payment UTXO and a change UTXO (money returned to the same user).
 
@@ -417,7 +429,7 @@ For example, here is a Bitcoin transaction that adopts the simple send pattern:
 b6cc79f45fd2d7669ff94db5cb14c45f1f879ea0ba4c6e3d16ad53a18c34b769
 ```
 
-![BTC204](assets/en/034.webp)
+![Screenshot of Mempool.space, flow and inputs and outputs of a transaction with 1 input and 2 outputs, an example of the simple payment pattern.](assets/en/034.webp)
 
 Source: [Mempool.space](https://mempool.space/tx/b6cc79f45fd2d7669ff94db5cb14c45f1f879ea0ba4c6e3d16ad53a18c34b769)
 
@@ -429,7 +441,7 @@ Now that you understand what a pattern is, let's move on to the other existing m
 
 This second model is characterized by the consumption of a single UTXO as input and the production of a single UTXO as output.
 
-![BTC204](assets/en/035.webp)
+![Diagram: the sweeping pattern, one input and one output, typical of a self-transfer.](assets/en/035.webp)
 
 The interpretation of this model is that we are in the presence of a self-transfer. The user has transferred his bitcoins to himself, to another address belonging to him. Since there is no change in the transaction, it's highly unlikely that we're in the presence of a payment. Indeed, when a payment is made, it is almost impossible for the payer to have a UTXO corresponding exactly to the amount required by the seller, plus the transaction fee. In general, the payer is therefore obliged to produce a change output.
 
@@ -441,23 +453,23 @@ For example, here is a Bitcoin transaction that adopts the [sweep](https://planb
 35f1072a0fda5ae106efb4fda871ab40e1f8023c6c47f396441ad4b995ea693d
 ```
 
-![BTC204](assets/en/036.webp)
+![Screenshot of Mempool.space, flow and inputs and outputs of a transaction with 1 input and 1 output, an example of the sweeping pattern.](assets/en/036.webp)
 
 Source: [Mempool.space](https://mempool.space/tx/35f1072a0fda5ae106efb4fda871ab40e1f8023c6c47f396441ad4b995ea693d)
 
-Beware, however, that this type of pattern can also reveal a self-transfer to the account of a cryptocurrency exchange platform. It will be the study of known addresses and the context of the transaction that will tell us whether it's a swipe to a self-custody wallet or a withdrawal to a platform. Indeed, the addresses of exchange platforms are often easily identifiable.
+Beware, however, that this type of pattern can also reveal a self-transfer to the account of a cryptocurrency exchange platform. It will be the study of known addresses and the context of the transaction that will tell us whether it's a sweep to a self-custody wallet or a withdrawal to a platform. Indeed, the addresses of exchange platforms are often easily identifiable.
 
-Let's revisit Alice's example: if the scan leads to an address known to a platform (such as Binance, for example), this may indicate that the bitcoins have been transferred out of Alice's direct possession, likely with the intention of selling or storing them on this platform. On the other hand, if the destination address is unknown, it's reasonable to assume that it's simply another wallet still belonging to Alice. However, this type of study falls more into the category of heuristics than patterns.
+Let's revisit Alice's example: if the sweep leads to an address known to a platform (such as Binance, for example), this may indicate that the bitcoins have been transferred out of Alice's direct possession, likely with the intention of selling or storing them on this platform. On the other hand, if the destination address is unknown, it's reasonable to assume that it's simply another wallet still belonging to Alice. However, this type of study falls more into the category of heuristics than patterns.
 
 ### Consolidation
 
 This model is characterized by the consumption of several UTXOs at the input and the production of a single UTXO at the output.
 
-![BTC204](assets/en/037.webp)
+![Diagram: the consolidation pattern, several inputs merged into a single output.](assets/en/037.webp)
 
-The interpretation of this pattern is that we are in the presence of consolidation. This is a common practice among Bitcoin users, aimed at merging several UTXOs in anticipation of a possible increase in transaction fees. By performing this operation during a period when fees are low, it is possible to save on future fees. We'll discuss this practice further in Chapter 4.3.
+The interpretation of this pattern is that we are in the presence of consolidation. This is a common practice among Bitcoin users, aimed at merging several UTXOs in anticipation of a possible increase in transaction fees. By performing this operation during a period when fees are low, it is possible to save on future fees. We'll discuss this practice further in Chapter 4.5.
 
-We can deduce that the user behind this transaction model was likely in possession of all the UTXOs in the input and remains in possession of the UTXO in the output. So it's probably an auto-transfer.
+We can deduce that the user behind this transaction model was likely in possession of all the UTXOs in the input and remains in possession of the UTXO in the output. So it's probably a self-transfer.
 
 Similar to the sweep, this type of pattern can also indicate a self-transfer to an exchange platform's account. It will be the study of known addresses and the context of the transaction that will tell us whether it's a consolidation to a self-custody wallet or a withdrawal to a platform.
 
@@ -467,31 +479,31 @@ For example, here is a Bitcoin transaction that adopts the consolidation pattern
 77c16914211e237a9bd51a7ce0b1a7368631caed515fe51b081d220590589e94
 ```
 
-![BTC204](assets/en/038.webp)
+![Screenshot of Mempool.space, flow and inputs and outputs of a transaction with 4 inputs and 1 output, an example of the consolidation pattern.](assets/en/038.webp)
 
 Source: [Mempool.space](https://mempool.space/tx/77c16914211e237a9bd51a7ce0b1a7368631caed515fe51b081d220590589e94)
 
 In a chain analysis, this model can reveal a great deal of information. For example, if we know that one of the inputs belongs to Alice, we can assume that all the other inputs and the output of this transaction also belong to her. This assumption would then enable tracing back up the chain of previous transactions to identify and analyze other transactions likely to be associated with Alice.
 
-![BTC204](assets/en/039.webp)
+![Diagram: a consolidation where one input is known to be Alice’s, suggesting that all inputs and the output are hers too.](assets/en/039.webp)
 
-### Grouped expenditure
+### Grouped spending
 
 This model is characterized by the consumption of a few UTXOs as inputs (often just one) and the production of many UTXOs as outputs.
 
-![BTC204](assets/en/040.webp)
+![Diagram: the batched payment pattern, one input and many outputs, typical of an exchange paying many customers at once.](assets/en/040.webp)
 
 The interpretation of this model is that we are in the presence of [grouped spending](https://planb.academy/resources/glossary/batched-spending). It's a practice that likely reveals a significant economic activity, such as an exchange platform. Grouped spending enables these entities to save costs by combining their expenses in a single transaction.
 
-We can deduce from this model that the UTXO in input comes from a company with a high level of economic activity, and that the UTXOs in output will disperse. Many will belong to the company's customers who have withdrawn bitcoins from the platform. Others may go to partner companies. Finally, there will certainly be one or more changes that will be sent back to the issuing company.
+We can deduce from this model that the UTXO in input comes from a company with a high level of economic activity, and that the UTXOs in output will disperse. Many will belong to the company's customers who have withdrawn bitcoins from the platform. Others may go to partner companies. Finally, there will certainly be one or more change outputs that will be sent back to the issuing company.
 
-For example, here's a Bitcoin transaction that adopts the bundled spend pattern (presumably, it's a transaction issued by the Bybit platform):
+For example, here's a Bitcoin transaction that adopts the grouped spending pattern (presumably, it's a transaction issued by the Bybit platform):
 
 ```plaintext
 8a7288758b6e5d550897beedd13c70bcbaba8709af01a7dbcc1f574b89176b43
 ```
 
-![BTC204](assets/en/041.webp)
+![Screenshot of Mempool.space, flow diagram of a transaction with 1 input fanning out to many outputs, an example of the batched spending pattern.](assets/en/041.webp)
 
 Source: [Mempool.space](https://mempool.space/tx/8a7288758b6e5d550897beedd13c70bcbaba8709af01a7dbcc1f574b89176b43)
 
@@ -499,9 +511,9 @@ Source: [Mempool.space](https://mempool.space/tx/8a7288758b6e5d550897beedd13c70b
 
 Among transaction patterns, we can also identify those that reveal the use of a specific protocol. For example, Whirlpool coinjoins (discussed in part 5) will have an easily identifiable structure that differentiates them from other, more conventional transactions.
 
-![BTC204](assets/en/042.webp)
+![Diagram: the collaborative transaction pattern, many inputs and many outputs, as in a coinjoin.](assets/en/042.webp)
 
-Analysis of this pattern suggests that we are likely to be in the presence of a collaborative transaction. It is also possible to observe a coinjoin. If this latter hypothesis proves correct, then the number of exits could provide us with a rough estimate of the number of participants in the coinjoin.
+Analysis of this pattern suggests that we are likely to be in the presence of a collaborative transaction. It is also possible to observe a coinjoin. If this latter hypothesis proves correct, then the number of outputs could provide us with a rough estimate of the number of participants in the coinjoin.
 
 For example, here is a Bitcoin transaction that adopts the coinjoin collaborative transaction pattern:
 
@@ -509,11 +521,11 @@ For example, here is a Bitcoin transaction that adopts the coinjoin collaborativ
 00601af905bede31086d9b1b79ee8399bd60c97e9c5bba197bdebeee028b9bea
 ```
 
-![BTC204](assets/en/043.webp)
+![Screenshot of Mempool.space, flow and inputs and outputs of a transaction with 5 inputs and 5 equal outputs, an example of a coinjoin.](assets/en/043.webp)
 
 Source: [Mempool.space](https://mempool.space/tx/00601af905bede31086d9b1b79ee8399bd60c97e9c5bba197bdebeee028b9bea)
 
-There are many other protocols with their own specific structures. For example, there are Wabisabi transactions, Stamps transactions, and Runes transactions.
+There are many other protocols with their own specific structures. For example, there are WabiSabi transactions, Stamps transactions, and Runes transactions.
 
 Thanks to these transaction patterns, we can already interpret a certain amount of information about a given transaction. But transaction structure is not the only source of information for analysis. We can also study its details. These internal details are what I like to call "internal heuristics", and we'll be looking at them in the next chapter.
 
@@ -528,11 +540,11 @@ An internal heuristic is a specific characteristic that we identify within a tra
 
 
 - The amounts of the various UTXOs in and out;
-- Everything to do with scripts: reception addresses, versioning, locktimes..
+- Everything to do with scripts: receiving addresses, versioning, locktimes...
 
-Generally speaking, this type of heuristic enables us to identify changes in a specific transaction. By doing so, we can then track an entity across multiple transactions. Indeed, if we identify a UTXO belonging to a user we wish to track, it's crucial to determine, when they carry out a transaction, which output has been transferred to another user and which output represents the change, which thus remains in their possession.
+Generally speaking, this type of heuristic enables us to identify the change in a specific transaction. By doing so, we can then track an entity across multiple transactions. Indeed, if we identify a UTXO belonging to a user we wish to track, it's crucial to determine, when they carry out a transaction, which output has been transferred to another user and which output represents the change, which thus remains in their possession.
 
-![BTC204](assets/en/044.webp)
+![Diagram: a transaction spending a tracked user’s UTXO into two outputs, asking which output is the change.](assets/en/044.webp)
 
 Once again, let me remind you that these heuristics are not absolutely precise. Taken individually, they only enable us to identify likely scenarios. It's the accumulation of several heuristics that helps to reduce uncertainty, without ever being able to eliminate it completely.
 
@@ -542,7 +554,7 @@ This heuristic involves examining the similarities between the inputs and output
 
 The most obvious feature is the reuse of a receiving address in the same transaction.
 
-![BTC204](assets/en/045.webp)
+![Diagram: internal address reuse, the input’s address reappears in one of the two outputs, marking that output as the change.](assets/en/045.webp)
 
 This heuristic leaves little room for doubt. Unless he's had his private key hacked, the same receiving address necessarily reveals the activity of a single user. The resulting interpretation is that the transaction change is the output with the same address as the input. We can then continue to trace the individual from this change.
 
@@ -552,15 +564,15 @@ For example, here is a transaction on which this heuristic can probably be appli
 54364146665bfc453a55eae4bfb8fdf7c721d02cb96aadc480c8b16bdeb8d6d0
 ```
 
-![BTC204](assets/en/046.webp)
+![Screenshot of Mempool.space, a transaction with 1 input and 2 outputs where the input’s address is reused in the first output, the likely change.](assets/en/046.webp)
 
 Source: [Mempool.space](https://mempool.space/tx/54364146665bfc453a55eae4bfb8fdf7c721d02cb96aadc480c8b16bdeb8d6d0)
 
 These similarities between inputs and outputs don't stop at address reuse. Any similarity in the use of scripts can be used to apply a heuristic. For example, we can sometimes observe the same versioning between the input and one of the transaction outputs.
 
-![BTC204](assets/en/047.webp)
+![Diagram: reuse of versioning, the bc1q input matches one bc1q output, the likely change, while the other output is a bc1p Taproot address.](assets/en/047.webp)
 
-On this diagram, we can see that input n° 0 unlocks a [P2WPKH](https://planb.academy/resources/glossary/p2wpkh) script (SegWit V0 starting with `bc1q`). Output n° 0 uses the same type of script. Output n° 1, on the other hand, uses a [P2TR](https://planb.academy/resources/glossary/p2tr) script (SegWit V1 beginning with `bc1p`). The interpretation of this feature is that the address with the same versioning as the input is likely the change address. It would therefore always belong to the same user.
+On this diagram, we can see that input n° 0 unlocks a [P2WPKH](https://planb.academy/resources/glossary/p2wpkh) script (SegWit V0 starting with `bc1q`). Output n° 0 uses the same type of script. Output n° 1, on the other hand, uses a [P2TR](https://planb.academy/resources/glossary/p2tr) script (SegWit V1 beginning with `bc1p`). The interpretation of this feature is that the address with the same versioning as the input is likely the change address. It would therefore still belong to the same user.
 
 Here is a transaction on which this heuristic can probably be applied:
 
@@ -568,7 +580,7 @@ Here is a transaction on which this heuristic can probably be applied:
 db07516288771ce5d0a06b275962ec4af1b74500739f168e5800cbcb0e9dd578
 ```
 
-![BTC204](assets/en/048.webp)
+![Screenshot of Mempool.space, a transaction whose SegWit V0 input matches the second output, while the first output is a Legacy address.](assets/en/048.webp)
 
 Source: [Mempool.space](https://mempool.space/tx/db07516288771ce5d0a06b275962ec4af1b74500739f168e5800cbcb0e9dd578)
 
@@ -580,11 +592,11 @@ In the early 2010s, this heuristic based on script versioning was relatively unh
 
 Another internal heuristic that can help us identify the change is the round number heuristic. Generally speaking, when faced with a simple payment pattern (1 input and 2 outputs), if one of the outputs spends a round amount, then this represents the payment.
 
-![BTC204](assets/en/049.webp)
+![Diagram: round number payment, of two outputs the round 200,000 sats one is likely the payment and the other the change.](assets/en/049.webp)
 
-By elimination, if one output represents payment, the other represents change. It can therefore be inferred that the input user is likely always in possession of the output identified as the change.
+By elimination, if one output represents payment, the other represents change. It can therefore be inferred that the input user is likely still in possession of the output identified as the change.
 
-It should be stressed that this heuristic is not always applicable, since the majority of payments are still made in fiduciary units of account. Indeed, when a retailer in France accepts bitcoin, he will generally not display stable prices in sats. Instead, he will opt for a conversion between the price in euros and the amount in bitcoins to be paid. There should therefore be no round numbers at the end of the transaction.
+It should be stressed that this heuristic is not always applicable, since the majority of payments are still made in fiat units of account. Indeed, when a retailer in France accepts bitcoin, he will generally not display stable prices in sats. Instead, he will opt for a conversion between the price in euros and the amount in bitcoins to be paid. There should therefore be no round numbers at the end of the transaction.
 
 Nevertheless, an analyst could attempt to make this conversion, taking into account the exchange rate in effect at the time the transaction was broadcast on the network. Let's take the example of a transaction with an input of `97,552 sats` and two outputs, one of `31,085 sats` and the other of `64,152 sats`. At first glance, this transaction does not appear to involve round amounts. However, by applying the exchange rate of €64,339 at the time of the transaction, we obtain a conversion into euros as follows:
 
@@ -595,7 +607,7 @@ Nevertheless, an analyst could attempt to make this conversion, taking into acco
 
 Once converted into fiat currency, this transaction can be used to apply the round amount payment heuristic. The €20 output probably went to a merchant, or at least changed ownership. By deduction, the €41.27 output is likely to have remained in the original user's possession.
 
-![BTC204](assets/en/050.webp)
+![Diagram: round number payment in euros, a €62.76 input splits into €20, likely the payment, and €41.27, likely the change.](assets/en/050.webp)
 
 If, one day, bitcoin becomes the preferred unit of account in our exchanges, this heuristic could become even more useful for analysis.
 
@@ -605,7 +617,7 @@ For example, here is a transaction on which this heuristic can probably be appli
 2bcb42fab7fba17ac1b176060e7d7d7730a7b807d470815f5034d52e96d2828a
 ```
 
-![BTC204](assets/en/051.webp)
+![Screenshot of Mempool.space, a 1-input, 2-output transaction where one output is a round amount, likely the payment.](assets/en/051.webp)
 
 Source: [Mempool.space](https://mempool.space/tx/2bcb42fab7fba17ac1b176060e7d7d7730a7b807d470815f5034d52e96d2828a)
 
@@ -613,11 +625,11 @@ Source: [Mempool.space](https://mempool.space/tx/2bcb42fab7fba17ac1b176060e7d7d7
 
 When we identify a sufficiently large gap between 2 transaction outputs on a simple payment model, we can estimate that the largest output is likely to be the change.
 
-![BTC204](assets/en/052.webp)
+![Diagram: largest output, of two outputs the much larger one is likely the change and the smaller one the payment.](assets/en/052.webp)
 
 This largest output heuristic is surely the most imprecise of all. On its own, it's pretty weak. However, this feature can be combined with other heuristics to reduce the uncertainty of our interpretation.
 
-For example, if we're looking at a transaction with a round payment and a larger payment, applying the round payment heuristic and the larger payment heuristic together reduces our level of uncertainty.
+For example, if we're looking at a transaction with a round payment and a larger output, applying the round payment heuristic and the largest output heuristic together reduces our level of uncertainty.
 
 For example, here is a transaction on which this heuristic can probably be applied:
 
@@ -625,7 +637,7 @@ For example, here is a transaction on which this heuristic can probably be appli
 b79d8f8e4756d34bbb26c659ab88314c220834c7a8b781c047a3916b56d14dcf
 ```
 
-![BTC204](assets/en/053.webp)
+![Screenshot of Mempool.space, a 1-input, 2-output transaction where one output is far larger than the other, likely the change.](assets/en/053.webp)
 
 Source: [Mempool.space](https://mempool.space/tx/b79d8f8e4756d34bbb26c659ab88314c220834c7a8b781c047a3916b56d14dcf)
 
@@ -644,17 +656,17 @@ This is one of the most well-known heuristics among Bitcoiners. Address reuse en
 
 Thus, it is possible to exploit address reuse within the same transaction as an internal heuristic to identify the change (as we saw in the previous chapter). However, address reuse can also be used as an external heuristic to identify the uniqueness of an entity behind multiple transactions.
 
-The interpretation of the reuse of an address is that all UTXOs blocked on that address belong (or have belonged) to the same entity. This heuristic leaves little room for uncertainty. Once identified, the resulting interpretation is likely to correspond to reality. It therefore enables the grouping of different on-chain activities.
+The interpretation of the reuse of an address is that all UTXOs locked on that address belong (or have belonged) to the same entity. This heuristic leaves little room for uncertainty. Once identified, the resulting interpretation is likely to correspond to reality. It therefore enables the grouping of different on-chain activities.
 
-![BTC204](assets/en/054.webp)
+![Diagram: the same address receives outputs in three different transactions, so all those UTXOs point to one common owner.](assets/en/054.webp)
 
-As explained in the introduction to part 3, this heuristic was discovered by Satoshi Nakamoto himself. In the White Paper, he mentions a solution to help users avoid generating it, which is simply to use a blank address for each new transaction:
+As explained in the introduction to part 3, this heuristic was discovered by Satoshi Nakamoto himself. In the White Paper, he mentions a solution to help users avoid generating it, which is simply to use a fresh address for each new transaction:
 
-"_As an additional firewall, a new key pair could be used for each transaction to keep them unlinked to a common owner._"
+"_As an additional firewall, a new key pair should be used for each transaction to keep them from being linked to a common owner._"
 
-![BTC204](assets/en/055.webp)
+![Excerpt from section 10 of the Bitcoin White Paper, highlighted: a new key pair for each transaction, so they cannot be linked to a common owner.](assets/en/055.webp)
 
-Source: S. Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System", https://bitcoin.org/bitcoin.pdf, 2009.
+Source: S. Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System", https://bitcoin.org/bitcoin.pdf, 2008.
 
 For example, here is an address that is reused in several transactions:
 
@@ -662,45 +674,45 @@ For example, here is an address that is reused in several transactions:
 bc1qqtmeu0eyvem9a85l3sghuhral8tk0ar7m4a0a0
 ```
 
-![BTC204](assets/en/056.webp)
+![Screenshot of Mempool.space, an address page whose balance history shows many deposits and withdrawals over a few weeks: a reused address.](assets/en/056.webp)
 
 Source: [Mempool.space](https://mempool.space/address/bc1qqtmeu0eyvem9a85l3sghuhral8tk0ar7m4a0a0)
 
-### Script similarity and wallet imprints
+### Script similarity and wallet fingerprints
 
 In addition to address reuse, there are many other heuristics that allow you to link actions to the same wallet or address cluster.
 
-Firstly, an analyst can look for similarities in script usage. For example, certain minority scripts, such as multisig, may be easier to spot than SegWit V0 scripts. The larger the group we're hiding in, the harder it is to spot us. This is one of the reasons why, on good Coinjoin protocols, all participants use exactly the same type of script.
+Firstly, an analyst can look for similarities in script usage. For example, certain minority scripts, such as multisig, may be easier to spot than SegWit V0 scripts. The larger the group we're hiding in, the harder it is to spot us. This is one of the reasons why, on good coinjoin protocols, all participants use exactly the same type of script.
 
 More generally, an analyst can also focus on the characteristic fingerprints of a wallet. These are use-specific processes that can be identified with a view to exploiting them as tracing heuristics. In other words, if we observe an accumulation of the same internal characteristics on transactions attributed to the traced entity, we can attempt to identify these same characteristics on other transactions.
 
 For example, we'll be able to identify that the traced user systematically sends his change to P2TR addresses (`bc1p...`). If this process is repeated, we can use it as a heuristic for the rest of our analysis. We can also use other fingerprints, such as the order of UTXOs, the place of the change in the outputs, RBF (Replace-by-Fee) signaling, or the version number, the `nSequence` field, and the `nLockTime` field.
 
-![BTC204](assets/en/057.webp)
+![Diagram: three transactions share the same nSequence value in their input, a wallet fingerprint that may point to one common sender.](assets/en/057.webp)
 
-As [@LaurentMT](https://twitter.com/LaurentMT) points out in [Space Kek #19](https://podcasters.spotify.com/pod/show/decouvrebitcoin/episodes/SpaceKek-19---Analyse-de-chane--anonsets-et-entropie-e1vfuji) (a French-language podcast), the usefulness of wallet fingerprints in chain analysis is increasing significantly over time. Indeed, the growing number of script types and the increasingly progressive deployment of these new features by wallet software accentuate the differences. In some cases, it is even possible to identify the exact software used by the entity being tracked. It is therefore important to understand that the study of wallet footprints is particularly relevant for recent transactions, rather than those initiated in the early 2010s.
+As [@LaurentMT](https://twitter.com/LaurentMT) points out in [Space Kek #19](https://podcasters.spotify.com/pod/show/decouvrebitcoin/episodes/SpaceKek-19---Analyse-de-chane--anonsets-et-entropie-e1vfuji) (a French-language podcast), the usefulness of wallet fingerprints in chain analysis is increasing significantly over time. Indeed, the growing number of script types and the increasingly progressive deployment of these new features by wallet software accentuate the differences. In some cases, it is even possible to identify the exact software used by the entity being tracked. It is therefore important to understand that the study of wallet fingerprints is particularly relevant for recent transactions, rather than those initiated in the early 2010s.
 
-To sum up, a footprint can be any specific practice, performed automatically by the wallet or manually by the user, that we can identify in other transactions to aid our analysis.
+To sum up, a fingerprint can be any specific practice, performed automatically by the wallet or manually by the user, that we can identify in other transactions to aid our analysis.
 
 ### The Common Input Ownership Heuristic (CIOH)
 
 The Common Input Ownership Heuristic (CIOH) is a heuristic that states that when a transaction has multiple inputs, they are all likely to emanate from a single entity. Consequently, their ownership is common.
 
-![BTC204](assets/en/058.webp)
+![Diagram: common input ownership heuristic, four inputs of different amounts merged into one output are assumed to belong to one owner.](assets/en/058.webp)
 
 To apply the CIOH, we first observe a transaction with several inputs. This could be 2 inputs or 30 inputs. Once this characteristic has been identified, we verify whether the transaction aligns with a known transaction model. For example, if there are 5 inputs with roughly the same amount and 5 outputs with exactly the same amount, we'll know that this is the structure of a coinjoin. We won't be able to apply the CIOH.
 
-![BTC204](assets/en/059.webp)
+![Diagram: a coinjoin with 5 similar inputs and 5 equal 100,000 sats outputs, a case where the common input ownership heuristic does not apply.](assets/en/059.webp)
 
 On the other hand, if the transaction doesn't fit into any known collaborative transaction model, then we can interpret that all inputs are likely to come from the same entity. This can be very useful for extending an already known cluster or continuing a trace.
 
-![BTC204](assets/en/060.webp)
+![Diagram: by the common input ownership heuristic, the four transactions that created the inputs are grouped into one user’s cluster.](assets/en/060.webp)
 
 CIOH was discovered by Satoshi Nakamoto. He talks about it in part 10 of the White Paper:
 
-"_[...] linking is inevitable with multi-entry transactions, which necessarily reveal that their entries were held by the same owner. The risk is that if the owner of a key is revealed, the links may reveal other transactions that belonged to the same owner._"
+"_[...] Some linking is still unavoidable with multi-input transactions, which necessarily reveal that their inputs were owned by the same owner. The risk is that if the owner of a key is revealed, linking could reveal other transactions that belonged to the same owner._"
 
-![BTC204](assets/en/061.webp)
+![Excerpt from section 10 of the Bitcoin White Paper, highlighted: multi-input transactions reveal a common owner, and one revealed key can expose others.](assets/en/061.webp)
 
 It's particularly fascinating to note that Satoshi Nakamoto, even before the official launch of Bitcoin, had already identified the two main privacy vulnerabilities for users, namely CIOH and address reuse. Such foresight is quite remarkable, as these two heuristics remain, even today, the most useful in blockchain analysis.
 
@@ -710,7 +722,7 @@ To give you an example, here is a transaction on which we can probably apply CIO
 20618e63b6eed056263fa52a2282c8897ab2ee71604c7faccfe748e1a202d712
 ```
 
-![BTC204](assets/en/062.webp)
+![Screenshot of Mempool.space, a transaction with 5 inputs and a single output, where the common input ownership heuristic can likely be applied.](assets/en/062.webp)
 
 Source: [Mempool.space](https://mempool.space/tx/20618e63b6eed056263fa52a2282c8897ab2ee71604c7faccfe748e1a202d712)
 
@@ -724,11 +736,11 @@ The analyst also has the option of relying on previously open-source analyses or
 
 In the same way, you can perform an analysis by elimination. For example, if analyzing a transaction with two outputs reveals that one of them relates to an address cluster already known, but distinct from the entity being traced, then we can interpret the other output as probably representing the change.
 
-Channel analysis also includes a slightly more general [OSINT](https://planb.academy/resources/glossary/osint) (*Open Source Intelligence*) component, involving internet searches. It is for this reason that we advise against publishing addresses directly on social networks or on a website, whether pseudonymous or not.
+Chain analysis also includes a slightly more general [OSINT](https://planb.academy/resources/glossary/osint) (*Open Source Intelligence*) component, involving internet searches. It is for this reason that we advise against publishing addresses directly on social networks or on a website, whether pseudonymous or not.
 
-![BTC204](assets/en/063.webp)
+![Diagram: a cluster of linked addresses belongs to an unknown owner until a tweet posting one of them as a donation address reveals it is Loïc.](assets/en/063.webp)
 
-### Temporal models
+### Temporal patterns
 
 We think about it less, but certain human behaviors are recognizable on-chain. Perhaps the most useful aspect of an analysis is your sleep pattern. Yes, when you sleep, you don't broadcast Bitcoin transactions. But you generally sleep at roughly the same time. This is why it's common practice to use temporal analysis in blockchain analysis. Quite simply, this is a census of the times at which a given entity's transactions are broadcast to the Bitcoin network. By analyzing these temporal patterns, we can deduce a wealth of information.
 
@@ -738,7 +750,7 @@ For example, [I recognized this pattern a few months ago](https://twitter.com/Lo
 
 Indeed, a few days later, it was discovered that the funds belonged to PayPal via the Paxos exchange platform.
 
-On the contrary, if we observe that the temporal pattern spans 16 specific hours, then we can estimate that we're dealing with an individual user, or perhaps a local company, depending on the volumes exchanged.
+Conversely, if we observe that the temporal pattern spans 16 specific hours, then we can estimate that we're dealing with an individual user, or perhaps a local company, depending on the volumes exchanged.
 
 Beyond the nature of the entity observed, the temporal pattern can also tell us approximately where the user is located, thanks to time zones. In this way, we can match other transactions and utilize their timestamps as an additional heuristic to enhance our analysis.
 
@@ -748,7 +760,7 @@ For example, on the multi-use address I mentioned earlier, we can see that trans
 bc1qqtmeu0eyvem9a85l3sghuhral8tk0ar7m4a0a0
 ```
 
-![BTC204](assets/en/064.webp)
+![Screenshot of OXT.me, temporal patterns of an address, its incoming and outgoing transactions by weekday and by hour of the day.](assets/en/064.webp)
 
 Source: OXT.me
 
@@ -766,7 +778,7 @@ Ideally, to perform these exercises, the use of a professional chain analysis to
 
 To begin with, I'll introduce you to the exercises. Use your block explorer to complete them, and write down your answers on a sheet of paper. Then, at the end of this chapter, I'll provide you with the answers so you can check and correct your results.
 
-*The transactions selected for these exercises have been chosen purely for their characteristics in a somewhat random fashion. This chapter is intended for educational and informative purposes only. I would like to make it clear that I neither support nor encourage the use of these tools for malicious purposes. The aim is to teach you how to protect yourself against string analysis, not to conduct analysis to expose other people's private information.*
+*The transactions selected for these exercises have been chosen purely for their characteristics in a somewhat random fashion. This chapter is intended for educational and informative purposes only. I would like to make it clear that I neither support nor encourage the use of these tools for malicious purposes. The aim is to teach you how to protect yourself against chain analysis, not to conduct analysis to expose other people's private information.*
 
 ### Exercise 1
 
@@ -810,13 +822,13 @@ Identifier of the transaction to be analyzed:
 
 What is the model for this transaction?
 
-Having identified its model, using the transaction's internal heuristics, what output is the exchange likely to represent?
+Having identified its model, using the transaction's internal heuristics, what output is the change likely to represent?
 
 ### Exercise 5
 
 Let's imagine that Loïc has posted one of his Bitcoin receiving addresses on the social network Twitter:
 
-![BTC204](assets/en/065.webp)
+![Drawing of a laptop showing a tweet in which Loïc posts a Bitcoin address, the starting point of the exercise.](assets/en/065.webp)
 
 ```plaintext
 bc1qja0hycrv7g9ww00jcqanhfpqmzx7luqalum3vu
@@ -824,7 +836,7 @@ bc1qja0hycrv7g9ww00jcqanhfpqmzx7luqalum3vu
 
 Based on this information and using **only the address reuse heuristic**, which Bitcoin transactions can be linked to Loïc's identity?
 
-*Obviously, I'm not the real owner of this reception address and I didn't post it on social networks. It's an address I took randomly from the blockchain*
+*Obviously, I'm not the real owner of this receiving address and I didn't post it on social networks. It's an address I took randomly from the blockchain.*
 
 ### Exercise 6
 
@@ -840,7 +852,7 @@ This transaction is the very first to send funds to Loïc's address. Where do yo
 
 Following exercise 5, thanks to the address reuse heuristic, you've been able to identify several Bitcoin transactions in which Loïc seems to be involved. Now you want to find out where Loïc came from. Based on the transactions found, perform a time analysis to find the time zone most likely used by Loïc. From this time zone, determine a location where Loïc seems to live (country, state/region, city...).
 
-![BTC204](assets/en/066.webp)
+![World map of standard time zones, used to place the user from the times of his transactions.](assets/en/066.webp)
 
 ### Exercise 8
 
@@ -860,7 +872,7 @@ The model for this transaction is the simple payment model. If we study only its
 
 ***Exercise 2:***
 
-The model for this transaction is that of grouped spending. This model probably reveals a large-scale economic activity, such as an exchange platform. We can deduce that the input UTXO comes from a company with a high level of economic activity, and that the output UTXOs will be scattered. Some will belong to company customers who have withdrawn their bitcoins to self-custody wallets. Others may go to partner companies. Finally, some changes will undoubtedly be passed back to the issuing company.
+The model for this transaction is that of grouped spending. This model probably reveals a large-scale economic activity, such as an exchange platform. We can deduce that the input UTXO comes from a company with a high level of economic activity, and that the output UTXOs will be scattered. Some will belong to company customers who have withdrawn their bitcoins to self-custody wallets. Others may go to partner companies. Finally, some change outputs will undoubtedly be passed back to the issuing company.
 
 ***Exercise 3:***
 
@@ -872,7 +884,7 @@ I have personally identified at least two internal heuristics that support the s
 - The reuse of the same type of script;
 - The largest output.
 
-The most obvious heuristic is that of reusing the same type of script. Indeed, output `0` is a `P2SH`, recognizable by its reception address starting with `3`:
+The most obvious heuristic is that of reusing the same type of script. Indeed, output `0` is a `P2SH`, recognizable by its receiving address starting with `3`:
 
 ```plaintext
 3Lcdauq6eqCWwQ3UzgNb4cu9bs88sz3mKD
@@ -890,7 +902,7 @@ The UTXO used as input for this transaction also uses a `P2WPKH` script:
 bc1qyfuytw8pcvg5vx37kkgwjspg73rpt56l5mx89k
 ```
 
-Thus, we can assume that output `0` corresponds to a payment and output `1` is the transaction change, which would mean that the input user always owns output `1`.
+Thus, we can assume that output `0` corresponds to a payment and output `1` is the transaction change, which would mean that the input user still owns output `1`.
 
 To support or refute this hypothesis, we can look for other heuristics that either confirm our thinking or decrease the probability that our hypothesis is correct.
 
@@ -908,7 +920,7 @@ I have personally identified at least two internal heuristics that support the s
 - The reuse of the same type of script;
 - The round amount output.
 
-The most obvious heuristic is that of reusing the same type of script. Indeed, output `0` is a `P2SH`, recognizable by its reception address starting with `3`:
+The most obvious heuristic is that of reusing the same type of script. Indeed, output `0` is a `P2SH`, recognizable by its receiving address starting with `3`:
 
 ```plaintext
 3FSH5Mnq6S5FyQoKR9Yjakk3X4KCGxeaD4
@@ -926,7 +938,7 @@ The UTXO used as input for this transaction also uses a `P2WPKH` script:
 bc1qku3f2y294h3ks5eusv63dslcua2xnlzxx0k6kp
 ```
 
-Thus, we can assume that output `0` corresponds to a payment and output `1` is the transaction change, which would mean that the input user always owns output `1`.
+Thus, we can assume that output `0` corresponds to a payment and output `1` is the transaction change, which would mean that the input user still owns output `1`.
 
 To support or refute this hypothesis, we can look for other heuristics that either confirm our thinking or decrease the probability that our hypothesis is correct.
 
@@ -947,7 +959,7 @@ d5864ea93e7a8db9d3fb113651d2131567e284e868021e114a67c3f5fb616ac4
 bc4dcf2200c88ac1f976b8c9018ce70f9007e949435841fc5681fd33308dd762
 ```
 
-The other 4 concern bitcoin shipments:
+The other 4 concern sending bitcoins:
 
 ```plaintext
 8b52fe3c2cf8bef60828399d1c776c0e9e99e7aaeeff721fff70f4b68145d540
@@ -958,7 +970,7 @@ a6dbebebca119af3d05c0196b76f80fdbf78f20368ebef1b7fd3476d0814517d
 
 ***Exercise 6:***
 
-Upon examining the model of this transaction, it becomes clear that it involves a bundled expenditure. Indeed, the transaction has a single input and 51 outputs, indicating a high level of economic activity. We can therefore hypothesize that Loïc has withdrawn bitcoins from an exchange platform.
+Upon examining the model of this transaction, it becomes clear that it involves grouped spending. Indeed, the transaction has a single input and 51 outputs, indicating a high level of economic activity. We can therefore hypothesize that Loïc has withdrawn bitcoins from an exchange platform.
 
 Several factors reinforce this hypothesis. Firstly, the type of script used to secure the UTXO input is a [P2SH](https://planb.academy/resources/glossary/p2sh) 2/3 multisig script, which indicates an advanced level of security typical of exchange platforms:
 
@@ -992,7 +1004,7 @@ By analyzing the transaction confirmation times, the following UTC times can be 
 21:55
 ```
 
-An analysis of these schedules shows that UTC-7 and UTC-8 are consistent with a range of current human activity (between 08:00 and 23:00) for the majority of schedules:
+An analysis of these schedules shows that UTC-7 and UTC-8 are consistent with a range of normal human activity (between 08:00 and 23:00) for the majority of schedules:
 
 ```plaintext
 05:43 UTC > 22:43 UTC-7
@@ -1013,7 +1025,7 @@ An analysis of these schedules shows that UTC-7 and UTC-8 are consistent with a 
 21:55 UTC > 13:55 UTC-8
 ```
 
-![BTC204](assets/en/067.webp)
+![World map of standard time zones, used to place the user from the times of his transactions.](assets/en/067.webp)
 
 The UTC-7 time zone is particularly relevant in summer, as it includes states and regions such as:
 
@@ -1069,13 +1081,13 @@ Technically, a Bitcoin receiving address does not "receive" bitcoins in the lite
 
 > "*To spend this new UTXO, you must provide a digital signature using the private key associated with this receiving address.*"
 
-![BTC204](assets/en/068.webp)
+![Diagram: in a transaction, each input’s ScriptSig unlocks a previous UTXO and each output’s ScriptPubKey locks the new one.](assets/en/068.webp)
 
 Bitcoin addresses come in different types, depending on the scripting model used. The first models, known as "Legacy", include the `P2PKH` (*Pay-to-PubKey-Hash*) and `P2SH` (*Pay-to-Script-Hash*) addresses. P2PKH addresses always begin with `1`, and P2SH with `3`. Although still secure, these formats are now obsolete, as they entail higher transaction costs and offer less confidentiality than the new standards.
 
 SegWit V0 (`P2WPKH` and `P2WSH`) and [Taproot](https://planb.academy/resources/glossary/taproot) / SegWit V1 (`P2TR`) addresses represent modern formats. SegWit addresses start with `bc1q` and Taproot addresses, introduced in 2021, start with `bc1p`.
 
-For example, here is a Taproot reception address:
+For example, here is a Taproot receiving address:
 
 ```text
 bc1ps5gd2ys8kllz9alpmcwxqegn7kl3elrpnnlegwkm3xpq2h8da07spxwtf5
@@ -1094,21 +1106,21 @@ How the ScriptPubKey is constructed will depend on the standard you are using:
 | P2TR               | 1 `<pubKey>`                                          |
 
 
-The construction of reception addresses also depends on the script model chosen:
+The construction of receiving addresses also depends on the script model chosen:
 
 
 - For `P2PKH` and `P2WPKH` addresses, the payload, i.e., the core of the address, represents the hash of the public key;
 - For `P2SH` and `P2WSH` addresses, the payload represents the hash of a script;
 - As for `P2TR` addresses, the payload is a tweaked public key. P2TR outputs combine aspects of _Pay-to-PubKey_ and _Pay-to-Script_. The tweaked public key is the result of adding a classic spending public key with a "tweak", derived from the Merkle root of a set of scripts that can also be used to spend bitcoins.
 
-![BTC204](assets/en/069.webp)
+![Diagram: a Taproot tweaked public key combines a classic spending public key with the Merkle root of a tree of scripts A to D.](assets/en/069.webp)
 
 Addresses displayed on your wallet software also include an HRP (*Human-Readable Part*), typically `bc` for post-SegWit addresses, a `1` separator, and a version number `q` for SegWit V0 and `p` for Taproot/SegWit V1. A checksum is also added to guarantee the integrity and validity of the address during transmission.
 
 Finally, the addresses are put into a standard format:
 
 
-- Base58check for old Legacy addresses;
+- Base58Check for old Legacy addresses;
 - Bech32 for SegWit addresses;
 - Bech32m for Taproot addresses.
 
@@ -1124,30 +1136,31 @@ Here is the addition matrix for bech32 and bech32m formats (SegWit and Taproot) 
 
 ### What is address reuse?
 
-Address reuse refers to the use of the same receiving address to block multiple different UTXOs.
+Address reuse refers to the use of the same receiving address to lock multiple different UTXOs.
 
-As we saw in the previous section, each UTXO has its own ScriptPubKey, which locks it and must be satisfied for the UTXO to be consumed as input in a new transaction. It is within this ScriptPubKey that payload addresses are integrated.
+As we saw in the previous section, each UTXO has its own ScriptPubKey, which locks it and must be satisfied for the UTXO to be consumed as input in a new transaction. It is within this ScriptPubKey that address payloads are integrated.
 
 When different ScriptPubKeys contain the same receiving address, this is referred to as address reuse. In practice, this means that a user has repeatedly provided the same address to senders in order to receive bitcoins via multiple payments. And it's precisely this practice that is disastrous for your privacy.
 
 ### Why is address reuse a problem?
 
-Since the blockchain is public, it's easy to see which addresses lock which UTXO and how many bitcoins are locked. If the same address is used for several transactions, it becomes possible to deduce that all the bitcoins associated with that address belong to the same person. This practice compromises user privacy by enabling deterministic links to be established between different transactions and bitcoins to be traced on the blockchain. Satoshi Nakamoto himself already highlighted this problem in Bitcoin's White Paper:
+Since the blockchain is public, it's easy to see which addresses lock which UTXOs and how many bitcoins are locked. If the same address is used for several transactions, it becomes possible to deduce that all the bitcoins associated with that address belong to the same person. This practice compromises user privacy by enabling deterministic links to be established between different transactions and bitcoins to be traced on the blockchain. Satoshi Nakamoto himself already highlighted this problem in Bitcoin's White Paper:
 
-> *As an additional firewall, a new pair of keys could be used for each transaction to keep them unlinked to a common owner*
-![BTC204](assets/en/070.webp)
+> *As an additional firewall, a new key pair should be used for each transaction to keep them from being linked to a common owner*
 
-Source: S. Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System", https://bitcoin.org/bitcoin.pdf, 2009.
+![Excerpt from section 10 of the Bitcoin White Paper, highlighted: a new key pair for each transaction, so they cannot be linked to a common owner.](assets/en/070.webp)
+
+Source: S. Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System", https://bitcoin.org/bitcoin.pdf, 2008.
 
 Satoshi's intention in this sentence was to create an additional firewall in the event of an association between a user's identity and a key pair on Bitcoin, to prevent his entire activity from being publicly linked to his identity. Today, with the proliferation of blockchain analysis companies and KYC regulations, the use of unique addresses is no longer an "additional firewall," but an indispensable practice for anyone wishing to maintain a minimum level of privacy.
 
 When you reuse an address, you make an almost undeniable link between all the transactions associated with that address. Although this doesn't directly jeopardize your funds, as elliptic curve cryptography guarantees the security of your private keys, it does make it easier to monitor your activities. Indeed, anyone with a node can observe the transactions and balances of the addresses, totally compromising your anonymity.
 
-![BTC204](assets/en/071.webp)
+![Diagram: the same address receives outputs in three different transactions, so all those UTXOs point to one common owner.](assets/en/071.webp)
 
-To illustrate this point, let's take the example of Bob, a user who regularly buys bitcoins in small amounts in DCA and always sends them to the same address. After two years, this address contains a substantial quantity of bitcoins. If Bob uses this address to make a payment to a local merchant, the latter will be able to see all the associated funds and deduce Bob's wealth. This can lead to personal security risks, such as attempted theft or extortion. If Bob had used a blank address to receive each periodic purchase, he would have revealed infinitely less information to his merchant.
+To illustrate this point, let's take the example of Bob, a user who regularly buys bitcoins in small amounts in DCA and always sends them to the same address. After two years, this address contains a substantial quantity of bitcoins. If Bob uses this address to make a payment to a local merchant, the latter will be able to see all the associated funds and deduce Bob's wealth. This can lead to personal security risks, such as attempted theft or extortion. If Bob had used a fresh address to receive each periodic purchase, he would have revealed infinitely less information to his merchant.
 
-In string analysis, there are 2 types of address reuse:
+In chain analysis, there are 2 types of address reuse:
 
 
 - External reuse;
@@ -1157,21 +1170,21 @@ The first is when an address is reused in several different Bitcoin transactions
 
 Internal address reuse does not occur when it spans multiple transactions, but rather when it occurs within a single transaction. Indeed, if the same address used to lock an input is used as the output of a transaction, then we can deduce that this output still belongs to the same user (change), and that the second output represents the actual payment. This other heuristic enables the tracing of funds across several transactions.
 
-![BTC204](assets/en/072.webp)
+![Diagram: internal address reuse, the input’s address reappears in one of the two outputs, marking that output as the change.](assets/en/072.webp)
 
 Address reuse is a significant issue for Bitcoin. According to the OXT.me website (currently inaccessible), the overall rate of address reuse on Bitcoin was around 52% in 2022:
 
-![BTC204](assets/en/073.webp)
+![Chart from OXT.me: the rate of address reuse on Bitcoin, high since the early years and still around half of addresses recently.](assets/en/073.webp)
 
 This rate is enormous, but it comes overwhelmingly from exchange platforms rather than individual users.
 
 ### How to avoid address reuse?
 
-Avoiding address reuse is quite simple: **simply use a new, blank address for all new payments to your wallet**.
+Avoiding address reuse is quite simple: **simply use a new, unused address for all new payments to your wallet**.
 
 Thanks to BIP32, modern wallets are now deterministic and hierarchical. This means that a user can generate a large number of addresses from a single initial piece of information: the seed. By saving this single piece of information, it is possible to restore all the private keys in the wallet, enabling access to the funds secured by the corresponding addresses.
 
-![BTC204](assets/en/074.webp)
+![Diagram: a seed phrase derives a master key, which derives many key pairs, each giving a new bc1p receiving address.](assets/en/074.webp)
 
 This is why, when you press the "*receive*" button in your wallet software, an unused receiving address is suggested every time. After receiving bitcoins at this address, the software automatically suggests a new one.
 
@@ -1185,7 +1198,7 @@ If you need a static identifier to receive payments, such as donations, it's not
 :::video id=4c411c97-ebb2-483d-b4fa-03109cf5d5d7:::
 
 
-As we discovered in the section on string analysis, numerous heuristics and patterns can be used to infer information about a transaction. As a user, it's important to be aware of these techniques in order to better protect yourself against them.
+As we discovered in the section on chain analysis, numerous heuristics and patterns can be used to infer information about a transaction. As a user, it's important to be aware of these techniques in order to better protect yourself against them.
 
 This involves rigorous management of your wallet in self-custody, which means knowing the origin of your UTXOs, as well as carefully selecting which UTXOs to consume when making payments. This efficient wallet management relies on two important features of good Bitcoin wallets: tagging and coin control.
 
@@ -1193,7 +1206,7 @@ In this chapter, we'll look at these features and see how you can use them intel
 
 ### What is labeling?
 
-Labeling is the practice of assigning an annotation or label to a specific UTXO in a Bitcoin wallet. These annotations are stored locally by the wallet software and are never transmitted over the Bitcoin network. Labelling is, therefore, a personal management tool.
+Labeling is the practice of assigning an annotation or label to a specific UTXO in a Bitcoin wallet. These annotations are stored locally by the wallet software and are never transmitted over the Bitcoin network. Labeling is, therefore, a personal management tool.
 
 For example, if I have a UTXO from a P2P purchase on Bisq with Charles, I could label it "`Non-KYC Bisq Charles`".
 
@@ -1201,11 +1214,11 @@ Tagging is a good practice that helps to remember the origin or intended destina
 
 ### What's coin control?
 
-The active use of labelling becomes even more interesting when coupled with a coin control option on your wallet software.
+The active use of labeling becomes even more interesting when coupled with a coin control option on your wallet software.
 
 [Coin control](https://planb.academy/resources/glossary/coin-control) is a feature found in good Bitcoin wallet software, giving you the ability to manually select specific UTXOs to use as inputs to complete a transaction. In fact, in order to satisfy an output payment, you need to consume an input UTXO in return. For several reasons, which we'll examine later, you may want to select precisely which UTXOs to use as inputs to fulfill a specific payment. This is exactly what coin control allows you to do. To provide an analogy, this feature is similar to selecting a specific coin from your wallet when you pay for your baguette.
 
-![BTC204](assets/en/075.webp)
+![Diagram: coin control, one UTXO is chosen from the wallet as the input, and the change comes back to the wallet as a new UTXO.](assets/en/075.webp)
 
 The use of wallet software with coin control, coupled with UTXO labeling, enables users to both distinguish and accurately select UTXOs for their transactions.
 
@@ -1218,12 +1231,12 @@ It's essential that your loved ones can easily identify the origin of the funds 
 The most important thing to note on the label is the source of the UTXO. You should simply indicate how the coin came to be in your wallet. Is it the result of a purchase on an exchange platform? An invoice payment from a customer? A peer-to-peer exchange? Or does it represent the change of an expense? For example, you could specify:
 
 
-- `remove Exchange.com`;
+- `withdrawal Exchange.com`;
 - `customer payment David`;
 - `buy P2P Charles`;
 - `Change sofa purchase`
 
-![BTC204](assets/en/076.webp)
+![Diagram: a wallet where each UTXO carries a label giving its source, such as an exchange withdrawal, a P2P purchase or change.](assets/en/076.webp)
 
 To fine-tune your UTXO management and respect your fund segregation strategies within your wallet, you could enrich your labels with an additional indicator that reflects these separations. If your wallet contains two categories of UTXO that you are keen not to mix, you could incorporate a marker into your labels to clearly distinguish these groups. These separation markers will depend on your own criteria, such as distinguishing between UTXOs resulting from an acquisition process that involves KYC, or between professional and personal funds. Taking the label examples mentioned above, this could translate into:
 
@@ -1233,15 +1246,15 @@ To fine-tune your UTXO management and respect your fund segregation strategies w
 - `NO KYC - Buy P2P Charles`;
 - `NO KYC - Change sofa purchase`
 
-![BTC204](assets/en/077.webp)
+![Diagram: the same labeled wallet, each label now prefixed KYC or NO KYC so the two groups of UTXOs are never mixed.](assets/en/077.webp)
 
-It is also advisable to perpetuate the labeling of a UTXO over the course of transactions. For example, when consolidating UTXO no-KYC, be sure to mark the resulting UTXO not just as `consolidation`, but specifically as `consolidation no-KYC` to keep a clear record of where the coins came from.
+It is also advisable to perpetuate the labeling of a UTXO over the course of transactions. For example, when consolidating no-KYC UTXOs, be sure to mark the resulting UTXO not just as `consolidation`, but specifically as `consolidation no-KYC` to keep a clear record of where the coins came from.
 
 Finally, it's not mandatory to put a date on a label. Most wallet software already displays the transaction date, and it's always possible to find this information on a block explorer thanks to its TXID.
 
 ### How to choose the right UTXOs?
 
-When you perform a transaction, the coin control lets you specifically choose which UTXOs to consume as inputs to satisfy the payment output. There are two aspects to this choice:
+When you perform a transaction, coin control lets you specifically choose which UTXOs to consume as inputs to satisfy the payment output. There are two aspects to this choice:
 
 
 - The possibility for the recipient of the payment to link part of your identity to the UTXOs used in inputs;
@@ -1249,7 +1262,7 @@ When you perform a transaction, the coin control lets you specifically choose wh
 
 To illustrate the first point, let's take a concrete example. Suppose you buy bread in bitcoins from your baker. You use one or more UTXOs that you hold as inputs to meet at least the price of the baguette in outputs, as well as the transaction fees. Your baker could then potentially associate your face, or any other part of your identity that he knows, with the coins used as inputs. Knowing the existence of this link, you may prefer to choose a specific UTXO over another when making a payment.
 
-![BTC204](assets/en/078.webp)
+![Diagram: when you pay the baker in bitcoin for a baguette, he can link the coins you spend to your face.](assets/en/078.webp)
 
 For example, if one of your UTXOs comes from an exchange platform and you'd rather the baker didn't know about your account on that platform, you'll avoid using that UTXO for payment. If you have a high-value UTXO that reveals a significant amount of bitcoins, you might also choose not to use it to avoid the baker becoming aware of your BTC fortune.
 
@@ -1257,17 +1270,17 @@ Choosing which UTXOs to use for this first point is, therefore, a personal decis
 
 Beyond the information potentially revealed to the recipient, the choice of inputs also influences what you reveal to all observers of the blockchain. Indeed, by using several UTXOs as inputs to your transaction, you reveal that they are owned by the same entity, according to the CIOH heuristic (_Common Input Ownership Heuristic_).
 
-![BTC204](assets/en/079.webp)
+![Diagram: by the common input ownership heuristic, the four inputs of a transaction are attributed to the same user.](assets/en/079.webp)
 
 When selecting your UTXOs, therefore, you need to be aware that the transaction you're about to broadcast will create a link between all the UTXOs used. This link can pose a risk to your personal privacy, especially if the UTXOs originate from different sources.
 
-![BTC204](assets/en/080.webp)
+![Diagram: spending four UTXOs together links the four transactions that created them into one user’s cluster.](assets/en/080.webp)
 
 Let's take the example of my no-KYC UTXO from Bisq; I want to avoid combining it with a UTXO from, say, a regulated exchange platform that knows my identity. Indeed, if I ever use these 2 UTXOs as inputs to the same transaction, the regulated platform will be able to link my identity with the UTXO I bought on Bisq, which was not previously linked to my identity.
 
-![BTC204](assets/en/081.webp)
+![Diagram: spending a Bisq UTXO and a KYC exchange UTXO in the same transaction ties the no-KYC coin to the user’s identity.](assets/en/081.webp)
 
-Finally, when choosing which UTXOs to use as inputs to a transaction, the most important thing is to avoid using multiple UTXOs. At most, when you can, select a single coin large enough to satisfy your payment. In this way, you completely avoid the risks associated with CIOH. However, if no single UTXO is sufficient for payment and you need to consume several, make sure they come from similar sources to minimize the risk of unwanted links. Also, bear in mind that the recipient may associate the information they hold about you with the history of coins used in transactions.
+Finally, when choosing which UTXOs to use as inputs to a transaction, the most important thing is to avoid using multiple UTXOs. As far as possible, select a single coin large enough to satisfy your payment. In this way, you completely avoid the risks associated with CIOH. However, if no single UTXO is sufficient for payment and you need to consume several, make sure they come from similar sources to minimize the risk of unwanted links. Also, bear in mind that the recipient may associate the information they hold about you with the history of coins used in transactions.
 
 ### Understanding automatic UTXO selection
 
@@ -1275,11 +1288,11 @@ In the previous sections, we discussed the manual selection of UTXOs to be used 
 
 UTXO selection methods such as FIFO (*First In First Out*) and LIFO (*Last In First Out*) are among the simplest, but also the least efficient. With FIFO, the oldest UTXOs in the wallet are used first. This approach is generally inefficient for both minimizing transaction costs and preserving confidentiality, except in cases where relative timelocks are used and need to be renewed regularly. Conversely, LIFO prioritizes the use of the most recent UTXOs. Both methods, though simple, often prove ineffective.
 
-A more advanced method is the *Knapsack Solver*. This was used on the [Bitcoin Core](https://planb.academy/resources/glossary/bitcoin-core) wallet until version 0.17. It consists of iteratively and randomly selecting UTXOs from the wallet, adding them in subsets, and retaining the solution that minimizes the transaction weight as much as possible, thereby reducing the cost to the user.
+A more advanced method is the *Knapsack Solver*. This was the main method of the [Bitcoin Core](https://planb.academy/resources/glossary/bitcoin-core) wallet until version 0.17, and it is still used there as a fallback. It consists of iteratively and randomly selecting UTXOs from the wallet, adding them in subsets, and retaining the solution that minimizes the transaction weight as much as possible, thereby reducing the cost to the user.
 
-The *Branch-and-Bound* (BNB), often nicknamed the "Murch algorithm" after its inventor, has replaced the *Knapsack Solver* in Bitcoin Core as of version 0.17. This more advanced method aims to find a set of UTXOs that corresponds exactly to the amount required to satisfy the transaction's outputs. The objective of BNB is to minimize the change amount and fees by reducing the so-called waste criterion, which considers both the immediate costs and the expected future costs of the exchange. This method is derived from the original concept of *Branch-and-Bound*, conceived in 1960 by Ailsa Land and Alison Harcourt, and offers a more precise optimization of fees than the *Knapsack Solver*.
+The *Branch-and-Bound* (BNB), often nicknamed the "Murch algorithm" after its inventor, has complemented the *Knapsack Solver* in Bitcoin Core since version 0.17. This more advanced method aims to find a set of UTXOs that corresponds exactly to the amount required to satisfy the transaction's outputs. The objective of BNB is to minimize the change amount and fees by reducing the so-called waste criterion, which considers both the immediate costs and the expected future costs of the change. This method is derived from the original concept of *Branch-and-Bound*, conceived in 1960 by Ailsa Land and Alison Harcourt, and offers a more precise optimization of fees than the *Knapsack Solver*.
 
-All these automatic UTXO selection methods may be effective in reducing transaction costs, but they are often ineffective in preserving user confidentiality. Indeed, these algorithms can merge several UTXOs into inputs, thus revealing a common property of these UTXOs due to CIOH. Obviously, these methods cannot account for the labels affixed to the UTXOs, which are nonetheless crucial for consciously choosing which UTXOs to reveal to the transaction recipient. At present, the only way to optimize confidentiality when selecting coins is to do so manually.
+All these automatic UTXO selection methods may be effective in reducing transaction costs, but they are often ineffective in preserving user confidentiality. Indeed, these algorithms can merge several UTXOs into inputs, thus revealing a common ownership of these UTXOs due to CIOH. Obviously, these methods cannot account for the labels affixed to the UTXOs, which are nonetheless crucial for consciously choosing which UTXOs to reveal to the transaction recipient. At present, the only way to optimize confidentiality when selecting coins is to do so manually.
 
 ### Tutorial on UTXO labeling
 
@@ -1306,13 +1319,13 @@ This procedure carries risks to the privacy and security of users. In this chapt
 
 The first risk associated with KYC is that it offers a privileged entry point for blockchain analysis. As we saw in the previous section, analysts can cluster and track activity on the blockchain using transaction patterns and heuristics. Once they have succeeded in clustering a user's on-chain activity, all they need to do is find a single entry point among all his transactions and keys to fully compromise his confidentiality.
 
-![BTC204](assets/en/082.webp)
+![Diagram: an analyst clusters a user’s coins and keys across many transactions, but the owner’s identity is still unknown.](assets/en/082.webp)
 
 When you perform a KYC, you provide a high-quality entry point for blockchain analysis, as you associate your receiving addresses used when withdrawing your bitcoins from an exchange platform with your full, verified identity. In theory, this information is known only to the company to which you provided it, but, as we'll see below, the risk of data leakage is real. Moreover, the mere fact that a company holds this information can be problematic, even if it does not share it.
 
 So, if you don't take other steps to limit the aggregation of your activities on the blockchain, anyone with knowledge of this KYC entry point can potentially link all your activity on Bitcoin to your identity. From that company's perspective, your use of Bitcoin compromises confidentiality.
 
-![BTC204](assets/en/083.webp)
+![Diagram: a KYC entry point links Bob to the first coin of the cluster, so all his traced coins and keys are tied to his identity.](assets/en/083.webp)
 
 To illustrate this with a comparison, it's as if your banker at *Bank X* not only had access to all your transactions with *Bank X*, but could also observe your transactions with *Bank Y* and all your cash transactions.
 
@@ -1320,7 +1333,7 @@ Remember from the first part of this course: Bitcoin's confidentiality model, as
 
 ### Exposure to state surveillance
 
-The second major problem with KYC is that it reveals to the state that you have owned Bitcoin at some point in time. When you buy bitcoins through a regulated entity, it becomes possible for the state to be aware of this possession. At the moment, this may seem trivial, but it's important to remember that your country's political and economic future is not in your hands.
+The second major problem with KYC is that it reveals to the state that you have owned bitcoin at some point in time. When you buy bitcoins through a regulated entity, it becomes possible for the state to be aware of this possession. At the moment, this may seem trivial, but it's important to remember that your country's political and economic future is not in your hands.
 
 Firstly, the state can quickly adopt an authoritarian stance. History is full of examples of policies that have undergone abrupt changes. Today, in Europe, Bitcoiners can write articles about Bitcoin, take part in conferences, and manage their wallets in self-custody. But who can say what tomorrow holds? If Bitcoin suddenly becomes public enemy number one, being associated with it in government files could prove problematic.
 
@@ -1332,7 +1345,7 @@ Therefore, it is essential to consider the risk that the state may become aware 
 
 Another problem posed by KYC in terms of state supervision is the mandatory reporting by regulated platforms. Although I'm not familiar with regulations in other jurisdictions, in France, *Prestataires de Services sur Actifs Numériques* (PSAN) are required to report to the financial supervisory authorities any suspicious movement of funds.
 
-In France in 2023, 1,449 suspicious acts were reported by PSANs. For the time being, the majority of these acts are related to crime. However, the authorities are also asking regulated platforms to report any suspicious Bitcoin transactions solely on the basis of their structure. If you carry out a collaborative transaction, or even just a transaction with a slightly atypical pattern, and this transaction occurs not far from the withdrawal of your Bitcoins from these platforms, you could find yourself reported to the authorities. Even in the absence of malfeasance and in the legitimate exercise of your rights, such reporting could lead to increased checks and surveillance, inconveniences you would have avoided without KYC.
+In France in 2023, 1,449 suspicious acts were reported by PSANs. For the time being, the majority of these acts are related to crime. However, the authorities are also asking regulated platforms to report any suspicious Bitcoin transactions solely on the basis of their structure. If you carry out a collaborative transaction, or even just a transaction with a slightly atypical pattern, and this transaction occurs not far from the withdrawal of your bitcoins from these platforms, you could find yourself reported to the authorities. Even in the absence of malfeasance and in the legitimate exercise of your rights, such reporting could lead to increased checks and surveillance, inconveniences you would have avoided without KYC.
 
 ### The risk of personal data leakage
 
@@ -1342,7 +1355,7 @@ Recent events have reminded us that no one is immune to financial or IT failures
 
 Just over two years ago, a major cryptocurrency cybersecurity company was compromised, resulting in the theft of its customers' personal data. Although this incident was not directly linked to the purchase of bitcoins, such a risk also remains for exchange platforms. There is, therefore, a definite risk associated with personal data.
 
-It's true that we already entrust many of our personal data to private companies. However, the risk here is twofold, since this data not only identifies you, but is also linked to activity on Bitcoin. Indeed, when a hacker gains access to a customer's data on an exchange platform, they can reasonably assume that these customers possess Bitcoins. This risk is heightened by the fact that Bitcoin, like any other valuable asset, attracts the attention of thieves.
+It's true that we already entrust much of our personal data to private companies. However, the risk here is twofold, since this data not only identifies you, but is also linked to activity on Bitcoin. Indeed, when a hacker gains access to a customer's data on an exchange platform, they can reasonably assume that these customers possess bitcoins. This risk is heightened by the fact that Bitcoin, like any other valuable asset, attracts the attention of thieves.
 
 In the event of a data leak, at best, you could be the target of targeted phishing attempts. In the worst case, you could find yourself at the center of physical threats to your home.
 
@@ -1352,13 +1365,13 @@ In addition to the specific risks associated with Bitcoin, there are also danger
 
 It's essential to deconstruct some of the preconceived notions about KYC that we frequently encounter on Twitter or in our exchanges with bitcoiners.
 
-First of all, it's inaccurate to think that protecting your privacy for Bitcoins acquired via KYC is pointless. Privacy tools and methods on Bitcoin are varied and serve different purposes. Using coinjoin transactions on Bitcoins acquired via KYC, for example, is not a bad idea. Of course, you need to be careful with regulated exchange platforms to avoid having your account frozen or banned, but from a strictly technical point of view, these practices are not incompatible. Coinjoin has the effect of breaking a coin's history, thus helping you to thwart certain chain analysis risks associated with KYC. Although it doesn't eliminate all risks, it does represent a significant benefit.
+First of all, it's inaccurate to think that protecting your privacy for bitcoins acquired via KYC is pointless. Privacy tools and methods on Bitcoin are varied and serve different purposes. Using coinjoin transactions on bitcoins acquired via KYC, for example, is not a bad idea. Of course, you need to be careful with regulated exchange platforms to avoid having your account frozen or banned, but from a strictly technical point of view, these practices are not incompatible. Coinjoin has the effect of breaking a coin's history, thus helping you to thwart certain chain analysis risks associated with KYC. Although it doesn't eliminate all risks, it does represent a significant benefit.
 
-![BTC204](assets/en/084.webp)
+![Diagram: a coinjoin breaks the trail after Bob’s KYC coin, so later coins and most keys can no longer be tied to him.](assets/en/084.webp)
 
-Confidentiality on Bitcoin should not be viewed in a binary way, as a distinction between "anonymous" bitcoins and others that are not. Owning Bitcoins acquired via KYC does not mean that all is lost; on the contrary, the use of confidentiality tools can prove even more beneficial.
+Confidentiality on Bitcoin should not be viewed in a binary way, as a distinction between "anonymous" bitcoins and others that are not. Owning bitcoins acquired via KYC does not mean that all is lost; on the contrary, the use of confidentiality tools can prove even more beneficial.
 
-Conversely, acquiring bitcoin via a non-KYC method does not guarantee perfect confidentiality, nor does it exempt you from the need to take other protective measures. If you hold non-KYC bitcoin but reuse receiving addresses several times, your transactions may be traced and aggregated. The slightest link to the world outside Bitcoin could compromise the only layer of confidentiality you have. Therefore, it's essential to consider all the privacy-enhancing tools and methods related to Bitcoin as complementary. Each technique addresses a specific risk and can add an extra layer of protection. So owning non-KYC Bitcoin doesn't mean you don't need to take other precautions.
+Conversely, acquiring bitcoin via a non-KYC method does not guarantee perfect confidentiality, nor does it exempt you from the need to take other protective measures. If you hold non-KYC bitcoin but reuse receiving addresses several times, your transactions may be traced and aggregated. The slightest link to the world outside Bitcoin could compromise the only layer of confidentiality you have. Therefore, it's essential to consider all the privacy-enhancing tools and methods related to Bitcoin as complementary. Each technique addresses a specific risk and can add an extra layer of protection. So owning non-KYC bitcoin doesn't mean you don't need to take other precautions.
 
 ### Can KYC be cancelled?
 
@@ -1366,7 +1379,7 @@ I'm sometimes asked whether it's possible to "go back" after performing a KYC, a
 
 When it comes to the risk of tracing your transactions, using coinjoin is a solution. We'll look at this method in detail later in the course, but you should know that coinjoin enables you to break the history of a coin and prevent it from being traced past-present and present-past. Even for BTC obtained via a regulated platform, this technique can prevent its traceability.
 
-However, coinjoin does not erase the second risk associated with KYC: the fact that the state may be informed of your possession of bitcoins. Indeed, even if your coins are no longer traceable, the State, depending on the jurisdiction, may have access to your crypto-asset transfer declarations. As this risk is not technical, but administrative, there are no Bitcoin-specific solutions to eliminate it, apart from not exposing yourself to KYC in the first place. The only legal approach to mitigating this risk is to sell your Bitcoins acquired via regulated platforms on regulated platforms, then repurchase them via KYC-free means. By selling and declaring the transfer, the authorities should see that you no longer own them.
+However, coinjoin does not erase the second risk associated with KYC: the fact that the state may be informed of your possession of bitcoins. Indeed, even if your coins are no longer traceable, the state, depending on the jurisdiction, may have access to your crypto-asset transfer declarations. As this risk is not technical, but administrative, there are no Bitcoin-specific solutions to eliminate it, apart from not exposing yourself to KYC in the first place. The only legal approach to mitigating this risk is to sell your bitcoins acquired via regulated platforms on regulated platforms, then repurchase them via KYC-free means. By selling and declaring the transfer, the authorities should see that you no longer own them.
 
 Regarding the risk of leaking your personal data and identity documents, this is a danger external to Bitcoin, and there is no technical solution to mitigate it. Once your data has been revealed, it's difficult to undo the operation. You can try to close your account on the platform, but this does not guarantee the deletion of your KYC data, especially when identity verification is outsourced. Verification of the complete deletion of your information is impossible. There is therefore no solution to completely prevent this risk and ensure that it no longer exists.
 
@@ -1378,15 +1391,15 @@ KYC refers specifically to a regulatory procedure implemented by certain compani
 
 For example, if you buy bitcoins on a regulated platform in Switzerland, KYC is not required. However, your keys may be identified, as the purchase was made via your bank account. This is where the first two risks associated with KYC - facilitation of on-chain tracing and exposure to state surveillance - can also manifest themselves in an exchange without KYC. If the Swiss entity reports suspicious transactions to the authorities in your country, they can simply check the bank account used for the purchase to discover your identity. So, buying without KYC on regulated platforms is rather high on the risk scale for key identification.
 
-![BTC204](assets/en/085.webp)
+![Diagram: buying on a Swiss platform without KYC, the bank transfer from your KYC’d bank account still identifies you.](assets/en/085.webp)
 
 However, avoiding regulated platforms and opting for P2P acquisition methods does not totally eliminate the risk of key identification, but merely reduces it. Let's consider the example of a purchase on Bisq or another peer-to-peer (P2P) platform. To pay your counterparty, you'll probably use your bank account. If the authorities question the person you've traded with and ask for your name, we're back to risks 1 and 2. Although these risks are much lower than when buying on a platform without KYC, and even lower than when buying with KYC, they are still present to a lesser extent.
 
-![BTC204](assets/en/086.webp)
+![Diagram: buying on Bisq from a peer, paying by bank transfer from your KYC’d bank account can still identify you.](assets/en/086.webp)
 
 Finally, even if you acquire your bitcoins through a physical exchange for cash, you're not totally anonymous. The person you exchanged with has seen your face, which is part of your identity. Although minimal in this example, there is still a possibility of key identification.
 
-![BTC204](assets/en/087.webp)
+![Diagram: a person pays cash to a counterparty and receives bitcoin in return, a direct in-person P2P exchange.](assets/en/087.webp)
 
 In conclusion, when bitcoins are exchanged for other assets, be it a purchase in state currency or a sale against a real good, there is always some form of key identification. Depending on the chosen exchange method, this identification may vary in intensity. It is essential not to confuse this identification with KYC, a well-defined regulatory process. However, there is a link between KYC and the identification spectrum, as KYC is positioned at the higher end of the spectrum, systematically facilitating the identification of user keys by authorities.
 
@@ -1397,17 +1410,17 @@ In conclusion, when bitcoins are exchanged for other assets, be it a purchase in
 :::video id=9fd3d90f-32f4-48a2-a740-3597249551db:::
 
 
-After reading the previous chapter, you may be wondering how you can buy or sell bitcoin without having to undergo an identity verification procedure, in order to avoid the risks associated with KYC. There are several ways to trade Bitcoin.
+After reading the previous chapter, you may be wondering how you can buy or sell bitcoin without having to undergo an identity verification procedure, in order to avoid the risks associated with KYC. There are several ways to trade bitcoin.
 
 ### P2P cash exchanges
 
 As we have seen, the best method in terms of confidentiality remains P2P (person-to-person) exchange with cash settlement. This method allows you to minimize the traces left behind and considerably reduces the possibility of key identification, whether you're buying or selling.
 
-![BTC204](assets/en/088.webp)
+![Diagram: a person pays cash to a counterparty and receives bitcoin in return, a direct in-person P2P exchange.](assets/en/088.webp)
 
 Nevertheless, there are risks to personal security. The main danger lies in the fact that, during the exchange, the counterparty will know that you are holding a large sum of money, either in cash or in bitcoins. This information can attract the attention of malicious persons. Indeed, it's generally advisable to be discreet about your bitcoin holdings. This advice could also be applied to cash. However, when exchanging in person, it's inevitable that you'll reveal your own bitcoins, and this may attract unwelcome attention.
 
-![BTC204](assets/en/089.webp)
+![Diagram: the same in-person cash-for-bitcoin exchange, but the counterparty is a shady figure, showing the personal security risk.](assets/en/089.webp)
 
 To mitigate this risk, I recommend favoring cash transactions with trusted individuals, such as family members or close friends. Alternatively, you could also consider trading at [local Bitcoin meetups](https://btcmap.org/communities/map), after attending a few times. This will allow you to get to know the other participants better and not be alone when physically exchanging. However, it's essential to acknowledge that P2P cash exchanges inherently pose risks to your personal security that don't exist when purchasing via a regulated platform and through your bank account.
 
@@ -1417,65 +1430,65 @@ Exchanging cash can also pose legal risks in the event of police or other checks
 
 Finally, another disadvantage of P2P purchases is that the price is often higher than on regulated platforms. Sellers often charge a markup ranging from 1% to sometimes more than 10%. There are several reasons for this price difference. Firstly, this is a common practice among P2P sellers that has become established over time. Secondly, sellers have fees associated with the transaction to cover the costs of sending the funds to the buyer. There is also an increased risk of theft in P2P sales compared to platform transactions, which justifies compensation for the risk taken. Finally, the extra cost may be linked to the demand and quality of the exchange in terms of confidentiality. As a buyer, the gain in confidentiality has a price, which is reflected in the markup applied by the seller. Some bitcoiners also believe that the markup price of BTC bought on P2P reflects its true price, and argue that the lower prices on regulated platforms are the result of a compromise on the confidentiality of your personal data.
 
-![BTC204](assets/en/090.webp)
+![Chart: bitcoin bought on a regulated platform costs 67,975 dollars versus 71,373 dollars via P2P, showing the P2P markup.](assets/en/090.webp)
 
 ### P2P exchanges via a matchmaking platform
 
 A less risky alternative in terms of personal security is to conduct P2P exchanges exclusively online, using electronic payment methods such as PayPal, bank transfers, or Revolut.
 
-![BTC204](assets/en/091.webp)
+![Diagram: online P2P trade where the buyer pays fiat through a bank to the seller, who sends the bitcoin back directly.](assets/en/091.webp)
 
 This approach avoids many of the risks associated with cash transactions. However, the risk of the counterparty defaulting on an online exchange is greater. Indeed, in a physical exchange, if you hand over money to the seller who doesn't send you the bitcoins in return, you can immediately call him to account, since he's standing in front of you. Online, on the other hand, it's often impossible to track down someone who has stolen from you.
 
-![BTC204](assets/en/092.webp)
+![Diagram: online P2P trade where the buyer’s bank payment reaches a dishonest seller who never sends the bitcoin.](assets/en/092.webp)
 
 To mitigate this risk, specialized platforms for peer-to-peer (P2P) exchanges can be utilized. These platforms use conflict resolution mechanisms to protect aggrieved users. Typically, they offer an escrow system, where bitcoins are held until payment in fiat currency is confirmed by the seller.
 
-![BTC204](assets/en/093.webp)
+![Diagram: P2P trade through Bisq, Peach or Hodl Hodl, which hold the seller’s bitcoin in escrow until the bank payment is confirmed.](assets/en/093.webp)
 
 In terms of personal security, this method of purchase is considerably safer than exchanging cash in person. However, as mentioned above, online P2P exchanges leave more traces than physical exchanges, which can be detrimental to Bitcoin's privacy. By using an online fiat payment method, such as a bank, you expose more information that could facilitate key identification.
 
-![BTC204](assets/en/094.webp)
+![Diagram: a Bisq purchase paid from a bank account; the bank’s KYC links the buyer to the trade, so key identification remains possible.](assets/en/094.webp)
 
 Once again, I wouldn't recommend making too many large trades in a single transaction on these platforms. By splitting up your transactions, you spread the risk of counterparty theft.
 
 Once again, another disadvantage of P2P purchases is that the prices are often higher than those observed on regulated platforms. Sellers often charge a markup ranging from 1% to sometimes more than 10%. There are several reasons for this price difference. Firstly, this is a common practice among P2P sellers that has become established over time. Secondly, sellers have fees associated with the transaction to cover the costs of sending the funds to the buyer. There is also an increased risk of theft in P2P sales compared to platform transactions, which justifies compensation for the risk taken. Finally, the extra cost may be linked to the demand and quality of the exchange in terms of confidentiality. As a buyer, the gain in confidentiality has a price, which is reflected in the markup applied by the seller. Some bitcoiners also believe that the markup price of BTC bought on P2P reflects its true price, and argue that the lower prices on regulated platforms are the result of a compromise on the confidentiality of your personal data.
 
-![BTC204](assets/en/095.webp)
+![Chart: bitcoin bought on a regulated platform costs 67,975 dollars versus 71,373 dollars via P2P, showing the P2P markup.](assets/en/095.webp)
 
-As far as solutions are concerned, I've personally always used [Bisq](https://bisq.network/) and I'm very happy with it. Their system is tried and tested and seems reliable. However, Bisq is only available on PC, and its interface may be too complex for beginners. Another drawback is that Bisq only operates with on-chain transactions, which can become costly during periods of high Bitcoin transaction fees.
+As far as solutions are concerned, I've personally always used [Bisq](https://bisq.network/) and I'm very happy with it. Their system is tried and tested and seems reliable. Its new version, Bisq 2, runs on a computer, and its Bisq Easy protocol was designed for beginners: no security deposit, trades limited to about 600 USD each, and the seller's reputation as the safeguard.
 
--> See our Bisq tutorial.
+-> See our Bisq 2 tutorial.
 
-https://planb.academy/tutorials/exchange/peer-to-peer/bisq-fe244bfa-dcc4-4522-8ec7-92223373ed04
+https://planb.academy/tutorials/exchange/peer-to-peer/bisq-v2-c1c6a702-6c16-4101-8b90-62c424017b80
 
-For a simpler option, you can try [Peach](https://peachbitcoin.com/), a mobile app that connects buyers and sellers with a built-in conflict resolution system. The process is more intuitive than Bisq's.
+For a simpler option on your phone, Bisq Easy also exists as a mobile application.
 
--> See our Peach tutorial.
+-> See our Bisq Easy mobile tutorial.
 
-https://planb.academy/tutorials/exchange/peer-to-peer/peach-c6143241-d900-4047-9b73-1caba5e1f874
+https://planb.academy/tutorials/exchange/peer-to-peer/bisq-easy-mobile-59b05226-9afc-4c6d-a54e-6f9e75111f9d
 
-Another online option is [HodlHodl](https://hodlhodl.com/), a well-established platform that offers good liquidity, although I haven't personally tested it.
-
--> See our HodlHodl tutorial.
-
-https://planb.academy/tutorials/exchange/peer-to-peer/hodlhodl-d7344cd5-6b18-40f5-8e78-2574a93a3879
-
-For Lightning Network-based solutions, try [RoboSats](https://learn.robosats.com/) and [LNP2PBot](https://lnp2pbot.com/). RoboSats is accessible via a website and is relatively simple to use. LNP2PBot is more atypical, as it operates through an exchange system within the Telegram messaging application.
+For a Lightning Network-based solution, try [RoboSats](https://learn.robosats.com/). It is accessible via a website and is relatively simple to use.
 
 -> See our RoboSats tutorial.
 
--> See our LNP2PBot tutorial.
-
 https://planb.academy/tutorials/exchange/peer-to-peer/robosats-b60e4f7c-533a-4295-9f6d-5368152e8c06
 
-https://planb.academy/tutorials/exchange/peer-to-peer/lnp2pbot-v2-e6bcb210-610b-487d-970c-7cce85273e3c
+To use RoboSats, you need a Lightning wallet to fund the bond and receive your sats, for example Phoenix. And to receive the bitcoins you buy on Bisq onchain, a wallet like Sparrow does the job.
 
-![BTC204](assets/en/096.webp)
+-> See our Phoenix tutorial.
+
+-> See our Sparrow tutorial.
+
+https://planb.academy/tutorials/wallet/mobile/phoenix-0f681345-abff-4bdc-819c-4ae800129cdf
+
+https://planb.academy/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7d1b0e262f5d
+
+![Logos of P2P exchange platforms: Bisq, Hodl Hodl, LNP2PBot, RoboSats and Peach.](assets/en/096.webp)
 
 ### Regulated platforms without KYC
 
-Depending on the country you live in, you may have access to regulated platforms that don't require KYC procedures to buy or sell bitcoins. In Switzerland, for example, you could previously use [Relai](https://relai.app/) and [MtPelerin](https://www.mtpelerin.com/), which now offer their services under KYC regulations.
+Depending on the country you live in, you may have access to regulated platforms that don't require KYC procedures to buy or sell bitcoins. In Switzerland, for example, you could previously use [Relai](https://relai.app/) and [Mt Pelerin](https://www.mtpelerin.com/), which now offer their services under KYC regulations.
 
 -> See our tutorial on Relai.
 
@@ -1489,7 +1502,7 @@ However, in terms of personal security, using these platforms is far less risky 
 
 Another option for buying or selling bitcoins without KYC is cryptocurrency ATMs. Personally, I've never had the opportunity to test this solution, as it is not available in my country. But this method can be very interesting, depending on where you live.
 
-![BTC204](assets/en/097.webp)
+![Diagram: a person inserts cash into a Bitcoin ATM and receives bitcoin in return.](assets/en/097.webp)
 
 The problem with ATMs is that they are either prohibited in some countries or highly regulated in others. If an ATM requires an identity verification procedure, then it is exposed to the same risks as those inherent in KYC-regulated platforms. On the other hand, if the ATM allows transactions without identity verification for small amounts, then its use can offer a level of confidentiality comparable to that of a P2P cash exchange, while avoiding most of the risks associated with this type of exchange.
 
@@ -1505,7 +1518,7 @@ Several platforms that do not require KYC procedures offer the possibility of ex
 
 https://planb.academy/tutorials/exchange/centralized/bitrefill-8c588412-1bfc-465b-9bca-e647a647fbc1
 
-![BTC204](assets/en/098.webp)
+![Logos of gift card platforms that accept bitcoin: CoinsBee, The Bitcoin Company and Bitrefill.](assets/en/098.webp)
 
 ### Other acquisition methods
 
@@ -1528,7 +1541,7 @@ One of the most complicated aspects of running a self-custody wallet is consolid
 
 Bitcoin operates like an auction market, with miners giving preference to transactions offering the best fees. However, each block has a maximum weight, which limits the number of transactions that can be included within it. As a block is produced on average every 10 minutes, the space available in each block is a scarce resource.
 
-Miners, whose activities generate significant costs in terms of electricity, fixed assets, and maintenance, naturally seek to maximize their profitability. They therefore tend to favour transactions that generate the highest fees relative to their weight.
+Miners, whose activities generate significant costs in terms of electricity, fixed assets, and maintenance, naturally seek to maximize their profitability. They therefore tend to favor transactions that generate the highest fees relative to their weight.
 
 Not all Bitcoin transactions carry the same weight. Those with more inputs and outputs will weigh more. For example, let's imagine 2 transactions:
 
@@ -1536,7 +1549,7 @@ Not all Bitcoin transactions carry the same weight. Those with more inputs and o
 - Transaction A comprises 1 input and 1 output. It allocates 1,994 sats of fees and has a weight of 141 vB;
 - Transaction B, a more complex transaction with 2 inputs and 2 outputs, allocates 2,640 sats in fees for a weight of 220 vB.
 
-![BTC204](assets/en/099.webp)
+![Diagram: TX A has 1 input and 1 output and pays 1,994 sats in fees; TX B has 2 inputs and 2 outputs and pays 2,640 sats.](assets/en/099.webp)
 
 In this example, although transaction B offers a higher total fee, miners will prefer transaction A, as it provides a better fee-to-weight ratio. Here's the calculation for each transaction, expressed in sats per virtual byte (sat/vB):
 
@@ -1545,15 +1558,15 @@ TXA: 1994 / 141 = 14 sats/vB
 TXB: 2640 / 220 = 12 sats/vB
 ```
 
-This means that for each unit of weight, transaction A offers more costs than transaction B, even though transaction B offers more costs in absolute terms.
+This means that for each unit of weight, transaction A offers more fees than transaction B, even though transaction B offers more fees in absolute terms.
 
-![BTC204](assets/en/100.webp)
+![Diagram: same two transactions with fee rates added: TX A pays 14 sats/vB and TX B only 12 sats/vB despite higher total fees.](assets/en/100.webp)
 
-It is therefore always more interesting for the user to consume as little input as possible in their transactions. However, you need to consume sufficient amounts to meet the output payment. When managing your wallet, you need to have sufficiently large UTXOs.
+It is therefore always more interesting for the user to consume as few inputs as possible in their transactions. However, you need to consume sufficient amounts to meet the output payment. When managing your wallet, you need to have sufficiently large UTXOs.
 
-The principle of consolidation is precisely to take advantage of periods when fees are low on Bitcoin to merge its smaller UTXOs into a single larger one. This way, when fees rise on Bitcoin, you'll be able to make transactions with a minimum of inputs, and therefore spend less on fees in absolute terms. The aim is therefore to anticipate the compulsory transactions to be carried out during periods of high fees.
+The principle of consolidation is precisely to take advantage of periods when fees are low on Bitcoin to merge your smaller UTXOs into a single larger one. This way, when fees rise on Bitcoin, you'll be able to make transactions with a minimum of inputs, and therefore spend less on fees in absolute terms. The aim is therefore to anticipate the compulsory transactions to be carried out during periods of high fees.
 
-![BTC204](assets/en/101.webp)
+![Chart: average fees in sats/vB from 2019 to 2023, with high-fee peaks and long low periods suited to consolidation.](assets/en/101.webp)
 
 In addition to saving on transaction costs, consolidating UTXOs helps prevent the formation of "dust". "Dust" refers to UTXOs whose value in sats is so low that it is insufficient to cover the transaction costs required to spend them. This makes these UTXOs economically irrational to use for as long as the transaction costs remain high. By proactively pooling your UTXOs, you prevent them from being lost, ensuring that all your funds remain usable.
 
@@ -1569,7 +1582,7 @@ Where:
 
 
 - $P$ is the transaction weight;
-- $F$ represents the maximum charge rate in satoshis per vbyte (sats/vB) against which you hedge;
+- $F$ represents the maximum fee rate in satoshis per vbyte (sats/vB) against which you hedge;
 - $T$ is the percentage of the transaction fee you are willing to pay in relation to the total value of the UTXO;
 - $M$ is the minimum amount in satoshis for each UTXO.
 
@@ -1583,13 +1596,13 @@ In this example, it would therefore be wise to keep a minimum value of 940,000 s
 
 ### Consolidation and CIOH
 
-One of the most widely used heuristics in blockchain analysis is the CIOH (*Common Input Ownership Heuristic*), which assumes that all inputs to a Bitcoin transaction belong to the same entity. The very principle of consolidation is to consume several UTXOs as inputs and create a single UTXO as an output. Consolidation thus enables the application of the ICOH.
+One of the most widely used heuristics in blockchain analysis is the CIOH (*Common Input Ownership Heuristic*), which assumes that all inputs to a Bitcoin transaction belong to the same entity. The very principle of consolidation is to consume several UTXOs as inputs and create a single UTXO as an output. Consolidation thus enables the application of the CIOH.
 
-![BTC204](assets/en/102.webp)
+![Diagram: a transaction with four 100,000-sat inputs all attributed to one person under the CIOH, and two outputs.](assets/en/102.webp)
 
 In practice, this means that an outside observer can deduce that all the consolidated UTXOs probably belong to the same person, and that the unique output generated also belongs to him or her. This situation can jeopardize your confidentiality by associating different transaction histories. For example, let's say I consolidate 3 UTXOs acquired via P2P with one UTXO obtained via a platform that requires KYC:
 
-![BTC204](assets/en/103.webp)
+![Diagram: three UTXOs from Bisq and one from a KYC exchange consolidated into one output, linking all of them to the same identified person.](assets/en/103.webp)
 
 By doing so, any entity with access to the exchange platform's data, potentially including government agencies, will be able to identify that I own other amounts of BTC. Previously, these UTXOs were not directly linked to my identity; now they are. What's more, it reveals to all sources that I'm in possession of a certain amount of bitcoins.
 
@@ -1610,7 +1623,7 @@ In any case, don't forget that any consolidation inevitably entails a loss of co
 
 Let's examine a few additional best practices for enhancing your privacy on Bitcoin.
 
-### The complete knot
+### The full node
 
 Owning your bitcoins in self-custody is great, but using your own full node is even better! Here's why having your own node is crucial for fully sovereign use of Bitcoin:
 
@@ -1623,11 +1636,11 @@ Owning your bitcoins in self-custody is great, but using your own full node is e
 
 In addition to these benefits, using a full node also improves your confidentiality when broadcasting your transactions. When you issue a transaction, it is first created and signed via your wallet. To broadcast it on the Bitcoin network, it must be known by at least one node. By using your own node, you have direct control over this distribution, thereby reinforcing your confidentiality and limiting the risk of data leakage.
 
-![BTC204](assets/en/104.webp)
+![Diagram: a wallet sends its transaction to its own node, which relays it across the Bitcoin network.](assets/en/104.webp)
 
 If you don't have your own Bitcoin node, you'll be forced to use a third-party one, such as the one offered by your wallet software provider. In addition to broadcasting transactions, your wallet requires access to various information such as pending transactions, balances associated with your addresses, and the number of confirmations for your transactions. To access all this data, you need to query a node.
 
-![BTC204](assets/en/105.webp)
+![Diagram: a wallet asks a third-party node for an address’s balance, so that node operator learns which addresses belong to the user.](assets/en/105.webp)
 
 The main risk when you're not using your own Bitcoin node is that the operator of the third-party node could observe your activities on the blockchain, or even share this information with other entities. To mitigate this risk, an intermediate solution is to use wallet software that masks your connections via the [Tor](https://planb.academy/resources/glossary/tor) network. This can reduce the exposure of your data. However, the optimal solution is to have your own Bitcoin node and use it to broadcast your transactions. Of course, you'll also need to be careful not to leak any information through your node, but that's another subject we'll look at in later sections.
 
@@ -1641,17 +1654,17 @@ More broadly, it's essential to understand the heuristics we discussed in the pr
 
 The first piece of advice I could give is to blend in with the densest crowd. On Bitcoin, this means using the most widely adopted script templates. For example, [P2WSH](https://planb.academy/resources/glossary/p2wsh) scripts, often used for SegWit V0 multisig configurations, are very uncommon. They don't allow you to hide in a large anonymity set. The same applies to older models, such as P2PKH or P2SH. Although they are widely present in the UTXO set, they are used less and less for new transactions.
 
-Generally speaking, it's wiser to opt for the most recent scripting standard, provided that it has been sufficiently adopted. So, if in 2022, I would have advised against using P2TR (Taproot) due to its low adoption, in 2024, I would recommend opting for this type of script instead, or failing that, for the SegWit V0 script, as the number of transactions using P2TR is starting to represent a very significant proportion.
+Generally speaking, it's wiser to opt for the most recent scripting standard, provided that it has been sufficiently adopted. So, while in 2022 I would have advised against using P2TR (Taproot) due to its low adoption, in 2024, I would recommend opting for this type of script instead, or failing that, for the SegWit V0 script, as the number of transactions using P2TR is starting to represent a very significant proportion.
 
-![BTC204](assets/en/106.webp)
+![Chart: UTXO set by script type from 2010 to 2024; P2PKH, P2SH and P2WPKH dominate and P2TR grows fast from 2023.](assets/en/106.webp)
 
 Source: [txstats.com](https://txstats.com/d/000000054/utxo-set-repartition-by-output-type)
 
-Another tip for preserving your confidentiality is to try to bypass internal transaction heuristics. For example, when making a payment, try to avoid creating an output with a rounded amount, as this could signal that the other output represents the change. If you need to send 100,000 sats to a friend, consider transferring a slightly higher amount to avoid this heuristic. Similarly, try not to create any change outputs that are disproportionately high in relation to the payment made, as this could also reveal which of the outputs represents the change.
+Another tip for preserving your confidentiality is to try to bypass internal transaction heuristics. For example, when making a payment, try to avoid creating an output with a round amount, as this could signal that the other output represents the change. If you need to send 100,000 sats to a friend, consider transferring a slightly higher amount to avoid this heuristic. Similarly, try not to create any change outputs that are disproportionately high in relation to the payment made, as this could also reveal which of the outputs represents the change.
 
-![BTC204](assets/en/107.webp)
+![Diagram: a transaction with one input and two outputs of similar non-round amounts, so the payment and the change cannot be told apart.](assets/en/107.webp)
 
-Finally, if you carry out Bitcoin transactions on a regular basis, ensure that you don't always broadcast them simultaneously. By spreading the broadcast of your transactions throughout the day and week, you avoid giving outside observers the opportunity to detect a time-zone-based temporal pattern that could reinforce their analysis.
+Finally, if you carry out Bitcoin transactions on a regular basis, ensure that you don't always broadcast them at the same times. By spreading the broadcast of your transactions throughout the day and week, you avoid giving outside observers the opportunity to detect a time-zone-based temporal pattern that could reinforce their analysis.
 
 In addition to all these good practices to be adopted on a daily basis, there are even more effective methods for completely breaking the traceability of your bitcoins. These include, of course, coinjoin transactions, which we'll look at in depth in the next section.
 
@@ -1676,7 +1689,7 @@ Coinjoin is a technique that helps break the tracking of Bitcoin transactions on
 
 As we saw in the first parts of this course, Bitcoin transactions are known to all users via their node. It is therefore easy to check the electronic signature chain of each coin and observe its history. This means that all users can attempt to analyze the transactions of other users. As a result, anonymity at the transaction level is impossible. However, anonymity is preserved at the level of individual identification. Unlike the conventional banking system, where each account is linked to a personal identity, on Bitcoin, funds are associated with cryptographic key pairs (or scripts), offering users a form of pseudonymity behind cryptographic identifiers.
 
-![BTC204](assets/en/108.webp)
+![Diagram: the banking model hides identities and transactions from the public; in Bitcoin, transactions are public but cut off from identities.](assets/en/108.webp)
 
 Bitcoin's confidentiality is undermined when outside observers are able to associate specific UTXOs with identified users. Once this association has been established, it becomes possible to trace their transactions and analyze their Bitcoin history. Coinjoin is a technique specifically designed to break the traceability of UTXOs, providing Bitcoin users with a certain level of confidentiality at the transaction level.
 
@@ -1684,39 +1697,39 @@ Coinjoins reinforce the confidentiality of Bitcoin users by making chain analysi
 
 It's essential to understand that the primary objective of a coinjoin transaction is to obscure the history of a coin. This technique does not confer permanent anonymity or definitively block bitcoin tracking, contrary to what you might think. Coinjoin only aims to break the history at the point where the coinjoin transaction is carried out. However, before and after this operation, the coin remains subject to the same risks in terms of confidentiality.
 
-![BTC204](assets/en/109.webp)
+![Diagram: a coin’s history as a chain of transactions; in the second row a coinjoin breaks the chain, cutting the link both ways.](assets/en/109.webp)
 
 ### How do coinjoins work?
 
 The coinjoin principle is based on a collaborative approach: several users wishing to mix their bitcoins deposit identical amounts as inputs to the same transaction. These amounts are then redistributed in outputs of equal value to each user.
 
-![BTC204](assets/en/110.webp)
+![Diagram: a coinjoin where Alice, Bob, Charles, David and Emma each put in 100,000 sats and get five equal 100,000-sat outputs.](assets/en/110.webp)
 
 At the end of the transaction, it becomes impossible to associate a specific output with a user, as it was used as an input. There is no direct link between inputs and outputs, which breaks the association between users and their UTXOs, as well as the history of each UTXO.
 
-![BTC204](assets/en/111.webp)
+![Diagram: the same coinjoin with owners of the five equal outputs unknown, so no output can be linked to its input.](assets/en/111.webp)
 
 Let's take Alice's example. She wants to send around 100,000 sats to her sister Eve for her birthday. However, Alice doesn't want Eve to be able to trace her transaction history, as she doesn't want to reveal how many bitcoins she has or how she got them. To this end, Alice decides to break her UTXO history with a coinjoin transaction. She organizes with Bob, Charles, David, and Frank to carry out a collaborative transaction:
 
 
 - Alice, Bob, Charles, David, and Frank each commit a UTXO of 105,000 sats (with 5,000 sats for mining fees) as inputs to the transaction:
 
-![BTC204](assets/en/112.webp)
+![Diagram: Alice, Bob, Charles, David and Frank each put a 105,000-sat UTXO as input to a coinjoin; outputs not yet created.](assets/en/112.webp)
 
 
-- In return for consuming these inputs, each generates a blank address to create five identical outputs of 100,000 sats each. Each retrieves one output:
+- In return for consuming these inputs, each generates a fresh address to create five identical outputs of 100,000 sats each. Each retrieves one output:
 
-![BTC204](assets/en/113.webp)
+![Diagram: the same coinjoin now has five equal 100,000-sat outputs whose owners are unknown.](assets/en/113.webp)
 
 
 - Alice finds herself with a UTXO of 100,000 sats whose history is mixed up. She uses this UTXO in a new transaction to send the amount to Eve for her birthday:
 
-![BTC204](assets/en/114.webp)
+![Diagram: Alice spends one of the coinjoin’s 100,000-sat outputs in a new transaction that sends 98,000 sats to Eve.](assets/en/114.webp)
 
 
 - If Eve tries to analyze this transaction to extract information, she will be confronted with the coinjoin transaction involving Alice, Bob, Charles, David, and Frank. Unable to distinguish which input belongs to whom due to the uniformity of the amounts, Eve cannot trace Alice's UTXO history, nor determine how many bitcoins her sister owns or how she acquired them:
 
-![BTC204](assets/en/115.webp)
+![Diagram: Eve traces her payment back to the coinjoin but cannot tell which of the five identical inputs was Alice’s.](assets/en/115.webp)
 
 In this case, Alice has employed the coinjoin technique to enhance confidentiality in the context of retrospective analysis. In effect, Alice is protecting herself against a possible analysis by Eve, who would start from a specific transaction and work backwards through the history of the UTXO. This protection against analysis from the present to the past is known as backward anonset. We'll look at this concept in more detail in the final chapters of this section.
 
@@ -1725,39 +1738,39 @@ However, coinjoin also offers the possibility of reinforcing confidentiality fro
 
 - Eve, Grace, Mallory, Oscar, and Victor each put in a UTXO of 98,000 sats as input to a Bitcoin transaction:
 
-![BTC204](assets/en/116.webp)
+![Diagram: watched by the payer, Eve puts the 98,000 sats she received into a coinjoin with Grace, Mallory, Oscar and Victor.](assets/en/116.webp)
 
 
-- In return for consuming these inputs, each user provides a blank address to be used to create 5 outputs of 97,500 perfectly equal sats. Each user gets one output:
+- In return for consuming these inputs, each user provides a fresh address to be used to create 5 perfectly equal outputs of 97,500 sats. Each user gets one output:
 
-![BTC204](assets/en/117.webp)
+![Diagram: the coinjoin of Eve, Grace, Mallory, Oscar and Victor creates five equal 97,500-sat outputs, while Alice watches.](assets/en/117.webp)
 
 
 - Eve now holds a UTXO of 97,500 sats whose history has been broken. She can use it without fear to carry out future transactions. Indeed, if Alice tries to track the bitcoins she has sent to Eve, she will be confronted with a coinjoin transaction. She will be unable to determine which outgoing UTXO belongs to Eve. Analysis becomes impossible:
 
-![BTC204](assets/en/118.webp)
+![Diagram: Alice follows her payment into the coinjoin but cannot tell which of the five 97,500-sat outputs belongs to Eve.](assets/en/118.webp)
 
 In the first example, we saw how coinjoin can protect the privacy of a coin with respect to its past, and in the second example, how it can also secure the history of a coin with respect to its future. This is why I mentioned that coinjoin should be perceived as a one-off event that segments a coin’s history in both directions:
 
-![BTC204](assets/en/119.webp)
+![Diagram: a coin’s history as a chain of transactions; in the second row a coinjoin breaks the chain, cutting the link both ways.](assets/en/119.webp)
 
-### Mixer, coinjoin, mixer... What's the difference?
+### Mixer, coinjoin, shuffler... What's the difference?
 
 Coinjoins are sometimes described as "mixers", a term that some bitcoiners reject, fearing that it could be confused with custodial mixers. I believe, however, that this apprehension is ill-founded, since, in a mathematical context, the coinjoin embodies precisely the concept of mixing.
 
-In the general field of mathematics, mixing refers to the property of a dynamical system where, after a certain period of time, all portions of the initial space can theoretically become mixed with any other portion. Mixing implies that the position of a particle or the state of a system evolves in such a way that its future distribution is independent of its initial distribution, thus reaching a state where the characteristics of the initial state are uniformly distributed throughout the system's space. This is exactly what happens in a coinjoin with Bitcoin. In my opinion, CoinJoin is indeed a form of coin mixing.
+In the general field of mathematics, mixing refers to the property of a dynamical system where, after a certain period of time, all portions of the initial space can theoretically become mixed with any other portion. Mixing implies that the position of a particle or the state of a system evolves in such a way that its future distribution is independent of its initial distribution, thus reaching a state where the characteristics of the initial state are uniformly distributed throughout the system's space. This is exactly what happens in a coinjoin with Bitcoin. In my opinion, coinjoin is indeed a form of coin mixing.
 
-![BTC204](assets/en/120.webp)
+![Diagram: a grid of black and orange dots sorted into halves, then in alternating rows, then fully mixed, illustrating mathematical mixing.](assets/en/120.webp)
 
 On the other hand, it's important to distinguish coinjoin from shufflers. A shuffler is a service where users send their bitcoins to be shuffled. These services were popular during the 2010s, but their use has declined due to two major drawbacks compared to coinjoin:
 
 
 - They require users to relinquish custody of their funds during the blending process, which exposes them to the risk of theft.
-- There's no guarantee that the mixer won't record transaction details, or even sell this information to chain analysis companies.
+- There's no guarantee that the shuffler won't record transaction details, or even sell this information to chain analysis companies.
 
-![BTC204](assets/en/121.webp)
+![Diagram: a custodial mixer: users send bitcoin to a central service that shuffles them and pays them out to recipients.](assets/en/121.webp)
 
-Today's users, therefore, prefer coinjoin, as it allows them to retain total control over their funds throughout the process. Coinjoin participants run no risk of having their bitcoins stolen by the other UTXOs involved. Let's take a look at how all this is possible in the next chapter.
+Today's users, therefore, prefer coinjoin, as it allows them to retain total control over their funds throughout the process. Coinjoin participants run no risk of having their bitcoins stolen by the other users involved. Let's take a look at how all this is possible in the next chapter.
 
 ## Zerolink and Chaumian coinjoins
 
@@ -1770,7 +1783,7 @@ The privacy provided by a coinjoin is earned by the size of the group in which o
 
 This is why coinjoin coordinators have developed on Bitcoin. Their role is to connect various users with each other and transmit the necessary information to facilitate the collaborative transaction.
 
-![BTC204](assets/en/122.webp)
+![Diagram: users around the world connect to a coinjoin coordinator, which gathers their inputs and outputs into one transaction.](assets/en/122.webp)
 
 But how can we ensure that the coordinator never has access to users' bitcoins? And despite the fact that he's the person building the coinjoin transaction, how can we prevent him from linking users' inputs and outputs, which could constitute a confidentiality leak?
 
@@ -1780,7 +1793,7 @@ Modern coinjoin implementations utilize David Chaum's blind signatures to preven
 
 Chaum's blind signatures are a form of digital signature in which the issuer of a signature does not know the content of the message he is signing. But the signature can then be verified against the original message. This technique was developed by cryptographer David Chaum in 1983.
 
-![BTC204](assets/en/123.webp)
+![Diagram: a document is masked, blind-signed, then unmasked, ending up as the original document carrying a valid signature.](assets/en/123.webp)
 
 Let's consider the example of a company that wishes to authenticate a confidential document, such as a contract, without revealing its contents. The company applies a masking process that cryptographically transforms the original document in a reversible way. This modified document is sent to a certification authority, which affixes a blind signature without being aware of the underlying content. After receiving the signed document, the company unmasks the signature. The result is an original document authenticated by the authority's signature, without the authority ever having seen the original content.
 
@@ -1795,45 +1808,45 @@ The coinjoin transaction construction process involves 3 main stages: input regi
 **Step 1: Input registration**
 
 
-- Alice transmits to the coordinator the UTXO she wishes to use as input to the transaction, as well as the masked receive address she wishes to use as output to receive her bitcoins. The coordinator, therefore, has no way of knowing Alice's address. It only sees her masked version:
+- Alice transmits to the coordinator the UTXO she wishes to use as input to the transaction, as well as the masked receiving address she wishes to use as output to receive her bitcoins. The coordinator, therefore, has no way of knowing Alice's address. It only sees its masked version:
 
-![BTC204](assets/en/124.webp)
+![Diagram: step 1 of a Chaumian coinjoin, the user sends the coordinator an input plus a blinded output.](assets/en/124.webp)
 
 
 - The coordinator checks the validity of the inputs, then signs Alice's masked address with his private key. He returns the blind signature to Alice:
 
-![BTC204](assets/en/125.webp)
+![Diagram: the coordinator answers the input and blinded output with a blind signature sent back to the user.](assets/en/125.webp)
 
-**Step 2: Outputs registration**
+**Step 2: Output registration**
 
 
 - Alice can unmask her address, now signed by the coordinator's private key. She will establish a new connection under a different Tor identity. The coordinator can't identify that it's Alice who's connecting under this new identity:
 
-![BTC204](assets/en/126.webp)
+![Diagram: after receiving the blind signature, the user reappears under a new Tor identity, shown as a second, orange figure.](assets/en/126.webp)
 
 
 - Alice sends the unmasked address and signature to the coordinator (who still doesn't know it's Alice):
 
-![BTC204](assets/en/127.webp)
+![Diagram: under the new identity, the user sends the coordinator the unblinded output with its signature.](assets/en/127.webp)
 
 **Step 3: Signing the transaction**
 
 
 - In the same way, the coordinator retrieves unmasked outputs from all participants. Thanks to the associated signatures, he can check that each anonymously submitted output has been signed by his private key beforehand, thus guaranteeing their legitimacy. He is then ready to build the coinjoin transaction and sends it to the participants for signature:
 
-![BTC204](assets/en/128.webp)
+![Sequence diagram: after receiving each unblinded output and its signature, the coordinator sends the unsigned transaction to the user.](assets/en/128.webp)
 
 
 - Alice, like the other participants, checks that her input and output are correctly included in the transaction constructed by the coordinator. If everything is satisfactory, she sends the signature that unlocks her input script to the coordinator:
 
-![BTC204](assets/en/129.webp)
+![Sequence diagram: same exchange as before, now ending with the user sending the transaction signature back to the coordinator.](assets/en/129.webp)
 
 
 - After collecting signatures from all coinjoin participants, the coordinator can broadcast the transaction on the Bitcoin network, so that it can be added to a block.
 
 In this system, the coordinator is unable to link an input to a specific output. Furthermore, he can't appropriate participants' funds, as he never has access to the private keys required to unlock their UTXOs. Throughout the process, until the end of step 3, he also has no access to the signatures. When Alice and the other participants sign the global transaction, after checking that everything is correct, the coordinator can no longer modify the transaction, including the outputs, without invalidating it. This prevents the coordinator from stealing bitcoins.
 
-Finally, when registering their output in the transaction, the coinjoin users wish to have guarantees similar to those of a citizen voting in an election. There is a duality between the public and private aspects of these actions. On the one hand, there's what you want to keep private: for the voter, they do not want their ballot to be linked to their identity; for the coinjoin user, they do not want their output to be associated with their input. Indeed, if the coordinator, or any other party, manages to establish a link between an input and an output, the coinjoin loses all interest. As explained above, the coinjoin must function as a break in the history of a coin. This stop occurs precisely because of the impossibility of associating a specific input with a specific output in the coinjoin transaction (forward anonset) and vice versa (backward anonset).
+Finally, when registering their output in the transaction, the coinjoin users wish to have guarantees similar to those of a citizen voting in an election. There is a duality between the public and private aspects of these actions. On the one hand, there's what you want to keep private: for the voter, they do not want their ballot to be linked to their identity; for the coinjoin user, they do not want their output to be associated with their input. Indeed, if the coordinator, or any other party, manages to establish a link between an input and an output, the coinjoin loses all interest. As explained above, the coinjoin must function as a break in the history of a coin. This break occurs precisely because of the impossibility of associating a specific input with a specific output in the coinjoin transaction (forward anonset) and vice versa (backward anonset).
 
 On the other hand, there's the public aspect: the voter wants to ensure that their ballot is included in the ballot box; similarly, the coinjoin user wants to ensure that their output is included in the coinjoin transaction. Indeed, coinjoin participants absolutely must be able to verify the presence of their output before signing the transaction; otherwise, the coordinator could steal the funds.
 
@@ -1843,36 +1856,36 @@ It is precisely these 2 public and private aspects, enabled by the use of David 
 
 It's difficult to determine who first introduced the coinjoin idea to Bitcoin and who conceived the idea of utilizing David Chaum's blind signatures in this context. It's often thought that it was Gregory Maxwell who first mentioned it in [a message on BitcoinTalk in 2013](https://bitcointalk.org/index.php?topic=279249.0):
 
-> *"Using Chaum's blind signatures: Users log in and provide inputs (and exchange addresses) as well as a cryptographically blinded version of the address to which they wish to send their private UTXOs; the server signs the tokens and sends them back. Users reconnect anonymously, unmask their output addresses, and send them back to the server. The server can verify that all outputs have been signed by it and, consequently, that all outputs originate from valid participants. Later, people reconnect and sign in"*
+> *"E.g. Using chaum blind signatures: The users connect and provide inputs (and change addresses) and a cryptographically-blinded version of the address they want their private coins to go to; the server signs the tokens and returns them. The users anonymously reconnect, unblind their output addresses, and return them to the server. The server can see that all the outputs were signed by it and so all the outputs had to come from valid participants. Later people reconnect and sign."*
 Maxwell, G. (2013, August 22). *CoinJoin: Bitcoin privacy for the real world*. BitcoinTalk Forum. https://bitcointalk.org/index.php?topic=279249.0
 
-![BTC204](assets/en/130.webp)
+![Photo of Gregory Maxwell, often credited with first describing coinjoin with Chaum’s blind signatures in 2013.](assets/en/130.webp)
 
-However, there are other earlier mentions, both for Chaum signatures as UTXOs of mixing, as well as for coinjoins. [In June 2011, Duncan Townsend presented on BitcoinTalk](https://bitcointalk.org/index.php?topic=12751.0) a mixer that uses Chaum signatures in a manner quite similar to modern Chaumian coinjoins.
+However, there are other earlier mentions, both of Chaum signatures as a mixing tool and of coinjoins. [In June 2011, Duncan Townsend presented on BitcoinTalk](https://bitcointalk.org/index.php?topic=12751.0) a mixer that uses Chaum signatures in a manner quite similar to modern Chaumian coinjoins.
 
 In the same thread, we can find [a message from hashcoin in response to Duncan Townsend](https://bitcointalk.org/index.php?topic=12751.msg315793#msg315793) to improve his mixer. The process described in this message is exactly what coinjoins are all about. A similar system is also mentioned in [a message from Alex Mizrahi in 2012](https://gist.github.com/killerstorm/6f843e1d3ffc38191aebca67d483bd88#file-laundry), where he advised the creators of Tenebrix, one of the first altcoins that served as the basis for later creating Litecoin. Even the term "coinjoin" itself is said not to have been coined by Greg Maxwell, but to have come from an idea by Peter Todd.
 
-![BTC204](assets/en/131.webp)
+![Photo of Peter Todd, from whose idea the term ‘coinjoin’ is said to come.](assets/en/131.webp)
 
 ### Zerolink
 
 [Zerolink](https://planb.academy/resources/glossary/zerolink) is a comprehensive mixing protocol that incorporates Chaumian coinjoins and various strategies to protect users' anonymity against several forms of chain analysis, in particular by minimizing errors associated with wallet management. This protocol [was introduced by nopara73 and TDevD in 2017](https://github.com/nopara73/ZeroLink/blob/master/README.md).
 
-![BTC204](assets/en/132.webp)
+![Avatars of nopara73 and TDevD, the authors of the Zerolink protocol introduced in 2017.](assets/en/132.webp)
 
 As its name suggests, the principle behind Zerolink is to create coinjoin transactions, which ensure that the links between inputs and outputs cannot be traced. This is achieved by ensuring that all outputs have perfectly identical amounts.
 
-![BTC204](assets/en/133.webp)
+![Diagram: Zerolink coinjoin with 5 inputs of 100,000 to 105,000 sats and 5 outputs of exactly 100,000 sats, so no input can be linked to an output.](assets/en/133.webp)
 
 A crucial preventive measure taken by Zerolink is to keep unmixed UTXOs completely separate from mixed UTXOs by using separate cryptographic key sets or even separate wallets. This differentiates the "*pre-mix*" wallet, intended for UTXOs before mixing, from the "*post-mix*" wallet, reserved for UTXOs that have been mixed.
 
-![BTC204](assets/en/134.webp)
+![Diagram: coins in a pre-mix wallet go through coinjoins into a separate post-mix wallet, where mixed coins stay apart from unmixed ones.](assets/en/134.webp)
 
 This rigorous separation of UTXOs serves above all to prevent accidental associations between a mixed UTXO and an unmixed UTXO. Indeed, if such links occur, the effectiveness of the coinjoin on the mixed UTXO is compromised without the user being aware of it, thus jeopardizing the confidentiality of a UTXO whose history they thought they had broken. These links can occur either through address reuse on the securing of a mixed UTXO with an unmixed one, or through the application of CIOH (_Common-Input-Ownership Heuristic_), if the user consumes mixed and unmixed UTXOs as inputs to the same transaction. By separating the pre-mix and post-mix wallets, we avoid such accidental associations and protect the user against unintentional errors.
 
-![BTC204](assets/en/135.webp)
+![Diagram: spending mixed and unmixed coins from one wallet as inputs of the same transaction triggers the CIOH warning, linking them.](assets/en/135.webp)
 
-This separation also allows for the application of distinct rules between pre-mix and post-mix wallets at the wallet software level. For example, in the post-mixing wallet, the software can prohibit the merging of UTXOs into inputs to prevent the application of CIOH, which would compromise the user's anonset. It is also possible to standardize the use of scripts and transaction options (such as RBF reporting, for example) to prevent identification by wallet fingerprints.
+This separation also allows for the application of distinct rules between pre-mix and post-mix wallets at the wallet software level. For example, in the post-mix wallet, the software can prohibit the merging of UTXOs into inputs to prevent the application of CIOH, which would compromise the user's anonset. It is also possible to standardize the use of scripts and transaction options (such as RBF signaling, for example) to prevent identification by wallet fingerprints.
 
 Currently, Whirlpool is the only coinjoin implementation that rigorously applies the Zerolink protocol. In the next chapter, we'll take a look at the various coinjoin implementations that exist, and the advantages and disadvantages of each.
 
@@ -1888,7 +1901,7 @@ For the moment, there are mainly 3 different coinjoin implementations on Bitcoin
 
 
 - Whirlpool;
-- Wabisabi;
+- WabiSabi;
 - JoinMarket.
 
 In addition to these three historical implementations, a new one has recently emerged: Joinstr. I will not address it in this chapter, but you can find all related information in this dedicated tutorial:
@@ -1899,15 +1912,15 @@ Each of these implementations aims to break the history of UTXOs via coinjoin tr
 
 ### JoinMarket
 
-JoinMarket, founded in 2015 by Adam Gibson and Chris Belcher, stands out clearly from other coinjoin implementations thanks to its unique model for connecting users. The system is based on a P2P exchange market where some users, the "makers", make their bitcoins available for mixing, while others, the "takers", use this cash to make coinjoins in return for a fee.
+JoinMarket, founded in 2015 by Adam Gibson and Chris Belcher, stands out clearly from other coinjoin implementations thanks to its unique model for connecting users. The system is based on a P2P exchange market where some users, the "makers", make their bitcoins available for mixing, while others, the "takers", use this liquidity to make coinjoins in return for a fee.
 
-![BTC204](assets/en/136.webp)
+![Logo of JoinMarket, the peer-to-peer coinjoin market between makers and takers.](assets/en/136.webp)
 
 In this model, "makers" make their bitcoins available to "takers" and receive a fee for their service. The takers, in turn, pay to use the makers' bitcoins to carry out their own coinjoin transactions. Service fees vary according to the role occupied: "makers" accumulate fees for offering liquidity, while "takers" pay the fees. The market operates freely, with no conditions of use.
 
 One of JoinMarket's main drawbacks is its complexity of use, which requires a certain degree of comfort with terminals to operate it effectively. While this complexity is not an obstacle for the experienced user, it may limit access to the general public. However, the recent introduction of a web interface called JAM has made it a little easier to use.
 
-![BTC204](assets/en/137.webp)
+![Screenshot of JAM, the JoinMarket web interface, showing the wallet balance and its distribution across five jars.](assets/en/137.webp)
 
 Source: [JAM](https://github.com/joinmarket-webui/jam/blob/devel/docs/assets/screenshot-dark.png)
 
@@ -1919,46 +1932,46 @@ Finally, while the JoinMarket concept is interesting, especially for those inter
 
 https://planb.academy/tutorials/privacy/on-chain/joinmarket-4581d8b0-0888-45c2-9545-d0a298b36f98
 
-### Wabisabi
+### WabiSabi
 
-Wabisabi is another coinjoin implementation, with an approach that centralizes transaction coordination. This model was conceived by Ádám Ficsór (nopara73), Yuval Kogman, Lucas Ontivero, and István András Seres in 2021, and was integrated into Wasabi 2.0 software the following year. Wabisabi is precisely an evolution of the Wasabi software coinjoin model launched in 2018.
+WabiSabi is another coinjoin implementation, with an approach that centralizes transaction coordination. This model was conceived by Ádám Ficsór (nopara73), Yuval Kogman, Lucas Ontivero, and István András Seres in 2021, and was integrated into Wasabi 2.0 software the following year. WabiSabi is precisely an evolution of the Wasabi software coinjoin model launched in 2018.
 
-![BTC204](assets/en/138.webp)
+![Logos of Wasabi Wallet 1.0 and Wasabi Wallet 2.0, the software that integrated the Wabisabi coinjoin model.](assets/en/138.webp)
 
 Towards the end of the 2010s, Wasabi adopted a radically different coinjoin transaction structure to Whirlpool. Wasabi used very large coinjoin transactions involving dozens of participants to increase the anonsets of its participants. In contrast, Whirlpool opted for multiple small transactions, enabling anonsets to grow exponentially with each cycle.
 
-Exchange management methods also distinguished the two implementations. With Whirlpool, the change was excluded and isolated from UTXOs prior to coinjoin cycles thanks to TX0, a concept I'll explain further in the next chapter. With Wasabi, on the other hand, the change formed one of the outputs of the coinjoin transaction, maintaining deterministic links between certain inputs and outputs.
+Change management methods also distinguished the two implementations. With Whirlpool, the change was excluded and isolated from UTXOs prior to coinjoin cycles thanks to TX0, a concept I'll explain further in the next chapter. With Wasabi, on the other hand, the change formed one of the outputs of the coinjoin transaction, maintaining deterministic links between certain inputs and outputs.
 
-![BTC204](assets/en/139.webp)
+![Screenshot of a block explorer listing part of a large Wasabi coinjoin: dozens of inputs with varied amounts and many outputs.](assets/en/139.webp)
 
-With Wabisabi, version 2.0 has adapted its approach to coinjoins to move closer to that of Whirlpool. Although coinjoin transactions remain very large, it is now possible to chain several successive cycles, thus following the Whirlpool model. Particular effort has also been made regarding change management: unlike Wasabi 1.0, where change was directly linked to users’ inputs, Wabisabi seeks to subdivide change into several smaller amounts, distributed in equal denominations among all participants.
+With WabiSabi, version 2.0 has adapted its approach to coinjoins to move closer to that of Whirlpool. Although coinjoin transactions remain very large, it is now possible to chain several successive cycles, thus following the Whirlpool model. Particular effort has also been made regarding change management: unlike Wasabi 1.0, where change was directly linked to users’ inputs, WabiSabi seeks to subdivide change into several smaller amounts, distributed in equal denominations among all participants.
 
 Let's illustrate this with a simplified example involving just two users: Alice wishes to mix 115,000 sats, and Bob wishes to mix 210,000 sats. Ignoring fees, with Wasabi 1.0, a coinjoin transaction would have generated 3 outputs of 100,000 sats, plus 1 change of 15,000 sats for Alice and 1 change of 10,000 sats for Bob. The change outputs would still be linked to the inputs:
 
-![BTC204](assets/en/140.webp)
+![Diagram: Wasabi 1.0 coinjoin, Alice (115,000 sats) and Bob (210,000 sats) get 100,000-sat outputs plus change still tied to their inputs.](assets/en/140.webp)
 
-Under Wabisabi, the same transaction would have produced 3 outputs of 100,000 sats and 5 outputs of 5,000 sats, thus dispersing the change so that it could not be directly linked to a specific input:
+Under WabiSabi, the same transaction would have produced 3 outputs of 100,000 sats and 5 outputs of 5,000 sats, thus dispersing the change so that it could not be directly linked to a specific input:
 
-![BTC204](assets/en/141.webp)
+![Diagram: Wabisabi coinjoin where Alice (115,000 sats) and Bob (210,000 sats) get three 100,000-sat outputs and five 5,000-sat outputs splitting the change.](assets/en/141.webp)
 
-Personally, I find that Wabisabi's change management presents several risks that could compromise its effectiveness in terms of confidentiality:
+Personally, I find that WabiSabi's change management presents several risks that could compromise its effectiveness in terms of confidentiality:
 
 
-- When a user contributes a UTXO that is significantly larger than those of other participants, he inevitably ends up with a change amount that will be linked to his input. This runs counter to the original aim of the protocol, which is to eliminate all identifiable changes.
+- When a user contributes a UTXO that is significantly larger than those of other participants, he inevitably ends up with a change amount that will be linked to his input. This runs counter to the original aim of the protocol, which is to eliminate all identifiable change.
 - The multiplication of denominations with the aim of fragmenting the change can paradoxically be detrimental to mixing efficiency. This process can lead to a reduction in anonsets for certain outputs, as they become more easily identifiable;
 - This method also generates low-value UTXOs, which pose a management problem for the user. These small UTXOs, if they become too costly to spend in relation to their value, can become "dust". This phenomenon leads the user to merge several UTXOs into inputs for future transactions or to consolidate them into a single UTXO. In both cases, due to the CIOH, this can either reduce the anonsets obtained or completely cancel out the confidentiality benefits acquired by the initial coinjoin.
 
-Unlike Whirlpool, which implements the ZeroLink protocol to ensure rigorous separation between pre-mix and post-mix UTXOs, Wabisabi does not maintain this strict segregation. There have also been problems of address reuse by some Wasabi customers, which are obviously very detrimental to the user.
+Unlike Whirlpool, which implements the ZeroLink protocol to ensure rigorous separation between pre-mix and post-mix UTXOs, WabiSabi does not maintain this strict segregation. There have also been problems of address reuse by some Wasabi clients, which are obviously very detrimental to the user.
 
-In Wasabi version 2.0, a new coinjoin fee policy has been implemented. From now on, coordinator fees are set at 0.3% for UTXOs above 0.01 bitcoin, while for smaller UTXOs, these fees are offered at a full rate. Additionally, remixes for these smaller UTXOs are provided at no charge, although mining fees remain payable by the user for all transactions, including remixes.
+In Wasabi version 2.0, a new coinjoin fee policy has been implemented. From now on, coordinator fees are set at 0.3% for UTXOs above 0.01 bitcoin, while for smaller UTXOs, these fees are waived. Additionally, remixes for these smaller UTXOs are provided at no charge, although mining fees remain payable by the user for all transactions, including remixes.
 
 This contrasts with Whirlpool's policy, where fees remain fixed, regardless of the size of the anonsets obtained. With Wasabi 2.0, although coordinator fees are waived for small UTXOs, users still incur mining fees on all transactions, including remixes.
 
-As I write these lines, the use of Wabisabi has become significantly more complex due to recent events. Following the arrest of Samourai Wallet's founders, zkSNACKs, the company that finances and manages Wasabi's development, announced that its coinjoin coordinator service would be discontinued on June 1, 2024. This coordinator, which was set up by default on Wasabi, was responsible for the vast majority of liquidity.
+As I write these lines, the use of WabiSabi has become significantly more complex due to recent events. Following the arrest of Samourai Wallet's founders, zkSNACKs, the company that finances and manages Wasabi's development, announced that its coinjoin coordinator service would be discontinued on June 1, 2024. This coordinator, which was set up by default on Wasabi, was responsible for the vast majority of liquidity.
 
-With the discontinuation of this main coordinator, users must now connect to new, independent coordinators. This change raises several concerns: on the one hand, new coordinators may not have sufficient liquidity, which could reduce the effectiveness of coinjoins in terms of confidentiality. On the other hand, there is a risk of encountering a malicious coordinator. This situation adds significant new risks for those seeking to use Wabisabi.
+With the discontinuation of this main coordinator, users must now connect to new, independent coordinators. This change raises several concerns: on the one hand, new coordinators may not have sufficient liquidity, which could reduce the effectiveness of coinjoins in terms of confidentiality. On the other hand, there is a risk of encountering a malicious coordinator. This situation adds significant new risks for those seeking to use WabiSabi.
 
-Beyond the technical issues, the decision by zkSNACKs, the company behind Wasabi, to use the services of a string analysis company to filter coinjoin participants raises serious ethical and strategic questions. The initial idea was to prevent criminals from using coinjoins on Wasabi, a move that may seem legitimate. However, it raises a paradox: paying fees to a coordinator whose primary mission is to reinforce user confidentiality, only to have him fund a company whose aim is to compromise that same confidentiality.
+Beyond the technical issues, the decision by zkSNACKs, the company behind Wasabi, to use the services of a chain analysis company to filter coinjoin participants raises serious ethical and strategic questions. The initial idea was to prevent criminals from using coinjoins on Wasabi, a move that may seem legitimate. However, it raises a paradox: paying fees to a coordinator whose primary mission is to reinforce user confidentiality, only to have him fund a company whose aim is to compromise that same confidentiality.
 
 Even more worrying is the principle of filtering, which contrasts radically with Bitcoin's philosophy of offering an open, uncensored financial system. While it may seem justified to exclude criminal activities, this filtering could also affect individuals whose actions, although classified as illegal in certain contexts, may be morally justifiable or socially beneficial. The example of Edward Snowden perfectly illustrates this dichotomy: considered a criminal by some governments for his revelations, he is seen by others as a whistleblower who acted in the public interest. This complexity underlines the potential danger of filtering, which, although well-intentioned, can ultimately undermine the rights and security of legitimate users. I could also have mentioned activists and journalists who are persecuted under certain authoritarian regimes.
 
@@ -1979,7 +1992,7 @@ What sets Whirlpool apart from other coinjoin methods is the use of "_ZeroLink_"
 
 This restrictive approach to inputs gives Whirlpool's coinjoin transactions a unique feature: the total absence of deterministic links between inputs and outputs. In other words, each output has an equal probability of being attributed to any participant, relative to all other outputs in the transaction.
 
-![BTC204](assets/en/142.webp)
+![Diagram: five identical bitcoins enter a coinjoin and five identical ones come out, so no output can be linked to its past.](assets/en/142.webp)
 
 ### How Whirlpool works
 
@@ -1990,30 +2003,30 @@ Thus, Whirlpool transactions are characterized by an identical number of inputs 
 
 - 5 inputs and 5 outputs;
 
-![BTC204](assets/en/143.webp)
+![Diagram: 5x5 Whirlpool coinjoin, 2 inputs of 108,000 sats and 3 of 100,000 sats, giving 5 equal outputs of 100,000 sats.](assets/en/143.webp)
 
 
 - 6 inputs and 6 outputs;
 
-![BTC204](assets/en/144.webp)
+![Diagram: 6x6 Whirlpool coinjoin, 2 inputs of 110,000 sats and 4 of 100,000 sats, giving 6 equal outputs of 100,000 sats.](assets/en/144.webp)
 
 
 - 7 inputs and 7 outputs;
 
-![BTC204](assets/en/145.webp)
+![Diagram: 7x7 Whirlpool coinjoin, 2 inputs of 112,000 sats and 5 of 100,000 sats, giving 7 equal outputs of 100,000 sats.](assets/en/145.webp)
 
 
 - 8 inputs and 8 outputs.
 
-![BTC204](assets/en/146.webp)
+![Diagram: 8x8 Whirlpool coinjoin, 2 inputs of 118,000 sats and 6 of 100,000 sats, giving 8 equal outputs of 100,000 sats.](assets/en/146.webp)
 
-Whirlpool's model is based on small coinjoin transactions. Unlike Wabisabi and JoinMarket, where the robustness of anonsets is based on the volume of participants in a single cycle (or on a few cycles), Whirlpool relies on the sequence of several small cycles.
+Whirlpool's model is based on small coinjoin transactions. Unlike WabiSabi and JoinMarket, where the robustness of anonsets is based on the volume of participants in a single cycle (or on a few cycles), Whirlpool relies on the sequence of several small cycles.
 
 In this model, users pay fees only when they first join a pool, enabling them to participate in a multitude of remixes at no extra cost. New entrants pay the mining fees for remixers.
 
 With each additional coinjoin in which a UTXO participates, as well as its peers encountered in the past, the anonsets will grow exponentially. The aim is to take advantage of these free remixes, which, each time they occur, contribute to reinforcing the density of the anonsets associated with each UTXO mixed.
 
-![BTC204](assets/en/147.webp)
+![Diagram: one coin branches into five coins at each successive remix, showing how anonsets grow exponentially over cycles.](assets/en/147.webp)
 
 Whirlpool has been designed with two important requirements in mind:
 
@@ -2023,7 +2036,7 @@ Whirlpool has been designed with two important requirements in mind:
 
 These imperatives guided the choices made by Samourai Wallet's developers in designing Whirlpool, leading them to restrict participants to a limited number per cycle. Too few would have compromised coinjoin efficiency, drastically reducing the number of anonsets generated per cycle, while too many would have posed management problems for mobile applications and hindered cycle flow.
 
-Finally, there's no need to have a high number of participants per coinjoin on Whirlpool, since anonsets are made on the accumulation of several coinjoin cycles. The most important principle here is the homogeneity of the UTXOs of all participants, as this ensures perfect mixing and, therefore, full benefit from the mixing and remixing cycles.
+Finally, there's no need to have a high number of participants per coinjoin on Whirlpool, since anonsets are built on the accumulation of several coinjoin cycles. The most important principle here is the homogeneity of the UTXOs of all participants, as this ensures perfect mixing and, therefore, full benefit from the mixing and remixing cycles.
 
 ### Coinjoin pools and fees
 
@@ -2037,7 +2050,7 @@ A pool represents a group of users who wish to combine their resources, agreeing
 - 0.01 bitcoin;
 - 0.001 bitcoin (= 100,000 sats).
 
-When you enter a pool with your bitcoins, they will be divided up to generate UTXOs that are perfectly homogenous with those of the other participants in the pool. Each pool has a maximum limit, so for amounts exceeding this limit, you will either have to make two separate entries into the same pool or move to another pool with a higher amount:
+When you enter a pool with your bitcoins, they will be divided up to generate UTXOs that are perfectly homogeneous with those of the other participants in the pool. Each pool has a maximum limit, so for amounts exceeding this limit, you will either have to make two separate entries into the same pool or move to another pool with a higher amount:
 
 | Pool (bitcoin) | Maximum amount per entry (bitcoin) |
 |----------------|------------------------------------|
@@ -2050,7 +2063,7 @@ A UTXO is considered to belong to a pool when it is ready to be integrated into 
 
 To join a coinjoin pool, you need to pay a service fee and a mining fee. Service fees are fixed for each pool and are intended to remunerate the teams responsible for Whirlpool's development and maintenance.
 
-The service fee for the use of the Whirlpool is payable only once when you join the pool. Once you've joined, you can participate in an unlimited number of remixes at no extra charge. Here are the current fixed fees for each pool:
+The service fee for the use of Whirlpool is payable only once when you join the pool. Once you've joined, you can participate in an unlimited number of remixes at no extra charge. Here are the current fixed fees for each pool:
 
 | Pool (bitcoin) | Entry fee (bitcoin)  |
 | -------------- | -------------------- |
@@ -2073,7 +2086,7 @@ In addition to the service fee, the mining fee specific to any Bitcoin transacti
 
 In fact, in each Whirlpool coinjoin, 2 users among the inputs are new entrants. The other inputs come from remixers. As a result, the mining costs for all participants in the transaction are borne by these 2 new entrants, who can then also benefit from free remixes:
 
-![BTC204](assets/en/148.webp)
+![Diagram: Whirlpool coinjoin with 2 incoming UTXOs, which pay the mining fees, and 3 remixed UTXOs as inputs, and 5 mixed UTXOs as outputs.](assets/en/148.webp)
 
 Thanks to this fee system, Whirlpool really stands out from other coinjoin implementations, since the UTXOs' anonsets are not proportional to the price paid by the user. As a result, it is possible to achieve considerably higher levels of anonymity by paying only the pool entry fee and the mining fee for 2 transactions (the `Tx0` and the initial mix).
 
@@ -2083,7 +2096,7 @@ It's important to note that the user will also have to pay the mining fees to wi
 
 To create a coinjoin via Whirlpool, the wallet must generate several separate accounts. This is the principle behind the ZeroLink protocol. An account, in the context of an HD (Hierarchical Deterministic) wallet, constitutes a section entirely isolated from the others, this separation occurring at the third level of the wallet hierarchy, i.e., at the `xpub` level.
 
-![BTC204](assets/en/149.webp)
+![Diagram: HD wallet derivation tree from master key to addresses, with the accounts level highlighted, where each account is isolated.](assets/en/149.webp)
 
 An HD wallet can theoretically derive up to `2^(31)` different accounts. The initial account, used by default on all Bitcoin wallets, corresponds to the `0'` index.
 
@@ -2109,29 +2122,29 @@ The starting point of any Whirlpool coinjoin is the **deposit** account. This is
 
 This initial `Tx0` transaction is also used to pay the service fee due to the coinjoin coordinator. Unlike the following steps, this transaction is not collaborative, so the user must bear the full cost of mining:
 
-![BTC204](assets/en/150.webp)
+![Diagram: Tx0 splits a 372,000-sat input into three 108,000-sat UTXOs for mixing, plus service fee, doxxic change and mining fee.](assets/en/150.webp)
 
 In this example of a `Tx0` transaction, an input of `372,000 sats` from our **deposit** account is split into several output UTXOs, which break down as follows:
 
 
 - An amount of `5,000 sats` for the coordinator for service fees, corresponding to the pool entry of `100,000 sats`;
 - 3 UTXOs prepared for mixing, redirected to our **premix** account, and registered with the coordinator. These UTXOs are equalized at `108,000 sats` each, to cover the mining costs for their future initial mix;
-- The surplus, which cannot enter the pool because it is too small, is considered a toxic change. It is sent to its specific account. Here, this change amounts to `40,000 sats`;
+- The surplus, which cannot enter the pool because it is too small, is considered toxic change. It is sent to its specific account. Here, this change amounts to `40,000 sats`;
 - Finally, there are `3,000 sats` left, which do not constitute an output, but are the mining costs required to confirm `Tx0`.
 
 For example, here's a real Whirlpool Tx0 (not mine): [edef60744f539483d868caff49d4848e5cc6e805d6cdc8d0f9bdbbaedcb5fc46](https://mempool.space/tx/edef60744f539483d868caff49d4848e5cc6e805d6cdc8d0f9bdbbaedcb5fc46)
 
-![BTC204](assets/en/151.webp)
+![Screenshot of mempool.space showing a real Tx0: 1 input, an OP_RETURN, a small fee output, a change output and 9 equal outputs ready for mixing.](assets/en/151.webp)
 
 ### The doxxic changes
 
 The surplus that cannot be integrated into the pool, equivalent to `40,000 sats`, is redirected to the **bad bank** account, also known as "doxxic change", to ensure strict separation from the other UTXOs in the wallet.
 
-This UTXO poses a threat to the user's confidentiality, as it is still linked to its past and, therefore, potentially to the identity of its owner. Additionally, it is noted as belonging to a user who has made a coinjoin.
+This UTXO poses a threat to the user's confidentiality, as it is still linked to its past and, therefore, potentially to the identity of its owner. Additionally, it is marked as belonging to a user who has made a coinjoin.
 
-![BTC204](assets/en/152.webp)
+![Diagram: in the Tx0, the 40,000-sat doxxic change is highlighted as still linked to the 372,000-sat input, unlike the other outputs.](assets/en/152.webp)
 
-If this UTXO is merged with mixed outputs, the latter will lose all the confidentiality gained during coinjoin cycles, notably due to CIOH (*Common-Input-Ownership-Heuristic*). If it is merged with other doxxic changes, the user risks losing confidentiality, since it will link the various coinjoin cycle entries. It should therefore be treated with caution. We'll go into more detail on the management of these UTXOs doxxic in the last section of this chapter.
+If this UTXO is merged with mixed outputs, the latter will lose all the confidentiality gained during coinjoin cycles, notably due to CIOH (*Common-Input-Ownership-Heuristic*). If it is merged with other doxxic changes, the user risks losing confidentiality, since it will link the various coinjoin cycle entries. It should therefore be treated with caution. We'll go into more detail on the management of these doxxic UTXOs in the last section of this chapter.
 
 ### The initial mix
 
@@ -2139,7 +2152,7 @@ After `Tx0`, the equalized UTXOs are sent to our wallet's **premix** account, re
 
 At the end of these first mixes, the **premix** account will be empty, while our coins, having paid the mining fees for this first coinjoin, will be adjusted exactly to the amount defined by the chosen pool. In our example, our initial UTXOs of `108,000 sats` will have been reduced to exactly `100,000 sats`.
 
-![BTC204](assets/en/153.webp)
+![Diagram: one 108,000-sat output of Tx0 enters Mix #1 alongside other inputs, which yields five equal outputs of 100,000 sats.](assets/en/153.webp)
 
 ### Remixes
 
@@ -2157,13 +2170,13 @@ Some users might consider transferring their mixed bitcoins to a wallet secured 
 
 Merging UTXOs is the most common mistake. To avoid CIOH (*Common-Input-Ownership-Heuristic*), you must avoid combining mixed UTXOs with unmixed UTXOs in the same transaction. This requires careful management of your UTXOs within your wallet, particularly in terms of labeling.
 
-![BTC204](assets/en/154.webp)
+![Diagram: combining premix and postmix coins as inputs of the same transaction triggers the CIOH warning, undoing the mix.](assets/en/154.webp)
 
-Care must also be taken when consolidating mixed UTXOs. Moderate consolidation is possible if your mixed UTXOs have significant anonsets, but this will inevitably reduce the confidentiality of your UTXOs. Ensure that consolidations are neither too extensive nor carried out after an insufficient number of remixes, as this may establish deducible links between your UTXOs before and after coinjoin cycles. When in doubt about these manipulations, the best practice is not to consolidate postmix UTXOs, but to transfer them one by one to your hardware wallet, generating a new blank address each time. Once again, remember to label each UTXO you receive.
+Care must also be taken when consolidating mixed UTXOs. Moderate consolidation is possible if your mixed UTXOs have significant anonsets, but this will inevitably reduce the confidentiality of your UTXOs. Ensure that consolidations are neither too extensive nor carried out after an insufficient number of remixes, as this may establish deducible links between your UTXOs before and after coinjoin cycles. When in doubt about these manipulations, the best practice is not to consolidate postmix UTXOs, but to transfer them one by one to your hardware wallet, generating a new, unused address each time. Once again, remember to label each UTXO you receive.
 
 It's also not advisable to transfer your postmix UTXOs to a wallet using scripts that are not widely used. For example, if you enter Whirlpool from a multisig wallet using `P2WSH` scripts, there's little chance that you'll be mixed with other users who originally had the same type of wallet. If you remix your postmixes to this same multisig wallet, the level of confidentiality of your mixed bitcoins will be greatly reduced. Beyond scripts, there are many other wallet fingerprints that can play tricks on you.
 
-As with any Bitcoin transaction, it is also important not to reuse the receiving address. Each new transaction must be received on a new, blank address.
+As with any Bitcoin transaction, it is also important not to reuse the receiving address. Each new transaction must be received on a new, unused address.
 
 The simplest and safest solution is to leave your mixed UTXOs resting in their **postmix** account, allowing them to continue remixing and touching them only when spending. The Samourai wallets (and now Ashigaru) and Sparrow include additional protections against all these risks related to chain analysis. These protections help you avoid making mistakes.
 
@@ -2178,14 +2191,14 @@ Here are some strategies for using them:
 - **Mark them as "non-spendable"**: Another approach is to stop using them, mark them as "non-spendable" in their dedicated account, and just hodl. This ensures that you don't accidentally spend them. If the value of bitcoin rises, new pools more suited to your toxic UTXOs may emerge.
 - **Make donations**: Consider making donations, however modest, to developers working on Bitcoin and related software. You can also donate to associations that accept BTC. If managing your toxic UTXOs seems too complicated, you can simply get rid of them and make a donation.
 - **Buy gift cards**: Platforms such as [Bitrefill](https://www.bitrefill.com/) allow you to exchange bitcoins for gift cards that can be used at various merchants. This can be a way of parting with your toxic UTXOs without losing the associated value.
-- **Consolidating them via Monero:** Samourai Wallet once offered an atomic swap service between BTC and XMR, which has unfortunately been unavailable since their arrest. This approach made it possible to handle toxic UTXOs by consolidating them on Monero without compromising your privacy through CIOH, before sending them back to Bitcoin. If an equivalent service reappears, it may be a worthwhile option. However, keep in mind that this method can become costly, both in mining fees and in premiums linked to liquidity constraints during the reverse conversion back to bitcoins.
+- **Consolidating them via Monero:** Samourai Wallet once offered an atomic swap service between BTC and XMR, which has unfortunately been unavailable since its founders' arrest. This approach made it possible to handle toxic UTXOs by consolidating them on Monero without compromising your privacy through CIOH, before sending them back to Bitcoin. If an equivalent service reappears, it may be a worthwhile option. However, keep in mind that this method can become costly, both in mining fees and in premiums linked to liquidity constraints during the reverse conversion back to bitcoins.
 - **Send them to the Lightning Network**: Transferring these UTXOs to the Lightning Network to benefit from reduced transaction fees can be an attractive option. However, this method may reveal certain information depending on how you use Lightning, and should therefore be used with caution.
 
 ### How do I use Whirlpool?
 
 Following the arrest of the founders of Samourai Wallet and the seizure of their servers on April 24, 2024, the Whirlpool tool is no longer available on Samourai Wallet and Sparrow Wallet.
 
-![BTC204](assets/en/155.webp)
+![Logos of Sparrow Wallet and Samourai Wallet, on which Whirlpool is no longer available.](assets/en/155.webp)
 
 
 
@@ -2217,11 +2230,11 @@ The usefulness of coinjoin lies in its ability to produce plausible deniability 
 
 In other words, an analyst who knows your initial transaction (`Tx0`) at the entry of coinjoin cycles should not be able to identify with certainty your UTXO at the exit of remix cycles (cycle entry to cycle exit analysis).
 
-![BTC204](assets/en/156.webp)
+![Diagram: an analyst who knows a UTXO before coinjoin cycles cannot follow it to the UTXO after the cycles.](assets/en/156.webp)
 
 Conversely, an analyst who knows your UTXO at the exit of coinjoin cycles must be unable to determine the original transaction at the entry of the cycles (cycle exit to cycle entry analysis).
 
-![BTC204](assets/en/157.webp)
+![Diagram: an analyst who knows a UTXO after coinjoin cycles cannot trace it back to the UTXO before the cycles.](assets/en/157.webp)
 
 To assess how difficult it is for an analyst to link the past to the present and vice versa, we need to quantify the size of the groups of homogeneous UTXOs within which your UTXO is hidden. This measure tells us how many analyses have the same probability. So, if the correct analysis is drowned among 3 other analyses of equal probability, your level of concealment is very low. On the other hand, if the correct analysis is found within a set of 20,000 equally probable analyses, your UTXO is very well hidden. The size of these groups represents indicators known as "anonsets".
 
@@ -2235,7 +2248,7 @@ If necessary, anonsets can be used to judge the quality of coinjoins. A large an
 
 
 - **The forward anonset**;
-- **backward anonset**.
+- **The backward anonset**.
 
 ### The forward anonset
 
@@ -2243,37 +2256,37 @@ The forward-looking anonset indicates the size of the group among which the UTXO
 
 This indicator measures the resistance of the coin's confidentiality to a past-to-present (input-to-output) analysis.
 
-![BTC204](assets/en/158.webp)
+![Diagram: forward anonset, the UTXO known before coinjoin cycles could be any of a group of probable UTXOs after them.](assets/en/158.webp)
 
 This metric is used to estimate the extent to which your UTXO is protected against attempts to reconstruct its history from its point of entry to its point of exit in the coinjoin process.
 
 For example, if your transaction has participated in its first coinjoin cycle and two further descending cycles have been completed, your coin's forward anonset would be `13`:
 
-![BTC204](assets/en/159.webp)
+![Diagram: a Tx0 UTXO goes through three chained mixes; the 4, 4 and 5 mixed outputs it may lie among add up to a forward anonset of 13.](assets/en/159.webp)
 
 For example, let's imagine that our coin at the start of the coinjoin cycle has a forward anonset of `86,871`. In practical terms, this means that it is hidden among `86,871` indistinguishable UTXOs. For an outside observer who knows this coin at the start of the coinjoin cycles and tries to trace its exit, he will be confronted with `86,871` possible UTXOs, each with an identical probability of being the coin he is looking for.
 
-![BTC204](assets/en/160.webp)
+![Diagram: forward anonset example, the UTXO before coinjoin cycles hides among 86,871 equally probable UTXOs after them.](assets/en/160.webp)
 
 ### The backward anonset
 
 The backward anonset indicates the number of possible sources for a given UTXO, knowing the UTXO at the end of the cycle. This indicator measures the resistance of the UTXO's confidentiality to a present-to-past (output-to-input) analysis, i.e., how difficult it is for an analyst to trace your UTXO back to its origin, before the coinjoin cycles. The name of this indicator is "backward anonset", or "backward-looking metrics".
 
-![BTC204](assets/en/161.webp)
+![Diagram: backward anonset, the UTXO known after coinjoin cycles could come from any of a group of probable sources.](assets/en/161.webp)
 
 By knowing your UTXO at the exit of the cycles, the backward anonset determines the number of potential Tx0 transactions that could have constituted your entry into the coinjoin cycles. In the diagram below, this corresponds to the sum of all the orange bubbles.
 
-![BTC204](assets/en/162.webp)
+![Diagram: tracing a mix back through prior mixes to the coinjoin genesis; the backward anonset is the sum of all orange Tx0 UTXOs reached.](assets/en/162.webp)
 
 For example, let's imagine that our coinjoin UTXO has a backward anonset of `42,185`. In practical terms, this means that there are `42,185` potential sources for this UTXO. If an external observer identifies this coin at the end of the cycles and seeks to trace its origin, he or she will be faced with `42,185` possible sources, all with equal probability of being the origin sought.
 
-![BTC204](assets/en/163.webp)
+![Diagram: backward anonset example, the UTXO after coinjoin cycles has 42,185 equally probable sources.](assets/en/163.webp)
 
 ### How do you calculate anonsets?
 
-It's possible to calculate anonsets manually using a block explorer for small ensembles. However, for larger anonsets, the use of a specialized tool becomes imperative. As far as I know, the only software capable of performing this task is *Whirlpool Stats Tool*, a Python tool developed by the Samourai and OXT teams. Unfortunately, this tool is currently out of service following the arrest of Samourai's founders and the interruption of OXT, which was used to extract data from the blockchain.
+It's possible to calculate anonsets manually using a block explorer for small sets. However, for larger anonsets, the use of a specialized tool becomes imperative. As far as I know, the only software capable of performing this task is *Whirlpool Stats Tool*, a Python tool developed by the Samourai and OXT teams. Unfortunately, this tool is currently out of service following the arrest of Samourai's founders and the interruption of OXT, which was used to extract data from the blockchain.
 
-![BTC204](assets/en/164.webp)
+![Screenshot of Whirlpool Stats Tool in a terminal, scoring a mix: backward anonset 42,185 and forward anonset 86,871.](assets/en/164.webp)
 
 As we have seen in this chapter, anonsets can only be calculated if there is a certain homogeneity in the coinjoin structure. In the next chapter, we'll learn how to quantify this homogeneity in a Bitcoin transaction, whether it involves a coinjoin or a more traditional transaction.
 
@@ -2296,15 +2309,15 @@ The first indicator that can be observed in a Bitcoin transaction is the total n
 
 For example, a simple payment transaction with one input and two outputs will have only one interpretation: input #0 financed output #0 and output #1. There is no other possible interpretation:
 
-![BTC204](assets/en/165.webp)
+![Diagram: a 100,000-sat input funds a 70,000-sat and a 29,000-sat output, the only possible interpretation of this payment.](assets/en/165.webp)
 
 By contrast, a coinjoin structured according to the Whirlpool 5x5 model presents $1\,496$ possible combinations:
 
-![BTC204](assets/en/166.webp)
+![Diagram: 5x5 coinjoin with every input linked to every output, showing the many possible interpretations, 1,496 in all.](assets/en/166.webp)
 
 A Whirlpool Surge Cycle 8x8 coinjoin has $9\,934\,563$ possible interpretations:
 
-![BTC204](assets/en/167.webp)
+![Diagram: 8x8 coinjoin with every input linked to every output, a dense web standing for its 9,934,563 possible interpretations.](assets/en/167.webp)
 
 ### Entropy
 
@@ -2350,7 +2363,7 @@ $$
 
 Let's take another example with a classic payment transaction, with 1 input and 2 outputs: [1b1b0c3f0883a99f1161c64da19471841ed12a1f78e77fab128c69a5f578ccce](https://mempool.space/tx/1b1b0c3f0883a99f1161c64da19471841ed12a1f78e77fab128c69a5f578ccce)
 
-![BTC204](assets/en/168.webp)
+![Screenshot of mempool.space showing a simple payment: 1 input and 2 outputs, with a single possible interpretation.](assets/en/168.webp)
 
 In the case of this transaction, the only possible interpretation is: `(In.0) > (Out.0; Out.1)`. Consequently, its entropy is $0$:
 
@@ -2406,7 +2419,7 @@ E_f &= 100 \%
 \end{align*}
 $$
 
-An efficiency of $100%$ indicates that the transaction is maximizing its confidentiality potential, depending on its structure.
+An efficiency of $100\%$ indicates that the transaction is maximizing its confidentiality potential, depending on its structure.
 
 ### Entropy density
 
@@ -2479,8 +2492,8 @@ $$
 
 If we take the example of a Whirlpool 8x8 Surge Cycle coinjoin, the Boltzmann table would look like this:
 
-| OUT.0 | OUT.1 | OUT.2 | OUT.3 | OUT.4 | OUT.5 | OUT.6 | OUT.7 |
-|-------|-------|-------|-------|-------|-------|-------|-------|
+| %     | OUT.0 | OUT.1 | OUT.2 | OUT.3 | OUT.4 | OUT.5 | OUT.6 | OUT.7 |
+|-------|-------|-------|-------|-------|-------|-------|-------|-------|
 | IN.0  | 23%   | 23%   | 23%   | 23%   | 23%   | 23%   | 23%   | 23%   |
 | IN.1  | 23%   | 23%   | 23%   | 23%   | 23%   | 23%   | 23%   | 23%   |
 | IN.2  | 23%   | 23%   | 23%   | 23%   | 23%   | 23%   | 23%   | 23%   |
@@ -2512,11 +2525,11 @@ Calculating these indicators manually using the provided equations is relatively
 
 Previously, there was a Python tool called _Boltzmann Calculator_, developed by the OXT and Samourai teams, which automatically calculated all these indicators for a Bitcoin transaction:
 
-![BTC204](assets/en/169.webp)
+![Screenshot of the Boltzmann Calculator in a terminal: a 5-input, 5-output coinjoin with 1,496 combinations and no deterministic link.](assets/en/169.webp)
 
 It was also possible to use the KYCP.org website for these analyses:
 
-![BTC204](assets/en/170.webp)
+![Screenshot of KYCP.org analysing a 5-input, 5-output coinjoin of equal amounts: every input links to every output, 1,496 interpretations.](assets/en/170.webp)
 
 Unfortunately, following the arrest of Samourai's founders, these tools are no longer operational.
 
@@ -2545,77 +2558,77 @@ However, it would be interesting to have transaction structures that allow payme
 
 The payjoin is a specific Bitcoin transaction structure that enhances user privacy when spending by collaborating with the payment recipient.
 
-It was in 2015 that LaurentMT first discussed this method under the name "*steganographic transactions*", according to a document available [here](https://gist.githubusercontent.com/LaurentMT/e758767ca4038ac40aaf/raw/c8125f6a3c3d0e90246dc96d3b603690ab6f1dcc/gistfile1.txt). This technique was later adopted by the Samourai Wallet, which in 2018 became the first client to implement it using the Stowaway tool. The concept of payjoin is also found in [BIP79](https://github.com/bitcoin/bips/blob/master/bip-0079.mediawiki), [BIP78](https://github.com/bitcoin/bips/blob/master/bip-0078.mediawiki), and [BIP77](https://payjoin.org/docs/how-it-works/payjoin-v2-bip-77/). Several terms are thus used to refer to a payjoin:
+It was in 2015 that LaurentMT first discussed this method under the name "*steganographic transactions*", according to a document available [here](https://gist.githubusercontent.com/LaurentMT/e758767ca4038ac40aaf/raw/c8125f6a3c3d0e90246dc96d3b603690ab6f1dcc/gistfile1.txt). This technique was later adopted by Samourai Wallet, which in 2018 became the first client to implement it using the Stowaway tool. The concept of payjoin is also found in [BIP79](https://github.com/bitcoin/bips/blob/master/bip-0079.mediawiki), [BIP78](https://github.com/bitcoin/bips/blob/master/bip-0078.mediawiki), and [BIP77](https://payjoin.org/docs/how-it-works/payjoin-v2-bip-77/). Several terms are thus used to refer to a payjoin:
 
 - Payjoin;
 - Stowaway;
 - P2EP (*Pay-to-End-Point*);
 - Steganographic transaction.
 
-The special feature of PayJoin lies in its ability to generate a transaction that appears ordinary at first glance but is, in fact, a mini CoinJoin between two people. To achieve this, the transaction structure involves the payment recipient in the inputs alongside the actual sender. The recipient thus includes a payment to himself in the middle of the transaction, which itself enables him to be paid.
+The special feature of payjoin lies in its ability to generate a transaction that appears ordinary at first glance but is, in fact, a mini coinjoin between two people. To achieve this, the transaction structure involves the payment recipient in the inputs alongside the actual sender. The recipient thus includes a payment to himself in the middle of the transaction, which itself enables him to be paid.
 
 Let's take an example to better understand this process. Alice buys bread for 4,000 sats using a UTXO of 10,000 sats and opts for a payjoin. Her baker, Bob, adds a UTXO of 15,000 sats belonging to him as input, which he recovers in full as output, in addition to Alice's 4,000 sats.
 
-![BTC204](assets/en/171.webp)
+![Diagram: payjoin where Alice’s 10,000-sat input and Bob’s 15,000-sat input give Alice 6,000 sats and Bob 19,000 sats back.](assets/en/171.webp)
 
 In this example, Bob the baker enters 15,000 sats in input and exits with 19,000 sats, the difference being exactly 4,000 sats, i.e., the price of the baguette. On Alice's side, she enters 10,000 sats and ends up with 6,000 sats in output, which represents a balance of -4,000 sats, i.e., the price of the baguette. To simplify the example, I've deliberately omitted the mining costs in this transaction.
 
 ### What's the payjoin for?
 
-The payjoin transaction fulfils two objectives, enabling users to enhance the confidentiality of their payment.
+The payjoin transaction fulfills two objectives, enabling users to enhance the confidentiality of their payment.
 
-Firstly, Payjoin aims to mislead an outside observer by creating a lure in the chain analysis. This is made possible by the CIOH heuristic (*Common Input Ownership Heuristic*). As we saw in Part 3, when a transaction on the blockchain has multiple inputs, it is typically assumed that all these inputs belong to the same entity or user.
+Firstly, payjoin aims to mislead an outside observer by creating a lure in the chain analysis. This is made possible by the CIOH heuristic (*Common Input Ownership Heuristic*). As we saw in Part 3, when a transaction on the blockchain has multiple inputs, it is typically assumed that all these inputs belong to the same entity or user.
 
 So, when an analyst examines a payjoin transaction, they are led to believe that all inputs come from the same person. However, this perception is wrong because the payee also contributes to the inputs alongside the actual payer. The chain analysis is therefore diverted towards an interpretation that proves to be incorrect.
 
 Let's take our example of a payjoin transaction for the payment of bread:
 
-![BTC204](assets/en/172.webp)
+![Diagram: the same payjoin as seen from outside, two inputs of 10,000 and 15,000 sats and two outputs of 6,000 and 19,000 sats, no owners shown.](assets/en/172.webp)
 
 Seeing this transaction on the blockchain, an outside observer following the usual heuristics of blockchain analysis would make the following interpretation: "*Alice merged 2 UTXOs as inputs to the transaction in order to pay 19,000 sats to Bob*".
 
-![BTC204](assets/en/173.webp)
+![Diagram: the observer’s wrong reading of the payjoin, both inputs attributed to Alice, who pays 19,000 sats to Bob and keeps 6,000 in change.](assets/en/173.webp)
 
 This interpretation is obviously incorrect, because as you already know, the two UTXOs in the inputs don't belong to the same person. One comes from Alice, the baguette buyer, and the other from Bob, the baker.
 
-![BTC204](assets/en/174.webp)
+![Diagram: payjoin where Alice’s 10,000-sat input and Bob’s 15,000-sat input give Alice 6,000 sats and Bob 19,000 sats back.](assets/en/174.webp)
 
 In this way, the external observer's analysis is steered towards an erroneous conclusion, ensuring that the confidentiality of stakeholders is preserved.
 
 ### The steganographic transaction
 
-The second purpose of PayJoin is to mislead an outside observer about the actual amount of the payment that has been made. By examining the transaction structure, the analyst might conclude that the payment is equivalent to the amount of one of the outputs.
+The second purpose of payjoin is to mislead an outside observer about the actual amount of the payment that has been made. By examining the transaction structure, the analyst might conclude that the payment is equivalent to the amount of one of the outputs.
 
 If we return to our example of purchasing bread, the analyst will conclude that the payment amount corresponds to either the UTXO of 6,000 sats or the UTXO of 19,000 sats. In this case, the analyst will rather think that the payment amount is 19,000 sats, because there are 2 UTXOs in outputs, at least one of which is greater than 6,000 sats (there is no logical reason to use 2 UTXOs to pay 6,000 sats when a single UTXO would have been sufficient to satisfy this payment).
 
-![BTC204](assets/en/175.webp)
+![Diagram: the observer’s wrong guess that the payjoin’s payment amount is the 19,000-sat output.](assets/en/175.webp)
 
 But in reality, this analysis is flawed. The payment amount does not correspond to any of the outputs. It is, in fact, the difference between the recipient's UTXO in output and the recipient's UTXO in input.
 
-![BTC204](assets/en/176.webp)
+![Diagram: the payjoin with its real owners: the actual payment is 4,000 sats, the gap between Bob’s 15,000-sat input and his 19,000-sat output.](assets/en/176.webp)
 
 In this respect, the payjoin transaction falls into the realm of steganography. It allows the real amount of a transaction to be hidden within a fake transaction that acts as a decoy.
 
 Steganography is a technique for concealing information within other data or objects, making the presence of the hidden information imperceptible. For example, a secret message can be concealed within a dot in unrelated text, making it undetectable to the naked eye (this is the [microdot](https://fr.wikipedia.org/wiki/Micropoint) technique).
 
-Unlike encryption, which renders information incomprehensible without the decryption key, steganography does not modify information. It remains displayed in clear text. Rather, its aim is to conceal the very existence of the secret message, whereas encryption clearly reveals the presence of hidden information, albeit inaccessible without the key. This is why the original name of PayJoin was "steganographic transactions".
+Unlike encryption, which renders information incomprehensible without the decryption key, steganography does not modify information. It remains displayed in clear text. Rather, its aim is to conceal the very existence of the secret message, whereas encryption clearly reveals the presence of hidden information, albeit inaccessible without the key. This is why the original name of payjoin was "steganographic transactions".
 
 An analogy can be drawn between cryptography and coinjoin, as well as between steganography and payjoin. Coinjoin has similar attributes to encryption: the method is recognizable, but the information is indecipherable. Conversely, payjoin is similar to steganography: the information is theoretically accessible, but since the method of concealment is not recognizable, it becomes inaccessible.
 
-### How do I use PayJoin?
+### How do I use payjoin?
 
 Well-known software programs that support payjoin include Sparrow Wallet, Wasabi Wallet, Mutiny, BitMask, BlueWallet, and JoinMarket, as well as payment processor BTCPay.
 
-![BTC204](assets/en/177.webp)
+![Logos of software supporting payjoin: Sparrow Wallet, BlueWallet, BTCPay, Mutiny, BitMask, Wasabi Wallet and JoinMarket.](assets/en/177.webp)
 
 
-The most advanced payjoin implementation is undoubtedly the Stowaway invented by the developers of Samourai Wallet. Since the arrest of the software’s founders, this tool has only worked partially on Samourai. However, it has been relaunched on the Ashigaru application.
+The most advanced payjoin implementation is undoubtedly Stowaway, invented by the developers of Samourai Wallet. Since the arrest of the software’s founders, this tool has only worked partially on Samourai. However, it has been relaunched on the Ashigaru application.
 
 The advantage of Stowaway is that it is a complete and very easy-to-use protocol that supports both receiving and sending payjoins. Partially signed transactions can be exchanged manually by scanning multiple QR codes or automatically over Tor via Soroban.
 
-![BTC204](assets/en/178.webp)
+![Screenshots of the Samourai Wallet app on Android: balance and transactions, PayNym contacts with public payment codes, and remote SMS commands.](assets/en/178.webp)
 
-The difficulty in using PayJoin lies in its dependence on the merchant's participation. As a customer, you can't use a payjoin if the merchant doesn't support it. This adds a further difficulty to the purchase process: not only is it challenging to find merchants who accept Bitcoin, but if you also look for those who support PayJoins, it becomes even more complicated.
+The difficulty in using payjoin lies in its dependence on the merchant's participation. As a customer, you can't use a payjoin if the merchant doesn't support it. This adds a further difficulty to the purchase process: not only is it challenging to find merchants who accept Bitcoin, but if you also look for those who support payjoins, it becomes even more complicated.
 
 One solution would be to use transaction structures that introduce ambiguity into the chain analysis without requiring the recipient's cooperation. This would enable us to improve the confidentiality of our payments without relying on the active participation of merchants. This is precisely what we'll be looking at in the next chapter.
 
@@ -2630,7 +2643,7 @@ https://planb.academy/tutorials/privacy/on-chain/ashigaru-stowaway-48a5c711-ee3d
 :::video id=1f33e8f1-e41d-4480-a388-e283ef51cc17:::
 
 
-When you want to carry out a payment transaction while maintaining a certain degree of confidentiality, Payjoin is a good option. However, as we've just seen, Payjoin requires the recipient's involvement. So, what do you do if the recipient refuses to participate in a pay join, or if you simply prefer not to involve them? One alternative is to use a [Stonewall](https://planb.academy/resources/glossary/stonewall) or Stonewall x2 transaction. Let's take a closer look at these two types of transactions.
+When you want to carry out a payment transaction while maintaining a certain degree of confidentiality, payjoin is a good option. However, as we've just seen, payjoin requires the recipient's involvement. So, what do you do if the recipient refuses to participate in a payjoin, or if you simply prefer not to involve them? One alternative is to use a [Stonewall](https://planb.academy/resources/glossary/stonewall) or Stonewall x2 transaction. Let's take a closer look at these two types of transactions.
 
 ### The Stonewall transaction
 
@@ -2644,9 +2657,9 @@ So there are only 2 roles in a Stonewall transaction:
 - The issuer, who makes the payment;
 - The recipient, who may be unaware of the specific nature of the transaction and simply expects payment from the sender.
 
-Let's take an example to understand this transaction structure. Alice goes to Bob the baker to buy her baguette, which costs 4,000 sats. She wants to pay in Bitcoin, while maintaining some form of confidentiality regarding her payment. So she decides to build a Stonewall transaction for the payment.
+Let's take an example to understand this transaction structure. Alice goes to Bob the baker to buy her baguette, which costs 4,000 sats. She wants to pay in bitcoins, while maintaining some form of confidentiality regarding her payment. So she decides to build a Stonewall transaction for the payment.
 
-![BTC204](assets/en/179.webp)
+![Diagram: Stonewall where Alice spends 10,000 and 15,000 sats, Bob gets one 4,000-sat output, Alice keeps 4,000, 6,000 and 11,000 sats.](assets/en/179.webp)
 
 By analyzing this transaction, we can see that Bob the baker actually received 4,000 sats in payment for the baguette. Alice used 2 UTXOs as inputs: one for 10,000 sats and one for 15,000 sats. In outputs, she has recovered 3 UTXOs: one for 4,000 sats, one for 6,000 sats, and one for 11,000 sats. Alice therefore has a net balance of -4,000 sats on this transaction, which corresponds to the price of the baguette.
 
@@ -2658,19 +2671,19 @@ The Stonewall structure introduces a significant amount of entropy to the transa
 
 Let's take the example of Alice at Bob the baker's. The transaction on the blockchain would look like this:
 
-![BTC204](assets/en/180.webp)
+![Diagram: a transaction as seen on the blockchain, inputs of 10,000 and 15,000 sats, outputs of 4,000, 4,000, 6,000 and 11,000 sats.](assets/en/180.webp)
 
 An outside observer relying on common chain analysis heuristics might wrongly conclude that "*two people have made a small coinjoin, with one UTXO each in input and two UTXOs each in output*". Analyzing this transaction from the outside does not lead to the application of the CIOH, as the presence of two outputs of the same amount suggests a coinjoin pattern. From an external perspective, the CIOH is therefore not applicable in this specific case.
 
-![BTC204](assets/en/181.webp)
+![Diagram: the observer’s wrong reading of the Stonewall as a two-person coinjoin, Alice and Bob each with one input and two outputs.](assets/en/181.webp)
 
 This interpretation is inaccurate because, as you know, one UTXO was sent to Bob the baker; the two UTXO inputs came from Alice, and she recovered three change outputs.
 
-![BTC204](assets/en/182.webp)
+![Diagram: Stonewall where Alice spends 10,000 and 15,000 sats, Bob gets one 4,000-sat output, Alice keeps 4,000, 6,000 and 11,000 sats.](assets/en/182.webp)
 
 And what's particularly interesting about the structure of the Stonewall transaction is that, from the point of view of an outside observer, it resembles that of a Stonewall x2 transaction in every way.
 
-### The Stonewall transaction x2
+### The Stonewall x2 transaction
 
 Stonewall x2 is another specific form of Bitcoin transaction that also aims to increase user confidentiality when making a spend, but this time by collaborating with a third person not involved in that spend. This method works like a pseudo-coinjoin between two participants, while simultaneously making a payment to a third person.
 
@@ -2683,9 +2696,9 @@ Three different roles are thus defined in Stonewall x2 transactions:
 - The recipient, who may be unaware of the specific nature of the transaction and simply expects payment from the sender;
 - The collaborator, who makes bitcoins available in order to cast doubt on the analysis of the transaction, while recovering his funds in full at the end (a neutral action for him, modulo the mining costs).
 
-Let's go back to our example with Alice, who is at Bob the baker's to buy her baguette, which costs 4,000 sats. She wants to pay in Bitcoin while maintaining a certain level of confidentiality regarding her payment. So she calls on her friend Charles, who will help her in this process.
+Let's go back to our example with Alice, who is at Bob the baker's to buy her baguette, which costs 4,000 sats. She wants to pay in bitcoins while maintaining a certain level of confidentiality regarding her payment. So she calls on her friend Charles, who will help her in this process.
 
-![BTC204](assets/en/183.webp)
+![Diagram: Stonewall x2 where Alice puts 10,000 sats and Charles 15,000, Bob gets 4,000, Alice keeps 6,000, Charles gets 4,000 and 11,000.](assets/en/183.webp)
 
 Analyzing this transaction, we can see that Bob the baker actually received 4,000 sats in payment for the baguette. Alice used 10,000 sats as input and recovered 6,000 sats as output, resulting in a net balance of -4,000 sats, which corresponds to the price of the baguette. As for Charles, he provided 15,000 sats as input and received two outputs: one of 4,000 sats and the other of 11,000 sats, resulting in a balance of 0.
 
@@ -2697,29 +2710,29 @@ Similar to the Stonewall structure, the Stonewall x2 structure introduces signif
 
 Let's take the example of Alice, Bob the baker, and Charles. The transaction on the blockchain would look like this:
 
-![BTC204](assets/en/184.webp)
+![Diagram: a transaction as seen on the blockchain, inputs of 10,000 and 15,000 sats, outputs of 4,000, 4,000, 6,000 and 11,000 sats.](assets/en/184.webp)
 
-An outside observer relying on common chain analysis heuristics might wrongly conclude that "*Alice and Charles have performed a small coinjoin, with one UTXO each in input and two UTXOs each in output*". Again, analyzing this transaction from the outside does not lead to the application of the ICOH, as the presence of two outputs of the same amount suggests a coinjoin pattern. From an external perspective, the CIOH is therefore not applicable in this specific case.
+An outside observer relying on common chain analysis heuristics might wrongly conclude that "*Alice and Charles have performed a small coinjoin, with one UTXO each in input and two UTXOs each in output*". Again, analyzing this transaction from the outside does not lead to the application of the CIOH, as the presence of two outputs of the same amount suggests a coinjoin pattern. From an external perspective, the CIOH is therefore not applicable in this specific case.
 
-![BTC204](assets/en/185.webp)
+![Diagram: the observer’s wrong reading of the Stonewall x2 as a coinjoin, Alice and Charles each with one input and two outputs.](assets/en/185.webp)
 
 This interpretation is incorrect because, as you know, one UTXO has been sent to Bob the baker, Alice has only one change output, and Charles has two.
 
-![BTC204](assets/en/186.webp)
+![Diagram: Stonewall x2 where Alice puts 10,000 sats and Charles 15,000, Bob gets 4,000, Alice keeps 6,000, Charles gets 4,000 and 11,000.](assets/en/186.webp)
 
 And once again, what's particularly interesting about the structure of the Stonewall x2 transaction is that, from the point of view of an outside observer, it resembles that of a Stonewall transaction in every way.
 
 ### What's the difference between Stonewall and Stonewall x2?
 
-A StonewallX2 transaction works exactly like a Stonewall transaction, except that the former is collaborative, whereas the latter is not. As we have seen, a Stonewall x2 transaction involves the participation of a third party (Charles), who is external to the payment, and who will make his bitcoins available to enhance the transaction's confidentiality. In a classic Stonewall transaction, the role of the collaborator is taken on by the sender.
+A Stonewall x2 transaction works exactly like a Stonewall transaction, except that the former is collaborative, whereas the latter is not. As we have seen, a Stonewall x2 transaction involves the participation of a third party (Charles), who is external to the payment, and who will make his bitcoins available to enhance the transaction's confidentiality. In a classic Stonewall transaction, the role of the collaborator is taken on by the sender.
 
-![BTC204](assets/en/187.webp)
+![Diagram: Stonewall and Stonewall x2 side by side, same amounts; in the Stonewall Alice owns all change outputs, in the x2 Charles provides an input.](assets/en/187.webp)
 
 From an external perspective, the transaction pattern remains the same.
 
-![BTC204](assets/en/188.webp)
+![Diagram: a transaction as seen on the blockchain, inputs of 10,000 and 15,000 sats, outputs of 4,000, 4,000, 6,000 and 11,000 sats.](assets/en/188.webp)
 
-The fact that these two transaction structures share exactly the same pattern means that even if an outside observer manages to identify a "Stonewall(x2)" pattern, he won't have all the information. He won't be able to determine which of the two UTXOs of the same amount corresponds to the payment. Furthermore, he won't be able to determine whether the two UTXOs with inputs come from two different people (Stonewall x2) or whether they belong to a single person who has merged them (Stonewall).
+The fact that these two transaction structures share exactly the same pattern means that even if an outside observer manages to identify a "Stonewall(x2)" pattern, he won't have all the information. He won't be able to determine which of the two UTXOs of the same amount corresponds to the payment. Furthermore, he won't be able to determine whether the two input UTXOs come from two different people (Stonewall x2) or whether they belong to a single person who has merged them (Stonewall).
 
 This last point is due to the fact that Stonewall x2 transactions follow exactly the same pattern as Stonewall transactions. Seen from the outside, and without additional contextual information, it's impossible to differentiate a Stonewall transaction from a Stonewall x2 transaction. The former are not collaborative transactions, whereas the latter are. This adds even more doubt to the analysis of one of these transactions.
 
@@ -2730,13 +2743,13 @@ The logic should be as follows when you want to use a confidentiality tool for a
 
 - As a priority, we can choose to make a payjoin.
 - If the merchant does not support payjoins, a collaborative transaction can be made with another person outside the payment using the Stonewall x2 structure.
-- If you can't find anyone to make a Stonewall x2 transaction, you can make a Stonewall only transaction, which will mimic the behavior of a Stonewall x2 transaction.
+- If you can't find anyone to make a Stonewall x2 transaction, you can make a simple Stonewall transaction, which will mimic the behavior of a Stonewall x2 transaction.
 
 ### How do I use Stonewall and Stonewall x2 transactions?
 
 Stonewall transactions are available on Sparrow Wallet as well as on Ashigaru, whereas Stonewall x2 is currently supported only by Ashigaru.
 
-![BTC204](assets/en/189.webp)
+![Logos of Sparrow Wallet, a polygonal bird, and Ashigaru, a samurai before a bitcoin symbol: the wallets offering Stonewall.](assets/en/189.webp)
 
 
 It is also possible to carry out this type of transaction manually from any Bitcoin wallet software.
@@ -2758,13 +2771,13 @@ https://planb.academy/tutorials/privacy/on-chain/ashigaru-stonewall-x2-05120280-
 
 The use of Bitcoin transaction structures that add ambiguity to chain analysis, such as coinjoin, is particularly beneficial for privacy protection. However, as we discussed in the chapter on payjoins, coinjoin transactions are naturally identifiable on the chain. Remember the analogy we drew between encryption and coinjoins: when a file is encrypted, a third party who discovers the encrypted file cannot access its contents, but can clearly identify that the file has been modified to hide its contents. The same applies to coinjoin: when an analyst examines a coinjoin transaction, although he or she cannot establish direct links between inputs and outputs (and vice versa), he or she can nevertheless recognize that the observed transaction is a coinjoin.
 
-Depending on how you intend to use your UTXO after coinjoin cycles, the fact that it has undergone this process can be problematic. For example, if you plan to sell your coin on a regulated exchange platform that has recently undergone a coinjoin, the platform's chain analysis tool will detect this fact. The platform may then refuse to accept your coin-joined UTXO or demand an explanation from you, with the risk of your account being suspended or your funds being frozen. In some cases, the platform may also report your behavior to state authorities (for example, as TRACFIN requires of PSANs in France, or as the Financial Crimes Enforcement Network (FinCEN) does in the USA).
+Depending on how you intend to use your UTXO after coinjoin cycles, the fact that it has undergone this process can be problematic. For example, if you plan to sell a coin that has recently undergone a coinjoin on a regulated exchange platform, the platform's chain analysis tool will detect this fact. The platform may then refuse to accept your coin-joined UTXO or demand an explanation from you, with the risk of your account being suspended or your funds being frozen. In some cases, the platform may also report your behavior to state authorities (for example, as TRACFIN requires of PSANs in France, or as the Financial Crimes Enforcement Network (FinCEN) does in the USA).
 
-![BTC204](assets/en/190.webp)
+![Diagram: a coin straight out of a coinjoin is sent to a bitcoin exchange and refused.](assets/en/190.webp)
 
 There is a tool capable of blurring the traces of a Bitcoin coin's past, thereby restoring some form of fungibility. This is precisely the purpose of ricochet.
 
-![BTC204](assets/en/191.webp)
+![Diagram: a coin out of a coinjoin passes through a blurring cloud before reaching the exchange, which accepts it.](assets/en/191.webp)
 
 ### What's a ricochet?
 
@@ -2772,23 +2785,23 @@ The ricochet is a technique that involves performing several fictitious transact
 
 To smooth out the imprint left by a past event on a coin, such as coinjoin cycles, ricochet executes four successive transactions in which the user transfers funds to himself at different addresses.
 
-![BTC204](assets/en/192.webp)
+![Diagram: ricochet, the sender makes four successive transactions to himself, Tx 1 to Tx 4.](assets/en/192.webp)
 
 After this sequence of transactions, the ricochet tool finally routes the bitcoins to their final destination, such as an exchange platform.
 
-![BTC204](assets/en/193.webp)
+![Diagram: ricochet, four transactions of the sender to himself, then a fifth one that pays the final recipient.](assets/en/193.webp)
 
-The aim is to create distance affecting the fungibility of the coin, such as a coinjoin transaction, and the final act of expenditure, which could reject this coin because of its past. Thus, chain analysis tools might conclude that there was probably a change of ownership after the event and consider this coin to be fungible. In the case of a coinjoin, blockchain analysis tools could then assume that it was not the same person who sent the bitcoins and carried out the coinjoin, and that there is therefore no point in taking action against the sender.
+The aim is to create distance between the event affecting the fungibility of the coin, such as a coinjoin transaction, and the final act of expenditure, which could reject this coin because of its past. Thus, chain analysis tools might conclude that there was probably a change of ownership after the event and consider this coin to be fungible. In the case of a coinjoin, blockchain analysis tools could then assume that it was not the same person who sent the bitcoins and carried out the coinjoin, and that there is therefore no point in taking action against the sender.
 
-![BTC204](assets/en/194.webp)
+![Diagram: a coin sent straight from a coinjoin is refused by the exchange; after five ricochet hops it is accepted.](assets/en/194.webp)
 
 ### Why does it work?
 
-Faced with this ricochet method, one might imagine that chain analysis software would deepen its examination beyond four bounces. However, these platforms face a dilemma in optimizing the detection threshold. They have to set a limit on the number of hops after which they accept that a property change has probably taken place, and that the link with a previous event (such as a coinjoin) should be ignored.
+Faced with this ricochet method, one might imagine that chain analysis software would deepen its examination beyond four bounces. However, these platforms face a dilemma in optimizing the detection threshold. They have to set a limit on the number of hops after which they accept that a change of ownership has probably taken place, and that the link with a previous event (such as a coinjoin) should be ignored.
 
-![BTC204](assets/en/195.webp)
+![Diagram: an exchange tracing back five hops guesses the coin changed hands then came back to its customer, so the coinjoin is not theirs.](assets/en/195.webp)
 
-However, setting this threshold is risky: each extension in the number of observed jumps exponentially increases the volume of false positives, i.e., individuals erroneously marked as participants in an event, when in fact the operation was carried out by someone else. This scenario poses a significant risk for these companies, as false positives lead to dissatisfaction, which can drive affected customers to competitors. In the long term, a too high detection threshold can lead a platform to lose more customers than its competitors, which could threaten its viability. It is therefore complicated for these platforms to increase the number of bounces observed, and 4 is often a sufficient number to counter their analyses.
+However, setting this threshold is risky: each extension in the number of observed jumps exponentially increases the volume of false positives, i.e., individuals erroneously marked as participants in an event, when in fact the operation was carried out by someone else. This scenario poses a significant risk for these companies, as false positives lead to dissatisfaction, which can drive affected customers to competitors. In the long term, too high a detection threshold can lead a platform to lose more customers than its competitors, which could threaten its viability. It is therefore complicated for these platforms to increase the number of bounces observed, and 4 is often a sufficient number to counter their analyses.
 
 The phenomenon observed here is somewhat analogous to the theory of the six degrees of separation.
 
@@ -2802,23 +2815,23 @@ The most common use case for [Ricochet](https://planb.academy/resources/glossary
 
 This method is effective not only for coinjoins, but also for any other mark that could compromise a UTXO's fungibility.
 
-The idea behind this ricochet method originally came from the teams at Samourai Wallet, who had integrated it into their application to automate its operation. The service was paid on Samourai, as each ricochet incurred a fixed cost of 100,000 sats for service fees, in addition to mining fees. The same applies today on Ashigaru. Thus, its use is generally recommended for transfers involving large amounts.
+The idea behind this ricochet method originally came from the teams at Samourai Wallet, who had integrated it into their application to automate its operation. The service was a paid one on Samourai, as each ricochet incurred a fixed cost of 100,000 sats for service fees, in addition to mining fees. The same applies today on Ashigaru. Thus, its use is generally recommended for transfers involving large amounts.
 
-![BTC204](assets/en/196.webp)
+![Screenshot of the Samourai Wallet website home page, ‘a bitcoin wallet for the streets’, the app that introduced ricochet.](assets/en/196.webp)
 
 The Ashigaru application offers two ricochet variants (the same ones we previously had on Samourai):
 
 
 - The reinforced ricochet, or “staggered delivery,” offers the advantage of spreading Ashigaru’s service fees over five successive transactions. This option also ensures that each transaction is broadcast at a different moment and recorded in a separate block, allowing it to mimic as closely as possible the behavior of a change of ownership. Although slower, this method is preferable for those who are not in a hurry, as it maximizes the effectiveness of the ricochet by strengthening its resistance to chain analysis;
 
-![BTC204](assets/en/197.webp)
+![Diagram: staggered ricochet, the five transactions each land in a different successive block before reaching the exchange.](assets/en/197.webp)
 
 
-- The classic ricochet, which is designed to execute the operation with speed, broadcasting all transactions in a reduced time interval. This method, therefore, offers less confidentiality and less resistance to analysis than the reinforced method. It should only be used for urgent shipments.
+- The classic ricochet, which is designed to execute the operation with speed, broadcasting all transactions in a reduced time interval. This method, therefore, offers less confidentiality and less resistance to analysis than the reinforced method. It should only be used for urgent transfers.
 
-![BTC204](assets/en/198.webp)
+![Diagram: classic ricochet, all five transactions land in the same block before reaching the exchange.](assets/en/198.webp)
 
-Ricocheting simply means sending bitcoins to yourself. It's perfectly possible to ricochet bitcoins manually on any wallet software, without using a specialized tool. All you have to do is successively transfer the same coin to yourself, using a new, blank address each time.
+Ricocheting simply means sending bitcoins to yourself. It's perfectly possible to ricochet bitcoins manually on any wallet software, without using a specialized tool. All you have to do is successively transfer the same coin to yourself, using a new, unused address each time.
 
 In the next chapter, we examine various techniques for secret transfers of ownership. These methods differ radically from those we have examined so far, both in terms of operation and results.
 
@@ -2831,27 +2844,27 @@ https://planb.academy/tutorials/privacy/on-chain/ashigaru-ricochet-e0bb1afe-becd
 :::video id=374f79ce-fc61-4528-8b69-b5ca7c7eaa6f:::
 
 
-Another of Bitcoin's confidentiality techniques is the secret transfer of ownership. This method aims to transfer ownership of Bitcoins from one person to another, and vice versa, without the transaction being explicitly visible on the blockchain. Let's examine the various techniques available, along with their advantages and disadvantages.
+Another of Bitcoin's confidentiality techniques is the secret transfer of ownership. This method aims to transfer ownership of bitcoins from one person to another, and vice versa, without the transaction being explicitly visible on the blockchain. Let's examine the various techniques available, along with their advantages and disadvantages.
 
 ### The coinswap
 
-Coinwap is based on a relatively simple concept: it utilizes smart contracts to facilitate the transfer of bitcoin ownership between two users, eliminating the need for trust and making this transfer invisible on the blockchain.
+Coinswap is based on a relatively simple concept: it utilizes smart contracts to facilitate the transfer of bitcoin ownership between two users, eliminating the need for trust and making this transfer invisible on the blockchain.
 
-![BTC204](assets/en/199.webp)
+![Diagram: two people swap bitcoins, each sending BTC to the other.](assets/en/199.webp)
 
 Let's imagine a simple example with Alice and Bob. Alice holds 1 BTC secured with private key $A$, and Bob also holds 1 BTC secured with private key $B$. They could theoretically exchange their private keys via an external communication channel to carry out a secret transfer.
 
-![BTC204](assets/en/200.webp)
+![Diagram: a naive swap where the two people exchange their private keys A and B with the bitcoins they hold.](assets/en/200.webp)
 
 However, this naive method presents a high risk in terms of trust. There's nothing to stop Alice from keeping a copy of the $A$ private key after the exchange and using it later to steal the bitcoins, once the key is in Bob's hands.
 
-![BTC204](assets/en/201.webp)
+![Diagram: the naive key swap fails, Alice kept a copy of key A and can still steal the bitcoins after giving it to Bob.](assets/en/201.webp)
 
 Furthermore, there is no guarantee that Alice, once she has received Bob's private key $B$, will transmit her private key $A$ in exchange. This exchange therefore relies on massive trust between the parties and proves ineffective for ensuring a secret transfer of ownership in a secure manner.
 
-![BTC204](assets/en/202.webp)
+![Diagram: the naive key swap fails, Alice receives Bob’s key B and bitcoins but never sends her own.](assets/en/202.webp)
 
-To solve these problems and enable exchanges between parties that don't trust each other, we will use smart contract systems instead. A smart contract is a program that executes automatically when predefined conditions are met. In our case, this ensures that the exchange of property occurs automatically, without requiring mutual trust.
+To solve these problems and enable exchanges between parties that don't trust each other, we will use smart contract systems instead. A smart contract is a program that executes automatically when predefined conditions are met. In our case, this ensures that the exchange of ownership occurs automatically, without requiring mutual trust.
 
 This can be achieved using [HTLC](https://planb.academy/resources/glossary/htlc) (*Hash Time-Locked Contracts*) or PTLC (*Point Time-Locked Contracts*). These two protocols operate in a similar manner, utilizing a time-locking system that ensures the exchange is either completed successfully or canceled entirely, thereby protecting the integrity of both parties' funds. The main difference between HTLC and PTLC is that HTLC utilizes hashes and preimages to secure the transaction, whereas PTLC employs Adaptor Signatures.
 
@@ -2862,7 +2875,7 @@ The use of Adaptor Signatures is particularly interesting in this context, as it
 
 ### Adaptor Signatures
 
-Adaptor Signatures are a cryptographic method that integrates a valid signature with an additional signature, called the "_adaptor signature_", to reveal secret data. This mechanism is designed in such a way that knowledge of two of the three following elements — a valid signature, an adaptor signature, and a secret — allows us to deduce the missing third element. An interesting property of this method is that, if we know our peer's adaptor signature and the specific point on the elliptic curve associated with the secret used to calculate that adaptor signature, we can derive our own adaptor signature that will be compatible with that same secret, without ever having direct access to the secret itself.
+Adaptor Signatures are a cryptographic method that integrates a valid signature with an additional signature, called the "_adaptor signature_", to reveal secret data. This mechanism is designed in such a way that knowledge of two of the three following elements (a valid signature, an adaptor signature, and a secret) allows us to deduce the missing third element. An interesting property of this method is that, if we know our peer's adaptor signature and the specific point on the elliptic curve associated with the secret used to calculate that adaptor signature, we can derive our own adaptor signature that will be compatible with that same secret, without ever having direct access to the secret itself.
 
 In a coinswap, the use of Adaptor Signatures enables the simultaneous disclosure of two pieces of sensitive information between participants, thus avoiding the need for mutual trust. Let's take an example to illustrate this process with Alice and Bob, who wish to exchange possession of 1 BTC each, but don't trust each other. They use Adaptor Signatures to eliminate the need for trust in this exchange. Here's how they do it:
 
@@ -2872,13 +2885,13 @@ In a coinswap, the use of Adaptor Signatures enables the simultaneous disclosure
 $$s_A = n_A + t + H(N_A + T \parallel P_A \parallel m_A) \cdot p_A$$
 
 
-- Alice calculates the adaptor signature $s_A'$ by subtracting the secret $t$ from its true signature $s_A$:
+- Alice calculates the adaptor signature $s_A'$ by subtracting the secret $t$ from her true signature $s_A$:
 
 $$s_A' = s_A - t$$
 
 
-- Alice sends Bob her signature adaptor $s'_A$, her unsigned transaction $m_A$, the point corresponding to the secret ($T$), and the point corresponding to the nonce ($N_A$). These elements constitute what is known as an "adaptor". It's important to note that, with only this information, Bob can't recover Alice's BTC.
-- However, Bob can check that Alice is not trying to steal from him. To do this, he checks whether Alice's adaptor signature $s_A'$ actually corresponds to the proposed transaction $m_A$. If the following equation is correct, then he can be sure that Alice's signature adaptor is valid:
+- Alice sends Bob her adaptor signature $s'_A$, her unsigned transaction $m_A$, the point corresponding to the secret ($T$), and the point corresponding to the nonce ($N_A$). These elements constitute what is known as an "adaptor". It's important to note that, with only this information, Bob can't recover Alice's BTC.
+- However, Bob can check that Alice is not trying to steal from him. To do this, he checks whether Alice's adaptor signature $s_A'$ actually corresponds to the proposed transaction $m_A$. If the following equation is correct, then he can be sure that Alice's adaptor signature is valid:
 
 $$s_A' \cdot G = N_A + H(N_A + T \parallel P_A \parallel m_A) \cdot P_A$$
 
@@ -2914,11 +2927,11 @@ Note that coinswaps were first proposed by [Gregory Maxwell in October 2013 on B
 
 Similar to coinswap and using the same types of smart contracts, it is also possible to carry out atomic swaps. An atomic swap enables the direct exchange of different cryptocurrencies, such as BTC and XMR, between two users without requiring trust or the intervention of an intermediary. These exchanges are termed "atomic" because they have only two possible outcomes: either the swap is successful and both parties are satisfied, or it fails and each retains their original cryptocurrencies, eliminating the need to trust the other party.
 
-![BTC204](assets/en/203.webp)
+![Diagram: an atomic swap, one person sends BTC and receives Monero (XMR) from the other.](assets/en/203.webp)
 
-[Atomic swap](https://planb.academy/resources/glossary/atomic-swap) and coinswap share a similar process and offer the same advantages and disadvantages in terms of confidentiality. Indeed, from Bitcoin's perspective, an atomic swap is comparable to a coinswap carried out in two stages. First, we exchange our BTC for another cryptocurrency, then this cryptocurrency can be exchanged for other BTC. In the end, we recover another user's BTC. This is why, in the analysis of confidentiality issues, I group these two protocols under the category of proprietary secret exchanges.
+[Atomic swap](https://planb.academy/resources/glossary/atomic-swap) and coinswap share a similar process and offer the same advantages and disadvantages in terms of confidentiality. Indeed, from Bitcoin's perspective, an atomic swap is comparable to a coinswap carried out in two stages. First, we exchange our BTC for another cryptocurrency, then this cryptocurrency can be exchanged for other BTC. In the end, we recover another user's BTC. This is why, in the analysis of confidentiality issues, I group these two protocols under the category of secret ownership transfers.
 
-![BTC204](assets/en/204.webp)
+![Diagram: two atomic swaps in a row, A trades BTC for XMR with B, later XMR for BTC with C: like a coinswap in two steps.](assets/en/204.webp)
 
 Beware, however, that unlike coinswap, atomic swap can have imbalances in terms of available liquidity, particularly in BTC/XMR exchanges. It's generally easier to swap bitcoins for altcoins, as there's strong demand for bitcoins, which keeps premiums low for this conversion direction. However, exchanging altcoins for BTC can be more complex due to lower demand, often resulting in very high premiums.
 
@@ -2930,21 +2943,21 @@ Secret transfers of ownership, such as coinswaps and atomic swaps, have the adva
 
 Indeed, when Alice performs a coinswap or atomic swap with Bob, she exchanges possession of her bitcoins with those of Bob. In the case of an atomic swap, the exchange includes an altcoin, but the principle remains the same. Thus, Alice ends up with the $B$ coin and Bob with the $A$ coin. This raises doubts about the chain analysis, but the history of the coins remains traceable. If an analyst examines UTXO $A$, they can trace Alice's previous activities, and vice versa for UTXO $B$.
 
-![BTC204](assets/en/205.webp)
+![Diagram: after a swap, A receives B’s coin, whose whole past history with B stays traceable.](assets/en/205.webp)
 
 From Alice's point of view, the risk is that the history of the $B$ coin could be considered suspicious by certain entities. For example, if Bob had acquired the $B$ coin through a criminal act, such as hacking, the coin would remain linked to his illegal activities. Alice could then find herself in possession of a coin that she could not transfer to regulated exchange platforms without risking having her funds frozen or even being accused of Bob's crimes, even though she had nothing to do with them.
 
-![BTC204](assets/en/206.webp)
+![Diagram: after a swap, A receives a coin coming from a hack by B, and inherits its tainted history.](assets/en/206.webp)
 
-Inevitably, confidentiality methods such as coinswaps or atomic swaps are favoured by criminals whose funds are under surveillance by the authorities. These protocols enable them to dispose of their bitcoins under surveillance in exchange for perfectly fungible bitcoins. It also enables them to create a diversion by directing the authorities towards other users. So there's a double purpose for these people.
+Inevitably, confidentiality methods such as coinswaps or atomic swaps are favored by criminals whose funds are under surveillance by the authorities. These protocols enable them to dispose of their bitcoins under surveillance in exchange for perfectly fungible bitcoins. It also enables them to create a diversion by directing the authorities towards other users. So there's a double purpose for these people.
 
 With coinjoin, even if your coin is mixed with monitored bitcoins, the coin's history is broken, providing a form of plausible deniability that is non-existent in secret ownership transfer protocols like coinswap or atomic swap.
 
-![BTC204](assets/en/207.webp)
+![Diagram: five identical bitcoins enter a coinjoin and five identical ones come out, so no output can be linked to its past.](assets/en/207.webp)
 
 If Alice wishes to avoid any risk, she must necessarily use a method to break the history of the $B$ coin, such as passing it through coinjoins. This raises a question about the usefulness of combining the secret transfer of ownership and the coinjoin. The coinjoin, by breaking a coin's history, already offers a sufficient level of confidentiality for Alice. Thus, my opinion is that if Alice is looking to protect her privacy, it would be wiser to proceed directly to a coinjoin rather than engage in a coinswap followed by a coinjoin.
 
-For secret ownership transfer methods to be truly effective and avoid the risk of linking the history of an $A$ user to a $B$ user, it would paradoxically be necessary for their use to be widely known. If coinswap is used massively and the authorities are aware of this common practice, then a plausible form of denial could be established. However, as long as the use of these transfers remains marginal, I think these methods will remain too risky for users.
+For secret ownership transfer methods to be truly effective and avoid the risk of linking the history of an $A$ user to a $B$ user, it would paradoxically be necessary for their use to be widely known. If coinswap is used massively and the authorities are aware of this common practice, then a form of plausible deniability could be established. However, as long as the use of these transfers remains marginal, I think these methods will remain too risky for users.
 
 Up to now, we have primarily studied confidentiality methods at the transaction level. In the next chapter, we examine issues at the network level and transaction propagation.
 
@@ -2967,37 +2980,37 @@ This association between activity on Bitcoin and an IP address represents a cons
 
 In classic Bitcoin operation, transactions built by a user on his wallet software are transmitted to his personal node. This node will immediately broadcast the new transaction to all the peers to which it is connected.
 
-![BTC204](assets/en/208.webp)
+![Diagram: the wallet sends a transaction to its node, which broadcasts it at once to all its peers.](assets/en/208.webp)
 
-These peers then check the transaction to ensure that it complies with consensus and local standardization rules. Once validated, each peer in turn forwards the transaction to their peers, and so on.
+These peers then check the transaction to ensure that it complies with consensus and local standardness rules. Once validated, each peer in turn forwards the transaction to their peers, and so on.
 
-![BTC204](assets/en/209.webp)
+![Diagram: the transaction spreads from the wallet’s node to its peers, then from each peer to theirs, across the network.](assets/en/209.webp)
 
 This distribution of transactions awaiting integration into a block is fairly balanced and statistically predictable. This weakness can be exploited by accomplices of spy nodes, who collaborate to monitor and analyze the network, in order to identify the first node to have broadcast a transaction. If an observer successfully locates the source node, they can assume that the transaction originated from the node's operator. This type of observation can be used to link normally anonymous transactions to specific IP addresses.
 
-![BTC204](assets/en/210.webp)
+![Diagram: a wallet’s node broadcasts a transaction to all its peers, which relay it on; orange spy nodes scattered in the network watch where it starts.](assets/en/210.webp)
 
 The aim of BIP156 is to address this problem. To achieve this, it introduces an additional phase in the propagation of a new transaction to preserve anonymity before it is widely publicized. Dandelion first uses a "stem" phase where the transaction is sent through a random path of nodes.
 
-![BTC204](assets/en/211.webp)
+![Diagram: Dandelion stem phase, the wallet’s transaction passed from node to node along a single random path.](assets/en/211.webp)
 
 The transaction is then broadcast to the entire network during the "Fluff" phase.
 
-![BTC204](assets/en/212.webp)
+![Diagram: Dandelion, the transaction follows a stem path of single hops, then the last stem node broadcasts it to all its peers in the fluff phase.](assets/en/212.webp)
 
 The stem and the "Fluff" are references to the behavior of transaction propagation through the network, which resembles the shape and evolution of a dandelion.
 
 Thus, spy nodes can potentially trace the transaction back to the node that initiated the "Fluff" phase (the mass broadcast), but that node is not the one that first broadcast the transaction, as it received it from the last node of the stem. If the spy nodes cannot trace the stem, they also cannot identify the source node.
 
-![BTC204](assets/en/213.webp)
+![Diagram: Dandelion stem and fluff, with a cross on the link before the fluff node: spies can find the node that spread it, not the source.](assets/en/213.webp)
 
 Even in the presence of spy nodes during the stem phase, a doubt always remains, because as soon as they encounter an honest node in the diffusion graph, the spies can't determine whether this node is the original source or simply an intermediary.
 
-![BTC204](assets/en/214.webp)
+![Diagram: Dandelion stem with orange spy nodes; question marks show they cannot tell whether the honest node before them is the source or a relay.](assets/en/214.webp)
 
-This routing method blurs the trail leading back to the source node, making it difficult to trace a transaction back through the network to its origin. Dandelion thus enhances confidentiality by limiting adversaries' ability to de-anonymize the network. This method is particularly effective when, during the "stemming" phase, the transaction traverses a node that encrypts its network communications, as with Tor or P2P Transport V2.
+This routing method blurs the trail leading back to the source node, making it difficult to trace a transaction back through the network to its origin. Dandelion thus enhances confidentiality by limiting adversaries' ability to de-anonymize the network. This method is particularly effective when, during the "stem" phase, the transaction traverses a node that encrypts its network communications, as with Tor or P2P Transport V2.
 
-BIP156 has not been integrated into Bitcoin Core and is currently classified as "rejected". One of the main concerns with this protocol is that, during the stem phase, transactions must be relayed through intermediate nodes before being verified. As we have seen, in the normal Bitcoin model, each node first verifies the transaction before broadcasting it to its peers. If a transaction does not comply with the node's consensus rules or local standardization rules, the node ignores it and does not distribute it. This process is crucial in countering DoS attacks, as only valid transactions are broadcast to the entire network. Invalid transactions, potentially generated in large quantities to overload the network, are stopped at the first node encountered and do not propagate. The main risk with Dandelion is that this new protocol could introduce new vectors for DoS attacks by allowing invalid transactions to be broadcast across part of the network.
+BIP156 has not been integrated into Bitcoin Core and is currently classified as "rejected". One of the main concerns with this protocol is that, during the stem phase, transactions must be relayed through intermediate nodes before being verified. As we have seen, in the normal Bitcoin model, each node first verifies the transaction before broadcasting it to its peers. If a transaction does not comply with the node's consensus rules or local standardness rules, the node ignores it and does not distribute it. This process is crucial in countering DoS attacks, as only valid transactions are broadcast to the entire network. Invalid transactions, potentially generated in large quantities to overload the network, are stopped at the first node encountered and do not propagate. The main risk with Dandelion is that this new protocol could introduce new vectors for DoS attacks by allowing invalid transactions to be broadcast across part of the network.
 
 ### P2P transport V2
 
@@ -3005,9 +3018,9 @@ P2P transport V2 is another network protocol presented in BIP324. It's a new ver
 
 This enhancement is designed to solve several problems with the basic version of the P2P protocol. On the one hand, it makes the data exchanged indistinguishable from other types of data circulating on the Internet for a passive observer. The primary objective is to prevent governments, ISPs, and VPN providers from conducting extensive monitoring of Bitcoin users. This also makes it more difficult for these entities to determine whether an Internet user is also a Bitcoin user, i.e., whether they are running a full node.
 
-P2P V2 also helps reduce the risk of censorship and attacks by detecting specific patterns in data packets. It complicates and increases the cost of executing various types of Sybil attacks at the network level. A Sybil attack occurs when an actor creates multiple false identities in order to gain an unfair advantage. In the context of the Bitcoin network, this often manifests as an actor controlling a large number of full nodes and aggressively utilizing them to establish multiple connections. Sybil attacks can be passive, gathering information and compromising user confidentiality, or active, in the form of Eclipse attacks. The latter isolates a specific node from the rest of the network, either censoring the user or altering the data it receives. Finally, P2P V2 also makes *Man-In-The-Middle* (MITM) attacks more costly and easier to detect.
+P2P V2 also helps reduce the risk of censorship and attacks by detecting specific patterns in data packets. It complicates and increases the cost of executing various types of Sybil attacks at the network level. A Sybil attack occurs when an actor creates multiple false identities in order to gain an unfair advantage. In the context of the Bitcoin network, this often manifests as an actor controlling a large number of full nodes and aggressively utilizing them to establish multiple connections. Sybil attacks can be passive, gathering information and compromising user confidentiality, or active, in the form of Eclipse attacks. The latter isolate a specific node from the rest of the network, either censoring the user or altering the data it receives. Finally, P2P V2 also makes *Man-In-The-Middle* (MITM) attacks more costly and easier to detect.
 
-The encryption implemented by P2P V2 does not include authentication to avoid adding unnecessary complexity or compromising the network's permissionless feature. Nevertheless, this new P2P transport protocol offers better security against passive attacks and makes active attacks considerably more costly and detectable. The introduction of a pseudo-random data stream in network messages makes it more difficult for attackers to censor or manipulate communications.
+The encryption implemented by P2P V2 does not include authentication to avoid adding unnecessary complexity or compromising the network's permissionless nature. Nevertheless, this new P2P transport protocol offers better security against passive attacks and makes active attacks considerably more costly and detectable. The introduction of a pseudo-random data stream in network messages makes it more difficult for attackers to censor or manipulate communications.
 
 P2P V2 transport was included as an optional feature (disabled by default) in Bitcoin Core version 26.0, which was deployed in December 2023. It was then enabled by default in version 27.0 of April 2024. It can be modified with the `v2transport=` option in the configuration file.
 
@@ -3017,7 +3030,7 @@ Another simple solution to mitigate the risk of confidentiality loss for a netwo
 
 Tor is a network of relay servers (nodes) that anonymizes the origin of TCP connections on the Internet. It works by encapsulating data in several layers of encryption. Each relay node removes a layer to reveal the address of the next node until the final destination is reached. The Tor network ensures anonymity by preventing intermediary nodes from knowing both the origin and destination of data, making it very difficult for an observer to trace a user's activity.
 
-![BTC204](assets/en/215.webp)
+![Diagram by vpnMentor: a Tor client’s traffic goes from the ISP through an entry node, relay nodes and an exit node to the website.](assets/en/215.webp)
 
 Tor not only encrypts data, but also masks the origin and destination of communications. By using Tor for communications from your personal node, you reinforce the confidentiality of your transactions: your ISP can't decrypt communications, and other nodes in the Bitcoin network can't identify the source node's IP address. What's more, Tor also hides your very use of Bitcoin from your ISP.
 
@@ -3034,43 +3047,43 @@ Having explored the various methods of confidentiality at the network level, I w
 :::video id=b0e9acc2-b50f-4caa-a1d7-cf8624b8e727:::
 
 
-As we saw in Part 3, address reuse is a significant obstacle to user confidentiality in the Bitcoin protocol. To mitigate these risks, it is strongly recommended to generate a blank receiving address for each new payment received in a wallet. Although generating a new address is now simplified by the use of modern software and hierarchical deterministic wallets, this practice may seem counterintuitive.
+As we saw in Part 3, address reuse is a significant obstacle to user confidentiality in the Bitcoin protocol. To mitigate these risks, it is strongly recommended to generate a fresh receiving address for each new payment received in a wallet. Although generating a new address is now simplified by the use of modern software and hierarchical deterministic wallets, this practice may seem counterintuitive.
 
-![BTC204](assets/en/216.webp)
+![Diagram: for each Bitcoin payment, the receiver sends the payer a new address (bc1q…01, 02, 03) before receiving bitcoins.](assets/en/216.webp)
 
 In the traditional banking system, for example, we are used to sharing our IBAN, which always remains the same. Once we've given it to someone, they can send us multiple payments without having to interact with us again. Neo-banks also offer more modern possibilities, such as using unique email addresses on PayPal or Revolut's RevTags. Even outside the financial sphere, our everyday identifiers, such as our postal address, telephone number, and email address, are also unique and permanent. We don't have to renew them for each new interaction.
 
-![BTC204](assets/en/217.webp)
+![Diagram: with a bank, the receiver gives an IBAN once and then receives several payments without new interaction.](assets/en/217.webp)
 
 However, Bitcoin works differently: a new receiving address must be generated for each incoming transaction. This compromise between ease of use and confidentiality goes back to the very origins of Bitcoin's White Paper. As early as the publication of the first version of his document at the end of 2008, Satoshi Nakamoto was already alerting us to this risk:
 
-**As an additional firewall, a new key pair could be used for each transaction to keep them unlinked to a common owner.**
+**As an additional firewall, a new key pair should be used for each transaction to keep them from being linked to a common owner.**
 
-There are several ways to receive multiple payments using a single identifier without needing to reuse an address. Each has its own trade-offs and drawbacks. Among these methods is BIP47, a proposal developed by Justus Ranvier and published in 2015. This proposal aims to create reusable payment codes that enable multiple transactions to be carried out against the same person, while avoiding address reuse. In short, BIP47 aims to offer a payment system as intuitive as a unique identifier, while preserving the confidentiality of transactions.
+There are several ways to receive multiple payments using a single identifier without needing to reuse an address. Each has its own trade-offs and drawbacks. Among these methods is BIP47, a proposal developed by Justus Ranvier and published in 2015. This proposal aims to create reusable payment codes that enable multiple transactions to be carried out to the same person, while avoiding address reuse. In short, BIP47 aims to offer a payment system as intuitive as a unique identifier, while preserving the confidentiality of transactions.
 
-![BTC204](assets/en/218.webp)
+![Diagram: with BIP47, the receiver shares one payment code once and then receives several bitcoin payments.](assets/en/218.webp)
 
-BIP47 does not directly improve user confidentiality, as a BIP47 payment offers the same level of confidentiality as a classic Bitcoin transaction using blank addresses. However, it does make using Bitcoin more convenient and intuitive, an ease that would normally compromise confidentiality. Thanks to BIP47, this ease of use achieves the same level of confidentiality as a classic transaction. That's why BIP47 is such a valuable tool for preserving privacy.
+BIP47 does not directly improve user confidentiality, as a BIP47 payment offers the same level of confidentiality as a classic Bitcoin transaction using fresh addresses. However, it does make using Bitcoin more convenient and intuitive, an ease that would normally compromise confidentiality. Thanks to BIP47, this ease of use achieves the same level of confidentiality as a classic transaction. That's why BIP47 is such a valuable tool for preserving privacy.
 
 Initially, BIP47 was proposed for integration into Bitcoin Core, but was never actually implemented. However, some software applications chose to implement it on their own. For example, the Samourai Wallet team has developed its own implementation of BIP47, called "PayNym".
 
 ### General principle of BIP47 and PayNym
 
-The aim of BIP47 is to enable the receipt of a large number of payments without reusing addresses. It is based on the use of a reusable payment code, which enables different issuers to send several payments to a single code belonging to another user. As a result, the recipient does not have to provide a new, blank address for each transaction, which greatly facilitates exchanges while preserving confidentiality.
+The aim of BIP47 is to enable the receipt of a large number of payments without reusing addresses. It is based on the use of a reusable payment code, which enables different issuers to send several payments to a single code belonging to another user. As a result, the recipient does not have to provide a new, unused address for each transaction, which greatly facilitates exchanges while preserving confidentiality.
 
-![BTC204](assets/en/219.webp)
+![Diagram: many senders pay bitcoins to one user’s single reusable payment code.](assets/en/219.webp)
 
-A user can therefore share their payment code with complete freedom, whether on social networks or on their website, without risking any loss of confidentiality, unlike with a conventional recipient address or public key.
+A user can therefore share their payment code with complete freedom, whether on social networks or on their website, without risking any loss of confidentiality, unlike with a conventional receiving address or public key.
 
 To carry out a transaction, both parties must have a Bitcoin wallet implementing BIP47, such as PayNym on Ashigaru or Sparrow Wallet. The combined use of their payment codes creates a secret channel between them. To establish this channel effectively, the sender must perform a specific transaction on the Bitcoin blockchain, known as a “notification transaction” (I will provide further details later).
 
-Combining the payment codes of the two users generates shared secrets, which in turn create a large number of unique Bitcoin receiving addresses (exactly 2^32, or around 4 billion). In this way, payments made via BIP47 are not actually addressed to the payment code itself, but rather to classic receipt addresses derived from the payment codes of the users involved.
+Combining the payment codes of the two users generates shared secrets, which in turn create a large number of unique Bitcoin receiving addresses (exactly 2^31, or around 2 billion). In this way, payments made via BIP47 are not actually addressed to the payment code itself, but rather to classic receiving addresses derived from the payment codes of the users involved.
 
 The payment code thus serves as a virtual identifier derived from the wallet seed. In the wallet's hierarchical derivation structure, the payment code is positioned at level 3, i.e., at the account level.
 
-![BTC204](assets/en/220.webp)
+![Diagram: HD wallet derivation tree from master key to addresses, an arrow pointing at the account level, depth 3, where the payment code sits.](assets/en/220.webp)
 
-The derivation target for BIP47 is identified by the index `47'` (`0x8000002F`), which refers to BIP47. An example of a derivation path for a reusable payment code would be as follows:
+The derivation purpose for BIP47 is identified by the index `47'` (`0x8000002F`), which refers to BIP47. An example of a derivation path for a reusable payment code would be as follows:
 
 ```plaintext
 m/47'/0'/0'/
@@ -3084,7 +3097,7 @@ PM8TJSBiQmNQDwTogMAbyqJe2PE2kQXjtgh88MRTxsrnHC8zpEtJ8j7Aj628oUFk8X6P5rJ7P5qDudE4
 
 This code can also be encoded as a QR code, making it easier to communicate, just like a conventional address.
 
-Regarding PayNym Bots, those bots sometimes seen on X (Twitter), they are visual representations of the payment code created by Samourai Wallet. With Ashigaru, they are now slightly different, but the principle remains the same. They are generated through a hashing function, which grants them near-uniqueness. They appear as a small string of characters beginning with `+` :
+Regarding PayNym Bots, those bots sometimes seen on X (Twitter), they are visual representations of the payment code created by Samourai Wallet. With Ashigaru, they are now slightly different, but the principle remains the same. They are generated through a hashing function, which grants them near-uniqueness. They appear as a small string of characters beginning with `+`:
 
 ```plaintext
 +throbbingpond8B1
@@ -3094,7 +3107,7 @@ Regarding PayNym Bots, those bots sometimes seen on X (Twitter), they are visual
 
 These avatars can also be represented as images:
 
-![BTC204](assets/en/221.webp)
+![Three PayNym avatars: cartoon robot heads, two blue and one pink, each the visual form of a payment code.](assets/en/221.webp)
 
 Although these robots have no specific technical functionality within the BIP47 framework, they do play a role in facilitating user interaction by offering an easily recognizable visual identity.
 
@@ -3103,7 +3116,7 @@ Although these robots have no specific technical functionality within the BIP47 
 
 https://planb.academy/courses/46b0ced2-9028-4a61-8fbc-3b005ee8d70f
 
-*I'd still advise you to follow them, because understanding the technical operation of BIP47 will make it much easier for you to understand other, similar proposals, which we'll discuss in the following chapters*
+*I'd still advise you to follow it, because understanding the technical operation of BIP47 will make it much easier for you to understand other, similar proposals, which we'll discuss in the following chapters.*
 
 ---
 ### The reusable payment code
@@ -3115,9 +3128,9 @@ The 80-byte payment code breaks down as follows:
 
 - **Byte `0`: The version**. For the first version of BIP47, this byte is set to `0x01`.
 - **Byte `1`: The bit field**. This space is reserved for integrating additional indications for specific uses. For classic PayNym use, this byte is set to `0x00`.
-- **The `2` byte: The parity of `y`**. This byte is `0x02` or `0x03`, indicating whether the ordinate of the public key is even or odd, as a compressed public key is used.
+- **Byte `2`: The parity of `y`**. This byte is `0x02` or `0x03`, indicating whether the ordinate of the public key is even or odd, as a compressed public key is used.
 - **From byte `3` to byte `34`: The value of `x`**. These bytes represent the abscissa of the public key. The concatenation of `x` and the parity of `y` forms the complete compressed public key.
-- **From byte `35` to byte `66`: The string code**. This space contains the string code associated with the public key.
+- **From byte `35` to byte `66`: The chain code**. This space contains the chain code associated with the public key.
 - **From byte `67` to byte `79`: The padding**. This space is intended for possible future evolutions. For the current version, we simply place zeros here to reach the 80-byte size required for `OP_RETURN` output.
 
 Here is the hexadecimal representation of my reusable payment code already presented in the previous section:
@@ -3126,7 +3139,7 @@ Here is the hexadecimal representation of my reusable payment code already prese
 0x010002a0716529bae6b36c5c9aa518a52f9c828b46ad8d907747f0d09dcd4d9a39e97c3c5f37c470c390d842f364086362f6122f412e2b0c7e7fc6e32287e364a7a36a00000000000000000000000000
 ```
 
-![BTC204](assets/en/222.webp)
+![Diagram: the hexadecimal payment code with its parts labeled: version, bit field, y parity, public key x, chain code, and zeros reserved for future use.](assets/en/222.webp)
 
 Next, the `P` prefix byte must be added at the beginning to clearly indicate that this is a payment code. This byte is represented by `0x47`:
 
@@ -3140,7 +3153,7 @@ Finally, to ensure the integrity of the payment code, a checksum calculation is 
 0x47010002a0716529bae6b36c5c9aa518a52f9c828b46ad8d907747f0d09dcd4d9a39e97c3c5f37c470c390d842f364086362f6122f412e2b0c7e7fc6e32287e364a7a36a00000000000000000000000000567080c4
 ```
 
-![BTC204](assets/en/223.webp)
+![Diagram: the same payment code in hex with the 0x47 prefix added at the start and the 4-byte checksum appended at the end.](assets/en/223.webp)
 
 Once these steps have been completed, the payment code is ready. All that remains is to convert it to base 58 to obtain the final version:
 
@@ -3148,15 +3161,15 @@ Once these steps have been completed, the payment code is ready. All that remain
 PM8TJSBiQmNQDwTogMAbyqJe2PE2kQXjtgh88MRTxsrnHC8zpEtJ8j7Aj628oUFk8X6P5rJ7P5qDudE4Hwq9JXSRzGcZJbdJAjM9oVQ1UKU5j2nr7VR5
 ```
 
-In the process of creating the payment code, we use a compressed public key and a string code. Both are derived deterministically and hierarchically from the wallet seed. The derivation path used to achieve this is:
+In the process of creating the payment code, we use a compressed public key and a chain code. Both are derived deterministically and hierarchically from the wallet seed. The derivation path used to achieve this is:
 
 ```plaintext
 m/47'/0'/0'/
 ```
 
-In concrete terms, to generate the compressed public key and string code associated with the reusable payment code, we start by calculating the master private key from the wallet seed. We then proceed to derive a pair of daughter keys using the index `47 + 2^31` (hardened derivation). This is followed by two further successive derivations of daughter pairs, each using the index `2^31` (hardened derivation).
+In concrete terms, to generate the compressed public key and chain code associated with the reusable payment code, we start by calculating the master private key from the wallet seed. We then proceed to derive a pair of child keys using the index `47 + 2^31` (hardened derivation). This is followed by two further successive derivations of child pairs, each using the index `2^31` (hardened derivation).
 
-![BTC204](assets/en/224.webp)
+![Diagram: hardened derivation from master key m to m/47’, m/47’/0’ and m/47’/0’/0’, giving the payment code’s key and chain code.](assets/en/224.webp)
 
 ### Diffie-Hellman key exchange on elliptic curves (ECDH)
 
@@ -3164,11 +3177,11 @@ The cryptographic protocol at the heart of BIP47 is known by the acronym [ECDH](
 
 Introduced in 1976, the Diffie-Hellman key agreement protocol enables two parties, each equipped with a key pair (public and private), to agree on a common secret even when communicating only via a public, unsecured channel.
 
-![BTC204](assets/en/225.webp)
+![Diagram: Diffie-Hellman, A and B each with a key pair exchange over an unsecured network and obtain the same shared secret, a blue key.](assets/en/225.webp)
 
 This shared secret (in this case, the blue key) can then be used for other operations. Typically, this shared secret can be used to encrypt and decrypt a communication on an unsecured network:
 
-![BTC204](assets/en/226.webp)
+![Diagram: A locks a message with the shared blue key, it crosses the network locked, and B opens it with the same key to read it.](assets/en/226.webp)
 
 To achieve this, Diffie-Hellman uses modular arithmetic to calculate the shared secret. Here's how it works in layman's terms:
 
@@ -3180,7 +3193,7 @@ To achieve this, Diffie-Hellman uses modular arithmetic to calculate the shared 
 - By mixing Bob's green with her own secret color, Alice produces brown.
 - Bob, doing the same with Alice's orange and secret blue, also obtains brown.
 
-![BTC204](assets/en/227.webp)
+![Diagram: paint analogy, a common yellow plus each secret color gives orange and green, swapped in public, then each mixes in their secret to get brown.](assets/en/227.webp)
 
 In this analogy, the color brown represents the secret shared by Alice and Bob. Imagine that, in reality, it's impossible for the attacker to separate the colors orange and green, in order to find Alice's or Bob's secret colors.
 
@@ -3190,7 +3203,7 @@ Before we get into the Diffie-Hellman mechanisms, let me briefly remind you of t
 
 
 - A **prime number** is a natural number that has only two divisors: $1$ and itself. For example, $7$ is a prime number because it can only be divided by $1$ and $7$. On the other hand, $8$ is not a prime number, since it is divisible by $1$, $2$, $4$, and $8$. It therefore has four positive integer divisors instead of two.
-- The **modulo** (noted $mod$ or $\%$) is a mathematical operation which, between two integers, returns the remainder of the Euclidean division of the first by the second. For example, $16\bmod 5 = $1$.
+- The **modulo** (noted $mod$ or $\%$) is a mathematical operation which, between two integers, returns the remainder of the Euclidean division of the first by the second. For example, $16\bmod 5 = 1$.
 
 **The Diffie-Hellman key exchange between Alice and Bob takes place as follows:**
 
@@ -3274,7 +3287,7 @@ $$
 
 Thanks to the distributivity of the modulo operator, Alice and Bob obtain exactly the same value $z$. This number represents their common secret, equivalent to **the color brown** in the previous analogy with paint cans. They can now use this common secret to symmetrically encrypt their communications over an unsecured network.
 
-![BTC204](assets/en/228.webp)
+![Diagram: Diffie-Hellman in numbers, public p and g, A = g^a mod p and B = g^b mod p swapped, both compute z = B^a mod p = A^b mod p.](assets/en/228.webp)
 
 An attacker, even in possession of $p$, $g$, $A$, and $B$ (the public values), won't be able to calculate $a$, $b$, or $z$ (the private values). To achieve this, the exponentiation would have to be reversed, an operation that is impossible without trying all the possibilities one by one, as it amounts to calculating the discrete logarithm, i.e., the reciprocal of the exponential in a finite cyclic group.
 
@@ -3337,7 +3350,7 @@ $$
 
 A potential attacker observing the unsecured public network will only be able to obtain the public keys of each individual and the parameters of the chosen elliptic curve. As explained above, this information alone is not sufficient to determine the private keys. Consequently, the attacker cannot find the secret shared between Alice and Bob.
 
-ECDH is therefore a key exchange algorithm. It is often used in conjunction with other cryptographic methods to establish a complete protocol. For example, ECDH is at the heart of TLS (*Transport Layer Security*), an encryption and authentication protocol used for the Internet transport layer. TLS uses ECDHE for key exchange, a variant of ECDH where keys are ephemeral, to provide persistent confidentiality. Additionally, TLS utilizes authentication algorithms, such as ECDSA, encryption algorithms, including AES, and hash functions, like SHA-256.
+ECDH is therefore a key exchange algorithm. It is often used in conjunction with other cryptographic methods to establish a complete protocol. For example, ECDH is at the heart of TLS (*Transport Layer Security*), an encryption and authentication protocol used for the Internet transport layer. TLS uses ECDHE for key exchange, a variant of ECDH where keys are ephemeral, to provide forward secrecy. Additionally, TLS utilizes authentication algorithms, such as ECDSA, encryption algorithms, including AES, and hash functions, like SHA-256.
 
 TLS is responsible for the `s` in `https` and the padlock in your browser's address bar - symbols of encrypted communications. By taking this course, you'll be using ECDH, and it's highly likely that you'll be using it on a daily basis without even knowing it.
 
@@ -3345,21 +3358,21 @@ TLS is responsible for the `s` in `https` and the padlock in your browser's addr
 
 As we saw in the previous section, ECDH is a variant of the Diffie-Hellman exchange using key pairs established on an elliptic curve. It's a good thing we already have many key pairs that respect this standard in our Bitcoin wallets. The idea of BIP47 is to use the key pairs of both parties' hierarchical deterministic Bitcoin wallets to establish shared, ephemeral secrets between them. BIP47 uses ECDHE (*Elliptic Curve Diffie-Hellman **Ephemeral***) instead.
 
-![BTC204](assets/en/229.webp)
+![Diagram: ECDHE between A and B, each with a key pair, yields a shared secret, the blue key.](assets/en/229.webp)
 
-ECDHE is first used in BIP47 to transmit the payment code from the sender to the recipient. This is the famous **notification transaction**. This step is essential because for BIP47 to work effectively, parties involved (sender and receiver) need to know each other's payment codes. This knowledge enables the derivation of ephemeral public keys and, consequently, the associated blank receiving addresses.
+ECDHE is first used in BIP47 to transmit the payment code from the sender to the recipient. This is the famous **notification transaction**. This step is essential because for BIP47 to work effectively, parties involved (sender and receiver) need to know each other's payment codes. This knowledge enables the derivation of ephemeral public keys and, consequently, the associated fresh receiving addresses.
 
 Prior to this exchange, the sender is logically already aware of the recipient's payment code, having retrieved it off-chain, for example, from their website, invoice, or social networks. However, the recipient is not necessarily aware of the sender's payment code. However, the code must be transmitted to him; otherwise, he won't be able to derive the ephemeral keys needed to identify the addresses where his bitcoins are stored or access his funds. Although this transmission of the sender's code can technically be carried out off-chain by other means of communication, this poses a problem if the wallet is to be retrieved from the seed only.
 
 This is because, unlike conventional addresses, BIP47 addresses are not derived directly from the recipient's seed - using an `xpub` would be simpler in this case - but rather result from a calculation combining the two payment codes: those of the sender and the recipient. Therefore, if the recipient loses their wallet and attempts to restore it from their seed, they will recover their own payment code, which is directly derived from their seed. However, to recover ephemeral addresses, he will also need the payment codes of all those who have sent him bitcoins via BIP47. Hence, the importance of the notification transaction lies in its ability to save this information on the Bitcoin blockchain, while still allowing it to be easily retrieved without requiring a search through the billions of transactions executed since its launch in 2009.
 
-![BTC204](assets/en/230.webp)
+![Diagram: A tells B ‘Here is my payment code, I will send you payments using BIP47’ through a notification transaction.](assets/en/230.webp)
 
 It would therefore be possible to implement BIP47 without using the notification transaction, provided that each user keeps a backup of their peers' payment codes. However, this method proves complex to manage until a simple, robust, and efficient solution for making, storing, and updating these backups is developed. As things stand, the notification transaction is almost unavoidable.
 
 In the following chapters, however, we will look at other protocols with similar objectives to BIP47, but which do not require a notification transaction. These alternatives do, however, introduce their own trade-offs.
 
-In addition to its role of saving payment codes, the notification transaction also has a notification function for the recipient, as its name suggests. It alerts the recipient's customer to the fact that a new payment tunnel has been established and suggests that they monitor the resulting ephemeral addresses.
+In addition to its role of saving payment codes, the notification transaction also has a notification function for the recipient, as its name suggests. It alerts the recipient's client to the fact that a new payment tunnel has been established and suggests that they monitor the resulting ephemeral addresses.
 
 ### The BIP47 confidentiality model
 
@@ -3367,7 +3380,7 @@ Before detailing the technical operation of the notification transaction, it is 
 
 The payment code itself does not present a direct risk to confidentiality. Unlike the traditional Bitcoin model, which aims to break the link between the user's identity and their transactions (which are public) by preserving the anonymity of keys and addresses, the payment code can be openly associated with an identity without posing a threat.
 
-This is because the payment code is not used to directly derive the addresses receiving BIP47 payments. Instead, these addresses are generated via the ECDH application between the keys derived from the payment codes of the two parties involved.
+This is because the payment code is not used to directly derive the addresses receiving BIP47 payments. Instead, these addresses are generated via the application of ECDH between the keys derived from the payment codes of the two parties involved.
 
 Thus, a payment code in itself does not directly lead to a loss of confidentiality, since only the notification address is derived from it. Although this address can reveal certain information, it typically does not disclose the parties with whom you are transacting, unless a thorough chain analysis is conducted. Indeed, if the sender uses UTXOs that can be linked to his identity to carry out the notification transaction, then it becomes possible to deduce that his identity is probably linked to BIP47 payments to your payment code. This will not reveal the underlying transactions, but will indicate their likely existence.
 
@@ -3385,11 +3398,11 @@ How can I pass on my code without risk? Using conventional means of communicatio
 
 In the diagram below, the orange lines indicate the points where the flow of information must be interrupted, and the black arrows show the connections potentially observable by third parties:
 
-![BTC204](assets/en/231.webp)
+![Diagram: classic model hides the link between users and their keys; the BIP47 model instead hides the link between the two users.](assets/en/231.webp)
 
 In reality, Bitcoin's traditional confidentiality model often makes it complex to completely dissociate the flow of information between the key pair and the user, especially in remote transactions. For example, in the context of a donation campaign, the recipient must inevitably disclose an address or public key on their website or social networks. The correct use of BIP47, particularly with the notification transaction, enables a solution to this problem through ECDHE and the encryption layer we examine later.
 
-Of course, Bitcoin's classic confidentiality model still applies to ephemeral public keys, which are derived from the combination of the two payment codes. The two models are, in fact, complementary. What I want to emphasize here is that, unlike the usual use of a public key to receive Bitcoins, the payment code can be linked to a specific identity, as the information "_Alice is transacting with Bob_" is broken at another stage. The payment code is used to generate payment addresses, but based solely on observation of the blockchain, it is impossible to link a BIP47 payment transaction to the payment codes used to execute it, unless the UTXOs involved were already linked to an identity previously, and the users associated their payment codes with their respective identities.
+Of course, Bitcoin's classic confidentiality model still applies to ephemeral public keys, which are derived from the combination of the two payment codes. The two models are, in fact, complementary. What I want to emphasize here is that, unlike the usual use of a public key to receive bitcoins, the payment code can be linked to a specific identity, as the information "_Alice is transacting with Bob_" is broken at another stage. The payment code is used to generate payment addresses, but based solely on observation of the blockchain, it is impossible to link a BIP47 payment transaction to the payment codes used to execute it, unless the UTXOs involved were already linked to an identity previously, and the users associated their payment codes with their respective identities.
 
 To sum up, the confidentiality model offered by BIP47 payments could be considered superior to Bitcoin's basic model, although this doesn't mean it's magic.
 
@@ -3413,7 +3426,7 @@ $$
 $$ B = b \cdot G $$
 
 
-- Alice calculates a secret point $S$ (uppercase) on the elliptic curve by adding and doubling points, applying her private key $a$ from Bob's public key $B$.
+- Alice calculates a secret point $S$ (uppercase) on the elliptic curve by adding and doubling points, applying her private key $a$ to Bob's public key $B$.
 
 $$ S = a \cdot B $$
 
@@ -3432,16 +3445,16 @@ $$ f = \text{HMAC-SHA512}(o, x) $$
 $$ f = f1 || f2 $$
 
 
-- Alice calculates the cipher $x'$ of the abscissa of the public key $x$ of her payment code, and the cipher $c'$ of her string code $c$ separately. $f1$ and $f2$ act as cipher keys, respectively. The operation used is `XOR` (or exclusive).
+- Alice calculates the cipher $x'$ of the abscissa of the public key $x$ of her payment code, and the cipher $c'$ of her chain code $c$ separately. $f1$ and $f2$ act as cipher keys, respectively. The operation used is `XOR` (exclusive or).
 
 $$ x' = x \oplus f1 $$
 
 $$ c' = c \oplus f2 $$
 
 
-- Alice replaces the real values of the public key abscissa $x$ and the string code $c$ in her payment code with the encrypted values $x'$ and $c'$.
+- Alice replaces the real values of the public key abscissa $x$ and the chain code $c$ in her payment code with the encrypted values $x'$ and $c'$.
 
-**4-** Alice therefore currently has her payment code with an encrypted payload. She will construct and broadcast a transaction involving her public key $A$ as input, an output to Bob's notification address, and an output `OP_RETURN` consisting of her payment code with the encrypted payload. **This transaction serves as the notification transaction.**
+**4-** Alice therefore currently has her payment code with an encrypted payload. She will construct and broadcast a transaction involving her public key $A$ as input, an output to Bob's notification address, and an `OP_RETURN` output consisting of her payment code with the encrypted payload. **This transaction serves as the notification transaction.**
 
 An `OP_RETURN` is an opcode that marks the output of a Bitcoin transaction as invalid. Today, it is used to broadcast or anchor information on the Bitcoin blockchain. It can store up to 80 bytes of data, which is then written to the chain and visible to all other users.
 
@@ -3455,15 +3468,15 @@ I'll summarize the steps we've just seen together to carry out a notification tr
 - She calculates a secret point on the elliptic curve using ECDH.
 - She uses this secret point to calculate an HMAC, which is the blinding factor.
 - She uses this blinding factor to encrypt the payload of her personal payment code.
-- She uses a `OP_RETURN` transaction output to communicate the hidden payment code to Bob.
+- She uses an `OP_RETURN` transaction output to communicate the hidden payment code to Bob.
 
-![BTC204](assets/en/232.webp)
+![Diagram: BIP47 notification, Alice’s key and Bob’s notification key give a shared secret that encrypts her payment code, sent in an OP_RETURN.](assets/en/232.webp)
 
-### Transaction notification: a practical study
+### Notification transaction: a practical study
 
 To understand how it works in more detail, particularly the use of `OP_RETURN`, let's examine a real notification transaction. I carried out such a transaction on the testnet, which you can find [by clicking here](https://mempool.space/testnet/tx/0e2e4695a3c49272ef631426a9fd2dae6ec3a469e3a39a3db51aa476cd09de2e).
 
-![BTC204](assets/en/233.webp)
+![Screenshot of a testnet block explorer: a notification transaction with 1 input and 4 outputs, the first an OP_RETURN, then a tiny one, a fee and change.](assets/en/233.webp)
 
 Looking at this transaction, we can already see that it has a single input and 4 outputs:
 
@@ -3505,7 +3518,7 @@ The encrypted abscissa of the public key of my payment code:
 b13b2911719409d704ecc69f74fa315a6cb20fdd6ee39bc9874667703d67b164
 ```
 
-The encrypted string code of my payment code:
+The encrypted chain code of my payment code:
 
 ```text
 927b0e88f89f3f8b963549eab2533b5d7ed481a3bea7e953b546b4e91b6f50d8
@@ -3529,11 +3542,11 @@ And in base 16:
 4701000277507c9c17a89cfca2d3af554745d6c2db0e7f6b2721a3941a504933103cc42add94881210d6e752a9abc8a9fa0070e85184993c4f643f1121dd807dd556d1dc000000000000000000000000008604e4db
 ```
 
-If we compare my plaintext payment code with the `OP_RETURN`, we can see that the HRP (`0x47`) and the checksum (`0x8604e4db`) are not transmitted. This is normal, as this information is intended for humans.
+If we compare my plaintext payment code with the `OP_RETURN`, we can see that the `P` prefix byte (`0x47`) and the checksum (`0x8604e4db`) are not transmitted. This is normal, as this information is intended for humans.
 
-Next, we can recognize the version (`0x01`), the bit field (`0x00`), and the parity of the public key (`0x02`). And, at the end of the payment code, the empty bytes (`0x000000000000000000000000000000`) allow padding to reach a total of 80 bytes. All this metadata is transmitted unencrypted.
+Next, we can recognize the version (`0x01`), the bit field (`0x00`), and the parity of the public key (`0x02`). And, at the end of the payment code, the empty bytes (`0x00000000000000000000000000`) allow padding to reach a total of 80 bytes. All this metadata is transmitted unencrypted.
 
-Finally, we can observe that the public key abscissa (`0x77507c9c17a89cfca2d3af554745d6c2db0e7f6b2721a3941a504933103cc42a`) and the string code (`0xdd94881210d6e752a9abc8a9fa0070e85184993c4f643f1121dd807dd556d1dc`) have been encrypted. This is the payload of the payment code.
+Finally, we can observe that the public key abscissa (`0x77507c9c17a89cfca2d3af554745d6c2db0e7f6b2721a3941a504933103cc42a`) and the chain code (`0xdd94881210d6e752a9abc8a9fa0070e85184993c4f643f1121dd807dd556d1dc`) have been encrypted. This is the payload of the payment code.
 
 ### What is XOR?
 
@@ -3599,7 +3612,7 @@ D \oplus L = D \oplus (D \oplus E) = D \oplus D \oplus E = 0 \oplus E = E \\
 \therefore D \oplus L = E
 $$
 
-Secondly, this encryption method is very similar to the Vernam (One-Time Pad) cipher, the only encryption algorithm known to date that has unconditional (or absolute) security. For Vernam's cipher to have this feature, the encryption key must be perfectly random, of the same size as the message, and used only once. In the encryption method used here for BIP47, the key is indeed the same size as the message, and the blinding factor is exactly the same size as the concatenation of the abscissa of the public key with the string code of the payment code. This encryption key is used only once. On the other hand, this key is not derived from perfect randomness, since it is an HMAC. Rather, it is pseudo-random. So, it's not a Vernam cipher, but the method is similar.
+Secondly, this encryption method is very similar to the Vernam (One-Time Pad) cipher, the only encryption algorithm known to date that has unconditional (or absolute) security. For Vernam's cipher to have this feature, the encryption key must be perfectly random, of the same size as the message, and used only once. In the encryption method used here for BIP47, the key is indeed the same size as the message, and the blinding factor is exactly the same size as the concatenation of the abscissa of the public key with the chain code of the payment code. This encryption key is used only once. On the other hand, this key is not derived from perfect randomness, since it is an HMAC. Rather, it is pseudo-random. So, it's not a Vernam cipher, but the method is similar.
 
 ### Receipt of notification transaction
 
@@ -3607,7 +3620,7 @@ Now that Alice has sent the notification transaction to Bob, let's see how Bob i
 
 **1-** Bob monitors transactions that create outputs with his notification address.
 
-**2-** When a transaction has an output on its notification address, Bob analyzes it to see if it contains an OP_RETURN output that complies with the BIP47 standard.
+**2-** When a transaction has an output on his notification address, Bob analyzes it to see if it contains an OP_RETURN output that complies with the BIP47 standard.
 
 **3-** If the first byte of the OP_RETURN payload is `0x01`, Bob begins his search for a possible secret shared with ECDH:
 
@@ -3622,7 +3635,7 @@ $$ A = a \cdot G $$
 $$ b $$
 
 
-- Bob calculates the secret point $S$ (shared secret ECDH) on the elliptic curve by adding and doubling points, applying his private key $b$ to Alice's public key $A$:
+- Bob calculates the secret point $S$ (ECDH shared secret) on the elliptic curve by adding and doubling points, applying his private key $b$ to Alice's public key $A$:
 
 $$ S = b \cdot A $$
 
@@ -3640,13 +3653,13 @@ $$ f = \text{HMAC-SHA512}(o, x) $$
 $$ x = x' \oplus f1 $$
 
 
-- Bob decrypts the value of the encrypted string code $c'$ from Alice's payment code:
+- Bob decrypts the value of the encrypted chain code $c'$ from Alice's payment code:
 
 $$ c = c' \oplus f2 $$
 
 **5-** Bob checks whether the public key value of Alice's payment code is part of the secp256k1 group. If so, he interprets this as a valid payment code. If not, he ignores the transaction.
 
-Now that Bob knows Alice's payment code, Alice can send him up to `2^32` payments, without ever having to repeat a notification transaction of this type.
+Now that Bob knows Alice's payment code, Alice can send him up to `2^31` payments, without ever having to repeat a notification transaction of this type.
 
 Why does it work? How can Bob determine the same blinding factor as Alice, and thus decipher her payment code? Let's take a closer look at ECDH's action in what we've just described.
 
@@ -3677,20 +3690,20 @@ $$ A = a \cdot G $$
 
 $$ S = a \cdot B = a \cdot (b \cdot G) = (b \cdot a) \cdot G = b \cdot A $$
 
-![BTC204](assets/en/234.webp)
+![Diagram: ECDH, Alice and Bob multiply G by their private keys, swap the public keys over Bitcoin, then each gets the shared secret S with their own private key.](assets/en/234.webp)
 
-Now that Bob knows Alice's payment code, he'll be able to detect her BIP47 payments and derive the private keys that block the bitcoins received.
+Now that Bob knows Alice's payment code, he'll be able to detect her BIP47 payments and derive the private keys that lock the bitcoins received.
 
 I'll summarize the steps we've just seen together to receive and interpret a notification transaction:
 
 
-- Bob monitors transaction output to his notification address.
+- Bob monitors transaction outputs to his notification address.
 - When he detects one, he retrieves the information contained in the OP_RETURN.
-- Bob selects the public key as input and calculates a secret point using ECDH.
+- Bob selects the input public key and calculates a secret point using ECDH.
 - He uses this secret point to calculate an HMAC, which is the blinding factor.
 - He uses this blinding factor to decrypt Alice's payment code payload contained in the OP_RETURN.
 
-![BTC204](assets/en/235.webp)
+![Diagram: Bob receives the notification, uses his child private key #0 and the input’s public key via ECDH and HMAC, then XOR decrypts Alice’s payment code.](assets/en/235.webp)
 
 ### The BIP47 payment transaction
 
@@ -3704,11 +3717,11 @@ Let's examine the payment process using BIP47. To remind you of the current situ
 Before explaining this process, it's essential to recall the indexes we're currently working on. The derivation path for a payment code is described as follows: `m/47'/0'/0'`. The following depth divides the indexes as follows:
 
 
-- The first normal (non-reinforced) daughter pair is the one used to generate the notification address discussed in the previous section: `m/47'/0'/0'/0`;
-- Normal daughter key pairs are used within ECDH to generate BIP47 payment receipt addresses, as we will see in this section: from `m/47'/0'/0'/0` to `m/47'/0'/0'/2,147,483,647`;
-- Reinforced daughter key pairs are ephemeral payment codes: from `m/47'/0'/0'/0'` to `m/47'/0'/0'/2,147,483,647'`.
+- The first normal (non-hardened) child pair is the one used to generate the notification address discussed in the previous section: `m/47'/0'/0'/0`;
+- Normal child key pairs are used within ECDH to generate BIP47 payment receiving addresses, as we will see in this section: from `m/47'/0'/0'/0` to `m/47'/0'/0'/2,147,483,647`;
+- Hardened child key pairs are ephemeral payment codes: from `m/47'/0'/0'/0'` to `m/47'/0'/0'/2,147,483,647'`.
 
-Each time Alice wants to send a payment to Bob, she derives a new, unique, blank address, once again using the ECDH protocol:
+Each time Alice wants to send a payment to Bob, she derives a new, unique, unused address, once again using the ECDH protocol:
 
 
 - Alice selects the first private key derived from her personal reusable payment code:
@@ -3721,7 +3734,7 @@ $$ a $$
 $$ B = b \cdot G $$
 
 
-- Alice calculates a secret point $S$ on the elliptic curve by adding and doubling points by applying her private key $a$ from Bob's public key $B$:
+- Alice calculates a secret point $S$ on the elliptic curve by adding and doubling points by applying her private key $a$ to Bob's public key $B$:
 
 $$ S = a \cdot B $$
 
@@ -3733,34 +3746,34 @@ $$ S = (Sx, Sy) $$
 $$ s = \text{SHA256}(Sx) $$
 
 
-- Alice uses this shared secret $s$ to calculate a Bitcoin payment reception address. First, she checks that $s$ is contained in the order of the secp256k1 curve. If this is not the case, she increments Bob's public key index to derive another shared secret.
-- In a second step, she calculates a public key $K0$ by adding the points $B$ and $s-G$ on the elliptic curve. In other words, Alice adds the public key derived from Bob's payment code $B$ to another point calculated on the elliptic curve by adding and doubling points with the shared secret $s$ from the secp256k1 curve generator point $G$. This new point represents a public key, and we call it $K0$:
+- Alice uses this shared secret $s$ to calculate a Bitcoin payment receiving address. First, she checks that $s$ is contained in the order of the secp256k1 curve. If this is not the case, she increments Bob's public key index to derive another shared secret.
+- In a second step, she calculates a public key $K0$ by adding the points $B$ and $s \cdot G$ on the elliptic curve. In other words, Alice adds the public key derived from Bob's payment code $B$ to another point calculated on the elliptic curve by adding and doubling points with the shared secret $s$ from the secp256k1 curve generator point $G$. This new point represents a public key, and we call it $K0$:
 
 $$ K0 = B + s \cdot G $$
 
 
-- With this public key $K0$, Alice can derive a blank receive address in the standard way (e.g., SegWit V0 in bech32).
+- With this public key $K0$, Alice can derive a fresh receiving address in the standard way (e.g., SegWit V0 in bech32).
 
 Once Alice has obtained Bob's $K0$ receiving address, she can carry out a Bitcoin transaction in the standard way. To do this, she chooses a UTXO she owns, secured by a key pair from a different branch of her HD wallet, and consumes it to satisfy an output to Bob's $K0$ address. It's essential to note that, once the address has been derived, this payment follows a standard process and no longer relies on the keys associated with BIP47.
 
 I'll summarize the steps we've just seen together to send a BIP47 payment:
 
 
-- Alice selects the first daughter private key derived from her personal payment code.
-- She calculates a secret point on the elliptic curve using ECDH from the first unused daughter public key derived from Bob's payment code.
+- Alice selects the first child private key derived from her personal payment code.
+- She calculates a secret point on the elliptic curve using ECDH from the first unused child public key derived from Bob's payment code.
 - She uses this secret point to calculate a shared secret with SHA256.
 - She uses this shared secret to calculate a new secret point on the elliptic curve.
 - She adds this new secret point to Bob's public key.
 - She obtains a new ephemeral public key for which only Bob has the associated private key.
-- Alice can make a classic transaction to Bob with the derived ephemeral receive address.
+- Alice can make a classic transaction to Bob with the derived ephemeral receiving address.
 
-![BTC204](assets/en/236.webp)
+![Diagram: first BIP47 payment, Alice’s key a and Bob’s key B give secret s via ECDH and SHA256, added to B to form K0, Bob’s payment address.](assets/en/236.webp)
 
 If Alice wants to make a second payment, she'll follow the same steps as before, except that this time she'll select the second public key derived from Bob's payment code. Specifically, she will use the next unused key. She will thus obtain a new receiving address belonging to Bob, designated $K1$:
 
-![BTC204](assets/en/237.webp)
+![Diagram: second BIP47 payment, Alice uses Bob’s next key B #1 to get secret s #1 and a new payment address K1; earlier keys are greyed out.](assets/en/237.webp)
 
-She can continue in this way and derive up to `2^32` blank addresses belonging to Bob.
+She can continue in this way and derive up to `2^31` unused addresses belonging to Bob.
 
 From an outside perspective, examining the blockchain, it is theoretically impossible to distinguish a BIP47 payment from a conventional payment. Here's an example of a BIP47 payment transaction on Testnet:
 
@@ -3770,16 +3783,16 @@ From an outside perspective, examining the blockchain, it is theoretically impos
 
 It looks like a classic transaction with a consumed input, a payment output, and a change UTXO:
 
-![BTC204](assets/en/238.webp)
+![Screenshot of a testnet block explorer: a BIP47 payment looking like any transaction, 1 input split into a payment and a change output.](assets/en/238.webp)
 
 ### Receipt of BIP47 payment and derivation of private key
 
-Alice has just made her first payment to a blank BIP47 address belonging to Bob. Now let's see how Bob receives this payment. We'll also see why Alice doesn't have access to the private key of the address she's just generated herself, and how Bob finds this key to spend the bitcoins he's just received.
+Alice has just made her first payment to a fresh BIP47 address belonging to Bob. Now let's see how Bob receives this payment. We'll also see why Alice doesn't have access to the private key of the address she's just generated herself, and how Bob finds this key to spend the bitcoins he's just received.
 
-As soon as Bob receives the notification transaction from Alice, he derives the public key BIP47 $K0$ even before his correspondent has sent a payment. He therefore observes any payment to the associated address. In fact, he immediately derives several addresses that he observes ($K0$, $K1$, $K2$, $K3$...). Here's how it derives this public key $K0$:
+As soon as Bob receives the notification transaction from Alice, he derives the BIP47 public key $K0$ even before his correspondent has sent a payment. He therefore observes any payment to the associated address. In fact, he immediately derives several addresses that he observes ($K0$, $K1$, $K2$, $K3$...). Here's how he derives this public key $K0$:
 
 
-- Bob selects the first daughter private key derived from his payment code. This private key is named $b$. It is associated with the public key $B$ with which Alice made her calculations in the previous step:
+- Bob selects the first child private key derived from his payment code. This private key is named $b$. It is associated with the public key $B$ with which Alice made her calculations in the previous step:
 
 $$ b $$
 
@@ -3799,14 +3812,14 @@ $$ S = b \cdot A $$
 $$ s = \text{SHA256}(Sx) $$
 
 
-- In the same way as Alice, Bob calculates the $s-G$ point on the elliptic curve. He then adds this secret point to his public key $B$. He then obtains a new point on the elliptic curve, which he interprets as a public key $K0$:
+- In the same way as Alice, Bob calculates the $s \cdot G$ point on the elliptic curve. He then adds this secret point to his public key $B$. He then obtains a new point on the elliptic curve, which he interprets as a public key $K0$:
 
 $$ K0 = B + s \cdot G $$
 
 Once Bob has obtained this public key $K0$, he can derive the associated private key to spend his bitcoins. Only he can generate this private key:
 
 
-- Bob adds up his daughter private key $b$ derived from his personal payment code. Only he can obtain the value of $b$. He then adds $b$ to the shared secret $s$ to obtain $k0$, $K0$'s private key:
+- Bob takes his child private key $b$ derived from his personal payment code. Only he can obtain the value of $b$. He then adds $b$ to the shared secret $s$ to obtain $k0$, $K0$'s private key:
 
 $$ k0 = b + s $$
 
@@ -3817,33 +3830,33 @@ $$ K0 = k0 \cdot G $$
 I'll summarize the steps we've just seen together to receive a BIP47 payment and calculate the corresponding private key:
 
 
-- Bob selects the first daughter private key derived from his personal payment code.
-- He calculates a secret point on the elliptic curve using ECDH from the first daughter's public key derived from Alice's string code.
+- Bob selects the first child private key derived from his personal payment code.
+- He calculates a secret point on the elliptic curve using ECDH from the first child public key derived from Alice's payment code.
 - He uses this secret point to calculate a shared secret with SHA256.
 - He uses this shared secret to calculate a new secret point on the elliptic curve;
 - He adds this new secret point to his personal public key;
 - He obtains a new ephemeral public key, the one to which Alice will send her first payment;
-- Bob calculates the private key associated with this ephemeral public key by adding his daughter private key derived from his payment code and the shared secret.
+- Bob calculates the private key associated with this ephemeral public key by adding his child private key derived from his payment code and the shared secret.
 
-![BTC204](assets/en/239.webp)
+![Diagram: Bob derives b #0 and b #1, combines each with Alice’s A #0 via ECDH to get s #0 and s #1, and from them private keys k0, k1 and addresses K0, K1.](assets/en/239.webp)
 
 Since Alice cannot obtain $b$ (Bob's private key), she is unable to determine $k0$ (the private key associated with Bob's BIP47 receiving address). Schematically, we can represent the calculation of the shared secret $S$ as follows:
 
-![BTC204](assets/en/240.webp)
+![Diagram: ECDH, Alice and Bob multiply G by their private keys, swap the public keys over Bitcoin, then each gets the shared secret S with their own private key.](assets/en/240.webp)
 
 Once the shared secret is found with ECDH, Alice and Bob calculate the BIP47 payment public key $K0$, and Bob also calculates the associated private key $k0$:
 
-![BTC204](assets/en/241.webp)
+![Diagram: both hash the secret’s x coordinate into s, compute K0 = s·G + B; only Bob adds s to his private key b to get k0, the private key of K0.](assets/en/241.webp)
 
 ### Refund of BIP47 payment
 
-Since Bob knows Alice's reusable payment code, he already has all the necessary information to send her a refund. He won't need to contact Alice again to ask for any information. He simply needs to notify her with a notification transaction, so that she can retrieve her BIP47 addresses with her seed, and then he can also send her up to `2^32` payments.
+Since Bob knows Alice's reusable payment code, he already has all the necessary information to send her a refund. He won't need to contact Alice again to ask for any information. He simply needs to notify her with a notification transaction, so that she can retrieve her BIP47 addresses with her seed, and then he can also send her up to `2^31` payments.
 
 The refund feature is specific to BIP47 and is one of its advantages over other methods, such as Silent Payments, which we'll look at in later chapters.
 
 Bob can then reimburse Alice in the same way she sent him payments. The roles are reversed:
 
-![BTC204](assets/en/242.webp)
+![Diagram: BIP47 refund, roles reversed, Bob uses Alice’s A #0 and his b #0 to get s #0 and her address K0, then sends her a first reimbursement.](assets/en/242.webp)
 
 *Many thanks to [Fanis Michalakis](https://x.com/FanisMichalakis) for his proofreading and expert advice on the article that inspired the writing of this chapter!*
 
@@ -3863,7 +3876,7 @@ However, in certain situations, the notification transaction can be an obstacle 
 For situations where the user plans to make only a few payments to a static identifier, other solutions have been developed. These include Silent Payments, described in [BIP352](https://github.com/bitcoin/bips/blob/master/bip-0352.mediawiki). This protocol enables the use of a static identifier to receive payments without address reuse and without requiring notification transactions. Let's examine how this protocol works.
 
 ---
-*To fully understand this chapter, it is essential to master the workings of ECDH (Elliptic Curve Diffie-Hellman) and cryptographic key derivation in an HD wallet. These concepts were covered in detail in the previous chapter on BIP47. I won't repeat them here. If you are not yet familiar with these concepts, I recommend that you consult the previous chapter before continuing with this one. I won't go back over the risks associated with the reuse of receiving addresses, nor the importance of having a unique identifier for receiving payments.* I'll just mention a few points that I'd like to make here
+*To fully understand this chapter, it is essential to master the workings of ECDH (Elliptic Curve Diffie-Hellman) and cryptographic key derivation in an HD wallet. These concepts were covered in detail in the previous chapter on BIP47. I won't repeat them here. If you are not yet familiar with these concepts, I recommend that you consult the previous chapter before continuing with this one. I won't go back over the risks associated with the reuse of receiving addresses, nor the importance of having a unique identifier for receiving payments.* I'll just mention a few points that I'd like to make here.
 
 ---
 ### Why not move the notification?
@@ -3888,9 +3901,9 @@ Let's examine the technical operation of Silent Payments to gain a deeper unders
 
 ### A few concepts to understand
 
-Before getting started, it's essential to note that Silent Payments rely exclusively on the use of P2TR (*Pay to Taproot*) script types. Unlike BIP47, it is not necessary to derive receiving addresses from child public keys by hashing. In the P2TR standard, the tweaked public key is used directly and unencrypted in the address. So a Taproot receive address is essentially a public key with some metadata. This tweaked public key is the aggregation of two other public keys: one enabling direct, traditional spending via a simple signature, and the other representing the Merkle root of the MAST, which authorizes spending subject to the satisfaction of one of the conditions potentially inscribed in the Merkle tree.
+Before getting started, it's essential to note that Silent Payments rely exclusively on the use of P2TR (*Pay to Taproot*) script types. Unlike BIP47, it is not necessary to derive receiving addresses from child public keys by hashing. In the P2TR standard, the tweaked public key is used directly, without hashing, in the address. So a Taproot receiving address is essentially a public key with some metadata. This tweaked public key is the aggregation of two other public keys: one enabling direct, traditional spending via a simple signature, and the other representing the Merkle root of the MAST, which authorizes spending subject to the satisfaction of one of the conditions potentially inscribed in the Merkle tree.
 
-![BTC204](assets/en/243.webp)
+![Diagram: a Taproot tweaked public key combines a classic spending public key with the Merkle root of a tree of scripts A to D.](assets/en/243.webp)
 
 There are two main reasons for the decision to limit Silent Payments exclusively to Taproot:
 
@@ -3900,10 +3913,10 @@ There are two main reasons for the decision to limit Silent Payments exclusively
 
 ### Naive derivation of a Silent Payments public key
 
-Let's start with a simple example to understand how Silent Payments (SPs) work. Let's take Alice and Bob, two Bitcoin users. Alice wishes to send Bitcoins to Bob on a blank receiving address. There are three objectives to this process:
+Let's start with a simple example to understand how Silent Payments (SPs) work. Let's take Alice and Bob, two Bitcoin users. Alice wishes to send bitcoins to Bob on a fresh receiving address. There are three objectives to this process:
 
 
-- Alice must be able to generate a blank address.
+- Alice must be able to generate a fresh address.
 - Bob must be able to identify a payment sent to this specific address.
 - Bob needs to be able to obtain the private key associated with this address in order to spend his funds.
 
@@ -3919,7 +3932,7 @@ Bob has an SP address, which he has published on the Internet:
 - $b$: the private key;
 - $B$: the public key ($B = b \cdot G$)
 
-By retrieving Bob's address, Alice is able to calculate a new blank address that belongs to Bob using ECDH. Let's call this address $P$:
+By retrieving Bob's address, Alice is able to calculate a new, unused address that belongs to Bob using ECDH. Let's call this address $P$:
 
 $$ P = B + \text{hash}(a \cdot B) \cdot G $$
 
@@ -3934,7 +3947,7 @@ Bob will therefore be able to calculate the receiving address to which Alice has
 
 $$ P' = B + \text{hash}(b \cdot A) \cdot G $$
 
-When he scans Alice's transaction, he realizes that $P'$ equals $P$. He therefore knows that the payment is addressed to her:
+When he scans Alice's transaction, he realizes that $P'$ equals $P$. He therefore knows that the payment is addressed to him:
 
 $$ P' = B + \text{hash}(b \cdot A) \cdot G = B + \text{hash}(a \cdot B) \cdot G = P $$
 
@@ -3944,7 +3957,7 @@ $$ p = (b + \text{hash}(b \cdot A)) \bmod n $$
 
 As you can see, to calculate this private key $p$, you must have the private key $b$. Only Bob has this private key $b$. He will therefore be the only one able to spend the bitcoins sent to his Silent Payments address.
 
-![BTC204](assets/en/244.webp)
+![Diagram: naive Silent Payments, Alice computes s from a·B and P = s·G + B; Bob finds the same P from b·A and alone computes its private key p = s + b.](assets/en/244.webp)
 
 *Legend:*
 
@@ -3962,7 +3975,7 @@ Here's a rather naive initial approach to using Bob's static address, noted $B$,
 
 ### How do I create multiple outputs?
 
-In the example from the previous section, Alice creates a single output that will be sent to Bob at his unique address, $P$. With the same input selected, it is impossible for Alice to create two separate blank addresses for Bob, as the method used would always lead to the same result for $P$, i.e., the same address. However, there may be many situations where Alice wishes to divide her payment to Bob into several smaller amounts, thus creating several UTXOs. It is therefore necessary to find a method of achieving this.
+In the example from the previous section, Alice creates a single output that will be sent to Bob at his unique address, $P$. With the same input selected, it is impossible for Alice to create two separate fresh addresses for Bob, as the method used would always lead to the same result for $P$, i.e., the same address. However, there may be many situations where Alice wishes to divide her payment to Bob into several smaller amounts, thus creating several UTXOs. It is therefore necessary to find a method of achieving this.
 
 To achieve this, we will slightly modify the calculation Alice performs to derive $P$, so that she can generate two distinct addresses for Bob, namely $P_0$ and $P_1$.
 
@@ -3976,7 +3989,7 @@ $$ P_0 = B + \text{hash}(a \cdot B \text{ ‖ } 0) \cdot G $$
 
 $$ P_1 = B + \text{hash}(a \cdot B \text{ ‖ } 1) \cdot G $$
 
-When Bob scans the blockchain for Silent Payments intended for him, he starts by using $i = 0$ for address $P_0$. If he doesn't find any payments on $P_0$, he concludes that this transaction contains no Silent Payments intended for him, and abandons the scan. However, if $P_0$ is valid and contains a payment for him, he continues with $P_1$ in the same transaction to check whether Alice has made a second payment. If $P_1$ turns out to be invalid, it stops searching for this transaction; otherwise, it continues testing successive $i$ values:
+When Bob scans the blockchain for Silent Payments intended for him, he starts by using $i = 0$ for address $P_0$. If he doesn't find any payments on $P_0$, he concludes that this transaction contains no Silent Payments intended for him, and abandons the scan. However, if $P_0$ is valid and contains a payment for him, he continues with $P_1$ in the same transaction to check whether Alice has made a second payment. If $P_1$ turns out to be invalid, he stops searching for this transaction; otherwise, he continues testing successive $i$ values:
 
 $$ P_0 = B + \text{hash}(b \cdot A \text{ ‖ } 0) \cdot G $$
 
@@ -3994,7 +4007,7 @@ $$
 p_1 = (b + \text{hash}(b \cdot A \text{ ‖ } 1)) \bmod n
 $$
 
-![BTC204](assets/en/245.webp)
+![Diagram: Silent Payments with a counter, appending 0 then 1 to the ECDH secret gives Bob two different addresses P0 and P1 and keys p0, p1.](assets/en/245.webp)
 
 *Legend:*
 
@@ -4005,7 +4018,7 @@ $$
 - $a$: Alice's private key
 - $G$: The generating point of the elliptic curve `secp256k1`
 - $\text{SHA256}$: The SHA256 hash function tagged with `BIP0352/SharedSecret`
-- $s_0$: The first common secret ECDH
+- $s_0$: The first ECDH common secret
 - $s_1$: The second ECDH common secret
 - $P_0$: The first public key / unique address for payment to Bob
 - $P_1$: The second public key / unique address for payment to Bob
@@ -4037,7 +4050,7 @@ $$
 p_0 = (b + \text{hash}(\text{inputHash} \cdot b \cdot A \text{ ‖ } 0)) \bmod n
 $$
 
-![BTC204](assets/en/246.webp)
+![Diagram: Silent Payments with the input hash H added to the ECDH calculation, giving Bob’s unique address P0 and private key p0.](assets/en/246.webp)
 
 *Legend:*
 
@@ -4054,7 +4067,7 @@ $$
 
 For the moment, our calculations assume that Alice uses a single input for her transaction. However, she should be able to use several inputs. Consequently, on Bob's side, for each transaction involving several inputs, he should theoretically calculate the ECDH for each input to determine whether a payment is intended for him. This method is not satisfactory, so we need to find a solution to reduce the workload!
 
-### Tweaking public keys into inputs
+### Tweaking input public keys
 
 To solve this problem, instead of using the key pair securing a specific input on Alice's side, we'll use the sum of all the key pairs used in the transaction's inputs. This sum will then be considered as a new key pair. This technique is known as "tweaking".
 
@@ -4065,7 +4078,7 @@ For example, let's imagine that Alice's transaction has 3 inputs, each secured w
 - $a_1$ is used to secure input #1;
 - $a_2$ secures input #2.
 
-![BTC204](assets/en/247.webp)
+![Diagram: Alice’s three inputs, keys a0 A0, a1 A1, a2 A2, are summed into one tweaked key pair a A for a transaction paying P plus change.](assets/en/247.webp)
 
 Following the method previously described, Alice would have to choose a single key pair from among $a_0$, $a_1$, and $a_2$ to calculate the ECDH secret and generate the single payment address $P$ from Bob's static address $B$. However, this approach requires Bob to test each possibility sequentially, starting with $a_0$, then $a_1$, and so on, until he identifies a pair that generates a valid $P$ address. This process requires Bob to run the ECDH calculation on all inputs to all transactions, which considerably increases the operational load of scanning.
 
@@ -4089,9 +4102,9 @@ $$ \text{inputHash} = \text{hash}(\text{outpoint}_L \text{ ‖ } A) $$
 
 The calculations then remain identical to those presented in the previous section, except that the private key $a$ and its corresponding public key $A$ are no longer a pair used to secure a single input, but now represent the tweak for all key pairs in inputs.
 
-### Separate expense and scan keys
+### Separate spend and scan keys
 
-For the moment, we've referred to the Silent Payment static address $B$ as a unique public key. Remember, it's this public key $B$ that Alice uses to create the shared secret ECDH, which in turn calculates the unique payment address $P$. Bob uses this public key $B$ and the corresponding private key $b$ for the scanning stage. However, he will also use the private key $b$ to calculate the private key $p$, which enables spending from the address $P$.
+For the moment, we've referred to the Silent Payment static address $B$ as a unique public key. Remember, it's this public key $B$ that Alice uses to create the ECDH shared secret, which in turn calculates the unique payment address $P$. Bob uses this public key $B$ and the corresponding private key $b$ for the scanning stage. However, he will also use the private key $b$ to calculate the private key $p$, which enables spending from the address $P$.
 
 The disadvantage of this method is that the private key $b$ (which is used to calculate all the private keys of those addresses that have received Silent Payments) is also used by Bob to scan the transactions. This step requires the $b$ key to be available on internet-connected wallet software, which exposes it to a greater risk of theft than keeping it on a cold wallet. Ideally, it would be beneficial to be able to take advantage of Silent Payments while keeping the $b$ private key, which controls access to all other private keys, secure on a hardware wallet. Fortunately, the protocol has been adapted to accommodate this.
 
@@ -4117,7 +4130,7 @@ As you can see, so far Bob hasn't needed to use $b_{\text{spend}}$, which is on 
 
 $$ p_0 = (b_{\text{spend}} + \text{hash}(\text{inputHash} \cdot b_{\text{scan}} \cdot A \text{ ‖ } 0)) \bmod n $$
 
-![BTC204](assets/en/248.webp)
+![Diagram: Silent Payments with separate scan and spend keys, Bob finds P0 using only b scan, while b spend is needed to compute private key p0.](assets/en/248.webp)
 
 *Legend:*
 
@@ -4131,7 +4144,7 @@ $$ p_0 = (b_{\text{spend}} + \text{hash}(\text{inputHash} \cdot b_{\text{scan}} 
 - $H$: The hash of the smallest UTXO (lexicographically) used as input
 - $G$: The generating point of the elliptic curve `secp256k1`
 - $\text{SHA256}$: The SHA256 hash function tagged with `BIP0352/SharedSecret`
-- $s_0$: The first common secret ECDH
+- $s_0$: The first ECDH common secret
 - $P_0$: The first public key / unique address for payment to Bob
 
 ### Using SP addresses with a label
@@ -4146,7 +4159,7 @@ To solve this problem, BIP352 utilizes a label system that enables different sta
 
 $$ B_m = B_{\text{spend}} + \text{hash}(b_{\text{scan}} \text{ ‖ } m) \cdot G $$
 
-For example, for the first expense key with the label $1$:
+For example, for the first spend key with the label $1$:
 
 $$ B_1 = B_{\text{spend}} + \text{hash}(b_{\text{scan}} \text{ ‖ } 1) \cdot G $$
 
@@ -4155,17 +4168,17 @@ The static address published by Bob will now consist of $B_{\text{scan}}$ and $B
 $$ B = B_{\text{scan}} \text{ ‖ } B_1 $$
 
 > *We only start from label 1 because label 0 is reserved for the change.*
-Alice, on her side, will derive the single payment address $P$ in the same way as before, but using the new $B_1$ instead of $B_{\text{spend}}$:
+Alice, on her side, will derive the unique payment address $P$ in the same way as before, but using the new $B_1$ instead of $B_{\text{spend}}$:
 
 $$ P_0 = B_1 + \text{hash}(\text{inputHash} \cdot a \cdot B_{\text{scan}} \text{ ‖ } 0) \cdot G $$
 
-In reality, Alice doesn't even necessarily know that Bob has a labeled address, as she's simply using the second part of the static address he provided, and in this case, it's the value $B_1$ rather than $B_{text{spend}}$.
+In reality, Alice doesn't even necessarily know that Bob has a labeled address, as she's simply using the second part of the static address he provided, and in this case, it's the value $B_1$ rather than $B_{\text{spend}}$.
 
 To scan payments, Bob will always use the value of his initial static address with $B_{\text{spend}}$ in this way:
 
 $$ P_0 = B_{\text{spend}} + \text{hash}(\text{inputHash} \cdot b_{\text{scan}} \cdot A \text{ ‖ } 0) \cdot G $$
 
-Then, he simply subtracts the value he finds for $P_0$ from each output one by one. He then checks whether one of the results of these subtractions matches the value of one of the labels he's using on his wallet. If, for example, output #4 matches the $1$ label, this means that this output is a Silent Payment associated with its statically labeled address $B_1$:
+Then, he simply subtracts the value he finds for $P_0$ from each output one by one. He then checks whether one of the results of these subtractions matches the value of one of the labels he's using on his wallet. If, for example, output #4 matches the $1$ label, this means that this output is a Silent Payment associated with his labeled static address $B_1$:
 
 $$ Out_4 - P_0 = \text{hash}(b_{\text{scan}} \text{ ‖ } 1) \cdot G $$
 
@@ -4177,7 +4190,7 @@ Thanks to this method, Bob can use a multitude of static addresses ($B_1$, $B_2$
 
 Please note, however, that this separation of static addresses is only valid from a personal wallet management perspective, but does not separate identities. Since they all have the same $B_{\text{scan}}$, it's very easy to associate all static addresses together and deduce that they belong to a single entity.
 
-![BTC204](assets/en/249.webp)
+![Diagram: Silent Payments labels, Bob’s labeled key B m = hash(b scan, m)·G + B spend replaces B spend, so P0 and p0 are tied to label m.](assets/en/249.webp)
 
 *Legend:*
 
@@ -4186,7 +4199,7 @@ Please note, however, that this separation of static addresses is only valid fro
 - $b_{\text{scan}}$: Bob's private scan key
 - $B_{\text{spend}}$: Bob's public spending key (initial address)
 - $B_m$: Bob's public spending key labeled (static address)
-- $b_m$: Bob's private spending key labelled
+- $b_m$: Bob's private spending key labeled
 - $A$: Sum of public key inputs (tweak)
 - $a$: The private key corresponding to the tweaked public key
 - $H$: The hash of the smallest UTXO (lexicographically) used as input
@@ -4232,7 +4245,7 @@ For example, here is my Silent Payments static address:
 sp1qqvhjvsq2vz8zwrw372vuzle7472zup2ql3pz64yn5cpkw5ngv2n6jq4nl8cgm6zmu48yk3eq33ryc7aam6jrvrg0d0uuyzecfhx2wgsumcurv77e
 ```
 
-An important point concerning static addresses, which you may have grasped in the previous sections, is that these addresses are not visible in Bitcoin transactions. Only the $P$ payment addresses used in outputs appear on the blockchain in the standard Taproot format. So, from the outside, it's impossible to distinguish a transaction involving Silent Payment from an ordinary transaction using P2TR outputs.
+An important point concerning static addresses, which you may have grasped in the previous sections, is that these addresses are not visible in Bitcoin transactions. Only the $P$ payment addresses used in outputs appear on the blockchain in the standard Taproot format. So, from the outside, it's impossible to distinguish a transaction involving Silent Payments from an ordinary transaction using P2TR outputs.
 
 As with BIP47, it is impossible to establish a connection between a static address $B$ and a payment address $P$ derived from $B$. Indeed, even if Eve, a potential attacker, attempts to scan the blockchain with Bob's static $B$ address, she won't be able to perform the calculations required to determine $P$. To do so, she would need either Bob's private key $b_{\text{scan}}$, or the sender's private keys $a$, but both are, of course, private. It is therefore possible to explicitly link one's static address with a form of personal identity, for example, by publishing one's static address on an X (Twitter) profile.
 
@@ -4241,7 +4254,7 @@ As with BIP47, it is impossible to establish a connection between a static addre
 The Silent Payments proposal is relatively recent and has only been implemented by a limited number of wallets at present. To my knowledge, there are only 3 software products that support them:
 
 
-- [CakeWallet](https://cakewallet.com/)
+- [Cake Wallet](https://cakewallet.com/)
 - [Silentium](https://app.silentium.dev/)
 - [DonationWallet](https://github.com/Sosthene00/donationwallet)
 

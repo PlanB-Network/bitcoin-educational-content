@@ -1,0 +1,129 @@
+# sources.yml — lnp404 · format: docs/course_sources.md
+# Audit des citations (2026-12-03) : le cours ne contient aucune citation attribuée à une personne
+# (ni blockquote, ni Satoshi, ni mailing list, ni livre). Les guillemets d'en.md sont des libellés
+# d'interface ou des termes techniques. Seules les affirmations reprises de la documentation
+# Lightning Labs et du dépôt Run LITD ont été vérifiées ci-dessous.
+- chapitre: "Autofees"
+  passage: "Lightning Labs recommends setting a high default fee rate in `lnd.conf`"
+  affirmation: "Lightning Labs suggests a high default fee rate, bitcoin.feerate=2500 (2,500 ppm) in lnd.conf, so Autofees can lower fees later without a channel being depleted without adequate compensation."
+  statut: corrigee
+  avant: "Lightning Labs recommends setting a default `base_fee_msat` of approximately **2,500 millisatoshis** in the configuration. This specific value provides the algorithm with necessary \"headroom\": a middle ground that allows the system flexibility to adjust fees both upward and downward as needed without hitting floor or ceiling constraints immediately."
+  sources:
+    - titre: "Autofees (Builder's Guide, Lightning Terminal)"
+      auteur: "Lightning Labs"
+      date: "consulté 2026-12-03"
+      url: "https://docs.lightning.engineering/lightning-network-tools/lightning-terminal/autofees"
+      type: primaire
+      reference: "section Configuration ; consulté 2026-12-04"
+      extrait: "Set default high fee rates […] so they can be lowered later without risk of seeing a channel depleted without adequate compensation […] suggested value bitcoin.feerate=2500 in your lnd.conf"
+    - titre: "sample-lnd.conf"
+      auteur: "lightningnetwork/lnd"
+      date: "master, consulté 2026-12-03"
+      url: "https://github.com/lightningnetwork/lnd/blob/master/sample-lnd.conf"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Paraphrase fidèle, pas une citation mot pour mot. Extrait en fragments (« […] » = coupes). La page suggère bitcoin.feerate=2500 dans lnd.conf ; sample-lnd.conf (lnd) donne par défaut « ; bitcoin.feerate=1 ». Doc : « Set default high fee rates, so they can be lowered later without risk of seeing a channel depleted without adequate compensation (suggested value bitcoin.feerate=2500 in your lnd.conf) ». sample-lnd.conf : bitcoin.feerate est un taux proportionnel (fee = basefee + amount * feerate / 1000000), bitcoin.basefee est en millisatoshis. Le cours confondait les deux paramètres et décrivait une « valeur médiane » là où la doc dit « élevée »."
+
+- chapitre: "Autofees"
+  passage: "quizz/016 : What default fee setting does Lightning Labs suggest in lnd.conf before enabling Auto-Fees"
+  affirmation: "Quiz 016 : la bonne réponse est bitcoin.feerate=2500 (2,500 ppm), réglage élevé pour pouvoir baisser ensuite."
+  statut: corrigee
+  avant: "question: What specific baseline value does Lightning Labs recommend for base_fee_msat when configuring Auto-Fees, and why is this value strategically important? / answer: 2,500 millisatoshis because it provides algorithmic headroom for both upward and downward fee adjustments"
+  sources:
+    - titre: "Autofees (Builder's Guide, Lightning Terminal)"
+      auteur: "Lightning Labs"
+      date: "consulté 2026-12-03"
+      url: "https://docs.lightning.engineering/lightning-network-tools/lightning-terminal/autofees"
+      type: primaire
+      reference: "section Configuration ; consulté 2026-12-04"
+      extrait: "suggested value bitcoin.feerate=2500 in your lnd.conf"
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : la question du quiz n'est pas dans la source, qui y répond : taux par défaut élevés, valeur suggérée bitcoin.feerate=2500 ; la page ne donne pas d'unité (« ppm » vient de sample-lnd.conf, feerate en millionièmes). Bonne réponse du quiz confirmée. Question, réponse, mauvaises réponses et explication réécrites (même structure YAML) pour suivre la doc."
+
+- chapitre: "Autofees"
+  passage: "analyzing the forwarding traffic of the node’s **top five earning peers** over a roughly 60-day period"
+  affirmation: "Autofees uses the forwarded traffic of the top five earning peers over 60 days as the node's reference."
+  statut: verifiee
+  sources:
+    - titre: "Autofees (Builder's Guide, Lightning Terminal)"
+      auteur: "Lightning Labs"
+      date: "consulté 2026-12-03"
+      url: "https://docs.lightning.engineering/lightning-network-tools/lightning-terminal/autofees"
+      type: primaire
+      reference: "section The algorithm ; consulté 2026-12-04"
+      extrait: "Terminal will use the forwarded traffic of the top five earning peers over 60 days as a reference for the entire node"
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Paraphrase fidèle. La source dit « over 60 days » (pas « roughly 60-day ») et « use the forwarded traffic … as a reference », pas « analyzing ». Doc : « Terminal will use the forwarded traffic of the top five earning peers over 60 days as a reference for the entire node »."
+
+- chapitre: "Autofees"
+  passage: "the Privacy Mapper obfuscates sensitive identifiers such as Channel IDs, Channel Points, and Node Public Keys"
+  affirmation: "litd's Privacy Mapper obfuscates channel ids, channel points and node pubkeys; the session can be revoked at any time."
+  statut: verifiee
+  sources:
+    - titre: "Autofees (Builder's Guide, Lightning Terminal), section Security & Privacy"
+      auteur: "Lightning Labs"
+      date: "consulté 2026-12-03"
+      url: "https://docs.lightning.engineering/lightning-network-tools/lightning-terminal/autofees"
+      type: primaire
+      reference: "section Security & Privacy ; consulté 2026-12-04"
+      extrait: "channel ids, channel points and node pubkeys are obfuscated by `litd` through a system called the \"Privacy Mapper.\""
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Paraphrase fidèle : mêmes trois identifiants, même mécanisme. « sensitive identifiers such as » est un ajout du cours. Extrait recollé à partir de deux fragments consécutifs de la même phrase."
+
+- chapitre: "Autofees"
+  passage: "Without setting `rpcmiddleware.enable=true`, the Terminal cannot intercept and modify the fee policies."
+  affirmation: "Autofees requires rpcmiddleware.enable=true in lnd.conf."
+  statut: verifiee
+  sources:
+    - titre: "Autofees (Builder's Guide, Lightning Terminal), section Configuration"
+      auteur: "Lightning Labs"
+      date: "consulté 2026-12-03"
+      url: "https://docs.lightning.engineering/lightning-network-tools/lightning-terminal/autofees"
+      type: primaire
+      reference: "section Configuration ; consulté 2026-12-04"
+      extrait: "To make use of autofees, make sure the following has been added to your `lnd.conf` file. `rpcmiddleware.enable=true`"
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : la page demande seulement d'ajouter rpcmiddleware.enable=true à lnd.conf ; « cannot intercept and modify the fee policies » est une explication du cours, pas de la source. Paraphrase, texte laissé ; l'exigence elle-même est confirmée (source primaire)."
+
+- chapitre: "LITD Architecture and Repository Structure"
+  passage: "Inspired by Alex Bosworth’s \"Run LND,\""
+  affirmation: "The Run LITD repository builds on Alex Bosworth's \"Run LND\" notes."
+  statut: verifiee
+  sources:
+    - titre: "Run LND"
+      auteur: "Alex Bosworth"
+      date: "consulté 2026-12-03"
+      url: "https://github.com/alexbosworth/run-lnd"
+      type: primaire
+    - titre: "Run Litd (README)"
+      auteur: "HannahMR/run-litd (GitHub)"
+      date: "consulté 2026-12-03"
+      url: "https://github.com/HannahMR/run-litd"
+      type: primaire
+      reference: "section Further Reading ; branche main, consulté 2026-12-04"
+      extrait: "[RUN LND](https://github.com/alexbosworth/run-lnd/) — detailed Lightning node configuration reference"
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : le README actuel de Run LITD ne dit pas « inspired by » : il cite seulement RUN LND en Further Reading. Paraphrase du cours, texte laissé ; versions antérieures du README (référence ajoutée le 2025-01-21) à vérifier en ligne. Le titre « Run LND » est exact (README : « # Run LND »). Le README de Run Litd cite RUN LND parmi ses références ; le mot « inspired » vient de la vidéo du chapitre, non revue ici."
+
+- chapitre: "LITD Architecture and Repository Structure"
+  passage: "The scripts are tested specifically on **Ubuntu 24.04**. A baseline configuration requires at least **4GB of RAM**"
+  affirmation: "Run LITD scripts are tested on Ubuntu 24.04 and need 4 GB+ RAM; a pruned node needs about 80 GB."
+  statut: verifiee
+  sources:
+    - titre: "Run Litd (README), Server Requirements"
+      auteur: "HannahMR/run-litd"
+      date: "consulté 2026-12-03"
+      url: "https://github.com/HannahMR/run-litd"
+      type: primaire
+      reference: "section Server Requirements ; branche main, consulté 2026-12-04"
+      extrait: "Tested on Ubuntu 24.04 LTS (also works on 22.04). | Setup | CPU | RAM | Storage | | Quick Start (Neutrino) | 2+ cores | 4 GB+ | ~10 GB |"
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Paraphrase fidèle. Le README dit « Tested on Ubuntu 24.04 LTS (also works on 22.04) » et le tableau indique « 4 GB+ » de RAM pour chaque configuration ; la chaîne « 4GB of RAM » n'y est pas telle quelle. README actuel : « Tested on Ubuntu 24.04 LTS », 4 GB+ RAM, « 80 GB+ pruned / 800 GB+ full ». Le cours dit « ~1TB+ » pour un nœud archive : marge prudente, laissée telle quelle."
+
+- chapitre: "Autofees"
+  passage: "1.  Navigate to the **Loop** tab."
+  affirmation: "Dans Lightning Terminal, Autofees s'active par l'onglet Loop › Autopilot › Enable."
+  statut: contestee
+  sources: []
+  note: "Atelier recherche 2026-12-04 : introuvable. Étape d'interface générique, sans auteur. Absente de la page Autofees (qui dit « You can enable Autofees in your Lightning Terminal under Liquidity -> Loop », sans étapes numérotées), du README run-litd et de la page docs Run litd. à vérifier en ligne. La documentation actuelle de Lightning Labs placerait le réglage sous Liquidity → Loop ; ni la doc ni le dépôt ne sont disponibles localement. Le chemin d'interface du cours est laissé tel quel."
+  consulte: 2026-12-04

@@ -1,0 +1,347 @@
+# sources.yml — scu101 · format: docs/course_sources.md
+
+# --- Course overview ---
+
+- chapitre: "Course overview"
+  passage: "- Chapter 5: Email management"
+  affirmation: "La partie 3 couvre les chapitres 5 (Email management), 6 (Password manager) et 7 (Two-factor authentication), puisque les parties 1 et 2 comptent les chapitres 1 à 4."
+  statut: corrigee
+  avant: "- Chapter 6: Email management / - Chapter 7: Password manager / - Chapter 8: Two-factor authentication"
+  sources:
+    - titre: "SCU101, en.md : liste des chapitres du cours (## Online browsing, VPN and internet connection, Computer Use, Hacking & Backup Management, Managing email accounts, Password Manager, Two-Factor Authentication)"
+      auteur: "Plan ₿ Academy"
+      date: "2026-12-03"
+      reference: "courses/scu101/en.md, section Curriculum et titres de chapitres"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : sans objet : la seule source lue est le cours lui-même (dépôt Plan ₿ Academy, branche dev), source circulaire. La version lue est ancienne : en.md numérote désormais les chapitres 1 à 7 sans saut, et la gestion des e-mails est le chapitre 5. Texte laissé. Texte laissé. Fait interne au cours : la numérotation suit l'ordre réel des chapitres ## du cours (les parties 1 et 2 en ont quatre). Commit b333672511."
+
+- chapitre: "Course overview"
+  passage: "co-founder of Plan ₿ Academy"
+  affirmation: "Rogzy est cofondateur de Plan ₿ Academy (ancien nom « Plan B Network »)."
+  statut: contestee
+  avant: "co-founder of Plan B Network."
+  sources:
+    - titre: "Plan ₿ Academy (titre de la page d'accueil)"
+      auteur: "Plan ₿ Academy"
+      date: "consulté le 2026-12-03"
+      url: "https://planb.academy/"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : introuvable par l'atelier : à vérifier en ligne. La page d'accueil de planb.academy (titre « All courses | Plan ₿ Academy ») ne contient pas « co-founder of Plan ₿ Academy ». La page /en/about non plus. Une page de Plan ₿ Academy serait de toute façon circulaire. Texte laissé. Nom actuel de la plateforme. Commit a6cb084f28."
+
+# --- Online browsing ---
+
+- chapitre: "Online browsing"
+  passage: "Plan ₿ Academy is 100% open-source, so you can also review our code on GitHub."
+  affirmation: "Le contenu de Plan ₿ Academy est open source et consultable sur GitHub."
+  statut: contestee
+  avant: "This university is 100% open-source"
+  sources:
+    - titre: "PlanB-Network/bitcoin-educational-content (« The open-source content repository for Plan ₿ Academy »)"
+      auteur: "Plan ₿ Academy"
+      date: "consulté le 2026-12-03"
+      url: "https://github.com/PlanB-Network/bitcoin-educational-content"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : introuvable par l'atelier : à vérifier en ligne. La phrase n'est ni sur le dépôt GitHub ni sur planb.academy/en/about. Le dépôt dit « The open-source content repository for Plan ₿ Academy », la page about dit « Remain open-source » et le pied de page « FOSS & Open content ». Le dépôt GitHub (« The open-source content repository for Plan ₿ Academy ») va dans ce sens, mais c'est une page de Plan ₿ Academy, donc circulaire. Texte laissé. Nom propre substitué à « This university ». Commit b333672511."
+
+- chapitre: "Online browsing"
+  passage: "Cookies are files created by websites to store information on your computer or mobile device."
+  affirmation: "Un cookie est une petite donnée envoyée par un site et stockée sur l'appareil de l'utilisateur par le navigateur."
+  statut: corrigee
+  avant: "Quiz 006, mauvaise réponse : « Small pieces of data sent from a website and stored on the user's computer by the user's web browser. »"
+  sources:
+    - titre: "RFC 6265, HTTP State Management Mechanism"
+      auteur: "A. Barth, IETF"
+      date: "2011-04"
+      url: "https://www.rfc-editor.org/rfc/rfc6265.txt"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le RFC 6265 ne décrit pas les cookies comme des « files ». Il parle de « name/value pairs and associated metadata (called cookies) ». La phrase citée vient mot pour mot du cours SCU101 de Plan ₿ Academy. Phrase du cours, vulgarisée ; le RFC confirme le mécanisme. Texte laissé. Correction du quiz 006 seulement : la « mauvaise réponse » était une définition juste des cookies (le serveur stocke l'état chez l'agent utilisateur). Remplacée par une fausse plausible (« Temporary copies of web pages kept on the website's server »). Commit d5f548005a."
+
+# --- VPN and internet connection ---
+
+- chapitre: "VPN and internet connection"
+  passage: "consumer VPNs, such as NordVPN."
+  affirmation: "Le service VPN grand public s'appelle « NordVPN »."
+  statut: corrigee
+  avant: "consumer VPNs, such as Nordvpn."
+  sources:
+    - titre: "NordVPN"
+      auteur: "Wikipedia"
+      date: "consulté le 2026-12-03"
+      url: "https://en.wikipedia.org/wiki/NordVPN"
+      type: secondaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : le texte de la source diffère du cours. L'introduction de l'article Wikipédia ne contient pas « consumer VPNs, such as NordVPN ». Le cours SCU101 écrit : « For example, NordVPN enables users to connect to the internet through a server located in another country ». Phrase du cours ; NordVPN est bien un VPN grand public. L'atelier a lu une version ancienne du cours. Texte laissé. Le site officiel nordvpn.com renvoie 403 aux requêtes automatiques ; l'article Wikipedia (« NordVPN is a Lithuanian VPN service ») donne la graphie et renvoie au site nordvpn.com. Commit b333672511."
+
+- chapitre: "VPN and internet connection"
+  passage: "Services like IVPN and Mullvad do not collect personal information"
+  affirmation: "Le fournisseur VPN s'écrit « IVPN »."
+  statut: corrigee
+  avant: "Services like iVPN and Mullvad"
+  sources:
+    - titre: "VPN for Privacy & Security | IVPN"
+      auteur: "IVPN"
+      date: "consulté le 2026-12-03"
+      url: "https://www.ivpn.net/en/"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. IVPN ne parle que de lui-même, pas de Mullvad. La phrase citée vient du cours SCU101, qui écrit « Services like iVPN and Mullvad do not collect personal information ». Phrase du cours ; IVPN confirme ne collecter aucune donnée personnelle. L'atelier a lu une version ancienne du cours (« iVPN »). Texte laissé. Commit a6cb084f28."
+
+- chapitre: "VPN and internet connection"
+  passage: "It is important to verify the site's public key using a certificate system to confirm its authenticity."
+  affirmation: "Vérifier le certificat du site sert à s'assurer qu'aucune entité malveillante ne se fait passer pour lui."
+  statut: corrigee
+  avant: "Quiz 012, mauvaise réponse : « To ensure that no malicious entity is impersonating the website. »"
+  sources:
+    - titre: "RFC 2818, HTTP Over TLS, section 3.1 Server Identity"
+      auteur: "E. Rescorla, IETF"
+      date: "2000-05"
+      url: "https://www.rfc-editor.org/rfc/rfc2818.txt"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le sens est voisin, mais la formulation diffère. Le RFC exige de comparer le nom d'hôte à l'identité indiquée dans le certificat. La phrase citée vient mot pour mot du cours SCU101. Phrase du cours, de même sens que le RFC. Texte laissé. Correction du quiz 012 seulement : la « mauvaise réponse » disait la même chose que la bonne (le client vérifie l'identité du serveur dans son certificat « in order to prevent man-in-the-middle attacks »). Remplacée par une fausse plausible. Commit d5f548005a."
+
+# --- Computer Use ---
+
+- chapitre: "Computer Use"
+  passage: "Each year, tens of thousands of vulnerabilities are identified (about 40,000 in 2024)"
+  affirmation: "Des dizaines de milliers de vulnérabilités sont publiées chaque année, environ 40 000 enregistrements CVE en 2024."
+  statut: contestee
+  avant: "Each year, approximately 15,000 vulnerabilities are identified,"
+  sources:
+    - titre: "CVE Program Metrics : Published CVE Records, 2024 (T1 8 697, T2 11 716, T3 8 591, T4 11 073)"
+      auteur: "CVE Program (MITRE / CISA)"
+      date: "consulté le 2026-12-03"
+      url: "https://www.cve.org/About/Metrics"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Les chiffres sont chargés par script et je n'ai pas pu les lire sur la page. Les trimestres annoncés font 40 077 au total, sans vérification. Le cours SCU101 écrit « approximately 15,000 vulnerabilities ». L'atelier cite une version ancienne du cours (« 15,000 ») ; en.md donne déjà le chiffre de 2024. Texte laissé. Somme 2024 = 40 077 enregistrements CVE publiés. Chiffres lus dans les données de la page (rendue en JavaScript). 2025 : 48 244, donc « tens of thousands » tient toujours. Commit d5f548005a."
+
+- chapitre: "Computer Use"
+  passage: "such as Kaspersky (note that its sale has been banned in the United States since 2024)."
+  affirmation: "La vente de Kaspersky est interdite aux États-Unis depuis 2024."
+  statut: contestee
+  avant: "such as Kaspersky."
+  sources:
+    - titre: "Final Determination: Case No. ICTS-2021-002, Kaspersky Lab, Inc. (Federal Register 2024-13532)"
+      auteur: "U.S. Department of Commerce, Bureau of Industry and Security"
+      date: "2024-06-24"
+      url: "https://www.federalregister.gov/documents/2024/06/24/2024-13532/final-determination-case-no-icts-2021-002-kaspersky-lab-inc"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le document du Federal Register existe, mais la page redirige vers unblock.federalregister.gov et n'a pas pu être lue. Le cours SCU101 recommande Kaspersky (« such as Kaspersky. ») sans mentionner l'interdiction. L'atelier cite une version ancienne du cours ; en.md mentionne déjà l'interdiction de 2024. Recommandation non modifiée. Texte laissé. Choix d'auteur (Rogzy, commit 4800d442e4) : Kaspersky gardé, avec un fait ajouté. Le texte fixe l'interdiction des nouveaux contrats avec des personnes américaines au 20 juillet 2024, puis des mises à jour et reventes au 29 septembre 2024 : « depuis 2024 » est exact."
+
+# --- Hacking & Backup Management: Protecting Your Data ---
+
+- chapitre: "Hacking & Backup Management: Protecting Your Data"
+  passage: "Create a cloud backup using Proton Drive, Sync, or Google Drive."
+  affirmation: "Le service de stockage de Proton s'appelle « Proton Drive »."
+  statut: corrigee
+  avant: "Create a cloud backup using ProtonMail Drive, Sync, or Google Drive."
+  sources:
+    - titre: "Proton Drive: Free secure cloud storage"
+      auteur: "Proton AG"
+      date: "consulté le 2026-12-03"
+      url: "https://proton.me/drive"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Proton ne dit pas cette phrase. Elle vient du cours SCU101, qui écrit « Create a cloud backup using ProtonMail Drive, Sync, or Google Drive. ». Phrase du cours ; le nom « Proton Drive » est confirmé. L'atelier a lu une version ancienne du cours. Texte laissé. Même correction dans le quiz 033. Commit a6cb084f28."
+
+# --- Managing email accounts ---
+
+- chapitre: "Managing email accounts"
+  passage: "(details in chapter 6) and ideally with a two-factor authentication system (details in chapter 7)."
+  affirmation: "Les mots de passe sont détaillés au chapitre 6 et la 2FA au chapitre 7."
+  statut: corrigee
+  avant: "(details in chapter 7) and ideally with a two-factor authentication system (details in chapter 8)."
+  sources:
+    - titre: "SCU101, en.md : section Curriculum (Chapter 6: Password manager, Chapter 7: Two-factor authentication)"
+      auteur: "Plan ₿ Academy"
+      date: "2026-12-03"
+      reference: "courses/scu101/en.md, section Curriculum"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : sans objet : la seule source lue est le cours lui-même (dépôt Plan ₿ Academy, branche dev), source circulaire. La version lue est ancienne : en.md renvoie aux chapitres 6 (Password manager) et 7 (Two-factor authentication), conformes au plan. Texte laissé. Texte laissé. Renvoi interne, aligné sur la numérotation corrigée du Curriculum. Commit b333672511."
+
+# --- Two-Factor Authentication ---
+
+- chapitre: "Two-Factor Authentication"
+  passage: "SMS is not considered the best option as it only provides proof of possession of a phone number."
+  affirmation: "Le SMS ne prouve que la possession d'un numéro de téléphone."
+  statut: corrigee
+  avant: "Quiz 049, mauvaise réponse : « It only provides proof of possession of a phone number. »"
+  sources:
+    - titre: "SCU101, en.md, chapitre Two-Factor Authentication, section « Which option to choose? »"
+      auteur: "Plan ₿ Academy"
+      date: "2026-12-03"
+      reference: "courses/scu101/en.md, chapitre Two-Factor Authentication"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : sans objet : la seule source lue est le cours lui-même (dépôt Plan ₿ Academy), source circulaire. Texte laissé. Correction du quiz 049 seulement : la « mauvaise réponse » citait le cours mot pour mot, elle était donc juste selon le cours. Remplacée par « It requires a smartphone with a dedicated authentication app. » Commit d5f548005a."
+
+- chapitre: "Two-Factor Authentication"
+  passage: "One-time passwords (HOTP and TOTP) are safer than SMS because they require cryptographic calculation and are generated locally on your device"
+  affirmation: "Les codes HOTP et TOTP sont calculés localement (HMAC sur une clé partagée et un compteur ou l'heure), donc rien ne transite par le réseau téléphonique."
+  statut: corrigee
+  avant: "Quiz 050, réponse : « They require cryptographic calculation and are stored locally rather than in memory. »"
+  sources:
+    - titre: "RFC 4226, HOTP: An HMAC-Based One-Time Password Algorithm"
+      auteur: "D. M'Raihi et al., IETF"
+      date: "2005-12"
+      url: "https://www.rfc-editor.org/rfc/rfc4226.txt"
+      type: primaire
+    - titre: "RFC 6238, TOTP: Time-Based One-Time Password Algorithm"
+      auteur: "D. M'Raihi et al., IETF"
+      date: "2011-05"
+      url: "https://www.rfc-editor.org/rfc/rfc6238.txt"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Les RFC 4226 et 6238 ne comparent pas les OTP aux SMS et ne mentionnent pas les SMS. La phrase citée vient du cours SCU101 de Plan ₿ Academy. Phrase du cours ; les RFC confirment le calcul local par HMAC. Texte laissé. Correction du quiz 050 (réponse, mauvaises réponses, explication), alignée sur le cours : un OTP est calculé, pas « stocké localement plutôt qu'en mémoire ». Commit d5f548005a."
+
+- chapitre: "Two-Factor Authentication"
+  passage: "HOTP is a one-time password based on the HMAC (Hash-based Message Authentication Code) algorithm, while TOTP is a time-based OTP."
+  affirmation: "TOTP dérive le code de l'heure courante, HOTP d'un compteur ; les deux viennent d'une clé partagée et chaque valeur ne sert qu'une fois."
+  statut: verifiee
+  sources:
+    - titre: "RFC 4226, HOTP: An HMAC-Based One-Time Password Algorithm, section 5 (C : 8-byte counter value, the moving factor)"
+      auteur: "D. M'Raihi et al., IETF"
+      date: "2005-12"
+      url: "https://www.rfc-editor.org/rfc/rfc4226.txt"
+      type: primaire
+    - titre: "RFC 6238, TOTP: Time-Based One-Time Password Algorithm, sections 4 et 5.2"
+      auteur: "D. M'Raihi et al., IETF"
+      date: "2011-05"
+      url: "https://www.rfc-editor.org/rfc/rfc6238.txt"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. La phrase citée est celle du cours SCU101, pas celle d'un RFC. Le sens concorde avec les RFC 4226 et 6238. Le lien annoncé (rfc6238) ne correspond pas au RFC 4226 cité. Phrase du cours, conforme aux RFC 4226 et 6238. Texte laissé. Quiz 045 réécrit (commit db17530d58 ; il doublait la 073). RFC 6238 : T, « derived from a time reference and a time step, replaces the counter C » ; section 5.2 : le vérificateur « MUST NOT accept the second attempt of the OTP », d'où l'usage unique. Les trois fausses réponses sont bien fausses (aucun des deux n'est envoyé par SMS ni lié à une clé matérielle ; aucun n'est réutilisable)."
+
+# --- Interview with Renaud ---
+
+- chapitre: "Interview with Renaud"
+  passage: "Aegis Authenticator provides an open-source solution for generating and storing one-time password (OTP) codes on your mobile device."
+  affirmation: "Aegis Authenticator est une application open source de codes 2FA (TOTP/HOTP), recommandée à la place d'andOTP, abandonnée."
+  statut: corrigee
+  avant: "AndOTP provides an open-source solution for generating and storing one-time password (OTP) codes on your mobile device."
+  sources:
+    - titre: "beemdevelopment/Aegis (« A free, secure and open source app for Android to manage your 2-step verification tokens », GPL-3.0)"
+      auteur: "Beem Development"
+      date: "consulté le 2026-12-03"
+      url: "https://github.com/beemdevelopment/Aegis"
+      type: primaire
+    - titre: "andOTP/andOTP (« [Unmaintained] », dépôt archivé, dernier push le 2022-06-14)"
+      auteur: "andOTP"
+      date: "consulté le 2026-12-03"
+      url: "https://github.com/andOTP/andOTP"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. La description réelle est différente, et le lien annoncé pointe vers andOTP au lieu d'Aegis. Aegis n'apparaît pas dans le cours SCU101. Le dépôt d'Aegis confirme une application open source de codes 2FA ; la version du cours lue par l'atelier ne nommait pas encore Aegis. Texte laissé. Choix d'auteur (Rogzy, commit 4800d442e4), aussi dans le quiz 113. Les faits tiennent : andOTP est archivé et marqué non maintenu depuis 2022, Aegis est open source et maintenu. Reste incohérent : la phrase suivante du même paragraphe dit encore « the Authy and andOTP applications are recommended », et l'image 021 montre andOTP."
+
+- chapitre: "Interview with Renaud"
+  passage: "Therefore, the Authy and andOTP applications are recommended for autonomous OTP management."
+  affirmation: "L'application nommée dans l'entretien (et montrée dans l'image 021) est Authy, pas « OTI »."
+  statut: corrigee
+  avant: "Therefore, the OTI and AndoTP applications are recommended"
+  sources:
+    - titre: "Authy: Two-factor Authentication (2FA) App & Guides"
+      auteur: "Twilio (Authy)"
+      date: "consulté le 2026-12-03"
+      url: "https://www.authy.com/"
+      type: primaire
+    - titre: "andOTP - Android OTP Authenticator"
+      auteur: "andOTP"
+      date: "consulté le 2026-12-03"
+      url: "https://github.com/andOTP/andOTP"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. andOTP est archivé depuis le 2022-06-14 et n'est plus maintenu. La recommandation vient du cours SCU101, qui écrit « the OTI and AndoTP applications are recommended », et non de Twilio ni d'andOTP. andOTP est archivé (non maintenu depuis le 14/06/2022) : à revoir avec la liste d'outils de Rogzy ; recommandation non modifiée ici. Texte laissé. Deux noms propres : « OTI » était une transcription d'Authy (commit d5f548005a, d'après la transcription vidéo française et l'image 021, non relues ici) ; « AndoTP » s'écrit « andOTP » (commit b333672511 ; même graphie dans le quiz 113, commit a6cb084f28)."
+
+- chapitre: "Interview with Renaud"
+  passage: "Passkeys are thus a viable and secure alternative for password management."
+  affirmation: "Les passkeys sont une alternative sûre aux mots de passe."
+  statut: corrigee
+  avant: "Passkiz is another viable and secure alternative for password management."
+  sources:
+    - titre: "Hello passkeys! Goodbye passwords. (passkeys.dev)"
+      auteur: "W3C Web Identity & Credentials Adoption CG et FIDO Alliance"
+      date: "consulté le 2026-12-03"
+      url: "https://passkeys.dev/"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. passkeys.dev présente les passkeys comme un remplacement des mots de passe, pas comme une « alternative ». La phrase citée vient du cours SCU101, qui écrit « Passkiz is another viable and secure alternative… ». Phrase du cours ; passkeys.dev confirme le fond. L'atelier a lu une version ancienne du cours. Texte laissé. « Passkiz » était une transcription de « passkeys ». La page : « Passkeys are the secure, phishing-resistant, and easy to use replacement for passwords ». Commit d5f548005a."
+
+- chapitre: "Interview with Renaud"
+  passage: "New protocols, such as DNSSEC, have emerged but are still not widely used."
+  affirmation: "Les extensions de sécurité du DNS s'appellent « DNSSEC »."
+  statut: corrigee
+  avant: "New protocols, such as DNSsec, have emerged"
+  sources:
+    - titre: "RFC 4033, DNS Security Introduction and Requirements"
+      auteur: "R. Arends et al., IETF"
+      date: "2005-03"
+      url: "https://www.rfc-editor.org/rfc/rfc4033.txt"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le RFC 4033 ne dit rien sur la faible adoption de DNSSEC. La phrase citée vient du cours SCU101, qui écrit « New protocols, such as DNSsec, have emerged but are still not widely used. ». Phrase du cours ; le nom DNSSEC est confirmé, la faible adoption reste à sourcer. Texte laissé. Commit a6cb084f28."
+
+- chapitre: "Interview with Renaud"
+  passage: "Alternatives to your Internet service provider's DNS servers include Google DNS, OpenDNS, and other independent services, some of which also block intrusive advertisements."
+  affirmation: "Google DNS et OpenDNS remplacent les serveurs DNS du fournisseur d'accès ; certains résolveurs DNS bloquent aussi la publicité."
+  statut: corrigee
+  avant: "Alternatives to intrusive advertisements include Google DNS, OpenDNS, and other independent services."
+  sources:
+    - titre: "Get Started with Google Public DNS"
+      auteur: "Google"
+      date: "consulté le 2026-12-03"
+      url: "https://developers.google.com/speed/public-dns/docs/using"
+      type: primaire
+    - titre: "OpenDNS (consumer products)"
+      auteur: "Cisco OpenDNS"
+      date: "consulté le 2026-12-03"
+      url: "https://www.opendns.com/"
+      type: primaire
+    - titre: "AdGuard DNS (« Blocks ads and trackers at the network level »)"
+      auteur: "AdGuard"
+      date: "consulté le 2026-12-03"
+      url: "https://adguard-dns.io/en/welcome.html"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Google ne dit pas cette phrase. Elle vient du cours SCU101, qui écrit « Alternatives to intrusive advertisements include Google DNS, OpenDNS… ». Le second lien annoncé pointe vers AdGuard au lieu d'OpenDNS. Phrase du cours ; Google confirme le remplacement du DNS du fournisseur d'accès. L'atelier a lu une version ancienne du cours. Texte laissé. Google : « switching from your internet service provider's (ISP) domain name servers to Google's ». Google Public DNS ne bloque pas la publicité ; AdGuard DNS sert d'exemple de résolveur qui le fait. Commit d5f548005a."
+
+- chapitre: "Interview with Renaud"
+  passage: "Package managers such as NuGet and Chocolatey"
+  affirmation: "Le gestionnaire de paquets pour Windows s'appelle « Chocolatey »."
+  statut: corrigee
+  avant: "Package managers such as NuGet and Chocolaté,"
+  sources:
+    - titre: "Chocolatey Software | Chocolatey - The package manager for Windows"
+      auteur: "Chocolatey Software"
+      date: "consulté le 2026-12-03"
+      url: "https://chocolatey.org/"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le site de Chocolatey ne mentionne pas NuGet. La phrase citée vient du cours SCU101, qui écrit « Package managers such as NuGet and Chocolaté ». Phrase du cours ; le nom Chocolatey est confirmé. L'atelier a lu une version ancienne du cours. Texte laissé. Même graphie que le quiz 116. Commit a6cb084f28."
+
+# --- Audit des citations (2026-12-03) ---
+
+- chapitre: "Course overview"
+  passage: "A guiding principle Théo Pantamis borrows from the Bitcoin white paper"
+  affirmation: "La devise de Théo Pantamis, « The only way to confirm the absence of a transaction is to be aware of all transactions. », est une phrase du livre blanc de Bitcoin."
+  statut: corrigee
+  avant: "A guiding principle in Théo Pantamis's own words: \"The only way to confirm the absence of a transaction is to be aware of all transactions.\""
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System, section 2 « Transactions », p. 2"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+    - titre: "Profil professeur Théo Pantamis (champ de présentation, qui reprend la phrase)"
+      auteur: "Plan ₿ Academy"
+      date: "consulté le 2026-12-03"
+      reference: "professors/pantamis/en.yml, ligne 2"
+      type: primaire
+  consulte: 2026-12-05
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le texte donné décrit la citation sans la reproduire. La bio de pantamis/en.yml (ligne 2) cite mot pour mot la dernière phrase du livre blanc, sans en donner la source. L'original est en anglais : il n'existe pas de version française d'origine. Le texte de la citation est exact mot pour mot (livre blanc, section 2) ; seule l'attribution était fausse : ce ne sont pas les mots de Pantamis mais ceux de Satoshi, qu'il a choisis comme devise sur son profil. Attribution rendue à Satoshi, citation inchangée."

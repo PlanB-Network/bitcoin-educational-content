@@ -1,0 +1,2081 @@
+# sources.yml — his205 · format: docs/course_sources.md
+# --- From Australopithecus to Modern Man ---
+- chapitre: "From Australopithecus to Modern Man"
+  passage: "c. 3,000,000 BC** - Appearance of *Australopithecus*"
+  affirmation: "Australopithecus appeared in Africa around 3,000,000 BC (the genus is usually dated to about 4 million years ago or earlier)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Entrée de frise sans source. Australopithecus apparaît vers 4,2 millions d'années ; « c. 3,000,000 BC » est approximatif. La page Human history dit seulement : « The genus Homo evolved from Australopithecus. »"
+  sources: []
+
+- chapitre: "From Australopithecus to Modern Man"
+  passage: "Early evidence of the use of fire (charred bones and plant remains in Wonderwerk Cave, South Africa)"
+  affirmation: "The earliest evidence of controlled fire/cooking dates to about 1,000,000 BC at Wonderwerk Cave, South Africa."
+  statut: corrigee
+  avant: "First evidence of domestic cooking with fire"
+  note: "Atelier recherche 2026-12-05 : corrigée : Wikipedia parle d'usage du feu à Wonderwerk (1,07 à 1,79 million d'années selon l'étude de 2026 ; environ 1 million pour Berna et al., PNAS 2012), pas de « cuisson domestique » : formule adoucie. Source secondaire : à revoir."
+  sources:
+    - titre: "Wonderwerk Cave"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Wonderwerk_Cave"
+      reference: "« A 2026 study revealed evidence that early humans used fire in South Africa's Wonderwerk Cave between 1.07 and 1.79 million »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "From Australopithecus to Modern Man"
+  passage: "c. 300,000 BC** - Appearance of *Homo sapiens*"
+  affirmation: "Homo sapiens appeared in Africa around 300,000 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Wikipédia dit « 300,000 years ago » (Jebel Irhoud, Hublin et al., Nature 2017), et non « BC ». Seule une source secondaire a été vérifiée."
+  sources: []
+
+- chapitre: "From Australopithecus to Modern Man"
+  passage: "c. 73,000 BC** - Oldest known symbolic art found in Blombos Caves"
+  affirmation: "The oldest known symbolic art, at Blombos Cave in South Africa, dates to about 73,000 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipédia dit « 73,000 years » avant le présent, et non « 73,000 BC ». Elle parle du plus ancien dessin connu."
+  sources:
+    - titre: "Blombos Cave"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Blombos_Cave"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "From Australopithecus to Modern Man"
+  passage: "c. 30,000 BC** - Cave paintings in Chauvet Cave"
+  affirmation: "The Chauvet Cave paintings date to about 30,000 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Les dates sont données en années avant le présent, pas en « BC ». Wikipédia précise que ces dates sont discutées."
+  sources:
+    - titre: "Chauvet Cave"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Chauvet_Cave"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "From Australopithecus to Modern Man"
+  passage: "c. 15,000 BC** - Lascaux cave paintings"
+  affirmation: "The Lascaux cave paintings date to about 15,000 BC (usually dated c. 17,000 years ago)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipédia donne 17 000 à 22 000 ans avant le présent, et non « c. 15,000 BC »."
+  sources: []
+  consulte: 2026-12-05
+
+- chapitre: "From Australopithecus to Modern Man"
+  passage: "c. 7250 BC** - Ain Ghazal"
+  affirmation: "Ain Ghazal in Jordan was a village of a few hundred inhabitants around 7250 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. La date 7250 av. J.-C. est celle du début d'occupation du site, d'après Wikipédia seulement. Ailleurs : vers 7300 BCE ; statues entre 7200 et 6250 av. J.-C."
+  sources: []
+
+- chapitre: "From Australopithecus to Modern Man"
+  passage: "c. 7000 BC** - Çatalhöyük (Turkey) has a population up to 8,000"
+  affirmation: "Çatalhöyük had a population of up to 8,000 around 7000 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Pas de « up to 8,000 » sur la page anglaise. Une estimation révisée donne 600 à 800 habitants. Site daté de 7500 à 5600 av. J.-C. Aucune source allemande n'a été cherchée."
+  sources:
+    - titre: "Çatalhöyük"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/%C3%87atalh%C3%B6y%C3%BCk"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "From Australopithecus to Modern Man"
+  passage: "c. 3500–3000 BC** - The Botai people begin to domesticate horses"
+  affirmation: "The Botai began domesticating horses around 3500-3000 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Culture datée de c. 3700 à 3100 av. J.-C. Wikipédia dit « by about 3,500 BC », pas « 3500–3000 ». La domestication par les Botai est discutée par des études récentes."
+  sources:
+    - titre: "Botai culture"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Botai_culture"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "From Australopithecus to Modern Man"
+  passage: "c. 2800 BC** - Uruk reaches a peak population of up to 80,000"
+  affirmation: "Uruk reached a peak population of up to 80,000 around 2800 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipédia place l'apogée vers 3100 av. J.-C. (et non 2800), avec jusqu'à 50 000 habitants en ville et 80 000 à 90 000 aux environs."
+  sources:
+    - titre: "Uruk"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Uruk"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "From Australopithecus to Modern Man"
+  passage: "2560 BC** - Construction of the Great Pyramid of Giza"
+  affirmation: "The Great Pyramid of Giza was built around 2560 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La page actuelle dit c. 2600 av. J.-C., et non 2560."
+  sources:
+    - titre: "Great Pyramid of Giza"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "From Australopithecus to Modern Man"
+  passage: "c. 1250–1150 BC** - Collapse of the Bronze Age civilizations"
+  affirmation: "The Bronze Age collapse occurred around 1250-1150 BC (usually dated c. 1200-1150 BC)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipédia dit « late 13th to early 12th century BC », souvent arrondi à 1200 av. J.-C. (Heeren). La fourchette 1250–1150 n'a pas été trouvée."
+  sources: []
+  consulte: 2026-12-05
+
+
+# --- From Hunter-Gatherer to Farmer: The Dawn of Civilization ---
+- chapitre: "From Hunter-Gatherer to Farmer: The Dawn of Civilization"
+  passage: "Primitive agriculture emerged around 10,500 years ago in the Near East"
+  affirmation: "Agriculture emerged about 10,500 years ago in northwestern Syria and southern Turkey."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Britannica fait remonter l'agriculture à environ 11 700 ans. Le chiffre de 10 500 ans y correspond au plus ancien grain domestiqué certain (engrain de Nevali Çori). La phrase exacte n'a pas été trouvée."
+  sources: []
+
+- chapitre: "From Hunter-Gatherer to Farmer: The Dawn of Civilization"
+  passage: "(about 3,000 years later)"
+  affirmation: "Villages were built about 3,000 years before farming of domesticated plants and animals began."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment sans contexte, impossible à chercher."
+  sources: []
+
+- chapitre: "From Hunter-Gatherer to Farmer: The Dawn of Civilization"
+  passage: "Around 11,000 years ago, the climate in the Near Ea"
+  affirmation: "Around 11,000 years ago, the climate of the Near East changed (Younger Dryas end) and stimulated agriculture."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase tronquée. Aucune source ne contient cette formulation."
+  sources: []
+
+
+# --- Neolithic trade ---
+- chapitre: "Neolithic trade"
+  passage: "just 7,000 people inhabited the entire continent 20,000 years ago"
+  affirmation: "Only about 7,000 people lived in all of Europe 20,000 years ago, in nomadic groups of 20 to 50."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source ne donne 7 000 habitants pour un continent entier il y a 20 000 ans. Les estimations pour l'Europe au dernier maximum glaciaire varient (Bocquet-Appel 2005, Tallavaara 2015)."
+  sources: []
+
+
+# --- The formation of the first cities and the emergence of writing ---
+- chapitre: "The formation of the first cities and the emergence of writing"
+  passage: "Around 6,000 years ago, in the fertile valleys of Egypt and Mesopotamia"
+  affirmation: "Irrigation began around 6,000 years ago in Egypt and Mesopotamia."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase de cours générique, sans source identifiable."
+  sources: []
+
+- chapitre: "The formation of the first cities and the emergence of writing"
+  passage: "Around 3500 BC, Uruk became the world's largest city, reaching its peak around 2800 BC, with a population of up to 80,000"
+  affirmation: "Uruk was the world's largest city around 3500 BC and peaked around 2800 BC at up to 80,000 inhabitants."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipédia ne dit pas « plus grande ville du monde vers 3500 av. J.-C. ». L'apogée y est vers 3100 (pas 2800), avec jusqu'à 50 000 habitants."
+  sources:
+    - titre: "Uruk"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Uruk"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The formation of the first cities and the emergence of writing"
+  passage: "Writing was born in this city around 3300 BC"
+  affirmation: "Writing (proto-cuneiform) appeared at Uruk around 3000 BC (commonly dated c. 3400-3100 BC)."
+  statut: corrigee
+  avant: "Writing was born in this city around 3000 BC"
+  note: "Atelier recherche 2026-12-05 : corrigée : l'écriture apparaît à Uruk à la fin du IVe millénaire av. J.-C., premiers documents sûrs vers 3300 av. J.-C. (Uruk IV), pas vers 3000. Source secondaire (Wikipedia) : à revoir."
+  sources:
+    - titre: "Cuneiform"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Cuneiform"
+      reference: "« Writing is first recorded in Uruk, at the end of the 4th millennium BC »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The formation of the first cities and the emergence of writing"
+  passage: "from the Latin \"cuneus\" meaning \"wedge\""
+  affirmation: "The word cuneiform comes from the Latin cuneus, meaning wedge."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). L'étymologie est confirmée, avec une formulation légèrement différente."
+  sources:
+    - titre: "Cuneiform"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Cuneiform"
+      type: secondaire
+    - titre: "Cuneiform"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Cuneiform"
+      reference: "« named for the characteristic wedge-shaped impressions (Latin: cuneus) »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The formation of the first cities and the emergence of writing"
+  passage: "likely reigned around 2900-2350 BC"
+  affirmation: "Gilgamesh of Uruk likely reigned around 2900-2350 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipedia ne dit pas « likely reigned around » : il dit que son règne se situerait « probablement » au début du Dynastique archaïque, c. 2900–2350 av. J.-C. Le sens est proche, la formulation diffère. Wikipedia est une source secondaire. Dalley, citée : 2800–2500 av. J.-C. Note précédente : probablement faux : A 550-year range cannot be one reign; Gilgamesh is usually dated c. 2800-2500 BC (early dynastic II)"
+  sources:
+    - titre: "Gilgamesh"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Gilgamesh"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- The role of Sumerian tablets ---
+- chapitre: "The role of Sumerian tablets"
+  passage: "330 measures of grain"
+  affirmation: "A tablet found southwest of Baghdad records a debtor promising to repay a creditor 330 measures of grain on harvest day, as a bearer instrument."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune occurrence de « 330 measures of grain ». Le passage est probablement une paraphrase du cours. Source d'origine non identifiée."
+  sources: []
+
+- chapitre: "The role of Sumerian tablets"
+  passage: "From 2000 BC onwards, there was a law requiring all commercial transactions"
+  affirmation: "From 2000 BC all commercial transactions in Mesopotamia had to be written down and signed before witnesses."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase introuvable. L'article History of money de Wikipedia ne contient pas cette loi. Ce serait peut-être un écho au code d'Ur-Nammu (c. 2050 av. J.-C.) ou à Hammurabi, mais rien ne le confirme."
+  sources: []
+
+- chapitre: "The role of Sumerian tablets"
+  passage: "house of an Anunitum priest named Ur-Utu"
+  affirmation: "The house of the Anunitum priest Ur-Utu was discovered at Sippar-Amnanum in north Babylonia, with a large tablet archive."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La formulation exacte est introuvable. Ur-Utu était kalamahhum (prêtre lamentateur) d'Annunitum à Sippar-Amnanum (Tell ed-Der). Source primaire : Van Lerberghe et Voet, Sippar-Amnānum: The Ur-Utu Archive, vol. 1 (1991)."
+  sources: []
+  consulte: 2026-12-05
+
+
+# --- Elite control on Sumerian tablets ---
+- chapitre: "Elite control on Sumerian tablets"
+  passage: "the invention of writing in Mesopotamia some 4,000 years ago"
+  affirmation: "Writing was invented in Mesopotamia some 4,000 years ago."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase absente de l'article Cuneiform, d'après la partie relue. Wikipedia écrit « Writing is first recorded in Uruk, at the end of the 4th millennium BC », soit environ 5 000 ans et non 4 000. Note précédente : probablement faux : This contradicts the course's own date of c. 3000 BC (about 5,000 years ago); writing is usually dated c. 3400-3000 BC"
+  sources:
+    - titre: "Cuneiform"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Cuneiform"
+      type: secondaire
+
+
+# --- The great civilizations of the Bronze Age ---
+- chapitre: "The great civilizations of the Bronze Age"
+  passage: "Toynbee identifies some twenty-one different \"civilizations\""
+  affirmation: "Toynbee identified twenty-one civilizations, fifteen of them derived from earlier ones, leaving six independent ones (Sumerian, Egyptian, Minoan, Chinese, Mayan, Andean)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Phrase introuvable chez Davies comme chez Toynbee. Le décompte de Toynbee varie selon les volumes : 19 ou 21 civilisations dans les vol. I–VI, 23 dans le vol. VII. Seules des sources secondaires sont disponibles."
+  sources:
+    - titre: "A Study of History"
+      auteur: "Arnold J. Toynbee"
+      date: "1934-1961"
+      type: secondaire
+    - titre: "A History of Money: From Ancient Times to the Present Day"
+      auteur: "Glyn Davies"
+      date: "1994 (3rd ed. 2002)"
+      type: secondaire
+
+- chapitre: "The great civilizations of the Bronze Age"
+  passage: "bags of 24,000 units"
+  affirmation: "The Spanish conquistadors found the Mexicans paying with gold dust in tubes and with cocoa beans in bags of 24,000."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. « bags of 24,000 » est introuvable dans les extraits accessibles de A History of Money (Davies). Le texte intégral n'a pas pu être consulté en ligne."
+  sources:
+    - titre: "A History of Money: From Ancient Times to the Present Day"
+      auteur: "Glyn Davies"
+      date: "1994 (3rd ed. 2002)"
+      type: secondaire
+
+- chapitre: "The great civilizations of the Bronze Age"
+  passage: "Gilgamesh, a likely historical king from circa 2900 BC"
+  affirmation: "Gilgamesh is a likely historical king of Uruk from circa 2900 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : « a likely historical king from circa 2900 BC » est introuvable. Wikipedia écrit « possibly a historical king of the Sumerian city-state of Uruk » et donne la fourchette 2900–2350 av. J.-C., pas « circa 2900 »."
+  sources:
+    - titre: "Gilgamesh"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Gilgamesh"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The great civilizations of the Bronze Age"
+  passage: "Sargon of Akkad (reigned 2334–2279 BC)"
+  affirmation: "Sargon of Akkad reigned 2334-2279 BC and founded the Akkadian Empire."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). L'infobox donne « c. 2334 – c. 2279 BC ». L'introduction précise que ces dates sont incertaines et cite une autre proposition : 2316–2277 av. J.-C."
+  sources:
+    - titre: "Sargon of Akkad"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Sargon_of_Akkad"
+      type: secondaire
+    - titre: "Sargon of Akkad"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Sargon_of_Akkad"
+      reference: "introduction et infobox — « The dates of his reign, which are uncertain, are often estimated to be between 2334 and 2279 BC, but a more recent proposal places it in the period from 2316 to 2277 BC. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Economic organization in Mesopotamia ---
+- chapitre: "Economic organization in Mesopotamia"
+  passage: "(c. 1910-1830 BC), merchants from the city of Ashur established a trading colony at Kanesh"
+  affirmation: "Merchants of Ashur established a trading colony at Kanesh in Anatolia during the Paleo-Assyrian period (c. 1910-1830 BC), trading tin and textiles for gold and silver."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Phrase exacte introuvable. Les dates 1910–1830 av. J.-C. correspondent au niveau II de Kaneš selon Van De Mieroop. D'autres chronologies donnent 2000–1740 av. J.-C."
+  sources: []
+
+- chapitre: "Economic organization in Mesopotamia"
+  passage: "silver was used as a com"
+  affirmation: "Silver was used as a common standard of value in the Old Babylonian period under Hammurabi."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Le fragment est tronqué (« com… »). Wikipedia (History of money) dit plutôt : « Silver was used as means of payments for taxes and fees and for long-distance trade. »"
+  sources: []
+
+- chapitre: "Economic organization in Mesopotamia"
+  passage: "the sìqlum (shekel) of around 8.33 grams"
+  affirmation: "The Mesopotamian shekel (siqlum) weighed about 8.33 grams."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. La graphie « sìqlum » n'a été trouvée dans aucune source savante. Le chiffre de 8,33 g n'apparaît que sur des blogs. Les travaux de Powell (cités par le Penn Museum) donnent environ 8,4 g. L'akkadien est šiqlu."
+  sources: []
+
+- chapitre: "Economic organization in Mesopotamia"
+  passage: "from the 26th century BC onwards, a real notion of monetary value took root"
+  affirmation: "A real notion of monetary value took root in Mesopotamia from the 26th century BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source trouvée. Wikipedia date la première attestation du sicle à c. 2150 av. J.-C., pas au XXVIe siècle."
+  sources: []
+
+- chapitre: "Economic organization in Mesopotamia"
+  passage: "From the 21st century BC onwards"
+  affirmation: "From the 21st century BC the verb sa in assignment contracts came to mean payment of a price."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Le fragment est trop générique pour être attribué à une source."
+  sources: []
+
+
+# --- Economic and monetary organization in ancient Egypt ---
+- chapitre: "Economic and monetary organization in ancient Egypt"
+  passage: "**Old Kingdom (c. 2575 - c. 2130 BC)**"
+  affirmation: "The Old Kingdom of Egypt ran c. 2575 - c. 2130 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipedia donne 2686–2181 av. J.-C. Les dates c. 2575–c. 2130 viennent de la chronologie de l'Encyclopaedia Britannica (Britannica Guide to Ancient Egypt)."
+  sources:
+    - titre: "Timeline of ancient Egypt"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Ancient_Egypt"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Economic and monetary organization in ancient Egypt"
+  passage: "**Middle Kingdom (c. 1938 - c. 1630 BC)**"
+  affirmation: "The Middle Kingdom ran c. 1938 - c. 1630 BC (more usual dates are c. 2050-1650 BC)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipedia donne 2134–1690 av. J.-C. Les dates 1938–1630 ne figurent pas dans l'article. Elles relèvent probablement de la chronologie de la Britannica."
+  sources:
+    - titre: "Timeline of ancient Egypt"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Ancient_Egypt"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Economic and monetary organization in ancient Egypt"
+  passage: "**New Kingdom (c. 1539 - 1075 BC)**"
+  affirmation: "The New Kingdom ran c. 1539 - 1075 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipedia donne 1549–1069 av. J.-C. (l'infobox : 1549–1078/77). Les dates 1539–1075 sont celles d'autres chronologies, par exemple la Britannica ou l'University of Memphis."
+  sources:
+    - titre: "Timeline of ancient Egypt"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Ancient_Egypt"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Economic and monetary organization in ancient Egypt"
+  passage: "**1323 BC. - Death of Tutankhamun**"
+  affirmation: "Tutankhamun died in 1323 BC aged about 18-19, and his tomb was discovered in 1922."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). L'infobox indique « Died c. 1323 BC (aged c. 19) ». La date est approximative : d'autres sources donnent 1324 ou 1327 av. J.-C."
+  sources:
+    - titre: "Tutankhamun"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Tutankhamun"
+      type: secondaire
+    - titre: "Tutankhamun"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Tutankhamun"
+      reference: "introduction et infobox — « …who ruled from around 1332 - 1323 BC, dying around the age of 19. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Economic and monetary organization in ancient Egypt"
+  passage: "**Ramses II - Reigned 1279-1213 BC**"
+  affirmation: "Ramses II reigned 1279-1213 BC and probably concluded the first known peace treaty."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Ces dates figurent dans l'article Ramesses II (infobox : 31 mai 1279 – 27 juillet 1213 av. J.-C.), pas dans l'article Ancient Egypt annoncé comme source."
+  sources:
+    - titre: "Timeline of ancient Egypt"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Ancient_Egypt"
+      type: secondaire
+    - titre: "Ramesses II"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Ramesses_II"
+      reference: "infobox — « Pharaoh of Egypt from 1279 to 1213 BC »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Economic and monetary organization in ancient Egypt"
+  passage: "**1275 BC - Sea Peoples**"
+  affirmation: "The Sea Peoples' invasions destabilised Mediterranean civilizations including Egypt in 1275 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : L'article situe les Peuples de la mer vers 1200 av. J.-C. (bataille du Delta vers 1175 av. J.-C.). La date de 1275 n'y figure pas. Note précédente : probablement faux : The Sea Peoples attacks on Egypt are dated c. 1207 BC (Merneptah) and c. 1178-1177 BC (Ramesses III), not 1275 BC (that year is near the Battle of Kadesh, c. 1274 BC)"
+  sources:
+    - titre: "Sea Peoples"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Sea_Peoples"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Economic and monetary organization in ancient Egypt"
+  passage: "**Battle of Xoïs - 1178 BC**"
+  affirmation: "An Egyptian battle at Xois took place in 1178 BC, linked to the Sea Peoples."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Ces mots ne figurent pas sous cette forme dans l'article Wikipédia « Sea Peoples ». Seule World History Encyclopedia, une source secondaire, place à Xois en 1178 av. J.-C. la victoire de Ramsès III sur les Peuples de la mer. Aucune source primaire n'a été trouvée."
+  sources:
+    - titre: "Sea Peoples"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Sea_Peoples"
+      type: secondaire
+
+- chapitre: "Economic and monetary organization in ancient Egypt"
+  passage: "**Late Period (664 – 332 BC)**"
+  affirmation: "The Late Period of Egypt ran 664-332 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. C'est un intitulé de période de la chronologie égyptienne, pas une citation. Les bornes 664–332 av. J.-C. sont la convention habituelle, mais le texte de la page Wikipédia n'a pas été relevé."
+  sources:
+    - titre: "Timeline of ancient Egypt"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Ancient_Egypt"
+      type: secondaire
+
+- chapitre: "Economic and monetary organization in ancient Egypt"
+  passage: "emergence of the first Egyptian chiefdoms around 3650-3400 BC"
+  affirmation: "Maadi, south of Cairo, was a copper and trade centre around 3650-3400 BC with trade to Mesopotamia via Syria."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source ne donne cette phrase. Les sources trouvées placent la formation des chefferies (Nagada I) vers 3800–3500 av. J.-C., sans la date précise de 3650–3400."
+  sources: []
+
+- chapitre: "Economic and monetary organization in ancient Egypt"
+  passage: "(approximately 7.6 grams of gold or silver)"
+  affirmation: "The Egyptian shat(y) was a weight of about 7.6 grams of gold or silver."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un fragment du cours, sans auteur. Aucune source trouvée."
+  sources: []
+
+- chapitre: "Economic and monetary organization in ancient Egypt"
+  passage: "designated any means of payment (metal, grain, cloth"
+  affirmation: "The Egyptians used the term hedj for any means of payment."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un fragment du cours, sans auteur. Aucune source trouvée."
+  sources: []
+
+
+# --- Sign currency and economic and monetary organization in ancient China ---
+- chapitre: "Sign currency and economic and monetary organization in ancient China"
+  passage: "Mo Di (5th-4th century BC)"
+  affirmation: "The philosopher Mo Di lived in the 5th-4th century BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est une simple mention de nom et de dates, pas une citation."
+  sources: []
+
+- chapitre: "Sign currency and economic and monetary organization in ancient China"
+  passage: "belatedly established by Wudi of the Han Dynasty in 113 BC"
+  affirmation: "Emperor Wudi of the Han established the state monopoly on coinage in 113 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La date de 113 av. J.-C. (monopole central de la frappe) est dans l'article « Wu Zhu », pas dans « Emperor Wu of Han ». Le mot « belatedly » n'y figure pas. Les pièces wuzhu elles-mêmes datent de 118 av. J.-C."
+  sources:
+    - titre: "Emperor Wu of Han"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Emperor_Wu_of_Han"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Sign currency and economic and monetary organization in ancient China"
+  passage: "as early as the 2nd century AD, coins in circulation were cut"
+  affirmation: "In China in the 2nd century AD coins were cut to create smaller units when copper was dear."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un fragment du cours, sans auteur. Aucune source trouvée."
+  sources: []
+
+
+# --- Societal and economic organization in antiquity ---
+- chapitre: "Societal and economic organization in antiquity"
+  passage: "The Battle of Leuctres (371 BC)"
+  affirmation: "The Battle of Leuctres took place in 371 BC and was a heavy blow to Sparta."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est une simple mention de bataille (Leuctres, 371 av. J.-C.), pas une citation."
+  sources: []
+
+
+# --- The emergence of coins ---
+- chapitre: "The emergence of coins"
+  passage: "It remains unclear whether India had already independently developed"
+  affirmation: "Quoted passage (apparently from Glyn Davies / Origins of Money) on the spread of coinage across the Persian Empire and India."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Cette phrase n'a pas été trouvée chez Glyn Davies. La table des matières de « A History of Money » traite de la Chine et de la Lydie, mais d'aucun chapitre sur l'Inde."
+  sources:
+    - titre: "A History of Money: From Ancient Times to the Present Day"
+      auteur: "Glyn Davies"
+      date: "1994 (3rd ed. 2002)"
+      type: secondaire
+
+
+# --- Lydians and Persians ---
+- chapitre: "Lydians and Persians"
+  passage: "first coins appear in the West around the middle of the 7th century BC"
+  affirmation: "The first coins in the West appeared in Lydia around the middle of the 7th century BC (between 650 and 600 BC)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Cette phrase n'a pas été trouvée dans l'article Wikipédia « Lydia ». Glyn Davies date les premières pièces lydiennes vers 640–630 av. J.-C."
+  sources:
+    - titre: "Lydia"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Lydia"
+      type: secondaire
+
+- chapitre: "Lydians and Persians"
+  passage: "natural electrum is normally around 70% gold and 30% silver"
+  affirmation: "Natural electrum is about 70% gold and 30% silver, while early Lydian electrum coins had 50-55% gold."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. L'article Wikipédia « Electrum » donne 70 à 90 % d'or pour l'électrum naturel d'Anatolie occidentale, et 45 à 55 % pour celui des pièces lydiennes. La formule « 70% gold and 30% silver » n'a pas été retrouvée dans l'article « Lydia »."
+  sources:
+    - titre: "Lydia"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Lydia"
+      type: secondaire
+
+- chapitre: "Lydians and Persians"
+  passage: "reign of the famous king Croesus (561-546 BC)"
+  affirmation: "Croesus reigned 561-546 BC and Lydia refined gold and silver from electrum under him."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La datation « Croesus (561–546 BC) » figure dans l'article Wikipédia « Croeseid », pas dans « Lydia ». Le mot « famous » n'a pas été vérifié. La phrase source exacte n'a pas été relevée, d'où l'extrait vide."
+  sources:
+    - titre: "Lydia"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Lydia"
+      type: secondaire
+
+- chapitre: "Lydians and Persians"
+  passage: "When they conquered Lydia in 546 BC, the Achaemenid Persians"
+  affirmation: "The Persians conquered Lydia in 546 BC and, around 500 BC under Darius I, introduced the gold daric and silver siglos."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. La prise de Sardes en 546 av. J.-C. et la poursuite de la frappe sous les Achéménides sont décrites dans l'article « Croeseid ». La phrase exacte n'a pas été trouvée dans l'article « Lydia »."
+  sources:
+    - titre: "Lydia"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Lydia"
+      type: secondaire
+
+- chapitre: "Lydians and Persians"
+  passage: "first Greeks to mint coins were probably the inhabitants of Aegina in the mid-sixth"
+  affirmation: "The first Greek coins were probably minted on Aegina in the mid-sixth century BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un fragment du cours, sans auteur. Aucune source trouvée."
+  sources: []
+
+
+# --- The myth of barter ---
+- chapitre: "The myth of barter"
+  passage: "anthropologist David Graeber"
+  affirmation: "The barter myth critique was formulated by anthropologist David Graeber, among others."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ce n'est pas une citation, mais la mention de l'auteur de « Debt: The First 5,000 Years » (2011)."
+  sources:
+    - titre: "Debt: The First 5,000 Years"
+      auteur: "David Graeber"
+      date: "2011"
+      type: secondaire
+
+- chapitre: "The myth of barter"
+  passage: "The model outlined by M. Mauss in his famous \"The Gift\""
+  affirmation: "Quote from Testart on Egyptologists adopting Mauss's The Gift model uncritically."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. L'ouvrage existe : Alain Testart (dir.), « Aux origines de la monnaie », Errance, 2001, en français. La phrase n'a pas été trouvée. Elle est sans doute retraduite."
+  sources:
+    - titre: "Aux origines de la monnaie"
+      auteur: "Alain Testart"
+      date: "2001"
+      type: secondaire
+
+
+# --- The spontaneous emergence of money ---
+- chapitre: "The spontaneous emergence of money"
+  passage: "As Menger pointed out back in 1892"
+  affirmation: "Carl Menger published his article on the origin of money in 1892."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. C'est une phrase du cours, pas de Menger. L'article « On the Origin of Money » existe bien (Economic Journal, vol. 2, 1892), mais rien ne permet de l'attribuer à Menger. Le texte de l'article n'a pas été consulté."
+  sources:
+    - titre: "On the Origin of Money"
+      auteur: "Carl Menger"
+      date: "1892 (Economic Journal)"
+      type: primaire
+
+
+# --- The anthropological vision of the emergence of money ---
+- chapitre: "The anthropological vision of the emergence of money"
+  passage: "As Saifedean Ammous observes in \"The Bitcoin Standard\", the system resembles a public ledger"
+  affirmation: "Ammous compares the Yap stones to a public ledger of ownership in The Bitcoin Standard."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le lien porte sur le chapitre 2 (Primitive Moneys, pierres Rai de Yap). Seuls des résumés secondaires y rapprochent les pierres Rai d'un registre partagé comparable à celui de Bitcoin. La formulation exacte n'a pas été vérifiée dans le livre."
+  sources:
+    - titre: "The Bitcoin Standard"
+      auteur: "Saifedean Ammous"
+      date: "2018"
+      type: secondaire
+
+
+# --- Register unification ---
+- chapitre: "Register unification"
+  passage: "Gold has maintained a stock-to-flow ratio of between 25x and 100x"
+  affirmation: "Quote attributed to Ammous: gold has kept a stock-to-flow ratio between 25x and 100x, usually around 50x, never below 16x."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Les chiffres « 25x et 100x » n'ont pas été trouvés. De mémoire, sans vérification ici, Ammous donne pour l'or un ratio stock/flux d'environ 60 à 70. C'est une paraphrase probable."
+  sources:
+    - titre: "The Bitcoin Standard"
+      auteur: "Saifedean Ammous"
+      date: "2018"
+      type: secondaire
+
+- chapitre: "Register unification"
+  passage: "Silver generally has a stock-flow ratio of 10x or more"
+  affirmation: "Quote attributed to Ammous: silver generally has a stock-to-flow ratio of 10x or more; most other commodities less than 1 or 2."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase introuvable en ligne mot pour mot. Le livre (Wiley, 2018) n'est pas consultable en texte intégral. Les sources secondaires donnent des ratios stock/flux de l'argent qui se contredisent (≈3 ou ≈22). À vérifier sur un exemplaire papier."
+  sources:
+    - titre: "The Bitcoin Standard"
+      auteur: "Saifedean Ammous"
+      date: "2018"
+      type: secondaire
+
+- chapitre: "Register unification"
+  passage: "In short, whenever a commodity currency has found itself in competition with gold and silver"
+  affirmation: "Quote attributed to Ammous: gold and silver always won in competition with other commodity currencies."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune occurrence en ligne. Le passage serait plausible au chapitre 2 (Primitive Moneys), mais rien n'a pu être vérifié dans le texte du livre."
+  sources:
+    - titre: "The Bitcoin Standard"
+      auteur: "Saifedean Ammous"
+      date: "2018"
+      type: secondaire
+
+- chapitre: "Register unification"
+  passage: "Venetian merchants arrived with large quantities of industrially produced glass beads"
+  affirmation: "African tribes using glass beads as currency were wrecked by Venetian industrially produced beads (Ammous)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Les résumés du chapitre 2 parlent bien des perles aggry et des perles de verre européennes produites en masse, mais la phrase elle-même n'apparaît nulle part en ligne."
+  sources:
+    - titre: "The Bitcoin Standard"
+      auteur: "Saifedean Ammous"
+      date: "2018"
+      type: secondaire
+
+- chapitre: "Register unification"
+  passage: "Historically, even when credit was used directly as an instrument of exchange"
+  affirmation: "Quote attributed to Lyn Alden on credit being denominated in monetary commodities."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune occurrence en ligne. Le livre est autoédité (Timestamp Press, 2023) et n'est pas consultable en texte intégral."
+  sources:
+    - titre: "Broken Money"
+      auteur: "Lyn Alden"
+      date: "2023"
+      type: secondaire
+
+- chapitre: "Register unification"
+  passage: "\"ledger theory of money\""
+  affirmation: "Quote attributed to Lyn Alden: unification of the credit and commodity theories as an accounting (ledger) theory of money."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Lyn Alden décrit bien la monnaie comme un registre (« money is a ledger »). En revanche, l'expression exacte « ledger theory of money » n'apparaît dans aucune des sources trouvées."
+  sources:
+    - titre: "Broken Money"
+      auteur: "Lyn Alden"
+      date: "2023"
+      type: secondaire
+
+
+# --- Means of payment and liberatory value ---
+- chapitre: "Means of payment and liberatory value"
+  passage: "Knies (1873:192 ff.)"
+  affirmation: "Testart cites Knies (1873, p. 192 ff.) on payments without consideration."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ce n'est pas une citation mais un renvoi bibliographique (Knies, Das Geld, 1873). Le texte de Testart (éd. Errance, 2001) n'est pas en ligne. Le livre est en français, la langue attendue « en » est donc douteuse."
+  sources:
+    - titre: "Aux origines de la monnaie"
+      auteur: "Alain Testart"
+      date: "2001"
+      type: secondaire
+
+
+# --- Debt-money vs. commodity-money ---
+- chapitre: "Debt-money vs. commodity-money"
+  passage: "Rist (1938: 372, note 1)"
+  affirmation: "Testart cites Rist (1938, p. 372, note 1) criticising the comparison of paper money with checkroom tokens."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ce n'est pas une citation mais un renvoi (Rist, Histoire des doctrines relatives au crédit et à la monnaie, 1938). Le texte de Testart n'est pas en ligne et le livre est en français, pas en anglais."
+  sources:
+    - titre: "Aux origines de la monnaie"
+      auteur: "Alain Testart"
+      date: "2001"
+      type: secondaire
+
+- chapitre: "Debt-money vs. commodity-money"
+  passage: "Bastiat is quite at liberty to imagine a voucher"
+  affirmation: "Quote attributed to Testart on Bastiat's \"immense bazaar\" and the difference between credit and money."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune occurrence en ligne. Il s'agit probablement d'une traduction anglaise du français de Testart (« Bastiat est libre d'imaginer un bon… »). L'original n'a pas pu être vérifié."
+  sources:
+    - titre: "Aux origines de la monnaie"
+      auteur: "Alain Testart"
+      date: "2001"
+      type: secondaire
+
+
+# --- Modern Monetary Theory ---
+- chapitre: "Modern Monetary Theory"
+  passage: "Stephanie Kelton, author of \"The Deficit Myth\""
+  affirmation: "Stephanie Kelton, author of The Deficit Myth, says the US, Japan, Canada, Australia and the UK cannot run out of money."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ce n'est pas une citation mais un fait d'attribution, et il est exact : Kelton est bien l'autrice de ce livre, publié par PublicAffairs le 9 juin 2020."
+  sources:
+    - titre: "The Deficit Myth: Modern Monetary Theory and the Birth of the People's Economy"
+      auteur: "Stephanie Kelton"
+      date: "2020-06-09"
+      url: "https://www.hachettebookgroup.com/titles/stephanie-kelton/the-deficit-myth/9781541736207/?lens=publicaffairs"
+      reference: "PublicAffairs, 336 p. — « The Deficit Myth: Modern Monetary Theory and the Birth of the People's Economy »"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Greek coins ---
+- chapitre: "Greek coins"
+  passage: "**The Romans called the Greeks \"Graeci\""
+  affirmation: "The Romans called the Greeks Graeci and Greece Graecia."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un texte de cours sans auteur, pas une citation. Le fait est connu (en latin, Graeci), mais il n'y a aucune source à rattacher."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "Around **750 BC: Lycurgus**"
+  affirmation: "Lycurgus, Sparta's mythical lawgiver, is dated c. 750 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un texte de cours, pas une citation. La datation de Lycurgue est très incertaine : la tradition le situe entre le IXe et le VIIIe siècle av. J.-C., et son historicité est discutée."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**Numa Pompilius** (753-673 BC)"
+  affirmation: "Numa Pompilius lived 753-673 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un texte de cours, pas une citation. Les dates 753-673 av. J.-C. correspondent à la vie traditionnelle de Numa (règne vers 715-673), selon une chronologie légendaire."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**Dracon**, Athenian legislator (7th century BC)"
+  affirmation: "Draco was an Athenian legislator of the 7th century BC and gave his name to draconian laws."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un texte de cours, pas une citation. Dracon est traditionnellement daté de vers 621 av. J.-C."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**594 BC: Solon** becomes legislator in Athens"
+  affirmation: "Solon became legislator in 594 BC and abolished debt slavery."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un texte de cours, pas une citation. L'archontat de Solon est daté traditionnellement de 594/593 av. J.-C."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**776 BC: Ancient Olympic Games**"
+  affirmation: "The ancient Olympic Games date to 776 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un texte de cours, pas une citation. 776 av. J.-C. est la date traditionnelle des premiers Jeux olympiques."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**Pythagoras** (ca. 570-495 BC)"
+  affirmation: "Pythagoras lived c. 570-495 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un texte de cours, pas une citation. Les dates usuelles de Pythagore sont bien vers 570-495 av. J.-C."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**Xenophanes of Colophon** (c. 570-478 BC)"
+  affirmation: "Xenophanes lived c. 570-478 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un texte de cours, pas une citation. Les dates usuelles de Xénophane sont vers 570-478/475 av. J.-C."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**490 BC: Battle of Marathon**"
+  affirmation: "The Battle of Marathon took place in 490 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un texte de cours, pas une citation. La bataille de Marathon date bien de 490 av. J.-C."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**Herodotus** (c. 484-425 BC)"
+  affirmation: "Herodotus lived c. 484-425 BC and is called the father of history; the Greek victory over Xerxes was in 480 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un texte de cours, pas une citation. Les dates usuelles d'Hérodote sont vers 484-425 av. J.-C."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**Socrates** (470-399 BC)"
+  affirmation: "Socrates lived 470-399 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. C'est un texte de cours, pas une citation. Socrate meurt en 399 av. J.-C. ; sa naissance est placée vers 470/469."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**Aristophanes** (c. 446-386 BC)"
+  affirmation: "Aristophanes lived c. 446-386 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Ce n'est pas une citation, mais un en-tête biographique. Les dates c. 446–386 av. J.-C. sont les dates usuelles, données seulement par des sources secondaires (encyclopédies). Je n'ai pas lu la page."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**Plato** (c. 428-348 BC)"
+  affirmation: "Plato lived c. 428-348 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. En-tête biographique. Les dates usuelles sont c. 428/427–348/347 av. J.-C. Sources secondaires seulement. Je n'ai pas lu la page."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**431-404 BC: Peloponnesian War**"
+  affirmation: "The Peloponnesian War ran 431-404 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Les dates concordent. L'infobox indique « 4 April 431 – 25 April 404 BC »."
+  sources:
+    - titre: "Peloponnesian War"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Peloponnesian_War"
+      type: secondaire
+    - titre: "Peloponnesian War"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Peloponnesian_War"
+      reference: "sous-titre et infobox — « War between Athens and Sparta (431–404 BC) »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Greek coins"
+  passage: "Athens finances the Peloponnesian War, first from its treasury"
+  affirmation: "Athens financed the Peloponnesian War from 431 BC by diluting its coinage."
+  statut: corrigee
+  avant: "Athens finances the Peloponnesian War by diluting"
+  note: "Atelier recherche 2026-12-05 : corrigée : en 431 av. J.-C. Athènes puise dans son trésor (réserve de 1 000 talents) ; les monnaies d'urgence (or fondu, puis bronze saucé) datent de 407-405 av. J.-C. Le texte situe maintenant la dilution à sa vraie date. Source secondaire : à revoir."
+  sources:
+    - titre: "Peloponnesian War"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Peloponnesian_War"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Greek coins"
+  passage: "**Xenophon** (c. 430-355 BC)"
+  affirmation: "Xenophon lived c. 430-355 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. En-tête biographique. Les dates usuelles sont c. 430–355/354 av. J.-C. Sources secondaires seulement. Je n'ai pas lu la page."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**413 BC**: Athens begins to lose the Peloponnesian War after a disastrous expedition to Sicily"
+  affirmation: "The Sicilian expedition disaster (c. 415-413 BC) turned the Peloponnesian War against Athens."
+  statut: corrigee
+  avant: "**414 BC**: Athens begins to lose"
+  note: "Atelier recherche 2026-12-05 : corrigée : l'expédition de Sicile dure de 415 à 413 av. J.-C. et la défaite finale est de 413 ; 414 n'est pas une date de défaite. Source secondaire : à revoir."
+  sources:
+    - titre: "Peloponnesian War"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Peloponnesian_War"
+      reference: "section Sicilian Expedition (415–413 BC) — « Fought between 415 and 413 BC, the expedition ended in defeat for Athens and the destruction of most of its navy. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Greek coins"
+  passage: "**405 BC: Aristophanes**, in his play *The Frogs*"
+  affirmation: "Aristophanes' The Frogs (405 BC) alludes to the debased bronze coinage replacing silver."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Les Grenouilles d'Aristophane ont bien été jouées en 405 av. J.-C. Le passage sur les monnaies est aux v. 718–737. L'en-tête n'est pas une citation, et je n'ai pas lu ce texte."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**404 BC**: Athens capitulates"
+  affirmation: "Athens capitulated to Sparta in 404 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). D'après la page, Athènes se rend le 25 avril 404 av. J.-C. L'extrait vient de l'infobox."
+  sources:
+    - titre: "Peloponnesian War"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Peloponnesian_War"
+      type: secondaire
+    - titre: "Peloponnesian War"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Peloponnesian_War"
+      reference: "infobox — « 4 April 431 – 25 April 404 BC »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Greek coins"
+  passage: "**Aristotle** (384-322 BC)"
+  affirmation: "Aristotle lived 384-322 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. En-tête biographique. Les dates 384–322 av. J.-C. sont les dates usuelles. Sources secondaires seulement. Je n'ai pas lu la page."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**330 BC**: Alexander the Great conquers Persepolis"
+  affirmation: "Alexander the Great conquered Persepolis in 327 BC."
+  statut: corrigee
+  avant: "**327 BC**: Alexander the Great conquers Persepolis"
+  note: "Atelier recherche 2026-12-05 : corrigée : Alexandre a pris et pillé Persépolis en 330 av. J.-C., pas en 327. Source secondaire : à revoir."
+  sources:
+    - titre: "Alexander the Great"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Alexander_the_Great"
+      reference: "section sur Persépolis"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Greek coins"
+  passage: "**323 BC**: Alexander died in Babylon"
+  affirmation: "Alexander died in Babylon in 323 BC, followed by the wars of the Diadochi."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). La page indique une mort à Babylone le 10 ou 11 juin 323 av. J.-C. Je n'ai pas de copie mot pour mot du texte."
+  sources:
+    - titre: "Alexander the Great"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Alexander_the_Great"
+      type: secondaire
+    - titre: "Alexander the Great"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Alexander_the_Great"
+      reference: "infobox"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Greek coins"
+  passage: "**Archimedes** (c. 287-212 BC)"
+  affirmation: "Archimedes lived c. 287-212 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. En-tête biographique. Les dates c. 287–212 av. J.-C. sont les dates usuelles. Sources secondaires seulement. Je n'ai pas lu la page."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "**196 BC: The Rosetta Stone**"
+  affirmation: "The Rosetta Stone was engraved in 196 BC under Ptolemy V."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). La pierre de Rosette porte un décret de 196 av. J.-C., promulgué au nom de Ptolémée V. La date est bien établie, mais je n'ai pas lu la page."
+  sources:
+    - titre: "Rosetta Stone"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Rosetta_Stone"
+      type: secondaire
+    - titre: "Rosetta Stone"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Rosetta_Stone"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Greek coins"
+  passage: "**192-188 BC: Romano-Seleucid War**"
+  affirmation: "The Roman-Seleucid War ran 192-188 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). La guerre romano-séleucide (ou « guerre syrienne ») est datée de 192–188 av. J.-C. et se termine par la paix d'Apamée en 188."
+  sources:
+    - titre: "Syrian War (192-188)"
+      auteur: "Livius.org (Jona Lendering)"
+      date: ""
+      url: "https://www.livius.org/articles/concept/syrian-war-192-188/"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Greek coins"
+  passage: "**146 BC: Battle of Corinth**"
+  affirmation: "Rome destroyed Corinth in 146 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). La date concorde."
+  sources:
+    - titre: "Siege of Corinth / Battle of Corinth (146 BC)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Battle_of_Corinth_(146_BC)"
+      type: secondaire
+    - titre: "Battle of Corinth (146 BC)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Battle_of_Corinth_(146_BC)"
+      reference: "introduction — « The Battle of Corinth of 146 BC, also known as the Battle of Leucapetra or the Battle of Lefkopetra, was a decisive engagement fought between the Roman Republic and the Greek city-state of Corinth... »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Greek coins"
+  passage: "Aegina, featuring a sea or land turtle"
+  affirmation: "The first Greek coins, from Aegina, carried a turtle."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Les statères d'Égine montrent une tortue de mer, puis une tortue terrestre. Certains auteurs jugent les deux impossibles à distinguer. Je n'ai pas trouvé la formulation exacte. Sources secondaires seulement."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "began around 600 BC, when Greek cities quickly adopted the innovation from Lydia"
+  affirmation: "Greek coinage began around 600 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Je n'ai pas trouvé la phrase. « Vers 600 av. J.-C. » vient d'une seule notice. La plupart des sources datent les premières monnaies d'Égine vers 550 av. J.-C. et ne décrivent pas d'adoption « rapide » depuis la Lydie."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "Spartan occupation of Decelia in 413 BC"
+  affirmation: "Sparta occupied Decelea in 413 BC, cutting Athens off from its Laurion silver mines."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). La page relie la reprise de 413 av. J.-C. à la fortification de Décélie. La source primaire est Thucydide, VII, 19 (printemps 413)."
+  sources:
+    - titre: "Peloponnesian War"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Peloponnesian_War"
+      type: secondaire
+    - titre: "Peloponnesian War"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Peloponnesian_War"
+      reference: "section Second War (413–404 BC) — « After the expedition's failure, Sparta, now allied to the Persian Empire, broke the peace in 413 BC and began the final phase of the war, called the Decelean War or Ionian War. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Greek coins"
+  passage: "melt down gold statues to mint new coins in a hurry in 407/406 BC"
+  affirmation: "Athens melted gold statues of Nike to mint coins in 407/406 BC and issued silver-plated bronze coins in 406/405 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La page annoncée ne parle pas des statues fondues. Le fait est attesté ailleurs : 7 Nikés d'or fondues en 407/406 av. J.-C. (sources numismatiques). La date est discutée, parfois 406/405."
+  sources:
+    - titre: "Peloponnesian War"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Peloponnesian_War"
+      type: secondaire
+
+- chapitre: "Greek coins"
+  passage: "over 1,200 talents to put down the Samos revolt and over 2,000 talents"
+  affirmation: "Athens spent over 1,200 talents on the Samos revolt and over 2,000 talents on the siege of Potidaea."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Thucydide, II, 70 donne 2 000 talents dépensés pour le siège de Potidée. Pour Samos, je n'ai pas trouvé « 1 200 talents » : une source parle de 1 300 talents de réparations. Je n'ai pas lu ces textes moi-même."
+  sources: []
+
+- chapitre: "Greek coins"
+  passage: "the total cost was around twenty talents per day, or about half a ton of silver, or 120,000 drachmas"
+  affirmation: "An army fully engaged in Asia Minor cost about 20 talents per day, about half a ton of silver or 120,000 drachmas."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source ne contient cette phrase. Le calcul tient : 1 talent attique = 6 000 drachmes, donc 20 talents = 120 000 drachmes. Thucydide et Démosthène donnent d'autres coûts militaires, jamais 20 talents par jour."
+  sources: []
+
+
+# --- The Roman Republic ---
+- chapitre: "The Roman Republic"
+  passage: "**753 - 509 BC: Kingdom of Rome**"
+  affirmation: "The Kingdom of Rome lasted 753-509 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. C'est un intertitre de chronologie, pas une citation. Les dates traditionnelles (753-509 av. J.-C.) sont courantes, mais aucune source textuelle n'est attribuée. Seulement des sources secondaires."
+  sources: []
+
+- chapitre: "The Roman Republic"
+  passage: "**509 - 27 BC: Roman Republic**"
+  affirmation: "The Roman Republic lasted 509-27 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. C'est un intertitre de chronologie. La datation 509-27 av. J.-C. est conventionnelle. Seulement des sources secondaires."
+  sources: []
+
+- chapitre: "The Roman Republic"
+  passage: "**280 - 275 BC: Pyrrhic War**"
+  affirmation: "The Pyrrhic War ran 280-275 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. C'est un intertitre de chronologie. Les dates 280-275 av. J.-C. sont conventionnelles. Seulement des sources secondaires."
+  sources: []
+
+- chapitre: "The Roman Republic"
+  passage: "**264 - 146 BC: Punic Wars**"
+  affirmation: "The Punic Wars ran 264-146 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Les dates figurent dans le sous-titre et l'infobox de la page annoncée. Wikipédia est une source secondaire."
+  sources:
+    - titre: "Punic Wars"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Punic_Wars"
+      type: secondaire
+    - titre: "Punic Wars"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Punic_Wars"
+      reference: "sous-titre et infobox — « Wars between Rome and Carthage (264–146 BC) »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Roman Republic"
+  passage: "**Hannibal (247 - c. 181 BC)**"
+  affirmation: "Hannibal lived 247-c. 181 BC (usually c. 183 BC)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Les dates de Hannibal n'apparaissent pas dans la partie lue de la page « Punic Wars », la page n'ayant pas été lue en entier. La date de mort est traditionnellement placée entre 183 et 181 av. J.-C."
+  sources:
+    - titre: "Punic Wars"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Punic_Wars"
+      type: secondaire
+
+- chapitre: "The Roman Republic"
+  passage: "Founded in 753 BC, Rome waited almost four centuries"
+  affirmation: "Rome was traditionally founded in 753 BC and adopted coinage almost four centuries later."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase introuvable. L'idée est courante (Rome n'a pas de vraie monnaie avant le IIIe s. av. J.-C., selon Britannica), mais aucune source ne porte ce texte."
+  sources: []
+
+- chapitre: "The Roman Republic"
+  passage: "Around 280 BC, Rome began producing its own silver coins in imitation of Greek didrachms"
+  affirmation: "Rome produced silver coins imitating Greek didrachms from about 280 BC; the first regular issue of silver dates to 269 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La partie lue de la page ne donne pas « 280 BC » et ne parle pas d'imitation des didrachmes grecques. Elle dit « c. 300 BC »."
+  sources:
+    - titre: "Roman currency"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Roman_currency"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Roman Republic"
+  passage: "legend has it, the sacred geese alerted the Romans to a Gallic invasion around 390 BC"
+  affirmation: "The sacred geese alerted the Romans to the Gallic attack around 390 BC and the temple of Juno Moneta gave coin its name."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La partie lue ne parle ni des oies sacrées ni de l'invasion gauloise de 390 av. J.-C. Elle cite seulement Juno Moneta, avec la date 269 av. J.-C."
+  sources:
+    - titre: "Roman currency"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Roman_currency"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Roman Republic"
+  passage: "Second Punic War (218-201 BC)"
+  affirmation: "The Second Punic War ran 218-201 BC; Rome debased silver from 97% to about 89% and bronze lost almost 80% of its weight in six years."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Formule trouvée dans la présentation du livre de Harl par l'éditeur (JHU Press), pas dans le texte du livre."
+  sources:
+    - titre: "Coinage in the Roman Economy, 300 B.C. to A.D. 700"
+      auteur: "Kenneth W. Harl"
+      date: "1996"
+      type: secondaire
+    - titre: "Coinage in the Roman Economy, 300 B.C. to A.D. 700"
+      auteur: "Kenneth W. Harl"
+      date: "1996"
+      url: "https://press.jhu.edu/books/title/1319/coinage-roman-economy-300-bc-ad-700"
+      reference: "Johns Hopkins University Press, présentation éditeur — « the premier form of Roman money since the time of the Second Punic War (218-201 B.C.) »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Roman Republic"
+  passage: "from an initial purity of 97% to around 89%"
+  affirmation: "Roman silver was debased from about 97% to about 89% purity during the Second Punic War."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le livre de Harl n'est pas consultable en ligne. Les sources secondaires donnent environ 98 % puis environ 90 % pour le quadrigatus, et plus de 92 % pour le denier. Le passage 97 % → 89 % n'a pas été vérifié."
+  sources:
+    - titre: "Coinage in the Roman Economy, 300 B.C. to A.D. 700"
+      auteur: "Kenneth W. Harl"
+      date: "1996"
+      type: secondaire
+
+- chapitre: "The Roman Republic"
+  passage: "Rome introduced the famous silver denarius around 212 BC"
+  affirmation: "The denarius was introduced around 212 BC and dominated for almost 450 years."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : D'après un résumé de la page (texte exact non lu), le denier date de « a few years before 211 BC ». L'usage courant est 211 av. J.-C., pas 212."
+  sources:
+    - titre: "Roman currency"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Roman_currency"
+      type: secondaire
+
+- chapitre: "The Roman Republic"
+  passage: "the Punic, Social (91-87 BC), and Macedonian wars"
+  affirmation: "The Social War ran 91-87 BC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Fragment de phrase sans source. La datation de la guerre sociale (91-87 av. J.-C.) est conventionnelle. Seulement des sources secondaires."
+  sources: []
+
+- chapitre: "The Roman Republic"
+  passage: "maintaining a single Roman legion cost around 1.5 million denarii per year"
+  affirmation: "A Roman legion cost about 1.5 million denarii per year."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Chiffre non trouvé chez Harl : le livre n'est pas consultable en ligne. L'ordre de grandeur est plausible (environ 5 000 hommes × 225-300 deniers par an), mais ce n'est pas vérifié."
+  sources:
+    - titre: "Coinage in the Roman Economy, 300 B.C. to A.D. 700"
+      auteur: "Kenneth W. Harl"
+      date: "1996"
+      type: secondaire
+
+
+# --- The Roman Empire ---
+- chapitre: "The Roman Empire"
+  passage: "from the beginning of Augustus' reign in 27 BC to the end of the third-century crisis in 284 AD"
+  affirmation: "The Principate lasted from 27 BC to 284 AD."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Formule de périodisation générique (27 av. J.-C. – 284 apr. J.-C.), sans source identifiable."
+  sources: []
+
+- chapitre: "The Roman Empire"
+  passage: "**165 AD - 180 AD: Antonine plague**"
+  affirmation: "The Antonine plague ran 165-180 AD."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. C'est un intertitre de chronologie. La datation 165-180 apr. J.-C. est conventionnelle. Seulement des sources secondaires."
+  sources: []
+
+- chapitre: "The Roman Empire"
+  passage: "**212 AD: Edict of Caracalla on citizenship**"
+  affirmation: "The Edict of Caracalla (Constitutio Antoniniana) dates to 212 AD."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. C'est un intertitre de chronologie. La Constitutio Antoniniana date bien de 212 apr. J.-C. Seulement des sources secondaires."
+  sources: []
+
+- chapitre: "The Roman Empire"
+  passage: "**235 AD - 285 AD: Political and military crisis of the 3rd century**"
+  affirmation: "The crisis of the third century ran 235-285 AD."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. C'est un intertitre de chronologie. La fin de la crise est généralement datée de 284 (avènement de Dioclétien), pas de 285."
+  sources: []
+
+- chapitre: "The Roman Empire"
+  passage: "**Aurelian (270-275 AD) radically revalued the Roman currency**"
+  affirmation: "Aurelian reigned 270-275 AD and reformed the currency."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Le règne 270-275 est confirmé. Pour la monnaie, la page parle de « monetary reforms attempting to curb the devaluation of the Roman currency », et non d'une revalorisation radicale."
+  sources:
+    - titre: "Aurelian"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Aurelian"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Roman Empire"
+  passage: "**301 AD: Diocletian's Price Edict**"
+  affirmation: "Diocletian's Edict on Maximum Prices dates to 301 AD."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). La page annoncée confirme la date de 301. Wikipédia est une source secondaire."
+  sources:
+    - titre: "Diocletian's Edict on Maximum Prices"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Edict_on_Maximum_Prices"
+      type: secondaire
+    - titre: "Edict on Maximum Prices"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Edict_on_Maximum_Prices"
+      reference: "première phrase — « was issued in 301 by Diocletian »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Roman Empire"
+  passage: "**312 AD: Constantine**"
+  affirmation: "Constantine introduced the solidus in 312 AD."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Ce titre ne figure pas sur la page. Wikipédia (secondaire) date de c. 312 la réintroduction du solidus par Constantin et ajoute que Dioclétien l'avait d'abord émis en petites quantités."
+  sources:
+    - titre: "Solidus (coin)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Solidus_(coin)"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Roman Empire"
+  passage: "**476 AD: Fall of the Western Roman Empire**"
+  affirmation: "The Western Roman Empire fell in 476 AD."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Simple intitulé de date sans auteur, pas une citation. La date de 476 pour la chute de l'Empire d'Occident (déposition de Romulus Augustule) est la date conventionnelle."
+  sources: []
+
+- chapitre: "The Roman Empire"
+  passage: "Diocletian** (284-305 AD)"
+  affirmation: "Diocletian reigned 284-305 AD and issued the argenteus."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La page date l'édit de 301 et la fin du règne de 305, mais ne donne pas 284 comme début du règne. Le fragment est une simple mention, pas une phrase de la page."
+  sources:
+    - titre: "Diocletian's Edict on Maximum Prices"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Edict_on_Maximum_Prices"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Roman Empire"
+  passage: "Constantine (306-337 AD) who finally succeeded in stabilizing"
+  affirmation: "Constantine reigned 306-337 AD."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La page ne contient ni « stabilizing » (ni aucun mot en « stabiliz ») ni les dates de règne 306-337. Elle ne mentionne que la réintroduction du solidus vers 312."
+  sources:
+    - titre: "Solidus (coin)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Solidus_(coin)"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Links between monetary debasement and inflation: from causes to consequences ---
+- chapitre: "Links between monetary debasement and inflation: from causes to consequences"
+  passage: "\"as far as the Roman economy is concerned, Aurelian's contribution"
+  affirmation: "Quote attributed to Harl (or another scholar) that Aurelian's reform was a disaster rather than a triumph."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Le livre de Harl (JHU Press, 1996) existe, mais aucun accès au texte ne permet de vérifier cette phrase. Harl a aussi écrit un chapitre sur Aurélien dans « Money in the Preindustrial World » : à vérifier là."
+  sources:
+    - titre: "Coinage in the Roman Economy, 300 B.C. to A.D. 700"
+      auteur: "Kenneth W. Harl"
+      date: "1996"
+      type: secondaire
+
+- chapitre: "Links between monetary debasement and inflation: from causes to consequences"
+  passage: "(25 Egyptian denarii or 25 tetradrachms for one aureus"
+  affirmation: "Before Aurelian's reform the aureus was officially worth 25 Egyptian denarii or tetradrachms (quote from Harl)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Taux de change non vérifiable en ligne dans Harl 1996. Le livre existe, mais le passage n'a pas été trouvé."
+  sources:
+    - titre: "Coinage in the Roman Economy, 300 B.C. to A.D. 700"
+      auteur: "Kenneth W. Harl"
+      date: "1996"
+      type: secondaire
+
+- chapitre: "Links between monetary debasement and inflation: from causes to consequences"
+  passage: "Between the reigns of the emperors Claudius (41-54 AD) and Constantius (337-361 AD), the price of wheat"
+  affirmation: "Quote: between Claudius and Constantius the price of wheat in Egypt in drachmas rose by a factor of over a million."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source en ligne ne donne chez Harl une série du prix du blé de Claude à Constance II. Selon Temin, Harl cite de nombreux prix mais ne construit pas d'indice."
+  sources:
+    - titre: "Coinage in the Roman Economy, 300 B.C. to A.D. 700"
+      auteur: "Kenneth W. Harl"
+      date: "1996"
+      type: secondaire
+
+- chapitre: "Links between monetary debasement and inflation: from causes to consequences"
+  passage: "average annual rate of **3.65%"
+  affirmation: "Quote: Roman inflation reached an average annual rate of 3.65% over a long period."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Le taux annuel de 3,65 % est introuvable chez Harl ou ailleurs. Il pourrait s'agir d'un calcul de l'auteur du cours."
+  sources:
+    - titre: "Coinage in the Roman Economy, 300 B.C. to A.D. 700"
+      auteur: "Kenneth W. Harl"
+      date: "1996"
+      type: secondaire
+
+- chapitre: "Links between monetary debasement and inflation: from causes to consequences"
+  passage: "prices were multiplied by 10 under Aurelian (274 AD)"
+  affirmation: "In Egypt prices were multiplied by 10 under Aurelian (274 AD)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Le texte de Harl n'a pas été trouvé. La forte hausse des prix après la réforme d'Aurélien (vers 274) est admise, mais le facteur 10 n'est pas vérifié."
+  sources:
+    - titre: "Coinage in the Roman Economy, 300 B.C. to A.D. 700"
+      auteur: "Kenneth W. Harl"
+      date: "1996"
+      type: secondaire
+
+
+# --- The fall of the Roman Empire ---
+- chapitre: "The fall of the Roman Empire"
+  passage: "Constantine (306-337) attempted to stabilize the empire"
+  affirmation: "Constantine reigned 310-337 and created the gold solidus (the course gives 306-337 and 312 elsewhere)."
+  statut: corrigee
+  avant: "Constantine (310-337)"
+  note: "Atelier recherche 2026-12-05 : corrigée : les dates usuelles du règne de Constantin sont 306-337, et le cours donne lui-même 306-337 plus haut (ligne « Constantine (306-337 AD) »). Source secondaire : à revoir."
+  sources:
+    - titre: "Solidus (coin)"
+      auteur: "Wikipédia (contributeurs)"
+      date: "2026-11-27"
+      url: "https://en.wikipedia.org/wiki/Solidus"
+      reference: "section « Solidus as a Roman coin » — « later reintroduced for mass circulation by Constantine the Great in c. AD 312 »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The fall of the Roman Empire"
+  passage: "In 445, a solidus was worth 7,000 nummi; in 498, 16,800."
+  affirmation: "A solidus was worth 7,000 nummi in 445 and 16,800 nummi in 498."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La page Solidus actuelle ne mentionne pas 7 000 nummi en 445 ni 16 800 en 498. « 498 » n'y apparaît que comme date de période dans une boîte de navigation."
+  sources:
+    - titre: "Solidus (coin)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Solidus_(coin)"
+      type: secondaire
+
+
+# --- The Dark Ages and the Middle Ages ---
+- chapitre: "The Dark Ages and the Middle Ages"
+  passage: "Around 435 AD, the use of coins disappeared completely in Britain"
+  affirmation: "Coin use ended in Britain around 435 AD, for almost two centuries."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Affirmation sans auteur. Les historiens placent l'arrêt de l'usage monétaire en Bretagne vers 410-430/450 ; la date précise de 435 n'a pas été trouvée."
+  sources: []
+
+- chapitre: "The Dark Ages and the Middle Ages"
+  passage: "Pepin the Short, King of the Franks, who introduced the denarius in 752"
+  affirmation: "Pepin the Short introduced the denarius in 752."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Affirmation sans auteur. La réforme du denier de Pépin le Bref est en général datée de 754-755, et non de 752 (date de son accession au trône)."
+  sources: []
+
+- chapitre: "The Dark Ages and the Middle Ages"
+  passage: "silver penny under King Offa of Mercia around 765"
+  affirmation: "The silver penny was produced under Offa of Mercia around 765 and remained almost unchanged for 500 years."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Affirmation sans auteur. Le penny d'Offa est daté selon les sources d'environ 765 à 780-790."
+  sources: []
+
+- chapitre: "The Dark Ages and the Middle Ages"
+  passage: "gold florin in Florence in 1252, followed by the gold ducat in Venice"
+  affirmation: "The gold florin appeared in Florence in 1252, followed by the Venetian ducat."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : 1252 est bien sur la page, mais elle ne parle pas du ducat vénitien (simple lien en « See also »). Le ducat d'or date de 1284."
+  sources:
+    - titre: "Florin"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Florin"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Dark Ages and the Middle Ages"
+  passage: "land tax introduced by William the Conqueror after 1066"
+  affirmation: "William the Conqueror introduced a land tax after 1066 that protected England's currency."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Affirmation sans auteur. L'impôt foncier (danegeld/geld) est antérieur à 1066 ; Guillaume le Conquérant l'a maintenu et fait recenser dans le Domesday Book (1086)."
+  sources: []
+
+- chapitre: "The Dark Ages and the Middle Ages"
+  passage: "Black Death (1346-1353)"
+  affirmation: "The Black Death ran 1346-1353."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Simple intitulé de dates, sans auteur. Les dates 1346-1353 sont les dates usuelles de la peste noire."
+  sources: []
+
+- chapitre: "The Dark Ages and the Middle Ages"
+  passage: "Hundred Years' War (1337-1453)"
+  affirmation: "The Hundred Years' War ran 1337-1453."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Simple intitulé de dates, sans auteur. Les dates 1337-1453 sont les dates conventionnelles de la guerre de Cent Ans."
+  sources: []
+
+- chapitre: "The Dark Ages and the Middle Ages"
+  passage: "Glyn Davies in \"History of Money\""
+  affirmation: "Glyn Davies describes in History of Money the rise of Parliament transferring the burden of debt from the sovereign to the state."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ce n'est pas une citation mais une référence au livre, qui existe bien (University of Wales Press, 1994 ; 3e éd. 2002). Le lien de l'éditeur n'a pas été ouvert."
+  sources:
+    - titre: "A History of Money: From Ancient Times to the Present Day"
+      auteur: "Glyn Davies"
+      date: "1994"
+      url: "https://www.uwp.co.uk/book/a-history-of-money/"
+      reference: "University of Wales Press, 3e éd. 2002 — « A History of Money: From Ancient Times to the Present Day »"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- The renaissance ---
+- chapitre: "The renaissance"
+  passage: "one of the first major gold coins minted in Europe since the fall of Rome"
+  affirmation: "The Florentine florin of 1252 was the first major gold coin minted in Europe since the fall of Rome."
+  statut: corrigee
+  avant: "the first major gold coin minted in Europe since the fall of Rome"
+  note: "Atelier recherche 2026-12-05 : corrigée : le genovino d'or de Gênes date aussi de 1252 (et l'augustale de Frédéric II de 1231) : « the first » est adouci en « one of the first ». Source secondaire : à revoir."
+  sources:
+    - titre: "Florin"
+      auteur: "Wikipédia (contributeurs)"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Florin"
+      reference: "« The first minting of the florin occurred in 1252 in Florence. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The renaissance"
+  passage: "minting the ducat in 1284"
+  affirmation: "The Venetian ducat was first minted in 1270."
+  statut: corrigee
+  avant: "minting the ducat in 1270"
+  note: "Atelier recherche 2026-12-05 : corrigée : le ducat d'or vénitien date de 1284 (« originated in Venice in 1284 »), pas de 1270. Source secondaire : à revoir."
+  sources:
+    - titre: "Ducat"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Ducat"
+      reference: "« In 1252 Florence and Genoa introduced the gold florin and genovino, respectively. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The renaissance"
+  passage: "adopted in over 150 European cities before the end of the 14th century"
+  affirmation: "The florin was adopted in over 150 European cities before the end of the 14th century."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : « about 150 » et non « over 150 » ; « states and local coin-issuing authorities » et non « cities » ; il s'agit de copies, pas d'une adoption. Phrase marquée [citation needed]."
+  sources:
+    - titre: "Florin"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Florin"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The renaissance"
+  passage: "which fell to less than 5% around 1450"
+  affirmation: "Silver content of European currencies fell to less than 5% around 1450."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Trouvé seulement dans un billet de blog (BTCM Research, repris sur Medium), sans source primaire. Chiffre non retrouvé sur Wikipedia (pages Debasement et autres)."
+  sources: []
+
+- chapitre: "The renaissance"
+  passage: "(Joachimsthaler), the origin of the term \"dollar\""
+  affirmation: "The thaler (Joachimsthaler) is the origin of the word dollar."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Le sens est proche, pas le texte : selon Wikipedia, c'est « thaler » qui a été emprunté en anglais sous la forme « dollar » (« The word thaler was borrowed into English as dollar »)."
+  sources:
+    - titre: "Spanish dollar"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Spanish_dollar"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- The evolution of the world's reserve currencies ---
+- chapitre: "The evolution of the world's reserve currencies"
+  passage: "dominated world trade for almost 200 years"
+  affirmation: "The Spanish dollar dominated world trade for almost 200 years."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : « dominated world trade for almost 200 years » est absent. Wikipedia dit « first world currency ». « almost 200 years » se trouve sur la page de la VOC, à propos de ses dividendes. Page lue en partie seulement."
+  sources:
+    - titre: "Spanish dollar"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Spanish_dollar"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The evolution of the world's reserve currencies"
+  passage: "during the Price Revolution (c. 1540-1640), the cost of living in England increased sevenfold"
+  affirmation: "During the Price Revolution (c. 1540-1640) the cost of living in England increased sevenfold."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipedia dit « sixfold over 150 years », sans chiffre propre à l'Angleterre ni période 1540-1640. Le « sevenfold » n'a pas été retrouvé."
+  sources: []
+  consulte: 2026-12-05
+
+- chapitre: "The evolution of the world's reserve currencies"
+  passage: "The Dutch invented modern capitalism"
+  affirmation: "The Dutch invented modern capitalism through joint-stock companies (VOC)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Phrase absente de la page Wikipedia de la VOC (partie lue). L'idée la plus proche vient de Prak et van Zanden, « Pioneers of Capitalism » (Princeton), qui parlent de pionniers et non d'inventeurs. Formulation non vérifiée."
+  sources:
+    - titre: "Dutch East India Company"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Dutch_East_India_Company"
+      type: secondaire
+
+- chapitre: "The evolution of the world's reserve currencies"
+  passage: "adoption by the Bank of Amsterdam (1609)"
+  affirmation: "The Bank of Amsterdam was founded in 1609."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Date de 1609 confirmée, mais source secondaire. La notion d'« adoption » par la banque dépend du contexte du cours."
+  sources:
+    - titre: "Bank of Amsterdam"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bank_of_Amsterdam"
+      reference: "« Established on 31 January 1609, the Bank of Amsterdam played a pivotal role in the 17th and 18th-century financial center of Amsterdam. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The evolution of the world's reserve currencies"
+  passage: "The first major experiment in paper money was conducted by John Law (1716-1720)"
+  affirmation: "John Law's Banque Générale issued paper money 1716-1720 leading to the Mississippi Bubble."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Phrase absente : la page (redirigée vers John Law's Company) date la compagnie de 1717. Les dates 1716-1720 et l'idée de « first major experiment » n'y figurent pas telles quelles."
+  sources:
+    - titre: "Mississippi Company"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Mississippi_Company"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The evolution of the world's reserve currencies"
+  passage: "Issued from 1790 onwards based on the confiscation of clergy property"
+  affirmation: "The assignats were issued from 1790 and backed by confiscated Church property."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Décret de décembre 1789, première émission en avril 1790. Les biens de l'Église ont été confisqués le 2 novembre 1789 et servaient de garantie aux assignats."
+  sources:
+    - titre: "Assignat"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Assignat"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The evolution of the world's reserve currencies"
+  passage: "The pound sterling is the oldest currency still in use"
+  affirmation: "The pound sterling is the oldest currency still in use."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Wikipedia précise « in continuous use » (et non « still in use »). Source secondaire."
+  sources:
+    - titre: "Pound sterling"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Pound_sterling"
+      reference: "« Sterling is the world's oldest currency in continuous use since its inception. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The evolution of the world's reserve currencies"
+  passage: "Britain produced 20% of global income and controlled almost a quarter of the earth's surface"
+  affirmation: "At its peak Britain, with 2.5% of world population, produced 20% of global income and controlled almost a quarter of the Earth's surface."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipedia donne 23 % de la population (1913) et 24 % des terres émergées (1920). Aucun « 20% of global income » trouvé (la page Economy of the British Empire indique 19,7 % du PIB mondial, chiffre contesté)."
+  sources: []
+  consulte: 2026-12-05
+
+- chapitre: "The evolution of the world's reserve currencies"
+  passage: "(1717 or 1718, under the supervision of Isaac Newton at the Royal Mint)"
+  affirmation: "Britain adopted a de facto gold standard in 1717 under Isaac Newton at the Royal Mint."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipedia donne 1717 seulement, pas « 1717 or 1718 ». Newton y est « master of the Royal Mint »."
+  sources: []
+  consulte: 2026-12-05
+
+- chapitre: "The evolution of the world's reserve currencies"
+  passage: "4.25 pounds per ounce of gold"
+  affirmation: "The Bank of England gold standard was 4.25 pounds per ounce of gold."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucun « 4.25 » ni prix par once sur les pages Bank of England et Gold standard. Le chiffre correspond historiquement à environ £4.247 par once d'or fin (£3 17s 10½d l'once standard), mais n'est pas dans la source annoncée. Note précédente : probablement faux : The gold price set by Newton in 1717 was £3 17s 10½d per troy ounce (about 3.89 pounds), not 4.25"
+  sources:
+    - titre: "Bank of England"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bank_of_England"
+      type: secondaire
+
+- chapitre: "The evolution of the world's reserve currencies"
+  passage: "First World War (1914-1918)"
+  affirmation: "The First World War ran 1914-1918 and gold convertibility was suspended within weeks."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Fait notoire et exact (guerre de 1914 à 1918), mais ce n'est pas une citation : aucune source précise n'a été vérifiée."
+  sources: []
+
+
+# --- The emergence of central banks ---
+- chapitre: "The emergence of central banks"
+  passage: "in 1657, Johan Palmstruch created the **Stockholm Banco**"
+  affirmation: "Johan Palmstruch created the Stockholm Banco in 1657, with a bank run in 1663."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Le texte dit 1656. L'infobox indique « Stockholms Banco (1657) » : la page se contredit. Note précédente : probablement faux : Stockholm Banco was founded in 1656 (first European banknotes 1661, collapse 1664)"
+  sources:
+    - titre: "Sveriges Riksbank"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Sveriges_Riksbank"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The emergence of central banks"
+  passage: "In 1668, Riksens Ständers Bank, the world's first true central bank"
+  affirmation: "The Riksbank (Riksens Ständers Bank) was founded in 1668."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipedia dit « oldest surviving central bank », pas « first true central bank ». La date de 1668 et le nom Riksens Ständers Bank sont confirmés."
+  sources:
+    - titre: "Sveriges Riksbank"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Sveriges_Riksbank"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The emergence of central banks"
+  passage: "Banque Générale (1716)"
+  affirmation: "John Law founded the Banque Générale in 1716, which became the Banque Royale in 1718."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. « Banque Générale » n'apparaît pas dans la partie lue de la page, qui cite la Banque Royale (1720). La date de 1716 est historiquement admise, mais n'a pas été vérifiée dans la source annoncée."
+  sources:
+    - titre: "Mississippi Company"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Mississippi_Company"
+      type: secondaire
+
+- chapitre: "The emergence of central banks"
+  passage: "the bubble burst in 1720"
+  affirmation: "The Mississippi bubble burst in 1720."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). La page précise « at the end of 1720 ». Source secondaire."
+  sources:
+    - titre: "Mississippi Company"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Mississippi_Company"
+      type: secondaire
+    - titre: "John Law's Company (Mississippi Company)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/John_Law%27s_Company"
+      reference: "« The 'bubble' burst at the end of 1720. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The emergence of central banks"
+  passage: "In Amsterdam in 1609, the **Bank of Amsterdam** (Wisselbank)"
+  affirmation: "The Bank of Amsterdam (Wisselbank) was founded in 1609."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Nom et date confirmés. Source secondaire."
+  sources:
+    - titre: "Bank of Amsterdam"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bank_of_Amsterdam"
+      reference: "« The Bank of Amsterdam or Wisselbank (Dutch: Amsterdamsche Wisselbank, lit. 'Exchange Bank of Amsterdam') was an early bank, vouched for by the city of Amsterdam, and established in 1609. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The emergence of central banks"
+  passage: "In 1694, the **Bank of England (BoE)** was founded"
+  affirmation: "The Bank of England was founded in 1694."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Le fait est confirmé, mais la formulation du cours est une paraphrase. L'infobox Wikipédia donne « Established 27 July 1694 ». Wikipédia n'est qu'une source secondaire."
+  sources:
+    - titre: "Bank of England"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bank_of_England"
+      type: secondaire
+    - titre: "Bank of England"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bank_of_England"
+      reference: "« Established in 1694 to act as the English Government's banker and debt manager »"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- The road to the fiat system ---
+- chapitre: "The road to the fiat system"
+  passage: "Then came the panic of 1776"
+  affirmation: "A bank run in 1776 led holders of private banknotes to redeem for Bank of England notes and gold, leading to a banking holiday and the lender of last resort concept (Bhatia)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Je n'ai trouvé aucune « panique de 1776 », ni chez Bhatia ni ailleurs. Il s'agit probablement de la crise du crédit de 1772-1773 ou de la panique de 1792. Je n'ai pas pu vérifier le texte de Layered Money. Note précédente : probablement faux : No Bank of England panic and banking holiday in 1776 is known; the credit crisis of 1772-73 (Ayr Bank) or the 1797 Restriction are the likely events, and Layered Money should be checked"
+  sources:
+    - titre: "Layered Money"
+      auteur: "Nik Bhatia"
+      date: "2021"
+      type: secondaire
+
+- chapitre: "The road to the fiat system"
+  passage: "In 1792, a law was passed to authorize official coinage"
+  affirmation: "The US Coinage Act of 1792 authorised official coinage."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le Coinage Act (Mint Act) du 2 avril 1792 a créé la Monnaie américaine et réglementé les pièces. Le fait est exact, mais la phrase est celle du cours. Je n'ai pas lu le texte de la page."
+  sources:
+    - titre: "An Act establishing a Mint, and regulating the Coins of the United States"
+      auteur: "U.S. Congress"
+      date: "1792-04-02"
+      url: "https://en.wikipedia.org/wiki/Coinage_Act_of_1792"
+      reference: "1 Stat. 246"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The road to the fiat system"
+  passage: "founding of the Federal Reserve (FED) in 1913"
+  affirmation: "The Federal Reserve was founded in 1913."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le Federal Reserve Act a été signé le 23 décembre 1913. Le fait est exact, mais la phrase est celle du cours. Je n'ai pas lu le texte de la page."
+  sources:
+    - titre: "Federal Reserve Act"
+      auteur: "U.S. Congress"
+      date: "1913-12-23"
+      url: "https://en.wikipedia.org/wiki/Federal_Reserve_Act"
+      reference: "38 Stat. 251"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The road to the fiat system"
+  passage: "In 1928, $20 bought almost an ounce of gold, as the price was fixed at $20.67"
+  affirmation: "In 1928 $20 bought almost an ounce of gold, the price being fixed at $20.67."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Le prix légal de 20,67 $ l'once figure bien sur la page. L'année « 1928 » et la formule « $20 bought almost an ounce » sont des ajouts du cours."
+  sources:
+    - titre: "Executive Order 6102"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Executive_Order_6102"
+      type: secondaire
+    - titre: "Executive Order 6102"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Executive_Order_6102"
+      reference: "« changing the statutory gold content of the U.S. Dollar from $20.67 to $35 an ounce. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The road to the fiat system"
+  passage: "an ounce of gold is worth approximately $3,000"
+  affirmation: "An ounce of gold is worth approximately $3,000 (a time-dependent figure)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Ce chiffre n'est vrai qu'à partir de mars 2025 : l'or a dépassé 3 000 $ pour la première fois le 14/03/2025 (dépêche Reuters reprise par Kitco). De mémoire, sans vérification, l'or valait bien plus ensuite (plus de 4 000 $ fin 2025). Cette affirmation est datée."
+  sources:
+    - titre: "Gold vaults $3,000 in rush for safety from market, political worry"
+      auteur: "Reuters"
+      date: "2025-03-14"
+      url: "https://www.kitco.com/news/off-the-wire/2025-03-14/gold-vaults-3000-rush-safety-market-political-worry"
+      reference: "« The relentless rise of gold has taken prices of the precious metal above the psychologically key $3,000 per ounce mark »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The road to the fiat system"
+  passage: "remained illegal to own them until 1964"
+  affirmation: "Gold certificates seized under Executive Order 6102 remained illegal to own until 1964."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : En 1964, seuls les certificats-or ont été légalisés. La restriction sur la détention d'or n'a été levée que le 31/12/1974. La phrase n'est exacte que si « them » désigne les certificats-or."
+  sources:
+    - titre: "Executive Order 6102"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Executive_Order_6102"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The road to the fiat system"
+  passage: "Starting from 1933, it became illegal to own gold, until 1974."
+  affirmation: "From 1964 it became illegal to own gold until 1974."
+  statut: corrigee
+  avant: "Starting from 1964, it became illegal to own gold, until 1974."
+  note: "Atelier recherche 2026-12-05 : corrigée : l'interdiction de détenir de l'or date de 1933 (EO 6102) et a été levée le 31 décembre 1974 ; 1964 est seulement l'année où les certificats-or ont été légalisés. Source secondaire : à revoir."
+  sources:
+    - titre: "Executive Order 6102"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Executive_Order_6102"
+      reference: "« The limitation on gold ownership in the United States was repealed after President Gerald Ford signed »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The road to the fiat system"
+  passage: "In 1933, when they issued \"Executive Order 6102\""
+  affirmation: "Executive Order 6102 was issued in 1933 to seize gold, at $20.67 per ounce."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Le décret a été signé le 5 avril 1933."
+  sources:
+    - titre: "Executive Order 6102"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Executive_Order_6102"
+      type: secondaire
+    - titre: "Executive Order 6102"
+      auteur: "Wikipedia"
+      date: "1933-04-05"
+      url: "https://en.wikipedia.org/wiki/Executive_Order_6102"
+      reference: "« signed on April 5, 1933, by US President Franklin D. Roosevelt »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The road to the fiat system"
+  passage: "they issued new bills in 1934 with the printed text \"this note is legal tender"
+  affirmation: "New 1934 bills said \"this note is legal tender for all debts, public and private\", while the gold price was raised to $35."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Ni les billets de 1934 ni la mention « legal tender » n'apparaissent dans le texte lu de la page Executive Order 6102. Les billets de la série 1934 portaient bien une mention « legal tender », mais je ne l'ai pas vérifié dans une source."
+  sources:
+    - titre: "Executive Order 6102"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Executive_Order_6102"
+      type: secondaire
+
+- chapitre: "The road to the fiat system"
+  passage: "Then, in 1971, came the final break. President Richard Nixon"
+  affirmation: "In 1971 Nixon ended gold convertibility."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Les mesures datent du 15 août 1971. La formulation « final break » est celle du cours."
+  sources:
+    - titre: "Nixon shock"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Nixon_shock"
+      type: secondaire
+    - titre: "Nixon shock"
+      auteur: "Wikipedia"
+      date: "1971-08-15"
+      url: "https://en.wikipedia.org/wiki/Nixon_shock"
+      reference: "« taken by United States president Richard Nixon on August 15, 1971, »"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The road to the fiat system"
+  passage: "Gold was undervalued at $35 per ounce"
+  affirmation: "Gold was fixed at $35 per ounce before 1971 and then rose from $34 to over $800 once floating."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La page dit que le dollar était surévalué. Elle ne dit pas que l'or était sous-évalué à 35 $ l'once, même si l'idée économique est proche."
+  sources:
+    - titre: "Nixon shock"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Nixon_shock"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- The history of money bubbles ---
+- chapitre: "The history of money bubbles"
+  passage: "Napoleon re-established gold and silver as the monetary basis in 1800 with the creation of the Banque de France"
+  affirmation: "Napoleon created the Banque de France in 1800."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La Banque de France a bien été créée en 1800. En revanche, la base or-argent vient du franc germinal (loi de 1803), que la page ne mentionne pas. La page ne parle pas de rétablir l'or et l'argent en 1800."
+  sources:
+    - titre: "Banque de France"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bank_of_France"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The history of money bubbles"
+  passage: "The Internet bubble (2000)"
+  affirmation: "The Internet bubble burst in 2000, followed by the subprime real estate bubble and the 2008 crisis."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). La bulle Internet (dot-com) a culminé en mars 2000. Le fait est notoire, mais je n'ai trouvé que des sources secondaires et je n'ai pas lu la page."
+  sources:
+    - titre: "Dot-com bubble"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Dot-com_bubble"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- The economic consequences of organized violence ---
+- chapitre: "The economic consequences of organized violence"
+  passage: "Frederic C. Lane proposes a revolutionary thesis"
+  affirmation: "Frederic C. Lane argued that the state's anatomy is shaped by the technology of violence."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le livre existe bien (SUNY Press, 1979). « Revolutionary thesis » est un jugement du cours, pas une citation de Lane. Je n'ai pas consulté le livre."
+  sources:
+    - titre: "Profits from Power: Readings in Protection Rent and Violence-Controlling Enterprises"
+      auteur: "Frederic C. Lane"
+      date: "1979"
+      url: "https://en.wikipedia.org/wiki/Frederic_C._Lane"
+      reference: "SUNY Press"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The economic consequences of organized violence"
+  passage: "\"The Sovereign Individual\" (1997)"
+  affirmation: "The Sovereign Individual was published in 1997 and argues that political forms change roughly every 400-500 years with violence technology."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le titre, les auteurs et l'année sont exacts (Simon & Schuster, 1997). Il s'agit d'une simple mention du titre, pas d'une citation."
+  sources:
+    - titre: "The Sovereign Individual"
+      auteur: "James Dale Davidson; William Rees-Mogg"
+      date: "1997"
+      url: "https://en.wikipedia.org/wiki/The_Sovereign_Individual"
+      reference: "Simon & Schuster"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The economic consequences of organized violence"
+  passage: "The Gulf War (1991) demonstrated this breakthrough"
+  affirmation: "In the 1991 Gulf War the world's fourth-largest army (Iraq) was defeated in 45 days with fewer than 200 coalition deaths."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). La guerre date de 1990-1991 ; Desert Storm a lieu en 1991. D'après un résumé que je n'ai pas lu mot à mot, Wikipédia dit que la guerre a mis en lumière de nouvelles technologies militaires (munitions guidées, F-117). « Breakthrough » est l'interprétation du cours."
+  sources:
+    - titre: "Gulf War"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Gulf_War"
+      type: secondaire
+    - titre: "Gulf War"
+      auteur: "Wikipedia"
+      date: "1991"
+      url: "https://en.wikipedia.org/wiki/Gulf_War"
+      reference: "« 17 January – 28 February 1991 »"
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- A very short history of finance ---
+- chapitre: "A very short history of finance"
+  passage: "An illustrative anecdote from Niall Ferguson's book \"The Ascent of Money\""
+  affirmation: "Niall Ferguson's The Ascent of Money tells the founding of Scottish Widows; the author's name is Niall, not Neil."
+  statut: corrigee
+  avant: "Neil Ferguson's book"
+  note: "Atelier recherche 2026-12-05 : corrigée : l'auteur de The Ascent of Money (Penguin Press, 2008) est Niall Ferguson, pas « Neil »."
+  sources:
+    - titre: "The Ascent of Money: A Financial History of the World"
+      auteur: "Niall Ferguson"
+      date: "2008"
+      url: "https://en.wikipedia.org/wiki/The_Ascent_of_Money"
+      reference: "Penguin Press"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "A very short history of finance"
+  passage: "founding of the first modern insurance company, **Scottish Widows**"
+  affirmation: "The first modern insurance company, Scottish Widows, was founded by clergy who invented actuarial calculations in the 18th century."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Ferguson (p. 193) parle du fonds de 1744 pour les veuves de pasteurs écossais (Webster et Wallace). Ce fonds est distinct de la compagnie Scottish Widows (1815). Je n'ai pas trouvé chez Ferguson la formule « first modern insurance company ». Note précédente : probablement faux : Scottish Widows was founded in 1815; the 18th-century clergy fund in Ferguson is the Scottish Ministers' Widows' Fund (1744)"
+  sources:
+    - titre: "The Ascent of Money"
+      auteur: "Niall Ferguson"
+      date: "2008"
+      type: secondaire
+    - titre: "Scottish Ministers' Widows' Fund"
+      auteur: "Wikipedia"
+      date: ""
+      type: secondaire
+  consulte: 2026-12-05

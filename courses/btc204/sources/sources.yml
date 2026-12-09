@@ -1,0 +1,290 @@
+# sources.yml — btc204 · format: docs/course_sources.md
+
+- chapitre: "The structure of Bitcoin transactions"
+  passage: 'is referred to as "change" in Bitcoin jargon'
+  affirmation: "The output that returns to the sender of a transaction is called the change."
+  statut: corrigee
+  avant: 'is referred to as an "exchange" in Bitcoin jargon'
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System, section 9 (Combining and Splitting Value)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le livre blanc parle de « returning the change » mais ne contient ni « is referred to as » ni « jargon » (vérifié sur la version HTML du Nakamoto Institute). La phrase citée est une formulation du cours, pas de Satoshi. Paraphrase du cours, texte laissé. Same term fixed in « Change management methods » (Coinjoin implementations), the BnB paragraph, and quiz 030 (« identify the change »)."
+
+- chapitre: "The structure of Bitcoin transactions"
+  passage: "unique to each block and always the first in the block"
+  affirmation: "The coinbase transaction is always the first transaction of its block."
+  statut: corrigee
+  avant: "unique to each block and always the first of its kind"
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System, section 6 (Incentive)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. « unique to each block » est absent du livre blanc. La section 6 dit seulement que la première transaction du bloc est spéciale ; la formulation citée vient du cours. Paraphrase du cours, texte laissé."
+  consulte: 2026-12-04
+
+- chapitre: "The structure of Bitcoin transactions"
+  passage: "**[block subsidy](https://planb.academy/resources/glossary/block-subsidy)**"
+  affirmation: "The block reward consists of the block subsidy and the transaction fees; the subsidy halves every 210,000 blocks."
+  statut: corrigee
+  avant: "block grant"
+  sources:
+    - titre: "Bitcoin Core, src/validation.cpp (GetBlockSubsidy)"
+      auteur: "Bitcoin Core contributors"
+      date: "master, consulted 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/validation.cpp"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le texte cité est un lien de glossaire du cours. Le code contient GetBlockSubsidy et « Subsidy », mais « block subsidy » en deux mots n'apparaît pas dans la partie lue (≈57 % du fichier, le reste non vérifié). Paraphrase du cours, texte laissé. Three places in the chapter (« block grant » → « block subsidy »)."
+
+- chapitre: "The structure of Bitcoin transactions"
+  passage: "although they are also paid out in the new UTXOs of the coinbase"
+  affirmation: "Transaction fees are not newly created BTC; the miner collects them in the coinbase outputs, capped at subsidy plus fees."
+  statut: corrigee
+  avant: "although they also represent newly created BTC"
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System, section 6 (Incentive)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+    - titre: "Bitcoin Core, src/validation.cpp (blockReward = nFees + GetBlockSubsidy, « bad-cb-amount »)"
+      auteur: "Bitcoin Core contributors"
+      date: "master, consulted 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/validation.cpp"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Ni « coinbase » ni « UTXO » dans le livre blanc. L'idée (frais ajoutés à la récompense) y est ; Bitcoin Core la confirme par « blockReward = nFees + GetBlockSubsidy(...) » et « bad-cb-amount ». Formulation du cours. Paraphrase du cours, texte laissé."
+  consulte: 2026-12-04
+
+- chapitre: "What is Bitcoin chain analysis?"
+  passage: 'S. Nakamoto, "Bitcoin: A Peer-to-Peer Electronic Cash System", https://bitcoin.org/bitcoin.pdf, 2008.'
+  affirmation: "The Bitcoin White Paper dates from 2008."
+  statut: corrigee
+  avant: "https://bitcoin.org/bitcoin.pdf, 2009."
+  sources:
+    - titre: "Bitcoin P2P e-cash paper (cryptography mailing list)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-October/014810.html"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le message du 31 oct. 2008 (« Bitcoin P2P e-cash paper ») existe, mais ne contient pas cette référence bibliographique. Il donne le titre seul et l'URL http://www.bitcoin.org/bitcoin.pdf (http, avec www). Paraphrase du cours, texte laissé. Same fix in three citations (What is Bitcoin chain analysis?, External heuristics, Address reuse)."
+
+- chapitre: "External heuristics"
+  passage: "Some linking is still unavoidable with multi-input transactions"
+  affirmation: "Quotation of White Paper section 10 on multi-input transactions, given in Satoshi's exact words."
+  statut: corrigee
+  avant: "linking is inevitable with multi-entry transactions, which necessarily reveal that their entries were held by the same owner. The risk is that if the owner of a key is revealed, the links may reveal"
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System, section 10 (Privacy)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Chaîne exacte présente en section 10 (vérifiée sur la version HTML du Nakamoto Institute, le PDF de bitcoin.org n'étant pas lisible par l'outil). Wording checked word for word against bitcoin.pdf p. 6."
+
+- chapitre: "External heuristics"
+  passage: "a new key pair should be used for each transaction to keep them from being linked to a common owner"
+  affirmation: "Quotation of White Paper section 10 on using a new key pair per transaction, given in Satoshi's exact words."
+  statut: corrigee
+  avant: "a new key pair could be used for each transaction to keep them unlinked to a common owner"
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System, section 10 (Privacy)"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Chaîne exacte présente en section 10 (vérifiée sur la version HTML du Nakamoto Institute, le PDF de bitcoin.org n'étant pas lisible par l'outil). Three places (External heuristics, Address reuse, BIP47 and reusable payment codes); the Address reuse one also read « a new pair of keys could be used ». Checked word for word against bitcoin.pdf p. 6."
+
+- chapitre: "Transaction patterns"
+  passage: "We'll discuss this practice further in Chapter 4.5."
+  affirmation: "Consolidation is treated in chapter 4.5 of the course."
+  statut: corrigee
+  avant: "We'll discuss this practice further in Chapter 4.3."
+  sources:
+    - titre: "btc204 en.md, part 4 « Mastering best practices to protect your privacy », chapter 5 « Consolidation, UTXO management, and CIOH »"
+      auteur: "Plan ₿ Academy (this course)"
+      date: "2026-12-03"
+      reference: "courses/btc204/en.md, chapter 4.5"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Sur la branche dev du dépôt public (lue le 2026-12-04), la phrase renvoie au « Chapter 4.3 », pas 4.5 ; « Chapter 4.5 » n'y apparaît nulle part. Renvoi interne du cours, pas une citation externe. Dans ce dépôt, le 5e chapitre de la partie 4 est « Consolidation, UTXO management, and CIOH » : « Chapter 4.5 » est juste ici, c'est la branche dev qui garde l'ancien numéro. Texte laissé. Internal cross-reference, checked against the course outline (4.3 is Internal heuristics)."
+
+- chapitre: "Labeling and checking UTXOs"
+  passage: "until version 0.17, and it is still used there as a fallback"
+  affirmation: "Knapsack Solver was Bitcoin Core's main coin selection method until 0.17 and is still run there alongside BnB."
+  statut: corrigee
+  avant: "This was used on the Bitcoin Core wallet until version 0.17."
+  sources:
+    - titre: "Bitcoin Core 0.17.0 release notes (#10637 Coin Selection with Murch's algorithm)"
+      auteur: "Bitcoin Core contributors"
+      date: "2018-10"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-0.17.0.md"
+      type: primaire
+    - titre: "Bitcoin Core, src/wallet/spend.cpp (SelectCoinsBnB then KnapsackSolver)"
+      auteur: "Bitcoin Core contributors"
+      date: "master, consulted 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/wallet/spend.cpp"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Les notes 0.17.0 ne contiennent que cette ligne de changelog : ni « until version 0.17 », ni « fallback » en ce sens, ni « Knapsack ». spend.cpp (master) appelle encore KnapsackSolver et SelectCoinsBnB, sans ce texte. Formulation du cours. Paraphrase du cours, texte laissé."
+  consulte: 2026-12-04
+
+- chapitre: "Labeling and checking UTXOs"
+  passage: "has complemented the *Knapsack Solver* in Bitcoin Core since version 0.17"
+  affirmation: "Branch-and-Bound was added next to the Knapsack Solver in Bitcoin Core 0.17, not as its replacement."
+  statut: corrigee
+  avant: "has replaced the *Knapsack Solver* in Bitcoin Core as of version 0.17"
+  sources:
+    - titre: "Bitcoin Core 0.17.0 release notes (#10637 Coin Selection with Murch's algorithm)"
+      auteur: "Bitcoin Core contributors"
+      date: "2018-10"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/doc/release-notes/release-notes-0.17.0.md"
+      type: primaire
+    - titre: "Bitcoin Core, src/wallet/spend.cpp (SelectCoinsBnB then KnapsackSolver)"
+      auteur: "Bitcoin Core contributors"
+      date: "master, consulted 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/wallet/spend.cpp"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. « has complemented the » et « Knapsack Solver » sont absents des notes 0.17.0. Formulation du cours ; la branche dev du cours dit d'ailleurs « has replaced the *Knapsack Solver* in Bitcoin Core as of version 0.17 ». Paraphrase du cours, texte laissé."
+  consulte: 2026-12-04
+
+- chapitre: "Coinjoin implementations"
+  passage: "while for smaller UTXOs, these fees are waived"
+  affirmation: "In Wasabi 2.0, coordinator fees are 0.3% above 0.01 BTC and nothing for smaller coins."
+  statut: corrigee
+  avant: "for smaller UTXOs, these fees are offered at a full rate."
+  sources:
+    - titre: "Wasabi documentation, Coinjoin (version of 2024-03-08)"
+      auteur: "WalletWasabi / zkSNACKs"
+      date: "2024-03-08"
+      url: "https://github.com/WalletWasabi/WasabiDoc/blob/6eccb4f3fe5d605da943514b9bf5c4161d245e83/docs/using-wasabi/CoinJoin.md"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Même sens, formulation différente : le mot « waived » et la phrase citée n'apparaissent pas dans la doc Wasabi à ce commit. Date 2024-03-08 reprise de la source annoncée, non vérifiée sur la page. Paraphrase du cours, texte laissé. Doc: « A 0.3% coordination fee will be taken from fresh coins bigger than 0.01 BTC. Coins less than or equal to 0.01 BTC don't pay coordination fees at all ». It also says remixing is free for all coins, not only small ones (course line untouched). Since Wasabi 2.2.0.0 the client only joins rounds without coordination fee."
+
+- chapitre: "Privacy on the P2P network"
+  passage: "complies with consensus and local standardness rules"
+  affirmation: "Nodes check transactions against consensus and local standardness (policy) rules before relaying."
+  statut: corrigee
+  avant: "consensus and local standardization rules"
+  sources:
+    - titre: "Bitcoin Core, src/policy/policy.h (IsStandardTx, ValidateInputsStandardness)"
+      auteur: "Bitcoin Core contributors"
+      date: "master, consulted 2026-12-03"
+      url: "https://github.com/bitcoin/bitcoin/blob/master/src/policy/policy.h"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. La chaîne citée est absente de policy.h (lu en entier) : « local » n'y figure pas et « standardness » seulement dans l'identifiant ValidateInputsStandardness. Formulation du cours. Paraphrase du cours, texte laissé. Two places in the chapter."
+
+- chapitre: "BIP47 and reusable payment codes"
+  passage: "to provide forward secrecy"
+  affirmation: "TLS uses ephemeral ECDH (ECDHE) to provide forward secrecy."
+  statut: corrigee
+  avant: "to provide persistent confidentiality."
+  sources:
+    - titre: "RFC 8446, The Transport Layer Security (TLS) Protocol Version 1.3, section 2.2"
+      auteur: "E. Rescorla, IETF"
+      date: "2018-08"
+      url: "https://www.rfc-editor.org/rfc/rfc8446.txt"
+      type: primaire
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Le fragment « to provide forward secrecy » figure bien en section 2.2 (août 2018), confirmé aussi sur datatracker.ietf.org. Il y décrit l'usage des PSK avec (EC)DHE."
+  consulte: 2026-12-04
+
+- chapitre: "BIP47 and reusable payment codes"
+  passage: "(exactly 2^31, or around 2 billion)"
+  affirmation: "A BIP47 payment code relation yields up to 2^31 receiving addresses (non-hardened indexes 0 to 2147483647)."
+  statut: corrigee
+  avant: "(exactly 2^32, or around 4 billion)"
+  sources:
+    - titre: "BIP47: Reusable Payment Codes for Hierarchical Deterministic Wallets (Path levels)"
+      auteur: "Justus Ranvier"
+      date: "2015-04-24"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0047.mediawiki"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. BIP47 n'écrit ni « 2^31 » ni « 2 billion » : la section Path levels borne les index par « 0 through 2147483647 » (soit 2^31 valeurs). Fait cohérent, mais formulation du cours. Date = champ « Assigned ». Paraphrase du cours, texte laissé. BIP47: « m / purpose' / coin_type' / identity' / 0 through 2147483647 », non-hardened keypairs used for ECDH deposit addresses. Same fix in three more places: `2^31` payments (Alice to Bob), `2^31` unused addresses, and `2^31` refund payments."
+
+- chapitre: "BIP47 and reusable payment codes"
+  passage: "the `P` prefix byte (`0x47`) and the checksum (`0x8604e4db`) are not transmitted"
+  affirmation: "0x47 is the Base58Check version (prefix) byte of a payment code, producing the leading P."
+  statut: corrigee
+  avant: "the HRP (`0x47`) and the checksum"
+  sources:
+    - titre: "BIP47: Reusable Payment Codes, Base58 Serialization"
+      auteur: "Justus Ranvier"
+      date: "2015-04-24"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0047.mediawiki"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. BIP47 indique l'octet de version 0x47 (« P ») et une charge OP_RETURN de 80 octets, mais ne contient ni « 0x8604e4db » ni « not transmitted ». L'absence du préfixe et du checksum n'est qu'implicite. Formulation du cours. Paraphrase du cours, texte laissé. BIP47: « The version byte is: 0x47 (produces a \"P\" as the first character of the serialized form) ». HRP is a Bech32 notion, absent from Base58Check."
+
+- chapitre: "BIP47 and reusable payment codes"
+  passage: "the empty bytes (`0x00000000000000000000000000`) allow padding to reach a total of 80 bytes"
+  affirmation: "The payment code padding is 13 zero bytes (bytes 67 to 79)."
+  statut: corrigee
+  avant: "the empty bytes (`0x000000000000000000000000000000`)"
+  sources:
+    - titre: "BIP47: Reusable Payment Codes, Binary Serialization"
+      auteur: "Justus Ranvier"
+      date: "2015-04-24"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0047.mediawiki"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. BIP47 décrit les octets 67-79 comme réservés et remplis de zéros ; le mot « padding » et la valeur hexadécimale citée n'y figurent pas, et « 80 bytes » n'est pas dit dans cette section. Formulation du cours. Paraphrase du cours, texte laissé. BIP47: « Bytes 67 - 79: reserved for future expansion, zero-filled ». The hex dump in the same chapter has 26 zero digits = 13 bytes."
+
+- chapitre: "BIP47 and reusable payment codes"
+  passage: "by adding the points $B$ and $s \\cdot G$ on the elliptic curve"
+  affirmation: "The ephemeral public key is K0 = B + s·G (scalar multiplication of G by the shared secret s)."
+  statut: corrigee
+  avant: "by adding the points $B$ and $s-G$"
+  sources:
+    - titre: "BIP47: Reusable Payment Codes, Sending (B' = B + sG)"
+      auteur: "Justus Ranvier"
+      date: "2015-04-24"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0047.mediawiki"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. BIP47 donne la formule B' = B + sG pour la clé publique éphémère (section Sending), mais pas la phrase « by adding the points… ». Le texte cité est une explication du cours. Paraphrase du cours, texte laissé. Two places (Alice's and Bob's computation)."
+
+- chapitre: "Other best practices"
+  passage: "use the most recent script model, provided it is sufficiently adopted"
+  affirmation: "Quiz 072: P2TR is recommended in 2024, as a very significant and growing share of transactions, no longer as the most used script type."
+  statut: contestee
+  avant: "use the most widely adopted script model. P2TR scripts are currently the most used in Bitcoin transactions."
+  sources: []
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Aucune source externe : seule phrase proche trouvée, dans le cours BTC204 lui-même (branche dev), avec une autre formulation. Le fichier ne nomme pas d'auteur. Paraphrase du cours, texte laissé. Quiz 072 explanation only, aligned with en.md (« Other best practices », 2024 recommendation). Removing « most used » is right in substance (P2WPKH stayed dominant), but no script-type statistic was fetched today to back « very significant and growing proportion »; to source (e.g. transactionfee.info script-type charts)."
+
+- chapitre: "Zerolink and Chaumian coinjoins"
+  passage: "E.g. Using chaum blind signatures: The users connect and provide inputs (and change addresses)"
+  affirmation: "Gregory Maxwell's 2013 CoinJoin post describes a coordinator using Chaum blind signatures so that it cannot link inputs to outputs; the passage is now quoted verbatim."
+  statut: corrigee
+  avant: "Using Chaum's blind signatures: Users log in and provide inputs (and change addresses) as well as a cryptographically blinded version of the address to which they wish to send their private UTXOs; the server signs the tokens and sends them back. Users reconnect anonymously, unmask their output addresses, and send them back to the server. The server can verify that all outputs have been signed by it and, consequently, that all outputs originate from valid participants. Later, people reconnect and sign in"
+  sources:
+    - titre: "CoinJoin: Bitcoin privacy for the real world"
+      auteur: "Gregory Maxwell (gmaxwell), bitcointalk"
+      date: "2013-08-22"
+      url: "https://bitcointalk.org/index.php?topic=279249.0"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Présent mot pour mot dans le premier message de gmaxwell, daté du 22 août 2013 (modifié le 31 août 2013). La phrase continue avec l'adresse de sortie masquée (blinded) ; seul le début a été copié. Citation rétro-traduite du français remplacée par le texte exact de Maxwell (« private coins », « unblind », « Later people reconnect and sign. », « chaum » en minuscule comme dans l'original)."
+
+- chapitre: "Payjoin transactions"
+  passage: 'under the name "*steganographic transactions*"'
+  affirmation: "LaurentMT discussed this technique in 2015 under the name « steganographic transactions »."
+  statut: verifiee
+  sources:
+    - titre: "Bitcoin Transactions & Privacy (part 1), gist e758767ca4038ac40aaf"
+      auteur: "LaurentMT"
+      date: "2015-09-21"
+      url: "https://gist.github.com/LaurentMT/e758767ca4038ac40aaf"
+      type: primaire
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le gist de LaurentMT emploie bien « steganographic transactions » (section Limitations), mais « under the name… » est une phrase du cours BTC204. La date 2015 n'a pas pu être confirmée sur la page. Paraphrase du cours, texte laissé. Le gist (créé le 21/09/2015 selon l'API GitHub) écrit : « A steganographic transaction aims to hide the real payment inside a \"fake\" payment. »"

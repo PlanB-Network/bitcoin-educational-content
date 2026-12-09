@@ -24,24 +24,46 @@ By the end of the course, you should have a solid mental model of binary represe
 ## Course overview 
 <chapterId>0a9dc35c-055e-4e6c-b3f5-14e3c1496180</chapterId>
 
+### Welcome
+
 This course is about getting comfortable with the parts of a computer that most programmers courses treat as "someone else’s problem". When people say "system programming", they usually refer to layers of software that stays close to the operating system and the machine. It’s the area where details matter.
 
 We’ll use Linux as our main reference point, because by being open source it exposes these layers in a relatively direct way, and because a lot of the concepts and terminology in system programming are easiest to explain with a concrete operating system in mind. The goal isn’t to turn you into a Linux administrator, and it isn’t to teach "Linux tricks"; it’s to use Linux as a clear example of ideas that also show up elsewhere.
-
-We’ll move through four broad layers:
-
-- binary (how information is represented and manipulated as bits and bytes)
-- hardware (the practical model of how CPUs and memory behave)
-- kernel (the privileged core that controls resources and exposes system calls)
-- userland (the programs, libraries, shells, and conventions that make a Linux system feel usable) 
-
-You don’t need to be an expert in any of these to start; the course is structured so that each layer makes the next one less mysterious.
 
 This is a theory-focused course. You won’t be asked to build projects, or set up a complicated development environment. Instead, the course aims to give you a mental model you can use: when you later see a crash, a weird performance problem, a permissions issue, or a confusing file format, you’ll have a way to reason about what could be happening and what questions to ask next. To make that possible, the explanations will spend time on definitions, on how conventions formed, and on the tradeoffs that led to the systems we use today.
 
 This is a beginner course, but it is not a "no friction" course. Some parts will feel slower than typical programming material, because we’ll be careful about foundations. The payoff is that later topics that often feel like "magic" (where memory goes, what a file really is, why permissions matter, why performance changes) will start to feel like something logical rather than superstitious.
 
+### What you will learn
+
+By the end of this course, you will be able to:
+
+- **Read data at the binary level**: understand how numbers and text are encoded as bits and bytes, operate on them with bitwise operations, and recognize other common encodings.
+- **Picture how the hardware works**: build a practical model of the CPU, the memory hierarchy, and the GPU.
+- **Understand what the kernel does**: follow the boot process from the BIOS, and see how syscalls, drivers, file systems, and system libraries fit together.
+- **Reason about processes and memory**: how processes are organized, what memory segments are, and how memory safety and management work.
+- **Find your way around userland**: why "everything is a file", how permissions, processes, and file descriptors relate, and how processes communicate.
+- **Use the shell with understanding**: the Unix shell, core utilities, environment variables, and the common directories of a Linux system.
+
+### Curriculum
+
+We’ll move through four broad layers, one per part:
+
+**Part 1, Binary level.** How information is represented and manipulated as bits and bytes: the basics, encoding numbers and text, operating at the binary level, and other types of encodings.
+
+**Part 2, Hardware level.** The practical model of how CPUs and memory behave: a general hardware model, the central processing unit, memory, and the graphics processing unit.
+
+**Part 3, Kernel level.** The privileged core that controls resources and exposes system calls: the boot process, the kernel and its drivers, the file system, system libraries, processes, memory segments, and memory safety.
+
+**Part 4, User level.** The programs, libraries, shells, and conventions that make a Linux system feel usable: files, permissions and file descriptors, inter-process communication, the Unix shell and core utilities, and common directories.
+
+You don’t need to be an expert in any of these to start; the course is structured so that each layer makes the next one less mysterious.
+
 If you take it one section at a time, you’ll be surprised how quickly the "mysterious parts" of a computer begin to feel familiar. So open the next section, follow the thread, and give yourself permission to be confused sometimes: let's start!
+
+### About the course author
+
+**[Simone Butera](https://planb.academy/professors/simone-butera)** is a software engineer with expertise in open-source development and peer-to-peer technologies. He is also very passionate about DX (developer experience) and programming language design.
 
 # Binary level
 <partId>b619d518-8ae9-468d-a23f-886250977462</partId>
@@ -58,11 +80,11 @@ Software engineers are often looking for _uniform interfaces_: ways to represent
 
 For example, when you navigate to a webpage as a user, you open it with your browser; but when you make your own website, you might want to edit your webpage with a text editor. So webpages are written as *html* documents, which your text editor can edit as regular text, but your browser can render as interactive web applications. This is an example of uniform interface that both the browser and the text editor can interact with.
 
-![](assets/en/1.webp)
+![Diagram: a browser and a text editor both work with the same HTML document, an example of a uniform interface.](assets/en/1.webp)
 
 At the lowest level, basically all modern software relies on a single universal interface: binary code.
 
-![](assets/en/2.webp)
+![Binary code at the center, linked to text files, apps, supercomputers, AI, internet, games, media files and cryptography.](assets/en/2.webp)
 
 The smallest unit of binary code is the binary digit, aka **bit**. 
 
@@ -114,7 +136,7 @@ You can use a byte for each apartment to record which of these conditions it sat
 
 Since you only have 6 requirements and a byte is 8 bits, the last two bits are left unused (we don't care whether they're 1 or 0). This structure as a whole is called a **bitfield** (which in this example was built with just one byte, but could include more bytes if needed). In this case we say the bitfield has 6 **bitflags**, one for each question.
 
-![](assets/en/3.webp)
+![The byte 00110111 as a bitfield: each bit is a flag for one apartment requirement, air conditioning is 0, the two top bits are unused.](assets/en/3.webp)
 
 That's a lot of information packed into a single byte!
 
@@ -173,13 +195,13 @@ The number `5` would be represented as 4+1:
 
 With this system, the biggest number we can represent by switching all bits on a single byte (`11111111`) is 255. For bigger numbers, we would need to use more than one byte. Common sizes for numbers are 2 bytes (16 bits), 4 bytes (32 bits), and 8 bytes (64 bits). Each bit we add can hold twice the value of the previous one. 64 bits are enough to store the number 18 446 744 073 709 551 615!
 
-In most cases, the bytes are ordered the same way the bits are, with the "most significant" one (the biggest) coming first, and the "least significant" (the smallest) coming last. This is called `big endianness`. 
+The most intuitive way is to order the bytes the same way the bits are, with the "most significant" one (the biggest) coming first, and the "least significant" (the smallest) coming last. This is called `big endianness`. 
 
-Certain specific software systems though (like the TCP/IP internet protocols, the jpeg format,  or the Java bytecode) have `big endianness`, with the most significant byte coming last.
+Many software systems (like the TCP/IP internet protocols, the jpeg format, or the Java bytecode) use `big endianness`. Most modern processors though (like x86 and most ARM chips) store numbers in memory with `little endianness`, with the least significant byte coming first.
 
-Let's take for example the number `512`. In little-endian notation, it could be represented with the binary string `00000010 00000000`, with the 7th bit of the first byte holding the value. That's because the bits in the first byte can hold bigger numbers than the bits of the second byte, just the first bits of a byte carry more value than the last ones.
+Let's take for example the number `512`. In big-endian notation, it could be represented with the binary string `00000010 00000000`, with the 7th bit of the first byte holding the value. That's because the bits in the first byte can hold bigger numbers than the bits of the second byte, just like the first bits of a byte carry more value than the last ones.
 
-But in big-endian notation, the bytes would be inverted, so you'd have `00000000 00000010`, with the last byte carrying the bit that holds the value. As mentioned, big-endian notation is not very common, so most of the time you can just think in little-endian.
+But in little-endian notation, the bytes would be inverted, so you'd have `00000000 00000010`, with the last byte carrying the bit that holds the value. Both notations are common, so whenever you read numbers from a file, a network message or memory, check which one is used.
 
 What if we wanted to represent negative numbers? We could just dedicate the first bit of our binary sequence to indicate whether the number is negative. This is the distinction between "unsigned" and "signed" integers. When we talk about "unsigned integers", we're talking about a numeric encoding that can only represent positive numbers, as all of the bits are dedicated to hold the value of the number. Signed integers, on the other hand, allow us to also store negative numbers, by dedicating one bit to record whether the value is positive or negative. The tradeoff is that signed integers have one bit less to hold the value, so they can store smaller number; for example, the biggest number you can store in an unsigned byte is 255 (as mentioned before), so the range for an unsigned byte is 0 to 255; that's 256 possible states. By splitting those 256 states between positive and negative, a signed byte can store the numbers from -128 to 127.
 
@@ -324,7 +346,7 @@ Floating point numbers work in a similar way.
 Single-precision floating point numbers (sometimes called simply **floats**, or **f32**) are stored in 32 bits of memory and dedicate 1 bit to the sign, 8 bits to the exponent, and 23 bits to the mantissa.
 
 
-Double-precision floating point numbers (also called **double** or **f64**) are stored in 32 bits of memory and dedicate 1 bit to the sign, 11 bits to the exponent, and 52 bits to the mantissa.
+Double-precision floating point numbers (also called **double** or **f64**) are stored in 64 bits of memory and dedicate 1 bit to the sign, 11 bits to the exponent, and 52 bits to the mantissa.
 
 These formats allow us to encode a giant range of numbers, but it's important to remember that we're still trying to simulate something infinite (the range of real numbers, of which there's an infinite amount between each adjacent pair of integers) using a finite resource (a measly 4 byte or 8 byte binary string). That's why floating point numbers can behave in counter-intuitive ways.
 
@@ -332,7 +354,7 @@ For example, if you're using 32 bit floats and you try to calculate `251000.0 + 
 
 ### Text
 
-The first major text encoding standard was ASCII (American Standard Code for Information Interchange). It's a format in which text characters are stored using 7 bits, allowing for 128 (2^7) possible characters. For example, the capital letter `M` can be represented as `01001101`; the at symbol `@` is `01000000`, and so on. The first 32 of the 128 characters were special "control characters", like "End of Transmission", and the remaining 96 were printable characters like latin letters, numbers, and a few common symbols like `#` or `+`.
+The first major text encoding standard was ASCII (American Standard Code for Information Interchange). It's a format in which text characters are stored using 7 bits, allowing for 128 (2^7) possible characters. For example, the capital letter `M` can be represented as `01001101`; the at symbol `@` is `01000000`, and so on. The first 32 of the 128 characters were special "control characters", like "End of Transmission", and the remaining 96 were printable characters (95, plus the DEL control character) like latin letters, numbers, and a few common symbols like `#` or `+`.
 
 ASCII was developed during the 1960s, and almost everything about both hardware and software has changed since then. The text that is used in modern software includes characters from non-latin alphabets (like `Ж`) and emojis (like `😀`). ASCII has proven to be extremely limited in its range; for this reason, a more complex standard was developed: **Unicode**.
 
@@ -450,7 +472,7 @@ The bitwise XOR is represented with the `^` symbol.
 
 It compares two numbers bit by bit and returns a new value that has set to `1` the bits that had discording value in the original numbers. 
 
-For example, if 3 is `00000011` and 1 is `00000001`, they are the same binary string, except for the second bit from the left, which is set to `1` only in one of them. So you will get `00000010`, which has value 2. So `3 ^ 1 == 2`.
+For example, if 3 is `00000011` and 1 is `00000001`, they are the same binary string, except for the second bit from the right, which is set to `1` only in one of them. So you will get `00000010`, which has value 2. So `3 ^ 1 == 2`.
 
 ```c
 #include <stdio.h>
@@ -535,9 +557,9 @@ We can do this by making a mask with all 1s except for that bit (`11011111`) and
 
 int main() {
     uint8_t apartment = 0b00101000;  // wifi + AC
-    uint8_t NO_AC_MASK = 0b11011111; // everything except sixth bit
+    uint8_t NO_WIFI_MASK = 0b11011111; // everything except sixth bit
 
-    apartment = apartment & NO_AC_MASK;  // clear wifi bit, obtain 00001000 which is 8
+    apartment = apartment & NO_WIFI_MASK;  // clear wifi bit, obtain 00001000 which is 8
 
     printf("%u\n", apartment); // prints "8"
 }
@@ -624,15 +646,15 @@ RGB stands for **Red Green Blue**, which are the three main colors that are comb
 
 Each one of them has an intensity, which can be stored in different ways based on the *bit depth* of the image; a common choice is to use one byte for each color, resulting in a pixel occupying 24 bits of memory: 8 for the intensity of red, 8 for green and 8 for blue. 
 
-Pixels are often referred to in hexadecimal form; for example, in CSS `#ffffff` represents the purest color white, having red, green and blue all set to maximum intensity `ff` (256 in hexadecimal form); and `000000` is the darkest black (having all the three colors at intensity 0).
+Pixels are often referred to in hexadecimal form; for example, in CSS `#ffffff` represents the purest color white, having red, green and blue all set to maximum intensity `ff` (255 in hexadecimal form); and `000000` is the darkest black (having all the three colors at intensity 0).
 
-![](assets/en/4.webp)
+![Hex color codes: 000000 black, FFFFFF white, FF0000 red, 00FF00 green, 0000FF blue, 800080 purple, 7FFFD4 aquamarine.](assets/en/4.webp)
 
 Theoretically speaking, an image can be encoded as a simple sequence of pixels; and a video can be encoded as a simple sequence of images.
 
 Most of the times though, we *compress* media to save space. A simple example of compression is **RLE** (run-legth encoding). 
 
-In RLE, you save space by representing repeating sequences of an element as (length + element). For example, if you have a sequence of 64 black pixels in an image, instead of using 192 bytes (3 bytes per pixel repeated 64 times) you can represent it with just 4 bytes as `40ffffff`, with `40` being 64 in hexadecimal form, and `ffffff` indicating the color black.
+In RLE, you save space by representing repeating sequences of an element as (length + element). For example, if you have a sequence of 64 white pixels in an image, instead of using 192 bytes (3 bytes per pixel repeated 64 times) you can represent it with just 4 bytes as `40ffffff`, with `40` being 64 in hexadecimal form, and `ffffff` indicating the color white.
 
 The most used modern formats for images and videos (`.webp`, `.webp`, `.mp4`, etc.) use much more advanced compression techniques.
 
@@ -708,6 +730,8 @@ Usually the expectations of the designers don't match exactly with how the proto
 ## General hardware model
 <chapterId>71ed9c5f-6a9d-4dfe-9483-d225aebf463c</chapterId>
 
+### From binary to electricity
+
 So far we have described binary code as a (mostly) abstract model. 
 
 You can use binary code to store and manipulate data in your mind, but we usually delegate those operations to machines (computers), to do those tasks for us. 
@@ -716,52 +740,62 @@ In order for the machines to be able to work on binary, we need to implement the
 
 You can think of a modern computer as a system through which many minuscule currents of electricity travel and intersect.
 
-![](assets/en/5.webp)
+![A computer drawn as a box that many electric currents flow into and out of.](assets/en/5.webp)
 
 If a current has low voltage, we consider it as carrying a `0` value; if it has higher voltage, `1`.
+
+### Transistors and logic gates
 
 A transistor is a small physical component (made of silicon and other materials) that can alter the voltage of a current flow *A* based on the value of a current flow *B*. 
 
 There are two main types of transistors used for modern computers: *NMOS* transistors will let the value of current `A` be `1` if `B` is also `1`
 
-![](assets/en/6.webp)
+![NMOS transistor: when input B is 1 the current A passes as 1, when B is 0 the output of A is 0.](assets/en/6.webp)
 
 while *PMOS* transistors will make the value of `A` be `1` if `B` is `0`.
 
-![](assets/en/7.webp)
+![PMOS transistor: when input B is 1 the output of A is 0, when B is 0 the current A passes as 1.](assets/en/7.webp)
 
 By combining transistors, it's possible to build small circuits called *logic gates*, which operate as logical operators. For example, the `AND` logic gate will take two current flows as inputs and output a current flow with value `1` only if both of them have a value of `1`.
 
 By building larger congregations of transistors and logic gates, hardware manufacturers can build small hardware units that can carry more complex and particular operations on binary, like math operations (just like a software developer can combine the basic operations of a programming language to build more and more complex and particular functions for the various needs of a program). You can create a piece of hardware that is the physical manifestation of a program, and it's specialized to executed certain operations as fast as possible. GPUs for example were made as specialized processors for computing graphics (although nowadays a lot are used to run LLMs and mine Bitcoin).
 
-In order to store data, certain transistors are put into *memory cells*, which are isolated. The electricity that you pass to these transistors gets stuck there unless you use another charge to overwrite it; it remains in the memory cell even when you turn off electricity from your computer. This is the most common way for hardware to store data.
+### Memory and firmware
 
-SSDs use memory cells to store your data; but a lot of other hardware components have memory cells too, which are used to store *firmware*. Firmware is the most fundamental form of programming that a piece of hardware (for example, a GPU) can hold. It stands between hardware and regular software.
+In order to store data, transistors are arranged into *memory cells*, each holding a bit. Some memory cells are *volatile*: they keep their value only as long as they are powered, like the ones in RAM or in the CPU's registers. Others are *non-volatile*, like the cells of flash memory: there, the electricity that you pass to a transistor gets stuck in an isolated part of it unless you use another charge to overwrite it, so it remains in the memory cell even when you turn off electricity from your computer.
 
-![](assets/en/8.webp)
+SSDs use non-volatile memory cells (flash memory) to store your data; but a lot of other hardware components have memory cells too, which are used to store *firmware*. Firmware is the most fundamental form of programming that a piece of hardware (for example, a GPU) can hold. It stands between hardware and regular software.
+
+![Three stacked layers: software on top of firmware, which sits on top of hardware.](assets/en/8.webp)
 
 Firmware is the basic programming of a hardware component, and is usually distributed by the producer of the hardware. It allows it to be updated (to a degree), for example to fix security bugs by disallowing some functionalities that have been found out to be easily exploitable by attackers. Firmware makes modern hardware more flexible, because it decouples some of its functionality from its physical design: you can change some of the behavior of a piece of hardware without modifying the hardware itself, you just need to overwrite its firmware.
 
 Most of the time firmware is written  in C or C++, and executed by a *microcontroller*. A microcontroller is like a miniature computer inside the hardware component and it controls its various functionalities. Your GPU, your SSD, your wifi and bluetooth adapters, your sound card etc...they usually all have a MCU (MicroController Unit) each, and a piece of firmware that was written specifically for it.
 
+### The CPU as orchestrator
+
 All these hardware components are orchestrated by the CPU (Central Processing Unit), which we will look more deeply into in the next chapter. For now just imagine it as the heart of the computer, exchanging signals to the microcontrollers of the various other hardware components. There is a lot of little details and exceptions about this model, but it's ok as a general idea of the hardware system.
 
-![](assets/en/9.webp)
+![The CPU exchanges signals with the microcontroller (MCU) of each component: GPU, wifi adapter, sound card and many more.](assets/en/9.webp)
 
 But how can all these components communicate with each other at a physical level? Well most of them are connected into a *motherboard*. A motherboard has slots to which you can plug in various pieces of hardware, and circuits to connect them all to the CPU (and in certain cases, to each other). This also allows you to substitute certain components of your PC (as long as they're compatible with your motherboard).
 
 ## Central Processing Unit
 <chapterId>5058d002-b099-4234-a150-3d8020c53559</chapterId>
 
+### How data flows through a CPU
+
 The CPU is connected to other components via *buses*, small lines that transmit data and signals back and forth.
 
-The data that the CPU receives is temporarily stored into *registers*, which on modern 64-bit CPUs are mostly of 64 bits each (although they also have registers that are bigger or smaller than that, for particular operations). In the previous chapter we talked about memory cells: registers are the most performant memory cells available to your CPU. They're relatively expensive and small, but can be read and written to very fast.
+The data that the CPU receives is temporarily stored into *registers*, which on modern 64-bit CPUs are mostly of 64 bits each (although they also have registers that are bigger or smaller than that, for particular operations). In the previous chapter we talked about memory cells: registers are the most performant memory cells available to your CPU, and they are volatile, so their content is lost when the power is off. They're relatively expensive and small, but can be read and written to very fast.
 
 The CPU has various specialized units to operate on the binary data in various ways: some for doing integer arithmetic, others for operating on floating point numbers, others yet for operating on vectors etc.
 
 So the data arrives through buses, gets stored into registers, gets operated on by the units, and then sent out via buses again. This is the so called *datapath* of the CPU.
 
-![](assets/en/10.webp)
+![CPU datapath: data arrives through buses from other hardware, is stored in registers, processed by units and sent out via buses.](assets/en/10.webp)
+
+### The control unit cycle
 
 The CPU also has a *control unit*, which directs the sequence of operations, following a cycle like this:
 - *fetch* phase: the control unit has a special register to store the *program counter* , aka the address in memory from which it's supposed to get the next instruction. During this phase it will go to that address and get the instruction (and also upload its counter to point to the next command in the program it's executing, for the next cycle)
@@ -769,15 +803,17 @@ The CPU also has a *control unit*, which directs the sequence of operations, fol
 - *execute* phase: the CPU executes the microcode, trying to optimize and parallelize the execution as much as possible
 - before starting a new cycle, the control unit checks on an *interrupt interface* if there's any *interrupts* coming from other hardware components. An interrupt is a signal that a piece of hardware can send to the CPU, to communicate that something happened or needs to happen. Without interrupts, the CPU would just execute a program top to bottom, without any possibility for external input. Interrupts allow us to have interactive programs, because the control unit will check for these signals at each cycle, check their priority level, and if necessary communicate to the OS that it needs to dispatch a certain function to handle the interrupt. For example, when you press a key `x` on your keyboard, the keyboard will send an interrupt to the CPU; the CPU will finish its current cycle, check the interrupts, and tell the operating system to launch the function that has been registered to handle that key (which in most cases will pass down the signal to the current program, for example a text editor, which will read the `x` and insert it into text).
 
-![](assets/en/11.webp)
+![Control unit cycle: fetch the next instruction, decode it, execute the microcode, check for interrupts, then start again.](assets/en/11.webp)
 
 All the different components of a CPU are kept synchronized by a *high frequency clock*. The clock is like a drummer that keeps the rhytm of the execution, with modern CPUs executing billions of cycle per seconds (1 hertz = 1 cycle per second, 1 gigahertz = 1 billion cycles per second). At each tick of the clock, the control unit executes a new cycle, processing data on the datapath.
 
-![](assets/en/12.webp)
+![CPU core model: a high frequency clock, the control unit with its fetch, decode, execute, interrupt cycle, and the datapath.](assets/en/12.webp)
+
+### Cores and architectures
 
 What we have described so far is the model of a single CPU *core*. A modern CPU has multiple cores (usually 4 to 8), which allows them to execute multiple tasks at the same time. Usually there's one core that's designated to boot the computer, and then it can use certain instructions to start up the other ones.
 
-![](assets/en/13.webp)
+![A multi-core CPU: four identical cores, each with clock, control unit and datapath, sharing buses to other hardware.](assets/en/13.webp)
 
 This is a very generic idea of how a modern CPU works. Different CPUs will vary a lot in their details, having different *architectures*.
 
@@ -788,6 +824,8 @@ ARM is a *RISC* architecture (Reduced Instruction Set Computer). It has a more l
 x86 is a *CISC* architecture (Complex Instruction Set Computer). It has a much larger set of instructions, which can make it easier to write code for, but also causes higher energy consumption.
 
 There's a *lot* of less-known architectures, but these are the two most important ones. 
+
+### Programming in assembly
 
 The most direct way to program a CPU is to use an *assembler*. An assembler allows you to write human-readable code (in what's called an *Assembly language*) and to have it translated into instructions for a certain CPU. For example, *FASM* is one of the most used assemblers for x86: it allows you to write code like this: 
 
@@ -835,7 +873,7 @@ Modern computers have various types of memory they can store data in, the main o
     When you start a program, the OS loads pieces of it from storage into RAM, to make it faster for the CPU to read the instructions it's composed of.
     Solid State Drives (SSDs) are far quicker than Hard Disk Drives (HDDs), but both are orders of magnitude slower than RAM and caches.
 
-![](assets/en/14.webp)
+![Memory hierarchy pyramid, fastest at the top: CPU registers, L1, L2 and L3 caches, RAM, SSD, then HDD at the base.](assets/en/14.webp)
 
 These are listed in order from the fastest (and more expensive) one, aka CPU registers, to the slowest (and cheapest) one, aka HDDs (which are often absent from modern PCs, who tend to use SSDs for storage). This is called the *memory hierarchy*: ideally you want a program to work as much as possible on the fastest types of memory, and to use the SSD only for storing data long-term (reading and writing files from the SSD is often a cause of lag in unoptimized programs).
 
@@ -845,13 +883,13 @@ CPUs usually define privilege levels to protect the system. For example, in ARM 
 
 Having diferent privilege levels allows the CPU to give a certain program, called **kernel**, control over the others. This is the basis of how modern OSs work.
 
-![](assets/en/15.webp)
+![The CPU runs the kernel in ring 0 or supervisor mode and other programs in ring 3 or user mode; the kernel controls the others.](assets/en/15.webp)
 
 Modern kernels organize memory into fixed-size chunks called **pages** (commonly 4 KB, but other sizes exist), and provides a **page table** to each program.
 
 Programs don't usually operate on raw, physical RAM addresses. Instead, each process runs in its own **virtual address space**, and a hardware unit called the **MMU** (Memory Management Unit) translates **virtual addresses** to **physical addresses** using **page tables** set up by the kernel for that process. 
 
-![](assets/en/16.webp)
+![A program is sandboxed in a virtual memory space whose addresses the MMU translates with a page table the kernel manages to limit RAM access.](assets/en/16.webp)
 
 So when a program "accesses" address `00005555556aa3c4`, it’s really asking the MMU to translate that virtual address; the MMU consults the process’s page table and returns the corresponding RAM physical location. 
 
@@ -861,7 +899,7 @@ So, the CPU executes all instructions from all programs; but it executes the one
 
 We've seen how access to the RAM is managed using virtual memory: but how does it work for other pieces of hardware? Well...using virtual memory. Some of the virtual addresses are not mapped to the RAM, but to other components. For example, a certain range of addresses will correspond to the GPU internal memory, and when the kernel must allow a program to communicate with the GPU, it will give access to those addresses; the program will treat these addresses pretty much as regular RAM addresses, but when it writes to them it will instead send instructions to the GPU. This technique is called **memory mapped I/O** (MMIO), and it allows the kernel to manage pretty much all hardware access just by managing which addresses a program can access.
 
-![](assets/en/17.webp)
+![Memory layout: other programs, the kernel, and an MMIO range whose addresses lead to various hardware devices.](assets/en/17.webp)
 
 ### Swap memory
 
@@ -876,7 +914,11 @@ Swap space is also commonly used for **hibernation**. When you hibernate a compu
 ## Graphics Processing Unit
 <chapterId>3f9bbc73-dea7-4bea-bcb9-0e6432655c0e</chapterId>
 
+### Parallel computing for graphics
+
 Images have millions of pixels. All these pixels can be computed with the same steps, at the same time. A GPU is a processor designed to do a lot of small, similar operations in parallel. Historically, that meant turning 3D triangles into pixels on your screen; today it also means physics, video encoding/decoding, and general number-crunching (LLMs, simulations, etc.). If a CPU is optimized to handle a few **very different tasks** with its few cores, a GPU is designed to run the **same task** across thousands or millions of data points. While CPUs have a few powerful cores, GPUs have thousands of small cores, that can only execute simple operations (like arithmetic). 
+
+### Shaders
 
 GPUs are used mostly to execute small programs called **shaders**. 
 
@@ -886,7 +928,7 @@ For example, in videogame graphics, *vertex shaders* are used to render the shap
 
 As you can imagine, in a modern game these shaders are supposed to operate on a lot of vertices and pixels to render scenes, and they need to compute them all at once; simple mathematical operations, but executed in parallel over a lot of data points...that's why the GPU, with his thousands of small cores, comes in handy. 
 
-![](assets/en/18.webp)
+![Vertex and pixel shaders run on the GPU, turning current vertex positions and pixel colors into new ones.](assets/en/18.webp)
 
 **Shader languages**, like *HLSL* or *GLSL* are special languages used primarily to write shaders. They're usually compiled and then fed to the *driver* of the graphics card. But what is a "driver"? We'll learn about that in the next section.
 
@@ -897,16 +939,20 @@ As you can imagine, in a modern game these shaders are supposed to operate on a 
 ## Basic input output system (BIOS) and boot process
 <chapterId>b7bdbcea-06cf-4e09-ab78-d45cf0b49bce</chapterId>
 
+### Kernel level and user level
+
 Modern software can operate on two levels: kernel level or user level. 
 
 Most of the applications you use exist in user level, and can only access the hardware by making requests to kernel-level software.
 
 Kernel-level software has direct control over the hardware, which makes it more powerful and performant, but also harder and riskier to write. 
 
-![](assets/en/19.webp)
+![Three layers: user-level software relies on kernel-level software, which talks directly to the hardware.](assets/en/19.webp)
 
 In this section we're gonna explore how the kernel works and how it interacts with other components. 
 Booting a Linux system is a chain of small programs handing control to the next one, each preparing the machine a bit more until you end up in a full multi-user environment.
+
+### The boot sequence
 
 When you press the power button, the first code that runs is the firmware on the motherboard. On older machines this is usually the **BIOS** (Basic Input/Output System); on newer ones it is often **UEFI** firmware (Unified Extensible Firmware Interface).
 
@@ -914,12 +960,12 @@ This first program performs a test (a quick hardware check often called *POST*),
 
 From the chosen boot device, the firmware loads a small piece of code into memory and jumps to it. This piece of code is the **bootloader**.
 
-![](assets/en/20.webp)
+![Boot chain, step 1: the BIOS or UEFI firmware launches the bootloader.](assets/en/20.webp)
 
 On Linux systems, common bootloaders are **GRUB** or **systemd-boot**. The bootloader’s role is to present possible kernels and boot options, load the chosen Linux kernel image into memory, and then transfer control to the kernel. 
 Once the bootloader jumps into it, the Linux kernel takes over. As mentioned before, the kernel is the privileged part of the operating system that talks directly to the hardware. 
 
-![](assets/en/21.webp)
+![Boot chain, step 2: BIOS or UEFI launches the bootloader, which loads the kernel into RAM and passes control to it.](assets/en/21.webp)
 
 Once loaded, the kernel:
 * Decompresses itself (most kernels are compressed on disk).
@@ -929,29 +975,33 @@ Once loaded, the kernel:
 At this point everything is still happening entirely in kernel space; there is no user-space process yet. 
 To move beyond this minimal environment, the kernel uses an initial RAM filesystem called **initramfs**.
 
-![](assets/en/22.webp)
+![Boot chain, step 3: the bootloader loads both the kernel and the initramfs into RAM, and passes control to the kernel.](assets/en/22.webp)
+
+### The initramfs
 
 An initramfs (initial RAM filesystem) is a small, compressed archive that the bootloader loaded into memory alongside the kernel. The kernel unpacks this archive into RAM and treats it as a tiny, temporary filesystem. 
 
 
 It usually contains a minimal user space: a few binaries, a basic shell, configuration files and sometimes extra kernel modules. Inside the `initramfs` there is also a small user-space program, usually located at `/init`, which orchestrates these early steps.
 
-![](assets/en/23.webp)
+![Boot chain, step 4: the kernel launches a small init as first process; that small init is contained in the initramfs.](assets/en/23.webp)
 
 The job of this initramfs environment is to prepare the real root filesystem that the system will use for normal operation. That preparation can include loading additional drivers, scanning for disks, unlocking encrypted volumes etc.
 
 In other words, the initramfs bridges the gap between the very generic kernel and whatever complex storage setup your system actually uses. Once the initramfs code has located the real root filesystem and mounted it somewhere, it performs a *root switch*. A root switch means telling the kernel that from now on "/" should refer to this real, persistent filesystem instead of the temporary one in RAM.
 
+### The real root filesystem
+
 The "real" root filesystem is the main on-disk filesystem that Linux will use long-term. It might be an **ext4**, **XFS**, **Btrfs** or another supported filesystem type, living on a physical disk, SSD or even over the network. 
 
-![](assets/en/24.webp)
+![Boot chain, step 5: the small init from the initramfs mounts the real root file system.](assets/en/24.webp)
 
 
 This filesystem  contains the normal Linux directory hierarchy: binaries, libraries, configuration files, and so on. Crucially, it also contains the system’s main init program, such as `/sbin/init` or `systemd`. After switching the root, the initramfs environment executes this real init program from the new root, and then its work is done.
 
 From this point on, the boot process is handled by the init system. The init system is the first long-lived user-space process and is responsible for starting and supervising all other services. It mounts any remaining filesystems listed in configuration files, brings up networking, starts background services, and eventually spawns one or more login processes so that users can log in. 
 
-![](assets/en/25.webp)
+![Full boot chain: BIOS or UEFI, bootloader, kernel and initramfs, small init, real file system, real init, then user space.](assets/en/25.webp)
 
 Once you reach a login prompt or graphical desktop, the chain that started with the firmware has completed: firmware handed control to the bootloader, the bootloader to the kernel, the kernel to the initramfs, the initramfs to the real root filesystem and init, and init to all the user-space processes that make up a running Linux system. 
 
@@ -1016,7 +1066,7 @@ The driver translates generic kernel operations (such as "send this packet" or "
 
 Many drivers in Linux are built as *kernel modules*. A kernel module is a chunk of code that can be loaded into or removed from the running kernel at runtime. Unlike a user-space program, a module does not get its own process or memory space; once loaded it becomes part of the kernel and runs with full kernel privileges.  This modularity allows Linux to support a wide range of hardware without compiling everything directly into a single huge kernel image; it also allows administrators and developers to add, update or experiment with drivers without rebooting.
 
-![](assets/en/26.webp)
+![Linux kernel: modules drive specific hardware for the five core subsystems, which user-space programs reach through the syscall API.](assets/en/26.webp)
 
 ## File system
 <chapterId>e8adf0e5-7b70-4e9b-8b85-4f01e705c2ca</chapterId>
@@ -1034,19 +1084,19 @@ At the lowest level there is a physical storage device. This can be a spinning h
 
 Internally, the hardware groups data into fixed-size units often called *sectors* (commonly 512 bytes or 4096 bytes), but user space applications normally do not work directly with those details. The device is driven by a microcontroller and a kernel driver that know how to send commands to it and how to handle errors.
 
-![](assets/en/27.webp)
+![Physical storage hardware drawn as a column of fixed-size sectors.](assets/en/27.webp)
 
 ### Block devices
 
 The Linux kernel wraps physical storage in a more generic abstraction called a *block device*. A block device is something you can read and write in fixed-size chunks called blocks. The block size is usually equal to, or a multiple of, the sector size that the hardware uses. From the kernel’s point of view, "block device" is a generic interface: the same kernel code can work with many different kinds of disks and SSDs, as long as there is a driver that presents them as block devices. In user space, these devices appear as special entries under `/dev` (for example `/dev/sda` or `/dev/nvme0n1`).
 
-![](assets/en/28.webp)
+![The kernel wraps the sectors of physical storage into a block device made of blocks.](assets/en/28.webp)
 
 ### Partitions
 
 A single block device is often divided into multiple regions called *partitions*. A partition is just a contiguous range of blocks on a block device that has been marked for separate use. Information about how the disk is divided is stored in a partition table near the beginning of the disk. The partition table is a small data structure that lists where each partition starts, how large it is, and what type it is meant to hold. Common partition table formats are used in practice, but the important idea here is that each partition is treated by the kernel as if it were its own block device. For example, `/dev/sda1` and `/dev/sda2` are separate partitions on the same underlying disk `/dev/sda`. This allows different operating systems (or different parts of the same system) to live on different regions of the same physical device.
 
-![](assets/en/29.webp)
+![A block device split into two partitions, each a range of blocks, on top of the physical storage sectors.](assets/en/29.webp)
 
 ### Logical volumes
 
@@ -1054,7 +1104,7 @@ Plain partitions are fixed slices of a disk: once you choose their sizes and pos
 
 Above plain partitions you can add another layer: *logical volume management*. Instead of putting file systems directly on partitions, you can group one or more physical devices into a pool and carve out logical volumes from that pool. A logical volume is a virtual block device created by a volume manager. The kernel and user-space see it as just another block device, but internally the volume manager can map it to multiple disks, move it around, resize it or keep snapshots. 
 
-![](assets/en/30.webp)
+![Partitions from two disks are grouped into one storage pool, from which logical volumes are carved.](assets/en/30.webp)
 
 With logical volumes, the file system sits on top of a virtual block device that can grow, shrink, be moved to different physical disks or even be spread across several disks, while the file system itself and the applications using it do not need to know how the underlying storage changed.
 
@@ -1068,7 +1118,7 @@ Each file system type (for example ext4, XFS or Btrfs) defines its own *on-disk 
 
 In this way, the lower layers (physical storage, block devices, partitions and logical volumes) are responsible for providing a reliable range of blocks, and the file system driver is responsible for deciding how those blocks are used. The rest of the kernel does not need to know how the blocks are arranged internally; it just calls into the file system driver, which hides the details of the on-disk format and presents a consistent view of stored data as directories and files.
 
-![](assets/en/31.webp)
+![Full storage stack: sectors, block devices, partitions, storage pool, logical volume, file system driver, then the user-land program.](assets/en/31.webp)
 
 ## System libraries
 <chapterId>eca6b939-e2fb-4202-9b5d-868bae4ab485</chapterId>
@@ -1079,7 +1129,7 @@ A library is just reusable code that many programs can use. Modern programming l
 
 With a static library, the code a program needs from that library is bundled into the final executable. The build toolchain takes your program’s compiled code and the compiled code from the libraries it uses, and produces a single self-contained executable. 
 
-![](assets/en/32.webp)
+![Static linking: app code and library code are combined into one self-contained, statically linked executable.](assets/en/32.webp)
 
 If everything needed by the program is statically linked, at run time the kernel only has to load that one file, because all the needed code is already inside the executable image.
 
@@ -1095,17 +1145,17 @@ On Linux, that standard format for programs and libraries is called *ELF*, which
 
 An ELF file contains headers that describe its type and contents. These headers say whether the file is an executable or a library. They describe which parts of the file should be loaded into memory when the program starts, and where the entry point is. For dynamically linked executables, the ELF metadata also records which shared libraries are required, so that the linker can fetch them.
 
-![](assets/en/33.webp)
+![The dynamic linker reads an ELF executable header saying it needs libraries A and C, and fetches only those at runtime.](assets/en/33.webp)
 
 ### glibc
 
 Almost all user-space programs on a Linux system depend on its standard C library, commonly referred to as *glibc* (GNU C library). Glibc provides basic building blocks such as input and output functions, memory allocation and string handling. It also provides the thin user-space wrappers around system calls (which are usually written in assembly), so that calling a kernel service from C code looks like a normal C function call.
 
-![](assets/en/34.webp)
+![Almost every Linux program calls the glibc API in C, whose system call wrappers in assembly reach the kernel syscall API.](assets/en/34.webp)
 
 Glibc itself is stored as an ELF shared library file. That means it is handled like any other shared library: the dynamic linker loads glibc into memory when the program starts. Because almost all programs rely on glibc, it is usually one of the first shared libraries that gets loaded.
 
-(Glibc is an almost 40 years old piece of software and it has a lot of issues. The fact that the majority of the Linux ecosystem depends on it has been widely critized, and that has prompted the development of alternatives like the **musl** standard library, which is used in major Linux-derived projects like Android and Alpine Linux.)
+(Glibc is an almost 40 years old piece of software and it has a lot of issues. The fact that the majority of the Linux ecosystem depends on it has been widely critized, and that has prompted the development of alternatives like the **musl** standard library, which is used in major Linux-derived projects like Alpine Linux.)
 
 ### C runtime
 
@@ -1123,11 +1173,11 @@ The startup sequence of a program therefore involves several steps.
 
 A *process* is a running instance of a program. If you run the same program twice, you usually get two separate processes: they may start from the same executable file, but they don't share the same state. 
 
-![](assets/en/35.webp)
+![One executable file launched three times gives three separate processes.](assets/en/35.webp)
 
 A process has an identity called a PID (process ID). A PID is just a number the kernel assigns so the process can be referred to precisely (by other programs and by the kernel itself).
 
-![](assets/en/36.webp)
+![The same executable launched three times, each process with its own PID number assigned by the kernel.](assets/en/36.webp)
 
 ### Parents and children
 
@@ -1144,14 +1194,14 @@ At the top of the tree there is a special process: *PID 1*. PID 1 is the first l
 
 It is the root of the process tree, and it is always present as the "default parent" when needed.
 
-![](assets/en/37.webp)
+![Process tree: PID 1, the init process, is parent of three processes, one of which has a child of its own.](assets/en/37.webp)
 
 
 If a parent process exits while some of its children are still running, those children do not automatically stop. They keep running, but they become orphans (they no longer have their original parent). 
 
 The kernel then "re-parents" them: it assigns them a new parent so the tree stays connected. The usual new parent is PID 1.
 
-![](assets/en/38.webp)
+![A parent process has exited, drawn as a ghost with wings and halo, and its orphaned child is re-parented to PID 1.](assets/en/38.webp)
 
 When a process exits, it produces an exit status (a small number that tells how it ended, for example success vs an error code). The kernel keeps that status so the parent can retrieve it.
 
@@ -1196,7 +1246,7 @@ The scheduler mainly chooses between runnable processes. Waiting processes are n
 
 A running program needs memory for different kinds of things: the instructions it will execute, the long-lived variables it keeps around, temporary values while it computes, and so on. Operating systems usually organize a process's memory into multiple regions, where each region has a different purpose and different access permissions (for example: readable, writable, executable). 
 
-![](assets/en/39.webp)
+![Process memory split into segments: text or code, data, BSS, heap, stack, and arguments and environment variables.](assets/en/39.webp)
 
 ### Text / code 
 
@@ -1278,11 +1328,15 @@ A lot of performance problems and bugs come from making many small allocations o
 ## "Everything is a file"
 <chapterId>b6744ba7-c256-47e9-9a66-b906c614fc27</chapterId>
 
+### The Unix philosophy
+
 Unix started in the early 1970s at Bell Labs, built by a small group of developers working on comparatively weak machines by today's standards. Memory and storage were scarce, and the system had to be simple enough that a small team could understand and maintain it. Instead of trying to design a huge operating system that solved every problem in one place, they focused on a small kernel and a collection of reusable programs that ran on top of it. Most interaction with the system happened through a text-based shell, where users typed commands and combined programs at the command line.
 
 From that context came the basic Unix philosophy in userland: write small programs that each do one job well, make them read input and write output in simple formats (often plain text), and design them so they can be connected together. The shell and the process model make it easy to chain programs with pipes, redirect input and output, and treat files, devices and some communication channels in similar ways. Once you understand how programs use these generic abstractions, it becomes easier to reason about Unix systems as a whole, because higher-level behavior is mostly built by composing these pieces.
 
 Unix kernels try to expose as many resources as possible through a single abstraction: the **file**. This is not just about documents or images stored on disk. The same interface is used for directories, hardware devices, communication channels between programs and even some views into the kernel itself. This idea is often summarized as "everything is a file", and it is one of the main reasons Unix systems feel simple and consistent even though the underlying hardware and software are very diverse.
+
+### Files, directories and links
 
 A regular file is the simplest case. It is an ordered sequence of bytes plus some metadata. The metadata includes things like the file name, its size, who owns it and which permissions it has. The operating system does not care what those bytes "mean". A text editor will interpret them as characters, an image viewer will interpret them as pixels, a video player as frames and audio, and so on. From the kernel’s point of view, it just provides operations like "open this file", "read some bytes", "write some bytes" and "close the file".
 
@@ -1297,6 +1351,8 @@ When you use a path like `/home/user/logs/app.log`, the kernel resolves it one c
 
 Sometimes you want to have the same underlying file appear in multiple places in the directory tree without copying its contents. Symbolic links, often shortened to **symlinks**, exist for this purpose. A symbolic link is a tiny file whose contents are just another path. When you open a symlink, the kernel silently follows the path stored inside it and opens the target instead. This lets administrators and programs rearrange the tree (or provide convenient aliases) without moving the underlying data. 
 
+### Devices, pipes and sockets
+
 The "everything is a file" idea becomes more interesting when you look at hardware devices. Under directories such as `/dev` you will find many entries that look like files but do not store ordinary data on disk. These are *device* files: small records the kernel uses to expose hardware through the same open/read/write/close interface. There are two main categories of device files: **character devices** and **block devices**.
 
 Character devices represent things you typically interact with as a stream of bytes. Examples include serial ports, keyboards, mice or simple hardware sensors. You open the device file, then read bytes as they arrive or write bytes to send commands. There is no concept of "jump to byte 1000" inside the stream; you just consume the bytes in order as the device produces them. From the program’s perspective this looks a lot like reading from or writing to a regular file, but underneath the kernel is talking to the device driver instead of a disk.
@@ -1306,6 +1362,8 @@ Block devices represent hardware that naturally works in fixed-size chunks of da
 Processes also need ways to talk to each other and to the network, and Unix again reuses the file interface for this. **Sockets** are endpoints for communication. A network socket might represent a TCP connection to another machine; a Unix domain socket might represent a local connection between processes on the same system. In both cases, a program can get a handle to a socket and then use read and write operations to receive and send data. Unix domain sockets often appear in the filesystem as special entries under directories like `/run` or `/tmp`, which reinforces the idea that "you open a path and talk through it", even though the bytes are not being stored on disk.
 
 Another simple communication mechanism is the named *pipe*, also called a **FIFO**. FIFO stands for "first in, first out": the data is read in the same order it was written. A named pipe appears in the filesystem with a path, just like a regular file. One process opens it for writing, another opens it for reading. The kernel then transports the bytes between them. Nothing is permanently stored on disk; the named pipe entry is just a rendezvous point so that the two processes can find each other. Once again, the programs simply open a path and use normal read/write calls, without needing to know how the kernel forwards the data.
+
+### One interface for everything
 
 All of these objects (regular files, directories, symlinks, device files, sockets and FIFOs) are not identical internally, but they all reuse the same small set of operations. Programs open them, read from them, write to them and close them using the same system calls. This uniform interface makes Unix systems easier to program against: tools that were originally designed to read from or write to regular files often work unchanged with device files, sockets or pipes.
 
@@ -1320,7 +1378,7 @@ On early Unix machines, the operating system was designed for multiple people sh
 
 When you log in to a Unix system, the kernel creates a login **session** for you. A session is a group of processes that share some common context: a controlling terminal, a user identity and an environment. The program that handles the login verifies your password, then starts a shell or a desktop as your first process in that session. From there, every command you run becomes a child process of that shell. If you close the terminal or log out, the session ends; your terminal or graphical seat is freed for the next login.
 
-![](assets/en/40.webp)
+![Login sequence: a terminal leads to a login, which opens a shell session that starts child processes.](assets/en/40.webp)
 
 The "who are you?" part is represented by **user** accounts. Each user has a username (such as "alice" or "root"), but internally the kernel uses a numeric user id, often abbreviated as *UID*. Every process has a UID attached to it, and the kernel uses that UID to decide what they can access. The *superuser* account, traditionally called `root`, has a special UID (usually 0) that bypasses most checks; this is why running programs as root is powerful but dangerous.
 
@@ -1381,13 +1439,13 @@ Descriptor 2 is *standard error*, used for error messages and diagnostics.
 
 When a process opens a file or a socket, the kernel picks the lowest unused descriptor number (3, 4, 5, 6 and so on) and associates it with that resource. From then on, the process does not have to repeat the path or the socket details; it just says "read from descriptor 3" or "write to descriptor 5", and the kernel looks up the real thing. The "file" in "file descriptor" matches the broad Unix sense: the underlying object can be a regular file, a terminal, a pipe, a socket or a device.
 
-![](assets/en/41.webp)
+![Through the kernel, a process uses file descriptors 0, 1 and 2 for the shell input, output and error, and 3 and up for opened files.](assets/en/41.webp)
 
 When you run a program from a shell, the shell passes its own descriptors into the child so that the program reads from your terminal and writes back to it. Shell redirection (`>`, `<`, `2>`, and so on) works by rearranging these numbers before the new program starts. 
 
 For example, if you redirect output to a file, the shell opens the file first, gets a descriptor for it and then asks the kernel to make that descriptor become the child’s descriptor 1. The child itself just writes to descriptor 1 as usual; it does not need to know whether that goes to a terminal, a file or something else.
 
-![](assets/en/42.webp)
+![Redirection: the kernel points file descriptor 1 of the process to a file instead of the shell standard output.](assets/en/42.webp)
 
 ### Spawning new processes
 
@@ -1399,7 +1457,7 @@ Exec, short for "execute", replaces the current process image with a new program
 
 The usual pattern in shells and many other programs is "fork, adjust some details in the child, then use exec to swap the child with a new program".
 
-![](assets/en/43.webp)
+![Fork then exec: process x copies itself, each copy checks the fork result, and the child calls exec to become the program in file y.](assets/en/43.webp)
 
 Historically, this two-step model comes from early Unix systems running on limited hardware. The kernel designers wanted a small, uniform set of system calls, and the ability to build more complex behaviour by combining them. At that time, processes were small, and copying them at fork time was not as expensive as it would be now. Fork also gave a convenient way to start child processes that inherit most of the parent’s state, which was useful for shells and servers that wanted to adjust just a few details before running a different program. Over time, copy-on-write techniques reduced the cost of making the copy, but the basic fork/exec interface stayed, largely because a lot of existing code relied on it.
 
@@ -1409,7 +1467,7 @@ There are performance issues as well. Even with copy-on-write, creating a child 
 
 Because of these pitfalls, the POSIX standard later introduced `posix_spawn` as a higher-level way to start a new program. Instead of explicitly forking and then calling exec in the child, a program calls posix_spawn with a description of what it wants: which program to run, which arguments and environment to use, which file descriptors to pass through or close, and optionally which directory or credentials to adopt. The implementation can then create the child process in a more direct and controlled way, often without doing a full copy of the parent at all. This can be faster, avoids many of the accidental inheritance problems, and gives a clearer description of the new process’s initial state. From the outside, the result is the same as with fork and exec: a new child process appears, with its own process id, running the requested program.
 
-![](assets/en/44.webp)
+![With posix_spawn, process x asks the kernel directly for a new process running file y, with no fork and exec step.](assets/en/44.webp)
 
 ### Daemons and init systems
 
@@ -1468,7 +1526,7 @@ Most of what people think of as "using Unix" happens in user space: you log in, 
 
 You’ll often see the word `tty`. It comes from **teletypewriter**. Early terminals were literally typewriter-like machines that printed output on paper. Later they became video terminals, but Unix kept the name.
 
-![](assets/en/45.webp)
+![Old black and white photo of a man typing on a teletypewriter, the machine that gave terminals the name tty.](assets/en/45.webp)
 
 One of the big ideas in Unix userland is *composability*: instead of a few huge programs that do everything, you have many small tools that each do one job, and you connect them. This works because tools tend to follow a simple contract: read bytes from standard input, write bytes to standard output, and write errors to standard error. If programs behave like that, you can chain them together without the programs needing to know about each other. And since in Unix (almost) "everything is a file", almost all data can be treated as a stream of text, flowing from one program to another, and being modified in the process. Text is the *universal interface* that Unix programs can use to interoperate with each other.
 
@@ -1541,7 +1599,11 @@ If you type a command with a slash in it, `PATH` is not used. For example, `./sc
 ## Common directories
 <chapterId>cb905809-cf39-4609-973d-038c7ac900c7</chapterId>
 
+### A single directory tree
+
 Unix-like systems such as Linux expose a single directory tree that starts at the root directory, written as `/`. Everything else is placed somewhere under that root: programs, configuration, user files, devices, and even some kernel-provided views of the running system. 
+
+### The main directories
 
 Here are the directories you’ll see on most Linux systems:
 
@@ -1589,6 +1651,8 @@ Here are the directories you’ll see on most Linux systems:
 
 * `/sys`: Another virtual filesystem that exposes hardware and driver information in a structured way. Also generated by the kernel.
 
+### Where to go from here
+
 That's the end of the course. If you followed it all the way through, well done: this is not the kind of material you "accidentally" finish.
 
 The goal was never to turn these topics into a pile of facts to memorize, but to give you a clearer map of what belongs where, and what each layer is responsible for.
@@ -1597,3 +1661,20 @@ What matters is that you now have a better "sense of place". When something feel
 
 Good luck!
 
+# Final Section
+<partId>98080261-02d2-41b4-892b-58824168c06b</partId>
+
+## Reviews & Ratings
+<chapterId>a21a3f95-b164-41bf-9df2-55a3985957c0</chapterId>
+
+<isCourseReview>true</isCourseReview>
+
+## Final Exam
+<chapterId>b8340173-e19c-40c4-a20c-4799f7f4df0d</chapterId>
+
+<isCourseExam>true</isCourseExam>
+
+## Conclusion
+<chapterId>e0065214-8c1f-4dee-a7d6-caba03fbcd21</chapterId>
+
+<isCourseConclusion>true</isCourseConclusion>

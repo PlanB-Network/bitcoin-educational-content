@@ -17,7 +17,7 @@ Created by Alekos and Bas, and adapted by melontwist and asi0, this course revea
 
 <partId>59e43fe3-b494-5da6-b4b4-9df5bdf08916</partId>
 
-## Course Overview
+## Course overview
 
 <chapterId>785ed2bc-94ae-4962-a26a-edf5742a3c72</chapterId>
 
@@ -25,23 +25,41 @@ Created by Alekos and Bas, and adapted by melontwist and asi0, this course revea
 
 https://planb.academy/tutorials/business/point-of-sale/btcpay-server-update-7033a305-8404-4cba-8324-4c7eb679016b
 
+### Welcome
+
 Welcome to the POS 305 course on BTCPay Server!
 
-The goal of this training is to teach you how to install, configure, and use BTCPay Server within your business or organization. BTCPay Server is an open-source solution that allows you to process Bitcoin payments autonomously, securely, and cost-effectively. This course is primarily aimed at advanced users who want to master self-hosting BTCPay Server for full integration into their daily operations.
+The goal of this training is to teach you how to install, configure, and use BTCPay Server within your business or organization. BTCPay Server is an open-source solution that allows you to process Bitcoin payments autonomously, securely, and cost-effectively (self-hosted servers are frequent targets, so keep yours secured and up to date, or use a trusted host). This course is primarily aimed at advanced users who want to master self-hosting BTCPay Server for full integration into their daily operations.
 
-**Section 1: Introduction to BTCPay Server**  
-We will begin with a general presentation of BTCPay Server, including the login screen, user account management, and the creation of a new store. This introduction will help you understand the BTCPay Server interface and grasp the basic features needed to start using this tool.
+### What you will learn
 
-**Section 2: Introduction to Securing Bitcoin Keys**  
-The security of your Bitcoin funds is very important. In this section, we will explore the generation of cryptographic keys, the use of hardware wallets to secure these keys, and how to interact with your keys via BTCPay Server. You will also learn how to configure a BTCPay Server Lightning wallet to optimize your transactions.
+By the end of this course, you will be able to:
 
-**Section 3: BTCPay Server Interface**  
-This part will guide you through the BTCPay Server user interface. You will learn how to navigate the dashboard, configure store and server settings, manage payments, and take advantage of integrated plugins. The goal is to provide you with the tools necessary to customize your installation according to your specific needs.
+- **Set up and manage BTCPay Server accounts and stores**: log in, create user accounts, manage passwords and two-factor authentication, and create a new store with the store wizard.
+- **Generate and secure Bitcoin keys**: understand how keys, public keys and addresses are produced, and choose between hot and cold storage, including hardware wallets.
+- **Run the BTCPay Server on-chain wallet**: send and receive transactions, sign with a hardware wallet or PSBT, use RBF and coin selection, and back up your seed phrase.
+- **Connect and manage a Lightning wallet**: use the internal node or an external one such as Alby, and manage your node with Ride The Lightning.
+- **Configure your store and your server**: branding, rates, checkout appearance, users and roles, webhooks, emails, policies, services, maintenance and logs.
+- **Handle payments and use the built-in apps**: manage invoices, refunds, payment requests, pull payments and payouts, and build a Point of Sale, a Crowdfund or a Pay Button.
+- **Deploy BTCPay Server in different environments**: install it on LunaNode, Voltage or an Umbrel node.
 
-**Section 4: Configuring BTCPay Server**  
-Finally, we will focus on the practical installation of BTCPay Server in various environments. Whether you are using LunaNode, Voltage, or an Umbrel node, you will learn the essential steps to deploy and configure your BTCPay Server, taking into account the specifics of each environment.
+### Curriculum
+
+The course is organized into four parts:
+
+**Part 1, Introducing BTCPay Server.** We will begin with a general presentation of BTCPay Server, including the login screen, user account management, and the creation of a new store. This introduction will help you understand the BTCPay Server interface and grasp the basic features needed to start using this tool.
+
+**Part 2, Introduction to Securing Bitcoin Keys.** The security of your Bitcoin funds is very important. In this section, we will explore the generation of cryptographic keys, the use of hardware wallets to secure these keys, and how to interact with your keys via BTCPay Server. You will also learn how to configure a BTCPay Server Lightning wallet to optimize your transactions.
+
+**Part 3, BTCPay Server Interface.** This part will guide you through the BTCPay Server user interface. You will learn how to navigate the dashboard, configure store and server settings, manage payments, and take advantage of integrated plugins. The goal is to provide you with the tools necessary to customize your installation according to your specific needs.
+
+**Part 4, Configuring BTCPay Server.** Finally, we will focus on the practical installation of BTCPay Server in various environments. Whether you are using LunaNode, Voltage, or an Umbrel node, you will learn the essential steps to deploy and configure your BTCPay Server, taking into account the specifics of each environment.
 
 Ready to master BTCPay Server and grow your business? Let's go!
+
+### About the course author
+
+**[Alekos Filini](https://planb.academy/professors/alekos)** is an Italian coder and hacker who has worked on various projects, such as bitcoindevkit, magicalbitcoin and h4ckbs. You can follow Alekos Filini on [X](https://twitter.com/afilini).
 
 ## Critical acclaim for Author’s Bitcoin and BTCPay Server
 
@@ -58,7 +76,7 @@ After the words spoken by Nicolas, it was time to start building. A significant 
 What does open source mean, and what goes into such a project?
 
 [FOSS](https://planb.academy/resources/glossary/foss) stands for Free & Open-Source Software. The former refers to terms that allow anyone to copy, modify, and even distribute versions (even for profit) of the software. The latter refers to openly sharing the source code, encouraging the public to contribute and improve it.
-This attracts experienced users who are enthusiastic about contributing to the software they already use and derive value from, ultimately proving to be more successful in adoption than proprietary software. It is consistent with the Bitcoin ethos that “information longs to be free.” It brings together passionate people who form a community and is simply more fun. Like Bitcoin, FOSS is inevitable.
+This attracts experienced users who are enthusiastic about contributing to the software they already use and derive value from, ultimately proving to be more successful in adoption than proprietary software. It is consistent with the Bitcoin ethos that “information wants to be free.” It brings together passionate people who form a community and is simply more fun. Like Bitcoin, FOSS is inevitable.
 
 ### Before we begin
 
@@ -208,7 +226,7 @@ Many of the options in BTCPay Server exist in some form or another in other Bitc
 
 As you are welcomed to the Demo environment, you are asked to ‘Login’ or ‘Create your account.’ Server administrators may disable the feature of creating new accounts for security reasons. BTCPay Server logos and button colors can be changed because BTCPay Server is Open Source Software. A Third-party host can White-label the software and change the entire look.
 
-![image](assets/en/001.webp)
+![BTCPay Server sign-in screen with email and password fields, the Sign in button and a Create your account link](assets/en/001.webp)
 
 ### Create an Account window
 
@@ -218,7 +236,7 @@ The password needs to be at least 8 characters long, including letters, numbers,
 
 When both the Email and Password fields are properly filled in, click on the ‘Create Account’ button. This will save the Email and password on the instructor’s BTCPay Server instance.
 
-![image](assets/en/002.webp)
+![BTCPay Server Create account form: email, password and confirm password fields above the Create account button](assets/en/002.webp)
 
 **!Note!**
 
@@ -228,7 +246,7 @@ If you follow this course independently, creating this account would likely be d
 
 The Administrator of the BTCPay Server Instance can also create accounts for BTCPay Server. The Administrator of the BTCPay Server instance can click on ‘Server Settings’ (1), click on the ‘Users’ tab (2), and click the “+ Add User” button (3) in the top right of the Users tab. In Objective (4.3), you will learn more about the administrator control of Accounts.
 
-![image](assets/en/003.webp)
+![BTCPay Server Server Settings, Users tab: the list of user accounts and the Add User button at top right](assets/en/003.webp)
 
 As an administrator, you would need the user’s Email address and set a standard password. It is recommended that the Administrator inform the user to change this password before using the account for security reasons. If the Administrator does not set a Password and SMTP has been configured on the server, the user will receive an email with an invitation link to create their account and set a password themselves.
 
@@ -269,7 +287,7 @@ After a store owner has created their account, they can manage it in the Bottom 
 - Hide Sensitive Info toggle.
 - Manage Account.
 
-![image](assets/en/004.webp)
+![BTCPay Server Account menu: Dark theme, the Hide Sensitive Info toggle, Manage Account and Logout](assets/en/004.webp)
 
 ### Dark and Light mode
 
@@ -289,7 +307,7 @@ Optionally update your account with a different Email address. To ensure your em
 
 A user may decide to delete their whole account. This can be done by clicking the delete button on the Account tab.
 
-![image](assets/en/005.webp)
+![BTCPay Server Manage Account page: username and email fields, a Send verification email button, Save and Delete Account](assets/en/005.webp)
 
 **!Note!**
 
@@ -299,28 +317,28 @@ After changing the Email, the username for the account will not change. The prev
 
 A student may want to change their password. He can do this by going to the Password tab. Here, he is required to type his old password and can change it to a new one.
 
-![image](assets/en/006.webp)
+![BTCPay Server Change your password form: current password, new password and confirmation, then Update Password](assets/en/006.webp)
 
 ### Two-Factor Authentication (2fa)
 
 To limit the consequences of a stolen password, you can use two-factor authentication (2FA), a relatively new security method. You can activate two-factor authentication via the Manage account and the tab for two-factor authentication. You must complete a second step after logging in with your username and password.
 
-BTCPay Server supports two methods for enabling 2FA: app-based 2FA (Authy, Google, Microsoft Authenticators) or through Security devices (FIDO2 or LNURL Auth).
+BTCPay Server supports two methods for enabling 2FA: Security devices (FIDO2 or LNURL Auth), which we recommend first, or app-based 2FA (Ente Auth, Aegis or another authenticator app).
 
 ### Two-Factor Authentication - App-based
 
 Based on your mobile phone’s Operating System (Android or iOS), users can pick between the following apps;
 
 1. Download a two-factor authenticator.
-   - Authy for [Android](https://play.google.com/store/apps/details?id=com.authy.authy) or [iOS](https://apps.apple.com/us/app/authy/id494168017)
+   - Ente Auth for [Android, iOS and desktop](https://ente.io/auth/)
    - Microsoft Authenticator for [Android](https://play.google.com/store/apps/details?id=com.azure.authenticator) or [iOS](https://apps.apple.com/us/app/microsoft-authenticator/id983156458)
-   - Google Authenticator for [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=e%C2%80) or [iOS](https://apps.apple.com/us/app/google-authenticator/id388497605)
+   - Aegis Authenticator for [Android](https://getaegis.app/)
 2. After downloading and installing the Authenticator App.
    - Scan the QR Code provided by BTCPay Server
    - Or enter the generated key by BTCPay Server manually into your Authenticator app.
 3. The Authenticator app will provide you with a unique code. Enter the unique code in BTCPay Server to verify the setup, and click verify to complete the process.
 
-![image](assets/en/007.webp)
+![BTCPay Server app-based 2FA setup: authenticator apps to download, a QR code and key to scan, and the verification code field](assets/en/007.webp)
 
 ### Skill Summary
 
@@ -343,7 +361,7 @@ Describe how app-based 2FA helps secure your account.
 
 When a new user logs into BTCPay Server, the environment is empty and needs a first store. The introduction wizard of BTCPay Server will give the user the option to ‘Create your store’ (1). A Store can be seen as a Home for your Bitcoin needs. A new BTCPay Server Node will start by synchronising the Bitcoin Blockchain (2). Depending on what infrastructure you run BTCPay Server on, this can range from a few hours to a few days. The instance's current version is shown in the bottom right corner of your BTCPay Server UI. This is useful for reference when troubleshooting.
 
-![image](assets/en/008.webp)
+![BTCPay Server welcome screen of a new instance: Create your store (1), the node sync status (2) and the version number (3)](assets/en/008.webp)
 
 ### Create your store wizard
 
@@ -351,7 +369,7 @@ Following this course will start with a slightly different screen from the previ
 
 A user may decide to delete their whole account. This can be done by clicking the delete button on the Account tab.
 
-![image](assets/en/009.webp)
+![BTCPay Server Create a new store form: store name (1), default currency USD (2), Kraken price source (3) and Create (4)](assets/en/009.webp)
 
 **!Note!**
 
@@ -361,29 +379,29 @@ BTCPay Server accounts can create an unlimited number of stores. Each store is a
 
 Start by clicking on "Create your store".
 
-![image](assets/en/010.webp)
+![The Create your store button of the BTCPay Server store wizard](assets/en/010.webp)
 
 This will create your first Home and dashboard for using BTCPay Server.
 
 (1) After clicking "Create your store", BTCPay Server will require you to name the store; this can be anything useful to you.
 
-![image](assets/en/011.webp)
+![The empty Name field of the BTCPay Server new store form](assets/en/011.webp)
 
 (2) A default store currency must be set next, either a fiat currency or one denominated in Bitcoin or Sats. For the demo environment, we will set it to USD.
 
-![image](assets/en/012.webp)
+![The Default currency field of the BTCPay Server new store form, set to USD](assets/en/012.webp)
 
 (3) As a last parameter on the store setup, BTCPay Server requires you to set a "Preferred price source" to compare Bitcoin’s price against the current fiat price so your store displays the correct exchange rate between Bitcoin and the store-set fiat currency. We will stick with the default in the Demo example and set this to the Kraken exchange. BTCPay Server uses the Kraken API to check the exchange rates.
 
-![image](assets/en/013.webp)
+![The Preferred Price Source field of the new store form, set to Kraken, recommended from the default currency](assets/en/013.webp)
 
 (4) Now that these store parameters have been set, click on the Create button, and BTCPay Server will create your first store’s dashboard, where the wizard will continue.
 
-![image](assets/en/014.webp)
+![The green Create button that finishes creating the store in BTCPay Server](assets/en/014.webp)
 
 Congratulations, you have created your first store, and this rounds up this exercise.
 
-![image](assets/en/015.webp)
+![BTCPay Server dashboard of the new Educational store: store created, next steps Set up a wallet or a Lightning node](assets/en/015.webp)
 
 ### Skill Summary
 
@@ -406,7 +424,7 @@ Bitcoin wallets, when created, create a so-called "[seed](https://planb.academy/
 
 The seed generation is performed according to the industry standard known as the "Hierarchical Deterministic" (HD) framework.
 
-![image](assets/en/016.webp)
+![HD wallet structure: the seed gives one master extended key, from which purposes, networks, accounts, then receive and change addresses derive](assets/en/016.webp)
 
 ### Addresses
 
@@ -414,11 +432,11 @@ BTCPay Server is built to generate a new Address. This alleviates the problem of
 
 An Address gets derived from the Public key through a “hashing algorithm.” Most wallets and transactions, however, will display Addresses rather than those public keys. Addresses are, in general, shorter than public keys and usually begin with a `1`, `3`, or `bc1`, whereas public keys begin with `02`, `03`, or `04`.
 
-- Addresses starting with `1.....` are still very common addresses. As mentioned in the chapter, "Creating a new store," these are legacy addresses. This address type is meant for P2PKH transactions. P2Pkh uses Base58 encoding, which makes the address case-sensitive. Its structure is based on the public key with an additional digit as the identifier.
+- Addresses starting with `1.....` are still very common addresses. As mentioned in the chapter, "Using your Bitcoin keys," these are legacy addresses. This address type is meant for P2PKH transactions. P2Pkh uses Base58 encoding, which makes the address case-sensitive. Its structure is based on the public key with an additional digit as the identifier.
 
 - Addresses starting with `bc1...` are slowly moving into the very common addresses. These are known as (native) [SegWit](https://planb.academy/resources/glossary/segwit) Addresses. These offer a better fee structure than the other mentioned Addresses. Native SegWit Addresses use Bech32 encoding and only allow for lowercase letters.
 
-- Addresses starting with `3...` are commonly still used by exchanges for deposit addresses. These addresses are mentioned in the chapter "Creating a new store," wrapped or nested SegWit addresses. However, they could also function as a "Multisig Address". When used as a SegWit address, there are some savings on [transaction fees](https://planb.academy/resources/glossary/transaction-fees), again, less so than Native SegWit. P2SH Addresses use Base58 encoding. This makes it case Sensitive, like the legacy address.
+- Addresses starting with `3...` are commonly still used by exchanges for deposit addresses. These addresses are mentioned in the chapter "Using your Bitcoin keys," wrapped or nested SegWit addresses. However, they could also function as a "Multisig Address". When used as a SegWit address, there are some savings on [transaction fees](https://planb.academy/resources/glossary/transaction-fees), again, less so than Native SegWit. P2SH Addresses use Base58 encoding. This makes it case Sensitive, like the legacy address.
 
 - Addresses starting with `2...` are Testnet addresses. They are meant to receive testnet bitcoin (tBTC). You should never mix this up and send Bitcoin to these addresses. For development purposes, you can generate a testnet wallet. There are multiple faucets online to get testnet Bitcoin. Never purchase Testnet Bitcoin. Testnet Bitcoin is mined. This might be a reason for a developer to use Regtest instead. This is a playground environment for developers, missing certain network components. Bitcoin is, however, very useful for development purposes.
 
@@ -503,7 +521,7 @@ Administrators can see the incoming and outgoing transactions for the on-chain w
 | ---------------- | ---------------------------------------------------- |
 | App              | Payment was received through an app-created invoice  |
 | invoice          | Payment was received through an invoice              |
-| [payjoin](https://planb.academy/resources/glossary/payjoin)          | Not paid, invoice timer still has not expired        |
+| [payjoin](https://planb.academy/resources/glossary/payjoin)          | UTXO was part of a payjoin transaction               |
 | payjoin-exposed  | [UTXO](https://planb.academy/resources/glossary/utxo) was exposed through an invoice payjoin proposal |
 | payment-request  | Payment was received through a payment request       |
 | payout           | Payment was sent through a payout or refund          |
@@ -548,7 +566,7 @@ Replace-By-Fee (RBF) is a Bitcoin protocol feature that allows you to replace a 
 
 Press the "Advanced Settings" button to view the RBF options.
 
-![image](assets/en/017.webp)
+![BTCPay Server send Advanced settings: the Allow fee increase (RBF) menu with Randomize for higher privacy, Yes and No](assets/en/017.webp)
 
 - Randomize for higher privacy, allows the transaction to be replaced automatically for randomization of the transaction fingerprint.
 - Yes, flag transaction for RBF and be replaced explicitly (Not replaced by default, only by input)
@@ -568,9 +586,9 @@ When clicking on the receive button in BTCPay Server, it generates an unused add
 
 BTCPay Server will always prompt you to generate the following available address to prevent address reuse. After clicking “Generate next available BTC Address,” BTCPay Server generated a new address and QR. It also allows you to directly set a Label to the address for better management of your addresses.
 
-![image](assets/en/018.webp)
+![BTCPay Server Receive BTC screen with the Generate next available BTC address button](assets/en/018.webp)
 
-![image](assets/en/019.webp)
+![BTCPay Server Receive BTC screen showing a new address and its QR code, a Labels field and Generate another address](assets/en/019.webp)
 
 #### Re-scan
 
@@ -594,11 +612,11 @@ BTCPAYGEN_EXCLUDE_FRAGMENTS="$BTCPAYGEN_EXCL UDE_FRAGMENTS;opt-mempoolfullrbf"
 
 Wallet settings within BTCPay Server provide a clear and concise overview of your wallet's general settings. All these settings are pre-filled if the wallet was created with BTCPay Server.
 
-![image](assets/en/020.webp)
+![BTCPay Server BTC Wallet Settings of a watch-only wallet, with the Actions menu open: rescan, prune, register, replace, remove](assets/en/020.webp)
 
 Wallet settings within BTCPay Server provide a clear and concise overview of your wallet's general settings. All these settings are pre-filled if the wallet was created with BTCPay Server. BTCPay Server’s wallet settings start with the wallet status. Is it a Watch-only or a Hot wallet? Depending on the wallet type, actions may vary, including rescanning the wallet for missing transactions, pruning old transactions from the history, registering the wallet for payment links, or replacing and deleting the current wallet attached to the store. In BTCPay Server’s wallet settings, administrators may set a Label for the wallet for better wallet management. Here, the Administrator will also be able to see the Derivation Scheme, account key (xpub), Fingerprint, and Keypath. Payments in wallet settings have only two main settings. Payment is invalid if the transaction fails to confirm within (set minutes) after invoice expiration. Consider the invoice confirmed when the payment transaction has X amount of confirmations. Administrators can also set a toggle to display recommended fees at the payment screen or set a manual confirmation target in the number of blocks.
 
-![image](assets/en/021.webp)
+![BTCPay Server wallet settings: label, derivation scheme, account key (xpub), master fingerprint and account key path](assets/en/021.webp)
 
 **!Note!**
 
@@ -618,11 +636,11 @@ The second option BTCPay Server offers in generating a new wallet is by creating
 
 You created a new 'Store' in the last part. The installation wizard will continue by asking to "Set up a wallet" or "Set up a Lightning node". In this example, you will follow the "Set up a wallet" wizard process (1).
 
-![image](assets/en/022.webp)
+![BTCPay Server dashboard of the new Educational store, with Set up a wallet highlighted as step 1](assets/en/022.webp)
 
 After clicking "Set up a wallet", the wizard will continue by requesting how you want to continue; BTCPay Server now offers the option to connect an existing Bitcoin wallet to your new store. If you don't have a wallet, BTCPay Server suggests creating a new one. This example will follow the steps for “create a new wallet” (2). Follow the steps to learn how to "Connect an existing wallet (1).
 
-![image](assets/en/023.webp)
+![BTCPay Server Let’s get started screen: Connect an existing wallet (1) or Create a new wallet (2)](assets/en/023.webp)
 
 **!Note!**
 
@@ -630,13 +648,13 @@ If you take this course in a classroom, please note that the current example and
 
 (1) Continue the “New wallet” wizard by clicking on the "Create a new wallet" button.
 
-![image](assets/en/024.webp)
+![The Create a new wallet option of the BTCPay Server wallet wizard, highlighted as step 1](assets/en/024.webp)
 
 (2) After clicking “Create a new wallet,” the next window in the wizard will give the options “Hot wallet” and “Watch-only wallet.” If you follow along with an instructor, your environment is a shared Demo, and you can only create a Watch-only wallet. Notice the difference between the two figures below. As you are in the Demo environment, following along with the instructor, create a "Watch-only wallet" and continue with the "New Wallet" wizard.
 
-![image](assets/en/025.webp)
+![BTCPay Server Choose your wallet option screen for an admin: Hot wallet (highlighted) or Watch-only wallet](assets/en/025.webp)
 
-![image](assets/en/026.webp)
+![BTCPay Server Choose your wallet option screen for a non-admin: Hot wallet greyed out, only Watch-only wallet available](assets/en/026.webp)
 
 (3) Continuing the new wallet wizard, you are now in the Create BTC watch-only wallet section. Here, we get to set the wallet's "Address type." BTCPay Server allows you to pick your preferred Address type; as of the writing of this course, it is still recommended to use bech32 addresses. You can learn more in detail about addresses in the first chapter of this part.
 
@@ -655,23 +673,23 @@ If you take this course in a classroom, please note that the current example and
 
 Choose SegWit (recommended) as your preferred wallet address type.
 
-![image](assets/en/027.webp)
+![BTCPay Server Create BTC Watch-Only Wallet: the Address type menu with Segwit (Recommended), Segwit wrapped, Legacy and Taproot](assets/en/027.webp)
 
 (4) When setting the parameter for the Wallet, BTCPay Server allows the users to set an optional passphrase through BIP39; be sure to confirm your password.
 
-![image](assets/en/028.webp)
+![BTCPay Server Create BTC Watch-Only Wallet, Advanced settings open: the optional BIP39 passphrase and its confirmation](assets/en/028.webp)
 
 (5) After setting the Wallet’s Address type and possibly setting some advanced options, click Create, and BTCPay Server will generate your new Wallet. Note that this is the last step before generating your Seed phrase. Ensure you only do this in an environment where someone might not be able to steal the seed phrase by looking at your screen.
 
-![image](assets/en/029.webp)
+![BTCPay Server Create BTC Watch-Only Wallet: Segwit address type chosen (1), then the Create button (2)](assets/en/029.webp)
 
 (6) In the following screen of the wizard, BTCPay Server shows you the Recovery seed phrase for your newly generated Wallet; these are the keys to recovering your Wallet and signing transactions. BTCPay Server generates a seed phrase of 12 words. These words will be erased from the server after this setup screen. This Wallet is specifically a Watch-only wallet. It is advised not to store this seed phrase digitally or by photographic image. Users may only go further in the wizard if they actively acknowledge that they wrote down their seed phrase.
 
-![image](assets/en/030.webp)
+![BTCPay Server Secure your recovery phrase screen: 12 numbered words, hidden here, and the box to confirm they are written down](assets/en/030.webp)
 
 (7) After clicking Done and securing the newly generated Bitcoin seed phrase, BTCPay Server will update your store with the attached new Wallet and is ready to receive payments. In the User Interface, in the left navigation menu, notice how Bitcoin is now highlighted and activated under Wallet.
 
-![image](assets/en/031.webp)
+![Educational BTC Wallet in BTCPay Server: wallet settings updated (1) and Bitcoin now active under Wallets (2)](assets/en/031.webp)
 
 ### Example: Writing down a seed phrase
 
@@ -741,7 +759,7 @@ BTCPay Server requires connection information; the pre-made (or custodian soluti
 - LND via the REST proxy
 - LNDhub via the REST API
 
-![image](assets/en/032.webp)
+![BTCPay Server custom Lightning node connection: an LNDhub connection string to Alby, partly blurred, and Test connection](assets/en/032.webp)
 
 Click "test connection" to ensure you correctly entered the connection details. After the connection is confirmed to be good, click 'Save', and BTCPay Server shows that the store is updated with a Lightning Node.
 
@@ -781,13 +799,13 @@ Within the Lightning wallet option in the left menu bar, server administrators w
 
 Server administrators can click on the internal node info to view their server status (Online/Offline) and connection string for Clearnet or [Tor](https://planb.academy/resources/glossary/tor).
 
-![image](assets/en/033.webp)
+![BTCPay Server internal node info for a BTC Lightning Node shown Online, with Clearnet and Tor tabs and a connection QR code](assets/en/033.webp)
 
 #### Change connection
 
 To change the external Lightning node, go to "Lightning Settings" and click "Change connection" (next to "Public Node info"). This resets the existing setup. Enter the new node details, click Save, and the store will update accordingly.
 
-![image](assets/en/034.webp)
+![BTCPay Server BTC Lightning Settings for a custom LNDhub node, with the Change connection link highlighted](assets/en/034.webp)
 
 #### Services
 
@@ -797,7 +815,7 @@ If the server administrator decides to install multiple services for the Lightni
 
 After adding the Lightning node to the store in a previous step, store owners can still choose to deactivate it for their store by using the Toggle at the top of the Lightning settings.
 
-![image](assets/en/035.webp)
+![BTCPay Server BTC Lightning Settings for a custom LNDhub node, with the Enabled toggle highlighted to turn Lightning on or off](assets/en/035.webp)
 
 #### Lightning Payment options
 
@@ -850,25 +868,25 @@ All lightning node management is done as standard with RTL (assuming you are run
 
 When connecting with a custodian like Alby, store owners should first create an account and visit https://getalby.com/
 
-![image](assets/en/036.webp)
+![Alby home page, a Bitcoin and Nostr web companion, with the Add Browser Extension and Create Account buttons](assets/en/036.webp)
 
 After creating the Alby account, go to your BTCPay Server store.
 
 Step 1: Click 'Set up a Lightning node' on the Dashboard or 'Lightning' underneath wallets.
 
-![image](assets/en/037.webp)
+![BTCPay Server store dashboard with Set up a Lightning node and the Lightning entry under Wallets highlighted](assets/en/037.webp)
 
 Step 2: Insert your Wallet connection credentials provided by Alby. On the Dashboard of Alby, click on Wallet. Here you will find "Wallet Connection Credentials". Copy these credentials. Paste the credentials from Alby into the Connection configuration field in BTCPay Server.
 
-![image](assets/en/038.webp)
+![BTCPay Server Connect to a Lightning node page using a custom node, with the connection configuration field highlighted](assets/en/038.webp)
 
 Step 3: After providing BTCPay Server with the Connection details, click the "Test Connection" button to ensure the connection is working properly. Notice the "Connection to lightning node successful" message at the top of your screen. This confirms that everything is working as expected.
 
-![image](assets/en/039.webp)
+![BTCPay Server Connect to a Lightning node page showing a message that the connection to the Alby LNDhub node was successful](assets/en/039.webp)
 
 Step 4: Click "Save," and your store is now connected to a Lightning node by Alby.
 
-![image](assets/en/040.webp)
+![BTCPay Server green Save button that stores the Lightning node connection](assets/en/040.webp)
 
 **!Note!**
 
@@ -913,13 +931,13 @@ Within the main view of the BTCPay Server dashboard are a couple of standard til
 
 The Wallet Balance tile gives a quick overview of your wallet’s funds and performance. It can be viewed in either BTC or Fiat currency in a Weekly, monthly, or yearly graph.
 
-![image](assets/en/041.webp)
+![BTCPay Server Wallet Balance dashboard tile: a weekly balance graph, switchable between BTC and USD and between 1W, 1M and 1Y](assets/en/041.webp)
 
 ### Transaction activity
 
 Next to the Wallet Balance tile, BTCPay Server shows a quick overview of Payouts pending, the number of Transactions in the last 7 days, and if your store has issued any refunds. Clicking on the Manage button brings you into management for pending payouts (learn more about payouts in BTCPay Server - Payments chapter).
 
-![image](assets/en/042.webp)
+![BTCPay Server dashboard tile counting pending payouts, transactions in the last 7 days and refunds issued, with a Manage link](assets/en/042.webp)
 
 ### Lightning Balance
 
@@ -927,7 +945,7 @@ This is only visible when Lightning is activated.
 
 When the Administrator has allowed Lightning network access, BTCPay Server dashboard now has a new tile with your Lightning node information. How much BTC is in channels, how this is balanced locally or remotely (inbound or outbound liquidity), if channels are closing or opening, and how much bitcoin is held on-chain on the lightning node.
 
-![image](assets/en/043.webp)
+![BTCPay Server Lightning Balance dashboard tile: BTC in channels with local and remote balance, and BTC held on-chain](assets/en/043.webp)
 
 ### Lightning Services
 
@@ -935,29 +953,29 @@ This is only visible when lightning is active.
 
 Next to seeing your Lightning balance on BTCPay Server dashboard, administrators will also see the tile for Lightning Services. Here, administrators can find quick buttons for tools they use to manage their Lightning node; for example, Ride the Lightning is one of the standard tools with BTCPay Server for Lightning node management.
 
-![image](assets/en/044.webp)
+![BTCPay Server Lightning Services dashboard tile with the Ride The Lightning icon and a Node Info link](assets/en/044.webp)
 
 ### Recent Transactions
 
 The Recent Transactions tile displays your store’s most recent transactions. With one click, the Administrator of the BTCPay Server instance can now see the latest transaction and see if attention is needed towards it.
 
-![image](assets/en/045.webp)
+![BTCPay Server Recent Transactions dashboard tile listing the latest transactions with date, ID and amount, and a View All link](assets/en/045.webp)
 
 ### Recent invoices
 
-The Recent Invoices tile displays the 6 latest invoices generated by your BTCPay Server, including Status and invoice amount. The tile also includes a "View all" button to access the full Invoice overview easily.
+The Recent Invoices tile displays the 5 latest invoices generated by your BTCPay Server, including Status and invoice amount. The tile also includes a "View all" button to access the full Invoice overview easily.
 
-![image](assets/en/046.webp)
+![BTCPay Server Recent Invoices dashboard tile listing the latest invoices with date, ID, status and amount, and a View All link](assets/en/046.webp)
 
 ### Point Of Sale and Crowdfunds
 
 As BTCPay Server delivers a set of standard plugins or apps, Point Of Sale and Crowdfund are the two main plugins of BTCPay Server. With every store and wallet, a BTCPay Server user may generate as many Point Of Sales or Crowdfunds as they see fit. Each will create a new dashboard tile showing the plugins’ performance.
 
-![image](assets/en/047.webp)
+![BTCPay Server dashboard tiles for a Point of Sale app: a weekly sales graph with a Manage link and a Top Items list](assets/en/047.webp)
 
 Notice the slight difference between a Point of Sale and Crowdfund tile. The Administrator sees the top items sold in the Point of Sales tile. In the Crowdfund tile, this becomes Top Perks. Both tiles have quick buttons to manage the respective app and view recent invoices created by top items or top perks.
 
-![image](assets/en/048.webp)
+![BTCPay Server dashboard tiles for a Crowdfund app: a weekly contributions graph with a Manage link and a Top Perks list](assets/en/048.webp)
 
 **!?Note!?**
 
@@ -1053,15 +1071,15 @@ Default payment methods. The BTCPay Server, in its standard configuration, offer
 
 We can set parameters for our store, where a customer will only interact with Lightning when the price is less than X amount, and vice versa for On-chain transactions, when X is greater than Y, always present the On-chain payment option.
 
-![image](assets/en/049.webp)
+![BTCPay Server Invoice Settings: default payment method on checkout and on-chain or off-chain enabled only above a set amount](assets/en/049.webp)
 
 #### Checkout
 
 As of BTCPay Server release 1.7, a new Checkout interface, Checkout V2, was introduced. Since release 1.9 was standardized, administrators and store owners can still set the checkout to the previous release. By using the toggle "Use the classic checkout", a store owner can revert the store to its previous checkout experience. BTCPay Server also has a select set of presets for Online commerce or an in-store experience.
 
-![image](assets/en/050.webp)
+![BTCPay Server checkout preset menu offering Online, for the customer’s device, or In-store, for the merchant’s device](assets/en/050.webp)
 
-When a customer interacts with the store and generates an invoice, there is an expiration time for the invoice. By default, BTCPay Server sets this to 5 minutes, and administrators can adjust it to their preference. The checkout page can further be customized by checking the following parameters:
+When a customer interacts with the store and generates an invoice, there is an expiration time for the invoice. By default, BTCPay Server sets this to 15 minutes, and administrators can adjust it to their preference. The checkout page can further be customized by checking the following parameters:
 
 - Celebrate payment by showing confetti
 - Show the store header (Name and logo)
@@ -1070,37 +1088,37 @@ When a customer interacts with the store and generates an invoice, there is an e
 - Display Lightning payment amounts in Satoshis
 - Auto-detect language on checkout
 
-![image](assets/en/051.webp)
+![BTCPay Server Checkout settings: the classic checkout toggle, an expiration timer and options such as confetti and store header](assets/en/051.webp)
 
 When Auto-detect language is not set, BTCPay Server, by default, will display English. A store owner can change this default to their preferred language.
 
-![image](assets/en/052.webp)
+![BTCPay Server Default language on checkout drop-down set to English](assets/en/052.webp)
 
 Click on the drop-down, and Store owners can set a Custom HTML title to be displayed on the checkout page.
 
-![image](assets/en/053.webp)
+![BTCPay Server field for a custom HTML title to display on the checkout page](assets/en/053.webp)
 
 To ensure customers know their payment method, a store owner can explicitly set their checkout always to require users to choose their preferred payment method. Once the invoice is paid, BTCPay Server allows the customer to return to the webshop. Store owners can set this redirect to be automatically applied after the customer has paid.
 
-![image](assets/en/054.webp)
+![BTCPay Server checkout options to require the customer to choose the payment method and to redirect automatically once paid](assets/en/054.webp)
 
 #### Public receipt
 
 Within the public receipt settings, a store owner can set the receipt pages to be public, displaying the payment list on the receipt page and the QR code for the customer to access it easily.
 
-![image](assets/en/055.webp)
+![BTCPay Server Public receipt settings: a public receipt page for settled invoices, with its payment list and QR code](assets/en/055.webp)
 
 ### Access Tokens
 
 Access tokens are used for pairing with certain e-commerce integrations or custom-built integrations.
 
-![image](assets/en/056.webp)
+![BTCPay Server Access Tokens page with a Create Token button, above the Legacy API Keys section with Revoke and Regenerate](assets/en/056.webp)
 
 ### Users
 
 Store users are where the store owner can manage his staff members, their accounts, and access to the store. After staff members create their accounts, the store owner can add specific users to the store as Guest users or owners. To further define the staffer’s role, refer to the next section on “BTCPay Server Store settings - Roles.”
 
-![image](assets/en/057.webp)
+![BTCPay Server Store Users page: an e-mail field, a Guest or Owner role picker and an Add User button, above the user list](assets/en/057.webp)
 
 ### Roles
 
@@ -1108,11 +1126,11 @@ A store owner might not find the user’s standard roles significant enough. In 
 
 (1) To create a new role, click the "+ Add role" button.
 
-![image](assets/en/058.webp)
+![BTCPay Server Roles page: the server-wide Owner and Guest roles and their permissions, with the Add Role button highlighted](assets/en/058.webp)
 
 (2) Enter a Role name, for example, "Cashier".
 
-![image](assets/en/059.webp)
+![BTCPay Server Create role form with Cashier entered as the role name](assets/en/059.webp)
 
 (3) Configure the individual permissions for the role.
 
@@ -1141,17 +1159,17 @@ A store owner might not find the user’s standard roles significant enough. In 
 
 When the role gets created, the name is fixed and cannot be changed after it is in edit mode.
 
-![image](assets/en/060.webp)
+![BTCPay Server Roles page with the new Cashier role and its permissions highlighted below the Owner and Guest roles](assets/en/060.webp)
 
 ### Webhooks
 
 Within BTCPay Server, it's reasonably easy to make a new "Webhook". In the BTCPay Server Store settings - Webhooks tab, a store owner can easily create a new webhook by clicking on the "+ Create Webhook". Webhooks allow BTCPay Server to send HTTP events related to your store to other servers or ecommerce integrations.
 
-![image](assets/en/061.webp)
+![BTCPay Server Webhooks page with no webhooks yet and a Create Webhook button](assets/en/061.webp)
 
 You're now in the view for creating a Webhook. Make sure you know your Payload URL and paste this into your BTCPay Server. While you pasted the payload URL, underneath it shows the webhook secret. Copy the webhook secret and provide it on the endpoint. When everything has been set, you can toggle in BTCPay Server to "Automatic redelivery." BTCPay Server will try to redeliver any failed delivery after 10 seconds, 1 minute, and up to 6 times after 10 minutes. You can toggle between every event or specify the events for your needs. Make sure to enable the webhook and hit the "Add webhook" button to save it.
 
-![image](assets/en/062.webp)
+![BTCPay Server Webhook Settings: payload URL, secret, automatic redelivery and Enabled toggles, events and an Add webhook button](assets/en/062.webp)
 
 Webhooks are not meant to be compatible with the Bitpay API. There are two separate IPNs (in BitPay terms: "Instant Payment Notifications") in BTCPay Server.
 
@@ -1166,12 +1184,12 @@ Payout processors work together with the Payouts concept in BTCPay Server. A pay
 
 The store owner can click and configure both payout processors separately. A store owner might only want to run the on-chain processor once every X hours, whereas the off-chain processor might run every few minutes. For On-chain, you may also set a target for which block it should be included. By default, this is set to 1 (or the next block available). Notice that setting the Off-chain payout processor only has the interval timer and no block target. Lightning network payments are instant.
 
-![image](assets/en/063.webp)
-![image](assets/en/064.webp)
+![BTCPay Server On-Chain Payout Processor settings: an interval of 60 minutes and a fee block target of 1 block](assets/en/063.webp)
+![BTCPay Server Lightning Payout Processor settings: only an interval of 60 minutes, with no block target](assets/en/064.webp)
 
 Store owners can only configure the on-chain processor if they have a Hot wallet connected to their store.
 
-![image](assets/en/065.webp)
+![BTCPay Server error banner: the on-chain payout processor cannot run until a hot wallet is configured in the store](assets/en/065.webp)
 
 After setting up a Payout processor, you can quickly remove or modify it by returning to the Payout processor tab in BTCPay Server Store settings.
 
@@ -1183,7 +1201,7 @@ Payout processor on-chain - The on-chain payouts processor can only work on a st
 
 BTCPay Server can use Emails for Notifications or, when set correctly, to recover accounts created on the instance. As standard, BTCPay Server does not send an email when the password is lost, for example.
 
-![image](assets/en/066.webp)
+![BTCPay Server store Emails settings: Email Rules with a Configure button, the Email Server form with Quick Fill, and a Testing section](assets/en/066.webp)
 
 Before a store owner can set Email rules to trigger specific events in their store, they must first set up some basic email settings. BTCPay Server requires these settings to send emails for events related to your store or for password resets.
 
@@ -1197,7 +1215,7 @@ BTCPay Server made it easier to fill out this information by using the "Quick Fi
 
 By using the quick fill option, BTCPay Server will pre-populate the fields for the SMTP server and port. Now, the store owner only needs to fill out their credentials, including an Email address, Login (which is usually equal to your email address), and their password. The advanced option in the BTCPay Server email settings is to Disable TLS Certificate security checks; by default, this is enabled.
 
-![image](assets/en/067.webp)
+![BTCPay Server Email Server form: a Quick Fill button, then SMTP server, port, sender’s address, login and password fields, and Save](assets/en/067.webp)
 
 With Email rules, a store owner can set specific events to trigger emails to specific email addresses.
 
@@ -1211,7 +1229,7 @@ With Email rules, a store owner can set specific events to trigger emails to spe
 
 If the customer has provided an Email address, these triggers can also send the information to the customer. Store owners can pre-fill the Subject line to make it clear why this Email happened and what triggered it.
 
-![image](assets/en/068.webp)
+![BTCPay Server Email Rules form: an InvoiceCreated trigger, recipients, an option to email the buyer, a subject and a body](assets/en/068.webp)
 
 ### Forms
 
@@ -1219,11 +1237,11 @@ As BTCPay Server does not gather any data, a store owner might want to add a cus
 
 When creating a new form, BTCPay Server opens a new window requesting basic information on what you want your new form to ask. At first, the store owner needs to give a clear name for their new form; this name cannot be changed after it is set.
 
-![image](assets/en/069.webp)
+![BTCPay Server Store Settings, Forms tab: no forms yet and the Create Form button](assets/en/069.webp)
 
 After the store owner gives the form a name, you may also toggle the switch for "Allow form for public use" to ON, and it will turn green. This ensures the form is used in every customer-facing location. For example, if a store owner creates a separate invoice not through their Point Of Sale, they might still want to gather information from the customer. This toggle allows for that information to be collected.
 
-![image](assets/en/070.webp)
+![BTCPay Server Create Form page: a form named Tablenumber with “Allow form for public use” switched on](assets/en/070.webp)
 
 Every form starts with at least 1 New form field. A store owner can pick what type of field it should be.
 
@@ -1241,7 +1259,7 @@ Every form starts with at least 1 New form field. A store owner can pick what ty
 
 Every type comes with its parameters to fill. The store owner can set it to his liking. Below the first created field, store owners can add new fields to this form.
 
-![image](assets/en/071.webp)
+![BTCPay Server form editor: a first text field and its settings for type, label, name, default value, helper text, required and constant](assets/en/071.webp)
 
 #### Advanced custom forms
 
@@ -1313,7 +1331,7 @@ As mentioned in the previous part, Server Administrators can invite users to the
 
 BTCPay Server has two types of custom roles: store-specific custom roles and server-wide Custom roles in the BTCPay Server settings. Both hold a similar set of permissions; however, if set through the BTCpay Server Settings - Roles tab, the applied role will be server-wide and apply to multiple stores. Notice a "Server-wide" tag to the custom roles in Server settings.
 
-![image](assets/en/072.webp)
+![BTCPay Server Roles page: the server-wide Owner and Guest roles and their permissions, with the Add Role button highlighted](assets/en/072.webp)
 
 ### Server-wide custom Roles
 
@@ -1350,13 +1368,13 @@ When the role gets created, the name is fixed and cannot be changed after it is 
 
 The Server-wide Email settings look similar to those in the Store-specific email settings. However, this setup handles not only triggers for stores or administrator logs, but also triggers for other events. This Email setup also makes password recovery available on BTCPay Server at Login. It works similarly to the Store-specific settings; administrators can quickly fill in their Email parameters and enter their email credentials, allowing the server to send emails.
 
-![image](assets/en/073.webp)
+![BTCPay Server server Email settings filled by Quick Fill for Gmail, with the option to disable TLS certificate checks](assets/en/073.webp)
 
 ### Policies
 
 BTCPay Server policy administrators can set various settings on topics such as Existing User settings, New User settings, Notification settings, and Maintenance settings. These are intended for registering new users as administrators or regular users, or for hiding the BTCPay Server from search engines by adding it to your server header.
 
-![image](assets/en/074.webp)
+![BTCPay Server Server Settings, Policies tab: user, notification, maintenance, plugin, customization and block explorer settings](assets/en/074.webp)
 
 #### Existing user Settings
 
@@ -1369,7 +1387,7 @@ The options available here are separate from custom roles. These additional perm
 - Allow non-admins to import hot wallets for their stores.
   - Similar to the previous topic of creating Hot wallets, this policy allows importing a hot wallet, with the same dangers mentioned in the creating hot wallets section.
 
-![image](assets/en/075.webp)
+![BTCPay Server Existing User Settings: unticked options letting non-admins use the internal Lightning node or create or import hot wallets](assets/en/075.webp)
 
 #### New user settings
 
@@ -1382,11 +1400,11 @@ We can set some important settings to manage new users coming to the server. We 
 
 By default, BTCPay Server has toggled "Disable new user registration on the server" and turned off non-admins' access to the user creation API endpoint. This is for security, so random people who stumble across your BTCPay login can’t create accounts.
 
-![image](assets/en/076.webp)
+![BTCPay Server New User Settings: new user registration and non-admin access to the user creation API disabled by default](assets/en/076.webp)
 
 #### Notification Settings
 
-![image](assets/en/077.webp)
+![BTCPay Server Notification Settings: options to stop notifications popping up and to stop stores using the server’s email as backup](assets/en/077.webp)
 
 #### Maintenance Settings
 
@@ -1396,13 +1414,13 @@ BTCPay Server is an Open Source project that lives on GitHub. Whenever BTCPay Se
 - Discourage search engines from indexing this site
 - Enable experimental features.
 
-![image](assets/en/078.webp)
+![BTCPay Server Maintenance Settings, all ticked: check GitHub for new releases, discourage search engines, enable experimental features](assets/en/078.webp)
 
 #### Plugins
 
 BTCPay Server can add Plugins and expand its feature set. The plugins, by default, are loaded from the BTCPay Server plugin-builder repository. An administrator, however, may choose to see plugins in a Pre-release state, and if the plugin developer allows it, the server administrator can now install beta versions of plugins.
 
-![image](assets/en/079.webp)
+![BTCPay Server Plugins policy: the plugin-builder server address and the option to show pre-release plugins ticked](assets/en/079.webp)
 
 ##### Customization Settings
 
@@ -1411,18 +1429,18 @@ A standard BTCPay Server deployment will be accessible through the domain set up
 - Display the app on the website’s root
   - Displays a list of possible apps to show on the root domain.
 
-![image](assets/en/080.webp)
+![BTCPay Server Customization Settings: the app to display on the website root, set to none, and a link to map domains to apps](assets/en/080.webp)
 
 - Map specific domains to specific apps.
   - When you click to set up a specific domain for specific apps, the Administrator can set as many domains pointed to specific apps as needed.
 
-![image](assets/en/081.webp)
+![BTCPay Server Domain to app mapping: a domain field and the app it points to, with a button to add more mappings](assets/en/081.webp)
 
 #### Block explorers
 
 BTCPay Server, as standard, comes with mempool.space as its Block explorer for transactions. When BTCPay Server generates a new invoice and a transaction is tied to it, the store owner can click to open the transaction. BTCPay Server will, by default, point towards mempool.space as a block explorer; however, a server Administrator may change this to their preferred option.
 
-![image](assets/en/082.webp)
+![BTCPay Server Block Explorers setting: Bitcoin transactions open on mempool.space by default](assets/en/082.webp)
 
 ### Services
 
@@ -1430,7 +1448,7 @@ The "BTCPay Server settings: Services" tab is an overview of the components your
 
 A BTCPay Server Administrator can click on the “See information “behind each service to open it and set specific settings.
 
-![image](assets/en/083.webp)
+![BTCPay Server Server Settings, Services tab: the services the server exposes, such as LND, Ride The Lightning, SSH and Tor](assets/en/083.webp)
 
 #### LND (gRPC)
 
@@ -1490,13 +1508,13 @@ BTCPay Server, as standard, comes with two themes: Light and Dark modes. These c
 
 Administrators can extend the Light/Dark theme by adding their own custom CSS or setting their custom theme as a full custom.
 
-![image](assets/en/084.webp)
+![BTCPay Server Theme settings: default Light or Dark theme, with a switch to use a custom CSS theme](assets/en/084.webp)
 
 #### Server Branding
 
 Server administrators can change the BTCPay Server branding by setting a Server-wide branding of your company. As BTCPay Server is FOSS, server administrators can white-label the software and customize the look to suit their business.
 
-![image](assets/en/085.webp)
+![BTCPay Server Branding settings: a field to upload a server-wide logo](assets/en/085.webp)
 
 ### Maintenance
 
@@ -1504,31 +1522,31 @@ As a server administrator, your users expect you to take good care of the Server
 
 BTCPay Server is an Open Source project and updates frequently. Every new release is announced by either your BTCPay Server Notifications or on the official Channels BTCPay Server communicates through.
 
-![image](assets/en/086.webp)
+![BTCPay Server Server Settings, Maintenance tab: change the domain name, restart, clean and update the server](assets/en/086.webp)
 
 #### Domain name
 
 After BTCPay Server is set up, an administrator might want to change away from their original Domain. Within the Maintenance tab, the administrator can change the Domain. After clicking confirm and setting up the proper DNS records on the Domain, BTCPay Server updates and restarts to return to the new Domain.
 
-![image](assets/en/087.webp)
+![BTCPay Server Maintenance tab, Domain name: a field to enter the new domain and a Confirm button](assets/en/087.webp)
 
 #### Restart
 
 Restart BTCPay Server and related services.
 
-![image](assets/en/088.webp)
+![BTCPay Server Maintenance tab: the Restart button, which restarts BTCPay Server and its related services](assets/en/088.webp)
 
 #### Clean
 
 BTCPay Server runs with Docker components; with updates, there might be leftovers of Docker images, temp files, etc. Server administrators can free up space by running the Clean script.
 
-![image](assets/en/089.webp)
+![BTCPay Server Maintenance tab: the Clean button, which deletes unused Docker images from the system](assets/en/089.webp)
 
 #### Update
 
 It's the most important option in the Maintenance tab. BTCPay Server is built by the community, and therefore, its update cycles are more frequent than most software products. When BTCPay Server has a new release, administrators will be notified in their notification center. By clicking the update button, BTCPay Server will check GitHub for the latest release, update the Server and restart. Before updating, server administrators are always advised to read the release notes distributed through the official channels of BTCPay Server.
 
-![image](assets/en/090.webp)
+![BTCPay Server Maintenance tab: the Update button, which updates to the latest version of BTCPay Server](assets/en/090.webp)
 
 ### Logs
 
@@ -1675,9 +1693,9 @@ BTCPay Server features a local file system, allowing it to upload store (product
 
 When the Server administrator is in the File Storage tab, it is possible to directly upload to your Server or change the file storage provider to a Local file system or Azure Blob Storage.
 
-![image](assets/en/091.webp)
+![BTCPay Server File Storage page: a file to upload, an uploaded image listed with Get Link and Remove, and a Settings button](assets/en/091.webp)
 
-![image](assets/en/092.webp)
+![BTCPay Server Storage settings: the provider switched from Local File System to Azure Blob Storage, with a warning that current files become unreachable](assets/en/092.webp)
 
 ### Skill Summary
 
@@ -1716,7 +1734,7 @@ The core of BTCPay Server is the ability to act as a Bitcoin invoice management 
 
 Unless you use a built-in [Wallet](https://docs.btcpayserver.org/Wallet/) to receive payments manually, all payments within a store will be shown on the Invoices page. This page cumulatively sorts payments by date and serves as a central resource for invoice management and payment troubleshooting.
 
-![image](assets/en/093.webp)
+![BTCPay Server Invoices page: store invoices listed by date with order, status and amount, plus filters, export and Create Invoice](assets/en/093.webp)
 
 ### General
 
@@ -1732,7 +1750,7 @@ The table below lists and describes the standard invoice statuses in BTCPay, alo
 | Expired (paidPartial) \*\* | Paid, not in full amount, and expired                                                                                                   | Contact buyer to arrange a refund or ask for them to pay their due. Optionally mark the invoice as settled or invalid           |
 | Expired (paidLate)         | Paid, in full amount, after the invoice timer has expired                                                                               | Contact buyer to arrange a refund or process order if late confirmations are acceptable.                                    |
 | Settled (paidOver)         | Paid more than the invoice amount, settled, received sufficient amount of confirmations                                                 | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing                 | Paid in full, but has not received sufficient amount of confirmations specified in the store settings                                   | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
+| Processing                 | Paid in full, but has not received sufficient amount of confirmations specified in the store settings                                   | Wait for the invoice to be settled before fulfilling the order                                                              |
 | Processing (paidOver)      | Paid more than the invoice amount, not received sufficient amount of confirmations                                                      | Wait to be settled, then contact the  buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you |
 | Settled                    | Paid, in full, received sufficient amount of confirmations in store                                                                     | Fulfil the order                                                                                                            |
 | Settled (marked)           | Status was manually changed to settled from a processing or invalid status                                                             | Store admin has marked the payment as settled                                                                               |
@@ -1801,13 +1819,13 @@ Store owners can print payment requests (or export invoice data) for record-keep
 - Description - Text Editor, Data Tables, Embed Photos & Videos
 - Appearance - Color and Style with CSS Themes
 
-![image](assets/en/094.webp)
+![BTCPay Server Payment Requests page, still empty, with the Create Payment Request button highlighted](assets/en/094.webp)
 
 #### Create a Payment Request
 
 In the left menu, go to Payment Request and click "Create Payment Request".
 
-![image](assets/en/095.webp)
+![BTCPay Server Payment Requests list: a Sponsorship request and its clone, with the Create Payment Request button highlighted](assets/en/095.webp)
 
 Provide the Request Name, Amount, Display Denomination, Associated Store, Expiration Time & Description (Optional)
 
@@ -1817,7 +1835,7 @@ Click Save & View to review your payment request.
 
 BTCPay creates a URL for the payment request. Share this URL to view your payment request. Need multiple of the same request? You can duplicate payment requests using the Clone option in the main menu.
 
-![image](assets/en/096.webp)
+![BTCPay Server Create Payment Request form: title, amount, currency, expiry date, email, customer data and description](assets/en/096.webp)
 
 **WARNING**
 
@@ -1827,7 +1845,7 @@ Payment requests are store-dependent, meaning each payment request is associated
 
 The payee and requester can view the status of the payment request after the payment has been sent. The status will appear as Settled if payment has been received in full. If only partial payments have been made, the Amount Due will display the remaining balance.
 
-![image](assets/en/097.webp)
+![BTCPay Server payment request marked Settled: amount due is zero, the full amount is paid and the payment history lists the invoice](assets/en/097.webp)
 
 #### Customize Payment Requests
 
@@ -1968,7 +1986,7 @@ BTCPay Server enables store owners to quickly create a Point of Sale in multiple
 
 When the Store owner clicks on "Point of Sale" in his left menu bar, BTCPay Server will now ask for a name; this name will be visible in the left menu bar. Click Create to create the PoS.
 
-![image](assets/en/098.webp)
+![BTCPay Server Create a new PointOfSale page, with the App Name field and the Create button, Point of Sale selected in the left menu](assets/en/098.webp)
 
 #### Update the newly created Point of Sale
 
@@ -1982,7 +2000,7 @@ The name given here to your Point of Sale will be visible in the main menu of th
 
 The public will see the title or name of your store when visiting. BTCPay Server, by default, names your store “Tea shop.” Replace this with your shop's name.
 
-![image](assets/en/099.webp)
+![BTCPay Server Update Point of Sale page, with the App Name and Display Title fields highlighted](assets/en/099.webp)
 
 #### Choose Point of Sale Style
 
@@ -1997,23 +2015,23 @@ BTCPay Server is capable of displaying its Point Of Sale in multiple ways.
 - Print display (Printable product list with QR)
   - If you cannot always display your product list digitally, you need an "offline" solution for products; BTCPay Server has a print display to function as an Offline store.
 
-![image](assets/en/100.webp)
+![BTCPay Server Update Point of Sale page, with the four styles highlighted: product list, product list with cart, keypad only, print display](assets/en/100.webp)
 
 #### Point Of Sale Style - Product list
 
-![image](assets/en/101.webp)
+![Point of Sale in Product list style: a tea shop where each product card has its own price and Pay button](assets/en/101.webp)
 
 #### Point Of Sale Style - Product list + Cart
 
-![image](assets/en/102.webp)
+![Point of Sale in Product list with cart style: tea products on the left and a cart with a discount field and Confirm button on the right](assets/en/102.webp)
 
 #### Point Of Sale Style - Keypad only
 
-![image](assets/en/103.webp)
+![Point of Sale in Keypad only style: an amount in USD typed on a numeric keypad, with Discount and Tip options and a Charge button](assets/en/103.webp)
 
 #### Point Of Sale Style - Print display
 
-![image](assets/en/104.webp)
+![Point of Sale in Print display style: a printable page listing each tea with its price and a QR code to pay for it](assets/en/104.webp)
 
 #### Currency
 
@@ -2023,7 +2041,7 @@ The Store owner may set a different currency for their Point of Sale than their 
 
 Tell the world about your shop; what are you selling, and for how much? Everything explaining your shop goes here.
 
-![image](assets/en/105.webp)
+![BTCPay Server Update Point of Sale page, with the Currency field set to USD and the Description editor highlighted](assets/en/105.webp)
 
 #### Products
 
@@ -2044,7 +2062,7 @@ Once the store owner has populated all the new product fields, click on save, an
 
 Store owners may also use the "Raw Editor" to configure their products. The raw editor requires a basic understanding of JSON structures.
 
-![image](assets/en/106.webp)
+![Products section of the Point of Sale settings: two default teas with Edit and delete buttons, plus Add and Toggle raw editor](assets/en/106.webp)
 
 #### Checkout
 
@@ -2078,7 +2096,7 @@ Next to the Point of Sale plugin, BTCPay Server has the option to create a crowd
 
 Click on the Crowdfund plugin through the main menu on the left of your BTCPay Server, below the Plugin section. BTCPay Server will now request a name for the Crowdfund; this name will also be displayed in the Left menu bar.
 
-![image](assets/en/107.webp)
+![BTCPay Server Create a new Crowdfund page, with the App Name field and the Create button, Crowdfund selected in the left menu](assets/en/107.webp)
 
 #### Update the newly created Crowdfund
 
@@ -2096,7 +2114,7 @@ The title is given to the Crowdfund for the public.
 
 Give the crowdfund a one-liner to recognize what the fundraiser is about.
 
-![image](assets/en/108.webp)
+![BTCPay Server Update Crowdfund page, with the App Name, Display Title and Tagline fields highlighted](assets/en/108.webp)
 
 #### Featured Image URL
 
@@ -2110,17 +2128,17 @@ This toggle makes your Crowdfund go public and thus visible to the outside world
 
 Tell the world about your Crowdfund. What are you raising for? Everything explaining your crowdfund goes here.
 
-![image](assets/en/109.webp)
+![BTCPay Server Update Crowdfund page, with the Featured Image URL field and the Make Crowdfund Public toggle highlighted](assets/en/109.webp)
 
 #### Crowdfund Goal
 
 Set a target goal for what the fundraiser should earn for the project and what currency the goal should be denominated in. Ensure that if your goals are set between dates, include these target and end dates underneath Goals in crowdfund.
 
-![image](assets/en/110.webp)
+![Goal section of a BTCPay Server crowdfund: target amount, currency set to USD, and optional start and end dates](assets/en/110.webp)
 
 #### Perks
 
-Perks can significantly enhance your crowdfunding efforts. This is because perks give people a way to participate in your campaign. They tap into both selfish and benevolent motivations. And they let you access your supporters’ spending, not just their philanthropic purse -- you can guess which is more significant.
+Perks can significantly enhance your crowdfunding efforts. This is because perks give people a way to participate in your campaign. They tap into both selfish and benevolent motivations. And they let you access your supporters’ spending, not just their philanthropic purse: you can guess which is more significant.
 
 Creating a new perk consists of the following fields.
 
@@ -2135,7 +2153,7 @@ Creating a new perk consists of the following fields.
 
 Once the store owner has populated all the fields of the new perk, click on save, and you will notice that the Perks section in the Crowdfunds is now getting populated.
 
-![image](assets/en/111.webp)
+![Perks section of a BTCPay Server crowdfund, still empty, with the Add and Toggle raw editor buttons](assets/en/111.webp)
 
 ### BTCPay Server - Point Of Sale
 
@@ -2287,11 +2305,11 @@ https://docs.btcpayserver.org.
 
 First, go to the website of LunaNode.com, where we will create a new account. Click on the Sign Up top right or use the Get Started wizard on their homepage.
 
-![image](assets/en/112.webp)
+![LunaNode homepage, with the Sign Up button at the top right and the Get Started sign-up form](assets/en/112.webp)
 
 After you have created your new account, LunaNode sends a verification email. Once you verify the account, compared to Voltage, you are immediately presented with the option to top up your account balance. This balance is necessary to cover the server space and hosting costs.
 
-![image](assets/en/113.webp)
+![LunaNode dashboard after the e-mail address is verified, inviting you to add credit with the Deposit Credit button](assets/en/113.webp)
 
 #### Add credit to your LunaNode account
 
@@ -2306,7 +2324,7 @@ In this guide, we will walk you through the setup process by creating a set of A
 In your LunaNode dashboard, click API in the top right. This opens up a new page. We only have to set a Name for the API key. The rest will be taken care of by LunaNode and will not be covered in this guide. Click the Create API Credential button.
 After creating the API credentials, you get a long string of letters and characters. This is your API key.
 
-![image](assets/en/114.webp)
+![LunaNode Billing page to add credit: an amount in dollars and the payment gateway set to Bitcoin or Bitcoin+Lightning via BTCPay](assets/en/114.webp)
 
 #### How to deploy a new server?
 
@@ -2316,7 +2334,7 @@ Here you will be asked to provide your API key and API ID. This is to let you kn
 
 You can go back to the page with the Launcher, fill out the fields with your API key and ID, and click on continue.
 
-![image](assets/en/115.webp)
+![BTCPay Server launcher on LunaNode asking for your LunaNode API ID and API Key, partly masked, before clicking Continue](assets/en/115.webp)
 
 In the next step, you can provide a domain name. If you already own a domain and want to use this for BTCPay Server, make sure you also add the DNS record (Called an `A` record) on your domain. If you do not own a domain, use the LunaNode-provided domain instead (you can change this later in BTCPay Server settings) and click Continue.
 
@@ -2330,7 +2348,7 @@ This guide aims to set up a Mainnet environment (real-world Bitcoin); however, L
 
 You can choose your Lightning implementation. LunaNode offers two different implementations, LND and Core Lightning. For this guide, we will take LND. There are few but true differences in both implementations; for more on this, we recommend reading the extensive documentation: https://docs.btcpayserver.org/LightningNetwork#getting-started-with-btcpay-server-and-core-lightning-cln
 
-![image](assets/en/116.webp)
+![BTCPay Server launcher form on LunaNode: Bitcoin ticked, then e-mail, network, Lightning implementation, VM plan and sync acceleration](assets/en/116.webp)
 
 LunaNode offers multiple Virtual Machine (VM) plans. These differ in terms of price range and server specifications. For this guide, an m2 plan will suffice; however, if you have selected more than just Bitcoin as currency, consider using at least an m4.
 
@@ -2340,7 +2358,7 @@ After filling out the form, you have to click Launch VM, and Lunanode will start
 
 After the creation process, click on the link to your BTCPay Server; here, you will be asked to create an Administrator account.
 
-![image](assets/en/117.webp)
+![BTCPay Server launcher on LunaNode creating the server, with a loading spinner and a request to wait a minute or two](assets/en/117.webp)
 
 ### Skill Summary
 
@@ -2368,15 +2386,15 @@ https://docs.btcpayserver.org.
 
 First, go to the website Voltage.cloud and sign up for a new account. When creating an account, you can sign up for a 7-day free trial. Either click on the Sign Up top right or use the "Try a free 7-day trial" on their homepage.
 
-![image](assets/en/118.webp)
+![Voltage homepage, with the Sign Up button at the top right and the Try a free 7 day trial button](assets/en/118.webp)
 
 After you have made an account, click the `NODES` button on your dashboard. Once we have selected Nodes and created a new node, we get presented with the possible node’s Voltage offers. As this guide will also cover the Lightning Network, at Voltage, we first need to choose our Lightning implementation before creating a BTCPay Server. Click on LightningNode.
 
-![image](assets/en/119.webp)
+![Voltage page asking what to deploy: a Lightning Node, a BTCPay Server or Bitcoin Core](assets/en/119.webp)
 
 Here, you will have to select what kind of Lightning node you want. Voltage has a variety of options for your lighting setup. This is different when deploying with, for example, LunaNode. For the intent of this guide, a Lite Node will suffice. Read more on the differences in Voltage.cloud.
 
-![image](assets/en/120.webp)
+![Voltage Deploy a Lightning node page, with the Lite Node type selected, Mainnet, US West region and its monthly price](assets/en/120.webp)
 
 Give your node a Name, set a password, and secure this password. If this password gets lost, you lose access to your backups, and Voltage cannot recover it. Create the node, and Voltage shows you the progress. Voltage has created your Lightning Node. We can now create the BTCPay Server instance and directly access the Lightning Network.
 
@@ -2384,7 +2402,7 @@ Click on Nodes in the top left of your dashboard. Here you can set up the next p
 
 Voltage shows you the geolocation of your BTCPay Server, which is hosted in the US West region. Here you will also see the cost of hosting the server. Click Create and give your BTCPay Server a name. Enable Lightning and Voltage shows you the Lightning node created in the previous step. Click Create, and Voltage will create a BTCPay Server instance.
 
-![image](assets/en/121.webp)
+![Voltage Deploy a BTCPay Server page, showing the US West region, the monthly price and the Create button](assets/en/121.webp)
 
 After you hit create, Voltage presents you with the default username and password. These are similar to your previous set password in Voltage. Click the Login to Account button to redirect you to your BTCPay Server.
 
@@ -2411,17 +2429,17 @@ By the end of these steps, you can accept lightning payments to your BTCPay stor
 
 https://umbrel.com/
 
-![image](assets/en/122.webp)
+![Umbrel home screen with the Bitcoin Node and Lightning Node apps installed](assets/en/122.webp)
 
 ### BTCPay Server - Umbrel deployment
 
 After your Umbrel node has fully synced with the Bitcoin blockchain, go to the Umbrel App Store, and search for BTCPay Server underneath Apps.
 
-![image](assets/en/123.webp)
+![Umbrel App Store, Finance section, with the BTCPay Server app highlighted](assets/en/123.webp)
 
 Click on BTCPay Server to see the App details. When the details for BTCPay Server are open, the bottom right corner shows the requirements for the App to run properly. It shows it requires a Bitcoin and Lightning node. If you have not installed the Lightning Node on your Umbrel, click Install. This process can take a couple of minutes.
 
-![image](assets/en/124.webp)
+![BTCPay Server app page in the Umbrel App Store, its requirements highlighted: Bitcoin Node installed, Lightning Node still to install](assets/en/124.webp)
 
 After installing your lightning Node:
 
@@ -2429,13 +2447,13 @@ After installing your lightning Node:
 2. Click setup a new node; you will be shown 24 words for recovery of your lightning node.
 3. Write these down.
 
-![image](assets/en/125.webp)
+![Installing the Lightning Node app on Umbrel: a window says it needs access to the Bitcoin Node, already installed, with Continue](assets/en/125.webp)
 
 Umbrel will ask for verification of the words just written down. After the Lightning node is set up, return to the Umbrel App Store and find BTCPay Server. Click on the install button, and Umbrel will show if the required components are installed and that BTCPay Server requires access to these components. After installation, click Open in the top right of the App details or open BTCPay Server through your Umbrels dashboard.
 
 Umbrel will ask for verification of the words just written down.
 
-![image](assets/en/126.webp)
+![Umbrel screen asking you to note down your 24 secret recovery words, hidden here, before clicking Next](assets/en/126.webp)
 
 **!?Note!?**
 
@@ -2443,11 +2461,11 @@ Ensure that you store these in a secure location, as previously learned when sto
 
 After the Lightning node is set up, return to the Umbrel App Store and find BTCPay Server. Click on the install button, and Umbrel will show if the required components are installed and that BTCPay Server requires access to these components.
 
-![image](assets/en/127.webp)
+![Installing BTCPay Server on Umbrel: a window says it needs access to the Bitcoin Node and Lightning Node, both installed](assets/en/127.webp)
 
 After installation, click Open in the top right of the App details or open BTCPay Server through your Umbrels dashboard.
 
-![image](assets/en/128.webp)
+![Umbrel home screen with BTCPay Server now installed next to the Bitcoin Node and Lightning Node apps](assets/en/128.webp)
 
 ### Skill Summary
 
@@ -2470,6 +2488,11 @@ How does the setup on Umbrel differ from the previous two hosted options?
 ## Reviews & Ratings
 <chapterId>d90bb93d-b894-551e-9fd6-6855c739a904</chapterId>
 <isCourseReview>true</isCourseReview>
+
+## Final Exam
+<chapterId>0d8eddcd-bad5-489f-9991-635d30849df1</chapterId>
+
+<isCourseExam>true</isCourseExam>
 
 ## Course Conclusion
 

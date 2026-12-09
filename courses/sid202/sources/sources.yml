@@ -1,0 +1,139 @@
+# sources.yml — sid202 · format: docs/course_sources.md
+
+# --- Elements Overview ---
+- chapitre: "Elements Overview"
+  passage: "Launched in 2015, Elements"
+  affirmation: "The Elements platform was launched in 2015 by Blockstream."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : le texte d'origine dit « Launched in June of 2015 » ; l'année est exacte. Le texte d'origine dit « Launched in June of 2015, Elements » : le mois (juin) a disparu de la citation. Le reste de la phrase n'a pas été relevé mot à mot."
+  sources:
+    - titre: "Elements Project (page d'accueil)"
+      auteur: "Elements Project / Blockstream"
+      date: ""
+      url: "https://elementsproject.org/"
+      reference: "Launched in June of 2015, Elements reduces internal development and research costs..."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Elements Overview"
+  passage: "By default, all addresses in Elements are blinded using Confidential Transactions."
+  affirmation: "In Elements, getnewaddress produces confidential addresses by default."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : même sens, ordre des mots différent. Même sens, ordre des mots différent : « by default » est placé au milieu de la phrase dans l'original. On peut l'accepter comme reformulation mineure."
+  sources:
+    - titre: "Elements code tutorial – Confidential Transactions"
+      auteur: "Elements Project / Blockstream"
+      date: ""
+      url: "https://elementsproject.org/elements-code-tutorial/confidential-transactions"
+      reference: "All addresses in Elements are, by default, blinded using Confidential Transactions."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- How Elements Works ---
+- chapitre: "How Elements Works"
+  passage: "a consensus model first proposed by Blockstream, known as Strong Federations"
+  affirmation: "Strong Federations is a consensus model proposed by Blockstream (whitepaper, 2016)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : La phrase vient de la page « How it works », pas du whitepaper de 2016. L'original n'a pas « first » et dit « called » au lieu de « known as ». Les auteurs du whitepaper ne sont pas les auteurs de cette phrase."
+  sources:
+    - titre: "How it works – Elements Project"
+      auteur: "Elements Project / Blockstream"
+      date: ""
+      url: "https://elementsproject.org/how-it-works"
+      reference: "Elements uses a consensus model proposed by Blockstream, called Strong Federations"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "How Elements Works"
+  passage: "Block Signers are required if you run Elements in either sidechain or standalone blockchain mode, whereas Watchmen are only required in a si"
+  affirmation: "Block Signers are needed in sidechain and standalone modes; Watchmen only in sidechain mode."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : même idée que la page « How it works » (rôles Block Signer et Watchmen). Même idée, formulation et ordre différents : l'original parle des rôles (« Watchmen role », « Block Signer role »). On trouve aussi « Block Signers - required in either setup ». Extrait tronqué."
+  sources:
+    - titre: "How it works – Elements Project"
+      auteur: "Elements Project / Blockstream"
+      date: ""
+      url: "https://elementsproject.org/how-it-works"
+      reference: "The Watchmen role is only required if Elements is running as a sidechain, the Block Signer role is required in either"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "How Elements Works"
+  passage: "You can read the Strong Federations [whitepaper](https://planb.academy/resources/glossary/white-paper) here: https://blockstream.com/strong-federations.pdf"
+  affirmation: "The Strong Federations whitepaper is hosted at blockstream.com/strong-federations.pdf."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Cette phrase n'apparaît nulle part. Sur la page « How it works », l'URL strong-federations.pdf est seulement la cible du lien posé sur les mots « Strong Federations ». La phrase semble ajoutée par le cours (le lien glossaire planb.academy vient du cours)."
+  sources:
+    - titre: "How it works – Elements Project"
+      auteur: "Elements Project / Blockstream"
+      date: ""
+      url: "https://elementsproject.org/how-it-works"
+      reference: "Elements uses a consensus model proposed by Blockstream, called Strong Federations"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Confidential Transactions ---
+- chapitre: "Confidential Transactions"
+  passage: "Note that the address begins with 'el1'. This identifies it as a Confidential Address."
+  affirmation: "Confidential addresses on the Elements regtest network start with 'el1' (Liquid mainnet uses 'lq1')."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : La documentation désigne une adresse confidentielle par le préfixe « CTE » (et « Azp » pour P2SH). Le tutoriel montre une adresse d'exemple en « el1 » (bech32 aveuglée, regtest) mais n'explique pas ce préfixe. La phrase sur « el1 » est introuvable."
+  sources:
+    - titre: "Confidential Transactions – Confidential Addresses"
+      auteur: "Elements Project"
+      date: ""
+      url: "https://elementsproject.org/features/confidential-transactions/addresses"
+      reference: "The most obvious differences are that it starts with `CTE` and is longer than usual."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Reissuing Assets ---
+- chapitre: "Reissuing Assets"
+  passage: "when the block created is matured and has a depth of over 100 blocks"
+  affirmation: "Elements fee outputs (coinbase-like) mature after 100 blocks."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Introuvable dans le tutoriel Elements. Le plus proche, page sidechain : « we need to first mature the funding transaction » et une note sur Liquid qui utilise 102 confirmations (100 + 2). Une maturité coinbase de 100 blocs est une règle générale, pas cette phrase."
+  sources:
+    - titre: "Elements Project documentation"
+      auteur: "Elements Project / Blockstream"
+      url: "https://elementsproject.org/"
+      type: primaire
+
+# --- Block Signing ---
+- chapitre: "Block Signing"
+  passage: "We have set con_max_block_sig_size to 2000 for this tutorial"
+  affirmation: "The con_max_block_sig_size parameter is set to 2000 in the tutorial."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase introuvable. Le tutoriel Elements (page block-creation) fixe -con_max_block_sig_size=214, calculé par (required_signers * 74) + (number_of_nodes * 33), et non 2000."
+  sources:
+    - titre: "Elements Project documentation"
+      auteur: "Elements Project / Blockstream"
+      url: "https://elementsproject.org/"
+      type: primaire
+
+# --- Element as a Side Chain ---
+- chapitre: "Element as a Side Chain"
+  passage: "An example of an Elements-based sidechain in production use is the Liquid Network."
+  affirmation: "The Liquid Network is an Elements-based sidechain in production (launched by Blockstream in 2018)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : l'original dit « Blockstream's Liquid ». L'original dit « Blockstream's Liquid », ou « Liquid » sur la page sidechain du tutoriel, et non « the Liquid Network ». La phrase est sur elementsproject.org, pas sur liquid.net."
+  sources:
+    - titre: "Elements Project (page d'accueil)"
+      auteur: "Elements Project / Blockstream"
+      date: ""
+      url: "https://elementsproject.org/"
+      reference: "An example of an Elements based sidechain in production use is Blockstream's Liquid."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Elements as a Standalone Blockchain ---
+- chapitre: "Elements as a Standalone Blockchain"
+  passage: "-initialfreecoins=100000000000000 -initialreissuancetokens=200000000"
+  affirmation: "initialfreecoins=100000000000000 satoshi units is one million units of the default asset, and 200000000 reissuance tokens are two tokens."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ces valeurs sont introuvables. Le tutoriel utilise initialfreecoins=2100000000000000 dans le fichier de config (pages working-environment et advanced-examples). La page issuing-assets nomme initialreissuancetokens sans lui donner de valeur."
+  sources:
+    - titre: "Elements Project documentation"
+      auteur: "Elements Project / Blockstream"
+      url: "https://elementsproject.org/"
+      type: primaire

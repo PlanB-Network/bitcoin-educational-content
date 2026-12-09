@@ -1,0 +1,817 @@
+# sources.yml — btc303 · format: docs/course_sources.md
+
+# --- Decentralization ---
+- chapitre: "Decentralization"
+  passage: "David Chaum introduced digital cash as a research topic in 1983"
+  affirmation: "David Chaum introduced digital cash as a research topic in 1983."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Texte laissé : phrase descriptive proche de Wikipédia, pas une citation de Chaum ; le papier existe bien (Crypto 82, Springer, 1983). Phrase descriptive tirée de Wikipédia (source secondaire), pas une citation de Chaum. Le papier de Chaum a paru dans les actes de Crypto 82 (Springer, 1983) et ne contient pas cette phrase."
+  sources:
+    - titre: "Blind signatures for untraceable payments"
+      auteur: "David Chaum"
+      date: "1983"
+      reference: "Advances in Cryptology: Proceedings of Crypto 82, Springer, 1983"
+      type: primaire
+    - titre: "Digital currency"
+      auteur: "Wikipédia (contributeurs)"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Digital_currency"
+      reference: "In 1983, a research paper titled \"Blind Signatures for Untraceable Payments\" by David Chaum introduced the idea of digital cash."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Decentralization"
+  passage: "\"Enabling "
+  affirmation: "The sidechains paper is titled \"Enabling Blockchain Innovations with Pegged Sidechains\"."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le texte n'est qu'un fragment du titre de l'article (2014-10-22). Rien d'autre n'est cité."
+  sources:
+    - titre: "Enabling Blockchain Innovations with Pegged Sidechains"
+      auteur: "Adam Back, Matt Corallo, Luke Dashjr, Mark Friedenbach, Gregory Maxwell, Andrew Miller, Andrew Poelstra, Jorge Timón, Pieter Wuille"
+      date: "2014-10-22"
+      url: "https://www.blockstream.com/sidechains.pdf"
+      reference: "Enabling Blockchain Innovations with Pegged Sidechains"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Decentralization"
+  passage: "A decentralized system like Bitcoin uses a public election."
+  affirmation: "Quotation attributed to Gregory Maxwell in a Reddit reply about limiting miners hash power to avoid 51% attacks."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Commentaire de u/nullc (Gregory Maxwell) du 2019-10-05. Reddit était inaccessible : texte vérifié sur la copie cryptowords.github.io, qui renvoie à ce lien."
+  sources:
+    - titre: "Reddit Response: Question on the Vulnerability of Bitcoin (copie du commentaire Reddit f2g9e7b)"
+      auteur: "Gregory Maxwell (u/nullc)"
+      date: "2019-10-05"
+      url: "https://www.reddit.com/r/Bitcoin/comments/ddddfl/question_on_the_vulnerability_of_bitcoin/f2g9e7b/"
+      reference: "A decentralized system like Bitcoin uses a public election."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Decentralization"
+  passage: "A far bigger risk to Bitcoin is that the public using it won't understand"
+  affirmation: "Quotation attributed to Gregory Maxwell: a far bigger risk than 51% attacks is that the public will not understand or protect decentralization."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Même commentaire de Maxwell (2019-10-05). La phrase continue sur les propriétés de décentralisation. Vérifié sur la copie cryptowords.github.io."
+  sources:
+    - titre: "Reddit Response: Question on the Vulnerability of Bitcoin (copie du commentaire Reddit f2g9e7b)"
+      auteur: "Gregory Maxwell (u/nullc)"
+      date: "2019-10-05"
+      url: "https://www.reddit.com/r/Bitcoin/comments/ddddfl/question_on_the_vulnerability_of_bitcoin/f2g9e7b/"
+      reference: "A far bigger risk to Bitcoin is that the public using it won't understand, won't care, and won't protect"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Decentralization"
+  passage: "the decentralization of block validation is what gives consensus rules their weight"
+  affirmation: "Quotation from the Bitcoin Magazine article by Aaron van Wirdum (decentralist perspective on small blocks), about full nodes giving consensus rules their weight."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : la phrase est bien de Pieter Wuille, rapportée par van Wirdum, comme l'annonce le cours. La phrase est bien dans l'article de van Wirdum (2015-09-12), mais elle y paraît comme une citation de Pieter Wuille, non comme les mots de van Wirdum."
+  sources:
+    - titre: "The Decentralist Perspective, or Why Bitcoin Might Need Small Blocks"
+      auteur: "Aaron van Wirdum (citant Pieter Wuille)"
+      date: "2015-09-12"
+      url: "https://bitcoinmagazine.com/technical/decentralist-perspective-bitcoin-might-need-small-blocks-1442090446"
+      reference: "In other words: the decentralization of block validation is what gives consensus rules their weight."
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Decentralization"
+  passage: "There is probably only place in the world for one or a few actually used ones of these."
+  affirmation: "Quotation attributed to a Bitcoin developer about trustless consensus (proof of work) systems; speaker and source must be identified."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source trouvée pour cette phrase. Elle n'est pas dans le commentaire de Maxwell (n°3)."
+  sources: []
+- chapitre: "Decentralization"
+  passage: "Bitcoin doesn't focus on anything."
+  affirmation: "Quotation about autonomous systems and authority-fixated thinking; the author (likely Gregory Maxwell) and source must be identified."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source trouvée. Phrase la plus proche dans le Bitcoin Wiki (Privacy) : « It's incorrect to say that Bitcoin isn't focused on privacy. »"
+  sources: []
+- chapitre: "Decentralization"
+  passage: "we know that there are no leaders supervising this fish school"
+  affirmation: "Quotation about fish schools as leaderless collective behaviour; speaker and source must be identified."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source trouvée pour cette phrase sur le banc de poissons."
+  sources: []
+
+# --- Trustlessness ---
+- chapitre: "Trustlessness"
+  passage: "Commerce on the Internet has come to rely almost exclusively on financial institutions"
+  affirmation: "Quotation from the Bitcoin whitepaper introduction."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Première phrase de l'introduction du livre blanc (2008-10-31). Texte cité de mémoire, PDF non rouvert pendant cette vérification."
+  sources:
+    - titre: "Bitcoin: A Peer-to-Peer Electronic Cash System"
+      auteur: "Satoshi Nakamoto"
+      date: "2008-10-31"
+      url: "https://bitcoin.org/bitcoin.pdf"
+      reference: "Commerce on the Internet has come to rely almost exclusively on financial institutions serving as trusted third parties to process electronic payments."
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Trustlessness"
+  passage: "The bitcoin currency only works when people accept bitcoins in exchange for other valuable things."
+  affirmation: "Quotation from the bitcoin.org \"Full node\" / Bitcoin Core guidance text on enforcing the rules."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : douteuse : à vérifier en ligne. Phrase absente de la partie de la page lue. Le reste de la page n'a été parcouru que par résumé automatique : la présence ailleurs sur bitcoin.org n'est pas exclue."
+  sources:
+    - titre: "Bitcoin.org: Running a Full Node / Bitcoin Core"
+      auteur: "bitcoin.org"
+      url: "https://bitcoin.org/en/full-node"
+      type: primaire
+- chapitre: "Trustlessness"
+  passage: "In 2018, Matt Corallo, "
+  affirmation: "Matt Corallo spoke about trustlessness at the Baltic Honeybadger conference in Riga in 2018."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Simple fragment (« In 2018, Matt Corallo, ») sans contenu vérifiable. Baltic Honeybadger est une conférence, pas un auteur."
+  sources:
+    - titre: "Baltic Honeybadger 2018 conference"
+      auteur: "Baltic Honeybadger"
+      date: "2018"
+      type: secondaire
+- chapitre: "Trustlessness"
+  passage: "Reproducible builds are a way to design software"
+  affirmation: "Quotation about reproducible builds in Bitcoin (Gitian), attributed to a Bitcoin source; source must be identified."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Formulation introuvable. reproducible-builds.org parle d'« a set of software development practices that create an independently-verifiable path from source to binary code »."
+  sources: []
+- chapitre: "Trustlessness"
+  passage: "Carl Dong "
+  affirmation: "Carl Dong made a presentation about Guix, which Bitcoin Core uses for reproducible/bootstrappable builds."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Le texte se réduit au nom « Carl Dong ». Dong a bien mené l'intégration de Guix dans Bitcoin Core (2019), mais il n'y a aucune phrase à vérifier."
+  sources:
+    - titre: "Bootstrappable Builds (Guix) talk"
+      auteur: "Carl Dong"
+      type: primaire
+- chapitre: "Trustlessness"
+  passage: "CVE-2018-17144, a fix for which was released on September 18th in Bitcoin Core versions 0.16.3 and 0.17.0rc4"
+  affirmation: "CVE-2018-17144 was fixed on 18 September 2018 in Bitcoin Core 0.16.3 and 0.17.0rc4 and included a DoS and an inflation vulnerability; it was first reported on 17 September."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. La phrase vient de l'avis des développeurs de Bitcoin Core (2018-09-20), pas de la NVD/MITRE."
+  sources:
+    - titre: "CVE-2018-17144 Full Disclosure"
+      auteur: "Bitcoin Core developers"
+      date: "2018-09-20"
+      url: "https://bitcoincore.org/en/2018/09/20/notice/"
+      reference: "CVE-2018-17144, a fix for which was released on September 18th in Bitcoin Core versions 0.16.3 and 0.17.0rc4, includes both a Denial of Service component and a critical inflation vulnerability."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Privacy ---
+- chapitre: "Privacy"
+  passage: "Financial privacy is an essential criteria for the efficient operation of a free market"
+  affirmation: "Quotation on financial privacy from Chris Belcher's Bitcoin Wiki article on privacy."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Section « Why privacy » du wiki communautaire. Article écrit en février 2019, rédigé en grande partie par Chris Belcher."
+  sources:
+    - titre: "Privacy"
+      auteur: "Chris Belcher et al. (Bitcoin Wiki)"
+      date: "2019-02"
+      url: "https://en.bitcoin.it/wiki/Privacy"
+      reference: "Financial privacy is an essential criteria for the efficient operation of a free market"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Privacy"
+  passage: "Total anonymity, in the sense that when you spend money there is no trace"
+  affirmation: "Quotation about total anonymity possible only with zero-knowledge proofs; source must be identified."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source trouvée pour cette formulation."
+  sources: []
+- chapitre: "Privacy"
+  passage: "This actually works in practice, too... A nice whitehat hacker on IRC"
+  affirmation: "Quotation about a brainwallet phrase holding about 250 BTC and an owner identified from address reuse; speaker (likely Gregory Maxwell) and source must be identified."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Introuvable par recherche web. Une petite partie de la page Privacy du Bitcoin Wiki n'a pas pu être lue mot à mot."
+  sources: []
+- chapitre: "Privacy"
+  passage: "Adam Back and Matt Corallo "
+  affirmation: "Adam Back and Matt Corallo gave a presentation about fungibility at Scaling Bitcoin in Milan in 2016."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Simple fragment de noms, sans phrase vérifiable."
+  sources:
+    - titre: "Scaling Bitcoin Milan 2016: Fungibility"
+      auteur: "Adam Back, Matt Corallo"
+      date: "2016"
+      url: "https://scalingbitcoin.org/milan2016/"
+      type: primaire
+- chapitre: "Privacy"
+  passage: "They were a bitcoin casino."
+  affirmation: "Quotation from Chris Belcher at Breaking Bitcoin: Bustabit avoided Coinbase bans by change avoidance and by importing deposit addresses into JoinMarket."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Introuvable. Le Bitcoin Wiki (Privacy, par Belcher) parle souvent de « bitcoin casino », mais pas avec cette phrase."
+  sources:
+    - titre: "Breaking Bitcoin talk on privacy"
+      auteur: "Chris Belcher"
+      type: primaire
+
+# --- Finite supply ---
+- chapitre: "Finite supply"
+  passage: "If you sum all these numbers together, you get 20999999.9769 BTC."
+  affirmation: "Pieter Wuille computed that the total supply once all coins are mined is 20999999.9769 BTC."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : douteuse : à vérifier en ligne. Somme recalculée avec python : 2 099 999 997 690 000 satoshis = 20 999 999,9769 BTC, le chiffre est exact ; reste à confirmer l'auteur et la page. Phrase vue seulement dans une reprise sur stacker.news. Stack Exchange étant bloqué, ni la page ni l'auteur (Wuille) n'ont pu être vérifiés. Le chiffre est confirmé par le Bitcoin Wiki (Units)."
+  sources:
+    - titre: "How many bitcoins will there be (Bitcoin Stack Exchange answer)"
+      auteur: "Pieter Wuille"
+      url: "https://bitcoin.stackexchange.com/questions/38994/will-there-be-21-million-bitcoins-eventually"
+      type: primaire
+- chapitre: "Finite supply"
+  passage: "This leaves us with 20999817.31308491 BTC"
+  affirmation: "Pieter Wuille computed 20999817.31308491 BTC as the maximum supply taking everything up to block 528333 into account."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Page impossible à récupérer (accès automatisé refusé, archive aussi). Aucun moteur de recherche n'indexe « 20999817.31308491 ». L'auteur (Pieter Wuille) et le chiffre exact restent à vérifier à la main."
+  sources:
+    - titre: "Bitcoin Stack Exchange answer"
+      auteur: "Pieter Wuille"
+      url: "https://bitcoin.stackexchange.com/questions/38994/will-there-be-21-million-bitcoins-eventually"
+      type: primaire
+- chapitre: "Finite supply"
+  passage: "Lost coins only make everyone else's coins worth slightly more."
+  affirmation: "Quotation attributed to Satoshi Nakamoto about lost coins being a donation to everyone."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Fil « Dying bitcoins », message de satoshi du 21 juin 2010 à 17:48:26. Le texte est identique."
+  sources:
+    - titre: "Re: Dying bitcoins"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-06-21"
+      url: "https://bitcointalk.org/index.php?topic=198.msg1647#msg1647"
+      reference: "bitcointalk topic 198, msg1647 — « Lost coins only make everyone else's coins worth slightly more. Think of it as a donation to everyone. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Finite supply"
+  passage: "the block subsidy and txn-fees are utterly and completely different"
+  affirmation: "Quotation attributed to Peter Todd or another developer comparing block subsidy and fees to VISA profits and M2 increase in 2017; speaker must be identified."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Expression introuvable sur le web. La recherche dans les archives bitcoin-dev (mail-archive) ne donne aucun résultat."
+  sources: []
+- chapitre: "Finite supply"
+  passage: "thanks to [BIP42]"
+  affirmation: "BIP42 fixed a very-long-term inflation bug in the supply schedule so the subsidy reaches zero around the year 2140."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : BIP 42 (Pieter Wuille, 1er avril 2014) décrit bien le correctif du bug de l'offre à long terme ; « thanks to BIP42 » est la formule du cours."
+  sources:
+    - titre: "BIP 42: A finite monetary supply for Bitcoin"
+      auteur: "Pieter Wuille"
+      date: "2014-04-01"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0042.mediawiki"
+      reference: "« Thanks to the new-goldmine interval being exactly 64 times the halving interval, and 64 being the size in bits of the currency datatype, the cycle repeats itself every 64 halvings on all currently... »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Finite supply"
+  passage: "get to zero around year 2140"
+  affirmation: "The block subsidy reaches zero around the year 2140."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : « get to zero » n'apparaît pas sur la page. Le wiki dit « As inflation goes to zero » et situe le dernier bitcoin en 2140 (8 octobre ou 7 mai 2140 selon le calcul). Wiki collaboratif."
+  sources:
+    - titre: "Controlled supply (Bitcoin Wiki)"
+      auteur: "Bitcoin Wiki"
+      url: "https://en.bitcoin.it/wiki/Controlled_supply"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Finite supply"
+  passage: "the dishonest miner’s chance of succeeding at it if every other miner is honest is `(x/(1-x))^2`"
+  affirmation: "Fee sniping success probability for a miner with share x of hash rate re-mining the previous block plus a new one is (x/(1-x))^2."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le texte est présent sur la page thématique Optech consacrée au fee sniping."
+  sources:
+    - titre: "Fee sniping"
+      auteur: "Bitcoin Optech"
+      date: ""
+      url: "https://bitcoinops.org/en/topics/fee-sniping/"
+      reference: "Topics — « the dishonest miner's chance of succeeding at it if every other miner is honest is (x/(1-x))^2 »"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Upgrading ---
+- chapitre: "Upgrading"
+  passage: "In 2018, Eric Lombrozo "
+  affirmation: "Eric Lombrozo spoke about Bitcoin upgrade mechanisms at the Breaking Bitcoin conference in 2018."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment narratif du cours, sans texte à vérifier. Aucune source précise identifiée pour une intervention d'Eric Lombrozo à Breaking Bitcoin en 2018. Note précédente : probablement faux : Breaking Bitcoin Paris was held in 2017 and Amsterdam in 2019; year to check."
+  sources:
+    - titre: "Breaking Bitcoin conference"
+      auteur: "Breaking Bitcoin"
+      url: "https://breakingbitcoin.com/"
+      type: secondaire
+- chapitre: "Upgrading"
+  passage: "757f076"
+  affirmation: "Satoshi's hard-fork commit referenced by Lombrozo has hash 757f076 (\"reverted makefile.unix wx-config version 0.3.6\")."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ce n'est pas une citation mais un identifiant de commit, qui existe bien. Il date de l'époque de la version 0.3.6 (git-svn trunk@119) et n'a pas d'auteur GitHub."
+  sources:
+    - titre: "reverted makefile.unix wx-config -- version 0.3.6"
+      auteur: "Bitcoin Core developers (non-github-bitcoin)"
+      date: ""
+      url: "https://github.com/bitcoin/bitcoin/commit/757f076"
+      reference: "commit 757f076, svn trunk@119 — « reverted makefile.unix wx-config -- version 0.3.6 »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Upgrading"
+  passage: "(OP_CHECKLOCKTIMEVERIFY)"
+  affirmation: "BIP65 is OP_CHECKLOCKTIMEVERIFY and it used OP_NOP2 in a soft fork."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. BIP 65 de Peter Todd (2014-10-01). Le texte est présent dans l'abstract."
+  sources:
+    - titre: "BIP 65: OP_CHECKLOCKTIMEVERIFY"
+      auteur: "Peter Todd"
+      date: "2014-10-01"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0065.mediawiki"
+      reference: "Abstract — « This BIP describes a new opcode (OP_CHECKLOCKTIMEVERIFY) for the Bitcoin scripting system that allows a transaction output to be made unspendable until some point in the future. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Upgrading"
+  passage: "[BIP112](https://github.com/bitcoin/bips/blob/master/bip-0112.mediawiki) (OP_CHECKSEQUENCEVERIFY)"
+  affirmation: "The text lists BIP113 (OP_SEQUENCEVERIFY) as the second OP_NOP-based soft fork."
+  statut: corrigee
+  avant: "[BIP113](https://github.com/bitcoin/bips/blob/master/bip-0112.mediawiki) (OP_SEQUENCEVERIFY)"
+  note: "Atelier recherche 2026-12-05 : corrigée : BIP 112 (BtcDrak, Friedenbach, Lombrozo, 2015) définit l'opcode CHECKSEQUENCEVERIFY ; BIP 113 porte sur le median time past. Le lien pointait déjà vers bip-0112 : numéro et nom d'opcode corrigés."
+  sources:
+    - titre: "BIP 112: CHECKSEQUENCEVERIFY"
+      auteur: "BtcDrak, Mark Friedenbach, Eric Lombrozo"
+      date: "2015-08-10"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0112.mediawiki"
+      reference: "Abstract — « This BIP describes a new opcode (CHECKSEQUENCEVERIFY) for the Bitcoin scripting system that in combination with BIP 68 allows execution pathways of a script to be restricted based on the age of the... »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Upgrading"
+  passage: "Since then, only one other major upgrade, "
+  affirmation: "Taproot is the only major soft fork since SegWit (2017)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : BIP 341 (Taproot) existe, mais la phrase « Since then, only one other major upgrade » vient du cours et ne figure pas dans le BIP."
+  sources:
+    - titre: "BIP 341"
+      auteur: "Bitcoin Improvement Proposals"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Upgrading"
+  passage: "When Segwit activation code was released, in October 2016"
+  affirmation: "SegWit activation code was released in Bitcoin Core in October 2016 (0.13.1)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Phrase du cours, absente de la source annoncée. Optech dit seulement « The segwit soft fork was released with BIP9 activation parameters ». Bitcoin Core 0.13.1, sorti en octobre 2016, n'a pas été vérifié directement."
+  sources:
+    - titre: "Bitcoin Core release notes"
+      auteur: "Bitcoin Core developers"
+      url: "https://bitcoincore.org/en/releases/"
+      type: primaire
+- chapitre: "Upgrading"
+  passage: "The BIP66 soft fork was a case where 95% of the hashrate was signaling readiness"
+  affirmation: "During the BIP66 soft fork 95% of hashrate signaled readiness but about half was not validating the upgraded rules and mined on an invalid block."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Courriel bitcoin-dev de shaolinfry du 25 février 2017, « Moving towards user activated soft fork activation ». La phrase continue : environ la moitié de ce hashrate ne validait pas réellement les nouvelles règles (renvoi à l'alerte bitcoin.org de 2015)."
+  sources:
+    - titre: "[bitcoin-dev] Moving towards user activated soft fork activation"
+      auteur: "shaolinfry"
+      date: "2017-02-25"
+      url: "https://www.mail-archive.com/bitcoin-dev@lists.linuxfoundation.org/msg04703.html"
+      reference: "« The BIP66 soft fork was a case where 95% of the hashrate was signaling readiness »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Upgrading"
+  passage: "authored by James Hilliard"
+  affirmation: "BIP91 was authored by James Hilliard."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : James Hilliard est l'unique auteur de BIP 91 (22 mai 2017) ; « authored by » est la formule du cours."
+  sources:
+    - titre: "BIP 91: Reduced threshold Segwit MASF"
+      auteur: "James Hilliard"
+      date: "2017-05-22"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0091.mediawiki"
+      reference: "Abstract — « This document specifies a method to activate the existing BIP9 segwit deployment with a majority hashpower less than 95%. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Upgrading"
+  passage: "In January 2020, Matt Corallo "
+  affirmation: "In January 2020 Matt Corallo sent an email to bitcoin-dev starting the discussion on future soft fork deployment mechanisms, listing five goals."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : Matt Corallo a envoyé « Modern Soft Fork Activation » sur bitcoin-dev le 10 janvier 2020 (copie mail-archive ; l'archive Linux Foundation répond 403)."
+  sources:
+    - titre: "[bitcoin-dev] Modern Soft Fork Activation"
+      auteur: "Matt Corallo"
+      date: "2020-01-10"
+      url: "https://www.mail-archive.com/bitcoin-dev@lists.linuxfoundation.org/msg08584.html"
+      reference: "« There are a series of soft-fork designs which have recently been making good progress »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Upgrading"
+  passage: "When Taproot was ready for deployment in October 2020"
+  affirmation: "Taproot was ready for deployment in October 2020, when deployment-mechanism discussions heated up."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La page Optech ne contient ni « October 2020 » ni « Taproot was ready ». C'est une formulation du cours."
+  sources:
+    - titre: "Taproot activation discussions"
+      auteur: "Bitcoin Optech"
+      date: "2020-2021"
+      url: "https://bitcoinops.org/en/topics/soft-fork-activation/"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Upgrading"
+  passage: "released in [Bitcoin Core version 0.21.1]"
+  affirmation: "The Speedy Trial deployment of Taproot was released in Bitcoin Core 0.21.1."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : Bitcoin Core 0.21.1 (1er mai 2021) contient le code d'activation de Taproot."
+  sources:
+    - titre: "Bitcoin Core 0.21.1 Released With Taproot Activation Code"
+      auteur: "Bitcoin Core developers"
+      date: "2021-05-01"
+      url: "https://bitcoincore.org/en/2021/05/01/release-0.21.1/"
+      reference: "« Bitcoin Core 0.21.1 Released With Taproot Activation Code »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Upgrading"
+  passage: "Jimmy Song "
+  affirmation: "Jimmy Song spoke about the costs of hard forks at Breaking Bitcoin in Paris."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ce n'est qu'un nom propre, sans texte à vérifier. La présence de Jimmy Song à Breaking Bitcoin Paris 2017 n'a pas été vérifiée."
+  sources:
+    - titre: "Breaking Bitcoin Paris 2017"
+      auteur: "Breaking Bitcoin"
+      date: "2017"
+      type: secondaire
+- chapitre: "Upgrading"
+  passage: "which is a hard fork of Bitcoin created shortly prior to that conference in 2017"
+  affirmation: "Bitcoin Cash was created as a hard fork of Bitcoin in 2017 (1 August 2017)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Texte laissé : fork du 1er août 2017 confirmé ; la formulation « shortly prior to that conference » est celle du cours."
+  sources:
+    - titre: "Bitcoin Cash"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Bitcoin_Cash"
+      type: secondaire
+    - titre: "Bitcoin Cash"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bitcoin_Cash"
+      reference: "« The Bitcoin Cash fork occurred on 1 August 2017, at block 478,559. »"
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- Adversarial thinking ---
+- chapitre: "Adversarial thinking"
+  passage: "In 2015 Andrew Poelstra "
+  affirmation: "Andrew Poelstra gave a talk on Bitcoin's security assumptions at Scaling Bitcoin in Hong Kong in 2015."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment narratif. L'intervention d'Andrew Poelstra à Scaling Bitcoin Hong Kong 2015 n'a pas été vérifiée."
+  sources:
+    - titre: "Scaling Bitcoin Hong Kong 2015"
+      auteur: "Scaling Bitcoin"
+      date: "2015"
+      url: "https://scalingbitcoin.org/hongkong2015/"
+      type: primaire
+- chapitre: "Adversarial thinking"
+  passage: "If an attacker attempts to fill the network with clients that they control"
+  affirmation: "Quotation on eclipse attacks, from the Bitcoin Wiki or a developer article; source to identify."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Bitcoin Wiki, page « Weaknesses », section « Sybil attack ». Page collective sans auteur nommé. La suite de la phrase dit qu'on risque alors de ne se connecter qu'à des nœuds de l'attaquant. Cité en bloc par Rosenbaum, Bitcoin Development Philosophy, §6.2."
+  sources:
+    - titre: "Weaknesses (Sybil attack)"
+      auteur: "Bitcoin Wiki (divers auteurs)"
+      date: ""
+      url: "https://en.bitcoin.it/wiki/Weaknesses"
+      reference: "section Sybil attack ; révision oldid=69910 (modifiée le 30 octobre 2023) — « If an attacker attempts to fill the network with clients that they control »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Adversarial thinking"
+  passage: "In other words there is an assumption that it is possible for a system to resist state control."
+  affirmation: "Quotation on the \"axiom of resistance\"; author and source must be identified."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Wiki de libbitcoin, page « Axiom of Resistance » (dépôt d'Eric Voskuil, aucun auteur nommé sur la page). Dernière modification en 2021."
+  sources:
+    - titre: "Axiom of Resistance"
+      auteur: "libbitcoin developers (wiki d'Eric Voskuil)"
+      date: ""
+      url: "https://github.com/evoskuil/libbitcoin-system/wiki/Axiom-of-Resistance"
+      reference: "wiki libbitcoin-system — « In other words there is an assumption that it is possible for a system to resist state control. »"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Open Source ---
+- chapitre: "Open Source"
+  passage: "Free Redistribution: The license shall not restrict any party"
+  affirmation: "Quotation from the Open Source Definition."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. « Free Redistribution » est le titre du critère 1, pas une phrase. La phrase suit ce titre. Open Source Definition v1.9 (2007-03-22)."
+  sources:
+    - titre: "The Open Source Definition"
+      auteur: "Open Source Initiative"
+      date: "2007-03-22"
+      url: "https://opensource.org/osd/"
+      reference: "version 1.9, critère 1 — « 1. Free Redistribution The license shall not restrict any party from selling or giving away the software as a component of an aggregate software distribution containing programs from several differ... »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Open Source"
+  passage: "Copyright (c) 2009-2022 The Bitcoin Core developers"
+  affirmation: "Bitcoin Core's license header reads Copyright (c) 2009-2022 The Bitcoin Core developers."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte présent dans COPYING des versions v23.0 et v24.0. Sur master, la ligne indique aujourd'hui 2009-2026 ; dans v22.0, 2009-2021."
+  sources:
+    - titre: "COPYING (MIT License)"
+      auteur: "The Bitcoin Core developers"
+      date: "2022"
+      url: "https://github.com/bitcoin/bitcoin/blob/v23.0/COPYING"
+      reference: "tags v23.0 / v24.0 — « Copyright (c) 2009-2022 The Bitcoin Core developers »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Open Source"
+  passage: "Bitcoin Core is a focal point for development of the Bitcoin protocol"
+  affirmation: "Quotation from the Bitcoin Core Github / Bitcoin Optech or Bitcoin Core \"No one controls Bitcoin\" essay; source to identify."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Auteur : Jameson Lopp, article du 15 décembre 2018. Cité par Rosenbaum, Bitcoin Development Philosophy, §7.1."
+  sources:
+    - titre: "Who Controls Bitcoin Core?"
+      auteur: "Jameson Lopp"
+      date: "2018-12-15"
+      url: "https://blog.lopp.net/who-controls-bitcoin-core-/"
+      reference: "« Bitcoin Core is a focal point for development of the Bitcoin protocol rather than a point of command and control. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Open Source"
+  passage: "I am ZmnSCPxj, a randomly-generated Internet person."
+  affirmation: "Quotation from the ZmnSCPxj self-introduction."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Phrase trouvée sur la page « Who Am I? » de son site GitHub Pages (© 2018-2020). Le profil github.com/ZmnSCPxj dit seulement « I am a randomly-generated Internet person. »"
+  sources:
+    - titre: "Who Am I?"
+      auteur: "ZmnSCPxj"
+      date: ""
+      url: "https://zmnscpxj.github.io/about.html"
+      reference: "zmnscpxj.github.io/about.html — « I am ZmnSCPxj, a randomly-generated Internet person. My pronouns are he/him/his. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Open Source"
+  passage: "in 2019 "
+  affirmation: "ZmnSCPxj received a development grant in 2019 (Bitcoin Dev Grant or Lightning Dev Grant)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Fragment tiré de Rosenbaum, Bitcoin Development Philosophy, §7.3 ; le tweet de Spiral (bourse Square Crypto) n'a pas été lu."
+  sources:
+    - titre: "Bitcoin Development Philosophy"
+      auteur: "Kalle Rosenbaum, Linnéa Rosenbaum"
+      date: ""
+      url: "https://bitcoindevphilosophy.com/"
+      reference: "§7.3 Pseudonymous development — « ...his pseudonym got very reputable and in 2019 he even got a development grant... »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Open Source"
+  passage: "Cryptography is the art and science we use to fight the fundamental nature of information"
+  affirmation: "Definition of cryptography quoted from Gregory Maxwell talk."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Conférence « Bitcoin Selection Cryptography » du 29 avril 2015. Transcription de Bryan Bishop."
+  sources:
+    - titre: "Bitcoin Selection Cryptography"
+      auteur: "Gregory Maxwell"
+      date: "2015-04-29"
+      url: "https://btctranscripts.com/greg-maxwell/2015-04-29-gmaxwell-bitcoin-selection-cryptography/"
+      reference: "transcription Bryan Bishop — « Cryptography is the art and science we use to fight the fundamental nature of information, to bend it to our political and moral will, and to direct it to human ends against all chance and efforts... »"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Scaling ---
+- chapitre: "Scaling"
+  passage: "We very, very much need such a system, but the way I understand your proposal, it does not seem to scale to the required size."
+  affirmation: "Quotation from James A. Donald's reply of 2008 to Satoshi's announcement on the Cryptography mailing list."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Réponse de James A. Donald à l'annonce de Satoshi, liste Cryptography, 2 novembre 2008."
+  sources:
+    - titre: "Re: Bitcoin P2P e-cash paper"
+      auteur: "James A. Donald"
+      date: "2008-11-02"
+      url: "https://www.metzdowd.com/pipermail/cryptography/2008-November/014814.html"
+      reference: "Cryptography mailing list (metzdowd) — « We very, very much need such a system, but the way I understand your proposal, it does not seem to scale to the required size. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Scaling"
+  passage: " was held in Montreal, with a follow-up conference six months later in Hong Kong"
+  affirmation: "Scaling Bitcoin was first held in Montreal in 2015, followed by Hong Kong six months later."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Phrase absente de scalingbitcoin.org (qui dit : « the first event was held in Montreal, Canada and the second event was held in Hong Kong »). Elle vient du livre de Rosenbaum, §8.1."
+  sources:
+    - titre: "Scaling Bitcoin"
+      auteur: "Scaling Bitcoin"
+      date: "2015"
+      url: "https://scalingbitcoin.org/"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Scaling"
+  passage: "After the Hong Kong conference in December 2015"
+  affirmation: "The Scaling Bitcoin Hong Kong conference took place in December 2015."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Phrase absente de scalingbitcoin.org. Elle vient du livre de Rosenbaum, §8.1, qui renvoie au message de Maxwell du 2015-12-07 sur bitcoin-dev."
+  sources:
+    - titre: "Scaling Bitcoin Hong Kong"
+      auteur: "Scaling Bitcoin"
+      date: "2015-12"
+      url: "https://scalingbitcoin.org/hongkong2015/"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Scaling"
+  passage: "With the available technology, there are fundamental trade-offs between scale and decentralization."
+  affirmation: "Quotation from Gregory Maxwell's December 2015 post summarizing the Hong Kong Scaling Bitcoin conference."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message à bitcoin-dev du 7 décembre 2015, « Capacity increases for the Bitcoin system », republié sur bitcoincore.org."
+  sources:
+    - titre: "Capacity increases for the Bitcoin system"
+      auteur: "Gregory Maxwell"
+      date: "2015-12-07"
+      url: "https://bitcoincore.org/en/2015/12/07/roadmap/"
+      reference: "bitcoin-dev mailing list — « With the available technology, there are fundamental trade-offs between scale and decentralization. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Scaling"
+  passage: "In sharded systems the “full node defense” doesn’t work"
+  affirmation: "Quotation from Peter Todd's blog post on sharding."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Billet du 24 novembre 2015, repris d'un commentaire Reddit. Également envoyé à bitcoin-dev le 25 novembre 2015 sous le titre « Why sharding the blockchain is difficult »."
+  sources:
+    - titre: "Why Scaling Bitcoin With Sharding Is Very Hard"
+      auteur: "Peter Todd"
+      date: "2015-11-24"
+      url: "https://petertodd.org/2015/why-scaling-bitcoin-with-sharding-is-very-hard"
+      reference: "« In sharded systems the “full node defense” doesn’t work, at least directly. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Scaling"
+  passage: "version 0.22, which was released in September 2021 and took 396 minutes"
+  affirmation: "Bitcoin Core 0.22 was released in September 2021 and took 396 minutes to fully sync in Jameson Lopp's benchmark."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Ni les notes de version de Bitcoin Core ni le texte de Lopp ne contiennent cette phrase. Elle vient du livre de Rosenbaum (§8.2.3), qui lit le graphique de Lopp. Dans un autre billet, Lopp donne 413 min pour 0.22."
+  sources:
+    - titre: "Bitcoin Core 0.22 release notes"
+      auteur: "Bitcoin Core developers"
+      date: "2021-09"
+      url: "https://bitcoincore.org/en/releases/22.0/"
+      type: primaire
+    - titre: "Bitcoin Core sync performance"
+      auteur: "Jameson Lopp"
+      url: "https://blog.lopp.net/"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Scaling"
+  passage: "version 0.8 from November 2013, which took 3452 minutes"
+  affirmation: "Bitcoin Core 0.8 dated November 2013 took 3452 minutes to sync in Lopp's benchmark."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Phrase absente des notes de version de Bitcoin Core. Elle vient du livre de Rosenbaum (§8.2.3), d'après le graphique de « Bitcoin Core Performance Evolution » de Lopp (2022). Note précédente : probablement faux : Bitcoin Core 0.8.0 was released in February 2013 (0.8.5 in November 2013)"
+  sources:
+    - titre: "Bitcoin Core release notes"
+      auteur: "Bitcoin Core developers"
+      url: "https://bitcoincore.org/en/releases/"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Scaling"
+  passage: "So-- Does that mean that Bitcoin can't be a big winner as a payments technology?"
+  affirmation: "Quotation from Gregory Maxwell's Reddit post on layered scaling (\"A trip to the moon requires a rocket with multiple stages...\")."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Le post Reddit de Maxwell (nullc, « A trip to the moon requires a rocket with multiple stages ») n'a pas pu être lu : Reddit et archive.org sont inaccessibles. Phrase et date non vérifiées."
+  sources:
+    - titre: "Reddit post: A trip to the moon requires a rocket with multiple stages"
+      auteur: "Gregory Maxwell"
+      date: "2015"
+      type: primaire
+
+# --- When shit hits the fan ---
+- chapitre: "When shit hits the fan"
+  passage: "Bitcoin devs won't disclose vulnerability details until >80% of bitcoin nodes have deployed the fixes."
+  affirmation: "Anthony Towns' 2017 summary of disclosure practice: details are not disclosed until over 80% of nodes have deployed fixes."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Écrit par Anthony Towns le 14 septembre 2017, dans son résumé de la politique « de facto » de l'époque, et non comme une règle officielle."
+  sources:
+    - titre: "Re: [bitcoin-dev] Responsible disclosure of bugs"
+      auteur: "Anthony Towns"
+      date: "2017-09-14"
+      url: "https://mirror.b10c.me/lists/bitcoindev/20170914052740.GA2674@erisian.com.au"
+      reference: "bitcoin-dev mailing list — « Bitcoin devs won't disclose vulnerability details until >80% of bitcoin nodes have deployed the fixes. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "When shit hits the fan"
+  passage: "On July 28, 2010, a pseudonymous person by the name ArtForz discovered a bug in version 0.3.4"
+  affirmation: "ArtForz discovered on 28 July 2010 a bug in version 0.3.4 that let anyone spend anyone's coins and reported it to Satoshi and Gavin Andresen (CVE-2010-5141)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La fiche CVE-2010-5141 (publiée le 2012-08-06) ne cite ni ArtForz ni le 28 juillet 2010. La phrase vient du livre de Rosenbaum, §9.2.1."
+  sources:
+    - titre: "CVE-2010-5141"
+      auteur: "MITRE / NVD"
+      url: "https://nvd.nist.gov/vuln/detail/CVE-2010-5141"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "When shit hits the fan"
+  passage: "Please upgrade to 0.3.5 ASAP!"
+  affirmation: "Quotation of Satoshi's forum announcement asking users to upgrade to 0.3.5, then 0.3.6."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message de Satoshi du 29 juillet 2010. Il l'a ensuite modifié en « 0.3.6 ». Le texte d'origine reste visible dans la citation qu'en fait jgarzik dans le même fil."
+  sources:
+    - titre: "*** ALERT *** Upgrade to 0.3.5 ASAP (renommé Upgrade to 0.3.6)"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-07-29"
+      url: "https://bitcointalk.org/index.php?topic=626.0"
+      reference: "Bitcointalk topic 626 — « Please upgrade to 0.3.5 ASAP!  We fixed an implementation bug where it was possible that bogus transactions could be accepted. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "When shit hits the fan"
+  passage: "Total generating speedup 2.4x faster."
+  affirmation: "Version 0.3.6 gave a total generating speedup of 2.4x (midstate cache, Crypto++ ASM SHA-256)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Annonce de la 0.3.6 du 29 juillet 2010 (bitcointalk msg6451), dans le passage « Also in 0.3.6, faster hashing ». Le lien pointe vers la copie du Nakamoto Institute."
+  sources:
+    - titre: "*** ALERT *** Upgrade to 0.3.6"
+      auteur: "Satoshi Nakamoto"
+      date: "2010-07-29"
+      url: "https://satoshi.nakamotoinstitute.org/posts/bitcointalk/289"
+      reference: "Bitcointalk topic 626, msg6451 — « Total generating speedup 2.4x faster. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "When shit hits the fan"
+  passage: "a certain transaction at block height 74638 had two outputs of unusually high value"
+  affirmation: "Block 74638 contained a transaction with two outputs of unusually high value (value overflow, CVE-2010-5139), found in mid-August 2010 by Jeff Garzik."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La fiche CVE ne contient pas cette phrase. Le texte le plus proche est sur le wiki en.bitcoin.it (CVEs) : « block 74638 contained a transaction that created over 184 billion bitcoins for two different addresses ». C'est une paraphrase."
+  sources:
+    - titre: "CVE-2010-5139"
+      auteur: "MITRE / NVD"
+      url: "https://nvd.nist.gov/vuln/detail/CVE-2010-5139"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "When shit hits the fan"
+  passage: "92233720368.54277039 BTC?"
+  affirmation: "The value out in block 74638 was 92233720368.54277039 BTC."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte exact ; auteur : Jeff Garzik, Bitcointalk, 15 août 2010 (le fil est cité dans les références de CVE-2010-5139)."
+  sources:
+    - titre: "Strange block 74638 (Bitcoin Forum, topic 822)"
+      auteur: "Jeff Garzik (jgarzik)"
+      date: "2010-08-15"
+      url: "https://bitcointalk.org/index.php?topic=822.0"
+      reference: "premier message du fil — « 92233720368.54277039 BTC? Is that UINT64_MAX, I wonder? »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "When shit hits the fan"
+  passage: "The details of this incident were [reported in BIP50]"
+  affirmation: "The March 2013 chain split occurred after block 225429 (CVE-2013-3220) and is described in BIP50."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La phrase n'est ni dans BIP 50 ni dans la fiche CVE-2013-3220. La fiche renvoie seulement vers en.bitcoin.it/wiki/BIP_0050 dans ses références. La phrase semble être une formulation du cours."
+  sources:
+    - titre: "BIP 50"
+      auteur: "Bitcoin Improvement Proposals"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0050.mediawiki"
+      type: primaire
+    - titre: "CVE-2013-3220"
+      auteur: "MITRE / NVD"
+      url: "https://nvd.nist.gov/vuln/detail/CVE-2013-3220"
+      type: primaire
+- chapitre: "When shit hits the fan"
+  passage: "BTCGuild and Slush downgraded their Bitcoin 0.8 nodes to 0.7"
+  affirmation: "BTCGuild and Slush downgraded their 0.8 nodes to 0.7 to restore the canonical chain during the March 2013 fork."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. La phrase de la citation est un extrait exact. BIP 50 a été écrit par Gavin Andresen (« March 2013 Chain Fork Post-Mortem »)."
+  sources:
+    - titre: "BIP 50: March 2013 Chain Fork Post-Mortem"
+      auteur: "Gavin Andresen"
+      date: "2013-03-20"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0050.mediawiki"
+      reference: "« In order to restore a canonical chain as soon as possible, BTCGuild and Slush downgraded their Bitcoin 0.8 nodes to 0.7 so their pools would also reject the larger block. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "When shit hits the fan"
+  passage: "The BIP activated on July 4, 2015."
+  affirmation: "BIP66 (strict DER signatures) activated on 4 July 2015."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le 4 juillet 2015 est la date où le seuil de 95 % de BIP 66 a été atteint (chronologie du courriel de Pieter Wuille, 28 juillet 2015) ; BIP 66 lui-même ne donne pas de date."
+  sources:
+    - titre: "[bitcoin-dev] Disclosure: consensus bug indirectly solved by BIP66"
+      auteur: "Pieter Wuille"
+      date: "2015-07-28"
+      url: "https://mirror.b10c.me/lists/bitcoindev/55B79146.70309@gmail.com"
+      reference: "bitcoin-dev, message 009697 (chronologie) — « 2015-Jul-04: BIP66's 95% threshold was reached, enabling a consensus rule for strict DER signatures in the blockchain. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "When shit hits the fan"
+  passage: "I'd like to disclose a vulnerability I discovered in September 2014"
+  affirmation: "Pieter Wuille disclosed on 28 July 2015 a vulnerability he discovered in September 2014 that became unexploitable when BIP66 reached 95%."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. C'est la première phrase du courriel de Pieter Wuille sur bitcoin-dev, le 28 juillet 2015. Original : lists.linuxfoundation.org/pipermail/bitcoin-dev/2015-July/009697.html (redirigé vers une copie). L'auteur est Wuille, pas la Linux Foundation."
+  sources:
+    - titre: "[bitcoin-dev] Disclosure: consensus bug indirectly solved by BIP66"
+      auteur: "Pieter Wuille"
+      date: "2015-07-28"
+      url: "https://mirror.b10c.me/lists/bitcoindev/55B79146.70309@gmail.com"
+      reference: "bitcoin-dev, message 009697 — « I'd like to disclose a vulnerability I discovered in September 2014, which became unexploitable when BIP66's 95% threshold was reached earlier this month. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "When shit hits the fan"
+  passage: "The full disclosure of this issue was published on July 28 2015"
+  affirmation: "Full disclosure of the BIP66-related vulnerability was published on 28 July 2015 by Pieter Wuille."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La phrase est introuvable. La divulgation a bien eu lieu le 28 juillet 2015 (courriel de Wuille, message 009697). BIP 66 la mentionne sans date, et le courriel ne dit pas « full disclosure »."
+  sources:
+    - titre: "bitcoin-dev mailing list archive"
+      auteur: "Linux Foundation / bitcoin-dev"
+      url: "https://lists.linuxfoundation.org/pipermail/bitcoin-dev/"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "When shit hits the fan"
+  passage: "2014-Jul-18: In order to make Bitcoin's signature encoding rules not depend on OpenSSL"
+  affirmation: "On 18 July 2014 Wuille modified BIP62 so strict DER applied to version 1 transactions."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ligne tirée de la chronologie du courriel de Pieter Wuille (28 juillet 2015), absente de BIP 62 ; fin de phrase résumée."
+  sources:
+    - titre: "[bitcoin-dev] Disclosure: consensus bug indirectly solved by BIP66"
+      auteur: "Pieter Wuille"
+      date: "2015-07-28"
+      url: "https://mirror.b10c.me/lists/bitcoindev/55B79146.70309@gmail.com"
+      reference: "bitcoin-dev, message 009697 (chronologie) — « 2014-Jul-18: In order to make Bitcoin's signature encoding rules not depend on OpenSSL's specific parser, I modified the BIP62 proposal to have its strict DER signatures requirement also apply to v... »"
+      type: primaire
+  consulte: 2026-12-05

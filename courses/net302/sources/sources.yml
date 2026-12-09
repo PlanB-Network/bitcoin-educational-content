@@ -1,0 +1,525 @@
+# sources.yml — net302 · format: docs/course_sources.md
+
+# --- The origins of TCP/IP ---
+- chapitre: "The origins of TCP/IP"
+  passage: "renamed \"DARPA\" in 1972"
+  affirmation: "ARPA was renamed DARPA in 1972."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Wikipédia est l'auteur annoncé : la page est donc la source citée. Elle précise que le renommage date de mars 1972."
+  sources:
+    - titre: "DARPA"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/DARPA"
+      reference: "The name of the organization was first changed from its founding name, ARPA, to DARPA, in March 1972"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The origins of TCP/IP"
+  passage: "which launched the **ARPANET** project in 1966"
+  affirmation: "ARPA launched the ARPANET project in 1966."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Le sens est fidèle. La phrase d'origine attribue le lancement à Bob Taylor (ARPA)."
+  sources:
+    - titre: "ARPANET"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/ARPANET"
+      reference: "Bob Taylor initiated the ARPANET project in 1966 to enable resource sharing between remote computers."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The origins of TCP/IP"
+  passage: "The first ARPANET segment went live in October 1969, interconnecting UCLA and the Stanford Research Institute (SRI)"
+  affirmation: "The first ARPANET link (October 1969) connected UCLA and the Stanford Research Institute (SRI)."
+  statut: corrigee
+  avant: "interconnecting UCLA and Stanford universities"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. La première liaison relie UCLA au Stanford Research Institute (29 octobre 1969). La première liaison relie UCLA au Stanford Research Institute (SRI), et non à l'université Stanford. La date (29 octobre 1969) figure dans une légende d'image."
+  sources:
+    - titre: "ARPANET"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/ARPANET"
+      reference: "The first successful host-to-host connection on the ARPANET was made between Stanford Research Institute (SRI) and UCLA"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The origins of TCP/IP"
+  passage: "ARPA financed the University of Berkeley to integrate the first TCP/IP protocols into its BSD Unix system"
+  affirmation: "ARPA funded UC Berkeley to integrate TCP/IP into BSD Unix."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : DARPA finance BSD à partir de 1979 ; l'article ne dit pas que ce financement visait l'intégration de TCP/IP ; nom exact : University of California, Berkeley. La DARPA finance BSD à partir de 1979, et BSD intègre TCP/IP au cours de cette période. L'article ne dit pas que ce financement visait l'intégration de TCP/IP. Le nom exact est « University of California, Berkeley »."
+  sources:
+    - titre: "Berkeley Software Distribution"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Berkeley_Software_Distribution"
+      reference: "The BSD project received funding from DARPA from 1979 [...] During this period, BSD incorporated ARPANET support and later implemented the TCP/IP protocol suite."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The origins of TCP/IP"
+  passage: "Linux (which wouldn't appear until the early 1990s)"
+  affirmation: "Linux first appeared in 1991."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). La citation est une paraphrase fidèle : la première version de Linux date du 17 septembre 1991."
+  sources:
+    - titre: "Linux"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Linux"
+      reference: "which was first released on 17 September 1991 by Linus Torvalds."
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The origins of TCP/IP"
+  passage: "Minix, the educational system designed by Andrew Tanenbaum"
+  affirmation: "Minix is an educational operating system designed by Andrew Tanenbaum."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). La paraphrase est fidèle. L'introduction de l'article précise aussi : « for use in classrooms by computer science students »."
+  sources:
+    - titre: "Minix"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Minix"
+      reference: "Andrew S. Tanenbaum created MINIX at Vrije Universiteit in Amsterdam to exemplify the principles conveyed in his textbook"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The origins of TCP/IP"
+  passage: "the seven-layer **OSI** (_Open Systems Interconnection_) model developed by the **ISO**"
+  affirmation: "The seven-layer OSI model was developed by ISO."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). L'article mentionne aussi « seven abstraction layers ». Le sens de la citation est fidèle."
+  sources:
+    - titre: "OSI model"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/OSI_model"
+      reference: "is a reference model published in 1984 by the International Organization for Standardization (ISO)"
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- IPv5 QoS protocol ---
+- chapitre: "IPv5 QoS protocol"
+  passage: "| 4              | IP         | Internet Protocol           | RFC 791                 |"
+  affirmation: "IP version 4 is specified in RFC 791."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le registre IANA des numéros de version donne bien « 4 | IP | Internet Protocol | RFC 791 »."
+  sources:
+    - titre: "RFC 791: Internet Protocol"
+      auteur: "J. Postel (IETF/DARPA)"
+      date: "1981-09"
+      url: "https://www.rfc-editor.org/rfc/rfc791"
+      reference: "The Version field indicates the format of the internet header.  This document describes version 4."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "IPv5 QoS protocol"
+  passage: "| **5**          | **ST**     | **ST Datagram mode**        | **RFC 1190** / RFC 1819 |"
+  affirmation: "IP version 5 (ST, ST Datagram mode) is documented in RFC 1190 / RFC 1819."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : le registre IANA donne aujourd'hui « Reserved (Historic) » ; le libellé du tableau vient d'anciens registres. Le registre IANA actuel indique pour 5 « Reserved (Historic) », sans mot-clé ST et avec RFC 1819 comme référence. Le libellé « ST Datagram mode » vient d'anciens registres. L'extrait cité provient de RFC 1819, section 1.2."
+  sources:
+    - titre: "RFC 1819: Internet Stream Protocol Version 2 (ST2) Protocol Specification - Version ST2+"
+      auteur: "L. Delgrossi, L. Berger (IETF)"
+      date: "1995-08"
+      url: "https://www.iana.org/assignments/version-numbers/version-numbers.xhtml"
+      reference: "number 5 is reserved for ST2 (IP itself has version number 4)."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "IPv5 QoS protocol"
+  passage: "| 6              | IPv6       | Internet Protocol version 6 | RFC 8200                |"
+  affirmation: "IPv6 is specified in RFC 8200."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le registre IANA donne « 6 | IPv6 | Internet Protocol version 6 | RFC 8200 »."
+  sources:
+    - titre: "RFC 8200: Internet Protocol, Version 6 (IPv6) Specification"
+      auteur: "S. Deering, R. Hinden (IETF)"
+      date: "2017-07"
+      url: "https://www.rfc-editor.org/rfc/rfc8200"
+      reference: "Version             4-bit Internet Protocol version number = 6."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "IPv5 QoS protocol"
+  passage: "| 7              | TP/IX      | The Next Internet           | RFC 1475                |"
+  affirmation: "IP version 7 (TP/IX) is RFC 1475."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le titre et le numéro de version correspondent. Le registre IANA classe aujourd'hui 7 en « Reserved (Historic) », avec RFC 1475 et RFC 6814 comme références."
+  sources:
+    - titre: "RFC 1475: TP/IX: The Next Internet"
+      auteur: "R. Ullmann (IETF)"
+      date: "1993-06"
+      url: "https://www.rfc-editor.org/rfc/rfc1475"
+      reference: "This document describes version 7 of the protocol."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "IPv5 QoS protocol"
+  passage: "| 8              | PIP        | The P Internet Protocol     | RFC 1621                |"
+  affirmation: "IP version 8 (PIP) is RFC 1621."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : le registre IANA donne aujourd'hui « Reserved (Historic) » ; le libellé du tableau vient d'anciens registres. Le registre IANA indique pour 8 « Reserved (Historic) », avec RFC 1621 comme référence. RFC 1621 s'intitule « Pip Near-term Architecture » et ne mentionne pas la version 8 dans la partie lue. Le libellé « The P Internet Protocol » vient d'anciens registres."
+  sources:
+    - titre: "IANA IP Version Numbers registry"
+      auteur: "IANA"
+      date: "2021-01-28"
+      url: "https://www.iana.org/assignments/version-numbers/version-numbers.xhtml"
+      reference: "ligne 8"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "IPv5 QoS protocol"
+  passage: "| 9              | TUBA       | Tuba                        | RFC 1347                |"
+  affirmation: "IP version 9 (TUBA) is RFC 1347."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : le registre IANA donne aujourd'hui « Reserved (Historic) » ; la RFC 1347 ne mentionne pas de version 9. Le registre IANA indique pour 9 « Reserved (Historic) », avec RFC 1347 comme référence. RFC 1347 (juin 1992, TUBA), lue en entier, ne mentionne pas de version 9."
+  sources:
+    - titre: "IANA IP Version Numbers registry"
+      auteur: "IANA"
+      date: "2021-01-28"
+      url: "https://www.iana.org/assignments/version-numbers/version-numbers.xhtml"
+      reference: "ligne 9"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "IPv5 QoS protocol"
+  passage: "Developed in the late 1970s, IPv5 was designed to address a growing need"
+  affirmation: "The ST (Stream Protocol, 'IPv5') was developed in the 1980s for QoS streams."
+  statut: corrigee
+  avant: "Developed in the 1980s, IPv5"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Le protocole ST est défini dès 1979 (IEN 119) ; il n'a jamais été appelé IPv5. Le protocole a d'abord été défini en 1979 dans l'IEN-119, et non dans les années 1980. L'article précise aussi qu'il n'a jamais été appelé IPv5."
+  sources:
+    - titre: "Internet Stream Protocol"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Internet_Stream_Protocol"
+      reference: "The protocol uses the version number 5 in the version field of the Internet Protocol header, but was never known as IPv5."
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- The IP protocol ---
+- chapitre: "The IP protocol"
+  passage: "In the early 1990s, as the Internet spread rapidly"
+  affirmation: "Class-based addressing showed its limits in the early 1990s, leading to CIDR."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : mise en contexte du cours ; la RFC 1519 traite de l'épuisement de la classe B et de la croissance des tables de routage. RFC 1519 ne contient pas cette phrase. Elle évoque l'épuisement de la classe B et la croissance des tables de routage. La citation est une mise en contexte du cours."
+  sources:
+    - titre: "RFC 1519: Classless Inter-Domain Routing (CIDR): an Address Assignment and Aggregation Strategy"
+      auteur: "V. Fuller, T. Li, J. Yu, K. Varadhan (IETF)"
+      date: "1993-09"
+      url: "https://www.rfc-editor.org/rfc/rfc1519"
+      reference: "it has become evident that it is soon to face several serious scaling problems."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The IP protocol"
+  passage: "Historically, RFC 950 discouraged the use of subnet zero"
+  affirmation: "RFC 950 discouraged the use of subnet zero."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le sens est fidèle, mais l'expression « subnet zero » n'apparaît pas dans RFC 950."
+  sources:
+    - titre: "RFC 950: Internet Standard Subnetting Procedure"
+      auteur: "J. Mogul, J. Postel (IETF)"
+      date: "1985-08"
+      url: "https://www.rfc-editor.org/rfc/rfc950"
+      reference: "the values of all zeros and all ones in the subnet field should not be assigned to actual (physical) subnets."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Using IPv4 ---
+- chapitre: "Using IPv4"
+  passage: "**10.0.0.0/8** (Private Class A)"
+  affirmation: "RFC 1918 private ranges are 10.0.0.0/8, 172.16.0.0/12 and 192.168.0.0/16."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. RFC 1918 décrit le bloc 10/8 comme un seul réseau de classe A."
+  sources:
+    - titre: "RFC 1918: Address Allocation for Private Internets"
+      auteur: "Y. Rekhter et al. (IETF)"
+      date: "1996-02"
+      url: "https://www.rfc-editor.org/rfc/rfc1918"
+      reference: "10.0.0.0 - 10.255.255.255 (10/8 prefix) [...] the first block is nothing but a single class A network number"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- The different types of IPv4 address ---
+- chapitre: "The different types of IPv4 address"
+  passage: "IANA divides the IPv4 space into 256 blocks of size /8"
+  affirmation: "IANA divides IPv4 into 256 /8 blocks of just over 16.7 million addresses each."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le registre est bien organisé en 256 lignes /8 (de 000/8 à 255/8), mais aucune phrase ne le dit explicitement. La citation décrit fidèlement sa structure."
+  sources:
+    - titre: "IANA IPv4 Address Space Registry"
+      auteur: "IANA"
+      date: "2025-10-10"
+      url: "https://www.iana.org/assignments/ipv4-address-space/ipv4-address-space.xhtml"
+      reference: "The allocation of Internet Protocol version 4 (IPv4) address space to various registries is listed here."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The different types of IPv4 address"
+  passage: "were deprecated by **RFC 3879**"
+  affirmation: "Site-local addresses (fec0::/10) were deprecated by RFC 3879."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le résumé de RFC 3879 dit qu'elle abandonne formellement (« formally deprecates ») les adresses site-local IPv6."
+  sources:
+    - titre: "RFC 3879: Deprecating Site Local Addresses"
+      auteur: "C. Huitema, B. Carpenter (IETF)"
+      date: "2004-09"
+      url: "https://www.rfc-editor.org/rfc/rfc3879"
+      reference: "This deprecation does not prevent their continued use until a replacement has been standardized and implemented."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The different types of IPv4 address"
+  passage: "using a randomly generated 40-bit identifier"
+  affirmation: "ULAs (fc00::/7) use a pseudo-random 40-bit global ID (RFC 4193)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. La section 3.1 définit un « 40-bit global identifier ». La RFC parle d'un identifiant pseudo-aléatoire, et non simplement aléatoire."
+  sources:
+    - titre: "RFC 4193: Unique Local IPv6 Unicast Addresses"
+      auteur: "R. Hinden, B. Haberman (IETF)"
+      date: "2005-10"
+      url: "https://www.rfc-editor.org/rfc/rfc4193"
+      reference: "Locally assigned Global IDs MUST be generated with a pseudo-random algorithm consistent with"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The different types of IPv4 address"
+  passage: "IPv4 exhaustion was officially confirmed in 2011"
+  affirmation: "IANA's free IPv4 pool was exhausted in February 2011 (APNIC in April 2011)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : derniers /8 alloués en janvier-février 2011 (registre IANA) ; communiqué IANA/NRO du 3 février 2011 non lu. Le registre IANA ne contient ni le mot « exhaustion » ni de note sur l'épuisement. Il montre seulement les derniers /8 alloués en 2011-01 et 2011-02 (039, 102, 103, 104, 106, 179, 185). L'annonce officielle était un communiqué IANA/NRO du 3 février 2011, que je n'ai pas lu."
+  sources:
+    - titre: "IPv4 Address Space Registry"
+      auteur: "IANA"
+      date: "2011-02"
+      url: "https://www.iana.org/assignments/ipv4-address-space/ipv4-address-space.xhtml"
+      reference: "185/8 RIPE NCC 2011-02 whois.ripe.net https://rdap.db.ripe.net/ ALLOCATED"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- IPv6: Standards and definitions ---
+- chapitre: "IPv6: Standards and definitions"
+  passage: "the AH/ESP headers of the *IPsec* protocol are included in the base specification, and IPv6 nodes should be able to support them (RFC 6434)"
+  affirmation: "RFC 6434 requires IPv6 nodes to support IPsec."
+  statut: corrigee
+  avant: "all IPv6 nodes must be able to support them (RFC 6434)"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. La RFC 6434 fait passer le support d'IPsec de MUST à SHOULD. Sens inverse : la RFC 6434 fait passer IPsec de MUST à SHOULD, donc les nœuds IPv6 ne sont plus obligés de le prendre en charge. Section 11 lue seulement via un résumé, pas mot à mot. RFC remplacée par la RFC 8504."
+  sources:
+    - titre: "RFC 6434: IPv6 Node Requirements"
+      auteur: "E. Jankiewicz, J. Loughney, T. Narten (IETF)"
+      date: "2011-12"
+      url: "https://www.rfc-editor.org/rfc/rfc6434"
+      reference: "Previously, IPv6 mandated implementation of IPsec and recommended the key management approach of IKE. [...] making support of the IPsec Architecture [RFC4301] a SHOULD for all IPv6 nodes."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "IPv6: Standards and definitions"
+  passage: "the length of the address has been increased from 32 bits to 128 bits"
+  affirmation: "IPv6 addresses are 128 bits; 3.4 x 10^38 possible addresses."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Reformulation fidèle : le texte réel dit « increases the IP address size from 32 bits to 128 bits »."
+  sources:
+    - titre: "RFC 8200: Internet Protocol, Version 6 (IPv6) Specification"
+      auteur: "S. Deering, R. Hinden (IETF)"
+      date: "2017-07"
+      url: "https://www.rfc-editor.org/rfc/rfc8200"
+      reference: "Expanded Addressing Capabilities: IPv6 increases the IP address size from 32 bits to 128 bits, to support more levels of addressing hierarchy"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "IPv6: Standards and definitions"
+  passage: "RFC 5952 defines a canonical format"
+  affirmation: "RFC 5952 defines the canonical text representation of IPv6 addresses."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le résumé de la RFC 5952 le dit presque mot pour mot."
+  sources:
+    - titre: "RFC 5952: A Recommendation for IPv6 Address Text Representation"
+      auteur: "S. Kawamura, M. Kawashima (IETF)"
+      date: "2010-08"
+      url: "https://www.rfc-editor.org/rfc/rfc5952"
+      reference: "This document defines a canonical textual representation format."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "IPv6: Standards and definitions"
+  passage: "as defined in RFC 6052"
+  affirmation: "RFC 6052 defines IPv6 addressing of IPv4/IPv6 translators (64:ff9b::/96)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Simple renvoi, pas une citation. La RFC 6052 définit bien le préfixe 64:ff9b::/96 et le format d'adresse IPv4-embedded."
+  sources:
+    - titre: "RFC 6052: IPv6 Addressing of IPv4/IPv6 Translators"
+      auteur: "C. Bao, C. Huitema, M. Bagnulo, M. Boucadair, X. Li (IETF)"
+      date: "2010-10"
+      url: "https://www.rfc-editor.org/rfc/rfc6052"
+      reference: "This document reserves a \"Well-Known Prefix\" for use in an algorithmic mapping. The value of this IPv6 prefix is: 64:ff9b::/96"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "IPv6: Standards and definitions"
+  passage: "representing about 1/8th of the address space. Since 1999, IANA has allocated these blocks"
+  affirmation: "2000::/3 is 1/8 of the IPv6 space; IANA has allocated 2001::/16 blocks since 1999."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : 2000::/3 = 1/8 de l'espace d'adressage (recalculé) ; 1999-07-01 apparaît dans le registre (2001::/23). Ni « 1/8th » ni « Since 1999 » ne figurent dans le registre. 2000::/3 vaut bien 1/8 de l'espace, et des dates 1999-07-01 apparaissent dans les lignes du tableau (2001::/23). C'est une glose, pas le texte de l'IANA."
+  sources:
+    - titre: "Internet Protocol Version 6 Address Space"
+      auteur: "IANA"
+      date: ""
+      url: "https://www.iana.org/assignments/ipv6-address-space/ipv6-address-space.xhtml"
+      reference: "IANA unicast address assignments are currently limited to the IPv6 unicast address range of 2000::/3."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "IPv6: Standards and definitions"
+  passage: "Reserved for performance and interoperability testing (RFC 5180)"
+  affirmation: "2001:2::/48 is reserved for benchmarking (RFC 5180)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Paraphrase fidèle de l'objet du préfixe (tests de performance). Préfixe écrit 2001:0200::/48 dans la RFC ; un erratum le corrige en 2001:2::/48."
+  sources:
+    - titre: "RFC 5180: IPv6 Benchmarking Methodology for Network Interconnect Devices"
+      auteur: "C. Popoviciu, A. Hamza, G. Van de Velde, D. Dugatkin (IETF)"
+      date: "2008-05"
+      url: "https://www.rfc-editor.org/rfc/rfc5180"
+      reference: "The IANA has allocated 2001:0200::/48 for IPv6 benchmarking, which is a 48-bit prefix from the RFC 4773 pool."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "IPv6: Standards and definitions"
+  passage: "Reserved for documentation and examples (RFC 3849)"
+  affirmation: "2001:db8::/32 is reserved for documentation (RFC 3849)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Paraphrase fidèle du résumé. RFC mise à jour par la RFC 9637."
+  sources:
+    - titre: "RFC 3849: IPv6 Address Prefix Reserved for Documentation"
+      auteur: "G. Huston, A. Lord, P. Smith (IETF)"
+      date: "2004-07"
+      url: "https://www.rfc-editor.org/rfc/rfc3849"
+      reference: "The document describes the use of the IPv6 address prefix 2001:DB8::/32 as a reserved prefix for use in documentation."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "IPv6: Standards and definitions"
+  passage: "Used for the 6to4 mechanism"
+  affirmation: "2002::/16 is used for 6to4 (RFC 3056, deprecated by RFC 7526 in 2015)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le mécanisme est nommé « 6to4 » en section 1 et le préfixe 2002::/16 lui est attribué en section 2. La RFC 7526 (2015) ne déprécie que le mode anycast (192.88.99.0/24), pas 2002::/16."
+  sources:
+    - titre: "RFC 3056: Connection of IPv6 Domains via IPv4 Clouds"
+      auteur: "B. Carpenter, K. Moore (IETF)"
+      date: "2001-02"
+      url: "https://www.rfc-editor.org/rfc/rfc3056"
+      reference: "Its numeric value is 0x0002, i.e., it is 2002::/16 when expressed as an IPv6 address prefix."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "IPv6: Standards and definitions"
+  passage: "IPv4 private addresses (RFC1918)"
+  affirmation: "IPv4 private addresses are defined in RFC 1918."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Simple renvoi exact : la RFC 1918 réserve 10/8, 172.16/12 et 192.168/16."
+  sources:
+    - titre: "RFC 1918: Address Allocation for Private Internets"
+      auteur: "Y. Rekhter, B. Moskowitz, D. Karrenberg, G. J. de Groot, E. Lear (IETF)"
+      date: "1996-02"
+      url: "https://www.rfc-editor.org/rfc/rfc1918"
+      reference: "The Internet Assigned Numbers Authority (IANA) has reserved the following three blocks of the IP address space for private internets:"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Address assignment in a local network ---
+- chapitre: "Address assignment in a local network"
+  passage: "specified by RFC4862, enables *stateless* auto-configuration"
+  affirmation: "NDP is specified by RFC 4862 and enables stateless autoconfiguration."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Le résumé mentionne aussi la génération d'adresses globales « via stateless address autoconfiguration ». RFC mise à jour par les RFC 7527 et 9762."
+  sources:
+    - titre: "RFC 4862: IPv6 Stateless Address Autoconfiguration"
+      auteur: "S. Thomson, T. Narten, T. Jinmei (IETF)"
+      date: "2007-09"
+      url: "https://www.rfc-editor.org/rfc/rfc4862"
+      reference: "This document specifies the steps a host takes in deciding how to autoconfigure its interfaces in IP version 6."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Address assignment in a local network"
+  passage: "Defined in RFC3315"
+  affirmation: "DHCPv6 is defined in RFC 3315 (since obsoleted by RFC 8415, 2018)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. DHCPv6 est bien défini dans la RFC 3315, mais elle est obsolète : la RFC 8415 (2018-11) l'a remplacée."
+  sources:
+    - titre: "RFC 3315: Dynamic Host Configuration Protocol for IPv6 (DHCPv6)"
+      auteur: "R. Droms et al. (IETF)"
+      date: "2003-07"
+      url: "https://www.rfc-editor.org/rfc/rfc3315"
+      reference: "The Dynamic Host Configuration Protocol for IPv6 (DHCP) enables DHCP servers to pass configuration parameters such as IPv6 network addresses to IPv6 nodes."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Assigning IPv6 address blocks ---
+- chapitre: "Assigning IPv6 address blocks"
+  passage: "Since 2006, each RIR has received an IPv6 /12 block from IANA"
+  affirmation: "Since 2006 each RIR has received an IPv6 /12 block from IANA."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Ce sont des données du registre, pas une phrase : les 5 RIR ont chacun reçu un /12 le 2006-10-03 (2400, 2600, 2800, 2a00, 2c00). D'autres /12 ont suivi (2019, 2024)."
+  sources:
+    - titre: "IPv6 Global Unicast Address Assignments"
+      auteur: "IANA"
+      date: "2006-10-03"
+      url: "https://www.iana.org/assignments/ipv6-unicast-address-assignments/ipv6-unicast-address-assignments.xhtml"
+      reference: "2a00::/12 RIPE NCC 2006-10-03 ALLOCATED"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Assigning IPv6 address blocks"
+  passage: "Since 2009, allocation policies have allowed for PI"
+  affirmation: "IPv6 PI (Provider Independent) assignments have been allowed since 2009."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. RIPE-512 date du 2011-02-08 et contient une section PI. « Since 2009 » n'y figure pas. La politique PI IPv6 du RIPE date sans doute de 2009, mais je ne l'ai pas vérifié dans une source primaire. RIPE-512 est obsolète."
+  sources:
+    - titre: "IPv6 Address Allocation and Assignment Policy (RIPE-512)"
+      auteur: "RIPE NCC"
+      type: primaire
+
+- chapitre: "Assigning IPv6 address blocks"
+  passage: "in Europe, RIPE-512 outlines the policy for PI allocations"
+  affirmation: "RIPE-512 is the IPv6 allocation and assignment policy in the RIPE region."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. RIPE-512 (2011-02-08) contient bien une section sur les attributions PI, mais extrait lu seulement via un résumé, pas mot à mot. Document obsolète, remplacé par des versions plus récentes (RIPE-523, RIPE-538, etc.)."
+  sources:
+    - titre: "IPv6 Address Allocation and Assignment Policy (RIPE-512)"
+      auteur: "RIPE NCC"
+      date: "2011-02-08"
+      url: "https://www.ripe.net/publications/docs/ripe-512/"
+      reference: "To qualify for IPv6 PI address space, an organisation must:"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Relationship between IPv6 and DNS ---
+- chapitre: "Relationship between IPv6 and DNS"
+  passage: "governed by RFC 6724"
+  affirmation: "RFC 6724 defines default address selection for IPv6."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Simple renvoi exact : la sélection d'adresse par défaut en IPv6 relève de la RFC 6724. Mise à jour depuis."
+  sources:
+    - titre: "RFC 6724: Default Address Selection for Internet Protocol Version 6 (IPv6)"
+      auteur: "D. Thaler, R. Draves, A. Matsumoto, T. Chown (IETF)"
+      date: "2012-09"
+      url: "https://www.rfc-editor.org/rfc/rfc6724"
+      reference: "This document describes two algorithms, one for source address selection and one for destination address selection."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Network layer tools ---
+- chapitre: "Network layer tools"
+  passage: "The `ip route` command, part of the `iproute2` suite, is the recommended and standard tool on modern Linux systems"
+  affirmation: "iproute2's ip route replaces the obsolete route command."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Page inaccessible (HTTP 403), texte non vérifié. La formulation « recommended and standard tool on modern Linux systems » ressemble à un commentaire du cours, pas à une citation de la Linux Foundation."
+  sources:
+    - titre: "iproute2"
+      auteur: "Linux Foundation"
+      url: "https://wiki.linuxfoundation.org/networking/iproute2"
+      type: primaire

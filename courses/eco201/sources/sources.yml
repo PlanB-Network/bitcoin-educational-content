@@ -1,0 +1,315 @@
+# sources.yml — eco201 · format: docs/course_sources.md
+# --- Money, Credit, Banks, and Central Banks ---
+- chapitre: "Money, Credit, Banks, and Central Banks"
+  passage: "“The root problem with conventional currency is all the trust that’s required to make it work."
+  affirmation: "Quote attributed to Satoshi Nakamoto (P2P Foundation post, 11 February 2009)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Message d'annonce de Bitcoin sur le forum de la P2P Foundation, posté le 2009-02-11. La même annonce a été envoyée à la liste p2p-research le même jour. Texte identique."
+  sources:
+    - titre: "Bitcoin open source implementation of P2P currency"
+      auteur: "Satoshi Nakamoto"
+      date: "2009-02-11"
+      url: "https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/"
+      reference: "P2P Foundation, forum post — « The root problem with conventional currency is all the trust that's required to make it work. »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Money, Credit, Banks, and Central Banks"
+  passage: "“It is well enough that people of our nation do not understand our banking and monetary system"
+  affirmation: "Quote attributed to Henry Ford that there would be a revolution before tomorrow morning if people understood the banking system."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Phrase attribuée d'ordinaire à Henry Ford, sans source primaire connue. Elle est absente de la liste de citations vérifiées du musée The Henry Ford. On ne la trouve que sur des sites de citations. Note précédente : probablement faux : No primary source for this Henry Ford quotation is known; it circulates without a verified citation"
+  sources: []
+
+- chapitre: "Money, Credit, Banks, and Central Banks"
+  passage: "repeated bank runs threatened financial stability, leading the Bank of England (founded in 1694) to take on the role of “lender of last resort.”"
+  affirmation: "In the 19th century repeated bank runs in England led to the establishment of the Bank of England as lender of last resort."
+  statut: corrigee
+  avant: "leading to the establishment of the Bank of England as the “lender of last resort.”"
+  note: "Atelier recherche 2026-12-05 : corrigée : la Banque d'Angleterre a été fondée en 1694 pour servir de banquier et de gestionnaire de la dette du gouvernement, et non au XIXe siècle à cause de paniques bancaires ; c'est le rôle de prêteur en dernier ressort qui s'est précisé au XIXe siècle. Source secondaire (Wikipedia) : à revoir."
+  sources:
+    - titre: "Bank of England"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bank_of_England"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Money, Credit, Banks, and Central Banks"
+  passage: "Lehman Brothers, a large investment bank, declared bankruptcy"
+  affirmation: "Lehman Brothers declared bankruptcy in the 2008 financial crisis."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Texte laissé : Lehman Brothers a demandé la protection du Chapter 11 le 15 septembre 2008 ; la phrase est une paraphrase."
+  sources:
+    - titre: "Bankruptcy of Lehman Brothers"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers"
+      type: secondaire
+    - titre: "Bankruptcy of Lehman Brothers"
+      auteur: "Wikipedia"
+      date: "2008-09-15"
+      url: "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "Money, Credit, Banks, and Central Banks"
+  passage: "This economic insight dates back to the 18th century when Richard Cantillon outlined it in his \"Essay on the Nature of Commerce in General.\""
+  affirmation: "Richard Cantillon described the effect later called the Cantillon Effect in his Essay on the Nature of Commerce in General (written c. 1730, published 1755)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : l'Essai sur la nature du commerce en général a été écrit vers 1730 et publié en 1755 ; l'effet de l'argent nouveau sur les prix y est décrit (partie II, ch. 6-7). Le texte français d'origine n'a pas été vérifié."
+  sources:
+    - titre: "Essai sur la nature du commerce en général"
+      auteur: "Richard Cantillon"
+      date: "1755"
+      url: "https://www.econlib.org/library/NPDBooks/Cantillon/cntNT.html"
+      reference: "partie II, ch. 6-7"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Money, Credit, Banks, and Central Banks"
+  passage: "By a continuing process of inflation, governments can confiscate, secretly and unobserved, an important part of the wealth of their citizens."
+  affirmation: "Quote attributed to John Maynard Keynes about governments confiscating wealth by fractional reserve banking."
+  statut: corrigee
+  avant: "“By this means (fractional reserve banking), governments may secretly and unobserved, confiscate the wealth of the people, and not man in a million would detect the theft”"
+  note: "Atelier recherche 2026-12-05 : corrigée : Keynes, The Economic Consequences of the Peace, ch. VI : il parle d'inflation, pas de réserves fractionnaires ; la parenthèse était ajoutée et « not one man in a million » vient d'une phrase suivante. La citation est remplacée par la phrase exacte."
+  sources:
+    - titre: "The Economic Consequences of the Peace"
+      auteur: "John Maynard Keynes"
+      date: "1919"
+      url: "https://www.gutenberg.org/files/15776/15776-h/15776-h.htm"
+      reference: "ch. VI — « By a continuing process of inflation, governments can confiscate, secretly and unobserved, an important part of the wealth of their citizens. »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Money, Credit, Banks, and Central Banks"
+  passage: "a methodological tradition dating back to the 16th century"
+  affirmation: "The Austrian school's methodological tradition goes back to the 16th-century School of Salamanca."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment de texte du cours, sans auteur. Aucune source identifiable."
+  sources: []
+
+
+# --- The Subjective Theory of Value ---
+- chapitre: "The Subjective Theory of Value"
+  passage: "“Value only exists within human consciousness”"
+  affirmation: "Quote attributed to Carl Menger, Principles of Political Economy."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir : idée du ch. III (la valeur n'existe pas hors de la conscience des hommes) fidèle, mais le texte allemand de 1871 n'a pas été vérifié mot pour mot (chercher « Bewusstsein »)."
+  sources:
+    - titre: "Grundsätze der Volkswirthschaftslehre"
+      auteur: "Carl Menger"
+      date: "1871"
+      type: primaire
+    - titre: "Grundsätze der Volkswirthschaftslehre (trad. angl. Principles of Economics)"
+      auteur: "Carl Menger"
+      date: "1871"
+      url: "https://web.mit.edu/merolish/Public/books/libertarian/Mengerprinciples.pdf"
+      reference: "ch. III"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Subjective Theory of Value"
+  passage: "In the 1870s, following Marx, the last of the classical economists"
+  affirmation: "Three schools of marginalism emerged almost simultaneously in the 1870s: Lausanne (Walras), neoclassical (Jevons) and Austrian (Menger)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment de texte du cours, introuvable. Il est aussi confus sur le fond : Marx n'est pas habituellement compté comme le « dernier classique » des années 1870."
+  sources: []
+
+- chapitre: "The Subjective Theory of Value"
+  passage: "\"Grundsätze der Volkswirtschaftslehre\" (Principles of Political Economy), published in 1871"
+  affirmation: "Menger's Principles of Political Economy was published in 1874."
+  statut: corrigee
+  avant: "titled \"Grundsätze des Volkswirtschaftlehre\" (Principles of Political Economy), published in 1874"
+  note: "Atelier recherche 2026-12-05 : corrigée : le livre est paru en 1871 (Braumüller, Vienne), pas en 1874, et le titre allemand est « Grundsätze der Volkswirthschaftslehre » (orthographe moderne : Volkswirtschaftslehre). Titre anglais du cours conservé (la traduction courante est « Principles of Economics »)."
+  sources:
+    - titre: "Grundsätze der Volkswirthschaftslehre"
+      auteur: "Carl Menger"
+      date: "1871"
+      url: "https://mises.at/static/literatur/Buch/menger-grundsaetze-der-volkswirthschaftslehre.pdf"
+      reference: "Wien, Wilhelm Braumüller"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Subjective Theory of Value"
+  passage: "\"The fundamental facts that brought about cooperation, society, and civilization"
+  affirmation: "Quote attributed to Ludwig von Mises about the division of labor producing cooperation."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Chapitre VIII, « Human Society », §1. La citation du cours est un début de phrase."
+  sources:
+    - titre: "Human Action: A Treatise on Economics"
+      auteur: "Ludwig von Mises"
+      date: "1949"
+      url: "https://www.econlib.org/library/Mises/HmA/msHmA8.html"
+      reference: "ch. VIII, §1 — « The fundamental facts that brought about cooperation, society, and civilization and transformed the animal man into a human being are the facts that work performed under the division of labor is mo... »"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Subjective Theory of Value"
+  passage: "\"If a man sees that he can live more comfortably hanging from the gallows than sitting at the table, he would be acting like a fool not to hang himself.\""
+  affirmation: "Quote attributed to Baruch Spinoza."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir : l'idée est bien de Spinoza (lettre à Blyenbergh, 1665, Ep. 23 ; n° XXXVI chez Elwes), pas de l'Éthique ; la formulation du cours est proche de la traduction anglaise. Le cours ne cite pas d'œuvre."
+  sources:
+    - titre: "Ethics"
+      auteur: "Baruch Spinoza"
+      date: "1677"
+      type: primaire
+    - titre: "Correspondence, Letter XXXVI (XXIII), Spinoza to Blyenbergh"
+      auteur: "Baruch Spinoza"
+      date: "1665"
+      url: "https://sacred-texts.com/phi/spinoza/corr/corr35.htm"
+      reference: "trad. R. H. M. Elwes, Letter XXXVI"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Subjective Theory of Value"
+  passage: "1871-1874 are the wonderful years of modern economics"
+  affirmation: "Menger (1871), Jevons (1871) and Walras (1874) published the foundational works of marginalism in 1871-1874."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Rien ne l'attribue à Menger. Il s'agit d'un commentaire sur la « révolution marginaliste » : Jevons et Menger en 1871, Walras en 1874."
+  sources:
+    - titre: "Grundsätze der Volkswirthschaftslehre"
+      auteur: "Carl Menger"
+      date: "1871"
+      type: primaire
+
+
+# --- The Emergence of Money as a Social Phenomenon ---
+- chapitre: "The Emergence of Money as a Social Phenomenon"
+  passage: "there are N(N-1)/2 exchange rates to remember. For an economy of 50 goods, that means remembering 50\\*49/2, or 1225 exchange rates"
+  affirmation: "With N goods there are N(N-1)/2 exchange rates: 1,225 for 50 goods and 4,950 for 100 goods."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Calcul classique des manuels sur le troc, sans auteur précis. Le calcul est juste : 50×49/2 = 1225."
+  sources: []
+
+
+# --- Time Preference, Interest, and Capital ---
+- chapitre: "Time Preference, Interest, and Capital"
+  passage: "let's revisit the example given by Böhm-Bawerk, in his work \"Capital and Interest\""
+  affirmation: "Böhm-Bawerk's Robinson Crusoe example (production detours) comes from Capital and Interest."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : Capital and Interest (Kapital und Kapitalzins, 1884-1889) existe ; l'exemple de Robinson Crusoé s'y trouve."
+  sources:
+    - titre: "Kapital und Kapitalzins (Capital and Interest)"
+      auteur: "Eugen von Böhm-Bawerk"
+      date: "1884"
+      url: "https://historyofeconomicthought.mcmaster.ca/bawerk/Capital/ci3.10"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Time Preference, Interest, and Capital"
+  passage: "Eugen von Böhm-Bawerk (1851–1914)"
+  affirmation: "Böhm-Bawerk lived 1851-1914."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Les dates de vie (1851–1914) sont exactes, mais seules des sources secondaires les confirment ici."
+  sources: []
+
+
+# --- The Austrian Theory of the Business Cycle ---
+- chapitre: "The Austrian Theory of the Business Cycle"
+  passage: "“The longer the boom of inflationary bank credit continues"
+  affirmation: "Quote attributed to Ludwig von Mises on malinvestments in the boom."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Phrase introuvable telle quelle chez Mises. Des idées proches existent dans Human Action, ch. XX : le boom dû à l'expansion du crédit finit forcément en krach. L'attribution à The Theory of Money and Credit n'est pas vérifiée."
+  sources:
+    - titre: "The Theory of Money and Credit"
+      auteur: "Ludwig von Mises"
+      date: "1912"
+      type: primaire
+
+- chapitre: "The Austrian Theory of the Business Cycle"
+  passage: "Friedrich A. Hayek, Mises's protege, later extended this reasoning to its logical conclusions in works for which he was awarded the Nobel Prize in Economics in 1974"
+  affirmation: "Hayek was awarded the Nobel Prize in Economics in 1974."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Texte laissé : prix 1974 partagé avec Gunnar Myrdal ; « Mises's protege » est un commentaire du cours."
+  sources:
+    - titre: "The Nobel Prize in Economic Sciences 1974"
+      auteur: "Nobel Foundation"
+      date: "1974"
+      url: "https://www.nobelprize.org/prizes/economic-sciences/1974/summary/"
+      type: primaire
+    - titre: "The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel 1974"
+      auteur: "Nobel Foundation"
+      date: "1974"
+      url: "https://www.nobelprize.org/prizes/economic-sciences/1974/summary/"
+      type: secondaire
+  consulte: 2026-12-05
+
+- chapitre: "The Austrian Theory of the Business Cycle"
+  passage: "After the burst of an asset bubble in 1989-90"
+  affirmation: "Japan's asset bubble burst in 1989-90, followed by about 30 years of stagnation."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Wikipedia date la bulle de 1986 à 1991 et fait commencer la stagnation vers 1990-1991. Les dates citées (1989-90) sont proches, mais la formulation n'a pas été retrouvée telle quelle."
+  sources:
+    - titre: "Lost Decades (Japan)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Lost_Decades"
+      type: secondaire
+
+
+# --- The Impossibility of Economic Calculation under Socialism ---
+- chapitre: "The Impossibility of Economic Calculation under Socialism"
+  passage: "“Where there are no market prices for the factors of production because they are neither bought nor sold"
+  affirmation: "Quote attributed to Mises, Planned Chaos, on socialist calculation."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Phrase introuvable telle quelle dans le texte en ligne de Planned Chaos (1947). L'idée est celle de Mises sur l'impossibilité du calcul économique (Human Action, ch. XXVI). À vérifier dans le texte intégral."
+  sources:
+    - titre: "Planned Chaos"
+      auteur: "Ludwig von Mises"
+      date: "1947"
+      type: primaire
+
+- chapitre: "The Impossibility of Economic Calculation under Socialism"
+  passage: "\"Economic Calculation in the Socialist Commonwealth,\" authored by Ludwig von Mises and published in 1920"
+  affirmation: "Mises published \"Economic Calculation in the Socialist Commonwealth\" in 1920."
+  statut: corrigee
+  avant: "\"Economic Calculation in a Socialist Commonwealth,\" authored by Ludwig von Mises and published in 1920"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Titre anglais corrigé (« in the Socialist Commonwealth ») ; auteur et date (1920, en allemand) exacts. Ce n'est pas une citation de Mises mais une description bibliographique. L'auteur et la date (1920) sont exacts : Archiv für Sozialwissenschaft, vol. 47, p. 86-121. Le titre anglais (trad. Hayek, 1935) est « ...in the Socialist Commonwealth », pas « in a »."
+  sources:
+    - titre: "Die Wirtschaftsrechnung im sozialistischen Gemeinwesen (trad. angl. : Economic Calculation in the Socialist Commonwealth)"
+      auteur: "Ludwig von Mises"
+      date: "1920"
+      url: "https://mises.org/library/book/economic-calculation-socialist-commonwealth"
+      reference: "Archiv für Sozialwissenschaft und Sozialpolitik, vol. 47, p. 86-121 ; trad. angl. dans Hayek (dir.), Collectivist Economic Planning, 1935, p. 87-130"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Impossibility of Economic Calculation under Socialism"
+  passage: "\"[...] the cardinal fallacy implied in [market socialist] proposals"
+  affirmation: "Quote attributed to Mises, Human Action, pp. 703-04."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : « [market socialist] » est une glose entre crochets pour « this and all kindred proposals ». Human Action, ch. XXVI, section 5 « The Quasi-market ». Le texte réel dit « this and all kindred proposals » ; « [market socialist] » est une glose entre crochets. Le sens est fidèle : il s'agit des projets néo-socialistes de quasi-marché."
+  sources:
+    - titre: "Human Action: A Treatise on Economics"
+      auteur: "Ludwig von Mises"
+      date: "1949"
+      url: "https://www.econlib.org/library/Mises/HmA/msHmA26.html"
+      reference: "The cardinal fallacy implied in this and all kindred proposals is that they look at the economic problem"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "The Impossibility of Economic Calculation under Socialism"
+  passage: "until the collapse of the USSR in 1991"
+  affirmation: "The USSR collapsed in 1989."
+  statut: corrigee
+  avant: "until the collapse of the USSR in 1989"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. 1989 corrigé en 1991 (dissolution formelle de l'URSS le 26 décembre 1991 ; 1989 est l'année des révolutions en Europe de l'Est). Wikipédia ne date pas la chute de l'URSS de 1989. L'infobox donne « 16 November 1988 – 26 December 1991 » et la dissolution formelle est du 26 décembre 1991. 1989 est l'année des révolutions en Europe de l'Est. Source secondaire. Seul le début de la page a été lu mot à mot."
+  sources:
+    - titre: "Dissolution of the Soviet Union"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Dissolution_of_the_Soviet_Union"
+      reference: "Between 1990 and 1991, all 15 union republics (including the Russian SFSR itself) broke away from the Soviet Union."
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- The Austrian Methodology ---
+- chapitre: "The Austrian Methodology"
+  passage: "using the absence of inflation between 2008 and 2019 as an argument"
+  affirmation: "MMT advocates argued for money printing citing the absence of inflation between 2008 and 2019."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Formulation générique, sans auteur. Aucune source précise trouvée. L'argument (pas d'inflation des prix à la consommation malgré le QE entre 2008 et 2019) est courant, par exemple chez R. Murphy (Mises Institute), mais pas dans ces mots."
+  sources: []

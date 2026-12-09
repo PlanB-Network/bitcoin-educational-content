@@ -19,6 +19,51 @@ This course is designed for people who are completely new to programming, or who
 By the end of the course, you should be able to write your own programs in JavaScript, use the NodeJS standard library, and install and use third-party packages to build useful tools.
 
 +++
+# Introduction
+<partId>c8d1b044-b2a7-443c-8df4-e0709d373c4f</partId>
+
+## Course overview
+<chapterId>b18202b4-0e3a-4371-928a-0d2aa3d19996</chapterId>
+
+### Welcome
+
+Welcome to this course on JavaScript and NodeJS.
+
+JavaScript is the most popular programming language in the world: it is the scripting language of modern browsers, so it's basically impossible to build a modern web application without writing *some* JavaScript; and with the NodeJS runtime it can be used outside browsers too, to create scripts and applications that run directly on your computer.
+
+This course is designed for people who are completely new to programming, or who have used other languages before but want to understand how JavaScript works, especially in the context of NodeJS.
+
+### What you will learn
+
+By the end of this course, you will be able to:
+
+- **Write and run your first JavaScript programs**: set up NodeJS, and use variables, numbers, strings, booleans, arrays, `null`, and `undefined`.
+- **Control the flow of your programs**: work with scopes, conditions, loops, and functions that take arguments and return values.
+- **Model data with objects and classes**: create objects, define classes and constructors, and use inheritance, getters, setters, and private and static properties.
+- **Handle errors and avoid bugs**: throw and catch errors, understand JavaScript's weak type system and strict mode, and tell passing by value from passing by reference.
+- **Write asynchronous code**: use callbacks, Promises, and `async`/`await`, along with iterators, generators, and async iterators.
+- **Build tools with NodeJS**: read command line arguments, organize code in modules, work with the file system, install packages with NPM, make network requests, and process data with buffers, events, and streams.
+
+### Curriculum
+
+The course is organized into five parts:
+
+**Part 1, Basic JavaScript.** We set up NodeJS and write a first program, then cover variables and comments, basic types, arrays, `null` and `undefined`, blocks and control flow, functions, and objects and classes.
+
+**Part 2, Intermediate JavaScript.** We look at error handling, common sources of bugs, the difference between values and references, and more advanced ways of working with functions, objects, keys and values, and utility objects such as `console` and `Math`.
+
+**Part 3, Advanced JavaScript.** We explore other collections, iterators and generators, concurrency with callbacks, Promises, and `async`/`await`, async iterators, and the assignment syntax sugar of modern JavaScript.
+
+**Part 4, NodeJS.** We see how JavaScript got to Node, then use command line arguments, modules, and the `fs` module.
+
+**Part 5, NodeJS in practice.** We use NPM, networking, and buffers, events, and streams to process data.
+
+By the end of the course, you should be able to write your own programs in JavaScript, use the NodeJS standard library, and install and use third-party packages to build useful tools. Let's get started!
+
+### About the course author
+
+**[Simone Butera](https://planb.academy/professors/simone-butera)** is a software engineer with expertise in open-source development and peer-to-peer technologies. He is also very passionate about DX (developer experience) and programming language design.
+
 # Basic JavaScript
 <partId>a617327c-e5a2-52ca-9380-c63f44623dd4</partId>
 
@@ -33,7 +78,7 @@ The commands they contain are written in the JavaScript programming language.
 
 A JavaScript runtime is a special program that executes these files.
 
-![](assets/en/001.webp)
+![Diagram: a JavaScript program made of files such as index.js, example.js and utils.js is executed by a JavaScript runtime, NodeJS.](assets/en/001.webp)
 
 ### The NodeJS runtime
 
@@ -47,7 +92,7 @@ Since NodeJS is available for all three OSs, the programs that you write will be
 
 This means you can, for example, write a simple videogame in JavaScript on your Windows PC and pass it to your friend to run it on his Mac.
 
-![](assets/en/002.webp)
+![Diagram: the same JavaScript program runs on the NodeJS runtime on Windows, OS X and Linux, so one program works on all three.](assets/en/002.webp)
 
 ### First program (hello world)
 
@@ -500,7 +545,7 @@ You can combine booleans using logic operators:
 * `||` means “or”, and it will return `true` if **at least one** of the values is `true`, otherwise (if they're both false) it will return `false`
 * `!` means “not”, it's applied before a boolean,  and it will flip it: if the boolean it's `true` it will return `false`, and vice versa.
 
-![](assets/en/003.webp)
+![Truth table of the logic operators: && is true only when both values are true, || when at least one is, and ! flips the value.](assets/en/003.webp)
 
 Examples:
 
@@ -519,10 +564,10 @@ You can compare values in JavaScript using operators like `>`, `<`, `===`, and `
 const first = 10
 const second = 5
 
-const firstIsGreater   = (a > b)
-const secondIsGreater  = (a < b)
-const theyAreEqual     = (a === b)
-const theyAreDifferent = (a !== b)
+const firstIsGreater   = (first > second)
+const secondIsGreater  = (first < second)
+const theyAreEqual     = (first === second)
+const theyAreDifferent = (first !== second)
 
 console.log(firstIsGreater)   // true
 console.log(secondIsGreater)   // false
@@ -657,7 +702,7 @@ The special value `undefined` means “no value was assigned”.
 If you create a variable but don’t give it a value, it will be `undefined`:
 
 ```javascript
-const name
+let name
 console.log(name)
 ```
 
@@ -932,9 +977,9 @@ while (true) { // This condition is always true, so this loop will run forever u
 This prints:
 
 ```
-0
 1
 2
+3
 ```
 
 Because when the number becomes `3`, the `if` block gets executed and it stops the loop.
@@ -1769,7 +1814,7 @@ class Car extends Vehicle {
 
 The `Car` class now **inherits** everything from `Vehicle`. It gets the `brand` property, and we’ve replaced the `start()` method with our own version.
 
-![](assets/en/004.webp)
+![Diagram: the Car class inherits from the Vehicle class.](assets/en/004.webp)
 
 Let’s try it out:
 
@@ -1815,7 +1860,7 @@ const myCar = new Car("Toyota", "Corolla")
 myCar.start()
 ```
 
-![](assets/en/005.webp)
+![Diagram: the Car class inherits from Vehicle, and myCar is an object created from the Car class.](assets/en/005.webp)
 
 
 This prints:
@@ -2249,11 +2294,11 @@ sayHello()        // Hello, friend!
 
 The default value `"friend"` is used when nothing is passed in.
 
-### Spread parameters (...)
+### Rest parameters (...)
 
 What if your function takes a flexible number of arguments?
 
-You can use the **spread operator** (`...`) to gather them into an array:
+You can use the **rest operator** (`...`) to gather them into an array:
 
 ```javascript
 function logAll(...items) {
@@ -2274,7 +2319,7 @@ function logEach(...items) {
 }
 ```
 
-The spread operator is useful when you don’t know how many arguments will be passed.
+The rest operator is useful when you don’t know how many arguments will be passed.
 
 ### Higher-order functions
 
@@ -3208,7 +3253,6 @@ This runs after 2 seconds
 Even though `setTimeout` appears in the middle of the code, it doesn't block the rest. Instead, it schedules the function to run **later**, and immediately moves on.
 
 The `2000` means 2000 milliseconds (which is 2 seconds).
-Here's a more verbose and beginner-friendly rewrite of the **Callbacks** and **Promise** sections, using data manipulation and clear annotations throughout:
 
 ### Callbacks
 
@@ -3580,7 +3624,7 @@ Or you can use `await`...
 
 The keyword `await` tells JavaScript: “wait until this Promise is done, and then give me the result.”
 
-But you can only use `await` **inside an async function**.
+But you can only use `await` **inside an async function** (or at the top level of an ES module, which we'll see later in this course).
 
 Let’s rewrite the example using `await`:
 
@@ -4060,7 +4104,7 @@ JavaScript is an interpreted language, as opposed to compiled languages like C.
 
 Code written in a compiled language gets turned into a binary, and the binary gets fed directly to the CPU of the computer.
 
-![](assets/en/006.webp)
+![Diagram of a compiled language: C code is fed to a compiler, which outputs an executable binary that the CPU executes.](assets/en/006.webp)
 
 Interpred languages, on the other hand, tend to be more user-friendly, and are closer to how humans think ("high level") rather than to how machines work ("low level"); so they usually have a virtual machine built to run their code. 
 
@@ -4072,7 +4116,7 @@ As web applications became more and more complex, there was demand to improve th
 
 While the older JavaScript engines were mostly traditional virtual machines, the V8 engine is a JIT (just-in-time) compiler.
 
-The JavaScript code gets fed to the V8 engine, and the engine tries to compile parts of it as native binaries on the fly. This allows you to have the experience of a high level language, with performance that it's a little closer to low level languages. This has made JavaScript the fastest high level language in the world, bit of a "best of both worlds" thing.
+The JavaScript code gets fed to the V8 engine, and the engine tries to compile parts of it as native binaries on the fly. This allows you to have the experience of a high level language, with performance that is a little closer to low level languages. This made JavaScript much faster than it was on the older engines, bit of a "best of both worlds" thing.
 
 ### The NodeJS runtime
 
@@ -4082,13 +4126,13 @@ Why is that a problem?
 
 Well, since browsers execute code fetched from millions of different sources on the internet, they can easily incur into malware, so they're "sandboxed" from the rest of the operating system. 
 
-![](assets/en/007.webp)
+![Diagram: in the browser, the V8 engine and other JavaScript runtimes run inside a sandbox, walled off from the operating system.](assets/en/007.webp)
 
 JavaScript could not access the file system and other local resources on your computer (at least not easily like other languages could), so that was a significant limitation on what kind of applications you could build with it.
 
 In 2009, Ryan Dahl published NodeJS, which is a runtime that allows you to use the V8 engine outside the browser, directly on the native operating system of your computer. It also adds many features that are useful for writing server-side and command-line programs. For example, you can use NodeJS to create a web server, read and write files, or build tools that automate tasks. 
 
-![](assets/en/008.webp)
+![Diagram: NodeJS wraps the V8 engine and lets it exchange data directly with the operating system, without the browser sandbox.](assets/en/008.webp)
 
 In this course so far, we've explored the JavaScript features that are present in both the browser and in NodeJS. Those features allowed us to define data and manipulate it in abstract ways. In the next few lessons, we'll explore the features that are specific to NodeJS and allow us to interact with the operating system.
 
@@ -4505,6 +4549,9 @@ main().catch(err => console.error(err))
 ```
 
 
+# NodeJS in practice
+<partId>3aea817b-89ee-4ea7-b541-7d6eff791162</partId>
+
 ## NPM
 <chapterId>a91d9a75-55cc-51a3-a48f-0c0be6fe6e72</chapterId>
 
@@ -4646,7 +4693,7 @@ Here is the reason:
   }
   ```
 
-  The `^1.1.0` means “any version that is compatible with 1.1.x”, so it’s flexible.
+  The `^1.1.0` means “any version that is compatible with 1.1.0”, up to (but not including) 2.0.0, so it’s flexible.
 
 `package-lock.json` **freezes** the exact versions of every single package and their sub-dependencies, so that everyone who installs your project gets the exact same working setup.
 
@@ -4685,6 +4732,8 @@ const data = await response.text()
 
 console.log(data)
 ```
+
+Notice that here we use `await` outside of any async function. This is called *top-level await*, and it only works in ES modules: save this code in a `.mjs` file, or, in Node 22.7 or later, a `.js` file that uses top-level `await` is automatically treated as an ES module.
 
 When you run this, you’ll see something like:
 
@@ -5089,7 +5138,7 @@ readable.pipe(writable)
 Here:
 
 * The readable stream reads from `bigfile.txt`.
-* The writable stream writes to `copy.txt`.
+* The writable stream writes to `target.txt`.
 * `.pipe()` sends the data directly from the readable to the writable stream.
 
 ### Duplex streams
@@ -5197,6 +5246,8 @@ So you only need to worry about backpressure when for some reason you're manuall
 ## Final note
 <chapterId>139e2ab8-df67-525a-85f0-5a2fa5e478f2</chapterId>
 
+### Keep building
+
 So, that's it, if you followed along with the lessons, you should now be able to write some simple programs in NodeJS.
 
 I'd suggest doing exactly that: after learning the basics, building a few personal projects is the best way to practice and become a better programmer. 
@@ -5215,6 +5266,11 @@ Good luck!
 
 <chapterId>3e93ac86-6fbc-11f0-8bae-9b2ed7914843</chapterId>
 <isCourseReview>true</isCourseReview>
+
+## Final Exam
+<chapterId>e180b1c6-ba0a-4d7b-a740-34a2c66ddd32</chapterId>
+
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 

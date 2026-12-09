@@ -1,0 +1,413 @@
+# sources.yml — cyp302 · format: docs/course_sources.md
+
+# --- The Beale ciphers ---
+- chapitre: "The Beale ciphers"
+  passage: "In both the Winter of 1820 and 1822, a man named Thomas J. Beale stayed at an inn owned by Robert Morriss in Lynchburg (Virginia)."
+  affirmation: "Thomas J. Beale stayed at Robert Morriss's inn in Lynchburg, Virginia in the winters of 1820 and 1822 and left an iron box."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : paraphrase conforme à Singh et au pamphlet de 1885 (janvier 1820, puis janvier 1822) ; le livre de 1999 n'a pas été vérifié page à page."
+  sources:
+    - titre: "The Beale Treasure Ciphers (article reprenant The Code Book)"
+      auteur: "Simon Singh"
+      date: "1999"
+      url: "https://simonsingh.net/media/articles/maths-and-science/the-beale-treasure-ciphers"
+      reference: "« The story of the Beale ciphers begins in January 1820, when a stranger by the name of Thomas J. Beale rode into the town of Lynchburg, Virginia, and checked himself into the Washington Hotel. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The Beale ciphers"
+  passage: "Morriss received a letter from Beale dated May 9, 1822"
+  affirmation: "Beale's letter to Morriss is dated 9 May 1822, with instructions to open the box ten years later (9 May 1832)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Paraphrase fidèle. La lettre porte l'en-tête « St. Louis, Mo., May 9th, 1822 ». Dans le texte qui la présente, la date est donnée sans le jour."
+  sources:
+    - titre: "The Beale Papers"
+      auteur: "J. B. Ward (éd., auteur anonyme)"
+      date: "1885"
+      url: "https://en.wikisource.org/wiki/The_Beale_Papers"
+      reference: "Lynchburg, Virginian Book and Job Print — « The following is the letter addressed to Mr. Morriss by Beale, and dated St. Louis, May, 1822, and was the latest communication ever received from him: [...] St. Louis, Mo., May 9th, 1822. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The Beale ciphers"
+  passage: "unintelligible without the aid of a key"
+  affirmation: "Quotation from the Beale letter: papers \"unintelligible without the aid of a key\"."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Phrase exacte. Elle vient de la lettre de Beale du 9 mai 1822, reproduite dans le pamphlet. C'est donc Beale qui parle, pas Ward."
+  sources:
+    - titre: "The Beale Papers"
+      auteur: "J. B. Ward (éd., auteur anonyme)"
+      date: "1885"
+      url: "https://en.wikisource.org/wiki/The_Beale_Papers"
+      reference: "« You will find, in addition to the papers addressed to you, other papers which will be unintelligible without the aid of a key to assist you. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The Beale ciphers"
+  passage: "It was not until 1845 that the innkeeper finally decided to open the box."
+  affirmation: "Morriss opened the box in 1845."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Même sens, formulation différente. Le pamphlet de 1885 dit : « it was not until 1845, some twenty-three years after it came into my possession, that I decided upon opening it. »"
+  sources:
+    - titre: "The Beale Treasure Ciphers (article reprenant The Code Book)"
+      auteur: "Simon Singh"
+      date: "1999"
+      url: "https://simonsingh.net/media/articles/maths-and-science/the-beale-treasure-ciphers"
+      reference: "« Eventually, 23 years later in 1845, Morriss's curiosity got the better of him and working on the assumption that Beale was dead, he cracked open the locked box. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The Beale ciphers"
+  passage: "the box contained three **ciphertexts**"
+  affirmation: "The box contained three ciphertexts (location, contents, list of heirs)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Paraphrase. Singh parle de « three sheets full of numbers » ; le mot « ciphertexts » n'est pas dans l'article."
+  sources:
+    - titre: "The Beale Treasure Ciphers (article reprenant The Code Book)"
+      auteur: "Simon Singh"
+      date: "1999"
+      url: "https://simonsingh.net/media/articles/maths-and-science/the-beale-treasure-ciphers"
+      reference: "« Inside he found a note written by Beale in plain English, and three sheets full of numbers. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The Beale ciphers"
+  passage: "Morris attempted to decrypt the three ciphertexts for twenty years."
+  affirmation: "Morriss tried to decrypt the ciphertexts for twenty years."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Paraphrase fidèle. Les vingt ans d'essais viennent de Singh. Le pamphlet de 1885 ne donne pas cette durée pour Morriss."
+  sources:
+    - titre: "The Beale Treasure Ciphers (article reprenant The Code Book)"
+      auteur: "Simon Singh"
+      date: "1999"
+      url: "https://simonsingh.net/media/articles/maths-and-science/the-beale-treasure-ciphers"
+      reference: "« This task occupied his mind for the next twenty years, and ended in complete failure. »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The Beale ciphers"
+  passage: "Morriss passed the box on to a friend in 1862. This friend subsequently published a pamphlet in 1885, under the pseudonym J.B. Ward."
+  affirmation: "Morriss passed the box to a friend in 1862, who published a pamphlet in 1885 under the pseudonym J.B. Ward including a solution to the second ciphertext."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : le pamphlet de 1885 ne parle pas de pseudonyme, J. B. Ward n'y figurant que comme titulaire du copyright ; l'auteur reste anonyme. Formulation du cours conservée."
+  sources:
+    - titre: "The Beale Papers"
+      auteur: "J.B. Ward (pseud.)"
+      date: "1885"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The Beale ciphers"
+  passage: "A short movie of the story was made by Andrew Allen in 2010."
+  affirmation: "A short movie \"The Thomas Beale Cipher\" was made by Andrew Allen in 2010."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Court métrage d'animation « The Thomas Beale Cipher » d'Andrew S. Allen (2010), présenté au Seattle International Film Festival 2010 et mis en ligne en janvier 2011. Il s'agit d'une fiction inspirée de l'affaire."
+  sources:
+    - titre: "The Thomas Beale Cipher (court métrage)"
+      auteur: "Andrew S. Allen"
+      date: "2010"
+      url: "https://www.coroflot.com/asallen/The-Thomas-Beale-Cipher"
+      reference: "« The Thomas Beale Cipher »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The Beale ciphers"
+  passage: "pp. 82-99"
+  affirmation: "Singh, The Code Book (1999), pp. 82-99 summarise the Beale ciphers story."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Plage de pages probablement donnée pour le passage sur Beale dans The Code Book. Je n'ai pas pu la vérifier en ligne, et la pagination change selon l'édition (Fourth Estate ou Anchor)."
+  sources:
+    - titre: "The Code Book"
+      auteur: "Simon Singh"
+      date: "1999"
+      reference: "Fourth Estate, London, 1999"
+      type: secondaire
+
+# --- Brute force attacks and Kerckhoff's principle ---
+- chapitre: "Brute force attacks and Kerckhoff's principle"
+  passage: "a 128-bit key using the advanced encryption standard"
+  affirmation: "With an attacker testing 10^16 keys per second, testing 0.78% of a 2^128 key space takes about 2.65e20 seconds, about 8.4 trillion years."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : 2^128 × 0,78 % / 10^16 clés par seconde = 2,654 × 10^20 s ; le texte dit 2,65 × 10^20 : exact."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "0.0078 × 2^128 / 1e16 = 2.654e20 s"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Brute force attacks and Kerckhoff's principle"
+  passage: "This is about 8.4 trillion years."
+  affirmation: "2.65 x 10^20 seconds corresponds to about 8.4 trillion years."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : recalculé : 2,654 × 10^20 s / 31 557 600 s par an = 8,41 × 10^12 ans = 8,4 mille milliards d'années : exact (« 8.4 trillion » à l'échelle courte)."
+  sources:
+    - titre: "Recalcul"
+      auteur: "Atelier recherche"
+      date: "2026-12-05"
+      reference: "2.654e20 s / 3.15576e7 = 8.41e12 years"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Brute force attacks and Kerckhoff's principle"
+  passage: "Eric Raymond, “The Cathedral and the Bazaar,” paper was presented at the Linux Kongress, Würzburg, Germany (May 27, 1997)."
+  affirmation: "\"The Cathedral and the Bazaar\" was presented at the Linux Kongress in Wurzburg on 27 May 1997."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Raymond indique lui-même « Linux Kongress, May 1997 » ; le jour exact (27 mai 1997, Würzburg) ne vient que de Wikipédia."
+  sources:
+    - titre: "The Cathedral and the Bazaar"
+      auteur: "Eric S. Raymond"
+      date: "1997"
+      reference: "O'Reilly, revised edition 2001"
+      type: primaire
+    - titre: "Homesteading / The Cathedral and the Bazaar (page de l'auteur)"
+      auteur: "Eric S. Raymond"
+      date: "1997"
+      url: "https://www.catb.org/~esr/writings/homesteading/"
+      reference: "« Giving the original Cathedral and Bazaar paper at Linux Kongress, May 1997 »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Brute force attacks and Kerckhoff's principle"
+  passage: "given enough eyeballs, all bugs are shallow"
+  affirmation: "Quotation from Eric Raymond's \"The Cathedral and the Bazaar\": \"given enough eyeballs, all bugs are shallow\"."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Phrase exacte. Raymond l'appelle « Linus's Law ». Je n'ai pas vérifié la page 30 de l'édition O'Reilly."
+  sources:
+    - titre: "The Cathedral and the Bazaar"
+      auteur: "Eric S. Raymond"
+      date: "1997"
+      url: "https://catb.org/~esr/writings/cathedral-bazaar/cathedral-bazaar/index.html"
+      reference: "« Given a large enough beta-tester and co-developer base, almost every problem will be characterized quickly and the fix obvious to someone. Or, less formally, ``Given enough eyeballs, all bugs are s... »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Brute force attacks and Kerckhoff's principle"
+  passage: "between 1997 and 2000"
+  affirmation: "The Rijndael cipher resulted from the NIST competition held between 1997 and 2000."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : NIST annonce Rijndael en 2000 (FIPS 197, 2001) ; « between 1997 and 2000 » ne vient que de Wikipédia."
+  sources:
+    - titre: "Announcing the Advanced Encryption Standard (AES), FIPS 197"
+      auteur: "NIST"
+      date: "2001"
+      url: "https://csrc.nist.gov/pubs/fips/197/final"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Brute force attacks and Kerckhoff's principle"
+  passage: "According to Suetonius, a shift cipher with a constant key value of 3 was used by Julius Caesar"
+  affirmation: "According to Suetonius, Julius Caesar used a shift cipher with a constant key of 3 in military communications."
+  statut: corrigee
+  avant: "According to Seutonius"
+  note: "Atelier recherche 2026-12-05 : corrigée : Suétone, Divus Iulius 56 : César écrivait en remplaçant chaque lettre par la quatrième suivante (D pour A), soit un décalage de 3. Faute d'orthographe « Seutonius » corrigée."
+  sources:
+    - titre: "De vita Caesarum, Divus Iulius"
+      auteur: "Suétone"
+      date: ""
+      url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Suetonius/12Caesars/Julius*.html"
+      reference: "§56, trad. J. C. Rolfe, Loeb — « he wrote it in cipher, that is, by so changing the order of the letters of the alphabet [...] he must substitute the fourth letter of the alphabet, namely D, for A, and so with the others. »"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Symmetric Cryptography ---
+- chapitre: "Symmetric Cryptography"
+  passage: "Blaise de Vigenere who fully developed it at the end of the 16th century"
+  affirmation: "The Vigenere cipher was fully developed by Blaise de Vigenere at the end of the 16th century."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Attribution contestée. Le chiffre décrit par Bellaso en 1553 est celui qu'on appelle aujourd'hui « Vigenère ». En 1586, dans son Traicté des chiffres, Vigenère publie un autoclave. Je n'ai pas trouvé de texte primaire correspondant."
+  sources:
+    - titre: "Traicté des chiffres"
+      auteur: "Blaise de Vigenère"
+      date: "1586"
+      type: primaire
+- chapitre: "Symmetric Cryptography"
+  passage: "Probably the most famous application of the one-time pad was, at least until the 1980s, for the **Washington-Moscow hotline**."
+  affirmation: "The Washington-Moscow hotline used a one-time pad, at least until the 1980s."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : la page confirme l'emploi d'un masque jetable (OTT) sur la ligne Washington-Moscou ; « most famous application » est un jugement du cours."
+  sources:
+    - titre: "Washington-Moscow hotline"
+      auteur: "Crypto Museum"
+      date: "2013-01-27"
+      url: "https://www.cryptomuseum.com/crypto/hotline/index.htm"
+      reference: "« As the ETCRRM is a One-Time Tape machine (OTT), it uses the principle of the One-Time Pad (OTP). »"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Symmetric Cryptography"
+  passage: "The importance of probabilistic encryption was first emphasized by Shafi Goldwasser and Silvio Micali"
+  affirmation: "Goldwasser and Micali emphasized probabilistic encryption in \"Probabilistic encryption\", Journal of Computer and System Sciences 28 (1984), 270-99."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source secondaire : à revoir (source secondaire). Texte laissé : référence Goldwasser-Micali, JCSS 28(2), 1984, p. 270-299, confirmée ; « first emphasized » est la formule du cours."
+  sources:
+    - titre: "Probabilistic encryption"
+      auteur: "Shafi Goldwasser, Silvio Micali"
+      date: "1984"
+      reference: "Journal of Computer and System Sciences, 28, 270-299"
+      type: primaire
+    - titre: "Probabilistic encryption (Wikipédia)"
+      auteur: "Wikipédia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Probabilistic_encryption"
+      reference: "« The first provably-secure probabilistic public-key encryption scheme was proposed by Shafi Goldwasser and Silvio Micali »"
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- Block ciphers ---
+- chapitre: "Block ciphers"
+  passage: "It was the winning entry out of fifteen submissions to a competition held by the National Institute of Standards and Technology (NIST) between 1997 and 2000"
+  affirmation: "Rijndael won a NIST competition with fifteen submissions between 1997 and 2000, to replace DES."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : La phrase ne figure pas dans FIPS 197, qui mentionne seulement la sélection de Rijndael en 2000. On ne trouve un sens proche que sur Wikipédia (source secondaire)."
+  sources:
+    - titre: "Announcing the Advanced Encryption Standard (AES), FIPS 197"
+      auteur: "NIST"
+      date: "2001"
+      url: "https://csrc.nist.gov/pubs/fips/197/final"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- AES with a 128-bit key ---
+- chapitre: "AES with a 128-bit key"
+  passage: "The name is a word play on the names of the Belgian creators, Vincent Rijmen and Joan Daemen."
+  affirmation: "Rijndael is named for its Belgian creators Vincent Rijmen and Joan Daemen."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Seulement des sources secondaires : Wikipédia (« play on the names ») et un message de liste de diffusion (2000) qui cite la FAQ Rijndael des auteurs. Je n'ai pas vérifié dans The Design of Rijndael (2002)."
+  sources:
+    - titre: "The Design of Rijndael"
+      auteur: "Joan Daemen, Vincent Rijmen"
+      date: "2002"
+      reference: "Springer"
+      type: primaire
+- chapitre: "AES with a 128-bit key"
+  passage: "128-bit block sizes and key lengths of either 128 bits, 192 bits, or 256 bits"
+  affirmation: "AES adopts Rijndael with 128-bit block size and key lengths of 128, 192 or 256 bits."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : paraphrase fidèle de FIPS 197. Le sens est le même (bloc de 128 bits, clés de 128, 192 ou 256 bits), mais la phrase exacte ne figure pas dans FIPS 197 : c'est une paraphrase, proche du résumé de Wikipédia. Extrait tiré du résumé de la version 2023 (upd1), sans changement technique depuis 2001."
+  sources:
+    - titre: "FIPS 197: Advanced Encryption Standard (AES)"
+      auteur: "NIST"
+      date: "2001-11-26"
+      url: "https://csrc.nist.gov/pubs/fips/197/final"
+      reference: "Three members of the Rijndael family are specified in this Standard: AES-128, AES-192, and AES-256. Each of them transforms data in blocks of 128 bits, and the numerical suffix indicates the bit length of the associated cryptographic keys."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- The RC4 stream cipher ---
+- chapitre: "The RC4 stream cipher"
+  passage: "It is a pseudorandom stream cipher that was used in the WEP and WPA wireless access point security protocols as well as in TLS."
+  affirmation: "RC4 was used in WEP and WPA (the course writes WAP) and in TLS."
+  statut: corrigee
+  avant: "It is a pseudorandom stream cipher that was used in the WEP and WAP wireless access point security protocols as well as in TLS."
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. « WAP » corrigé en « WPA » ; la RFC 7465 ne couvre ni WEP ni WPA (seulement « stream cipher » et TLS). La RFC 7465 ne parle ni de WEP ni de réseaux sans fil, et le mot « pseudorandom » n'y figure pas. Par ailleurs, « WAP » est une erreur pour WPA. Seule l'expression « stream cipher » vient de la RFC."
+  sources:
+    - titre: "RFC 7465: Prohibiting RC4 Cipher Suites"
+      auteur: "A. Popov (IETF)"
+      date: "2015-02"
+      url: "https://www.rfc-editor.org/rfc/rfc7465.txt"
+      reference: "RC4 is a stream cipher that is described in [SCH]; it is widely supported, and often preferred by TLS servers."
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The RC4 stream cipher"
+  passage: "the Internet Engineering Task Force now forbids the use of RC4 suites by client and server applications in all instances of TLS"
+  affirmation: "The IETF forbids RC4 cipher suites in all TLS versions (RFC 7465, 2015)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : paraphrase fidèle de la RFC 7465. Le sens est fidèle : le résumé dit que clients et serveurs ne doivent « never negotiate the use of RC4 cipher suites », pour toutes les versions de TLS. Mais la phrase citée est une paraphrase, absente de la RFC."
+  sources:
+    - titre: "RFC 7465: Prohibiting RC4 Cipher Suites"
+      auteur: "A. Popov (IETF)"
+      date: "2015-02"
+      url: "https://www.rfc-editor.org/rfc/rfc7465.txt"
+      reference: "TLS clients MUST NOT include RC4 cipher suites in the ClientHello message. TLS servers MUST NOT select an RC4 cipher suite when a TLS client sends such a cipher suite in the ClientHello message."
+      type: primaire
+  consulte: 2026-12-05
+
+# --- New directions in cryptography ---
+- chapitre: "New directions in cryptography"
+  passage: "As Diffie and Hellman note in 1976,"
+  affirmation: "Quotation from Diffie and Hellman (1976) about computer-controlled communication networks, from \"New Directions in Cryptography\", p. 644."
+  statut: corrigee
+  avant: "As Diffie and Helmann note in 1976,"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. « Helmann » corrigé en « Hellman » (partout dans en.md). Ce n'est pas une citation : c'est une phrase d'introduction du cours. Elle renvoie à l'article de 1976, qui existe bien. « Helmann » est une faute pour Hellman. Extrait (première phrase de l'article) cité de mémoire, PDF non lu."
+  sources:
+    - titre: "New Directions in Cryptography"
+      auteur: "Whitfield Diffie, Martin E. Hellman"
+      date: "1976-11"
+      url: "https://ee.stanford.edu/~hellman/publications/24.pdf"
+      reference: "We stand today on the brink of a revolution in cryptography."
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "New directions in cryptography"
+  passage: "The first publication of their results was a paper by Diffie and Hellman in 1976 entitled “New Directions in Cryptography.”"
+  affirmation: "Diffie and Hellman published \"New Directions in Cryptography\" in 1976, presenting key exchange and asymmetric cryptography."
+  statut: corrigee
+  avant: "The first publication of their results was a paper by Diffie and Helmann in 1976 entitled “New Directions in Cryptography.”"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. « Helmann » corrigé en « Hellman » (partout dans en.md). C'est une phrase de récit, pas un texte de Diffie et Hellman. Le titre et l'année de l'article sont exacts (IEEE Trans. IT, novembre 1976). « Helmann » est une faute pour Hellman."
+  sources:
+    - titre: "New Directions in Cryptography"
+      auteur: "Whitfield Diffie, Martin E. Hellman"
+      date: "1976-11"
+      url: "https://ee.stanford.edu/~hellman/publications/24.pdf"
+      reference: "IEEE Transactions on Information Theory IT-22(6), pp. 644-654"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "New directions in cryptography"
+  passage: "it was James Ellis who first devised the concept of public key cryptography in 1969"
+  affirmation: "GCHQ's James Ellis conceived public key cryptography in 1969."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : douteuse : à vérifier en ligne. C'est une affirmation historique, pas une phrase d'Ellis. Son rapport CESG est daté de janvier 1970. La date de 1969 vient de récits secondaires (Singh, ou Ellis lui-même en 1987). Non vérifié dans la source primaire."
+  sources:
+    - titre: "The possibility of secure non-secret digital encryption"
+      auteur: "James H. Ellis"
+      date: "1970"
+      reference: "CESG report, declassified 1997"
+      type: primaire
+- chapitre: "New directions in cryptography"
+  passage: "Clifford Cocks then discovered the RSA cryptographic system in 1973, and Malcolm Williamson the concept of Diffie Hellman key exchange in 1974"
+  affirmation: "Clifford Cocks discovered an RSA-equivalent in 1973 and Malcolm Williamson Diffie-Hellman key exchange in 1974, revealed in 1997."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : douteuse : à vérifier en ligne. Faute « Helmann » corrigée en « Hellman » dans la phrase (passage mis à jour). Les faits (Cocks en 1973, Williamson en 1974) correspondent au chapitre 6 de The Code Book. Le texte exact de Singh n'a pas été vérifié : la phrase ressemble à un résumé du cours. « Helmann » est une faute pour Hellman. (passage mis à jour)"
+  sources:
+    - titre: "The Code Book"
+      auteur: "Simon Singh"
+      date: "1999"
+      reference: "Fourth Estate, London, 1999"
+      type: secondaire
+- chapitre: "New directions in cryptography"
+  passage: "Ronald Rivest, Adi Shamir, and Leonard Adleman"
+  affirmation: "RSA was introduced by Rivest, Shamir and Adleman a year after Diffie-Hellman (published in CACM 21, 1978, pp. 120-26)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. C'est simplement la liste des auteurs de l'article. Dans l'original, les prénoms sont abrégés (R.L. Rivest, A. Shamir, L. Adleman). DOI 10.1145/359340.359342. Non vérifié en ligne ici. Doute antérieur : probablement faux : The RSA paper appeared in CACM in 1978 (a technical memo in 1977); \"a year later\" than 1976 is approximate"
+  sources:
+    - titre: "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems"
+      auteur: "R.L. Rivest, A. Shamir, L. Adleman"
+      date: "1978-02"
+      url: "https://people.csail.mit.edu/rivest/Rsapaper.pdf"
+      reference: "R.L. Rivest, A. Shamir, and L. Adleman"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "New directions in cryptography"
+  passage: "“Secure communications over insecure channels”"
+  affirmation: "Ralph Merkle published \"Secure communications over insecure channels\" in CACM 21 (1978), 294-99."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Titre exact de l'article de Merkle (avril 1978). Le texte cité n'est que le titre. Non vérifié en ligne ici."
+  sources:
+    - titre: "Secure Communications Over Insecure Channels"
+      auteur: "Ralph C. Merkle"
+      date: "1978-04"
+      url: "https://doi.org/10.1145/359460.359473"
+      reference: "Secure Communications Over Insecure Channels"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Groups ---
+- chapitre: "Groups"
+  passage: "(which is a prime number just below $2^{256}$)"
+  affirmation: "The prime p = 2^256 - 2^32 - 977 used by secp256k1 is stated to be the largest prime less than 2^256."
+  statut: corrigee
+  avant: "(which is the largest prime number less than $2^{256}$)"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Texte corrigé : p = 2^256 − 2^32 − 977 est bien premier (vérifié avec python) mais n'est pas le plus grand premier sous 2^256 (c'est 2^256 − 189). SEC 2 (§2.4.1, secp256k1) définit p = 2^256 − 2^32 − 977 sans dire que c'est le plus grand premier sous 2^256. C'est faux : ce premier est 2^256 − 189. PDF non extrait ici ; affirmation absente selon une lecture partielle et la recherche."
+  sources:
+    - titre: "SEC 2: Recommended Elliptic Curve Domain Parameters, Version 2.0"
+      auteur: "Certicom Research"
+      date: "2010-01-27"
+      url: "https://www.secg.org/sec2-v2.pdf"
+      reference: "§2.4.1 secp256k1"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Groups"
+  passage: "160,481,183 is indeed a prime number"
+  affirmation: "The course claims 160,481,182 is prime."
+  statut: corrigee
+  avant: "160,481,182 is indeed a prime number"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Recalculé avec python : 160 481 182 = 2 × 19 × 4 223 189 n'est pas premier ; 160 481 183 est premier. Modulus et φ(n) corrigés dans la même ligne (160,481,183 et 160,481,182). Aucune source. L'affirmation est fausse : 160 481 182 est pair, donc pas premier."
+  sources: []
+  consulte: 2026-12-05

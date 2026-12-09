@@ -1,0 +1,292 @@
+# sources.yml — pos305 · format: docs/course_sources.md
+# --- Course overview ---
+- chapitre: "Course overview"
+  passage: "Critical security alert (7 August 2026):** a critical vulnerability affecting BTCPay Server"
+  affirmation: "A critical BTCPay Server vulnerability was actively exploited from 7 August 2026 and requires an update to version 2.4.2."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : version v2.4.2 du 7 août 2026, faille critique activement exploitée. Release v2.4.2 du 7 août 2026. La formule « Critical security alert (7 August 2026) » n'est pas dans les notes de version. Le texte réel parle d'une faille critique activement exploitée."
+  sources:
+    - titre: "BTCPay Server v2.4.2 (release notes)"
+      auteur: "BTCPay Server contributors"
+      date: "2026-08-07"
+      url: "https://github.com/btcpayserver/btcpayserver/releases/tag/v2.4.2"
+      reference: "This release contains fix of a critical vulnerability that is being actively exploited."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Course overview"
+  passage: "Integrators should also update NBXplorer to version 2.6.10"
+  affirmation: "NBXplorer 2.6.10 is the version integrators should update to."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : même sens que « We recommend integrators to also update… ». Le sens est le même, mais la formulation diffère (« We recommend integrators to also update… »)."
+  sources:
+    - titre: "BTCPay Server v2.4.2 (release notes)"
+      auteur: "BTCPay Server contributors"
+      date: "2026-08-07"
+      url: "https://github.com/btcpayserver/btcpayserver/releases/tag/v2.4.2"
+      reference: "We recommend integrators to also update NBXplorer to version 2.6.10."
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Critical acclaim for Author’s Bitcoin and BTCPay Server ---
+- chapitre: "Critical acclaim for Author’s Bitcoin and BTCPay Server"
+  passage: "It is consistent with the Bitcoin ethos that “information wants to be free.”"
+  affirmation: "Quote \"information longs to be free\", usually \"information wants to be free\" (Stewart Brand, 1984)."
+  statut: corrigee
+  avant: "“information longs to be free.”"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Stewart Brand, Hackers Conference 1984 : « information wants to be free » (le lien avec l'éthique de Bitcoin est du cours). Brand a dit « information wants to be free », pas « longs to be ». Le lien avec l'« ethos Bitcoin » vient du cours. Hackers Conference de nov. 1984, transcription dans Whole Earth Review (mai 1985, p. 49). Le texte exact est discuté."
+  sources:
+    - titre: "'Keep designing': How the information economy is being created and shaped by the hacker ethic (Whole Earth Review)"
+      auteur: "Stewart Brand"
+      date: "1985-05"
+      url: "https://quoteinvestigator.com/2018/03/09/info/"
+      reference: "On the one hand information wants to be expensive, because it's so valuable. [...] On the other hand, information wants to be free, because the cost of getting it out is getting lower and lower all the time."
+      type: secondaire
+  consulte: 2026-12-05
+
+
+# --- Introduction To Bitcoin ---
+- chapitre: "Introduction To Bitcoin"
+  passage: "“How Bitcoin and the [blockchain](https://planb.academy/resources/glossary/blockchain) works” by the BBC"
+  affirmation: "The BBC produced an introductory video How Bitcoin and the blockchain works."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune vidéo de la BBC portant exactement ce titre n'a été trouvée. Seuls des renvois indirects à un explainer de BBC News existent."
+  sources:
+    - titre: "How Bitcoin and the blockchain works (BBC introduction video)"
+      auteur: "BBC"
+      date: ""
+      type: secondaire
+
+
+# --- Understanding Bitcoin Keys Generation ---
+- chapitre: "Understanding Bitcoin Keys Generation"
+  passage: "Addresses starting with `1.....` are still very common addresses"
+  affirmation: "Addresses starting with 1 are legacy P2PKH addresses encoded in Base58."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Cette phrase est du texte de cours. BIP 173 et BIP 350 traitent de Bech32 et Bech32m, pas des adresses en 1… (legacy)."
+  sources:
+    - titre: "BIP 173 and BIP 350: Bech32 and Bech32m address formats"
+      auteur: "Pieter Wuille et al."
+      date: "2017-2021"
+      type: primaire
+
+- chapitre: "Understanding Bitcoin Keys Generation"
+  passage: "Addresses starting with `3...` are commonly still used by exchanges for deposit addresses"
+  affirmation: "Addresses starting with 3 are P2SH, including wrapped (nested) SegWit addresses."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Cette phrase est du texte de cours, absente des BIP 173 et 350. Les adresses en 3… (P2SH) ne relèvent pas de ces BIP."
+  sources:
+    - titre: "BIP 173 and BIP 350: Bech32 and Bech32m address formats"
+      auteur: "Pieter Wuille et al."
+      date: "2017-2021"
+      type: primaire
+
+
+# --- Securing keys with a hardware wallet ---
+- chapitre: "Securing keys with a hardware wallet"
+  passage: "the list of 12 - 24 words generated in this book"
+  affirmation: "BIP39 mnemonics are 12 to 24 words."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Cette phrase n'est pas dans BIP 39 : elle renvoie à un « book », donc à un support de cours."
+  sources:
+    - titre: "BIP 39: Mnemonic code for generating deterministic keys"
+      auteur: "Marek Palatinus, Pavol Rusnak et al."
+      date: "2013"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki"
+      type: primaire
+
+
+# --- Using your Bitcoin keys ---
+- chapitre: "Using your Bitcoin keys"
+  passage: "The Rescan feature relies on Bitcoin Core 0.17.0’s “Scantxoutset”"
+  affirmation: "The wallet rescan relies on the scantxoutset RPC introduced in Bitcoin Core 0.17.0."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : la phrase vient de la documentation BTCPay Server (« The Rescan relies on… »). La phrase vient de la documentation BTCPay Server, pas des notes de version de Bitcoin Core 0.17.0. Elle est formulée un peu autrement (« The Rescan relies on »)."
+  sources:
+    - titre: "BTCPay Server Wallet"
+      auteur: "BTCPay Server contributors"
+      date: ""
+      url: "https://docs.btcpayserver.org/Wallet/"
+      reference: "The Rescan relies on Bitcoin Core 0.17.0's `scantxoutset` to scan the current state of the blockchain (called UTXO Set) for coins belonging to the configured derivation scheme."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Using your Bitcoin keys"
+  passage: "BTCPay Server uses “mempoolfullrbf=1”"
+  affirmation: "BTCPay Server enables mempoolfullrbf=1 by default (an opt-in Bitcoin Core option)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune mention de « mempoolfullrbf=1 » trouvée dans la documentation BTCPay Server. C'est une option de Bitcoin Core (version 24.0 et suivantes)."
+  sources:
+    - titre: "BTCPay Server documentation"
+      auteur: "BTCPay Server contributors"
+      date: ""
+      url: "https://docs.btcpayserver.org/"
+      type: primaire
+
+- chapitre: "Using your Bitcoin keys"
+  passage: "Native SegWit addresses start with `bc1q`"
+  affirmation: "Native SegWit (bech32) addresses start with bc1q."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : exemples de BIP 173 en bc1q. BIP 173 définit le préfixe « bc » et le séparateur « 1 ». Ses exemples commencent par bc1q, mais il ne contient pas cette phrase."
+  sources:
+    - titre: "BIP 173: Base32 address format for native v0-16 witness outputs"
+      auteur: "Pieter Wuille, Greg Maxwell"
+      date: "2017"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0173.mediawiki"
+      reference: "The human-readable part \"bc\" for Bitcoin mainnet, and \"tb\" for testnet."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Using your Bitcoin keys"
+  passage: "Taproot addresses start with `bc1p`"
+  affirmation: "Taproot (bech32m) addresses start with bc1p."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : BIP 350 impose Bech32m aux sorties witness v1, d'où bc1p. BIP 350 impose Bech32m pour les sorties witness v1 et plus, d'où le préfixe bc1p. Il ne contient pas cette phrase, qui est du texte de cours."
+  sources:
+    - titre: "BIP 350: Bech32m format for v1+ witness addresses"
+      auteur: "Pieter Wuille"
+      date: "2020"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0350.mediawiki"
+      reference: "Specification"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Using your Bitcoin keys"
+  passage: "optional passphrase through BIP39"
+  affirmation: "The optional passphrase is defined in BIP39."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : BIP 39 prévoit une passphrase facultative. BIP 39 prévoit bien une passphrase facultative, mais le fragment cité vient d'un cours, pas du BIP."
+  sources:
+    - titre: "BIP 39: Mnemonic code for generating deterministic keys"
+      auteur: "Marek Palatinus, Pavol Rusnak, Aaron Voisine, Sean Bowe"
+      date: "2013"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki"
+      reference: "A user may decide to protect their mnemonic with passphrase. If a passphrase is not present, an empty string \"\" is used instead."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Using your Bitcoin keys"
+  passage: "BTCPay Server generates a seed phrase of 12 words"
+  affirmation: "BTCPay Server's wizard generates a 12-word seed phrase."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. BIP 39 ne mentionne pas BTCPay Server. Il s'agit d'une affirmation de cours sur le logiciel, attribuée à tort aux auteurs du BIP."
+  sources:
+    - titre: "BIP 39: Mnemonic code for generating deterministic keys"
+      auteur: "Marek Palatinus, Pavol Rusnak et al."
+      date: "2013"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki"
+      type: primaire
+
+- chapitre: "Using your Bitcoin keys"
+  passage: "BTCPayServerVault-2.0.5-setup.exe"
+  affirmation: "BTCPay Server Vault version 2.0.5 is the Windows installer referenced."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. La release Vault v2.0.5 existe (15 juillet), mais dans le dépôt BTCPayServer.Vault, pas dans btcpayserver. Le nom du fichier .exe n'a pas pu être vérifié parmi les fichiers joints."
+  sources:
+    - titre: "BTCPay Server releases (GitHub)"
+      auteur: "BTCPay Server contributors"
+      date: ""
+      url: "https://github.com/btcpayserver/btcpayserver/releases"
+      type: primaire
+
+
+# --- Dashboard overview ---
+- chapitre: "Dashboard overview"
+  passage: "The Recent Invoices tile displays the 5 latest invoices"
+  affirmation: "The Recent Invoices tile shows the 6 latest invoices."
+  statut: corrigee
+  avant: "The Recent Invoices tile displays the 6 latest invoices"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. La documentation BTCPay dit « The five most recent invoices ». La documentation indique 5 factures, pas 6."
+  sources:
+    - titre: "Dashboard"
+      auteur: "BTCPay Server contributors"
+      date: ""
+      url: "https://docs.btcpayserver.org/Dashboard/"
+      reference: "The five most recent invoices are shown with their corresponding status and value allowing you to quickly access and manage a particular invoice."
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- BTCPay Server - Store settings ---
+- chapitre: "BTCPay Server - Store settings"
+  passage: "The invoice timer is set to 15 minutes by default"
+  affirmation: "The invoice timer default is 15 minutes (the \"paid\" status at 0 confirmations, \"complete\" at 1-6 confirmations)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte identique dans la FAQ Stores."
+  sources:
+    - titre: "Stores FAQ"
+      auteur: "BTCPay Server contributors"
+      date: ""
+      url: "https://docs.btcpayserver.org/FAQ/Stores/"
+      reference: "The invoice timer is set to 15 minutes by default."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "BTCPay Server - Store settings"
+  passage: "As of BTCPay Server release 1.7, a new Checkout interface, Checkout V2, was introduced"
+  affirmation: "Checkout V2 was introduced in BTCPay Server 1.7 and became the standard in 1.9."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : le billet de la version 1.7.0 confirme l'arrivée du Checkout v2 (optionnel). La phrase exacte est introuvable dans les notes de version et dans la documentation. Le billet de blog de la version 1.7.0 confirme que le Checkout v2 y est apparu, en option."
+  sources:
+    - titre: "BTCPay Server 1.7.0 - Brand-new checkout, store branding, form builder"
+      auteur: "BTCPay Server contributors"
+      date: "2022"
+      url: "https://blog.btcpayserver.org/btcpay-server-1-7-0/"
+      reference: "While checkout v2 aims to become the default, for now, we have it as an option."
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- BTCPay Server - Server settings ---
+- chapitre: "BTCPay Server - Server settings"
+  passage: "Since v1.0.3.8, you can easily access BTCPay Server logs"
+  affirmation: "Server logs have been accessible from the front end since v1.0.3.8."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Phrase trouvée dans la page Troubleshooting de la documentation, pas dans les releases GitHub."
+  sources:
+    - titre: "Troubleshooting an issue in BTCPay Server"
+      auteur: "BTCPay Server contributors"
+      date: ""
+      url: "https://docs.btcpayserver.org/Troubleshooting/"
+      reference: "Since the v1.0.3.8, you can easily access BTCPay Server logs from the front-end."
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Basic understanding of installing BTCPay Server on a LunaNode environment ---
+- chapitre: "Basic understanding of installing BTCPay Server on a LunaNode environment"
+  passage: "LunaNode and BTCPay Server will cost between $ 10 and $ 20 per month"
+  affirmation: "Running BTCPay Server on LunaNode costs between $10 and $20 per month."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : La documentation BTCPay (pas LunaNode) donne environ 15,80 $ par mois. La page « Choosing a Deployment Method » indique environ 10 $ pour LunaNode, mais rien sur une fourchette de 10 à 20 $."
+  sources:
+    - titre: "Deploying BTCPay - LunaNode Web-Wizard"
+      auteur: "BTCPay Server contributors"
+      date: ""
+      url: "https://docs.btcpayserver.org/Deployment/LunaNode/"
+      reference: "For the price of around US$15.80 per month, you can have a self-hosted BTCPay Server"
+      type: primaire
+  consulte: 2026-12-05
+
+
+# --- Installing BTCPay Server on a Voltage environment ---
+- chapitre: "Installing BTCPay Server on a Voltage environment"
+  passage: "use the \"Try a free 7-day trial\" on their homepage"
+  affirmation: "Voltage offers a 7-day free trial for new accounts."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. La formule « Try a free 7-day trial » n'a été trouvée ni dans la documentation BTCPay, ni sur une page Voltage consultable."
+  sources:
+    - titre: "Voltage"
+      auteur: "Voltage"
+      date: ""
+      url: "https://voltage.cloud/"
+      type: secondaire
+
+
+# --- Installing BTCPay Server on an Umbrel node ---
+- chapitre: "Installing BTCPay Server on an Umbrel node"
+  passage: "you will be shown 24 words for recovery of your lightning node"
+  affirmation: "An Umbrel Lightning node shows 24 recovery words."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Aucune source ne contient cette phrase. Elle paraphrase sans doute l'installation de l'app Lightning Node d'Umbrel (≥0.5.0), qui donne la seed LND de 24 mots, mais le texte exact de l'écran n'a pas pu être vérifié (code source non consulté). Phrase d'interface générique, sans auteur."

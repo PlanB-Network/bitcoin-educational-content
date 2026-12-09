@@ -18,6 +18,9 @@ The material is designed for learners of all levels and balances intuition with 
 
 ## Course overview
 <chapterId>bb8a8b73-7fb2-50da-bf4e-98996d79887b</chapterId>
+
+### Welcome
+
 Welcome to the CYP302 course!
 
 This book offers a deep-dive introduction to the science and practice of cryptography. Where possible it focuses on conceptual, rather than formal exposition of the material.
@@ -38,6 +41,20 @@ This introduction to cryptography seeks to capture the middle ground. While it s
 From developers to the intellectually curious, this book is useful for anyone that wants more than a superficial understanding of cryptography. If your aim is to master the field of cryptography, then this book is also a good starting point.
 
 
+### What you will learn
+
+By the end of this course, you will be able to:
+
+- **Explain what cryptography is**: from the Beale ciphers to modern cryptography and the problem of secure communication over open channels.
+- **Handle the mathematical foundations**: random variables, the modulo and XOR operations, pseudorandomness, and the number theory of groups, cyclic groups, and fields.
+- **Understand symmetric cryptography**: encryption schemes, brute force attacks and Kerckhoffs's principle, stream and block ciphers, message authentication codes, and authenticated encryption.
+- **Look inside real ciphers**: how the RC4 stream cipher and AES with a 128-bit key actually work.
+- **Understand asymmetric cryptography**: the key distribution and management problem, asymmetric encryption and authentication, and hash functions.
+- **Explain the RSA cryptosystem**: the factoring problem, the number theoretic results behind it, and how the RSA problem underpins public key encryption and digital signatures.
+
+
+### Curriculum
+
 **Reading guidelines**
 
 The book currently contains seven chapters: "What is Cryptography?" (Chapter 1), "Mathematical Foundations of Cryptography I" (Chapter 2), "Mathematical Foundations of Cryptography II" (Chapter 3), "Symmetric Cryptography" (Chapter 4), "RC4 and AES" (Chapter 5), "Asymmetric Cryptography" (Chapter 6), and "The RSA cryptosystem" (Chapter 7). A final chapter, "Cryptography in Practice," will still be added. It focuses on various cryptographic applications, including transport layer security, onion routing, and Bitcoin's value exchange system.
@@ -45,6 +62,24 @@ The book currently contains seven chapters: "What is Cryptography?" (Chapter 1),
 Unless you have a strong background in mathematics, number theory is probably the most difficult topic in this book. I offer an overview of it in Chapter 3, and it also appears in the exposition of AES in Chapter 5 and the RSA cryptosystem in Chapter 7.
 
 If you are really struggling with the formal details in these parts of the book, I recommend you settle for a high-level reading of them the first time around.
+
+The course is organized into eight parts, following the chapters of the book (the long chapter on symmetric cryptography is split in two):
+
+**Part 1, What is cryptography?** Starting from the Beale ciphers, we define modern cryptography and the challenge of communicating securely over open channels.
+
+**Part 2, Mathematical foundations of cryptography 1.** We cover random variables, the modulo operation, the XOR operation, and pseudorandomness.
+
+**Part 3, Mathematical foundations of cryptography 2.** We introduce number theory and abstract algebra: groups, cyclic groups, and fields, and how they are used in practice.
+
+**Part 4, Symmetric cryptography.** With Alice and Bob, we study symmetric encryption schemes, from the shift cipher to brute force attacks and Kerckhoff's principle.
+
+**Part 5, Ciphers and authentication.** We continue with stream and block ciphers, message authentication codes, authenticated encryption, and secure communication sessions.
+
+**Part 6, RC4 and AES.** We take a detailed look at two concrete ciphers: the RC4 stream cipher and AES with a 128-bit key.
+
+**Part 7, Asymmetric cryptography.** We present the key distribution and management problem, the new directions it opened, asymmetric encryption and authentication, and hash functions.
+
+**Part 8, The RSA cryptosystem.** We study the factoring problem and the number theoretic results needed to understand the RSA cryptosystem.
 
 
 **Acknowledgements**
@@ -89,6 +124,10 @@ The formal notation mainly concerns variables, random variables, and sets.
 
 Ready to explore the fascinating world of cryptography? Let's go!
 
+### About the course author
+
+**[Jan-Willem Burgers](https://planb.academy/professors/jwburgers)** is an expert in cryptography and has been active in the Bitcoin ecosystem for over ten years. He teaches various courses about Bitcoin, including for the University of the Andes, the Cubo+ program, and the Discovering Bitcoin platform, and co-organizes BitDevs Amsterdam and the Amsterdam Bitcoin Meetup. In addition to his Bitcoin endeavors, Jan-Willem is a partner at Great Stuff Ventures, an early-stage investment fund.
+
 # What is Cryptography?
 <partId>48e4d6d5-cd00-5c00-8adb-ae8477ff47c4</partId>
 
@@ -98,6 +137,8 @@ Ready to explore the fascinating world of cryptography? Let's go!
 Let’s start our enquiry into the field of [cryptography](https://planb.academy/resources/glossary/cryptography) with one of the more charming and entertaining episodes in its history: that of the Beale ciphers. [1]
 
 The story of the Beale ciphers is, in my opinion, more likely to be fiction than reality. But it supposedly transpired as follows.
+
+### The legend of the treasure
 
 In both the Winter of 1820 and 1822, a man named Thomas J. Beale stayed at an inn owned by Robert Morriss in Lynchburg (Virginia). At the end of Beale’s second stay, he handed Morriss an iron box with valuable papers for safekeeping.
 
@@ -111,15 +152,14 @@ Morris attempted to decrypt the three ciphertexts for twenty years. This would h
 
 Nearing the end of his life, Morriss passed the box on to a friend in 1862. This friend subsequently published a pamphlet in 1885, under the pseudonym J.B. Ward. It included a description of the (alleged) history of the box, the three ciphertexts, and a solution that he had found for the second ciphertext. (Apparently, there is one key for each ciphertext, and not one key that works on all three ciphertexts as Beale originally seems to have suggested in his letter to Morriss.)
 
+### Decrypting the second ciphertext
+
 You can see the second ciphertext in *Figure 2* below. [2] The key to this ciphertext is the United States Declaration of Independence. The decryption procedure comes down to the applying the following two rules:
 
 **For any number n in the ciphertext, locate the nth word in the United States Declaration of Independence**
 **Replace the number n with the first letter of the word you found**
 
-
-*Figure 1: Beale cipher no. 2*
-
-![Figure 1: Beale cipher no 2.](assets/en/001.webp "Figure 1: Beale cipher no. 2")
+![A page filled with rows of comma-separated numbers: the ciphertext of the second Beale cipher](assets/en/001.webp "Figure 1: Beale cipher no. 2")
 
 
 For instance, the first number of the second ciphertext is 115. The 115th word of the Declaration of Independence is “instituted,” so the first letter of the plaintext is “i.” The ciphertext does not directly indicate word spacing and capitalization. But after decrypting the first few words, you can logically deduce that the first word of the plaintext was simply “I.” (The plaintext starts with the phrase “I have deposited in the county of Bedford.”)
@@ -139,13 +179,17 @@ After decryption, the second message provides the detailed contents of the treas
 
 Colorful stories such as that of the Beale ciphers are what most of us associate with cryptography. Yet, modern cryptography differs in at least four important ways from these types of historical examples.
 
+### Beyond secrecy
+
 First, historically cryptography has only been concerned with **secrecy** (or confidentiality). [3] Ciphertexts would be created to ensure that only certain parties could be privy to the information in the plaintexts, as in the case of the Beale ciphers. In order for an encryption scheme to serve this purpose well, decrypting the ciphertext should only be feasible if you have the key.
 
-Modern cryptography is concerned with a wider range of themes than just secrecy. These themes include primarily (1) **message integrity**—that is, assuring that a message has not been changed; (2) **message authenticity**—that is, assuring that a message has really come from a particular sender; and (3) **non-repudiation**—that is, assuring that a sender cannot falsely deny later that she sent a message. [4]
+Modern cryptography is concerned with a wider range of themes than just secrecy. These themes include primarily (1) **message integrity**, that is, assuring that a message has not been changed; (2) **message authenticity**, that is, assuring that a message has really come from a particular sender; and (3) **non-repudiation**: that is, assuring that a sender cannot falsely deny later that she sent a message. [4]
 
 An important distinction to keep in mind is, thus, between an **encryption scheme** and a **cryptographic scheme**. An encryption scheme is just concerned with secrecy. While an encryption scheme is a cryptographic scheme, the reverse is not true. A cryptographic scheme can also serve the other main themes of cryptography, including integrity, authenticity, and non-repudiation.
 
 The themes of integrity and authenticity are just as important as secrecy. Our modern communications systems would not be able to function without guarantees regarding the integrity and authenticity of communications. Non-repudiation is also an important concern, such as for digital contracts, but less ubiquitously needed in cryptographic applications than secrecy, integrity, and authenticity.
+
+### Symmetric and asymmetric schemes
 
 Second, classical encryption schemes such as the Beale ciphers always involve one key that was shared among all the relevant parties. However, many modern cryptographic schemes involve not just one, but two keys: a **private** and a **[public key](https://planb.academy/resources/glossary/public-key)**. While the former should remain private in any applications, the latter is typically public knowledge (hence, their respective names). Within the realm of encryption, the public key can be used to encrypt the message, while the [private key](https://planb.academy/resources/glossary/private-key) can be used for decryption.
 
@@ -154,6 +198,8 @@ The branch of cryptography that deals with schemes where all parties share one k
 The advent of asymmetric cryptography in the late 1970s has been one of the most important events in the history of cryptography. Without it, most of our modern communication systems, including Bitcoin, would not be possible, or at least very impractical.
 
 Importantly, modern cryptography is not exclusively the study of symmetric and assymetric key cryptographic schemes (though that covers much of the field). For instance, cryptography is also concerned with [hash functions](https://planb.academy/resources/glossary/hash-function) and pseudorandom number generators, and you can build applications on these primitives that are not related to symmetric or assymetric key cryptography.
+
+### Formal proofs of security
 
 Third, classical encryption schemes, like those used in the Beale ciphers, were more art than science. Their perceived security was largely based on intuitions regarding their complexity. They would typically be patched when a new attack on them was learned, or dropped entirely if the attack was particularly severe. Modern cryptography, however, is a rigorous science with a formal, mathematical approach to both developing and analyzing cryptographic schemes. [5]
 
@@ -166,6 +212,8 @@ Specifically, modern cryptography centers on formal **proofs of security**. Any 
 Fourth, whereas historically cryptography was primarily utilized in military settings, it has come to permeate our daily activities in the digital age. Whether you are banking online, posting on social media, buying a product from Amazon with your credit card, or tipping a friend bitcoin, cryptography is the sine qua non of our digital age.
 
 Given these four aspects to modern cryptography, we might characterize modern **cryptography** as the science concerned with the formal development and analysis of cryptographic schemes to secure digital information against adversarial attacks. [6] Security here should be broadly understood as preventing attacks that damage secrecy, integrity, authentication, and/or non-repudiation in communications.
+
+### Cryptography and cybersecurity
 
 Cryptography is best seen as a subdiscipline of **cybersecurity**, which is concerned with preventing the theft, damaging, and misuse of computer systems. Note that many cybersecurity concerns have little or only a partial connection to cryptography.
 
@@ -188,6 +236,8 @@ For another example, **phishing attacks** are a common problem in our modern age
 ## Open communications
 <chapterId>cb23d0a6-ba9a-5dc6-a55a-258405ae4117</chapterId>
 
+### The open communications environment
+
 Modern cryptography is designed to provide security assurances in an **open communications** environment. If our communication channel is so well-protected that eavesdroppers have no chance of manipulating or even just observing our messages, then cryptography is superfluous. Most of our communication channels, however, are hardly this well-guarded.
 
 The backbone of communication in the modern world is a massive network of fiber optic cables. Making phone calls, viewing television, and browsing the web in a modern household generally relies on this network of fiber optic cables (a small percentage may rely purely on satelites). It is true that you might have different data connections in your home, such as coaxial cable, (asymmetric) digital subscriber line, and fiber optic cable. But, at least in the developed world, these different data mediums quickly join outside your house to a node in a massive network of fiber optic cables which connects the entire globe. Exceptions are some remote areas of the developed world, such as in the United States and Australia, where data traffic might still also travel substantial distances over traditional copper telephone wires.
@@ -196,7 +246,7 @@ It would be impossible to prevent potential attackers from physically accessing 
 
 While surveilling data on a massive scale requires a powerful adversary, such as a national intelligence agency, attackers with only few resources can easily attempt to snoop at a more local scale. Though this can happen at the level of tapping wires, it is far easier just to intercept wireless communications.
 
-Most of our local network data—whether in our homes, at the office, or in a café—now travels via radio waves to wireless access points on all-in-one routers, rather than through physical cables. So an attacker needs little resources to intercept any of your local traffic. This is particularly concerning as most people do very little to protect the data that travels across their local networks. In addition, potential attackers can also target our mobile broadband connections, such as 3G, 4G, and 5G. All these wireless communications are an easy target for attackers.
+Most of our local network data (whether in our homes, at the office, or in a café) now travels via radio waves to wireless access points on all-in-one routers, rather than through physical cables. So an attacker needs little resources to intercept any of your local traffic. This is particularly concerning as most people do very little to protect the data that travels across their local networks. In addition, potential attackers can also target our mobile broadband connections, such as 3G, 4G, and 5G. All these wireless communications are an easy target for attackers.
 
 Hence, the idea of keeping communications secret by protecting the communication channel is a hopelessly delusional aspiration for much of the modern world. Everything we know warrants severe paranoia: you should always assume that someone is listening. And cryptography is the main tool we have to obtain any kind of security in this modern environment.
 
@@ -270,7 +320,7 @@ Within discussions of cryptography, random variables are usually introduced agai
 
 Random variables in discussions on cryptography are, however, not usually defined against some specific natural experiment, but against any experiment that might yield the right probability distributions.
 
-Random variables can have discrete or continuous probability distributions. Random variables with a **discrete probability distribution**—that is, discrete random variables—have a finite number of possible outcomes. The random variable $X$ in both examples given so far was discrete.
+Random variables can have discrete or continuous probability distributions. Random variables with a **discrete probability distribution** (that is, discrete random variables) have a finite number of possible outcomes. The random variable $X$ in both examples given so far was discrete.
 
 **Continuous random variables** can instead take on values in one or more intervals. You might say, for instance, that a random variable, upon sampling, will take on any real value between 0 and 1, and that each real number in this interval is equally likely. Within this interval, there are infinitely possible values.
 
@@ -281,9 +331,7 @@ For cryptographic discussions, you will only need to understand discrete random 
 
 The possible values and associated probabilities for a random variable can be easily visualized through a graph. For instance, consider the random variable $X$ from the previous section with an outcome set of $\{1, 2\}$, and $Pr [X = 1] = 0.5$ and $Pr [X = 2] = 0.5$. We would typically display such a random variable in the form of a bar graph as in *Figure 1*.
 
-*Figure 1: Random variable X*
-
-![Figure 1: Random variable X.](assets/en/002.webp)
+![Bar chart of probability by value: two bars of equal height, 0.5 each, for the values 1 and 2](assets/en/002.webp "Figure 1: Random variable X")
 
 The wide bars in *Figure 1* obviously do not mean to suggest that the random variable $X$ is actually continuous. Instead, the bars are made wide in order to be more visually appealing (just a line straight up provides a less intuitive visualization).
 
@@ -321,9 +369,7 @@ While two possible outcomes indeed have an equal probability of occurring, namel
 
 A graphical depiction of $Y$ is provided in *Figure 2*.
 
-*Figure 2: Random variable Y*
-
-![Figure 2: Random variable Y.](assets/en/003.webp "Figure 2: Random variable Y")
+![Bar chart of probability by value from 1 to 10: unequal bars at 1, 2, 3, 8 and 10](assets/en/003.webp "Figure 2: Random variable Y")
 
 For a final example, consider the random variable Z. It has the outcome set {1,3,7,11,12} and the following probability distribution:
 
@@ -349,10 +395,7 @@ $$
 
 You can see it depicted in *Figure 3*. The random variable Z is, in contrast to Y, a uniform variable, as all the probabilities for the possible values upon sampling are equal.
 
-
-*Figure 3: Random variable Z*
-
-![Figure 3: Random variable Z.](assets/en/004.webp "Figure 3: Random variable Z")
+![Bar chart of probability by value from 1 to 12: five bars of 0.2 at 2, 3, 9, 11 and 12](assets/en/004.webp "Figure 3: Random variable Z")
 
 
 ### Conditional probability
@@ -508,9 +551,13 @@ $$
 ## The XOR operation
 <chapterId>22f185cc-c516-5b33-950b-0908f2f881fe</chapterId>
 
+### Working at the level of bits
+
 All computer data is processed, stored, and sent across networks at the level of bits. Any cryptographic schemes that are applied to computer data also operate at the bit-level.
 
 For instance, suppose that you have typed an e-mail into your e-mail application. Any encryption you apply does not occur on the ASCII characters of your e-mail directly. Instead, it is applied to the bit-representation of the letters and other symbols in your e-mail.
+
+### How XOR works
 
 A key mathematical operation to understand for modern cryptography, besides the modulo operation, is that of the **XOR operation**, or “exclusive or” operation. This operation takes as inputs two bits and yields as output another bit. The XOR operation will simply be denoted as "XOR". It yields 0 if the two bits are the same and 1 if the two bits are different. You can see the four possibilities below. The symbol $\oplus$ represents "XOR" :
 
@@ -529,6 +576,8 @@ It is easy to see that the XOR operation is commutative, namely that $m_1 \oplus
 
 An XOR operation on two strings of alternative lengths can have different interpretations, depending on the context. We will not concern ourselves here with any XOR operations on strings of different lengths.
 
+### XOR and the modulo operation
+
 An XOR operation is equivalent to the special case of performing a modulo operation on the addition of bits when the divisor is 2. You can see the equivalency in the following results:
 
 $(0 + 0) \mod 2 = 0 \oplus 0 = 0$
@@ -538,6 +587,8 @@ $(1 + 1) \mod 2 = 1 \oplus 1 = 0$
 
 ## Pseudorandomness
 <chapterId>20463fc5-3e92-581f-a1b7-3151279bd95e</chapterId>
+
+### Random and uniform strings
 
 In our discussion of random and uniform variables, we drew a specific distinction between “random” and “uniform”. That distinction is typically maintained in practice when describing random variables. However, in our current context, this distinction needs to be dropped and “random” and “uniform” are used synonymously. I will explain why at the end of the section.
 
@@ -557,7 +608,9 @@ We can also speak of random strings without specifically meaning binary strings.
 
 Typically the expression “a random string”, without qualification, refers to a string randomly selected from the set of all strings with the same length. This is how I have described it above. A string of length $n$ can, of course, also be randomly selected from a different set. One, for example, that only constitutes a subset of all the strings of length $n$, or perhaps a set that includes strings of varying length. In those cases, however, we would not refer to it as a “random string”, but rather “a string that is randomly selected from some set **S**”.
 
-A key concept within cryptography is that of pseudorandomness. A **pseudorandom string** of length $n$ appears *as if* it was the result of sampling a uniform variable $S$ that gives each string in **$S_n$** an equal probability of selection. In fact, however, the string is the result of sampling a uniform variable $S'$ that only defines a probability distribution—not necessarily one with equal probabilities for all possible outcomes—on a subset of **$S_n$**. The crucial point here is that no one can really distinguish between samples from $S$ and $S'$, even if you take many of them.
+### Pseudorandom strings
+
+A key concept within cryptography is that of pseudorandomness. A **pseudorandom string** of length $n$ appears *as if* it was the result of sampling a uniform variable $S$ that gives each string in **$S_n$** an equal probability of selection. In fact, however, the string is the result of sampling a uniform variable $S'$ that only defines a probability distribution (not necessarily one with equal probabilities for all possible outcomes) on a subset of **$S_n$**. The crucial point here is that no one can really distinguish between samples from $S$ and $S'$, even if you take many of them.
 
 Suppose, for instance, a random variable $S$. Its outcome set is **$S_{256}$**, this is the set of all binary strings of length 256. This set has $2^{256}$ elements. Each element has an equal probability of selection, $1/2^{256}$, upon sampling.
 
@@ -566,6 +619,8 @@ In addition, suppose a random variable $S'$. Its outcome set only includes $2^{1
 Suppose that I now took 1000s of samples from $S$ and 1000s of samples from $S'$ and gave the two sets of outcomes to you. I tell you which set of outcomes is associated with which random variable. Next, I take a sample from one of the two random variables. But this time I do not tell you which random variable I sample. If $S'$ were pseudorandom, then the idea is that your probability of making the right guess as to which random variable I sampled is practically no better than $1/2$.
 
 Typically, a pseudorandom string of length $n$ is produced by randomly selecting a string of size $n – x$, where $x$ is a positive integer, and using it as an input for an expansionary algorithm. This random string of size $n – x$ is known as the **seed**.
+
+### Why pseudorandomness matters
 
 Pseudorandom strings are a key concept to making cryptography practical. Consider, for instance, stream ciphers. With a stream cipher, a randomly selected key is plugged into an expansionary algorithm to produce a much larger pseudorandom string. This pseudorandom string is then combined with the plaintext via an XOR operation to produce a ciphertext.
 
@@ -588,6 +643,8 @@ The reason for dropping the distinction between “random” and “uniform” i
 ## What is number theory?
 <chapterId>c0051c34-fd5d-539c-93e2-5c6dfd4c3355</chapterId>
 
+### Before you start
+
 This chapter covers a more advanced topic on the mathematical foundations of cryptography: number theory. Though number theory is important to symmetric cryptography (such as in the Rijndael Cipher), it is particularly important in the public key cryptographic setting.
 
 If you are finding the details of number theory cumbersome, I would recommend a high-level reading the first time around. You can always come back to it at a later point.
@@ -608,6 +665,8 @@ The sets from abstract algebra can deal with many types of objects, from the sha
 ## Groups
 <chapterId>3209b270-f9cd-5224-803e-0ed19fbf7826</chapterId>
 
+### Sets and binary operations
+
 A basic concept in mathematics is that of a set of elements. A set is usually denoted by accolade signs with the elements separated by commas.
 
 For instance, the set of all integers is $\{…, -2, -1, 0, 1, 2, …\}$. The ellipses here mean that a certain pattern continues in a particular direction. So the set of all integers also includes $3, 4, 5, 6$ and so on, as well as $-3, -4, -5, -6$ and so on. This set of all integers is typically denoted by $\mathbb{Z}$.
@@ -621,6 +680,8 @@ Another basic concept in mathematics is that of a binary operation. This is any 
 These two basic mathematical concepts, sets and binary operations, are used to define the notion of a group, the most essential structure in abstract algebra.
 
 Specifically, suppose some binary operation $\circ$. In addition, suppose some set of elements **S** equipped with that operation. All “equipped” means here is that the operation $\circ$ can be performed between any two elements in the set **S**.
+
+### The group axioms
 
 The combination $\langle \mathbf{S}, \circ \rangle$ is, then, a **group** if it meets four specific conditions, known as the group axioms.
 
@@ -644,6 +705,8 @@ For instance, suppose that $x = 22$. What value $y$ from the set $\mathbb{Z}$ mu
 
 If we allowed real numbers for our set, then our problems largely disappear. For any element $x$ in the set, multiplication by $1/x$ yields 1. As fractions are included in the set of real numbers, an inverse can be found for every real number. The exception is zero, as any multiplication with zero will never yield the identity element 1. Hence, the set of non-zero real numbers equipped with multiplication is indeed a group.
 
+### Commutative groups and notation
+
 Some groups meet a fifth general condition, known as the **commutativity condition**. This condition is as follows:
 
 Suppose a group $G$ with a set **S** and a binary operator $\circ$. Suppose that $a$ and $b$ are elements of **S**. If it is the case that $a \circ b = b \circ a$ for any two elements $a$ and $b$ in **S**, then $G$ meets the commutativity condition.
@@ -658,6 +721,8 @@ Second, for the same reason that “+” and “×” are often used for indicat
 
 Many different and very important sets of values in mathematics equipped with certain binary operations are groups. Cryptographic applications, however, only work with sets of integers or at least elements that are described by integers, that is, within the domain of number theory. Hence, sets with real numbers other than integers are not employed in cryptographic applications.
 
+### An example from Bitcoin
+
 Let's finish by providing an example of elements that can be “described by integers”, even though they are not integers. A good example is the points of elliptic curves. Though any point on an elliptic curve is clearly not an integer, such a point is indeed described by two integers.
 
 Elliptic curves are, for instance, crucial to Bitcoin. Any standard Bitcoin private and public key pair is selected from the set of points that is defined by the following elliptic curve:
@@ -666,7 +731,7 @@ $$
 x^3 + 7 = y^2 \mod 2^{256} – 2^{32} – 29 – 28 – 27 – 26 - 24 - 1
 $$
 
-(which is the largest prime number less than $2^{256}$).
+(which is a prime number just below $2^{256}$).
 
 Transactions in Bitcoin typically involve locking outputs to one or more public keys in some way. The value from these transactions can, then, be unlocked making digital signatures with the corresponding private keys.
 
@@ -675,6 +740,8 @@ Transactions in Bitcoin typically involve locking outputs to one or more public 
 ## Cyclic groups
 <chapterId>bfa5c714-7952-5fef-88b1-ca5b07edd886</chapterId>
 
+### Finite groups and exponentiation
+
 A major distinction we can draw is between a **finite** and an **infinite group**. The former has a finite number of elements, while the latter has an infinite number of elements. The number of elements in any finite group is known as the **order of the group**. All practical cryptography that involves the use of groups relies on finite (number-theoretic) groups.
 
 Within public key cryptography, a certain class of finite Abelian groups known as cyclic groups are particularly important. In order to understand cyclic groups, we first need to understand the concept of group element exponentiation.
@@ -682,6 +749,8 @@ Within public key cryptography, a certain class of finite Abelian groups known a
 Suppose a group $G$ with a group operation $\circ$, and that $a$ is an element of $G$. The expression $a^n$ should, then, be interpreted as the element $a$ combined with itself a total of $n – 1$ times. For instance, $a^2$ means $a \circ a$, $a^3$ means $a \circ a \circ a$, and so on. (Note that exponentiation here is not necessarily exponentiation in the standard arithmetic sense.)
 
 Let's turn to an example. Suppose that $G = \langle \mathbb{Z} \mod 7, + \rangle$, and that our value for $a$ equals 4. In this case, $a^2 = [4 + 4 \mod 7] = [8 \mod 7] = 1 \mod 7$. Alternatively, $a^4$ would represent $[4 + 4 + 4 + 4 \mod 7] = [16 \mod 7] = 2 \mod 7$.
+
+### Generators
 
 Some Abelian groups have one or more elements, which can yield all other group elements through continued exponentiation. These elements are called **generators** or **primitive elements**.
 
@@ -721,11 +790,15 @@ $3^9 = 4 \mod 11$
 
 Instead of cycling through all the values in $\langle \mathbb{Z}^* \mod 11, \cdot \rangle$, exponentiation of the element 3 only leads to a subset of those values: 3, 9, 5, 4, and 1. After the fifth exponentiation, these values start repeating.
 
+### Cyclic groups
+
 We can now define a **cyclic group** as any group with at least one generator. That is, there is at least one group element from which you can produce all other group elements through exponentiation.
 
 You may have noticed in our example above that both $2^{10}$ and $3^{10}$ equal $1 \mod 11$. In fact, though we will not perform the calculations, the exponentiation by 10 of any element in the group $\langle \mathbb{Z}^* \mod 11, \cdot \rangle$ will yield $1 \mod 11$. Why is this the case?
 
 This is an important question, but it takes some work to answer.
+
+### Coprimes and Euler's theorem
 
 To start, suppose two positive integers $a$ and $N$. An important theorem in number theory states that $a$ has a multiplicative inverse modulo $N$ (that is, an integer $b$ so that $a \cdot b = 1 \mod N$) if and only if the greatest common divisor between $a$ and $N$ equals 1. That is, if $a$ and $N$ are coprimes.
 
@@ -745,7 +818,7 @@ Euler’s theorem is a really important result. To start, it implies that all el
 
 Furthermore, Euler’s theorem implies that we can always know the result of $a^{N – 1} \mod N$ for any group $\langle \mathbb{Z}^* \mod N, \cdot \rangle$ where $N$ is prime. This is so regardless of how complicated the actual calculations might be.
 
-For instance, suppose our group is $\mathbb{Z}^* \mod 160,481,182$ (where 160,481,182 is indeed a prime number). We know that all integers 1 through 160,481,181 must be elements of this group, and that $\phi(n) = 160,481,181$. Though we cannot make all the steps in the calculations, we know that expressions such as $514^{160,481,181}$, $2,005^{160,481,181}$, and $256,212^{160,481,181}$ must all evaluate to $1 \mod 160,481,182$.
+For instance, suppose our group is $\mathbb{Z}^* \mod 160,481,183$ (where 160,481,183 is indeed a prime number). We know that all integers 1 through 160,481,182 must be elements of this group, and that $\phi(n) = 160,481,182$. Though we cannot make all the steps in the calculations, we know that expressions such as $514^{160,481,182}$, $2,005^{160,481,182}$, and $256,212^{160,481,182}$ must all evaluate to $1 \mod 160,481,183$.
 
 **Notes:**
 
@@ -763,6 +836,8 @@ Euler's Phi function formula for the prime factorization of $N$.
 
 A group is the basic algebraic structure in abstract algebra, but there are many more. The only other algebraic structure you need to be familiar with is that of a **field**, specifically that of a **finite field**. This type of algebraic structure is frequently used in cryptography, such as in the Advanced Encryption Standard. The latter is the main symmetric encryption scheme that you will encounter in practice.
 
+### What is a field?
+
 A field is derived from the notion of a group. Specifically, a **field** is a set of elements **S** equipped with two binary operators $\circ$ and $\diamond$, which meets the following conditions:
 
 1. The set **S** equipped with $\circ$ is an Abelian group.
@@ -770,6 +845,8 @@ A field is derived from the notion of a group. Specifically, a **field** is a se
 3. The set **S** equipped with the two operators meets what is known as the distributive condition: Suppose that $a$, $b$, and $c$ are elements of **S**. Then **S** equipped with the two operators meets the distributive property when $a \circ (b \diamond c) = (a \circ b) \diamond (a \circ c)$.
 
 Note that, as with groups, the definition of a field is very abstract. It makes no claims about the types of elements in **S**, or about the operations $\circ$ and $\diamond$. It just states that a field is any set of elements with two operations for which the three above conditions hold. (The “zero” element in the second Abelian group can be abstractly interpreted.)
+
+### An example of a field
 
 So what might be an example of a field? A good example is the set $\mathbb{Z} \mod 7$, or $\{0, 1, \ldots, 7\}$ defined over standard addition (in place of $\circ$ above) and standard multiplication (in place of $\diamond$ above).
 
@@ -799,6 +876,8 @@ Finally, this set combined with both operators seems to meet the distributive co
 
 We have now seen that $\mathbb{Z} \mod 7$ equipped with addition and multiplication meets the axioms for a finite field when testing with particular values. Of course, we can also show that generally, but will not do so here.
 
+### Finite and prime fields
+
 A key distinction is between two types of fields: finite and infinite fields.
 
 An **infinite field** involves a field where the set **S** is infinitely large. The set of real numbers $\mathbb{R}$ equipped with addition and multiplication is an example of an infinite field. A **finite field**, also known as a **Galois field**, is a field where the set **S** is finite. Our example above of $\langle \mathbb{Z} \mod 7, +, \cdot \rangle$ is a finite field.
@@ -808,6 +887,8 @@ In cryptography, we are primarily interested in finite fields. Generally, it can
 If some finite field has a prime number of elements, then it is called a **prime field**. If the number of elements in the finite field is a prime power, then the field is called an **extension field**. In cryptography, we are interested in both prime and extension fields. [2]
 
 The main prime fields of interest in cryptography are those where the set of all integers is modulated by some prime number, and the operators are standard addition and multiplication. This class of finite fields would include $\mathbb{Z} \mod 2$, $\mathbb{Z} \mod 3$, $\mathbb{Z} \mod 5$, $\mathbb{Z} \mod 7$, $\mathbb{Z} \mod 11$, $\mathbb{Z} \mod 13$, and so on. For any prime field $\mathbb{Z} \mod p$, the set of integers of the field is as follows: $\{0, 1, \ldots, p – 2, p – 1\}$.
+
+### Extension fields
 
 In cryptography, we are also interested in extension fields, particularly any fields with $2^m$ elements where $m > 1$. Such finite fields are, for instance, used in the Rijndael Cipher, which forms the basis of the Advanced Encryption Standard. While prime fields are relatively intuitive, these base 2 extension fields are probably not for anyone unfamiliar with abstract algebra.
 
@@ -892,6 +973,8 @@ Why would extension fields with base 2 over sets of polynomials, like in the exa
 ## Abstract algebra in practice
 <chapterId>ed35b98d-18b4-5790-9911-1078e0f84f92</chapterId>
 
+### Why abstract algebra matters
+
 Despite the formal language and abstractness of the discussion, the concept of a group should not be too difficult to grasp. It is just a set of elements together with an binary operation, where performance of that binary operation on those elements meets four general conditions. An Abelian group just has an extra condition known as commutativity. A cyclic group, in turn, is a special kind of Abelian group, namely one that has a generator. A field is merely a more complex construct from the basic group notion.
 
 But if you are a practically inclined person, you might wonder at this point: Who cares? Does knowing some set of elements with an operator is a group, or even an Abelian or cyclic group, have any real world relevance? Does knowing something is a field?
@@ -925,11 +1008,15 @@ For further discussion on modern number theory, you can consult many advanced di
 ## Alice and Bob
 <chapterId>47345330-be2d-5faf-afd0-d289a8d21bf1</chapterId>
 
+### Overview of symmetric cryptography
+
 One of the two main branches of cryptography is symmetric cryptography. It includes encryption schemes as well as schemes concerned with authentication and integrity. Until the 1970s, all of cryptography would have consisted of symmetric encryption schemes.
 
 The main discussion starts by looking at symmetric encryption schemes and making the crucial distinction between stream ciphers and block ciphers. We, then, turn to message authentication codes, which are schemes for ensuring message integrity and authenticity. Finally, we explore how symmetric encryption schemes and message authentication codes can be combined to ensure secure communication.
 
 This chapter discusses various symmetric cryptographic schemes from practice in passing. The next chapter offers a detailed exposition of encryption with a stream cipher and a block cipher from practice, namely RC4 and AES respectively.
+
+### A note on Alice and Bob
 
 Before starting our discussion on symmetric cryptography, I want to briefly make some remarks on the Alice and Bob illustrations in this and subsequent chapters.
 
@@ -951,17 +1038,21 @@ Following are five key points to keep in mind about examples involving Alice and
 ## Symmetric encryption schemes
 <chapterId>41bfdbe1-6d41-5272-98bb-81f24b2fd6af</chapterId>
 
+### What is a symmetric encryption scheme?
+
 We can loosely define a **symmetric encryption scheme** as any cryptographic scheme with three algorithms:
 
 1. A **key generation algorithm**, which generates a private key.
 2. An **encryption algorithm**, which takes the private key and a plaintext as inputs and outputs a ciphertext.
 3. A **decryption algorithm**, which takes the private key and the ciphertext as inputs and outputs the original plaintext.
 
-Typically an encryption scheme—whether symmetric or asymmetric—offers a template for encryption based on a core algorithm, rather than an exact specification.
+Typically an encryption scheme (whether symmetric or asymmetric) offers a template for encryption based on a core algorithm, rather than an exact specification.
 
 For instance, consider Salsa20, a symmetric encryption scheme. It can be used with both 128- and 256-bit key lengths. The choice regarding key length impacts some minor details of the algorithm (the number of rounds in the algorithm to be exact).
 
 But one would not say that using Salsa20 with a 128-bit key is a different encryption scheme than Salsa20 with a 256-bit key. The core algorithm stays the same. Only when the core algorithm changes would we really speak of two different encryption schemes.
+
+### Typical use cases
 
 Symmetric encryption schemes are typically useful in two kinds of cases: (1) Those in which two or more agents are communicating from a distance and want to keep the contents of their communications secret; and (2) those in which one agent wants to keep the contents of a message secret across time.
 
@@ -973,21 +1064,16 @@ You can see a depiction of situation (2) in *Figure 2* below. Bob wants to preve
 
 Bob encrypts the message $M$ at time $T_0$ with the key $K$ to produce the ciphertext $C$. At time $T_1$ he needs the message again, and decrypts the ciphertext $C$ with the key $K$. Any attacker that might have come across the ciphertext $C$ in the meantime should not have been able to deduce anything significant about $M$ from it.
 
+![Bob sends a ciphertext C to Alice; both hold the message M and the same key K](assets/en/005.webp "Figure 1: Secrecy across space")
 
-*Figure 1: Secrecy across space*
-
-![Figure 1: Secrecy across space](assets/en/005.webp "Figure 1: Secrecy across space")
-
-
-*Figure 2: Secrecy across time*
-
-
-![Figure 2: Secrecy across time](assets/en/006.webp "Figure 2: Secrecy across time")
+![The same party at time T0 and at time T1: a ciphertext C travels from one to the other, with the message M and the key K on both sides](assets/en/006.webp "Figure 2: Secrecy across time")
 
 
 
 ## An example: The shift cipher
 <chapterId>7b179ae8-8d15-5e80-a43f-22c970d87b5e</chapterId>
+
+### How the shift cipher works
 
 In Chapter 2, we encountered the shift cipher, which is an example of a very simple symmetric encryption scheme. Let’s look at it again here.
 
@@ -1012,6 +1098,8 @@ This Shift cipher is an example of a **monoalphabetic substitution cipher**: an 
 
 Until the 1700s, many applications of encryption relied heavily on monoalphabetic substitution ciphers, though often these were much more complex than the Shift cipher. You could, for instance, randomly select a letter from the alphabet for each original text letter under the constraint that each letter occurs only once in the ciphertext alphabet. That means you would have factorial 26 possible private keys, which was huge in the precomputer age.
 
+### What does cipher mean?
+
 Note that you will come across the term **cipher** a lot in cryptography. Be aware that this term has various meanings. In fact, I know of at least five distinct meanings of the term within cryptography.
 
 In some cases it refers to an encryption scheme, as it does in Shift cipher and monoalphabetic substitution cipher. However, the term can also refer specifically to the encryption algorithm, the private key, or just the ciphertext of any such encryption scheme.
@@ -1024,6 +1112,8 @@ You may also come across the terms to **encipher** or to **decipher**. These ter
 ## Brute force attacks and Kerckhoff's principle
 <chapterId>2d73ef97-26c5-5d11-8815-0ddbe89c8003</chapterId>
 
+### Brute force attacks
+
 The shift cipher is a very insecure symmetric encryption scheme, at least in the modern world. [1] An attacker could just attempt decryption of any ciphertext with all 26 possible keys to see which result makes sense. This type of attack, where the attacker is just cycling through keys to see what works, is known as a **brute force attack** or **exhaustive key search**.
 
 For any encryption scheme to meet a minimal notion of security, it must have a set of possible keys, or **keyspace**, which is so large that brute-force attacks are infeasible. All modern encryption schemes meet this standard. It is known as the **sufficient key space principle**. A similar principle typically applies in different types of cryptographic schemes.
@@ -1031,6 +1121,8 @@ For any encryption scheme to meet a minimal notion of security, it must have a s
 To get a feel for the massive key space size in modern encryption schemes, suppose that a file has been encrypted with a 128-bit key using the advanced encryption standard. This means an attacker has a set of $2^{128}$ keys that she needs to cycle through for a brute force attack. A chance of 0.78% of success with this strategy would require the attacker to cycle through roughly $2.65 \times 10^{36}$ keys.
 
 Suppose we optimistically assume that an attacker can attempt $10^{16}$ keys per second (i.e., 10 quadrillion keys per second). To test 0.78% of all keys in the key space, her attack would have to last $2.65 \times 10^{20}$ seconds. This is about 8.4 trillion years. So even a brute force attack by an absurdly powerful adversary is not realistic with a modern 128-bit encryption scheme. This is the sufficient key space principle at play.
+
+### Kerckhoffs' principle
 
 Is the shift cipher more secure if the attacker does not know the encryption algorithm? Perhaps, but not by much.
 
@@ -1040,6 +1132,8 @@ The idea that the security of a symmetric encryption scheme can only rely on the
 
 As originally intended by Kerckhoffs, the principle only applies to symmetric encryption schemes. A more general version of the principle, however, also applies to all other modern-day types of cryptographic schemes: Any cryptographic scheme’s design must not be required to be secret in order for it to be secure; the secrecy can only extend to some strings(s) of information, typically a private key.
 
+### Why the principle matters
+
 Kerckhoffs’ principle is central to modern cryptography for four reasons. [2] First, there are only a limited number of cryptographic schemes for particular types of applications. For instance, most modern symmetric encryption applications use the Rijndael cipher. So your secrecy regarding a scheme’s design is just very limited. There is, however, much more flexibility in keeping some private key for the Rijndael cipher secret.
 
 Second, it is easier to replace some string of information than an entire cryptographic scheme. Suppose that the employees of a company all have the same encryption software, and that every two employees have a private key to communicate confidentially. Key compromises are a hassle in this scenario, but at least the company could keep the software with such security breaches. If the company were relying on the secrecy of the scheme, then any breach of that secrecy would require replacing all the software.
@@ -1047,6 +1141,8 @@ Second, it is easier to replace some string of information than an entire crypto
 Third, Kerckhoffs’ principle allows for standardization and compatibility between users of cryptographic schemes. This has massive benefits for efficiency. For instance, it is difficult to imagine how millions of people could securely connect to Google’s web servers each day, if that security required keeping cryptographic schemes secret.
 
 Fourth, Kerckhoff’s principle allows for the public scrutiny of cryptographic schemes. This type of scrutiny is absolutely necessary to achieve secure cryptographic schemes. Illustratively, the main core algorithm in symmetric cryptography, the Rijndael cipher, was the result of a competition organized by the National Institute of Standards and Technology between 1997 and 2000.
+
+### Security by obscurity
 
 Any system that attempts to achieve **security by obscurity** is one that relies on keeping the details of its design and/or implementation secret. In cryptography, this would be specifically a system that relies on keeping the design details of the cryptographic scheme secret. So security by obscurity is in direct contrast to Kerckhoffs’ principle.
 
@@ -1062,17 +1158,23 @@ While we will not delve into all the details of the various notions of cryptogra
 
 **Notes:**
 
-[1] According to Seutonius, a shift cipher with a constant key value of 3 was used by Julius Caesar in his military communications. So A would always become D, B always E, C always F, and so on. This particular version of the shift cipher has, thus, become known as the **Caesar Cipher** (though it is not really a cipher in the modern sense of the word, as the key value is constant). The Caesar cipher may have been secure in the first century BC, if Rome’s enemies were very unfamiliar with encryption. But it clearly would not be a very secure scheme in modern times.
+[1] According to Suetonius, a shift cipher with a constant key value of 3 was used by Julius Caesar in his military communications. So A would always become D, B always E, C always F, and so on. This particular version of the shift cipher has, thus, become known as the **Caesar Cipher** (though it is not really a cipher in the modern sense of the word, as the key value is constant). The Caesar cipher may have been secure in the first century BC, if Rome’s enemies were very unfamiliar with encryption. But it clearly would not be a very secure scheme in modern times.
 
 [2] Jonathan Katz and Yehuda Lindell, _Introduction to Modern Cryptography_, CRC Press (Boca Raton, FL: 2015), p. 7f.
 
 [3] Eric Raymond, “The Cathedral and the Bazaar,” paper was presented at the Linux Kongress, Würzburg, Germany (May 27, 1997). There are a number of subsequent versions available as well as a book. My citations are from page 30 in the book: Eric Raymond, _The Cathedral and the Bazaar: Musings on Linux and Open Source by an Accidental Revolutionary_, revised edn. (2001), O’Reilly: Sebastopol, CA.
 
 
+# Ciphers and authentication
+<partId>8393e7b1-553b-4b20-83fe-6bb4ef612bd6</partId>
+
+
 ## Stream ciphers
 <chapterId>479aa6f4-45c4-59ca-8616-8cf8e61fc871</chapterId>
 
 Symmetric encryption schemes are standardly subdivided into two types: **stream ciphers** and **block ciphers**. This distinction is somewhat troublesome, however, as people use these terms in an inconsistent manner. In the next few sections, I will set out the distinction in the way I think is best. You should be aware, however, that many people will use these terms somewhat differently than I set out.
+
+### What is a stream cipher?
 
 Let’s first turn to stream ciphers. A **stream cipher** is a symmetric encryption scheme where encryption consists of two steps.
 
@@ -1082,18 +1184,17 @@ Next, the keystream is mathematically combined with the plaintext to produce a c
 
 A typical XOR stream cipher is depicted in *Figure 3*. You first take a private key $K$ and use it to generate a keystream. The keystream is, then, combined with the plaintext via an XOR operation to produce the ciphertext. Any agent that receives the ciphertext can easily decrypt it if they have the key $K$. All she needs to do is create a keystream as long as the ciphertext according to the specified procedure of the scheme and XOR it with the ciphertext.
 
-
-*Figure 3: An XOR stream cipher*
-
-![Figure 3: An XOR stream cipher](assets/en/007.webp "Figure 3: An XOR stream cipher")
+![A key K produces a keystream; the plaintext message is combined with it by XOR to give the ciphertext](assets/en/007.webp "Figure 3: An XOR stream cipher")
 
 Be reminded that an encryption scheme is typically a template for encryption with the same core algorithm, rather than an exact specification. By extension, a stream cipher is typically a template for encryption in which you can use keys of different lengths. Though the key length can impact some minor details of the scheme, it will not impact its essential form.
+
+### Historical stream ciphers
 
 The shift cipher is an example of a very simple and insecure stream cipher. Using a single letter (the private key), you can produce a string of letters the length of the message (the keystream). This keystream is, then, combined with the plaintext via a modulo operation to produce a ciphertext. (This modulo operation can be simplified to an XOR operation when representing the letters in bits).
 
 Another famous example of a stream cipher is the **Vigenere cipher**, after Blaise de Vigenere who fully developed it at the end of the 16th century (though others had done a lot of preceding work). It is an example of a **polyalphabetic substitution cipher**: an encryption scheme where the ciphertext alphabet for a plaintext symbol changes depending on its position in the text. By contrast to a monoalphabetic substitution cipher, ciphertext symbols can be associated with more than one plaintext symbol.
 
-As encryption gained popularity in Renaissance Europe, so did **cryptanalysis**—that is, the breaking of ciphertexts—particularly, using **frequency analysis**. The latter employs statistical regularities in our language to break ciphertexts, and was discovered by Arabic scholars already in the ninth centry. It is a technique that works particularly well with longer texts. And even the most sophisticated monoalphabetic substition ciphers were no longer sufficient against frequency analysis by the 1700s in Europe, particularly in military and security settings. As the Vigenere cipher offered a significant advancement in security, it became popular in this period and was widespread by the late 1700s.
+As encryption gained popularity in Renaissance Europe, so did **cryptanalysis** (that is, the breaking of ciphertexts), particularly, using **frequency analysis**. The latter employs statistical regularities in our language to break ciphertexts, and was discovered by Arabic scholars already in the ninth centry. It is a technique that works particularly well with longer texts. And even the most sophisticated monoalphabetic substition ciphers were no longer sufficient against frequency analysis by the 1700s in Europe, particularly in military and security settings. As the Vigenere cipher offered a significant advancement in security, it became popular in this period and was widespread by the late 1700s.
 
 Informally speaking, the encryption scheme works as follows:
 
@@ -1119,6 +1220,8 @@ To illustrate, suppose that your private key is "GOLD" and you want to encrypt t
 
 Thus, the ciphertext $c$ = "IFJSZCRUGDSB".
 
+### The one-time pad
+
 Another famous example of a stream cipher is the **one-time pad**. With the one-time pad, you simply create a string of random bits as long as the plaintext message and produce the ciphertext via the XOR operation. Hence, the private key and the keystream are equivalent with a one-time pad.
 
 While the Shift cipher and Vigenere ciphers are very insecure in the modern age, the one-time pad is very secure if used correctly. Probably the most famous application of the one-time pad was, at least until the 1980s, for the **Washington-Moscow hotline**. [4]
@@ -1130,6 +1233,8 @@ In essence, the one-time pad scheme worked as follows. Both Washington and Mosco
 Washington and Moscow were, then, able to communicate secretly by using these random numbers for creating one-time pads. Each time you needed to communicate, you would use the next portion of random numbers for your message.
 
 While highly secure, the one-time pad faces significant practical limitations: the key needs to be as long as the message and no part of a one-time pad can be re-used. This means that you need to keep track of where you are in the one-time pad, store a massive number of bits, and exchange random bits with your counterparties from time to time. As a consequence, the one-time pad is not frequently used in practice.
+
+### Pseudorandom stream ciphers
 
 Instead, the predominant stream ciphers used in practice are **pseudorandom stream ciphers**. Salsa20 and a closely related variant called ChaCha are examples of commonly used pseudorandom stream ciphers.
 
@@ -1164,17 +1269,15 @@ Frequently, a block cipher can take input strings of varying lengths such as 64,
 
 A depiction of how a block cipher works can be seen in *Figure 4* below. A message $M$ of length $L$ and a key $K$ serve as inputs to the Block cipher. It outputs a message $M'$ of length $L$. The key does not necessarily need to be the same length as $M$ and $M'$ for most block ciphers.
 
-*Figure 4: A block cipher*
-
-![Figure 4: A block cipher](assets/en/008.webp "Figure 4: A block cipher")
+![A message M of length L and a key K go into a block cipher, which outputs a block M' of the same length](assets/en/008.webp "Figure 4: A block cipher")
 
 A block cipher on its own is not an encryption scheme. But a block cipher can be used with various **modes of operation** to produce different encryption schemes. A mode of operation simply adds some additional operations outside the block cipher.
 
+### Electronic code book mode
+
 To illustrate how this works, suppose a block cipher (BC) that requires a 128-bit input string and a 128-bit private key. Figure 5 below displays how that block cipher can be used with **electronic code book mode** (**ECB mode**) to create an encryption scheme. (The ellipses on the right indicate that you can repeat this pattern as long as is needed).
 
-*Figure 5: A block cipher with ECB mode*
-
-![Figure 5: A block cipher with ECB mode](assets/en/009.webp "Figure 5: A block cipher with ECB mode")
+![Three message blocks M1, M2, M3, each encrypted separately by the block cipher with the same key K into C1, C2, C3](assets/en/009.webp "Figure 5: A block cipher with ECB mode")
 
 The process for electronic code book encryption with the block cipher is as follows. See if you can divide your plaintext message into 128-bit blocks. If not, add **padding** to the message, so that the result can be evenly divided by the block size of 128 bits. This is your data used for the encryption process.
 
@@ -1186,11 +1289,11 @@ Though relatively straightforward, a block cipher with electronic code book mode
 
 Instead, any encryption scheme constructed from a block cipher should be **probabilistic**: that is, the encryption of any message $M$, or any specific chunk of $M$, should generally yield a different outcome each time. [5]
 
+### Cipher block chaining mode
+
 The **cipher block chaining mode** (**CBC mode**) is probably the most common mode used with a block cipher. The combination, if done right, produces a probabilistic encryption scheme. You can see a depiction of this mode of operation in *Figure 6* below.
 
-*Figure 6: A block cipher with CBC mode*
-
-![Figure 6: A block cipher with CBC mode](assets/en/010.webp "Figure 6: A block cipher with CBC mode")
+![Three message blocks chained: each is combined by XOR with the previous ciphertext block (an IV for the first) before the block cipher](assets/en/010.webp "Figure 6: A block cipher with CBC mode")
 
 Suppose the block size is again 128 bits. So to start, you would again need to assure that your original plaintext message receives the necessary padding.
 
@@ -1202,11 +1305,11 @@ This construction is much securer than electronic code book mode when used corre
 
 In other words, your initialization vector should be a random or pseudorandom nonce, where a **nonce** stands for "a number that is only used once." If you keep this practice, then CBC mode with a block cipher ensures that any two identical plaintext blocks will generally be encrypted differently each time.
 
+### Output feedback mode
+
 Finally, lets turn our attention to **output feedback mode** (**OFB mode**). You can see a depiction of this mode in *Figure 7*.
 
-*Figure 7: A block cipher with OFB mode*
-
-![Figure 7: A block cipher with OFB mode](assets/en/011.webp "Figure 7: A block cipher with OFB mode")
+![An IV is encrypted again and again with the key K to produce keystream blocks, each combined by XOR with a message block to give C1, C2, C3](assets/en/011.webp "Figure 7: A block cipher with OFB mode")
 
 With OFB mode you also select an initialization vector. But here, for the first block, the initialization vector is directly inserted into the block cipher with your key. The resulting 128-bits are, then, treated as a keystream. This keystream is XORed with the plaintext to produce the ciphertext for the block. For subsequent blocks, you use the keystream from the previous block as an input into the block cipher and repeat the steps.
 
@@ -1218,9 +1321,11 @@ Note that as with CBC mode, it is important to select a pseudorandom or random n
 
 Some stream ciphers only use a private key to create a keystream. For those stream ciphers, it is important that you use a random nonce to select the private key for each instance of communication. Otherwise, the results of encryption with those stream ciphers will also be deterministic, leading to security issues.
 
+### The Rijndael cipher
+
 The most popular modern block cipher is the **Rijndael cipher**. It was the winning entry out of fifteen submissions to a competition held by the National Institute of Standards and Technology (NIST) between 1997 and 2000 in order to replace an older encryption standard, the **data encryption standard** (**DES**).
 
-The Rijndael cipher can be used with different specifications for key lengths and block sizes, as well as in different modes of operation. The committee for the NIST competition adopted a constricted version of the Rijndael cipher—namely one which requires 128-bit block sizes and key lengths of either 128 bits, 192 bits, or 256 bits—as part of the **advanced encryption standard** (**AES**). This is really the main standard for symmetric encryption applications. It is so secure that even the NSA is apparently willing to use it with 256-bit keys for top secret documents. [6]
+The Rijndael cipher can be used with different specifications for key lengths and block sizes, as well as in different modes of operation. The committee for the NIST competition adopted a constricted version of the Rijndael cipher (namely one which requires 128-bit block sizes and key lengths of either 128 bits, 192 bits, or 256 bits) as part of the **advanced encryption standard** (**AES**). This is really the main standard for symmetric encryption applications. It is so secure that even the NSA is apparently willing to use it with 256-bit keys for top secret documents. [6]
 
 The AES block cipher will be explained in detail in *Chapter 5*.
 
@@ -1235,6 +1340,8 @@ The AES block cipher will be explained in detail in *Chapter 5*.
 
 ## Clearing up the confusion
 <chapterId>121c1858-27e3-5862-b0ce-4ff2f70f9f0f</chapterId>
+
+### Why block and stream ciphers get confused
 
 The confusion about the distinction between block ciphers and stream ciphers arises because sometimes people will understand the term block cipher as referring specifically to a *block cipher with a block mode of encryption*.
 
@@ -1252,13 +1359,13 @@ While you can always easily construct a stream cipher from a block cipher, it is
 
 From this discussion, you should now understand *Figure 8*. It provides an overview on symmetric encryption schemes. We use three kinds of encryption schemes: primitive stream ciphers, block cipher stream ciphers, and block ciphers in a block mode (also called “block ciphers” in the diagram).
 
-*Figure 8: Overview of symmetric encryption schemes*
-
-![Figure 8: Overview of symmetric encryption schemes](assets/en/012.webp "Figure 8: Overview of symmetric encryption schemes")
+![Tree diagram: block ciphers at the top, branching into primitive stream ciphers, block-cipher-based stream ciphers and block ciphers](assets/en/012.webp "Figure 8: Overview of symmetric encryption schemes")
 
 
 ## Message authentication codes
 <chapterId>19fa7c00-db59-56a0-9654-5350a137939d</chapterId>
+
+### Why secrecy is not enough
 
 Encryption is concerned with secrecy. But cryptography is also concerned with broader themes, such as message integrity, authenticity, and non-repudiation. So called **message authentication codes** (MACs) are symmetric key cryptographic schemes that support authenticity and integrity in communications.
 
@@ -1269,19 +1376,21 @@ Why is anything, but secrecy needed in communication? Suppose that Bob sends Ali
 
 In both these cases, the attacker might not have any insights into the contents from ciphertexts (1) and (2). But she could still cause significant damage in this way. This is where message authentication codes become important.
 
-Message authentication codes are defined loosely as symmetric cryptographic schemes with three algorithms: a key generation algorithm, a tag generation algorithm, and a verification algorithm. A secure MAC ensures that tags are **existentially unforgeable** for any attacker—that is, they cannot successfully create a tag on the message which verifies, unless they have the private key.
+### What is a message authentication code?
+
+Message authentication codes are defined loosely as symmetric cryptographic schemes with three algorithms: a key generation algorithm, a tag generation algorithm, and a verification algorithm. A secure MAC ensures that tags are **existentially unforgeable** for any attacker: that is, they cannot successfully create a tag on the message which verifies, unless they have the private key.
 
 Bob and Alice can combat the manipulation of a particular message using a MAC. Suppose for the moment that they do not care about secrecy. They only want to ensure that the message received by Alice was indeed from Bob and not changed in any way.
 
 The process is depicted in *Figure 9*. To use a **MAC** (Message Authentication Code), they would first generate a private key $K$ that is shared between the two of them. Bob creates a tag $T$ for the message using the private key $K$. He then sends the message as well as the message tag to Alice. She can then verify that Bob indeed made the tag, by running the private key, the message, and the tag through a verification algorithm.
 
-*Figure 9: Overview of symmetric encryption schemes*
+![Bob sends the message M and a tag T to Alice; both hold the same key K](assets/en/013.webp "Figure 9: A message authentication code")
 
-![Figure 9: Overview of symmetric encryption schemes](assets/en/013.webp "Figure 9: Overview of symmetric encryption schemes")
+### Existential unforgeability
 
 Due to **existential unforgeability**, an attacker cannot alter the message $M$ in any way or create a message of her own with a valid tag. This is so, even if the attacker observes the tags of many messages between Bob and Alice that use the same private key. At most, an attacker could block Alice from receiving the message $M$ (a problem which cryptography cannot address).
 
-A MAC guarantees that a message was actually created by Bob. This authenticity, automatically implies message integrity—that is, if Bob has created some message, then, ipso facto, it was not altered in any way by an attacker. So from here on out, any concern for authentication should be automatically understood to imply a concern for integrity.
+A MAC guarantees that a message was actually created by Bob. This authenticity, automatically implies message integrity: that is, if Bob has created some message, then, ipso facto, it was not altered in any way by an attacker. So from here on out, any concern for authentication should be automatically understood to imply a concern for integrity.
 
 While I have drawn a distinction between message authenticity and integrity in my discussion, it is also common to use those terms as synonyms. They, then, refer to the idea of messages that were both created by a particular sender an not altered any way. In this spirit, message authentication codes are frequently also called **message integrity codes**.
 
@@ -1291,6 +1400,8 @@ While I have drawn a distinction between message authenticity and integrity in m
 
 Typically, you would want to guarantee both secrecy and authenticity in communication and, hence, encryption schemes and MAC schemes are typically used together.
 
+### Combining encryption with a MAC
+
 An **authenticated encryption scheme** is a scheme that combines encryption with a MAC in a highly secure manner. Specifically, it has to meet the standards for existential unforgeability as well as a very strong notion of secrecy, namely one that is resistant to **chosen-ciphertext attacks**. [7]
 
 In order for an encryption scheme to be resistant to chosen-ciphertext attacks, it must meet the standards for **non-malleability**: that is, any modification of a ciphertext by an attacker should yield either an invalid ciphertext or one that decrypts to a plaintext having no relation to the original one. [8]
@@ -1299,7 +1410,7 @@ As an authenticated encryption scheme ensures that a ciphertext created by an at
 
 We will not delve into all the details of constructing authenticated encryption schemes. But it is important to know two details of their construction.
 
-First, an authenticated encryption scheme first handles the encryption and then creates a message tag on the ciphertext. It turns out that other approaches—such as combining the ciphertext with a tag on the plaintext, or first creating a tag and then encrypting both the plaintext and the tag—are insecure. In addition, both operations have their own randomly selected private key, otherwise your security is severely compromised.
+First, an authenticated encryption scheme first handles the encryption and then creates a message tag on the ciphertext. It turns out that other approaches (such as combining the ciphertext with a tag on the plaintext, or first creating a tag and then encrypting both the plaintext and the tag) are insecure. In addition, both operations have their own randomly selected private key, otherwise your security is severely compromised.
 
 The aforementioned principle applies more generally: *you should always use distinct keys when combining basic cryptographic schemes*.
 
@@ -1307,9 +1418,9 @@ An authenticated encryption scheme is depicted in *Figure 10*. Bob first creates
 
 Alice now first checks whether the tag is valid given the ciphertext $C$ and the key $K_T$. If valid, she can then decrypt the message using the key $K_C$. Not only is she assured of a very strong notion of secrecy in their communications, but she also knows the message was created by Bob.
 
-*Figure 10: An authenticated encryption scheme*
+![Bob sends a ciphertext C and a tag T to Alice; both hold two keys, KC and KT](assets/en/014.webp "Figure 10: An authenticated encryption scheme")
 
-![Figure 10: An authenticated encryption scheme](assets/en/014.webp "Figure 10: An authenticated encryption scheme")
+### MACs from hash functions
 
 How are MACs created? While MACs can be created via multiple methods, a common and efficient way to create them is via **cryptographic hash functions**.
 
@@ -1319,10 +1430,7 @@ The most common type of tag produced with a cryptographic hash function is the *
 
 There is a palette of hash functions that can be used to create an HMAC. The most commonly employed hash function is SHA-256.
 
-
-*Figure 11: HMAC*
-
-![Figure 11: HMAC](assets/en/015.webp "Figure 11: HMAC")
+![Two chained hash steps: key K1 and the message joined to C go through H to give T', then key K2 and T' go through H to give the tag T](assets/en/015.webp "Figure 11: HMAC")
 
 **Notes:**
 
@@ -1337,6 +1445,8 @@ There is a palette of hash functions that can be used to create an HMAC. The mos
 
 Suppose that two parties are in a communication session, so they send multiple messages back and forth.
 
+### Attacks on a communication session
+
 An authenticated encryption scheme allows a recipient of a message to verify that it was created by her partner in the communication session (as long as the private key has not leaked). This works well enough for a single message. Typically, however, two parties are sending messages back and forth in a communication session. And in that setting, a plain authenticated encryption scheme as described in the previous section falls short in providing security.
 
 The main reason is that an authenticated encryption scheme does not provide any guarantees that the message was actually also sent by the agent who created it within a communication session. Consider the following three attack vectors:
@@ -1349,18 +1459,19 @@ Though the attacker has no knowledge of the ciphertext and cannot create spoofed
 
 Suppose, for instance, that a particular message between the two parties involves the transfer of financial funds. A replay attack might transfer the funds a second time. A vanilla authenticated encryption scheme has no defense against such attacks.
 
+### Preventing the attacks
+
 Fortunately, these kinds of attacks can be easily mitigated in a communication session using **identifiers** and **relative time indicators**.
 
 Identifiers can be added to the plaintext message before encryption. This would bar any reflection attacks. A relative time indicator can, for example, be a sequence number in a particular communication session. Each party adds a sequence number to a message before encryption, so the recipient knows in what order the messages were sent. This eliminates the possibility of re-ordering attacks. It also eliminates replay attacks. Any message an attacker sends down the line will have an old sequence number, and the recipient will know not to process the message again.
+
+### A secure session in practice
 
 To illustrate how secure communication sessions work, suppose again Alice and Bob. They send a total of four messages back and forth. You can see how an authenticated encryption scheme with identifiers and sequence numbers would work below in *Figure 11*.
 
 The communication session starts with Bob sending a ciphertext $C_{0,B}$ to Alice with a message tag $T_{0,B}$. The ciphertext contains the message, as well as an identifier (BOB) and a sequence number (0). The tag $T_{0,B}$ is made over the entire ciphertext. In their subsequent communications, Alice and Bob maintain this protocol, updating fields as necessary.
 
-
-*Figure 12: A secure communication session*
-
-![Figure 12: A secure communication session](assets/en/016.webp "Figure 12: A secure communication sessesion")
+![Four stacked message frames, each made of a sender name, a sequence number and a message, followed by its tag](assets/en/016.webp "Figure 12: A secure communication session")
 
 
 
@@ -1380,7 +1491,7 @@ In this Chapter, we will discuss the details of an encryption scheme with a mode
 
 ___
 
-In order to have a sense of how modern pseudorandom stream ciphers work, I will focus on the RC4 stream cipher. It is a pseudorandom stream cipher that was used in the WEP and WAP wireless access point security protocols as well as in TLS. As RC4 has many proven weaknesses, it has fallen into disfavor. In fact, the Internet Engineering Task Force now forbids the use of RC4 suites by client and server applications in all instances of TLS. Nevertheless, it works well as an example to illustrate how a primitive stream cipher works.
+In order to have a sense of how modern pseudorandom stream ciphers work, I will focus on the RC4 stream cipher. It is a pseudorandom stream cipher that was used in the WEP and WPA wireless access point security protocols as well as in TLS. As RC4 has many proven weaknesses, it has fallen into disfavor. In fact, the Internet Engineering Task Force now forbids the use of RC4 suites by client and server applications in all instances of TLS. Nevertheless, it works well as an example to illustrate how a primitive stream cipher works.
 
 To start, I will first show how to encrypt a plaintext message with a baby RC4 cipher. Suppose our plaintext message is “SOUP.” Encryption with our baby RC4 cipher, then, proceeds in four steps.
 
@@ -1489,7 +1600,7 @@ As mentioned in the previous chapter, the National Institute of Standards and Te
 
 The Rijndael cipher is a **block cipher**, meaning there is a core algorithm, which can be used with different specifications for key lengths and block sizes. You can, then, use it with different modes of operation to construct encryption schemes.
 
-The committee for the NIST competition adopted a constricted version of the Rijndael cipher—namely one which requires 128-bit block sizes and key lengths of either 128 bits, 192 bits, or 256 bits—as part of the **Advanced Encryption Standard (AES)**. This constricted version of the Rijndael cipher can also be used under multiple modes of operation. The specification for the standard is what is known as the **Advanced Encryption Standard (AES)**.
+The committee for the NIST competition adopted a constricted version of the Rijndael cipher (namely one which requires 128-bit block sizes and key lengths of either 128 bits, 192 bits, or 256 bits) as part of the **Advanced Encryption Standard (AES)**. This constricted version of the Rijndael cipher can also be used under multiple modes of operation. The specification for the standard is what is known as the **Advanced Encryption Standard (AES)**.
 
 In order to show how the Rijndael cipher works, the core of AES, I will illustrate the process for encryption with a 128-bit key. The key size has an impact on the number of rounds held for each block of encryption. For 128-bit keys, 10 rounds are required. With 192 bits and 256 bits, it would have been 12 and 14 rounds, respectively.
 
@@ -1497,10 +1608,7 @@ In addition, I will assume that AES is used in **ECB-mode**. This makes expositi
 
 Let's call the key $K_0$. The construction with the above parameters, then, looks as in *Figure 1*, where $M_i$ stands for a part of the plaintext message of 128 bits and $C_i$ for a part of the ciphertext of 128 bits. Padding is added to the plaintext for the last block, if the plaintext cannot be evenly divided by the block size.
 
-
-*Figure 1: AES-ECB with a 128-bit key*
-
-![Figure 1: AES-ECB with a 128-bit key](assets/en/017.webp "Figure 1: AES-ECB with a 128-bit key")
+![Three message blocks M1, M2, M3, each encrypted by Rijndael with the same key K0 into C1, C2, C3](assets/en/017.webp "Figure 1: AES-ECB with a 128-bit key")
 
 Each 128-bit block of text goes through ten rounds in the Rijndael encryption scheme. This requires a separate round key for each round ($K_1$ through $K_{10}$). These are produced for each round from the original 128-bit key $K_0$ using a **key expansion algorithm**. Hence, for each block of text to be encrypted, we will use the original key $K_0$ as well as ten separate round keys. Note that these same 11 keys are used for each 128-bit block of plaintext that requires encryption.
 
@@ -1655,11 +1763,15 @@ We start our enquiry with the discovery of asymmetric cryptography, particularly
 ___
 
 
+### An example: Jim's Sporting Goods
+
 Suppose that Bob wants to buy a new rain coat from Jim’s Sporting Goods, an online sporting goods retailer with millions of customers in North America. This will be his first purchase from them and he wants to use his credit card. So, Bob will first need to create an account with Jim’s Sporting Goods, which requires sending over personal details such as his address and credit card information. He can, then, go through the steps needed to purchase the rain coat.
 
 Bob and Jim’s Sporting Goods will want to ensure that their communications are secure throughout this process, considering that the Internet is an open communications system. They will want to ensure, for example, that no potential attacker can ascertain Bob’s credit card and address details, and that no potential attacker can repeat his purchases or create fake ones on his behalf.
 
 An advanced authenticated encryption scheme as discussed in the previous chapter could certainly make the communications between Bob and Jim’s Sporting Goods secure. But there are clearly practical obstacles to implementing such a scheme.
+
+### The key distribution problem
 
 To illustrate these practical obstacles, suppose that we lived in a world in which only the tools of symmetric cryptography existed. What could Jim’s Sporting Goods and Bob, then, do to ensure secure communication?
 
@@ -1669,9 +1781,11 @@ One possibility is that Jim’s Sporting Goods creates special key exchange loca
 
 Alternatively, Jim’s Sporting Goods can send Bob a pair of keys with a highly trusted courier. This is probably more efficient than organizing key exchange locations. But this would still come at substantial costs, particularly if many customers only make one or a few purchases.
 
+### The key management problem
+
 Next, a symmetric scheme for authenticated encryption also forces Jim’s Sporting Goods to store seperate sets of keys for all their customers. This would be a signficant practical challenge for thousands of customers, let alone millions.
 
-To understand this latter point, suppose that Jim’s Sporting Goods provides each customer the same pair of keys. This would allow each customer—or anyone else that could obtain this pair of keys—to read and even manipulate all the communications between Jim’s Sporting Goods and its customers. You might, then, as well not use cryptography at all in your communications.
+To understand this latter point, suppose that Jim’s Sporting Goods provides each customer the same pair of keys. This would allow each customer (or anyone else that could obtain this pair of keys) to read and even manipulate all the communications between Jim’s Sporting Goods and its customers. You might, then, as well not use cryptography at all in your communications.
 
 Even repeating a set of keys for only some customers is a terrible security practice. Any potential attacker could attempt to exploit that feature of the scheme (remember that attackers are assumed to know everything about a scheme but the keys, in accordance with Kerckhoffs’ principle.)
 
@@ -1680,6 +1794,8 @@ So, Jim’s Sporting Goods would have to store a pair of keys for each customer,
 - Jim’s Sporting Goods would have to store millions of pairs of keys, one set for each customer.
 - These keys would have to be properly secured, as they would be a sure fire target for hackers. Any breaches of security would require the repetition of costly key exchanges, either at special key exchange locations or by courier.
 - Any customer of Jim’s Sporting Goods would have to safely store a pair of keys at home. Losses and thefts will occur, requiring a repetition of key exchanges. Customers would also have to go through this process for any other online stores or other types of entities they wish to communicate and transact with over the Internet.
+
+### A fundamental problem until the 1970s
 
 These two main challenges just described were very fundamental concerns until the late 1970s. They were known as the **key distribution problem** and the **key management problem**, respectively.
 
@@ -1693,55 +1809,63 @@ So, what happened in the 1970s? How is it possible that we can instantly make pu
 ## New directions in cryptography
 <chapterId>7a9dd9a3-496e-5f9d-93e0-b5028a7dd0f1</chapterId>
 
+### Diffie, Hellman, and Merkle
+
 By the 1970s, the key distribution and key management problems had grabbed the attention of a group of American academic cryptographers: Whitfield Diffie, Martin Hellman, and Ralph Merkle. In the face of severe skepticism from the majority of their peers, they ventured to devise a solution to it.
 
-At least one primary motivation for their venture was the foresight that open computer communications would profoundly affect our world. As Diffie and Helmann note in 1976,
+At least one primary motivation for their venture was the foresight that open computer communications would profoundly affect our world. As Diffie and Hellman note in 1976,
 
 > The development of computer controlled communication networks promises effortless and inexpensive contact between people or computers on opposite sides of the world, replacing  most mail and many excursions with telecommunications. For many applications these contacts must be made secure against both eavesdropping and the injection of illegitimate messages. At present, however, the solution of security problems lags well behind other areas of communications technology. *Contemporary cryptography is unable to meet the requirements, in that its use would impose such severe inconveniences on the system users, as to eliminate many of the benefits of teleprocessing.* [1]
 
-The tenacity of Diffie, Hellman, and Merkle paid off. The first publication of their results was a paper by Diffie and Helmann in 1976 entitled “New Directions in Cryptography.” In it, they presented two original ways to address the key distribution and the key management problems.
+The tenacity of Diffie, Hellman, and Merkle paid off. The first publication of their results was a paper by Diffie and Hellman in 1976 entitled “New Directions in Cryptography.” In it, they presented two original ways to address the key distribution and the key management problems.
 
-The first solution they offered was a remote *key-exchange protocol*, that is, a set of rules for the exchange of one or more symmetric keys over an insecure communication channel. This protocol is now known as *[Diffie-Helmann](https://planb.academy/resources/glossary/diffiehellman) key exchange* or *Diffie-Helmann-Merkle key exchange*. [2]
+### Diffie-Hellman key exchange
 
-With Diffie-Helmann key exchange, two parties first exchange some information publicly on an insecure channel such as the Internet. On the basis of that information they, then, independently create a symmetric key (or a pair of symmetric keys) for secure communication. While both parties create their keys independently, the information they shared publicly ensures that this key creation process yields the same result for the both of them.
+The first solution they offered was a remote *key-exchange protocol*, that is, a set of rules for the exchange of one or more symmetric keys over an insecure communication channel. This protocol is now known as *[Diffie-Hellman](https://planb.academy/resources/glossary/diffiehellman) key exchange* or *Diffie-Hellman-Merkle key exchange*. [2]
+
+With Diffie-Hellman key exchange, two parties first exchange some information publicly on an insecure channel such as the Internet. On the basis of that information they, then, independently create a symmetric key (or a pair of symmetric keys) for secure communication. While both parties create their keys independently, the information they shared publicly ensures that this key creation process yields the same result for the both of them.
 
 Importantly, while everyone can observe the information that is exchanged publicly by the parties over the insecure channel, only the two parties engaging in the information exchange can create symmetric keys from it.
 
 This, of course, sounds completely counterintuitive. How could two parties exchange some information publicly that would allow only them to create symmetric keys from it? Why would anyone else observing the information exchange not be able to create the same keys?
 
-It relies on some beautiful mathematics of course. Diffie-Helmann key exchange works via a one-way function with a trapdoor. Lets discuss the meaning of these two terms in turn.
+It relies on some beautiful mathematics of course. Diffie-Hellman key exchange works via a one-way function with a trapdoor. Lets discuss the meaning of these two terms in turn.
 
 Suppose that you are given some function $f(x)$ and the result $f(a) = y$, where $a$ is a particular value for $x$. We say that $f(x)$ is a **one-way function** if it is easy to calculate the value $y$ when given $a$ and $f(x)$, but it is computationally infeasible to calculate the value $a$ when given $y$ and $f(x)$. The name **one-way function**, of course, stems from the fact that such a function is only practical to calculate in one direction.
 
 Some one-way functions have what is known as a **trapdoor**. While it is practically impossible to calculate $a$ given only $y$ and $f(x)$, there is a certain piece of information $Z$ which makes calculating $a$ from $y$ computationally feasible. This piece of information $Z$ is known as the **trapdoor**. One-way functions that have a trapdoor are known as **trapdoor functions**.
 
-We will not delve into the details of Diffie-Helmann key exchange here. But essentially each participant creates some information, of which a part is publicly shared and of which some remains secret. Each party, then, takes their secret piece of information and the public information shared by the other party to create a private key. And somewhat miraculously, both parties will end up with the same private key.
+We will not delve into the details of Diffie-Hellman key exchange here. But essentially each participant creates some information, of which a part is publicly shared and of which some remains secret. Each party, then, takes their secret piece of information and the public information shared by the other party to create a private key. And somewhat miraculously, both parties will end up with the same private key.
 
-Any party observing just the publicly shared information between the two parties in a Diffie Helmann key exchange is unable to replicate these calculations. They would need the private information from one of the two parties in order to do so.
+Any party observing just the publicly shared information between the two parties in a Diffie Hellman key exchange is unable to replicate these calculations. They would need the private information from one of the two parties in order to do so.
 
-Although the basic version of Diffie-Helmann key exchange presented in the 1976 paper is not very secure, sophisticated versions of the basic protocol are certainly still in use today. Most importantly, every key exchange protocol in the latest version of the transport layer security protocol (version 1.3) is essentially an enriched version of the protocol presented by Diffie and Hellman in 1976. The transport layer security protocol is the predominant protocol for securely exchanging information formatted according to the hypertext transfer protocol (http), the standard for exchanging Web content.
+Although the basic version of Diffie-Hellman key exchange presented in the 1976 paper is not very secure, sophisticated versions of the basic protocol are certainly still in use today. Most importantly, every key exchange protocol in the latest version of the transport layer security protocol (version 1.3) is essentially an enriched version of the protocol presented by Diffie and Hellman in 1976. The transport layer security protocol is the predominant protocol for securely exchanging information formatted according to the hypertext transfer protocol (http), the standard for exchanging Web content.
 
-Importantly, Diffie-Helmann key exchange is not an asymmetric scheme. Strictly speaking, it arguably belongs to the realm of symmetric key cryptography. But as both Diffie-Helmann key exchange and asymmetric cryptography rely on one-way number-theoretic functions with trapdoors, they are typically discussed together.
+Importantly, Diffie-Hellman key exchange is not an asymmetric scheme. Strictly speaking, it arguably belongs to the realm of symmetric key cryptography. But as both Diffie-Hellman key exchange and asymmetric cryptography rely on one-way number-theoretic functions with trapdoors, they are typically discussed together.
 
-The second way which Diffie and Helmann offered to address the key distribution and management problem in their 1976 paper was, of course, via asymmetric cryptography.
+### Asymmetric schemes
+
+The second way which Diffie and Hellman offered to address the key distribution and management problem in their 1976 paper was, of course, via asymmetric cryptography.
 
 In contrast to their presentation of Diffie-Hellman key exchange, they only provided the general contours of how asymmetric cryptographic schemes could plausibly be constructed. They did not offer any one-way function that could specifically fulfill the conditions needed for reasonable security in such schemes.
 
 A practical implementation of an asymmetric scheme was, however, found a year later by three different academic cryptographers and mathematicians: Ronald Rivest, Adi Shamir, and Leonard Adleman. [3] The cryptosystem they introduced became known as the **RSA cryptosystem** (after their last names).
 
-The trapdoor functions used in asymmetric cryptography (and Diffie Helmann key exchange) are all related to two main **computationally hard problems**: prime factorization and the calculation of discrete logarithms.
+The trapdoor functions used in asymmetric cryptography (and Diffie Hellman key exchange) are all related to two main **computationally hard problems**: prime factorization and the calculation of discrete logarithms.
 
 **Prime factorization** requires, as the name implies, breaking down an integer into its prime factors. The RSA problem is by far the most well-known example of a cryptosystem related to prime factorization.
 
 The **discrete logarithm problem** is a problem that occurs in cyclic groups. Given a generator in a particular cyclic group, it requires the calculation of the unique exponent needed to produce another element in the group from the generator.
 
-Discrete logarithm-based schemes rely on two main kinds of cyclic groups: multiplicative groups of integers and groups that include the points on [elliptic curves](https://planb.academy/resources/glossary/elliptic-curve). The original Diffie Helmann key exchange as presented in “New Directions in Cryptography” works with a cyclic multiplicative group of integers. Bitcoin’s [digital signature](https://planb.academy/resources/glossary/digital-signature) algorithm and recently introduced [Schnorr signature scheme](https://planb.academy/resources/glossary/schnorr-protocol) (2021) are both based on the discrete logarithm problem for a particular elliptic curve cyclic group.
+Discrete logarithm-based schemes rely on two main kinds of cyclic groups: multiplicative groups of integers and groups that include the points on [elliptic curves](https://planb.academy/resources/glossary/elliptic-curve). The original Diffie Hellman key exchange as presented in “New Directions in Cryptography” works with a cyclic multiplicative group of integers. Bitcoin’s [digital signature](https://planb.academy/resources/glossary/digital-signature) algorithm and recently introduced [Schnorr signature scheme](https://planb.academy/resources/glossary/schnorr-protocol) (2021) are both based on the discrete logarithm problem for a particular elliptic curve cyclic group.
 
 Next, we will turn to a high-level overview of secrecy and authentication in the asymmetric setting. Before doing so, however, we do need to make a brief historical note.
 
+### Secret discoveries at GCHQ
+
 It now seems plausible that a group of British cryptographers and mathematicians working for the Government Communications Headquarters (GCHQ) had independently made the discoveries mentioned above a few years earlier. This group consisted of James Ellis, Clifford Cocks, and Malcolm Williamson.
 
-According to their own accounts and that of GCHQ, it was James Ellis who first devised the concept of public key cryptography in 1969. Supposedly, Clifford Cocks then discovered the RSA cryptographic system in 1973, and Malcolm Williamson the concept of Diffie Helmann key exchange in 1974. [4] Their discoveries were, however, purportedly not revealed until 1997, given the secret nature of the work done at GCHQ.
+According to their own accounts and that of GCHQ, it was James Ellis who first devised the concept of public key cryptography in 1969. Supposedly, Clifford Cocks then discovered the RSA cryptographic system in 1973, and Malcolm Williamson the concept of Diffie Hellman key exchange in 1974. [4] Their discoveries were, however, purportedly not revealed until 1997, given the secret nature of the work done at GCHQ.
 
 
 **Notes:**
@@ -1760,15 +1884,15 @@ According to their own accounts and that of GCHQ, it was James Ellis who first d
 ## Asymmetric encryption and authentication
 <chapterId>2f6f0f03-3c3d-5025-90f0-5211139bc0cc</chapterId>
 
+### Asymmetric encryption
+
 An overview of **asymmetric encryption** with the help of Bob and Alice is provided in *Figure 1*.
 
 Alice first creates a pair of keys, consisting of one public key ($K_P$) and one private key ($K_S$), where the “P” in $K_P$ stands for “public” and the “S” in $K_S$ for “secret”. She then distributes this public key freely to others. We will return to the details of this distribution process a little later. But for now, assume that anyone, including Bob, can securely obtain Alice’s public key $K_P$.
 
 At some later point, Bob wants to write a message $M$ to Alice. As it includes sensitive information, he wants the contents to remain secret for everyone but Alice. So, Bob first encrypts his message $M$ using $K_P$. He then sends the resulting ciphertext $C$ to Alice, who decrypts $C$ with $K_S$ to produce the original message $M$.
 
-*Figure 1: Asymmetric encryption*
-
-![Figure 1: Asymmetric encryption](assets/en/018.webp "Figure 1: Asymmetric encryption")
+![Alice holds a private key KS and a public key KP; Bob encrypts M with KP and sends C; Alice decrypts it with KS](assets/en/018.webp "Figure 1: Asymmetric encryption")
 
 
 Any adversary that listens in on Bob and Alice’s communication can observe $C$. She also knows $K_P$ and the encryption algorithm $E(\cdot)$. Importantly, however, this information does not allow the attacker to feasibly decrypt the ciphertext $C$. Decryption specifically requires $K_S$, which the attacker does not possess.
@@ -1783,6 +1907,8 @@ While Bob is able to lock the padlock, neither he nor any other person who inter
 
 An asymmetric encryption scheme is, roughly speaking, a digital version of this process. The padlock is akin to the public key and the padlock key is akin to the private key. Because the padlock is digital, however, it is much easier and not so costly for Alice to distribute it to anyone that might want to send secret messages to her.
 
+### Digital signatures
+
 For authentication in the asymmetric setting, we use **digital signatures**. These, thus, have the same function as message authentication codes in the symmetric setting. An overview of digital signatures is provided in *Figure 2*.
 
 Bob first creates a pair of keys, consisting of the public key ($K_P$) and the private key ($K_S$), and distributes his public key. When he wants to send an authenticated message to Alice, he first takes his message $M$ and his private key to create a **digital signature** $D$. Bob then sends Alice his message together with the digital signature.
@@ -1791,9 +1917,7 @@ Alice inserts the message, the public key, and the digital signature into a **ve
 
 A digital signature is, as the name clearly implies, the digital equivalent of a written signature on letters, contracts, and so on. In fact, a digital signature is usually much more secure. With some effort, you can falsify a written signature; a process made easier by the fact that written signatures are frequently not closely verified. A secure digital signature, however, is, just as a secure message authentication code, **existentially unforgeable**: that is, with a secure digital signature scheme, no one can feasibly create a signature for a message which passes the verification procedure, unless they have the private key.
 
-*Figure 2: Asymmetric authentication*
-
-![Figure 2: Asymmetric authentication](assets/en/019.webp "Figure 2: Asymmetric authentication")
+![Bob holds a private key KS and a public key KP; he sends the message M and a signature S made with KS; Alice verifies it with KP](assets/en/019.webp "Figure 2: Asymmetric authentication")
 
 
 As with asymmetric encryption, we see an interesting contrast between digital signatures and message authentication codes. For the latter, the verification algorithm can only be employed by one of the parties privy to the secure communication. This is because it requires a private key. In the asymmetric setting, however, anyone can verify a digital signature $S$ made by Bob.
@@ -1812,6 +1936,8 @@ Currently, Bitcoin transactions transparently include all the information that n
 
 Confusion sometimes arises over digital signatures and written signatures captured digitally. In the latter case, you capture an image of your written signature and paste it to an electronic document such as an employment contract. This, however, is not a digital signature in the cryptographic sense. The latter is just a long number that can only be produced by being in possession of a private key.
 
+### Combining encryption and signatures
+
 Just as in the symmetric key setting, you can also use asymmetric encryption and authentication schemes together. Similar principles apply. First of all, you should use different private-public key pairs for encryption and making digital signatures. In addition, you should first encrypt a message and then authenticate it.
 
 Importantly, in many applications asymmetric cryptography is not used throughout the entire communication process. Instead, it will typically only be used to *exchange symmetric keys* between the parties by which they will actually communicate.
@@ -1819,6 +1945,8 @@ Importantly, in many applications asymmetric cryptography is not used throughout
 This is the case, for instance, when you purchase goods online. Knowing the vendor’s public key, she can send you digitally signed messages which you can verify for their authenticity. On this basis, you can follow one of multiple protocols for exchanging symmetric keys to securely communicate.
 
 The main reason for the frequency of the aforementioned approach is that asymmetric cryptography is much less efficient than symmetric cryptography in producing a particular level of security. This is one reason why we still need symmetric key cryptography next to public cryptography. In addition, symmetric key cryptography is much more natural in particular applications such as a computer user encrypting their own data.
+
+### Solving the key distribution problem
 
 So how exactly do digital signatures and public key encryption address the key distribution and key management problems?
 
@@ -1845,6 +1973,8 @@ Hash functions are ubiquitous in cryptography. They are neither symmetric nor as
 
 We already came across hash functions in Chapter 4 with the creation of hash-based authentication messages. They are also important in the context of digital signatures, though for a slightly different reason: Digital signatures are namely typically made over the hash value of some (encrypted) message, rather than the actual (encrypted) message. In this section, I will offer a more thorough introduction of hash functions.
 
+### What is a hash function?
+
 Lets start with defining a hash function. A **hash function** is any efficiently computable function that takes inputs of arbitrary size and yields fixed length outputs.
 
 A **cryptographic hash function** is just a hash function that is useful for applications in cryptography. The output of a cyptographic hash function is typically called the **hash**, **hash-value**, or **message digest**.
@@ -1861,10 +1991,14 @@ An example of a popular hash function is **[SHA-256](https://planb.academy/resou
 
 All the outputs are exactly 256 bits written out in hexadecimal format (each hex digit can be represented by four binary digits). So even if you had inserted Tolkien’s *The Lord of the Rings* book into the SHA-256 function, the output would still be 256 bits.
 
+### Properties of hash functions
+
 Hash functions such as SHA-256 are employed to various ends in cryptography. Which properties are required from a hash function really depends on the context of a particular application. There are two main properties generally desired of hash functions in cryptography: [6]
 
 1.	Collision-resistance
 2.	Hiding
+
+### Collision resistance
 
 A hash function $H$ is said to be **collision-resistant** if it is infeasible to find two values, $x$ and $y$, such that $x \neq y$, yet $H(x) = H(y)$.
 
@@ -1884,6 +2018,8 @@ How exactly does the software verification process above protect against these i
 If you diligently verified the public keys you imported, then you can be fairly certain these keys is actually theirs and have not been compromised. Given that digital signatures have existential unforgeability, you know that only these contributors could have made a digital signature over the official package hashes on the release file.
 
 Suppose the signatures on the release file you downloaded check out. You can now compare the hash value you calculated locally for the Windows executable you downloaded with that included in the properly signed release file. As you know the SHA-256 hash function is collion resistant, a match means that your executable is exactly the same as the official executable.
+
+### Hiding
 
 Let's now turn to the second common property of hash functions: **hiding**. Any hash function $H$ is said to have the property of hiding if, for any randomly selected $x$ from a very large range, it is infeasible to find $x$ when only given $H(x)$.
 
@@ -1917,6 +2053,8 @@ While collision resistance and hiding are the main properties sought of hash fun
 ## The factoring problem
 <chapterId>a31a66e4-52ea-539c-9953-4769ad565d7e</chapterId>
 
+### Demystifying asymmetric cryptography
+
 While symmetric cryptography is usually fairly intuitive for most people, this is typically not the case with asymmetric cryptography. Though you are likely comfortable with the high-level description offered in the previous sections, you are probably wondering what precisely one-way functions are and how exactly they are used to construct asymmetric schemes.
 
 In this chapter, I will remove some of the mystery surrounding asymmetric cryptography, by looking more deeply into a specific example, namely the RSA cryptosystem. In the first section, I will introduce the factorization problem on which the RSA problem is based. In will, then, cover a number of key results from number theory. In the last section, we will put this information together to explain the RSA problem, and how this can be used for creating asymmetric cryptographic schemes.
@@ -1927,6 +2065,8 @@ Lets now first turn to the factoring problem.
 
 ___
 
+
+### Prime factorization
 
 Whenever you multiply two numbers, say $a$ and $b$, we refer to the numbers $a$ and $b$ as **factors**, and the result as the **product**. Attempting to write a number $N$ into the multiplication of two or more factors is called **factorization** or **factoring**. [1] You can call any problem that requires this a **factorization problem**.
 
@@ -1949,6 +2089,8 @@ Take, for instance, the integer 84. Below you can see the process for determinin
 * Prime factor = 3: remainder term = 7 	($84 = 2 \cdot 2 \cdot 3 \cdot 7$)
 As 7 is a prime number, the result is $2 \cdot 2 \cdot 3 \cdot 7$, or $2^2 \cdot 3 \cdot 7$.
 
+### Factoring large integers
+
 Suppose now that $N$ is very large. How difficult would it be to reduce $N$ into its prime factors?
 
 That really depends on $N$. Suppose, for instance, that $N$ is 50,450,400. Though this number looks intimidating, the calculations are not that complicated and can easily be done by hand. As above, you just start with 2 and work your way onwards. Below, you can see the result of this process in a similar manner as above.
@@ -1968,6 +2110,8 @@ That really depends on $N$. Suppose, for instance, that $N$ is 50,450,400. Thoug
 As 13 is a prime number, the result is $2^5 \cdot 3^2 \cdot 5^2 \cdot 7^2 \cdot 11 \cdot 13$.
 
 Working this problem out by hand takes some time. A computer, of course, could do all of this in a small fraction of a second. In fact, a computer can frequently even factorize extremely large integers in a fraction of a second.
+
+### A hard instance of factoring
 
 There are, however, certain exceptions. Suppose that we first randomly select two very large prime numbers. It is typical to label these $p$ and $q$, and I will adopt that convention here.
 
@@ -2134,6 +2278,8 @@ We now have all the number theoretic results needed to state the RSA problem cle
 ## The RSA cryptosystem
 <chapterId>0253c2f7-b8a4-5d0e-bd60-812ed6b6c7a9</chapterId>
 
+### The RSA problem
+
 We are now ready to state the RSA problem. Suppose you create a set of variables consisting of $p$, $q$, $N$, $\phi(N)$, $e$, $d$, and $y$. Call this set $\Pi$. It is created as follows:
 
 1. Generate two random primes $p$ and $q$ of equal size and calculate their product $N$.
@@ -2157,6 +2303,8 @@ Finally, the order could be calculated indirectly with the prime factors $p$ and
 Strictly speaking, even if the factoring problem within an RSA problem is hard, we cannot prove that the RSA problem is also hard. There may namely be other ways to solve the RSA problem than through factoring. However, it is generally accepted and assumed that if the factoring problem within the RSA problem is hard, that the RSA problem itself is also hard.
 
 If the RSA problem is indeed hard, then it produces a one-way function with a trapdoor. The function here is $f(g) = g^e \mod N$. With knowledge of $f(g)$, anyone could easily calculate a value $y$ for a particular $g = x$. However, it is practically impossible to calculate a particular value $x$ just from knowing the value $y$ and the function $f(g)$. The exception is when you are given a piece of information $d$, the trapdoor. In that case, you can simply calculate $y^d$ to give $x$.
+
+### An example of the RSA problem
 
 Let's walk through a specific example to illustrate the RSA problem. I cannot select an RSA problem that would be considered hard under the conditions above, as the numbers would be unwieldy. Instead, this example is just to illustrate how the RSA problem generally works.
 
@@ -2185,6 +2333,8 @@ $x = y^7 \mod 403 = 349^7 \mod 403 = 630,634,881,591,804,949 \mod 403 = 2 \mod 4
 The problem is that you have not been provided the information that $d = 7$. You could, of course, calculate $d$ from the fact that $103 \cdot d = 1 \mod 360$. The problem is that you are also not given the information that the order of $N = 360$. Finally, you could also calculate the order of 403 by calculating the following product: $(p - 1) \cdot (q - 1)$. But you are also not told that $p = 13$ and $q = 31$.
 
 Of course, a computer could still solve the RSA problem for this example relatively easily, because the prime numbers involved are not large. But when the primes become very large, it faces a practically impossible task.
+
+### From the RSA problem to cryptographic schemes
 
 We have now presented the RSA problem, a set of conditions under which it is hard, and the underlying mathematics. How does any of this help with asymmetric cryptography? Specifically, how can we turn the hardness of the RSA problem under certain conditions into an encryption scheme or a digital signature scheme?
 

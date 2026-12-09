@@ -1,0 +1,1319 @@
+# sources.yml — his204 · format: docs/course_sources.md
+- chapitre: "Historical Background"
+  passage: "trade is \"a perpetual and peaceful war of wit and industry\""
+  affirmation: "Colbert called commerce a perpetual and peaceful war of wit and industry between all nations."
+  statut: corrigee
+  avant: "trade is \"a perpetual war\". Why?"
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Phrase de Colbert, citée par Cordier p. 57 (note 2 : Clément, Lettres de Colbert, t. VI, p. 269). Aussi lue dans Clément t. VI (archive.org lettresinstructi06colbuoft). Texte lu via OCR, non contrôlé sur l'image. French formula quoted by Cordier: « le commerce est une guerre perpétuelle et paisible d'esprit et d'industrie entre toutes les nations » (Colbert, memorandum of 1669). The course cut it to 'a perpetual war', which drops 'peaceful'. Colbert's own volume (Clément, Lettres, instructions et mémoires) not consulted."
+  sources:
+    - titre: "Les compagnies à charte et la politique coloniale sous le ministère de Colbert"
+      auteur: "Louis Cordier"
+      date: "1906"
+      url: "https://archive.org/details/lescompagniesch00cordgoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "Historical Background"
+  passage: "If the French cannot increase their commerce save by crushing the Dutch"
+  affirmation: "The sentence about crushing the Dutch is Raymond Aron's summary of Colbert's reasoning, not a quotation of Colbert."
+  statut: corrigee
+  avant: "> [The French] can only increase their commerce by crushing the Dutch."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire (traduction anglaise d'Aron), mais les mots diffèrent. Question rhétorique d'Aron lui-même (pas de Colbert), au conditionnel. FR : « Si les Français ne peuvent augmenter leur commerce qu'en écrasant les Hollandais… » (extraits seuls, p. 249 probable). Libellé exact introuvable ; Ropp non vérifié. Citation rendue mot pour mot dans la traduction anglaise (« If the French cannot increase their commerce save by crushing the Dutch, why should they hesitate to resort to force in order to realize a legitimate ambition? »), question rhétorique d'Aron comprise. Full-text search finds the words only in Aron, inside a conditional: « [si les Français] ne peuvent augmenter leur commerce qu'en écrasant les Hollandais, pourquoi hésiteraient-ils à recourir [...] ». Colbert's actual argument (1669) is that world trade uses a fixed 20,000 ships of which the Dutch own 15-16,000, so France can only grow by making inroads on them (Ropp: 'by making inroads...'). Attribution line changed accordingly."
+  sources:
+    - titre: "Paix et guerre entre les nations"
+      auteur: "Raymond Aron"
+      date: "1962"
+      url: "https://archive.org/details/paixetguerreentr0000raym"
+      type: primaire
+    - titre: "War in the Modern World"
+      auteur: "Theodore Ropp"
+      date: "1962"
+      url: "https://archive.org/details/warinmodernworld0000vari"
+      type: secondaire
+    - titre: "Peace and War: A Theory of International Relations (trad. de Paix et guerre entre les nations, 1962)"
+      auteur: "Raymond Aron"
+      date: "1966"
+      url: "https://archive.org/details/raymond-aron-daniel-j.-mahoney-brian-c.-anderson-peace-and-war-a-theory-of-inter"
+      reference: "réimpr. Transaction 2003, page de scan 273 (page imprimée non vérifiée)"
+      type: primaire
+      extrait: "If the French cannot increase their commerce save by crushing the Dutch, why should they hesitate to resort to force in order to realize a legitimate ambition? The mercantilists are not, as such, warmongers."
+  consulte: 2026-12-04
+
+- chapitre: "Historical Background"
+  passage: "a cynical saying attributed to Colbert"
+  affirmation: "The 'plucking the geese' line on taxation is attributed to Colbert, without a known source in his writings."
+  statut: contestee
+  avant: "as Colbert cynically remarked, \"the art of taxation"
+  note: "Atelier recherche 2026-12-04 : attribution ou formulation douteuse, contestée. Formule littérale introuvable. Proche (extrait de recherche) : « One of the most famous and cynical rules of taxation is that attributed to Colbert » (Income Tax Administration, 1948). Maxime apocryphe : Turgot 1766 (« plumer la poule »), Colbert crédité dès 1884. Le cours dit déjà « attributed to Colbert » ; texte laissé, contesté. No occurrence in Colbert's letters or memoranda was found; the saying circulates in many wordings and the French version of the course already says « aurait dit ». Wording changed from 'as Colbert cynically remarked' to 'attributed to Colbert'."
+  sources:
+    - titre: "Full-text search of archive.org for « plumer l'oie / les oies » with Colbert"
+      auteur: "Internet Archive full-text search"
+      date: "consulted 2026-12-03"
+      url: "https://archive.org/search?query=%22plumer+les+oies%22&sin=TXT"
+      type: secondaire
+    - titre: "The Art of Taxation Consists in So Plucking the Goose as to Obtain the Largest Possible Amount of Feathers with the Smallest Possible Amount of Hissing"
+      auteur: "Quote Investigator"
+      date: "2018-04-16"
+      url: "https://quoteinvestigator.com/2018/04/16/tax/"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "Historical Background"
+  passage: "Only the abundance of money within the state"
+  affirmation: "Colbert: only the abundance of money in a State makes the difference to its greatness and power."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Phrase de Colbert citée par Talbot p. 58 (note : Clément, Histoire de Colbert, 1874, t. I, p. 393). Aussi chez Hecht 1898, vers p. 31, n. 3 (Clément, Lettres, t. II, p. CCLXIX). Primaire Clément non consultée. Lu via OCR. Source secondaire. « Il n'y a que l'abondance d'argent dans un Estat qui fasse la différence de sa grandeur et de sa puissance », cited from Clément's edition of Colbert (ref. 'CCLXIX' in Hecht 1898); primary volume not opened."
+  sources:
+    - titre: "Les théories de Boisguilbert et leur place dans l'histoire des doctrines économiques"
+      auteur: "Joseph-Émile Talbot"
+      date: "1903"
+      url: "https://archive.org/details/lesthoriesdeboi00talbgoog"
+      type: secondaire
+    - titre: "Colbert's Bevölkerungs- und Gewerbepolitik"
+      auteur: "Gustav Heinrich Hecht"
+      date: "1898"
+      url: "https://archive.org/details/11863901bsb"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "Vauban"
+  passage: "the heart of the kingdom is ruined"
+  affirmation: "Vauban wrote that the inside of the kingdom was ruined, that everything suffered and groaned."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Vauban écrit « le dedans du royaume » (l'intérieur), rendu par « the heart ». Mémoire sur le rappel des Huguenots (1689), vers p. 180-181 de l'édition ; pagination à contrôler. Lu via OCR. « Car il ne faut pas flatter, le dedans du royaume est ruiné, tout souffre, tout pâtit et tout gémit : il n'y a qu'à voir et examiner le fond des provinces, on trouvera encore pis que je ne dis » — Mémoire pour le rappel des Huguenots (1689), not the Dîme royale."
+  sources:
+    - titre: "Écrits économiques de Vauban (incl. Mémoire pour le rappel des Huguenots, 1689)"
+      auteur: "Vauban; Benoît Malbranque (ed.)"
+      date: "2014"
+      url: "https://archive.org/details/vauban-ecrits-economiques"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Vauban"
+  passage: "\"frightening essay in administrative statistics\""
+  affirmation: "Tocqueville called the statistical survey Vauban left behind a 'frightening essay in administrative statistics'."
+  statut: corrigee
+  avant: "would later describe Vauban's *Royal Tithe* as \"frightening\", because it was true."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Livre III, chapitre IV. Tocqueville parle d'un ouvrage de Vauban sans le nommer (la Dîme royale, par inférence). Tocqueville, livre III ch. 4: « Qui n'a lu cet effrayant essai de statistique administrative que Vauban nous a laissé ? ». He does not name the Royal Tithe and does not add 'because it was true' (that gloss comes from Malbranque's 2014 introduction)."
+  sources:
+    - titre: "L'Ancien Régime et la Révolution, livre III"
+      auteur: "Alexis de Tocqueville"
+      date: "1856 (Lévy ed. 1866)"
+      url: "https://fr.wikisource.org/wiki/L%E2%80%99Ancien_R%C3%A9gime_et_la_R%C3%A9volution/Livre_3"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Vauban"
+  passage: "\"the lower part of the people, who, by their labor, sustain and support the upper\""
+  affirmation: "Vauban spoke of the lower part of the people who by their labour support the upper."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Dans les Oisivetés, t. I, vers p. 190, apparemment dans le « Projet de capitation » (1695) d'après la table. OCR bruité, à contrôler sur l'image. Ne pas confondre avec « la partie basse du peuple » de la Dîme royale. « la basse partie du peuple qui est celle qui, par son travail, soutient et fait subsister la haute »."
+  sources:
+    - titre: "Oisivetés de M. de Vauban"
+      auteur: "Vauban"
+      date: "1843 (ed. Augoyat)"
+      url: "https://archive.org/details/bub_gb_1cKQjGbmo6EC"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Vauban"
+  passage: "The farmer lets the little land he has wither away"
+  affirmation: "Vauban: the peasant lets his land decay for fear that a better yield would be taxed double in the taille."
+  statut: corrigee
+  avant: "for fear that if it produced what it could with proper manure and cultivation, it would be taxed even more heavily."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Auteur réel : Vauban, Projet d'une dîme royale (1707), dans Daire p. 70. Le sujet est « il » (le paysan/laboureur) ; « The farmer » est une explicitation. Lu via OCR. Projet d'une dîme royale (1707), Daire p. 36ff.: « il laisse dépérir le peu de terre qu'il a, en ne la travaillant qu'à demi, de peur que si elle rendait ce qu'elle pourrait rendre étant bien fumée et cultivée, on n'en prît occasion de l'imposer doublement à la taille ». The back-translation 'taxed even more heavily' lost 'double in the taille'."
+  sources:
+    - titre: "Économistes financiers du XVIIIe siècle (Vauban, Boisguillebert, Law, Melon, Dutot)"
+      auteur: "Eugène Daire (ed.)"
+      date: "1843"
+      url: "https://archive.org/details/conomistesfina00dairuoft"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Vauban"
+  passage: "Since everyone in a State needs its protection to survive"
+  affirmation: "Vauban, Dîme royale: all who need the State's protection should contribute according to their income; every exemption is a disorder."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Auteur réel : Vauban, Projet d'une dîme royale, Daire p. 74 (corps du texte, renvoyant aux Maximes ; la Maxime I, p. 65, dit la même idée autrement). Lu via OCR. « Comme tous ceux qui composent un État ont besoin de sa protection pour subsister [...] il est raisonnable que tous contribuent aussi selon leurs revenus [...] Rien n'est donc si injuste que d'exempter [...] d'où il suit que toute exemption à cet égard est un désordre qui doit être corrigé. »"
+  sources:
+    - titre: "Économistes financiers du XVIIIe siècle (Vauban, Boisguillebert, Law, Melon, Dutot)"
+      auteur: "Eugène Daire (ed.)"
+      date: "1843"
+      url: "https://archive.org/details/conomistesfina00dairuoft"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Boisguilbert"
+  passage: "'Who or what could Boisguilbert not be the precursor of?'"
+  affirmation: "An unnamed commentator asked of whom Boisguilbert could not be called the precursor."
+  statut: contestee
+  note: "Atelier recherche 2026-12-04 : attribution ou formulation douteuse, contestée. Vu seulement dans un résumé de moteur de recherche : « De qui et de quoi Boisguilbert ne pourrait-il pas être le précurseur ? », attribué à l'article « Sur Boisguilbert et ses idées économiques » (institutcoppet.org), page en 404. Auteur non vérifié. Commentateur non nommé dans le cours ; texte laissé, contesté. The commentator is not named in the course; the question was not found by full-text search. Already worded as 'one commentator', left unchanged."
+  sources:
+    - titre: "HIS 204, chapter 2.3 transcript"
+      auteur: "Benoît Malbranque"
+      date: "2026 (course recording)"
+      reference: "db-drive/Cours/his-204-the-origins-of-laissez-faire-economics/ready_to_translate/2.3"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Boisguilbert"
+  passage: "are the corpse of France"
+  affirmation: "Boisguilbert: the waste or badly farmed lands in sight of everyone are the corpse of France."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Auteur réel : Boisguilbert, Traité des grains, 2e partie (ch. VII probable). Texte : « voilà le cadavre de la France » (terres en friche). Page 387 déduite de l'index de recherche (−18), non vue sur l'image. OCR. Traité de la nature, culture, commerce et intérêt des grains (1707): « les terres en friche ou mal cultivées, exposées à la vue de tout le monde, voilà le cadavre de la France »."
+  sources:
+    - titre: "Économistes financiers du XVIIIe siècle (Vauban, Boisguillebert, Law, Melon, Dutot)"
+      auteur: "Eugène Daire (ed.)"
+      date: "1843"
+      url: "https://archive.org/details/conomistesfina00dairuoft"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Boisguilbert"
+  passage: "\"It is not a matter of acting\""
+  affirmation: "Boisguilbert: it is not a matter of acting, only of ceasing the violence done to nature, which tends to liberty and perfection."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Auteur réel : Boisguilbert, Dissertation sur la nature des richesses, de l'argent et des tributs, ch. VI, Daire p. 419 (page déduite, très probable). Page Wikisource non corrigée ; aussi lue dans l'OCR archive.org. Dissertation sur la nature des richesses (1707): « il n'est pas question d'agir, il est nécessaire seulement de cesser d'agir avec une très grande violence que l'on fait à la nature, qui tend toujours à la liberté et à la perfection »."
+  sources:
+    - titre: "Économistes financiers du XVIIIe siècle (Vauban, Boisguillebert, Law, Melon, Dutot)"
+      auteur: "Eugène Daire (ed.)"
+      date: "1843"
+      url: "https://archive.org/details/conomistesfina00dairuoft"
+      type: primaire
+    - titre: "Dissertation sur la nature des richesses, de l'argent et des tributs, dans Économistes financiers du XVIIIe siècle"
+      auteur: "Pierre Le Pesant de Boisguilbert ; Eugène Daire (éd.)"
+      date: "1707 (éd. 1843)"
+      url: "https://fr.wikisource.org/wiki/Page:Daire_-_%C3%89conomistes_financiers_du_XVIIIe_si%C3%A8cle,_1843.djvu/435"
+      reference: "Paris, Guillaumin, 1843, ch. VI, p. 419 (probable)"
+      type: primaire
+      extrait: "Il n'est pas question d'agir, il est nécessaire seulement de cesser d'agir avec une très-grande violence que l'on fait à la nature, qui tend toujours à la liberté et à la perfection."
+  consulte: 2026-12-04
+
+- chapitre: "Boisguilbert"
+  passage: "\"as long as we let nature take its course"
+  affirmation: "Boisguilbert: all goes well provided nature is left alone and no one meddles except to protect all."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Boisguilbert, Dissertation, ch. V, Daire p. 409 (page déduite). Variante dans le Factum de la France, ch. IV, p. 280 : « pourvu qu'on laisse faire la nature, c'est-à-dire qu'on lui donne sa liberté ». Lu via OCR. Factum de la France (1707): « pourvu qu'on laisse faire la nature, c'est-à-dire qu'on lui donne sa liberté, et que qui que ce soit ne se mêle à ce commerce que pour y départir protection à tous, et empêcher la violence »."
+  sources:
+    - titre: "Économistes financiers du XVIIIe siècle (Vauban, Boisguillebert, Law, Melon, Dutot)"
+      auteur: "Eugène Daire (ed.)"
+      date: "1843"
+      url: "https://archive.org/details/conomistesfina00dairuoft"
+      type: primaire
+    - titre: "Dissertation sur la nature des richesses, de l'argent et des tributs, dans Économistes financiers du XVIIIe siècle"
+      auteur: "Pierre Le Pesant de Boisguilbert ; Eugène Daire (éd.)"
+      date: "1707 (éd. 1843)"
+      url: "https://fr.wikisource.org/wiki/Page:Daire_-_%C3%89conomistes_financiers_du_XVIIIe_si%C3%A8cle,_1843.djvu/425"
+      reference: "Paris, Guillaumin, 1843, ch. V, p. 409 (probable)"
+      type: primaire
+      extrait: "Tant, encore une fois, qu'on laisse faire la nature, on ne doit rien craindre de pareil ; aussi n'est-ce que parce qu'on la déconcerte, et qu'on dérange tous les jours ses opérations, que le malheur arrive."
+  consulte: 2026-12-04
+
+- chapitre: "Boisguilbert"
+  passage: "the \"*charitable people*\", those who meant well"
+  affirmation: "Boisguilbert criticized well-meaning people whose cheap-bread policies ruined farmers."
+  statut: corrigee
+  avant: "the well-meaning \"*good souls*\", those who meant well"
+  note: "Atelier recherche 2026-12-04 : le mot du cours n'est pas celui de Boisguilbert. « bonnes âmes » absent du volume Daire (recherche plein texte). Boisguilbert écrit « gens charitables » (Traité des grains, p. 367, 372, 383, pages déduites). « Good souls » semble une paraphrase du cours. Lu via OCR. Le cours écrit maintenant « *charitable people* » (« gens charitables »). The expression « bonnes âmes » was not found in Daire's edition of Boisguilbert; 'as he called them' removed, the idea (low grain prices ruin farmers) is Boisguilbert's."
+  sources:
+    - titre: "Économistes financiers du XVIIIe siècle (Vauban, Boisguillebert, Law, Melon, Dutot)"
+      auteur: "Eugène Daire (ed.)"
+      date: "1843"
+      url: "https://archive.org/details/conomistesfina00dairuoft"
+      type: primaire
+    - titre: "HIS 204, chapter 2.3 transcript"
+      auteur: "Benoît Malbranque"
+      date: "2026 (course recording)"
+      reference: "db-drive/Cours/his-204-the-origins-of-laissez-faire-economics/ready_to_translate/2.3"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Cantillon"
+  passage: "what may be called general laws of the economy"
+  affirmation: "The phrase 'general laws' is the course author's description of Cantillon's approach, not Cantillon's own term."
+  statut: corrigee
+  avant: "what he calls \"general laws of the economy\""
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Introduction de B. Malbranque : « lois générales » sans « de l'économie » ; la formule complète « lois générales de l'économie » figure dans la notice de l'item archive.org. Page 6 selon l'index (non contrôlée). Lu via OCR. The introduction reads « ce qu'il convient d'appeler des lois générales »; quotation marks and 'what he calls' removed."
+  sources:
+    - titre: "Essai sur la nature du commerce en général (Institut Coppet ed., introduction)"
+      auteur: "Richard Cantillon; Benoît Malbranque (intro.)"
+      date: "1755 (ed. 2015)"
+      url: "https://archive.org/details/cantillon-essai"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "Cantillon"
+  passage: "\"the inhabitants themselves would reject it when they perceived its little real value\""
+  affirmation: "Cantillon: money without real value would be rejected by the inhabitants once they saw its lack of value."
+  statut: corrigee
+  avant: "what he calls \"popular rejection\""
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Partie I, ch. XVII. Traduction fidèle. Higgs (1931) : « the Inhabitants themselves would reject it when they perceived its lack of real value » ; « little real value » n'est pas le texte de Higgs. « les habitants mêmes la rejetteraient lorsqu'ils s'apercevraient du peu de valeur réelle ». 'Popular rejection' was a label, not his words."
+  sources:
+    - titre: "Essai sur la nature du commerce en général, part I ch. 17"
+      auteur: "Richard Cantillon"
+      date: "1755"
+      url: "https://archive.org/details/cantillon-essai"
+      type: primaire
+    - titre: "Essai sur la nature du commerce en général"
+      auteur: "Richard Cantillon"
+      date: "1755"
+      url: "https://fr.wikisource.org/wiki/Essai_sur_la_nature_du_commerce_en_g%C3%A9n%C3%A9ral/Partie_I/Chapitre_17"
+      reference: "partie I, ch. XVII"
+      type: primaire
+      extrait: "Par exemple, si un Prince ou une République donnoient cours dans l'État à quelque chose qui n'eût point une telle valeur réelle & intrinseque, non-seulement les autres États ne la recevroient pas sur ce pié là, mais les Habitans mêmes la rejetteroient, lorsqu'ils s'appercevroient du peu de valeur réelle."
+  consulte: 2026-12-04
+
+- chapitre: "Cantillon"
+  passage: "refers to Cantillon as the founder of modern economics"
+  affirmation: "Rothbard calls Cantillon the founding father of modern economics."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Paraphrase fidèle : Rothbard dit « founding father » (titre du ch. 12) et « father of modern economics » (§12.1), pas « founder ». Page imprimée non relevée."
+  sources:
+    - titre: "An Austrian Perspective on the History of Economic Thought, vol. I, ch. 12 'The founding father of modern economics: Richard Cantillon'"
+      auteur: "Murray N. Rothbard"
+      date: "1995 (Mises Institute ed. 2006)"
+      url: "https://archive.org/details/austrianperspect0000roth"
+      type: primaire
+    - titre: "An Austrian Perspective on the History of Economic Thought, vol. I: Economic Thought Before Adam Smith"
+      auteur: "Murray N. Rothbard"
+      date: "1995"
+      url: "https://mises.org/online-book/austrian-perspective-history-economic-thought/12-founding-father-modern-economics-richard-cantillon"
+      reference: "ch. 12, §12.1"
+      type: primaire
+      extrait: "The honour of being called the 'father of modern economics' belongs, then, not to its usual recipient, Adam Smith, but to a gallicized Irish merchant, banker, and adventurer who wrote the first treatise on economics more than four decades before the publication of the Wealth of Nations."
+  consulte: 2026-12-04
+
+- chapitre: "The Abbot of Saint-Pierre"
+  passage: "\"Great power alone will never make a great man\""
+  affirmation: "Saint-Pierre refused Louis XIV the title 'the Great': great power alone does not make a great man."
+  statut: corrigee
+  avant: "\"To ruin one's neighbors and one's people at the same time is not greatness\", he said."
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Phrase de l'abbé de Saint-Pierre (Annales politiques, jugement sur Louis XIV), citée deux fois par Molinari : p. 14-15 et p. 356. Pages d'après les titres courants de l'OCR, à contrôler sur l'image. Source secondaire. The old quote ('To ruin one's neighbors and one's people at the same time is not greatness') is a paraphrase from the French course, not his words. Replaced by Annales politiques as quoted by Molinari p. 356: « ne confondront jamais la grande puissance avec la véritable grandeur [...] en un mot, la grande puissance seule ne fera jamais un grand homme »."
+  sources:
+    - titre: "L'abbé de Saint-Pierre, membre exclu de l'Académie française, sa vie et ses œuvres"
+      auteur: "Gustave de Molinari"
+      date: "1857"
+      url: "https://archive.org/details/labbdesaintpier01moligoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The Abbot of Saint-Pierre"
+  passage: "When a sale is made between merchants"
+  affirmation: "Saint-Pierre: in a sale between merchants both seller and buyer gain."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Phrase de l'abbé de Saint-Pierre, citée entre guillemets par Siégler-Pascal, 3e partie, ch. III, p. 140 ; l'ouvrage d'origine de Saint-Pierre n'est pas précisé. Lu via OCR ; ponctuation à contrôler. Source secondaire. « Quand il se fait une vente entre marchands, le vendeur y gagne et l'acheteur aussi ; car sans un gain réciproque, réel ou apparent, ni le vendeur ne vendrait à tel prix, ni l'acheteur n'achèterait à tel prix » (Projet pour perfectionner le commerce de France, 1733)."
+  sources:
+    - titre: "Les projets de l'abbé de Saint-Pierre, 1658-1743"
+      auteur: "S. Siégler-Pascal"
+      date: "1900"
+      url: "https://archive.org/details/lesprojetsdelab00sigoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The Abbot of Saint-Pierre"
+  passage: "\"All labor is difficult\""
+  affirmation: "Saint-Pierre: all labour is toilsome; a man whose work does not pay stays idle."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Dans Molinari, ch. IV, section IV « Projet pour perfectionner le commerce de France », p. 160, passage entre guillemets attribué à l'abbé de Saint-Pierre. Lu via OCR ; attribution et page à contrôler sur l'image. Source secondaire. « Tout travail est pénible, et lorsque l'homme voit que son travail ne lui rapporte pas ou ne lui rapporte pas suffisamment, il demeure oisif et ne se donne pas de peines inutiles. »"
+  sources:
+    - titre: "L'abbé de Saint-Pierre, membre exclu de l'Académie française, sa vie et ses œuvres"
+      auteur: "Gustave de Molinari"
+      date: "1857"
+      url: "https://archive.org/details/labbdesaintpier01moligoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The Marquis d'Argenson"
+  passage: "Each place must be allowed to choose its own factories"
+  affirmation: "D'Argenson: each place should choose its own manufactures. Liberty! Liberty!"
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Phrase du marquis d'Argenson citée par Alem (note : Mémoires, éd. Rathery, t. VI, p. 424), pas d'Alem lui-même. Page = numéro renvoyé par la recherche plein texte archive.org, non contrôlé sur le folio imprimé. Source secondaire. Alem quotes the Mémoires (Rathery ed., t. VI, p. 424): « il faut laisser à chaque lieu le choix des manufactures qui lui sont propres. Liberté ! liberté ! »."
+  sources:
+    - titre: "Le marquis d'Argenson et l'économie politique au début du XVIIIe siècle"
+      auteur: "André Alem"
+      date: "1900"
+      url: "https://archive.org/details/lemarquisdargen00alemgoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The Marquis d'Argenson"
+  passage: "\"Everyone senses their own interest,\""
+  affirmation: "D'Argenson: everyone feels his interest and it is in this general agreement that truth is found."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Phrase de d'Argenson (Mémoires) citée par Alem ; à cheval sur les p. 88-89, reconstituée depuis l'OCR (coupure « in-/térêt »). Ponctuation à vérifier sur l'image. Source secondaire. « chacun sent son intérêt, chacun prend les mesures qui lui sont profitables, c'est dans cet accord général que nous découvrons la vérité » (Considérations sur le gouvernement de la France, as cited by Alem)."
+  sources:
+    - titre: "Le marquis d'Argenson et l'économie politique au début du XVIIIe siècle"
+      auteur: "André Alem"
+      date: "1900"
+      url: "https://archive.org/details/lemarquisdargen00alemgoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The Marquis d'Argenson"
+  passage: "resulted a great accumulation for the needs of the small society"
+  affirmation: "D'Argenson compared society to an anthill or beehive where order arises without orders from generals."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. D'Argenson cité par Alem. Le texte est au présent (« il résulte »), pas au passé. Phrase vue en deux fragments OCR ; les mots intermédiaires et la fin n'ont pas été lus. Source exacte de la citation (note 3) non vue. Source secondaire. « il en résulte de leurs actions un grand amas pour les besoins de la petite société ; mais cela ne s'est pas opéré par des ordres, ou des généraux, qui aient obligé chaque individu à suivre les vues de leur chef »."
+  sources:
+    - titre: "Le marquis d'Argenson et l'économie politique au début du XVIIIe siècle"
+      auteur: "André Alem"
+      date: "1900"
+      url: "https://archive.org/details/lemarquisdargen00alemgoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The Marquis d'Argenson"
+  passage: "\"Would there not be reason to examine first"
+  affirmation: "D'Argenson asked whether it would not be better to examine first whether trade should be directed at all."
+  statut: corrigee
+  avant: "\"Should we regulate this way or that? Should we direct the economy toward this or that?\". To which d'Argenson replied: \"Shouldn't we first ask whether it's appropriate to direct any of it at all, or whether things should be left to operate on their own?\""
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. D'Argenson, Lettre à l'auteur du Journal économique (avril 1751), citée par Alem. « auparavant » et non « d'abord ». Fin de la phrase non récupérée (OCR lu par fragments). Source secondaire. Letter on Belloni's Dissertation sur le commerce (Journal économique, 1751), quoted by Alem: « n'y aurait-il pas lieu d'examiner auparavant s'il convient de diriger toutes ces choses avec autant de soin et d'inquiétude qu'on le propose, ou de les laisser aller d'elles-mêmes en ne faisant que les protéger ? ». The ministers' question was a paraphrase put in quotation marks; marks removed and his reply translated from the original."
+  sources:
+    - titre: "Le marquis d'Argenson et l'économie politique au début du XVIIIe siècle"
+      auteur: "André Alem"
+      date: "1900"
+      url: "https://archive.org/details/lemarquisdargen00alemgoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The Marquis d'Argenson"
+  passage: "\"How many things still go passably well today\""
+  affirmation: "D'Argenson: many things go passably well only because they escaped a so-called legislative police."
+  statut: corrigee
+  avant: "\"So many things are working reasonably well today\", he wrote bitterly, \"simply because they've managed to escape the reach of the law\"."
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. D'Argenson, lettre au Journal économique (avril 1751), citée par Alem. Commence par « Que de choses », pas « Combien ». Suite non lue mot à mot : ces choses ont échappé à une prétendue police législative. Source secondaire. Same letter: « que de choses vont encore passablement aujourd'hui, par la seule raison qu'elles ont échappé jusqu'à présent à une prétendue police législative »."
+  sources:
+    - titre: "Le marquis d'Argenson et l'économie politique au début du XVIIIe siècle"
+      auteur: "André Alem"
+      date: "1900"
+      url: "https://archive.org/details/lemarquisdargen00alemgoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The Marquis d'Argenson"
+  passage: "All commerce needs is the removal of obstacles"
+  affirmation: "D'Argenson: removing obstacles is all commerce needs; it asks only for good judges, punishment of monopoly, equal protection, stable money, roads and canals."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. D'Argenson, lettre au Journal économique (avril 1751, p. 107 selon la note d'Alem), citée par Alem. Fin d'une phrase plus longue dont le début n'a pas été récupéré. Source secondaire. « le retranchement des obstacles est tout ce qu'il faut au commerce ; il ne demande à la puissance publique que de bons juges, la punition du monopole, une égale protection à tous les citoyens, des monnaies invariables, des chemins et des canaux »."
+  sources:
+    - titre: "Le marquis d'Argenson et l'économie politique au début du XVIIIe siècle"
+      auteur: "André Alem"
+      date: "1900"
+      url: "https://archive.org/details/lemarquisdargen00alemgoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The Marquis d'Argenson"
+  passage: "\"The real cause of the decline of our factories\""
+  affirmation: "D'Argenson: the real cause of the decline of French manufactures is the excessive protection given to them."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. D'Argenson cité par Alem (note : Mémoires, éd. Jannet, t. V, p. 359). « fabriques » dans l'original ; « dit-il » est une incise d'Alem. Source secondaire. « La vraie cause du déclin de nos fabriques, dit-il, c'est la protection outrée qu'on leur accorde » (Mémoires, cited by Alem)."
+  sources:
+    - titre: "Le marquis d'Argenson et l'économie politique au début du XVIIIe siècle"
+      auteur: "André Alem"
+      date: "1900"
+      url: "https://archive.org/details/lemarquisdargen00alemgoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The Marquis d'Argenson"
+  passage: "As his biographer André Alem summed it up"
+  affirmation: "'To direct industry against its will is to court its ruin' is Alem's summary of d'Argenson, not d'Argenson's words."
+  statut: contestee
+  avant: "> To run the industry against its will is to want its ruin."
+  note: "Atelier recherche 2026-12-04 : attribution douteuse, contestée : l'atelier n'a pas relu la phrase d'Alem notée le 03/12 (« diriger l'industrie malgré elle c'est vouloir sa ruine ») ; il n'a trouvé qu'un candidat incertain. Le texte fourni n'est qu'une formule d'introduction, sans phrase citée : rien à vérifier tel quel. Extrait = meilleur candidat de résumé par Alem (conclusion, p. 186), tronqué ; rattachement incertain. Texte du cours laissé (résumé, sans guillemets), phrase d'Alem à vérifier en ligne. Alem: « pour faire voir d'une façon saisissante que diriger l'industrie malgré elle c'est vouloir sa ruine, notre auteur a recours à l'apologue suivant ». The block quote is now a sentence credited to Alem."
+  sources:
+    - titre: "Le marquis d'Argenson et l'économie politique au début du XVIIIe siècle"
+      auteur: "André Alem"
+      date: "1900"
+      url: "https://archive.org/details/lemarquisdargen00alemgoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The Marquis d'Argenson"
+  passage: "\"Leave it free\", he said, \"and all will be well\""
+  affirmation: "D'Argenson on the grain trade: leave it free and all will go well."
+  statut: corrigee
+  avant: "\"Let it be\", he said, \"and all will be well\"."
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. D'Argenson cité par Alem (note : Mémoires, éd. Jannet, t. V, p. 136), sur les disettes. L'original dit « laissez libre », sans « le » ni « dit-il ». Début de la phrase non récupéré. Source secondaire. Mémoires (Jannet ed., t. V, p. 136) via Alem: « laissez libre et tout ira bien ». 'Let it be' mistranslated 'laissez libre'."
+  sources:
+    - titre: "Le marquis d'Argenson et l'économie politique au début du XVIIIe siècle"
+      auteur: "André Alem"
+      date: "1900"
+      url: "https://archive.org/details/lemarquisdargen00alemgoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "Vincent de Gournay"
+  passage: "These two nations were the most prosperous, he argued"
+  affirmation: "Gournay held England and Holland, which followed the opposite system to France's, to be the most prosperous nations."
+  statut: corrigee
+  avant: "\"These two nations are the most prosperous\", he said, \"and they follow a completely different system than we do. [...] it is because France is guided by faulty principles\"."
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le livre le dit en narration de Malbranque, pas comme argument de Gournay (« he argued » absent). Voir aussi p. 37. Seul le livre français a été vérifié ; la transcription du cours HIS 204 (langue attendue : en) n'est pas en ligne. Paraphrase du cours, texte laissé. The French course gives this as reported speech without quotation marks; the English had turned it into a direct quote. Quotation marks removed."
+  sources:
+    - titre: "Vincent de Gournay : l'économie politique du laissez-faire"
+      auteur: "Benoît Malbranque"
+      date: "2016"
+      url: "https://archive.org/details/malbranque-gournay"
+      type: secondaire
+    - titre: "HIS 204, chapter 3.3 transcript"
+      auteur: "Benoît Malbranque"
+      date: "2026 (course recording)"
+      reference: "db-drive/Cours/his-204-the-origins-of-laissez-faire-economics/ready_to_translate/3.3"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Vincent de Gournay"
+  passage: "work is noble and the only way to enrich a nation"
+  affirmation: "Gournay held that work is noble and the only way to enrich a nation."
+  statut: corrigee
+  avant: "\"work is noble and the only way to enrich a nation\""
+  note: "Atelier recherche 2026-12-04 : source primaire trouvée, mais sa formulation diffère du passage du cours. Aucune occurrence de « travail est noble » ni « enrichir une nation » dans le livre : paraphrase. Passage le plus proche p. 58 ; p. 63 : « le travail est la vraie richesse de toute nation ». Transcription du cours non accessible. Paraphrase du cours, texte laissé. Reported speech in the French course (« ajoute Gournay, le travail est noble »); quotation marks removed."
+  sources:
+    - titre: "Vincent de Gournay : l'économie politique du laissez-faire"
+      auteur: "Benoît Malbranque"
+      date: "2016"
+      url: "https://archive.org/details/malbranque-gournay"
+      type: secondaire
+    - titre: "HIS 204, chapter 3.3 transcript"
+      auteur: "Benoît Malbranque"
+      date: "2026 (course recording)"
+      reference: "db-drive/Cours/his-204-the-origins-of-laissez-faire-economics/ready_to_translate/3.3"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "The Gournay Circle"
+  passage: "A small number of Frenchmen, both philosophers and citizens"
+  affirmation: "Accarias de Serionne (1767) credited a small number of French writers with first imitating, then surpassing, English economists."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Pas de Malbranque : il cite Accarias de Serionne, Les Intérêts des nations de l'Europe, 1767, t. I, p. 26 (sa note 1). L'édition de 1767 n'a pas pu être consultée en ligne ; texte vérifié seulement chez Malbranque (OCR). Source secondaire. Malbranque cites Accarias de Serionne, Les intérêts des nations de l'Europe développés relativement au commerce, Paris, 1767, t. I, p. 26: « Un petit nombre de Français, également philosophes et citoyens, commencèrent il y a quelques années à imiter les écrivains anglais [...] ». Primary volume not opened."
+  sources:
+    - titre: "Vincent de Gournay : l'économie politique du laissez-faire"
+      auteur: "Benoît Malbranque"
+      date: "2016"
+      url: "https://archive.org/details/malbranque-gournay"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The Gournay Circle"
+  passage: "\"Political economy is now the science in fashion"
+  affirmation: "The Mercure de France wrote in November 1758 that political economy was the fashionable science."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Pas de Malbranque : il cite le Mercure de France, novembre 1758, p. 69 (sa note 2), sans auteur nommé. Le Mercure lui-même n'a pas pu être ouvert ; texte vérifié seulement chez Malbranque (OCR). Source secondaire. Malbranque quotes the Mercure de France, November 1758: « L'économie politique est aujourd'hui la science à la mode [...] qui naguère ne feuilletaient que des romans ». Primary issue not opened."
+  sources:
+    - titre: "Vincent de Gournay : l'économie politique du laissez-faire"
+      auteur: "Benoît Malbranque"
+      date: "2016"
+      url: "https://archive.org/details/malbranque-gournay"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The Gournay Circle"
+  passage: "Voltaire famously remarked that around 1750"
+  affirmation: "Voltaire wrote that around 1750 the nation, sated with verse and novels, began to reason about grain."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Section III, « Histoire du blé en France ». Article paru dans les Questions sur l'Encyclopédie (1770). Page imprimée du tome 18 non établie. Phrase lue par fragments sur Wikisource. « Vers l'an 1750, la nation, rassasiée de vers, de tragédies, de comédies, d'opéra, de romans [...] se mit enfin à raisonner sur les blés. » Same remark repeated in the chapter 'The Physiocrats' achievements and influences'."
+  sources:
+    - titre: "Dictionnaire philosophique, article « Blé ou bled » (Garnier ed. 1878)"
+      auteur: "Voltaire"
+      date: "1770"
+      url: "https://fr.wikisource.org/wiki/Dictionnaire_philosophique/Garnier_(1878)/Bl%C3%A9_ou_bled"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Mirabeau"
+  passage: "Edmond Rousse wrote"
+  affirmation: "Edmond Rousse called L'Ami des hommes a book everyone talks about and almost no one knows."
+  statut: corrigee
+  avant: "Even by the 19th century, Edmond Roussel said:"
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire (verdict « douteuse » de l'atelier, mais seulement parce que le passage envoyé était la phrase d'introduction : l'extrait qu'il rapporte est mot pour mot la citation du cours, chez Rousse lui-même). Le texte fourni n'est qu'une formule d'introduction, sans phrase citée. Extrait = candidat probable (Rousse sur L'Ami des hommes, 1re partie, ch. III, p. 22 déduite des feuillets) ; rattachement incertain. « C'est un de ces livres dont tout le monde parle, que presque personne ne connaît, et que, dans chaque génération, un citoyen courageux devrait lire pour en dispenser tous les autres. » The author is Edmond Rousse (Académie française), not 'Edmond Roussel'."
+  sources:
+    - titre: "Mirabeau (Les grands écrivains français)"
+      auteur: "Edmond Rousse"
+      date: "1891"
+      url: "https://archive.org/details/mirabeau00rousgoog"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Mirabeau"
+  passage: "is to let everything be free"
+  affirmation: "Mirabeau: the real and only principle of political economy is to leave everything free."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Aphorisme du marquis de Mirabeau cité par Brocard (note : Ami des hommes, p. 335, sans partie ni édition), qui juge qu'il dépasse sa pensée. OCR corrigé. Source secondaire. « Le réel et unique principe de l'économie politique est de laisser tout libre » (L'Ami des hommes, cited by Brocard; also Weulersse 1910)."
+  sources:
+    - titre: "Les doctrines économiques et sociales du marquis de Mirabeau dans l'Ami des hommes"
+      auteur: "Lucien Brocard"
+      date: "1902"
+      url: "https://archive.org/details/lesdoctrinesco00brocuoft"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "Quesnay"
+  passage: "\"I was attached to Madame de Pompadour in her prosperity"
+  affirmation: "Quesnay: attached to Madame de Pompadour in her prosperity, he would be so in her disgrace."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire, mais chez Marmontel et non dans les Mémoires de Mme du Hausset. Mot de Quesnay au comte d'Argenson (intrigue Choiseul-Romanet, v. 1752), rapporté par Marmontel, que Tinayre (1924, p. 141 env.) et Petit (1942) reprennent. Absent des Mémoires de Mme du Hausset (recherche OCR). « J'ai été attaché à Mme de Pompadour dans sa prospérité, je le serai dans sa disgrâce. » Le cours ne nomme pas sa source : texte laissé."
+  sources:
+    - titre: "La vie amoureuse de Madame de Pompadour"
+      auteur: "Marcelle Tinayre"
+      date: "1924"
+      url: "https://archive.org/details/lavieamoureusede0000tina"
+      type: secondaire
+    - titre: "François Quesnay, écuyer, conseiller du Roy, premier médecin ordinaire"
+      auteur: "Eugène Marcel Petit"
+      date: "1942"
+      url: "https://archive.org/details/IA41551809_0042"
+      type: secondaire
+    - titre: "Mémoires d'un père pour servir à l'instruction de ses enfants, livre V"
+      auteur: "Jean-François Marmontel (rapportant un mot de François Quesnay)"
+      date: "1804"
+      url: "https://fr.wikisource.org/wiki/M%C3%A9moires_d%27un_p%C3%A8re_pour_servir_%C3%A0_l%27instruction_de_ses_enfants_(LDB,_1891)/V"
+      reference: "éd. Librairie des bibliophiles, 1891, t. 2, livre V"
+      type: primaire
+      extrait: "— Moi ! Monsieur le comte, répondit froidement Quesnay en se levant ; j'ai été attaché à Mme de Pompadour dans sa prospérité, je le serai dans sa disgrâce » et il s'en alla sur-le-champ."
+  consulte: 2026-12-04
+
+- chapitre: "Quesnay"
+  passage: "I have noticed that my miserable drafts were making you lazy"
+  affirmation: "Quesnay wrote to Mirabeau that his drafts made him lazy: think in your turn, you know as much as I do."
+  statut: corrigee
+  avant: "> Think for yourselves. I've realized that my miserable drafts make you lazy. Now it's your turn to think. You know as much as I do."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Lettre non datée de Quesnay au marquis de Mirabeau sur le Tableau économique, publiée par Schelle ; original français. Annexe D, lettre III, p. 399 (« rendraient ») ; citée aussi p. 251 env. avec « rendaient ». Letter printed by Schelle: « Je me suis aperçu que mes misérables brouillons vous rendaient paresseux [...] Pensez à votre tour, vous en savez autant que moi ». The opening 'Think for yourselves.' is not in the letter."
+  sources:
+    - titre: "Le Docteur Quesnay"
+      auteur: "Gustave Schelle"
+      date: "1907"
+      url: "https://archive.org/details/ledocteurquesnay00sche"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Quesnay"
+  passage: "\"We have lost our father, for we owed him everything\""
+  affirmation: "Mirabeau, mourning Quesnay in 1774: we have lost our father, for we owed him everything."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Marquis de Mirabeau, éloge funèbre de Quesnay (1774), cité par Guerrier sans référence ; original français. Ce n'est pas un propos de Guerrier ni sur Mably. OCR corrigé (« solide »). Source secondaire. « Nous avons perdu notre père, car nous lui devions tout » — Mirabeau before the physiocrats' meeting after Quesnay's death (1774)."
+  sources:
+    - titre: "L'abbé de Mably, moraliste et politique"
+      auteur: "W. Guerrier"
+      date: "1886"
+      url: "https://archive.org/details/labbdemablymora00guergoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "History of the Physiocrats"
+  passage: "affectionately called him \"the Thinker\""
+  affirmation: "Louis XV nicknamed Quesnay 'the Thinker'."
+  statut: corrigee
+  avant: "affectionately called him \"my thinker\"."
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Surnom « le penseur » confirmé chez Duruy (p. 545 ±1). Aussi dans Soc. archéol. de Rambouillet, t. XIV (1899), discours Bourgeat p. 9 et Passy p. 48 : « le roi l'avait surnommé le Penseur ». Sources tardives, pas de témoin du XVIIIe s. Source secondaire. « Quesnay, le penseur, comme le roi l'appelait »; the king said 'the Thinker', not 'my thinker'."
+  sources:
+    - titre: "Histoire des temps modernes depuis 1453 jusqu'à 1789"
+      auteur: "Victor Duruy"
+      date: "1863"
+      url: "https://archive.org/details/bub_gb_pDLE1WcWTn8C"
+      type: secondaire
+    - titre: "Mémoires et documents, vol. 14"
+      auteur: "Société archéologique de Rambouillet"
+      date: "1899"
+      url: "https://archive.org/details/societe-archeologique-de-rambouillet-memoires-et-documents-vol-14"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "History of the Physiocrats"
+  passage: "\"Everyone was an economist\""
+  affirmation: "Vaublanc noted in 1774 that it was the fashion and everyone was an economist."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Phrase bien présente chez Taine (L'Ancien Régime, livre IV, ch. II, § VI), dans le passage qui suit « Déjà en 1774, M. de Vaublanc… » : Taine y rapporte probablement un témoignage. Lu sur Wikisource (éd. 1910). Taine quotes Vaublanc's Souvenirs: « C'était alors la mode ; tout le monde était économiste ». Repeated in 'The Physiocrats' achievements and influences'."
+  sources:
+    - titre: "Les origines de la France contemporaine, L'Ancien Régime"
+      auteur: "Hippolyte Taine"
+      date: "1876 (ed. 1904)"
+      url: "https://archive.org/details/lesoriginesdela21taingoog"
+      type: secondaire
+    - titre: "Les Origines de la France contemporaine — L'Ancien Régime"
+      auteur: "Hippolyte Taine"
+      date: "1876"
+      url: "https://fr.wikisource.org/wiki/Les_Origines_de_la_France_contemporaine/Tome_2/Livre_IV/Chapitre_2"
+      reference: "Livre IV, ch. II, § VI (éd. 1910, tome 2, p. 117-161)"
+      type: primaire
+      extrait: "C'était alors la mode ; tout le monde était économiste, ou ne s'entretenait que de philosophie, d'économie politique, surtout d'humanité, et des moyens de soulager le bon peuple ; ces deux derniers mots étaient dans toutes les bouches."
+  consulte: 2026-12-04
+
+- chapitre: "The foundations of the Physiocrats' doctrine"
+  passage: "The Physiocrats were indeed very favorable to free trade of goods"
+  affirmation: "Tocqueville: the Physiocrats favoured free trade and laissez-faire but ignored, even rejected, political liberties."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Livre III, ch. III. La phrase commence par « Ils » (les économistes, nommés au paragraphe précédent) ; « Physiocrats » traduit « économistes ». Début copié de la source, suite d'après le relevé de lecture. Livre III ch. 3: « Ils sont, il est vrai, très-favorables au libre échange des denrées, au laisser-faire ou au laisser-passer [...] ils les repoussent d'abord. »"
+  sources:
+    - titre: "L'Ancien Régime et la Révolution, livre III"
+      auteur: "Alexis de Tocqueville"
+      date: "1856 (Lévy ed. 1866)"
+      url: "https://fr.wikisource.org/wiki/L%E2%80%99Ancien_R%C3%A9gime_et_la_R%C3%A9volution/Livre_3"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "The foundations of the Physiocrats' doctrine"
+  passage: "\"Let the sovereign authority be unique"
+  affirmation: "Quesnay, Maxime I: sovereign authority must be one; the system of counter-forces is a fatal opinion."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Maxime I de Quesnay (1767), citée dans l'introduction de Guyot, p. XLVIII. Le volume de Guyot a une préface signée « Août 1896 » : la date de 1888 annoncée est celle de l'édition Oncken citée en note. Maximes générales du gouvernement économique d'un royaume agricole (1767), maxime I, with both sentences in the same maxim."
+  sources:
+    - titre: "Quesnay et la Physiocratie (with the Maximes générales du gouvernement économique d'un royaume agricole)"
+      auteur: "Yves Guyot (ed.), François Quesnay"
+      date: "1888"
+      url: "https://archive.org/details/quesnayetlaphysi00guyouoft"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "The foundations of the Physiocrats' doctrine"
+  passage: "Let the ownership of land and movable wealth be assured"
+  affirmation: "Quesnay, Maxime IV: security of property is the essential foundation of the economic order."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Maxime IV de Quesnay, citée dans l'introduction de Guyot, p. XII-XIII (texte OCR). Volume de Guyot daté de 1896 (préface), non de 1888. Maxime IV; 'sûreté' rendered as security/certainty."
+  sources:
+    - titre: "Quesnay et la Physiocratie (with the Maximes générales du gouvernement économique d'un royaume agricole)"
+      auteur: "Yves Guyot (ed.), François Quesnay"
+      date: "1888"
+      url: "https://archive.org/details/quesnayetlaphysi00guyouoft"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "The foundations of the Physiocrats' doctrine"
+  passage: "Let there be complete freedom of commerce"
+  affirmation: "Quesnay, Maxime XXV: maintain entire freedom of commerce."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Maxime XXV de Quesnay, citée dans l'introduction de Guyot, section III, p. XVIII. Le texte dit « Que l'on maintienne ». Volume de Guyot daté de 1896 (préface), non de 1888. « Que l'on maintienne l'entière liberté du commerce ; car la police du commerce intérieur et extérieur la plus sûre [...] consiste dans la pleine liberté de la concurrence » (maxime XXV)."
+  sources:
+    - titre: "Quesnay et la Physiocratie (with the Maximes générales du gouvernement économique d'un royaume agricole)"
+      auteur: "Yves Guyot (ed.), François Quesnay"
+      date: "1888"
+      url: "https://archive.org/details/quesnayetlaphysi00guyouoft"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "The foundations of the Physiocrats' doctrine"
+  passage: "\"Our foreign policy is called peace\" is a line attributed to Mirabeau"
+  affirmation: "The line 'Our foreign policy is called peace' is attributed to Mirabeau by the course author."
+  statut: contestee
+  avant: "\"Our foreign policy is called peace\", Mirabeau simply said."
+  note: "Atelier recherche 2026-12-04 : attribution douteuse, contestée : trouvée seulement dans le cours lui-même, sans source. Trouvée seulement dans le cours lui-même, sans source. Aucune occurrence de « s'appelle la paix », « politique étrangère » ou « politique extérieure » dans Brocard (1902, lien annoncé) ni dans Ripert. Original français non localisé. Le cours dit déjà « attributed » ; texte laissé, contesté. Not found by full-text search in Mirabeau, Brocard or Weulersse; it comes from the teacher's lecture. L'Ami des hommes does have a chapter « Paix et guerre » (Brocard's outline). Kept with 'attributed'."
+  sources:
+    - titre: "HIS 204, chapter 4.2 transcript"
+      auteur: "Benoît Malbranque"
+      date: "2026 (course recording)"
+      reference: "db-drive/Cours/his-204-the-origins-of-laissez-faire-economics/ready_to_translate/4.2"
+      type: primaire
+    - titre: "Les doctrines économiques et sociales du marquis de Mirabeau dans l'Ami des hommes"
+      auteur: "Lucien Brocard"
+      date: "1902"
+      url: "https://archive.org/details/lesdoctrinesco00brocuoft"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "The foundations of the Physiocrats' doctrine"
+  passage: "proposed a bill banning offensive wars"
+  affirmation: "In 1790 Dupont de Nemours proposed a decree whose first article forbade offensive wars."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. La citation est une paraphrase, fidèle : l'article 1er du projet de décret de Du Pont (séance du 19 mai 1790, droit de paix et de guerre) interdit la guerre offensive. Même texte dans l'imprimé archive.org/details/projetdedecretpr00dupo. Article premier: « La Nation Française ne se permettra aucune guerre offensive pour s'emparer du territoire d'autrui [...] ». Same text quoted in 'Liberal common sense under the Revolution'."
+  sources:
+    - titre: "Projet de décret proposé par M. Du Pont de Nemours"
+      auteur: "Pierre-Samuel Du Pont de Nemours"
+      date: "1790"
+      url: "https://archive.org/details/projetdedecretpr00dupo"
+      type: primaire
+    - titre: "Projet de décret de M. Dupont de Nemours sur la question du droit de paix et de guerre, lors de la séance du 19 mai 1790"
+      auteur: "Pierre-Samuel Du Pont de Nemours"
+      date: "1790-05-19"
+      url: "https://www.persee.fr/doc/arcpa_0000-0000_1883_num_15_1_6915_t1_0589_0000_2"
+      reference: "Archives parlementaires, 1re série, t. XV (1883), p. 589, art. 1er"
+      type: primaire
+      extrait: "La nation française ne se permettra aucune guerre offensive pour s'emparer du territoire d'autrui, ni pour porter atteinte aux droits ou à la liberté d'aucune nation."
+  consulte: 2026-12-04
+
+- chapitre: "Dupont de Nemours"
+  passage: "reportedly praised it by taking him for a disciple of Mirabeau"
+  affirmation: "Readers of Dupont's 1763 Réflexions took him for a disciple of Mirabeau."
+  statut: contestee
+  avant: "and readers praised it, saying things like, \"You must be a disciple of Mirabeau!\""
+  note: "Atelier recherche 2026-12-04 : attribution douteuse, contestée : trouvée seulement dans le cours lui-même. Le cours prête ce mot à des lecteurs de la brochure de 1763 (Réflexions sur la Richesse de l'État). Absent de Schelle 1888 : la réponse de Voltaire (p. 25) ne nomme pas Mirabeau. Source probable non vérifiée : mémoires de Du Pont (1906). Texte laissé (« reportedly »), contesté. Anecdote from the teacher's lecture; the exclamation was not found in Schelle (1888) or by full-text search. Kept as reported speech."
+  sources:
+    - titre: "HIS 204, chapter 4.4 transcript"
+      auteur: "Benoît Malbranque"
+      date: "2026 (course recording)"
+      reference: "db-drive/Cours/his-204-the-origins-of-laissez-faire-economics/ready_to_translate/4.4"
+      type: primaire
+    - titre: "Du Pont de Nemours et l'école physiocratique"
+      auteur: "Gustave Schelle"
+      date: "1888"
+      url: "https://archive.org/details/dupontdenemourse00scheuoft"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "Dupont de Nemours"
+  passage: "\"Take care of this young man"
+  affirmation: "Quesnay said of Dupont: take care of this young man, he will speak when we are dead."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Ripert rapporte « le mot de Quesnay sur Dupont », près de la lettre de Mirabeau à Longo du 25 nov. 1777 (« Dupont fut mon premier élève »). Destinataire non précisé. Page 324 = index renvoyé par la recherche plein texte. « Il faut soigner ce jeune homme, car il parlera quand nous serons morts. » Same words in 'Liberal common sense under the Revolution'."
+  sources:
+    - titre: "Le marquis de Mirabeau (L'Ami des hommes), ses théories politiques et économiques"
+      auteur: "Henri Ripert"
+      date: "1901"
+      url: "https://archive.org/details/lemarquisdemira00ripegoog"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "Dupont de Nemours"
+  passage: "\"I was just a boy when Quesnay held out his arms to me"
+  affirmation: "Dupont said Quesnay took him in as a child and made him a man."
+  statut: contestee
+  avant: "He would later say, \"I was just a boy when Quesnay"
+  note: "Atelier recherche 2026-12-04 : attribution douteuse, contestée : trouvée seulement dans le cours lui-même. Mot prêté à Du Pont de Nemours, trouvé seulement dans le cours, sans source. Absent de Schelle 1888, de la correspondance Say–Du Pont (1815-1816) et du Docteur Quesnay de Schelle (ch. 3-5). Original français non localisé. Texte laissé (« is reported to have said »), contesté. From the teacher's lecture; not found in Schelle's Du Pont de Nemours (1888) nor by full-text search. Now 'He is reported to have said'."
+  sources:
+    - titre: "HIS 204, chapter 4.4 transcript"
+      auteur: "Benoît Malbranque"
+      date: "2026 (course recording)"
+      reference: "db-drive/Cours/his-204-the-origins-of-laissez-faire-economics/ready_to_translate/4.4"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Dupont de Nemours"
+  passage: "\"Monsieur Dupont, we always find you where you are needed!\""
+  affirmation: "On 10 August 1792 Louis XVI told Dupont he was always found where he was needed."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. 10 août 1792 : Du Pont couvre la retraite du roi vers la Législative. Mot de Louis XVI rapporté par Schelle ; même phrase chez Boullée 1863 (index 498). Page 344 = index de la recherche plein texte. Schelle: « Ah ! monsieur Du Pont, lui dit Louis XVI en l'apercevant, on vous trouve toujours où l'on a besoin de vous. »"
+  sources:
+    - titre: "Du Pont de Nemours et l'école physiocratique"
+      auteur: "Gustave Schelle"
+      date: "1888"
+      url: "https://archive.org/details/dupontdenemourse00scheuoft"
+      type: secondaire
+    - titre: "Biographies contemporaines"
+      auteur: "A. Boullée"
+      date: "1863"
+      url: "https://archive.org/details/bub_gb_8TbRqlkvilUC"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "Dupont de Nemours"
+  passage: "retained \"loyalty to the physiocrat creed throughout a career that offered every excuse for dropping\" it"
+  affirmation: "Schumpeter: Dupont kept his loyalty to the physiocrat creed through a career that offered every excuse for dropping it."
+  statut: corrigee
+  avant: "stayed faithful to Physiocracy \"throughout a career during which he had many opportunities to renounce it\""
+  note: "Atelier recherche 2026-12-04 : verdict « douteuse » de l'atelier, mais seulement faute d'avoir pu lire le texte : un moteur de recherche signale « loyalty to the physiocrat creed » dans ce PDF et la phrase entière dans une copie. Texte non lu directement : un moteur de recherche signale « loyalty to the physiocrat creed » dans ce PDF du ch. 4 et la phrase entière dans une copie Academia. PDF illisible à la lecture, copies archive.org restreintes. Page 218 non vérifiée. Phrase non lue directement : à vérifier en ligne. Texte laissé. Original English: 'retained both a genuine interest in purely scientific questions and loyalty to the physiocrat creed throughout a career that offered every excuse for dropping them.' The course had a back-translation from French. Also fixed in quiz 070."
+  sources:
+    - titre: "History of Economic Analysis"
+      auteur: "Joseph A. Schumpeter"
+      date: "1954 (Routledge ed. 1987)"
+      url: "https://archive.org/details/joseph-a.-schumpeter-history-of-economic-analysis-routledge-1987"
+      reference: "Part II, ch. 4, p. 218 (Routledge ed.)"
+      type: primaire
+    - titre: "History of Economic Analysis"
+      auteur: "Joseph A. Schumpeter"
+      date: "1954"
+      url: "https://www.usp.br/nereus/wp-content/uploads/Schumpeter-Chapter_4.pdf"
+      reference: "Part II, ch. 4 (page non vérifiée)"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Voltaire and the philosophers"
+  passage: "You once had friendship for me"
+  affirmation: "Diderot reportedly wrote to Dupont in 1774 that Dupont had become too busy to love anyone."
+  statut: contestee
+  avant: "A very telling moment is a letter he sent to Dupont de Nemours in 1774, where he writes:"
+  note: "Atelier recherche 2026-12-04 : attribution douteuse, contestée : trouvée seulement dans le cours lui-même. Trouvée seulement dans le cours (section « Voltaire and the philosophers »), qui la donne comme écrite par Diderot en 1774, sans source. Original français introuvable dans la correspondance de Turgot (Daire, Schelle t. II) ni ailleurs. Texte laissé (« is said to have written »), contesté. Not found in any digitized Diderot correspondence or by full-text search; it comes from the teacher's lecture. Introduction now says 'reportedly of 1774 [...] is said to have written'."
+  sources:
+    - titre: "HIS 204, chapter 5.1 transcript"
+      auteur: "Benoît Malbranque"
+      date: "2026 (course recording)"
+      reference: "db-drive/Cours/his-204-the-origins-of-laissez-faire-economics/ready_to_translate/5.1"
+      type: primaire
+  consulte: 2026-12-04
+
+- chapitre: "Turgot, The Theorist"
+  passage: "praised what he called the \"brilliance\" of Turgot"
+  affirmation: "Rothbard devotes a chapter titled 'The brilliance of Turgot' to him."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. « brilliance » est le titre du chapitre 14 du vol. I (Economic Thought Before Adam Smith), confirmé par la table des matières de mises.org. L'extrait publié en Mises Daily porte le même titre."
+  sources:
+    - titre: "An Austrian Perspective on the History of Economic Thought, vol. I, ch. 14 'The brilliance of Turgot'"
+      auteur: "Murray N. Rothbard"
+      date: "1995 (Mises Institute ed. 2006)"
+      url: "https://archive.org/details/austrianperspect0000roth"
+      type: primaire
+    - titre: "An Austrian Perspective on the History of Economic Thought, vol. I: Economic Thought Before Adam Smith"
+      auteur: "Murray N. Rothbard"
+      date: "1995"
+      url: "https://mises.org/online-book/austrian-perspective-history-economic-thought/14-brilliance-turgot"
+      reference: "vol. I, ch. 14, « The brilliance of Turgot »"
+      type: primaire
+      extrait: "14. The brilliance of Turgot"
+  consulte: 2026-12-04
+
+- chapitre: "Turgot, The Theorist"
+  passage: "From every perspective in which commerce may concern the State"
+  affirmation: "Turgot, Éloge de Gournay (1759): private interest left to itself produces the general good more surely than government operations."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Original français de l'Éloge de Gournay (1759), lu dans l'édition Daire sur Wikisource. Le texte anglais donné en est une traduction fidèle. Milieu de la phrase raccordé d'après le relevé de lecture. « l'intérêt particulier abandonné à lui-même produira toujours plus sûrement le bien général que les opérations du gouvernement, toujours fautives et nécessairement dirigées par une théorie vague et incertaine »."
+  sources:
+    - titre: "Éloge de Vincent de Gournay"
+      auteur: "Anne-Robert-Jacques Turgot"
+      date: "1759"
+      url: "https://archive.org/details/turgot-gournay"
+      type: primaire
+    - titre: "Éloge de Gournay"
+      auteur: "Anne-Robert-Jacques Turgot"
+      date: "1759"
+      url: "https://fr.wikisource.org/wiki/%C5%92uvres_de_Turgot_(Daire,_1844)/%C3%89loge_de_Vincent_de_Gournay"
+      reference: "Œuvres de Turgot, éd. Daire, 1844, t. I, p. 262-291"
+      type: primaire
+      extrait: "Il suit de cette discussion que, sous tous les points de vue par lesquels le commerce peut intéresser l'État, l'intérêt particulier abandonné à lui-même produira toujours plus sûrement le bien général que les opérations du gouvernement, toujours fautives et nécessairement dirigées par une théorie vague et incertaine."
+  consulte: 2026-12-04
+
+- chapitre: "Turgot, The Theorist"
+  passage: "Sir, if anything is urgent"
+  affirmation: "Turgot to abbé Terray (1770): the urgent thing is to remove the remaining obstacles to the grain trade, not add new ones."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Première lettre au contrôleur général (abbé Terray) sur le commerce des grains, Limoges, 30 octobre 1770 (la page Wikisource imprime « 1710 »). Lu dans l'édition Daire, pas dans celle de 1808 annoncée, dont l'index plein texte est défaillant. Lettres à M. l'abbé Terray sur le commerce des grains: « Monsieur, si quelque chose presse, ce n'est pas de mettre de nouvelles entraves au commerce le plus nécessaire de tous ; c'est d'ôter celles qu'on a malheureusement laissé subsister » and « S'il y a jamais eu un temps où la liberté la plus entière, la plus absolue, la plus débarrassée de toute espèce d'obstacles, ait été nécessaire [...] »."
+  sources:
+    - titre: "Œuvres de Mr. Turgot (ed. Dupont de Nemours)"
+      auteur: "Anne-Robert-Jacques Turgot"
+      date: "1808"
+      url: "https://archive.org/details/bub_gb_qXaqyIxcvJQC"
+      type: primaire
+    - titre: "Lettres sur le commerce des grains, première lettre à M. le contrôleur général"
+      auteur: "Anne-Robert-Jacques Turgot"
+      date: "1770-10-30"
+      url: "https://fr.wikisource.org/wiki/%C5%92uvres_de_Turgot_(Daire,_1844)/Lettres_sur_le_commerce_des_grains"
+      reference: "Œuvres de Turgot, éd. Daire, 1844, t. I, p. 158 et suiv."
+      type: primaire
+      extrait: "Eh ! monsieur, si quelque chose presse, ce n'est pas de mettre de nouvelles entraves au commerce le plus nécessaire de tous…"
+  consulte: 2026-12-04
+
+- chapitre: "Turgot, The Theorist"
+  passage: "\"man is the common measure of all values\""
+  affirmation: "Galiani held man to be the common measure of values; Turgot developed the subjective analysis in Valeurs et monnaies (1769), 18 years after Della moneta (1751)."
+  statut: corrigee
+  avant: "\"man is the common measure of all things\""
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire, mais les mots diffèrent. Le texte dit « de toutes les valeurs », non « de toutes choses ». C'est un mot de Galiani, cité dans une note signée « Hte Dussard » et non Daire. Turgot écrit lui-même : « la commune mesure de toutes les valeurs est l'homme ». Citation rendue mot pour mot : « of all values ». Daire: Galiani « déclare que l'homme est la commune mesure de toutes les valeurs ». Della moneta appeared in 1751, Valeurs et monnaies was written in 1769: 'thirty years later' became 'some twenty years later'. Italian original not consulted."
+  sources:
+    - titre: "Œuvres de Turgot (Daire, 1844), Valeurs et monnaies, observations de l'éditeur"
+      auteur: "Eugène Daire"
+      date: "1844"
+      url: "https://fr.wikisource.org/wiki/%C5%92uvres_de_Turgot_(Daire,_1844)/Valeurs_et_monnaies/Observations_de_l%E2%80%99%C3%A9diteur"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "Turgot, The Theorist"
+  passage: "it is a mistake to believe that the interest on money in commerce"
+  affirmation: "The sentence on interest fixed by the laws of princes comes from Turgot's Réflexions (1766), § LXXV, not from his 1770 memorandum."
+  statut: corrigee
+  avant: "\"It is a mistake to believe that the interest on money in commerce should be fixed by the laws of princes\", he says, \"It is a current price which regulates itself, like that of all other goods\","
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Réflexions sur la formation et la distribution des richesses (1766), § LXXV. Le texte dit « C'est donc encore une erreur ». Lu dans l'édition Daire sur Wikisource, pas dans Schelle t. II annoncé. Réflexions sur la formation et la distribution des richesses, § LXXV (Schelle ed. t. II p. 513): « C'est donc encore une erreur de croire que l'intérêt de l'argent dans le commerce doive être fixé par les lois des princes : c'est un prix courant fixé comme celui de toutes les autres marchandises. » 'Which regulates itself' mistranslated 'fixé comme'."
+  sources:
+    - titre: "Œuvres de Turgot et documents le concernant, vol. II (Schelle ed., Institut Coppet reprint)"
+      auteur: "Anne-Robert-Jacques Turgot; Gustave Schelle (ed.)"
+      date: "1914 (reprint 2018)"
+      url: "https://archive.org/details/turgot-oc-2"
+      type: primaire
+    - titre: "Réflexions sur la formation et la distribution des richesses"
+      auteur: "Anne-Robert-Jacques Turgot"
+      date: "1766"
+      url: "https://fr.wikisource.org/wiki/%C5%92uvres_de_Turgot_(Daire,_1844)/R%C3%A9flexions_sur_la_formation_et_la_distribution_des_richesses"
+      reference: "§ LXXV ; Œuvres de Turgot, éd. Daire, 1844, t. I, p. 7-67"
+      type: primaire
+      extrait: "C'est donc encore une erreur de croire que l'intérêt de l'argent dans le commerce doive être fixé par les lois des princes…"
+  consulte: 2026-12-04
+
+- chapitre: "Turgot, The Theorist"
+  passage: "What politics must do is to yield to the course of nature"
+  affirmation: "Turgot to Terray on the marking of irons (1773): policy must yield to the course of nature and of commerce."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Lettre à l'abbé Terray sur la marque des fers, Limoges, 24 décembre 1773. Le texte dit « s'abandonner » (to yield). La phrase continue longuement ; seul le début est copié. « Ce que doit faire la politique est donc de s'abandonner au cours de la nature et au cours du commerce, non moins nécessaire, non moins irrésistible que le cours de la nature, sans prétendre le diriger [...] »"
+  sources:
+    - titre: "Sélection d'écrits"
+      auteur: "Anne-Robert-Jacques Turgot (Institut Coppet)"
+      date: "2026"
+      url: "https://archive.org/details/turgot-selection"
+      type: primaire
+    - titre: "Les idées économiques de Turgot"
+      auteur: "Jean Lafont"
+      date: "1912"
+      url: "https://archive.org/details/IA41549403_0033"
+      type: secondaire
+    - titre: "Lettre à l'abbé Terray sur la marque des fers"
+      auteur: "Anne-Robert-Jacques Turgot"
+      date: "1773-12-24"
+      url: "https://fr.wikisource.org/wiki/%C5%92uvres_de_Turgot_(Daire,_1844)/Lettre_%C3%A0_l%E2%80%99abb%C3%A9_Terray_sur_la_marque_des_fers"
+      reference: "Œuvres de Turgot, éd. Daire, 1844, t. I, p. 376-388"
+      type: primaire
+      extrait: "Ce que doit faire la politique est donc de s'abandonner au cours de la nature et au cours du commerce…"
+  consulte: 2026-12-04
+
+- chapitre: "Turgot, the Reformer"
+  passage: "\"I have the misfortune of being an intendant\""
+  affirmation: "Turgot wrote to Voltaire in August 1761: I have the misfortune of being an intendant."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Lettre III, à Voltaire, Paris, 24 août 1761. Suite : « Je dis le malheur ; car, dans ce siècle de querelles… ». Lu dans l'édition Daire, pas dans Schelle t. II annoncé. Phrase entière d'après une citation concordante (limoges.fr). Letter of 24 August 1761: « il s'est opéré en moi un changement et j'ai le malheur d'être intendant ; je dis le malheur, car dans ce siècle de querelles et de remontrances il n'y a de bonheur qu'à vivre philosophiquement entre l'étude et ses amis »."
+  sources:
+    - titre: "Œuvres de Turgot et documents le concernant, vol. II (Schelle ed., Institut Coppet reprint)"
+      auteur: "Anne-Robert-Jacques Turgot; Gustave Schelle (ed.)"
+      date: "1914 (reprint 2018)"
+      url: "https://archive.org/details/turgot-oc-2"
+      type: primaire
+    - titre: "Lettre III. — À M. de Voltaire (Paris, 24 août 1761)"
+      auteur: "Anne-Robert-Jacques Turgot"
+      date: "1761-08-24"
+      url: "https://fr.wikisource.org/wiki/%C5%92uvres_de_Turgot_(Daire,_1844)/Correspondance"
+      reference: "Œuvres de Turgot, éd. Daire, 1844, t. II, Correspondance, p. 782-836"
+      type: primaire
+      extrait: "Depuis que j'ai reçu la lettre que vous m'avez fait l'honneur de m'écrire, il s'est opéré en moi un changement, et j'ai le malheur d'être intendant."
+  consulte: 2026-12-04
+
+- chapitre: "Turgot, the Reformer"
+  passage: "\"I know nothing about the Navy\""
+  affirmation: "Turgot is said to have admitted he knew nothing about the Navy."
+  statut: contestee
+  avant: "Turgot himself admitted, \"I know nothing about the Navy\""
+  note: "Atelier recherche 2026-12-04 : introuvable. Ni « je ne connais rien à la marine » ni équivalent chez Ségur (ch. II) ni ailleurs ; Ségur rapporte seulement l'abbé de Véri au style indirect : Turgot n'avait pas « en cette partie, de compétence spéciale ». Enregistrement du cours non revu. Phrase gardée (« is said to have admitted »), contestée. Not found in Ségur, Schelle or by full-text search; from the teacher's lecture. Now 'is said to have admitted'."
+  sources:
+    - titre: "HIS 204, chapter 5.3 transcript"
+      auteur: "Benoît Malbranque"
+      date: "2026 (course recording)"
+      reference: "db-drive/Cours/his-204-the-origins-of-laissez-faire-economics/ready_to_translate/5.3"
+      type: primaire
+    - titre: "Au couchant de la monarchie: Louis XVI et Turgot, 1774-1776"
+      auteur: "Pierre de Ségur"
+      date: "1909"
+      url: "https://archive.org/details/aucouchantdelamo00sguoft"
+      type: secondaire
+  consulte: 2026-12-04
+
+- chapitre: "Turgot, the Reformer"
+  passage: "\"Between ourselves, I don't think he is any more of a sailor than I am\""
+  affirmation: "Voltaire wrote that he did not think Turgot more of a sailor than himself."
+  statut: corrigee
+  avant: "Voltaire remarked, \"I don't think Turgot is any more of a sailor than I am\""
+  note: "Atelier recherche 2026-12-04 : le texte de Voltaire, cité par Ségur sans destinataire, est « Entre nous, écrivait Voltaire, je ne le crois pas plus marin que moi » : « Entre nous » manquait et « Turgot » n'y est pas. Citation rendue mot pour mot (« Voltaire wrote, \"Between ourselves, I don't think he is…\" »). Source secondaire (Ségur, transcription Wikisource de la Revue des Deux Mondes), lettre de Voltaire elle-même à vérifier en ligne. « Entre nous, écrivait Voltaire, je ne le crois pas plus marin que moi. »"
+  sources:
+    - titre: "Au couchant de la monarchie: Louis XVI et Turgot, 1774-1776"
+      auteur: "Pierre de Ségur"
+      date: "1909"
+      url: "https://archive.org/details/aucouchantdelamo00sguoft"
+      type: secondaire
+    - titre: "Au couchant de la monarchie : Louis XVI et Turgot, 1774-1776"
+      auteur: "Pierre de Ségur (citant Voltaire)"
+      date: "1909"
+      url: "https://fr.wikisource.org/wiki/Au_couchant_de_la_monarchie/02"
+      reference: "ch. II « Les premiers actes du règne », section VI (Revue des Deux Mondes, t. 49, 1909, p. 800-842)"
+      type: "secondaire"
+      extrait: "« Entre nous, écrivait Voltaire, je ne le crois pas plus marin que moi. »"
+  consulte: 2026-12-04
+
+- chapitre: "Turgot, the Reformer"
+  passage: "\"No bankruptcy. No tax increases. No new loans\""
+  affirmation: "Turgot's letter to Louis XVI (24 August 1774): no bankruptcy, no tax increase, no loans."
+  statut: "verifiee"
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Lettre de Turgot au roi, Compiègne, 24 août 1774. Dans l'édition Daire, les trois points sont imprimés sur trois lignes distinctes. L'édition Institut Coppet annoncée n'a pas été consultée. « Point de banqueroute ; point d'augmentation d'impositions ; point d'emprunts. »"
+  sources:
+    - titre: "Sélection d'écrits"
+      auteur: "Anne-Robert-Jacques Turgot (Institut Coppet)"
+      date: "2026"
+      url: "https://archive.org/details/turgot-selection"
+      type: primaire
+    - titre: "Lettre de Turgot au roi (Compiègne, 24 août 1774), dans Œuvres de Turgot, éd. Eugène Daire, tome II"
+      auteur: "Anne-Robert-Jacques Turgot"
+      date: "1774-08-24"
+      url: "https://fr.wikisource.org/wiki/Page:Turgot_-_%C5%92uvres_de_Turgot,_%C3%A9d._Eug%C3%A8ne_Daire,_II.djvu/175"
+      reference: "éd. Daire, Guillaumin, 1844, t. II, page de scan Wikisource 175"
+      type: "primaire"
+      extrait: "Point de banqueroute ; Point d’augmentation d’impôts ; Point d’emprunts."
+  consulte: 2026-12-04
+
+- chapitre: "Turgot, the Reformer"
+  passage: "\"I will be feared, even hated, by most of the court"
+  affirmation: "Turgot warned the King he would be feared and hated by most of the court and all who seek favours."
+  statut: "verifiee"
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire : la phrase est de Turgot, lettre au roi du 24 août 1774 (éd. Daire, t. II), Tissot ne fait que la citer. Same letter: « je serai craint, haï même de la plus grande partie de la cour, de tout ce qui sollicite des grâces »."
+  sources:
+    - titre: "Étude sur Turgot"
+      auteur: "J. Tissot"
+      date: "1878"
+      url: "https://archive.org/details/tudesurturgot00tissgoog"
+      type: secondaire
+    - titre: "Lettre de Turgot au roi (Compiègne, 24 août 1774), dans Œuvres de Turgot, éd. Eugène Daire, tome II"
+      auteur: "Anne-Robert-Jacques Turgot"
+      date: "1774-08-24"
+      url: "https://fr.wikisource.org/wiki/Page:Turgot_-_%C5%92uvres_de_Turgot,_%C3%A9d._Eug%C3%A8ne_Daire,_II.djvu/178"
+      reference: "éd. Daire, Guillaumin, 1844, t. II, page de scan Wikisource 178"
+      type: "primaire"
+      extrait: "Je serai craint, haï même de la plus grande partie de la cour, de tout ce qui sollicite des grâces."
+  consulte: 2026-12-04
+
+- chapitre: "Turgot, the Reformer"
+  passage: "Ah! My God, sir, what dreadful news I hear!"
+  affirmation: "Voltaire's grief at Turgot's fall, from two letters of 1776."
+  statut: "corrigee"
+  avant: "> Ah! What dreadful news I've heard! What will become of us? I am devastated! We will never recover from having witnessed the birth and death of the golden age! This thunderbolt has struck both my mind and my heart."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire pour la lettre à M. de Vaines (15 mai 1776, n° 9764 éd. Moland, note de l'éditeur : « La retraite de M. Turgot du ministère »). La lettre à La Harpe n'a pas été revue : à vérifier en ligne. The old block quote stitched two letters together (as Tissot 1878 already did) and added an unsourced line on the golden age. To de Vaines: « Ah ! mon Dieu, monsieur, quelle funeste nouvelle j'apprends ! La France aurait été trop heureuse ! Que deviendrons-nous ? [...] je suis atterré et désespéré. » To La Harpe (Say): « Je ne vois plus que la mort devant moi depuis que M. Turgot est hors de sa place [...] Ce coup de foudre m'est tombé sur la cervelle et sur le cœur. »"
+  sources:
+    - titre: "Lettres choisies (ed. Ch. Aubertin), lettre CCV à M. de Vaines, 15 mai 1776"
+      auteur: "Voltaire"
+      date: "1897"
+      url: "https://archive.org/details/lettreschoisiesa00volt"
+      type: primaire
+    - titre: "Turgot"
+      auteur: "Léon Say"
+      date: "1887"
+      url: "https://archive.org/details/turgotsay00sayluoft"
+      type: secondaire
+    - titre: "Étude sur Turgot"
+      auteur: "J. Tissot"
+      date: "1878"
+      url: "https://archive.org/details/tudesurturgot00tissgoog"
+      type: secondaire
+    - titre: "Correspondance de Voltaire, lettre 9764, à M. de Vaines"
+      auteur: "Voltaire"
+      date: "1776-05-15"
+      url: "https://fr.wikisource.org/wiki/Correspondance_de_Voltaire/1776/Lettre_9764"
+      reference: "Œuvres complètes de Voltaire, éd. Moland, Garnier, t. 50, p. 17-18"
+      type: "primaire"
+      extrait: "Ah ! mon Dieu, monsieur, quelle funeste nouvelle j’apprends ! La France aurait été trop heureuse. Que deviendrons-nous ?"
+  consulte: 2026-12-04
+
+- chapitre: "Turgot, the Reformer"
+  passage: "\"Only Monsieur Turgot and I love the people.\""
+  affirmation: "Louis XVI is reported to have said that only Turgot and he loved the people, during the fight over the edicts."
+  statut: "corrigee"
+  avant: "All the King could do was privately lament: \"I see now that only Monsieur Turgot and I care about the people.\""
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Mot prêté à Louis XVI (édits de février 1776), que Ségur rapporte avec « dit-on ». Selon Véri, cité en note, le propos viendrait d'un ouvrier parlant au roi. Lu dans la transcription Wikisource (version Revue des Deux Mondes). Ségur: « c'est, dit-on, à cette occasion qu'il prononça le mot célèbre : il n'y a que M. Turgot et moi qui aimions le peuple », during the 1776 edicts, not after the dismissal; abbé de Véri gives a variant. 'I see now' was not in the saying."
+  sources:
+    - titre: "Au couchant de la monarchie: Louis XVI et Turgot, 1774-1776"
+      auteur: "Pierre de Ségur"
+      date: "1909"
+      url: "https://archive.org/details/aucouchantdelamo00sguoft"
+      type: secondaire
+    - titre: "Au couchant de la monarchie : Louis XVI et Turgot, 1774-1776"
+      auteur: "Pierre de Ségur (rapportant un mot attribué à Louis XVI)"
+      date: "1909"
+      url: "https://fr.wikisource.org/wiki/Au_couchant_de_la_monarchie/05"
+      reference: "ch. V « La victoire de Turgot », section IV (Revue des Deux Mondes, t. 53, 1909, p. 758-790)"
+      type: "secondaire"
+      extrait: "C’est, dit-on, à cette occasion qu’il prononça le mot célèbre : « Il n’y a que M. Turgot et moi qui aimions le peuple, » parole dont l’abbé de Véri donne une version nouvelle, non moins touchante que l’autre et peut-être plus vraisemblable :"
+  consulte: 2026-12-04
+
+- chapitre: "Condillac"
+  passage: "Exchange is by its nature a contract of equality"
+  affirmation: "Le Trosne: exchange is by nature a contract of equality, value for equal value."
+  statut: "verifiee"
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Phrase de Le Trosne citée par Marx en note du chapitre V (trad. Roy). La note donne seulement « Le Trosne, l. c. p. 903 » ; le titre De l'intérêt social n'apparaît pas à cet endroit. Original de Le Trosne (1777) non consulté. « L'échange est de sa nature un contrat d'égalité qui se fait de valeur pour valeur égale » (Le Trosne, De l'intérêt social, ch. 1)."
+  sources:
+    - titre: "Le Capital, livre I, section 2 (quoting Le Trosne, De l'intérêt social, 1777)"
+      auteur: "Karl Marx"
+      date: "1872 (French ed.)"
+      url: "https://fr.wikisource.org/wiki/Le_Capital/Livre_I/Section_2"
+      type: secondaire
+      reference: "ch. V, note 20 (Le Trosne, l. c. p. 903)"
+      extrait: "L’échange est de sa nature un contrat d’égalité qui se fait de valeur pour valeur égale. Il n’est donc pas un moyen de s’enrichir, puisque l’on donne autant que l’on reçoit."
+  consulte: 2026-12-04
+
+- chapitre: "Condillac"
+  passage: "Each party to the contract always gives something of lesser value"
+  affirmation: "Condillac: each party always gives a lesser value for a greater."
+  statut: "verifiee"
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Chapitre 6 « Comment le commerce augmente la masse des richesses ». Traduction fidèle. Marx cite aussi ce passage dans Le Capital, livre I, ch. V. « Il est faux que dans les échanges on donne valeur égale pour valeur égale. Au contraire, chacun des contractants en donne toujours une moindre pour une plus grande. »"
+  sources:
+    - titre: "Le Commerce et le gouvernement considérés relativement l'un à l'autre, première partie, ch. 6"
+      auteur: "Condillac"
+      date: "1776"
+      url: "https://fr.wikisource.org/wiki/Le_Commerce_et_le_gouvernement_consid%C3%A9r%C3%A9s_relativement_l%E2%80%99un_%C3%A0_l%E2%80%99autre/Premi%C3%A8re_Partie/Section_6"
+      type: primaire
+      reference: "Première partie, ch. 6, p. 66-73"
+      extrait: "Mais il est faux que, dans les échanges, on donne valeur égale pour valeur égale. Au contraire, chacun des contractans en donne toujours une moindre pour une plus grande."
+  consulte: 2026-12-04
+
+- chapitre: "Condorcet"
+  passage: "\"Allow me to speak to you again of this freedom"
+  affirmation: "Condorcet: allow me to speak to you again of this freedom; I like to dwell on it."
+  statut: "corrigee"
+  avant: "\"Allow me to speak again of the freedom of commerce; I enjoy engaging with this subject.\""
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Lettre III (Montargis, 5 avril). L'extrait est le début de la phrase, qui se termine par « l’ame se repose avec délices sur de si douces espérances. » ; le milieu n'a pas été recopié. « Permettez-moi de vous parler encore de cette liberté ; j'aime à m'occuper de cet objet. » 'Cette liberté' is the freedom of the grain trade."
+  sources:
+    - titre: "Lettres sur le commerce des grains"
+      auteur: "Condorcet"
+      date: "1774"
+      url: "https://fr.wikisource.org/wiki/Lettres_sur_le_commerce_des_grains"
+      reference: "Paris, Couturier père, 1774, p. 7-27"
+      type: primaire
+      extrait: "Permettez-moi de vous parler encore de cette liberté, j’aime à m’occuper de cet objet ;"
+  consulte: 2026-12-04
+
+- chapitre: "Condorcet"
+  passage: "\"We are so used to seeing the government intervene in the grain trade"
+  affirmation: "Condorcet: we are so used to government meddling in the grain trade that doing nothing looks extraordinary."
+  statut: "verifiee"
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Lettre III. L'original dit « on est si accoutumé » et « commerce des bleds » ; la traduction reste fidèle. « on est si accoutumé à voir le gouvernement se mêler du commerce des blés, qu'il semble que de ne rien faire ce soit une action extraordinaire et nouvelle »."
+  sources:
+    - titre: "Lettres sur le commerce des grains"
+      auteur: "Condorcet"
+      date: "1774"
+      url: "https://fr.wikisource.org/wiki/Lettres_sur_le_commerce_des_grains"
+      reference: "Paris, Couturier père, 1774, p. 7-27"
+      type: primaire
+      extrait: "C’est que la longue habitude du régime prohibitif le fait regarder comme l’état naturel ; c’est qu’on est si accoutumé à voir le Gouvernement se mêler du commerce des bleds, qu’il semble que de ne rien faire, ce soit une action extraordinaire & nouvelle."
+  consulte: 2026-12-04
+
+- chapitre: "Condorcet"
+  passage: "\"Almost everyone, especially those holding public office"
+  affirmation: "Condorcet: almost all men, especially office-holders, believe nothing goes by itself and all is lost unless government meddles."
+  statut: "verifiee"
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Lettre III. L'original dit « Presque tous les hommes » ; la traduction reste fidèle. « Presque tous les hommes, et surtout ceux qui remplissent des places, croient que rien ne va de soi-même et que tout est perdu si le Gouvernement ne se mêle de tout. »"
+  sources:
+    - titre: "Lettres sur le commerce des grains"
+      auteur: "Condorcet"
+      date: "1774"
+      url: "https://fr.wikisource.org/wiki/Lettres_sur_le_commerce_des_grains"
+      reference: "Paris, Couturier père, 1774, p. 7-27"
+      type: primaire
+      extrait: "Presque tous les hommes, & sur-tout ceux qui remplissent des places, croient que rien ne va de soi-même & que tout est perdu si le Gouvernement ne se mêle de tout."
+  consulte: 2026-12-04
+
+- chapitre: "Condorcet"
+  passage: "\"for not having been able to do my nation and humanity a good I believed very easy\""
+  affirmation: "Turgot regretted not having been able to do his nation and humanity a good he thought very easy."
+  statut: "verifiee"
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Phrase de Turgot, lettre XXII à Caillard, Paris, 12 juillet 1776. L'extrait est une proposition de la phrase, qui commence par « Vous connaissez assez ma façon de penser… ». Molinari et Gignoux, annoncés comme sources, n'ont pas été consultés. « de n'avoir pu faire à ma nation et à l'humanité un bien que je croyais très facile »."
+  sources:
+    - titre: "Œuvres complètes de Gustave de Molinari, vol. II (quoting Turgot's letter to Caillard, 12 July)"
+      auteur: "Gustave de Molinari (Institut Coppet)"
+      date: "2020"
+      url: "https://archive.org/details/molinari-oc-2"
+      type: secondaire
+    - titre: "Turgot"
+      auteur: "C.-J. Gignoux"
+      date: "1945"
+      url: "https://archive.org/details/turgot0000gign"
+      type: secondaire
+    - titre: "Lettre XXII, à M. Caillard (Paris, 12 juillet 1776), dans Œuvres de Turgot, éd. Eugène Daire, tome II, Correspondance"
+      auteur: "Anne-Robert-Jacques Turgot"
+      date: "1776-07-12"
+      url: "https://fr.wikisource.org/wiki/%C5%92uvres_de_Turgot_(Daire,_1844)/Correspondance"
+      reference: "éd. Daire, Guillaumin, 1844, t. II, Correspondance (p. 782-836), lettre XXII"
+      type: "primaire"
+      extrait: "au regret près de n'avoir pu faire à ma nation et à l'humanité un bien que je croyais très-facile"
+  consulte: 2026-12-04
+
+- chapitre: "Condorcet"
+  passage: "\"You are not at all a charlatan"
+  affirmation: "Condorcet to Turgot (1775): you are not at all a charlatan, and that is a flaw, given how things are in Paris and at Versailles."
+  statut: "corrigee"
+  avant: "\"You are by no means a charlatan, and that is a flaw, given how things are in Paris\"."
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Lettre CXCVII de Condorcet à Turgot, datée seulement « (1775) ». Charles Henry n'est que l'éditeur. Lu dans le texte OCR d'archive.org ; page 250 d'après les titres courants. « vous n'êtes point du tout charlatan, et c'est un défaut, vu ce qu'on est à Paris et à Versailles ». 'and at Versailles' had been dropped. Also fixed in quiz 093."
+  sources:
+    - titre: "Correspondance inédite de Condorcet et de Turgot, 1770-1779"
+      auteur: "Charles Henry (ed.)"
+      date: "1883"
+      url: "https://archive.org/details/correspondancei00cond"
+      type: primaire
+    - titre: "Correspondance inédite de Condorcet et de Turgot, 1770-1779"
+      auteur: "Condorcet (lettre à Turgot) ; éd. Charles Henry"
+      date: "1775"
+      url: "https://archive.org/stream/correspondancei00cond/correspondancei00cond_djvu.txt"
+      reference: "Paris, Charavay, 1883, lettre CXCVII, p. 250"
+      type: "primaire"
+      extrait: "Vous n'êtes point du tout charlatan et c'est un défaut, vu ce qu'on est à Paris et à Versailles."
+  consulte: 2026-12-04
+
+- chapitre: "Liberal common sense under the Revolution"
+  passage: "\"to leave the business of banking to the laws of freedom of commerce\""
+  affirmation: "Dupont de Nemours, 20 November 1789: his first amendment was to leave banking to the laws of freedom of commerce; a privilege for the Caisse d'escompte must not be exclusive."
+  statut: "corrigee"
+  avant: "\"It would be better\", he says, \"to leave the banking business to the laws of free trade\". And he adds:"
+  note: "Atelier recherche 2026-12-04 : retrouvée dans une source primaire. Discours de Dupont de Nemours sur la Caisse d'escompte, séance du 20 novembre 1789 : premier de ses trois amendements au plan de Necker. Lu dans le texte OCR d'archive.org. Même discussion sur Persée (p. 130-144), où seule la p. 130 était lisible. « la première est d'abandonner l'entreprise des banques aux lois de la liberté du commerce. Je n'ai pas compris ce que le ministre a voulu dire [...] vous êtes venus ici pour détruire les privilèges exclusifs, et non pour en créer de nouveaux. » The block quote that follows is exact."
+  sources:
+    - titre: "Archives parlementaires, 1re série, t. X, séance du 20 novembre 1789"
+      auteur: "Assemblée nationale"
+      date: "1878"
+      url: "https://archive.org/details/archivesparlemen10pariuoft"
+      type: primaire
+      reference: "t. X, Paris, 1878, p. 144 (discours p. 136-144)"
+      extrait: "La première est d'abandonner l'entreprise des banques aux lois de la liberté du commerce."
+  consulte: 2026-12-04
+
+- chapitre: "Liberal common sense under the Revolution"
+  passage: "He signed the pamphlet as \"a friend of the people\""
+  affirmation: "Dupont signed Effet des assignats sur le prix du pain 'un ami du peuple' and owned it at the Assembly in September 1790."
+  statut: "verifiee"
+  note: "Atelier recherche 2026-12-04 : retrouvée seulement dans une source secondaire : à revoir, source primaire à vérifier en ligne. Débat sur les assignats, 1790. La phrase est la dénonciation de Barnave ; Du Pont répond : « Je déclare que je suis le citoyen qui a fait cette brochure » (p. 311) et « j'ai mis le titre d'Ami du peuple, parce que je me crois digne de le porter » (p. 312). Texte OCR. Barnave read it at the tribune on 10 September 1790; Dupont: « j'ai mis le titre d'ami du peuple parce que je me crois digne de le porter »."
+  sources:
+    - titre: "Du Pont de Nemours et l'école physiocratique"
+      auteur: "Gustave Schelle"
+      date: "1888"
+      url: "https://archive.org/details/dupontdenemourse00scheuoft"
+      type: secondaire
+    - titre: "Du Pont de Nemours et l'école physiocratique"
+      auteur: "Gustave Schelle"
+      date: "1888"
+      url: "https://archive.org/stream/dupontdenemourse00scheuoft/dupontdenemourse00scheuoft_djvu.txt"
+      reference: "Paris, Guillaumin, 1888, p. 311-312"
+      type: "secondaire"
+      extrait: "On a imprimé chez Baudouin un pamphlet intitulé : Effet des assignats sur le prix du pain, par un ami du peuple."
+  consulte: 2026-12-04
+
+- chapitre: "Liberal common sense under the Revolution"
+  passage: "now a member of the Council of Elders"
+  affirmation: "Dupont's warning about the assignats was spoken under the Directory, in the Council of Elders, not in a debate on creating the Bank of France."
+  statut: "corrigee"
+  avant: "A few years later, the Assembly turned its attention to the idea of creating an actual Bank of France [...] reminded the Assembly of the assignats' disastrous experience."
+  note: "Atelier recherche 2026-12-04 : le texte de la source diffère : Lavergne raconte l'élection de Dupont de Nemours au Conseil des Anciens (1795), sans « aujourd'hui membre ». Le cours paraphrase, il ne cite pas : texte laissé. Source secondaire, à revoir. Lavergne places « Ne vous préparez pas des regrets analogues à ceux qui tourmentèrent mes collègues de l'Assemblée constituante [...] Ah ! si nous avions écouté Dupont de Nemours ! » in Dupont's Directory-era speeches on finance. The Bank of France was founded in 1800, after Dupont had left for America. The quote itself is exact."
+  sources:
+    - titre: "Les économistes français du dix-huitième siècle"
+      auteur: "Léonce de Lavergne"
+      date: "1870"
+      url: "https://archive.org/details/lesconomistesf00laveuoft"
+      type: secondaire
+    - titre: "Les économistes français du dix-huitième siècle"
+      auteur: "Léonce de Lavergne"
+      date: "1870"
+      url: "https://archive.org/stream/lesconomistesf00laveuoft/lesconomistesf00laveuoft_djvu.txt"
+      reference: "Paris, Guillaumin, 1870, chapitre « Dupont de Nemours », p. 413"
+      type: "secondaire"
+      extrait: "Il fut élu par le département du Loiret, malgré la défaite des sections, membre du Conseil des Anciens"
+  consulte: 2026-12-04
+
+- chapitre: "Quiz"
+  passage: "quizz/058: \"La liberté du commerce des grains, toujours utile et jamais nuisible\""
+  affirmation: "Le Trosne's 'always useful, never harmful' is the title of his 1765 pamphlet, not of De l'intérêt social."
+  statut: "corrigee"
+  avant: "Le Trosne wrote \"De l'intérêt social, [...]\", in which he defends free trade as always useful and never harmful to society."
+  sources:
+    - titre: "La liberté du commerce des grains, toujours utile et jamais nuisible"
+      auteur: "Guillaume-François Le Trosne"
+      date: "1765"
+      url: "https://archive.org/details/le-trosne-liberte-4"
+      type: primaire
+      extrait: "La liberté du commerce des grains, toujours utile et jamais nuisible"
+  consulte: 2026-12-04
+  note: "Atelier recherche 2026-12-04 : titre et auteur retrouvés (notice archive.org) ; la date de 1765, le lieu et l'éditeur d'origine n'y figurent pas : à vérifier en ligne."
+
+- chapitre: "Quiz"
+  passage: "quizz/049: coined by Dupont de Nemours as the title of his 1768 collection"
+  affirmation: "The word Physiocratie was coined by Dupont de Nemours as the title of his 1768 collection of Quesnay's writings."
+  statut: contestee
+  avant: "was used by Quesnay to designate his economic doctrine"
+  note: "Atelier recherche 2026-12-04 : attribution ou formulation douteuse, contestée. Le recueil existe (notice archive.org : Quesnay et Du Pont de Nemours, 1768). L'affirmation que le mot a été forgé comme titre de ce recueil repose sur une source secondaire : Wikipédia fr dit seulement que Du Pont a forgé le terme, sans date ni lien avec le titre. Agrees with en.md ('coined by Dupont de Nemours'); the quiz explanation said Quesnay used it."
+  sources:
+    - titre: "Physiocratie, ou Constitution naturelle du gouvernement le plus avantageux au genre humain"
+      auteur: "François Quesnay; Pierre-Samuel Dupont de Nemours (ed.)"
+      date: "1768"
+      url: "https://archive.org/details/physiocratieouc00nemogoog"
+      type: primaire
+      extrait: "Physiocratie, ou Constitution naturelle du gouvernement le plus avantageux"
+  consulte: 2026-12-04
+
+- chapitre: "Dupont de Nemours"
+  passage: "Today, it has sales of over $35 billion and employs nearly 65,000 people worldwide."
+  affirmation: "La société DuPont réalise plus de 35 milliards de dollars de chiffre d'affaires et emploie près de 65 000 personnes."
+  statut: contestee
+  sources: []
+  note: "Atelier recherche 2026-12-04 : introuvable telle quelle. Elle vise la société DuPont ; ses rapports 10-K donnent environ 64 000 salariés fin 2013 et 70 000 fin 2011, rien sur ce chiffre d'affaires. Aucune fourchette nette pour corriger : texte laissé, à ancrer sur une année. à vérifier en ligne. « Today » sans année : les deux chiffres ne sont ancrables qu'avec les rapports annuels de DuPont ; ils semblent dater d'avant la fusion avec Dow (2017) et la scission de 2019, après laquelle DuPont de Nemours est nettement plus petite (cité de mémoire). Laissés tels quels, rien d'inventé."
+  consulte: 2026-12-04

@@ -1,0 +1,217 @@
+# sources.yml — scr403 · format: docs/course_sources.md
+
+# --- Delving Into Simplicity ---
+- chapitre: "Delving Into Simplicity"
+  passage: "the creator of Simplicity at Blockstream Research"
+  affirmation: "Russell O'Connor is the creator of Simplicity at Blockstream Research."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. This is a description, not a quote. The 2017 paper only shows that O'Connor is its author; it does not contain 'creator of Simplicity'. Blockstream's press release calls him 'Blockstream engineer Dr. Russell O'Connor'. The title is only backed by secondary sources."
+  sources:
+    - titre: "Simplicity: A New Language for Blockchains"
+      auteur: "Russell O'Connor"
+      date: "2017"
+      url: "https://arxiv.org/abs/1711.03028"
+      type: primaire
+
+- chapitre: "Delving Into Simplicity"
+  passage: "based on the complete five-part [\"Delving Simplicity\"]"
+  affirmation: "'Delving Simplicity' is a five-part series on Delving Bitcoin by Russell O'Connor."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Five parts on Delving Bitcoin, August–November 2025: I Three Fundamental Ways…, II Combinator Completeness, III Building Data Types, IV Two Side Effects, V Programs and Addresses (topics 1902, 1935, 1956, 2091, 2113)."
+  sources:
+    - titre: "Delving Simplicity series (Parts I–V, Delving Bitcoin)"
+      auteur: "Russell O'Connor"
+      date: "2025"
+      url: "https://docs.simplicity-lang.org/news/2025/11/17/delving-simplicity-series/"
+      reference: "is an ongoing multipart series by Dr. Russell O'Connor"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Course overview ---
+- chapitre: "Course overview"
+  passage: "the next-generation scripting language activated on the [Liquid Network](https://blockstream.com/press-releases/2025-07-31-blockstream-launches-simplicity/) in July 2025"
+  affirmation: "Simplicity was activated on the Liquid Network in July 2025 (Blockstream press release dated 2025-07-31)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : « launch » (communiqué du 31 juillet 2025) = « activated » ; « next-generation » qualifie l'infrastructure financière dans le communiqué. The press release says 'launch', not 'activated'. 'next-generation' describes the financial infrastructure ('next-generation decentralized financial infrastructure'), not the language. Dated 31 July 2025."
+  sources:
+    - titre: "Blockstream launches Simplicity, heralding a new era of smarter, safer contracts on Bitcoin"
+      auteur: "Blockstream"
+      date: "2025-07-31"
+      url: "https://blog.blockstream.com/press-releases/2025-07-31-blockstream-launches-simplicity"
+      reference: "public launch of Simplicity, a groundbreaking smart contracting language, on the Liquid Network."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Course overview"
+  passage: "He holds a Ph.D. in Science from Radboud University Nijmegen and a bachelor's degree in Pure Mathematics and Computer Science from the University of Waterloo"
+  affirmation: "Russell O'Connor holds a PhD from Radboud University Nijmegen and a bachelor's degree from the University of Waterloo."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Written in the first person on his own page. The quote rewrites it in the third person; the facts match."
+  sources:
+    - titre: "Russell O'Connor (personal homepage)"
+      auteur: "Russell O'Connor"
+      date: ""
+      url: "https://r6.ca/"
+      reference: "I have my Ph.D. in Science from Radboud University Nijmegen. I have my bachelor's of mathematics in Pure Mathematics and Computer Science from the University of Waterloo."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Course overview"
+  passage: "His work at Blockstream Research has contributed to landmark Bitcoin innovations, including Taproot."
+  affirmation: "Russell O'Connor's work contributed to Taproot."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : This is not in BIP 341. BIP 341 only thanks O'Connor in its acknowledgements ('Merkle branch constructions by Russell O'Connor, Johnson Lau, and Mark Friedenbach'). The 'landmark… Taproot' wording comes from Blockstream's press release and describes Blockstream Research, not O'Connor himself."
+  sources:
+    - titre: "Blockstream launches Simplicity, heralding a new era of smarter, safer contracts on Bitcoin"
+      auteur: "Blockstream"
+      date: "2025-07-31"
+      url: "https://blog.blockstream.com/press-releases/2025-07-31-blockstream-launches-simplicity"
+      reference: "the driving force behind Taproot and other landmark innovations"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- What is Simplicity? ---
+- chapitre: "What is Simplicity?"
+  passage: "First envisioned by Dr. Russell O'Connor around 2012 and detailed in his 2017 paper *Simplicity: A New Language for Blockchains*"
+  affirmation: "Simplicity was first envisioned around 2012 and detailed in O'Connor's 2017 paper 'Simplicity: A New Language for Blockchains'."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : The 2012 date comes from Blockstream's press release, not from O'Connor's 2017 paper, which does not say when the idea started. The paper itself does exist (arXiv, November 2017)."
+  sources:
+    - titre: "Blockstream launches Simplicity, heralding a new era of smarter, safer contracts on Bitcoin"
+      auteur: "Blockstream"
+      date: "2025-07-31"
+      url: "https://blog.blockstream.com/press-releases/2025-07-31-blockstream-launches-simplicity"
+      reference: "First envisioned in 2012 by Blockstream engineer Dr. Russell O'Connor, Simplicity is the result of years of focused development by Blockstream Research"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "What is Simplicity?"
+  passage: "it was activated on the Liquid Network in July 2025"
+  affirmation: "Simplicity was activated on Liquid in July 2025."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Same meaning, different wording: the release says 'launch' and is dated 31 July 2025; it never uses the word 'activated'."
+  sources:
+    - titre: "Blockstream launches Simplicity, heralding a new era of smarter, safer contracts on Bitcoin"
+      auteur: "Blockstream"
+      date: "2025-07-31"
+      url: "https://blog.blockstream.com/press-releases/2025-07-31-blockstream-launches-simplicity"
+      reference: "public launch of Simplicity, a groundbreaking smart contracting language, on the Liquid Network."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "What is Simplicity?"
+  passage: "Unlike Ethereum's Solidity, which is a Turing-complete, high-level contract language"
+  affirmation: "Solidity is a Turing-complete high-level contract language."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : The Solidity docs call it 'object-oriented, high-level' but do not say 'Turing-complete' on their home page. The comparison with Simplicity belongs to the course, not the docs."
+  sources:
+    - titre: "Solidity documentation"
+      auteur: "Solidity team"
+      date: ""
+      url: "https://docs.soliditylang.org/en/latest/"
+      reference: "Solidity is an object-oriented, high-level language for implementing smart contracts."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "What is Simplicity?"
+  passage: "**Three type formers** (unit, sum, product)"
+  affirmation: "Simplicity has three type formers: unit, sum, product."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Section 2.1 describes the three: the unit type (written 𝟙), sum types (A+B) and product types (A×B)."
+  sources:
+    - titre: "Simplicity: A New Language for Blockchains"
+      auteur: "Russell O'Connor"
+      date: "2017-12-13"
+      url: "https://arxiv.org/html/1711.03028v2"
+      reference: "Types in Simplicity come in three flavors."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "What is Simplicity?"
+  passage: "**Nine combinators**"
+  affirmation: "Simplicity has nine combinators."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. From §2.2 of the paper."
+  sources:
+    - titre: "Simplicity: A New Language for Blockchains"
+      auteur: "Russell O'Connor"
+      date: "2017-12-13"
+      url: "https://arxiv.org/html/1711.03028v2"
+      reference: "The core of Simplicity consists of nine combinators for building expressions."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "What is Simplicity?"
+  passage: "The most notable is the [Simplicity DEX]"
+  affirmation: "The Simplicity DEX is an oracle-free options marketplace on Liquid using L-BTC with USDt as collateral."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : The docs never call the DEX 'the most notable'. The use-cases page lists it ('Simplicity DEX for financial options') next to the Lending Protocol and other examples, without ranking them."
+  sources:
+    - titre: "Simplicity DEX"
+      auteur: "Simplicity documentation"
+      date: ""
+      url: "https://docs.simplicity-lang.org/use-cases/simplicity-dex/"
+      reference: "Despite the name, there is no exchange of Token A for Token B in the traditional sense at the core of the Simplicity DEX."
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "What is Simplicity?"
+  passage: "[Swaption](https://swaption.io/) by SideSwap (options)"
+  affirmation: "Swaption by SideSwap is a live Simplicity options project."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. The site only shows its title, 'Simplicity Trading Platform'. No accessible source confirms that SideSwap makes it or that it deals in options."
+
+- chapitre: "What is Simplicity?"
+  passage: "the open-source [Deadcat](https://github.com/Resolvr-io/deadcat) by Resolvr"
+  affirmation: "Deadcat by Resolvr is an open-source Simplicity project."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir Texte laissé : le dépôt Resolvr-io/deadcat est public et utilise des covenants Simplicity ; aucune licence n'est affichée, donc « open-source » n'est pas confirmé. The repo is public under the Resolvr-io organisation and uses Simplicity covenants. No licence is shown, so 'open-source' is not confirmed."
+  sources:
+    - titre: "Deadcat"
+      auteur: "Resolvr"
+      url: "https://github.com/Resolvr-io/deadcat"
+      type: primaire
+
+# --- Combinator Completeness of Simplicity ---
+- chapitre: "Combinator Completeness of Simplicity"
+  passage: "This theorem is formally verified in the Rocq proof assistant (formerly Coq)"
+  affirmation: "Simplicity's proofs are formally verified in the Rocq proof assistant (formerly Coq)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Comes from O'Connor's Delving Part II (18 August 2025), which notes that Rocq was formerly Coq. The repository README itself only says 'a formal specification (in Rocq)'."
+  sources:
+    - titre: "Delving Simplicity Part Ⅱ: Combinator Completeness of Simplicity"
+      auteur: "Russell O'Connor"
+      date: "2025-08-18"
+      url: "https://delvingbitcoin.org/t/delving-simplicity-part-combinator-completeness-of-simplicity/1935"
+      reference: "the core Simplicity language is formally specified in the Rocq proof assistant […] is one of the theorems we have formally verified"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Programs and Addresses ---
+- chapitre: "Programs and Addresses"
+  passage: "Addresses employ BIP-0341's Taproot mechanism with CMRs committed under TapLeaf version `0xbe`"
+  affirmation: "Simplicity addresses use Taproot (BIP-341) with the CMR committed under TapLeaf version 0xbe."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Elements assigns 0xbe to Simplicity. BIP 341 only lists 0xbe among the allowed leaf versions and never mentions Simplicity."
+  sources:
+    - titre: "Elements src/script/interpreter.h"
+      auteur: "Elements Project"
+      date: ""
+      url: "https://github.com/ElementsProject/elements/blob/master/src/script/interpreter.h"
+      reference: "static constexpr uint8_t TAPROOT_LEAF_TAPSIMPLICITY = 0xbe;"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Programs and Addresses"
+  passage: "a curve point deliberately chosen so that nobody knows its discrete logarithm"
+  affirmation: "A NUMS point is a curve point with unknown discrete logarithm (BIP-341 suggests a specific NUMS x-coordinate)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. A faithful paraphrase: BIP 341 says 'unknown discrete logarithm', with the example point H = lift_x(…) taken from the hash of G."
+  sources:
+    - titre: "BIP 341: Taproot: SegWit version 1 spending rules"
+      auteur: "Pieter Wuille, Jonas Nick, Anthony Towns"
+      date: "2020-01-19"
+      url: "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki"
+      reference: "pick as internal key a \"Nothing Up My Sleeve\" (NUMS) point, i.e., a point with unknown discrete logarithm."
+      type: primaire
+  consulte: 2026-12-05

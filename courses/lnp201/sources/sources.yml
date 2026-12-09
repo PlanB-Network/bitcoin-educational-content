@@ -1,0 +1,135 @@
+# sources.yml — lnp201 · format: docs/course_sources.md
+- chapitre: "Understanding the Lightning Network"
+  passage: "The total amount of funds locked in the channel by the two participants"
+  affirmation: "La capacité d'un canal est le total des fonds bloqués dans le canal par les deux participants ; fixe, elle plafonne le montant d'un paiement isolé mais pas le volume total échangé."
+  statut: corrigee
+  avant: "The total amount of funds that the two participants can exchange"
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. La phrase exacte n'est pas dans BOLT #2 ni dans BOLT #7 (le lien annoncé pointe vers 07-routing-gossip.md). BOLT #2 définit funding_satoshis comme l'apport de l'ouvreur seul, et non comme le total des fonds des deux participants. Le cours définit la capacité (montant de la sortie de financement), pas funding_satoshis ; en financement unilatéral, l'ouvreur apporte tout. Paraphrase du cours, texte laissé. Quiz 001 (réponse, un distracteur et l'explication), aligné sur le cours (lignes « channel capacity » et « limits the maximum amount of a single transaction »). L'ancien distracteur « The maximum amount one participant can send in a single transaction » était ce que le cours enseigne ; remplacé par « The amount of funds on one participant's side of the channel »."
+  sources:
+    - titre: "BOLT #2: Peer Protocol for Channel Management (open_channel, funding_satoshis)"
+      auteur: "Lightning Network specification (lightning/bolts)"
+      date: "dépôt, branche master"
+      url: "https://github.com/lightning/bolts/blob/master/02-peer-protocol.md"
+      type: primaire
+    - titre: "BOLT #7: P2P Node and Channel Discovery (htlc_maximum_msat ≤ channel capacity)"
+      auteur: "Lightning Network specification (lightning/bolts)"
+      date: "dépôt, branche master"
+      url: "https://github.com/lightning/bolts/blob/master/07-routing-gossip.md"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Revocation Key"
+  passage: "Note that these secrets are different for each commitment transaction."
+  affirmation: "La clé de révocation combine un secret d'Alice et un secret de Bob, et diffère à chaque transaction d'engagement."
+  statut: contestee
+  avant: "Note that this secret is different for each commitment transaction."
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Aucune occurrence exacte trouvée sur le web. Le PDF du papier a été téléchargé mais son texte n'a pas pu être extrait, donc §3.3.4 n'a pas été vérifié. Sans doute une paraphrase du cours. Le lien annoncé pointe vers BOLT #3, pas vers le papier. Texte laissé. Nuance : dans le papier (Poon & Dryja, §3.3.4), chaque jeu de transactions d'engagement utilise des clés neuves des deux côtés, ce qui soutient « these secrets ». Dans la spécification déployée (BOLT 3), seul le per_commitment_secret change à chaque engagement ; le revocation_basepoint_secret de l'autre partie est fixe pour tout le canal, mais la clé de révocation dérivée est bien nouvelle à chaque fois. Correction juste au niveau du cours, imprécise au niveau BOLT."
+  sources:
+    - titre: "The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments (§3.3.4, « Each set of Commitment Transactions use their own public keys and are not ever reused »)"
+      auteur: "Joseph Poon, Thaddeus Dryja"
+      date: "2016-01-14 (draft 0.5.9.2)"
+      url: "https://lightning.network/lightning-network-paper.pdf"
+      type: primaire
+    - titre: "BOLT #3: Bitcoin Transaction and Script Formats (revocationpubkey Derivation)"
+      auteur: "Lightning Network specification (lightning/bolts)"
+      date: "dépôt, branche master"
+      url: "https://github.com/lightning/bolts/blob/master/03-transactions.md#revocationpubkey-derivation"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Revocation Key"
+  passage: "punish her by retrieving her [output]"
+  affirmation: "Si Alice publie un engagement révoqué, Bob la punit en prenant la sortie d'Alice avec la clé de révocation, récupérant ainsi tous les fonds du canal."
+  statut: corrigee
+  avant: "punish her by retrieving his [output]"
+  sources:
+    - titre: "BOLT #3: Bitcoin Transaction and Script Formats (to_local output : chemin revocationpubkey)"
+      auteur: "Lightning Network specification (lightning/bolts)"
+      date: "dépôt, branche master"
+      url: "https://github.com/lightning/bolts/blob/master/03-transactions.md"
+      type: primaire
+    - titre: "The Bitcoin Lightning Network: Scalable Off-Chain Instant Payments (§3.3.4, Breach Remedy Transaction)"
+      auteur: "Joseph Poon, Thaddeus Dryja"
+      date: "2016-01-14 (draft 0.5.9.2)"
+      url: "https://lightning.network/lightning-network-paper.pdf"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. La section to_local de BOLT #3 ne contient ni « punish » ni « retriev » : elle décrit seulement la réclamation par la clé de révocation. Le lien annoncé est le papier de Poon-Dryja, qui n'a pas été vérifié. Paraphrase du cours, texte laissé."
+  consulte: 2026-12-05
+
+- chapitre: "Channel Closure"
+  passage: "the good, the bad, and the ugly** (inspired by Andreas Antonopoulos in _Mastering the Lightning Network_)"
+  affirmation: "Les trois façons de fermer un canal sont appelées « the good, the bad, and the ugly », d'après Mastering the Lightning Network."
+  statut: corrigee
+  avant: "the good, the brute, and the truant**"
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le ch. 3, « Closing the Channel », classe bien les fermetures en good/bad/ugly, mais sans la formule « the good, the bad, and the ugly ». BOLT #5 (Abstract) utilise le même triptyque. Le lien annoncé est le dépôt bolts. Paraphrase du cours, texte laissé. Le livre (ch. 3) dit : « Mutual close (the good way), Force close (the bad way), Protocol breach (the ugly way) ». Le même trio figure dans BOLT 5. Titre de section « The Ugly: cheating » aligné."
+  sources:
+    - titre: "Mastering the Lightning Network, ch. 3 « How the Lightning Network Works », Closing the channel"
+      auteur: "Andreas M. Antonopoulos, Olaoluwa Osuntokun, René Pickhardt"
+      date: "2021 (O'Reilly), source du livre sur GitHub"
+      url: "https://github.com/lnbook/lnbook/blob/develop/03_how_ln_works.asciidoc"
+      type: primaire
+    - titre: "BOLT #5: Recommendations for On-chain Transactions Handling (« The good way / The bad way / The ugly way »)"
+      auteur: "Lightning Network specification (lightning/bolts)"
+      date: "dépôt, branche master"
+      url: "https://github.com/lightning/bolts/blob/master/05-onchain.md"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Channel Closure"
+  passage: "often one in which they held more funds than they are now entitled to"
+  affirmation: "Tricher, c'est publier un ancien engagement où l'on détenait plus de fonds que ce à quoi on a droit maintenant."
+  statut: corrigee
+  avant: "often when they held more funds than they were entitled to"
+  sources:
+    - titre: "BOLT #5: Recommendations for On-chain Transactions Handling (« an outdated commitment transaction (presumably, a prior version, which is more in its favor) »)"
+      auteur: "Lightning Network specification (lightning/bolts)"
+      date: "dépôt, branche master"
+      url: "https://github.com/lightning/bolts/blob/master/05-onchain.md"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le sens est proche, mais les mots « held more funds » et « entitled » n'apparaissent pas dans BOLT #5. La citation est une paraphrase. Paraphrase du cours, texte laissé."
+  consulte: 2026-12-05
+
+- chapitre: "Channel Closure"
+  passage: "since they were set when the commitment transaction was created"
+  affirmation: "En fermeture forcée, les frais peuvent être inadaptés car ils ont été fixés à la création de la transaction d'engagement (et non à l'ouverture du canal)."
+  statut: corrigee
+  avant: "since they were set at the time of the channel's creation."
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Aucune phrase de BOLT #2 ne dit que les frais sont fixés à la création du commitment. BOLT #2 dit au contraire qu'ils sont ajustables par update_fee. Le texte le plus proche est dans Mastering LN ch. 3 : « When the commitment transaction was negotiated… ». BOLT #2 permet d'ajuster les frais par update_fee, mais chaque transaction d'engagement garde ceux fixés à sa signature ; Mastering LN ch. 3 le dit aussi. Texte laissé. Quiz 027 (explication). en.md disait déjà « set when the transaction was created ». Le feerate_per_kw est fixé à l'ouverture mais ajustable par update_fee, qui produit un nouvel engagement : les frais d'un engagement sont ceux de sa création."
+  sources:
+    - titre: "BOLT #2: Peer Protocol for Channel Management (feerate_per_kw « can be adjusted later with an update_fee message » ; Updating Fees: update_fee)"
+      auteur: "Lightning Network specification (lightning/bolts)"
+      date: "dépôt, branche master"
+      url: "https://github.com/lightning/bolts/blob/master/02-peer-protocol.md#updating-fees-update_fee"
+      type: primaire
+  consulte: 2026-12-05
+
+- chapitre: "Course Summary"
+  passage: "secured by \"_Hashed Time-Locked Contracts_\" (HTLCs)"
+  affirmation: "HTLC signifie Hashed Time-Locked Contract."
+  statut: corrigee
+  avant: "secured by \"_Hash Time-Locked Contracts_\" (HTLC)"
+  sources:
+    - titre: "BOLT #0: Introduction and Index (glossaire : « HTLC: Hashed Time Locked Contract »)"
+      auteur: "Lightning Network specification (lightning/bolts)"
+      date: "dépôt, branche master"
+      url: "https://github.com/lightning/bolts/blob/master/00-introduction.md"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : source primaire trouvée, mais sa formulation diffère du passage du cours. Le glossaire de BOLT #0 définit bien HTLC, mais l'expression « secured by » n'y figure pas. C'est une formulation du cours. Paraphrase du cours, texte laissé."
+  consulte: 2026-12-05
+
+- chapitre: "Lightning Network"
+  passage: "**1 ppm** in LND"
+  affirmation: "The default proportional routing fee is 1 ppm in LND and 10 ppm in Core Lightning."
+  statut: corrigee
+  avant: "By default, it is **1 ppm** (1 sat per million satoshis transferred)"
+  sources:
+    - titre: "lnd sample-lnd.conf (bitcoin.feerate default 1)"
+      auteur: "Lightning Labs"
+      url: "https://github.com/lightningnetwork/lnd/blob/master/sample-lnd.conf"
+      type: primaire
+    - titre: "lightningd-config(5), fee-per-satoshi (default 10)"
+      auteur: "Core Lightning / Blockstream"
+      url: "https://docs.corelightning.org/docs/configuration"
+      type: primaire
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Valeur d'exemple de sample-lnd.conf. Le commentaire du fichier précise que la formule des frais est « basefee + (amount * feerate / 1000000) », donc 1 = 1 ppm. Le défaut de CLN (10) n'a pas été vérifié."
+  consulte: 2026-12-05

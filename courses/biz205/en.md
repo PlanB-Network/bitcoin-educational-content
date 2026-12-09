@@ -25,9 +25,62 @@ This Biz School edition is the open-source version of the 2024 edition. Accordin
 
 +++
 
-# School Introduction
-<partId>2969d110-ea5f-406b-99f4-2327c20c3ddc</partId>
+# Introduction
+<partId>c55ddbee-3db2-48dd-9bc1-00917e881780</partId>
 
+
+## Course overview
+<chapterId>a4f2c478-59e9-4f8d-bf08-e4bff8b72621</chapterId>
+
+### Welcome
+
+Welcome to the 2024 edition of the Plan ₿ Biz School, an annual Bitcoin-centered educational program curated by Giacomo Zucco and Plan ₿ Academy. This course gathers the video recordings of the lectures, each with a brief text summary of what the lecturers explained.
+
+The program is designed for future startup entrepreneurs, business students, and professionals who want to work in the growing Bitcoin ecosystem in non-technical roles, from finance to marketing, from accounting to operations, from compliance to strategy. Whether you are looking for a first internship or are an established professional, you will go beyond the hype and buzzwords to understand Bitcoin's sociological roots, political implications, economic foundations, and business applications, with insights from guest lecturers along the way.
+
+### What you will learn
+
+By the end of this course, you will be able to:
+
+- **Explain why Bitcoin matters as money**: what money is, its functions as a store of value, medium of exchange, and unit of account, and how fiat money became corrupted.
+- **Understand the foundations Bitcoin is built on**: the cryptography, hash functions, and proof-of-work that came before Satoshi, and the consensus, scalability, and second-layer questions that came after.
+- **Use Bitcoin safely in practice**: manage your keys and wallets, apply security and privacy best practices, and set up a Bitcoin Core node with a multisig wallet.
+- **Answer the common criticisms of Bitcoin**: energy use, crime, technical limits, and toxicity, and understand where Bitcoin maximalism comes from.
+- **Analyze Bitcoin business models**: from mining and energy to the Lightning Network and open source, through concrete business cases and projects.
+- **Read the business context**: Bitcoin's market cycles, its legal classification and regulatory approaches around the world.
+- **Build a Bitcoin venture responsibly**: entrepreneurship, leadership, open-source monetization, and cybersecurity and FLOSS practices.
+
+### Curriculum
+
+The course opens with a school introduction in which Giacomo Zucco presents the Plan ₿ Biz School, why a deep understanding of Bitcoin matters when running a Bitcoin-based business, and the educational initiatives behind the program. The rest of the course is organized into nine parts:
+
+**Part 1, Why Bitcoin?** We discover what money is and what makes it good, from gold to Bitcoin, through Austrian economics and cypherpunk ideals, and then how money was corrupted on its way from commodity to fiat.
+
+**Part 2, How Bitcoin? (Theoretical).** We look at what came before Satoshi (cryptography, hash functions, proof-of-work, the cypherpunk movement, reusable proof-of-work) and at what came after: the global consensus mechanism, scalability, and second-layer solutions.
+
+**Part 3, How Bitcoin? (Practical).** We cover essential Bitcoin knowledge and key management, advanced wallets, and security and privacy practices, before setting up a Bitcoin Core node and a multisig configuration with Specter.
+
+**Part 4, Bitcoin myths debunked.** We examine Bitcoin maximalism, its origins and philosophical underpinnings, and the main criticisms of Bitcoin: environmental, criminal, technical, and cultural.
+
+**Part 5, Business projects.** We move on to business applications and Bitcoin business models, and present the business project assignments proposed by partner companies.
+
+**Part 6, Bitcoin business cases.** We study mining and energy, then the Lightning Network and the open-source movement, and the business opportunities they create.
+
+**Part 7, Bitcoin business context.** We analyze Bitcoin's market cycles and its characteristics as an investment asset, then the legal frameworks that classify and regulate Bitcoin around the world.
+
+**Part 8, Bitcoin business ethics.** We discuss Bitcoin entrepreneurship (leadership, skills, open source and monetization, networking) and cybersecurity and FLOSS practices.
+
+**Part 9, School conclusion.** We wrap up the 2024 edition and look ahead to the next Plan ₿ Biz School.
+
+Let's get started!
+
+### About the course author
+
+**[Giacomo Zucco](https://planb.academy/professors/giacomo)** has an academic background in Physics and a background as a technology consultant. Since 2013, he has reinvented himself as an active Bitcoin entrepreneur (BSolutions, Coincapital, Bitsource, Greenaddress, inBitcoin, Blockchainlab, 0301, BTCTimes, Bcademy, BHB Network) and event organizer (Milan Bitcoin Meetup, Scaling Bitcoin conferences, Understanding Bitcoin conferences). He has also worked as a freelance consultant and trainer and supported engineers in the creation of several open standards (such as BOLT, OTS, RGB, BDK). He is still involved as a consultant and micro-investor in many Bitcoin-related companies and organizations, but his main focus since 2024 has been the Plan B Network initiative.
+
+**[Alekos Filini](https://planb.academy/professors/alekos)** is an Italian coder and hacker who has worked on projects such as bitcoindevkit, magicalbitcoin, and h4ckbs.
+
+**[Rogzy](https://planb.academy/professors/rogzy)** is a Bitcoin entrepreneur, founder of [Découvre Bitcoin](https://www.decouvrebitcoin.com) and co-founder of Plan B Network. Passionate about Bitcoin since first discovering it, Rogzy chose to support its adoption through education and has created numerous courses to guide newcomers down the rabbit hole. Away from Bitcoin, Rogzy enjoys pool and hiking.
 
 ## School Introduction
 <chapterId>c4fa94b9-b7e9-4186-8ed4-0db329d7afd1</chapterId>
@@ -86,13 +139,13 @@ Money, in its simplest form, is a tool used to facilitate trade and store wealth
 
 Aristotle was one of the first to define these essential characteristics of money in ancient Greece. He recognized that, for something to function effectively as money, it must be durable, divisible, portable, and intrinsically valuable. This foundation set the stage for modern economic thought on money and its role in society.
 
-![Image](assets/2/1.webp)
+![Illustration: a dollar bill with arrows pointing down beside a bitcoin note with arrows pointing up, fiat losing value as Bitcoin gains.](assets/2/1.webp)
 
 ### Store of value: from gold to Bitcoin
 
 Historically, gold has been the premier store of value due to its scarcity, durability, and intrinsic worth. Gold's limited supply ensures that it holds its value over time, even in the face of [inflation](https://planb.academy/resources/glossary/inflation) or economic downturns.
 
-- **Gold as the Traditional Store of Value**: For centuries, gold has been used as a means to preserve wealth across generations. Its physical properties — scarcity, durability, and malleability — made it an ideal choice for this function.
+- **Gold as the Traditional Store of Value**: For centuries, gold has been used as a means to preserve wealth across generations. Its physical properties (scarcity, durability, and malleability) made it an ideal choice for this function.
 - **Bitcoin as Digital Gold**: Bitcoin offers a modern equivalent to gold, with the added advantages of being digital and decentralized. Like gold, Bitcoin is scarce, with a capped supply of 21 million coins, making it an attractive asset for those seeking to hedge against inflation and monetary devaluation.
 
 #### Why Bitcoin excels as a store of value
@@ -103,7 +156,7 @@ Bitcoin’s fixed supply means it is immune to the inflationary pressures that p
 
 ### Medium of exchange: overcoming the double coincidence of wants
 
-In a barter system, trade is limited by the necessity for both parties to want what the other has — this is known as the "double coincidence of wants". Money solves this problem by acting as an intermediary, allowing individuals to trade freely without the need for a direct exchange of goods.
+In a barter system, trade is limited by the necessity for both parties to want what the other has: this is known as the "double coincidence of wants". Money solves this problem by acting as an intermediary, allowing individuals to trade freely without the need for a direct exchange of goods.
 
 - **Bitcoin as a Medium of Exchange**: While Bitcoin is often criticized for its volatility, its use as a medium of exchange is growing, particularly in contexts where traditional financial systems are unreliable or overly restrictive. Bitcoin enables [peer-to-peer](https://planb.academy/resources/glossary/peertopeer-p2p) transactions across borders without the need for a trusted intermediary, such as a bank or payment processor.
 
@@ -123,7 +176,7 @@ Bitcoin’s alignment with Austrian economic principles is one of its most compe
 - **Ludwig von Mises**: Mises expanded on Menger’s work with his Mises Regression Theorem, which traces the origin of money back to commodities with intrinsic value. Bitcoin, as a digital commodity, fits neatly into this framework.
 - **Friedrich von Hayek**: Hayek’s advocacy for the denationalization of money laid the intellectual groundwork for Bitcoin. He believed that money should be separated from government control to prevent inflation and preserve individual liberty.
 
-![Image](assets/2/2.webp)
+![Portraits of Austrian economists Carl Menger, Ludwig von Mises and Friedrich von Hayek, then a present-day man in a suit.](assets/2/2.webp)
 
 #### Marginal utility and Bitcoin
 
@@ -131,7 +184,7 @@ The concept of marginal utility helps explain why Bitcoin is valuable despite it
 
 ### Cypherpunk ideals: privacy, decentralization, and control resistance
 
-Bitcoin is not just a product of economic theories — it is also a direct response to the ideals of the Cypherpunk movement. This movement, which emerged in the early 1990s, sought to protect individual privacy and freedom in an increasingly digital world. The [Cypherpunks](https://planb.academy/resources/glossary/cypherpunks) believed that [cryptography](https://planb.academy/resources/glossary/cryptography) could be a powerful tool to resist surveillance and censorship by governments and corporations.
+Bitcoin is not just a product of economic theories: it is also a direct response to the ideals of the Cypherpunk movement. This movement, which emerged in the early 1990s, sought to protect individual privacy and freedom in an increasingly digital world. The [Cypherpunks](https://planb.academy/resources/glossary/cypherpunks) believed that [cryptography](https://planb.academy/resources/glossary/cryptography) could be a powerful tool to resist surveillance and censorship by governments and corporations.
 
 - **Founders of the Cypherpunk Movement**: Key figures, including Eric Hughes, Timothy May, and John Gilmore, pioneered the use of cryptography to create secure and private systems for communication and commerce. Bitcoin embodies these ideals by enabling individuals to transact anonymously and without relying on centralized authorities.
 - **Bitcoin and Decentralization**: Bitcoin’s decentralized nature ensures that no single entity can control the network. This makes it resistant to censorship and manipulation, aligning with the Cypherpunk vision of a free and open internet.
@@ -142,7 +195,7 @@ The importance of privacy in the Bitcoin network cannot be overstated. In tradit
 
 - **Bitcoin’s Role in Financial Sovereignty**: By allowing individuals to store and transfer value without the need for a bank or government, Bitcoin provides financial sovereignty to those who may not have access to traditional financial services.
 
-![Image](assets/2/3.webp)
+![Illustration: a golden padlock inside a glowing digital shield, a symbol of privacy and protection against control.](assets/2/3.webp)
 
 ### Unit of account: a new measure of value
 
@@ -165,7 +218,7 @@ In this chapter, we have explored the evolution of money, from its classical fun
 
 The journey of money has evolved from physical exchanges, like gold and silver, to the digital world of fiat and cryptocurrencies. However, this evolution has faced several challenges. In this chapter, we will examine the historical patterns of money corruption, how legal tender has exacerbated these problems, and how Bitcoin offers a potential solution to these long-standing issues. We will break this discussion into three sections: the evolution of money, the challenges of verification and trust, and the role of Bitcoin in combating monetary corruption.
 
-![Image](assets/2/4.webp)
+![Illustration: stacks of banded dollar bills piled beside a printing machine, the money printing that corrupts fiat currency.](assets/2/4.webp)
 
 ### The evolution of money: from commodity to fiat
 
@@ -175,7 +228,7 @@ Early civilizations struggled with the inefficiencies of barter, which led to th
 
 - **Coinage and Verification**: Coinage introduced the concept of delegated verification. Rather than individuals needing to verify the purity and weight of gold themselves, trusted entities like temples and governments would stamp coins to certify their authenticity.
 
-![Image](assets/2/5.webp)
+![Illustration of an ancient market where people barter goods and livestock and trade with coins, the move from barter to commodity money.](assets/2/5.webp)
 
 #### Paper money and the emergence of fiat
 
@@ -193,11 +246,11 @@ Throughout history, the authenticity of money has always required verification. 
 
 #### The erosion of trust
 
-As governments expanded their control over monetary systems, they began to engage in practices such as **seigniorage** — the profit made by issuing currency at a value higher than the cost of producing it. Over time, these practices have led to the debasement of currency, where the actual value of money decreases, yet the nominal value remains unchanged.
+As governments expanded their control over monetary systems, they began to engage in practices such as **seigniorage**: the profit made by issuing currency at a value higher than the cost of producing it. Over time, these practices have led to the debasement of currency, where the actual value of money decreases, yet the nominal value remains unchanged.
 
 - **Fractional Reserve Banking**: To increase liquidity, banks began practicing fractional reserve banking, which involves lending out more money than they hold in reserves. This system has allowed banks to create money, but it has also introduced systemic risks that can lead to insolvency during financial crises.
 
-![Central Bank](assets/2/6.webp)
+![Photo of the Federal Reserve building in Washington, the US central bank, under a blue sky.](assets/2/6.webp)
 
 ### The emergence of Bitcoin: a response to monetary corruption
 
@@ -238,11 +291,11 @@ In this chapter, we will trace the foundations that led to the creation of Bitco
 Bitcoin relies on cryptography for security, trustlessness, and decentralization. Two key types of cryptography have been essential:
 
 - **Symmetric cryptography**: This system uses the same key for both [encryption](https://planb.academy/resources/glossary/encryption-encrypt) and decryption, requiring a secure channel for exchanging the key. Although effective, symmetric cryptography has limitations, particularly when secure communication channels are not feasible.
-- **Asymmetric cryptography ([public key](https://planb.academy/resources/glossary/public-key) cryptography)**: introduced in the 1970s, this system allows users to have a pair of keys—a public key for encrypting data and a [private key](https://planb.academy/resources/glossary/private-key) for decrypting it. This breakthrough eliminated the need for secure channels to share encryption keys, enabling secure communication over public channels.
+- **Asymmetric cryptography ([public key](https://planb.academy/resources/glossary/public-key) cryptography)**: introduced in the 1970s, this system allows users to have a pair of keys, a public key for encrypting data and a [private key](https://planb.academy/resources/glossary/private-key) for decrypting it. This breakthrough eliminated the need for secure channels to share encryption keys, enabling secure communication over public channels.
 
 Bitcoin extensively utilizes the **Elliptic Curve Digital Signature Algorithm ([ECDSA](https://planb.academy/resources/glossary/ecdsa))**, a form of asymmetric cryptography that involves generating a public and private key pair. The public key is shared openly, but the private key must remain secret. These keys are critical for verifying and signing Bitcoin transactions.
 
-![Image](assets/3/1.webp)
+![Illustration: two circuit-board keys, a key pair, rising out of a laptop over a binary background, asymmetric cryptography.](assets/3/1.webp)
 
 ### Hash functions: the backbone of Bitcoin's security
 
@@ -251,21 +304,21 @@ A **[hash function](https://planb.academy/resources/glossary/hash-function)** ta
 Bitcoin uses **[SHA-256](https://planb.academy/resources/glossary/sha256)**, a highly secure hash function developed by the NSA, which has two critical properties:
 
 1. **Preimage resistance**: Given a hash, it is computationally infeasible to determine the input.
-2. **Second preimage resistance**: It is nearly impossible to find two different inputs that produce the same hash output.
+2. **Second preimage resistance**: Given an input, it is nearly impossible to find a different input that produces the same hash output.
 
-![Image](assets/3/2.webp)
+![Diagram: plain text goes through the SHA-256 hash function and comes out as unreadable hashed text.](assets/3/2.webp)
 
 ### Proof-of-work: solving the double-spending problem
 
 Before Bitcoin, digital money had long struggled with the **[double-spending problem](https://planb.academy/resources/glossary/double-spending-attack)**, where the same digital token could be spent multiple times. Bitcoin’s innovation was the introduction of **proof-of-work (PoW)**, a system that requires participants to solve complex computational puzzles to validate transactions and add new blocks to the blockchain.
 
-Proof-of-work ensures the security of the Bitcoin network by requiring [miners](https://planb.academy/resources/glossary/miner) to expend energy (via computational resources) to solve a hash puzzle. This solution deters malicious actors from manipulating the blockchain because altering any part of the chain would require recalculating the proof-of-work for all subsequent blocks — a computationally impossible feat.
+Proof-of-work ensures the security of the Bitcoin network by requiring [miners](https://planb.academy/resources/glossary/miner) to expend energy (via computational resources) to solve a hash puzzle. This solution deters malicious actors from manipulating the blockchain because altering any part of the chain would require recalculating the proof-of-work for all subsequent blocks: a computationally impossible feat.
 
-![Image](assets/3/3.webp)
+![Diagram: a miner sends a new block to a full node, it spreads across the network of nodes and reaches a user's wallet.](assets/3/3.webp)
 
 ### The cypherpunk movement: privacy, decentralization, and Bitcoin’s ideals
 
-The **cypherpunk** movement, which emerged in the 1990s, mastered the use of cryptography to enhance privacy, resist censorship, and enable decentralized systems. Founders such as **Timothy May**, **Eric Hughes**, and **Nick Szabo** were instrumental in shaping the ideals that would later influence the creation of Bitcoin.
+The **cypherpunk** movement, which emerged in the 1990s, mastered the use of cryptography to enhance privacy, resist censorship, and enable decentralized systems. Figures such as **Timothy May**, **Eric Hughes**, and **Nick Szabo** were instrumental in shaping the ideals that would later influence the creation of Bitcoin.
 
 One of the earliest attempts to create digital cash was **[Hashcash](https://planb.academy/resources/glossary/hashcash)**, developed by **Adam Back**. Hashcash was initially designed to prevent email spam by requiring proof-of-work to send messages. Although it wasn’t widely adopted for its original purpose, the idea of proof-of-work was later adapted by Bitcoin to secure transactions.
 
@@ -275,7 +328,7 @@ The concept of **reusable proof-of-work ([RPoW](https://planb.academy/resources/
 
 Bitcoin solved this matter by eliminating the need for a trusted central authority. It combined Finney’s idea of reusable proof-of-work with a decentralized ledger (the blockchain), where all participants in the network independently verify transactions.
 
-![Image](assets/3/4.webp)
+![Illustration: a central Bitcoin node linked to six other Bitcoin nodes, a network passing value from one to another.](assets/3/4.webp)
 
 ### Smart contracts: expanding Bitcoin’s use cases
 
@@ -298,7 +351,7 @@ Before Satoshi Nakamoto, technologies such as cryptographic signatures, proof-of
 
 Following the groundbreaking release of Bitcoin by Satoshi Nakamoto in 2008, the cryptocurrency world underwent rapid evolution, marked by significant technological advancements and broader implications for decentralized digital currencies. In this chapter, we will explore the foundations laid by Bitcoin, the technological innovations it introduced, and the key challenges and solutions that have emerged since its inception. The "After Satoshi" era delves deeply into the mechanics that ensure Bitcoin’s trustless security and how it addresses challenges such as [scalability](https://planb.academy/resources/glossary/scalability), privacy, and [consensus](https://planb.academy/resources/glossary/consensus).
 
-![Image](assets/3/5.webp)
+![Photo of a metal sculpture of a hooded figure at a laptop in a park, a tribute to the anonymous Satoshi Nakamoto.](assets/3/5.webp)
 
 ### The theoretical framework of Bitcoin
 
@@ -310,7 +363,7 @@ Contrary to modern terminology, **Satoshi Nakamoto** never referred to the syste
 
 - **Proof-of-Work Chain**: Proof-of-work ensures that transactions are verified by requiring nodes to solve complex computational problems. The solution ties the time chain, securing Bitcoin’s transaction history and making it resistant to tampering.
 
-![Image](assets/3/6.webp)
+![Illustration: a glowing Bitcoin cube versus a blue wireframe cube, Satoshi's time chain set against the generic word blockchain.](assets/3/6.webp)
 
 ### The global consensus mechanism
 
@@ -324,9 +377,9 @@ Bitcoin **proof-of-work** mechanism prevents **Sybil attacks**, where malicious 
 
 #### Global voting for double spending protection
 
-In earlier attempts at digital currencies, **double spending** — where the same digital asset is spent more than once — was a persistent problem. Bitcoin solves this through a decentralized global voting system. All network participants (nodes) must agree on the validity of transactions, making it impossible for any single party to spend the same Bitcoin twice without detection.
+In earlier attempts at digital currencies, **double spending** (where the same digital asset is spent more than once) was a persistent problem. Bitcoin solves this through a decentralized global voting system. All network participants (nodes) must agree on the validity of transactions, making it impossible for any single party to spend the same Bitcoin twice without detection.
 
-![Image](assets/3/7.webp)
+![Diagram: a miner mines a block with an ASIC, a full node checks it under the motto ‘Don’t trust, verify’, and a chest of bitcoins is the reward.](assets/3/7.webp)
 
 ### Scalability and the challenge of growth
 
@@ -346,7 +399,7 @@ While Bitcoin offers pseudonymity, where public keys are not directly tied to re
 
 As Bitcoin continues to grow, second-layer solutions such as the **Lightning Network** and **[sidechains](https://planb.academy/resources/glossary/sidechain)** have emerged to enhance scalability and privacy while preserving the integrity of the core network. These layers enable faster transactions, lower fees, and more flexible use cases, all while maintaining Bitcoin’s decentralized ethos.
 
-![Image](assets/3/8.webp)
+![Logo of the Bitcoin Lightning Network, a white lightning bolt in a purple circle.](assets/3/8.webp)
 
 - **Lightning Network**: a second layer protocol that allows users to conduct transactions off-chain, significantly reducing the load on the main Bitcoin blockchain. Transactions are settled off-chain and only recorded on the main chain when necessary, enhancing scalability.
 - **Sidechains**: separate blockchains that run alongside Bitcoin, allowing for experimentation with new features and functions without compromising the main blockchain's security.
@@ -528,15 +581,15 @@ This session is designed to be both instructional and interactive, with ample op
 
 ### Introduction to Bitcoin maximalism
 
-Bitcoin Maximalism is more than a simple preference for Bitcoin over other cryptocurrencies — it is an ideology grounded in the belief that Bitcoin is the only cryptocurrency that truly matters. Maximalists see Bitcoin as superior due to its decentralized structure, its fixed supply of 21 million coins, and its unique ability to act as a hedge against inflation. This chapter examines the historical, cultural, and economic factors that have influenced Bitcoin Maximalism and explores why its proponents believe that Bitcoin is the best, and perhaps the only, viable long-term cryptocurrency.
+Bitcoin Maximalism is more than a simple preference for Bitcoin over other cryptocurrencies: it is an ideology grounded in the belief that Bitcoin is the only cryptocurrency that truly matters. Maximalists see Bitcoin as superior due to its decentralized structure, its fixed supply of 21 million coins, and its unique ability to act as a hedge against inflation. This chapter examines the historical, cultural, and economic factors that have influenced Bitcoin Maximalism and explores why its proponents believe that Bitcoin is the best, and perhaps the only, viable long-term cryptocurrency.
 
 ### The origins and growth of Bitcoin maximalism
 
-The term **Bitcoin Maximalism** originated outside the Bitcoin community as a way to describe what outsiders perceived as an overly zealous focus on Bitcoin. However, over time, the term was embraced by the Bitcoin community itself. Central to this ideology is the belief that Bitcoin's decentralization, immutability, and scarcity make it fundamentally different from — and superior to — all other cryptocurrencies.
+The term **Bitcoin Maximalism** originated outside the Bitcoin community as a way to describe what outsiders perceived as an overly zealous focus on Bitcoin. However, over time, the term was embraced by the Bitcoin community itself. Central to this ideology is the belief that Bitcoin's decentralization, immutability, and scarcity make it fundamentally different from (and superior to) all other cryptocurrencies.
 
 Bitcoin's **mathematical scarcity** (with a cap of 21 million coins) makes it a unique digital asset, distinguishing it from fiat currencies, which can be printed at will, and from [altcoins](https://planb.academy/resources/glossary/altcoin), which can be created without limit. This scarcity makes Bitcoin the only truly sound money in the cryptocurrency space.
 
-![Image](assets/5/1.webp)
+![Poster: a fist holds up a bitcoin coin under the words Bitcoin Maximalist.](assets/5/1.webp)
 
 ### Cultural and social significance
 
@@ -546,11 +599,11 @@ Bitcoin Maximalism is rooted in more than just technology. It is tied to a broad
 
 A key aspect of Bitcoin Maximalism is its rejection of altcoins, which are often referred to derisively as **[shitcoins](https://planb.academy/resources/glossary/shitcoin)**. This derogatory term stems from the belief that altcoins are either unnecessary clones of Bitcoin or outright scams designed to enrich their creators at the expense of users. Maximalists argue that any innovation purportedly brought by altcoins can be better implemented on Bitcoin’s existing infrastructure without the need for a separate token.
 
-![Image](assets/5/2.webp)
+![Illustration: a magnifying glass over a pile of gold coins reveals a poop emoji, the maximalist view of altcoins as worthless.](assets/5/2.webp)
 
 ### Historical parallels: the protocol wars
 
-The **Protocol Wars** of the 1970s to 1990s — debates over the best communication protocol for the Internet — offer a striking parallel to the current competition between Bitcoin and altcoins. Just as the **TCP/IP protocol** eventually emerged as the dominant standard for the Internet, Bitcoin maximalists believe that Bitcoin will be the dominant protocol for decentralized money.
+The **Protocol Wars** of the 1970s to 1990s (debates over the best communication protocol for the Internet) offer a striking parallel to the current competition between Bitcoin and altcoins. Just as the **TCP/IP protocol** eventually emerged as the dominant standard for the Internet, Bitcoin maximalists believe that Bitcoin will be the dominant protocol for decentralized money.
 
 During the Protocol Wars, competing models, such as the OSI (Open Systems Interconnection), were bureaucratic and inefficient, whereas TCP/IP was simpler, more adaptable, and decentralized. Similarly, maximalists argue that Bitcoin's simplicity and decentralization will make it the ultimate standard, while altcoins will fade into obscurity as inefficient and over-engineered alternatives.
 
@@ -566,11 +619,11 @@ The power of **network effects** is crucial to understanding Bitcoin's dominance
 
 Maximalists also emphasize the **philosophical purity** of Bitcoin’s creation. Bitcoin was launched without any pre-mined tokens or initial coin offerings (ICOs), meaning that its creator, Satoshi Nakamoto, had no financial incentive other than building a decentralized monetary system. In contrast, many altcoins are usually launched with pre-mines or ICOs, enriching their founders and early investors, which corrupts the purpose of a decentralized currency, as maximalists argue.
 
-![Image](assets/5/3.webp)
+![Illustration of an armoured warrior holding a Bitcoin shield against a fiery sky, Bitcoin as the protocol that stands alone.](assets/5/3.webp)
 
 ### Conclusion: Why Bitcoin alone matters
 
-Bitcoin Maximalism is based on the belief that Bitcoin, with its decentralized, immutable, and scarce nature, is the only cryptocurrency capable of truly revolutionizing the global financial system. According to maximalists, other cryptocurrencies distract from the Bitcoin mission by creating confusion and diluting the principles of sound, decentralized money. For maximalists, Bitcoin is not just the best cryptocurrency — it is the only one that matters.
+Bitcoin Maximalism is based on the belief that Bitcoin, with its decentralized, immutable, and scarce nature, is the only cryptocurrency capable of truly revolutionizing the global financial system. According to maximalists, other cryptocurrencies distract from the Bitcoin mission by creating confusion and diluting the principles of sound, decentralized money. For maximalists, Bitcoin is not just the best cryptocurrency: it is the only one that matters.
 
 ## Bitcoin Criticisms
 <chapterId>d7b07f7e-c11a-4df0-95a2-b01a9af59203</chapterId>
@@ -591,7 +644,7 @@ One of the most common criticisms of Bitcoin is its energy consumption. [Bitcoin
 
 To fully assess the environmental impact of Bitcoin, it is crucial to understand that energy consumption is not inherently bad. Bitcoin uses **less than 1%** of the world's energy, and much of the energy consumed is **renewable or otherwise wasted**. Bitcoin miners often utilize energy sources that would otherwise go unused, such as stranded or flared natural gas. This feature makes Bitcoin's energy consumption more efficient than critics suggest.
 
-![Image](assets/5/4.webp)
+![Photo of a smoking industrial plant at sunset, the pollution critics link to Bitcoin's energy use.](assets/5/4.webp)
 
 Bitcoin's energy consumption must also be compared to that of traditional financial systems. The banking sector, with its extensive infrastructure, including ATMs, branches, and data centers, consumes significantly more energy. Furthermore, the U.S. military, which underpins the global financial system, is one of the largest consumers of fossil fuels globally. In comparison, Bitcoin offers a far more efficient alternative for securing and transferring wealth.
 
@@ -605,7 +658,7 @@ While it is true that Bitcoin has been used in illegal transactions, its **trace
 
 In contrast, traditional fiat currencies, such as the U.S. dollar, remain the most widely used for large-scale crime. Cash transactions, in particular, are anonymous and nearly impossible to trace. Bitcoin, by comparison, can reduce crime through **smart contracts** and **multi-signature transactions**, which require multiple parties to approve a transaction, thus offering more security.
 
-![Image](assets/5/5.webp)
+![Photo of a bitcoin coin leaning on a judge's gavel, the criticism that links Bitcoin to crime.](assets/5/5.webp)
 
 ### Technical shortcomings and scalability
 
@@ -615,7 +668,7 @@ Bitcoin also faces technical challenges, particularly in terms of **scalability*
 
 To address these issues, Bitcoin developers have proposed and implemented **second-layer solutions**, such as the **Lightning Network**. The Lightning Network enables transactions to be conducted off-chain, reducing the load on the main Bitcoin blockchain while allowing for faster and cheaper transactions. By utilizing these second layers, Bitcoin can maintain its security while vastly improving scalability.
 
-![Image](assets/5/6.webp)
+![Bitcoin logo with a Lightning bolt badge, the second layer that answers the scalability criticism.](assets/5/6.webp)
 
 ### Cultural criticism: toxicity and exclusivity
 
@@ -694,6 +747,8 @@ As we move forward, it’s essential for students to critically evaluate the app
 
 :::video id=ba5f2686-02b9-4a0f-bdc4-677fe6e70e4a:::
 
+### Module overview
+
 Welcome to this comprehensive lecture for the Business Projects Module. Today, we will delve into three primary themes: assignment Guidelines and Group Formation, Case Studies and Company Involvement, and Sustainable Energy and Bitcoin Mining. These sections are designed to provide essential insights to guide you through your assignments and projects.
 
 These themes were part of the nominations for Biz School 2024. While we encourage you to watch the video for additional learning and insights, please note that the assignments and group formations discussed have already been finalized. They should not be considered as a template or basis for future editions of Biz School, as each year’s structure and requirements are tailored to reflect evolving educational goals and industry trends. We hope this content serves as a valuable resource to enhance your understanding; however, please always refer to the latest guidelines provided for your specific cohort.
@@ -724,11 +779,11 @@ The Bitcoin ecosystem represents a complex interplay between mining activity and
 
 The Mining Process is the backbone of Bitcoin, as it enables the addition of transactions to the blockchain. The process involves solving complex computational problems using SHA-256 hash functions, typically performed by [ASICs](https://planb.academy/resources/glossary/asic) (Application Specific Integrated Circuits). Like other energy-intensive industries, such as data centers or steel production factories, Bitcoin mining requires significant energy resources.
 
-![image](assets/7/1.webp)
+![Photo of a Bitmain Antminer S9, an ASIC mining machine, with its power supply and cables.](assets/7/1.webp)
 
 **Energy Considerations**: The energy demand of Bitcoin mining has sparked a global debate, particularly regarding its environmental impact. Critics highlight the high electricity consumption, particularly when powered by non-renewable sources like coal. However, approximately 60% of Bitcoin mining is now powered by sustainable energy sources, including hydroelectric and geothermal energy, as evidenced by Iceland's distinct energy mix (watch the video at around 1:00:00 to know more).
 
-![image](assets/7/2.webp)
+![Chart: Bitcoin mining runs on about 60% sustainable energy, a larger share than Germany, the EU, the US or the world average.](assets/7/2.webp)
 
 - Graph: Comparison of sustainable energy usage in Bitcoin mining vs. countries, showing Bitcoin Mining Council members leading with 63.1%
 
@@ -738,13 +793,13 @@ Understanding the energy dynamics of Bitcoin mining is vital for recognizing its
 
 The economics of Bitcoin mining encompass a diverse range of business models and market strategies, reflecting the multifaceted nature of the technology. This section examines these economic dimensions, offering insights into how mining operations are structured and financially sustained.
 
-- **Economic Models**: Bitcoin mining entails substantial capital expenditures (CAPEX) and operating expenses (OPEX). Mining profitability is driven by factors such as electricity costs, equipment efficiency, and market conditions. The cyclical nature of the industry—marked by periods of bull and bear markets—requires strategic investment and operational readiness to maintain profitability over time.
+- **Economic Models**: Bitcoin mining entails substantial capital expenditures (CAPEX) and operating expenses (OPEX). Mining profitability is driven by factors such as electricity costs, equipment efficiency, and market conditions. The cyclical nature of the industry (marked by periods of bull and bear markets) requires strategic investment and operational readiness to maintain profitability over time.
 
 - **Business Models**: Several business models have emerged within the Bitcoin mining sector. Self-miners own and manage their hardware, obtaining rewards directly, while hosting services provide infrastructure management for a fee. [Mining pools](https://planb.academy/resources/glossary/pool-mining) play a central role, pooling computational power to increase the likelihood of earning rewards and providing more stable income streams for participants.
 
 As the industry evolves, these business models adapt to market trends and technological advancements, shaping the landscape of Bitcoin mining and its economic impact.
 
-![image](assets/7/3.webp)
+![Pie chart of hashrate distribution among mining pools over two years, led by Foundry USA and AntPool.](assets/7/3.webp)
 
 - Graph: Pie chart illustrating the [hash rate](https://planb.academy/resources/glossary/hashrate) distribution among major Bitcoin mining pools over 2 years, with Foundry USA and AntPool leading.
 
@@ -754,7 +809,7 @@ Mining has both environmental and technological impacts that influence the ecosy
 
 - **Environmental Impacts**: concerns surrounding Bitcoin mining are often tied to its energy consumption and associated carbon footprint, particularly in regions that rely heavily on coal-powered electricity. However, growing efforts to integrate renewable energy sources, such as flared gas and hydroelectric power, are positioning Bitcoin mining as a forward-thinking energy consumer, offering innovative solutions to traditional energy use.
 
-![image](assets/7/4.webp)
+![Screenshot of a 2019 CoinDesk article on a $200 million valuation for renewable Bitcoin mining in the US, over wind turbines.](assets/7/4.webp)
 
 - **Technological Impacts**: Technological advances in mining equipment have significantly increased efficiency over time. The shift from early CPU-based mining to the use of highly specialized ASICs has industrialized the process, making it both capital and energy-intensive. Additionally, the development of supporting infrastructure, such as data centers and energy grids, has had a significant impact on the technological landscape surrounding mining operations.
 
@@ -785,25 +840,25 @@ The interplay between AI and Lightning Network presents new entrepreneurial oppo
 
 The Open Source movement, deeply rooted in the principles of transparency and community collaboration, has significantly shaped modern technology. It began as a counter-movement to proprietary software, championed by figures such as Richard Stallman, who founded the Free Software Foundation (FSF) in the 1980s. The FSF advocated for software freedom, encapsulated in the concept of "free software," which emphasized the freedom to study, modify, and distribute code.
 
-![image](assets/7/5.webp)
+![Photo of Richard Stallman, founder of the Free Software Foundation, above the FSF logo.](assets/7/5.webp)
 
 #### Impact of Free and Open Source Software (FOSS)
 
 The impact of free and Open Source software (FOSS) on technology is profound and multifaceted. Major projects, such as Linux, Apache, and Bitcoin itself, exemplify the transformative power of open-source development. These projects demonstrate how open collaboration can yield robust, secure, and innovative solutions. The Open Source model fosters an environment where developers can freely contribute, leading to a diverse range of perspectives and solutions.
 
-![image](assets/7/6.webp)
+![Chart: of the top 40 open-source projects, 14 are in DevOps, 11 in IT operations and 15 in data and analytics, with related companies.](assets/7/6.webp)
 
 #### Licensing and business models
 
 Open-source software employs various licenses, such as the GPL and MIT, as well as newer models like BSL, which balance openness with commercial strategy. Business models in the open-source realm are diverse, ranging from the OpenCore model to SaaS and marketplace platforms. Companies like Red Hat have demonstrated profitability through service-based models, proving that Open Source can be both sustainable and lucrative.
 
-![image](assets/7/7.webp)
+![Table comparing the MIT, GPL-3.0, AGPL-3.0 and BSL licenses by year, description, commercial use and restrictions.](assets/7/7.webp)
 
 #### Technological and market impact
 
 Open-source software has become integral to the tech industry, prevailing in DevOps, IT operations, and data analytics. It promotes healthy market competition and transparency, enabling developers to build on existing solutions and to innovate freely. The Open Source ethos supports technological advancements by facilitating integration and interoperability through open APIs and collaborative development.
 
-![image](assets/7/8.webp)
+![Map of the Lightning Network ecosystem by Arcane Research: implementations, wallets, services, exchanges and merchants by category.](assets/7/8.webp)
 
 ### Bitcoin's scalability and the role of the Lightning Network
 
@@ -851,13 +906,13 @@ Integrating Bitcoin into investment portfolios involves evaluating its risk-retu
 
 Exploring Bitcoin's market dynamics involves understanding the micro and macroeconomic factors that influence its price. Bitcoin's [halving](https://planb.academy/resources/glossary/halving) cycle, occurring every four years, significantly impacts its supply-demand equilibrium, often leading to price appreciation. This cyclical pattern aligns with historical returns, where post-halving periods witness notable gains, despite skepticism from traditional financial institutions.
 
-![image](assets/8/2.webp)
+![Screenshot of a 2023 Fortune article: ARK Invest's report says Bitcoin could reach $1.5 million in seven years.](assets/8/2.webp)
 
 #### Price analysis and predictive models
 
 Price forecasting in Bitcoin markets necessitates sophisticated modeling techniques. While models like the stock-to-flow are popular, their predictive power is limited by market inefficiencies and collective behavior. The recursive nature of these models means that as they become widely adopted, they may alter market dynamics, challenging their accuracy. Thus, alternative models focusing on Bitcoin adoption metrics, such as user count and transaction volume, are crucial for nuanced analysis.
 
-![image](assets/8/3.webp)
+![Chart: Bitcoin's price on a log scale since 2010 roughly follows the stock-to-flow model line, coloured by days to the next halving.](assets/8/3.webp)
 
 - Chart illustrating Bitcoin's price history compared to the stock-to-flow model.
 
@@ -869,7 +924,7 @@ Global liquidity, influenced by central bank policies, plays a pivotal role in B
 
 Bitcoin's expanding role in global financial systems presents both opportunities and challenges. Its potential to serve as a global reserve asset, akin to gold, underscores its transformative impact on monetary policy. Despite its current market presence being relatively small compared to large asset managers, Bitcoin's potential for growth remains substantial.
 
-![image](assets/8/4.webp)
+![Table of top assets by market cap: gold leads at about $15.7 trillion, Bitcoin ranks ninth at about $1.3 trillion.](assets/8/4.webp)
 
 #### Global adoption and legal considerations
 
@@ -902,11 +957,11 @@ One of the central legal challenges surrounding Bitcoin is its classification as
 
 - **United States**: In the U.S., different regulatory agencies apply diverse frameworks. The IRS classifies Bitcoin as property for tax purposes, meaning Bitcoin transactions are subject to capital gain taxes. The Commodity Futures Trading Commission (CFTC) treats Bitcoin as a commodity, allowing for the trading of Bitcoin futures and options on regulated exchanges. Meanwhile, the Securities and Exchange Commission (SEC) has maintained that Bitcoin is not a security, but it has still scrutinized Bitcoin-related products and services.
 
-- **European Union**: The European Court of Justice (ECJ) ruled in 2015 that Bitcoin transactions are exempt from VAT because Bitcoin should be treated as a means of payment rather than a good or service. The EU has also addressed Bitcoin through anti-money laundering (AML) directives, requiring Bitcoin exchanges and wallet providers to implement Know Your Customer ([KYC](https://planb.academy/resources/glossary/kyc-know-your-customer)) protocols.
+- **European Union**: The European Court of Justice (ECJ) ruled in 2015 that Bitcoin exchange transactions are exempt from VAT because Bitcoin should be treated as a means of payment rather than a good or service. The EU has also addressed Bitcoin through anti-money laundering (AML) directives, requiring Bitcoin exchanges and wallet providers to implement Know Your Customer ([KYC](https://planb.academy/resources/glossary/kyc-know-your-customer)) protocols.
 
 - **El Salvador**: El Salvador became the first country to adopt Bitcoin as legal tender in 2021. This groundbreaking move integrates Bitcoin into the country's monetary system, allowing it to be used for everyday transactions alongside the U.S. dollar. The decision has sparked global debates, especially regarding its potential impact on El Salvador's economy, financial stability, and sovereignty.
 
-![image](assets/8/5.webp)
+![Photo of a bitcoin coin and a judge's gavel on the European Union flag, Bitcoin regulation in the EU.](assets/8/5.webp)
 
 ### Legal precedents and court rulings
 
@@ -918,7 +973,7 @@ Several court rulings worldwide have established legal precedents in the classif
 
 - **Fraud and Money Laundering**: cases such as Silk Road and other fraud-related trials have linked Bitcoin with criminal activities. Courts have addressed the issue of whether Bitcoin qualifies as "money" for prosecution under money laundering laws, often ruling based on local statutes and case-specific interpretations.
 
-![image](assets/8/6.webp)
+![Logos of Silk Road, the anonymous marketplace, and Liberty Reserve, two cases that tied digital money to crime in court.](assets/8/6.webp)
 
 ### Regulatory approaches
 
@@ -930,7 +985,7 @@ Different countries have implemented diverse approaches to regulating Bitcoin, o
 
 - **Taxation**: Many jurisdictions, including the U.S. and the EU, tax Bitcoin as a form of property, subjecting transactions to capital gains tax. In contrast, countries like Germany offer more favorable treatment, exempting Bitcoin held for over a year from capital gains tax.
 
-![image](assets/8/7.webp)
+![Photo of bitcoin coins on a calculator whose screen reads ‘Taxes due’, the taxation of Bitcoin.](assets/8/7.webp)
 
 ### Challenges in legal frameworks
 
@@ -975,11 +1030,11 @@ A successful Bitcoin startup depends on finding the right balance between leader
 
 Understanding one's role within this spectrum can define the company's culture and directly influence its trajectory. An entrepreneur in the Bitcoin space must be able to inspire belief in their mission while also making pragmatic decisions to keep the venture moving forward.
 
-![image](assets/9/1.webp)
+![Illustration: a boss at a desk points while workers drag the load, then a leader at the front pulls with them, leadership versus management.](assets/9/1.webp)
 
 ### Personal capability and skill acquisition
 
-Entrepreneurs must avoid the extremes of overconfidence and self-doubt. While it’s crucial to acquire a wide range of skills — from technical to financial to marketing — it's equally important to delegate tasks that are outside one's core strengths. This balance prevents burnout, allowing founders to focus on strategic decisions. In the Bitcoin sector, entrepreneurs must also learn how to navigate specialized areas, such as cryptographic security, decentralized networks, and the implications of open-source software.
+Entrepreneurs must avoid the extremes of overconfidence and self-doubt. While it’s crucial to acquire a wide range of skills (from technical to financial to marketing), it's equally important to delegate tasks that are outside one's core strengths. This balance prevents burnout, allowing founders to focus on strategic decisions. In the Bitcoin sector, entrepreneurs must also learn how to navigate specialized areas, such as cryptographic security, decentralized networks, and the implications of open-source software.
 
 The Bitcoin space values those who can adapt and learn quickly, especially given the rapid evolution of technology and market demands. Entrepreneurs must be prepared to master the fundamentals of Bitcoin technology, as well as more general skills related to business, marketing, and communication.
 
@@ -995,9 +1050,9 @@ Navigating the Bitcoin market is like stepping into a still-maturing ecosystem w
 
 #### Overconfidence and market challenges
 
-Many new entrepreneurs fall victim to the Dunning-Kruger effect, overestimating their knowledge of the Bitcoin market. The key is to understand the typical journey of Bitcoiners—those new to the space often begin with skepticism, move through stages of discovery, and eventually become dedicated users. Recognizing where the target audience is on this journey can inform effective communication and product development strategies.
+Many new entrepreneurs fall victim to the Dunning-Kruger effect, overestimating their knowledge of the Bitcoin market. The key is to understand the typical journey of Bitcoiners: those new to the space often begin with skepticism, move through stages of discovery, and eventually become dedicated users. Recognizing where the target audience is on this journey can inform effective communication and product development strategies.
 
-![image](assets/9/2.webp)
+![Slide: two axioms, the Dunning–Kruger curve of confidence against competence and the BTC energy curve of care rising then fading over time.](assets/9/2.webp)
 
 - Visual representation of two key concepts: the Dunning–Kruger Effect, showing confidence vs. competence, and the BTC energy curve, illustrating enthusiasm over time.
 
@@ -1005,7 +1060,7 @@ Many new entrepreneurs fall victim to the Dunning-Kruger effect, overestimating 
 
 A critical aspect of engaging the Bitcoin market is understanding the diversity within the audience. From tech-savvy developers to those interested in the financial benefits, entrepreneurs must tailor their approach to different segments. Knowing how to communicate with newcomers versus seasoned Bitcoiners can significantly impact a startup's success. The Bitcoin market requires a nuanced understanding of its participants and a strategic engagement plan to navigate its unique dynamics.
 
-![image](assets/9/3.webp)
+![Timeline of a typical Bitcoin journey, from first hearing of Bitcoin and first BTC to meetups, conferences and a first BTC start-up.](assets/9/3.webp)
 
 - Timeline illustrating key milestones in a Bitcoin journey, from first hearing about Bitcoin to starting a Bitcoin-related venture
 
@@ -1015,7 +1070,7 @@ It's essential to identify and understand where your target market stands on the
 
 #### Strategic considerations
 
-Strategically aligning your product with existing infrastructure, such as the Lightning Network or Bitcoin Core, can reduce the time to market and increase the chances of success. Evaluating the uniqueness of the idea and its potential reach — whether it targets Bitcoiners or a broader, non-Bitcoin audience — can guide development decisions. A successful strategy often involves combining personal passion with market research to identify gaps and opportunities.
+Strategically aligning your product with existing infrastructure, such as the Lightning Network or Bitcoin Core, can reduce the time to market and increase the chances of success. Evaluating the uniqueness of the idea and its potential reach (whether it targets Bitcoiners or a broader, non-Bitcoin audience) can guide development decisions. A successful strategy often involves combining personal passion with market research to identify gaps and opportunities.
 
 ### Open source and monetization in the Bitcoin ecosystem
 
@@ -1039,13 +1094,13 @@ Strategic planning is essential, whether the goal is rapid growth for a future a
 
 ### Navigating regulatory and technological challenges
 
-Bitcoin startups face complex regulatory environments that vary across regions. Entrepreneurs must be vigilant about local and global regulations, ensuring compliance while preserving the decentralized nature of Bitcoin. At the same time, understanding the technical layers within Bitcoin—such as Bitcoin Core, sidechains, and the Lightning Network—enables startups to make informed decisions about where to focus their innovation. The use of existing solutions, such as LNBits or ZBD, can accelerate development, allowing entrepreneurs to focus on proving their concept before investing in proprietary technology.
+Bitcoin startups face complex regulatory environments that vary across regions. Entrepreneurs must be vigilant about local and global regulations, ensuring compliance while preserving the decentralized nature of Bitcoin. At the same time, understanding the technical layers within Bitcoin (such as Bitcoin Core, sidechains, and the Lightning Network) enables startups to make informed decisions about where to focus their innovation. The use of existing solutions, such as LNBits or ZBD, can accelerate development, allowing entrepreneurs to focus on proving their concept before investing in proprietary technology.
 
 ### Networking and community building
 
 The Bitcoin ecosystem thrives on personal connections and community involvement. Participating in conferences, hackathons, and meetups is essential for building relationships with potential users, investors, and collaborators. Creating a loyal community around a product or brand not only aids in gaining early traction but also helps in refining the product based on real user feedback. In Bitcoin, where the audience values authenticity and transparency, building a community can be as crucial as building the product itself.
 
-![image](assets/9/4.webp)
+![Screenshot of the Plan B Network events map with upcoming conferences, workshops and meetups, a way to meet the community.](assets/9/4.webp)
 
 ### Future outlook for Bitcoin startups
 
@@ -1073,21 +1128,21 @@ Free Libre Open Source Software (FLOSS) is a paradigm that combines the principl
 
 #### The origins and development of FLOSS
 
-In the late 1960s, the software industry began to recognize the business potential of software products, leading to the introduction of software copyrights in 1974. This shift in perception transformed software into a valuable asset, with companies like AT&T initially offering Unix systems for free before transitioning to a commercial model. This commercialization prompted resistance from the hacker community, resulting in pivotal moments, such as Richard Stallman's launch of the GNU Project in 1983 and the publication of the GNU Manifesto in 1985. These efforts laid the groundwork for the Free Software Movement and ultimately led to the formation of the Free Software Foundation.
+In the late 1960s, the software industry began to recognize the business potential of software products, leading to the extension of copyright to software, confirmed in 1980. This shift in perception transformed software into a valuable asset, with companies like AT&T initially offering Unix systems for free before transitioning to a commercial model. This commercialization prompted resistance from the hacker community, resulting in pivotal moments, such as Richard Stallman's launch of the GNU Project in 1983 and the publication of the GNU Manifesto in 1985. These efforts laid the groundwork for the Free Software Movement and ultimately led to the formation of the Free Software Foundation.
 
-![image](assets/9/5.webp)
+![Logo of the GNU General Public License, the GNU head next to the letters GPL.](assets/9/5.webp)
 
 #### Key principles and expansion of FLOSS
 
 The Free Software Definition emphasizes four key freedoms that ensure software remains free and adaptable. The introduction of the GNU General Public License (GPL) in 1989 further enforced these principles, requiring that derivative works remain open and accessible. The release of the Linux kernel by Linus Torvalds in 1991 marked a significant acceleration in free software development, leading to the proliferation of FLOSS projects throughout the 1990s. The increasing accessibility of the internet fueled this expansion, enabling global collaboration and innovation.
 
-![image](assets/9/6.webp)
+![Slide comparing GPL-3.0 and MIT: GPL scores high on philosophy and suits communities, MIT is less restrictive and suits corporate use.](assets/9/6.webp)
 
 #### The rise of open source and its market impact
 
 By the late 1990s, the term "open source" gained prominence as a more commercially palatable alternative to "free software." This rebranding, coupled with significant milestones like Netscape's release of the Mozilla source code, led to the establishment of the Open Source Initiative. This shift highlighted the practical benefits of open-source software, promoting diverse licensing and widespread adoption. The evolution of FLOSS has been critical in shaping the software industry, influencing both the development methodologies and market strategies of companies worldwide.
 
-![image](assets/9/7.webp)
+![Logo of the Open Source Initiative, a green keyhole-shaped circle.](assets/9/7.webp)
 
 ### FLOSS in the modern context
 
@@ -1148,12 +1203,12 @@ But this is just the beginning! We are thrilled to announce that **Plan ₿ Biz 
 
 #### Stay Connected for Updates
 
-Plan ₿ Biz School is more than just a course—it’s a growing educational initiative aimed at empowering the next generation of Bitcoin professionals. We invite you to stay connected with us and be the first to receive updates on **Plan ₿ Biz School 2025**:
+Plan ₿ Biz School is more than just a course: it’s a growing educational initiative aimed at empowering the next generation of Bitcoin professionals. We invite you to stay connected with us and be the first to receive updates on **Plan ₿ Biz School 2025**:
 
 - Follow us on **social media** for the latest news, announcements, and insights.
 - **Get ready for another year of cutting-edge Bitcoin education!**
 
-Stay tuned—more details coming soon!
+Stay tuned: more details coming soon!
 
 https://planb.academy/en/courses/c762773a-9017-4129-bc0e-06adf86050ef
 
@@ -1165,6 +1220,11 @@ https://planb.academy/en/courses/c762773a-9017-4129-bc0e-06adf86050ef
 
 <isCourseReview>true</isCourseReview>
 
+
+## Final Exam
+<chapterId>8d3421b8-7064-4dee-ab0a-1f7dc3bc5923</chapterId>
+
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 <chapterId>1c761d5f-34fc-4f05-9d13-4e1f33a92f5b</chapterId>

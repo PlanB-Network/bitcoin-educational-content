@@ -24,28 +24,40 @@ Note: The videos for this course are only available in English.
 # Introduction
 <partId>f8d4a3c7-9b2e-4e5f-a1d3-8c6f9e2b4a15</partId>
 
-## Course presentation
+## Course overview
 <chapterId>a2e5f8b9-4c3d-41e7-b9f2-6d8a3c5e9f14</chapterId>
+
+### Welcome
 
 Welcome to this advanced technical course on Taproot Assets, designed for experienced developers ready to extend Bitcoin's capabilities into multi-asset protocols. This course provides comprehensive coverage of the Taproot Assets Protocol from theoretical foundations to production deployment.
 
-**Section 1: Protocol Foundations**
+### What you will learn
 
-The first section explores the cryptographic architecture underlying Taproot Assets. You'll understand how MerkleSum Sparse Merkle Trees enable efficient proof systems, how assets are embedded within Bitcoin transactions, and how the protocol maintains privacy while enabling verification. We cover the integration with Lightning Network for instant transfers and the universe system for proof distribution.
+By the end of this course, you will be able to:
 
-**Section 2: Installation and Configuration**
+- **Explain how Taproot Assets work**: how assets are embedded in Bitcoin transactions, how MerkleSum Sparse Merkle Trees enable efficient proofs, and how universes distribute those proofs.
+- **Install and configure tapd**: build from source, prototype with Polar, or launch with Lightning Terminal (litd), and join a universe federation.
+- **Mint assets**: create fungible and non-fungible assets from both the CLI and the API.
+- **Send and burn assets**: execute transfers and burns from the CLI and the REST API, and verify them on-chain.
+- **Run Taproot Assets in production**: update tapd across installation types, build a node from scratch, and run a price oracle.
 
-The second section focuses on practical deployment. You'll learn multiple installation methods including source compilation, binary deployment, and integration with Lightning Terminal (LitD). We cover both development environments using Polar and production configurations with proper security and system integration.
+### Curriculum
 
-**Section 3: Operations and Development**
+The course is organized into four parts:
 
-The third section covers asset operations from CLI and API perspectives. You'll master minting fungible and non-fungible assets, executing on-chain and Lightning transfers, and managing asset lifecycles including burns. We explore the comprehensive API architecture including REST and gRPC interfaces.
+**Part 1, The Taproot Asset Protocol.** This part explores the cryptographic architecture underlying Taproot Assets. You'll understand how MerkleSum Sparse Merkle Trees enable efficient proof systems, how assets are embedded within Bitcoin transactions, and how the protocol maintains privacy while enabling verification. We cover the integration with Lightning Network for instant transfers and the universe system for proof distribution.
 
-**Section 4: Advanced Topics**
+**Part 2, Initial installation and configuration.** This part focuses on practical deployment. You'll learn multiple installation methods including source compilation, binary deployment, and integration with Lightning Terminal (LitD). We cover both development environments using Polar and production configurations with proper security and system integration.
 
-The final section addresses production concerns including running price oracles, managing universe federations, building nodes from scratch, and maintaining TAPD installations. You'll learn to build applications leveraging PSBTs for complex multi-party operations.
+**Part 3, First mints and transactions.** This part covers asset operations from CLI and API perspectives. You'll master minting fungible and non-fungible assets, executing on-chain and Lightning transfers, and managing asset lifecycles including burns. We explore the comprehensive API architecture including REST and gRPC interfaces.
 
-This course emphasizes hands-on implementation with real code examples, API interactions, and troubleshooting guidance for production deployments.
+**Part 4, Diving deeper into Taproot Assets.** The final part addresses production concerns including running price oracles, managing universe federations, building nodes from scratch, and maintaining TAPD installations. You'll learn to build applications leveraging PSBTs for complex multi-party operations.
+
+This course emphasizes hands-on implementation with real code examples, API interactions, and troubleshooting guidance for production deployments. Let's dive in!
+
+### About the course author
+
+**[Hannah Rosenberg](https://planb.academy/professors/hannah-rosenberg)** is a Developer Advocate at Lightning Labs. She holds a bachelor's degree in Economics from the University of Illinois Chicago, where she became deeply fascinated with money. When she discovered Bitcoin in 2012, she quickly fell in love. With years of experience as a web developer, Hannah began studying and working within the cryptocurrency technology space, founded Velas Commerce, and in 2017 began teaching crypto technology at UIC and various non-profits.
 
 # The Taproot Asset Protocol 
 <partId>d7f9e2c4-3a5b-4f8e-9c1d-2b6a8e5f3d17</partId>
@@ -56,7 +68,7 @@ This course emphasizes hands-on implementation with real code examples, API inte
 
 ### Understanding Taproot Asset
 
-The [Taproot](https://planb.academy/resources/glossary/taproot) Asset (orginally Taproot Asset Representation Overlay aka Taro) represents a groundbreaking advancement in Bitcoin's capabilities, introducing a new Taproot-powered protocol for issuing assets directly on the Bitcoin [blockchain](https://planb.academy/resources/glossary/blockchain). What makes Taproot Asset particularly revolutionary is its ability to enable these assets to be transferred seamlessly over the [Lightning Network](https://planb.academy/resources/glossary/lightning-network), combining the security of Bitcoin's base layer with the speed and efficiency of Lightning payments.
+The [Taproot](https://planb.academy/resources/glossary/taproot) Asset (originally Taproot Asset Representation Overlay aka Taro) represents a groundbreaking advancement in Bitcoin's capabilities, introducing a new Taproot-powered protocol for issuing assets directly on the Bitcoin [blockchain](https://planb.academy/resources/glossary/blockchain). What makes Taproot Asset particularly revolutionary is its ability to enable these assets to be transferred seamlessly over the [Lightning Network](https://planb.academy/resources/glossary/lightning-network), combining the security of Bitcoin's base layer with the speed and efficiency of Lightning payments.
 
 Since Taproot Asset is fundamentally powered by Taproot, understanding this protocol requires a solid foundation in Taproot's mechanics and capabilities. The integration with Taproot is not merely technical convenience but rather the cornerstone that enables Taproot Asset's unique approach to asset representation and transfer. This Taproot foundation allows Taproot Asset to leverage Bitcoin's existing security model while introducing new functionality that was previously impossible.
 
@@ -64,11 +76,11 @@ Taproot assets can be conceptualized as specialized [UTXOs](https://planb.academ
 
 ### MerkleSum as cryptographic foundation
 
-Taproot Asset employs a sophisticated data structure called the MerkleSum Sparse [Merkle Tree](https://planb.academy/resources/glossary/merkle-tree), which combines multiple cryptographic concepts to achieve the protocol's security and efficiency goals. When spending a Taproot asset, users must prove ownership through a Merkle tree inclusion proof, demonstrating that their asset exists within the committed tree structure. However, Taproot Asset's requirements extend beyond simple inclusion proofs—the protocol must also demonstrate that spending transactions properly relinquish ownership of assets, which requires proving the absence of data rather than its presence.
+Taproot Asset employs a sophisticated data structure called the MerkleSum Sparse [Merkle Tree](https://planb.academy/resources/glossary/merkle-tree), which combines multiple cryptographic concepts to achieve the protocol's security and efficiency goals. When spending a Taproot asset, users must prove ownership through a Merkle tree inclusion proof, demonstrating that their asset exists within the committed tree structure. However, Taproot Asset's requirements extend beyond simple inclusion proofs: the protocol must also demonstrate that spending transactions properly relinquish ownership of assets, which requires proving the absence of data rather than its presence.
 
 Sparse Merkle Trees solve the challenge of proving data absence by storing objects at leaf locations defined by the binary expression of the [SHA-256](https://planb.academy/resources/glossary/sha256) digest of that data. This deterministic placement means that any object can produce the exact route to where it would be located in the tree if it were present. When an asset is spent or transferred, the protocol can prove that the asset has been removed from its expected location without revealing the entire tree structure.
 
-The "Sum" aspect introduces additional security guarantees specifically designed for asset protocols. In a Merkle Sum Tree, each leaf contains numeric values representing asset quantities, and each internal node carries the sum of all values in its subtree. The root of the tree therefore contains the total sum of all assets within the entire structure. This summation property provides crucial anti-inflation guarantees—by examining the root sum, validators can efficiently verify that assets stored in the tree haven't been artificially inflated without needing to examine every individual asset.
+The "Sum" aspect introduces additional security guarantees specifically designed for asset protocols. In a Merkle Sum Tree, each leaf contains numeric values representing asset quantities, and each internal node carries the sum of all values in its subtree. The root of the tree therefore contains the total sum of all assets within the entire structure. This summation property provides crucial anti-inflation guarantees: by examining the root sum, validators can efficiently verify that assets stored in the tree haven't been artificially inflated without needing to examine every individual asset.
 
 The complete MerkleSum Sparse Merkle Tree structure integrates seamlessly with Bitcoin's Taproot functionality through a process that embeds the tree root into a Taproot tree leaf. Using the tap tweak mechanism, the protocol commits to the tree root within the transaction itself, creating an unbreakable cryptographic link between the Bitcoin transaction and the Taproot asset data.
 
@@ -147,7 +159,7 @@ The Taproot Assets protocol relies heavily on cryptographic proofs to enable sec
 
 The Tapd implementation provides comprehensive tools for working with proofs through various API endpoints. The query proof functionality allows applications to retrieve specific proofs from universe servers using asset identifiers or group keys. Proof import functionality allows applications to add new proofs to their local universe instances, facilitating the distribution of asset information across the network. The wallet API includes specialized endpoints for verifying asset ownership using proofs, involving checking cryptographic signatures, validating Merkle tree structures, and ensuring that all referenced Bitcoin transactions exist on the blockchain.
 
-The universe system represents a crucial infrastructure component that facilitates asset discovery and proof distribution within the Taproot Assets ecosystem. A universe can be conceptualized as serving multiple roles simultaneously: a virtual mempool for pending asset operations, an explorer for asset history, a repository for proof data, and a transaction library for completed operations. Operating a universe server is straightforward, as the functionality is built directly into the Taproot Assets daemon—any Tapd instance can serve as a universe by configuring it to listen on the appropriate RPC port and ensuring network accessibility.
+The universe system represents a crucial infrastructure component that facilitates asset discovery and proof distribution within the Taproot Assets ecosystem. A universe can be conceptualized as serving multiple roles simultaneously: a virtual mempool for pending asset operations, an explorer for asset history, a repository for proof data, and a transaction library for completed operations. Operating a universe server is straightforward, as the functionality is built directly into the Taproot Assets daemon: any Tapd instance can serve as a universe by configuring it to listen on the appropriate RPC port and ensuring network accessibility.
 
 The federation concept extends the universe model to enable coordination between multiple universe servers. Each client can define its own federation, which represents a set of trusted universe servers from which it will accept asset information and proof data. Federation members periodically synchronize with each other, exchanging information about newly created assets and completed transfers. This federated approach provides redundancy, improves data availability, and enables users to choose their preferred sources of asset information while balancing decentralization with practical usability concerns.
 
@@ -171,7 +183,7 @@ Installing TAPD from source requires a properly configured Go development enviro
 
 ### Step-by-Step Installation and Configuration
 
-The installation process begins with obtaining the TAPD source code and preparing the build environment. Navigate to your user's home directory and clone the TAPD repository from the official Lightning Labs GitHub. After cloning, it's essential to checkout the specific version you want to install rather than using the development branch, which may contain unstable or experimental features. For this installation, we'll use version 0.3.0, which represents a stable release with full mainnet compatibility.
+The installation process begins with obtaining the TAPD source code and preparing the build environment. Navigate to your user's home directory and clone the TAPD repository from the official Lightning Labs GitHub. After cloning, it's essential to checkout the specific version you want to install rather than using the development branch, which may contain unstable or experimental features. For this installation, we'll use version 0.3.0, the first release to support mainnet (still an alpha release).
 
 The compilation process uses Go's built-in build system through the provided Makefile. The `make install` command handles all compilation steps, dependency resolution, and binary installation automatically. During compilation, the build system creates two primary binaries: `tapd` (the main daemon) and `tapcli` (the command-line interface). These binaries are installed in your Go binary directory, typically located at `$HOME/go/bin/`.
 
@@ -185,7 +197,7 @@ Integrating TAPD as a system service ensures reliable operation, automatic start
 
 The systemd configuration should include appropriate restart policies to handle temporary failures and ensure service availability. Setting a reasonable startup delay after LND initialization helps prevent race conditions during system boot or service restart scenarios. Once the systemd service is configured and enabled, standard systemd commands provide complete service lifecycle management. Proper service integration also enables automatic startup during system boot, ensuring that your TAPD installation remains operational even after system restarts or power cycles.
 
-After completing the installation and configuration process, thorough verification ensures that all components are working correctly. The first verification step involves confirming that all required services are running correctly—your system should show Bitcoin Core, LND, and TAPD all in active states with no error conditions. Beyond basic service status, verification should include testing TAPD's API responsiveness and network connectivity. The TAPD CLI provides tools for basic functionality testing and can confirm that the daemon is properly connected to both the Bitcoin network and Lightning Network.
+After completing the installation and configuration process, thorough verification ensures that all components are working correctly. The first verification step involves confirming that all required services are running correctly: your system should show Bitcoin Core, LND, and TAPD all in active states with no error conditions. Beyond basic service status, verification should include testing TAPD's API responsiveness and network connectivity. The TAPD CLI provides tools for basic functionality testing and can confirm that the daemon is properly connected to both the Bitcoin network and Lightning Network.
 
 Alternative approaches may be more suitable for specific use cases. Binary installations eliminate the need for development tools and reduce installation time significantly. Lightning Terminal (LitD) provides an integrated approach that combines all Lightning Labs services into a single package, simplifying deployment and management while providing a unified interface for all Lightning Network operations.
 
@@ -244,7 +256,7 @@ Security considerations are paramount when configuring LitD, particularly regard
 
 ### Service Integration and Verification
 
-Once LitD is running with a created wallet, verification of proper operation becomes essential. The `litcli status` command provides an overview of all running services and their current state, offering a quick health check for the entire system. Individual service testing involves using their respective CLI tools to perform basic operations—for LND, checking node information and sync status; for TAPD, querying for existing assets and verifying connectivity to universe servers.
+Once LitD is running with a created wallet, verification of proper operation becomes essential. The `litcli status` command provides an overview of all running services and their current state, offering a quick health check for the entire system. Individual service testing involves using their respective CLI tools to perform basic operations: for LND, checking node information and sync status; for TAPD, querying for existing assets and verifying connectivity to universe servers.
 
 For production deployments, proper system integration through SystemD ensures reliable service management and automatic startup. Creating a SystemD service file for LitD involves defining the service dependencies, startup commands, and restart policies. The service should be configured to start after BitcoinD to ensure the Bitcoin backend is available when LitD initializes. Once the service file is created and enabled, SystemD manages the LitD process lifecycle, including automatic startup on system boot and restart on failure.
 
@@ -254,7 +266,7 @@ The final verification step involves testing TAPD's connectivity to universe ser
 <chapterId>e3d8b6f4-7c9a-4e2b-8f5c-9a1d3e6b7c54</chapterId>
 :::video id=42e7cc5c-18cf-47b0-9d42-879f14733cd5:::
 
-### Dicovering Universe Concepts
+### Discovering Universe Concepts
 
 In the Taproot Assets ecosystem, a universe serves as a fundamental data storage mechanism that enables nodes to share and synchronize asset information across the network. A universe functions like a library storing books with taproot asset data and proofs, operates similarly to a block explorer with searchable records, or resembles a GitHub repository hosting distributed data.
 
@@ -296,13 +308,13 @@ The combination of CLI and API access provides operational flexibility - CLI com
 
 ### Transferring Taproot Assets via Command Line Interface
 
-This guide demonstrates transferring Taproot assets between nodes using the CLI, building on our previous minting operations. We'll use a two-node setup—Alice and Bob—to illustrate the complete transfer workflow within the Taproot Assets Protocol Daemon (TAPD) ecosystem.
+This guide demonstrates transferring Taproot assets between nodes using the CLI, building on our previous minting operations. We'll use a two-node setup (Alice and Bob) to illustrate the complete transfer workflow within the Taproot Assets Protocol Daemon (TAPD) ecosystem.
 
 Unlike traditional centralized systems that update databases, Taproot asset transfers leverage Bitcoin's blockchain infrastructure while maintaining efficiency and privacy benefits. This ensures cryptographically secure, verifiable transfers while preserving Bitcoin's decentralized nature.
 
 ### Node Configuration and Universe Federation
 
-Our demonstration uses two distinct nodes: Alice (primary node on Ubuntu) and Bob (older testnet configuration). Both maintain full TAPD functionality and participate in a universe federation—a critical requirement for successful transfers.
+Our demonstration uses two distinct nodes: Alice (primary node on Ubuntu) and Bob (older testnet configuration). Both maintain full TAPD functionality and participate in a universe federation: a critical requirement for successful transfers.
 
 The universe system enables nodes to share asset metadata and maintain synchronized information about available assets. Without this shared understanding, receiving nodes would lack the necessary information to properly request and validate incoming transfers. This federation approach eliminates manual coordination of asset metadata between parties. Instead of Alice separately communicating asset details to Bob, the universe system ensures Bob's node automatically maintains awareness of available assets, significantly streamlining the transfer process while maintaining security standards.
 
@@ -310,13 +322,13 @@ The universe system enables nodes to share asset metadata and maintain synchroni
 
 Before initiating transfers, we verify Alice's current holdings: 200 CLI demo tokens and a reduced quantity of API demo tokens (having previously transferred 10 to another party). This existing transfer history demonstrates accurate balance tracking across multiple transactions.
 
-The verification process examines both quantity and specific batch information for each asset type. Each asset carries unique identifying information, including an asset ID that serves as the primary reference for all transfer operations—functioning like a unique identifier in traditional databases but within the Taproot protocol's cryptographic framework.
+The verification process examines both quantity and specific batch information for each asset type. Each asset carries unique identifying information, including an asset ID that serves as the primary reference for all transfer operations, functioning like a unique identifier in traditional databases but within the Taproot protocol's cryptographic framework.
 
 The transfer begins with Bob generating a specialized address containing all information Alice needs. Bob uses the command: `tapcli address new --asset_id [ASSET_ID] --amt [AMOUNT]`. The asset ID specifies which asset Bob wishes to receive, while the amount indicates the desired quantity. In our demonstration, Bob requests 10 API demo tokens.
 
-Upon execution, Bob's node produces an encoded TAPD address—a lengthy string containing destination information, cryptographic proofs, and validation data required for secure transfer. The transmission of this address from Bob to Alice occurs outside the TAPD protocol, typically at the application layer. This design maintains flexibility in communication while ensuring standardized, secure cryptographic operations.
+Upon execution, Bob's node produces an encoded TAPD address: a lengthy string containing destination information, cryptographic proofs, and validation data required for secure transfer. The transmission of this address from Bob to Alice occurs outside the TAPD protocol, typically at the application layer. This design maintains flexibility in communication while ensuring standardized, secure cryptographic operations.
 
-With Bob's encoded address, Alice executes: `tapcli assets send --addr [ENCODED_ADDRESS]`. This command instructs Alice's node to construct and broadcast the on-chain transaction transferring the specified assets to Bob. Despite complex behind-the-scenes operations—Bitcoin transaction construction, cryptographic proof generation, and network coordination—the CLI interface presents a simple command structure.
+With Bob's encoded address, Alice executes: `tapcli assets send --addr [ENCODED_ADDRESS]`. This command instructs Alice's node to construct and broadcast the on-chain transaction transferring the specified assets to Bob. Despite complex behind-the-scenes operations (Bitcoin transaction construction, cryptographic proof generation, and network coordination) the CLI interface presents a simple command structure.
 
 Upon successful execution, Alice's node provides comprehensive transfer information, including cryptographic proofs transmitted to Bob's node. These proofs serve as verifiable evidence, allowing Bob to independently confirm legitimate asset transfer. The system generates an on-chain transaction ID verifiable through standard Bitcoin block explorers.
 
@@ -324,7 +336,7 @@ This proof generation represents a critical security feature. Rather than requir
 
 ### Transfer Verification and Technical Considerations
 
-The `tapcli assets transfers` command provides comprehensive data about all node transfers, including status, proof data, and transaction details—invaluable for troubleshooting or monitoring node activity.
+The `tapcli assets transfers` command provides comprehensive data about all node transfers, including status, proof data, and transaction details: invaluable for troubleshooting or monitoring node activity.
 
 Transfer verification requires patience as the system awaits on-chain confirmation before updating balances. This ensures proper recording on the Bitcoin blockchain with sufficient security through [proof-of-work](https://planb.academy/resources/glossary/proof-of-work) consensus. The process typically requires one or more blocks after transaction inclusion. During this period, transfers exist in pending state, with final confirmation occurring after required blocks are added.
 
@@ -384,13 +396,13 @@ When implementing API-based asset transfers in production applications, error ha
 
 ### Transferring Taproot Assets via Command Line Interface
 
-This guide demonstrates transferring Taproot assets between nodes using the CLI, building on our previous minting operations. We'll use a two-node setup—Alice and Bob—to illustrate the complete transfer workflow within the Taproot Assets Protocol Daemon (TAPD) ecosystem.
+This guide demonstrates transferring Taproot assets between nodes using the CLI, building on our previous minting operations. We'll use a two-node setup (Alice and Bob) to illustrate the complete transfer workflow within the Taproot Assets Protocol Daemon (TAPD) ecosystem.
 
 Unlike traditional centralized systems that update databases, Taproot asset transfers leverage Bitcoin's blockchain infrastructure while maintaining efficiency and privacy benefits. This ensures cryptographically secure, verifiable transfers while preserving Bitcoin's decentralized nature.
 
 ### Node Configuration and Universe Federation
 
-Our demonstration uses two distinct nodes: Alice (primary node on Ubuntu) and Bob (older testnet configuration). Both maintain full TAPD functionality and participate in a universe federation—a critical requirement for successful transfers.
+Our demonstration uses two distinct nodes: Alice (primary node on Ubuntu) and Bob (older testnet configuration). Both maintain full TAPD functionality and participate in a universe federation: a critical requirement for successful transfers.
 
 The universe system enables nodes to share asset metadata and maintain synchronized information about available assets. Without this shared understanding, receiving nodes would lack the necessary information to properly request and validate incoming transfers. This federation approach eliminates manual coordination of asset metadata between parties. Instead of Alice separately communicating asset details to Bob, the universe system ensures Bob's node automatically maintains awareness of available assets, significantly streamlining the transfer process while maintaining security standards.
 
@@ -398,13 +410,13 @@ The universe system enables nodes to share asset metadata and maintain synchroni
 
 Before initiating transfers, we verify Alice's current holdings: 200 CLI demo tokens and a reduced quantity of API demo tokens (having previously transferred 10 to another party). This existing transfer history demonstrates accurate balance tracking across multiple transactions.
 
-The verification process examines both quantity and specific batch information for each asset type. Each asset carries unique identifying information, including an asset ID that serves as the primary reference for all transfer operations—functioning like a unique identifier in traditional databases but within the Taproot protocol's cryptographic framework.
+The verification process examines both quantity and specific batch information for each asset type. Each asset carries unique identifying information, including an asset ID that serves as the primary reference for all transfer operations, functioning like a unique identifier in traditional databases but within the Taproot protocol's cryptographic framework.
 
 The transfer begins with Bob generating a specialized address containing all information Alice needs. Bob uses the command: `tapcli address new --asset_id [ASSET_ID] --amt [AMOUNT]`. The asset ID specifies which asset Bob wishes to receive, while the amount indicates the desired quantity. In our demonstration, Bob requests 10 API demo tokens.
 
-Upon execution, Bob's node produces an encoded TAPD address—a lengthy string containing destination information, cryptographic proofs, and validation data required for secure transfer. The transmission of this address from Bob to Alice occurs outside the TAPD protocol, typically at the application layer. This design maintains flexibility in communication while ensuring standardized, secure cryptographic operations.
+Upon execution, Bob's node produces an encoded TAPD address: a lengthy string containing destination information, cryptographic proofs, and validation data required for secure transfer. The transmission of this address from Bob to Alice occurs outside the TAPD protocol, typically at the application layer. This design maintains flexibility in communication while ensuring standardized, secure cryptographic operations.
 
-With Bob's encoded address, Alice executes: `tapcli assets send --addr [ENCODED_ADDRESS]`. This command instructs Alice's node to construct and broadcast the on-chain transaction transferring the specified assets to Bob. Despite complex behind-the-scenes operations—Bitcoin transaction construction, cryptographic proof generation, and network coordination—the CLI interface presents a simple command structure.
+With Bob's encoded address, Alice executes: `tapcli assets send --addr [ENCODED_ADDRESS]`. This command instructs Alice's node to construct and broadcast the on-chain transaction transferring the specified assets to Bob. Despite complex behind-the-scenes operations (Bitcoin transaction construction, cryptographic proof generation, and network coordination) the CLI interface presents a simple command structure.
 
 Upon successful execution, Alice's node provides comprehensive transfer information, including cryptographic proofs transmitted to Bob's node. These proofs serve as verifiable evidence, allowing Bob to independently confirm legitimate asset transfer. The system generates an on-chain transaction ID verifiable through standard Bitcoin block explorers.
 
@@ -412,7 +424,7 @@ This proof generation represents a critical security feature. Rather than requir
 
 ### Transfer Verification and Technical Considerations
 
-The `tapcli assets transfers` command provides comprehensive data about all node transfers, including status, proof data, and transaction details—invaluable for troubleshooting or monitoring node activity.
+The `tapcli assets transfers` command provides comprehensive data about all node transfers, including status, proof data, and transaction details: invaluable for troubleshooting or monitoring node activity.
 
 Transfer verification requires patience as the system awaits on-chain confirmation before updating balances. This ensures proper recording on the Bitcoin blockchain with sufficient security through proof-of-work consensus. The process typically requires one or more blocks after transaction inclusion. During this period, transfers exist in pending state, with final confirmation occurring after required blocks are added.
 
@@ -474,7 +486,7 @@ Before initiating any burning operations, users must have a properly configured 
 
 The first step in any burning operation involves examining the current asset inventory to identify which assets are available for destruction. The asset listing command provides a comprehensive overview of all assets currently held on the node, displaying crucial information including asset IDs, quantities, and asset types. This inventory check ensures that users have accurate information about their holdings before proceeding with any destructive operations.
 
-Asset selection requires careful consideration of both the asset type and quantity to be destroyed. The selection process involves identifying the specific asset ID of the target asset and determining the appropriate amount to burn. In typical scenarios, users might choose to burn a portion of their holdings rather than the entire balance, allowing for partial destruction while maintaining some quantity for future use. The asset ID serves as the critical identifier that ensures the burning operation targets the correct asset—this alphanumeric string uniquely identifies each asset batch and must be copied precisely to avoid errors.
+Asset selection requires careful consideration of both the asset type and quantity to be destroyed. The selection process involves identifying the specific asset ID of the target asset and determining the appropriate amount to burn. In typical scenarios, users might choose to burn a portion of their holdings rather than the entire balance, allowing for partial destruction while maintaining some quantity for future use. The asset ID serves as the critical identifier that ensures the burning operation targets the correct asset: this alphanumeric string uniquely identifies each asset batch and must be copied precisely to avoid errors.
 
 ### Executing the Burn Command
 
@@ -511,7 +523,7 @@ The complete API documentation for Taproot assets is available at lightning.engi
 
 Establishing proper connection to your Taproot assets node requires several key components for secure communication. The connection setup involves identifying the target node's internet location and port configuration, ensuring the designated port is open and ready for API communication. In this demonstration, we connect to a node designated as the "Bob node," which requires specific network configuration and authentication credentials.
 
-Local machine setup requires copies of both the admin macaroon and TLS certificate to enable authenticated communication with the remote node. These security credentials ensure that only authorized users can perform sensitive operations like asset burning—the macaroon provides authentication tokens while the TLS certificate enables encrypted communication between the local script and the remote node.
+Local machine setup requires copies of both the admin macaroon and TLS certificate to enable authenticated communication with the remote node. These security credentials ensure that only authorized users can perform sensitive operations like asset burning: the macaroon provides authentication tokens while the TLS certificate enables encrypted communication between the local script and the remote node.
 
 Before executing any burn operations, it's essential to verify the current asset inventory using the list assets endpoint. The list operation requires a simple GET request to the assets endpoint without additional parameters. This preliminary step ensures accurate information about available assets before proceeding with irreversible burn operations. The list assets response provides comprehensive information about each asset, including asset IDs, quantities, and detailed metadata. In our demonstration, the initial inventory shows 10 API demo books, providing a clear baseline for measuring the burn operation's effects.
 
@@ -527,7 +539,7 @@ The burn operation returns extensive information about the completed transaction
 
 Asset burning operations require on-chain confirmation before the new balance reflects in subsequent queries. This blockchain confirmation requirement means immediate re-querying may still show pre-burn quantities until the transaction confirms on the blockchain. Understanding this timing consideration is crucial for applications needing to coordinate multiple operations or provide real-time balance updates.
 
-The confirmation process follows standard blockchain timing patterns, with exact duration depending on network conditions and confirmation requirements. During this waiting period, the burn transaction exists in a pending state—broadcast to the network but not yet incorporated into a confirmed block. This temporary delay is normal for blockchain operations and should be accounted for in application logic.
+The confirmation process follows standard blockchain timing patterns, with exact duration depending on network conditions and confirmation requirements. During this waiting period, the burn transaction exists in a pending state: broadcast to the network but not yet incorporated into a confirmed block. This temporary delay is normal for blockchain operations and should be accounted for in application logic.
 
 After receiving on-chain confirmation, running the list assets operation again confirms successful burn completion. In our demonstration, the post-burn inventory shows 5 API demo books remaining, confirming exactly 5 assets were successfully burned as requested. This verification step provides definitive proof of correct execution and permanent asset quantity reduction.
 
@@ -566,7 +578,7 @@ To update binary installations, begin by stopping all related services using sys
 
 After removing old binaries, install new versions using the same process as initial installation: downloading the latest release, verifying checksums and signatures, and copying binaries to the appropriate directory with correct permissions. Once new binaries are in place, restart your services and perform verification checks to ensure everything functions correctly.
 
-A critical aspect of updating binary installations is preserving your data directories. These directories contain blockchain data, channel information, wallet files, and other crucial operational data. Under no circumstances should you modify or delete these directories during an update unless you specifically intend to start fresh. The separation between executable binaries and data directories is fundamental to proper node management—while you replace program files during updates, data directories remain untouched, ensuring continuity of your node's operational history.
+A critical aspect of updating binary installations is preserving your data directories. These directories contain blockchain data, channel information, wallet files, and other crucial operational data. Under no circumstances should you modify or delete these directories during an update unless you specifically intend to start fresh. The separation between executable binaries and data directories is fundamental to proper node management, while you replace program files during updates, data directories remain untouched, ensuring continuity of your node's operational history.
 
 ### Updating Source Installations
 
@@ -637,7 +649,7 @@ The initial LITD startup requires manual intervention to create and unlock the w
 
 Edge nodes serve as crucial intermediaries in the Taproot Assets ecosystem, facilitating seamless transactions between different asset types on the Lightning Network. To understand their function, consider a practical scenario where an edge node maintains both a stable coin channel with Alice and a regular Bitcoin channel with Bob. When Bob generates a Lightning invoice and sends it to Alice, she may prefer to pay using her stable coin holdings rather than Bitcoin directly.
 
-In this situation, Alice approaches the edge node with a specific request: she wants to send stable coins to the edge node, which will then forward the equivalent value in Bitcoin to Bob via the Lightning Network. The critical question becomes determining the exact exchange rate—how many stable coins must Alice send to ensure Bob receives the correct Bitcoin amount? This is where the price oracle becomes essential, serving as the authoritative source for real-time pricing information that enables accurate conversions between different asset types.
+In this situation, Alice approaches the edge node with a specific request: she wants to send stable coins to the edge node, which will then forward the equivalent value in Bitcoin to Bob via the Lightning Network. The critical question becomes determining the exact exchange rate: how many stable coins must Alice send to ensure Bob receives the correct Bitcoin amount? This is where the price oracle becomes essential, serving as the authoritative source for real-time pricing information that enables accurate conversions between different asset types.
 
 The entire process operates through the Request for Quote (RFQ) system. Alice initiates an RFQ to the edge node, which consults its price oracle to calculate the current exchange rate based on Bitcoin's market price and the specific asset's valuation. The edge node then provides Alice with a precise quote, which she can either accept or reject. This mechanism ensures transparent, market-based pricing for cross-asset transactions while maintaining the Lightning Network's speed and efficiency.
 
@@ -684,6 +696,11 @@ The RFQ system's flexibility in supporting both individual asset IDs and group k
 ## Evaluate this course
 <chapterId>20570fc0-87e9-11f0-bdd0-cff9e0b16538</chapterId>
 <isCourseReview>true</isCourseReview>
+
+## Final Exam
+<chapterId>b5f35738-a114-4b31-b62c-831bd476f451</chapterId>
+
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 <chapterId>43393838-870d-11f0-b490-cb9bbebd87d5</chapterId>

@@ -26,6 +26,52 @@ This course invites you to explore these theoretical foundations, which resonate
 <partId>ad70c6ed-6bdc-496f-8b4e-f4d7b151e175</partId>
 
 
+## Course overview
+
+<chapterId>ecc5cf59-c99d-4eb4-aedc-ff5a765076e9</chapterId>
+
+### Welcome
+
+Welcome to this course on the Austrian school of economics!
+
+Why is the Austrian school of economics enjoying a spectacular revival with the emergence of Bitcoin? This intellectual tradition, born in Vienna in 1871, proposes a radically different vision of economics: it takes the individual, his or her choices and subjective assessments as the starting point for understanding economic phenomena. Where mainstream economics relies on mathematical models and statistical aggregates, the Austrians favor deductive logic and the study of human action.
+
+This course invites you to explore these theoretical foundations, which resonate today with the very principles of Bitcoin. It is meant for anyone who wants to understand how economics, money, and Bitcoin fit together.
+
+### What you will learn
+
+By the end of this course, you will be able to:
+
+- **Explain the four methodological pillars of the Austrian school**: methodological subjectivism, methodological individualism, praxeology, and methodological dualism.
+- **Use the fundamental Austrian concepts**: time preference, the heterogeneous structure of capital, opportunity cost, the market as a process of discovery, and the central role of the entrepreneur.
+- **Understand Austrian monetary theory**: how money emerges spontaneously from the market, the Mises regression theorem, and the difference between price and value.
+- **Read prices as signals**: follow Friedrich Hayek's argument that prices carry information dispersed throughout the economy.
+- **Explain business cycles**: how central banks manipulate interest rates, how this leads to malinvestment, booms, and busts, and why economic calculation is impossible under socialism.
+- **Trace the history of the Austrian school**: from the Salamanca school, Cantillon, and French liberalism to the marginalist revolution and the dispute over methods.
+- **Connect the Austrian school to Bitcoin**: see why Bitcoin resonates with the Austrian defense of sound money and its critique of monetary manipulation.
+
+### Curriculum
+
+The course opens with an overview of the Austrian school of economics, then is organized into six parts:
+
+**Part 1, Methodological foundations.** We study the four pillars of Austrian methodology: methodological subjectivism, from the marginalist revolution of the 1870s to Carl Menger; methodological individualism; praxeology, built on the axiom of human action; and methodological dualism, with its critique of scientism.
+
+**Part 2, Fundamental economic concepts.** We cover time preference, Austrian capital theory and production detours, opportunity cost, the market as an evolutionary process, and the entrepreneur as a discoverer of opportunities.
+
+**Part 3, Monetary theory.** We see how money emerges from exchangeability, imitation, and self-interest, then how prices form through voluntary exchange and act as a vector of information according to Friedrich Hayek.
+
+**Part 4, Business cycles and state intervention.** We look at interest rates as the price of time, the role of central banks in monetary manipulation, the Austrian business cycle theory, and the impossibility of economic calculation under socialism.
+
+**Part 5, History of the Austrian school.** We trace its intellectual roots, from Spanish Scholasticism, French liberalism, Scottish classics, and Kantian philosophy to the marginalist revolution and the birth of the Austrian school.
+
+**Part 6, The Austrian school and Bitcoin.** To conclude, we explore the convergence between Austrian theory and Bitcoin, a bulwark against currency manipulation.
+
+Let's dive in!
+
+### About the course author
+
+**[Ulrich](https://planb.academy/professors/ulrich)** is a Bitcoin educator and writer specializing in economics, history, and geopolitics. He runs the Café Viennois publication and podcast, where he explores current events, individual freedoms, and economic sovereignty. He contributes to HowtoBitcoin.fr and Mises.org, bringing Austrian economics perspectives to Bitcoin education.
+
 ## Introduction to the Austrian School of Economics
 
 <chapterId>db7ba653-1ace-494c-b57b-5410a334a8d5</chapterId>
@@ -39,7 +85,7 @@ This course invites you to explore these theoretical foundations, which resonate
 The Austrian school of economics is one of the most influential and rigorous currents of thought in modern economics. Born in Vienna in 1871 with the publication of Carl Menger's Principles of Political Economy, this intellectual tradition offers a unique and coherent vision of the economic process.
 
 
-![image](assets/carl_menger_portrait.webp)
+![Colorized photo of Carl Menger, founder of the Austrian School, with round glasses and a full dark beard.](assets/carl_menger_portrait.webp)
 
 
 For over a century and a half, Austrian economists have refined their methodology and concepts to create a remarkably structured body of theory. Today, this school is enjoying a genuine revival thanks to Bitcoin, whose fundamental principles resonate deeply with the Austrian defense of a hard currency standard, the theory of the spontaneous emergence of money and the critique of government intervention.
@@ -99,7 +145,7 @@ Adam Smith, David Ricardo and Karl Marx championed this approach. David Ricardo 
 In the 1870s, three European economists, working independently, simultaneously developed a new theory based on the concept of marginal utility. William Stanley Jevons in England, Léon Walras in Switzerland and Carl Menger in Austria proposed a radically different explanation of value formation. Marginal utility is defined as the satisfaction an individual obtains from consuming an additional unit of a good.
 
 
-![image](assets/william_stanley_jevons_portrait.webp)
+![Photo of William Stanley Jevons, one of the three founders of marginal utility theory, seated in a carved chair.](assets/william_stanley_jevons_portrait.webp)
 
 
 The basic point is simple: once a need has been satisfied, an additional unit of the same good no longer represents the same value for the consumer. Let's say we offer a computer to two different people: even when faced with the same apparent needs, they won't make the same choice, because the labor required to manufacture the computer is of little importance to the consumer. The only thing that matters is the ability of the good to meet his or her own needs. What's more, those who already own a computer will not place the same value on a second device. With each additional consumption, marginal utility decreases progressively.
@@ -111,7 +157,7 @@ The basic point is simple: once a need has been satisfied, an additional unit of
 Despite their agreement on the concept of marginal utility, Walras, Jevons and Menger differ profoundly in their approach to measurement. The cardinal conception, defended by Walras and Jevons, assumes that utility can be measured in quantifiable units: a first computer unit would represent ten utility points, a second five points. Utility could thus be measured and added up.
 
 
-![image](assets/leon_walras_portrait.webp)
+![Painted portrait of Léon Walras as a young bearded man, one of the three founders of marginal utility theory.](assets/leon_walras_portrait.webp)
 
 
 Carl Menger rejected this attempt to mathematize human preferences. He understood that the complexity of human behavior made formal analysis impossible. Menger preferred the ordinal concept, based on subjective preferences. In his view, it is impossible to measure the quantitative difference between intensities of need. We can order our preferences by saying that we prefer A to B and B to C, but we can't measure how much we prefer A to B. This difference in intensity remains a reality. This difference in intensity remains an internal psychological reality, inaccessible to any objective measurement.
@@ -148,7 +194,7 @@ Classical and neoclassical economics have historically favored an aggregate appr
 For Carl Menger, founder of the Austrian school, this aggregate approach misses the point. Individual choices are not based on objective data that can be calculated and formalized, but on dynamic and deeply subjective considerations. His conception of marginalism goes beyond the simple subjectivism of other marginal economists by integrating determining factors such as time and the emerging notion of opportunity costs. Friedrich von Wieser would later develop this concept explicitly, demonstrating that the value of a good is closely linked to the utility of the alternative sacrificed in an economic choice.
 
 
-![image](assets/friedrich_von_wieser_portrait.webp)
+![Colorized photo of Friedrich von Wieser, white-bearded, seated in an armchair in a light grey suit.](assets/friedrich_von_wieser_portrait.webp)
 
 
 ### Menger's dynamic subjectivism
@@ -182,7 +228,7 @@ This approach is radically opposed to the holism advocated by the German histori
 The axiom of human action lies at the very heart of the methodology of the Austrian School of Economics. This axiom affirms a fundamental truth: the individual acts. This human action is deliberate and directed towards a precise goal, that of achieving subjective ends through carefully selected methods. This presumption forms the foundation of praxeology, the formal study of human action, on which all Austrian economic analysis is based.
 
 
-![image](assets/ludwig_von_mises_portrait.webp)
+![Black-and-white photo of Ludwig von Mises in his later years, in a suit and patterned tie.](assets/ludwig_von_mises_portrait.webp)
 
 
 Before Ludwig von Mises formally elaborated this axiom, Carl Menger had laid the foundations for this approach in his Principles of Political Economy. Menger defined economics as the theory of man's capacity to meet his needs. At the heart of the marginalist revolution of the 1870s, he developed what he called an organic, atomistic approach, emphasizing the individual as the fundamental unit of economic analysis. Unlike the German historical school, Menger anchored his reasoning in the choices made by concrete individuals. Prices, exchanges and markets emerge spontaneously from these interactions, without the intervention of a centralizing power.
@@ -237,7 +283,7 @@ This controversy touches on the very nature of the human being: is man an interc
 According to praxeology, it's impossible to find constant rules for fickle, variable subjects. Any attempt to do so is, in the words of Friedrich Hayek, akin to scientism, i.e. a pseudo-science that imitates the appearances of scientific rigor without possessing its substance.
 
 
-![image](assets/friedrich_hayek_portrait.webp)
+![Black-and-white photo of Friedrich Hayek with glasses and a moustache, in a pinstriped suit.](assets/friedrich_hayek_portrait.webp)
 
 
 Scientism consists in mechanically applying the methods of the natural sciences to the human sciences, without taking into account the fundamental differences between the objects studied.
@@ -337,7 +383,7 @@ With Eugen von Böhm-Bawerk, Austrian economists developed a robust theory of ca
 A simple example illustrates this concept. You can fish with your bare hands in a river, which is direct production. Alternatively, you can first make a fishing net, which represents a production detour. This detour requires time and effort with no immediate consumption, but once the net is finished, your productivity will increase considerably. As Böhm-Bawerk wrote, man chooses detour production methods that require more time but compensate for this delay by generating more and better products.
 
 
-![image](assets/eugen_bohm_bawerk_portrait.webp)
+![Oval studio photo of Eugen von Böhm-Bawerk with glasses and a beard, on a Vienna photographer’s card.](assets/eugen_bohm_bawerk_portrait.webp)
 
 
 ### Savings as the driving force behind capital structure
@@ -349,7 +395,7 @@ Savings play a crucial role, as they signal that current consumption is satisfie
 Economist Mark Skousen estimates that over sixty percent of productive resources available outside the public sector are devoted to the production of capital goods. This remarkable figure means that two-thirds of scarce factors of production are not devoted directly to consumption, but to perfecting the capital structure. This structure will serve the interests of consumers by enabling the production of goods of better quality, in greater quantity and at a better price.
 
 
-![image](assets/mark_skousen_portrait.webp)
+![Photo of economist Mark Skousen speaking at a lectern, both hands raised.](assets/mark_skousen_portrait.webp)
 
 
 ### The implications of capital heterogeneity
@@ -469,13 +515,13 @@ To demonstrate the impossibility of a perfect equilibrium, Mises developed the c
 The figure of the entrepreneur occupies a central place in economic theory, but its definition varies from one school of thought to another. For neoclassical economists, the entrepreneur is simply a rational allocator of resources. Joseph Schumpeter presents him as an exogenous innovator who upsets market equilibrium: the new does not emerge from the old, but appears alongside it, competing with it to the point of ruin. The Austrian school, however, develops a radically different conception.
 
 
-![image](assets/joseph_schumpeter_portrait.webp)
+![Colorized photo of Joseph Schumpeter in a light grey suit and blue tie.](assets/joseph_schumpeter_portrait.webp)
 
 
 For Austrian economists, the entrepreneurial function coincides with human action itself. Jesus Huerta de Soto asserts that anyone who acts to change the present and achieve his or her goals in the future is an entrepreneur. The Austrian entrepreneur is an economic agent endogenous to the market, who comes to serve other agents better than his predecessors. He has a better knowledge of information, which enables him to seize opportunities and respond to needs through innovation. Far from disrupting a supposedly non-existent equilibrium, the entrepreneur offers individuals new knowledge that helps them orient their choices via the price system.
 
 
-![image](assets/jesus_huerta_de_soto_portrait.webp)
+![Photo of Jesús Huerta de Soto speaking at a lectern in front of an Instituto Juan de Mariana banner.](assets/jesus_huerta_de_soto_portrait.webp)
 
 
 ### The entrepreneur as a balancing force, according to Israel Kirzner
@@ -487,7 +533,7 @@ Israel Kirzner, an economist in the Misesian tradition, conceptualized the entre
 The Kirznerian entrepreneur is a balancing driving force. He is the one who foresees, acts on and anticipates changes thanks to a better knowledge of the market. This vision explains the dynamics of the competitive process as a mechanism of permanent discovery and correction of misallocations. Huerta de Soto illustrates this crucial role of knowledge: if oil reserves seem limited, the discovery of a carburetor doubling engine efficiency would have the same economic effect as the duplication of total physical reserves.
 
 
-![image](assets/israel_kirzner_portrait.webp)
+![Photo of Israel Kirzner teaching in front of a green chalkboard to a room of students.](assets/israel_kirzner_portrait.webp)
 
 
 ### Robinson Crusoe and the entrepreneurial process
@@ -526,7 +572,7 @@ The Austrian entrepreneur is neither a simple allocator of resources nor a destr
 For Austrian economists, money is fundamentally different from the mainstream view of money as an institutional creation issued by central banks and governments. In the Austrian view, money is a rare good that emerges spontaneously from the market, freely selected by economic actors for its ability to facilitate exchange.
 
 
-![image](assets/murray_rothbard_portrait.webp)
+![Black-and-white photo of Murray Rothbard with glasses and a bow tie, leaning on the back of a chair.](assets/murray_rothbard_portrait.webp)
 
 
 The primary characteristic of money is its exchangeability. Murray Rothbard points out in "État, qu'as-tu fait de notre monnaie?" that the functions traditionally attributed to money (medium of exchange, unit of account, store of value) are merely consequences of its primary function as an intermediary in exchanges. A good becomes money because it is perceived as the most liquid by market participants. This liquidity overcomes the limitations of barter by eliminating the need for double coincidence of needs.
@@ -541,7 +587,7 @@ Money occupies a singular place among economic goods. Unlike consumer or capital
 In Austrian thinking, money also plays a crucial role in disseminating economic information in the form of prices. The price is the accounting expression of the subjective valuation of a good and, on a societal scale, what Ludwig von Mises called a "guiding star" informing all participants about the state of the market. Currency thus serves as a common denominator, translating subjective values into comparable terms.
 
 
-Mises defines money as a "transmitter of values in space and time". It allows purchasing power to be distributed in space, so as to exchange with as many people as possible, and to be deferred in time. Individuals store the fruits of their labor, made up of the two rarest resources: energy and human time.
+Mises describes money as a "transmitter of value through time and space". It allows purchasing power to be distributed in space, so as to exchange with as many people as possible, and to be deferred in time. Individuals store the fruits of their labor, made up of the two rarest resources: energy and human time.
 
 
 ### Monetary scarcity as a fundamental principle
@@ -575,7 +621,7 @@ This theorem explains well the origin of the price of traditional commodity curr
 The question of the origin of money divides economists deeply. For mainstream economists and proponents of modern monetary theory, money is essentially an institutional creation, controlled and issued by central authorities. Austrian economists propose a radically different perspective, believing that money emerges from a natural, spontaneous market process.
 
 
-Carl Menger formulated this revolutionary theory in his article "On the Origins of Money", published in 1892, in opposition to the German historical trend of Gustav von Schmoller, for whom money was a purely institutional product. To demonstrate the natural emergence of a unique exchange intermediary, Menger explains that in a barter economy, exchanges remain very limited. Economic agents must find partners with exactly the goods they need: the double coincidence of needs. This condition becomes impossible to satisfy in an economy that goes beyond the simple circle of restricted exchange. As a result, certain goods have gradually emerged as preferred intermediaries, becoming commodity currencies.
+Carl Menger formulated this revolutionary theory in his article "On the Origin of Money", published in 1892, in opposition to the German historical trend of Gustav von Schmoller, for whom money was a purely institutional product. To demonstrate the natural emergence of a unique exchange intermediary, Menger explains that in a barter economy, exchanges remain very limited. Economic agents must find partners with exactly the goods they need: the double coincidence of needs. This condition becomes impossible to satisfy in an economy that goes beyond the simple circle of restricted exchange. As a result, certain goods have gradually emerged as preferred intermediaries, becoming commodity currencies.
 
 
 ### The decisive role of imitation in the adoption process
@@ -724,7 +770,7 @@ The concept of original interest, developed by Ludwig von Mises, is defined as t
 Hans-Hermann Hoppe explains that the market interest rate represents the aggregate sum of all levels of individual time preference, balancing social savings with social investment. On a societal scale, all time preferences are reflected in the natural market interest rate, which continually changes according to the subjective valuations of economic actors.
 
 
-![image](assets/hans_hermann_hoppe_portrait.webp)
+![Photo of Hans-Hermann Hoppe seated in a white armchair on a conference stage.](assets/hans_hermann_hoppe_portrait.webp)
 
 
 The interest rate also establishes the natural link between debtor and creditor. The debtor favors present consumption and accepts to pay the price in the form of interest, since consuming now means freeing himself from the previous stage of capital accumulation. The creditor is rewarded for postponing the use of his capital in order to improve his living conditions in the future.
@@ -782,7 +828,7 @@ In Europe, these injections of liquidity enable bond sellers to increase their c
 Direct lending is another form of monetary manipulation. The central bank grants loans directly to institutions and banks, without recourse to a commercial bank. This last-resort solution gives players facing a liquidity shortage direct access to freshly printed banknotes that would normally be denied to them.
 
 
-In particular, the U.S. Federal Reserve strategically lowers borrowing rates during short periods known as discount windows. This approach was adopted in 2020-2021, when rates were cut from 2% to 0.25%.
+In particular, the U.S. Federal Reserve strategically lowers borrowing rates during short periods known as discount windows. This approach was adopted in 2020-2021, when rates were cut from 1.75% to 0.25%.
 
 
 From the Austrian point of view, all three mechanisms produce the same effect: creating money ex nihilo and distorting the price signals essential to the market. Entrepreneurs receive false signals about available savings, engage in unviable projects, and the structure of capital becomes misaligned with real consumer preferences. This systemic distortion creates the conditions for an inevitable economic crisis.
@@ -798,7 +844,7 @@ From the Austrian point of view, all three mechanisms produce the same effect: c
 ### The foundations of Austrian business cycle theory
 
 
-The Austrian theory of business cycles is one of the Austrian school's major contributions to economic thought. Mainly elaborated by Ludwig von Mises in "The Theory of Money and Credit" (1912), then further developed by Friedrich Hayek in "Business Cycles" (1931), this theory offers a comprehensive explanation of the mechanisms leading to crises and recessions. Unlike other schools of thought, which point to supply-demand imbalances, a fall in aggregate demand or monetary policy errors during a crisis, Austrian economists specifically point to central banks as responsible for these cycles.
+The Austrian theory of business cycles is one of the Austrian school's major contributions to economic thought. Mainly elaborated by Ludwig von Mises in "The Theory of Money and Credit" (1912), then further developed by Friedrich Hayek in "Prices and Production" (1931), this theory offers a comprehensive explanation of the mechanisms leading to crises and recessions. Unlike other schools of thought, which point to supply-demand imbalances, a fall in aggregate demand or monetary policy errors during a crisis, Austrian economists specifically point to central banks as responsible for these cycles.
 
 
 This theory is based on a fundamental distinction concerning the temporality of crises. For Austrian economists, the crisis begins long before the recession, sometimes months or years before. The recession represents the end of the cycle, not its beginning. What other currents call crisis is merely the painful but necessary correction of errors accumulated during expansion.
@@ -841,7 +887,7 @@ The Great Depression is a perfect illustration of this theory. As Murray Rothbar
 ### The information problem and the impossibility of centralized planning
 
 
-The Austrian school of economics is distinguished by its fundamental critique of socialism and communism. As early as 1920, in his article "Economic Calculation under Socialism", Ludwig von Mises formulated a decisive argument: without private ownership of the means of production and without a free market, it becomes impossible to obtain prices that are truly formed by supply and demand. These prices are the indispensable basis of any rational economic calculation.
+The Austrian school of economics is distinguished by its fundamental critique of socialism and communism. As early as 1920, in his article "Economic Calculation in the Socialist Commonwealth", Ludwig von Mises formulated a decisive argument: without private ownership of the means of production and without a free market, it becomes impossible to obtain prices that are truly formed by supply and demand. These prices are the indispensable basis of any rational economic calculation.
 
 
 The first major difficulty identified by Mises, and later developed by Hayek, concerns the very nature of economic information. The amount of information contained in the market - the sum of the individual choices of millions of actors - is too great, too changeable and impossible for a planning committee to know. The only theoretical possibility of carrying out a centralized calculation would be to reach a static equilibrium where nothing changes, but this possibility remains purely conceptual, as economic information is constantly changing.
@@ -898,13 +944,13 @@ These theologians and jurists developed their economic theory in the context of 
 ### The discovery of the subjectivity of value
 
 
-Diego de Covarrubias was one of the first thinkers to highlight the subjectivity of value. In 1555, he wrote that the value of a thing does not depend on its objective nature, but on the subjective appreciation of men, even if this appreciation is foolish. He took the example of wheat, which is worth more in India than in Spain, because men appreciate it more there, even though its objective nature is identical.
+Diego de Covarrubias was one of the first thinkers to highlight the subjectivity of value. In 1554, he wrote that the value of a thing does not depend on its objective nature, but on the subjective appreciation of men, even if this appreciation is foolish. He took the example of wheat, which is worth more in India than in Spain, because men appreciate it more there, even though its objective nature is identical.
 
 
 More than three centuries before Carl Menger, Covarrubias understood that value is not an intrinsic property of objects, but emerges from the subjective evaluation of individuals. This conception was radically opposed to the labor theory of value that culminated with Karl Marx. Luis Saravia de la Calle took this analysis a step further, demonstrating that costs tend to follow prices, rather than the other way round. He asserted that those who measure the right price according to labor are mistaken, since the right price arises from the abundance or shortage of goods. This idea prefigured exactly what the Austrian school would formalize concerning price formation.
 
 
-![image](assets/diego_de_covarrubias_portrait.webp)
+![Painted portrait of Diego de Covarrubias, Spanish bishop and jurist, in a white surplice with a pectoral cross.](assets/diego_de_covarrubias_portrait.webp)
 
 
 ### The dynamic concept of market and competition
@@ -916,16 +962,16 @@ The Jesuit Louis de Molina anticipated another great Austrian notion by developi
 This dynamic conception directly anticipates that which Ludwig von Mises and Friedrich Hayek would develop three centuries later. The market is not a state of static equilibrium, but a constant process of adjustment and coordination. Molina understood that competition is not a mathematically defined perfect structure, but an entrepreneurial process by which players compete to serve consumers.
 
 
-![image](assets/louis_de_molina_portrait.webp)
+![Engraved portrait of the Jesuit Louis de Molina in an oval frame.](assets/louis_de_molina_portrait.webp)
 
 
 ### Dispersed knowledge and the impossibility of central planning
 
 
-Juan de Lugo and Juan de Salas can be considered as precursors of the theory of dispersed knowledge. In 1647, Lugo concluded that the equilibrium price depends on specific circumstances that only God can know. This statement underlines the impossibility for a human being to grasp the multitude of circumstances that determine prices. Salas similarly asserted in 1617 that a precise understanding of the information created in the market process is a matter for God, not man.
+Juan de Lugo and Juan de Salas can be considered as precursors of the theory of dispersed knowledge. In 1643, Lugo concluded that the equilibrium price depends on specific circumstances that only God can know. This statement underlines the impossibility for a human being to grasp the multitude of circumstances that determine prices. Salas similarly asserted in 1617 that a precise understanding of the information created in the market process is a matter for God, not man.
 
 
-![image](assets/juan_de_mariana_portrait.webp)
+![Painted portrait of Father Juan de Mariana, an elderly Jesuit in black holding a small book.](assets/juan_de_mariana_portrait.webp)
 
 
 Father Juan de Mariana deepened this analysis by demonstrating the impossibility of a government organizing civil society by means of coercive orders, due to a lack of information. He strongly criticized government action, stating that it is a great folly for the blind to guide the seeing. This early criticism of central planning resonates directly with Ludwig von Mises' argument that economic calculation is impossible in a socialist regime. The Austrian school did not invent these ideas ex nihilo, but is part of a long intellectual tradition spanning the centuries.
@@ -956,13 +1002,13 @@ Witnessing the catastrophe of John Law's paper money system, Cantillon developed
 Jean-Baptiste Say introduced essential notions that were to have a profound influence on Austrian thought. His famous law of markets asserts that every supply creates its own demand. For Say, money is merely an instrument of circulation, not a source of wealth. This concept resonates with the Austrian vision of money as an intermediary in exchanges. Say also emphasized the entrepreneur as the principal agent of production and innovation, addressing the notion of uncertainty and the entrepreneur's unique ability to anticipate future demand.
 
 
-![image](assets/jean_baptiste_say_portrait.webp)
+![Colorized portrait of Jean-Baptiste Say in a dark coat and white cravat.](assets/jean_baptiste_say_portrait.webp)
 
 
 Frédéric Bastiat is the most famous French liberal economist of the 19th century. He criticized the unintended consequences of state intervention, a criticism that resonates with the work of Mises and Hayek on the failures of centralized planning. Bastiat understood the impossibility of the state collecting information dispersed throughout society. He believed that social harmony emerges naturally from a natural law comprising the right to exist, voluntary exchange and private property. This vision had a profound influence on Murray Rothbard. Bastiat was also one of the first to formulate an economic critique of interventionism and socialism, prefiguring arguments on the impossibility of economic calculation in a socialist regime.
 
 
-![image](assets/frederic_bastiat_portrait.webp)
+![Colorized portrait of Frédéric Bastiat, French liberal economist, in a dark coat and pale cravat.](assets/frederic_bastiat_portrait.webp)
 
 
 ### The contribution of Scottish classics and Kantian philosophy
@@ -971,16 +1017,16 @@ Frédéric Bastiat is the most famous French liberal economist of the 19th centu
 The Austrian school also owes much to Scottish thinkers such as David Hume and Adam Smith for their contribution to political freedoms and the protection of natural rights. These thinkers shared the conviction that individuals can, through appropriate institutions, pursue their personal interests in ways that benefit all. The famous metaphor of the invisible hand expresses this principle of the spontaneous emergence of a social order. As Stephen Horwitz explains, Menger and the Austrian economists provided a stronger explanation for Smith's intuitions by combining spontaneous order with marginalism and subjectivism.
 
 
-![image](assets/david_hume_portrait.webp)
+![Painted portrait of David Hume in a red coat, embroidered waistcoat and red turban.](assets/david_hume_portrait.webp)
 
 
-![image](assets/adam_smith_portrait.webp)
+![Painted portrait of Adam Smith with a white wig and a dark coat.](assets/adam_smith_portrait.webp)
 
 
 Immanuel Kant's philosophy has provided an essential conceptual framework, particularly with regard to the a priori knowledge that underpins praxeology. Kant distinguishes a priori knowledge, independent of experience, from a posteriori knowledge, derived from empirical observations. He also differentiates between the phenomenon, what the individual perceives, and the noumenon, the inaccessible thing-in-itself. Hans-Hermann Hoppe has underlined the importance of this philosophy: Kant developed the idea that our propositions can be classified according to two criteria (analytical or synthetic, a priori or a posteriori). The hallmark of Kantian philosophy is the assertion that a priori true synthetic propositions exist, and it is precisely because Mises subscribes to this thesis that he can be called a Kantian. The axiom of human action belongs to this category of propositions whose truth value can be established without recourse to empirical observation.
 
 
-![image](assets/immanuel_kant_portrait.webp)
+![Painted portrait of Immanuel Kant in a brown coat, holding a book.](assets/immanuel_kant_portrait.webp)
 
 
 ## The origins of the marginalist revolution
@@ -1017,13 +1063,13 @@ The second dominant trend was the German historical school, led by Gustav von Sc
 This methodological quarrel took place in a particular political context. The German Empire, born of the Franco-Prussian War of 1870, was characterized by nationalism and statism. The collective took precedence over the individual, and the administrative body was the main organizing force in German society. The historicist approach thus aims to legitimize the organizational superiority of the German empire in the face of the supposed disorder of British liberalism.
 
 
-![image](assets/gustav_von_schmoller_portrait.webp)
+![Black-and-white photo of Gustav von Schmoller, leader of the German Historical School, with a white beard.](assets/gustav_von_schmoller_portrait.webp)
 
 
 ### The dispute over methods and the birth of the Austrian school
 
 
-It was against this backdrop that the Methodenstreit, the quarrel between Carl Menger and Gustav von Schmoller, broke out. In his Principles of Political Economy (1871), then in his Recherches sur la méthode (1883), Menger firmly opposed historicism. For him, economics should not limit itself to chronicling facts, but seek to identify the general principles that guide human action. The task of economic science is to seek out the laws by which phenomena occur, and to discover the causal links between them.
+It was against this backdrop that the Methodenstreit, the quarrel between Carl Menger and Gustav von Schmoller, broke out. In his Principles of Economics (1871), then in his Recherches sur la méthode (1883), Menger firmly opposed historicism. For him, economics should not limit itself to chronicling facts, but seek to identify the general principles that guide human action. The task of economic science is to seek out the laws by which phenomena occur, and to discover the causal links between them.
 
 
 Menger also criticizes the statistical approach of the historicist school, believing that these balance sheets represent mere snapshots of a bygone past, incapable of revealing the timeless principles that guide the economy. Furthermore, by adopting a contextualist approach, historicists lock themselves into a reading influenced by their own era, creating an insurmountable circularity of thought.

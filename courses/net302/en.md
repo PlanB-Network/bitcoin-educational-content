@@ -40,30 +40,44 @@ Substantial changes have been made to the original version by Loïc Morel: the t
 
 <chapterId>9f238ecd-c9bb-4886-a205-2beba609fb13</chapterId>
 
+### Welcome
+
 This course provides a complete introduction to the fundamentals of IP networks. It is structured into four main sections, each covering an essential aspect for understanding, configuring and diagnosing issues in a computer network.
 
-### TCP/IP protocol
+### What you will learn
 
-In this first part, we'll lay the groundwork by exploring the concept of networking and the history of the TCP/IP protocol. We'll study its main components: IP, TCP, along with a brief look at the IPv5 QoS protocol. We'll also cover service primitives to better understand the logic of data exchange.
+By the end of this course, you will be able to:
 
-### IPv4 addressing
+- **Explain how the TCP/IP model works**: network topologies, the origins of TCP/IP, the IP and TCP protocols, encapsulation, fragmentation, and service primitives.
+- **Read and plan IPv4 addressing**: tell private, public and broadcast addresses apart, and work with classes and CIDR notation.
+- **Link IP addresses to names and hardware**: understand how DNS, Ethernet addresses and ARP work, and how NAT translates addresses.
+- **Configure the network on a Linux system**: set addresses with the `ip` command, use activation scripts, and set up bonding.
+- **Work with IPv6**: write IPv6 addresses, recognize their types and scopes, understand address assignment in a local network, address blocks, and IPv6 DNS records.
+- **Diagnose network problems layer by layer**: use tools such as `ip neigh`, `tcpdump`, Wireshark, `ping`, `traceroute`, `dig`, `nmap` and `lsof` to analyze and fix malfunctions.
 
-We will then move on to a module dedicated to IPv4 addressing. You'll learn how IPv4 is used in practice, its different address types (private, public, broadcast, etc.), the fundamental role of DNS, as well as how Ethernet addresses and the ARP protocol work. You will also discover NAT (Network Address Translation) and the basics of network configuration.
+### Curriculum
 
-### IPv6 addressing
+The course is organized into four parts:
 
-The third part focuses on IPv6 addressing, which is necessary to address the limitations of IPv4. We'll go through its standards and definitions, address assignment within a local network, address block management and the relationship between IPv6 and DNS.
+**Part 1, TCP/IP protocols.** In this first part, we'll lay the groundwork by exploring the concept of networking and the history of the TCP/IP protocol. We'll study its main components: IP, TCP, along with a brief look at the IPv5 QoS protocol. We'll also cover service primitives to better understand the logic of data exchange.
 
-### Network diagnostic tools
+**Part 2, IPv4 addressing.** We will then move on to a module dedicated to IPv4 addressing. You'll learn how IPv4 is used in practice, its different address types (private, public, broadcast, etc.), the fundamental role of DNS, as well as how Ethernet addresses and the ARP protocol work. You will also discover NAT (Network Address Translation) and the basics of network configuration.
 
-Finally, we'll conclude with a presentation of the main network diagnostics tools. These will enable you to analyze, control and troubleshout malfunctions. This part will be structured by layers: Network Access, Network, Transport and Upper layers.
+**Part 3, IPv6 addressing.** The third part focuses on IPv6 addressing, which is necessary to address the limitations of IPv4. We'll go through its standards and definitions, address assignment within a local network, address block management and the relationship between IPv6 and DNS.
+
+**Part 4, Network diagnostic tools.** Finally, we'll conclude with a presentation of the main network diagnostics tools. These will enable you to analyze, control and troubleshoot malfunctions. This part will be structured by layers: Network Access, Network, Transport and Upper layers.
+
+**NOTE**: The descriptions are based on a GNU/Linux CentOS 7 system. However, network configurations are largely the same when comparing a Debian to a CentOS system. So, we won't make any distinction. When there is one, we'll prefix it with a specific logo.
 
 By the end of this course, you'll have the fundamental knowledge to efficiently administer a network infrastructure and diagnose potential issues.
 
 Ready to dive into the world of computer networks? Let's go!
 
-**NOTE**: The descriptions are based on a GNU/Linux CentOS 7 system. However, network configurations are largely the same when comparing a Debian to a CentOS system. So, we won't make any distinction. When there is one, we'll prefix it with a specific logo.
+### About the course author
 
+**[Philippe Pierre](https://planb.academy/professors/philippe-pierre)** has worked for many years as a database administrator and Unix/Linux system administrator. He taught networks at the CNAM (Paris). He was also employed as an infrastructure engineer in a pharmaceutical laboratory and administrator of an HPC computing cluster. He was very familiar with GNU/Linux environments in a corporate setting and with high-availability systems, and enjoyed sharing his experience. This course is an adaptation of his course published on [IT-Connect](https://www.it-connect.fr/author/philippe-pierre/).
+
+**[Loïc Morel](https://planb.academy/professors/loic-morel)** writes educational content about Bitcoin, and rewrote, expanded and enriched the original text for this adaptation. Loïc is behind [Pandul](https://www.pandul.fr/), and you can also follow Loïc's work on [Twitter](https://twitter.com/Loic_Pandul) and on Nostr.
 
 # TCP/IP protocols
 
@@ -96,7 +110,7 @@ In a ring topology, devices are connected in a closed loop: each station is link
 The advantage of this arrangement lies in the simplicity of its cabling, and the absence of dependence on any central equipment. However, the continuity of the entire network depends on the health of each individual element: the failure of a single station can interrupt the entire communication system. This is why redundancy or bypass mechanisms are often put in place.
 
 
-![Image](assets/en/001.webp)
+![Ring topology: five computers on one closed loop, each linked to its two neighbours](assets/en/001.webp)
 
 
 ### Tree network
@@ -106,7 +120,7 @@ The tree network, or hierarchical topology, is modeled after the structure of a 
 This hierarchical layout works particularly well for large networks that need a clear division of responsibilities and segmented management. However, it also makes the network vulnerable to the failure of higher-level nodes: losing the root or a main branch can cut off entire sections of the infrastructure.
 
 
-![Image](assets/en/002.webp)
+![Tree topology: one computer at the top, two below it, each with two more, in a hierarchy of levels](assets/en/002.webp)
 
 
 ### Bus network
@@ -116,7 +130,7 @@ In a bus topology, all devices share the same transmission medium, typically a c
 The bus topology's main advantage is low installation cost, thanks to simplified cabling.  However, in older coaxial-based implementations (Ethernet 10BASE2/10BASE5), disconnecting or losing a single station could disrupt or even halt all traffic, as the bus electrical continuity and termination impedance would no longer be maintained. Having a single physical medium is also a critical weakness: any break or fault stops communication for the entire network.
 
 
-![Image](assets/en/003.webp)
+![Bus topology: four computers tapped onto one shared cable](assets/en/003.webp)
 
 
 ### Star network
@@ -126,7 +140,7 @@ The star topology, also known as "hub and spoke", is the most common today, espe
 This layout makes management and maintenance easy: if one peripheral device fails, the rest of the network remains unaffected. The downside is that the central device is a single point of failure: if it goes down, communication stops everywhere. Cable quality and link lengths must also be carefully considered to maintain good performance.
 
 
-![Image](assets/en/004.webp)
+![Star topology: four computers each linked to one central device](assets/en/004.webp)
 
 
 **Note**: there are still networks organized in a linear, bus-like topology, where equipment is connected one after the other. This solution, although inexpensive to deploy, has the major drawback that a single break isolates some of the hosts, splitting the network into independent subsets.
@@ -138,7 +152,7 @@ The mesh network is designed for maximum redundancy: every device is directly co
 The trade-off is that the number of connections to be established increases rapidly with the number of terminals. For `N` connection points, `N × (N-1) / 2` separate links are required, making this topology expensive and complex to deploy. It's therefore used mainly in critical networks requiring very high availability, such as certain parts of the Internet or sensitive industrial systems.
 
 
-![Image](assets/en/005.webp)
+![Mesh topology: five computers, each linked directly to every other one](assets/en/005.webp)
 
 
 Other variations exist, such as grid or hypercube networks, which are designed for specialized needs in distributed computing or parallel processing.
@@ -151,7 +165,9 @@ On a global scale, the Internet is a massive interconnection of networks using d
 <chapterId>266b6864-8789-48d7-bc85-001cb9f1651f</chapterId>
 
 
-The origins of the TCP protocol lie with **ARPA** (*Advanced Research Projects Agency*, renamed "DARPA" in 1972), which launched the **ARPANET** project in 1966. The first ARPANET segment went live in October 1969, interconnecting UCLA and Stanford universities. The aim was to link research centers through a packet-switched network that could keep communications running even in the event of partial infrastructure failure.
+### From ARPANET to TCP/IP
+
+The origins of the TCP protocol lie with **ARPA** (*Advanced Research Projects Agency*, renamed "DARPA" in 1972), which launched the **ARPANET** project in 1966. The first ARPANET segment went live in October 1969, interconnecting UCLA and the Stanford Research Institute (SRI). The aim was to link research centers through a packet-switched network that could keep communications running even in the event of partial infrastructure failure.
 
 As part of this dynamic, ARPA financed the University of Berkeley to integrate the first TCP/IP protocols into its BSD Unix system. This played a major role in spreading and standardizing the protocol, first in the academic world, and later in industry.
 
@@ -164,6 +180,8 @@ ARPANET is therefore the historical foundation of today's Internet. Indeed, the 
 - the World Wide Web (www),
 - file transfer and sharing...
 
+### Governance of the Internet protocols
+
 The governance and evolution of these protocols are overseen by the ***Internet Architecture Board*** (IAB). 
 This organization coordinates technical directions through two main structures:
 - **IRTF** (_Internet Research Task Force_), which conducts long-term research on protocol evolution and improvement.
@@ -172,6 +190,8 @@ This organization coordinates technical directions through two main structures:
 The distribution of network resources (IP address ranges, autonomous system numbers, root domain names, etc.) is coordinated internationally by **IANA/ICANN**. Operational management relies on: **RIR** (*Regional Internet Registries*): **RIPE NCC** (Europe, Middle East, Central Asia), **ARIN**, **APNIC**, **LACNIC** and **AFRINIC**.
 
 All TCP/IP protocol specifications are recorded in documents called **RFC** (_Request For Comments_), which serve as authoritative technical references. RFCs are continually updated and numbered to reflect the ongoing evolution of the protocol suite.
+
+### The TCP/IP layered model
 
 The TCP/IP stack is often represented as a stack of four functional layers,  often compared to the seven-layer **OSI** (_Open Systems Interconnection_) model developed by the **ISO** (_International Standards Organization_), which serves as a conceptual reference for networking.
 
@@ -182,7 +202,7 @@ The four layers of the TCP/IP model are:
 - the APPLICATION layer, which groups together user and software protocols such as HTTP, FTP, SMTP and DNS.
 
 
-![Image](assets/en/006.webp)
+![The seven OSI layers beside the four TCP/IP layers: application, transport, internet and network access](assets/en/006.webp)
 
 
 Today, the most widely used version of IP is IPv4, but its 32-bit address space has clear limitations. This led to the creation of IPv6, which uses 128-bit addressing and offers virtually unlimited capacity: essential for supporting the explosive growth of connected devices and meeting the challenges of the Internet of Things, mobility, and security.
@@ -210,6 +230,8 @@ https://planb.academy/tutorials/computer-security/operating-system/pfsense-24eea
 <chapterId>570ded19-be61-4005-844e-9490570a6455</chapterId>
 
 
+### The IP header and its version field
+
 The header of an IP packet is an essential data structure, divided into several fields, each with a specific role to ensure the packets are transmitted and processed correctly as they travel through the network. These fields include the destination IP address (needed to route the packet to its intended recipient), the header length indicated by the IHL (*Internet Header Length*) field, the total packet length recorded in the *Total Length field*, control and verification information, and other parameters for managing communication flow and quality.
 
 The very first field in the header is called Version. This 4-bit value specifies which version of the IP protocol the packet follows. It's important because it tells each router or intermediate device how to interpret and handle the encapsulated data.
@@ -230,7 +252,9 @@ The very first field in the header is called Version. This 4-bit value specifies
 | 10–14          | Unassigned | Unassigned                  |                         |
 | 15             | Reserved   | Reserved                    |                         |
 
-Among these is IPv5, which, although largely unknown to the public, did exist as the ST (_Stream Protocol_). Developed in the 1980s, IPv5 was designed to address a growing need at the time: providing "_Quality of Service_" (QoS) for certain data flows that required continuous, stable transmission, such as Voice over IP or multimedia streams. Its goal was to guarantee end-to-end bandwidth and priority, a concept similar to what the RSVP (_Resource Reservation Protocol_) offers today for dynamically reserving network resources on modern routers.
+### IPv5 and the ST protocol
+
+Among these is IPv5, which, although largely unknown to the public, did exist as the ST (_Stream Protocol_). Developed in the late 1970s, IPv5 was designed to address a growing need at the time: providing "_Quality of Service_" (QoS) for certain data flows that required continuous, stable transmission, such as Voice over IP or multimedia streams. Its goal was to guarantee end-to-end bandwidth and priority, a concept similar to what the RSVP (_Resource Reservation Protocol_) offers today for dynamically reserving network resources on modern routers.
 
 However, IPv5 remained experimental and was implemented on only a small number of network devices. Its limited adoption, combined with the rapidly growing need for more address space, led Internet designers to skip directly from IPv4 to IPv6. This avoided both IPv4's address limitations and any risk of confusion or incompatibility with IPv5's experimental specifications.
 
@@ -278,7 +302,7 @@ Each network technology imposes its own MTU, determined by its hardware and prot
 When a datagram exceeds the MTU of a network segment it needs to cross, routing equipment will split it into smaller **fragments** that comply with the limit. This typically happens when moving from a high-MTU network to one with a lower capacity. For example, a datagram coming from an FDDI network may need to be fragmented before being sent over an Ethernet segment.
 
 
-![Image](assets/en/007.webp)
+![A router between a network with an MTU of 4000 and one with an MTU of 1500 splits each large packet into smaller fragments](assets/en/007.webp)
 
 
 The fragmentation process works like this:
@@ -306,7 +330,7 @@ Transmission thus follows a structured process:
 - The Network Access layer wraps the datagram into a **frame**, adding MAC addresses and integrity check codes (CRC).
 
 
-![Image](assets/en/008.webp)
+![Encapsulation: going down from application to network access, each layer adds its own header to the data](assets/en/008.webp)
 
 
 This encapsulation process ensures both the integrity and traceability of the data, and also its adaptability: when moving from one network to another, the headers provide devices with the information needed to choose the route, check validity, or perform fragmentation if necessary.
@@ -314,7 +338,7 @@ This encapsulation process ensures both the integrity and traceability of the da
 Upon arrival, the process is reversed: the receiving machine gets the frame at the Network Access layer, which reads and removes the corresponding header. The datagram is then passed to the Internet layer, which reads the IP header and removes it in turn to deliver the segment to the Transport layer. The Transport layer processes the transport headers, checks the integrity of the stream, and finally delivers the **message** to the target application in its original state.
 
 
-![Image](assets/en/009.webp)
+![Application data becomes the data field of an IP datagram, which fills an Ethernet frame between a header and a check sequence](assets/en/009.webp)
 
 
 The transformation of the data at each layer can be summarized as:
@@ -324,7 +348,7 @@ The transformation of the data at each layer can be summarized as:
 - **Frame**: final block ready for transmission over the physical medium by the Network Access layer.
 
 
-![Image](assets/en/010.webp)
+![A “Hello” message encapsulated layer by layer into a frame, sent as a binary stream, then decapsulated on the other computer](assets/en/010.webp)
 
 
 This process, essential to the reliability and universality of Internet communications, ensures that every piece of data, no matter how fragmented or complex, can be transported end-to-end while remaining comprehensible and usable by the receiving machine.
@@ -360,7 +384,7 @@ That leaves 254 usable addresses for devices.
 The number of available addresses varies widely between classes: from large public networks in class A, to corporate networks in class B, to smaller local networks in class C.
 
 
-![Image](assets/en/011.webp)
+![IPv4 classes A to E with their leading bits and netid/hostid split: class A gives few large networks, class C many small ones](assets/en/011.webp)
 
 
 Some address ranges are reserved for private use and never routed directly on the Internet. These are known as **private addresses**, and are used inside organizations, businesses, or homes, and require address translation, typically NAT (*Network Address Translation*), to reach the public Internet. These are:
@@ -414,7 +438,7 @@ We want 4 subnets of up to 60 hosts each.
 **Step 5**: This creates four subnetworks, each supporting up to 62 machines, while keeping the overall addressing scheme efficient. The _hostid_ portion is split into a _subnetid_ part and a host part.
 
 
-![Image](assets/en/012.webp)
+![Subnetting a class B address: part of the hostid becomes a subnetid](assets/en/012.webp)
 
 
 This fundamental principle of subnetting remains indispensable in modern network engineering, allowing precise IP allocation, better traffic control, strong segment isolation, and scalable network management.
@@ -472,6 +496,8 @@ https://planb.academy/tutorials/computer-security/communication/angry-ip-scanner
 <chapterId>860bf7d5-a502-4d10-a12c-9827f6c2d393</chapterId>
 
 
+### The role of TCP
+
 The **TCP protocol** (_Transmission Control Protocol_) plays a central role in the TRANSPORT layer of the TCP/IP model. It acts as a bridge between applications and the Internet layer, ensuring the reliable transfer of data between two distant machines.
 While the IP protocol simply sends packets without guaranteeing delivery or order, TCP ensures the integrity and consistency of the data flow, delivering it loss-free, in the correct order, and without duplicates.
 
@@ -484,16 +510,18 @@ TCP's main responsibilities include:
 TCP is a connection-oriented protocol, meaning it sets up an explicit, ongoing relationship between client and server. To do this, it uses **sequence numbers** and **acknowledgements**: for every segment sent, a unique identifier is assigned so the receiving machine can check both the order and integrity of the data. The receiver then returns an acknowledgement segment with the **ACK flag** set to 1, confirming receipt and indicating the next expected sequence number.
 
 
-![Image](assets/en/013.webp)
+![Acknowledgement: the receiving machine returns ACK 1 for segment 1 before the sender sends segment 2](assets/en/013.webp)
 
 
 To improve reliability, TCP uses a timer: once a segment is sent, a countdown starts. If an acknowledgement does not arrive within the timeout period, the sender automatically retransmits the segment, assuming it was lost in transit. This automatic retransmission mechanism offsets the losses inherent to IP networks, which can occur in cases of congestion, routing errors, or hardware failures.
 
 
-![Image](assets/en/014.webp)
+![Retransmission: segment 1 gets no acknowledgement before the timer runs out, so it is sent again and then acknowledged](assets/en/014.webp)
 
 
 TCP is able to detect and handle duplicates. If a retransmitted segment arrives but the original also shows up, the receiver uses the sequence numbers to identify the duplicate and keep only the correct copy, eliminating any ambiguity.
+
+### Ports and the three-way handshake
 
 For this process to work, both machines must share a common understanding of their initial sequence numbers. This is ensured by following a strict connection procedure: on the one hand, the **server** listens on a specific port, waiting for an incoming request (passive mode); on the other, the **client** actively initiates the connection by sending a request to the server on the same service port.
 
@@ -505,7 +533,7 @@ The sequence synchronization exchange is based on the famous **"*three-way hands
 3. **ACK:** The client sends a final acknowledgement (**ACK**) confirming receipt of the server's sequence number, finalizing synchronization. The SYN flag is now disabled and the ACK flag remains set indicating that the connection is established.
 
 
-![Image](assets/en/015.webp)
+![TCP three-way handshake: SYN with sequence C, then SYN with ACK C+1 and sequence S, then ACK S+1](assets/en/015.webp)
 
 
 This exchange protocol ensures that both parties share the same numbering base before transmitting payload data. Once this synchronization is complete, the session is opened: segments can now travel in both directions, each acknowledged upon receipt, ensuring maximum reliability of the data flow.
@@ -514,6 +542,8 @@ This ***three-way handshake*** only concerns connection establishment. For closi
 
 Although designed for robustness and reliability, this process has also given rise to exploitable vulnerabilities. For example, attacks such as **IP Spoofing** aim to bypass or corrupt this trust relationship by posing as an authorized machine through falsified sequence numbers, creating a breach that allows interception or manipulation of the data stream.
 
+### The sliding window
+
 To limit the risks of sequence synchronization hijacking and to manage network load, the TCP protocol uses a flow management technique known as "**_Sliding Window_**". This system regulates how much data can be sent without requiring an immediate acknowledgement for each segment, thus reducing unnecessary overload on the network while maintaining good reliability.
 
 In practical terms, the sliding window defines a range of sequence numbers that can circulate freely between sender and receiver without each individual segment beeing acknowledged. As acknowledgements are received by the sending system, the window "slides": it slides to the right making room for new segments to be sent. The size of this window (critical for optimizing throughput while avoiding congestion) is specified in the "*Window*" field of the TCP header.
@@ -521,7 +551,7 @@ In practical terms, the sliding window defines a range of sequence numbers that 
 **Example**: if the initial sequence number is 3 and the window extends to sequence 5,segments numbered 3 to 5 can be sent without waiting for individual acknowledgements.
 
 
-![Image](assets/en/016.webp)
+![Sliding window: segments 3 to 5 are sent in a row without waiting for each acknowledgement, then the window moves on](assets/en/016.webp)
 
 
 The size of the sliding window is not fixed; it adjusts dynamically to network conditions and the receiver's processing capacity.  If the receiver can handle a greater volume of data, it indicates this through the Window field, prompting the sender to expand its window. Conversely, in case of overload or risk of saturation, the receiver can request a reduction, the sender will wait until the window moves forward to send additional segments.
@@ -533,8 +563,10 @@ Upon receiving this segment, the other machine sends an acknowledgement, also ma
 This precise management,combining IP's flexible routing with TCP's strict control, is often illustrated by a diagram contrasting the speed of the IP protocol (which works on a **"best effort "** basis, with no guarantee of delivery) against the reliability of the TCP protocol (which manages transmission through acknowledgements and negotiated sequences).
 
 
-![Image](assets/en/017.webp)
+![Two letters: one sent with best-effort delivery and no confirmation, like IP, the other confirmed on receipt, like TCP](assets/en/017.webp)
 
+
+### TCP versus UDP
 
 In some cases, however, absolute reliability is not the priority: speed and simplicity are. This is true for applications like live streaming or VoIP, which can tolerate some packet loss without seriously affecting user experience. In such cases, **UDP** (_User Datagram Protocol_) is preferred.
 
@@ -560,13 +592,13 @@ Two key aspects govern these exchanges:
 - **Vertical aspect**: the relationship between one layer and the one above or below it (from layer N to layer N+1, and vice versa).
 
 
-![Image](assets/en/018.webp)
+![Layers N−1, N and N+1 linked by interfaces: each layer uses the service of the layer below and provides one to the layer above](assets/en/018.webp)
 
 
 - **Horizontal aspect**: the interaction between remote applications, i.e., the dialogue between a **client** and a **server**, in either direction.
 
 
-![Image](assets/en/019.webp)
+![Two hosts, A and B: the layer N entities talk to each other through service primitives of the layers around them](assets/en/019.webp)
 
 
 The layered architecture follows the principle that each layer processes only the information within its scope: data structures, headers and control mechanisms vary from one layer to another, but together they form a coherent system, ensuring data is gradually routed to its final destination.
@@ -593,7 +625,7 @@ At the core of this system are **service primitives**, which act as communicatio
 By combining the horizontal aspect (communication between distributed applications) with the vertical aspect (internal interactions between layers), the TCP/IP model delivers a complete, scalable architecture. Overlapping these two perspectives gives a clear overview of how data is exchanged in structured network communication.
 
 
-![Image](assets/en/020.webp)
+![Systems A and B: layer N entities talk across, each using layer N−1 below and serving layer N+1 through access interfaces](assets/en/020.webp)
 
 
 ### Part summary
@@ -621,6 +653,8 @@ In the next section, we'll take a closer look at IPv4 addressing.
 <chapterId>79e4dd18-446a-435b-9f25-c88a00f8bec6</chapterId>
 
 
+### Anatomy of an IPv4 address
+
 In this section, we will go deeper and look at how **IPv4** addresses are actually implemented in a real-world network. We'll break down their format, the logic behind them, and how they connect with other key network elements like **DNS names**, **MAC addresses**, **subnetworks** and **translation techniques**.
 
 An IP address is a unique numerical identifier assigned to each **network Interface** on a device. It makes it possible to locate this device within a network and reach it to transmit data. For example, a router, server, workstation, network printer or even a surveillance camera has at least one IP address of its own. The IP address makes **routing** possible, i.e. moving packets from point A to point B, even if they are physically far apart.
@@ -634,7 +668,7 @@ IP addresses can be assigned in two main ways:
 example: address 172.16.254.1_
 
 
-![Image](assets/en/021.webp)
+![IPv4 address 172.16.254.1 written in binary: four bytes of 8 bits, 32 bits in all](assets/en/021.webp)
 
 
 Each bit in a byte has a value (or "weight"): the left-hand bit (the most significant bit) is worth 128, the next 64, then 32, 16, 8, 4, 2 and 1 for the right-hand bit (the least significant bit). In this way, binary writing is converted to decimal by the simple addition of the set weights.
@@ -663,6 +697,8 @@ To convert binary to decimal, add the weights of the bits that are set to 1.
 | `11111110` | 254           |
 | `00000001` | 1             |
 
+### Network and host identifiers
+
 An IP address identifies a single **network interface**, not the whole device. A multi-port router or firewall has multiple interfaces, each with its own IP address. One interface can even have several IP addresses (for example, to serve multiple virtual networks or services).
 
 Every IP packet contains two IP addresses in its header:
@@ -674,6 +710,8 @@ An IPv4 address has two parts:
 - **NetID**: identifies the network
 - **HostID**:  identifies a device within that network
 The **subnet mask** determines where the NetID ends and the HostID begins, specifying how many bits belong to each portion. The longer the NetID, the greater the number of possible subnets, but the number of hosts per subnet decreases accordingly.
+
+### Address classes
 
 Originally, IPv4 networks were divided into five **classes**: (A, B, C, D and E). Each class corresponds to a specific NetID range and defines a fixed granularity:
 - Class A: very large networks with a large number of hosts
@@ -690,6 +728,8 @@ Originally, IPv4 networks were divided into five **classes**: (A, B, C, D and E)
 | C     | 110          | 192 – 223        | 255.255.255.0       | Small networks                   |
 | D     | 1110         | 224 – 239        | N/A                 | Multicast addresses              |
 | E     | 1111         | 240 – 255        | N/A                 | Experimental (not publicly used) |
+
+### Special and reserved addresses
 
 Special Addresses:
 - **Network address**: Identifies the network itself (used in routing tables).
@@ -723,6 +763,8 @@ In conclusion, the broadcast address remains a practical function for sending th
 <chapterId>2adfad24-a90d-45b5-b808-3d2f6598bebf</chapterId>
 
 
+### Public addresses
+
 IPv4 addresses fall into two main categories: public addresses, directly accessible on the Internet, and private addresses, intended for internal use within a local network.
 
 A public IPv4 address is globally unique and routable across the Internet. It is assigned by official authorities and required for public-facing services such as websites, email servers, or cloud infrastructure.
@@ -734,6 +776,8 @@ These unicast address blocks are entrusted by IANA to the **Regional Internet Re
 
 To check who owns a public IP address, you can consult the RIR databases using the **whois** command, or by using the web interfaces provided by each registry. These tools can be used to trace the address back to the organization or provider that declared it.
 
+### Private addresses
+
 Conversely, there are private IPv4 addresses, a practical response to the shortage of public addresses. These addresses, which are not routable on the Internet, are reserved for local environments: corporate networks, home LANs, datacenters or computing clusters. They are not unique worldwide: many private networks can reuse the same IP ranges without interference, as long as they remain isolated or use a network address translation device to access the internet.
 
 To allow a device with a private IP address to access the Internet, networks use NAT (Network Address Translation). NAT works by dynamically replacing the private address with a public one, enabling dozens (or even hundreds) of devices to share a single public IP address. This method optimizes the use of IPv4 space and also adds a layer of security by hiding the internal network structure.
@@ -741,6 +785,8 @@ To allow a device with a private IP address to access the Internet, networks use
 Another special category is **unspecified** addresses. The IPv4 notation **0.0.0.0** or its IPv6 version **::/128** means "no specific address". Such an address is invalid as a network address destination, but it can be used locally by a host to indicate "all interfaces" or "no address assigned yet". This is common in DHCP dynamic assignment or for listening on all server interfaces.
 
 IPv6 also supports private addressing, but the standard generally recommends public addressing to avoid stacking multiple NAT layers. The **site-local addresses** (_site-local_) of the **fec0::/10** block were deprecated by **RFC 3879** for consistency and security reasons. They were replaced with **Unique Local Addresses** (_ULA_) located in the **fc00::/7** block. ULAs allow the creation of private IPv6 networks with clean internal routing, using a randomly generated 40-bit identifier to ensure local uniqueness.
+
+### Facing IPv4 exhaustion
 
 IPv4 exhaustion was officially confirmed in 2011. To extend its lifespan, the Internet community adopted several strategies:
 - Gradual migration to **IPv6**
@@ -756,6 +802,8 @@ These measures show that IP addressing is not just a technical challenge, but al
 <chapterId>511244ec-ba43-44ac-b4c3-b41579a15cff</chapterId>
 
 
+### Why DNS exists
+
 Let's be honest, humans aren't great at memorizing long strings of numbers, whether in binary or decimal form. This challenge becomes even greater with IP addresses, which can be complex and a single IP address can sometimes mask multiple addresses, especially when techniques like NAT or virtual hosting are involved.
 
 To make things easier, the Application layer uses a system that links an IP address to a logical, human-readable name. This is the role of **DNS** (*Domain Name System*), a massive, hierarchical, distributed directory that matches readable domain names to IP addresses. The system is based on a set of protocols and services. The most widely used DNS server software is **BIND** (_Berkeley Internet Name Domain_), an open-source software package that references much of the Internet’s DNS infrastructure.
@@ -765,6 +813,8 @@ The core idea behind DNS is simple: for any connected service, whether a website
 - Reverse resolution: finding the domain name associated with a given IP address.
 This makes network addressing usable for humans while preserving the precision routers need to move data correctly.
 
+### Hierarchy and zones
+
 A domain name is always structured hierarchically, with each level separated by a dot: the full name is called **FQDN** (_Fully Qualified Domain Name_). The rightmost part is the **TLD** (_Top Level Domain_) such as `.com`, `.org` or `.fr`. The left-most part designates the host, i.e. the specific machine or service linked to the IP address.
 
 The DNS system is designed as a **tree of zones**. A **zone** is a section of the domain namespace managed by a specific DNS server. A single zone can contain multiple **subdomains**, which may themselves be delegated to other zones managed by different servers. Administrators are responsible for maintaining their zones: handling updates, delegations, and overall management.
@@ -772,6 +822,8 @@ The DNS system is designed as a **tree of zones**. A **zone** is a section of th
 This structure allows not just pointing to a main domain (e.g. `example.com`), but also fine-tuning records for individual hosts (`www`, `mail`, `ftp`, etc.). In the early days of networking, this mapping was handled with static files like (`/etc/hosts` on Unix systems), but such a method quickly became impractical for a fast-growing, interconnected Internet.
 
 It's important to understand that a **DNS server** may only serve a limited scope. For example, a company's internal DNS server might not be directly accessible from the Internet. If this DNS is not configured to forward queries, or does not have a trusted relationship with other servers, some queries will fail: neither the name nor the IP address can then be resolved outside the defined zone.
+
+### DNS and email
 
 DNS also plays a role in email routing. For example, a **MX** (_Mail Exchange_) record specifies the mail servers responsible for receiving e-mails for a given domain. These records define priorities (weighting factor) and failover solutions. The zone file of a DNS server must contain a **SOA** (_Start Of Authority_) record, which designates the server as the official source of information for that zone.
 
@@ -834,12 +886,12 @@ It's important to remember that the MAC address and the IP address are two compl
 
 - Visual example of MAC address:
 
-![Image](assets/en/022.webp)
+![MAC address in 8-bit blocks: the manufacturer ID first, and two flag bits for group or single and local or unique address](assets/en/022.webp)
 
 
 - Visual example of an IP address:
 
-![Image](assets/en/023.webp)
+![IPv4 address 172.16.254.1 written in binary: four bytes of 8 bits, 32 bits in all](assets/en/023.webp)
 
 
 In a corporate environment, these two addressing levels cannot function separately. For example, when a DHCP server automatically assigns an IP address, the MAC address of the equipment is used as the starting point. The computer sends a DHCP broadcast request containing its MAC address so the server can assign an available IP address to the correct device. Without this hardware identification, the DHCP server wouldn't know which device to deliver the address to.
@@ -886,7 +938,7 @@ This approach has an immediate benefit: it completely hides the internal network
 In addition to addressing IPv4 scarcity, NAT also strengthens security by creating a first logical barrier between the internal and public networks. Unsolicited inbound communications are naturally blocked, since only connections initiated from inside the network benefit the necessary translation to receive responses.
 
 
-![Image](assets/en/024.webp)
+![NAT: a routing server with public address 157.54.130.1 connects the Internet to a private network of 192.168.20.x machines](assets/en/024.webp)
 
 
 ### Translation types
@@ -937,7 +989,7 @@ In general, any protocol that explicitly includes the internal IP address in the
 _To illustrate how this works in practice, consider the following example:_
 
 
-![Image](assets/en/025.webp)
+![Port forwarding: the company gateway sends web traffic arriving at 85.152.44.14 to the web server or the extranet server inside](assets/en/025.webp)
 
 
 In this scenario, an internal workstation can access the internal web server simply by calling the URL `http://192.168.1.20:80`. Specifying the port is optional here, since `80` is the standard HTTP port.Conversely, if a request is initiated from the outside, the user will enter the public address `http://85.152.44.14:80`. The NAT router receives the request, consults its mapping table, and automatically translates the public address into a private one, redirecting the connection to `http://192.168.1.20:80`.
@@ -1066,7 +1118,7 @@ This modular structure is still valid and can be easily automated on current sys
 In professional environments, the aim is to guarantee service continuity and/or to aggregate bandwidth. *Bonding* (or *teaming* with _teamd_) mechanisms meet these needs: several physical interfaces function as a single logical Interface, often called `bond0` or `team0`.
 
 
-![Image](assets/en/026.webp)
+![Bonding: a server’s two network cards, eth0 and eth1, each wired to its own switch, join into one interface, bond0](assets/en/026.webp)
 
 
 Prerequisites:
@@ -1199,7 +1251,7 @@ We now move to the next generation of IP addressing: the IPv6 protocol, original
 
 The motivations behind the adoption of IPv6 are varied, and address critical needs for the evolution of the Internet. Firstly, IPv6's role is to support the exponential growth in the number of connected devices (an objective unattainable with IPv4's limited address space). Secondly, the protocol aims to reduce the size of routing tables, making exchanges more efficient and reducing the workload of routers in the long term.
 
-IPv6 also seeks to simplify certain aspects of packet handling, improving datagram flow and optimizing transfer speeds between networks. From a security standpoint, the AH/ESP headers of the *IPsec* protocol are included in the base specification, and all IPv6 nodes must be able to support them (RFC 6434). Their use, however, remains optional: it is up to the administrator to enable them depending on the context.
+IPv6 also seeks to simplify certain aspects of packet handling, improving datagram flow and optimizing transfer speeds between networks. From a security standpoint, the AH/ESP headers of the *IPsec* protocol are included in the base specification, and IPv6 nodes should be able to support them (RFC 6434). Their use, however, remains optional: it is up to the administrator to enable them depending on the context.
 
 Other objectives include more precise handling of service types, notably to ensure better quality for real-time applications (VoIP, videoconferencing, etc.). IPv6 is also designed to allow more flexible mobility management: a device can change access points without changing its address in a way that is visible to its peers.
 
@@ -1362,6 +1414,8 @@ By defining address scopes so precisely, IPv6 structures how data flows are sent
 
 <chapterId>4c9c3e52-59bc-499a-af0a-6dd369a9e029</chapterId>
 
+### The structure of an IPv6 address
+
 In this chapter, we'll look at one of the most practical aspects of IPv6 deployment: assigning IP addresses to hosts on a local network. The IPv6 architecture has been designed for flexibility, allowing each device to generate its own address automatically, while still allowing fully manual configuration when needed.
 
 An IPv6 local network systematically divides the address into two parts: 
@@ -1373,12 +1427,16 @@ Two main approaches are used to assign addresses to devices:
 - Manual configuration, where the administrator specifies each interface's exact address;
 - Automatic configuration,where devices generate or obtain their own addresses dynamically.
 
+### Manual configuration
+
 In manual configuration, the administrator assigns the complete IPv6 address to each interface. Certain values remain reserved:
 - `::/128`: unspecified address, never permanently assigned ;
 - `::1/128`: loopback address (_loopback_), IPv4 equivalent: `127.0.0.1`.
 
 Unlike IPv4, there is no _broadcast_ concept; "all zeros" or "all ones" combinations in the host portion have no special meaning.
 Manual configuration is still useful in controlled environments but becomes difficult to maintain at scale.
+
+### Automatic configuration
 
 For automatic configuration, several methods exist:
 - The **NDP** (_Neighbor Discovery Protocol_) protocol, specified by RFC4862, enables *stateless* auto-configuration. In this mode, the host receives a network prefix from a local router, and completes the address itself with an identifier based on its MAC address. This method is simple to deploy, and requires no central server.
@@ -1389,10 +1447,12 @@ For automatic configuration, several methods exist:
 
 Here's an example of how to transform a MAC address into EUI-64:
 
-![Image](assets/en/027.webp)
+![MAC address 00:1E:33:3B:5A:94 made into the EUI-64 identifier 02:1E:33:FF:FE:3B:5A:94: FF:FE inserted, first byte changed](assets/en/027.webp)
 
 
 However, due to growing concerns over device tracking, modern operating systems (notably Linux, Windows 10+, macOS, Android) now enable privacy extensions by default. These use randomly generated interface identifiers that are periodically renewed for outgoing connections, while keeping a stable identifier for internal communications (such as DNS or DHCPv6).
+
+### Address lifetimes
 
 As with DHCP in IPv4, automatically assigned IPv6 addresses can have two lifetimes, defined by DHCPv6 routers or servers:
 - *Preferred lifetime*: after this period, the address remains valid, but is no longer used to initiate new connections;
@@ -1484,7 +1544,7 @@ Here's an overview of the different types of extension headers defined by IPv6.
 
 This header, if present, is always placed immediately after the base header. It contains information that must be processed by every router along the packet's path, unlike most other headers, which are usually handled only by the destination node. Typical uses include signaling global parameters or requesting specific processing steps as the packet travels through the network.
 
-![Image](assets/en/028.webp)
+![IPv6 hop-by-hop options header: next header, length, then the options](assets/en/028.webp)
 
 #### Routing header
 
@@ -1500,7 +1560,7 @@ The first four fields of this rooting header are:
 
 The "Segments Left" field starts with the total number of remaining segments and is decremented by one at each hop.
 
-![Image](assets/en/029.webp)
+![IPv6 routing header: next header, length, type, segments left, then the routing data](assets/en/029.webp)
 
 #### Fragmentation header
 
@@ -1511,7 +1571,7 @@ The fragmentation header contains the following fields:
 - **Fragment Offset**: the fragment's position within the original datagram.
 - **M flag**: indicates whether more fragments follow.
 
-![Image](assets/en/030.webp)
+![IPv6 fragment header, 8 bytes: next header, reserved, 13-bit offset, 2 reserved bits, M flag and identification](assets/en/030.webp)
 
 #### Authentication header (AH)
 
@@ -1519,7 +1579,7 @@ This header is designed to secure communications by verifying both the sender's 
 
 In the event of a fraudulent modification attempt, the authentication code will no longer match, and the datagram may be rejected. This mechanism also protects against replay attacks by detecting unauthorized duplications.
 
-![Image](assets/en/031.webp)
+![IPv6 authentication header: next header, length, reserved, SPI, sequence number and the integrity check value (ICV)](assets/en/031.webp)
 
 #### Destination Options Header
 
@@ -1527,7 +1587,7 @@ This header is intended only for the final recipient of the datagram. It can be 
 
 Initially, no such option was defined in the protocol. However, this header was introduced when IPv6 was designed, to allow future extensions to be added without modifying the overall packet structure. The null option, for example, is used only to pad the header to a multiple of 8 bytes for memory alignment purposes.
 
-![Image](assets/en/032.webp)
+![IPv6 destination options header: next header, length, then the options](assets/en/032.webp)
 
 IPv6 packet design is built on a clear separation between a minimal base header and modular extension headers. This architecture ensures both standard processing performance and the flexibility needed to evolve the protocol and integrate security, complex routing or quality-of-service mechanisms, while maintaining compatibility with future infrastructures.
 
@@ -1768,7 +1828,7 @@ Wireshark is available on many operating systems, including Linux and Windows. I
 - raw hexadecimal data.
 
 
-![Image](assets/en/033.webp)
+![Wireshark capture options: a local network interface selected, promiscuous mode on and a tcp port http capture filter](assets/en/033.webp)
 
 
 Wireshark excels in scenarios where you need to observe complex protocol behavior, reconstruct application dialogs (such as an HTTP or DNS session), or study service response times. It also supports highly specific display filters using its dedicated syntax (different from that of `tcpdump`) to focus only on relevant packets.
@@ -1804,7 +1864,7 @@ ethtool enp0s3
 This command outputs a detailed report on the `enp0s3` interface, a common naming convention on CentOS or RHEL-based systems.
 
 
-![Image](assets/en/034.webp)
+![Output of ethtool enp0s3: supported link modes, speed 1000 Mb/s, full duplex, twisted pair port and auto-negotiation on](assets/en/034.webp)
 
 
 #### Dynamically modify Interface parameters
@@ -2200,7 +2260,7 @@ nmap 192.168.0.0/24
 In this case, all hosts in the range `192.168.0.0` to `192.168.0.255` will be queried. For each IP address, the results list the open ports, their status (open, filtered, etc.), and, when possible, the name of the corresponding service.
 
 
-![Image](assets/en/035.webp)
+![Nmap result for one host: 998 closed ports hidden, ports 22 (ssh) and 111 (rpcbind) open](assets/en/035.webp)
 
 
 An administrator can rely on `nmap` for several tasks:
@@ -2298,7 +2358,7 @@ Tools for diagnosing services and processes:
 
 Mastering these tools, each aligned with a specific stage of the TCP/IP model, enables a methodical approach: starting from the physical layer, moving through routing, and up to application services. This chain of expertise equips administrators to diagnose, secure and optimize their infrastructure, ensuring both network performance and availability.
 
-# Final part
+# Final Section
 
 <partId>09d5393c-63bc-42fc-bf79-c65e380211bd</partId>
 

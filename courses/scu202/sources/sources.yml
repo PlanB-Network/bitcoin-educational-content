@@ -1,0 +1,1173 @@
+# sources.yml — scu202 · format: docs/course_sources.md
+
+# --- Linux, Windows, macOS: which is right for you? ---
+- chapitre: "Linux, Windows, macOS: which is right for you?"
+  passage: "The very first operating system, GM-NAA I/O, didn't appear until 1956."
+  affirmation: "GM-NAA I/O, the first operating system, appeared in 1956."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : The 1956 date is confirmed (\"It was created in 1956 by Robert L. Patrick\"). But Wikipedia calls it the first OS for the IBM 704, not the first operating system ever."
+  sources:
+    - titre: "GM-NAA I/O"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/GM-NAA_I/O"
+      reference: "The GM-NAA I/O input/output system of General Motors and North American Aviation was the first operating system for the IBM 704 computer."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Linux, Windows, macOS: which is right for you?"
+  passage: "CTSS (1961) and Multics (1969)"
+  affirmation: "CTSS dates from 1961 and Multics from 1969 as time-sharing systems."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). CTSS 1961 is confirmed on the CTSS article. Multics 1969 is the initial release year in the Multics infobox; Bell Labs also withdrew in 1969. The Multics infobox year was not quoted word for word."
+  sources:
+    - titre: "Compatible Time-Sharing System / Multics"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Compatible_Time-Sharing_System"
+      reference: "CTSS was first demonstrated on MIT's modified IBM 709 in November 1961."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Linux, Windows, macOS: which is right for you?"
+  passage: "a market share of around 71%"
+  affirmation: "Windows holds about 71% of the PC OS market (2025)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : The page as consulted (November 2026) shows Windows at 76%, not 71%. The figure changes every month; 71% may match a month in 2025 that was not checked."
+  sources:
+    - titre: "Desktop Operating System Market Share Worldwide - November 2026"
+      auteur: "StatCounter"
+      date: "2026-11"
+      url: "https://gs.statcounter.com/os-market-share/desktop/worldwide"
+      reference: "Windows: 76%"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Linux, Windows, macOS: which is right for you?"
+  passage: "macOS, meanwhile, has a market share of around 16%"
+  affirmation: "macOS holds about 16% of the PC OS market (2025)."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Around 16% matches only if you add the separate \"OS X\" and \"macOS\" rows (16.1%, November 2026). Linux is at 6.12% on the same page."
+  sources:
+    - titre: "Desktop Operating System Market Share Worldwide - November 2026"
+      auteur: "StatCounter"
+      date: "2026-11"
+      url: "https://gs.statcounter.com/os-market-share/desktop/worldwide"
+      reference: "OS X: 10.83% ; macOS: 5.27%"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Linux, Windows, macOS: which is right for you?"
+  passage: "Linux remains a minority on personal computers (around 4%), but dominates servers (around 63%) and supercomputers (100%)"
+  affirmation: "Linux has about 4% of desktops, about 63% of servers and 100% of the TOP500 supercomputers."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. The TOP500 figures are loaded by JavaScript and could not be read. 100% Linux has been widely reported since Nov 2017. TOP500 is not a source for the 63% server share, and StatCounter gives Linux 6.12% on desktop, not 4%."
+  sources:
+    - titre: "TOP500 operating system family"
+      auteur: "TOP500"
+      url: "https://www.top500.org/statistics/list/"
+      type: primaire
+- chapitre: "Linux, Windows, macOS: which is right for you?"
+  passage: "acquired by Apple in 1997"
+  affirmation: "Apple acquired NeXT (NeXTSTEP) in 1997; macOS uses the XNU kernel combining BSD and Mach."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). The acquisition was announced in December 1996 and completed in February 1997 (according to the article; not quoted word for word)."
+  sources:
+    - titre: "NeXT"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/NeXT"
+      reference: "In 1997, Apple acquired NeXT for $427 million."
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- The origins of GNU/Linux ---
+- chapitre: "The origins of GNU/Linux"
+  passage: "rewritten in *C* by Dennis Ritchie in 1973"
+  affirmation: "Unix was rewritten in C by Dennis Ritchie in 1973."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. The CACM 1974 paper was not checked, so only a secondary source was found. That source does not credit Ritchie alone with the rewrite."
+  sources:
+    - titre: "The UNIX Time-Sharing System"
+      auteur: "Dennis Ritchie, Ken Thompson"
+      date: "1974"
+      reference: "Communications of the ACM 17(7)"
+      type: primaire
+- chapitre: "The origins of GNU/Linux"
+  passage: "Multics was a project initiated in 1964, the fruit of collaboration between MIT, General Electric and AT&T Bell Laboratories."
+  affirmation: "Multics was started in 1964 by MIT, General Electric and Bell Labs; Bell Labs withdrew in 1969."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). The facts match. Wikipedia says \"Bell Labs\" rather than \"AT&T Bell Laboratories\"."
+  sources:
+    - titre: "Multics"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Multics"
+      reference: "Initial planning and development for Multics started in 1964, in Cambridge, Massachusetts. Originally it was a cooperative project led by MIT (Project MAC with Fernando Corbató) along with General Electric and Bell Labs."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "The origins of GNU/Linux"
+  passage: "widely distributed in universities from 1975 onwards"
+  affirmation: "Unix was widely distributed in universities from 1975 owing to AT&T antitrust restrictions."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : The article gives 1975 as the first university licence, not wide distribution. It also says \"AT&T licensed Unix to outside parties in the late 1970s\"."
+  sources:
+    - titre: "Unix"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Unix"
+      reference: "In 1975, the first source license for UNIX was sold to Donald B. Gillies at the University of Illinois Urbana-Champaign (UIUC) Department of Computer Science."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "The origins of GNU/Linux"
+  passage: "officially announced by Richard Stallman on September 27, 1983"
+  affirmation: "Richard Stallman announced the GNU project on 27 September 1983."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Original header: \"Date: Tue, 27-Sep-83 12:35:59 EST\"."
+  sources:
+    - titre: "Initial Announcement"
+      auteur: "Richard Stallman"
+      date: "1983-09-27"
+      url: "https://www.gnu.org/gnu/initial-announcement.html"
+      reference: "Starting this Thanksgiving I am going to write a complete Unix-compatible software system called GNU (for Gnu's Not Unix), and give it away free to everyone who can use it."
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The origins of GNU/Linux"
+  passage: "In January 1984, he voluntarily resigned from his position"
+  affirmation: "Stallman resigned from MIT AI Lab on 5 January 1984 to start GNU development."
+  statut: corrigee
+  avant: "On January 5, 1984, he voluntarily resigned"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Stallman écrit « In January 1984 I quit my job at MIT » ; le jour n'est pas donné. The source gives only the month (January 1984), not the day (January 5). This essay is also printed in Free Software, Free Society."
+  sources:
+    - titre: "The GNU Project"
+      auteur: "Richard Stallman"
+      date: ""
+      url: "https://www.gnu.org/gnu/thegnuproject.html"
+      reference: "In January 1984 I quit my job at MIT and began writing GNU software."
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The origins of GNU/Linux"
+  passage: "Stallman founded the *Free Software Foundation* (FSF) in 1985"
+  affirmation: "The FSF was founded in 1985."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. fsf.org/about does not give the year. fsf.org/history says \"OCT 1985\" (incorporation)."
+  sources:
+    - titre: "The GNU Project"
+      auteur: "Richard Stallman"
+      date: ""
+      url: "https://www.gnu.org/gnu/thegnuproject.html"
+      reference: "So in 1985 I brought in friends who cared about the goal, and created the Free Software Foundation (FSF), a tax-exempt charity for free software development."
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The origins of GNU/Linux"
+  passage: "On August 25, 1991, he publicly announced his project on the Usenet forum"
+  affirmation: "Linus Torvalds announced his kernel on comp.os.minix on 25 August 1991."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. The post is only quoted in replies, with the header \"Sunday, August 25, 1991 11:12:08 PM UTC-7\" (26 Aug in UTC+12)."
+  sources:
+    - titre: "What would you like to see most in minix?"
+      auteur: "Linus Torvalds"
+      date: "1991-08-25"
+      url: "https://groups.google.com/g/comp.os.minix/c/dlNtH7RRrGA/m/SwRavCzVE7gJ"
+      reference: "I'm doing a (free) operating system (just a hobby, won't be big and professional like gnu) for 386(486) AT clones."
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "The origins of GNU/Linux"
+  passage: "created in 1996 by Larry Ewing using GIMP software"
+  affirmation: "Tux was created in 1996 by Larry Ewing with GIMP."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Made with GIMP 0.54 as an entry in a Linux logo contest."
+  sources:
+    - titre: "Tux (mascot)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Tux_(mascot)"
+      reference: "originally drawn as a raster image by Larry Ewing in 1996"
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- Overview of Linux distributions ---
+- chapitre: "Overview of Linux distributions"
+  passage: "**February 1992: MCC Interim Linux**"
+  affirmation: "MCC Interim Linux was released in February 1992."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). "
+  sources:
+    - titre: "MCC Interim Linux"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/MCC_Interim_Linux"
+      reference: "MCC Interim Linux is a Linux distribution first released in February 1992 by Owen Le Blanc"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Overview of Linux distributions"
+  passage: "**May 1992: Softlanding Linux System (SLS)**"
+  affirmation: "SLS was released in May 1992."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). "
+  sources:
+    - titre: "Softlanding Linux System"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Softlanding_Linux_System"
+      reference: "The first release was by Peter MacDonald ... in May 1992."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Overview of Linux distributions"
+  passage: "he published the first version of his distribution under the name Slackware on July 17, 1993"
+  affirmation: "Patrick Volkerding released Slackware 1.0 on 17 July 1993 (Minnesota State University Moorhead)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). "
+  sources:
+    - titre: "Slackware"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Slackware"
+      reference: "This first Slackware release, version 1.00, was distributed on 17 July 1993, at 00:16:36 (UTC)."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Overview of Linux distributions"
+  passage: "**August 1993: Debian**"
+  affirmation: "Debian was announced in August 1993 (by Ian Murdock)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). The Debian Manifesto was included in beta releases 0.90/0.91 in January 1994."
+  sources:
+    - titre: "Debian"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Debian"
+      reference: "The first public mention of the project occurred on August 16, 1993, when Ian Murdock posted an announcement to the comp.os.linux.development newsgroup."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Overview of Linux distributions"
+  passage: "Marc Ewing published the first version of Red Hat Linux in 1994"
+  affirmation: "Marc Ewing published the first version of Red Hat Linux in 1994 (the commercial release was in 1995)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). 1994 was the creation and test release (June 1994). The first non-beta release was May 1995."
+  sources:
+    - titre: "Red Hat"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Red_Hat"
+      reference: "In 1994, Marc Ewing created his own Linux distribution, which he named Red Hat Linux."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Overview of Linux distributions"
+  passage: "In 1995, Bob Young, founder of the ACC Corporation"
+  affirmation: "Bob Young, founder of ACC Corp (the text writes AAC), merged with Marc Ewing's company in 1995 to form Red Hat Software."
+  statut: corrigee
+  avant: "founder of the AAC Corporation"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Wikipedia : « ACC Corporation » (fondée en 1993). The company is ACC, not AAC, and it was founded in 1993. 1995 is the year Young bought Ewing's business."
+  sources:
+    - titre: "Red Hat"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Red_Hat"
+      reference: "In 1993, Bob Young incorporated the ACC Corporation, a catalog business that sold Linux and Unix software accessories."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Overview of Linux distributions"
+  passage: "In 2003, Red Hat made a strategic split: the community branch became Fedora"
+  affirmation: "Red Hat split into Fedora and RHEL in 2003."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Wikipedia parle d'une fusion (« merged ») entre Fedora Linux et Red Hat Linux, pas d'une « scission stratégique ». Red Hat Linux a été arrêté pour que l'équipe se consacre à la version serveur payante. Fedora Core 1 : 4 nov. 2003."
+  sources:
+    - titre: "Fedora Linux"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Fedora_Linux"
+      reference: "In 2003, Fedora Linux and Red Hat Linux merged to create the Fedora Project and its distribution, Fedora Core."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Overview of Linux distributions"
+  passage: "until Red Hat changed its nature in 2020 to CentOS Stream"
+  affirmation: "Red Hat redirected CentOS to CentOS Stream in 2020, leading to AlmaLinux and Rocky Linux."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Plus exactement, CentOS Linux a été arrêté au profit de CentOS Stream ; il n'a pas été « transformé ». Annonce du 8 déc. 2020, fin fixée à fin 2021."
+  sources:
+    - titre: "CentOS"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/CentOS"
+      reference: "On 8 December 2020, the CentOS Project announced that the distribution would be discontinued at the end of 2021 in order to focus on CentOS Stream."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Overview of Linux distributions"
+  passage: "Initially released in 1999 as Enoch Linux, Gentoo was created by Daniel Robbins"
+  affirmation: "Gentoo was created by Daniel Robbins from Enoch Linux (1999) and uses Portage."
+  statut: corrigee
+  avant: "An offshoot of the Enoch Linux project created in 1999, Gentoo was created"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Enoch Linux est l'ancien nom de Gentoo, pas un projet dont Gentoo serait issu. Enoch n'est pas un projet dont Gentoo serait issu : c'est l'ancien nom de Gentoo, renommé ensuite. 1999 correspond à la sortie d'Enoch 0.75 (déc. 1999), pas à une date de création."
+  sources:
+    - titre: "Gentoo Linux"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Gentoo_Linux"
+      reference: "Gentoo Linux was initially created by Daniel Robbins as the Enoch Linux distribution."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Overview of Linux distributions"
+  passage: "Developed by Canonical and launched in 2004"
+  affirmation: "Ubuntu was launched by Canonical in 2004, with LTS support of five years."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Première version : 20 octobre 2004 (Warty Warthog)."
+  sources:
+    - titre: "Ubuntu"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Ubuntu"
+      reference: "Developed by the British company Canonical and a community of contributors under a meritocratic governance model"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Overview of Linux distributions"
+  passage: "Launched in 2006, Linux Mint is a distribution derived from Ubuntu"
+  affirmation: "Linux Mint was launched in 2006."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Première version le 27 août 2006. Nuance : la 1.0 était basée sur Kubuntu ; Ubuntu ne sert de base que depuis la 2.0 « Barbara »."
+  sources:
+    - titre: "Linux Mint"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Linux_Mint"
+      reference: "Linux Mint is a community-developed Linux distribution for x86-64 systems, ... based on Ubuntu. First released in 2006"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Overview of Linux distributions"
+  passage: "Created in 2008 by an Irish team, Zorin OS"
+  affirmation: "Zorin OS was created in 2008 by an Irish team."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). L'entreprise est basée à Dublin, en Irlande (« The company is based in Dublin, Ireland »). Première sortie : 1er juillet 2009."
+  sources:
+    - titre: "Zorin OS"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Zorin_OS"
+      reference: "The project was started in 2008 by co-founders Artyom and Kyrill Zorin."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Overview of Linux distributions"
+  passage: "Some editions, such as \"Pro\", are not free (around €50)"
+  affirmation: "Zorin OS Pro costs around 50 euros."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. La page officielle confirme que l'édition Pro est payante (achat unique), mais le prix ne s'affiche pas dans le texte récupéré. Sources secondaires : 39 € (2023), 44,50 €, 47,99 €. « Environ 50 € » est plausible mais non vérifié."
+  sources:
+    - titre: "Zorin OS pricing"
+      auteur: "Zorin Group"
+      url: "https://zorin.com/os/pro/"
+      type: primaire
+- chapitre: "Overview of Linux distributions"
+  passage: "Launched in 2011, elementary OS"
+  affirmation: "elementary OS was launched in 2011."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Première version stable : 31 mars 2011."
+  sources:
+    - titre: "elementary OS"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Elementary_OS"
+      reference: "The first stable version of elementary OS was Jupiter, published on 31 March 2011 and based on Ubuntu 10.10."
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- Linux desktop environments ---
+- chapitre: "Linux desktop environments"
+  passage: "Launched in 1997 and first published in 1999, GNOME"
+  affirmation: "GNOME was launched in 1997 and first released in 1999."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Infobox : première version le 3 mars 1999 (GNOME 1.0). La phrase sur 1997 vient de la section History, lue seulement en résumé et non mot pour mot."
+  sources:
+    - titre: "GNOME"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/GNOME"
+      reference: "GNOME was started on 15 August 1997 by Miguel de Icaza and Federico Mena"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Linux desktop environments"
+  passage: "The KDE project was launched in 1996, with the first version of its desktop environment released in 1998."
+  affirmation: "KDE was launched in 1996 and its first release came in 1998."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Annonce du projet : 14 octobre 1996. KDE 1.0 : 12 juillet 1998."
+  sources:
+    - titre: "KDE"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/KDE"
+      reference: "KDE was founded in 1996 by Matthias Ettrich, a student at the University of Tübingen. ... On 12 July 1998 the first version of the desktop environment, called KDE 1.0, was released."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Linux desktop environments"
+  passage: "Xfce is a free, open-source desktop environment created in 1996 by Olivier Fourdan"
+  affirmation: "Xfce was created in 1996 by Olivier Fourdan."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Projet lancé fin 1996 ; première version publiée début 1997."
+  sources:
+    - titre: "Xfce"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Xfce"
+      reference: "Olivier Fourdan started the Xfce project in late 1996 as a Linux version of the Common Desktop Environment (CDE)"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Linux desktop environments"
+  passage: "LXQt is the result of the 2013 merger of two separate projects: LXDE"
+  affirmation: "LXQt came from the 2013 merger of LXDE-Qt and Razor-qt."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Fusion de LXDE-Qt et de Razor-qt, renommée LXQt."
+  sources:
+    - titre: "LXQt"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/LXQt"
+      reference: "on 21 July 2013, Razor-qt and LXDE announced that they had decided to merge the two projects."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Linux desktop environments"
+  passage: "It was launched in 2011 as a direct response to the radical changes introduced by GNOME 3"
+  affirmation: "Cinnamon was launched in 2011 in response to GNOME 3."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Première version : 20 décembre 2011. Le fork n'a pris le nom de « Project Cinnamon » qu'en janvier 2012."
+  sources:
+    - titre: "Cinnamon (desktop environment)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Cinnamon_(desktop_environment)"
+      reference: "The development of Cinnamon began by the Linux Mint team following the April 2011 release of GNOME 3"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Linux desktop environments"
+  passage: "MATE is a fork of GNOME 2, launched in 2011"
+  affirmation: "MATE is a fork of GNOME 2 launched in 2011."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Première version : 19 août 2011."
+  sources:
+    - titre: "MATE (desktop environment)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/MATE_(desktop_environment)"
+      reference: "Perberos, an Argentine user of Arch Linux, started the MATE project to fork and continue GNOME 2"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Linux desktop environments"
+  passage: "Kali Linux → Xfce (default since 2019)"
+  affirmation: "Kali Linux has used Xfce as default desktop since 2019."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Annonce officielle de Kali Linux 2019.4, publiée le 26 novembre 2019."
+  sources:
+    - titre: "Kali Linux 2019.4 Release"
+      auteur: "Offensive Security"
+      date: "2019-11-26"
+      url: "https://www.kali.org/blog/kali-linux-2019-4-release/"
+      reference: "2019.4 includes some exciting new updates: A new default desktop environment, Xfce"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Getting started with Ubuntu: everything you need to know ---
+- chapitre: "Getting started with Ubuntu: everything you need to know"
+  passage: "An LTS version is supported for 5 years. Conversely, a non-LTS version is only supported for 9 months"
+  affirmation: "Ubuntu LTS releases are supported for 5 years; non-LTS for 9 months."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Les 5 ans correspondent à la maintenance standard des LTS ; une extension payante (Ubuntu Pro) existe au-delà."
+  sources:
+    - titre: "Ubuntu release cycle"
+      auteur: "Canonical"
+      date: ""
+      url: "https://ubuntu.com/about/release-cycle"
+      reference: "LTS are released every two years and receive 5 years of standard security maintenance. ... They provide cutting-edge features and hardware support every six months, but with only 9 months of updates."
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Getting started with Ubuntu: everything you need to know"
+  passage: "a USB flash drive of at least 8 GB"
+  affirmation: "An Ubuntu installer USB needs at least 8 GB."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Consigne technique générique sans auteur identifiable ; aucune source attribuable."
+
+# --- Authentication and partitioning ---
+- chapitre: "Authentication and partitioning"
+  passage: "At present (June 2025), I recommend a minimum of 20 characters"
+  affirmation: "The author recommends passwords of at least 20 characters as of June 2025."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Recommandation personnelle sans auteur (« I recommend », juin 2025) ; aucune source identifiable."
+
+# --- A brief history of browsers ---
+- chapitre: "A brief history of browsers"
+  passage: "invented by Tim Berners-Lee in 1989-1990"
+  affirmation: "Tim Berners-Lee invented the World Wide Web in 1989-1990 and developed the first browser \"WorldWideWeb\" in autumn 1990."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. La source primaire confirme les dates : rédigée en mars 1989, redistribuée en mai 1990. Le mot « invented » n'y figure pas. Le nom « World Wide Web » a été choisi en 1990."
+  sources:
+    - titre: "Information Management: A Proposal"
+      auteur: "Tim Berners-Lee"
+      date: "1989-03"
+      url: "https://www.w3.org/History/1989/proposal.html"
+      reference: "Information Management: A Proposal. Tim Berners-Lee, CERN. March 1989, May 1990"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "Erwise, developed by four Finnish students"
+  affirmation: "Erwise (1992) was developed by four Finnish students for X Window and was the first browser with a graphical interface."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Les quatre étudiants : Kim Nyberg, Teemu Rantanen, Kati Suominen et Kari Sydänmaanlakka."
+  sources:
+    - titre: "Erwise"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Erwise"
+      reference: "Erwise was the combined master's project of four Finnish students at the Helsinki University of Technology"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "1992 also saw the creation of Lynx"
+  affirmation: "Lynx was created in 1992 at the University of Kansas and is the oldest browser still maintained."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Reformulation fidèle. Lynx a été créé en 1992 à l'université du Kansas (Lou Montulli, Michael Grobe, Charles Rezac). La bêta a été annoncée sur Usenet le 22 juillet 1992."
+  sources:
+    - titre: "Lynx (web browser)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Lynx_(web_browser)"
+      reference: "It was initially developed in 1992 by a team of students and staff at the university"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "developed by Marc Andreessen and Eric Bina at the NCSA"
+  affirmation: "NCSA Mosaic (1993) was developed by Marc Andreessen and Eric Bina at the NCSA."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). La page redirige vers « NCSA Mosaic ». Dans l'infobox, les auteurs d'origine sont Marc Andreessen et Eric Bina, et le développeur est le NCSA."
+  sources:
+    - titre: "NCSA Mosaic"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Mosaic_(web_browser)"
+      reference: "This inspired Marc Andreessen and Eric Bina – two programmers working at NCSA – to create Mosaic."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "In 1994, Marc Andreessen left NCSA and founded Netscape Communications with Jim Clark."
+  affirmation: "Marc Andreessen and Jim Clark founded Netscape Communications in 1994."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Infobox : « Founded: April 4, 1994 ; Founder: Marc Andreessen and Jim Clark ». Le départ du NCSA figure dans l'article Mosaic : « Marc Andreessen... left NCSA and, with James H. Clark... »."
+  sources:
+    - titre: "Netscape"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Netscape"
+      reference: "Mosaic became a private venture as Mosaic Communications Corporation on April 4, 1994"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "In 1995, Netscape innovated by introducing the JavaScript language, developed by Brendan Eich"
+  affirmation: "JavaScript was developed by Brendan Eich at Netscape in 1995."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Également : « Created by Brendan Eich in 1995 ». Le langage s'appelait LiveScript dans la bêta de septembre 1995 et a été renommé JavaScript en décembre 1995."
+  sources:
+    - titre: "JavaScript"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/JavaScript"
+      reference: "in 1995, Netscape decided to add a programming language to Navigator."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "By 1995, it held up to 90% of market share"
+  affirmation: "Netscape held up to 90% browser market share by 1995."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Auteur inconnu. Wikipédia (Netscape) dit « plus de 90 % au milieu des années 1990 », sans fixer l'année 1995. L'article Netscape Navigator donne « more than 50% usage share ». Les chiffres se contredisent."
+- chapitre: "A brief history of browsers"
+  passage: "In August 1995, on the same day as the release of Windows 95, Microsoft launched the first version of Internet Explorer"
+  affirmation: "Internet Explorer 1 was launched in August 1995 a few days after Windows 95."
+  statut: corrigee
+  avant: "a few days after the release of Windows 95"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. IE1 est sorti le 24 août 1995, le jour de Windows 95 (pack Plus!). IE1 est sorti le 24 août 1995, le même jour que Windows 95, dans le pack Plus!. Il n'est pas sorti « quelques jours après ». La page redirige vers « Internet Explorer version history »."
+  sources:
+    - titre: "Internet Explorer version history"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Internet_Explorer_1"
+      reference: "Microsoft Internet Explorer 1 made its debut on August 24, 1995."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "based on a commercial license of the Spyglass Mosaic source code"
+  affirmation: "Internet Explorer 1 was based on Spyglass Mosaic under commercial licence."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). L'expression « commercial license » n'est pas dans la page, mais le sens est le même. Le contrat de licence avec Microsoft date de janvier 1995."
+  sources:
+    - titre: "Spyglass, Inc."
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Spyglass,_Inc."
+      reference: "Among the browsers produced under license using Spyglass Mosaic's codebase was Microsoft's Internet Explorer."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "In 1996, with Internet Explorer 3.0"
+  affirmation: "IE 3.0 appeared in 1996 and IE 4.0 in 1997 introducing Trident."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Selon la page, Trident est apparu avec IE4 en 1997. La page ne dit rien d'IE 3.0 en 1996."
+  sources:
+    - titre: "Trident (software)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Trident_(software)"
+      reference: "MSHTML debuted with the release of Internet Explorer 4 in 1997."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "By the early 2000s, Internet Explorer held over 95% market share"
+  affirmation: "Internet Explorer exceeded 95% market share in the early 2000s."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : La page Browser wars donne plus de 90 % en 2001. Le chiffre de 95 % (toutes versions d'IE réunies, 2002-2003) se trouve dans l'article Internet Explorer 6."
+  sources:
+    - titre: "Browser wars"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Browser_wars"
+      reference: "Internet Explorer became the new dominant browser, attaining a peak of over 90% of the web browser usage share in 2001."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "IE6 (released in 2001 with Windows XP) and its subsequent version IE7 (in 2006)"
+  affirmation: "IE6 was released in 2001 and IE7 in 2006."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). IE6 est préinstallé dans Windows XP. Dans l'infobox, le successeur est « Internet Explorer 7 (2006) », sorti en octobre 2006."
+  sources:
+    - titre: "Internet Explorer 6"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Internet_Explorer_6"
+      reference: "Released on August 24, 2001, it is the sixth version of Internet Explorer and the successor to Internet Explorer 5."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "Netscape decided to release its source code to the community in 1998"
+  affirmation: "Netscape released its source code in 1998, creating the Mozilla project."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Annonce du 23 janvier 1998. Le code source a été publié en mars 1998."
+  sources:
+    - titre: "Mozilla"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Mozilla"
+      reference: "On January 23, 1998, Netscape announced that its Netscape Communicator browser software would be free, and that its source code would also be free."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "launched a new browser: Phoenix, quickly renamed Firebird, then finally Firefox in 2004"
+  affirmation: "Mozilla launched Phoenix in 2002, renamed it Firebird, then Firefox in 2004."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Également : « The current name, Firefox, was chosen on February 9, 2004. » Firefox 1.0 est sorti le 9 novembre 2004. L'extrait vient de l'article Mozilla, pas de l'article Firefox."
+  sources:
+    - titre: "Mozilla"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Mozilla"
+      reference: "Firefox was originally named Phoenix but the name was changed to avoid trademark conflicts with Phoenix Technologies."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "By 2005, Firefox had surpassed 10% market share"
+  affirmation: "Firefox surpassed 10% market share by 2005."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. L'article Firefox ne donne aucun chiffre d'environ 10 % en 2005. Le seul « 10–11 % » trouvé concerne fin 2015 (article Mozilla). Aucune source primaire trouvée."
+  sources:
+    - titre: "Firefox"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Firefox"
+      type: secondaire
+- chapitre: "A brief history of browsers"
+  passage: "In January 2003, Safari was announced in beta (version 1.0 followed in June)"
+  affirmation: "Apple released Safari in January 2003, based on WebKit (derived from KHTML)."
+  statut: corrigee
+  avant: "In January 2003, Safari was officially released"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Safari annoncé et publié en bêta le 7 janvier 2003 ; version 1.0 le 23 juin 2003. Le 7 janvier 2003, Safari a été annoncé et publié en bêta. La version 1.0 officielle est sortie le 23 juin 2003."
+  sources:
+    - titre: "Safari (web browser)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Safari_(web_browser)"
+      reference: "After that date, several official and unofficial beta versions followed until version 1.0 was released on June 23, 2003."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "which Microsoft abandoned in 2005"
+  affirmation: "Microsoft abandoned Internet Explorer for Mac in 2005 (discontinued in 2006)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Le développement a cessé en juin 2003 (dernière mise à jour le 11 juillet 2003). Le téléchargement a été retiré le 31 janvier 2006."
+  sources:
+    - titre: "Internet Explorer for Mac"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Internet_Explorer_for_Mac"
+      reference: "Microsoft discontinued releases of the product on December 31, 2005,"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "On September 2, 2008, Google announced the release of its own web browser"
+  affirmation: "Google announced Chrome on 2 September 2008."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Google a annoncé Chrome sur son blog le 1er septembre 2008 (« A fresh take on the browser »). Le navigateur est sorti le 2 septembre. La page BD ne porte aucune date. Le texte de l'article de blog n'a pas pu être lu."
+  sources:
+    - titre: "A fresh take on the browser"
+      auteur: "Google"
+      date: "2008-09-01"
+      url: "https://googleblog.blogspot.com/2008/09/fresh-take-on-browser.html"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "In 2012, Chrome surpassed Internet Explorer in global market share for the first time."
+  affirmation: "Chrome surpassed Internet Explorer in global market share in 2012."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Communiqué StatCounter du 1er juin 2012, sur les données de mai 2012 : premier mois civil où Chrome passe devant IE. Il avait déjà dépassé IE sur une journée en mars 2012."
+  sources:
+    - titre: "StatCounter confirms milestone as Chrome overtakes IE globally for first calendar month"
+      auteur: "StatCounter"
+      date: "2012-06-01"
+      url: "https://gs.statcounter.com/press/chrome-overtakes-ie-globally-monthly"
+      reference: "Chrome took 32.43% of the worldwide market compared to 32.12% for IE and 25.55% for Firefox."
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "In 2013, Google announced a major strategic change: it would fork WebKit"
+  affirmation: "Google announced Blink as a fork of WebKit in 2013; Blink became Chrome's exclusive engine from version 28; Opera abandoned Presto in 2013."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Billet du 3 avril 2013 (libellés « blink » et « webkit ») qui annonce Blink, nouveau moteur de rendu fondé sur WebKit (un fork). Le texte du billet n'a pas pu être extrait pour la citation."
+  sources:
+    - titre: "Blink: A rendering engine for the Chromium project"
+      auteur: "Google (Chromium Blog)"
+      date: "2013-04-03"
+      url: "https://blog.chromium.org/2013/04/blink-rendering-engine-for-chromium.html"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "Google Chrome holds around 66% of the global market"
+  affirmation: "Chrome holds about 66% of the global browser market in 2025 according to StatCounter."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : En novembre 2026, StatCounter donne 69,63 % pour Chrome (toutes plateformes), et non 66 %. Le chiffre change chaque mois."
+  sources:
+    - titre: "Browser Market Share Worldwide"
+      auteur: "StatCounter"
+      date: "2026-11"
+      url: "https://gs.statcounter.com/browser-market-share"
+      reference: "Browser Market Share Worldwide - November 2026"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "#### Trident (1997 - 2015)"
+  affirmation: "Trident was used from 1997 to 2015, replaced by EdgeHTML in 2015 and EdgeHTML ran 2015-2020."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Ce n'est qu'un titre de section. Le début (1997) est confirmé. La date de fin (2015) correspond à l'arrivée d'Edge avec Windows 10, citée dans l'article Browser wars. Trident reçoit des mises à jour de sécurité jusqu'en 2029 au moins."
+  sources:
+    - titre: "Trident (software)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Trident_(software)"
+      reference: "MSHTML debuted with the release of Internet Explorer 4 in 1997."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "#### KHTML (1998 - 2005)"
+  affirmation: "KHTML dates from 1998."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Wikipedia gives KHTML's first release as November 1998, but does not give an end date of 2005. Apple forked it as WebKit in 2001. KDE kept maintaining it and finally dropped it from KDE Frameworks 6 (2023). The range 1998–2005 is the course's own wording."
+  sources:
+    - titre: "KHTML"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/KHTML"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "Microsoft Edge (since 2020)"
+  affirmation: "Microsoft Edge has used Blink since 2020."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Edge has existed since 2015 (EdgeHTML). The Chromium-based version came out on 15 January 2020. 'Since 2020' is only correct for Chromium-based Edge."
+  sources:
+    - titre: "Microsoft Edge"
+      auteur: "Wikipedia"
+      date: "2020-01-15"
+      url: "https://en.wikipedia.org/wiki/Microsoft_Edge"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "A brief history of browsers"
+  passage: "In 2025, Firefox will have less than 6% market share"
+  affirmation: "Firefox has less than 6% market share in 2025."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. This is a reading of the data, not a sentence on the site. In 2025 StatCounter put Firefox at about 2.5% across all platforms worldwide and about 5% on desktop (4.93% in October 2025). Both figures are below 6%."
+  sources:
+    - titre: "Browser Market Share Worldwide"
+      auteur: "StatCounter"
+      date: "2025"
+      url: "https://gs.statcounter.com/browser-market-share"
+      type: primaire
+  consulte: 2026-12-05
+
+# --- Browser overview ---
+- chapitre: "Browser overview"
+  passage: "an investigation carried out in 2024 revealed the integration, by default, of an API allowing Google to access sensitive information"
+  affirmation: "A 2024 investigation revealed a default Chromium API exposing hardware information (CPU, GPU, RAM) and Google-service activity."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Probably refers to the July 2024 discovery by Luca Casonato: Chromium's built-in hangout_services extension lets *.google.com sites read CPU, GPU and memory usage. This was a developer's finding, not a formal investigation, and 'sensitive information' overstates what is exposed."
+  sources:
+    - titre: "Chromium API gives Google sites access to system information"
+      auteur: "The Register"
+      date: "2024-07-12"
+      url: "https://theregister.com/2024/07/12/chromium_api_system_information/"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Browser overview"
+  passage: "having been around since 1995"
+  affirmation: "Opera has existed since 1995."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Opera began as a Telenor research project in 1994 and was taken over by Opera Software in 1995. The first public release was in 1995–1996."
+  sources:
+    - titre: "Opera (web browser)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Opera_(web_browser)"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Browser overview"
+  passage: "it has been owned by a Chinese company since 2016"
+  affirmation: "Opera has been owned by a Chinese consortium since 2016."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). In 2016 a Chinese consortium led by Kunlun and Qihoo 360 (Golden Brick) bought Opera's browser business. Kunlun Tech is now the majority shareholder."
+  sources:
+    - titre: "Opera Software"
+      auteur: "Wikipedia"
+      date: "2016"
+      url: "https://en.wikipedia.org/wiki/Opera_Software"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Browser overview"
+  passage: "launched in 2024"
+  affirmation: "Zen Browser, based on Firefox, was launched in 2024."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Firefox-based browser. Development started in March–April 2024 and the first public alpha came out in July 2024. The source given (zen-browser.app) does not state the date."
+  sources:
+    - titre: "Zen Browser"
+      auteur: "Wikipedia"
+      date: "2024-07"
+      url: "https://en.wikipedia.org/wiki/Zen_Browser"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Browser overview"
+  passage: "Lynx is the oldest web browser still maintained (1992)"
+  affirmation: "Lynx (1992) is the oldest web browser still maintained."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Wikipedia says Lynx is the oldest web browser still maintained. It was developed at the University of Kansas and its beta was announced on Usenet on 22 July 1992."
+  sources:
+    - titre: "Lynx (web browser)"
+      auteur: "Wikipedia"
+      date: "1992-07-22"
+      url: "https://en.wikipedia.org/wiki/Lynx_(web_browser)"
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- Mobile operating systems: Understanding the issues ---
+- chapitre: "Mobile operating systems: Understanding the issues"
+  passage: "with around 72% of devices in circulation"
+  affirmation: "Android runs on about 72% of smartphones worldwide."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. This is StatCounter data, not a sentence. In 2025 Android had about 72% of mobile use (72.77% in November 2025, as reported by Search Engine Land). In 2026 the figure is about 67–68%. StatCounter measures web traffic, not devices in circulation."
+  sources:
+    - titre: "Mobile Operating System Market Share Worldwide"
+      auteur: "StatCounter"
+      date: "2025"
+      url: "https://gs.statcounter.com/os-market-share/mobile/worldwide"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Mobile operating systems: Understanding the issues"
+  passage: "Android Inc. by Andy Rubin, Rich Miner, Nick Sears and Chris White"
+  affirmation: "Android Inc. was founded in 2003 by Andy Rubin, Rich Miner, Nick Sears and Chris White, initially to build an OS for digital cameras."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Same four founders; Wikipedia dates the founding to October 2003."
+  sources:
+    - titre: "Android (operating system)"
+      auteur: "Wikipedia"
+      date: "2003-10"
+      url: "https://en.wikipedia.org/wiki/Android_(operating_system)"
+      reference: "Android Inc. was founded in Palo Alto, California, in October 2003 by Andy Rubin, Rich Miner, Nick Sears, and Chris White."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Mobile operating systems: Understanding the issues"
+  passage: "Google bought Android Inc. in 2005 for around $50 million"
+  affirmation: "Google acquired Android Inc. in 2005 for around 50 million dollars."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Wikipedia says 'at least $50 million'. Google did not disclose the price at the time (RCR Wireless, August 2005)."
+  sources:
+    - titre: "Android Inc."
+      auteur: "Wikipedia"
+      date: "2005-07"
+      url: "https://en.wikipedia.org/wiki/Android_Inc."
+      reference: "In July 2005, Google acquired Android Inc. for at least $50 million."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Mobile operating systems: Understanding the issues"
+  passage: "in January 2007, an event marked a major turning point"
+  affirmation: "Steve Jobs unveiled the first iPhone in January 2007."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : l'événement est réel (iPhone présenté par Steve Jobs à Macworld, 9 janvier 2007) ; la phrase est une description du cours. The event is real: Steve Jobs unveiled the iPhone at Macworld on 9 January 2007. The sentence itself is the course's description, not something said in the keynote."
+  sources:
+    - titre: "Apple Reinvents the Phone with iPhone"
+      auteur: "Apple"
+      date: "2007-01-09"
+      url: "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Mobile operating systems: Understanding the issues"
+  passage: "Later in 2007, Google officially announced Android as an open-source project (the code was published in 2008)"
+  affirmation: "Google launched Android as an open-source project (AOSP) in 2007 (Open Handset Alliance, November 2007)."
+  statut: corrigee
+  avant: "Google officially launched Android as an open-source project"
+  note: "Atelier recherche 2026-12-05 : source différente du texte : corrigé dans la même ligne. Android est annoncé le 5 novembre 2007 avec l'Open Handset Alliance ; le code source est publié en octobre 2008. Android was announced on 5 November 2007 together with the Open Handset Alliance. The source code was actually published as open source in October 2008."
+  sources:
+    - titre: "Android (operating system)"
+      auteur: "Wikipedia"
+      date: "2007-11-05"
+      url: "https://en.wikipedia.org/wiki/Android_(operating_system)"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Mobile operating systems: Understanding the issues"
+  passage: "The first Android-powered device to reach the market, the HTC Dream, was released in 2008"
+  affirmation: "The HTC Dream was the first Android phone, released in 2008."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). The HTC Dream (T-Mobile G1) was the first commercially available Android device and was released in October 2008."
+  sources:
+    - titre: "HTC Dream"
+      auteur: "Wikipedia"
+      date: "2008-10"
+      url: "https://en.wikipedia.org/wiki/HTC_Dream"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Mobile operating systems: Understanding the issues"
+  passage: "it overtook iOS in market share as early as July 2011"
+  affirmation: "Android overtook iOS in market share in July 2011 and became dominant in June 2012 after Symbian collapsed."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. Could not find a crossover dated July 2011. Android was already ahead by mid-2011: US smartphone share per comScore and Nielsen, and app downloads in Q2 2011 per ABI Research. Canalys reported Android passing iOS in sales in Q4 2010."
+- chapitre: "Mobile operating systems: Understanding the issues"
+  passage: "introduced with the first iPhone in 2007 (then called \"*iPhone OS*\")"
+  affirmation: "iOS was introduced with the first iPhone in 2007 under the name iPhone OS."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). iOS was unveiled with the iPhone in 2007 under the name iPhone OS and was renamed iOS in June 2010."
+  sources:
+    - titre: "iOS"
+      auteur: "Wikipedia"
+      date: "2007"
+      url: "https://en.wikipedia.org/wiki/IOS"
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- Securing your smartphone for everyday use ---
+- chapitre: "Securing your smartphone for everyday use"
+  passage: "Google (7 years), Fairphone (5 to 7 years), Samsung (5 to 7 years) and Apple (5 to 7 years)"
+  affirmation: "Software support periods: Google 7 years, Fairphone 5-7, Samsung 5-7, Apple 5-7."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : vérification douteuse : à vérifier en ligne. No source names these four makers together. Google (Pixel 8 and later) and Samsung (S24 and later) promise 7 years. Fairphone 5 is announced at 8 to 10 years. Apple does not commit to a fixed period. The figures depend on the model."
+
+# --- Communicating without being overheard ---
+- chapitre: "Communicating without being overheard"
+  passage: "Since 2021, Google Messages has adopted the Signal protocol"
+  affirmation: "Google Messages has used the Signal protocol for end-to-end encryption since 2021."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). End-to-end encryption for one-to-one RCS chats in Google Messages, based on the Signal Protocol, left beta in June 2021 after tests in late 2020."
+  sources:
+    - titre: "Google Messages end-to-end encryption out of beta"
+      auteur: "9to5Google"
+      date: "2021-06-15"
+      url: "https://9to5google.com/2021/06/15/google-messages-encryption/"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Communicating without being overheard"
+  passage: "In March 2025, the GSM Association published *Universal Profile 3.0*"
+  affirmation: "The GSMA published RCS Universal Profile 3.0 in March 2025 establishing E2EE interoperability."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. GSMA announced on 19 March 2025 that RCS Universal Profile 3.0 had been published, with interoperable end-to-end encryption based on MLS."
+  sources:
+    - titre: "RCS Encryption: A Leap Towards Secure and Interoperable Messaging"
+      auteur: "GSMA"
+      date: "2025-03-19"
+      url: "https://www.gsma.com/newsroom/article/rcs-encryption-a-leap-towards-secure-and-interoperable-messaging/"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Communicating without being overheard"
+  passage: "iMessage (launched in 2011)"
+  affirmation: "iMessage launched in 2011."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). iMessage was announced at WWDC in June 2011 and released with iOS 5 on 12 October 2011."
+  sources:
+    - titre: "iMessage"
+      auteur: "Wikipedia"
+      date: "2011-10-12"
+      url: "https://en.wikipedia.org/wiki/IMessage"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Communicating without being overheard"
+  passage: "Threema, launched in Switzerland in 2012"
+  affirmation: "Threema was launched in Switzerland in 2012."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Wikipedia: « Release: December 2012 ». Elle indique aussi « Threema was founded in December 2012 by Manuel Kasper ». Le fait est conforme."
+  sources:
+    - titre: "Threema"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Threema"
+      reference: "developed by Threema AG in Switzerland and launched in 2012."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Communicating without being overheard"
+  passage: "Since 2020, the source code for mobile applications has been open-source"
+  affirmation: "Threema mobile app source code has been open since 2020."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Publication en décembre 2020 (code publié le 22/12/2020, AGPLv3), annoncée en septembre 2020. Les apps Android et iOS sont ouvertes, le serveur reste propriétaire. La page /open-source ne donne pas de date."
+  sources:
+    - titre: "Open source discount (blog Threema)"
+      auteur: "Threema GmbH"
+      date: "2020-12"
+      url: "https://threema.ch/en/blog/posts/open-source-discount"
+      reference: "As of today, the Threema apps are open source! To celebrate this occasion, the apps are available at half price until December 28."
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Communicating without being overheard"
+  passage: "around €5.99"
+  affirmation: "Threema costs about 5.99 euros."
+  statut: verifiee
+  note: "Atelier recherche 2026-12-05 : retrouvée dans une source primaire. Texte laissé : « around » ; la page officielle affiche 6.00 CHF/EUR/USD, variable selon le store. La page de tarifs officielle affiche 6.00 CHF/EUR/USD en achat unique, et non 5.99 €. L'écart est minime (« around ») et le prix varie selon le store."
+  sources:
+    - titre: "Threema Pricing"
+      auteur: "Threema GmbH"
+      date: ""
+      url: "https://threema.com/en/pricing"
+      reference: "6.00 6.00 6.00 * [CHF EUR USD, one-time] * Depends on the app store and country."
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Communicating without being overheard"
+  passage: "SimpleX Chat, launched in 2021"
+  affirmation: "SimpleX Chat was launched in 2021."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Texte laissé : 2021 est l'année où le développement à plein temps a commencé ; Wikipédia date la sortie au 12 janvier 2022 (à trancher). Wikipedia date la sortie au 12 janvier 2022 (infobox). 2021 est l'année où le développement à plein temps a commencé, pas celle du lancement."
+  sources:
+    - titre: "SimpleX Chat"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/SimpleX_Chat"
+      reference: "The project began full-time development in 2021, initially supported by angel investors including Portman Wills and Peter Briffett."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Communicating without being overheard"
+  passage: "Session, launched in 2020 by the Oxen Privacy Tech Foundation"
+  affirmation: "Session was launched in 2020 by the Oxen Privacy Tech Foundation."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Infobox: « Release: February 2020 ». Le développeur actuel est la Session Technology Foundation (Suisse), qui a pris le relais de l'OPTF."
+  sources:
+    - titre: "Session (software)"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Session_(software)"
+      reference: "Development of Session began in 2018 under the Australia-based Oxen Privacy Tech Foundation."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Communicating without being overheard"
+  passage: "Keet, launched in 2022 by Holepunch (a company backed by Tether and Bitfinex)"
+  affirmation: "Keet was launched in 2022 by Holepunch, backed by Tether and Bitfinex."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source partielle). keet.io confirme Holepunch et Tether, pas Bitfinex ni 2022 ; ces deux points viennent du blog Bitfinex (juillet 2022), lien non fourni. keet.io ne cite ni Bitfinex ni 2022. Le blog Bitfinex (juillet 2022) confirme que Holepunch a été fondé par Tether, Bitfinex et Hypercore, et le lancement alpha de Keet le 25/07/2022."
+  sources:
+    - titre: "Keet"
+      auteur: "Holepunch"
+      date: ""
+      url: "https://keet.io/"
+      reference: "Keet is developed by Holepunch, which is backed by Tether, the company behind the leading stablecoin USDT."
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Communicating without being overheard"
+  passage: "Olvid, launched in 2019, is a French encrypted messaging service"
+  affirmation: "Olvid was launched in 2019 and is French."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Wikipedia indique aussi « developed by Thomas Baignères and Matthieu Finiasz in June 2019 », mais aucune phrase ne dit « launched »."
+  sources:
+    - titre: "Olvid"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Olvid"
+      reference: "Olvid is a French-developed encrypted instant messenger app (IM)."
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Communicating without being overheard"
+  passage: "| WhatsApp             | ✅              | ✅              | ❌                   | ❌                          | ❌                           | ❌                    | 2009              |"
+  affirmation: "WhatsApp launched in 2009; the table also dates WeChat 2011, Messenger 2011, Telegram 2013, Signal 2014, Threema 2012, Element 2016, Delta Chat 2017, Conversations 2014, Briar 2018, Tox 2013, Jami 2005."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : douteuse : à vérifier en ligne. Ligne de tableau sans auteur. Seule l'année 2009 est vérifiable (Wikipedia: sortie le 3 mai 2009). Les coches et croix (open source, etc.) relèvent du cours et ne sont pas sourcées."
+  sources: []
+- chapitre: "Communicating without being overheard"
+  passage: "| Signal               |"
+  affirmation: "Signal is dated 2014 in the table (Signal app; TextSecure launched in 2010)."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : douteuse : à vérifier en ligne. Simple cellule de tableau, sans affirmation à vérifier. La page source existe (Signal sorti le 29/07/2014, logiciel libre AGPL-3.0)."
+  sources:
+    - titre: "Signal (software)"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Signal_(software)"
+      type: secondaire
+- chapitre: "Communicating without being overheard"
+  passage: "| Element (Matrix)     |"
+  affirmation: "Element (Matrix) is dated 2016 in the table."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : douteuse : à vérifier en ligne. Simple cellule de tableau, sans affirmation à vérifier. Matrix a été lancé en 2014, le client Element (ex-Vector) en 2016. Doute antérieur : probablement faux : Matrix was launched in 2014; Element (as Riot) in 2016"
+  sources:
+    - titre: "Matrix (protocol)"
+      auteur: "Wikipedia"
+      url: "https://en.wikipedia.org/wiki/Matrix_(protocol)"
+      type: secondaire
+
+# --- open-source applications: the best alternatives ---
+- chapitre: "open-source applications: the best alternatives"
+  passage: "unified in 2024 with Nearby Share by Google"
+  affirmation: "Samsung Quick Share and Google Nearby Share were unified in 2024."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : douteuse : à vérifier en ligne. Le fait est confirmé (fusion de Nearby Share dans Quick Share de Samsung, 2024), mais la source citée est inconnue. On n'a trouvé que Wikipedia (source secondaire)."
+  sources: []
+- chapitre: "open-source applications: the best alternatives"
+  passage: "cloud service (1 GB free)"
+  affirmation: "Stingle offers 1 GB free cloud storage."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment sans contexte (service et auteur inconnus), impossible à rattacher à une source."
+  sources: []
+
+# --- Better understand your home network ---
+- chapitre: "Better understand your home network"
+  passage: "ARPANET enabled the first communications between remote computers in 1969"
+  affirmation: "ARPANET enabled the first communications between remote computers in 1969."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Premier message le 29 octobre 1969 (UCLA vers SRI)."
+  sources:
+    - titre: "ARPANET"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/ARPANET"
+      reference: "The first successful host-to-host connection on the ARPANET was made between Stanford Research Institute (SRI) and UCLA"
+      type: secondaire
+  consulte: 2026-12-05
+- chapitre: "Better understand your home network"
+  passage: "the standardization of the TCP/IP protocols in 1983"
+  affirmation: "TCP/IP was standardized as the ARPANET protocol on 1 January 1983."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : à revoir (source secondaire). Texte laissé : 1983 est le passage de l'ARPANET à TCP/IP (1er janvier), le standard du DoD date de mars 1982. Wikipedia date la déclaration de standard (DoD) à mars 1982. 1983 est la bascule de l'ARPANET vers TCP/IP (flag day, 1er janvier 1983), pas la standardisation."
+  sources:
+    - titre: "Internet protocol suite"
+      auteur: "Wikipedia"
+      date: ""
+      url: "https://en.wikipedia.org/wiki/Internet_protocol_suite"
+      reference: "In March 1982, the US Department of Defense declared TCP/IP as the standard for all military computer networking."
+      type: secondaire
+  consulte: 2026-12-05
+
+# --- Secure your home network in just a few steps ---
+- chapitre: "Secure your home network in just a few steps"
+  passage: "Today (June 2025), it is recommended to opt for a device compatible with the WPA3"
+  affirmation: "WPA3 succeeds WPA2 and is recommended in 2025."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : douteuse : à vérifier en ligne. Il s'agit d'une recommandation de l'auteur du cours (juin 2025), pas d'une citation. WPA3 existe depuis 2018 et remplace WPA2."
+  sources: []
+- chapitre: "Secure your home network in just a few steps"
+  passage: "This password must be long (40 characters)"
+  affirmation: "A 40-character Wi-Fi password is recommended."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Conseil propre au cours, sans auteur ni source identifiable."
+  sources: []

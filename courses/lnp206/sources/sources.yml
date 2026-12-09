@@ -1,0 +1,32 @@
+# sources.yml — lnp206 · format: docs/course_sources.md
+
+# --- Introduction ---
+- chapitre: "Introduction"
+  passage: "December 6, 2025 from 10:00 AM to 3:00 PM"
+  affirmation: "The workshop took place on 6 December 2025, 10:00 AM to 3:00 PM."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ce n'est pas une citation : c'est la date et l'horaire d'un événement (logistique du cours). Aucune source d'auteur à identifier. Note précédente : probablement faux : The detailed schedule in the chapter metadata ends at 12:00 (11:50-12:00 last session), not 3:00 PM"
+  sources: []
+- chapitre: "Introduction"
+  passage: "Expo Room Plan ₿ Network in via Motta 7a"
+  affirmation: "The workshop was held at the Plan B Network Expo Room, via Motta 7a, Lugano."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Ce n'est pas une citation : c'est une indication de lieu (plan de salle, via Motta 7a). Aucune source vérifiable attribuée."
+  sources: []
+- chapitre: "Introduction"
+  passage: "The Breez Nodeless SDK enables developers to integrate Lightning Network payments into their applications without the complexity of running and managing a Lightning node."
+  affirmation: "The Breez Nodeless SDK lets developers integrate Lightning payments without running a Lightning node."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : source différente du texte : Texte laissé : Phrase exacte introuvable. La page sdk-doc-liquid n'affiche plus qu'un avis de migration vers Breez SDK - Spark. Le README Breez dit la même idée avec d'autres mots (« It's a nodeless integration… »). C'est une paraphrase."
+  sources:
+    - titre: "Breez SDK - Nodeless (Liquid implementation) documentation"
+      auteur: "Breez"
+      url: "https://sdk-doc-liquid.breez.technology/"
+      type: primaire
+  consulte: 2026-12-05
+- chapitre: "Introduction"
+  passage: "The course centers around \"Bitcoin Wars,\""
+  affirmation: "The hands-on project is called \"Bitcoin Wars\", a gamified Lightning demo."
+  statut: contestee
+  note: "Atelier recherche 2026-12-05 : pas trouvée : à vérifier en ligne. Fragment de description de cours sans auteur ni source identifiable. Aucune source sérieuse trouvée."
+  sources: []

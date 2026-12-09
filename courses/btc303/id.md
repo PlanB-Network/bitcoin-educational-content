@@ -75,8 +75,6 @@ Menavigasi lanskap tata kelola Bitcoin yang kompleks membutuhkan lebih dari seka
 Siap untuk mengambil langkah selanjutnya dalam perjalanan Bitcoin Anda? Mari kita mulai!
 
 
-*cATATAN **NB**: Jika Anda menemukan istilah asing yang terkait dengan Bitcoin selama kursus, silakan merujuk ke [glosarium](https://planb.academy/resources/glossary) untuk menemukan definisinya.*
-
 
 
 
@@ -94,7 +92,7 @@ Siap untuk mengambil langkah selanjutnya dalam perjalanan Bitcoin Anda? Mari kit
 
 Laporan ini menganalisis apa itu desentralisasi dan mengapa desentralisasi sangat penting agar Bitcoin dapat berfungsi. Kami membedakan antara
 
-desentralisasi penambang dan node penuh, dan mendiskusikan apa yang mereka bawa ke meja untuk resistensi sensor, salah satu sifat paling sentral dari Bitcoin.
+desentralisasi [penambang](https://planb.academy/resources/glossary/mining) dan [node penuh](https://planb.academy/resources/glossary/full-node), dan mendiskusikan apa yang mereka bawa ke meja untuk resistensi sensor, salah satu sifat paling sentral dari Bitcoin.
 
 
 Diskusi kemudian bergeser ke pemahaman mengenai netralitas - atau tidak adanya izin terhadap pengguna, penambang, dan pengembang - yang merupakan sifat penting dari sistem terdesentralisasi. Terakhir, kita akan membahas bagaimana Hard dapat digunakan untuk memahami sistem terdesentralisasi seperti Bitcoin, dan menyajikan beberapa model mental yang dapat membantu Anda memahaminya.
@@ -109,7 +107,7 @@ Desentralisasi adalah sarana untuk mencapai *ketahanan sensor*.
 Ada dua aspek utama desentralisasi dalam Bitcoin: Desentralisasi Miner dan desentralisasi Full node.
 
 
-Desentralisasi Miner mengacu pada fakta bahwa pemrosesan transaksi tidak dilakukan atau dikoordinasikan oleh entitas pusat mana pun. Desentralisasi Full node mengacu pada fakta bahwa validasi blok, yaitu data yang dihasilkan oleh penambang, dilakukan di tepi jaringan, pada akhirnya oleh para penggunanya, dan bukan oleh beberapa otoritas tepercaya.
+Desentralisasi Miner mengacu pada fakta bahwa pemrosesan [transaksi](https://planb.academy/resources/glossary/transaction-tx) tidak dilakukan atau dikoordinasikan oleh entitas pusat mana pun. Desentralisasi Full node mengacu pada fakta bahwa validasi [blok](https://planb.academy/resources/glossary/block), yaitu data yang dihasilkan oleh penambang, dilakukan di tepi jaringan, pada akhirnya oleh para penggunanya, dan bukan oleh beberapa otoritas tepercaya.
 
 
 ![](assets/id/001.webp)
@@ -125,10 +123,10 @@ Ada beberapa upaya untuk menciptakan mata uang digital sebelum Bitcoin, tetapi s
 Desentralisasi Miner dalam Bitcoin berarti bahwa *pemesanan transaksi* tidak dilakukan oleh satu entitas atau sekumpulan entitas yang tetap. Ini dilakukan secara kolektif oleh semua aktor yang ingin berpartisipasi di dalamnya; kolektif penambang ini adalah sekumpulan pengguna yang dinamis. Siapapun dapat bergabung atau keluar sesuai keinginan mereka. Sifat ini membuat Bitcoin tahan terhadap sensor.
 
 
-Jika Bitcoin terpusat, maka akan rentan terhadap pihak-pihak yang ingin menyensornya, seperti pemerintah. Ini akan menemui nasib yang sama dengan upaya sebelumnya untuk menciptakan uang digital. Dalam pendahuluan [makalah](https://www.blockstream.com/sidechains.pdf) yang berjudul "Mengaktifkan Inovasi Blockchain dengan Pegged Sidechains", penulis menjelaskan bagaimana versi awal uang digital tidak diperlengkapi untuk lingkungan yang tidak bersahabat (lihat juga bab tentang Pemikiran Adversarial di bagian selanjutnya).
+Jika Bitcoin terpusat, maka akan rentan terhadap pihak-pihak yang ingin menyensornya, seperti pemerintah. Ini akan menemui nasib yang sama dengan upaya sebelumnya untuk menciptakan uang digital. Dalam pendahuluan [makalah](https://www.blockstream.com/sidechains.pdf) yang berjudul "Mengaktifkan Inovasi [Blockchain](https://planb.academy/resources/glossary/blockchain) dengan Pegged Sidechains", penulis menjelaskan bagaimana versi awal uang digital tidak diperlengkapi untuk lingkungan yang tidak bersahabat (lihat juga bab tentang Pemikiran Adversarial di bagian selanjutnya).
 
 
-David Chaum memperkenalkan uang digital sebagai topik penelitian pada tahun 1983, dalam sebuah lingkungan dengan server pusat yang dipercaya untuk mencegah Double-spending. Untuk mengurangi risiko privasi individu dari pihak pusat yang dipercaya ini, dan untuk menegakkan kesepadanan, Chaum memperkenalkan tanda tangan buta, yang ia gunakan untuk menyediakan sarana kriptografi untuk mencegah penautan tanda tangan server pusat (yang mewakili koin), sambil tetap memungkinkan server pusat untuk melakukan pencegahan pembelanjaan ganda.
+David Chaum memperkenalkan uang digital sebagai topik penelitian pada tahun 1983, dalam sebuah lingkungan dengan server pusat yang dipercaya untuk mencegah [Double-spending](https://planb.academy/resources/glossary/double-spending-attack). Untuk mengurangi risiko privasi individu dari pihak pusat yang dipercaya ini, dan untuk menegakkan [kesepadanan](https://planb.academy/resources/glossary/fungibility), Chaum memperkenalkan [tanda tangan buta](https://planb.academy/resources/glossary/blind-signature), yang ia gunakan untuk menyediakan sarana kriptografi untuk mencegah penautan tanda tangan server pusat (yang mewakili koin), sambil tetap memungkinkan server pusat untuk melakukan pencegahan pembelanjaan ganda.
 
 Kebutuhan akan server pusat menjadi kelemahan utama uang digital [Gri99]. Walaupun memungkinkan untuk mendistribusikan titik kegagalan tunggal ini dengan mengganti tanda tangan server pusat dengan tanda tangan ambang batas dari beberapa penandatangan, penting untuk dapat diaudit bahwa penandatangan harus berbeda dan dapat diidentifikasi. Hal ini masih membuat sistem rentan terhadap kegagalan, karena setiap penanda tangan dapat gagal, atau dibuat gagal, satu per satu.
 
@@ -154,17 +152,17 @@ Jika mereka berhasil, masalah yang sama kemungkinan besar akan muncul kembali di
 Tidak satu pun dari opsi ini yang bermanfaat bagi pengguna.
 
 
-Resistensi sensor melalui desentralisasi adalah apa yang membedakan Bitcoin dari sistem uang lainnya, tetapi bukan hal yang mudah untuk dicapai karena *masalah Double-spending*. Ini adalah masalah untuk memastikan tidak ada orang yang dapat membelanjakan koin yang sama dua kali, sebuah masalah yang menurut banyak orang tidak mungkin dipecahkan dengan cara yang terdesentralisasi. Satoshi Nakamoto menulis dalam [whitepaper Bitcoin](https://planb.academy/bitcoin.pdf) tentang bagaimana cara memecahkan masalah Double-spending:
+Resistensi sensor melalui desentralisasi adalah apa yang membedakan Bitcoin dari sistem uang lainnya, tetapi bukan hal yang mudah untuk dicapai karena *masalah Double-spending*. Ini adalah masalah untuk memastikan tidak ada orang yang dapat membelanjakan koin yang sama dua kali, sebuah masalah yang menurut banyak orang tidak mungkin dipecahkan dengan cara yang terdesentralisasi. Satoshi [Nakamoto](https://planb.academy/resources/glossary/nakamoto-satoshi) menulis dalam [whitepaper Bitcoin](https://planb.academy/bitcoin.pdf) tentang bagaimana cara memecahkan masalah Double-spending:
 
 
 > Dalam makalah ini, kami mengusulkan solusi untuk masalah Double-spending menggunakan server Timestamp terdistribusi peer-to-peer untuk bukti komputasi generate dari urutan kronologis transaksi.
 
 
-Di sini dia menggunakan frasa yang terdengar aneh "server Timestamp terdistribusi peer-to-peer". Kata kuncinya di sini adalah *distribusi*, yang dalam konteks ini berarti tidak ada titik pusat kendali. Nakamoto kemudian menjelaskan bagaimana Proof-of-Work adalah solusinya.
+Di sini dia menggunakan frasa yang terdengar aneh "server Timestamp terdistribusi peer-to-peer". Kata kuncinya di sini adalah *distribusi*, yang dalam konteks ini berarti tidak ada titik pusat kendali. Nakamoto kemudian menjelaskan bagaimana [Proof-of-Work](https://planb.academy/resources/glossary/proof-of-work) adalah solusinya.
 
 Namun, tidak ada yang menjelaskannya lebih baik daripada
 
-[Gregory Maxwell di Reddit](https://www.reddit.com/r/Bitcoin/comments/ddddfl/question_on_the_vulnerability_of_bitcoin/f2g9e7b/), di mana dia menanggapi seseorang yang mengusulkan untuk membatasi kekuatan penambang Hash untuk menghindari potensi serangan 51%:
+[Gregory Maxwell di Reddit](https://www.reddit.com/r/Bitcoin/comments/ddddfl/question_on_the_vulnerability_of_bitcoin/f2g9e7b/), di mana dia menanggapi seseorang yang mengusulkan untuk membatasi kekuatan penambang [Hash](https://planb.academy/resources/glossary/hashrate) untuk menghindari potensi serangan 51%:
 
 
 > Sistem terdesentralisasi seperti Bitcoin menggunakan pemilihan umum. Tetapi Anda tidak bisa hanya memiliki suara 'orang' dalam sistem terdesentralisasi karena itu akan membutuhkan pihak terpusat untuk mengotorisasi orang untuk memilih. Sebagai gantinya, Bitcoin menggunakan pemungutan suara daya komputasi karena memungkinkan untuk memverifikasi daya komputasi tanpa bantuan dari pihak terpusat
@@ -189,10 +187,10 @@ Kesimpulannya adalah kesimpulan yang penting. Jika orang tidak melindungi desent
 Pada paragraf di atas, kita telah membahas mengenai desentralisasi Miner dan bagaimana memusatkan penambang dapat memungkinkan penyensoran. Tetapi ada juga aspek lain dari desentralisasi, yaitu *desentralisasi Full node*.
 
 
-Pentingnya desentralisasi Full node terkait dengan ketidakpercayaan. Misalkan seorang pengguna berhenti menjalankan Full node mereka sendiri karena, misalnya, kenaikan biaya operasi yang sangat tinggi. Dalam hal ini, mereka harus berinteraksi dengan jaringan Bitcoin dengan cara lain, mungkin dengan menggunakan dompet web atau dompet ringan, yang membutuhkan tingkat kepercayaan tertentu pada penyedia layanan ini.
+Pentingnya desentralisasi Full node terkait dengan ketidakpercayaan. Misalkan seorang pengguna berhenti menjalankan Full node mereka sendiri karena, misalnya, kenaikan biaya operasi yang sangat tinggi. Dalam hal ini, mereka harus berinteraksi dengan jaringan Bitcoin dengan cara lain, mungkin dengan menggunakan [dompet web](https://planb.academy/resources/glossary/wallet) atau dompet ringan, yang membutuhkan tingkat kepercayaan tertentu pada penyedia layanan ini.
 
 
-Pengguna beralih dari secara langsung menegakkan aturan konsensus jaringan menjadi mempercayai orang lain yang akan melakukannya. Sekarang anggaplah sebagian besar pengguna mendelegasikan penegakan konsensus ke entitas yang dipercaya. Dalam hal ini, jaringan dapat dengan cepat berubah menjadi sentralisasi, dan aturan jaringan dapat diubah oleh konspirasi aktor jahat.
+Pengguna beralih dari secara langsung menegakkan [aturan konsensus](https://planb.academy/resources/glossary/consensus-rules) jaringan menjadi mempercayai orang lain yang akan melakukannya. Sekarang anggaplah sebagian besar pengguna mendelegasikan penegakan [konsensus](https://planb.academy/resources/glossary/consensus) ke entitas yang dipercaya. Dalam hal ini, jaringan dapat dengan cepat berubah menjadi sentralisasi, dan aturan jaringan dapat diubah oleh konspirasi aktor jahat.
 
 
 Dalam [a
@@ -322,7 +320,7 @@ Apa yang dimaksud dengan Trustless? Pieter Wuille menjelaskan istilah yang banya
 Singkatnya, kata *Trustless* mengacu pada properti protokol Bitcoin yang secara logis dapat berfungsi tanpa "pihak tepercaya". Hal ini berbeda dengan kepercayaan yang mau tidak mau harus Anda berikan pada perangkat lunak atau perangkat keras yang Anda jalankan. Lebih lanjut tentang aspek kepercayaan yang terakhir ini akan dibahas lebih lanjut dalam bab ini.
 
 
-Dalam sistem terpusat, kita bergantung pada reputasi aktor pusat untuk memastikan bahwa mereka akan menjaga keamanan atau mundur jika terjadi masalah, serta pada sistem hukum untuk memberikan sanksi atas pelanggaran. Persyaratan kepercayaan ini menjadi masalah dalam sistem desentralisasi pseudonim - tidak ada kemungkinan untuk meminta bantuan sehingga tidak mungkin ada kepercayaan. Dalam pengantar [whitepaper Bitcoin](https://Bitcoin.org/Bitcoin.pdf), Satoshi Nakamoto menjelaskan masalah ini:
+Dalam sistem terpusat, kita bergantung pada reputasi aktor pusat untuk memastikan bahwa mereka akan menjaga keamanan atau mundur jika terjadi masalah, serta pada sistem hukum untuk memberikan sanksi atas pelanggaran. Persyaratan kepercayaan ini menjadi masalah dalam sistem desentralisasi pseudonim - tidak ada kemungkinan untuk meminta bantuan sehingga tidak mungkin ada kepercayaan. Dalam pengantar [whitepaper Bitcoin](https://bitcoin.org/bitcoin.pdf), Satoshi Nakamoto menjelaskan masalah ini:
 
 
 > Perdagangan di Internet hampir secara eksklusif bergantung pada lembaga keuangan yang berfungsi sebagai pihak ketiga tepercaya untuk memproses pembayaran elektronik.
@@ -335,7 +333,7 @@ Tampaknya kita tidak dapat memiliki sistem terdesentralisasi yang didasarkan pad
 Untuk menggunakan Bitcoin dengan cara Trustless, Anda harus menjalankan node Bitcoin yang telah tervalidasi penuh. Hanya dengan begitu Anda dapat memverifikasi bahwa blok yang Anda terima dari orang lain mengikuti aturan konsensus; misalnya, bahwa jadwal penerbitan koin ditepati dan tidak ada pembelanjaan ganda yang terjadi pada Blockchain. Jika Anda tidak menjalankan Full node, Anda mengalihdayakan verifikasi blok Bitcoin kepada orang lain dan mempercayai mereka untuk mengatakan yang sebenarnya, yang berarti Anda tidak menggunakan Bitcoin tanpa rasa percaya.
 
 
-David Harding telah menulis [artikel di situs web Bitcoin.org](https://Bitcoin.org/en/Bitcoin-core/features/validation) yang menjelaskan bagaimana menjalankan Full node - atau menggunakan Bitcoin tanpa kepercayaan - sebenarnya membantu Anda:
+David Harding telah menulis [artikel di situs web Bitcoin.org](https://bitcoin.org/en/bitcoin-core/features/validation) yang menjelaskan bagaimana menjalankan Full node - atau menggunakan Bitcoin tanpa kepercayaan - sebenarnya membantu Anda:
 
 
 > Mata uang Bitcoin hanya berfungsi ketika orang menerima bitcoin dalam Exchange untuk hal-hal berharga lainnya. Ini berarti bahwa orang-orang yang menerima bitcoin-lah yang memberikan nilai dan yang dapat memutuskan bagaimana Bitcoin bekerja.
@@ -524,7 +522,7 @@ Dengan menggunakan alamat, atau kunci publik, kita mencapai tujuan penting, sepe
 Privasi Blockchain mengacu pada informasi yang Anda ungkapkan dengan bertransaksi di Blockchain. Ini berlaku untuk semua transaksi, baik yang Anda kirim maupun yang Anda terima.
 
 
-Satoshi Nakamoto merenungkan privasi On-Chain di bagian 7 dari [whitepaper Bitcoin](https://Bitcoin.org/Bitcoin.pdf):
+Satoshi Nakamoto merenungkan privasi On-Chain di bagian 7 dari [whitepaper Bitcoin](https://bitcoin.org/bitcoin.pdf):
 
 
 > Sebagai firewall tambahan, pasangan kunci baru harus digunakan untuk setiap transaksi agar tidak terhubung dengan pemilik yang sama. Beberapa penautan masih tidak dapat dihindari dengan transaksi multi-input, yang tentu saja mengungkapkan bahwa input mereka dimiliki oleh pemilik yang sama. Resikonya adalah jika pemilik dari sebuah kunci terungkap, penautan dapat mengungkapkan transaksi lain yang dimiliki oleh pemilik yang sama.
@@ -588,7 +586,7 @@ Dalam artikel yang dibahas di sana, Gregory Maxwell [menyatakan](https://bitcoin
 
 > Privasi keuangan adalah elemen penting untuk kesepadanan dalam Bitcoin: jika Anda dapat membedakan satu koin dengan koin lainnya, maka kesepadanannya lemah. Jika kesepadanan kita terlalu lemah dalam praktiknya, maka kita tidak dapat terdesentralisasi: jika seseorang yang penting mengumumkan daftar koin yang dicuri, mereka tidak akan menerima koin yang berasal dari koin tersebut, Anda harus dengan hati-hati memeriksa koin yang Anda terima dengan daftar itu dan mengembalikan koin yang gagal.  Semua orang terjebak dalam memeriksa daftar hitam yang dikeluarkan oleh berbagai otoritas karena di dunia ini kita semua tidak ingin terjebak dengan koin yang buruk. Hal ini menambah gesekan dan biaya transaksi dan membuat Bitcoin menjadi kurang berharga sebagai uang.
 
-Di sini, dia berbicara tentang bahaya yang berasal dari kurangnya kesesuaian. Misalkan Anda memiliki UTXO. Riwayat UTXO biasanya dapat ditelusuri kembali ke beberapa lompatan, menyebar ke banyak keluaran sebelumnya. Jika salah satu dari keluaran tersebut terlibat dalam aktivitas ilegal, tidak diinginkan, atau mencurigakan, maka beberapa calon penerima koin Anda mungkin akan menolaknya. Jika Anda berpikir bahwa penerima pembayaran Anda akan memverifikasi koin Anda terhadap beberapa layanan daftar putih atau daftar hitam terpusat, Anda mungkin akan mulai memeriksa koin yang Anda terima juga, hanya untuk berjaga-jaga. Hasilnya adalah fungibilitas yang buruk akan mendukung fungibilitas yang lebih buruk lagi.
+Di sini, dia berbicara tentang bahaya yang berasal dari kurangnya kesesuaian. Misalkan Anda memiliki [UTXO](https://planb.academy/resources/glossary/utxo). Riwayat UTXO biasanya dapat ditelusuri kembali ke beberapa lompatan, menyebar ke banyak keluaran sebelumnya. Jika salah satu dari keluaran tersebut terlibat dalam aktivitas ilegal, tidak diinginkan, atau mencurigakan, maka beberapa calon penerima koin Anda mungkin akan menolaknya. Jika Anda berpikir bahwa penerima pembayaran Anda akan memverifikasi koin Anda terhadap beberapa layanan daftar putih atau daftar hitam terpusat, Anda mungkin akan mulai memeriksa koin yang Anda terima juga, hanya untuk berjaga-jaga. Hasilnya adalah fungibilitas yang buruk akan mendukung fungibilitas yang lebih buruk lagi.
 
 
 Adam Back dan Matt Corallo [memberikan presentasi tentang kesesuaian](https://btctranscripts.com/scalingbitcoin/milan-2016/fungibility-overview/) di Scaling Bitcoin di Milan pada tahun 2016. Mereka memiliki pemikiran yang sama:
@@ -674,7 +672,7 @@ Untuk mendapatkan privasi yang layak di Bitcoin, Anda harus mengambil tindakan a
 ![](assets/id/006.webp)
 
 
-Bab ini membahas tentang batas Bitcoin Supply sebesar 21 juta BTC, atau berapa sebenarnya? Kita akan membahas tentang bagaimana batas ini diberlakukan dan apa yang dapat dilakukan untuk memverifikasi bahwa batas ini dipatuhi. Selain itu, kami mengintip ke dalam bola kristal dan mendiskusikan dinamika yang akan terjadi ketika Block reward bergeser dari berbasis subsidi menjadi berbasis biaya.
+Bab ini membahas tentang batas Bitcoin Supply sebesar 21 juta BTC, atau berapa sebenarnya? Kita akan membahas tentang bagaimana batas ini diberlakukan dan apa yang dapat dilakukan untuk memverifikasi bahwa batas ini dipatuhi. Selain itu, kami mengintip ke dalam bola kristal dan mendiskusikan dinamika yang akan terjadi ketika [Block reward](https://planb.academy/resources/glossary/block-reward) bergeser dari berbasis subsidi menjadi berbasis biaya.
 
 
 Supply yang terkenal dengan jumlah terbatas 21 juta BTC dianggap sebagai sifat dasar Bitcoin. Namun, apakah hal itu benar-benar sudah ditetapkan?
@@ -685,7 +683,7 @@ Mari kita mulai dengan melihat apa yang dikatakan oleh aturan konsensus saat ini
 
 > Jika Anda menjumlahkan semua angka ini, Anda akan mendapatkan 20999999.9769 BTC.
 
-Namun karena beberapa alasan - seperti masalah awal dengan transaksi coinbase, penambang yang secara tidak sengaja mengklaim kurang dari yang diizinkan, dan hilangnya kunci pribadi - batas atas tersebut tidak akan pernah tercapai. Wuille menyimpulkan:
+Namun karena beberapa alasan - seperti masalah awal dengan [transaksi coinbase](https://planb.academy/resources/glossary/coinbase-transaction), penambang yang secara tidak sengaja mengklaim kurang dari yang diizinkan, dan hilangnya kunci pribadi - batas atas tersebut tidak akan pernah tercapai. Wuille menyimpulkan:
 
 
 > Ini menyisakan kita dengan 20999817.31308491 BTC (dengan memperhitungkan semua yang ada di blok 528333)
@@ -718,7 +716,7 @@ Bahkan jika beberapa full node beralih ke sisi gelap dan memutuskan untuk meneri
 
 
 
-Block reward terdiri dari subsidi blok ditambah biaya transaksi. Block reward harus menutupi biaya keamanan Bitcoin. Kita dapat mengatakan dengan pasti bahwa dalam kondisi saat ini sehubungan dengan subsidi blok, biaya transaksi, harga Bitcoin, ukuran Mempool, kekuatan Hash, tingkat desentralisasi, dll., insentif bagi setiap pemain untuk bermain sesuai aturan cukup tinggi untuk menjaga sistem moneter yang aman.
+Block reward terdiri dari [subsidi blok](https://planb.academy/resources/glossary/block-subsidy) ditambah [biaya transaksi](https://planb.academy/resources/glossary/transaction-fees). Block reward harus menutupi biaya keamanan Bitcoin. Kita dapat mengatakan dengan pasti bahwa dalam kondisi saat ini sehubungan dengan subsidi blok, biaya transaksi, harga Bitcoin, ukuran [Mempool](https://planb.academy/resources/glossary/mempool), kekuatan Hash, tingkat desentralisasi, dll., insentif bagi setiap pemain untuk bermain sesuai aturan cukup tinggi untuk menjaga sistem moneter yang aman.
 
 
 Apa yang terjadi ketika subsidi blok mendekati nol? Untuk mempermudah, mari kita asumsikan bahwa subsidi blok sama dengan nol. Pada titik ini, biaya keamanan sistem ditutupi hanya melalui biaya transaksi. Apa yang akan terjadi di masa depan jika hal ini terjadi, kita tidak dapat mengetahuinya. Faktor ketidakpastiannya sangat banyak dan kita hanya bisa berspekulasi. Sebagai contoh, kontribusi Paul Sztorc terhadap subjek ini [dalam blog Truthcoin-nya](https://www.truthcoin.info/blog/security-budget/) sebagian besar merupakan spekulasi, tetapi ia memiliki setidaknya satu poin yang kuat (harap dicatat bahwa M2, seperti yang dirujuk oleh Sztorc, adalah pengukuran uang fiat Supply):
@@ -735,7 +733,7 @@ Saat ini, para pemegang sahamlah yang membayar keamanan (melalui inflasi moneter
 Seiring berjalannya waktu, beban biaya keamanan akan bergeser dari pemegang saham menjadi pembelanja
 
 
-Ketika biaya transaksi menjadi motivasi utama untuk Mining, insentifnya berubah. Terutama, jika Mempool dari sebuah Miner tidak mengandung cukup biaya transaksi, mungkin akan lebih menguntungkan bagi Miner tersebut untuk menulis ulang riwayat Bitcoin daripada memperpanjangnya. Bitcoin Optech memiliki [bagian khusus tentang perilaku ini](https://bitcoinops.org/en/topics/fee-sniping/), yang disebut *fee sniping*, yang ditulis oleh David Harding:
+Ketika biaya transaksi menjadi motivasi utama untuk Mining, insentifnya berubah. Terutama, jika Mempool dari sebuah Miner tidak mengandung cukup biaya transaksi, mungkin akan lebih menguntungkan bagi Miner tersebut untuk menulis ulang riwayat Bitcoin daripada memperpanjangnya. Bitcoin Optech memiliki [bagian khusus tentang perilaku ini](https://bitcoinops.org/en/topics/fee-sniping/), yang disebut *[fee sniping](https://planb.academy/resources/glossary/fee-sniping)*, yang ditulis oleh David Harding:
 
 
 > Pemotongan biaya adalah masalah yang dapat terjadi karena subsidi Bitcoin terus berkurang dan biaya transaksi mulai mendominasi imbalan blok Bitcoin. Jika biaya transaksi adalah yang terpenting, maka sebuah Miner dengan `x` persen dari tarif Hash memiliki peluang `x` persen untuk mendapatkan Mining pada blok berikutnya, sehingga nilai yang diharapkan bagi mereka yang jujur dari Mining adalah `x` persen dari [kumpulan transaksi feerate terbaik](https://bitcoinops.org/en/newsletters/2021/06/02/#candidate-set-based-csb-block-template-construction) dalam Mempool mereka.
@@ -757,7 +755,7 @@ Tidak mungkin untuk mengatakannya, tetapi kami tahu beberapa hal:
 - Dengan subsidi blok nol dan Mempool yang kosong atau hampir kosong, keadaan dapat menjadi goyah karena pemotongan biaya.
 
 
-Karena transisi ke Block reward yang hanya berbayar masih jauh di masa depan, mungkin lebih bijaksana untuk tidak langsung mengambil kesimpulan dan mencoba memperbaiki potensi masalah selagi bisa. Sebagai contoh, Peter Todd berpikir bahwa ada risiko aktual bahwa anggaran keamanan Bitcoin tidak akan cukup di masa depan, dan akibatnya berpendapat bahwa ada inflasi kecil yang terus-menerus di Bitcoin. Namun, dia juga berpikir bahwa bukan ide yang baik untuk membahas masalah seperti itu saat ini, seperti yang dia katakan di podcast What Bitcoin Did](https://www.whatbitcoindid.com/podcast/peter-todd-on-the-essence-of-Bitcoin):
+Karena transisi ke Block reward yang hanya berbayar masih jauh di masa depan, mungkin lebih bijaksana untuk tidak langsung mengambil kesimpulan dan mencoba memperbaiki potensi masalah selagi bisa. Sebagai contoh, Peter Todd berpikir bahwa ada risiko aktual bahwa anggaran keamanan Bitcoin tidak akan cukup di masa depan, dan akibatnya berpendapat bahwa ada inflasi kecil yang terus-menerus di Bitcoin. Namun, dia juga berpikir bahwa bukan ide yang baik untuk membahas masalah seperti itu saat ini, seperti yang dia katakan di podcast What Bitcoin Did](https://www.youtube.com/watch?v=8yah3N9n84k):
 
 
 > Namun, itu adalah risiko 10, 20 tahun ke depan. Itu adalah waktu yang sangat lama. Dan, pada saat itu, siapa yang tahu apa risikonya?
@@ -816,10 +814,10 @@ Sebuah standar mendukung kompatibilitas ke depan jika produk yang sesuai dengan 
 Sebaliknya, [kompatibilitas ke belakang](https://en.wikipedia.org/wiki/Backward_compatibility) mengacu pada saat data dari perangkat lunak lama dapat digunakan pada perangkat lunak yang lebih baru. Sebuah perubahan dikatakan sepenuhnya kompatibel jika kompatibel ke depan dan ke belakang.
 
 
-Sebuah perubahan pada aturan konsensus Bitcoin dikatakan sebagai *Soft Fork* jika sepenuhnya kompatibel. Ini adalah cara yang paling umum untuk meng-upgrade Bitcoin, karena sejumlah alasan yang akan kita bahas lebih lanjut dalam bab ini. Jika perubahan pada aturan konsensus Bitcoin kompatibel ke belakang tetapi tidak kompatibel ke depan, maka disebut sebagai *Hard Fork*.
+Sebuah perubahan pada aturan konsensus Bitcoin dikatakan sebagai *[Soft Fork](https://planb.academy/resources/glossary/soft-fork)* jika sepenuhnya kompatibel. Ini adalah cara yang paling umum untuk meng-upgrade Bitcoin, karena sejumlah alasan yang akan kita bahas lebih lanjut dalam bab ini. Jika perubahan pada aturan konsensus Bitcoin kompatibel ke belakang tetapi tidak kompatibel ke depan, maka disebut sebagai *[Hard Fork](https://planb.academy/resources/glossary/hard-fork)*.
 
 
-Untuk tinjauan teknis tentang fork Soft dan fork Hard, silakan baca [bab 11 dari Grokking Bitcoin](https://rosenbaum.se/book/grokking-Bitcoin-11.html). Bab ini menjelaskan istilah-istilah ini dan juga membahas mekanisme upgrade. Disarankan, meskipun tidak sepenuhnya diperlukan, untuk memahami hal ini sebelum Anda melanjutkan membaca.
+Untuk tinjauan teknis tentang fork Soft dan fork Hard, silakan baca [bab 11 dari Grokking Bitcoin](https://rosenbaum.se/book/grokking-bitcoin-11.html). Bab ini menjelaskan istilah-istilah ini dan juga membahas mekanisme upgrade. Disarankan, meskipun tidak sepenuhnya diperlukan, untuk memahami hal ini sebelum Anda melanjutkan membaca.
 
 
 ### Peningkatan bersejarah
@@ -831,29 +829,29 @@ Bitcoin saat ini tidak sama dengan saat blok Genesis dibuat. Beberapa peningkata
 
 > Sebenarnya ada Hard-Fork di Bitcoin yang dilakukan oleh Satoshi yang tidak akan pernah kita lakukan dengan cara ini - ini adalah cara yang sangat buruk untuk melakukannya. Jika Anda melihat deskripsi komit git di sini [[757f076](https://github.com/Bitcoin/Bitcoin/commit/757f0769d8360ea043f469f3a35f6ec204740446)], dia mengatakan sesuatu tentang mengembalikan makefile.unix wx-config versi 0.3.6. Benar. Hanya itu yang dikatakannya. Tidak ada indikasi bahwa ia memiliki perubahan yang merusak sama sekali. Pada dasarnya dia menyembunyikannya di sana. Dia juga [diposting ke bitcointalk](https://bitcointalk.org/index.php?topic=626.msg6451#msg6451) dan berkata, silakan upgrade ke 0.3.6 secepatnya. Kami telah memperbaiki bug implementasi yang memungkinkan transaksi palsu dapat ditampilkan sebagai transaksi yang diterima. Jangan menerima pembayaran Bitcoin sampai Anda melakukan upgrade ke 0.3.6. Jika Anda tidak dapat segera melakukan upgrade, maka sebaiknya matikan node Bitcoin Anda sampai Anda melakukannya. Dan di atas semua itu, saya tidak tahu mengapa dia memutuskan untuk melakukan ini juga, dia memutuskan untuk menambahkan beberapa pengoptimalan dalam kode yang sama. Memperbaiki bug dan menambahkan beberapa pengoptimalan.
 
-Dia menunjukkan bahwa, baik disengaja atau tidak, Hard Fork ini menciptakan peluang untuk fork Soft di masa depan, yaitu operator Script (opcode) OP_NOP1-OP_NOP10. Kita akan melihat lebih lanjut tentang perubahan kode ini di cve-2010-5141. Opcode ini telah digunakan untuk dua fork Soft sejauh ini:
+Dia menunjukkan bahwa, baik disengaja atau tidak, Hard Fork ini menciptakan peluang untuk fork Soft di masa depan, yaitu operator Script ([opcode](https://planb.academy/resources/glossary/opcodes)) OP_NOP1-OP_NOP10. Kita akan melihat lebih lanjut tentang perubahan kode ini di cve-2010-5141. Opcode ini telah digunakan untuk dua fork Soft sejauh ini:
 
 
 - [BIP65](https://github.com/Bitcoin/bips/blob/master/bip-0065.mediawiki) (OP_CHECKLOCKTIMEVERIFY)
 - [BIP113](https://github.com/Bitcoin/bips/blob/master/bip-0112.mediawiki) (OP_SEQUENCEVERIFY).
 
 
-Lombrozo juga memberikan gambaran umum tentang bagaimana mekanisme upgrade telah berkembang selama bertahun-tahun, hingga tahun 2017. Sejak saat itu, hanya satu upgrade besar lainnya, Taproot, yang telah digunakan. Proses yang panjang dan agak kacau yang mengarah pada aktivasi telah membantu kami mendapatkan wawasan lebih lanjut tentang mekanisme upgrade di Bitcoin.
+Lombrozo juga memberikan gambaran umum tentang bagaimana mekanisme upgrade telah berkembang selama bertahun-tahun, hingga tahun 2017. Sejak saat itu, hanya satu upgrade besar lainnya, [Taproot](https://planb.academy/resources/glossary/taproot), yang telah digunakan. Proses yang panjang dan agak kacau yang mengarah pada aktivasi telah membantu kami mendapatkan wawasan lebih lanjut tentang mekanisme upgrade di Bitcoin.
 
 
 #### Peningkatan SegWit
 
 
 
-Meskipun semua upgrade sebelum SegWit kurang lebih tidak menimbulkan masalah, upgrade kali ini berbeda. Ketika kode aktivasi SegWit dirilis, pada bulan Oktober 2016, tampaknya ada banyak sekali dukungan untuknya di antara para pengguna Bitcoin, tetapi untuk beberapa alasan para penambang tidak memberikan sinyal dukungan untuk upgrade ini, yang membuat aktivasi tersebut terhenti tanpa ada resolusi yang terlihat.
+Meskipun semua upgrade sebelum [SegWit](https://planb.academy/resources/glossary/segwit) kurang lebih tidak menimbulkan masalah, upgrade kali ini berbeda. Ketika kode aktivasi SegWit dirilis, pada bulan Oktober 2016, tampaknya ada banyak sekali dukungan untuknya di antara para pengguna Bitcoin, tetapi untuk beberapa alasan para penambang tidak memberikan sinyal dukungan untuk upgrade ini, yang membuat aktivasi tersebut terhenti tanpa ada resolusi yang terlihat.
 
 
-Aaron van Wirdum menggambarkan jalan berliku ini dalam artikel Majalah Bitcoin [Jalan Panjang Menuju SegWit](https://bitcoinmagazine.com/technical/the-long-road-to-SegWit-how-bitcoins-biggest-protocol-upgrade-became-reality). Dia memulai dengan menjelaskan apa itu SegWit dan bagaimana hal itu masuk ke dalam perdebatan ukuran blok. Van Wirdum kemudian menguraikan pergantian peristiwa yang mengarah pada aktivasi terakhirnya. Pusat dari proses ini adalah sebuah mekanisme peningkatan yang disebut *user activated Soft Fork*, atau disingkat UASF, yang diusulkan oleh pengguna Shaolinfry:
+Aaron van Wirdum menggambarkan jalan berliku ini dalam artikel Majalah Bitcoin [Jalan Panjang Menuju SegWit](https://bitcoinmagazine.com/technical/the-long-road-to-SegWit-how-bitcoins-biggest-protocol-upgrade-became-reality). Dia memulai dengan menjelaskan apa itu SegWit dan bagaimana hal itu masuk ke dalam perdebatan ukuran blok. Van Wirdum kemudian menguraikan pergantian peristiwa yang mengarah pada aktivasi terakhirnya. Pusat dari proses ini adalah sebuah mekanisme peningkatan yang disebut *user activated Soft Fork*, atau disingkat [UASF](https://planb.academy/resources/glossary/uasf), yang diusulkan oleh pengguna Shaolinfry:
 
 
 > Shaolinfry mengusulkan sebuah alternatif: pengguna mengaktifkan Soft Fork (UASF). Alih-alih aktivasi daya Hash, pengguna yang mengaktifkan Soft Fork akan memiliki "aktivasi hari bendera" di mana node memulai penegakan pada waktu yang telah ditentukan di masa depan." Selama UASF seperti itu diberlakukan oleh mayoritas ekonomi, hal ini akan memaksa mayoritas penambang untuk mengikuti (atau mengaktifkan) Soft Fork.
 
-Di antaranya, dia mengutip email Shaolinfry ke milis Bitcoin-dev. Pada kesempatan itu Shaolinfry [berargumen menentang garpu Miner yang diaktifkan Soft](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2017-February/013643.html), dengan menyebutkan sejumlah masalah dengan garpu tersebut:
+Di antaranya, dia mengutip email Shaolinfry ke milis Bitcoin-dev. Pada kesempatan itu Shaolinfry [berargumen menentang garpu Miner yang diaktifkan Soft](https://gnusha.org/pi/bitcoindev/jo5-7HCZX7tgdMpIQgK85HCPP14FWxvOIbjV_oerIfc-HOP1GbK3SxFX82Ls23yU1L7y95QsFFggddMNdo5Sxy7YhTJhRFN1f8d6PaA8b7s=@protonmail.ch/), dengan menyebutkan sejumlah masalah dengan garpu tersebut:
 
 
 > Pertama, diperlukan kepercayaan bahwa daya Hash akan divalidasi setelah aktivasi.  BIP66 Soft Fork adalah kasus di mana 95% dari Hashrate memberi sinyal kesiapan tetapi pada kenyataannya sekitar setengahnya tidak benar-benar memvalidasi aturan yang ditingkatkan dan menambang di blok yang tidak valid secara tidak sengaja.
@@ -886,7 +884,7 @@ Setelah peluncuran SegWit, muncul diskusi tentang mekanisme peluncuran. Seperti 
 
 > Pada suatu saat kami mungkin ingin menambahkan lebih banyak fitur ke protokol Bitcoin. Ini adalah pertanyaan filosofis besar yang kami tanyakan pada diri kami sendiri. Apakah kami akan melakukan UASF untuk yang berikutnya? Bagaimana dengan pendekatan hibrida? Miner yang diaktifkan dengan sendirinya telah dikesampingkan. bip9 tidak akan kami gunakan lagi.
 
-Pada bulan Januari 2020, Matt Corallo [mengirim email](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2020-January/017547.html) ke mailing list Bitcoin-dev yang memulai diskusi tentang mekanisme penyebaran Soft Fork di masa depan. Dia mencantumkan lima tujuan yang menurutnya penting dalam peningkatan. David Harding [meringkasnya dalam buletin Bitcoin Optech](https://bitcoinops.org/en/newsletters/2020/01/15/#discussion-of-Soft-Fork-activation-mechanisms) sebagai:
+Pada bulan Januari 2020, Matt Corallo [mengirim email](https://gnusha.org/pi/bitcoindev/4a132f8a-22e3-8e31-e338-bed9ef46d2ef@mattcorallo.com/) ke mailing list Bitcoin-dev yang memulai diskusi tentang mekanisme penyebaran Soft Fork di masa depan. Dia mencantumkan lima tujuan yang menurutnya penting dalam peningkatan. David Harding [meringkasnya dalam buletin Bitcoin Optech](https://bitcoinops.org/en/newsletters/2020/01/15/#discussion-of-Soft-Fork-activation-mechanisms) sebagai:
 
 
 > Kemampuan untuk membatalkan jika ada keberatan serius terhadap perubahan aturan konsensus yang diusulkan. Alokasi waktu yang cukup setelah rilis perangkat lunak yang diperbarui untuk memastikan bahwa sebagian besar simpul ekonomi ditingkatkan untuk menegakkan aturan-aturan tersebut. Harapan bahwa tingkat jaringan Hash akan kurang lebih sama sebelum dan sesudah perubahan, serta selama masa transisi. Pencegahan, sebanyak mungkin, pembuatan blok yang tidak valid di bawah aturan baru, yang dapat menyebabkan konfirmasi palsu pada node yang tidak diupgrade dan klien SPV . Jaminan bahwa mekanisme pembatalan tidak dapat disalahgunakan oleh para dukun atau partisan untuk menahan peningkatan yang diinginkan secara luas tanpa masalah yang diketahui
@@ -958,7 +956,7 @@ Selama tujuh bulan tersebut, diskusi terus berlanjut dan sepertinya tidak ada ca
 
 Pendekatan "mari kita lihat apa yang terjadi" akhirnya tampaknya berhasil di benak banyak orang. Proses ini kemudian dikenal sebagai "Speedy Trial" karena periode pensinyalannya yang singkat. David Harding menjelaskan ide ini kepada komunitas yang lebih luas dalam sebuah
 
-[email ke milis Bitcoin-dev](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2021-March/018583.html):
+[email ke milis Bitcoin-dev](https://gnusha.org/pi/bitcoindev/20210306034343.fhwrxmq6gbb2os5m@ganymede/):
 
 > Versi sebelumnya dari proposal ini didokumentasikan lebih dari 200 hari yang lalu dan kode dasar Taproot telah digabungkan ke dalam Bitcoin Core lebih dari 140 hari yang lalu, jika kami memulai Speedy Trial pada saat Taproot digabungkan (yang mana agak tidak realistis), kami akan kurang dari dua bulan lagi untuk memiliki Taproot atau kami akan beralih ke upaya aktivasi berikutnya lebih dari sebulan yang lalu.
 >
@@ -1029,7 +1027,7 @@ Untuk menjaga agar Bitcoin tetap selaras, garpu Soft telah terbukti sebagai jala
 Bab ini membahas *pemikiran musuh*, pola pikir yang berfokus pada apa yang bisa salah dan bagaimana musuh dapat bertindak. Kita mulai dengan membahas asumsi keamanan dan model keamanan Bitcoin, setelah itu kita menjelaskan bagaimana pengguna biasa dapat meningkatkan kedaulatan diri mereka dan desentralisasi Bitcoin dengan berpikir secara berlawanan. Kemudian, kami melihat beberapa ancaman aktual terhadap Bitcoin serta ke dalam pikiran musuh. Terakhir, kami berbicara tentang *aksioma perlawanan* yang dapat membantu Anda memahami mengapa orang bekerja pada Bitcoin di tempat pertama.
 
 
-Ketika mendiskusikan keamanan dalam berbagai sistem, sangatlah penting untuk memahami apa saja asumsi keamanannya. Asumsi keamanan yang umum dalam Bitcoin adalah "masalah logaritma diskrit adalah Hard untuk dipecahkan", yang secara sederhana, berarti secara praktis tidak mungkin untuk menemukan private key yang sesuai dengan public key tertentu. Asumsi keamanan lain yang cukup kuat adalah bahwa mayoritas hashpower dalam jaringan adalah jujur, yang berarti mereka bermain sesuai aturan. Jika asumsi ini terbukti salah, maka Bitcoin berada dalam masalah.
+Ketika mendiskusikan keamanan dalam berbagai sistem, sangatlah penting untuk memahami apa saja asumsi keamanannya. Asumsi keamanan yang umum dalam Bitcoin adalah "masalah [logaritma diskrit](https://planb.academy/resources/glossary/discrete-logarithm) adalah Hard untuk dipecahkan", yang secara sederhana, berarti secara praktis tidak mungkin untuk menemukan [private key](https://planb.academy/resources/glossary/private-key) yang sesuai dengan [public key](https://planb.academy/resources/glossary/public-key) tertentu. Asumsi keamanan lain yang cukup kuat adalah bahwa mayoritas hashpower dalam jaringan adalah jujur, yang berarti mereka bermain sesuai aturan. Jika asumsi ini terbukti salah, maka Bitcoin berada dalam masalah.
 
 
 Pada tahun 2015, Andrew Poelstra [memberikan ceramah](https://btctranscripts.com/scalingbitcoin/hong-kong-2015/security-assumptions/) di konferensi Scaling Bitcoin di Hong Kong, di mana dia menganalisis asumsi keamanan Bitcoin. Dia mulai dengan memperhatikan bahwa banyak sistem yang mengabaikan musuh sampai batas tertentu; sebagai contoh, Hard benar-benar melindungi sebuah bangunan dari semua jenis peristiwa yang merugikan. Sebaliknya, kita secara umum menerima kemungkinan bahwa seseorang dapat membakar gedung, dan sampai batas tertentu mencegah hal ini dan perilaku permusuhan lainnya melalui penegakan hukum, dll.
@@ -1066,7 +1064,7 @@ kerumitan dari sistem itu sendiri.
 
 
 
-Pentingnya pemikiran yang tidak memihak juga meluas ke pengguna Bitcoin sehari-hari hingga tingkat tertentu, tidak hanya untuk pengembang dan pakar Bitcoin hardcore. Ragnar Lifthasir menyebutkan dalam [tweetstorm](https://bitcoinwords.github.io/tweetstorm-on-adversarial-thinking) bagaimana narasi sederhana di sekitar Bitcoin - misalnya, "hanya HODL" - dapat merendahkan Bitcoin itu sendiri, dan menyimpulkan dengan mengatakan
+Pentingnya pemikiran yang tidak memihak juga meluas ke pengguna Bitcoin sehari-hari hingga tingkat tertentu, tidak hanya untuk pengembang dan pakar Bitcoin hardcore. Ragnar Lifthasir menyebutkan dalam [tweetstorm](https://bitcoinwords.github.io/tweetstorm-on-adversarial-thinking) bagaimana narasi sederhana di sekitar Bitcoin - misalnya, "hanya [HODL](https://planb.academy/resources/glossary/hodl)" - dapat merendahkan Bitcoin itu sendiri, dan menyimpulkan dengan mengatakan
 
 
 > Untuk membuat Bitcoin dan diri kita sendiri menjadi lebih kuat, kita perlu berpikir seperti para insinyur perangkat lunak yang berkontribusi pada Bitcoin. Mereka melakukan peer review, tanpa ampun mencari kekurangan. Di acara-acara teknologi mereka, mereka berbicara tentang berbagai cara agar sebuah proposal bisa gagal. Mereka berpikir secara negatif. Mereka konservatif
@@ -1085,10 +1083,10 @@ Pencurian Wallet dan serangan penolakan layanan:
 
 > Jika penyerang mencoba untuk mengisi jaringan dengan klien yang mereka kendalikan, anda akan sangat mungkin untuk terhubung hanya ke node penyerang. Meskipun Bitcoin tidak pernah menggunakan hitungan node untuk apa pun, mengisolasi sepenuhnya sebuah node dari jaringan yang jujur dapat membantu dalam eksekusi serangan lain.
 
-Jenis serangan ini disebut *Sybil attack*, dan terjadi setiap kali satu entitas mengendalikan beberapa node dalam jaringan dan menggunakannya untuk muncul sebagai beberapa entitas.
+Jenis serangan ini disebut *[Sybil attack](https://planb.academy/resources/glossary/sybil-attack)*, dan terjadi setiap kali satu entitas mengendalikan beberapa [node](https://planb.academy/resources/glossary/node) dalam jaringan dan menggunakannya untuk muncul sebagai beberapa entitas.
 
 
-Seperti yang disebutkan dalam kutipan tersebut, serangan Sybil tidak efektif pada jaringan Bitcoin karena tidak ada pemungutan suara melalui node atau entitas yang dapat dihitung, melainkan melalui daya komputasi. Meskipun demikian, struktur yang datar ini membuat sistem ini rentan terhadap serangan lain. Halaman wiki Bitcoin juga menguraikan kemungkinan serangan lain, seperti penyembunyian informasi (sering disebut sebagai *eclipse attack*), dan cara Bitcoin Core mengimplementasikan beberapa penanggulangan heuristik terhadap serangan tersebut.
+Seperti yang disebutkan dalam kutipan tersebut, serangan Sybil tidak efektif pada jaringan Bitcoin karena tidak ada pemungutan suara melalui node atau entitas yang dapat dihitung, melainkan melalui daya komputasi. Meskipun demikian, struktur yang datar ini membuat sistem ini rentan terhadap serangan lain. Halaman wiki Bitcoin juga menguraikan kemungkinan serangan lain, seperti penyembunyian informasi (sering disebut sebagai *[eclipse attack](https://planb.academy/resources/glossary/eclipse-attack)*), dan cara [Bitcoin Core](https://planb.academy/resources/glossary/bitcoin-core) mengimplementasikan beberapa penanggulangan heuristik terhadap serangan tersebut.
 
 
 Hal-hal di atas adalah contoh-contoh ancaman nyata yang perlu diwaspadai.
@@ -1110,7 +1108,7 @@ efisiensi.
 Sebagai contoh, ada bagian tentang bagaimana penyusup dapat mengganggu organisasi. Tidaklah Hard untuk melihat bagaimana taktik seperti itu dapat digunakan untuk menargetkan proses pengembangan Bitcoin, yang terbuka bagi siapa saja untuk berpartisipasi. Penyerang yang berdedikasi dapat terus mengulur-ulur kemajuan dengan kekhawatiran yang tak berkesudahan tentang masalah yang tidak relevan, tawar-menawar kata-kata yang tepat, dan mencoba untuk mengulangi diskusi yang telah dibahas secara komprehensif. Penyerang juga dapat menyewa pasukan troll untuk melipatgandakan keefektifan mereka; kita dapat menyebutnya sebagai serangan Sybil sosial. Dengan menggunakan serangan Sybil sosial, mereka dapat membuat seolah-olah ada lebih banyak perlawanan terhadap perubahan yang diusulkan daripada yang sebenarnya.
 
 
-Hal ini menyoroti bagaimana sebuah negara yang bertekad kuat dapat dan akan melakukan segala cara untuk menghancurkan musuh, termasuk menghancurkannya dari dalam. Karena Bitcoin adalah bentuk uang yang bersaing dengan mata uang fiat yang sudah mapan, kemungkinan besar negara akan menganggap Bitcoin sebagai musuh.
+Hal ini menyoroti bagaimana sebuah negara yang bertekad kuat dapat dan akan melakukan segala cara untuk menghancurkan musuh, termasuk menghancurkannya dari dalam. Karena Bitcoin adalah bentuk uang yang bersaing dengan mata uang [fiat](https://planb.academy/resources/glossary/fiat) yang sudah mapan, kemungkinan besar negara akan menganggap Bitcoin sebagai musuh.
 
 
 ### Aksioma Perlawanan
@@ -1189,7 +1187,7 @@ Pada bagian selanjutnya, kami akan membahas beberapa aspek menarik lainnya dari 
 
 
 
-Kode sumber Bitcoin Core disimpan dalam repositori Git yang dihosting di [GitHub](https://github.com/Bitcoin/Bitcoin). Siapa pun dapat mengkloning repositori tersebut tanpa meminta izin apa pun, lalu memeriksa, membangun, atau mengubahnya secara lokal. Ini berarti ada ribuan salinan repositori yang tersebar di seluruh dunia. Ini semua adalah salinan dari repositori yang sama, jadi apa yang membuat repositori GitHub Bitcoin Core ini begitu istimewa? Secara teknis tidak istimewa sama sekali, tetapi secara sosial ini telah menjadi titik fokus pengembangan Bitcoin.
+Kode sumber Bitcoin Core disimpan dalam repositori [Git](https://planb.academy/resources/glossary/git) yang dihosting di [GitHub](https://github.com/Bitcoin/Bitcoin). Siapa pun dapat mengkloning repositori tersebut tanpa meminta izin apa pun, lalu memeriksa, membangun, atau mengubahnya secara lokal. Ini berarti ada ribuan salinan repositori yang tersebar di seluruh dunia. Ini semua adalah salinan dari repositori yang sama, jadi apa yang membuat repositori GitHub Bitcoin Core ini begitu istimewa? Secara teknis tidak istimewa sama sekali, tetapi secara sosial ini telah menjadi titik fokus pengembangan Bitcoin.
 
 
 Bitcoin dan pakar keamanan Jameson Lopp menjelaskan hal ini dengan sangat baik dalam [posting blog](https://blog.lopp.net/who-controls-Bitcoin-core-/) berjudul "Siapa yang Mengendalikan Inti Bitcoin?":
@@ -1230,10 +1228,10 @@ Mungkin yang sama pentingnya adalah bahwa pengguna bebas mengembangkan sistem di
 
 
 
-- Lightning Network: Jaringan pembayaran yang memungkinkan pembayaran cepat dalam jumlah yang sangat kecil. Jaringan ini hanya membutuhkan sedikit transaksi On-Chain Bitcoin. Berbagai implementasi yang dapat dioperasikan, seperti [Core Lightning](https://github.com/ElementsProject/lightning), [LND](https://github.com/lightningnetwork/LND), [Eclair](https://github.com/ACINQ/eclair), dan [Lightning Dev Kit](https://github.com/lightningdevkit).
-- CoinJoin: Beberapa pihak berkolaborasi untuk menggabungkan pembayaran mereka ke dalam satu transaksi untuk membuat pengelompokan Address menjadi lebih sulit. Ada berbagai implementasi.
-- Rantai samping: Sistem ini dapat mengunci sebuah koin pada Bitcoin untuk membuka kunci pada beberapa Blockchain lainnya. Hal ini memungkinkan bitcoin untuk dipindahkan ke beberapa Blockchain lainnya, yaitu Sidechain, sehingga dapat menggunakan fitur-fitur yang tersedia pada Sidechain tersebut. Contohnya adalah [Blockstream's Elements](https://github.com/ElementsProject/Elements).
-- OpenTimestamps: Ini memungkinkan Anda untuk [Timestamp sebuah dokumen](https://opentimestamps.org/) pada Bitcoin's Blockchain secara pribadi. Anda kemudian dapat menggunakan Timestamp tersebut untuk membuktikan bahwa sebuah dokumen pasti sudah ada sebelum waktu tertentu.
+- [Lightning Network](https://planb.academy/resources/glossary/lightning-network): Jaringan pembayaran yang memungkinkan pembayaran cepat dalam jumlah yang sangat kecil. Jaringan ini hanya membutuhkan sedikit transaksi [On-Chain](https://planb.academy/resources/glossary/onchain) Bitcoin. Berbagai implementasi yang dapat dioperasikan, seperti [Core Lightning](https://github.com/ElementsProject/lightning), [LND](https://github.com/lightningnetwork/LND), [Eclair](https://github.com/ACINQ/eclair), dan [Lightning Dev Kit](https://github.com/lightningdevkit).
+- [CoinJoin](https://planb.academy/resources/glossary/coinjoin): Beberapa pihak berkolaborasi untuk menggabungkan pembayaran mereka ke dalam satu transaksi untuk membuat pengelompokan Address menjadi lebih sulit. Ada berbagai implementasi.
+- Rantai samping: Sistem ini dapat mengunci sebuah koin pada Bitcoin untuk membuka kunci pada beberapa Blockchain lainnya. Hal ini memungkinkan bitcoin untuk dipindahkan ke beberapa Blockchain lainnya, yaitu [Sidechain](https://planb.academy/resources/glossary/sidechain), sehingga dapat menggunakan fitur-fitur yang tersedia pada Sidechain tersebut. Contohnya adalah [Blockstream's Elements](https://github.com/ElementsProject/Elements).
+- OpenTimestamps: Ini memungkinkan Anda untuk [Timestamp sebuah dokumen](https://opentimestamps.org/) pada Bitcoin's Blockchain secara pribadi. Anda kemudian dapat menggunakan [Timestamp](https://planb.academy/resources/glossary/timestamp) tersebut untuk membuktikan bahwa sebuah dokumen pasti sudah ada sebelum waktu tertentu.
 
 
 Tanpa pengembangan tanpa izin, banyak dari proyek-proyek ini tidak akan mungkin dilakukan. Seperti yang dinyatakan dalam bab Netralitas, jika pengembang harus meminta izin untuk membangun protokol di atas Bitcoin, hanya protokol yang diizinkan oleh komite pemberian izin pengembang pusat yang akan dikembangkan.
@@ -1262,7 +1260,7 @@ Banyak pengembang memilih opsi ini dengan beroperasi di bawah nama samaran dan m
 artikel dan karya saya pada Bitcoin dan Lightning Network.
 
 
-Dalam kasusnya, alasan menggunakan nama samaran adalah untuk dinilai berdasarkan kemampuannya dan bukan pada siapa orang atau orang-orang di balik nama samaran tersebut. Menariknya, dia mengungkapkan dalam sebuah [artikel di CoinDesk](https://www.coindesk.com/markets/2020/06/29/many-Bitcoin-developers-are-choosing-to-use-pseudonyms-for-good-reason/) bahwa nama samaran itu dibuat untuk alasan yang berbeda.
+Dalam kasusnya, alasan menggunakan nama samaran adalah untuk dinilai berdasarkan kemampuannya dan bukan pada siapa orang atau orang-orang di balik nama samaran tersebut. Menariknya, dia mengungkapkan dalam sebuah [artikel di CoinDesk](https://www.coindesk.com/markets/2020/06/29/many-bitcoin-developers-are-choosing-to-use-pseudonyms-for-good-reason/) bahwa nama samaran itu dibuat untuk alasan yang berbeda.
 
 
 > Alasan awal saya [untuk menggunakan nama samaran], karena saya khawatir [akan] melakukan kesalahan besar; oleh karena itu, ZmnSCPxj pada awalnya dimaksudkan sebagai nama samaran sekali pakai, yang bisa ditinggalkan dalam kasus seperti itu. Namun demikian, tampaknya nama ini telah mendapatkan reputasi yang sebagian besar positif, jadi saya tetap mempertahankannya
@@ -1292,7 +1290,7 @@ Dalam sebuah [pembicaraan filosofis tentang kriptografi](https://btctranscripts.
 
 > Kriptografi adalah seni dan ilmu pengetahuan yang kita gunakan untuk melawan sifat dasar dari informasi, untuk membengkokkannya sesuai dengan kehendak politik dan moral kita, dan untuk mengarahkannya ke tujuan-tujuan manusia melawan semua kesempatan dan upaya untuk menentangnya.
 
-Dia kemudian memperkenalkan istilah *selection cryptography*, yang disebut sebagai seni memilih alat kriptografi, dan menjelaskan mengapa ini merupakan bagian penting dari kriptografi. Ini berkisar pada bagaimana memilih pustaka kriptografi, alat, dan praktik, atau seperti yang dia katakan "kriptosistem memilih kriptosistem".
+Dia kemudian memperkenalkan istilah *selection [cryptography](https://planb.academy/resources/glossary/cryptography)*, yang disebut sebagai seni memilih alat kriptografi, dan menjelaskan mengapa ini merupakan bagian penting dari kriptografi. Ini berkisar pada bagaimana memilih pustaka kriptografi, alat, dan praktik, atau seperti yang dia katakan "kriptosistem memilih kriptosistem".
 
 
 Dengan menggunakan contoh konkret, dia menunjukkan bagaimana kriptografi seleksi dapat dengan mudah menjadi sangat salah, dan juga mengajukan daftar pertanyaan yang dapat Anda tanyakan pada diri Anda sendiri ketika mempraktikkannya. Di bawah ini adalah versi ringkas dari daftar tersebut:
@@ -1326,7 +1324,7 @@ Dalam perjalanannya menuju adopsi akhir, sebuah ide biasanya mengalir melalui be
 
 
 - Sebuah ide diposting di milis Bitcoin-dev
-- Ide tersebut diformalkan ke dalam Proposal Perbaikan Bitcoin (BIP)
+- Ide tersebut diformalkan ke dalam Proposal Perbaikan Bitcoin ([BIP](https://planb.academy/resources/glossary/bip))
 - BIP diimplementasikan dalam pull request (PR) ke Bitcoin Core
 - Mekanisme penyebaran dibahas
 - Beberapa mekanisme penyebaran yang bersaing diimplementasikan dalam permintaan tarikan ke Bitcoin Core
@@ -1337,7 +1335,7 @@ Dalam perjalanannya menuju adopsi akhir, sebuah ide biasanya mengalir melalui be
 Pada setiap fase ini, orang-orang dengan sudut pandang dan latar belakang yang berbeda meninjau informasi yang tersedia, baik itu kode sumber, BIP, atau hanya ide yang dijelaskan secara bebas. Fase-fase ini biasanya tidak dilakukan dengan cara top-down yang ketat, bahkan beberapa fase dapat terjadi secara bersamaan, dan terkadang Anda bolak-balik di antara fase-fase tersebut. Orang yang berbeda juga dapat memberikan umpan balik selama fase yang berbeda.
 
 
-Salah satu pengulas kode yang paling produktif di Bitcoin Core adalah Jon Atack. Dia menulis [sebuah posting blog](https://jonatack.github.io/articles/how-to-review-pull-requests-in-Bitcoin-core) tentang cara meninjau pull request di Bitcoin Core. Dia menekankan bahwa peninjau kode yang baik berfokus pada cara terbaik untuk menambah nilai.
+Salah satu pengulas kode yang paling produktif di Bitcoin Core adalah Jon Atack. Dia menulis [sebuah posting blog](https://jonatack.github.io/articles/how-to-review-pull-requests-in-bitcoin-core) tentang cara meninjau pull request di Bitcoin Core. Dia menekankan bahwa peninjau kode yang baik berfokus pada cara terbaik untuk menambah nilai.
 
 
 > Sebagai pendatang baru, tujuannya adalah untuk mencoba memberikan nilai tambah, dengan keramahan dan kerendahan hati, sambil belajar sebanyak mungkin.
@@ -1382,7 +1380,7 @@ Perusahaan, individu, dan organisasi yang memiliki kepentingan dalam kesuksesan 
 Orang terkadang mendapat kesan bahwa ada banyak pertikaian dan perdebatan sengit yang tak berkesudahan di antara para pengembang Bitcoin, dan bahwa mereka tidak mampu membuat keputusan.
 
 
-Sebagai contoh, mekanisme penyebaran Taproot, mekanisme ini telah didiskusikan dalam jangka waktu yang lama di mana ada dua "kubu" yang terbentuk. Satu kubu ingin "menggagalkan" peningkatan jika para penambang tidak memberikan suara mayoritas untuk aturan baru setelah waktu tertentu, sementara kubu lainnya ingin menegakkan aturan setelah waktu tersebut, apa pun yang terjadi. Michael Folkson meringkas argumen dari kedua kubu tersebut dalam sebuah [email](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2021-February/018380.html) ke milis Bitcoin-dev.
+Sebagai contoh, mekanisme penyebaran Taproot, mekanisme ini telah didiskusikan dalam jangka waktu yang lama di mana ada dua "kubu" yang terbentuk. Satu kubu ingin "menggagalkan" peningkatan jika para [penambang](https://planb.academy/resources/glossary/miner) tidak memberikan suara mayoritas untuk aturan baru setelah waktu tertentu, sementara kubu lainnya ingin menegakkan aturan setelah waktu tersebut, apa pun yang terjadi. Michael Folkson meringkas argumen dari kedua kubu tersebut dalam sebuah [email](https://gnusha.org/pi/bitcoindev/CAFvNmHSnd4OM+c0_L8fFXRNrxo23WdQpNdBjTJjhmGuHumgLDA@mail.gmail.com/) ke milis Bitcoin-dev.
 
 
 Perdebatan itu berlangsung selamanya, dan sangat sulit untuk melihat adanya konsensus mengenai hal ini dalam waktu dekat. Hal ini membuat orang frustrasi dan akibatnya panasnya semakin meningkat. Gregory Maxwell (sebagai pengguna nullc) khawatir [di Reddit](https://www.reddit.com/r/Bitcoin/comments/hrlpnc/technical_taproot_why_activate/fyqbn8s/?utm_source=share&utm_medium=web2x&context=3) bahwa diskusi yang panjang akan membuat upgrade menjadi kurang aman:
@@ -1390,7 +1388,7 @@ Perdebatan itu berlangsung selamanya, dan sangat sulit untuk melihat adanya kons
 
 > Pada saat ini, penundaan tambahan tidak akan menambah tinjauan dan kepastian. Sebaliknya, penundaan tambahan akan mengurangi kelambanan dan berpotensi meningkatkan risiko karena orang-orang mulai melupakan detail, menunda pekerjaan pada penggunaan hilir (seperti dukungan Wallet), dan tidak menginvestasikan upaya peninjauan tambahan sebanyak yang mereka investasikan jika mereka merasa yakin dengan jangka waktu aktivasi.
 
-Akhirnya, perselisihan ini terselesaikan berkat proposal baru dari David Harding dan Russel O'Connor yang disebut Speedy Trial, yang mensyaratkan periode pensinyalan yang relatif lebih pendek bagi para penambang untuk mengunci aktivasi Taproot, atau gagal dengan cepat. Jika mereka mengaktifkannya dalam jangka waktu tersebut, maka Taproot akan digunakan sekitar 6 bulan kemudian.
+Akhirnya, perselisihan ini terselesaikan berkat proposal baru dari David Harding dan Russel O'Connor yang disebut [Speedy Trial](https://planb.academy/resources/glossary/speedy-trial), yang mensyaratkan periode pensinyalan yang relatif lebih pendek bagi para penambang untuk mengunci aktivasi Taproot, atau gagal dengan cepat. Jika mereka mengaktifkannya dalam jangka waktu tersebut, maka Taproot akan digunakan sekitar 6 bulan kemudian.
 
 
 Seseorang yang tidak terbiasa dengan proses pengembangan Bitcoin mungkin akan berpikir bahwa perdebatan sengit ini terlihat sangat buruk dan bahkan beracun. Setidaknya ada dua faktor yang membuat mereka terlihat buruk, di mata sebagian orang:
@@ -1414,7 +1412,7 @@ pengembang mungkin tampak sangat berkepala Hard, sikap yang biasanya diperlukan.
 build yang dapat direproduksi, menambahkan dependensi baru, atau jika kode tidak mengikuti [praktik terbaik] Bitcoin (https://github.com/Bitcoin/Bitcoin/blob/master/doc/developer-notes.md).
 
 
-Para pengembang baru (dan lama) dapat merasa frustasi dengan hal ini. Namun, seperti yang biasa terjadi pada perangkat lunak sumber terbuka, Anda selalu dapat Fork repositori, menggabungkan apa pun yang Anda inginkan ke Fork Anda sendiri, dan membangun serta menjalankan biner Anda sendiri.
+Para pengembang baru (dan lama) dapat merasa frustasi dengan hal ini. Namun, seperti yang biasa terjadi pada perangkat lunak sumber terbuka, Anda selalu dapat [Fork](https://planb.academy/resources/glossary/fork) repositori, menggabungkan apa pun yang Anda inginkan ke Fork Anda sendiri, dan membangun serta menjalankan biner Anda sendiri.
 
 
 ### Kesimpulan tentang Open Source
@@ -1452,7 +1450,7 @@ jenis perubahan, misalnya:
 
 - Membuat input transaksi menggunakan lebih sedikit byte
 - Meningkatkan kinerja verifikasi tanda tangan
-- Membuat jaringan peer-to-peer menggunakan lebih sedikit bandwidth
+- Membuat jaringan [peer-to-peer](https://planb.academy/resources/glossary/peertopeer-p2p) menggunakan lebih sedikit bandwidth
 - Pengelompokan transaksi
 - Arsitektur berlapis
 
@@ -1464,13 +1462,13 @@ Kita akan segera menyelami pendekatan yang berbeda untuk penskalaan, tetapi mari
 
 
 
-Penskalaan telah menjadi titik fokus diskusi sejak Genesis dari Bitcoin. Kalimat pertama dari [email pertama](https://www.metzdowd.com/pipermail/cryptography/2008-November/014814.html) dalam menanggapi pengumuman Satoshi tentang whitepaper Bitcoin di milis Cryptography memang tentang penskalaan:
+Penskalaan telah menjadi titik fokus diskusi sejak Genesis dari Bitcoin. Kalimat pertama dari [email pertama](https://www.metzdowd.com/pipermail/cryptography/2008-November/014814.html) dalam menanggapi pengumuman Satoshi tentang [whitepaper](https://planb.academy/resources/glossary/white-paper) Bitcoin di milis Cryptography memang tentang penskalaan:
 
 
 > Satoshi Nakamoto menulis:
 >
 
-> "Saya sedang mengerjakan sistem uang elektronik baru yang sepenuhnya bersifat peer-to-peer, tanpa pihak ketiga yang terpercaya.  Makalah ini tersedia di http://www.Bitcoin.org/Bitcoin.pdf"
+> "Saya sedang mengerjakan sistem uang elektronik baru yang sepenuhnya bersifat peer-to-peer, tanpa pihak ketiga yang terpercaya.  Makalah ini tersedia di http://www.bitcoin.org/bitcoin.pdf"
 >
 
 > Kami sangat, sangat membutuhkan sistem seperti itu, tetapi cara saya memahami proposal Anda, tampaknya tidak sesuai dengan ukuran yang dibutuhkan.
@@ -1484,7 +1482,7 @@ Diskusi mengenai penskalaan mencapai puncak minatnya sekitar tahun 2015-2017, ke
 Pada tahun 2015, sebuah konferensi yang disebut [Scaling Bitcoin](https://scalingbitcoin.org/) diadakan di Montreal, dengan konferensi lanjutan enam bulan kemudian di Hong Kong dan setelah itu di sejumlah lokasi lain di seluruh dunia. Fokusnya adalah pada bagaimana melakukan penskalaan Address. Banyak pengembang Bitcoin dan peminat lainnya berkumpul di konferensi-konferensi ini untuk mendiskusikan berbagai masalah dan proposal penskalaan. Sebagian besar diskusi ini tidak berkisar pada peningkatan ukuran blok tetapi pada solusi yang lebih jangka panjang.
 
 
-Setelah konferensi Hong Kong pada bulan Desember 2015, Gregory Maxwell [meringkas pandangannya](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2015-December/011865.html) tentang banyak masalah yang telah diperdebatkan, dimulai dengan beberapa filosofi penskalaan umum:
+Setelah konferensi Hong Kong pada bulan Desember 2015, Gregory Maxwell [meringkas pandangannya](https://gnusha.org/pi/bitcoindev/CAAS2fgQyVs1fAEj+vqp8E2=FRnqsgs7VUKqALNBHNxRMDsHdVg@mail.gmail.com/) tentang banyak masalah yang telah diperdebatkan, dimulai dengan beberapa filosofi penskalaan umum:
 
 
 > Dengan teknologi yang tersedia, ada pertukaran mendasar antara skala dan desentralisasi. Jika sistem ini terlalu mahal, orang akan dipaksa untuk mempercayai pihak ketiga daripada menegakkan aturan sistem secara independen. Jika penggunaan sumber daya Bitcoin Blockchain, relatif terhadap teknologi yang tersedia, terlalu besar, Bitcoin kehilangan keunggulan kompetitifnya dibandingkan dengan sistem lama karena validasi akan terlalu mahal (membuat banyak pengguna kehilangan kepercayaan), memaksa kepercayaan kembali ke dalam sistem.  Jika kapasitas terlalu rendah dan metode transaksi kami terlalu tidak efisien, akses ke rantai untuk penyelesaian sengketa akan terlalu mahal, sekali lagi mendorong kepercayaan kembali ke dalam sistem.
@@ -1521,7 +1519,7 @@ Selain efek negatif pada desentralisasi Full node, penskalaan vertikal juga dapa
 - Validasi blok membutuhkan waktu.
 
 
-Ketika blok 7 sedang disebarkan melalui jaringan, banyak penambang yang masih berada di Mining di atas blok 6 karena mereka belum menerima dan memvalidasi blok 7. Selama waktu ini, jika salah satu dari penambang ini menemukan blok baru di ketinggian 7, akan ada dua blok yang bersaing di ketinggian tersebut. Hanya akan ada satu blok di ketinggian 7 (atau ketinggian lainnya), yang berarti salah satu dari dua kandidat tersebut akan menjadi basi.
+Ketika blok 7 sedang disebarkan melalui jaringan, banyak penambang yang masih berada di Mining di atas blok 6 karena mereka belum menerima dan memvalidasi blok 7. Selama waktu ini, jika salah satu dari penambang ini menemukan blok baru di ketinggian 7, akan ada dua blok yang bersaing di ketinggian tersebut. Hanya akan ada satu blok di ketinggian 7 (atau ketinggian lainnya), yang berarti salah satu dari dua kandidat tersebut akan menjadi [basi](https://planb.academy/resources/glossary/stale-block).
 
 
 Singkatnya, blok basi terjadi karena setiap blok membutuhkan waktu untuk menyebar, dan semakin lama penyebarannya, semakin tinggi kemungkinan terjadinya blok basi.
@@ -1537,7 +1535,7 @@ skenario. Langkah-langkah yang dapat mereka lakukan meliputi:
 
 
 - Menunda validasi blok yang masuk, juga dikenal sebagai *validationless Mining*. Penambang dapat memeriksa Proof-of-Work header blok dan menambang di atasnya, sementara itu mereka mengunduh blok penuh dan memvalidasinya.
-- Menghubungkan ke Mining pool dengan bandwidth dan konektivitas yang lebih besar.
+- Menghubungkan ke Mining [pool](https://planb.academy/resources/glossary/pool-mining) dengan bandwidth dan konektivitas yang lebih besar.
 
 
 Mining tanpa validasi semakin merusak desentralisasi Full node, karena Miner menggunakan kepercayaan terhadap blok yang masuk, setidaknya untuk sementara. Hal ini juga merusak keamanan sampai pada tingkat tertentu karena sebagian dari kekuatan komputasi jaringan berpotensi dibangun di atas Blockchain yang tidak valid, alih-alih dibangun di atas rantai yang terkuat dan valid.
@@ -1553,7 +1551,7 @@ Poin kedua memiliki efek negatif terhadap desentralisasi Miner, karena biasanya 
 Penskalaan horizontal mengacu pada teknik yang membagi beban kerja di beberapa mesin. Meskipun ini adalah pendekatan penskalaan yang lazim di antara situs web dan basis data populer, hal ini tidak mudah dilakukan di Bitcoin.
 
 
-Banyak orang menyebut pendekatan penskalaan Bitcoin ini sebagai *sharding*. Pada dasarnya, pendekatan ini terdiri dari membiarkan setiap Full node memverifikasi hanya sebagian dari Blockchain. Peter Todd telah menuangkan banyak pemikiran ke dalam konsep sharding. Dia menulis [posting blog](https://petertodd.org/2015/why-scaling-Bitcoin-with-sharding-is-very-Hard) yang menjelaskan sharding secara umum, dan juga menyajikan idenya sendiri yang disebut *treechains*. Artikel ini sulit untuk dibaca, tetapi Todd membuat beberapa poin yang cukup mudah dicerna:
+Banyak orang menyebut pendekatan penskalaan Bitcoin ini sebagai *sharding*. Pada dasarnya, pendekatan ini terdiri dari membiarkan setiap Full node memverifikasi hanya sebagian dari Blockchain. Peter Todd telah menuangkan banyak pemikiran ke dalam konsep sharding. Dia menulis [posting blog](https://petertodd.org/2015/why-scaling-bitcoin-with-sharding-is-very-hard) yang menjelaskan sharding secara umum, dan juga menyajikan idenya sendiri yang disebut *treechains*. Artikel ini sulit untuk dibaca, tetapi Todd membuat beberapa poin yang cukup mudah dicerna:
 
 
 > Dalam sistem yang terpecah-pecah, "pertahanan Full node" tidak berfungsi, setidaknya secara langsung. Intinya adalah tidak semua orang memiliki semua data, jadi Anda harus memutuskan apa yang terjadi jika data tersebut tidak tersedia.
@@ -1594,7 +1592,7 @@ Garis yang berbeda mewakili versi Bitcoin Core yang berbeda. Garis paling kiri a
 Peningkatan tersebut dapat dikategorikan sebagai penghematan ruang (RAM, disk, bandwidth, dll.) atau penghematan daya komputasi. Kedua kategori tersebut berkontribusi pada peningkatan pada diagram di atas.
 
 
-Sebuah contoh yang baik untuk peningkatan komputasi dapat ditemukan di pustaka [libsecp256k1](https://github.com/Bitcoin-core/secp256k1), yang, antara lain, mengimplementasikan primitif kriptografi yang dibutuhkan untuk membuat dan memverifikasi tanda tangan digital. Pieter Wuille adalah salah satu kontributor dari pustaka ini, dan ia menulis sebuah [Twitter thread](https://twitter.com/pwuille/status/1450471673321381896) yang menampilkan peningkatan performa yang dicapai melalui berbagai pull request.
+Sebuah contoh yang baik untuk peningkatan komputasi dapat ditemukan di pustaka [libsecp256k1](https://github.com/Bitcoin-core/secp256k1), yang, antara lain, mengimplementasikan primitif kriptografi yang dibutuhkan untuk membuat dan memverifikasi [tanda tangan digital](https://planb.academy/resources/glossary/digital-signature). Pieter Wuille adalah salah satu kontributor dari pustaka ini, dan ia menulis sebuah [Twitter thread](https://twitter.com/pwuille/status/1450471673321381896) yang menampilkan peningkatan performa yang dicapai melalui berbagai pull request.
 
 
 ![](assets/id/013.webp)
@@ -1617,7 +1615,7 @@ Terdapat juga beberapa contoh bagus mengenai peningkatan penghematan ruang yang 
 Penghematan ruang untuk berbagai jenis pengeluaran, Taproot dan versi lama.
 
 
-Multisig 2-of-3 yang menggunakan SegWit asli akan membutuhkan total 104,5 + 43 vB = 147,5 vB, sedangkan penggunaan Taproot yang paling konservatif hanya membutuhkan 57,5 + 43 vB = 100,5 vB dalam kasus penggunaan standar. Paling buruk dan dalam kasus yang jarang terjadi, seperti ketika penandatangan standar tidak tersedia karena suatu alasan, Taproot akan menggunakan 107,5 + 43 vB = 150,5 vB. Anda tidak perlu memahami semua detailnya, tetapi ini akan memberi Anda gambaran tentang bagaimana pengembang berpikir tentang penghematan ruang - setiap byte kecil sangat berarti.
+[Multisig](https://planb.academy/resources/glossary/multisig) 2-of-3 yang menggunakan SegWit asli akan membutuhkan total 104,5 + 43 vB = 147,5 vB, sedangkan penggunaan Taproot yang paling konservatif hanya membutuhkan 57,5 + 43 vB = 100,5 vB dalam kasus penggunaan standar. Paling buruk dan dalam kasus yang jarang terjadi, seperti ketika penandatangan standar tidak tersedia karena suatu alasan, Taproot akan menggunakan 107,5 + 43 vB = 150,5 vB. Anda tidak perlu memahami semua detailnya, tetapi ini akan memberi Anda gambaran tentang bagaimana pengembang berpikir tentang penghematan ruang - setiap byte kecil sangat berarti.
 
 
 Selain penskalaan ke dalam dalam perangkat lunak Bitcoin, ada beberapa cara di mana pengguna juga dapat berkontribusi pada penskalaan ke dalam. Mereka dapat melakukan transaksi dengan lebih cerdas untuk menghemat biaya transaksi sekaligus mengurangi jejak mereka pada persyaratan Full node. Dua teknik yang umum digunakan untuk mencapai tujuan tersebut disebut pengelompokan transaksi dan konsolidasi output.
@@ -1667,7 +1665,7 @@ Bagaimana transaksi awal ini dibuat bervariasi di antara protokol, tetapi tema u
 Setelah transaksi awal dilakukan pada Blockchain, protokol dapat melakukan apa yang seharusnya dilakukan. Contohnya, protokol ini dapat melakukan pembayaran super cepat antar partisipan, mengimplementasikan beberapa teknik peningkatan privasi, atau melakukan skrip yang lebih canggih yang tidak didukung oleh Bitcoin Blockchain.
 
 
-Kami tidak akan merinci cara kerja protokol tertentu, tetapi seperti yang dapat Anda lihat pada gambar sebelumnya, Blockchain jarang digunakan selama siklus hidup protokol. Semua aksi menarik terjadi *off-chain*. Kami telah melihat bagaimana ini bisa menjadi kemenangan untuk privasi jika dilakukan dengan benar, tetapi juga bisa menjadi keuntungan untuk skalabilitas.
+Kami tidak akan merinci cara kerja protokol tertentu, tetapi seperti yang dapat Anda lihat pada gambar sebelumnya, Blockchain jarang digunakan selama siklus hidup protokol. Semua aksi menarik terjadi *[off-chain](https://planb.academy/resources/glossary/offchain)*. Kami telah melihat bagaimana ini bisa menjadi kemenangan untuk privasi jika dilakukan dengan benar, tetapi juga bisa menjadi keuntungan untuk skalabilitas.
 
 
 Dalam sebuah [posting Reddit](https://www.reddit.com/r/Bitcoin/comments/438hx0/a_trip_to_the_moon_requires_a_rocket_with/) berjudul "Perjalanan ke bulan membutuhkan roket dengan beberapa tahap atau jika tidak, persamaan roket akan memakan makan siang Anda... mengemas semua orang dengan gaya mobil badut ke dalam trebuchet dan berharap untuk sukses adalah hal yang salah.", Gregory Maxwell menjelaskan mengapa layering merupakan kesempatan terbaik kami untuk membuat Bitcoin berskala besar.
@@ -1732,7 +1730,7 @@ kerentanan. Para peretas dan ilmuwan keamanan komputer berpendapat bahwa merupak
 Ini berarti bahwa jika Anda menemukan masalah keamanan, Anda harus melaporkannya kepada tim yang bertanggung jawab atas sistem tersebut. Namun, apa artinya hal ini dalam konteks Bitcoin? Tidak ada yang mengontrol Bitcoin, tetapi saat ini ada titik fokus untuk pengembangan Bitcoin, yaitu [Bitcoin Core Github repositori](https://github.com/Bitcoin/Bitcoin). Pengelola repositori tersebut bertanggung jawab atas kode di dalamnya, tetapi mereka tidak bertanggung jawab atas sistem secara keseluruhan - tidak ada yang bertanggung jawab. Namun demikian, praktik terbaik secara umum adalah mengirim email ke security@bitcoincore.org.
 
 
-Dalam sebuah [utas email](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2017-September/015002.html) berjudul "Pengungkapan bug yang bertanggung jawab" dari tahun 2017, Anthony Towns mencoba meringkas apa yang dia anggap sebagai praktik terbaik saat ini. Dia telah mengumpulkan masukan dari beberapa sumber dan orang yang berbeda untuk menginformasikan pandangannya tentang masalah ini.
+Dalam sebuah [utas email](https://gnusha.org/pi/bitcoindev/20170914052740.GA2674@erisian.com.au/) berjudul "Pengungkapan bug yang bertanggung jawab" dari tahun 2017, Anthony Towns mencoba meringkas apa yang dia anggap sebagai praktik terbaik saat ini. Dia telah mengumpulkan masukan dari beberapa sumber dan orang yang berbeda untuk menginformasikan pandangannya tentang masalah ini.
 
 
 
@@ -1747,7 +1745,7 @@ Dalam sebuah [utas email](https://lists.linuxfoundation.org/pipermail/Bitcoin-de
   - backport dari perbaikan atau solusi dari master ke versi yang dirilis saat ini
 - Para pengembang akan berusaha memastikan bahwa publikasi perbaikan tidak mengungkapkan sifat kerentanan dengan memberikan usulan perbaikan kepada pengembang berpengalaman yang belum diberitahu tentang kerentanan, memberi tahu mereka bahwa itu memperbaiki kerentanan, dan meminta mereka untuk mengidentifikasi kerentanan.
 - Pengembang dapat merekomendasikan implementasi Bitcoin lainnya untuk mengadopsi perbaikan kerentanan sebelum perbaikan tersebut dirilis dan digunakan secara luas, jika mereka dapat melakukannya tanpa mengungkapkan kerentanan; misalnya, jika perbaikan tersebut memiliki manfaat kinerja yang signifikan yang dapat membenarkan penyertaannya.
-- Sebelum kerentanan menjadi publik, para pengembang biasanya akan merekomendasikan kepada pengembang Altcoin yang ramah bahwa mereka harus mengejar perbaikan. Tetapi ini hanya setelah perbaikan disebarkan secara luas di jaringan Bitcoin.
+- Sebelum kerentanan menjadi publik, para pengembang biasanya akan merekomendasikan kepada pengembang [Altcoin](https://planb.academy/resources/glossary/altcoin) yang ramah bahwa mereka harus mengejar perbaikan. Tetapi ini hanya setelah perbaikan disebarkan secara luas di jaringan Bitcoin.
 - Para pengembang umumnya tidak akan memberi tahu pengembang Altcoin yang berperilaku tidak bersahabat (misalnya, menggunakan kerentanan untuk menyerang orang lain, atau yang melanggar embargo).
 - Pengembang Bitcoin tidak akan mengungkapkan detail kerentanan hingga> 80% node Bitcoin telah menerapkan perbaikan. Penemuan kerentanan didorong dan diminta untuk mengikuti kebijakan yang sama. [1] [6]
 
@@ -1755,12 +1753,12 @@ Dalam sebuah [utas email](https://lists.linuxfoundation.org/pipermail/Bitcoin-de
 Daftar ini menunjukkan betapa kita harus berhati-hati saat menerbitkan patch untuk Bitcoin, karena patch itu sendiri dapat mengungkapkan kerentanannya. Poin keempat sangat menarik karena menjelaskan cara menguji apakah sebuah patch telah disamarkan dengan cukup baik. Memang, jika beberapa pengembang yang sangat berpengalaman tidak dapat menemukan kerentanan meskipun mengetahui bahwa patch tersebut memperbaiki kerentanan tersebut, mungkin akan sangat Hard bagi orang lain untuk menemukannya.
 
 
-Thread yang mengarah ke email ini mendiskusikan apakah, kapan, dan bagaimana cara mengungkapkan kerentanan terhadap altcoin dan implementasi Bitcoin lainnya. Tidak ada jawaban yang jelas di sini. "Membantu orang baik" tampaknya merupakan hal yang masuk akal untuk dilakukan, tetapi siapa yang memutuskan siapa mereka dan di mana kita harus menarik garis batasnya? Bryan Bishop [berpendapat](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2017-September/014983.html) bahwa membantu altcoin dan bahkan scamcoin untuk mempertahankan diri dari eksploitasi keamanan merupakan sebuah kewajiban moral:
+Thread yang mengarah ke email ini mendiskusikan apakah, kapan, dan bagaimana cara mengungkapkan kerentanan terhadap altcoin dan implementasi Bitcoin lainnya. Tidak ada jawaban yang jelas di sini. "Membantu orang baik" tampaknya merupakan hal yang masuk akal untuk dilakukan, tetapi siapa yang memutuskan siapa mereka dan di mana kita harus menarik garis batasnya? Bryan Bishop [berpendapat](https://gnusha.org/pi/bitcoindev/CABaSBawaN8GTES96yZBKa574A0TiDAHvukipYH9MGk0Euev6PA@mail.gmail.com/) bahwa membantu altcoin dan bahkan scamcoin untuk mempertahankan diri dari eksploitasi keamanan merupakan sebuah kewajiban moral:
 
 
 > Tidaklah cukup untuk melindungi Bitcoin dan penggunanya dari ancaman aktif, ada tanggung jawab yang lebih umum untuk melindungi semua jenis pengguna dan perangkat lunak yang berbeda dari berbagai jenis ancaman dalam bentuk apa pun, bahkan jika orang-orang menggunakan perangkat lunak yang bodoh dan tidak aman yang secara pribadi tidak Anda pelihara atau Anda dukung. Menangani pengetahuan tentang kerentanan adalah masalah yang rumit dan Anda mungkin menerima pengetahuan dengan dampak langsung atau tidak langsung yang lebih serius daripada yang dijelaskan pada awalnya.
 
-Yang juga mengarah ke email Town di atas adalah [posting](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2017-September/014977.html) oleh Gregory Maxwell, di mana ia berpendapat bahwa kerentanan keamanan bisa lebih parah daripada yang terlihat:
+Yang juga mengarah ke email Town di atas adalah [posting](https://gnusha.org/pi/bitcoindev/CAAS2fgRD_poPjFaG6QD3L7R1GYKEO5LikrzXz+niBFBPbLCRQg@mail.gmail.com/) oleh Gregory Maxwell, di mana ia berpendapat bahwa kerentanan keamanan bisa lebih parah daripada yang terlihat:
 
 
 > Saya telah beberapa kali melihat Hard untuk mengeksploitasi masalah yang ternyata sepele ketika Anda menemukan trik yang tepat, atau masalah kecil berubah menjadi jauh lebih serius.
@@ -1794,7 +1792,7 @@ Wiki Bitcoin memiliki [daftar kerentanan dan eksposur umum](https://en.Bitcoin.i
 Pada tanggal 28 Juli 2010, seseorang dengan nama samaran ArtForz menemukan sebuah bug pada versi 0.3.4 yang memungkinkan seseorang untuk mengambil koin dari orang lain. ArtForz secara *bertanggung jawab* melaporkan hal ini kepada Satoshi Nakamoto dan pengembang Bitcoin lainnya bernama Gavin Andresen.
 
 
-Masalahnya adalah bahwa operator script `OP_RETURN` akan langsung keluar dari eksekusi program, jadi jika scriptPubKey adalah `<pubkey> OP_CHECKSIG` dan scriptSig adalah `OP_1 OP_RETURN`, maka bagian program dalam scriptPubKey tidak akan pernah dieksekusi. Satu-satunya hal yang akan terjadi adalah `1` diletakkan pada stack dan kemudian `OP_RETURN` akan menyebabkan program keluar. Setiap nilai yang bukan nol di atas stack setelah program dieksekusi berarti kondisi pengeluaran terpenuhi. Karena elemen stack paling atas `1` bukan nol, maka pengeluaran tidak masalah.
+Masalahnya adalah bahwa operator [script](https://planb.academy/resources/glossary/script) `OP_RETURN` akan langsung keluar dari eksekusi program, jadi jika scriptPubKey adalah `<pubkey> OP_CHECKSIG` dan scriptSig adalah `OP_1 OP_RETURN`, maka bagian program dalam scriptPubKey tidak akan pernah dieksekusi. Satu-satunya hal yang akan terjadi adalah `1` diletakkan pada stack dan kemudian `OP_RETURN` akan menyebabkan program keluar. Setiap nilai yang bukan nol di atas stack setelah program dieksekusi berarti kondisi pengeluaran terpenuhi. Karena elemen stack paling atas `1` bukan nol, maka pengeluaran tidak masalah.
 
 
 Ini adalah kode untuk penanganan `OP_RETURN`:
@@ -1948,7 +1946,7 @@ Terdapat sebuah peringatan besar dalam hal ini: data yang akan diunduh oleh peng
 Sekali lagi, orang-orang tampaknya setuju dengan hal ini, dan pembalikan blok yang tidak valid dan penggantinya berhasil. Para penambang mulai mengerjakan penerus baru untuk blok [74637](https://Mempool.space/block/0000000000606865e679308edf079991764d88e8122ca9250aef5386962b6e84) dan, menurut Timestamp blok tersebut, penerus muncul pada pukul 23:53 UTC, sekitar 6 jam setelah masalah ditemukan. Pada pukul 08:10 keesokan harinya, pada tanggal 16 Agustus, di sekitar blok 74689, rantai baru telah mengambil alih rantai lama, oleh karena itu semua node yang belum diupgrade melakukan reorganisasi untuk mengikuti rantai baru. Ini adalah reorg terdalam - 52 blok - dalam sejarah Bitcoin.
 
 
-Dibandingkan dengan masalah OP_RETURN, masalah ini ditangani dengan cara yang lebih bersih:
+Dibandingkan dengan masalah [OP_RETURN](https://planb.academy/resources/glossary/op-return-0x6a), masalah ini ditangani dengan cara yang lebih bersih:
 
 
 - Tidak ada rilis patch khusus biner
@@ -2033,7 +2031,7 @@ BIP diaktifkan pada tanggal 4 Juli 2015. Namun, meskipun hal di atas benar, BIP6
 
 Pengungkapan lengkap dari masalah ini diterbitkan pada tanggal 28 Juli 2015 oleh Pieter Wuille dalam sebuah artikel
 
-[email ke milis Bitcoin-dev](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2015-July/009697.html):
+[email ke milis Bitcoin-dev](https://gnusha.org/pi/bitcoindev/55B79146.70309@gmail.com/):
 
 
 > Halo semua,
@@ -2065,10 +2063,10 @@ Garis waktu kejadian di sekitar BIP66. Item berwarna hitam telah dijelaskan di a
 
 
 
-Tanpa ada yang tahu tentang masalah ini, masalah ini dapat diselesaikan dengan BIP62 yang sekarang sedang dibahas secara luas, yang merupakan sebuah proposal untuk mengurangi kemungkinan terjadinya kelenturan transaksi. Di antara perubahan yang diusulkan dalam BIP62 adalah pengetatan aturan konsensus untuk pengkodean tanda tangan, atau "pengkodean DER yang ketat". Pieter Wuille mengusulkan beberapa perubahan pada BIP pada bulan Juli 2014, yang akan menyelesaikan masalah ini:
+Tanpa ada yang tahu tentang masalah ini, masalah ini dapat diselesaikan dengan BIP62 yang sekarang sedang dibahas secara luas, yang merupakan sebuah proposal untuk mengurangi kemungkinan terjadinya [kelenturan transaksi](https://planb.academy/resources/glossary/malleability-transaction). Di antara perubahan yang diusulkan dalam BIP62 adalah pengetatan aturan konsensus untuk pengkodean tanda tangan, atau "pengkodean [DER](https://planb.academy/resources/glossary/der) yang ketat". Pieter Wuille mengusulkan beberapa perubahan pada BIP pada bulan Juli 2014, yang akan menyelesaikan masalah ini:
 
 
-> 2014-Jul-18: Untuk membuat aturan penyandian tanda tangan Bitcoin tidak bergantung pada parser khusus OpenSSL, saya memodifikasi proposal BIP62 untuk membuat persyaratan tanda tangan DER yang ketat juga berlaku untuk transaksi versi 1. Tidak ada tanda tangan non-DER yang ditambang ke dalam blok pada saat itu, sehingga hal ini diasumsikan tidak akan berdampak. Lihat https://github.com/Bitcoin/bips/pull/90 dan http://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2014-July/006299.html. Tidak diketahui pada saat itu, tetapi jika digunakan, hal ini akan menyelesaikan kerentanan.
+> 2014-Jul-18: Untuk membuat aturan penyandian tanda tangan Bitcoin tidak bergantung pada parser khusus OpenSSL, saya memodifikasi proposal BIP62 untuk membuat persyaratan tanda tangan DER yang ketat juga berlaku untuk transaksi versi 1. Tidak ada tanda tangan non-DER yang ditambang ke dalam blok pada saat itu, sehingga hal ini diasumsikan tidak akan berdampak. Lihat https://github.com/Bitcoin/bips/pull/90 dan https://gnusha.org/pi/bitcoindev/CAPg+sBiTURdRAZbyk3guF5YzAAQebo8yY_TuXHUKYDEdLjDUdQ@mail.gmail.com/. Tidak diketahui pada saat itu, tetapi jika digunakan, hal ini akan menyelesaikan kerentanan.
 
 Karena luasnya BIP ini, yang secara substansial mencakup lebih dari sekadar "pengkodean DER yang ketat", BIP ini terus berubah dan tidak pernah hampir diterapkan. BIP ini kemudian ditarik karena Segregated Witness, BIP141, memecahkan kelenturan transaksi dengan cara yang berbeda dan lebih lengkap.
 
@@ -2077,7 +2075,7 @@ Karena luasnya BIP ini, yang secara substansial mencakup lebih dari sekadar "pen
 
 
 
-OpenSSL merilis versi baru dari perangkat lunak mereka dengan patch yang, jika digunakan pada Bitcoin sejak awal, akan menyelesaikan masalah ini. Akan tetapi, menggunakan versi baru dari OpenSSL hanya pada rilis baru Bitcoin Core akan memperburuk keadaan. Gregory Maxwell menjelaskan hal ini di [email thread](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2015-January/007097.html) pada bulan Januari 2015:
+OpenSSL merilis versi baru dari perangkat lunak mereka dengan patch yang, jika digunakan pada Bitcoin sejak awal, akan menyelesaikan masalah ini. Akan tetapi, menggunakan versi baru dari OpenSSL hanya pada rilis baru Bitcoin Core akan memperburuk keadaan. Gregory Maxwell menjelaskan hal ini di [email thread](https://gnusha.org/pi/bitcoindev/CAAS2fgR2a+3wb+He611pxy_Ypur0gq+o7SRjUHa4-R+xHLLnyA@mail.gmail.com/) pada bulan Januari 2015:
 
 
 > Meskipun untuk sebagian besar aplikasi, secara umum dapat diterima untuk menolak beberapa tanda tangan, Bitcoin adalah sistem konsensus di mana semua peserta secara umum harus menyetujui keabsahan atau ketidakabsahan data input.  Dalam arti tertentu, konsistensi lebih penting daripada "kebenaran".
@@ -2103,7 +2101,7 @@ Kesimpulan utama dari hal ini adalah bahwa BIP harus lebih atau kurang *atomik*,
 
 
 
-Sayangnya, kisah BIP66 tidak berakhir di situ. Ketika BIP66 diaktifkan, ternyata cukup berantakan karena beberapa penambang tidak memverifikasi blok yang ingin mereka perpanjang. Hal ini disebut dengan validationless Mining, atau SPV-Mining (seperti dalam Simplified Payment Verification). Sebuah pesan peringatan dikirim ke node Bitcoin dengan tautan ke [halaman web yang menjelaskan masalah ini](https://Bitcoin.org/en/alert/2015-07-04-spv-Mining):
+Sayangnya, kisah BIP66 tidak berakhir di situ. Ketika BIP66 diaktifkan, ternyata cukup berantakan karena beberapa penambang tidak memverifikasi blok yang ingin mereka perpanjang. Hal ini disebut dengan validationless Mining, atau SPV-Mining (seperti dalam Simplified Payment Verification). Sebuah pesan peringatan dikirim ke node Bitcoin dengan tautan ke [halaman web yang menjelaskan masalah ini](https://bitcoin.org/en/alert/2015-07-04-spv-mining):
 
 
 > Pada pagi hari tanggal 4 Juli 2015, ambang batas 950/1000 (95%) tercapai. Tak lama kemudian, sebuah Miner kecil (bagian dari 5% yang belum diupgrade) menambang blok yang tidak valid - seperti yang sudah diperkirakan sebelumnya. Sayangnya, ternyata sekitar setengah dari tingkat jaringan Hash adalah Mining tanpa memvalidasi blok sepenuhnya (disebut SPV Mining), dan membangun blok baru di atas blok yang tidak valid tersebut.

@@ -191,7 +191,7 @@ https://planb.academy/courses/a51c7ceb-e079-4ac3-bf69-6700b985a082
 
 
 
-在 Bitcoin 的歷史中，加密貨幣與權威的關係問題出現得相當快。2010 年 12 月，在 PC World 發表一篇鼓勵維基解密使用 Bitcoin 的文章後，Satoshi Nakamoto 退出了公眾的視線。似乎是為了印證他的直覺，這篇文章引起了 Bitcoin 的大量關注，其價格在短短幾個月內從 0.20 美元飆升至 32 美元。Satoshi 繼續與他最親密的合作夥伴私下溝通，最終在 2011 年春天消失。相當具有象徵意義的是，接手該專案的開發人員 Gavin Andresen 發來的最後一則訊息，告知 Bitcoin 的創造者，In-Q-Tel（一個由 CIA 管理的投資基金）已經與他聯繫。潘多拉的盒子真的打開了。
+在 Bitcoin 的歷史中，[加密貨幣](https://planb.academy/resources/glossary/cryptocurrency)與權威的關係問題出現得相當快。2010 年 12 月，在 PC World 發表一篇鼓勵維基解密使用 Bitcoin 的文章後，Satoshi Nakamoto 退出了公眾的視線。似乎是為了印證他的直覺，這篇文章引起了 Bitcoin 的大量關注，其價格在短短幾個月內從 0.20 美元飆升至 32 美元。Satoshi 繼續與他最親密的合作夥伴私下溝通，最終在 2011 年春天消失。相當具有象徵意義的是，接手該專案的開發人員 Gavin Andresen 發來的最後一則訊息，告知 Bitcoin 的創造者，In-Q-Tel（一個由 CIA 管理的投資基金）已經與他聯繫。潘多拉的盒子真的打開了。
 
 
 
@@ -387,7 +387,7 @@ Bitcoin 論壇從一開始就知道絲綢之路的存在。然而，一開始它
 
 
 
-尤其是當時參與軟體開發的程式設計師 Jeff Garzik，對於這種不受歡迎的聯繫看法很淡。文章發表後，他親自[聯絡](https://www.theatlantic.com/technology/archive/2011/06/libertarian-dream-a-site-where-you-buy-drugs-with-digital-dollars/239776/)Adrien Chen 的電子郵件，解釋 Bitcoin 並不如表面上看來那麼匿名，所有交易都會永久記錄在區塊鏈上。他在電子郵件的結尾寫了這樣的評價
+尤其是當時參與軟體開發的程式設計師 Jeff Garzik，對於這種不受歡迎的聯繫看法很淡。文章發表後，他親自[聯絡](https://www.theatlantic.com/technology/archive/2011/06/libertarian-dream-a-site-where-you-buy-drugs-with-digital-dollars/239776/)Adrien Chen 的電子郵件，解釋 Bitcoin 並不如表面上看來那麼匿名，所有交易都會永久記錄在[區塊鏈](https://planb.academy/resources/glossary/blockchain)上。他在電子郵件的結尾寫了這樣的評價
 
 
 > 「嘗試用比特幣進行重大非法交易」 「鑒於執法部門在現場部署的現有統計分析技術」 「是非常愚蠢的」
@@ -523,7 +523,7 @@ Mark Karpelès 1985 年出生在法國。他是獨子，由單親母親撫養長
 2011 年 3 月 1 日，就在轉移即將正式進行時，由於惡意存取網站的 wallet.dat 檔案，80,000 個比特幣 [蒸發](https://mempool.space/tx/e67a0550848b7932d7796aeea16ab0e48a5cfe81c4e8cca2c5b03e0416850114) 到無形的空氣中。3 日，Jed McCaleb 注意到了提現，並在 IRC 上 [告知](https://web.archive.org/web/20200427200314/https://courts.ms.gov/appellatecourts/docket/sendPDF.php?f=dc00001_live.SCT.17.M.1681.102741.5.pdf&c=87490&a=N&s=2) Mark 「發生了不好的事情」。這是一個重大的損失（一個比特幣當時賣 0.92 美元），在接下來的幾個月中，隨著價格前所未有的上升，損失會越來越大。
 
 
-Jed 在 4 月 18 日發送給 Mark 的電子郵件中 [提到](https://web.archive.org/web/20170602025506/http://www.thedailybeast.com/web/20170602025506/http://www.thedailybeast.com/behind-the-biggest-bitcoin-heist-in-history-inside-the-implosion-of-mt-gox)這個問題，他在郵件中寫道：
+Jed 在 4 月 18 日發送給 Mark 的電子郵件中 [提到](https://web.archive.org/web/20170602025506/http://www.thedailybeast.com/behind-the-biggest-bitcoin-heist-in-history-inside-the-implosion-of-mt-gox)這個問題，他在郵件中寫道：
 
 
 > "如果價格漲到 100 美元什麼的，我不知道欠 8 萬 BTC 會是多大的問題。那時欠的錢可真不少，但 mtgox 應該已經賺了一大筆 BTC（Bitcoin）到那裡了。此外，BTC (Bitcoin) 的餘額可能永遠不會低於 80K。所以也許你真的不需要擔心"。
@@ -608,7 +608,7 @@ Mt. Gox 的成功啟發了美國和其他地方的模仿者。隨著價格和需
 
 
 
-在東歐，位於波蘭的Bitomat平台於4月4日[推出](https://forum.bitcoin.pl/viewtopic.php?f=7&t=166#p871)。介面很簡陋，但允許波蘭使用者將茲羅提兌換成比特幣。值得一提的還有 Cavirtex，[開通](https://bitcointalk.org/index.php?topic=25312.msg314448#msg314448) 於 7 月 2 日，在加拿大營運。
+在東歐，位於波蘭的Bitomat平台於4月4日[推出](https://web.archive.org/web/20171125014654/https://forum.bitcoin.pl/viewtopic.php?f=7&t=166)。介面很簡陋，但允許波蘭使用者將茲羅提兌換成比特幣。值得一提的還有 Cavirtex，[開通](https://bitcointalk.org/index.php?topic=25312.msg314448#msg314448) 於 7 月 2 日，在加拿大營運。
 
 
 
@@ -932,7 +932,7 @@ Ira Miller 藉由 Bitcoin 尋求「建立替代系統，與腐敗不堪的現狀
 
 
 
-兩個人相處得非常融洽，他們的技術也相得益彰。八月時，Erik Voorhees 想找一位程式設計師來開發他的一個點子，而 Ira 接受了。這就是 FeedZeBirds（字面意思是「餵飼鳥兒」），一個廣告平台，讓使用者可以透過購買轉貼來提升 Twitter 上的內容，他們在 11 月 23 日 [推出](https://bitcointalk.org/index.php?topic=52638.msg628165#msg628165)。這是一個值得商榷的用途（Twitter 當然不鼓勵這種行為），利用了 Bitcoin 的抵制審查和沒有交易費用的優勢。11 月 28 日，這兩個合作夥伴 [出現](https://www.youtube.com/watch?v=VuLAhZsFc1A) 在 *Bitcoin Show* 上宣傳他們的產品。隨後，他們還開發了 Paysius 付款處理器和 Coinapult 電子郵件匯款服務。
+兩個人相處得非常融洽，他們的技術也相得益彰。八月時，Erik Voorhees 想找一位程式設計師來開發他的一個點子，而 Ira 接受了。這就是 FeedZeBirds（字面意思是「餵飼鳥兒」），一個廣告平台，讓使用者可以透過購買轉貼來提升 Twitter 上的內容，他們在 11 月 23 日 [推出](https://bitcointalk.org/index.php?topic=52638.msg628165#msg628165)。這是一個值得商榷的用途（Twitter 當然不鼓勵這種行為），利用了 Bitcoin 的抵制審查和沒有[交易費用](https://planb.academy/resources/glossary/transaction-fees)的優勢。11 月 28 日，這兩個合作夥伴 [出現](https://www.youtube.com/watch?v=VuLAhZsFc1A) 在 *Bitcoin Show* 上宣傳他們的產品。隨後，他們還開發了 Paysius 付款處理器和 Coinapult 電子郵件匯款服務。
 
 
 
@@ -1230,11 +1230,11 @@ Bitcoinica 於 2011 年 9 月 8 日 [發佈](https://bitcointalk.org/index.php?t
 
 
 
-2011 年，Bitcoin 不需要授權的特性，讓社群成員開始想像不只是簡單的貨幣交換與投機。他們希望為生態系統中的公司提供發行股票和債券的方式，從而放寬投資。其目的在於[利用](http://trilema.com/2012/the-reasons-why-bitcoin-securities-cant-be-regulated-by-the-sec/)Bitcoin 的創新特性以及圍繞其的法律模糊性，來規避美國*證券與 Exchange 委員會*（相當於美國的 AMF）所施加的法規。我們的想法是要創造一個替代傳統金融體系的模式，而根據agorist的方法，傳統金融體系可能會自我鞏固。
+2011 年，Bitcoin 不需要授權的特性，讓社群成員開始想像不只是簡單的貨幣交換與投機。他們希望為生態系統中的公司提供發行股票和債券的方式，從而放寬投資。其目的在於[利用](https://web.archive.org/web/20260609181633/http://trilema.com/2012/the-reasons-why-bitcoin-securities-cant-be-regulated-by-the-sec/)Bitcoin 的創新特性以及圍繞其的法律模糊性，來規避美國*證券與 Exchange 委員會*（相當於美國的 AMF）所施加的法規。我們的想法是要創造一個替代傳統金融體系的模式，而根據agorist的方法，傳統金融體系可能會自我鞏固。
 
 
 
-參與這項運動的其中一人是 James McCarthy，他在 Bitcoin 論壇上使用 Nefario 這個假名，意指動畫片 *Despicable Me* 中的同名角色。Nefario 是一個住在中國的愛爾蘭人，在一所大學擔任英文教授。他對奧地利學派和朋克思想很感興趣，[宣布](https://web.archive.org/web/20110607050421/http://bitcoinweekly.com/articles/interview-with-nefario-founder-of-bitcoin-global) 自己是「一個朋克」。他在 2010 年 [發現](https://bitcointalk.org/index.php?topic=2502.msg33800#msg33800) Bitcoin 的存在，並開採了一千多顆。之後，他參與了數個計畫，包括 Bitcoin Weekly 線上雜誌計畫。
+參與這項運動的其中一人是 James McCarthy，他在 Bitcoin 論壇上使用 Nefario 這個假名，意指動畫片 *Despicable Me* 中的同名角色。Nefario 是一個住在中國的愛爾蘭人，在一所大學擔任英文教授。他對[奧地利學派](https://planb.academy/resources/glossary/austrian-school)和朋克思想很感興趣，[宣布](https://web.archive.org/web/20110607050421/http://bitcoinweekly.com/articles/interview-with-nefario-founder-of-bitcoin-global) 自己是「一個朋克」。他在 2010 年 [發現](https://bitcointalk.org/index.php?topic=2502.msg33800#msg33800) Bitcoin 的存在，並開採了一千多顆。之後，他參與了數個計畫，包括 Bitcoin Weekly 線上雜誌計畫。
 
 
 
@@ -1270,7 +1270,7 @@ Bitcoinica 於 2011 年 9 月 8 日 [發佈](https://bitcointalk.org/index.php?t
 
 
 
-MPEx 是稍後出現的另一個專案，由 Mircea Popescu 這位極具爭議的人物所創造。他是羅馬尼亞人，原籍特蘭西瓦尼亞，在他的部落格 [Trilema](http://trilema.com/archives-categories/) 上是一位多產作家：他以刻意挑釁的風格撰寫所有主題 (哲學、政治、性)，最初是以羅馬尼亞語撰寫。他在 2011 年夏天開始對 Bitcoin 感興趣，並開始在他的部落格 [talk](http://trilema.com/2011/ce-este-bitcoin/)上討論。
+MPEx 是稍後出現的另一個專案，由 Mircea Popescu 這位極具爭議的人物所創造。他是羅馬尼亞人，原籍特蘭西瓦尼亞，在他的部落格 [Trilema](https://web.archive.org/web/20260819184811/http://trilema.com/archives-categories/) 上是一位多產作家：他以刻意挑釁的風格撰寫所有主題 (哲學、政治、性)，最初是以羅馬尼亞語撰寫。他在 2011 年夏天開始對 Bitcoin 感興趣，並開始在他的部落格 [talk](https://web.archive.org/web/20260606201229/http://trilema.com/2011/ce-este-bitcoin/)上討論。
 
 
 
@@ -1286,7 +1286,7 @@ MPEx 是稍後出現的另一個專案，由 Mircea Popescu 這位極具爭議�
 
 
 
-2012 年 2 月底，他以發行股票和債券的方式進行 [募資](http://trilema.com/2012/sa-ne-jucam-de-a-investitiile-n-bitcoini/#comment-78745)，募得超過 3,200 個比特幣，約合當時的 16,000 美元。4 月 11 日，在經過測試階段後，該平台 [終於成為](https://bitcointalk.org/index.php?topic=76239.msg845954#msg845954) 該平台終於成為允許發行和交易各種股票的比特幣交易所，並更名為 MPEx(代表「Mircea Popescu's Exchange」)。
+2012 年 2 月底，他以發行股票和債券的方式進行 [募資](https://web.archive.org/web/20260420162641/http://trilema.com/2012/sa-ne-jucam-de-a-investitiile-n-bitcoini/#comment-78745)，募得超過 3,200 個比特幣，約合當時的 16,000 美元。4 月 11 日，在經過測試階段後，該平台 [終於成為](https://bitcointalk.org/index.php?topic=76239.msg845954#msg845954) 該平台終於成為允許發行和交易各種股票的比特幣交易所，並更名為 MPEx(代表「Mircea Popescu's Exchange」)。
 
 
 
@@ -1298,7 +1298,7 @@ MPEx 是稍後出現的另一個專案，由 Mircea Popescu 這位極具爭議�
 
 
 
-該平台將取得一定程度的成功，尤其是 Erik Voorhees 經營的線上賭場 SatoshiDICE 的「首次公開募股」。它隨著時間的推移而發展，[整合](http://trilema.com/2012/futures-on-mpex/) 期貨合約在 12 月。
+該平台將取得一定程度的成功，尤其是 Erik Voorhees 經營的線上賭場 SatoshiDICE 的「首次公開募股」。它隨著時間的推移而發展，[整合](https://web.archive.org/web/20260608143158/http://trilema.com/2012/futures-on-mpex/) 期貨合約在 12 月。
 
 
 
@@ -1387,7 +1387,7 @@ Paymium SAS 是由 Gonzague Grandval、Pierre Noizat（又名論壇上的 Boussa
 
 
 
-這也是重寫 Bitcoin 協定的好時機。當時的主要軟體簡稱為「Bitcoin」，它是一個完整的實作，因為它需要維護整個區塊鏈，並轉送新的交易和區塊。但它是唯一存在的實作，因此整個網路只能依賴它來運作。因此，人們希望開發 Bitcoin 的替代實作。
+這也是重寫 Bitcoin 協定的好時機。當時的主要軟體簡稱為「Bitcoin」，它是一個完整的實作，因為它需要維護整個[區塊](https://planb.academy/resources/glossary/block)鏈，並轉送新的交易和區塊。但它是唯一存在的實作，因此整個網路只能依賴它來運作。因此，人們希望開發 Bitcoin 的替代實作。
 
 
 
@@ -1400,7 +1400,7 @@ Satoshi Nakamoto 基本上反對重寫協定，以免影響 mining 的運作。�
 
 
 
-Mike Hearn 的軟體實作是 BitCoinJ。這是白皮書中描述的簡化支付驗證 (SPV) 的實現，主要與瘦客戶機互動，特別是使用 Android 作業系統的手機上的瘦客戶機互動。Mike [從](https://plan99.net/~mike/satoshi-emails/thread3.html) 2010 年底開始開發這個專案，並於 2011 年 3 月 7 日 [發表](https://bitcointalk.org/index.php?topic=4236.msg61438#msg61438) 第一個版本。由於他在 Google 擔任工程師，因此程式碼必須歸屬於該跨國公司，但授權 (Apache 2) 是開放的。
+Mike Hearn 的軟體實作是 BitCoinJ。這是[白皮書](https://planb.academy/resources/glossary/white-paper)中描述的簡化支付驗證 (SPV) 的實現，主要與瘦客戶機互動，特別是使用 Android 作業系統的手機上的瘦客戶機互動。Mike [從](https://plan99.net/~mike/satoshi-emails/thread3.html) 2010 年底開始開發這個專案，並於 2011 年 3 月 7 日 [發表](https://bitcointalk.org/index.php?topic=4236.msg61438#msg61438) 第一個版本。由於他在 Google 擔任工程師，因此程式碼必須歸屬於該跨國公司，但授權 (Apache 2) 是開放的。
 
 
 
@@ -1428,7 +1428,7 @@ Bitcoin 協定的重寫並未就此停止。2011 年 7 月，在 Satoshi 離開�
 
 
 
-第一個構思是使用節點作為遠端伺服器，使用者對其完全信任。2011 年 2 月，Amir Taaki [推出](https://bitcointalk.org/index.php?topic=3451.msg48538#msg48538) 了一個軟體用戶端，可透過連線到現有的 Spesmilo 節點，在本機管理 wallet。用戶端最初在 Linux 上執行，但很快就移植到 Windows 上。這個名稱是參考 spesmilo，瑞士數學家 René de Saussure (語言學家 Ferdinand 的兄弟) 在 1907 年提出的古代國際貨幣單位，作為世界語計畫的一部分。
+第一個構思是使用[節點](https://planb.academy/resources/glossary/node)作為遠端伺服器，使用者對其完全信任。2011 年 2 月，Amir Taaki [推出](https://bitcointalk.org/index.php?topic=3451.msg48538#msg48538) 了一個軟體用戶端，可透過連線到現有的 Spesmilo 節點，在本機管理 wallet。用戶端最初在 Linux 上執行，但很快就移植到 Windows 上。這個名稱是參考 spesmilo，瑞士數學家 René de Saussure (語言學家 Ferdinand 的兄弟) 在 1907 年提出的古代國際貨幣單位，作為世界語計畫的一部分。
 
 
 
@@ -1484,7 +1484,7 @@ Deterministic wallets 主要是美國開發人員 Gregory Maxwell 的心血結�
 
 
 
-*2006 年的 Gregory Maxwell（資料來源：[Wikimedia](https://commons.wikimedia.org/wiki/File:Gmaxwell-boat.webp))*
+*2006 年的 Gregory Maxwell（資料來源：[Wikimedia](https://commons.wikimedia.org/wiki/File:Gmaxwell-boat.jpg))*
 
 
 
@@ -1494,11 +1494,11 @@ Gregory Maxwell 對於如何改善 Bitcoin 的使用有許多想法，而金鑰�
 
 > "Bitcoin真的應該提供並預設使用確定的wallet。   考慮到大多數人使用比特幣的方式，目前generated之前的wallet的額外安全性是相當小的，而且由於備份不足和保持單個wallet在線的壓力增加而造成的傷害責任是巨大的。
 
-預期有兩種衍生方式。一種（類型 1）很直接，直接從 seed 產生私密金鑰。另一種（類型 2）較為複雜，但允許從 seed 獲得的主公鑰衍生地址，而無需存取 seed 本身。這樣，付款處理軟體就可以為每筆交易取得 generate 位址，而無須暴露私密金鑰。
+預期有兩種衍生方式。一種（類型 1）很直接，直接從 seed 產生私密金鑰。另一種（類型 2）較為複雜，但允許從 seed 獲得的主[公鑰](https://planb.academy/resources/glossary/public-key)衍生地址，而無需存取 seed 本身。這樣，付款處理軟體就可以為每筆交易取得 generate 位址，而無須暴露私密金鑰。
 
 
 
-之後，在 2012 年 2 月，BIP 32 的 [出版](https://en.bitcoin.it/w/index.php?title=BIP_0032&oldid=26198) 進行了標準化。它描述了 *Hierarchical Deterministic Wallets*（HD Wallets）的一般結構，在此結構中，推導法被有條理地用於推導 seed 金鑰和位址。多年來，大多數 wallets 已逐漸採用此結構。
+之後，在 2012 年 2 月，[BIP](https://planb.academy/resources/glossary/bip) 32 的 [出版](https://en.bitcoin.it/w/index.php?title=BIP_0032&oldid=26198) 進行了標準化。它描述了 *Hierarchical Deterministic Wallets*（HD Wallets）的一般結構，在此結構中，推導法被有條理地用於推導 seed 金鑰和位址。多年來，大多數 wallets 已逐漸採用此結構。
 
 
 
@@ -1700,7 +1700,7 @@ Bitbills 取得了一些成功，但 Doug Feigelson 卻很難滿足需求。2012
 
 
 
-Mike Caldwell 是一位 33 歲的美國開發人員，住在猶他州鹽湖城的郊區，經營一家名為 [Swipeclock](https://www.linkedin.com/company/swipeclock/) 的商業自動化公司。他的假名 Casascius 是 CASAS 的拉丁化形式，是俗語 *call a spade a spade* 的縮寫。他是一位理性主義者，對密碼學非常著迷，並被 Bitcoin 的技術層面所吸引。他曾在 mining 嘗試過一陣子。
+Mike Caldwell 是一位 33 歲的美國開發人員，住在猶他州鹽湖城的郊區，經營一家名為 [Swipeclock](https://www.linkedin.com/company/swipeclock/) 的商業自動化公司。他的假名 Casascius 是 CASAS 的拉丁化形式，是俗語 *call a spade a spade* 的縮寫。他是一位理性主義者，對[密碼學](https://planb.academy/resources/glossary/cryptography)非常著迷，並被 Bitcoin 的技術層面所吸引。他曾在 mining 嘗試過一陣子。
 
 
 
@@ -1724,7 +1724,7 @@ Casascius 對比特幣儲存特別感興趣，因此也對 wallet 感興趣。�
 
 
 
-*Casascius 在 2011 年的第一枚比特幣 (來源：[casascius.com](https://www.casascius.com/casasciusphysicalbitcoins.webp))*
+*Casascius 在 2011 年的第一枚比特幣 (來源：[casascius.com](https://www.casascius.com/casasciusphysicalbitcoins.jpg))*
 
 
 
@@ -1757,7 +1757,7 @@ Casascius比特幣在發行的兩年內將取得巨大成功。根據 [Uberbills
 
 
 
-第一個是 BitLaundry。這項服務由 Peter Vessenes 於 2010 年 9 月 [推出](https://bitcointalk.org/index.php?topic=963.msg11823#msg11823)，他是一位擁有密碼學學位的美國企業家，在 slashdot 時發現 Bitcoin 的存在。Blender [提供](https://maltemoeser.de/paper/money-laundering.pdf#page=5) 使用者一個單次使用的地址，將要匿名化的資金傳送至該地址。然後，這些比特幣會以多個硬幣 (UTXO) 的形式傳回，在一個包含其他使用者的比特幣的多重輸入交易中，使混合變得有效。收取的費用約為所涉金額的 2.5%。2011 年 5 月，Peter Vessenes 感覺到這項活動可能會引起法律上的複雜問題，於是將這項服務 [轉讓](https://bitcointalk.org/index.php?topic=963.msg122955#msg122955) 給 Mike Gogulski，Mike Gogulski 是一位以無國籍著稱的活動人士，他放棄了美國公民身份，卻沒有擁有其他公民身份。
+第一個是 BitLaundry。這項服務由 Peter Vessenes 於 2010 年 9 月 [推出](https://bitcointalk.org/index.php?topic=963.msg11823#msg11823)，他是一位擁有密碼學學位的美國企業家，在 slashdot 時發現 Bitcoin 的存在。Blender [提供](https://maltemoeser.de/paper/money-laundering.pdf#page=5) 使用者一個單次使用的地址，將要匿名化的資金傳送至該地址。然後，這些比特幣會以多個硬幣 ([UTXO](https://planb.academy/resources/glossary/utxo)) 的形式傳回，在一個包含其他使用者的比特幣的多重輸入交易中，使混合變得有效。收取的費用約為所涉金額的 2.5%。2011 年 5 月，Peter Vessenes 感覺到這項活動可能會引起法律上的複雜問題，於是將這項服務 [轉讓](https://bitcointalk.org/index.php?topic=963.msg122955#msg122955) 給 Mike Gogulski，Mike Gogulski 是一位以無國籍著稱的活動人士，他放棄了美國公民身份，卻沒有擁有其他公民身份。
 
 
 
@@ -1777,7 +1777,7 @@ Casascius比特幣在發行的兩年內將取得巨大成功。根據 [Uberbills
 
 
 
-集中式混合器的激增催化了圍繞分散式混合硬幣的思考，這種思考始於 2011 年夏天由 Hashcoin 提出的一項提案[proposal](https://bitcointalk.org/index.php?topic=12751.msg315793#msg315793)。這導致了 2013 年 Gregory Maxwell 對 CoinJoin 的 [正式化](https://bitcointalk.org/index.php?topic=279249.msg2983902#msg2983902)。但這完全是另一個故事...
+集中式混合器的激增催化了圍繞分散式混合硬幣的思考，這種思考始於 2011 年夏天由 Hashcoin 提出的一項提案[proposal](https://bitcointalk.org/index.php?topic=12751.msg315793#msg315793)。這導致了 2013 年 Gregory Maxwell 對 [CoinJoin](https://planb.academy/resources/glossary/coinjoin) 的 [正式化](https://bitcointalk.org/index.php?topic=279249.msg2983902#msg2983902)。但這完全是另一個故事...
 
 
 
@@ -1808,7 +1808,7 @@ Casascius比特幣在發行的兩年內將取得巨大成功。根據 [Uberbills
 
 
 
-2010 年秋天，第一批湧入的礦工導致 GPU（圖形處理單元）mining 的廣泛使用，其利潤遠遠高於 CPU（中央處理器）mining。然而，這項技術進步增加了網路的難度，以至於小型礦工再也無法指望在合理的時間範圍內找到區塊。這導致了礦工團體的建立，例如 BitcoinCZ Mining，即 Slush Pool。這股勢頭並未就此停止：隨著 2011 年價格上漲，礦工繼續湧入，mining 池也迅速正常化。
+2010 年秋天，第一批湧入的礦工導致 GPU（圖形處理單元）mining 的廣泛使用，其利潤遠遠高於 CPU（中央處理器）mining。然而，這項技術進步增加了網路的[難度](https://planb.academy/resources/glossary/difficulty)，以至於小型礦工再也無法指望在合理的時間範圍內找到區塊。這導致了礦工團體的建立，例如 BitcoinCZ Mining，即 Slush Pool。這股勢頭並未就此停止：隨著 2011 年價格上漲，礦工繼續湧入，mining 池也迅速正常化。
 
 
 
@@ -1996,7 +1996,7 @@ Deepbit 的主導地位在夏季達到頂峰，8 月 5 日測得的計算力佔�
 
 
 
-該模型 [依賴](https://im.forre.st/pb/85341005.txt) 於「共享鏈，由點對點連接的參與礦工維護，類似於 Bitcoin 的區塊鏈。每份分享都包含前一份分享的指紋，將分享連結在一起，確保整體的完整性。難度（初始比主網路的難度低 600 倍）會定期調整，以保證平均 5 秒的間隔。報酬方式是根據最後 N 份（PPLNS）付款，每次發現一個區塊時，直接在報酬交易中進行。
+該模型 [依賴](https://im.forre.st/pb/85341005.txt) 於「共享鏈，由[點對點](https://planb.academy/resources/glossary/peertopeer-p2p)連接的參與礦工維護，類似於 Bitcoin 的區塊鏈。每份分享都包含前一份分享的指紋，將分享連結在一起，確保整體的完整性。難度（初始比主網路的難度低 600 倍）會定期調整，以保證平均 5 秒的間隔。報酬方式是根據最後 N 份（PPLNS）付款，每次發現一個區塊時，直接在報酬交易中進行。
 
 
 
@@ -2004,7 +2004,7 @@ Deepbit 的主導地位在夏季達到頂峰，8 月 5 日測得的計算力佔�
 
 
 
-*Sharechain 可視化 (來源：Gregory Maxwell for [Bitcoin Wiki](https://en.bitcoin.it/wiki/File:P2pool_chain.webp))*
+*Sharechain 可視化 (來源：Gregory Maxwell for [Bitcoin Wiki](https://en.bitcoin.it/wiki/File:P2pool_chain.png))*
 
 
 
@@ -2090,7 +2090,7 @@ Satoshi Nakamoto 離開後，軟體開發工作由社群接手，並在 Gavin An
 
 
 
-在本章中，我們將回顧 Bitcoin 技術史上這段獨特的插曲。首先，我們會分析軟體的發展和多重簽章的概念。接著，我們會從 OP\_EVAL 和 P2SH 開始，看看實作這項技術的各種提案。最後，我們會談談 Pay to Script Hash 是如何啟用的，儘管遇到了許多困難。
+在本章中，我們將回顧 Bitcoin 技術史上這段獨特的插曲。首先，我們會分析軟體的發展和多重簽章的概念。接著，我們會從 OP\_EVAL 和 P2SH 開始，看看實作這項技術的各種提案。最後，我們會談談 Pay to [Script](https://planb.academy/resources/glossary/script) Hash 是如何啟用的，儘管遇到了許多困難。
 
 
 
@@ -2106,7 +2106,7 @@ Satoshi Nakamoto 離開後，軟體開發工作由社群接手，並在 Gavin An
 
 
 
-*2012 年 2 月擷取 Bitcoin-Qt 0.5.2 (原始碼：[JimNelin](https://commons.wikimedia.org/wiki/File:Screenshot_of_Bitcoin-qt-0.5.2.webp) for Wikimedia)*
+*2012 年 2 月擷取 Bitcoin-Qt 0.5.2 (原始碼：[JimNelin](https://commons.wikimedia.org/wiki/File:Screenshot_of_Bitcoin-qt-0.5.2.png) for Wikimedia)*
 
 
 
@@ -3563,3 +3563,21 @@ Satoshi Nakamoto 在 2010 年 12 月所擔心的大黃蜂襲擊已經來臨，�
 ---
 
 2011 年春季至 2012 年夏季期間 Bitcoin 的建構課程到此為止。下一個加密貨幣歷史時期，也就是 Bitcoin 不可抗拒的崛起時期，將在下一個課程中涵蓋，上帝保佑。
+# Conclusion
+
+<partId>85b5b21d-2754-41ad-9e25-21350488cfd3</partId>
+
+## Reviews & Ratings
+
+<chapterId>52d64403-1669-4852-ae4f-17ecfe1dc315</chapterId>
+<isCourseReview>true</isCourseReview>
+
+## Final Exam
+
+<chapterId>080fb5af-dfff-4600-95cb-61455831080f</chapterId>
+<isCourseExam>true</isCourseExam>
+
+## Conclusion
+
+<chapterId>cd50980c-0c9e-43e5-97ec-4db79388335b</chapterId>
+<isCourseConclusion>true</isCourseConclusion>

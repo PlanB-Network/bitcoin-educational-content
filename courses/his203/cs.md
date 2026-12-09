@@ -387,7 +387,7 @@ Ne všichni uvítali publicitu, kterou generated přinesl článek na Gawkeru. S
 
 
 
-Zejména programátor Jeff Garzik, který se v té době podílel na vývoji softwaru, se na toto nevítané spojení díval s nelibostí. Po zveřejnění článku osobně [kontaktoval](https://www.theatlantic.com/technology/archive/2011/06/libertarian-dream-a-site-where-you-buy-drugs-with-digital-dollars/239776/) Adriena Chena e-mailem, aby mu vysvětlil, že Bitcoin není tak anonymní, jak se zdá, protože všechny transakce jsou trvale zaznamenávány v blockchainu. Svůj e-mail zakončil tímto hodnocením:
+Zejména programátor Jeff Garzik, který se v té době podílel na vývoji softwaru, se na toto nevítané spojení díval s nelibostí. Po zveřejnění článku osobně [kontaktoval](https://www.theatlantic.com/technology/archive/2011/06/libertarian-dream-a-site-where-you-buy-drugs-with-digital-dollars/239776/) Adriena Chena e-mailem, aby mu vysvětlil, že Bitcoin není tak anonymní, jak se zdá, protože všechny transakce jsou trvale zaznamenávány v [blockchainu](https://planb.academy/resources/glossary/blockchain). Svůj e-mail zakončil tímto hodnocením:
 
 
 > "Pokoušet se o velké nelegální transakce s bitcoiny je vzhledem k existujícím technikám statistické analýzy, které v terénu používají orgány činné v trestním řízení, zatraceně hloupé."
@@ -523,7 +523,7 @@ Jak jsme uvedli na začátku roku 2011, platforma Mt. Gox nebyla bezpečná. A l
 Dne 1. března 2011, právě když se chystal oficiální převod, se 80 000 bitcoinů [vypařilo](https://mempool.space/tx/e67a0550848b7932d7796aeea16ab0e48a5cfe81c4e8cca2c5b03e0416850114) do vzduchu díky škodlivému přístupu k souboru wallet.dat na webu. Třetího dne si Jed McCaleb všiml stažení a [informoval](https://web.archive.org/web/20200427200314/https://courts.ms.gov/appellatecourts/docket/sendPDF.php?f=dc00001_live.SCT.17.M.1681.102741.5.pdf&c=87490&a=N&s=2) Marka na IRC, že se "stalo něco špatného". Byla to velká ztráta (jeden bitcoin se tehdy prodával za 0,92 dolaru), která se v následujících měsících s nebývalým růstem ceny stále zvětšovala.
 
 
-Tento problém [zmínil](https://web.archive.org/web/20170602025506/http://www.thedailybeast.com/web/20170602025506/http://www.thedailybeast.com/behind-the-biggest-bitcoin-heist-in-history-inside-the-implosion-of-mt-gox) Jed 18. dubna v e-mailu Markovi, kde napsal:
+Tento problém [zmínil](https://web.archive.org/web/20170602025506/http://www.thedailybeast.com/behind-the-biggest-bitcoin-heist-in-history-inside-the-implosion-of-mt-gox) Jed 18. dubna v e-mailu Markovi, kde napsal:
 
 
 > "Nedokážu říct, jak velký problém bude mít nedostatek 80k BTC, pokud cena stoupne na 100 dolarů nebo tak něco. To je docela dost, aby dlužil v tomto bodě, ale mtgox by měl vydělat tunu BTC (Bitcoin) dostat se tam. Stále je tu také fakt, že zůstatek BTC (Bitcoin) pravděpodobně nikdy neklesne pod 80k. Takže si s tím možná opravdu nemusíte dělat starosti."
@@ -608,7 +608,7 @@ Společnost Bitcoin Consultancy [spustila](https://bitcointalk.org/index.php?top
 
 
 
-Ve východní Evropě byla 4. dubna [spuštěna](https://forum.bitcoin.pl/viewtopic.php?f=7&t=166#p871) platforma Bitomat se sídlem v Polsku. Rozhraní bylo primitivní, ale umožňovalo polským uživatelům směňovat zloté za bitcoiny. Za zmínku stojí také Cavirtex, [otevřená](https://bitcointalk.org/index.php?topic=25312.msg314448#msg314448) 2. července, která fungovala v Kanadě.
+Ve východní Evropě byla 4. dubna [spuštěna](https://web.archive.org/web/20171125014654/https://forum.bitcoin.pl/viewtopic.php?f=7&t=166) platforma Bitomat se sídlem v Polsku. Rozhraní bylo primitivní, ale umožňovalo polským uživatelům směňovat zloté za bitcoiny. Za zmínku stojí také Cavirtex, [otevřená](https://bitcointalk.org/index.php?topic=25312.msg314448#msg314448) 2. července, která fungovala v Kanadě.
 
 
 
@@ -908,7 +908,7 @@ V roce 2011 se přestěhoval do Portsmouthu ve státě New Hampshire v rámci pr
 
 > "Ten den byl jedním z nejdůležitějších v mém životě. Bylo to jako objevit nějakou velkou pravdu, jako vidět budoucnost. Nechal jsem všeho, co jsem dělal, a skočil do králičí nory."
 
-Jeho motivace byla především ideologická: lákal ho nezastavitelný charakter systému a nemožnost vytvořit více peněz, než bylo plánováno. Viděl [https://silverunderground.com/2011/06/bitcoin-the-separation-of-money-and-state/] Bitcoin jako ztělesnění "oddělení peněz od státu". Přesvědčily ho také agoristické postupy prosazované Samuelem Konkinem a [věřil](https://bitcointalk.org/index.php?topic=34657.msg431717#msg431717), že "Bitcoin je pro agorismus tím, čím jsou žábry pro ryby", tj. nezbytným ozubeným kolem.
+Jeho motivace byla především ideologická: lákal ho nezastavitelný charakter systému a nemožnost vytvořit více peněz, než bylo plánováno. Viděl [https://silverunderground.com/2011/06/bitcoin-the-separation-of-money-and-state/] Bitcoin jako ztělesnění "oddělení peněz od státu". Přesvědčily ho také agoristické postupy prosazované Samuelem Konkinem a [věřil](https://bitcointalk.org/index.php?topic=34657.msg431717#msg431717), že "Bitcoin je pro [agorismus](https://planb.academy/resources/glossary/agorism) tím, čím jsou žábry pro ryby", tj. nezbytným ozubeným kolem.
 
 
 
@@ -1230,7 +1230,7 @@ Na začátku března 2012 Bitcoinica [akceptovala](https://bitcointalk.org/index
 
 
 
-V roce 2011 vedla absence autorizace Bitcoin členy komunity k představě využití, které přesahuje rámec prosté peněžní směny a spekulace. Chtěli liberalizovat investice tím, že poskytnou prostředky pro vydávání akcií a dluhopisů pro společnosti v ekosystému. Cílem bylo obejít předpisy, které zavedla *Komise pro cenné papíry a Exchange* ve Spojených státech (americká obdoba AMF), a to [využitím](http://trilema.com/2012/the-reasons-why-bitcoin-securities-cant-be-regulated-by-the-sec/) inovativního charakteru Bitcoin a právní nejasnosti, která jej obklopuje. Šlo o vytvoření alternativního modelu ke klasickému finančnímu systému, který by mohl být podle agoristického přístupu samospasitelný.
+V roce 2011 vedla absence autorizace Bitcoin členy komunity k představě využití, které přesahuje rámec prosté peněžní směny a spekulace. Chtěli liberalizovat investice tím, že poskytnou prostředky pro vydávání akcií a dluhopisů pro společnosti v ekosystému. Cílem bylo obejít předpisy, které zavedla *Komise pro cenné papíry a Exchange* ve Spojených státech (americká obdoba AMF), a to [využitím](https://web.archive.org/web/20260609181633/http://trilema.com/2012/the-reasons-why-bitcoin-securities-cant-be-regulated-by-the-sec/) inovativního charakteru Bitcoin a právní nejasnosti, která jej obklopuje. Šlo o vytvoření alternativního modelu ke klasickému finančnímu systému, který by mohl být podle agoristického přístupu samospasitelný.
 
 
 
@@ -1270,7 +1270,7 @@ Přesto GLBSE pokračovala v činnosti. Na začátku podzimu bylo [k dispozici](
 
 
 
-Dalším takovým projektem, který se objevil o něco později, byl MPEx, dílo velmi kontroverzní osobnosti jménem Mircea Popescu. Rumun, původem z Transylvánie, byl plodným autorem na svém blogu [Trilema](http://trilema.com/archives-categories/): psal na všechna témata (filozofie, politika, sexualita), záměrně provokativním stylem, zpočátku v rumunštině. O Bitcoin se začal zajímat v létě 2011 a začal o něm [hovořit](http://trilema.com/2011/ce-este-bitcoin/) na svém blogu.
+Dalším takovým projektem, který se objevil o něco později, byl MPEx, dílo velmi kontroverzní osobnosti jménem Mircea Popescu. Rumun, původem z Transylvánie, byl plodným autorem na svém blogu [Trilema](https://web.archive.org/web/20260819184811/http://trilema.com/archives-categories/): psal na všechna témata (filozofie, politika, sexualita), záměrně provokativním stylem, zpočátku v rumunštině. O Bitcoin se začal zajímat v létě 2011 a začal o něm [hovořit](https://web.archive.org/web/20260606201229/http://trilema.com/2011/ce-este-bitcoin/) na svém blogu.
 
 
 
@@ -1286,7 +1286,7 @@ V srpnu Mircea [otevřel](https://bitcointalk.org/index.php?topic=15672.msg44436
 
 
 
-Koncem února 2012 přistoupil k [fundraisingu](http://trilema.com/2012/sa-ne-jucam-de-a-investitiile-n-bitcoini/#comment-78745) vydáním akcií a dluhopisů, čímž získal více než 3 200 bitcoinů, což v té době představovalo přibližně 16 000 dolarů. Dne 11. dubna se po beta fázi [konečně](https://bitcointalk.org/index.php?topic=76239.msg845954#msg845954) platforma konečně stala bitcoinovou burzou umožňující vydávání a obchodování s různými akciemi a byla přejmenována na MPEx(pro "Mircea Popescu's Exchange").
+Koncem února 2012 přistoupil k [fundraisingu](https://web.archive.org/web/20260420162641/http://trilema.com/2012/sa-ne-jucam-de-a-investitiile-n-bitcoini/#comment-78745) vydáním akcií a dluhopisů, čímž získal více než 3 200 bitcoinů, což v té době představovalo přibližně 16 000 dolarů. Dne 11. dubna se po beta fázi [konečně](https://bitcointalk.org/index.php?topic=76239.msg845954#msg845954) platforma konečně stala bitcoinovou burzou umožňující vydávání a obchodování s různými akciemi a byla přejmenována na MPEx(pro "Mircea Popescu's Exchange").
 
 
 
@@ -1298,7 +1298,7 @@ Koncem února 2012 přistoupil k [fundraisingu](http://trilema.com/2012/sa-ne-ju
 
 
 
-Platforma dosáhla určitého úspěchu a zejména se na ní uskutečnilo "IPO" online kasina SatoshiDICE, které provozoval Erik Voorhees. Postupem času se vyvíjela a v prosinci [integrovala](http://trilema.com/2012/futures-on-mpex/) futures kontrakty.
+Platforma dosáhla určitého úspěchu a zejména se na ní uskutečnilo "IPO" online kasina SatoshiDICE, které provozoval Erik Voorhees. Postupem času se vyvíjela a v prosinci [integrovala](https://web.archive.org/web/20260608143158/http://trilema.com/2012/futures-on-mpex/) futures kontrakty.
 
 
 
@@ -1387,7 +1387,7 @@ Na začátku roku 2012 vyvinula společnost Paymium vlastní aplikaci Custodial:
 
 
 
-Byla to také vhodná doba pro přepsání protokolu Bitcoin. Hlavní software, tehdy nazývaný jednoduše "Bitcoin", byl kompletní implementací v tom smyslu, že vyžadoval údržbu celého blockchainu a předávání nových transakcí a bloků. Byl však jediný, který existoval, takže celá síť se spoléhala pouze na jeho fungování. Proto vznikla touha vyvinout alternativní implementace Bitcoin.
+Byla to také vhodná doba pro přepsání protokolu Bitcoin. Hlavní software, tehdy nazývaný jednoduše "Bitcoin", byl kompletní implementací v tom smyslu, že vyžadoval údržbu celého blockchainu a předávání nových transakcí a [bloků](https://planb.academy/resources/glossary/block). Byl však jediný, který existoval, takže celá síť se spoléhala pouze na jeho fungování. Proto vznikla touha vyvinout alternativní implementace Bitcoin.
 
 
 
@@ -1428,7 +1428,7 @@ Problémem plných implementací je, že jsou náročné na zdroje a pro mnoho l
 
 
 
-První myšlenkou bylo použít uzel jako vzdálený server, kterému uživatel plně důvěřuje. V únoru 2011 Amir Taaki [spustil](https://bitcointalk.org/index.php?topic=3451.msg48538#msg48538) softwarového klienta pro lokální správu wallet připojením k existujícímu uzlu s názvem Spesmilo. Klient původně běžel v systému Linux, ale brzy byl portován na systém Windows. Název odkazoval na spesmilo, starobylou mezinárodní měnovou jednotku, kterou v roce 1907 navrhl švýcarský matematik René de Saussure (bratr lingvisty Ferdinanda) v rámci projektu esperanto.
+První myšlenkou bylo použít [uzel](https://planb.academy/resources/glossary/node) jako vzdálený server, kterému uživatel plně důvěřuje. V únoru 2011 Amir Taaki [spustil](https://bitcointalk.org/index.php?topic=3451.msg48538#msg48538) softwarového klienta pro lokální správu wallet připojením k existujícímu uzlu s názvem Spesmilo. Klient původně běžel v systému Linux, ale brzy byl portován na systém Windows. Název odkazoval na spesmilo, starobylou mezinárodní měnovou jednotku, kterou v roce 1907 navrhl švýcarský matematik René de Saussure (bratr lingvisty Ferdinanda) v rámci projektu esperanto.
 
 
 
@@ -1484,7 +1484,7 @@ Deterministické wallet jsou z velké části dílem amerického vývojáře Gre
 
 
 
-*Gregory Maxwell v roce 2006 (zdroj: [Wikimedia](https://commons.wikimedia.org/wiki/File:Gmaxwell-boat.webp))*
+*Gregory Maxwell v roce 2006 (zdroj: [Wikimedia](https://commons.wikimedia.org/wiki/File:Gmaxwell-boat.jpg))*
 
 
 
@@ -1498,7 +1498,7 @@ Počítalo se se dvěma typy odvození. Jeden typ (typ 1) byl jednoduchý, gener
 
 
 
-Později, v únoru 2012, proběhla standardizace a byla vydána [publikace](https://en.bitcoin.it/w/index.php?title=BIP_0032&oldid=26198) BIP 32. V ní byla popsána obecná struktura *Hierarchických deterministických Wallet*, HD Wallet, kde se k odvození klíčů a adres seed metodicky používají derivace. V průběhu let ji postupně převzala většina wallet.
+Později, v únoru 2012, proběhla standardizace a byla vydána [publikace](https://en.bitcoin.it/w/index.php?title=BIP_0032&oldid=26198) [BIP](https://planb.academy/resources/glossary/bip) 32. V ní byla popsána obecná struktura *Hierarchických deterministických Wallet*, HD Wallet, kde se k odvození klíčů a adres seed metodicky používají derivace. V průběhu let ji postupně převzala většina wallet.
 
 
 
@@ -1724,7 +1724,7 @@ Casascius se zajímal zejména o úložiště bitcoinů, a tedy o wallet. Vyvinu
 
 
 
-*Casasciovy první bitcoiny v roce 2011 (zdroj: [casascius.com](https://www.casascius.com/casasciusphysicalbitcoins.webp))*
+*Casasciovy první bitcoiny v roce 2011 (zdroj: [casascius.com](https://www.casascius.com/casasciusphysicalbitcoins.jpg))*
 
 
 
@@ -1757,7 +1757,7 @@ S popularizací Silk Road a jejím převzetím serverem WikiLeaks v létě 2011 
 
 
 
-První z nich je BitLaundry. Tuto službu [spustil](https://bitcointalk.org/index.php?topic=963.msg11823#msg11823) v září 2010 Peter Vessenes, americký podnikatel s diplomem z kryptografie, který v době slashdottingu objevil existenci Bitcoin. Směšovač [poskytl](https://maltemoeser.de/paper/money-laundering.pdf#page=5) uživateli jednorázovou adresu, na kterou byly zasílány prostředky určené k anonymizaci. Bitcoiny pak byly odeslány zpět ve formě několika mincí (UTXO) v rámci transakce s více vstupy, která zahrnuje bitcoiny od jiných uživatelů, čímž se směšování stalo efektivním. Účtované poplatky se pohybovaly kolem 2,5 % z příslušné částky. V květnu 2011 Peter Vessenes [https://bitcointalk.org/index.php?topic=963.msg122955#msg122955], tušíc právní komplikace, které by z této činnosti mohly vyplynout, převedl službu na Mikea Gogulskiho, aktivistu pozoruhodného tím, že je bez státní příslušnosti, neboť se vzdal amerického občanství, aniž by vlastnil jiné.
+První z nich je BitLaundry. Tuto službu [spustil](https://bitcointalk.org/index.php?topic=963.msg11823#msg11823) v září 2010 Peter Vessenes, americký podnikatel s diplomem z [kryptografie](https://planb.academy/resources/glossary/cryptography), který v době slashdottingu objevil existenci Bitcoin. Směšovač [poskytl](https://maltemoeser.de/paper/money-laundering.pdf#page=5) uživateli jednorázovou adresu, na kterou byly zasílány prostředky určené k anonymizaci. Bitcoiny pak byly odeslány zpět ve formě několika mincí ([UTXO](https://planb.academy/resources/glossary/utxo)) v rámci transakce s více vstupy, která zahrnuje bitcoiny od jiných uživatelů, čímž se směšování stalo efektivním. Účtované poplatky se pohybovaly kolem 2,5 % z příslušné částky. V květnu 2011 Peter Vessenes [https://bitcointalk.org/index.php?topic=963.msg122955#msg122955], tušíc právní komplikace, které by z této činnosti mohly vyplynout, převedl službu na Mikea Gogulskiho, aktivistu pozoruhodného tím, že je bez státní příslušnosti, neboť se vzdal amerického občanství, aniž by vlastnil jiné.
 
 
 
@@ -1777,7 +1777,7 @@ Třetí byl zvláštní, protože se jednalo o mixážní pult zabudovaný do Bl
 
 
 
-Rozšíření centralizovaných mixérů mělo za následek katalyzování úvah o decentralizovaném mixování mincí, které začalo v létě 2011 návrhem [proposal](https://bitcointalk.org/index.php?topic=12751.msg315793#msg315793) předloženým Hashcoin. To vedlo k [formalizaci](https://bitcointalk.org/index.php?topic=279249.msg2983902#msg2983902) CoinJoin společností Gregory Maxwell v roce 2013. Ale to už je úplně jiný příběh...
+Rozšíření centralizovaných mixérů mělo za následek katalyzování úvah o decentralizovaném mixování mincí, které začalo v létě 2011 návrhem [proposal](https://bitcointalk.org/index.php?topic=12751.msg315793#msg315793) předloženým Hashcoin. To vedlo k [formalizaci](https://bitcointalk.org/index.php?topic=279249.msg2983902#msg2983902) [CoinJoin](https://planb.academy/resources/glossary/coinjoin) společností Gregory Maxwell v roce 2013. Ale to už je úplně jiný příběh...
 
 
 
@@ -1852,7 +1852,7 @@ Zpočátku Slush Pool používal jednoduchý poměrný model: jeho uživatelé j
 
 
 
-Prvním konkurenčním fondem, který se objevil v roce 2011, byl BitPenny, který se vyznačoval odlišným a jednoduchým modelem odměňování: *PPS (Pay Per Share*). Myšlenka spočívala v okamžité výplatě pracovníkům za každý poskytnutý podíl podle jeho obtížnosti ze zůstatku poolu. Na rozdíl od proporcionálního modelu nesl provozovatel celou odchylku, což pro něj bylo rizikové a odůvodňovalo to vyšší provize. Pool BitPenny byl [spuštěn](https://bitcointalk.org/index.php?topic=3266.msg45809#msg45809) 8. února, ale 2. dubna byl po velkých ztrátách nucen ukončit činnost. Přesto byl [znovu spuštěn](https://bitcointalk.org/index.php?topic=36371.msg447984#msg447984) v srpnu s využitím složitější metody, varianty PPS (*Capped Pay Per Share with Recent Backpay* neboli CPPSRB).
+Prvním konkurenčním fondem, který se objevil v roce 2011, byl BitPenny, který se vyznačoval odlišným a jednoduchým modelem odměňování: *PPS (Pay Per Share*). Myšlenka spočívala v okamžité výplatě pracovníkům za každý poskytnutý podíl podle jeho [obtížnosti](https://planb.academy/resources/glossary/difficulty) ze zůstatku poolu. Na rozdíl od proporcionálního modelu nesl provozovatel celou odchylku, což pro něj bylo rizikové a odůvodňovalo to vyšší provize. Pool BitPenny byl [spuštěn](https://bitcointalk.org/index.php?topic=3266.msg45809#msg45809) 8. února, ale 2. dubna byl po velkých ztrátách nucen ukončit činnost. Přesto byl [znovu spuštěn](https://bitcointalk.org/index.php?topic=36371.msg447984#msg447984) v srpnu s využitím složitější metody, varianty PPS (*Capped Pay Per Share with Recent Backpay* neboli CPPSRB).
 
 
 
@@ -1996,7 +1996,7 @@ Jedním ze způsobů, jak bojovat proti centralizaci vyvolané rozsáhlým použ
 
 
 
-Model [se opíral](https://im.forre.st/pb/85341005.txt) o "sharechain, který udržovali zúčastnění těžaři připojení peer-to-peer, podobně jako blockchain Bitcoin. Každý podíl obsahuje otisk předchozího podílu, který podíly spojuje a zajišťuje integritu celku. Obtížnost (která je zpočátku 600krát nižší než obtížnost hlavní sítě) je pravidelně upravována tak, aby byl zaručen průměrný interval 5 sekund. Metodou odměňování je platba podle posledních N podílů (PPLNS), která se provádí přímo v transakci odměňování, a to pokaždé, když je nalezen blok.
+Model [se opíral](https://im.forre.st/pb/85341005.txt) o "sharechain, který udržovali zúčastnění těžaři připojení [peer-to-peer](https://planb.academy/resources/glossary/peertopeer-p2p), podobně jako blockchain Bitcoin. Každý podíl obsahuje otisk předchozího podílu, který podíly spojuje a zajišťuje integritu celku. Obtížnost (která je zpočátku 600krát nižší než obtížnost hlavní sítě) je pravidelně upravována tak, aby byl zaručen průměrný interval 5 sekund. Metodou odměňování je platba podle posledních N podílů (PPLNS), která se provádí přímo v transakci odměňování, a to pokaždé, když je nalezen blok.
 
 
 
@@ -2004,7 +2004,7 @@ Model [se opíral](https://im.forre.st/pb/85341005.txt) o "sharechain, který ud
 
 
 
-*Vizualizace Sharechain (zdroj: Gregory Maxwell pro [Bitcoin Wiki](https://en.bitcoin.it/wiki/File:P2pool_chain.webp))*
+*Vizualizace Sharechain (zdroj: Gregory Maxwell pro [Bitcoin Wiki](https://en.bitcoin.it/wiki/File:P2pool_chain.png))*
 
 
 
@@ -2086,7 +2086,7 @@ Po odchodu Satoshi Nakamoto převzala vývoj softwaru komunita, která jej musel
 
 
 
-V zimě 2011-2012 vznikla polemika ohledně zavedení vícepodpisu v systému Bitcoin. Týkala se mimo jiné systému známého jako "Pay to Script Hash" neboli P2SH. Pete Rizzo a Aaron van Wirdum [by](https://bitcoinmagazine.com/technical/the-battle-for-p2sh-the-untold-story-of-the-first-bitcoin-war) tento konflikt nazvali "bitva o P2SH". Byl to první velký spor o vývoj protokolu a první, který nastolil otázku správy.
+V zimě 2011-2012 vznikla polemika ohledně zavedení vícepodpisu v systému Bitcoin. Týkala se mimo jiné systému známého jako "Pay to [Script](https://planb.academy/resources/glossary/script) Hash" neboli P2SH. Pete Rizzo a Aaron van Wirdum [by](https://bitcoinmagazine.com/technical/the-battle-for-p2sh-the-untold-story-of-the-first-bitcoin-war) tento konflikt nazvali "bitva o P2SH". Byl to první velký spor o vývoj protokolu a první, který nastolil otázku správy.
 
 
 
@@ -2106,7 +2106,7 @@ Po vydání verze 0.4 softwaru 23. září, kdy Gavin Andresen převzal funkci h
 
 
 
-*Zachycení Bitcoin-Qt 0.5.2 v únoru 2012 (zdroj: [JimNelin](https://commons.wikimedia.org/wiki/File:Screenshot_of_Bitcoin-qt-0.5.2.webp) pro Wikimedia)*
+*Zachycení Bitcoin-Qt 0.5.2 v únoru 2012 (zdroj: [JimNelin](https://commons.wikimedia.org/wiki/File:Screenshot_of_Bitcoin-qt-0.5.2.png) pro Wikimedia)*
 
 
 
@@ -2642,7 +2642,7 @@ I přes tento neúspěch je Litecoin úspěšný. Spolu s namecoinem je jednou z
 
 
 
-Možnost vydělat peníze klonováním Bitcoin a profitovat z rostoucí hodnoty jednotek byla zřejmá. Již v listopadu 2010, tedy ještě předtím, než se objevila myšlenka BitDNS, se na fóru objevila tato možnost. Ribuck, v té době aktivní člen fóra, [napsal](https://bitcointalk.org/index.php?topic=1647.msg20646#msg20646) obžalobu budoucích kopií Bitcoin, přičemž při tom vymyslel termín "shitcoin":
+Možnost vydělat peníze klonováním Bitcoin a profitovat z rostoucí hodnoty jednotek byla zřejmá. Již v listopadu 2010, tedy ještě předtím, než se objevila myšlenka BitDNS, se na fóru objevila tato možnost. Ribuck, v té době aktivní člen fóra, [napsal](https://bitcointalk.org/index.php?topic=1647.msg20646#msg20646) obžalobu budoucích kopií Bitcoin, přičemž při tom vymyslel termín "[shitcoin](https://planb.academy/resources/glossary/shitcoin)":
 
 
 
@@ -2675,7 +2675,7 @@ Od jara 2012 se situace uklidnila. Přesto se v průběhu roku objevilo několik
 
 
 
-Proof of stake je alternativou ke proof of work, v níž je pravděpodobnost výroby bloku určena vlastnictvím jednotek, nikoli spotřebovanou elektřinou. Poprvé ji [popsal](https://www.links.org/files/decentralised-currencies.pdf) v červenci 2011 britský vývojář a aktivista Ben Laurie a její název [vymyslel](https://bitcointalk.org/index.php?topic=27787.msg349645#msg349645) jistý QuantumMechanic na fóru Bitcoin.
+Proof of stake je alternativou ke [proof of work](https://planb.academy/resources/glossary/proof-of-work), v níž je pravděpodobnost výroby bloku určena vlastnictvím jednotek, nikoli spotřebovanou elektřinou. Poprvé ji [popsal](https://www.links.org/files/decentralised-currencies.pdf) v červenci 2011 britský vývojář a aktivista Ben Laurie a její název [vymyslel](https://bitcointalk.org/index.php?topic=27787.msg349645#msg349645) jistý QuantumMechanic na fóru Bitcoin.
 
 
 
@@ -3563,3 +3563,21 @@ Nárůst spekulací byl dobrou zprávou i pro společnost Mt. Gox, která se dí
 ---
 
 Zde končí kurz výstavby Bitcoin mezi jarem 2011 a létem 2012. Dalším obdobím historie kryptoměny, tedy obdobím nezadržitelného vzestupu Bitcoin, se budeme zabývat v příštím kurzu, dá-li Bůh.
+# Conclusion
+
+<partId>85b5b21d-2754-41ad-9e25-21350488cfd3</partId>
+
+## Reviews & Ratings
+
+<chapterId>52d64403-1669-4852-ae4f-17ecfe1dc315</chapterId>
+<isCourseReview>true</isCourseReview>
+
+## Final Exam
+
+<chapterId>080fb5af-dfff-4600-95cb-61455831080f</chapterId>
+<isCourseExam>true</isCourseExam>
+
+## Conclusion
+
+<chapterId>cd50980c-0c9e-43e5-97ec-4db79388335b</chapterId>
+<isCourseConclusion>true</isCourseConclusion>

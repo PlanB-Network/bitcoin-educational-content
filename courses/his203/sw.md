@@ -387,7 +387,7 @@ Sio kila mtu alikaribisha utangazaji wa generated na makala ya Gawker. Ukweli kw
 
 
 
-Hasa, mpangaji programu Jeff Garzik, ambaye alihusika katika utengenezaji wa programu wakati huo, alipuuza uhusiano huu usiohitajika. Baada ya kuchapishwa kwa makala hiyo, yeye binafsi [aliwasiliana](https://www.theatlantic.com/technology/archive/2011/06/libertarian-dream-a-site-where-you-buy-drugs-with-digital-dollars/239776/) Adrien Chen kwa barua pepe kuelezea kwamba Bitcoin haikuwa isiyojulikana kama ilivyoonekana, miamala yote ikirekodiwa kabisa kwenye blockchain. Alimaliza barua pepe yake na tathmini hii:
+Hasa, mpangaji programu Jeff Garzik, ambaye alihusika katika utengenezaji wa programu wakati huo, alipuuza uhusiano huu usiohitajika. Baada ya kuchapishwa kwa makala hiyo, yeye binafsi [aliwasiliana](https://www.theatlantic.com/technology/archive/2011/06/libertarian-dream-a-site-where-you-buy-drugs-with-digital-dollars/239776/) Adrien Chen kwa barua pepe kuelezea kwamba Bitcoin haikuwa isiyojulikana kama ilivyoonekana, miamala yote ikirekodiwa kabisa kwenye [blockchain](https://planb.academy/resources/glossary/blockchain). Alimaliza barua pepe yake na tathmini hii:
 
 
 > "Kujaribu miamala mikubwa haramu na bitcoin, kutokana na mbinu zilizopo za uchambuzi wa takwimu zinazotumiwa na vyombo vya sheria, ni ujinga sana."
@@ -523,7 +523,7 @@ Kama tulivyosema mwanzoni mwa 2011, jukwaa la Mt. Gox halikuwa salama. Na kimant
 Mnamo Machi 1, 2011, wakati uhamisho ulipokuwa karibu kutangazwa rasmi, bitcoin 80,000 [zilizovukizwa](https://mempool.space/tx/e67a0550848b7932d7796aea16ab0e48a5cfe81c4e8cca2c5b03e0416850114) ziliingizwa hewani kutokana na ufikiaji hasidi wa faili ya wallet.dat ya tovuti. Mnamo tarehe 3, Jed McCaleb aligundua uondoaji huo na [akaarifu](https://web.archive.org/web/20200427200314/https://courts.ms.gov/appellatecourts/docket/sendPDF.php?f=dc00001_live.SCT.17.M.1681.102741.5.pdf&c=87490&a=N&s=2) Weka alama kwenye IRC kwamba "jambo baya lilitokea". Ilikuwa hasara kubwa (bitcoin moja iliuzwa kwa $0.92 wakati huo), ambayo ingekua kubwa na kubwa zaidi katika miezi iliyofuata kutokana na kupanda kwa bei kusikotarajiwa.
 
 
-Tatizo hili [lilitajwa](https://web.archive.org/web/20170602025506/http://www.thedailybeast.com/web/20170602025506/http://www.thedailybeast.com/behind-the-biggest-bitcoin-heist-in-history-inside-the-implosion-of-mt-gox) na Jed mnamo Aprili 18 katika barua pepe kwa Mark, ambapo aliandika:
+Tatizo hili [lilitajwa](https://web.archive.org/web/20170602025506/http://www.thedailybeast.com/behind-the-biggest-bitcoin-heist-in-history-inside-the-implosion-of-mt-gox) na Jed mnamo Aprili 18 katika barua pepe kwa Mark, ambapo aliandika:
 
 
 > "Siwezi kujua itakuwa tatizo kubwa kiasi gani kuwa na BTC ya 80k ikiwa bei itafikia $100 au kitu kama hicho. Hilo ni deni kubwa wakati huo lakini mtgox ingepaswa kufanya BTC (Bitcoin) nyingi kufikia hapo. Pia bado kuna ukweli kwamba salio la BTC (Bitcoin) huenda lisishuke chini ya 80k. Kwa hivyo labda huhitaji kuwa na wasiwasi kuhusu hilo."
@@ -580,7 +580,7 @@ Mbali na Soko la Bitcoin (lililotajwa katika HIS201), jukwaa la kwanza kushindan
 
 
 
-Jukwaa la pili lilikuwa Britcoin, ambalo lilizinduliwa (https://bitcointalk.org/index.php?topic=4984.msg73066#msg73066) mnamo Machi 26 na Amir Taaki (aka Genjix), msanidi programu mchanga wa Uingereza mwenye asili ya Irani ambaye alitaka kutuma barua kwa WikiLeaks mnamo Novemba 2010 akipendekeza Bitcoin. Kama jina lake linavyoonyesha, jukwaa hilo lilikuwa Uingereza na liliunganisha ubadilishanaji kati ya sterling na bitcoin. Kama David François, Amir [alichapisha](https://bitcointalk.org/index.php?topic=4579.msg67047#msg67047) programu ya msingi [chini ya leseni ya chanzo huria](https://github.com/dooglu/intersango/blob/master/LICENSE) (AGPL), ambayo aliipa jina "Intersango" (kutoka Kiesperanto *interŝanĝo* ikimaanisha ubadilishanaji). Amir alijiunga hivi karibuni (https://web.archive.org/web/20120129171120/https://britcoin.co.uk/about-us.php) na Donald Norman na Patrick Strateman (pia anajulikana kwa jina bandia la Phantomcircuit) kusimamia mfumo huo.
+Jukwaa la pili lilikuwa Britcoin, ambalo lilizinduliwa (https://bitcointalk.org/index.php?topic=4984.msg73066#msg73066) mnamo Machi 26 na Amir Taaki (aka Genjix), msanidi programu mchanga wa Uingereza mwenye asili ya Irani ambaye alitaka kutuma barua kwa WikiLeaks mnamo Novemba 2010 akipendekeza Bitcoin. Kama jina lake linavyoonyesha, jukwaa hilo lilikuwa Uingereza na liliunganisha ubadilishanaji kati ya sterling na bitcoin. Kama David François, Amir [alichapisha](https://bitcointalk.org/index.php?topic=4579.msg67047#msg67047) programu ya msingi [chini ya leseni ya chanzo huria](https://github.com/dooglus/intersango/blob/master/LICENSE) (AGPL), ambayo aliipa jina "Intersango" (kutoka Kiesperanto *interŝanĝo* ikimaanisha ubadilishanaji). Amir alijiunga hivi karibuni (https://web.archive.org/web/20120129171120/https://britcoin.co.uk/about-us.php) na Donald Norman na Patrick Strateman (pia anajulikana kwa jina bandia la Phantomcircuit) kusimamia mfumo huo.
 
 
 
@@ -608,7 +608,7 @@ Mnamo Juni 6, Bitcoin Consultancy [ilizinduliwa](https://bitcointalk.org/index.p
 
 
 
-Katika Ulaya Mashariki, jukwaa la Bitomat, lenye makao yake makuu Poland, lilizinduliwa (https://forum.bitcoin.pl/viewtopic.php?f=7&t=166#p871) mnamo Aprili 4. Kiolesura kilikuwa cha kawaida, lakini kiliruhusu watumiaji wa Poland kubadilisha zlotys zao kwa bitcoins. Pia inafaa kutaja Cavirtex, [iliyofunguliwa] (https://bitcointalk.org/index.php?topic=25312.msg314448#msg314448) mnamo Julai 2, ambayo ilifanya kazi Kanada.
+Katika Ulaya Mashariki, jukwaa la Bitomat, lenye makao yake makuu Poland, lilizinduliwa (https://web.archive.org/web/20171125014654/https://forum.bitcoin.pl/viewtopic.php?f=7&t=166) mnamo Aprili 4. Kiolesura kilikuwa cha kawaida, lakini kiliruhusu watumiaji wa Poland kubadilisha zlotys zao kwa bitcoins. Pia inafaa kutaja Cavirtex, [iliyofunguliwa] (https://bitcointalk.org/index.php?topic=25312.msg314448#msg314448) mnamo Julai 2, ambayo ilifanya kazi Kanada.
 
 
 
@@ -636,7 +636,7 @@ Kama tulivyopendekeza, Mt. Gox ulikuwa shabaha bora. Mara nyingi ulikuwa shabaha
 
 
 
-Matokeo yake, udukuzi mkubwa ulianza Juni 16. Mdukuzi (labda [kutoka](https://www.theguardian.com/technology/2011/jun/22/lulzsec-rogue-susspected-of-bitcoin-hack) kundi la LulzSec) aliweza kupata hifadhidata iliyo na majina bandia ya watumiaji na alama za vidole za siri za nywila zao (zilizowekwa na MD5, [zaidi hazijatiwa chumvi](https://news.ycombinator.com/item?id=2671669). Hii iliiwezesha kufikia akaunti zilizolindwa na manenosiri dhaifu (yaani fupi au rahisi kukisia), na kutoa pesa chini ya kikomo cha kila siku cha $1,000. Malalamiko [yalikusanywa](https://bitcointalk.org/index.php?topic=18050.0) kwenye jukwaa, na kumfanya Mark Karpelès afanye hivyo. [react](https://bitcointalk.org/index.php?topic=18858.msg236884#msg236884) mnamo Juni 18. Karpelès alipuuza wizi huo, akisema kwamba ulikuwa mdogo kwa idadi na kuunga mkono wazo kwamba "hili linaonekana kuwa tatizo linalotokana hasa na watumiaji".
+Matokeo yake, udukuzi mkubwa ulianza Juni 16. Mdukuzi (labda [kutoka](https://www.theguardian.com/technology/2011/jun/22/lulzsec-rogue-suspected-of-bitcoin-hack) kundi la LulzSec) aliweza kupata hifadhidata iliyo na majina bandia ya watumiaji na alama za vidole za siri za nywila zao (zilizowekwa na MD5, [zaidi hazijatiwa chumvi](https://news.ycombinator.com/item?id=2671669). Hii iliiwezesha kufikia akaunti zilizolindwa na manenosiri dhaifu (yaani fupi au rahisi kukisia), na kutoa pesa chini ya kikomo cha kila siku cha $1,000. Malalamiko [yalikusanywa](https://bitcointalk.org/index.php?topic=18050.0) kwenye jukwaa, na kumfanya Mark Karpelès afanye hivyo. [react](https://bitcointalk.org/index.php?topic=18858.msg236884#msg236884) mnamo Juni 18. Karpelès alipuuza wizi huo, akisema kwamba ulikuwa mdogo kwa idadi na kuunga mkono wazo kwamba "hili linaonekana kuwa tatizo linalotokana hasa na watumiaji".
 
 
 
@@ -932,7 +932,7 @@ Akiwa na Bitcoin, Ira Miller alilenga "kujenga mifumo mbadala, kushindana na hal
 
 
 
-Wanaume hao wawili wanaelewana vizuri sana na ujuzi wao unakamilishana. Mnamo Agosti, Erik Voorhees alikuwa akitafuta mpangaji programu ili kutengeneza mojawapo ya mawazo yake, na Ira alikubali. Ilikuwa FeedZeBirds (kihalisi "lisha ndege"), jukwaa la matangazo linalowawezesha watumiaji kuongeza maudhui kwenye Twitter kwa kununua retweet, ambazo [walizizindua](https://bitcointalk.org/index.php?topic=52638.msg628165#msg628165) mnamo Novemba 23. Ilikuwa matumizi yenye shaka (hakika Twitter haikuhimiza aina hii ya tabia), wakitumia fursa ya upinzani wa udhibiti wa Bitcoin na ukosefu wa ada za miamala. Mnamo Novemba 28, washirika hao wawili [walionekana](https://www.youtube.com/watch?v=VuLAhZsFc1A) kwenye *Bitcoin Show* ili kutangaza bidhaa zao. Baadaye, pia walitengeneza kichakataji cha malipo cha Paysius na huduma ya kutuma pesa kwa barua pepe ya Coinapult.
+Wanaume hao wawili wanaelewana vizuri sana na ujuzi wao unakamilishana. Mnamo Agosti, Erik Voorhees alikuwa akitafuta mpangaji programu ili kutengeneza mojawapo ya mawazo yake, na Ira alikubali. Ilikuwa FeedZeBirds (kihalisi "lisha ndege"), jukwaa la matangazo linalowawezesha watumiaji kuongeza maudhui kwenye Twitter kwa kununua retweet, ambazo [walizizindua](https://bitcointalk.org/index.php?topic=52638.msg628165#msg628165) mnamo Novemba 23. Ilikuwa matumizi yenye shaka (hakika Twitter haikuhimiza aina hii ya tabia), wakitumia fursa ya upinzani wa udhibiti wa Bitcoin na ukosefu wa [ada za miamala](https://planb.academy/resources/glossary/transaction-fees). Mnamo Novemba 28, washirika hao wawili [walionekana](https://www.youtube.com/watch?v=VuLAhZsFc1A) kwenye *Bitcoin Show* ili kutangaza bidhaa zao. Baadaye, pia walitengeneza kichakataji cha malipo cha Paysius na huduma ya kutuma pesa kwa barua pepe ya Coinapult.
 
 
 
@@ -1154,7 +1154,7 @@ Wakati huo huo, Charlie Shrem alikuwa akitangaza kampuni mpya kama mwanzilishi m
 
 
 
-Mnamo Desemba, BitInstant [iligundua](https://observer.com/2011/12/brooklyn-based-bitcoin-startup-bitinterstant-raises-seed-round/) raundi ya ufadhili kutoka kwa wawekezaji wa malaika (au *business malaika*). Muhimu zaidi kati ya hawa hakuwa mwingine ila Roger Ver, ambaye alipata 15% ya kampuni kwa $120,000 na haraka akawa mkurugenzi wake wa masoko. Roger Ver alimshauri Charlie Shrem kuajiri Erik Voorhees, ambaye alikua mkuu wa mawasiliano na uuzaji wa kampuni hiyo mnamo Februari 2012. Ira Miller pia alijiunga na timu hiyo kama msanidi programu. Ingawa Charlie Shrem hakuwa na motisha ya kisiasa hivyo, ushirika na watu hawa ungekuwa na athari ya kubadilisha mtazamo wake wa siasa.
+Mnamo Desemba, BitInstant [iligundua](https://observer.com/2011/12/brooklyn-based-bitcoin-startup-bitinstant-raises-seed-round/) raundi ya ufadhili kutoka kwa wawekezaji wa malaika (au *business malaika*). Muhimu zaidi kati ya hawa hakuwa mwingine ila Roger Ver, ambaye alipata 15% ya kampuni kwa $120,000 na haraka akawa mkurugenzi wake wa masoko. Roger Ver alimshauri Charlie Shrem kuajiri Erik Voorhees, ambaye alikua mkuu wa mawasiliano na uuzaji wa kampuni hiyo mnamo Februari 2012. Ira Miller pia alijiunga na timu hiyo kama msanidi programu. Ingawa Charlie Shrem hakuwa na motisha ya kisiasa hivyo, ushirika na watu hawa ungekuwa na athari ya kubadilisha mtazamo wake wa siasa.
 
 
 
@@ -1230,11 +1230,11 @@ Mapema Machi 2012, Bitcoinica [ilikubali](https://bitcointalk.org/index.php?topi
 
 
 
-Mnamo mwaka wa 2011, ukosefu wa uhitaji wa idhini wa Bitcoin uliwafanya wanajamii kufikiria matumizi ambayo yalizidi ubadilishanaji rahisi wa fedha na uvumi. Walikuwa wakitafuta kuhuisha uwekezaji kwa kutoa njia ya kutoa hisa na dhamana kwa makampuni katika mfumo ikolojia. Lengo lilikuwa kukwepa kanuni zilizowekwa na Tume ya *Usalama na Exchange* nchini Marekani (sawa na AMF ya Marekani), kwa [kutumia](http://trilema.com/2012/the-reasons-why-bitcoin-securities-cant-be-regulated-by-the-sec/) ya tabia bunifu ya Bitcoin na utata wa kisheria ulioizunguka. Wazo lilikuwa kuunda mfumo mbadala wa mfumo wa kifedha wa kawaida, ambao unaweza kujiimarisha kulingana na mbinu ya agorist.
+Mnamo mwaka wa 2011, ukosefu wa uhitaji wa idhini wa Bitcoin uliwafanya wanajamii kufikiria matumizi ambayo yalizidi ubadilishanaji rahisi wa fedha na uvumi. Walikuwa wakitafuta kuhuisha uwekezaji kwa kutoa njia ya kutoa hisa na dhamana kwa makampuni katika mfumo ikolojia. Lengo lilikuwa kukwepa kanuni zilizowekwa na Tume ya *Usalama na Exchange* nchini Marekani (sawa na AMF ya Marekani), kwa [kutumia](https://web.archive.org/web/20260609181633/http://trilema.com/2012/the-reasons-why-bitcoin-securities-cant-be-regulated-by-the-sec/) ya tabia bunifu ya Bitcoin na utata wa kisheria ulioizunguka. Wazo lilikuwa kuunda mfumo mbadala wa mfumo wa kifedha wa kawaida, ambao unaweza kujiimarisha kulingana na mbinu ya agorist.
 
 
 
-Mmoja wa watu waliohusika katika harakati hii alikuwa James McCarthy, ambaye alitumia jina bandia la Nefario kwenye jukwaa la Bitcoin, akimaanisha mhusika wa jina moja katika filamu ya uhuishaji *Despicable Me*. Nefario alikuwa Mwairishi anayeishi China, akiwa na kazi kama profesa wa Kiingereza katika chuo kikuu. Alipendezwa na shule ya Austria na mawazo ya Wacypherpunk, [akitangaza](https://web.archive.org/web/20110607050421/http://bitcoinweekly.com/articles/interview-with-nefario-founder-of-bitcoin-global) mwenyewe kuwa "kitu cha Cypherpunk". [Aligundua](https://bitcointalk.org/index.php?topic=2502.msg33800#msg33800) kuwepo kwa Bitcoin wakati wa 2010 na akachimba zaidi ya elfu moja kati yao. Kisha akajihusisha na miradi kadhaa, ikiwa ni pamoja na mradi wa jarida la mtandaoni la Bitcoin Weekly.
+Mmoja wa watu waliohusika katika harakati hii alikuwa James McCarthy, ambaye alitumia jina bandia la Nefario kwenye jukwaa la Bitcoin, akimaanisha mhusika wa jina moja katika filamu ya uhuishaji *Despicable Me*. Nefario alikuwa Mwairishi anayeishi China, akiwa na kazi kama profesa wa Kiingereza katika chuo kikuu. Alipendezwa na [shule ya Austria](https://planb.academy/resources/glossary/austrian-school) na mawazo ya Wacypherpunk, [akitangaza](https://web.archive.org/web/20110607050421/http://bitcoinweekly.com/articles/interview-with-nefario-founder-of-bitcoin-global) mwenyewe kuwa "kitu cha Cypherpunk". [Aligundua](https://bitcointalk.org/index.php?topic=2502.msg33800#msg33800) kuwepo kwa Bitcoin wakati wa 2010 na akachimba zaidi ya elfu moja kati yao. Kisha akajihusisha na miradi kadhaa, ikiwa ni pamoja na mradi wa jarida la mtandaoni la Bitcoin Weekly.
 
 
 
@@ -1270,7 +1270,7 @@ Licha ya haya, GLBSE iliendelea kufanya kazi. Kufikia mwanzoni mwa vuli, takriba
 
 
 
-Mradi mwingine kama huo ulioibuka baadaye ulikuwa MPEx, uundaji wa mtu mwenye utata mkubwa kwa jina la Mircea Popescu. Mromania, asili yake ni Transylvania, alikuwa mwandishi mahiri kwenye blogu yake [Trilema](http://trilema.com/archives-categories/): aliandika kuhusu mada zote (falsafa, siasa, ujinsia), kwa mtindo wa kuchochea kwa makusudi, mwanzoni akiwa katika Kiromania. Alipendezwa na Bitcoin katika kiangazi cha mwaka wa 2011 na akaanza [kuzungumza](http://trilema.com/2011/ce-este-bitcoin/) kuihusu kwenye blogu yake.
+Mradi mwingine kama huo ulioibuka baadaye ulikuwa MPEx, uundaji wa mtu mwenye utata mkubwa kwa jina la Mircea Popescu. Mromania, asili yake ni Transylvania, alikuwa mwandishi mahiri kwenye blogu yake [Trilema](https://web.archive.org/web/20260819184811/http://trilema.com/archives-categories/): aliandika kuhusu mada zote (falsafa, siasa, ujinsia), kwa mtindo wa kuchochea kwa makusudi, mwanzoni akiwa katika Kiromania. Alipendezwa na Bitcoin katika kiangazi cha mwaka wa 2011 na akaanza [kuzungumza](https://web.archive.org/web/20260606201229/http://trilema.com/2011/ce-este-bitcoin/) kuihusu kwenye blogu yake.
 
 
 
@@ -1286,7 +1286,7 @@ Mnamo Agosti, Mircea [ilifunguliwa](https://bitcointalk.org/index.php?topic=1567
 
 
 
-Mwishoni mwa Februari 2012, aliendelea na [uchangishaji wa fedha](http://trilema.com/2012/sa-ne-jucam-de-a-investitiile-n-bitcoin/#comment-78745) kwa kutoa hisa na bondi, akikusanya zaidi ya bitcoin 3,200, au karibu $16,000 wakati huo. Mnamo Aprili 11, baada ya awamu ya beta, jukwaa [hatimaye likawa](https://bitcointalk.org/index.php?topic=76239.msg845954#msg845954) jukwaa hatimaye likawa soko la bitcoin linaloruhusu utoaji na biashara ya hisa mbalimbali, na likabadilishwa jina kuwa MPEx(kwa "Exchange ya Mircea Popescu").
+Mwishoni mwa Februari 2012, aliendelea na [uchangishaji wa fedha](https://web.archive.org/web/20260420162641/http://trilema.com/2012/sa-ne-jucam-de-a-investitiile-n-bitcoini/#comment-78745) kwa kutoa hisa na bondi, akikusanya zaidi ya bitcoin 3,200, au karibu $16,000 wakati huo. Mnamo Aprili 11, baada ya awamu ya beta, jukwaa [hatimaye likawa](https://bitcointalk.org/index.php?topic=76239.msg845954#msg845954) jukwaa hatimaye likawa soko la bitcoin linaloruhusu utoaji na biashara ya hisa mbalimbali, na likabadilishwa jina kuwa MPEx(kwa "Exchange ya Mircea Popescu").
 
 
 
@@ -1298,7 +1298,7 @@ Mwishoni mwa Februari 2012, aliendelea na [uchangishaji wa fedha](http://trilema
 
 
 
-Jukwaa hilo lingeendelea kufikia kiwango fulani cha mafanikio na hasa lingeandaa "IPO" ya SatoshiDICE, kasino ya mtandaoni inayoendeshwa na Erik Voorhees. Ilibadilika baada ya muda, [ikijumuisha](http://trilema.com/2012/futures-on-mpex/) mikataba ya hatima mwezi Desemba.
+Jukwaa hilo lingeendelea kufikia kiwango fulani cha mafanikio na hasa lingeandaa "IPO" ya SatoshiDICE, kasino ya mtandaoni inayoendeshwa na Erik Voorhees. Ilibadilika baada ya muda, [ikijumuisha](https://web.archive.org/web/20260608143158/http://trilema.com/2012/futures-on-mpex/) mikataba ya hatima mwezi Desemba.
 
 
 
@@ -1428,7 +1428,7 @@ Tatizo la utekelezaji kamili ni kwamba hutumia rasilimali nyingi na haiwezekani 
 
 
 
-Wazo la kwanza lilikuwa kutumia nodi kama seva ya mbali, ambayo mtumiaji ana imani kamili. Mnamo Februari 2011, Amir Taaki [alizindua](https://bitcointalk.org/index.php?topic=3451.msg48538#msg48538) mteja wa programu wa kusimamia wallet ndani kwa kuunganisha kwenye nodi iliyopo inayoitwa Spesmilo. Mteja huyo awali aliendesha Linux, lakini hivi karibuni alihamishiwa kwenye Windows. Jina hilo lilikuwa marejeleo ya spesmilo, kitengo cha zamani cha sarafu ya kimataifa kilichopendekezwa na mwanahisabati wa Uswisi René de Saussure (kaka wa mwanaisimu Ferdinand) mnamo 1907, kama sehemu ya mradi wa Kiesperanto.
+Wazo la kwanza lilikuwa kutumia [nodi](https://planb.academy/resources/glossary/node) kama seva ya mbali, ambayo mtumiaji ana imani kamili. Mnamo Februari 2011, Amir Taaki [alizindua](https://bitcointalk.org/index.php?topic=3451.msg48538#msg48538) mteja wa programu wa kusimamia wallet ndani kwa kuunganisha kwenye nodi iliyopo inayoitwa Spesmilo. Mteja huyo awali aliendesha Linux, lakini hivi karibuni alihamishiwa kwenye Windows. Jina hilo lilikuwa marejeleo ya spesmilo, kitengo cha zamani cha sarafu ya kimataifa kilichopendekezwa na mwanahisabati wa Uswisi René de Saussure (kaka wa mwanaisimu Ferdinand) mnamo 1907, kama sehemu ya mradi wa Kiesperanto.
 
 
 
@@ -1484,7 +1484,7 @@ wallet zenye msimamo mkali kwa kiasi kikubwa ni wazo la msanidi programu wa Mare
 
 
 
-*Gregory Maxwell mwaka wa 2006 (chanzo: [Wikimedia](https://commons.wikimedia.org/wiki/File:Gmaxwell-boat.webp))*
+*Gregory Maxwell mwaka wa 2006 (chanzo: [Wikimedia](https://commons.wikimedia.org/wiki/File:Gmaxwell-boat.jpg))*
 
 
 
@@ -1498,7 +1498,7 @@ Aina mbili za uundaji zilitarajiwa. Aina moja (aina ya 1) ilikuwa rahisi, ikitoa
 
 
 
-Baadaye, mnamo Februari 2012, usanifishaji ulifanyika kwa kutumia [chapisho](https://en.bitcoin.it/w/index.php?title=BIP_0032&oldid=26198) la BIP 32. Ilielezea muundo wa jumla wa *Kihierarkia Kiamua Wallets*, HD Wallets, ambapo vichocheo hutumika kimfumo ili kupata funguo na anwani za seed. Imepitishwa hatua kwa hatua na wallet nyingi kwa miaka mingi.
+Baadaye, mnamo Februari 2012, usanifishaji ulifanyika kwa kutumia [chapisho](https://en.bitcoin.it/w/index.php?title=BIP_0032&oldid=26198) la [BIP](https://planb.academy/resources/glossary/bip) 32. Ilielezea muundo wa jumla wa *Kihierarkia Kiamua Wallets*, HD Wallets, ambapo vichocheo hutumika kimfumo ili kupata funguo na anwani za seed. Imepitishwa hatua kwa hatua na wallet nyingi kwa miaka mingi.
 
 
 
@@ -1664,7 +1664,7 @@ Zana nyingine iliyoonekana wakati huu ilikuwa VanityGen, [iliyoundwa](https://we
 
 
 
-Hatimaye, njia bora zaidi ya ulinzi dhidi ya wizi ni "ubongo wallet", ambayo inahusisha kukariri kifungu cha siri kinachotoa ufikiaji wa bitcoins zilizohifadhiwa kwenye anwani inayolingana. Kwa mfano, kifungu cha siri kinaweza kuhamishwa na SHA-256 ili kupata ufunguo wa kibinafsi unaowezesha fedha kutumika. Njia hii ilipendekezwa [https://bitcointalk.org/index.php?topic=35082.msg436289#msg436289) na Casascius mnamo Agosti 2011 na [iliyoangaziwa] (https://www.forbes.com/sites/jonmatonis/2012/03/12/brainwallet-the-ultimate-in-mobile-money/) katika Forbes na Jon Matonis mnamo Machi 2012. Hata hivyo, ni ukosefu wa usalama sana ikiwa entropy haitoshi. Na, bila shaka, inakabiliwa na mapungufu ya kumbukumbu ya binadamu; Ni onyesho la vitendo zaidi la nguvu ya Bitcoin kuliko matumizi endelevu.
+Hatimaye, njia bora zaidi ya ulinzi dhidi ya wizi ni "ubongo wallet", ambayo inahusisha kukariri kifungu cha [siri](https://planb.academy/resources/glossary/cryptography) kinachotoa ufikiaji wa bitcoins zilizohifadhiwa kwenye anwani inayolingana. Kwa mfano, kifungu cha siri kinaweza kuhamishwa na SHA-256 ili kupata ufunguo wa kibinafsi unaowezesha fedha kutumika. Njia hii ilipendekezwa [https://bitcointalk.org/index.php?topic=35082.msg436289#msg436289) na Casascius mnamo Agosti 2011 na [iliyoangaziwa] (https://www.forbes.com/sites/jonmatonis/2012/03/12/brainwallet-the-ultimate-in-mobile-money/) katika Forbes na Jon Matonis mnamo Machi 2012. Hata hivyo, ni ukosefu wa usalama sana ikiwa entropy haitoshi. Na, bila shaka, inakabiliwa na mapungufu ya kumbukumbu ya binadamu; Ni onyesho la vitendo zaidi la nguvu ya Bitcoin kuliko matumizi endelevu.
 
 
 
@@ -1724,11 +1724,11 @@ Mnamo Agosti 19, Casascius [alishiriki](https://bitcointalk.org/index.php?topic=
 
 
 
-*Bitcoin za kwanza za Casascius mwaka wa 2011 (chanzo: [casascius.com](https://www.casascius.com/casasciusphysicalbitcoins.webp))*
+*Bitcoin za kwanza za Casascius mwaka wa 2011 (chanzo: [casascius.com](https://www.casascius.com/casasciusphysicalbitcoins.jpg))*
 
 
 
-Hapo awali zilipatikana katika sarafu 1 na 25 za BTC, bitcoin za Casascius zilitolewa haraka katika viwango vingine na kama baa, zikifikia hadi BTC 1,000! Uwakilishi halisi wa bitcoin uli [kuuzwa](https://web.archive.org/web/20111107191637/https://www.casascius.com/) kwenye tovuti ya kibinafsi ya Casascius, lakini [pia](https://web.archive.org/web/20111028171555/http://www.memoridealers.com/bieq.html) kwenye MemoryDealers (duka la mtandaoni la Roger Ver) kuanzia Oktoba. Pia zilipatikana [zinapatikana](https://odysee.com/@adamkokesh:2/moment-in-monetary-history-bitcoin-by:9) kupitia ATM katika PorcFest ya mwaka uliofuata, mnamo Juni 2012.
+Hapo awali zilipatikana katika sarafu 1 na 25 za BTC, bitcoin za Casascius zilitolewa haraka katika viwango vingine na kama baa, zikifikia hadi BTC 1,000! Uwakilishi halisi wa bitcoin uli [kuuzwa](https://web.archive.org/web/20111107191637/https://www.casascius.com/) kwenye tovuti ya kibinafsi ya Casascius, lakini [pia](https://web.archive.org/web/20111028171555/http://www.memorydealers.com/bieq.html) kwenye MemoryDealers (duka la mtandaoni la Roger Ver) kuanzia Oktoba. Pia zilipatikana [zinapatikana](https://odysee.com/@adamkokesh:2/moment-in-monetary-history-bitcoin-by:9) kupitia ATM katika PorcFest ya mwaka uliofuata, mnamo Juni 2012.
 
 
 
@@ -1757,7 +1757,7 @@ Ili kushughulikia tatizo hili na kuvunja ufuatiliaji wa fedha, suluhisho lilikuw
 
 
 
-Ya kwanza ni BitLaundry. Huduma hii [ilizinduliwa](https://bitcointalk.org/index.php?topic=963.msg11823#msg11823) mnamo Septemba 2010 na Peter Vessenes, mjasiriamali wa Marekani mwenye shahada ya usimbaji fiche ambaye aligundua kuwepo kwa Bitcoin wakati wa kufyeka. Mchanganyiko [ulitoa](https://maltemoeser.de/paper/money-laundering.pdf#page=5) mtumiaji mwenye anwani ya matumizi moja, ambapo fedha zilizopaswa kufichwa zilitumwa. Bitcoin kisha zilirudishwa katika mfumo wa sarafu kadhaa (UTXO), ndani ya muamala wa kuingiza nyingi unaojumuisha bitcoin kutoka kwa watumiaji wengine, na kufanya mchanganyiko huo kuwa mzuri. Ada zilizotozwa zilikuwa karibu 2.5% ya kiasi kilichohusika. Mnamo Mei 2011, akihisi matatizo ya kisheria ambayo yanaweza kutokea kutokana na shughuli hii, Peter Vessenes [alihamisha](https://bitcointalk.org/index.php?topic=963.msg122955#msg122955) huduma kwa Mike Gogulski, mwanaharakati mashuhuri kwa kutokuwa na uraia, baada ya kukataa uraia wake wa Marekani bila kuwa na mwingine.
+Ya kwanza ni BitLaundry. Huduma hii [ilizinduliwa](https://bitcointalk.org/index.php?topic=963.msg11823#msg11823) mnamo Septemba 2010 na Peter Vessenes, mjasiriamali wa Marekani mwenye shahada ya usimbaji fiche ambaye aligundua kuwepo kwa Bitcoin wakati wa kufyeka. Mchanganyiko [ulitoa](https://maltemoeser.de/paper/money-laundering.pdf#page=5) mtumiaji mwenye anwani ya matumizi moja, ambapo fedha zilizopaswa kufichwa zilitumwa. Bitcoin kisha zilirudishwa katika mfumo wa sarafu kadhaa ([UTXO](https://planb.academy/resources/glossary/utxo)), ndani ya muamala wa kuingiza nyingi unaojumuisha bitcoin kutoka kwa watumiaji wengine, na kufanya mchanganyiko huo kuwa mzuri. Ada zilizotozwa zilikuwa karibu 2.5% ya kiasi kilichohusika. Mnamo Mei 2011, akihisi matatizo ya kisheria ambayo yanaweza kutokea kutokana na shughuli hii, Peter Vessenes [alihamisha](https://bitcointalk.org/index.php?topic=963.msg122955#msg122955) huduma kwa Mike Gogulski, mwanaharakati mashuhuri kwa kutokuwa na uraia, baada ya kukataa uraia wake wa Marekani bila kuwa na mwingine.
 
 
 
@@ -1777,7 +1777,7 @@ Ya tatu ilikuwa ya aina maalum, kwani ilikuwa ni mchanganyiko uliojengwa ndani y
 
 
 
-Kuenea kwa vichanganyaji vya kati kulikuwa na athari ya kuchochea mawazo kuhusu uchanganyaji wa sarafu uliogawanywa, ambao ulianza katika msimu wa joto wa 2011 na pendekezo [pendekezo](https://bitcointalk.org/index.php?topic=12751.msg315793#msg315793) lililotolewa na Hashcoin. Hii ilisababisha [urasimishaji](https://bitcointalk.org/index.php?topic=279249.msg2983902#msg2983902) wa CoinJoin na Gregory Maxwell mnamo 2013. Lakini hiyo ni hadithi nyingine kabisa...
+Kuenea kwa vichanganyaji vya kati kulikuwa na athari ya kuchochea mawazo kuhusu uchanganyaji wa sarafu uliogawanywa, ambao ulianza katika msimu wa joto wa 2011 na pendekezo [pendekezo](https://bitcointalk.org/index.php?topic=12751.msg315793#msg315793) lililotolewa na Hashcoin. Hii ilisababisha [urasimishaji](https://bitcointalk.org/index.php?topic=279249.msg2983902#msg2983902) wa [CoinJoin](https://planb.academy/resources/glossary/coinjoin) na Gregory Maxwell mnamo 2013. Lakini hiyo ni hadithi nyingine kabisa...
 
 
 
@@ -1808,7 +1808,7 @@ Enzi ya Magharibi ya Pori ya Amerika ilijulikana kwa kukimbilia dhahabu—yaani,
 
 
 
-Katika vuli ya mwaka wa 2010, ongezeko la kwanza la wachimbaji lilisababisha matumizi makubwa ya GPU (kitengo cha usindikaji wa michoro) mining, ambayo ilikuwa na faida kubwa zaidi kuliko CPU (kitengo cha usindikaji cha kati) mining. Hata hivyo, maendeleo haya ya kiufundi yaliongeza ugumu wa mtandao kiasi kwamba wachimbaji wadogo hawakuweza tena kutumaini kupata kizuizi ndani ya muda unaofaa. Hii ilisababisha kuundwa kwa vikundi vya wachimbaji, kama vile BitcoinCZ Mining, Slush Pool. Kasi haikuishia hapo: kadri bei ilivyopanda mwaka wa 2011, ongezeko la wachimbaji liliendelea, na bwawa la mining likarudi kawaida haraka.
+Katika vuli ya mwaka wa 2010, ongezeko la kwanza la wachimbaji lilisababisha matumizi makubwa ya GPU (kitengo cha usindikaji wa michoro) mining, ambayo ilikuwa na faida kubwa zaidi kuliko CPU (kitengo cha usindikaji cha kati) mining. Hata hivyo, maendeleo haya ya kiufundi yaliongeza [ugumu](https://planb.academy/resources/glossary/difficulty) wa mtandao kiasi kwamba wachimbaji wadogo hawakuweza tena kutumaini kupata kizuizi ndani ya muda unaofaa. Hii ilisababisha kuundwa kwa vikundi vya wachimbaji, kama vile BitcoinCZ Mining, Slush Pool. Kasi haikuishia hapo: kadri bei ilivyopanda mwaka wa 2011, ongezeko la wachimbaji liliendelea, na bwawa la mining likarudi kawaida haraka.
 
 
 
@@ -2004,7 +2004,7 @@ Mfano [ulitegemea](https://im.forre.st/pb/85341005.txt) kwenye "mnyororo wa hisa
 
 
 
-*Taswira ya mnyororo wa hisa (chanzo: Gregory Maxwell kwa [Wiki ya Bitcoin](https://en.bitcoin.it/wiki/File:P2pool_chain.webp))*
+*Taswira ya mnyororo wa hisa (chanzo: Gregory Maxwell kwa [Wiki ya Bitcoin](https://en.bitcoin.it/wiki/File:P2pool_chain.png))*
 
 
 
@@ -2090,7 +2090,7 @@ Katika majira ya baridi ya 2011-2012, utata uliibuka kuhusu utekelezaji wa saini
 
 
 
-Katika sura hii, tunaangalia nyuma kipindi hiki cha kipekee katika historia ya kiufundi ya Bitcoin. Kwanza, tutachambua maendeleo ya programu na wazo la saini nyingi. Kisha tutaangalia mapendekezo mbalimbali ya kutekeleza mbinu hii, tukianza na OP\_EVAL na P2SH. Hatimaye, tutazungumzia jinsi Pay to Script Hash ilivyoamilishwa, licha ya matatizo mengi yaliyojitokeza.
+Katika sura hii, tunaangalia nyuma kipindi hiki cha kipekee katika historia ya kiufundi ya Bitcoin. Kwanza, tutachambua maendeleo ya programu na wazo la saini nyingi. Kisha tutaangalia mapendekezo mbalimbali ya kutekeleza mbinu hii, tukianza na OP\_EVAL na P2SH. Hatimaye, tutazungumzia jinsi Pay to [Script](https://planb.academy/resources/glossary/script) Hash ilivyoamilishwa, licha ya matatizo mengi yaliyojitokeza.
 
 
 
@@ -2106,7 +2106,7 @@ Kufuatia kutolewa kwa toleo la 0.4 la programu mnamo Septemba 23, ambalo liliash
 
 
 
-*Nasa Bitcoin-Qt 0.5.2 mnamo Februari 2012 (chanzo: [JimNelin](https://commons.wikimedia.org/wiki/File:Screenshot_of_Bitcoin-qt-0.5.2.webp) kwa Wikimedia)*
+*Nasa Bitcoin-Qt 0.5.2 mnamo Februari 2012 (chanzo: [JimNelin](https://commons.wikimedia.org/wiki/File:Screenshot_of_Bitcoin-qt-0.5.2.png) kwa Wikimedia)*
 
 
 
@@ -2502,7 +2502,7 @@ Mwezi mmoja baadaye, mwanzoni mwa 2011, pendekezo kama hilo lilitolewa (http://w
 
 
 
-Wakati huo huo, juhudi za kutekeleza BitDNS zilikuwa zikifanywa katika jumuiya ya Bitcoin. Mnamo Desemba 4, Kiba [alianzisha](https://bitcointalk.org/index.php?topic=2072.msg26742#msg26742) mfumo wa zawadi kwa yeyote atakayekuwa wa kwanza kuutekeleza: takriban wanachama kumi na wawili wa jukwaa waliahidi jumla ya BTC 3,500 (ni BTC 442 pekee ambazo hatimaye zingelipwa). Mapendekezo kadhaa yalitolewa, ikiwa ni pamoja na mfumo wa Ribuck wa [DomainChain](https://bitcointalk.org/index.php?topic=1790.msg27787#msg27787) na [pendekezo] la Theymos na Nanotube(https://web.archive.org/web/20101219214135/https://priviwiki.dreamphosters.com/wiki/Bitcoin_DNS_System_Proposal), ambayo yote yalitumia mnyororo wa Bitcoin.
+Wakati huo huo, juhudi za kutekeleza BitDNS zilikuwa zikifanywa katika jumuiya ya Bitcoin. Mnamo Desemba 4, Kiba [alianzisha](https://bitcointalk.org/index.php?topic=2072.msg26742#msg26742) mfumo wa zawadi kwa yeyote atakayekuwa wa kwanza kuutekeleza: takriban wanachama kumi na wawili wa jukwaa waliahidi jumla ya BTC 3,500 (ni BTC 442 pekee ambazo hatimaye zingelipwa). Mapendekezo kadhaa yalitolewa, ikiwa ni pamoja na mfumo wa Ribuck wa [DomainChain](https://bitcointalk.org/index.php?topic=1790.msg27787#msg27787) na [pendekezo] la Theymos na Nanotube(https://web.archive.org/web/20101219214135/https://privwiki.dreamhosters.com/wiki/Bitcoin_DNS_System_Proposal), ambayo yote yalitumia mnyororo wa Bitcoin.
 
 
 
@@ -2642,7 +2642,7 @@ Licha ya kikwazo hiki, Litecoin ni hadithi ya mafanikio. Pamoja na namecoin, ni 
 
 
 
-Uwezekano wa kupata pesa kwa kuiga Bitcoin na kufaidika kutokana na kupanda kwa thamani ya vitengo ulikuwa dhahiri. Mapema Novemba 2010, hata kabla ya wazo la BitDNS kuibuka, uwezekano huu uliibuliwa kwenye jukwaa. Ribuck, mwanachama hai wa jukwaa wakati huo, [aliandika](https://bitcointalk.org/index.php?topic=1647.msg20646#msg20646) mashtaka ya nakala za baadaye za Bitcoin, huku akiunda neno "shitcoin" katika mchakato huo:
+Uwezekano wa kupata pesa kwa kuiga Bitcoin na kufaidika kutokana na kupanda kwa thamani ya vitengo ulikuwa dhahiri. Mapema Novemba 2010, hata kabla ya wazo la BitDNS kuibuka, uwezekano huu uliibuliwa kwenye jukwaa. Ribuck, mwanachama hai wa jukwaa wakati huo, [aliandika](https://bitcointalk.org/index.php?topic=1647.msg20646#msg20646) mashtaka ya nakala za baadaye za Bitcoin, huku akiunda neno "[shitcoin](https://planb.academy/resources/glossary/shitcoin)" katika mchakato huo:
 
 
 
@@ -2675,7 +2675,7 @@ Kuanzia majira ya kuchipua ya 2012 na kuendelea, mambo yalitulia. Hata hivyo, sa
 
 
 
-Uthibitisho wa dau ni mbadala wa proof of work, ambapo uwezekano wa kutengeneza kizuizi huamuliwa na umiliki wa vitengo badala ya umeme unaotumika. Ilielezewa kwa mara ya kwanza (https://www.links.org/files/decentralized-currencies.pdf) mnamo Julai 2011 na msanidi programu na mwanaharakati wa Uingereza Ben Laurie, na jina lake lilibuniwa (https://bitcointalk.org/index.php?topic=27787.msg349645#msg349645) na QuantumMechanic fulani kwenye jukwaa la Bitcoin.
+Uthibitisho wa dau ni mbadala wa proof of work, ambapo uwezekano wa kutengeneza kizuizi huamuliwa na umiliki wa vitengo badala ya umeme unaotumika. Ilielezewa kwa mara ya kwanza (https://www.links.org/files/decentralised-currencies.pdf) mnamo Julai 2011 na msanidi programu na mwanaharakati wa Uingereza Ben Laurie, na jina lake lilibuniwa (https://bitcointalk.org/index.php?topic=27787.msg349645#msg349645) na QuantumMechanic fulani kwenye jukwaa la Bitcoin.
 
 
 
@@ -3530,7 +3530,7 @@ Wizi haukuwa vitendo pekee vya kulaumiwa. Tunaweza pia kutaja [blackmail](https:
 
 
 
-Vyombo vya habari vilielekea kuangazia mambo haya machafu, labda kwa sababu ya upendeleo wao wa asili wa upendeleo na kufuata mfumo wa kawaida wa kifedha. Bitcoin ilibidi ionyeshwe kwa mwanga wa kuvutia, kama vile watu wa magharibi wa Hollywood walivyoionyesha Wild West kama nchi ya watu wasio na sheria wanaoiba, kudanganya na kuua, ingawa ukweli ulikuwa mdogo zaidi (wizi wa benki huko Wild West ulikuwa [nadra] (https://fee.org/articles/the-non-existential-frontier-bank-robbery/) kwa mfano). Miingiliano mingi ndani ya jamii ya bitcoin ilikuwa vitendo vya hiari; ulaghai, wizi na ulaghai mwingine ulibaki kuwa wachache, matukio ya mara moja, ingawa athari zao kwenye uchumi wa Bitcoin wakati mwingine zilikuwa mbaya sana.
+Vyombo vya habari vilielekea kuangazia mambo haya machafu, labda kwa sababu ya upendeleo wao wa asili wa upendeleo na kufuata mfumo wa kawaida wa kifedha. Bitcoin ilibidi ionyeshwe kwa mwanga wa kuvutia, kama vile watu wa magharibi wa Hollywood walivyoionyesha Wild West kama nchi ya watu wasio na sheria wanaoiba, kudanganya na kuua, ingawa ukweli ulikuwa mdogo zaidi (wizi wa benki huko Wild West ulikuwa [nadra] (https://fee.org/articles/the-non-existent-frontier-bank-robbery/) kwa mfano). Miingiliano mingi ndani ya jamii ya bitcoin ilikuwa vitendo vya hiari; ulaghai, wizi na ulaghai mwingine ulibaki kuwa wachache, matukio ya mara moja, ingawa athari zao kwenye uchumi wa Bitcoin wakati mwingine zilikuwa mbaya sana.
 
 
 
@@ -3563,3 +3563,21 @@ Ongezeko la uvumi pia lilikuwa habari njema kwa Mt. Gox, ambayo ilikua kubwa zai
 ---
 
 Kozi ya ujenzi wa Bitcoin kati ya majira ya kuchipua ya 2011 na kiangazi cha 2012 inaishia hapa. Kipindi kijacho cha historia ya sarafu za kidijitali, kile cha kupanda kwa Bitcoin bila kipingamizi, kitaangaziwa katika kozi inayofuata, Mungu akipenda.
+# Conclusion
+
+<partId>85b5b21d-2754-41ad-9e25-21350488cfd3</partId>
+
+## Reviews & Ratings
+
+<chapterId>52d64403-1669-4852-ae4f-17ecfe1dc315</chapterId>
+<isCourseReview>true</isCourseReview>
+
+## Final Exam
+
+<chapterId>080fb5af-dfff-4600-95cb-61455831080f</chapterId>
+<isCourseExam>true</isCourseExam>
+
+## Conclusion
+
+<chapterId>cd50980c-0c9e-43e5-97ec-4db79388335b</chapterId>
+<isCourseConclusion>true</isCourseConclusion>

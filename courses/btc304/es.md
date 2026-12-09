@@ -32,7 +32,7 @@ Por ejemplo, entre el 1 de enero de 2018 y el 1 de enero de 2024, se estima que 
 
 Este importante crecimiento está, por supuesto, estrechamente relacionado:
 
-- El [creciente interés de la población de todo el mundo por utilizar la Bitcoin](https://profedustream.substack.com/p/21-raisons-dutiliser-Bitcoin), para liberarse del sistema bancario y/o utilizar una moneda menos volátil o menos devaluada, como es el caso de las poblaciones de Líbano, Siria, Egipto, Argentina y otros países;
+- El [creciente interés de la población de todo el mundo por utilizar la Bitcoin](https://profedustream.substack.com/p/21-raisons-dutiliser-bitcoin), para liberarse del sistema bancario y/o utilizar una moneda menos volátil o menos devaluada, como es el caso de las poblaciones de Líbano, Siria, Egipto, Argentina y otros países;
 - La apreciación de su precio a lo largo del tiempo, estableciéndolo como depósito de valor e inversión a largo plazo, impulsado por su política monetaria fija;
 - El crecimiento sucesivo del mercado especulativo de criptodivisas, en particular durante 2017-2018 y 2020-2021;
 - La creciente presencia de Bitcoin en los principales medios de comunicación.
@@ -113,7 +113,7 @@ Las comunidades Bitcoin suelen perseguir objetivos más amplios, especialmente e
 
 4. Desacreditar las afirmaciones engañosas o infundadas de algunos personajes públicos y medios de comunicación
 
-5. Las diferencias fundamentales entre el Bitcoin y otras criptomonedas
+5. Las diferencias fundamentales entre el Bitcoin y otras [criptomonedas](https://planb.academy/resources/glossary/cryptocurrency)
 
 Al construir las primeras "ciudadelas" del mañana, **las comunidades Bitcoin de todo el mundo sirven de baluarte contra la desinformación y la censura, al tiempo que proporcionan un terreno fértil para aprender los fundamentos de Bitcoin**. Ofrecen a los recién llegados, incluso a los escépticos, los recursos y conexiones necesarios para explorar el verdadero potencial de Bitcoin.
 
@@ -181,7 +181,7 @@ Sin embargo, **unir fuerzas suele tener más sentido que dividir comunidades cer
 
 En este sentido, una simple "regla empírica" puede ayudar: Si no hay ninguna comunidad activa de Bitcoin a 30-45 minutos de donde vives, puede valer la pena empezar una nueva. Dicho esto, siempre eres libre de hacer lo que quieras.
 
-Y, por supuesto, si una comunidad más antigua ha "evolucionado" en una dirección que ya no se ajusta a tus valores y no tienes tiempo ni motivación para "ponerles la píldora naranja", crear tu propia Fork siempre es una opción.
+Y, por supuesto, si una comunidad más antigua ha "evolucionado" en una dirección que ya no se ajusta a tus valores y no tienes tiempo ni motivación para "[ponerles la píldora naranja](https://planb.academy/resources/glossary/orange-pill)", crear tu propia [Fork](https://planb.academy/resources/glossary/fork) siempre es una opción.
 
 
 ## ¿Qué objetivos deben guiar a tu comunidad?
@@ -412,13 +412,13 @@ Recientemente han aparecido muchas otras herramientas de IA, por lo que esta lis
 
 Si quieres diseñar un logotipo futurista para una reunión de "Bitcoin Londres", puedes pedírselo a Copilot:
 
-- [ ] *Prompt: Crea un logotipo de Bitcoin con el Puente de Londres y el Big Ben de fondo. Futurista* - [Enlace](https://copilot.microsoft.com/images/create/un-logo-Bitcoin-futuriste-avec-en-arric3a8re-plan-le-/1-6612ba1758df4384bc33c4bca00ab45b?FORM=SYDBIC)
+- [ ] *Prompt: Crea un logotipo de Bitcoin con el Puente de Londres y el Big Ben de fondo. Futurista*
 
 ![image](assets/es/014.webp)
 
 Si los cuatro primeros resultados no son suficientemente realistas, afina tu petición:
 
-- [ ] *Prompt: Hacer la 4ª mucho más realista* - [Link](https://copilot.microsoft.com/images/create/un-logo-Bitcoin-futuriste-avec-en-arric3a8re-plan-le-/1-6612ba64b72d4cea9830ab7eb844f785?FORM=SYDBIC)
+- [ ] *Prompt: Hacer la 4ª mucho más realista*
 
 ![image](assets/es/015.webp)
 
@@ -428,7 +428,7 @@ El último resultado ha sido estupendo
 
 Para un aspecto más limpio, como para una pegatina:
 
-- [ ] *Prompt: Crear el logo del "London Bitcoin Meetup" con un estilo británico y limpio* - [Link](https://copilot.microsoft.com/images/create/logo-for-27londres-Bitcoin-meetup27-with-a-british-a/1-6612bb9451924859a6c34b350b3a6ebc?FORM=SYDBIC)
+- [ ] *Prompt: Crear el logo del "London Bitcoin Meetup" con un estilo británico y limpio*
 
 ![image](assets/es/016.webp)
 
@@ -831,8 +831,8 @@ Pero no puedes avanzar sin saber que **existen plataformas donde los bitcoiners 
 
 Entre ellas figuran:
 
-- [Btcmap.org](https://btcmap.org/)**, un sitio web con dos mapas actualizados diariamente: **[el mapa mundial de negocios que aceptan Bitcoin](https://btcmap.org/map)** y **[el mapa mundial de comunidades](https://btcmap.org/communities/map)**. Muchos bitcoiners consultan estos mapas con regularidad, tanto si viajan como si hacen su vida cotidiana, para conocer gente nueva o encontrar lugares donde gastar su Sats. Btcmap es la referencia mundial, y listar tu comunidad allí es esencial para la visibilidad.**
-- [BitcoinerEvents](https://www.bitcoinerevents.com/), un sitio web creado por bitcoiners, para bitcoiners. **Te permite publicar los próximos eventos de tu comunidad**. En Francia, sin embargo, todavía no se utiliza mucho.
+- [Btcmap.org](https://btcmap.org/)**, un sitio web con dos mapas actualizados diariamente: **[el mapa mundial de negocios que aceptan Bitcoin](https://btcmap.org/map)** y **[el mapa mundial de comunidades](https://btcmap.org/communities/map)**. Muchos bitcoiners consultan estos mapas con regularidad, tanto si viajan como si hacen su vida cotidiana, para conocer gente nueva o encontrar lugares donde gastar su [Sats](https://planb.academy/resources/glossary/satoshi-sat). Btcmap es la referencia mundial, y listar tu comunidad allí es esencial para la visibilidad.**
+- BitcoinerEvents, un sitio web creado por bitcoiners, para bitcoiners. **Te permite publicar los próximos eventos de tu comunidad**. En Francia, sin embargo, todavía no se utiliza mucho. **Nota (octubre de 2026):** este sitio está fuera de línea. [BitcoinOnly Events](https://bitcoinonly.events/) es un calendario equivalente que sigue en servicio.
 - Según el país, puede haber otras iniciativas locales. En Francia, por ejemplo, existe [Bitcoin.fr](https://Bitcoin.fr/events/categories/evenements/), que **enumera docenas de eventos de Bitcoin cada mes**. Así que si aún no les has seguido en Twitter o no te has puesto en contacto con ellos para compartir información sobre tu comunidad y eventos, ¡ahora es el momento! **Para ayudar a mantener actualizado el calendario francés de eventos, sería estupendo que todas las comunidades francesas de Bitcoin adquirieran el hábito de:**
     - Mencionar @bitcoinpointfr en Twitter para cada nuevo evento comunitario
     - Fijar nuevos anuncios de eventos en su grupo de Telegram.
@@ -847,7 +847,7 @@ Del mismo modo, **[Orangepillapp](https://www.orangepillapp.com/)** es una aplic
 
 Aunque estas dos últimas plataformas pueden ayudar a aumentar la visibilidad, no se recomiendan a la hora de lanzar una comunidad, simplemente porque no son gratuitas.
 
-**Empezar con un listado en [btcmap.org](https://btcmap.org/), [BitcoinerEvents](https://www.bitcoinerevents.com/) y para las comunidades francesas, en [Bitcoin.fr](https://Bitcoin.fr) es más que suficiente**.
+**Empezar con un listado en [btcmap.org](https://btcmap.org/), [BitcoinOnly Events](https://bitcoinonly.events/) y para las comunidades francesas, en [Bitcoin.fr](https://Bitcoin.fr) es más que suficiente**.
 
 ¡Enhorabuena! Tu **comunidad está creada**, tus **visuales están listos**, tus **objetivos fijados**, tus **canales de comunicación en marcha**, tus **redes sociales lanzadas** y tu **estrategia de visibilidad decidida**.
 
@@ -902,7 +902,7 @@ Si quieres prepararte para los momentos más tranquilos, puedes planificar algun
 - Trayendo un **Nerdminer**, Bitaxe, FPGA o incluso ASIC
 - Teniendo un **volante Bitcoin**
 - Ideando un elemento visual o logotipo de Bitcoin para tu comunidad
-- Jugando a un **[juego de cartas Bitcoin](https://www.Maximalist.ovh/accueil/20-game-le-Coin-de-table.html)**
+- Jugando a un **[juego de cartas Bitcoin](https://bitcoinbazar.fr/products/jeu-de-societe-le-coin-de-table)**
 - Mostrando el mapa **[btcmap.org](https://btcmap.org/)** de comunidades y comerciantes
 - Enviando o recibiendo Bitcoin utilizando **Lightning**.
 
@@ -1156,7 +1156,7 @@ Dependiendo de tu disponibilidad y del nivel de implicación en tu comunidad, pu
 
 - Noche de restaurantes para el **Día de la Pizza** el 22 de mayo
 - Una noche o un fin de semana para celebrar el próximo **Halving**
-- Una **noche de juegos** en familia sobre Bitcoin y su funcionamiento, utilizando juegos como [Le Coin de Table](https://www.Maximalist.ovh/) o [SHAmory](https://shamory.com/)
+- Una **noche de juegos** en familia sobre Bitcoin y su funcionamiento, utilizando juegos como [Le Coin de Table](https://bitcoinbazar.fr/products/jeu-de-societe-le-coin-de-table) o [SHAmory](https://shamory.com/)
 - Un **taller de minado** que presenta diferentes tipos de hardware (CPU, GPU, FPGA, ASIC, Nerdminer, Bitaxe)
 - Una **tarde o noche para principiantes**, con talleres temáticos
 - Un **encuentro conjunto con las comunidades vecinas**
@@ -1197,7 +1197,7 @@ En lugares privados como conciertos, bares o estadios, comprueba si ya hay pegat
 
 Otro proyecto que puedes poner en marcha fácilmente es **crear una biblioteca en tus reuniones**.
 
-Se podría invitar a los participantes que deseen compartir su material de lectura a traer un libro relacionado con Bitcoin. Si alguien más en la reunión quiere tomarlo prestado, se podría acordar un préstamo con el propietario en intercambio por un depósito, por ejemplo, 21.000 satoshis a través de Lightning.
+Se podría invitar a los participantes que deseen compartir su material de lectura a traer un libro relacionado con Bitcoin. Si alguien más en la reunión quiere tomarlo prestado, se podría acordar un préstamo con el propietario en intercambio por un depósito, por ejemplo, 21.000 satoshis a través de [Lightning](https://planb.academy/resources/glossary/lightning-network).
 
 Para el propietario, este depósito le ayuda a cubrir posibles pérdidas o robos. Para el prestatario, es un incentivo para volver a un futuro encuentro y recuperar su depósito.
 
@@ -1243,7 +1243,7 @@ También puedes diseñar un folleto específico para tu comunidad o reunión, en
 
 Ya hay varios folletos **disponibles como código abierto en la [Bitcoin Teaching Toolbox](https://planb.academy/fr/resources/bet)** en planB.network y con el tiempo se irán añadiendo más.
 
-Un ejemplo es un [folleto completo de fuentes](https://profedustream.substack.com/p/21-raisons-dutiliser-Bitcoin) con 21 razones para utilizar Bitcoin. Su diseño también está [disponible en código abierto](https://www.canva.com/design/DAFtAR1NauQ/ZDwl2CchIJ9Gpb36N6-7iw/edit?utm_content=DAFtAR1NauQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) para que lo modifiques, adaptes y compartas. No olvides citar las fuentes.
+Un ejemplo es un [folleto completo de fuentes](https://profedustream.substack.com/p/21-raisons-dutiliser-bitcoin) con 21 razones para utilizar Bitcoin. Su diseño también está [disponible en código abierto](https://www.canva.com/design/DAFtAR1NauQ/ZDwl2CchIJ9Gpb36N6-7iw/edit?utm_content=DAFtAR1NauQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) para que lo modifiques, adaptes y compartas. No olvides citar las fuentes.
 
 ![image](assets/es/041.webp)
 
@@ -1271,7 +1271,7 @@ Aunque dejar el libro blanco de Bitcoin es simbólico, suele ser demasiado compl
 - Una introducción accesible y bien documentada a Bitcoin, sus usos y los problemas que resuelve
 - El libro blanco Bitcoin, traducido a tu idioma.
 
-Aquí está [el folleto compartido entre los bitcoiners franceses](https://profedustream.substack.com/p/Bitcoin-la-naissance-dune-nouvelle) que se ha colocado en decenas de librerías de todo el país. Su diseño también está [disponible como código abierto](https://www.canva.com/design/DAFs18FSoVM/Sy0QsfUkycTgXveeGgutBg/edit?utm_content=DAFs18FSoVM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton).
+Aquí está [el folleto compartido entre los bitcoiners franceses](https://profedustream.substack.com/p/bitcoin-la-naissance-dune-nouvelle) que se ha colocado en decenas de librerías de todo el país. Su diseño también está [disponible como código abierto](https://www.canva.com/design/DAFs18FSoVM/Sy0QsfUkycTgXveeGgutBg/edit?utm_content=DAFs18FSoVM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton).
 
 ![image](assets/es/045.webp)
 
@@ -1633,7 +1633,7 @@ Con este aumento de la asistencia:
 - Si ves que el número de asistentes se vuelve abrumador, puedes, para futuros meetups, **exigir a los participantes que se inscriban** (a través de la aplicación Meetup o de un sencillo formulario) o **celebrar varios meetups cada mes** (por ejemplo: un meetup para principiantes, otro para intermedios y otro para avanzados).
 - Al mismo tiempo, es de esperar que haya muchos recién llegados al ecosistema, a menudo con el objetivo principal de ganar dinero. Para **mantener las conversaciones centradas en Bitcoin** en estos encuentros de rápido crecimiento, es una buena idea:
 
-a) Incluir una **presentación temática de Bitcoin** durante estos eventos, ya que esto naturalmente dirigirá gran parte de la conversación hacia ese tema (y la alejará del último proyecto supuestamente "revolucionario" de shitcoin)
+a) Incluir una **presentación temática de Bitcoin** durante estos eventos, ya que esto naturalmente dirigirá gran parte de la conversación hacia ese tema (y la alejará del último proyecto supuestamente "revolucionario" de [shitcoin](https://planb.academy/resources/glossary/shitcoin))
 
 b) **Evita juntarte sólo con otros bitcoiners**. En lugar de eso, **acércate a los recién llegados**, aunque sea al fondo de la sala para saludarles. A partir de ahí, puedes hablarles de por qué han venido, qué buscan, los objetivos (o incluso los principios básicos) de tu comunidad, etc.
 
@@ -1647,7 +1647,7 @@ Afortunadamente, estas situaciones son poco frecuentes y a menudo más absurdas 
 
 Para tu tranquilidad: Mientras no infrinjas personalmente la ley ni facilites directamente transacciones ilegales, no serás legalmente responsable de las acciones de los demás en tu evento (al menos según la legislación francesa).
 
-En un mundo ideal, tendrías un **espacio lo suficientemente grande como para alojar a varias docenas de personas** a medida que crece tu comunidad y también construirías **fuertes relaciones entre bitcoiners** y futuros bitcoiners durante el mercado bajista, de modo que cuando llegue la carrera alcista, tengas el mayor número posible de personas dispuestas a dar la píldora naranja a los demás.
+En un mundo ideal, tendrías un **espacio lo suficientemente grande como para alojar a varias docenas de personas** a medida que crece tu comunidad y también construirías **fuertes relaciones entre bitcoiners** y futuros bitcoiners durante el [mercado bajista](https://planb.academy/resources/glossary/bear-market), de modo que cuando llegue la [carrera alcista](https://planb.academy/resources/glossary/bull-market), tengas el mayor número posible de personas dispuestas a dar la píldora naranja a los demás.
 
 ## Descentralizar la organización comunitaria
 

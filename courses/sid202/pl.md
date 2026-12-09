@@ -86,10 +86,10 @@ Gotowy do odkrycia potencjału Elements i Liquid Sidechain? Zaczynajmy!
 Elements to platforma typu open source, obsługująca Sidechain, zapewniająca dostęp do zaawansowanych funkcji opracowanych przez członków społeczności, takich jak Confidential Transactions i Issued Assets.
 
 
-Elements jest w swej istocie protokołem, który umożliwia osiągnięcie konsensusu wokół historii transakcji i zasad, które regulują transfer i tworzenie aktywów przechowywanych w rozproszonym Blockchain Ledger.
+Elements jest w swej istocie protokołem, który umożliwia osiągnięcie [konsensusu](https://planb.academy/resources/glossary/consensus) wokół historii [transakcji](https://planb.academy/resources/glossary/transaction-tx) i zasad, które regulują transfer i tworzenie aktywów przechowywanych w rozproszonym [Blockchain](https://planb.academy/resources/glossary/blockchain) Ledger.
 
 
-Więcej podstawowych informacji na temat Elements można znaleźć na stronie internetowej projektu Elements (https://elementsproject.org/), oficjalnym blogu Liquid (https://blog.Liquid.net/) i portalu deweloperskim (https://Liquid.net/devs).
+Więcej podstawowych informacji na temat Elements można znaleźć na stronie internetowej projektu Elements (https://elementsproject.org/), oficjalnym blogu Liquid (https://blog.Liquid.net/) i portalu deweloperskim (https://liquid.net/developers).
 
 
 ### Elements
@@ -125,7 +125,7 @@ Elements to platforma Blockchain ogólnego przeznaczenia, którą można równie
 #### Podpisane bloki
 
 
-Elements wykorzystuje Strong Federation sygnatariuszy, zwanych Block Signers, którzy podpisują i tworzą bloki w niezawodny i terminowy sposób. Eliminuje to opóźnienie transakcji procesu PoW Mining, który podlega dużej wariancji czasu bloku ze względu na losowy rozkład poisson. Sfederowany proces block signing osiąga niezawodne tworzenie bloków bez wprowadzania potrzeby zaufania strony trzeciej lub obliczeniowego `algorytmu` opartego na Mining.
+Elements wykorzystuje Strong Federation sygnatariuszy, zwanych Block Signers, którzy podpisują i tworzą [bloki](https://planb.academy/resources/glossary/block) w niezawodny i terminowy sposób. Eliminuje to opóźnienie transakcji procesu PoW Mining, który podlega dużej wariancji czasu bloku ze względu na losowy rozkład poisson. Sfederowany proces block signing osiąga niezawodne tworzenie bloków bez wprowadzania potrzeby zaufania strony trzeciej lub obliczeniowego `algorytmu` opartego na Mining.
 
 
 Elements dodaje wszystkie te funkcje do bazy kodowej Bitcoin Core, rozszerzając możliwości protokołu mainchain i umożliwiając nowe biznesowe przypadki użycia po wdrożeniu jako Sidechain lub jako samodzielne rozwiązanie Blockchain.
@@ -146,7 +146,7 @@ Elements dodaje wszystkie te funkcje do bazy kodowej Bitcoin Core, rozszerzając
 :::video id=7c8c7981-11e5-47a2-a257-ef998f4892f5:::
 
 
-Elements zapewnia techniczne rozwiązanie problemów, z którymi codziennie borykają się użytkownicy Blockchain: opóźnienia transakcji, brak prywatności i ryzyko zamienności.
+Elements zapewnia techniczne rozwiązanie problemów, z którymi codziennie borykają się użytkownicy Blockchain: opóźnienia transakcji, brak prywatności i ryzyko [zamienności](https://planb.academy/resources/glossary/fungibility).
 
 
 Elements przezwycięża te problemy dzięki wykorzystaniu sfederowanych block signing i Confidential Transactions.
@@ -182,7 +182,7 @@ Działania, które może wykonać członek Strong Federation, są podzielone mi�
 W połączeniu role tych uczestników pozwalają Elements zapewnić zarówno szybkie tworzenie bloków (szybsze i ostateczne potwierdzenie transakcji), jak i bezpieczne, zbywalne aktywa (aktywa powiązane bezpośrednio z innym Blockchain).
 
 
-Dokument Strong Federations można przeczytać tutaj: https://blockstream.com/strong-federations.pdf
+[Dokument](https://planb.academy/resources/glossary/white-paper) Strong Federations można przeczytać tutaj: https://blockstream.com/strong-federations.pdf
 
 
 ### Sygnatariusze bloku
@@ -232,7 +232,7 @@ Aby Sidechain działał w sposób godny zaufania, musi umożliwiać uczestnikom 
 Funkcja Federated 2-Way Peg umożliwia interoperacyjność aktywów z innymi blockchainami i reprezentowanie natywnych aktywów innego Blockchain. Poprzez powiązanie swojego Blockchain z innym, można rozszerzyć możliwości mainchain i przezwyciężyć niektóre z jego nieodłącznych ograniczeń.
 
 
-Na wysokim poziomie transfery do Sidechain mają miejsce, gdy ktoś wysyła aktywa mainchain do Address kontrolowanego przez watchmen Wallet z wieloma podpisami. To skutecznie zamraża aktywa na mainchain. Następnie watchmen zatwierdza transakcję i uwalnia taką samą ilość powiązanych aktywów w Sidechain. Zwolnione aktywa są wysyłane do Sidechain Wallet, który może udowodnić roszczenie do oryginalnych aktywów mainchain. Proces ten skutecznie przenosi aktywa z łańcucha nadrzędnego do Sidechain.
+Na wysokim poziomie transfery do Sidechain mają miejsce, gdy ktoś wysyła aktywa mainchain do Address kontrolowanego przez watchmen [Wallet](https://planb.academy/resources/glossary/wallet) z wieloma podpisami. To skutecznie zamraża aktywa na mainchain. Następnie watchmen zatwierdza transakcję i uwalnia taką samą ilość powiązanych aktywów w Sidechain. Zwolnione aktywa są wysyłane do Sidechain Wallet, który może udowodnić roszczenie do oryginalnych aktywów mainchain. Proces ten skutecznie przenosi aktywa z łańcucha nadrzędnego do Sidechain.
 
 
 Aby przenieść aktywa z powrotem do mainchain, użytkownik dokonuje specjalnej transakcji peg-out na Sidechain. Transakcja ta jest sprawdzana przez watchmen, który następnie podpisuje transakcję wydatkowania z wielopodpisowego Wallet, który kontroluje na mainchain. Próg liczby uczestników federacji musi zostać podpisany, zanim transakcja mainchain stanie się ważna. Gdy watchmen wysyła aktywa z powrotem do mainchain, niszczy również odpowiednią kwotę na Sidechain, skutecznie przenosząc aktywa między łańcuchami bloków.
@@ -250,7 +250,7 @@ Aby przenieść aktywa z powrotem do mainchain, użytkownik dokonuje specjalnej 
 Ponieważ Elements opiera się na bazie kodu Bitcoin, komponenty tworzące działającą sieć są bardzo podobne.
 
 
-Samo oprogramowanie węzła Elements nazywa się `elementsd` i działa jako daemon na komputerze użytkownika. daemon (lub usługa w systemie Windows) to program, który działa jako usługa w tle, nie wymagając bezpośredniej kontroli zalogowanego użytkownika.
+Samo oprogramowanie [węzła](https://planb.academy/resources/glossary/node) Elements nazywa się `elementsd` i działa jako daemon na komputerze użytkownika. daemon (lub usługa w systemie Windows) to program, który działa jako usługa w tle, nie wymagając bezpośredniej kontroli zalogowanego użytkownika.
 
 
 Uwaga: W całym tym dokumencie zawsze będziemy odnosić się do elementsd jako wersji daemon, ale wszystko można zrobić za pomocą Elements-qt, pod warunkiem, że opcja serwera jest włączona.
@@ -298,8 +298,8 @@ Niektóre rzeczy można zmienić za pomocą tych parametrów:
 - Zasób używany do uiszczania opłat transakcyjnych w sieci.
 - Miejsce przechowywania plików danych Blockchain.
 - Poświadczenia RPC używane do łączenia się z węzłem Bitcoin.
-- Próg `n z m`, który musi być spełniony i ważne klucze publiczne, które mogą podpisywać bloki.
-- Skrypt, który musi zostać spełniony w celu przeniesienia zasobów do i z Sidechain.
+- Próg `n z m`, który musi być spełniony i ważne [klucze publiczne](https://planb.academy/resources/glossary/public-key), które mogą podpisywać bloki.
+- [Skrypt](https://planb.academy/resources/glossary/script), który musi zostać spełniony w celu przeniesienia zasobów do i z Sidechain.
 - Czy połączyć się z węzłem Bitcoin jako Sidechain, czy nie.
 
 
@@ -447,7 +447,7 @@ To zwraca nieprzetworzone szczegóły transakcji. Jeśli spojrzysz na sekcję vo
 Pierwsze dwie sekcje vout pokazują "zakresy blinded" kwot wartości i dane Commitment, które działają jako dowód rzeczywistej kwoty i rodzaju aktywów będących przedmiotem transakcji.
 
 
-Nawet gdybyśmy zaimportowali klucz prywatny e2 do Wallet e1, nadal nie byłby on w stanie zobaczyć kwot i rodzaju aktywów będących przedmiotem transakcji, ponieważ nadal nie ma wiedzy o kluczu zaślepiającym używanym przez e2. Udowodnimy to, importując klucz prywatny używany przez Wallet e2 do Wallet e1. Najpierw musimy wyeksportować klucz z e2
+Nawet gdybyśmy zaimportowali [klucz prywatny](https://planb.academy/resources/glossary/private-key) e2 do Wallet e1, nadal nie byłby on w stanie zobaczyć kwot i rodzaju aktywów będących przedmiotem transakcji, ponieważ nadal nie ma wiedzy o kluczu zaślepiającym używanym przez e2. Udowodnimy to, importując klucz prywatny używany przez Wallet e2 do Wallet e1. Najpierw musimy wyeksportować klucz z e2
 
 
 ```
@@ -531,7 +531,7 @@ Wyemitowane aktywa również korzystają z Confidential Transactions i mogą by�
 Pierwszym krokiem jest uzyskanie dostępu do dwóch węzłów Elements, które nazwiemy e1 i e2. Węzły te zresetowały swoje łańcuchy bloków, a default asset został między nimi podzielony.
 
 
-Oba węzły znajdują się w tej samej sieci lokalnej i są ze sobą połączone, a zatem współdzielą te same transakcje w swoich transakcyjnych Mempool i identycznych łańcuchach bloków. Chociaż działają na tej samej maszynie, warto zauważyć, że nie współdzielą tych samych rzeczywistych plików Blockchain. Każdy węzeł zarządza własną lokalną kopią Blockchain, która zawiera tę samą historię transakcji, ponieważ są one w konsensusie i przestrzegają tych samych zasad protokołu, co każdy inny.
+Oba węzły znajdują się w tej samej sieci lokalnej i są ze sobą połączone, a zatem współdzielą te same transakcje w swoich transakcyjnych [Mempool](https://planb.academy/resources/glossary/mempool) i identycznych łańcuchach bloków. Chociaż działają na tej samej maszynie, warto zauważyć, że nie współdzielą tych samych rzeczywistych plików Blockchain. Każdy węzeł zarządza własną lokalną kopią Blockchain, która zawiera tę samą historię transakcji, ponieważ są one w konsensusie i przestrzegają tych samych zasad protokołu, co każdy inny.
 
 
 Zacznijmy od sprawdzenia widoku każdego węzła na istniejące emisje aktywów w sieci.
@@ -1268,7 +1268,7 @@ e2-cli importprivkey <priv-key-1>
 ```
 
 
-Teraz musimy dojrzeć niektóre bloki w obu łańcuchach. Dojrzałość bloków jest wymogiem procesu peg, ponieważ chroni przed reorganizacją bloków na mainchain prowadzącą do inflacji pegged asset Supply w Sidechain.
+Teraz musimy dojrzeć niektóre bloki w obu łańcuchach. Dojrzałość bloków jest wymogiem procesu peg, ponieważ chroni przed reorganizacją bloków na mainchain prowadzącą do [inflacji](https://planb.academy/resources/glossary/inflation) pegged asset Supply w Sidechain.
 
 
 Aby ta sekcja skupiała się na kołku federacyjnym, będziemy generować bloki bez użycia modelu block signing, któremu przyjrzeliśmy się w ostatniej sekcji, i powrócimy do używania polecenia "generate" do tworzenia nowych bloków.
@@ -1436,7 +1436,7 @@ W tej sekcji zobaczyliśmy, jak to zrobić:
 
 
 
-Aby umożliwić Elements pracę jako Sidechain, blok Genesis w jego Blockchain musi zostać utworzony z `fedpegscript` na miejscu. Odbywa się to poprzez przekazanie parametru `fedpegscript` podczas uruchamiania węzła. Skrypt ten będzie następnie stanowił część reguł konsensusu Elements Blockchain i umożliwi zatwierdzanie i wykonywanie żądań peg-in i peg-out.
+Aby umożliwić Elements pracę jako Sidechain, [blok Genesis](https://planb.academy/resources/glossary/genesis-block) w jego Blockchain musi zostać utworzony z `fedpegscript` na miejscu. Odbywa się to poprzez przekazanie parametru `fedpegscript` podczas uruchamiania węzła. Skrypt ten będzie następnie stanowił część reguł konsensusu Elements Blockchain i umożliwi zatwierdzanie i wykonywanie żądań peg-in i peg-out.
 
 
 Skrypt `fedpegscript` składa się z kluczy publicznych kontrolowanych przez osoby upoważnione do wykonywania akcji peg. Poniżej przedstawiono przykładowy format fedpegscript z 2 na 2 wielopodpisami:

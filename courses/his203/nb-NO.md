@@ -191,7 +191,7 @@ Tusen takk til Loïc Morel for hans grundige korrekturlesing!
 
 
 
-Spørsmålet om forholdet mellom kryptovaluta og autoritet dukket ganske raskt opp i historien til Bitcoin. I desember 2010 trakk Satoshi Nakamoto seg fra offentligheten etter publiseringen av en artikkel i PC World som oppfordret WikiLeaks til å bruke Bitcoin. Som for å bekrefte intuisjonen hans, trakk artikkelen massiv oppmerksomhet til Bitcoin, og prisen steg fra 0,20 dollar til 32 dollar på bare noen få måneder. Satoshi fortsatte å kommunisere privat med sine nærmeste medarbeidere og forsvant til slutt våren 2011. Den siste meldingen fra Gavin Andresen, utvikleren som hadde overtatt prosjektet, informerte Bitcoins skaper om at han hadde blitt kontaktet av In-Q-Tel, et investeringsfond som forvaltes av CIA. Pandoras eske var virkelig åpen.
+Spørsmålet om forholdet mellom [kryptovaluta](https://planb.academy/resources/glossary/cryptocurrency) og autoritet dukket ganske raskt opp i historien til Bitcoin. I desember 2010 trakk Satoshi Nakamoto seg fra offentligheten etter publiseringen av en artikkel i PC World som oppfordret WikiLeaks til å bruke Bitcoin. Som for å bekrefte intuisjonen hans, trakk artikkelen massiv oppmerksomhet til Bitcoin, og prisen steg fra 0,20 dollar til 32 dollar på bare noen få måneder. Satoshi fortsatte å kommunisere privat med sine nærmeste medarbeidere og forsvant til slutt våren 2011. Den siste meldingen fra Gavin Andresen, utvikleren som hadde overtatt prosjektet, informerte Bitcoins skaper om at han hadde blitt kontaktet av In-Q-Tel, et investeringsfond som forvaltes av CIA. Pandoras eske var virkelig åpen.
 
 
 
@@ -387,7 +387,7 @@ Ikke alle ønsket publisiteten generated av Gawker-artikkelen velkommen. Det fak
 
 
 
-Spesielt programmereren Jeff Garzik, som var involvert i utviklingen av programvaren på den tiden, likte dårlig denne uvelkomne assosiasjonen. Etter at artikkelen ble publisert, tok han personlig [kontakt](https://www.theatlantic.com/technology/archive/2011/06/libertarian-dream-a-site-where-you-buy-drugs-with-digital-dollars/239776/) Adrien Chen via e-post for å forklare at Bitcoin ikke var så anonymt som det så ut til, ettersom alle transaksjoner ble permanent registrert i blokkjeden. Han avsluttet e-posten sin med denne vurderingen:
+Spesielt programmereren Jeff Garzik, som var involvert i utviklingen av programvaren på den tiden, likte dårlig denne uvelkomne assosiasjonen. Etter at artikkelen ble publisert, tok han personlig [kontakt](https://www.theatlantic.com/technology/archive/2011/06/libertarian-dream-a-site-where-you-buy-drugs-with-digital-dollars/239776/) Adrien Chen via e-post for å forklare at Bitcoin ikke var så anonymt som det så ut til, ettersom alle transaksjoner ble permanent registrert i [blokkjeden](https://planb.academy/resources/glossary/blockchain). Han avsluttet e-posten sin med denne vurderingen:
 
 
 > "Å forsøke å gjennomføre større ulovlige transaksjoner med bitcoin, gitt eksisterende statistiske analyseteknikker som brukes av politimyndigheter, er ganske dumt."
@@ -523,7 +523,7 @@ Som vi sa i begynnelsen av 2011, var Mt. Gox-plattformen ikke sikker. Og den var
 Den 1. mars 2011, akkurat da overføringen var i ferd med å bli offisiell, forsvant 80 000 bitcoins (https://mempool.space/tx/e67a0550848b7932d7796aeea16ab0e48a5cfe81c4e8cca2c5b03e0416850114) ut i løse luften takket være ondsinnet tilgang til nettstedets wallet.dat-fil. Den 3. oppdaget Jed McCaleb uttaket og [informerte](https://web.archive.org/web/20200427200314/https://courts.ms.gov/appellatecourts/docket/sendPDF.php?f=dc00001_live.SCT.17.M.1681.102741.5.pdf&c=87490&a=N&s=2) Mark på IRC om at "noe ille hadde skjedd". Det var et stort tap (én bitcoin ble solgt for 0,92 dollar på det tidspunktet), som skulle vokse seg større og større i løpet av de neste månedene i takt med den enestående prisstigningen.
 
 
-Dette problemet ble [nevnt](https://web.archive.org/web/20170602025506/http://www.thedailybeast.com/web/20170602025506/http://www.thedailybeast.com/behind-the-biggest-bitcoin-heist-in-history-inside-the-implosion-of-mt-gox) av Jed den 18. april i en e-post til Mark, der han skrev:
+Dette problemet ble [nevnt](https://web.archive.org/web/20170602025506/http://www.thedailybeast.com/behind-the-biggest-bitcoin-heist-in-history-inside-the-implosion-of-mt-gox) av Jed den 18. april i en e-post til Mark, der han skrev:
 
 
 > "Jeg kan ikke fortelle hvor stort et problem det vil være å mangle 80k BTC hvis prisen går til $ 100 eller noe. Det er ganske mye å skylde på det tidspunktet, men mtgox burde ha tjent massevis av BTC (Bitcoin) å komme dit. Det er også fortsatt det faktum at BTC (Bitcoin) -balansen sannsynligvis aldri vil falle under 80k. Så kanskje du egentlig ikke trenger å bekymre deg for det."
@@ -608,7 +608,7 @@ Den 6. juni lanserte Bitcoin Consultancy (https://bitcointalk.org/index.php?topi
 
 
 
-I Øst-Europa ble Bitomat-plattformen, med base i Polen, [lansert](https://forum.bitcoin.pl/viewtopic.php?f=7&t=166#p871) 4. april. Grensesnittet var rudimentært, men gjorde det mulig for polske brukere å veksle zlotyene sine til bitcoins. Det er også verdt å nevne Cavirtex, [åpnet](https://bitcointalk.org/index.php?topic=25312.msg314448#msg314448) 2. juli, som opererte i Canada.
+I Øst-Europa ble Bitomat-plattformen, med base i Polen, [lansert](https://web.archive.org/web/20171125014654/https://forum.bitcoin.pl/viewtopic.php?f=7&t=166) 4. april. Grensesnittet var rudimentært, men gjorde det mulig for polske brukere å veksle zlotyene sine til bitcoins. Det er også verdt å nevne Cavirtex, [åpnet](https://bitcointalk.org/index.php?topic=25312.msg314448#msg314448) 2. juli, som opererte i Canada.
 
 
 
@@ -908,11 +908,11 @@ I 2011 flyttet han til Portsmouth, New Hampshire, som en del av *Free State Proj
 
 > "Den dagen var en av de viktigste dagene i livet mitt. Det var som å oppdage en stor sannhet, som å se inn i fremtiden. Jeg sluttet med alt jeg holdt på med og hoppet ned i kaninhullet."
 
-Motivasjonen hans var hovedsakelig ideologisk: Han lot seg forføre av systemets ustoppelige natur og umuligheten av å skape mer penger enn planlagt. Han [så](https://silverunderground.com/2011/06/bitcoin-the-separation-of-money-and-state/) Bitcoin som legemliggjøringen av "skillet mellom penger og stat". Han var også overbevist av den agoristiske praksisen som Samuel Konkin hadde fremmet, og [mente](https://bitcointalk.org/index.php?topic=34657.msg431717#msg431717) at "Bitcoin er for agorismen det gjellene er for fisken", det vil si et viktig tannhjul.
+Motivasjonen hans var hovedsakelig ideologisk: Han lot seg forføre av systemets ustoppelige natur og umuligheten av å skape mer penger enn planlagt. Han [så](https://silverunderground.com/2011/06/bitcoin-the-separation-of-money-and-state/) Bitcoin som legemliggjøringen av "skillet mellom penger og stat". Han var også overbevist av den agoristiske praksisen som Samuel Konkin hadde fremmet, og [mente](https://bitcointalk.org/index.php?topic=34657.msg431717#msg431717) at "Bitcoin er for [agorismen](https://planb.academy/resources/glossary/agorism) det gjellene er for fisken", det vil si et viktig tannhjul.
 
 
 
-I juni kjøpte Erik Voorhees en stor mengde bitcoins på et tidspunkt da prisen var på sitt høyeste. Han [prøvde](https://bitcointalk.org/index.php?topic=24198.msg300745#msg300745) GPU mining, men kjæresten likte den ikke, og han ble tvunget til å selge maskinene sine. I august reiste han til New York for å delta på en konferanse i regi av Bruce Wagner, der han møtte mange av aktørene i økosystemet.
+I juni kjøpte Erik Voorhees en stor mengde bitcoins på et tidspunkt da prisen var på sitt høyeste. Han [prøvde](https://bitcointalk.org/index.php?topic=24198.msg300745#msg300745) GPU [mining](https://planb.academy/resources/glossary/mining), men kjæresten likte den ikke, og han ble tvunget til å selge maskinene sine. I august reiste han til New York for å delta på en konferanse i regi av Bruce Wagner, der han møtte mange av aktørene i økosystemet.
 
 
 
@@ -932,7 +932,7 @@ Med Bitcoin hadde Ira Miller som mål "å bygge alternative systemer, for å kon
 
 
 
-De to mennene kommer godt overens, og ferdighetene deres utfyller hverandre. I august søkte Erik Voorhees etter en programmerer til å utvikle en av ideene sine, og Ira takket ja. Det var FeedZeBirds (bokstavelig talt "mate fuglene"), en annonseplattform som gjorde det mulig for brukere å booste innhold på Twitter ved å kjøpe retweets, som de [lanserte] (https://bitcointalk.org/index.php?topic=52638.msg628165#msg628165) den 23. november. Det var en tvilsom bruk (Twitter oppmuntret absolutt ikke til denne typen atferd), og utnyttet Bitcoins sensurmotstand og mangel på transaksjonsgebyrer. Den 28. november dukket de to partnerne [opp](https://www.youtube.com/watch?v=VuLAhZsFc1A) på *Bitcoin Show* for å markedsføre produktet sitt. Deretter utviklet de også betalingsprosessoren Paysius og e-postoverføringstjenesten Coinapult.
+De to mennene kommer godt overens, og ferdighetene deres utfyller hverandre. I august søkte Erik Voorhees etter en programmerer til å utvikle en av ideene sine, og Ira takket ja. Det var FeedZeBirds (bokstavelig talt "mate fuglene"), en annonseplattform som gjorde det mulig for brukere å booste innhold på Twitter ved å kjøpe retweets, som de [lanserte] (https://bitcointalk.org/index.php?topic=52638.msg628165#msg628165) den 23. november. Det var en tvilsom bruk (Twitter oppmuntret absolutt ikke til denne typen atferd), og utnyttet Bitcoins sensurmotstand og mangel på [transaksjonsgebyrer](https://planb.academy/resources/glossary/transaction-fees). Den 28. november dukket de to partnerne [opp](https://www.youtube.com/watch?v=VuLAhZsFc1A) på *Bitcoin Show* for å markedsføre produktet sitt. Deretter utviklet de også betalingsprosessoren Paysius og e-postoverføringstjenesten Coinapult.
 
 
 
@@ -1230,11 +1230,11 @@ I begynnelsen av mars 2012 aksepterte Bitcoinica [https://bitcointalk.org/index.
 
 
 
-I 2011 førte Bitcoins manglende behov for autorisasjon til at medlemmene i samfunnet så for seg bruksområder som gikk utover enkel pengeutveksling og spekulasjon. De ønsket å liberalisere investeringene ved å gjøre det mulig å utstede aksjer og obligasjoner for selskaper i økosystemet. Målet var å omgå regelverket fra *Securities and Exchange Commission* i USA (det amerikanske motstykket til AMF) ved å [dra nytte](http://trilema.com/2012/the-reasons-why-bitcoin-securities-cant-be-regulated-by-the-sec/) av Bitcoins innovative karakter og den juridiske uklarheten som omgir den. Tanken var å skape en alternativ modell til det klassiske finanssystemet, som kunne være selvforsterkende i henhold til den agoristiske tilnærmingen.
+I 2011 førte Bitcoins manglende behov for autorisasjon til at medlemmene i samfunnet så for seg bruksområder som gikk utover enkel pengeutveksling og spekulasjon. De ønsket å liberalisere investeringene ved å gjøre det mulig å utstede aksjer og obligasjoner for selskaper i økosystemet. Målet var å omgå regelverket fra *Securities and Exchange Commission* i USA (det amerikanske motstykket til AMF) ved å [dra nytte](https://web.archive.org/web/20260609181633/http://trilema.com/2012/the-reasons-why-bitcoin-securities-cant-be-regulated-by-the-sec/) av Bitcoins innovative karakter og den juridiske uklarheten som omgir den. Tanken var å skape en alternativ modell til det klassiske finanssystemet, som kunne være selvforsterkende i henhold til den agoristiske tilnærmingen.
 
 
 
-En av de involverte i denne bevegelsen var James McCarthy, som brukte pseudonymet Nefario på Bitcoin-forumet, med referanse til figuren med samme navn i animasjonsfilmen *Despicable Me*. Nefario var en ire bosatt i Kina, med jobb som engelskprofessor ved et universitet. Han var interessert i den østerrikske skolen og ideene til cypherpunkerne, og [erklærte](https://web.archive.org/web/20110607050421/http://bitcoinweekly.com/articles/interview-with-nefario-founder-of-bitcoin-global) seg selv for å være "noe av en cypherpunk". Han [oppdaget](https://bitcointalk.org/index.php?topic=2502.msg33800#msg33800) eksistensen av Bitcoin i 2010 og utvunnet over tusen av dem. Deretter ble han involvert i flere prosjekter, blant annet nettmagasinprosjektet Bitcoin Weekly.
+En av de involverte i denne bevegelsen var James McCarthy, som brukte pseudonymet Nefario på Bitcoin-forumet, med referanse til figuren med samme navn i animasjonsfilmen *Despicable Me*. Nefario var en ire bosatt i Kina, med jobb som engelskprofessor ved et universitet. Han var interessert i [den østerrikske skolen](https://planb.academy/resources/glossary/austrian-school) og ideene til cypherpunkerne, og [erklærte](https://web.archive.org/web/20110607050421/http://bitcoinweekly.com/articles/interview-with-nefario-founder-of-bitcoin-global) seg selv for å være "noe av en cypherpunk". Han [oppdaget](https://bitcointalk.org/index.php?topic=2502.msg33800#msg33800) eksistensen av Bitcoin i 2010 og utvunnet over tusen av dem. Deretter ble han involvert i flere prosjekter, blant annet nettmagasinprosjektet Bitcoin Weekly.
 
 
 
@@ -1270,7 +1270,7 @@ Til tross for dette fortsatte GLBSE å operere. Tidlig på høsten var rundt 30 
 
 
 
-Et annet slikt prosjekt som dukket opp en tid senere, var MPEx, som ble skapt av en svært kontroversiell figur ved navn Mircea Popescu. Han var rumener, opprinnelig fra Transilvania, og var en produktiv skribent på bloggen [Trilema] (http://trilema.com/archives-categories/): Han skrev om alle emner (filosofi, politikk, seksualitet), i en bevisst provoserende stil, først på rumensk. Sommeren 2011 ble han interessert i Bitcoin og begynte å [snakke](http://trilema.com/2011/ce-este-bitcoin/) om det på bloggen sin.
+Et annet slikt prosjekt som dukket opp en tid senere, var MPEx, som ble skapt av en svært kontroversiell figur ved navn Mircea Popescu. Han var rumener, opprinnelig fra Transilvania, og var en produktiv skribent på bloggen [Trilema] (https://web.archive.org/web/20260819184811/http://trilema.com/archives-categories/): Han skrev om alle emner (filosofi, politikk, seksualitet), i en bevisst provoserende stil, først på rumensk. Sommeren 2011 ble han interessert i Bitcoin og begynte å [snakke](https://web.archive.org/web/20260606201229/http://trilema.com/2011/ce-este-bitcoin/) om det på bloggen sin.
 
 
 
@@ -1286,7 +1286,7 @@ I august åpnet Mircea [https://bitcointalk.org/index.php?topic=15672.msg444367#
 
 
 
-I slutten av februar 2012 fortsatte han med en [pengeinnsamling](http://trilema.com/2012/sa-ne-jucam-de-a-investitiile-n-bitcoini/#comment-78745) ved å utstede aksjer og obligasjoner, og samlet inn over 3200 bitcoins, eller rundt 16 000 dollar på den tiden. Den 11. april, etter en betafase, ble plattformen [endelig](https://bitcointalk.org/index.php?topic=76239.msg845954#msg845954) plattformen endelig en bitcoin-børs som tillater utstedelse og handel med ulike aksjer, og ble omdøpt til MPEx(for "Mircea Popescu's Exchange").
+I slutten av februar 2012 fortsatte han med en [pengeinnsamling](https://web.archive.org/web/20260420162641/http://trilema.com/2012/sa-ne-jucam-de-a-investitiile-n-bitcoini/#comment-78745) ved å utstede aksjer og obligasjoner, og samlet inn over 3200 bitcoins, eller rundt 16 000 dollar på den tiden. Den 11. april, etter en betafase, ble plattformen [endelig](https://bitcointalk.org/index.php?topic=76239.msg845954#msg845954) plattformen endelig en bitcoin-børs som tillater utstedelse og handel med ulike aksjer, og ble omdøpt til MPEx(for "Mircea Popescu's Exchange").
 
 
 
@@ -1298,7 +1298,7 @@ I slutten av februar 2012 fortsatte han med en [pengeinnsamling](http://trilema.
 
 
 
-Plattformen skulle komme til å oppnå en viss grad av suksess, og var blant annet vertskap for "børsnoteringen" av SatoshiDICE, nettkasinoet som drives av Erik Voorhees. Den utviklet seg over tid, og [integrerte](http://trilema.com/2012/futures-on-mpex/) futureskontrakter i desember.
+Plattformen skulle komme til å oppnå en viss grad av suksess, og var blant annet vertskap for "børsnoteringen" av SatoshiDICE, nettkasinoet som drives av Erik Voorhees. Den utviklet seg over tid, og [integrerte](https://web.archive.org/web/20260608143158/http://trilema.com/2012/futures-on-mpex/) futureskontrakter i desember.
 
 
 
@@ -1428,7 +1428,7 @@ Problemet med fullstendige implementasjoner er at de er ressurskrevende og uprak
 
 
 
-Den første ideen var å bruke en node som en ekstern server, som brukeren har full tillit til. I februar 2011 lanserte Amir Taaki [https://bitcointalk.org/index.php?topic=3451.msg48538#msg48538] en programvareklient for å administrere en wallet lokalt ved å koble seg til en eksisterende node kalt Spesmilo. Klienten kjørte opprinnelig på Linux, men ble snart portert til Windows. Navnet var en referanse til spesmilo, den gamle internasjonale valutaenheten som ble foreslått av den sveitsiske matematikeren René de Saussure (broren til lingvisten Ferdinand) i 1907, som en del av Esperanto-prosjektet.
+Den første ideen var å bruke en [node](https://planb.academy/resources/glossary/node) som en ekstern server, som brukeren har full tillit til. I februar 2011 lanserte Amir Taaki [https://bitcointalk.org/index.php?topic=3451.msg48538#msg48538] en programvareklient for å administrere en wallet lokalt ved å koble seg til en eksisterende node kalt Spesmilo. Klienten kjørte opprinnelig på Linux, men ble snart portert til Windows. Navnet var en referanse til spesmilo, den gamle internasjonale valutaenheten som ble foreslått av den sveitsiske matematikeren René de Saussure (broren til lingvisten Ferdinand) i 1907, som en del av Esperanto-prosjektet.
 
 
 
@@ -1484,7 +1484,7 @@ Deterministiske wallet er i stor grad skapt av den amerikanske utvikleren Gregor
 
 
 
-*Gregory Maxwell i 2006 (kilde: [Wikimedia](https://commons.wikimedia.org/wiki/File:Gmaxwell-boat.webp))*
+*Gregory Maxwell i 2006 (kilde: [Wikimedia](https://commons.wikimedia.org/wiki/File:Gmaxwell-boat.jpg))*
 
 
 
@@ -1498,7 +1498,7 @@ Det ble planlagt to typer avledning. Den ene typen (type 1) var enkel og generer
 
 
 
-Senere, i februar 2012, fant standardiseringen sted med [publiseringen](https://en.bitcoin.it/w/index.php?title=BIP_0032&oldid=26198) av BIP 32. Den beskrev den generelle strukturen til *Hierarkisk deterministisk Wallets*, HD Wallets, der avledninger brukes metodisk til å utlede seed nøkler og adresser. Den har gradvis blitt tatt i bruk av de fleste wallet opp gjennom årene.
+Senere, i februar 2012, fant standardiseringen sted med [publiseringen](https://en.bitcoin.it/w/index.php?title=BIP_0032&oldid=26198) av [BIP](https://planb.academy/resources/glossary/bip) 32. Den beskrev den generelle strukturen til *Hierarkisk deterministisk Wallets*, HD Wallets, der avledninger brukes metodisk til å utlede seed nøkler og adresser. Den har gradvis blitt tatt i bruk av de fleste wallet opp gjennom årene.
 
 
 
@@ -1700,7 +1700,7 @@ Bitbills hadde en viss suksess, men Doug Feigelson slet med å holde tritt med e
 
 
 
-Mike Caldwell var en 33 år gammel amerikansk utvikler som bodde i en forstad til Salt Lake City, Utah, og drev et firma for forretningsautomatisering ved navn [Swipeclock] (https://www.linkedin.com/company/swipeclock/). Pseudonymet hans, Casascius, er en latinisert form av CASAS, initialene til ordtaket *call a spade a spade*. Han var rasjonalist og fascinert av kryptografi, og ble tiltrukket av den tekniske siden ved Bitcoin. Han prøvde seg en stund på mining.
+Mike Caldwell var en 33 år gammel amerikansk utvikler som bodde i en forstad til Salt Lake City, Utah, og drev et firma for forretningsautomatisering ved navn [Swipeclock] (https://www.linkedin.com/company/swipeclock/). Pseudonymet hans, Casascius, er en latinisert form av CASAS, initialene til ordtaket *call a spade a spade*. Han var rasjonalist og fascinert av [kryptografi](https://planb.academy/resources/glossary/cryptography), og ble tiltrukket av den tekniske siden ved Bitcoin. Han prøvde seg en stund på mining.
 
 
 
@@ -1724,7 +1724,7 @@ Den 19. august offentliggjorde Casascius [delte](https://bitcointalk.org/index.p
 
 
 
-*Casascius' første bitcoins i 2011 (kilde: [casascius.com](https://www.casascius.com/casasciusphysicalbitcoins.webp))*
+*Casascius' første bitcoins i 2011 (kilde: [casascius.com](https://www.casascius.com/casasciusphysicalbitcoins.jpg))*
 
 
 
@@ -1757,7 +1757,7 @@ For å løse dette problemet og bryte sporbarheten av midler, ble løsningen myn
 
 
 
-Den første er BitLaundry. Denne tjenesten ble [lansert](https://bitcointalk.org/index.php?topic=963.msg11823#msg11823) i september 2010 av Peter Vessenes, en amerikansk gründer med en grad i kryptografi som oppdaget eksistensen av Bitcoin på tidspunktet for slashdotting. Blenderen [forsynte](https://maltemoeser.de/paper/money-laundering.pdf#page=5) brukeren med en engangsadresse, som midlene som skulle anonymiseres ble sendt til. Bitcoinsene ble deretter sendt tilbake i form av flere mynter (UTXO), i en transaksjon med flere innganger som inkluderer bitcoins fra andre brukere, noe som gjør blandingen effektiv. Gebyrene som ble belastet var rundt 2,5 % av det involverte beløpet. I mai 2011, da Peter Vessenes [overførte] (https://bitcointalk.org/index.php?topic=963.msg122955#msg122955) tjenesten til Mike Gogulski, en aktivist som var kjent for å være statsløs, etter å ha frasagt seg sitt amerikanske statsborgerskap uten å ha et annet.
+Den første er BitLaundry. Denne tjenesten ble [lansert](https://bitcointalk.org/index.php?topic=963.msg11823#msg11823) i september 2010 av Peter Vessenes, en amerikansk gründer med en grad i kryptografi som oppdaget eksistensen av Bitcoin på tidspunktet for slashdotting. Blenderen [forsynte](https://maltemoeser.de/paper/money-laundering.pdf#page=5) brukeren med en engangsadresse, som midlene som skulle anonymiseres ble sendt til. Bitcoinsene ble deretter sendt tilbake i form av flere mynter ([UTXO](https://planb.academy/resources/glossary/utxo)), i en transaksjon med flere innganger som inkluderer bitcoins fra andre brukere, noe som gjør blandingen effektiv. Gebyrene som ble belastet var rundt 2,5 % av det involverte beløpet. I mai 2011, da Peter Vessenes [overførte] (https://bitcointalk.org/index.php?topic=963.msg122955#msg122955) tjenesten til Mike Gogulski, en aktivist som var kjent for å være statsløs, etter å ha frasagt seg sitt amerikanske statsborgerskap uten å ha et annet.
 
 
 
@@ -1777,7 +1777,7 @@ Den tredje var av et spesielt slag, ettersom det var mikseren som var innebygd i
 
 
 
-Spredningen av sentraliserte miksere hadde effekten av å katalysere tenkningen rundt desentralisert myntmiksing, som begynte sommeren 2011 med et forslag [forslag](https://bitcointalk.org/index.php?topic=12751.msg315793#msg315793) fremmet av Hashcoin. Dette førte til [formalisering](https://bitcointalk.org/index.php?topic=279249.msg2983902#msg2983902) av CoinJoin av Gregory Maxwell i 2013. Men det er en helt annen historie...
+Spredningen av sentraliserte miksere hadde effekten av å katalysere tenkningen rundt desentralisert myntmiksing, som begynte sommeren 2011 med et forslag [forslag](https://bitcointalk.org/index.php?topic=12751.msg315793#msg315793) fremmet av Hashcoin. Dette førte til [formalisering](https://bitcointalk.org/index.php?topic=279249.msg2983902#msg2983902) av [CoinJoin](https://planb.academy/resources/glossary/coinjoin) av Gregory Maxwell i 2013. Men det er en helt annen historie...
 
 
 
@@ -2004,7 +2004,7 @@ Modellen [avhengig] (https://im.forre.st/pb/85341005.txt) på en "sharechain, so
 
 
 
-*Visualisering av Sharechain (kilde: Gregory Maxwell for [Bitcoin Wiki](https://en.bitcoin.it/wiki/File:P2pool_chain.webp))*
+*Visualisering av Sharechain (kilde: Gregory Maxwell for [Bitcoin Wiki](https://en.bitcoin.it/wiki/File:P2pool_chain.png))*
 
 
 
@@ -2086,7 +2086,7 @@ Etter Satoshi Nakamotos avgang ble programvareutviklingen overtatt av fellesskap
 
 
 
-Vinteren 2011-2012 oppsto det en kontrovers rundt implementeringen av multisignatur i Bitcoin. Det dreide seg blant annet om ordningen kjent som "Pay to Script Hash", eller P2SH. Pete Rizzo og Aaron van Wirdum [ville](https://bitcoinmagazine.com/technical/the-battle-for-p2sh-the-untold-story-of-the-first-bitcoin-war) kalle denne konflikten "Slaget om P2SH". Dette var den første store striden om protokollens utvikling, og den første som reiste spørsmålet om styring.
+Vinteren 2011-2012 oppsto det en kontrovers rundt implementeringen av multisignatur i Bitcoin. Det dreide seg blant annet om ordningen kjent som "Pay to [Script](https://planb.academy/resources/glossary/script) Hash", eller P2SH. Pete Rizzo og Aaron van Wirdum [ville](https://bitcoinmagazine.com/technical/the-battle-for-p2sh-the-untold-story-of-the-first-bitcoin-war) kalle denne konflikten "Slaget om P2SH". Dette var den første store striden om protokollens utvikling, og den første som reiste spørsmålet om styring.
 
 
 
@@ -2106,7 +2106,7 @@ Etter utgivelsen av versjon 0.4 av programvaren 23. september, som markerte Gavi
 
 
 
-*Bilde av Bitcoin-Qt 0.5.2 i februar 2012 (kilde: [JimNelin](https://commons.wikimedia.org/wiki/File:Screenshot_of_Bitcoin-qt-0.5.2.webp) for Wikimedia)*
+*Bilde av Bitcoin-Qt 0.5.2 i februar 2012 (kilde: [JimNelin](https://commons.wikimedia.org/wiki/File:Screenshot_of_Bitcoin-qt-0.5.2.png) for Wikimedia)*
 
 
 
@@ -2642,7 +2642,7 @@ Til tross for dette tilbakeslaget er Litecoin en suksesshistorie. Sammen med nam
 
 
 
-Muligheten for å tjene penger på å klone Bitcoin og tjene på den stigende verdien av enhetene var åpenbar. Allerede i november 2010, før ideen om BitDNS dukket opp, ble denne muligheten tatt opp på forumet. Ribuck, et aktivt forummedlem på den tiden, [skrev](https://bitcointalk.org/index.php?topic=1647.msg20646#msg20646) en anklage mot fremtidige Bitcoin-kopier, samtidig som han skapte begrepet "shitcoin" i prosessen:
+Muligheten for å tjene penger på å klone Bitcoin og tjene på den stigende verdien av enhetene var åpenbar. Allerede i november 2010, før ideen om BitDNS dukket opp, ble denne muligheten tatt opp på forumet. Ribuck, et aktivt forummedlem på den tiden, [skrev](https://bitcointalk.org/index.php?topic=1647.msg20646#msg20646) en anklage mot fremtidige Bitcoin-kopier, samtidig som han skapte begrepet "[shitcoin](https://planb.academy/resources/glossary/shitcoin)" i prosessen:
 
 
 
@@ -3563,3 +3563,21 @@ Den økte spekulasjonen var også gode nyheter for Mt. Gox, som ble betydelig st
 ---
 
 Kurset om oppbyggingen av Bitcoin mellom våren 2011 og sommeren 2012 avsluttes her. Den neste perioden i kryptovalutahistorien, den med Bitcoins uimotståelige oppgang, vil bli dekket i neste kurs, om Gud vil.
+# Conclusion
+
+<partId>85b5b21d-2754-41ad-9e25-21350488cfd3</partId>
+
+## Reviews & Ratings
+
+<chapterId>52d64403-1669-4852-ae4f-17ecfe1dc315</chapterId>
+<isCourseReview>true</isCourseReview>
+
+## Final Exam
+
+<chapterId>080fb5af-dfff-4600-95cb-61455831080f</chapterId>
+<isCourseExam>true</isCourseExam>
+
+## Conclusion
+
+<chapterId>cd50980c-0c9e-43e5-97ec-4db79388335b</chapterId>
+<isCourseConclusion>true</isCourseConclusion>

@@ -32,7 +32,7 @@ Zwischen dem 1. Januar 2018 und dem 1. Januar 2024 wird die Zahl der Transaktion
 
 Dieses beträchtliche Wachstum steht natürlich in engem Zusammenhang mit:
 
-- das [wachsende Interesse der Menschen auf der ganzen Welt an der Verwendung von Bitcoin](https://profedustream.substack.com/p/21-raisons-dutiliser-Bitcoin), um sich vom Bankensystem zu befreien und/oder eine weniger volatile oder weniger abgewertete Währung zu verwenden, wie es bei der Bevölkerung im Libanon, in Syrien, Ägypten, Argentinien und anderen der Fall ist;
+- das [wachsende Interesse der Menschen auf der ganzen Welt an der Verwendung von Bitcoin](https://profedustream.substack.com/p/21-raisons-dutiliser-bitcoin), um sich vom Bankensystem zu befreien und/oder eine weniger volatile oder weniger abgewertete Währung zu verwenden, wie es bei der Bevölkerung im Libanon, in Syrien, Ägypten, Argentinien und anderen der Fall ist;
 - sein Kursanstieg im Laufe der Zeit, wodurch er sich als Wertaufbewahrungsmittel und langfristige Anlage etabliert, was durch seine feste Geldpolitik gefördert wird;
 - das sukzessive Wachstum des spekulativen Kryptowährungsmarktes, insbesondere in den Jahren 2017-2018 und 2020-2021;
 - Die wachsende Präsenz von Bitcoin in den Mainstream-Medien.
@@ -109,7 +109,7 @@ Bitcoin-Gemeinschaften verfolgen oft umfassendere Ziele, insbesondere im Bereich
 2. Wie es funktioniert;
 3. Sein Beitrag zur Gesellschaft;
 4. Entlarvung irreführender oder unbegründeter Behauptungen, die von einigen Persönlichkeiten des öffentlichen Lebens und den Medien aufgestellt werden;
-5. Die grundlegenden Unterschiede zwischen Bitcoin und anderen Kryptowährungen;
+5. Die grundlegenden Unterschiede zwischen Bitcoin und anderen [Kryptowährungen](https://planb.academy/resources/glossary/cryptocurrency);
 
 Durch den Aufbau der ersten "Zitadellen" von morgen dienen **Bitcoin-Gemeinschaften weltweit als Bollwerk gegen Desinformation und Zensur und bieten gleichzeitig einen fruchtbaren Boden für das Erlernen der Grundlagen von Bitcoin**. Sie bieten Neulingen, selbst Skeptikern, die Ressourcen und Verbindungen, die sie benötigen, um das wahre Potenzial von Bitcoin zu erkunden.
 
@@ -172,7 +172,7 @@ Bitcoin ist dezentralisiert, so dass es natürlich jedem freisteht, zu tun, was 
 Es ist jedoch **oft sinnvoller, die Kräfte zu bündeln, als benachbarte Gemeinschaften aufzuteilen und die Auswirkungen jeder einzelnen zu verringern**. Eine neue Gemeinschaft zu gründen, wo es bereits eine gibt, kann ungewollt Konkurrenz schaffen.
 
 In diesem Sinne kann eine einfache "Faustregel" helfen: Wenn es in einem Umkreis von 30-45 Minuten um deinen Wohnort keine aktive Bitcoin-Gemeinschaft gibt, kann es sich lohnen, eine neue zu gründen. Es steht dir jedoch immer frei, zu tun, was du willst.
-Und wenn sich eine ältere Gemeinschaft in eine Richtung "entwickelt" hat, die nicht mehr mit deinen Werten übereinstimmt, und du nicht die Zeit oder die Motivation hast, sie zu "Orange-Pillen", dann ist die Schaffung einer eigenen Fork natürlich immer eine Option.
+Und wenn sich eine ältere Gemeinschaft in eine Richtung "entwickelt" hat, die nicht mehr mit deinen Werten übereinstimmt, und du nicht die Zeit oder die Motivation hast, sie zu "[Orange-Pillen](https://planb.academy/resources/glossary/orange-pill)", dann ist die Schaffung einer eigenen [Fork](https://planb.academy/resources/glossary/fork) natürlich immer eine Option.
 
 ## Welche Ziele sollte deine Gemeinschaft verfolgen?
 
@@ -771,8 +771,8 @@ Aber du kannst nicht vorankommen, ohne zu wissen, dass **es Plattformen gibt, au
 
 Dazu gehören:
 
-- [Btcmap.org](https://btcmap.org/), eine Website mit zwei täglich aktualisierten Karten: **[die Weltkarte der Unternehmen, die Bitcoin akzeptieren](https://btcmap.org/map)** und **[die Weltkarte der Gemeinden](https://btcmap.org/communities/map)**. Viele Bitcoiner überprüfen diese Karten regelmäßig, egal ob sie auf Reisen sind oder ihrem täglichen Leben nachgehen, um neue Leute kennenzulernen oder Orte zu finden, an denen sie ihre Sats ausgeben können. Btcmap ist die globale Referenz, und die Auflistung Ihrer Gemeinschaft dort ist für die Sichtbarkeit unerlässlich.
-- [BitcoinerEvents](https://www.bitcoinerevents.com/), eine Website, die von Bitcoinern für Bitcoiner erstellt wurde. **Sie ermöglicht es dir, die anstehenden Veranstaltungen deiner Gemeinschaft zu veröffentlichen**. In Frankreich ist sie jedoch noch nicht weit verbreitet.
+- [Btcmap.org](https://btcmap.org/), eine Website mit zwei täglich aktualisierten Karten: **[die Weltkarte der Unternehmen, die Bitcoin akzeptieren](https://btcmap.org/map)** und **[die Weltkarte der Gemeinden](https://btcmap.org/communities/map)**. Viele Bitcoiner überprüfen diese Karten regelmäßig, egal ob sie auf Reisen sind oder ihrem täglichen Leben nachgehen, um neue Leute kennenzulernen oder Orte zu finden, an denen sie ihre [Sats](https://planb.academy/resources/glossary/satoshi-sat) ausgeben können. Btcmap ist die globale Referenz, und die Auflistung Ihrer Gemeinschaft dort ist für die Sichtbarkeit unerlässlich.
+- BitcoinerEvents, eine Website, die von Bitcoinern für Bitcoiner erstellt wurde. **Sie ermöglicht es dir, die anstehenden Veranstaltungen deiner Gemeinschaft zu veröffentlichen**. In Frankreich ist sie jedoch noch nicht weit verbreitet. **Hinweis (Oktober 2026):** Diese Website ist offline. [BitcoinOnly Events](https://bitcoinonly.events/) ist ein vergleichbarer Kalender, der weiterhin in Betrieb ist.
 - Je nach Land gibt es vielleicht andere lokale Initiativen. In Frankreich gibt es zum Beispiel [Bitcoin.fr](https://Bitcoin.fr/events/categories/evenements/), die **jeden Monat Dutzende von Bitcoin-Veranstaltungen auflistet**. Wenn du ihnen also noch nicht auf Twitter gefolgt bist oder sich mit ihnen in Verbindung gesetzt hast, um Informationen über Ihre Gemeinde und Veranstaltungen auszutauschen, dann ist jetzt der richtige Zeitpunkt dafür! **Um den französischen Veranstaltungskalender auf dem neuesten Stand zu halten, wäre es toll, wenn alle französischen Bitcoin-Gemeinschaften sich angewöhnen würden:**
     - erwähnung von @bitcoinpointfr auf Twitter für jedes neue Community-Event
     - neue Veranstaltungsankündigungen in ihrer Telegram-Gruppe anpinnen.
@@ -784,7 +784,7 @@ Auch andere Plattformen können deine Sichtbarkeit erhöhen. **[Meetup](https://
 In ähnlicher Weise ist [Orangepillapp](https://www.orangepillapp.com/) eine kostenpflichtige mobile App (50.000 Sats/Jahr oder 200.000 Sats für lebenslangen Zugang), die Bitcoinern hilft, sich zu treffen.
 
 Die beiden letztgenannten Plattformen können zwar die Sichtbarkeit erhöhen, werden aber für den Start einer Community nicht empfohlen, weil sie nicht kostenlos sind.
-**Eine Auflistung auf [btcmap.org](https://btcmap.org/), [BitcoinerEvents](https://www.bitcoinerevents.com/) und für französische Gemeinschaften auf [Bitcoin.fr](https://Bitcoin.fr) ist mehr als genug**.
+**Eine Auflistung auf [btcmap.org](https://btcmap.org/), [BitcoinOnly Events](https://bitcoinonly.events/) und für französische Gemeinschaften auf [Bitcoin.fr](https://Bitcoin.fr) ist mehr als genug**.
 
 
 Herzlichen Glückwunsch! Deine **Community ist gegründet**, deine **Visuals sind fertig**, deine **Ziele sind festgelegt**, deine **Kommunikationskanäle sind eingerichtet**, deine **sozialen Netzwerke sind gestartet** und deine **Sichtbarkeitsstrategie ist beschlossen**.
@@ -836,7 +836,7 @@ Wenn du dich auf ruhigere Momente vorbereiten möchtest, kannst du einige Aktivi
 - einen Nerdminer, Bitaxe, FPGA oder sogar ASIC mitbringen;
 - mit einem **Bitcoin-Flyer**;
 - brainstorming für ein Bitcoin-Bild oder -Logo für deine Gemeinde;
-- ein [Bitcoin Kartenspiel](https://www.Maximalist.ovh/accueil/20-game-le-Coin-de-table.html) spielen;
+- ein [Bitcoin Kartenspiel](https://bitcoinbazar.fr/products/jeu-de-societe-le-coin-de-table) spielen;
 - Die [btcmap.org](https://btcmap.org/) Karte von Gemeinden und Händlern zeigen;
 - senden oder Empfangen von Bitcoin unter Verwendung von **Lightning**.
 
@@ -1120,7 +1120,7 @@ Prüfe an privaten Veranstaltungsorten wie Konzerten, Bars oder Stadien, ob bere
 
 Ein weiteres Projekt, das du leicht einrichten kannst, ist **die Einrichtung einer Bibliothek bei deinen Treffen**.
 
-Du kannst Teilnehmer, die ihren Lesestoff mit anderen teilen möchten, dazu einladen, ein Buch mit Bezug zu Bitcoin mitzubringen. Wenn jemand anderes auf dem Treffen das Buch ausleihen möchte, könnte mit dem Eigentümer eine Ausleihe gegen eine Kaution von z. B. 21.000 Satoshis über Lightning vereinbart werden.
+Du kannst Teilnehmer, die ihren Lesestoff mit anderen teilen möchten, dazu einladen, ein Buch mit Bezug zu Bitcoin mitzubringen. Wenn jemand anderes auf dem Treffen das Buch ausleihen möchte, könnte mit dem Eigentümer eine Ausleihe gegen eine Kaution von z. B. 21.000 Satoshis über [Lightning](https://planb.academy/resources/glossary/lightning-network) vereinbart werden.
 
 Für den Eigentümer ist diese Kaution eine Absicherung bei Verlust oder Diebstahl. Für den Entleiher ist es ein Anreiz, zu einem zukünftigen Treffen zu kommen, um seine Kaution zurückzuholen.
 
@@ -1161,7 +1161,7 @@ Du könntest auch einen Flyer speziell für deine Gemeinschaft oder dein Treff e
 
 Mehrere Flugblätter sind bereits **als Open-Source in der [Bitcoin Teaching Toolbox](https://planb.academy/fr/resources/bet)** auf planB.network verfügbar und weitere werden im Laufe der Zeit hinzugefügt.
 
-Ein Beispiel ist ein [vollständiges Flugblatt](https://profedustream.substack.com/p/21-raisons-dutiliser-Bitcoin) mit 21 Gründen für die Verwendung von Bitcoin. Das Design ist auch [als Open-Source-Datei](https://www.canva.com/design/DAFtAR1NauQ/ZDwl2CchIJ9Gpb36N6-7iw/edit?utm_content=DAFtAR1NauQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) verfügbar, damit du es ändern, anpassen und weitergeben kannst. Denke einfach daran, deine Quellen anzugeben.
+Ein Beispiel ist ein [vollständiges Flugblatt](https://profedustream.substack.com/p/21-raisons-dutiliser-bitcoin) mit 21 Gründen für die Verwendung von Bitcoin. Das Design ist auch [als Open-Source-Datei](https://www.canva.com/design/DAFtAR1NauQ/ZDwl2CchIJ9Gpb36N6-7iw/edit?utm_content=DAFtAR1NauQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) verfügbar, damit du es ändern, anpassen und weitergeben kannst. Denke einfach daran, deine Quellen anzugeben.
 
 ![image](assets/de/041.webp)
 
@@ -1530,7 +1530,7 @@ Mit diesem Anstieg der Besucherzahlen:
   - Wenn du feststellst, dass die Teilnehmerzahl zu groß wird, kannst du für künftige Treffen entweder **eine Anmeldung der Teilnehmer verlangen** (über die Meetup-App oder ein einfaches Formular) oder **mehrere Treffen pro Monat** veranstalten (z. B. ein Treffen für Anfänger, ein Treffen für Fortgeschrittene und ein Treffen für Profis).
   - Gleichzeitig ist mit vielen Neueinsteigern in das Ökosystem zu rechnen, deren Hauptziel oft darin besteht, Geld zu verdienen. Um **die Gespräche bei diesen schnell wachsenden Treffen auf Bitcoin** zu konzentrieren, ist es eine gute Idee:
 
-a) Eine **Bitcoin-Präsentation** während dieser Veranstaltungen einbauen, da dies natürlich einen Großteil der Gespräche auf dieses Thema lenken wird (und weg von dem neuesten, angeblich "revolutionären" Shitcoin-Projekt);
+a) Eine **Bitcoin-Präsentation** während dieser Veranstaltungen einbauen, da dies natürlich einen Großteil der Gespräche auf dieses Thema lenken wird (und weg von dem neuesten, angeblich "revolutionären" [Shitcoin-Projekt](https://planb.academy/resources/glossary/shitcoin));
 
 b) **Vermeide es, sich nur mit anderen Bitcoinern** zu treffen. Gehe stattdessen auf **Neulinge** zu, auch wenn das bedeutet, dass du dich zur Begrüßung in den hinteren Teil des Raumes stellst. Von dort aus könnest du darüber sprechen, warum sie gekommen sind, wonach sie suchst, die Ziele (oder sogar die Grundprinzipien) deiner Gemeinschaft und so weiter.
 
@@ -1544,7 +1544,7 @@ Zum Glück sind solche Situationen selten und oft eher absurd als bedrohlich, ab
 
 Für den Seelenfrieden: Solange du nicht persönlich gegen das Gesetz verstößst oder direkt illegale Transaktionen ermöglichst, bist du rechtlich nicht für die Handlungen anderer bei deiner Veranstaltung verantwortlich (zumindest nach französischem Recht).
 
-In einer idealen Welt hättest du einen **Raum, der groß genug ist, um mehrere Dutzend Leute** aufzunehmen, während deine Gemeinschaft wächst, und du würdest auch **starke Beziehungen zwischen Bitcoinern** und zukünftigen Bitcoinern während der Baisse aufbauen, damit du, wenn die Hausse kommt, so viele Leute wie möglich hast, die bereit sind, andere zu Orange Pillen.
+In einer idealen Welt hättest du einen **Raum, der groß genug ist, um mehrere Dutzend Leute** aufzunehmen, während deine Gemeinschaft wächst, und du würdest auch **starke Beziehungen zwischen Bitcoinern** und zukünftigen Bitcoinern während der [Baisse](https://planb.academy/resources/glossary/bear-market) aufbauen, damit du, wenn die [Hausse](https://planb.academy/resources/glossary/bull-market) kommt, so viele Leute wie möglich hast, die bereit sind, andere zu Orange Pillen.
 
 ## Dezentralisierung der Gemeindeorganisation
 

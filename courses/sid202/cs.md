@@ -57,11 +57,11 @@ Připraveni prozkoumat potenciál Elements a sidechainu Liquid? Jdeme na to!
 
 :::video id=eae666b4-eddc-4e00-adea-2a5f94396044:::
 
-Elements je blockchainová platforma s otevřeným zdrojovým kódem, která umožňuje přístup k výkonným funkcím vyvinutým členy komunity, jako jsou důvěrné transakce a emitovaná aktiva.
+Elements je [blockchainová](https://planb.academy/resources/glossary/blockchain) platforma s otevřeným zdrojovým kódem, která umožňuje přístup k výkonným funkcím vyvinutým členy komunity, jako jsou důvěrné transakce a emitovaná aktiva.
 
-Elements je ve své podstatě protokol, který umožňuje dosáhnout konsenzu kolem historie transakcí a pravidel, jimiž se řídí převod a vytváření aktiv uložených v distribuované blockchainové účetní knize.
+Elements je ve své podstatě protokol, který umožňuje dosáhnout [konsenzu](https://planb.academy/resources/glossary/consensus) kolem historie [transakcí](https://planb.academy/resources/glossary/transaction-tx) a pravidel, jimiž se řídí převod a vytváření aktiv uložených v distribuované blockchainové účetní knize.
 
-Další základní informace o systému Elements lze snadno nalézt na webových stránkách projektu Elements (https://elementsproject.org/), na oficiálním blogu Liquidu (https://blog.liquid.net/) a na portálu pro vývojáře(https://liquid.net/devs).
+Další základní informace o systému Elements lze snadno nalézt na webových stránkách projektu Elements (https://elementsproject.org/), na oficiálním blogu Liquidu (https://blog.liquid.net/) a na portálu pro vývojáře(https://liquid.net/developers).
 
 ### Prvky
 
@@ -85,7 +85,7 @@ Elements je univerzální blockchainová platforma, kterou lze také "přichytit
 
 #### Podepsané bloky
 
-Elements využívá Silnou federaci signatářů, tzv. Block Signers, kteří spolehlivě a včas podepisují a vytvářejí bloky. Tím se odstraní transakční zpoždění procesu těžby PoW, které je v důsledku náhodného poissonského rozdělení zatíženo velkým rozptylem času bloku. Proces federativního podepisování bloků dosahuje spolehlivého vytváření bloků bez nutnosti zavádět důvěru třetí strany nebo výpočetní těžbu založenou na `algoritmech`.
+Elements využívá Silnou federaci signatářů, tzv. Block Signers, kteří spolehlivě a včas podepisují a vytvářejí [bloky](https://planb.academy/resources/glossary/block). Tím se odstraní transakční zpoždění procesu těžby PoW, které je v důsledku náhodného poissonského rozdělení zatíženo velkým rozptylem času bloku. Proces federativního podepisování bloků dosahuje spolehlivého vytváření bloků bez nutnosti zavádět důvěru třetí strany nebo výpočetní těžbu založenou na `algoritmech`.
 
 Elements přidává všechny tyto funkce nad kódovou základnu Bitcoin Core, rozšiřuje možnosti mainchain protokolu a umožňuje nové obchodní případy použití při nasazení jako sidechain nebo jako samostatné blockchainové řešení.
 
@@ -99,7 +99,7 @@ Elements přidává všechny tyto funkce nad kódovou základnu Bitcoin Core, ro
 
 :::video id=7c8c7981-11e5-47a2-a257-ef998f4892f5:::
 
-Elements poskytuje technické řešení problémů, se kterými se uživatelé blockchainu denně potýkají: zpoždění transakcí, nedostatek soukromí a riziko zaměnitelnosti.
+Elements poskytuje technické řešení problémů, se kterými se uživatelé blockchainu denně potýkají: zpoždění transakcí, nedostatek soukromí a riziko [zaměnitelnosti](https://planb.academy/resources/glossary/fungibility).
 
 Elements tyto problémy překonává použitím federativního blokového podepisování a důvěrných transakcí.
 
@@ -123,7 +123,7 @@ Akce, které může člen silné federace provádět, jsou rozděleny mezi dvě 
 
 V kombinaci těchto účastníků umožňuje Elements rychlé vytváření bloků (rychlejší a konečné potvrzení transakcí) a zaručená, převoditelná aktiva (vázaná aktiva přímo propojitelná s jiným blockchainem).
 
-Dokument Strong Federations si můžete přečíst zde: https://blockstream.com/strong-federations.pdf
+[Dokument](https://planb.academy/resources/glossary/white-paper) Strong Federations si můžete přečíst zde: https://blockstream.com/strong-federations.pdf
 
 ### Blokování signatářů
 
@@ -150,7 +150,7 @@ Aby sidechain fungoval důvěryhodně, musí účastníkům umožnit ověřit, �
 
 Funkce Federated 2-way Peg umožňuje, aby aktivum bylo interoperabilní s jinými blockchainy a reprezentovalo nativní aktivum jiného blockchainu. Připojením svého blockchainu k jinému můžete rozšířit možnosti mainchainu a překonat některá jeho přirozená omezení.
 
-Na vysoké úrovni dochází k převodům do sidechainu, když někdo pošle aktiva z mainchainu na adresu kontrolovanou peněženkou Watchmen s více podpisy. Tím se aktiva v mainchainu účinně zmrazí. Watchmen pak transakci ověří a uvolní stejné množství přidružených aktiv v rámci sidechainu. Uvolněná aktiva jsou odeslána do sidechainové peněženky, která může prokázat nárok na původní aktiva v mainchainu. Tento proces účinně přesouvá aktiva z hlavního řetězce do sidechainu.
+Na vysoké úrovni dochází k převodům do sidechainu, když někdo pošle aktiva z mainchainu na adresu kontrolovanou [peněženkou](https://planb.academy/resources/glossary/wallet) Watchmen s více podpisy. Tím se aktiva v mainchainu účinně zmrazí. Watchmen pak transakci ověří a uvolní stejné množství přidružených aktiv v rámci sidechainu. Uvolněná aktiva jsou odeslána do sidechainové peněženky, která může prokázat nárok na původní aktiva v mainchainu. Tento proces účinně přesouvá aktiva z hlavního řetězce do sidechainu.
 
 Aby mohl uživatel převést aktiva zpět do mainchainu, provede v sidechainu speciální transakci peg-out. Tuto transakci zkontrolují Strážci, kteří poté podepíší transakční výdaj z peněženky s více podpisy, kterou kontrolují na hlavním řetězci. Aby se transakce na mainchainu stala platnou, musí ji podepsat určitý prahový počet účastníků federace. Když Strážci pošlou aktivum zpět do mainchainu, zničí také odpovídající částku na sidechainu, čímž efektivně převedou aktiva mezi blockchainy.
 
@@ -162,7 +162,7 @@ Aby mohl uživatel převést aktiva zpět do mainchainu, provede v sidechainu sp
 
 Protože Elements vychází z kódové základny Bitcoinu, jsou komponenty, které tvoří fungující síť, velmi podobné.
 
-Samotný software uzlu Elements se nazývá `elementsd` a běží jako démon na počítači uživatele. Démon (nebo služba v systému Windows) je program, který běží jako služba na pozadí, aniž by vyžadoval přímé řízení přihlášeného uživatele.
+Samotný software [uzlu](https://planb.academy/resources/glossary/node) Elements se nazývá `elementsd` a běží jako démon na počítači uživatele. Démon (nebo služba v systému Windows) je program, který běží jako služba na pozadí, aniž by vyžadoval přímé řízení přihlášeného uživatele.
 
 Poznámka: V tomto dokumentu budeme vždy odkazovat na elementsd jako na verzi démona, ale vše lze provádět pomocí elements-qt, pokud je povolena volba server.
 
@@ -196,8 +196,8 @@ Některé z nich lze změnit pomocí těchto parametrů:
 - Aktivum, které se použije při placení transakčních poplatků v síti.
 - Místo uložení datových souborů blockchainu.
 - Pověření RPC používané k připojení k uzlu Bitcoin.
-- Prahová hodnota `n z m`, kterou je třeba splnit, a platné veřejné klíče, které mohou podepisovat bloky.
-- Skript, který je třeba splnit, aby bylo možné převádět aktiva do sidechainu a z něj.
+- Prahová hodnota `n z m`, kterou je třeba splnit, a platné [veřejné klíče](https://planb.academy/resources/glossary/public-key), které mohou podepisovat bloky.
+- [Skript](https://planb.academy/resources/glossary/script), který je třeba splnit, aby bylo možné převádět aktiva do sidechainu a z něj.
 - Zda se připojit k uzlu Bitcoin jako k sidechainu, nebo ne.
 
 Mnohé z nich jsou součástí pravidel konsensu sítě, proto je důležité, aby byly při spuštění použity ve všech uzlech. Některá lze změnit po inicializaci řetězce, ale některá je třeba opravit až po jejich použití k inicializaci řetězce.
@@ -301,7 +301,7 @@ Ten vrací nezpracované údaje o transakci. Pokud se podíváte do sekce vout, 
 
 První dva oddíly vout ukazují "zaslepené rozsahy" hodnot a údaje o závazcích, které slouží jako důkaz skutečné částky a typu transakcí s aktivy.
 
-I kdybychom importovali soukromý klíč e2 do peněženky e1, stále by nebyla schopna zjistit množství a typ transakcí, protože stále nezná zaslepující klíč používaný e2. Dokážeme to importem soukromého klíče používaného peněženkou e2 do peněženky e1. Nejprve musíme vyexportovat klíč z e2
+I kdybychom importovali [soukromý klíč](https://planb.academy/resources/glossary/private-key) e2 do peněženky e1, stále by nebyla schopna zjistit množství a typ transakcí, protože stále nezná zaslepující klíč používaný e2. Dokážeme to importem soukromého klíče používaného peněženkou e2 do peněženky e1. Nejprve musíme vyexportovat klíč z e2
 
 ```
 e2-cli dumpprivkey <address>
@@ -361,7 +361,7 @@ Vydané aktivum také využívá výhod důvěrných transakcí a může je znov
 
 V prvním kroku budeme potřebovat přístup ke dvěma uzlům Elements, které nazveme e1 a e2. Tyto uzly mají resetované blockchainy a výchozí aktiva jsou mezi ně rozdělena.
 
-Oba uzly jsou ve stejné lokální síti a jsou vzájemně propojeny, a proto sdílejí stejné transakce ve svém transakčním mempoolu a identické blockchainy. Přestože běží na stejném počítači, je třeba poznamenat, že nesdílejí stejné skutečné soubory blockchainu. Každý uzel spravuje svou vlastní lokální kopii blockchainu, která obsahuje stejnou historii transakcí, protože jsou v konsensu a dodržují stejná pravidla protokolu jako ostatní.
+Oba uzly jsou ve stejné lokální síti a jsou vzájemně propojeny, a proto sdílejí stejné transakce ve svém transakčním [mempoolu](https://planb.academy/resources/glossary/mempool) a identické blockchainy. Přestože běží na stejném počítači, je třeba poznamenat, že nesdílejí stejné skutečné soubory blockchainu. Každý uzel spravuje svou vlastní lokální kopii blockchainu, která obsahuje stejnou historii transakcí, protože jsou v konsensu a dodržují stejná pravidla protokolu jako ostatní.
 
 Začněme kontrolou pohledu každého uzlu na stávající emise aktiv v síti.
 
@@ -892,7 +892,7 @@ e1-cli importprivkey <priv-key-1>
 e2-cli importprivkey <priv-key-1>
 ```
 
-Nyní je třeba vyzkoušet některé bloky na obou řetězcích. Zralost bloků je požadavkem procesu peg, protože chrání před reorganizací bloků v hlavním řetězci, která by vedla k inflaci nabídky pegovaných aktiv v rámci sidechainu.
+Nyní je třeba vyzkoušet některé bloky na obou řetězcích. Zralost bloků je požadavkem procesu peg, protože chrání před reorganizací bloků v hlavním řetězci, která by vedla k [inflaci](https://planb.academy/resources/glossary/inflation) nabídky pegovaných aktiv v rámci sidechainu.
 
 Abychom se v této části zaměřili na sdružený kolík, budeme generovat bloky bez použití modelu podepisování bloků, kterému jsme se věnovali v minulé části, a vrátíme se k použití příkazu "generate" pro vytváření nových bloků.
 
@@ -1016,7 +1016,7 @@ V této části jsme si ukázali, jak:
 
 ### FederatedPegScript
 
-Aby Elements mohl fungovat jako sidechain, musí být blok genesis v jeho blockchainu vytvořen s `fedpegscriptem`. To se provádí předáním parametru `fedpegscript` při spuštění uzlu. Skript pak bude tvořit součást pravidel konsensu blockchainu Elements a umožní ověřování a provádění požadavků na peg-in a peg-out.
+Aby Elements mohl fungovat jako sidechain, musí být [blok genesis](https://planb.academy/resources/glossary/genesis-block) v jeho blockchainu vytvořen s `fedpegscriptem`. To se provádí předáním parametru `fedpegscript` při spuštění uzlu. Skript pak bude tvořit součást pravidel konsensu blockchainu Elements a umožní ověřování a provádění požadavků na peg-in a peg-out.
 
 `fedpegscript` se skládá z veřejných klíčů, které jsou kontrolovány osobami oprávněnými k provádění akcí peg. Následující příklad ukazuje formát fedpegscriptu s více podpisy 2 z 2:
 

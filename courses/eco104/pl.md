@@ -184,7 +184,7 @@ Przyjrzyjmy się każdemu z nich:
 
 1. **Przechowywanie wartości:** Pieniądze służą jako środek do przechowywania wartości do wykorzystania w przyszłości, umożliwiając posiadaczowi zachowanie siły nabywczej w czasie. W ten sposób zapewnia posiadaczowi możliwość oszczędzania i planowania przyszłości. Złoto jest doskonałym przykładem takiego środka przechowywania wartości, ponieważ przez wieki było w stanie kupić przyzwoity garnitur za zaledwie jedną uncję.
 
-2. **Środek Exchange:** Aby pieniądz mógł służyć jako realny środek Exchange dla towarów i usług, musi być łatwo wymienialny. Podczas gdy każdy zasób może być technicznie użyty jako pieniądz, większe i nieruchome aktywa, takie jak domy, nie są praktyczne do wykorzystania jako środek Exchange.
+2. **Środek Exchange:** Aby pieniądz mógł służyć jako realny środek Exchange dla towarów i usług, musi być łatwo [wymienialny](https://planb.academy/resources/glossary/fungibility). Podczas gdy każdy zasób może być technicznie użyty jako pieniądz, większe i nieruchome aktywa, takie jak domy, nie są praktyczne do wykorzystania jako środek Exchange.
 
 3. **Jednostka rozliczeniowa:** Wreszcie, pieniądz powinien funkcjonować jako standardowa jednostka miary dla cen towarów i usług. Oznacza to, że przedmioty są wyceniane i wyceniane w kategoriach tego pieniądza, co pozwala na łatwe porównanie względnej wartości różnych produktów i usług.
 
@@ -219,7 +219,7 @@ Aby pieniądz utrzymał swoją siłę nabywczą w czasie, musi być:
 **Niedobór:** Kiedy pieniądze oferują niedobór, mamy na myśli ograniczoną dostępność Supply. Jest to ważne w przypadku przechowywania wartości, ponieważ jeśli danej waluty jest zbyt dużo, może ona stracić na wartości. W przypadku rzadkiej waluty istnieje większe prawdopodobieństwo, że utrzyma ona swoją wartość w czasie, co czyni ją niezawodnym magazynem bogactwa. Pomyśl o niej jak o przedmiocie z limitowanej edycji - jeśli jest ich tylko kilka, są one bardziej wartościowe i poszukiwane niż gdyby istniały nieograniczone Supply. Podobnie, rzadka waluta z większym prawdopodobieństwem utrzyma swoją wartość i siłę nabywczą, co czyni ją lepszą opcją do przechowywania bogactwa.
 
 
-**Niezmienność:** Aby pieniądz oferował niezmienność, powinien być odporny na odwrócenie lub zmianę po dokonaniu transakcji. Jest to kluczowa cecha niezawodnego środka przechowywania wartości, ponieważ zapewnia, że wartość pieniądza nie podlega arbitralnym zmianom lub manipulacjom. Na przykład, jeśli kupisz coś za gotówkę, nie możesz później zmienić zdania i cofnąć transakcji. Podobnie w przypadku kryptowalut, takich jak Bitcoin, po zarejestrowaniu transakcji w Blockchain nie można jej zmienić ani cofnąć. Ta niezmienność zapewnia poczucie bezpieczeństwa i niezawodności zarówno kupującym, jak i sprzedającym w transakcjach finansowych.
+**Niezmienność:** Aby pieniądz oferował niezmienność, powinien być odporny na odwrócenie lub zmianę po dokonaniu transakcji. Jest to kluczowa cecha niezawodnego środka przechowywania wartości, ponieważ zapewnia, że wartość pieniądza nie podlega arbitralnym zmianom lub manipulacjom. Na przykład, jeśli kupisz coś za gotówkę, nie możesz później zmienić zdania i cofnąć transakcji. Podobnie w przypadku [kryptowalut](https://planb.academy/resources/glossary/cryptocurrency), takich jak Bitcoin, po zarejestrowaniu transakcji w [Blockchain](https://planb.academy/resources/glossary/blockchain) nie można jej zmienić ani cofnąć. Ta niezmienność zapewnia poczucie bezpieczeństwa i niezawodności zarówno kupującym, jak i sprzedającym w transakcjach finansowych.
 
 
 #### Medium Exchange
@@ -252,7 +252,7 @@ Wnioski
 Pieniądze są kluczową i fascynującą częścią naszego codziennego życia. Służy jako pośrednik, pozwalając nam handlować towarami i usługami między sobą. Jednak nie wszystkie pieniądze są sobie równe. Niektóre formy pieniądza są lepsze jako magazyn wartości, jak złote monety, podczas gdy inne mogą być bardziej skuteczne jako środek Exchange, dolar amerykański. Jednakże, gdy te funkcje są spełnione w całości, umożliwia nam to dokonywanie transakcji w sposób pewny i łatwy, co nie tylko pomaga nam jako jednostkom, ale także sprzyja większemu wzrostowi gospodarczemu i dobrobytowi naszej gospodarki.
 
 
-W nadchodzących modułach zbadamy dwie popularne formy pieniądza: Bitcoin i stablecoiny. Analizując je za pomocą treści omówionych w tej sekcji, zbadamy, w jaki sposób spełniają one różne funkcje waluty i jak mogą przynieść znaczne korzyści społeczeństwu.
+W nadchodzących modułach zbadamy dwie popularne formy pieniądza: Bitcoin i [stablecoiny](https://planb.academy/resources/glossary/stablecoin). Analizując je za pomocą treści omówionych w tej sekcji, zbadamy, w jaki sposób spełniają one różne funkcje waluty i jak mogą przynieść znaczne korzyści społeczeństwu.
 
 
 Od wymiany barterowej po wynalezienie monet i papierowej waluty, pieniądze przeszły szereg transformacji, aby dostosować się do stale zmieniających się potrzeb społeczeństwa. Przechodząc do następnego rozdziału, zmieńmy kurs, kierując naszą uwagę na ewolucję pieniądza.
@@ -293,9 +293,9 @@ Mając to na uwadze, przyjrzyjmy się podstawowym formom Exchange, które są ob
 
 4. **Pieniądz papierowy zabezpieczony metalem:** Pieniądz papierowy zabezpieczony fizycznym towarem, takim jak złoto lub srebro.
 
-5. **Pieniądz fiducjarny:** Waluta, która nie jest zabezpieczona fizycznym towarem, ale ma wartość, ponieważ rząd deklaruje, że jest prawnym środkiem płatniczym.
+5. **[Pieniądz fiducjarny](https://planb.academy/resources/glossary/fiat):** Waluta, która nie jest zabezpieczona fizycznym towarem, ale ma wartość, ponieważ rząd deklaruje, że jest prawnym środkiem płatniczym.
 
-6. **Kryptowaluty:** Cyfrowe lub wirtualne tokeny, które wykorzystują kryptografię do zabezpieczania transakcji i kontrolowania tworzenia nowych jednostek.
+6. **Kryptowaluty:** Cyfrowe lub wirtualne tokeny, które wykorzystują [kryptografię](https://planb.academy/resources/glossary/cryptography) do zabezpieczania transakcji i kontrolowania tworzenia nowych jednostek.
 
 
 Mając to na uwadze, przeanalizujmy każdy z nich, aby uzyskać bardziej holistyczne zrozumienie tego, jak znaleźliśmy się w miejscu, w którym jesteśmy dzisiaj.
@@ -352,7 +352,7 @@ Choć technicznie rzecz biorąc wciąż był to pieniądz towarowy, w miarę jak
 Co więcej, metale takie jak złoto były jednymi z najbardziej obojętnych Elements w układzie okresowym, dzięki czemu były niezwykle trwałe i odporne na korozję.
 
 
-Wraz z postępem technologicznym, złoto i srebro zostały poddane procesowi transformacji, zostały stopione, ukształtowane i wybite w monety, zwiększając łatwość Exchange. Znormalizowana wartość i oznaczenia na tych monetach znacznie obniżyły koszty związane z weryfikacją wagi i czystości metali szlachetnych. Jednak, jak w przypadku większości dobrych rzeczy, ktoś zawsze znajdzie sposób, by to wykorzystać. Wycinanie monet stało się powszechne, zarówno osoby prywatne, jak i rządy wycinały części monet, aby zmniejszyć ich wagę metalu szlachetnego, próbując jednocześnie zachować ich pierwotną wartość nominalną. Doprowadziło to do pierwszej formy dewaluacji waluty, prowadzącej do inflacji.
+Wraz z postępem technologicznym, złoto i srebro zostały poddane procesowi transformacji, zostały stopione, ukształtowane i wybite w monety, zwiększając łatwość Exchange. Znormalizowana wartość i oznaczenia na tych monetach znacznie obniżyły koszty związane z weryfikacją wagi i czystości metali szlachetnych. Jednak, jak w przypadku większości dobrych rzeczy, ktoś zawsze znajdzie sposób, by to wykorzystać. Wycinanie monet stało się powszechne, zarówno osoby prywatne, jak i rządy wycinały części monet, aby zmniejszyć ich wagę metalu szlachetnego, próbując jednocześnie zachować ich pierwotną wartość nominalną. Doprowadziło to do pierwszej formy dewaluacji waluty, prowadzącej do [inflacji](https://planb.academy/resources/glossary/inflation).
 
 
 Co gorsza, w miarę jak świat stawał się coraz bardziej globalny, złoto i srebro stawały się coraz bardziej kłopotliwe w transporcie i transakcjach, zwłaszcza dla marynarzy.
@@ -373,7 +373,7 @@ Pomyśl o tym: koniec z noszeniem ciężkich worków ze złotem lub martwieniem 
 Ale jak w przypadku każdej nowej technologii, zaczęły pojawiać się problemy.
 
 
-Po pierwsze, magazyny złota, zdając sobie sprawę, że ich klienci rzadko wracali, aby wycofać złoto, do którego rościli sobie prawo, zaczęły wydawać papierowe pokwitowania bez zabezpieczenia w złocie, co doprowadziło do potajemnego stworzenia pierwszego systemu bankowości rezerwy cząstkowej (emitenci przechowują tylko część depozytów klientów jako rezerwy i pożyczają resztę). A nawet gdy kraje próbowały zabezpieczyć swoje waluty złotem, często nadużywały tego systemu, co prowadziło do zawirowań gospodarczych.
+Po pierwsze, magazyny złota, zdając sobie sprawę, że ich klienci rzadko wracali, aby wycofać złoto, do którego rościli sobie prawo, zaczęły wydawać papierowe pokwitowania bez zabezpieczenia w złocie, co doprowadziło do potajemnego stworzenia pierwszego systemu bankowości [rezerwy cząstkowej](https://planb.academy/resources/glossary/fractional-reserves) (emitenci przechowują tylko część depozytów klientów jako rezerwy i pożyczają resztę). A nawet gdy kraje próbowały zabezpieczyć swoje waluty złotem, często nadużywały tego systemu, co prowadziło do zawirowań gospodarczych.
 
 
 Po drugie, papierowe pieniądze na podkładzie metalowym nie były odporne na fałszerstwa. Nawet z zabezpieczeniami, fałszerze nadal mogli tworzyć fałszywe banknoty, które były trudne do wykrycia.
@@ -734,10 +734,10 @@ Pod koniec tego modułu będziesz miał solidne zrozumienie pochodzenia, funkcji
 ### Co to jest Bitcoin?
 
 
-Bitcoin to Trustless i zdecentralizowana waluta cyfrowa bez zezwoleń. Może to brzmieć myląco, więc pozwól nam wyjaśnić. Ponieważ żaden rząd ani instytucja nie kontroluje Bitcoin, nie musisz ufać żadnym stronom trzecim ani wymagać pozwolenia, aby z niego korzystać. Zamiast tego jest ona utrzymywana przez sieć użytkowników na całym świecie, którzy zatwierdzają i przetwarzają transakcje na czymś, co nazywa się Blockchain.
+Bitcoin to Trustless i zdecentralizowana waluta cyfrowa bez zezwoleń. Może to brzmieć myląco, więc pozwól nam wyjaśnić. Ponieważ żaden rząd ani instytucja nie kontroluje Bitcoin, nie musisz ufać żadnym stronom trzecim ani wymagać pozwolenia, aby z niego korzystać. Zamiast tego jest ona utrzymywana przez sieć użytkowników na całym świecie, którzy zatwierdzają i przetwarzają [transakcje](https://planb.academy/resources/glossary/transaction-tx) na czymś, co nazywa się Blockchain.
 
 
-Potraktuj Blockchain jako gigantyczny Ledger lub cyfrowy arkusz kalkulacyjny, który prowadzi rejestr każdej transakcji dokonanej za pośrednictwem Bitcoin. Ponieważ każdy na świecie z połączeniem internetowym może monitorować, zatwierdzać lub przetwarzać transakcje, zapewnia to, że waluta jest bezpieczna i nie można jej podrobić.
+Potraktuj Blockchain jako gigantyczny [Ledger](https://planb.academy/resources/glossary/ledger) lub cyfrowy arkusz kalkulacyjny, który prowadzi rejestr każdej transakcji dokonanej za pośrednictwem Bitcoin. Ponieważ każdy na świecie z połączeniem internetowym może monitorować, zatwierdzać lub przetwarzać transakcje, zapewnia to, że waluta jest bezpieczna i nie można jej podrobić.
 
 
 Bitcoin jest również wyjątkowy, ponieważ ma ograniczoną liczbę Supply. Tylko 21 milionów Bitcoin zostanie kiedykolwiek stworzonych, co nadaje mu rzadkość, podobnie jak złoto i inne metale szlachetne. Ta rzadkość jest częścią tego, co nadaje Bitcoin jego wartość.
@@ -758,13 +758,13 @@ Przed stworzeniem Bitcoin garstka wizjonerów położyła podwaliny pod Bitcoin,
 #### The Cypherpunks
 
 
-Cypherpunks to grupa zaawansowanych technologicznie buntowników, którzy zebrali się w latach 80., aby walczyć o wolność jednostki i swobody obywatelskie za pomocą jednego potężnego narzędzia: kryptografii. Wierzyli, że zdolność do szyfrowania informacji da ludziom siłę do przejęcia kontroli od scentralizowanych władz. Wyobraź sobie, że jesteś w stanie zachować swoją komunikację online prywatną i bezpieczną przed wścibskimi oczami - o to właśnie walczyli!
+[Cypherpunks](https://planb.academy/resources/glossary/cypherpunks) to grupa zaawansowanych technologicznie buntowników, którzy zebrali się w latach 80., aby walczyć o wolność jednostki i swobody obywatelskie za pomocą jednego potężnego narzędzia: kryptografii. Wierzyli, że zdolność do szyfrowania informacji da ludziom siłę do przejęcia kontroli od scentralizowanych władz. Wyobraź sobie, że jesteś w stanie zachować swoją komunikację online prywatną i bezpieczną przed wścibskimi oczami - o to właśnie walczyli!
 
 
 Jednym z najbardziej znaczących rezultatów działalności Cypherpunks była lista mailingowa Cypherpunks, założona w 1992 roku. Za pośrednictwem tej listy osoby mogły dzielić się pomysłami i dyskutować na temat technologii kryptograficznych, koncepcji walut cyfrowych i inicjatyw skoncentrowanych na prywatności. Doprowadziło to do powstania społeczności osób o podobnych poglądach, w tym programistów, aktywistów i badaczy.
 
 
-Dziś wizjonerskie pomysły cypherpunksów nadal kształtują ewolucję naszego cyfrowego krajobrazu, dając jednostkom większą kontrolę nad ich danymi i komunikacją. Jedną z ich najbardziej znaczących spuścizn jest Bitcoin, ponieważ w dużej mierze czerpie z Hashcash - technologii opracowanej przez Cypherpunk Adam Back w 1997 roku w celu zwalczania spamu e-mail.
+Dziś wizjonerskie pomysły cypherpunksów nadal kształtują ewolucję naszego cyfrowego krajobrazu, dając jednostkom większą kontrolę nad ich danymi i komunikacją. Jedną z ich najbardziej znaczących spuścizn jest Bitcoin, ponieważ w dużej mierze czerpie z [Hashcash](https://planb.academy/resources/glossary/hashcash) - technologii opracowanej przez Cypherpunk Adam Back w 1997 roku w celu zwalczania spamu e-mail.
 
 
 Inni znani Cypherpunks to:
@@ -773,9 +773,9 @@ Inni znani Cypherpunks to:
 
 - **Timothy May:** Założyciel listy mailingowej Cypherpunks i pisał obszernie na temat kryptografii i prywatności w latach 90. i na początku XXI wieku. Jego prace położyły podwaliny pod dyskusje na temat prywatności cyfrowej i elektronicznych systemów gotówkowych.
 - **Eric Hughes:** Kolejny członek-założyciel Cypherpunks i współautor "A Cypherpunk's Manifesto", który podkreślał znaczenie prywatności i anonimowości w erze cyfrowej.
-- **Whitfield Diffie i Martin Hellman:** Opracowali koncepcję kryptografii klucza publicznego, rewolucjonizując bezpieczną komunikację internetową.
+- **Whitfield Diffie i Martin Hellman:** Opracowali koncepcję kryptografii [klucza publicznego](https://planb.academy/resources/glossary/public-key), rewolucjonizując bezpieczną komunikację internetową.
 - **Julian Assange:** Założyciel WikiLeaks, który publikuje tajne i poufne informacje w celu promowania przejrzystości i odpowiedzialności.
-- **Bram Cohen:** Stworzył BitTorrent, protokół wymiany plików peer-to-peer, który zdecentralizował dystrybucję treści i umożliwił szybsze pobieranie.
+- **Bram Cohen:** Stworzył BitTorrent, protokół wymiany plików [peer-to-peer](https://planb.academy/resources/glossary/peertopeer-p2p), który zdecentralizował dystrybucję treści i umożliwił szybsze pobieranie.
 - **John Gilmore:** Przedsiębiorca i libertarianin, który był współzałożycielem Electronic Frontier Foundation (EFF) i opowiadał się za prawami cyfrowymi i prywatnością w Internecie.
 
 
@@ -785,7 +785,7 @@ Inni znani Cypherpunks to:
 #### David Chaum (ojciec cyfrowej waluty)
 
 
-Na początku lat 80-tych David Chaum zrewolucjonizował świat walut cyfrowych dzięki swojej przełomowej pracy nad "podpisami blinded" Umożliwiło to kryptograficzne podpisanie wiadomości bez znajomości jej treści, zapewniając prywatność i bezpieczeństwo transakcji cyfrowych. W 1982 roku David Chaum opracował koncepcję Ecash, anonimowego elektronicznego systemu gotówkowego wykorzystującego kryptografię, który został później wdrożony przez jego korporację Digicash.
+Na początku lat 80-tych David Chaum zrewolucjonizował świat walut cyfrowych dzięki swojej przełomowej pracy nad "[podpisami blinded](https://planb.academy/resources/glossary/blind-signature)" Umożliwiło to kryptograficzne podpisanie wiadomości bez znajomości jej treści, zapewniając prywatność i bezpieczeństwo transakcji cyfrowych. W 1982 roku David Chaum opracował koncepcję [Ecash](https://planb.academy/resources/glossary/ecash-david-chaum), anonimowego elektronicznego systemu gotówkowego wykorzystującego kryptografię, który został później wdrożony przez jego korporację Digicash.
 
 
 Chociaż Digicash był używany jako system mikropłatności w jednym z amerykańskich banków w latach 1995-1998, Chaum ostatecznie ogłosił upadłość. Niemniej jednak, jego innowacyjne pomysły zainspirowały innych do zbadania walut cyfrowych, torując drogę do rozwoju nowoczesnych kryptowalut, takich jak Bitcoin.
@@ -806,7 +806,7 @@ Pomimo ostatecznej porażki, E-gold był kluczowym krokiem w ewolucji walut cyfr
 Biorąc pod uwagę błyskawiczny wzrost Bitcoin, wiele osób błędnie uważa, że była to pierwsza waluta cyfrowa, jaka kiedykolwiek istniała. Jednak, jak mamy nadzieję, jest to obecnie oczywiste, założenie to jest dalekie od prawdy. Pojawienie się Bitcoin było wynikiem dziesięcioleci badań i eksperymentów prowadzonych przez pionierów w dziedzinie kryptografii. Bez wkładu powyższych osób i wielu innych, Bitcoin mógł nigdy nie powstać. Chociaż te wczesne waluty cyfrowe ostatecznie zawiodły, Bitcoin wyciągnął wnioski z ich błędów, ostatecznie stając się walutą cyfrową, którą znamy dzisiaj.
 
 
-To powiedziawszy, gdyby nie jedna osoba... lub grupa (nie wiemy na pewno), Bitcoin nie istniałby. A jest nią Satoshi Nakamoto. Enigmatyczny twórca.
+To powiedziawszy, gdyby nie jedna osoba... lub grupa (nie wiemy na pewno), Bitcoin nie istniałby. A jest nią [Satoshi Nakamoto](https://planb.academy/resources/glossary/nakamoto-satoshi). Enigmatyczny twórca.
 
 
 #### Satoshi Nakamoto
@@ -818,10 +818,10 @@ Chociaż Bitcoin zachwycił umysły milionów ludzi swoim przełomowym potencja�
 Tak czy inaczej, przyjrzyjmy się mitowi i legendzie.
 
 
-Satoshi Nakamoto pojawił się w Internecie w 2008 roku z rewolucyjnym pomysłem: elektroniczną gotówką peer-to-peer. Swoją wizją podzielił się w [dziewięciostronicowym dokumencie](https://Bitcoin.org/Bitcoin.pdf) zatytułowanym "Bitcoin: A Peer-to-Peer Electronic Cash System" na liście mailingowej Cypherpunk. Pomimo początkowego braku zainteresowania ze strony większości członków listy mailingowej, pomysł wzbudził wystarczającą ciekawość u jednego z członków, Hala Finneya, który ostatecznie skontaktował się z Satoshi. Zaangażowanie Hala w rozwój Bitcoin okazało się punktem zwrotnym, który doprowadził do tego, że więcej osób zaoferowało swoje wsparcie.
+Satoshi Nakamoto pojawił się w Internecie w 2008 roku z rewolucyjnym pomysłem: elektroniczną gotówką peer-to-peer. Swoją wizją podzielił się w [dziewięciostronicowym dokumencie](https://bitcoin.org/bitcoin.pdf) zatytułowanym "Bitcoin: A Peer-to-Peer Electronic Cash System" na liście mailingowej Cypherpunk. Pomimo początkowego braku zainteresowania ze strony większości członków listy mailingowej, pomysł wzbudził wystarczającą ciekawość u jednego z członków, Hala Finneya, który ostatecznie skontaktował się z Satoshi. Zaangażowanie Hala w rozwój Bitcoin okazało się punktem zwrotnym, który doprowadził do tego, że więcej osób zaoferowało swoje wsparcie.
 
 
-Jednak po dwóch latach pracy nad projektem, Satoshi zniknął bez śladu, z [jego ostatnim wiarygodnym komunikatem](https://plan99.net/~mike/Satoshi-emails/thread5.html) 23 kwietnia 2011 r., w którym stwierdził, że "przeszedł do innych rzeczy"
+Jednak po dwóch latach pracy nad projektem, Satoshi zniknął bez śladu, z [jego ostatnim wiarygodnym komunikatem](https://plan99.net/~mike/satoshi-emails/thread5.html) 23 kwietnia 2011 r., w którym stwierdził, że "przeszedł do innych rzeczy"
 
 
 Tajemnicze zniknięcie Satoshi Nakamoto doprowadziło do różnych teorii na temat tego, dokąd się udał. Niektórzy spekulują, że czuł, że osiągnął to, co zamierzał zrobić, podczas gdy inni uważają, że czuł się niekomfortowo z powodu uwagi, jaką przyciągał Bitcoin. W grudniu [2010](https://www.forbes.com/sites/andygreenberg/2010/12/07/visa-mastercard-move-to-choke-wikileaks/?sh=614d78052cad), kiedy WikiLeaks otrzymał zakaz korzystania z tradycyjnych metod płatności, zwrócił się do Bitcoin o finansowanie. Obawy Satoshi związane ze zwiększonym zainteresowaniem Bitcoin i potencjalnymi konsekwencjami prawnymi tworzenia waluty wykorzystywanej do ingerowania w geopolityczne interesy USA mogły skłonić go do wycofania się. Alternatywnie, mógł on skupić się na innych projektach, nadal wnosić wkład w Bitcoin pod innymi nazwami lub nawet umrzeć.
@@ -830,7 +830,7 @@ Tajemnicze zniknięcie Satoshi Nakamoto doprowadziło do różnych teorii na tem
 Chociaż możemy nie wiedzieć, kim jest Satoshi, mamy jaśniejszy obraz jego intencji stojących za Bitcoin. Stworzył on Bitcoin w odpowiedzi na globalny kryzys finansowy z 2008 roku i wynikający z niego brak zaufania do tradycyjnych systemów bankowych i walut kontrolowanych przez rząd.
 
 
-W swojej komunikacji online wyrażał cynizm wobec scentralizowanej natury pieniądza i bankowości, podkreślając niebezpieczeństwa związane z zaufaniem bankom centralnym, że nie zdewaluują swojej waluty. Przykładem tego jest pierwszy blok Bitcoin:
+W swojej komunikacji online wyrażał cynizm wobec scentralizowanej natury pieniądza i bankowości, podkreślając niebezpieczeństwa związane z zaufaniem bankom centralnym, że nie zdewaluują swojej waluty. Przykładem tego jest pierwszy [blok](https://planb.academy/resources/glossary/block) Bitcoin:
 
 
 "The Times 03/Jan/2009 Kanclerz na krawędzi drugiego ratunku dla banków"
@@ -856,7 +856,7 @@ Podsumowując, Bitcoin zrewolucjonizował sposób, w jaki myślimy o pieniądzac
 
 - **Peer-to-Peer:** Bitcoin umożliwia osobom fizycznym wysyłanie i otrzymywanie płatności bezpośrednio, bez potrzeby korzystania z pośredników, takich jak banki lub podmioty przetwarzające płatności.
 - **Zdecentralizowany:** Bitcoin działa w zdecentralizowanej sieci, co oznacza, że nie ma centralnego organu ani kontroli nad walutą.
-- **Bezpieczeństwo:** Transakcje Bitcoin są zabezpieczone przy użyciu kryptografii, co utrudnia podrabianie monet Double-spending.
+- **Bezpieczeństwo:** Transakcje Bitcoin są zabezpieczone przy użyciu kryptografii, co utrudnia podrabianie monet [Double-spending](https://planb.academy/resources/glossary/double-spending-attack).
 - Ograniczona liczba Supply i podzielna: **Supply z Bitcoin jest skończona - istnieje tylko 21 milionów monet - a jednocześnie jest podzielna do ośmiu miejsc po przecinku, umożliwiając transakcje za ułamek centa.** Ta rzadkość ma na celu nadanie walucie wartości i zapobieganie inflacji.
 - **Pseudoanonimowość:** Chociaż transakcje Bitcoin nie są całkowicie anonimowe, oferują poziom prywatności i pseudonimowości, którego nie zapewniają tradycyjne metody płatności.
 
@@ -901,7 +901,7 @@ W porównaniu z tradycyjnymi systemami bankowymi, podczas gdy Bitcoin funkcjonal
 Podczas gdy banki pełnią te role we własnym zakresie, co daje im pełną kontrolę nad procesem, Bitcoin wymaga współpracy społeczności w celu pełnienia tych ról. Innymi słowy, aby Bitcoin mógł powielić te procesy w zdecentralizowanym systemie, Bitcoin musi zlecić każde z tych zadań na zewnątrz, aby zapewnić, że żadna osoba lub scentralizowany podmiot nie ma nadmiernej kontroli nad systemem.
 
 
-Aby osiągnąć ten rewolucyjny wyczyn, Bitcoin podzielił te zadania na trzy kluczowe role: węzły, górników i programistów. Węzły weryfikują transakcje oraz ustalają i egzekwują zasady, górnicy zlecają i potwierdzają transakcje, a deweloperzy aktualizują sieć i proponują aktualizacje. Rozdzielając te zadania między tych kluczowych graczy, Bitcoin stworzył system, który jest bezpieczny, przejrzysty i odpowiedzialny przed wszystkimi użytkownikami.
+Aby osiągnąć ten rewolucyjny wyczyn, Bitcoin podzielił te zadania na trzy kluczowe role: [węzły](https://planb.academy/resources/glossary/node), [górników](https://planb.academy/resources/glossary/miner) i programistów. Węzły weryfikują transakcje oraz ustalają i egzekwują zasady, górnicy zlecają i potwierdzają transakcje, a deweloperzy aktualizują sieć i proponują aktualizacje. Rozdzielając te zadania między tych kluczowych graczy, Bitcoin stworzył system, który jest bezpieczny, przejrzysty i odpowiedzialny przed wszystkimi użytkownikami.
 
 
 Przyjrzyjmy się zatem każdej z tych ról..
@@ -913,7 +913,7 @@ Przyjrzyjmy się zatem każdej z tych ról..
 #### Węzły
 
 
-Węzły mają zasadnicze znaczenie dla integralności i bezpieczeństwa sieci Bitcoin. Służą one jako strażnicy systemu, zapewniając, że transakcje są przetwarzane dokładnie i zgodnie z zasadami. Każdy węzeł pobiera i lokalnie weryfikuje pełną kopię Blockchain, który jest zasadniczo cyfrowym Ledger, który rejestruje każdą transakcję kiedykolwiek dokonaną w sieci Bitcoin. Dzięki konsensusowi węzły uzgadniają ważność każdej transakcji i zapewniają przestrzeganie zasad. Oznacza to, że węzły odrzucą transakcję, jeśli ktoś spróbuje oszukać system, np. wysyłając więcej Bitcoin niż faktycznie posiada lub próbując wydać ten sam Bitcoin dwa razy.
+Węzły mają zasadnicze znaczenie dla integralności i bezpieczeństwa sieci Bitcoin. Służą one jako strażnicy systemu, zapewniając, że transakcje są przetwarzane dokładnie i zgodnie z zasadami. Każdy węzeł pobiera i lokalnie weryfikuje pełną kopię Blockchain, który jest zasadniczo cyfrowym Ledger, który rejestruje każdą transakcję kiedykolwiek dokonaną w sieci Bitcoin. Dzięki [konsensusowi](https://planb.academy/resources/glossary/consensus) węzły uzgadniają ważność każdej transakcji i zapewniają przestrzeganie zasad. Oznacza to, że węzły odrzucą transakcję, jeśli ktoś spróbuje oszukać system, np. wysyłając więcej Bitcoin niż faktycznie posiada lub próbując wydać ten sam Bitcoin dwa razy.
 
 
 Aby dalej rozwinąć tę ideę konsensusu, gdy programiści proponują zmiany lub aktualizacje Bitcoin, węzły odgrywają rolę w przyjmowaniu lub odrzucaniu tych zmian. Robią to poprzez uaktualnienie swojego oprogramowania do nowej wersji lub kontynuowanie działania starej wersji. Proces ten często obejmuje dyskusje i debaty w ramach społeczności Bitcoin w celu osiągnięcia konsensusu. To powiedziawszy, konsensus Bitcoin nie jest tak czarno-biały jak maszyna do głosowania. Większość niekoniecznie rządzi. Jeśli niektóre osoby nie zgadzają się ze zmianą, mogą uruchomić nowy token wywodzący się z Bitcoin. Teraz istnieje oryginalny Bitcoin bez zmiany i nowy ze zmianą. Poprzez kupno i sprzedaż, społeczność może wskazać, którą wersję uważa za bardziej wartościową. Ten mechanizm konsensusu zapewnia, że wszelkie zmiany wprowadzone do protokołu Bitcoin są uzgadniane przez całą społeczność, co utrudnia każdej osobie lub grupie manipulowanie systemem dla własnych korzyści.
@@ -925,7 +925,7 @@ Ważne jest również, aby pamiętać, że węzeł jest po prostu oprogramowanie
 #### Górnicy
 
 
-Z drugiej strony, górnicy Bitcoin odgrywają kluczową rolę w prowadzeniu rejestrów, ponieważ są odpowiedzialni za zamawianie i potwierdzanie transakcji. Aby to zrobić, górnicy używają wyspecjalizowanych komputerów do wykonywania funkcji zwanej hashowaniem. Bez zagłębiania się w szczegóły hashowania, pomyśl o tym, że górnicy konkurują ze sobą, aby dodać nowe transakcje do Blockchain, publicznego Ledger transakcji. W Exchange za swoją pracę górnicy są nagradzani nowo utworzonymi Bitcoin i opłatami transakcyjnymi za wszelkie przetworzone transakcje. Proces Mining został zaprojektowany tak, aby był trudny, konkurencyjny i losowy, z ograniczoną liczbą nowych Bitcoin wydawanych każdego roku, zapewniając, że Supply Bitcoin jest ograniczony, a ich wartość jest utrzymywana. Bez górników transakcje nie byłyby przetwarzane.
+Z drugiej strony, górnicy Bitcoin odgrywają kluczową rolę w prowadzeniu rejestrów, ponieważ są odpowiedzialni za zamawianie i potwierdzanie transakcji. Aby to zrobić, górnicy używają wyspecjalizowanych komputerów do wykonywania funkcji zwanej [hashowaniem](https://planb.academy/resources/glossary/hash-function). Bez zagłębiania się w szczegóły hashowania, pomyśl o tym, że górnicy konkurują ze sobą, aby dodać nowe transakcje do Blockchain, publicznego Ledger transakcji. W Exchange za swoją pracę górnicy są nagradzani nowo utworzonymi Bitcoin i [opłatami transakcyjnymi](https://planb.academy/resources/glossary/transaction-fees) za wszelkie przetworzone transakcje. Proces [Mining](https://planb.academy/resources/glossary/mining) został zaprojektowany tak, aby był trudny, konkurencyjny i losowy, z ograniczoną liczbą nowych Bitcoin wydawanych każdego roku, zapewniając, że Supply Bitcoin jest ograniczony, a ich wartość jest utrzymywana. Bez górników transakcje nie byłyby przetwarzane.
 
 
 Biorąc pod uwagę, że górnicy muszą konkurować ze sobą, aby przetwarzać transakcje i są za to nagradzani, konkurencja ta minimalizuje szansę, że jakikolwiek pojedynczy Miner lub podmiot może kontrolować sieć i zachęca górników do uczciwego działania i przestrzegania zasad. Jeśli Miner próbuje oszukiwać lub łamać zasady, ryzykuje utratę nagrody, więc istnieje silna zachęta do przestrzegania zasad.
@@ -955,10 +955,10 @@ Aby zrozumieć, jak wszystkie te podmioty współpracują ze sobą, wyobraźmy s
 #### Inicjacja transakcji
 
 
-Każda transakcja Bitcoin rozpoczyna się od jej zainicjowania, gdy nadawca, w tym przypadku Alice, tworzy transakcję określającą odbiorcę, Boba, oraz kwotę, 0.00100000 Bitcoin. Węzeł powiązany z Wallet Alicji następnie transmituje transakcję do sieci, gdzie węzły potwierdzają jej ważność i jest ona wysyłana do górników w celu potwierdzenia.
+Każda transakcja Bitcoin rozpoczyna się od jej zainicjowania, gdy nadawca, w tym przypadku Alice, tworzy transakcję określającą odbiorcę, Boba, oraz kwotę, 0.00100000 Bitcoin. Węzeł powiązany z [Wallet](https://planb.academy/resources/glossary/wallet) Alicji następnie transmituje transakcję do sieci, gdzie węzły potwierdzają jej ważność i jest ona wysyłana do górników w celu potwierdzenia.
 
 
-W tym momencie transakcja trafia do tzw. Mempool, czyli poczekalni dla transakcji gotowych do dodania do Blockchain. Potraktuj to jako listę oczekujących transakcji, podobnie jak te, które widzisz na wyciągu z karty kredytowej, które zostały zainicjowane, ale czekają na przetworzenie. Gdy transakcja zostanie zainicjowana i znajdzie się w Mempool, jest teraz w rękach górników.
+W tym momencie transakcja trafia do tzw. [Mempool](https://planb.academy/resources/glossary/mempool), czyli poczekalni dla transakcji gotowych do dodania do Blockchain. Potraktuj to jako listę oczekujących transakcji, podobnie jak te, które widzisz na wyciągu z karty kredytowej, które zostały zainicjowane, ale czekają na przetworzenie. Gdy transakcja zostanie zainicjowana i znajdzie się w Mempool, jest teraz w rękach górników.
 
 
 #### Potwierdzenie transakcji
@@ -1052,7 +1052,7 @@ Chociaż Bitcoin nie jest jeszcze tak globalnie akceptowany jak waluty fiducjarn
 
 
 - **Przenośny:** Bitcoin, będąc walutą cyfrową, pozwala na transfery bez granic i bez pośredników między osobami fizycznymi, co czyni go wygodnym i dostępnym środkiem Exchange. Podczas gdy niektóre waluty fiducjarne oferują również rozwiązania cyfrowe, osoby w krajach rozwijających się lub rozdartych wojną mogą mieć trudności z dostępem do usług bankowych, które spełniają tę potrzebę. Zdecentralizowany charakter Bitcoin sprawia, że jest on dostępny dla każdego, kto ma połączenie z Internetem, zapewniając realną alternatywę dla tradycyjnych systemów bankowych na obszarach o ograniczonym dostępie do usług finansowych.
-- **Podzielność:** Ekstremalna podzielność Bitcoin jest jedną z jego kluczowych zalet jako waluty. Z każdym Bitcoin podzielnym do ośmiu miejsc po przecinku, najmniejsza jednostka, Satoshi, jest warta zaledwie ułamek centa. W zależności od metody transakcji, tj. Layer jeden lub dwa, sprawia to, że Bitcoin jest wysoce przystosowany do transakcji o dowolnej wielkości, od małych zakupów po duże inwestycje.
+- **Podzielność:** Ekstremalna podzielność Bitcoin jest jedną z jego kluczowych zalet jako waluty. Z każdym Bitcoin podzielnym do ośmiu miejsc po przecinku, najmniejsza jednostka, [Satoshi](https://planb.academy/resources/glossary/satoshi-sat), jest warta zaledwie ułamek centa. W zależności od metody transakcji, tj. Layer jeden lub dwa, sprawia to, że Bitcoin jest wysoce przystosowany do transakcji o dowolnej wielkości, od małych zakupów po duże inwestycje.
 - **Akceptowane:** Chociaż akceptacja Bitcoin nie jest jeszcze powszechna, jego rosnąca akceptacja przez sprzedawców, instytucje i osoby fizyczne na całym świecie sugeruje, że staje się on coraz bardziej akceptowany jako legalna forma płatności.
 
 
@@ -1168,7 +1168,7 @@ W tej sekcji zagłębimy się w różne warstwy transakcji, zarówno fiat, jak i
 Bitcoin's Blockchain składa się z bloków, jak sama nazwa wskazuje. Te bloki mają teoretyczny maksymalny rozmiar 4 megabajtów. ze względu na ten limit, istnieje ograniczenie liczby transakcji, które Bitcoin może przetwarzać na sekundę, która wynosi od siedmiu do dziesięciu transakcji na sekundę (tps).
 
 
-Dlatego można się zastanawiać: W jaki sposób Bitcoin może konkurować z sieciami takimi jak Visa czy Mastercard, które dokonują transakcji z prędkością [1700 tps](https://towardsdatascience.com/the-Blockchain-scalability-problem-the-race-for-visa-like-transaction-speed-5cce48f9d44)?
+Dlatego można się zastanawiać: W jaki sposób Bitcoin może konkurować z sieciami takimi jak Visa czy Mastercard, które dokonują transakcji z prędkością [1700 tps](https://web.archive.org/web/20221120063743/https://towardsdatascience.com/the-blockchain-scalability-problem-the-race-for-visa-like-transaction-speed-5cce48f9d44)?
 
 
 Odpowiedź jest prosta. Nie konkuruje z nimi.
@@ -1237,16 +1237,16 @@ Istnieją również niezliczone inne rozwiązania Wallet dostępne dla urządze�
 
 **Portfele bez aresztu (tzw. self-custody)**
 
-Portfele typu non-custodial to rodzaj Bitcoin Wallet, w którym użytkownik jest jedynym powiernikiem swoich środków, co oznacza, że ma pełną kontrolę nad kluczami prywatnymi. Klucze prywatne są jak hasło do Wallet i służą do podpisywania i autoryzowania transakcji. Bez nich nie można uzyskać dostępu ani przenieść Bitcoin.
+Portfele typu non-custodial to rodzaj Bitcoin Wallet, w którym użytkownik jest jedynym powiernikiem swoich środków, co oznacza, że ma pełną kontrolę nad [kluczami prywatnymi](https://planb.academy/resources/glossary/private-key). Klucze prywatne są jak hasło do Wallet i służą do podpisywania i autoryzowania transakcji. Bez nich nie można uzyskać dostępu ani przenieść Bitcoin.
 
 
-Portfele typu non-custodial oferują wyższy poziom bezpieczeństwa i prywatności w porównaniu z portfelami typu custodial, ponieważ tylko użytkownik jest odpowiedzialny za bezpieczeństwo swoich środków. Przykłady portfeli niepowierniczych obejmują portfele sprzętowe, takie jak [Coldcard](https://store.coinkite.com/store/coldcard) i [Trezor](https://trezor.io/), które są fizycznymi urządzeniami przechowującymi klucze prywatne w trybie offline i zapewniającymi dodatkowe Layer bezpieczeństwa. Innymi popularnymi portfelami niebędącymi portfelami powierniczymi są portfele programowe, takie jak [Sparrow](https://sparrowwallet.com/), [Electrum](https://electrum.org/#home) i [Blockstream Green](https://blockstream.com/Green/), które można pobrać i zainstalować na komputerze lub urządzeniu mobilnym.
+Portfele typu non-custodial oferują wyższy poziom bezpieczeństwa i prywatności w porównaniu z portfelami typu custodial, ponieważ tylko użytkownik jest odpowiedzialny za bezpieczeństwo swoich środków. Przykłady portfeli niepowierniczych obejmują [portfele sprzętowe](https://planb.academy/resources/glossary/hardware-wallet), takie jak [Coldcard](https://store.coinkite.com/store/coldcard) i [Trezor](https://trezor.io/), które są fizycznymi urządzeniami przechowującymi klucze prywatne w trybie offline i zapewniającymi dodatkowe Layer bezpieczeństwa. Innymi popularnymi portfelami niebędącymi portfelami powierniczymi są portfele programowe, takie jak [Sparrow](https://sparrowwallet.com/), [Electrum](https://electrum.org/#home) i [Blockstream Green](https://blockstream.com/green/), które można pobrać i zainstalować na komputerze lub urządzeniu mobilnym.
 
 
 *Chociaż nie możemy polecić konkretnego Wallet, zdecydowanie zalecamy przejęcie kontroli nad Bitcoin poprzez samodzielną lub wspólną opiekę, która obejmuje wybór Wallet, który odpowiada Twoim potrzebom i preferencjom. Przed podjęciem decyzji o wyborze Wallet należy przeprowadzić dokładne badania, aby upewnić się, że spełnia on wymagania dotyczące bezpieczeństwa i użyteczności*
 
 
-Chociaż portfele powiernicze mogą wydawać się wygodne, wiążą się one ze znacznym ryzykiem. Przekazując kontrolę nad kluczami prywatnymi podmiotowi zewnętrznemu, w rzeczywistości dajesz mu kontrolę nad swoimi środkami. Jeśli powiernik stanie się niewypłacalny, zostanie zhakowany lub zakończy działalność, możesz stracić dostęp do swoich Bitcoin. Zdarzało się to przy niezliczonych okazjach, z głośnymi przykładami, takimi jak włamania na Mt. Gox i QuadrigaCX skutkujące utratą środków klientów lub FTX, Voyager, BlockFi i Celsius doświadczające katastrofalnej niewypłacalności, co doprowadziło do utraty środków klientów. Zwłaszcza w przypadku oszczędności, praktykowanie samodzielnego przechowywania i branie odpowiedzialności za zabezpieczenie Bitcoin ma kluczowe znaczenie.
+Chociaż portfele powiernicze mogą wydawać się wygodne, wiążą się one ze znacznym ryzykiem. Przekazując kontrolę nad kluczami prywatnymi podmiotowi zewnętrznemu, w rzeczywistości dajesz mu kontrolę nad swoimi środkami. Jeśli powiernik stanie się niewypłacalny, zostanie zhakowany lub zakończy działalność, możesz stracić dostęp do swoich Bitcoin. Zdarzało się to przy niezliczonych okazjach, z głośnymi przykładami, takimi jak włamania na Mt. Gox i QuadrigaCX skutkujące utratą środków klientów lub FTX, Voyager, BlockFi i Celsius doświadczające katastrofalnej niewypłacalności, co doprowadziło do utraty środków klientów. Zwłaszcza w przypadku oszczędności, praktykowanie [samodzielnego przechowywania](https://planb.academy/resources/glossary/selfcustody) i branie odpowiedzialności za zabezpieczenie Bitcoin ma kluczowe znaczenie.
 
 
 #### Wskazówki dotyczące bezpieczeństwa
@@ -1255,7 +1255,7 @@ Chociaż portfele powiernicze mogą wydawać się wygodne, wiążą się one ze 
 Gdy już zdecydujesz się na Wallet, zabawa i gry jeszcze się nie skończyły. Teraz nadszedł czas, aby zminimalizować ryzyko straty. Aby chronić swój Bitcoin, rozważ następujące kroki po wybraniu Wallet:
 
 
-1. Przede wszystkim należy wykonać kopię zapasową Wallet podczas samodzielnego przechowywania. Portfele sprzętowe są dostarczane z frazą odzyskiwania seed, zestawem słów, które można wykorzystać do odzyskania kluczy prywatnych w przypadku utraty lub uszkodzenia urządzenia. Utwórz fizyczną kopię, taką jak metalowa płytka seed, tej [frazy seed](https://coincodex.com/article/23147/best-metal-crypto-wallets-for-seed-phrase-storage/) i przechowuj ją w bezpiecznym miejscu. Ważne jest, aby zachować tę frazę seed w bezpiecznym miejscu. NIGDY nikomu jej nie udostępniaj.
+1. Przede wszystkim należy wykonać kopię zapasową Wallet podczas samodzielnego przechowywania. Portfele sprzętowe są dostarczane z [frazą odzyskiwania seed](https://planb.academy/resources/glossary/recovery-phrase), zestawem słów, które można wykorzystać do odzyskania kluczy prywatnych w przypadku utraty lub uszkodzenia urządzenia. Utwórz fizyczną kopię, taką jak metalowa płytka seed, tej [frazy seed](https://coincodex.com/article/23147/best-metal-crypto-wallets-for-seed-phrase-storage/) i przechowuj ją w bezpiecznym miejscu. Ważne jest, aby zachować tę frazę seed w bezpiecznym miejscu. NIGDY nikomu jej nie udostępniaj.
 
 2. Zabezpieczając znaczną ilość Bitcoin, która przekracza próg, którego nie chciałbyś stracić, ważne jest, aby zbadać opcje planowania nieruchomości na wypadek nieprzewidzianego zdarzenia Twojej śmierci. Zapewni to rodzinie i bliskim dostęp do Bitcoin i skuteczne zarządzanie nim.
 
@@ -1665,7 +1665,7 @@ Prawdopodobnie zastanawiasz się: W czym problem?
 Wysyłanie pieniędzy z powrotem za granicę za pośrednictwem usługi przekazu pieniężnego, takiej jak Western Union, nie jest darmowe. To kosztuje, i to nie tylko trochę, ale znaczną kwotę.
 
 
-Wysłanie 100 USD z powrotem do Tonga wiąże się z kosztem [12,61 USD](https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) plus dodatkową stratą w wysokości 8,60 USD z powodu niekorzystnego kursu Exchange. Oznacza to, że ponad 21% całkowitej wysłanej kwoty trafia do Western Union, międzynarodowej korporacji. W rezultacie znaczna suma, która mogła trafić w ręce zasłużonych tongańskich rodzin, kończy w kieszeniach dostawcy usług transferu pieniędzy.
+Wysłanie 100 USD z powrotem do Tonga wiąże się z kosztem [12,61 USD](https://web.archive.org/web/20230322172617/https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) plus dodatkową stratą w wysokości 8,60 USD z powodu niekorzystnego kursu Exchange. Oznacza to, że ponad 21% całkowitej wysłanej kwoty trafia do Western Union, międzynarodowej korporacji. W rezultacie znaczna suma, która mogła trafić w ręce zasłużonych tongańskich rodzin, kończy w kieszeniach dostawcy usług transferu pieniędzy.
 
 Czy możesz sobie wyobrazić korzyści płynące z dodania dodatkowych 21% do swojego dochodu?
 
@@ -1676,7 +1676,7 @@ Co więcej, biorąc pod uwagę, że PKB Tonga wyniósł [469](https://tradingeco
 A jeśli myślałeś, że Tonga jest w tym osamotniona, zgadnij jeszcze raz.
 
 
-Oto przykładowa kwota, jaką Western Union [pobiera](https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) za wysłanie 100 USD do kilku innych znanych krajów:
+Oto przykładowa kwota, jaką Western Union [pobiera](https://web.archive.org/web/20230322172617/https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) za wysłanie 100 USD do kilku innych znanych krajów:
 
 
 
@@ -1691,7 +1691,7 @@ Jest to oszałamiająca kwota pieniędzy, która znajduje się obecnie w rękach
 W przeciwieństwie do tradycyjnych usług przelewów pieniężnych, USDt jest walutą cyfrową, która na potrzeby transakcji porusza się po szynach Blockchain. Ponieważ nie wymaga pośredników, takich jak banki lub usługi przekazów pieniężnych, opłaty są znacznie niższe. Ponadto, ponieważ transakcje są wykonywane na publicznym Blockchain, zapewnia to większą przejrzystość, a także prywatność. Oznacza to, że osoby fizyczne mogą wysyłać pieniądze do swoich bliskich w innych krajach niemal natychmiast, bezpiecznie i po znacznie niższych kosztach.
 
 
-Na przykład USDt, który działa głównie na blockchainach Ethereum i Tron, w ciągu ostatniego roku uśrednił opłaty transakcyjne odpowiednio [1,02 USD](https://ycharts.com/indicators/ethereum_average_transaction_fee#:~:text=Ethereum%20Average%20Transaction%20Fee%20is,20.90%25%20from%20one%20year%20ago.) i [0,000005 USD](https://bitpowr.com/blog/how-to-send-fee-less-tron-transactions), niezależnie od wysłanej kwoty - opłata pozostaje taka sama niezależnie od tego, czy wysyłasz 5 USD, czy 10 000 USD. W chwili obecnej deweloperzy pracują nad [stablecoinami](https://www.coindesk.com/tech/2022/09/28/lightning-labs-releases-software-to-allow-Bitcoin-developers-to-mint-and-transfer-assets-on-the-Blockchain/) zbudowanymi na Bitcoin's Lightning Network, w przypadku których opłaty wyniosłyby około [0,0003 USD](https://www.nasdaq.com/articles/the-state-of-lightning-network-adoption).
+Na przykład USDt, który działa głównie na blockchainach Ethereum i Tron, w ciągu ostatniego roku uśrednił opłaty transakcyjne odpowiednio [1,02 USD](https://ycharts.com/indicators/ethereum_average_transaction_fee#:~:text=Ethereum%20Average%20Transaction%20Fee%20is,20.90%25%20from%20one%20year%20ago.) i [0,000005 USD](https://bitpowr.com/blog/how-to-send-fee-less-tron-transactions), niezależnie od wysłanej kwoty - opłata pozostaje taka sama niezależnie od tego, czy wysyłasz 5 USD, czy 10 000 USD. W chwili obecnej deweloperzy pracują nad [stablecoinami](https://www.coindesk.com/tech/2022/09/28/lightning-labs-releases-software-to-allow-bitcoin-developers-to-mint-and-transfer-assets-on-the-blockchain/) zbudowanymi na Bitcoin's Lightning Network, w przypadku których opłaty wyniosłyby około [0,0003 USD](https://www.nasdaq.com/articles/the-state-of-lightning-network-adoption).
 
 
 Dzięki USDt Tongańczycy, a także wszyscy inni, którzy wysyłają pieniądze z powrotem do swoich rodzin, mogą otrzymywać znacznie więcej swoich przekazów pieniężnych, co może znacznie poprawić ich jakość życia i przyczynić się do rozwoju gospodarczego ich kraju.
@@ -2021,10 +2021,10 @@ Jednak Bitcoin konkuruje również z Layer dwiema metodami transakcji, z technol
 Pomimo licznych badań obalających fałszywe twierdzenia, Bitcoin jest nadal często krytykowany jako wykorzystywany głównie do nielegalnej działalności. Po raz kolejny nie może to być dalsze od prawdy.
 
 
-Jedno [badanie](https://cryptoforinnovation.org/resources/Analysis_of_Bitcoin_in_Illicit_Finance.pdf) przeprowadzone przez byłego zastępcę dyrektora CIA wykazało, że "szerokie uogólnienia dotyczące wykorzystania Bitcoin w nielegalnym finansowaniu są znacznie zawyżone" W rzeczywistości od 2016 r. mniej niż 1% całkowitego wolumenu transakcji Bitcoin zostało wykorzystane do nielegalnej działalności. Dla porównania, "niektórzy szacują podziemną gospodarkę na 11% do 12% produktu krajowego brutto USA (https://www.investopedia.com/articles/markets/032916/how-big-underground-economy-america.asp)", z czego większość jest ułatwiona przy użyciu dolara amerykańskiego.
+Jedno [badanie](https://web.archive.org/web/20210413122400/https://cryptoforinnovation.org/resources/Analysis_of_Bitcoin_in_Illicit_Finance.pdf) przeprowadzone przez byłego zastępcę dyrektora CIA wykazało, że "szerokie uogólnienia dotyczące wykorzystania Bitcoin w nielegalnym finansowaniu są znacznie zawyżone" W rzeczywistości od 2016 r. mniej niż 1% całkowitego wolumenu transakcji Bitcoin zostało wykorzystane do nielegalnej działalności. Dla porównania, "niektórzy szacują podziemną gospodarkę na 11% do 12% produktu krajowego brutto USA (https://www.investopedia.com/articles/markets/032916/how-big-underground-economy-america.asp)", z czego większość jest ułatwiona przy użyciu dolara amerykańskiego.
 
 
-Według raportu Chainalysis z 2020 r., nielegalna działalność stanowi jedynie około [0,34%](https://www.europol.europa.eu/cms/sites/default/files/documents/Europol Spotlight - Cryptocurrencies - Tracing the evolution of criminal finances.pdf) wszystkich transakcji Bitcoin.
+Według raportu Chainalysis z 2020 r., nielegalna działalność stanowi jedynie około [0,34%](https://www.europol.europa.eu/cms/sites/default/files/documents/Europol%20Spotlight%20-%20Cryptocurrencies%20-%20Tracing%20the%20evolution%20of%20criminal%20finances.pdf Spotlight - Cryptocurrencies - Tracing the evolution of criminal finances.pdf) wszystkich transakcji Bitcoin.
 
 
 Jednak nawet w obliczu tych dowodów, rządzący nadal wygłaszają wprowadzające w błąd oświadczenia, takie jak sekretarz skarbu USA Janet Yellen [twierdząca](https://home.treasury.gov/news/press-releases/jy0023), że "kryptowaluty były wykorzystywane do prania zysków internetowych handlarzy narkotyków; były narzędziem finansowania terroryzmu"
@@ -2318,7 +2318,7 @@ Ostatecznie przyszłość zdecentralizowanych finansów zależy od tych, którzy
 <chapterId>0b6f7ce6-69be-5735-b34c-b1822ff23356</chapterId>
 
 
-W dzisiejszym zglobalizowanym świecie dostęp do usług finansowych jest kluczowym elementem udziału w życiu gospodarczym i niezależności. Pomimo tego, zbyt wiele osób jest nadal wykluczonych z tradycyjnego systemu bankowego, a kobiety często ponoszą ciężar tego wykluczenia. Szokujące jest to, że chociaż [jedna czwarta](https://www.worldbank.org/en/publication/globalfindex) światowej populacji pozostaje bez dostępu do bankowości, w krajach takich jak Arabia Saudyjska [36,5%](https://content.11fs.com/article/financial-exclusion-and-the-gender-gap-in-the-middle-east#:~:text=In%20the%20last%20few%20years,63.5%25%20%2D%20a%20huge%20shift.) kobiet nie ma dostępu do podstawowych usług bankowych, co uniemożliwia im pełne uczestnictwo w gospodarce i społeczeństwie swojego kraju.
+W dzisiejszym zglobalizowanym świecie dostęp do usług finansowych jest kluczowym elementem udziału w życiu gospodarczym i niezależności. Pomimo tego, zbyt wiele osób jest nadal wykluczonych z tradycyjnego systemu bankowego, a kobiety często ponoszą ciężar tego wykluczenia. Szokujące jest to, że chociaż [jedna czwarta](https://www.worldbank.org/en/publication/globalfindex) światowej populacji pozostaje bez dostępu do bankowości, w krajach takich jak Arabia Saudyjska [36,5%](https://www.11fs.com/article/financial-exclusion-and-the-gender-gap-in-the-middle-east#:~:text=In%20the%20last%20few%20years,63.5%25%20%2D%20a%20huge%20shift.) kobiet nie ma dostępu do podstawowych usług bankowych, co uniemożliwia im pełne uczestnictwo w gospodarce i społeczeństwie swojego kraju.
 
 
 Oto tylko kilka przykładów warunków, w jakich do dziś żyją kobiety na całym świecie:

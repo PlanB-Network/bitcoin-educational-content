@@ -92,7 +92,7 @@ Bu LNP202 kursunu doğru sırayla takip ederseniz, sonunda Lightning düğümün
 
 
 
-Kendi düğümünüzü başlatmadan önce, bu bölüm Lightning Network'nın arkasındaki temel teoriyi kısaca gözden geçirmektedir. İlgili mekanizmaları anlamak gerçekten de önemlidir, çünkü bu sayede riskleri belirleyebilir ve bunları sınırlandırmak için iyi uygulamalar benimseyebilirsiniz. Ancak bu kursun ana amacı bu olmadığı için burada ayrıntıya girmeyeceğim. Konuyu daha derinlemesine incelemek isterseniz, Fanis Michalakis'in bu alanda bir referans olan LNP 201 kursuna başvurmanızı şiddetle tavsiye ederim:
+Kendi düğümünüzü başlatmadan önce, bu bölüm [Lightning Network](https://planb.academy/resources/glossary/lightning-network)'nın arkasındaki temel teoriyi kısaca gözden geçirmektedir. İlgili mekanizmaları anlamak gerçekten de önemlidir, çünkü bu sayede riskleri belirleyebilir ve bunları sınırlandırmak için iyi uygulamalar benimseyebilirsiniz. Ancak bu kursun ana amacı bu olmadığı için burada ayrıntıya girmeyeceğim. Konuyu daha derinlemesine incelemek isterseniz, Fanis Michalakis'in bu alanda bir referans olan LNP 201 kursuna başvurmanızı şiddetle tavsiye ederim:
 
 
 
@@ -399,7 +399,7 @@ Bugün, Yıldırım gözetimindeki bir wallet'unkine çok yakın bir kullanıcı
 
 
 
-İlk çözüm, Lightning'i yerel olarak kullanmak değil, atomik takasları içeren bir Bitcoin veya Liquid wallet kullanmaktır. Örneğin, Aqua veya Bull Bitcoin Wallet uygulamaları bu yöntemi kullanarak, Lightning faturalarını bir Lightning düğümünü kendiniz çalıştırmadan, kendi gözetiminizde kalarak ödemenizi sağlar.
+İlk çözüm, Lightning'i yerel olarak kullanmak değil, atomik takasları içeren bir Bitcoin veya Liquid wallet kullanmaktır. Örneğin, Aqua veya BULL Wallet uygulamaları bu yöntemi kullanarak, Lightning faturalarını bir Lightning düğümünü kendiniz çalıştırmadan, kendi gözetiminizde kalarak ödemenizi sağlar.
 
 
 
@@ -415,7 +415,9 @@ Bu yaklaşımın geleneksel Lightning gözetimli wallet'e kıyasla en büyük av
 
 
 
-Bu tür bir işlevsellik sunan çoğu portföy, takasın teknik kısmı için [Boltz]'e (https://boltz.exchange/) güvenmektedir.
+Bu tür bir işlevsellik sunan çoğu portföy, takasın teknik kısmı için Boltz'e güvenmektedir.
+
+> **Not (Ekim 2026):** Boltz, 3 Ağustos 2026'da tüm takasları askıya aldı ve web sitesi çevrimdışı. Boltz'a dayanan cüzdanlar bu özelliği artık sunmuyor olabilir.
 
 
 
@@ -616,7 +618,7 @@ Daha sonra Lightning düğümünüzün ana arayüzüne ulaşacaksınız. Sol tar
 
 
 
-Ortada, Lightning wallet'inizi bulacaksınız. Bu aslında giden paranızı, yani Lightning kanallarınızda sahip olduğunuz bitcoinleri temsil eder.
+Ortada, Lightning wallet'inizi bulacaksınız. Bu aslında [giden paranızı](https://planb.academy/resources/glossary/outbound-capacity), yani Lightning kanallarınızda sahip olduğunuz bitcoinleri temsil eder.
 
 
 

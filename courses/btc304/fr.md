@@ -93,7 +93,7 @@ D'autre part, une communauté Bitcoin peut avoir des objectifs plus ouverts, not
 2. son fonctionnement ;
 3. ce qu'il apporte à notre société ;
 4. les inepties non sourcées ou trompeuses que certaines personnalités et certains médias cherchent à répandre ;
-5. les différences fondamentales qu'a Bitcoin avec les autres cryptomonnaies.
+5. les différences fondamentales qu'a Bitcoin avec les autres [cryptomonnaies](https://planb.academy/resources/glossary/cryptocurrency).
 
 Construisant petit à petit les premières citadelles du monde de demain, **les communautés Bitcoin du monde entier se dressent ainsi tel un rempart face aux tentatives de désinformation et de censure dans certains pays**. **Elles créent également un terrain fertile pour l'apprentissage des fondamentaux de Bitcoin**, offrant ainsi à toute personne qui n'a pas encore compris les bases de cette technologie, la possibilité de disposer des contacts et des ressources nécessaires pour explorer un monde nouveau. Y compris les plus réticents.
 
@@ -145,7 +145,7 @@ Cependant, il est évident qu'**il est plus pertinent d'unir ses forces plutôt 
 
 En ce sens, une "convention" peut permettre de trancher sur la question : si aucune communauté Bitcoin active n'existe à moins de 30 à 45 minutes de chez vous, alors il peut être pertinent d'en créer une nouvelle. Mais bien évidemment, vous êtes parfaitement libre de faire comme bon vous semble.
 
-Bien évidemment, dans le cas où une ancienne communauté Bitcoin a — disons — "évolué", dans le sens où elle ne partage plus vos valeurs et que vous n'avez pas la motivation ou le temps de les orange-piller, créer un fork est toujours possible.
+Bien évidemment, dans le cas où une ancienne communauté Bitcoin a — disons — "évolué", dans le sens où elle ne partage plus vos valeurs et que vous n'avez pas la motivation ou le temps de les [orange-piller](https://planb.academy/resources/glossary/orange-pill), créer un [fork](https://planb.academy/resources/glossary/fork) est toujours possible.
 
 ## Quels objectifs se fixer ?
 <chapterId>0aae1aa8-93ec-544a-ad88-22d32c619595</chapterId>
@@ -323,19 +323,19 @@ Pour ce faire, de nombreuses IA existent. On compte notamment :
 Évidemment, de nombreuses autres intelligences artificielles ont vu le jour ces derniers mois dans le domaine de la création de contenus visuels. Cette liste est donc non exhaustive.
 
 Dans le cas où l'on souhaiterait par exemple réaliser une image ou un logo futuriste du meet-up "Bitcoin Londres", on peut alors demander à l'IA "copilot" :
-- [ ] *Crée-moi un logo Bitcoin avec en arrière-plan le pont de Londres et Big Ben. Futuriste* - [Lien](https://copilot.microsoft.com/images/create/un-logo-bitcoin-futuriste-avec-en-arric3a8re-plan-le-/1-6612ba1758df4384bc33c4bca00ab45b?FORM=SYDBIC)
+- [ ] *Crée-moi un logo Bitcoin avec en arrière-plan le pont de Londres et Big Ben. Futuriste*
 
 ![image](assets/fr/014.webp)
 
 Si les quatre propositions de copilot ne sont toutefois pas assez réalistes à votre goût, il vous est possible de compléter la conversation en ajoutant :
-- [ ] *Rends le 4ᵉ beaucoup plus réaliste* - [Lien](https://copilot.microsoft.com/images/create/un-logo-bitcoin-futuriste-avec-en-arric3a8re-plan-le-/1-6612ba64b72d4cea9830ab7eb844f785?FORM=SYDBIC)
+- [ ] *Rends le 4ᵉ beaucoup plus réaliste*
 
 ![image](assets/fr/015.webp)
 
 Le dernier rendu est d'ailleurs plutôt sympa !
 
 Cependant, si l'on souhaite un logo plus épuré, pour un sticker par exemple, on peut alors entrer sur "copilot" :
-- [ ] *Crée-moi le logo du "Londres Bitcoin Meetup" avec un style british et épuré* - [Lien](https://copilot.microsoft.com/images/create/logo-for-27londres-bitcoin-meetup27-with-a-british-a/1-6612bb9451924859a6c34b350b3a6ebc?FORM=SYDBIC)
+- [ ] *Crée-moi le logo du "Londres Bitcoin Meetup" avec un style british et épuré*
       
 ![image](assets/fr/016.webp)
 
@@ -667,7 +667,7 @@ C'est la raison pour laquelle **il est crucial que vous preniez quelques minutes
 
 Parmi celles-ci, on note notamment :
 * **[Btcmap.org](https://btcmap.org/)**, site internet qui regroupe deux cartes mises à jour quotidiennement : **[la carte mondiale des commerces acceptant Bitcoin](https://btcmap.org/map)** et **[la carte des communautés mondiales](https://btcmap.org/communities/map)**. De nombreux bitcoiners, lors de leurs vacances ou même dans leur quotidien, scrutent régulièrement ces cartes afin de pouvoir faire de nouvelles rencontres ou de nouveaux achats. **Btcmap est clairement la référence mondiale. Et pour votre visibilité, votre communauté se doit d'y être référencée.**
-* **[BitcoinerEvents](https://www.bitcoinerevents.com/)**, site internet créé par des bitcoiners, pour les bitcoiners. Il est possible d'**y poster les prochains événements de sa communauté**. Toutefois, en France, cette plateforme est relativement peu utilisée.
+* **BitcoinerEvents**, site internet créé par des bitcoiners, pour les bitcoiners. Il est possible d'**y poster les prochains événements de sa communauté**. Toutefois, en France, cette plateforme est relativement peu utilisée. **Note (octobre 2026) :** ce site est hors ligne. [BitcoinOnly Events](https://bitcoinonly.events/) est un agenda équivalent, toujours en service.
 * en fonction des pays, il existe également des initiatives spécifiques. C'est notamment le cas, **en France, du site internet [bitcoin.fr](https://bitcoin.fr/events/categories/evenements/), qui recense chaque mois les dizaines d'événements Bitcoin dans le pays**. Si vous ne les avez donc pas encore suivis sur Twitter ou contactés pour donner les informations de votre communauté et/ou de vos événements, c'est le moment ! **Par ailleurs, dans l'optique de les aider à tenir à jour ce calendrier d'événements français, il serait appréciable que toutes les communautés Bitcoin françaises prennent l'habitude :**
     * **de mentionner @bitcoinpointfr sur Twitter à chaque nouvelle annonce d'événement de sa communauté** ;
 **d'épingler dans son groupe Telegram communautaire les annonces de nouveaux événements**.
@@ -677,11 +677,11 @@ Parmi celles-ci, on note notamment :
 Il n'est pas sans noter que d'autres plateformes et applications permettent également de gagner en visibilité. **[Meetup](https://www.meetup.com/)** est l'une d'elles, et il s'agit d'un site internet (et d'une application sur téléphone) permettant de créer un événement et de chercher ceux autour de chez soi.
 Malheureusement, pour pouvoir y créer des événements, il faut débourser près de 8€ par mois (soit environ 90€ par an), ce qui est onéreux pour une communauté qui n'est encore ni structurée ni mature. Toutefois, Meetup est très utilisée dans certains pays, en particulier au Canada et aux États-Unis ; son principal intérêt étant qu'elle permet de gérer les inscriptions aux rencontres.
 
-En parallèle, **[Orangepillapp](https://www.orangepillapp.com/)** est une application téléphone permettant aux bitcoiners de se rencontrer. Elle est toutefois, elle aussi, payante (50 000 sats/an, ou 200 000 sats à vie).
+En parallèle, **[Orangepillapp](https://www.orangepillapp.com/)** est une application téléphone permettant aux bitcoiners de se rencontrer. Elle est toutefois, elle aussi, payante (50 000 [sats](https://planb.academy/resources/glossary/satoshi-sat)/an, ou 200 000 sats à vie).
 
 
 Bien qu'elles permettent de développer la visibilité de votre communauté et de vos événements, ces deux dernières applications ne sont pas conseillées au lancement de votre communauté, tout simplement, car elles sont payantes.
-**Débuter avec un référencement sur [btcmap.org](https://btcmap.org/), sur [BitcoinerEvents](https://www.bitcoinerevents.com/) ; et pour les communautés françaises, sur [bitcoin.fr](https://bitcoin.fr) est donc clairement suffisant**.
+**Débuter avec un référencement sur [btcmap.org](https://btcmap.org/), sur [BitcoinOnly Events](https://bitcoinonly.events/) ; et pour les communautés françaises, sur [bitcoin.fr](https://bitcoin.fr) est donc clairement suffisant**.
 
 
 Toutes nos félicitations ! Votre **communauté est désormais créée**, vos **visuels réalisés**, vos **objectifs fixés**, vos **canaux de communication établis**, vos **réseaux sociaux lancés** et votre **stratégie de visibilité décidée**.
@@ -725,7 +725,7 @@ Si vous souhaitez toutefois **anticiper certains blancs, vous pouvez prévoir di
 - l'apport d'un **Nerdminer**, Bitaxe, FPGA voire ASIC ;
 - la présence d'un **flyer Bitcoin** ;
 - la réflexion autour d'un visuel / logo Bitcoin pour votre communauté ;
-- un **[jeu de cartes Bitcoin](https://www.maximalist.ovh/accueil/20-game-le-coin-de-table.html)** ;
+- un **[jeu de cartes Bitcoin](https://bitcoinbazar.fr/products/jeu-de-societe-le-coin-de-table)** ;
 - la **[carte btcmap.org](https://btcmap.org/)** des communautés et des commerces ;
 - l'envoi / la réception de Bitcoin en **Lightning**.
 
@@ -935,7 +935,7 @@ Les seules limites sont celles de votre imagination !
 En fonction du temps que vous aurez et de l'implication de votre communauté, d'autres événements peuvent être organisés afin de rythmer l'année. Cela peut être de l'ordre :
 - d'**une soirée restaurant pour le Pizza Day**, le 22 mai ;
 - d'**une soirée ou d'un week-end pour "célébrer" le prochain halving** ;
-- d'**un événement "jeu en famille" autour de Bitcoin** et de son fonctionnement. Des jeux comme [Le Coin de Table](https://www.maximalist.ovh/) ou [SHAmory](https://shamory.com/) peuvent alors être apportés ;
+- d'**un événement "jeu en famille" autour de Bitcoin** et de son fonctionnement. Des jeux comme [Le Coin de Table](https://bitcoinbazar.fr/products/jeu-de-societe-le-coin-de-table) ou [SHAmory](https://shamory.com/) peuvent alors être apportés ;
 - d'**un atelier minage**, avec la découverte de plusieurs matériels (processeur, carte graphique, FPGA, ASIC, nerdminer, bitaxe) ;
 - d'**une après-midi ou soirée spécialement pour les débutants, avec des ateliers thématiques** ;
 - voire, d'**un meet-up commun avec les meet-ups limitrophes**.
@@ -970,7 +970,7 @@ En parallèle, si vous êtes féru de concerts, de bars ou de stades, **pensez �
 <chapterId>acc94093-f8b3-51b8-9359-348e9e075d38</chapterId>
 
 Un autre projet pouvant être facilement mis en place est **l'instauration d'une bibliothèque au sein de vos meet-ups**.
-Pour ce faire, vous pouvez proposer à toutes les personnes intéressées par le partage de leurs lectures de ramener un livre lié à Bitcoin et, si quelqu'un d'autre lors du meet-up est intéressé pour l'emprunter, **un prêt pourrait être réalisé auprès de son propriétaire, moyennant par exemple une caution de 21 000 satoshis en Lightning**.
+Pour ce faire, vous pouvez proposer à toutes les personnes intéressées par le partage de leurs lectures de ramener un livre lié à Bitcoin et, si quelqu'un d'autre lors du meet-up est intéressé pour l'emprunter, **un prêt pourrait être réalisé auprès de son propriétaire, moyennant par exemple une caution de 21 000 satoshis en [Lightning](https://planb.academy/resources/glossary/lightning-network)**.
 Cela amène en effet, pour le propriétaire, de couvrir les frais en cas d'oubli ou de vol ; et pour l'emprunteur, de revenir à un prochain meet-up pour récupérer ses 21 000 satoshis !
 
 Dans le cas où vous possédez **une association et que vous souhaitez investir une partie de votre trésorerie dans des ressources pédagogiques et éducatives**, il vous est également possible de commander plusieurs livres et de les proposer dans votre **bibliothèque Bitcoin**, à chaque meet-up.
@@ -1321,7 +1321,7 @@ Face à cet afflux conséquent :
   - il peut être pertinent dans un premier temps de **trouver un endroit plus grand pour organiser ses meet-ups et événements**, en particulier si vous ne pouviez être qu’une vingtaine au maximum dans le passé ;
   - dans un second temps, si vous observez que la présence humaine devient trop importante, vous pouvez – pour les meet-ups qui suivent – **soit obliger les participants à s’inscrire** (cela peut se faire par l’application Meetup, ou par un formulaire classique), **soit organiser plusieurs meet-ups dans le mois** (par exemple : un meet-up débutant, un meet-up intermédiaire et un meet-up expert) ;
   - en parallèle, il est certain que de nombreuses personnes débutantes dans l’écosystème vous rejoindront, généralement dans l’objectif de faire de l’argent. **Afin que les conversations restent centrées autour de Bitcoin dans ces meet-ups à fort développement**, il est conseillé :
-        a) **de réaliser lors de ces événements une présentation thématique sur Bitcoin**, car celle-ci amènera par la suite une bonne partie des participants à discuter de ce thème (et non pas du dernier projet de shitcoin soi-disant révolutionnaire) ;
+        a) **de réaliser lors de ces événements une présentation thématique sur Bitcoin**, car celle-ci amènera par la suite une bonne partie des participants à discuter de ce thème (et non pas du dernier projet de [shitcoin](https://planb.academy/resources/glossary/shitcoin) soi-disant révolutionnaire) ;
 	      b) **de ne pas rester entre bitcoiners, mais d'aller voir les nouveaux (nouvelles), quitte à prendre l’initiative de rester dans le fond de la salle pour les accueillir**. Les échanges peuvent alors tourner sur les raisons pour lesquelles ces personnes sont venues, ce qu'elles recherchent, les objectifs (voire fondamentaux) de votre communauté, etc.
 
 Enfin, bien qu'il soit malheureux de le formuler, **des scammers peuvent se présenter à des meet-ups**. Leur objectif sera alors de parler un maximum de leur Ponzi, leur MLM ou de leur "projet révolutionnant la blockchain grâce à de l'IA". Il est également tout à fait plausible qu'un jour, des personnes mal intentionnées viennent dans l'objectif spécifique de blanchir de l’argent ou d'acheter du BTC avec de faux billets.
@@ -1332,7 +1332,7 @@ Si malheureusement ces personnes refusent de s’en aller ou de se plier aux rè
 
 En outre, si cela peut vous rassurer en tant qu'organisateur, tant que vous n'êtes pas vous-même en infraction ou que vous ne facilitiez pas vous-même des échanges illégaux, vous n'avez pas à vous en faire. En France, vous n'êtes en effet légalement pas responsable des actes d'autrui lors d'un événement que vous organisez.
 
-Dans le meilleur des mondes, le mieux serait donc de disposer d'un lieu pouvant accueillir plusieurs dizaines de personnes suivant l'évolution de votre communauté ; mais aussi, de **construire des relations solides entre bitcoiners et futurs bitcoiners pendant le bear-market**, de manière à ce que vous soyez un maximum de personnes prêtes à **orange-piller lors du bull-run**.
+Dans le meilleur des mondes, le mieux serait donc de disposer d'un lieu pouvant accueillir plusieurs dizaines de personnes suivant l'évolution de votre communauté ; mais aussi, de **construire des relations solides entre bitcoiners et futurs bitcoiners pendant le [bear-market](https://planb.academy/resources/glossary/bear-market)**, de manière à ce que vous soyez un maximum de personnes prêtes à **orange-piller lors du [bull-run](https://planb.academy/resources/glossary/bull-market)**.
 
 ## Décentraliser l'organisation de sa communauté
 <chapterId>bedfc110-e099-58f4-a5b7-fb50f3b19a49</chapterId>

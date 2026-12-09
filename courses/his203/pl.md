@@ -250,7 +250,7 @@ Jak wyjaśniono, jego podejście było przede wszystkim rewolucyjne, a nie oport
 
 > "Teraz moje cele się zmieniły. Chcę wykorzystać teorię ekonomii jako środek do zniesienia przymusu i agresji wśród ludzkości. Tak jak niewolnictwo zostało zniesione na całym świecie, wierzę, że przemoc, przymus i wszelkie formy siły stosowane przez jedną osobę wobec drugiej mogą się skończyć. Najbardziej rozpowszechnione i systemowe użycie siły ma miejsce wśród instytucji i rządów, więc jest to mój obecny punkt wysiłków. Najlepszym sposobem na zmianę rządu jest jednak zmiana umysłów rządzonych. W tym celu tworzę symulację ekonomiczną, aby dać ludziom doświadczenie z pierwszej ręki, jak by to było żyć w świecie bez systemowego użycia siły"
 
-Pomysł nie był tak naprawdę nowy. Było to coś więcej niż tylko podejście agorystyczne, ale także ilustracja zamierzonego przez cypherpunks wykorzystania "czarnych rynków" do korzystania z wolności gospodarczej, coś, co znajdujemy w [*Cyphernomicon*] Tima Maya (https://ia801307.us.archive.org/7/items/cyphernomicon/cyphernomicon.txt).
+Pomysł nie był tak naprawdę nowy. Było to coś więcej niż tylko podejście agorystyczne, ale także ilustracja zamierzonego przez [cypherpunks](https://planb.academy/resources/glossary/cypherpunks) wykorzystania "czarnych rynków" do korzystania z wolności gospodarczej, coś, co znajdujemy w [*Cyphernomicon*] Tima Maya (https://ia801307.us.archive.org/7/items/cyphernomicon/cyphernomicon.txt).
 
 
 
@@ -523,7 +523,7 @@ Jak powiedzieliśmy na początku 2011 roku, platforma Mt. Gox nie była bezpiecz
 W dniu 1 marca 2011 r., gdy transfer miał zostać oficjalnie dokonany, 80 000 bitcoinów [wyparowało](https://mempool.space/tx/e67a0550848b7932d7796aeea16ab0e48a5cfe81c4e8cca2c5b03e0416850114) w powietrzu dzięki złośliwemu dostępowi do pliku wallet.dat strony. Trzeciego dnia Jed McCaleb zauważył wypłatę i [poinformował](https://web.archive.org/web/20200427200314/https://courts.ms.gov/appellatecourts/docket/sendPDF.php?f=dc00001_live.SCT.17.M.1681.102741.5.pdf&c=87490&a=N&s=2) Marka na IRC, że "stało się coś złego". Była to poważna strata (jeden bitcoin sprzedawany był wówczas za 0,92 USD), która rosła w kolejnych miesiącach wraz z bezprecedensowym wzrostem ceny.
 
 
-Problem ten został [wspomniany](https://web.archive.org/web/20170602025506/http://www.thedailybeast.com/web/20170602025506/http://www.thedailybeast.com/behind-the-biggest-bitcoin-heist-in-history-inside-the-implosion-of-mt-gox) przez Jeda 18 kwietnia w e-mailu do Marka, w którym napisał:
+Problem ten został [wspomniany](https://web.archive.org/web/20170602025506/http://www.thedailybeast.com/behind-the-biggest-bitcoin-heist-in-history-inside-the-implosion-of-mt-gox) przez Jeda 18 kwietnia w e-mailu do Marka, w którym napisał:
 
 
 > "Nie jestem w stanie powiedzieć, jak dużym problemem będzie brak 80 tys. BTC, jeśli cena wzrośnie do 100 dolarów. W tym momencie to całkiem sporo, ale mtgox powinien był zarobić tonę BTC (Bitcoin) docierając do tego punktu. Jest jeszcze fakt, że saldo BTC (Bitcoin) prawdopodobnie nigdy nie spadnie poniżej 80k. Więc może tak naprawdę nie musisz się tym martwić."
@@ -608,7 +608,7 @@ W kwietniu ci trzej mężczyźni założyli [Bitcoin Consultancy](https://web.ar
 
 
 
-W Europie Wschodniej, platforma Bitomat, z siedzibą w Polsce, została [uruchomiona](https://forum.bitcoin.pl/viewtopic.php?f=7&t=166#p871) 4 kwietnia. Interfejs był prymitywny, ale umożliwiał polskim użytkownikom wymianę złotówek na bitcoiny. Warto również wspomnieć o Cavirtex, [otwartym](https://bitcointalk.org/index.php?topic=25312.msg314448#msg314448) 2 lipca, który działał w Kanadzie.
+W Europie Wschodniej, platforma Bitomat, z siedzibą w Polsce, została [uruchomiona](https://web.archive.org/web/20171125014654/https://forum.bitcoin.pl/viewtopic.php?f=7&t=166) 4 kwietnia. Interfejs był prymitywny, ale umożliwiał polskim użytkownikom wymianę złotówek na bitcoiny. Warto również wspomnieć o Cavirtex, [otwartym](https://bitcointalk.org/index.php?topic=25312.msg314448#msg314448) 2 lipca, który działał w Kanadzie.
 
 
 
@@ -908,7 +908,7 @@ W 2011 roku przeprowadził się do Portsmouth w stanie New Hampshire w ramach *F
 
 > "Ten dzień był jednym z najważniejszych w moim życiu. To było jak odkrycie jakiejś wielkiej prawdy, jak zobaczenie przyszłości. Rzuciłem wszystko, co robiłem i wskoczyłem do króliczej nory"
 
-Jego motywacja była głównie ideologiczna: uwiodła go niepowstrzymana natura systemu i niemożność stworzenia większej ilości pieniędzy niż planowano. Postrzegał on](https://silverunderground.com/2011/06/bitcoin-the-separation-of-money-and-state/) Bitcoin jako ucieleśnienie "rozdziału pieniądza i państwa". Przekonała go również praktyka agorystyczna promowana przez Samuela Konkina i [uważał](https://bitcointalk.org/index.php?topic=34657.msg431717#msg431717), że "Bitcoin jest dla agoryzmu tym, czym skrzela dla ryby", tj. niezbędnym trybikiem.
+Jego motywacja była głównie ideologiczna: uwiodła go niepowstrzymana natura systemu i niemożność stworzenia większej ilości pieniędzy niż planowano. Postrzegał on](https://silverunderground.com/2011/06/bitcoin-the-separation-of-money-and-state/) Bitcoin jako ucieleśnienie "rozdziału pieniądza i państwa". Przekonała go również praktyka agorystyczna promowana przez Samuela Konkina i [uważał](https://bitcointalk.org/index.php?topic=34657.msg431717#msg431717), że "Bitcoin jest dla [agoryzmu](https://planb.academy/resources/glossary/agorism) tym, czym skrzela dla ryby", tj. niezbędnym trybikiem.
 
 
 
@@ -1230,7 +1230,7 @@ Na początku marca 2012 r. Bitcoinica [akceptowała](https://bitcointalk.org/ind
 
 
 
-W 2011 r. brak potrzeby autoryzacji Bitcoin skłonił członków społeczności do wyobrażenia sobie zastosowań wykraczających poza zwykłą wymianę walut i spekulację. Chcieli oni zliberalizować inwestycje poprzez zapewnienie środków emisji akcji i obligacji dla firm w ekosystemie. Celem było obejście przepisów nałożonych przez *Securities and Exchange Commission* w Stanach Zjednoczonych (amerykański odpowiednik AMF), poprzez [wykorzystanie](http://trilema.com/2012/the-reasons-why-bitcoin-securities-cant-be-regulated-by-the-sec/) innowacyjnego charakteru Bitcoin i otaczającej go niejasności prawnej. Pomysł polegał na stworzeniu alternatywnego modelu dla klasycznego systemu finansowego, który zgodnie z podejściem agorystycznym mógłby być samowzmacniający się.
+W 2011 r. brak potrzeby autoryzacji Bitcoin skłonił członków społeczności do wyobrażenia sobie zastosowań wykraczających poza zwykłą wymianę walut i spekulację. Chcieli oni zliberalizować inwestycje poprzez zapewnienie środków emisji akcji i obligacji dla firm w ekosystemie. Celem było obejście przepisów nałożonych przez *Securities and Exchange Commission* w Stanach Zjednoczonych (amerykański odpowiednik AMF), poprzez [wykorzystanie](https://web.archive.org/web/20260609181633/http://trilema.com/2012/the-reasons-why-bitcoin-securities-cant-be-regulated-by-the-sec/) innowacyjnego charakteru Bitcoin i otaczającej go niejasności prawnej. Pomysł polegał na stworzeniu alternatywnego modelu dla klasycznego systemu finansowego, który zgodnie z podejściem agorystycznym mógłby być samowzmacniający się.
 
 
 
@@ -1270,7 +1270,7 @@ Mimo to GLBSE kontynuowała działalność. Wczesną jesienią około 30 aktywó
 
 
 
-Innym takim projektem, który pojawił się jakiś czas później, był MPEx, dzieło bardzo kontrowersyjnej postaci o nazwisku Mircea Popescu. Rumun, pochodzący z Transylwanii, był płodnym pisarzem na swoim blogu [Trilema](http://trilema.com/archives-categories/): pisał na wszystkie tematy (filozofia, polityka, seksualność), w celowo prowokacyjnym stylu, początkowo w języku rumuńskim. Zainteresował się Bitcoin latem 2011 roku i zaczął [mówić](http://trilema.com/2011/ce-este-bitcoin/) o tym na swoim blogu.
+Innym takim projektem, który pojawił się jakiś czas później, był MPEx, dzieło bardzo kontrowersyjnej postaci o nazwisku Mircea Popescu. Rumun, pochodzący z Transylwanii, był płodnym pisarzem na swoim blogu [Trilema](https://web.archive.org/web/20260819184811/http://trilema.com/archives-categories/): pisał na wszystkie tematy (filozofia, polityka, seksualność), w celowo prowokacyjnym stylu, początkowo w języku rumuńskim. Zainteresował się Bitcoin latem 2011 roku i zaczął [mówić](https://web.archive.org/web/20260606201229/http://trilema.com/2011/ce-este-bitcoin/) o tym na swoim blogu.
 
 
 
@@ -1286,7 +1286,7 @@ W sierpniu Mircea [otworzył](https://bitcointalk.org/index.php?topic=15672.msg4
 
 
 
-Pod koniec lutego 2012 r. przystąpił do [zbierania funduszy](http://trilema.com/2012/sa-ne-jucam-de-a-investitiile-n-bitcoini/#comment-78745) poprzez emisję akcji i obligacji, zbierając ponad 3200 bitcoinów, czyli około 16 000 USD w tamtym czasie. 11 kwietnia, po fazie beta, platforma [w końcu stała się](https://bitcointalk.org/index.php?topic=76239.msg845954#msg845954) platformą w końcu stała się giełdą bitcoinów umożliwiającą emisję i handel różnymi akcjami i została przemianowana na MPEx (dla "Mircea Popescu's Exchange").
+Pod koniec lutego 2012 r. przystąpił do [zbierania funduszy](https://web.archive.org/web/20260420162641/http://trilema.com/2012/sa-ne-jucam-de-a-investitiile-n-bitcoini/#comment-78745) poprzez emisję akcji i obligacji, zbierając ponad 3200 bitcoinów, czyli około 16 000 USD w tamtym czasie. 11 kwietnia, po fazie beta, platforma [w końcu stała się](https://bitcointalk.org/index.php?topic=76239.msg845954#msg845954) platformą w końcu stała się giełdą bitcoinów umożliwiającą emisję i handel różnymi akcjami i została przemianowana na MPEx (dla "Mircea Popescu's Exchange").
 
 
 
@@ -1298,7 +1298,7 @@ Pod koniec lutego 2012 r. przystąpił do [zbierania funduszy](http://trilema.co
 
 
 
-Platforma osiągnęła pewien stopień sukcesu, a w szczególności była gospodarzem "IPO" SatoshiDICE, kasyna online prowadzonego przez Erika Voorheesa. Z czasem ewoluowała, [integrując](http://trilema.com/2012/futures-on-mpex/) kontrakty futures w grudniu.
+Platforma osiągnęła pewien stopień sukcesu, a w szczególności była gospodarzem "IPO" SatoshiDICE, kasyna online prowadzonego przez Erika Voorheesa. Z czasem ewoluowała, [integrując](https://web.archive.org/web/20260608143158/http://trilema.com/2012/futures-on-mpex/) kontrakty futures w grudniu.
 
 
 
@@ -1484,7 +1484,7 @@ Deterministyczne wallet są w dużej mierze pomysłem amerykańskiego dewelopera
 
 
 
-*Gregory Maxwell w 2006 roku (źródło: [Wikimedia](https://commons.wikimedia.org/wiki/File:Gmaxwell-boat.webp))*
+*Gregory Maxwell w 2006 roku (źródło: [Wikimedia](https://commons.wikimedia.org/wiki/File:Gmaxwell-boat.jpg))*
 
 
 
@@ -1498,7 +1498,7 @@ Przewidziano dwa rodzaje derywacji. Jeden typ (typ 1) był prosty, generując kl
 
 
 
-Później, w lutym 2012 r., nastąpiła standaryzacja wraz z [publikacją](https://en.bitcoin.it/w/index.php?title=BIP_0032&oldid=26198) BIP 32. Opisano w nim ogólną strukturę *Hierarchicznych Deterministycznych Wallet*, HD Wallet, w których pochodne są wykorzystywane metodycznie do wyprowadzania kluczy i adresów seed. Została ona stopniowo przyjęta przez większość wallet na przestrzeni lat.
+Później, w lutym 2012 r., nastąpiła standaryzacja wraz z [publikacją](https://en.bitcoin.it/w/index.php?title=BIP_0032&oldid=26198) [BIP](https://planb.academy/resources/glossary/bip) 32. Opisano w nim ogólną strukturę *Hierarchicznych Deterministycznych Wallet*, HD Wallet, w których pochodne są wykorzystywane metodycznie do wyprowadzania kluczy i adresów seed. Została ona stopniowo przyjęta przez większość wallet na przestrzeni lat.
 
 
 
@@ -1600,7 +1600,7 @@ Pierwszym deweloperem, który wykorzystał tę bibliotekę był członek forum n
 
 
 
-Biblioteka BitcoinJS była również [używana](https://web.archive.org/web/20180611012256/https://github.com/zootreeves/blockchain.info) przez Benjamina Reevesa, młodego brytyjskiego programistę mieszkającego w Yorku, znanego na forum jako Piuk. Bardzo odludny, był również pracoholikiem. W sierpniu [opracował](https://bitcointalk.org/index.php?topic=40264.msg500726#msg500726) eksplorator bloków, który "zawiera osierocone bloki, które można wykorzystać do śledzenia możliwych podwójnych wydatków" i "szacuje rzeczywistą wielkość transakcji BTC (nie tylko wysłanych BTC)", które hostuje na swojej osobistej stronie internetowej. Konkuruje on z Bitcoin Block Explorer (BBE) firmy Theymos, a także z [ABE](https://bitcointalk.org/index.php?topic=22785.msg286515#msg286515), alternatywą open-source przeznaczoną do hostowania przez użytkowników. W październiku strona [uzyskała](https://bitcointalk.org/index.php?topic=40264.msg576916#msg576916) własną nazwę domeny: Blockchain.info. Szybko stała się ona preferowaną wyszukiwarką dla członków społeczności.
+Biblioteka BitcoinJS była również [używana](https://web.archive.org/web/20180611012256/https://github.com/zootreeves/blockchain.info) przez Benjamina Reevesa, młodego brytyjskiego programistę mieszkającego w Yorku, znanego na forum jako Piuk. Bardzo odludny, był również pracoholikiem. W sierpniu [opracował](https://bitcointalk.org/index.php?topic=40264.msg500726#msg500726) eksplorator bloków, który "zawiera osierocone [bloki](https://planb.academy/resources/glossary/block), które można wykorzystać do śledzenia możliwych podwójnych wydatków" i "szacuje rzeczywistą wielkość transakcji BTC (nie tylko wysłanych BTC)", które hostuje na swojej osobistej stronie internetowej. Konkuruje on z Bitcoin Block Explorer (BBE) firmy Theymos, a także z [ABE](https://bitcointalk.org/index.php?topic=22785.msg286515#msg286515), alternatywą open-source przeznaczoną do hostowania przez użytkowników. W październiku strona [uzyskała](https://bitcointalk.org/index.php?topic=40264.msg576916#msg576916) własną nazwę domeny: Blockchain.info. Szybko stała się ona preferowaną wyszukiwarką dla członków społeczności.
 
 
 
@@ -1724,7 +1724,7 @@ Casascius był szczególnie zainteresowany przechowywaniem bitcoinów, a zatem w
 
 
 
-*Pierwsze bitcoiny Casascius w 2011 roku (źródło: [casascius.com](https://www.casascius.com/casasciusphysicalbitcoins.webp))*
+*Pierwsze bitcoiny Casascius w 2011 roku (źródło: [casascius.com](https://www.casascius.com/casasciusphysicalbitcoins.jpg))*
 
 
 
@@ -1757,7 +1757,7 @@ Aby rozwiązać ten problem i złamać identyfikowalność funduszy, rozwiązani
 
 
 
-Pierwszą z nich jest BitLaundry. Usługa ta została [uruchomiona](https://bitcointalk.org/index.php?topic=963.msg11823#msg11823) we wrześniu 2010 roku przez Petera Vessenesa, amerykańskiego przedsiębiorcę z dyplomem z kryptografii, który odkrył istnienie Bitcoin w czasie slashdottingu. Blender [dostarczał](https://maltemoeser.de/paper/money-laundering.pdf#page=5) użytkownikowi jednorazowy adres, na który wysyłane były środki, które miały zostać zanonimizowane. Bitcoiny były następnie odsyłane w formie kilku monet (UTXO), w ramach transakcji wielokrotnego wejścia, która obejmowała bitcoiny od innych użytkowników, dzięki czemu mieszanie było skuteczne. Opłaty wynosiły około 2,5% kwoty transakcji. W maju 2011 r., wyczuwając komplikacje prawne, które mogłyby wyniknąć z tej działalności, Peter Vessenes [przekazał](https://bitcointalk.org/index.php?topic=963.msg122955#msg122955) usługę Mike'owi Gogulskiemu, aktywiście znanemu z bycia bezpaństwowcem, który zrzekł się obywatelstwa USA, nie posiadając innego.
+Pierwszą z nich jest BitLaundry. Usługa ta została [uruchomiona](https://bitcointalk.org/index.php?topic=963.msg11823#msg11823) we wrześniu 2010 roku przez Petera Vessenesa, amerykańskiego przedsiębiorcę z dyplomem z kryptografii, który odkrył istnienie Bitcoin w czasie slashdottingu. Blender [dostarczał](https://maltemoeser.de/paper/money-laundering.pdf#page=5) użytkownikowi jednorazowy adres, na który wysyłane były środki, które miały zostać zanonimizowane. Bitcoiny były następnie odsyłane w formie kilku monet ([UTXO](https://planb.academy/resources/glossary/utxo)), w ramach transakcji wielokrotnego wejścia, która obejmowała bitcoiny od innych użytkowników, dzięki czemu mieszanie było skuteczne. Opłaty wynosiły około 2,5% kwoty transakcji. W maju 2011 r., wyczuwając komplikacje prawne, które mogłyby wyniknąć z tej działalności, Peter Vessenes [przekazał](https://bitcointalk.org/index.php?topic=963.msg122955#msg122955) usługę Mike'owi Gogulskiemu, aktywiście znanemu z bycia bezpaństwowcem, który zrzekł się obywatelstwa USA, nie posiadając innego.
 
 
 
@@ -1777,7 +1777,7 @@ Trzeci był szczególnego rodzaju, ponieważ był to mikser wbudowany w Blockcha
 
 
 
-Rozprzestrzenianie się scentralizowanych mikserów miało wpływ na katalizowanie myślenia o zdecentralizowanym miksowaniu monet, które rozpoczęło się latem 2011 r. wraz z propozycją [propozycja](https://bitcointalk.org/index.php?topic=12751.msg315793#msg315793) przedstawioną przez Hashcoin. Doprowadziło to do [formalizacji](https://bitcointalk.org/index.php?topic=279249.msg2983902#msg2983902) CoinJoin przez Gregory Maxwell w 2013 roku. Ale to już zupełnie inna historia...
+Rozprzestrzenianie się scentralizowanych mikserów miało wpływ na katalizowanie myślenia o zdecentralizowanym miksowaniu monet, które rozpoczęło się latem 2011 r. wraz z propozycją [propozycja](https://bitcointalk.org/index.php?topic=12751.msg315793#msg315793) przedstawioną przez Hashcoin. Doprowadziło to do [formalizacji](https://bitcointalk.org/index.php?topic=279249.msg2983902#msg2983902) [CoinJoin](https://planb.academy/resources/glossary/coinjoin) przez Gregory Maxwell w 2013 roku. Ale to już zupełnie inna historia...
 
 
 
@@ -1808,7 +1808,7 @@ Era amerykańskiego Dzikiego Zachodu charakteryzowała się gorączką złota, c
 
 
 
-Jesienią 2010 r. pierwszy napływ górników doprowadził do powszechnego wykorzystania GPU (procesora graficznego) mining, który był znacznie bardziej opłacalny niż CPU (procesor centralny) mining. Jednak ten postęp techniczny zwiększył trudność sieci do tego stopnia, że mali górnicy nie mogli już mieć nadziei na znalezienie bloku w rozsądnych ramach czasowych. Doprowadziło to do powstania grup górników, takich jak BitcoinCZ Mining, Slush Pool. Dynamika nie zatrzymała się na tym: gdy cena wzrosła w 2011 r., napływ górników był kontynuowany, a pula mining szybko się unormowała.
+Jesienią 2010 r. pierwszy napływ górników doprowadził do powszechnego wykorzystania GPU (procesora graficznego) mining, który był znacznie bardziej opłacalny niż CPU (procesor centralny) mining. Jednak ten postęp techniczny zwiększył [trudność](https://planb.academy/resources/glossary/difficulty) sieci do tego stopnia, że mali górnicy nie mogli już mieć nadziei na znalezienie bloku w rozsądnych ramach czasowych. Doprowadziło to do powstania grup górników, takich jak BitcoinCZ Mining, Slush Pool. Dynamika nie zatrzymała się na tym: gdy cena wzrosła w 2011 r., napływ górników był kontynuowany, a pula mining szybko się unormowała.
 
 
 
@@ -1996,7 +1996,7 @@ Jednym ze sposobów walki z centralizacją wywołaną przez powszechne korzystan
 
 
 
-Model [polegał](https://im.forre.st/pb/85341005.txt) na "sharechainie, który był utrzymywany przez uczestniczących górników połączonych peer-to-peer, podobnie jak blockchain Bitcoin. Każdy udział zawiera odcisk palca poprzedniego udziału, który łączy udziały razem i zapewnia integralność całości. Trudność (która jest początkowo 600 razy niższa niż trudność głównej sieci) jest regularnie dostosowywana, aby zagwarantować średni interwał 5 sekund. Metodą wynagradzania jest płatność według ostatnich N udziałów (PPLNS), dokonywana bezpośrednio w transakcji nagrody, za każdym razem, gdy zostanie znaleziony blok.
+Model [polegał](https://im.forre.st/pb/85341005.txt) na "sharechainie, który był utrzymywany przez uczestniczących górników połączonych [peer-to-peer](https://planb.academy/resources/glossary/peertopeer-p2p), podobnie jak blockchain Bitcoin. Każdy udział zawiera odcisk palca poprzedniego udziału, który łączy udziały razem i zapewnia integralność całości. Trudność (która jest początkowo 600 razy niższa niż trudność głównej sieci) jest regularnie dostosowywana, aby zagwarantować średni interwał 5 sekund. Metodą wynagradzania jest płatność według ostatnich N udziałów (PPLNS), dokonywana bezpośrednio w transakcji nagrody, za każdym razem, gdy zostanie znaleziony blok.
 
 
 
@@ -2004,7 +2004,7 @@ Model [polegał](https://im.forre.st/pb/85341005.txt) na "sharechainie, który b
 
 
 
-*Wizualizacja Sharechain (źródło: Gregory Maxwell dla [Bitcoin Wiki](https://en.bitcoin.it/wiki/File:P2pool_chain.webp))*
+*Wizualizacja Sharechain (źródło: Gregory Maxwell dla [Bitcoin Wiki](https://en.bitcoin.it/wiki/File:P2pool_chain.png))*
 
 
 
@@ -2086,7 +2086,7 @@ Po odejściu Satoshi Nakamoto, rozwój oprogramowania został przejęty przez sp
 
 
 
-Zimą 2011-2012 r. pojawiły się kontrowersje związane z implementacją wielopodpisu w Bitcoin. Dotyczyły one, między innymi, schematu znanego jako "Pay to Script Hash" lub P2SH. Pete Rizzo i Aaron van Wirdum [by](https://bitcoinmagazine.com/technical/the-battle-for-p2sh-the-untold-story-of-the-first-bitcoin-war) nazwali ten konflikt "bitwą o P2SH". Był to pierwszy poważny spór dotyczący ewolucji protokołu i pierwszy, który podniósł kwestię zarządzania.
+Zimą 2011-2012 r. pojawiły się kontrowersje związane z implementacją wielopodpisu w Bitcoin. Dotyczyły one, między innymi, schematu znanego jako "Pay to [Script](https://planb.academy/resources/glossary/script) Hash" lub P2SH. Pete Rizzo i Aaron van Wirdum [by](https://bitcoinmagazine.com/technical/the-battle-for-p2sh-the-untold-story-of-the-first-bitcoin-war) nazwali ten konflikt "bitwą o P2SH". Był to pierwszy poważny spór dotyczący ewolucji protokołu i pierwszy, który podniósł kwestię zarządzania.
 
 
 
@@ -2106,7 +2106,7 @@ Po wydaniu wersji 0.4 oprogramowania 23 września, która oznaczała przejęcie 
 
 
 
-*Przechwycenie Bitcoin-Qt 0.5.2 w lutym 2012 (źródło: [JimNelin](https://commons.wikimedia.org/wiki/File:Screenshot_of_Bitcoin-qt-0.5.2.webp) dla Wikimedia)*
+*Przechwycenie Bitcoin-Qt 0.5.2 w lutym 2012 (źródło: [JimNelin](https://commons.wikimedia.org/wiki/File:Screenshot_of_Bitcoin-qt-0.5.2.png) dla Wikimedia)*
 
 
 
@@ -2642,7 +2642,7 @@ Pomimo tego niepowodzenia, Litecoin jest historią sukcesu. Wraz z namecoinem je
 
 
 
-Możliwość zarabiania pieniędzy poprzez klonowanie Bitcoin i czerpanie zysków z rosnącej wartości jednostek była oczywista. Już w listopadzie 2010 roku, jeszcze przed pojawieniem się idei BitDNS, możliwość ta została poruszona na forum. Ribuck, aktywny członek forum w tamtym czasie, [napisał](https://bitcointalk.org/index.php?topic=1647.msg20646#msg20646) akt oskarżenia przeciwko przyszłym kopiom Bitcoin, tworząc przy okazji termin "shitcoin":
+Możliwość zarabiania pieniędzy poprzez klonowanie Bitcoin i czerpanie zysków z rosnącej wartości jednostek była oczywista. Już w listopadzie 2010 roku, jeszcze przed pojawieniem się idei BitDNS, możliwość ta została poruszona na forum. Ribuck, aktywny członek forum w tamtym czasie, [napisał](https://bitcointalk.org/index.php?topic=1647.msg20646#msg20646) akt oskarżenia przeciwko przyszłym kopiom Bitcoin, tworząc przy okazji termin "[shitcoin](https://planb.academy/resources/glossary/shitcoin)":
 
 
 
@@ -3563,3 +3563,21 @@ Wzrost spekulacji był również dobrą wiadomością dla Mt. Gox, który w rezu
 ---
 
 Kurs dotyczący budowy Bitcoin między wiosną 2011 r. a latem 2012 r. kończy się tutaj. Kolejny okres w historii kryptowalut, czyli nieodparty wzrost Bitcoin, zostanie omówiony w następnym kursie, jeśli Bóg pozwoli.
+# Conclusion
+
+<partId>85b5b21d-2754-41ad-9e25-21350488cfd3</partId>
+
+## Reviews & Ratings
+
+<chapterId>52d64403-1669-4852-ae4f-17ecfe1dc315</chapterId>
+<isCourseReview>true</isCourseReview>
+
+## Final Exam
+
+<chapterId>080fb5af-dfff-4600-95cb-61455831080f</chapterId>
+<isCourseExam>true</isCourseExam>
+
+## Conclusion
+
+<chapterId>cd50980c-0c9e-43e5-97ec-4db79388335b</chapterId>
+<isCourseConclusion>true</isCourseConclusion>

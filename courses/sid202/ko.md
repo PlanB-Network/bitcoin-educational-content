@@ -83,19 +83,19 @@ Elements와 Liquid Sidechain의 잠재력을 살펴볼 준비가 되셨나요? �
 :::video id=eae666b4-eddc-4e00-adea-2a5f94396044:::
 
 
-Elements은 Sidechain를 지원하는 오픈 소스 Blockchain 플랫폼으로, 커뮤니티 구성원들이 개발한 강력한 기능에 액세스할 수 있습니다(예: Confidential Transactions 및 Issued Assets).
+Elements은 Sidechain를 지원하는 오픈 소스 [Blockchain](https://planb.academy/resources/glossary/blockchain) 플랫폼으로, 커뮤니티 구성원들이 개발한 강력한 기능에 액세스할 수 있습니다(예: Confidential Transactions 및 Issued Assets).
 
 
-Elements은 핵심적으로 분산형 Blockchain Ledger에 저장된 자산의 이전과 생성을 관리하는 거래 내역과 규칙에 대한 합의를 형성할 수 있는 프로토콜입니다.
+Elements은 핵심적으로 분산형 Blockchain Ledger에 저장된 자산의 이전과 생성을 관리하는 [거래](https://planb.academy/resources/glossary/transaction-tx) 내역과 규칙에 대한 [합의](https://planb.academy/resources/glossary/consensus)를 형성할 수 있는 프로토콜입니다.
 
 
-Elements에 대한 자세한 배경 정보는 Elements 프로젝트 웹사이트(https://elementsproject.org/), Liquid 공식 블로그(https://blog.Liquid.net/), 개발자 포털(https://Liquid.net/devs)에서 쉽게 확인할 수 있습니다.
+Elements에 대한 자세한 배경 정보는 Elements 프로젝트 웹사이트(https://elementsproject.org/), Liquid 공식 블로그(https://blog.Liquid.net/), 개발자 포털(https://liquid.net/developers)에서 쉽게 확인할 수 있습니다.
 
 
 ### Elements
 
 
-2015년에 출시된 Elements는 내부 개발 및 연구 비용을 절감하고 최신 Blockchain 기술을 활용하여 다양한 새로운 사용 사례를 구현할 수 있습니다. Elements 기반 Blockchain은 독립형 Blockchain으로 작동하거나 다른 Sidechain에 페깅하여 Sidechain로 작동할 수 있습니다. Elements를 Sidechain로 실행하면 서로 다른 블록체인 간에 자산을 검증 가능하게 전송할 수 있습니다.
+2015년에 출시된 Elements는 내부 개발 및 연구 비용을 절감하고 최신 Blockchain 기술을 활용하여 다양한 새로운 사용 사례를 구현할 수 있습니다. Elements 기반 Blockchain은 독립형 Blockchain으로 작동하거나 다른 Sidechain에 페깅하여 Sidechain로 작동할 수 있습니다. Elements를 Sidechain로 실행하면 서로 다른 [블록](https://planb.academy/resources/glossary/block)체인 간에 자산을 검증 가능하게 전송할 수 있습니다.
 
 
 Bitcoin의 코드베이스를 기반으로 구축되고 확장되어, bitcoind API에 익숙한 개발자가 빠르고 비용 효율적으로 작동하는 블록체인을 생성하고 개념 증명 프로젝트를 테스트할 수 있습니다. 또한 Bitcoin 코드베이스를 기반으로 구축되었기 때문에 Elements은 Bitcoin 프로토콜 자체의 변경을 위한 테스트베드로도 기능할 수 있습니다.
@@ -146,7 +146,7 @@ Elements은 Bitcoin core 코드베이스 위에 이러한 모든 기능을 추�
 :::video id=7c8c7981-11e5-47a2-a257-ef998f4892f5:::
 
 
-Elements은 Blockchain 사용자가 매일 직면하는 트랜잭션 지연 시간, 프라이버시 부족, 대체 가능성 위험 등의 문제에 대한 기술적 해결책을 제공합니다.
+Elements은 Blockchain 사용자가 매일 직면하는 트랜잭션 지연 시간, 프라이버시 부족, [대체 가능성](https://planb.academy/resources/glossary/fungibility) 위험 등의 문제에 대한 기술적 해결책을 제공합니다.
 
 
 Elements는 연합 block signing 및 Confidential Transactions을 사용하여 이러한 문제를 극복합니다.
@@ -182,7 +182,7 @@ Strong Federation의 구성원이 수행할 수 있는 작업은 보안을 강�
 이러한 참여자들의 역할을 결합하면 Elements는 신속한 블록 생성(더 빠르고 최종적인 거래 확인)과 확실한 양도 자산(다른 Blockchain에 직접 연결 가능한 페깅된 자산)을 모두 제공할 수 있습니다.
 
 
-강력한 연합 백서는 여기에서 읽을 수 있습니다: https://blockstream.com/strong-federations.pdf
+강력한 연합 [백서](https://planb.academy/resources/glossary/white-paper)는 여기에서 읽을 수 있습니다: https://blockstream.com/strong-federations.pdf
 
 
 ### 서명자 차단
@@ -232,7 +232,7 @@ Sidechain이 신뢰할 수 있는 방식으로 작동하려면 참가자가 자�
 Federated 2-Way Peg 기능을 사용하면 자산을 다른 블록체인과 상호 운용할 수 있으며 다른 Blockchain의 네이티브 자산을 대표할 수 있습니다. Blockchain를 다른 블록체인에 페깅하면 mainchain의 기능을 확장하고 내재된 일부 한계를 극복할 수 있습니다.
 
 
-높은 수준에서 Sidechain로의 전송은 누군가 mainchain 자산을 다중 서명 watchmen Wallet에 의해 제어되는 Address으로 보낼 때 발생합니다. 이렇게 하면 mainchain의 자산이 효과적으로 동결됩니다. 그런 다음 watchmen는 트랜잭션의 유효성을 검사하고 Sidechain 내에서 동일한 양의 관련 자산을 릴리스합니다. 해제된 자산은 원래 mainchain 자산에 대한 소유권을 증명할 수 있는 Sidechain Wallet로 전송됩니다. 이 과정을 통해 자산이 부모 체인에서 Sidechain로 효과적으로 이동합니다.
+높은 수준에서 Sidechain로의 전송은 누군가 mainchain 자산을 다중 서명 watchmen [Wallet](https://planb.academy/resources/glossary/wallet)에 의해 제어되는 Address으로 보낼 때 발생합니다. 이렇게 하면 mainchain의 자산이 효과적으로 동결됩니다. 그런 다음 watchmen는 트랜잭션의 유효성을 검사하고 Sidechain 내에서 동일한 양의 관련 자산을 릴리스합니다. 해제된 자산은 원래 mainchain 자산에 대한 소유권을 증명할 수 있는 Sidechain Wallet로 전송됩니다. 이 과정을 통해 자산이 부모 체인에서 Sidechain로 효과적으로 이동합니다.
 
 
 자산을 mainchain으로 다시 전송하기 위해 사용자는 Sidechain에서 특수 페그아웃 트랜잭션을 수행합니다. 이 트랜잭션은 watchmen가 확인한 다음 Wallet가 관리하는 다중 서명 mainchain의 트랜잭션 지출에 서명합니다. 페더레이션의 임계값 수만큼의 참여자가 서명해야 mainchain 트랜잭션이 유효해집니다. watchmen가 자산을 mainchain으로 다시 보내면 Sidechain의 해당 금액도 소멸되어 블록체인 간에 자산이 효과적으로 전송됩니다.
@@ -250,7 +250,7 @@ Federated 2-Way Peg 기능을 사용하면 자산을 다른 블록체인과 상�
 Elements은 Bitcoin 코드베이스를 기반으로 하므로, 작동하는 네트워크를 구성하는 구성 요소는 매우 유사합니다.
 
 
-Elements 노드 소프트웨어 자체는 'elementsd'라고 불리며, 사용자 컴퓨터에서 daemon로 실행됩니다. daemon(또는 Windows의 서비스)은 로그온한 사용자가 직접 제어할 필요 없이 백그라운드 서비스로 실행되는 프로그램입니다.
+Elements [노드](https://planb.academy/resources/glossary/node) 소프트웨어 자체는 'elementsd'라고 불리며, 사용자 컴퓨터에서 daemon로 실행됩니다. daemon(또는 Windows의 서비스)은 로그온한 사용자가 직접 제어할 필요 없이 백그라운드 서비스로 실행되는 프로그램입니다.
 
 
 참고: 이 문서에서는 항상 elementsd를 daemon 버전으로 지칭하지만 서버 옵션이 활성화된 경우 Elements-qt로 모든 작업을 수행할 수 있습니다.
@@ -298,8 +298,8 @@ Elements은 오픈 소스 프로젝트이며 소스 코드는 Elements GitHub �
 - 네트워크에서 거래 수수료를 지불할 때 사용할 자산입니다.
 - Blockchain 데이터 파일의 저장 위치입니다.
 - Bitcoin 노드에 연결하는 데 사용되는 RPC 자격 증명입니다.
-- 충족해야 하는 `n of m` 임계값과 블록에 서명할 수 있는 유효한 공개 키입니다.
-- Sidechain에서 자산을 주고받기 위해 충족해야 하는 스크립트입니다.
+- 충족해야 하는 `n of m` 임계값과 블록에 서명할 수 있는 유효한 [공개 키](https://planb.academy/resources/glossary/public-key)입니다.
+- Sidechain에서 자산을 주고받기 위해 충족해야 하는 [스크립트](https://planb.academy/resources/glossary/script)입니다.
 - Bitcoin 노드를 Sidechain으로 연결할지 여부.
 
 
@@ -447,7 +447,7 @@ e1-cli getrawtransaction <txid>
 처음 두 개의 바우트 섹션에 표시되는 것은 가치 금액의 "Blinded ranges"과 실제 거래된 자산의 금액과 유형에 대한 증거 역할을 하는 Commitment 데이터입니다.
 
 
-E2의 개인 키를 e1의 Wallet으로 가져온다고 해도 e2가 사용하는 Blinding key에 대한 지식이 없기 때문에 거래된 자산의 금액과 유형을 확인할 수 없습니다. 이를 증명하기 위해 e2의 Wallet에서 사용하는 개인 키를 e1의 개인 키로 가져와 보겠습니다. 먼저 e2에서 키를 내보내야 합니다
+E2의 [개인 키](https://planb.academy/resources/glossary/private-key)를 e1의 Wallet으로 가져온다고 해도 e2가 사용하는 Blinding key에 대한 지식이 없기 때문에 거래된 자산의 금액과 유형을 확인할 수 없습니다. 이를 증명하기 위해 e2의 Wallet에서 사용하는 개인 키를 e1의 개인 키로 가져와 보겠습니다. 먼저 e2에서 키를 내보내야 합니다
 
 
 ```
@@ -531,7 +531,7 @@ Issued Assets를 사용하면 여러 유형의 자산을 발행하고 Elements �
 첫 번째 단계는 두 개의 Elements 노드, 즉 e1과 e2에 액세스하는 것입니다. 이 노드들은 블록체인을 리셋하고 default asset을 분할했습니다.
 
 
-두 노드는 동일한 로컬 네트워크에 있으며 서로 연결되어 있으므로 트랜잭션 Mempool과 동일한 블록체인의 동일한 트랜잭션을 공유합니다. 동일한 컴퓨터에서 실행되고 있지만, 동일한 실제 Blockchain 파일을 공유하지는 않는다는 점에 주목할 필요가 있습니다. 각 노드는 합의 상태에 있고 서로 동일한 프로토콜 규칙을 준수하기 때문에 동일한 거래 내역을 포함하는 Blockchain의 로컬 복사본을 관리합니다.
+두 노드는 동일한 로컬 네트워크에 있으며 서로 연결되어 있으므로 트랜잭션 [Mempool](https://planb.academy/resources/glossary/mempool)과 동일한 블록체인의 동일한 트랜잭션을 공유합니다. 동일한 컴퓨터에서 실행되고 있지만, 동일한 실제 Blockchain 파일을 공유하지는 않는다는 점에 주목할 필요가 있습니다. 각 노드는 합의 상태에 있고 서로 동일한 프로토콜 규칙을 준수하기 때문에 동일한 거래 내역을 포함하는 Blockchain의 로컬 복사본을 관리합니다.
 
 
 네트워크의 기존 자산 발행에 대한 각 노드의 뷰를 확인하는 것부터 시작하겠습니다.
@@ -1268,7 +1268,7 @@ e2-cli importprivkey <priv-key-1>
 ```
 
 
-이제 두 체인 모두에서 일부 블록을 성숙시켜야 합니다. 블록의 성숙도는 mainchain의 블록 재구성으로 인해 pegged asset Supply이 Sidechain 내에서 인플레이션되는 것을 방지하기 위한 페그 프로세스의 필수 요건입니다.
+이제 두 체인 모두에서 일부 블록을 성숙시켜야 합니다. 블록의 성숙도는 mainchain의 블록 재구성으로 인해 pegged asset Supply이 Sidechain 내에서 [인플레이션](https://planb.academy/resources/glossary/inflation)되는 것을 방지하기 위한 페그 프로세스의 필수 요건입니다.
 
 
 이번 섹션에서는 federated peg에 초점을 맞추기 위해 지난 섹션에서 살펴본 block signing 모델을 사용하지 않고 블록을 생성하고, 다시 'generate' 명령을 사용하여 새 블록을 생성하도록 하겠습니다.
@@ -1436,7 +1436,7 @@ e1-cli getwalletinfo
 
 
 
-Elements가 Sidechain로 작동하도록 하려면 Blockchain의 Genesis 블록에 `fedpegscript`가 있는 상태로 생성해야 합니다. 이는 노드 시작 시 `fedpegscript` 파라미터를 전달하여 수행됩니다. 그러면 이 스크립트는 Elements Blockchain의 합의 규칙의 일부를 구성하고 페그인 및 페그아웃 요청을 검증하고 실행할 수 있게 됩니다.
+Elements가 Sidechain로 작동하도록 하려면 Blockchain의 [Genesis 블록](https://planb.academy/resources/glossary/genesis-block)에 `fedpegscript`가 있는 상태로 생성해야 합니다. 이는 노드 시작 시 `fedpegscript` 파라미터를 전달하여 수행됩니다. 그러면 이 스크립트는 Elements Blockchain의 합의 규칙의 일부를 구성하고 페그인 및 페그아웃 요청을 검증하고 실행할 수 있게 됩니다.
 
 
 '페그 스크립트'는 페그 작업을 수행할 권한이 있는 사람이 제어하는 공개 키로 구성됩니다. 다음은 2대 2 다중 서명 페드페그 스크립트의 예시 형식입니다:

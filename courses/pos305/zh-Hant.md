@@ -21,6 +21,10 @@ objectives:
 
 <chapterId>785ed2bc-94ae-4962-a26a-edf5742a3c72</chapterId>
 
+⚠️ **重大安全警報（2026 年 8 月 7 日）：** 一項影響 BTCPay Server 的重大漏洞正遭到積極利用，可能導致資金損失。請立即透過 `Admin Dashboard > Server > Maintenance > Update` 將您的執行個體更新至 **version 2.4.2**，然後確認頁尾顯示 `2.4.2`。若您無法立即更新，請關閉您的 BTCPay Server。更新完成後，您還必須徹底更換您的 macaroons 與 `macaroons.db`、徹底更換任何其他 Lightning 後端的驗證字串；若您曾在 BTCPay Server 內產生熱錢包（on-chain），請將該筆資金轉出並重新建立錢包。整合商亦應將 NBXplorer 更新至 version 2.6.10。來源：[BTCPay Server 2.4.2 發行說明](https://github.com/btcpayserver/btcpayserver/releases/tag/v2.4.2)。
+
+https://planb.academy/tutorials/business/point-of-sale/btcpay-server-update-7033a305-8404-4cba-8324-4c7eb679016b
+
 歡迎來到 POS 305 課程：BTCPay Server 教學！
 
 本課程的目標是教您如何在您的業務或組織中安裝、設定及使用 BTCPay Server。BTCPay Server 是一個開源解決方案，可讓您以自主、安全且低成本的方式處理比特幣付款。本課程主要針對希望精通自我託管 BTCPay Server 並將其整合至日常營運的進階使用者。
@@ -53,7 +57,7 @@ Nicolas 說完這番話之後，就是開始建置的時候了。大量的工作
 
 開放原始碼是什麼意思？
 
-FOSS 是 Free & Open-Source Software 的縮寫。前者指的是允許任何人複製、修改、甚至散佈軟體版本（甚至為了獲利）。後者是指公開分享原始碼，鼓勵大眾貢獻和改進。
+[FOSS](https://planb.academy/resources/glossary/foss) 是 Free & Open-Source Software 的縮寫。前者指的是允許任何人複製、修改、甚至散佈軟體版本（甚至為了獲利）。後者是指公開分享原始碼，鼓勵大眾貢獻和改進。
 
 這將帶來經驗豐富的使用者，他們熱衷於貢獻自己已經在使用並從中獲取價值的軟體，久而久之，證明他們的採用率將勝過專屬軟體。這符合 Bitcoin 的精神：「資訊渴望自由」。它將熱情的人們聚集在一起，形成一個社群，而且更有趣。如同 Bitcoin，FOSS 是不可避免的。
 
@@ -91,7 +95,7 @@ FOSS 是 Free & Open-Source Software 的縮寫。前者指的是允許任何人�
 
 :::video id=c20b6df7-0c3a-4785-94b9-42ef59093acc:::
 
-這項練習需要至少九個人參與。本練習的目的是讓您實際了解 Bitcoin 的運作方式。透過扮演網路中的每個角色，您將能夠以互動和遊戲的方式學習。本練習不涉及 Lightning Network。
+這項練習需要至少九個人參與。本練習的目的是讓您實際了解 Bitcoin 的運作方式。透過扮演網路中的每個角色，您將能夠以互動和遊戲的方式學習。本練習不涉及 [Lightning Network](https://planb.academy/resources/glossary/lightning-network)。
 
 ### 範例；需要 9 / 11 人
 
@@ -100,7 +104,7 @@ FOSS 是 Free & Open-Source Software 的縮寫。前者指的是允許任何人�
 
 - 1 位顧客
 - 1 商戶
-- 7 到 9 個 Bitcoin 節點
+- 7 到 9 個 Bitcoin [節點](https://planb.academy/resources/glossary/node)
 
 **設定如下：**
 
@@ -146,7 +150,7 @@ FOSS 是 Free & Open-Source Software 的縮寫。前者指的是允許任何人�
   - 交易已正確簽署（由客戶「解鎖」）。
   - 如果不是，則交易不會透過網路傳播；如果是，則會傳播並在等待中保留。
   - 商戶可以檢查交易是否正在等待中。
-- 會「隨機」選出一台電腦，建議透過廣播包含交易的「區塊」來最終完成建議的交易；如果交易成功，他們就會收到 BTC 獎勵。
+- 會「隨機」選出一台電腦，建議透過廣播包含交易的「[區塊](https://planb.academy/resources/glossary/block)」來最終完成建議的交易；如果交易成功，他們就會收到 BTC 獎勵。
   - 選用/進階 - 不隨機選擇電腦，而是模擬 Mining，方法是讓電腦擲骰子，直到出現預定結果為止（例如，先擲出雙六的電腦會被選中）。
   - 它也可以演算出如果兩台電腦約略同時贏得，導致連鎖分裂時會發生的情況。
   - 電腦會檢查有效性，如果符合規則，就會更新/新增記錄到其分類帳中，並將區塊廣播給對等電腦。
@@ -182,12 +186,12 @@ FOSS 是 Free & Open-Source Software 的縮寫。前者指的是允許任何人�
 
 - 節點
 - Mempool
-- 難度目標
+- [難度](https://planb.academy/resources/glossary/difficulty)目標
 - 塊
 
 **以小組形式討論一些額外詞彙的意義：**
 
-Blockchain、交易、雙重支出、拜占庭將軍問題、Mining、Proof of Work (PoW)、Hash 功能、Block reward、Blockchain、最長鏈、51% 攻擊、輸出、輸出鎖、變更、Satoshis、公鑰/私鑰、Address、公鑰加密法、數位簽章、Wallet
+Blockchain、交易、雙重支出、拜占庭將軍問題、Mining、Proof of Work (PoW)、Hash 功能、Block reward、Blockchain、最長鏈、51% 攻擊、輸出、輸出鎖、變更、Satoshis、[公鑰](https://planb.academy/resources/glossary/public-key)/私鑰、Address、公鑰加密法、[數位簽章](https://planb.academy/resources/glossary/digital-signature)、Wallet
 
 # BTCPay伺服器介紹
 
@@ -199,9 +203,9 @@ Blockchain、交易、雙重支出、拜占庭將軍問題、Mining、Proof of W
 
 ### 使用 BTCPay 伺服器
 
-本課程區塊的目標是對 BTCPay Server 軟體有一般的了解。在共享環境中，建議跟隨講師的示範，並隨著 BTCPay Server 課程手冊跟隨老師學習。您將學習如何透過多種方法建立 Wallet。範例包括 Hot Wallet 設定和透過 BTCPay Server Vault 連接的硬體錢包。這些目標發生在演示環境中，由您的課程導師展示和提供訪問。
+本課程區塊的目標是對 BTCPay Server 軟體有一般的了解。在共享環境中，建議跟隨講師的示範，並隨著 BTCPay Server 課程手冊跟隨老師學習。您將學習如何透過多種方法建立 Wallet。範例包括 Hot Wallet 設定和透過 BTCPay Server Vault 連接的[硬體錢包](https://planb.academy/resources/glossary/hardware-wallet)。這些目標發生在演示環境中，由您的課程導師展示和提供訪問。
 
-如果您自己學習本課程，您可以在 https://directory.btcpayserver.org/filter/hosts 找到用於 Demo 的第三方主機清單。我們強烈建議不要使用這些第三方選項作為生產環境，但它們可以達到介紹使用 Bitcoin 和 BTCPay 伺服器的目的。
+如果您自己學習本課程，您可以在 https://docs.btcpayserver.org/Deployment/ThirdPartyHosting/ 找到用於 Demo 的第三方主機清單。我們強烈建議不要使用這些第三方選項作為生產環境，但它們可以達到介紹使用 Bitcoin 和 BTCPay 伺服器的目的。
 
 身為 BTCPay Server rockstar 的受訓者，您可能已經有設定 Bitcoin 節點的經驗。本課程將特別針對 BTCPay Server 軟體堆疊進行講解。
 
@@ -429,8 +433,8 @@ Address 通過 「散列演算法 」從公開金鑰獲得。但是，大多數�
 
 
 - 以 `1.....` 開頭的位址仍然是非常普遍的位址。正如創建新商店一章所述，這些是傳統的位址。這種 Address 類型是用於 P2PKH 交易。P2Pkh 使用 Base58 編碼，這使得 Address 區分大小寫。它的結構是以公開金鑰為基礎，再加上一位數作為識別碼。
-- 以`bc1...`開頭的位址正慢慢邁向非常普遍的位址。這些稱為（原生）SegWit 位址。這些位址提供比上述其他位址更好的收費結構。原生 SegWit 位址使用 Bech32 編碼，僅允許使用小寫字母。
-- 以 `3...` 開頭的位址通常仍被交易所用來存放位址。這些位址在「建立新儲存、包裝或嵌套的 SegWit 位址」章節中有提到。不過，它們也可以作為「Multisig Address」使用。當作為 SegWit Address 使用時，又可以節省一些交易費用，但比原生 SegWit 少一些。P2SH 位址使用 Base58 編碼。這使得它對大小寫敏感，就像傳統的 Address。
+- 以`bc1...`開頭的位址正慢慢邁向非常普遍的位址。這些稱為（原生）[SegWit](https://planb.academy/resources/glossary/segwit) 位址。這些位址提供比上述其他位址更好的收費結構。原生 SegWit 位址使用 Bech32 編碼，僅允許使用小寫字母。
+- 以 `3...` 開頭的位址通常仍被交易所用來存放位址。這些位址在「建立新儲存、包裝或嵌套的 SegWit 位址」章節中有提到。不過，它們也可以作為「Multisig Address」使用。當作為 SegWit Address 使用時，又可以節省一些[交易費用](https://planb.academy/resources/glossary/transaction-fees)，但比原生 SegWit 少一些。P2SH 位址使用 Base58 編碼。這使得它對大小寫敏感，就像傳統的 Address。
 - 以`2...`開頭的位址是 Testnet 位址。它們是用來接收 Testnet Bitcoin (tBTC)。您絕對不能混淆，將 Bitcoin 傳送至這些位址。為了開發目的，您可以 generate 一個 Testnet Wallet。網上有多個龍頭可以獲得 Testnet Bitcoin。切勿購買 Testnet Bitcoin。Testnet Bitcoin 已經被開採。這可能是開發人員改用 Regtest 的理由。這是開發人員的遊樂場環境，缺少某些網路元件。然而，Bitcoin 對於開發目的而言非常有用。
 
 ### 公用鑰匙
@@ -439,7 +443,7 @@ Address 通過 「散列演算法 」從公開金鑰獲得。但是，大多數�
 
 
 - 首先，`02...` 和`03...` 是以 SEC 格式編碼的非常標準的公開金鑰識別碼。這些識別碼可以被處理並轉換成接收地址、用於建立 multi-sig 地址或驗證簽章。早期的 Bitcoin 交易使用公開金鑰作為 P2PK 交易的一部分。
-- 然而，HD wallets 使用不同的結構。xpub..."、"ypub... 「或 」zpub... "稱為擴展公鑰，而不是 xpub。這些金鑰用來衍生出許多公開金鑰，因為它是 HD Wallet 的一部分。由於您的 xpub 擁有您的整個歷史記錄，也就是過去和未來的交易記錄，所以絕對不要與不信任的人分享這些記錄。
+- 然而，HD wallets 使用不同的結構。[xpub](https://planb.academy/resources/glossary/xpub)..."、"ypub... 「或 」zpub... "稱為擴展公鑰，而不是 xpub。這些金鑰用來衍生出許多公開金鑰，因為它是 HD Wallet 的一部分。由於您的 xpub 擁有您的整個歷史記錄，也就是過去和未來的交易記錄，所以絕對不要與不信任的人分享這些記錄。
 
 ### 技能摘要
 
@@ -474,7 +478,7 @@ Hot 電子錢包是透過行動、網路或桌上型軟體與 Bitcoin 進行互�
 
 個人將 Bitcoin 移至 Cold Wallet 中，因為它可以將私人密碼匙與網際網路隔離。將網際網路連線從等式中移除可降低惡意軟體、間諜軟體和 SIM 卡交換的風險。只要採取足夠的預防措施避免遺失 Bitcoin 私密金鑰，Cold 儲存裝置的安全性與自主性相信會比 Hot 儲存裝置優勝。Cold 儲存裝置最適合大量的 Bitcoin，由於 Wallet 設定的複雜性，因此不打算經常使用。
 
-如何在 Cold 儲存中儲存 Bitcoin 金鑰有各種方法，從紙錢包到腦錢包、硬體錢包，或從一開始就是 Wallet 檔案。大多數的錢包使用 BIP 39 來 generate seed 詞組。然而，在 Bitcoin 核心軟體內部，尚未就使用它達成共識。Bitcoin 核心軟體仍會 generate 一個 Wallet.dat 檔案，您需要將其儲存於安全的離線位置。
+如何在 Cold 儲存中儲存 Bitcoin 金鑰有各種方法，從紙錢包到腦錢包、硬體錢包，或從一開始就是 Wallet 檔案。大多數的錢包使用 [BIP](https://planb.academy/resources/glossary/bip) 39 來 generate seed 詞組。然而，在 Bitcoin 核心軟體內部，尚未就使用它達成共識。Bitcoin 核心軟體仍會 generate 一個 Wallet.dat 檔案，您需要將其儲存於安全的離線位置。
 
 ### 技能摘要
 
@@ -505,12 +509,12 @@ BTCPay 伺服器包含下列標準 Wallet 功能：
 - 重新掃描
 - 拉動付款
 - 付款方式
-- PSBT
+- [PSBT](https://planb.academy/resources/glossary/psbt)
 - 一般設定
 
 ### 交易
 
-管理員可以在交易檢視中查看與此特定儲存庫連接的 On-Chain Wallet 的進出交易。每個交易都有收到和發出的區別。收到的交易將為 Green，發出的交易將為紅色。在 BTCPay 伺服器的交易檢視中，管理員也會看到一組標準的標籤。
+管理員可以在交易檢視中查看與此特定儲存庫連接的 On-Chain Wallet 的進出交易。每個交易都有收到和發出的區別。收到的交易將為 Green，發出的交易將為紅色。在 BTCPay 伺服器的交易檢視中，管理員也會看到一組標準的[標籤](https://planb.academy/resources/glossary/label)。
 
 
 
@@ -524,8 +528,8 @@ BTCPay 伺服器包含下列標準 Wallet 功能：
 | -------- | -------------------------------------------------- |
 | 應用     | 透過應用建立的發票收到付款                        |
 | 發票     | 透過發票收到付款                                  |
-| Payjoin  | 尚未付款，發票計時器尚未到期                      |
-| Payjoin-暴露 | 透過發票中的 Payjoin 提案暴露了 UTXO          |
+| [Payjoin](https://planb.academy/resources/glossary/payjoin)  | 尚未付款，發票計時器尚未到期                      |
+| Payjoin-暴露 | 透過發票中的 Payjoin 提案暴露了 [UTXO](https://planb.academy/resources/glossary/utxo)          |
 | 支付請求 | 透過支付請求收到付款                              |
 | 支付     | 透過付款或退款發送了付款                          |
 
@@ -810,7 +814,7 @@ BTCPay伺服器需要連接資訊；之前製作的（或託管解決方案）�
 
 #### 內部節點資訊
 
-伺服器管理員可以按一下內部節點資訊，並查看其伺服器狀態 (線上/離線) 以及 Clearnet 或 Tor 的連線字串。
+伺服器管理員可以按一下內部節點資訊，並查看其伺服器狀態 (線上/離線) 以及 Clearnet 或 [Tor](https://planb.academy/resources/glossary/tor) 的連線字串。
 
 ![image](assets/en/033.webp)
 
@@ -1753,9 +1757,9 @@ bitcoin-lightning-cli.sh getlog
 
 #### Bitcoin 節點日誌
 
-除了 bitcoind 容器的 [查看日誌](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs)，您也可以使用任何 [bitcoin-cli 指令](https://developer.Bitcoin.org/reference/RPC/index.html)
+除了 bitcoind 容器的 [查看日誌](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs)，您也可以使用任何 [bitcoin-cli 指令](https://developer.bitcoin.org/reference/rpc/index.html)
 
-[(開啟新視窗)](https://developer.Bitcoin.org/reference/RPC/index.html)從您的Bitcoin節點獲取資訊。BTCPay包括一個腳本，讓您可以輕鬆地與您的Bitcoin節點通信。
+[(開啟新視窗)](https://developer.bitcoin.org/reference/rpc/index.html)從您的Bitcoin節點獲取資訊。BTCPay包括一個腳本，讓您可以輕鬆地與您的Bitcoin節點通信。
 
 在 btcpayserver-docker 資料夾內，使用您的節點取得 Blockchain 資訊：
 

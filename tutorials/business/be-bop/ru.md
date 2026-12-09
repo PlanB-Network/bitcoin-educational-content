@@ -448,7 +448,7 @@ be-BOP также предлагает полную интеграцию с **St
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

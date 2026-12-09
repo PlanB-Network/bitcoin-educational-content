@@ -448,7 +448,7 @@ De software biedt meertalige mogelijkheden om zich aan te passen aan een interna
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

@@ -47,7 +47,7 @@ Main part of the device is the developer board:
 Optional but recommended:
 - [Waveshare QR code scanner](https://www.waveshare.com/barcode-scanner-module.htm) with long pin headers like [these](https://eu.mouser.com/ProductDetail/Samtec/DW-02-10-T-S-571?qs=sGAEpiMZZMvlX3nhDDO4AE5PKXAQeC6NPk%2FcLBS9yKI%3D) or [these](https://www.amazon.com/gp/product/B015KA0RRU/) to connect the scanner to the board (4 pin headers needed).
 
-We are currently working on an extension board that includes a smartcard slot, QR code scanner, battery and a 3d printed case, but it doesn't include the main part — discovery board that you need to order separately. This way supply chain attack is still not an issue as the security-critical components are bought from random electronic store.
+We are currently working on an extension board that includes a smartcard slot, QR code scanner, battery and a 3d printed case, but it doesn't include the main part: discovery board that you need to order separately. This way supply chain attack is still not an issue as the security-critical components are bought from random electronic store.
 
 You can start using Specter even without any extra components, but you will be able to communicate with it over USB or the built-in SD card slot. Using Specter over USB means it is not airgapped so you lose an important security property.
 

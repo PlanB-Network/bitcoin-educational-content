@@ -448,7 +448,7 @@ Programvaran kan användas på flera språk för att anpassa sig till en interna
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

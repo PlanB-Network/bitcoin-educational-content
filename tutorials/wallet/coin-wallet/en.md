@@ -50,7 +50,7 @@ Coin Wallet supports 12, 15, 18, 21, or 24-word passphrases imported from other 
 The passphrase is the human-readable form of the master private key. It must be saved securely. The passphrase is all that is needed to access or restore the wallet. If the passphrase is lost, the wallet and all funds are permanently lost. The passphrase must never be shared. Coin Wallet does not store keys on any server or database.
 
 **Is a 12-word passphrase secure?**  
-With 2048 possible words per position, there are 2048¹² ≈ 10³⁹ combinations — providing ~128 bits of security, comparable to Bitcoin private keys. This level is widely considered sufficient.
+With 2048 possible words per position, there are 2048¹² ≈ 10³⁹ combinations, providing ~128 bits of security, comparable to Bitcoin private keys. This level is widely considered sufficient.
 
 ![image](assets/en/02.webp)
 
@@ -157,7 +157,7 @@ More about Replace-by-fee (RBF): https://bitcoinops.org/en/topics/replace-by-fee
 ## 6️⃣ Exporting Private Keys
 
 **When do you actually need a private key?**  
-(99 % of users never do — the 12-word passphrase is enough)
+(99 % of users never do: the 12-word passphrase is enough)
 
 | Situation                                         | Why you need the private key           |
 | ------------------------------------------------- | -------------------------------------- |
@@ -211,8 +211,8 @@ From one master key the wallet can generate billions of addresses in a strictly 
 | Legacy (P2PKH)            | BIP44    | `m/44'/0'/0'`         | 1…          | Oldest format, highest fees          |
 
 Inside each path:
-- `/0` — external chain (addresses you show to receive payments)  
-- `/1` — internal chain (change addresses that the wallet uses itself)
+- `/0`: external chain (addresses you show to receive payments)  
+- `/1`: internal chain (change addresses that the wallet uses itself)
 
 Because Coin Wallet follows these public standards without any changes, your funds will remain recoverable in any other compatible wallet even in 10–20–30 years.
 

@@ -448,7 +448,7 @@ Softver nudi mogućnost više jezika kako bi se prilagodio međunarodnoj publici
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

@@ -160,7 +160,7 @@ Choose Format Drive
 
 Now we wait.
 
-At some point you will be asked if you want to put in your product key, or use the free “community edition” — I’m going to show the Premium edition. I do recommend paying for the premium version if you can afford it, it’s very worth it.
+At some point you will be asked if you want to put in your product key, or use the free “community edition”: I’m going to show the Premium edition. I do recommend paying for the premium version if you can afford it, it’s very worth it.
 
 ![image](assets/23.webp)
 

@@ -24,7 +24,7 @@ Two consequences follow from "actively exploited":
 - **Updating is not optional and not something to schedule for next week.** An unpatched instance that is reachable from the internet must be either updated or switched off.
 - **Updating is not enough on its own.** If your instance was compromised before you patched, the attacker may already hold copies of your Lightning credentials and of any hot wallet key material BTCPay Server generated for you. Those secrets stay valid after the update until you rotate them. The rotation section below is the part people skip, and it is the part that actually protects your funds.
 
-## Step 1 — Find out which version you are running
+## Step 1: Find out which version you are running
 
 Log in to your BTCPay Server and look at the **footer of any page**: the version string is displayed there. You can also open `Admin Dashboard > Server > Maintenance`, which shows the current version and the update controls.
 
@@ -32,7 +32,7 @@ If your instance exposes the Greenfield API, `GET /api/v1/server/info` returns t
 
 Anything below `2.4.2` is vulnerable.
 
-## Step 2 — Update
+## Step 2: Update
 
 ### Self-hosted Docker deployment (the standard install)
 
@@ -54,7 +54,7 @@ cd "$BTCPAY_BASE_DIRECTORY/btcpayserver-docker"
 
 On a default install `$BTCPAY_BASE_DIRECTORY` is `/root`, so the directory is `/root/btcpayserver-docker`. The script pulls the latest images, recreates the containers, and prints the resulting versions.
 
-The Docker deployment ships NBXplorer alongside BTCPay Server, so a standard update also brings NBXplorer to the recommended `2.6.10`. If you run NBXplorer separately — typical for integrators and for custom stacks — update it explicitly.
+The Docker deployment ships NBXplorer alongside BTCPay Server, so a standard update also brings NBXplorer to the recommended `2.6.10`. If you run NBXplorer separately (typical for integrators and for custom stacks), update it explicitly.
 
 ### Umbrel
 
@@ -74,21 +74,21 @@ Same logic: update BTCPay Server from the StartOS marketplace, then verify the v
 
 If someone else operates your instance (a hosting provider, an association, a friend's server), you still need the confirmation. Ask the operator for the version string shown in the footer, and ask explicitly whether the post-update credential rotation described below has been performed. "We updated" is not the same answer as "we rotated your macaroons".
 
-## Step 3 — Verify the update actually landed
+## Step 3: Verify the update actually landed
 
 Reload the BTCPay Server interface and read the version in the footer. It must show `2.4.2` or higher.
 
 Do not rely on the update command exiting without an error: on constrained machines an image pull can fail silently and leave the previous container running. Read the version, every time.
 
-## Step 4 — Rotate your credentials
+## Step 4: Rotate your credentials
 
 This is the step that turns "patched" into "safe". Because the vulnerability was being exploited before the fix shipped, treat every secret your instance held as potentially known to an attacker.
 
 ### Lightning: LND
 
-Regenerate the macaroons **and** the `macaroons.db` file. Deleting the macaroon files alone is not enough — LND derives macaroons from the root key stored in `macaroons.db`, so an attacker holding a copy of an old macaroon keeps access until that database is recreated.
+Regenerate the macaroons **and** the `macaroons.db` file. Deleting the macaroon files alone is not enough: LND derives macaroons from the root key stored in `macaroons.db`, so an attacker holding a copy of an old macaroon keeps access until that database is recreated.
 
-The procedure is: stop LND, remove `macaroons.db` and the `*.macaroon` files from the network directory (for mainnet, `data/chain/bitcoin/mainnet/` inside the LND data directory), then restart and unlock LND, which recreates them. Back up the directory first, and re-pair every application that used the old macaroons — BTCPay Server itself, Zeus, Thunderhub, RTL, Alby, and any script you wrote.
+The procedure is: stop LND, remove `macaroons.db` and the `*.macaroon` files from the network directory (for mainnet, `data/chain/bitcoin/mainnet/` inside the LND data directory), then restart and unlock LND, which recreates them. Back up the directory first, and re-pair every application that used the old macaroons: BTCPay Server itself, Zeus, Thunderhub, RTL, Alby, and any script you wrote.
 
 If you also expose LND over the internet, review its TLS certificate and any `lnd.conf` credentials at the same time.
 
@@ -103,7 +103,7 @@ Anything that authenticates to your node with a string must get a new string:
 
 ### Hot on-chain wallet generated inside BTCPay Server
 
-If you let BTCPay Server generate an on-chain wallet for you — as opposed to connecting a hardware wallet or importing an xpub whose keys never touched the server — that seed lived on the machine.
+If you let BTCPay Server generate an on-chain wallet for you (as opposed to connecting a hardware wallet or importing an xpub whose keys never touched the server), that seed lived on the machine.
 
 Consider it burned:
 
@@ -125,11 +125,11 @@ While you are at it:
 - Review recent **payouts**, **pull payments** and **refunds** for entries you did not create.
 - Review your webhooks and their secrets.
 
-## Step 5 — Stay informed for the next one
+## Step 5: Stay informed for the next one
 
 Security releases only help the operators who hear about them:
 
-- Watch the [BTCPay Server releases on GitHub](https://github.com/btcpayserver/btcpayserver/releases) — GitHub can email you on every new release of a repository.
+- Watch the [BTCPay Server releases on GitHub](https://github.com/btcpayserver/btcpayserver/releases): GitHub can email you on every new release of a repository.
 - Follow the project's announcement channels and the [official blog](https://blog.btcpayserver.org/).
 - Keep your instance on a version you can update quickly: the further behind you are, the more painful an emergency update becomes.
 

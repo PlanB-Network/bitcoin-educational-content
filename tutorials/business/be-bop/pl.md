@@ -448,7 +448,7 @@ Oprogramowanie oferuje możliwość obsługi wielu języków, aby dostosować si
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

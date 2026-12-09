@@ -9,9 +9,9 @@ In this tutorial, I will walk you through setting up Minibits Wallet to use ecas
 
 Before we dive into Minibits, let's establish a clear understanding of what ecash is and isn't. Many people confuse ecash with Bitcoin or blockchain technology, but they're fundamentally different concepts.
 
-Ecash is NOT Bitcoin. It doesn't replace your self-custodial Bitcoin wallet but rather complements it. Ecash is NOT a blockchain and does NOT live on any public ledger. Interestingly, ecash is NOT a new technology—it actually predates the worldwide web, with concepts developed in the 1980s and 1990s.
+Ecash is NOT Bitcoin. It doesn't replace your self-custodial Bitcoin wallet but rather complements it. Ecash is NOT a blockchain and does NOT live on any public ledger. Interestingly, ecash is NOT a new technology: it actually predates the worldwide web, with concepts developed in the 1980s and 1990s.
 
-What ecash IS: incredibly private (transactions leave no traceable history), peer-to-peer (direct transfers without intermediaries), and functions as a digital bearer instrument (if you possess it, you control it). A key advantage is that ecash CAN be used offline—either the sender or receiver can be disconnected from the internet during transactions. Ecash CAN be minted by a single party or by a federation of trusted entities, and it IS a perfect complementary technology to Bitcoin, handling small, frequent transactions while Bitcoin serves as the settlement layer.   
+What ecash IS: incredibly private (transactions leave no traceable history), peer-to-peer (direct transfers without intermediaries), and functions as a digital bearer instrument (if you possess it, you control it). A key advantage is that ecash CAN be used offline: either the sender or receiver can be disconnected from the internet during transactions. Ecash CAN be minted by a single party or by a federation of trusted entities, and it IS a perfect complementary technology to Bitcoin, handling small, frequent transactions while Bitcoin serves as the settlement layer.   
 
 Please note that this Minibits setup represents a `custodial solution`, which means you're trusting the Mint operator to manage your funds. This introduces specific risks you must understand before proceeding.
 
@@ -29,7 +29,7 @@ Treat Minibits like an everyday wallet, not a savings account, and never store s
 
 To begin, visit the [Minibits Website](https://www.minibits.cash/) where you'll find download options for all major platforms. iOS users can download from the [App Store](https://testflight.apple.com/join/defJQgTD), while EU iOS users have the additional option of installing from [Freedom Store](https://freedomstore.io/). Android users can get the app from [Google Play Store](https://play.google.com/store/apps/details?id=com.minibits_wallet) or download the APK file directly from the [GitHub Releases](https://github.com/minibits-cash/minibits_wallet/releases) page.
 
-When installing Minibits, you'll see introductory screens that explain the basic concepts—you can read through these or skip them if you're already familiar with the technology. Once you've completed these initial steps, you'll be prompted to choose between:
+When installing Minibits, you'll see introductory screens that explain the basic concepts: you can read through these or skip them if you're already familiar with the technology. Once you've completed these initial steps, you'll be prompted to choose between:
 - `Got it, take me to the wallet` for new users or
 - `Recover lost wallet` if you're restoring from a backup.
 

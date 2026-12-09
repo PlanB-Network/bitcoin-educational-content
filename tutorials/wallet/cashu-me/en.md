@@ -32,7 +32,7 @@ Let's dive into the features and explore what Cashu.me has to offer:
 - **Chaumian ecash on Lightning**: Uses blind signatures so mints cannot track user balances or transaction histories
 - **Self-custody of tokens**: You control ecash tokens locally with your seed phrase
 - **Seed phrase backups**: 12-word recovery phrase for wallet restoration
-- **Mint independence**: Works with multiple independent mints—you're not locked into one provider
+- **Mint independence**: Works with multiple independent mints; you're not locked into one provider
 - **Instant, free transactions**: Within same mint, payments finalize in seconds with zero fees
 - **Privacy-preserving architecture**: Mints cannot see who transacts with whom
 - **Offline ecash**: Send/receive tokens through a local transmission protocol, like NFC, QR code, Bluetooth, etc. without internet connection
@@ -44,7 +44,7 @@ The critical tradeoff is `trust`: while you control the tokens themselves, you m
 
 > ...the mint is running the Lightning infrastructure and custodies the satoshis for the mints ecash users. Users must trust the mint to redeem their ecash once they want to swap out to Lightning. 
 
-— Cashu Documentation, [General Safety and Privacy Questions](https://docs.cashu.space/faq#general-safety-and-privacy-questions) 
+*Cashu Documentation, [General Safety and Privacy Questions](https://docs.cashu.space/faq#general-safety-and-privacy-questions)*
 
 This makes ecash a custodial solution for the Bitcoin itself, though you retain full control of the tokens.
 
@@ -150,7 +150,7 @@ Alternatively, visit [this webpage](https://npub.cash/username) to claim a cust
 
 ## 🎯 Conclusion
 
-Cashu.me delivers private Bitcoin payments that function like physical cash — instantly and peer-to-peer without exposing your transaction history. I personally appreciate its PWA architecture because it operates free from app store restrictions. By combining the security of Bitcoin, the speed of Lightning, and the privacy of ecash, the wallet offers use cases that could enhance everyday Bitcoin adoption.
+Cashu.me delivers private Bitcoin payments that function like physical cash, instantly and peer-to-peer without exposing your transaction history. I personally appreciate its PWA architecture because it operates free from app store restrictions. By combining the security of Bitcoin, the speed of Lightning, and the privacy of ecash, the wallet offers use cases that could enhance everyday Bitcoin adoption.
 
 While you have full control over your ecash tokens through self-custody, remember that mints act as trusted third parties that hold the underlying Bitcoin reserves. The ability to use multiple mints and swap between them provides flexibility while maintaining privacy.
 

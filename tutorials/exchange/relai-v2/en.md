@@ -7,7 +7,7 @@ description: A simple tutorial on using Relai for your Bitcoin journey!
 
 ## Introduction to Relai
 
-Relai is a simple and intuitive mobile application designed to help individuals and businesses invest in Bitcoin effortlessly. Whether you're new to Bitcoin or an experienced investor, Relai's user-friendly interface and streamlined features make it easy to start and maintain a Bitcoin savings plan. Unlike traditional platforms, Relai doesn't require a deep understanding of Bitcoin or complex financial systems—just download the app and start saving.
+Relai is a simple and intuitive mobile application designed to help individuals and businesses invest in Bitcoin effortlessly. Whether you're new to Bitcoin or an experienced investor, Relai's user-friendly interface and streamlined features make it easy to start and maintain a Bitcoin savings plan. Unlike traditional platforms, Relai doesn't require a deep understanding of Bitcoin or complex financial systems: just download the app and start saving.
 
 Relai stands out for its simplicity, accessibility, and focus on long-term Bitcoin saving. Whether you want to set up a recurring savings plan or make one-time purchases, Relai has you covered. Let’s explore how you can get started with this fantastic tool.
 
@@ -101,7 +101,7 @@ Navigate to the withdrawal tab in the app.
 ### Step 2: Enter the Destination Wallet Address
 
 - Copy and paste the recipient’s wallet address or scan a QR code.
-- Double-check the address to avoid errors—Bitcoin transactions are irreversible.
+- Double-check the address to avoid errors: Bitcoin transactions are irreversible.
 
 ### Step 3: Specify the Amount
 

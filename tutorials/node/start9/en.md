@@ -15,7 +15,7 @@ description: Tutorial about setting up a Start9 private server
 
 ### What exactly is Start9?
 
-Start9 is a company founded in 2020, best known for developing [**StartOS**,](https://github.com/Start9Labs/start-os) a Linux-based operating system designed for personal servers. It enables users to easily self-host a wide range of software services—such as Bitcoin and Lightning nodes, messaging apps, or password managers, while maintaining full control over their data and eliminating reliance on centralized tech platforms. StartOS features a user-friendly, browser-based interface, a curated Marketplace for installing services, and built-in privacy tools like Tor integration and system-wide HTTPS encryption. Start9 also provides hardware devices preloaded with the OS, though the software can be installed on compatible hardware or virtual machines (VMs).
+Start9 is a company founded in 2020, best known for developing [**StartOS**,](https://github.com/Start9Labs/start-os) a Linux-based operating system designed for personal servers. It enables users to easily self-host a wide range of software services, such as Bitcoin and Lightning nodes, messaging apps, or password managers, while maintaining full control over their data and eliminating reliance on centralized tech platforms. StartOS features a user-friendly, browser-based interface, a curated Marketplace for installing services, and built-in privacy tools like Tor integration and system-wide HTTPS encryption. Start9 also provides hardware devices preloaded with the OS, though the software can be installed on compatible hardware or virtual machines (VMs).
 
 ### What options are available?
 
@@ -149,7 +149,7 @@ To mitigate this risk and achieve a more robust security model, you can set up a
 
 ## 🔟 Set up electrs
 
-`electrs` (Electrum Rust Server) is a fast, efficient indexer that connects to your Bitcoin Core node and enables Electrum-compatible wallets to query transaction history and balances in real time. By running electrs on StartOS, you eliminate reliance on third-party Electrum servers, significantly improving privacy and security—your wallet queries go directly to your self-hosted node.
+`electrs` (Electrum Rust Server) is a fast, efficient indexer that connects to your Bitcoin Core node and enables Electrum-compatible wallets to query transaction history and balances in real time. By running electrs on StartOS, you eliminate reliance on third-party Electrum servers, significantly improving privacy and security: your wallet queries go directly to your self-hosted node.
 
 To set it up, first install the electrs service from the StartOS Marketplace. The system will require Bitcoin Core to be fully synced before proceeding. After installation, confirm the `Needs Config` settings with the recommended defaults and electrs begins indexing the blockchain, which may take up to a day depending on your hardware. 
 

@@ -448,7 +448,7 @@ Software nabízí více jazyků, aby se přizpůsobil mezinárodnímu publiku a 
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

@@ -448,7 +448,7 @@ Iyi porogarama itanga ubushobozi bwo kuvuga indimi nyinshi kugira ngo imenyere a
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

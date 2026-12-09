@@ -448,7 +448,7 @@ be-BOP همچنین ادغام کامل با **Stripe**، یکی از محبوب
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

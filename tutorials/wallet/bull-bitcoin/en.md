@@ -313,7 +313,7 @@ Provide the sender with the invoice by copying it to your clipboard or by lettin
 
 ## 9️⃣  Sending funds
 
-You can access the send screen directly from the home page or from within any of your wallets. Bull Bitcoin Wallet simplifies the process by automatically detecting the destination network—`Bitcoin`, `Liquid`, or `Lightning`—based on the address or invoice you enter, whether pasted or scanned via QR code.
+You can access the send screen directly from the home page or from within any of your wallets. Bull Bitcoin Wallet simplifies the process by automatically detecting the destination network (`Bitcoin`, `Liquid`, or `Lightning`) based on the address or invoice you enter, whether pasted or scanned via QR code.
 
 ### On-Chain Transmission via the Bitcoin Network
 

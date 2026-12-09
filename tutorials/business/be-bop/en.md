@@ -340,7 +340,7 @@ Still in `/admin/settings`, via the **ARM** module, make sure that the super-adm
 The software offers multi-language capability to adapt to an international audience and enhance the user experience. To activate the multilingual functionality, it is important to configure the available languages and define a **default language**.
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 ## Interface and Identity configuration in be-BOP

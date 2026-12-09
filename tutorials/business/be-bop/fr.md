@@ -231,7 +231,7 @@ Toujours dans `/admin/settings`, via le module **ARM**, assurez-vous que le comp
 
 Le logiciel offre la possibilité de fonctionner en plusieurs langues afin de s’adapter à un public international et améliorer l’expérience utilisateur. Pour activer la fonctionnalité multilingue, il est important de configurer les langues disponibles et d’en définir une **langue par défaut**.
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 ## Configuration de l’Interface et de l’Identité dans be-BOP
 

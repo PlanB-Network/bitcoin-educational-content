@@ -19,12 +19,12 @@ Running your own node has become essential for adherents to the Bitcoin ethos. W
 
 The program also includes its own wallet. Thus, we have control over the transactions we send to the rest of the network, without any intermediary or third party. You are your own bank.
 
-The rest of this article is therefore a guide to installing Bitcoin Core — the most widely used Bitcoin software version — specifically on Debian-compatible Linux distributions such as Ubuntu and Pop!OS. Follow this guide to take one step closer to your individual sovereignty.
+The rest of this article is therefore a guide to installing Bitcoin Core (the most widely used Bitcoin software version) specifically on Debian-compatible Linux distributions such as Ubuntu and Pop!OS. Follow this guide to take one step closer to your individual sovereignty.
 
 ## Bitcoin Core Installation Guide for Debian/Ubuntu
 
 **Prerequisites**
-- Minimum 6GB of data storage (pruned node) — 1TB of data storage (full node)
+- Minimum 6GB of data storage (pruned node) / 1TB of data storage (full node)
 - Expect the *Initial Block Download* (IBD) to take at least 24 hours. This operation is mandatory even for a pruned node.
 - Allow ~600GB of bandwidth for the IBD, even for a pruned node.
 

@@ -448,7 +448,7 @@ be-BOP也提供與**Stripe**的完全整合，**Stripe**是最流行的線上付
 
 
 
-![settings-languages](assets/fr/13.webp)
+![settings-languages](assets/fr/013.webp)
 
 
 

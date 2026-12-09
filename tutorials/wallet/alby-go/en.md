@@ -70,7 +70,7 @@ Both QR codes and invoice strings are available for the sender’s convenience.
 
 ## 🧳 Go!
 Take your bitcoin wherever you go.
-**Alby Go** is lightweight, fast, and easy to use—perfect for node operators and Bitcoiners on the move.
+**Alby Go** is lightweight, fast, and easy to use: perfect for node operators and Bitcoiners on the move.
 No bloat. No fuss. Lightning-fast.
 
 

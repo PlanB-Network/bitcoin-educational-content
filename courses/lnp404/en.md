@@ -74,8 +74,8 @@ Lightning Terminal (LitD) is a unified management stack for Lightning nodes, bun
 
 #### System Requirements & Preparation
 LitD requires up‑to‑date development tools:
-- Go 1.21.3+
-- Node.js 2.1.5+
+- Go 1.21+
+- Node.js
 Verifying running services ensures compatibility: typically `bitcoind` and `lnd` are active, while `litd` is not yet present. Remote mode requires `rpcmiddleware.enable=true` in the LND config, enabling LitD to authenticate and communicate with LND.
 
 #### Repository Setup & Compilation

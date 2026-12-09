@@ -74,8 +74,8 @@ Lightning Terminal (LitD) est une pile de gestion unifiée pour les noeuds Light
 
 #### Prérequis système et préparation
 LitD nécessite des outils de développement à jour :
-- Go 1.21.3+
-- Node.js 2.1.5+
+- Go 1.21+
+- Node.js
 Vérifier les services en cours d'exécution garantit la compatibilité : généralement, `bitcoind` et `lnd` sont actifs, tandis que `litd` n'est pas encore présent. Le mode distant nécessite `rpcmiddleware.enable=true` dans la configuration de LND, ce qui permet à LitD de s'authentifier et de communiquer avec LND.
 
 #### Configuration du dépôt et compilation
@@ -235,7 +235,7 @@ Lorsque Auto-Fees est activé, Terminal établit une session LNC dédiée et iso
 * **Accès en lecture :** limité à l'historique des transferts, aux soldes des canaux et aux politiques de frais actuelles.
 * **Accès en écriture :** strictement limité à la mise à jour des politiques de frais. Il ne peut ni dépenser des fonds, ni fermer des canaux, ni modifier d'autres paramètres du noeud.
 
-To further protect operator data, LitD employs a **Privacy Mapper**. Before any data leaves the local node environment to be processed by the Auto-Fees logic, the Privacy Mapper obfuscates sensitive identifiers such as Channel IDs, Channel Points, and Node Public Keys. This ensures that the external logic can optimize the math without exposing the node’s specific identity or topology map to the central server. Operators can verify this obfuscation via the LitD command-line interface and revoke the session at any time.
+Pour mieux protéger les données de l'opérateur, LitD utilise un **Privacy Mapper**. Avant que des données ne quittent l'environnement local du noeud pour être traitées par la logique Auto-Fees, le Privacy Mapper masque les identifiants sensibles comme les identifiants de canaux (Channel IDs), les Channel Points et les clés publiques des noeuds. La logique externe peut ainsi optimiser les calculs sans exposer au serveur central l'identité précise du noeud ni sa carte de topologie. Les opérateurs peuvent vérifier ce masquage via l'interface en ligne de commande de LitD et révoquer la session à tout moment.
 
 ### Configuration et activation
 

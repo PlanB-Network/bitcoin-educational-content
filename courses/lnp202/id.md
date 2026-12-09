@@ -399,7 +399,7 @@ Saat ini, Anda dapat memiliki pengalaman pengguna yang sangat mirip dengan penga
 
 
 
-Solusi pertama adalah dengan tidak menggunakan Lightning secara native, tetapi menggunakan Bitcoin atau [Liquid](https://planb.academy/resources/glossary/liquid-network) wallet yang menyematkan [pertukaran atom](https://planb.academy/resources/glossary/atomic-swap). Sebagai contoh, aplikasi Aqua atau Bull Bitcoin Wallet menggunakan metode ini, dengan memungkinkan Anda untuk membayar [faktur Lightning](https://planb.academy/resources/glossary/invoice-lightning) tanpa mengoperasikan node Lightning sendiri, namun tetap berada di dalam tahanan sendiri.
+Solusi pertama adalah dengan tidak menggunakan Lightning secara native, tetapi menggunakan Bitcoin atau [Liquid](https://planb.academy/resources/glossary/liquid-network) wallet yang menyematkan [pertukaran atom](https://planb.academy/resources/glossary/atomic-swap). Sebagai contoh, aplikasi Aqua atau BULL Wallet menggunakan metode ini, dengan memungkinkan Anda untuk membayar [faktur Lightning](https://planb.academy/resources/glossary/invoice-lightning) tanpa mengoperasikan node Lightning sendiri, namun tetap berada di dalam tahanan sendiri.
 
 
 
@@ -415,7 +415,9 @@ Keuntungan utama dari pendekatan ini, dibandingkan dengan kustodian Lightning wa
 
 
 
-Sebagian besar portofolio yang menawarkan jenis fungsionalitas ini mengandalkan [Boltz](https://boltz.exchange/) untuk bagian teknis swap.
+Sebagian besar portofolio yang menawarkan jenis fungsionalitas ini mengandalkan Boltz untuk bagian teknis swap.
+
+> **Catatan (Oktober 2026):** Boltz menangguhkan semua swap pada 3 Agustus 2026 dan situs webnya tidak dapat diakses. Dompet yang mengandalkan Boltz mungkin tidak lagi menawarkan fitur ini.
 
 
 

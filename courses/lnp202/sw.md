@@ -399,7 +399,7 @@ Leo, inawezekana kuwa na uzoefu wa mtumiaji karibu sana na ule wa wallet ya Ligh
 
 
 
-Suluhisho la kwanza si kutumia Lightning kiasili, bali ni kutumia Bitcoin au [Liquid](https://planb.academy/resources/glossary/liquid-network) wallet inayoingiza [ubadilishaji wa atomiki](https://planb.academy/resources/glossary/atomic-swap). Kwa mfano, programu za Aqua au Bull Bitcoin Wallet hutumia njia hii, kwa kukuwezesha kulipa [ankara za Lightning](https://planb.academy/resources/glossary/invoice-lightning) bila kutumia nodi ya Lightning mwenyewe, huku ukibaki chini ya ulinzi wa kibinafsi.
+Suluhisho la kwanza si kutumia Lightning kiasili, bali ni kutumia Bitcoin au [Liquid](https://planb.academy/resources/glossary/liquid-network) wallet inayoingiza [ubadilishaji wa atomiki](https://planb.academy/resources/glossary/atomic-swap). Kwa mfano, programu za Aqua au BULL Wallet hutumia njia hii, kwa kukuwezesha kulipa [ankara za Lightning](https://planb.academy/resources/glossary/invoice-lightning) bila kutumia nodi ya Lightning mwenyewe, huku ukibaki chini ya ulinzi wa kibinafsi.
 
 
 
@@ -415,7 +415,9 @@ Faida kubwa ya mbinu hii, ikilinganishwa na wallet ya kawaida ya kuhifadhi umeme
 
 
 
-Kwingineko nyingi zinazotoa aina hii ya utendaji hutegemea [Boltz](https://boltz.exchange/) kwa sehemu ya kiufundi ya ubadilishaji.
+Kwingineko nyingi zinazotoa aina hii ya utendaji hutegemea Boltz kwa sehemu ya kiufundi ya ubadilishaji.
+
+> **Kumbuka (Oktoba 2026):** Boltz ilisitisha ubadilishaji wote tarehe 3 Agosti 2026 na tovuti yake haipatikani mtandaoni. Pochi zinazotegemea Boltz huenda zisitoe tena kipengele hiki.
 
 
 

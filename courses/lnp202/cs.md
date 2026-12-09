@@ -399,7 +399,7 @@ Dnes je možné mít uživatelský zážitek velmi podobný tomu, který poskytu
 
 
 
-Prvním řešením je jednoduše nepoužívat nativně Lightning, ale použít Bitcoin nebo [Liquid](https://planb.academy/resources/glossary/liquid-network) wallet, které obsahují [atomické výměny](https://planb.academy/resources/glossary/atomic-swap). Tuto metodu využívají například aplikace Aqua nebo Bull Bitcoin Wallet, které umožňují platit [faktury Lightning](https://planb.academy/resources/glossary/invoice-lightning), aniž byste sami provozovali uzel Lightning, a přitom zůstávají v režimu self-custody.
+Prvním řešením je jednoduše nepoužívat nativně Lightning, ale použít Bitcoin nebo [Liquid](https://planb.academy/resources/glossary/liquid-network) wallet, které obsahují [atomické výměny](https://planb.academy/resources/glossary/atomic-swap). Tuto metodu využívají například aplikace Aqua nebo BULL Wallet, které umožňují platit [faktury Lightning](https://planb.academy/resources/glossary/invoice-lightning), aniž byste sami provozovali uzel Lightning, a přitom zůstávají v režimu self-custody.
 
 
 
@@ -415,7 +415,9 @@ Hlavní výhodou tohoto přístupu ve srovnání s běžným bleskovým depozit�
 
 
 
-Většina portfolií nabízejících tento typ funkcí spoléhá na [Boltz](https://boltz.exchange/) pro technickou část výměny.
+Většina portfolií nabízejících tento typ funkcí spoléhá na Boltz pro technickou část výměny.
+
+> **Poznámka (říjen 2026):** Boltz pozastavil všechny swapy 3. srpna 2026 a jeho web je mimo provoz. Peněženky, které se spoléhají na Boltz, již tuto funkci nemusí nabízet.
 
 
 

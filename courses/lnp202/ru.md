@@ -399,7 +399,7 @@ https://planb.academy/courses/34bd43ef-6683-4a5c-b239-7cb1e40a4aeb
 
 
 
-Первое решение - просто не использовать Lightning нативно, а использовать Bitcoin или [Liquid](https://planb.academy/resources/glossary/liquid-network) wallet, в которые встроены [атомарные свопы](https://planb.academy/resources/glossary/atomic-swap). Например, приложения Aqua или Bull Bitcoin Wallet используют этот метод, позволяя вам оплачивать [счета Lightning](https://planb.academy/resources/glossary/invoice-lightning) без использования узла Lightning, оставаясь при этом на самообслуживании.
+Первое решение - просто не использовать Lightning нативно, а использовать Bitcoin или [Liquid](https://planb.academy/resources/glossary/liquid-network) wallet, в которые встроены [атомарные свопы](https://planb.academy/resources/glossary/atomic-swap). Например, приложения Aqua или BULL Wallet используют этот метод, позволяя вам оплачивать [счета Lightning](https://planb.academy/resources/glossary/invoice-lightning) без использования узла Lightning, оставаясь при этом на самообслуживании.
 
 
 
@@ -415,7 +415,9 @@ https://planb.academy/courses/34bd43ef-6683-4a5c-b239-7cb1e40a4aeb
 
 
 
-Большинство портфелей, предлагающих подобный функционал, полагаются на [Boltz](https://boltz.exchange/) для технической части свопа.
+Большинство портфелей, предлагающих подобный функционал, полагаются на Boltz для технической части свопа.
+
+> **Примечание (октябрь 2026 г.):** Boltz приостановил все свопы 3 августа 2026 года, и его сайт недоступен. Кошельки, которые полагаются на Boltz, могут больше не предлагать эту функцию.
 
 
 

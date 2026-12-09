@@ -138,7 +138,7 @@ Aby peníze udržely svou kupní sílu v průběhu času, musí být:
 
 **Vzácné:** Když peníze nabízejí vzácnost, máme na mysli omezenou dostupnou nabídku. To je důležité pro uchování hodnoty, protože pokud je k dispozici příliš mnoho určité měny, může dojít k jejímu poklesu hodnoty. Vzácná měna má větší šanci udržet si svou hodnotu v průběhu času, což ji činí spolehlivým uchováním bohatství. Představte si to jako limitovanou edici - pokud jich existuje jen několik, jsou cennější a žádanější, než kdyby jich bylo neomezené množství. Podobně, vzácná měna má větší šanci udržet si svou hodnotu a kupní sílu, což ji činí lepší možností pro uchování bohatství.
 
-**Neměnné:** Aby peníze nabízely neměnnost, měly by být odolné vůči zrušení nebo změně jednou provedené transakce. To je klíčová charakteristika spolehlivého uchování hodnoty, protože zajišťuje, že hodnota peněz není předmětem libovolných změn nebo manipulací. Například, pokud něco koupíte za hotovost, nemůžete později změnit svůj názor a transakci zrušit. Podobně u kryptoměn jako je Bitcoin, jakmile je transakce zaznamenána na blockchainu, nemůže být změněna nebo zrušena. Tato neměnnost poskytuje pocit bezpečí a spolehlivosti pro obě strany finančních transakcí.
+**Neměnné:** Aby peníze nabízely neměnnost, měly by být odolné vůči zrušení nebo změně jednou provedené transakce. To je klíčová charakteristika spolehlivého uchování hodnoty, protože zajišťuje, že hodnota peněz není předmětem libovolných změn nebo manipulací. Například, pokud něco koupíte za hotovost, nemůžete později změnit svůj názor a transakci zrušit. Podobně u [kryptoměn](https://planb.academy/resources/glossary/cryptocurrency) jako je Bitcoin, jakmile je transakce zaznamenána na [blockchainu](https://planb.academy/resources/glossary/blockchain), nemůže být změněna nebo zrušena. Tato neměnnost poskytuje pocit bezpečí a spolehlivosti pro obě strany finančních transakcí.
 
 #### Prostředek Výměny
 
@@ -153,13 +153,13 @@ Aby peníze byly účinným prostředníkem pro nákup a prodej zboží a služe
 
 Aby mohly být peníze používány jako společná míra hodnoty zboží a služeb, musí být:
 
-**Zaměnitelný:** Když se říká, že peníze jsou zaměnitelné, každá jednotka měny je zaměnitelná s jakoukoliv jinou jednotkou. Jednoduše řečeno, to znamená, že peníze jsou jednotné a identické, bez ohledu na to, odkud pocházejí nebo kdo je vlastní. Například, pokud dlužíte někomu 10 dolarů a dáte mu desetidolarovou bankovku, nezáleží na tom, zda bankovka pocházela z vaší peněženky nebo peněženky někoho jiného. Pokud jde o pravou desetidolarovou bankovku, je považována za rovnocennou hodnotu. Koncept zaměnitelnosti je důležitý, protože umožňuje penězům efektivně fungovat jako společná jednotka měření, což transakce zjednodušuje a činí efektivnějšími.
+**Zaměnitelný:** Když se říká, že peníze jsou [zaměnitelné](https://planb.academy/resources/glossary/fungibility), každá jednotka měny je zaměnitelná s jakoukoliv jinou jednotkou. Jednoduše řečeno, to znamená, že peníze jsou jednotné a identické, bez ohledu na to, odkud pocházejí nebo kdo je vlastní. Například, pokud dlužíte někomu 10 dolarů a dáte mu desetidolarovou bankovku, nezáleží na tom, zda bankovka pocházela z vaší peněženky nebo peněženky někoho jiného. Pokud jde o pravou desetidolarovou bankovku, je považována za rovnocennou hodnotu. Koncept zaměnitelnosti je důležitý, protože umožňuje penězům efektivně fungovat jako společná jednotka měření, což transakce zjednodušuje a činí efektivnějšími.
 
 Závěr
 
 Peníze jsou zásadní a fascinující součástí našeho každodenního života. Slouží jako prostředník, který nám umožňuje obchodovat zboží a služby mezi sebou. Nicméně ne všechny peníze jsou stejné. Některé formy peněz jsou lepší jako uchovatel hodnoty, jako například zlaté mince, zatímco jiné mohou být účinnější jako prostředek směny, americký dolar. Avšak, když jsou tyto funkce splněny v plné míře, umožňuje nám to s důvěrou a snadno provádět transakce, což nejen pomáhá nám jako jednotlivcům, ale také podporuje větší ekonomický růst a prosperitu naší ekonomiky.
 
-V nadcházejících modulech prozkoumáme dvě populární formy peněz: Bitcoin a stablecoiny. Prozkoumáním jejich vlastností v kontextu obsahu diskutovaného v této sekci prozkoumáme, jak plní různé funkce měny a jak mohou velmi prospět společnosti.
+V nadcházejících modulech prozkoumáme dvě populární formy peněz: Bitcoin a [stablecoiny](https://planb.academy/resources/glossary/stablecoin). Prozkoumáním jejich vlastností v kontextu obsahu diskutovaného v této sekci prozkoumáme, jak plní různé funkce měny a jak mohou velmi prospět společnosti.
 
 Od barteru přes vynález mincí a papírových peněz prošly peníze řadou transformací, aby se přizpůsobily neustále se měnícím potřebám společnosti. Jak se přesouváme do další kapitoly, pojďme změnit kurz a zaměřit naši pozornost na vývoj peněz.
 
@@ -185,8 +185,8 @@ S tímto na mysli se podívejme na primární formy výměny, které jsou buď d
 2. **Komoditní peníze:** Výměna dohodnuté komodity, která je považována za hodnotnou, jako je sůl nebo mušle.
 3. **Mincovní peníze:** Použití drahých kovů, jako je zlato nebo stříbro, ve formě mincí jako prostředek výměny.
 4. **Papírové peníze kryté kovem:** Papírové peníze kryté fyzickou komoditou, jako je zlato nebo stříbro.
-5. **Fiat peníze:** Měna, která není kryta fyzickou komoditou, ale má hodnotu, protože vláda prohlašuje, že je zákonným platidlem.
-6. **Kryptoměny:** Digitální nebo virtuální tokeny, které používají kryptografii k zabezpečení transakcí a kontrole vytváření nových jednotek.
+5. **[Fiat peníze](https://planb.academy/resources/glossary/fiat):** Měna, která není kryta fyzickou komoditou, ale má hodnotu, protože vláda prohlašuje, že je zákonným platidlem.
+6. **Kryptoměny:** Digitální nebo virtuální tokeny, které používají [kryptografii](https://planb.academy/resources/glossary/cryptography) k zabezpečení transakcí a kontrole vytváření nových jednotek.
 
 S tímto na paměti se podívejme na každou z nich, abychom získali ucelenější pochopení, jak jsme se dostali tam, kde jsme dnes.
 
@@ -222,7 +222,7 @@ I když šlo stále technicky o komoditní peníze, lidé ve svém hledání lep
 
 Navíc, kovy jako zlato byly jedny z nejneaktivnějších prvků v periodické tabulce, což je činilo mimořádně trvanlivými a odolnými vůči korozi.
 
-Jak technologie pokročila, zlato a stříbro prošly transformačním procesem, byly taveny, tvarovány a razeny na mince, což zvyšovalo snadnost směny. Standardizovaná hodnota a značení na těchto mincích výrazně snižovaly náklady spojené s ověřováním hmotnosti a čistoty drahých kovů. Ale, jako u většiny dobrých věcí, vždy se najde někdo, kdo najde způsob, jak toho využít. Rozšířilo se masivní zastřihávání mincí, kdy jednotlivci i vlády odstřihovali části mincí, aby snížili jejich hmotnost drahého kovu, přičemž se snažili zachovat jejich původní jmenovitou hodnotu. To vedlo k první formě devalvace měny, což vedlo k inflaci.
+Jak technologie pokročila, zlato a stříbro prošly transformačním procesem, byly taveny, tvarovány a razeny na mince, což zvyšovalo snadnost směny. Standardizovaná hodnota a značení na těchto mincích výrazně snižovaly náklady spojené s ověřováním hmotnosti a čistoty drahých kovů. Ale, jako u většiny dobrých věcí, vždy se najde někdo, kdo najde způsob, jak toho využít. Rozšířilo se masivní zastřihávání mincí, kdy jednotlivci i vlády odstřihovali části mincí, aby snížili jejich hmotnost drahého kovu, přičemž se snažili zachovat jejich původní jmenovitou hodnotu. To vedlo k první formě devalvace měny, což vedlo k [inflaci](https://planb.academy/resources/glossary/inflation).
 
 Aby toho nebylo málo, jak se svět stal více globálním, zlato a stříbro se stávaly stále více nepraktickými k přepravě a transakcím, zejména pro námořníky.
 
@@ -236,7 +236,7 @@ Pomyslete na to: žádné další tahání těžkých tašek zlata nebo obavy z 
 
 Ale jako u každé nové technologie začaly vznikat problémy.
 
-Za prvé, sklady zlata, poznávajíce, že jejich zákazníci se jen zřídka vracejí pro výběr zlata, na které účtenky nárokovaly, začaly vydávat papírové účtenky bez krytí zlatem, což vedlo k tajnému vzniku prvního systému frakčních rezerv (vystavovatelé drží jen zlomek vkladů zákazníků jako rezervy a zbytek půjčují). A i když se země snažily své měny kryt zlatem, často systém zneužívaly, což vedlo k ekonomickým turbulencím.
+Za prvé, sklady zlata, poznávajíce, že jejich zákazníci se jen zřídka vracejí pro výběr zlata, na které účtenky nárokovaly, začaly vydávat papírové účtenky bez krytí zlatem, což vedlo k tajnému vzniku prvního systému [frakčních rezerv](https://planb.academy/resources/glossary/fractional-reserves) (vystavovatelé drží jen zlomek vkladů zákazníků jako rezervy a zbytek půjčují). A i když se země snažily své měny kryt zlatem, často systém zneužívaly, což vedlo k ekonomickým turbulencím.
 
 Za druhé, papírová měna krytá kovy nebyla imunní vůči padělání. I přes bezpečnostní prvky mohli padělatelé stále vytvářet falešné bankovky, které mohly být těžko detekovatelné.
 
@@ -465,9 +465,9 @@ Vítejte v modulu dva, kde prozkoumáme fascinující svět Bitcoinu. Na základ
 
 ### Co je to vlastně Bitcoin
 
-Bitcoin je bezdůvěrná a bez povolení decentralizovaná digitální měna. To může znít matoucí, takže to vysvětlíme. Jelikož žádná vláda nebo instituce nekontroluje Bitcoin, nemusíte důvěřovat žádným třetím stranám ani potřebovat povolení k jeho používání. Místo toho je udržován sítí uživatelů po celém světě, kteří ověřují a zpracovávají transakce na něčem, co se nazývá blockchain.
+Bitcoin je bezdůvěrná a bez povolení decentralizovaná digitální měna. To může znít matoucí, takže to vysvětlíme. Jelikož žádná vláda nebo instituce nekontroluje Bitcoin, nemusíte důvěřovat žádným třetím stranám ani potřebovat povolení k jeho používání. Místo toho je udržován sítí uživatelů po celém světě, kteří ověřují a zpracovávají [transakce](https://planb.academy/resources/glossary/transaction-tx) na něčem, co se nazývá blockchain.
 
-Představte si blockchain jako obrovskou účetní knihu nebo digitální tabulku, která udržuje záznam o každé transakci provedené prostřednictvím Bitcoinu. Jelikož kdokoli na světě s připojením k internetu může sledovat, ověřovat nebo zpracovávat transakce, zajišťuje to, že měna je bezpečná a nemůže být padělána.
+Představte si blockchain jako obrovskou [účetní knihu](https://planb.academy/resources/glossary/ledger) nebo digitální tabulku, která udržuje záznam o každé transakci provedené prostřednictvím Bitcoinu. Jelikož kdokoli na světě s připojením k internetu může sledovat, ověřovat nebo zpracovávat transakce, zajišťuje to, že měna je bezpečná a nemůže být padělána.
 
 Bitcoin je také jedinečný tím, že má omezenou nabídku. Bude vytvořeno pouze 21 milionů bitcoinů, což mu dává vzácnost, podobně jako zlato a další drahé kovy. Tato vzácnost je součástí toho, co dává bitcoinu jeho hodnotu.
 
@@ -481,26 +481,26 @@ Před vznikem Bitcoinu položila řada vizionářů základy pro Bitcoin, když 
 
 #### Cypherpunks
 
-Cypherpunks jsou skupina technicky zdatných rebelů, kteří se v 80. letech spojili, aby bojovali za individuální svobodu a občanská práva pomocí jednoho silného nástroje: kryptografie. Věřili, že schopnost šifrovat informace by lidem dala sílu vzít zpět kontrolu od centralizovaných autorit. Představte si, že můžete udržet vaši online komunikaci soukromou a bezpečnou před zvědavými očima - to je to, za co bojovali!
+[Cypherpunks](https://planb.academy/resources/glossary/cypherpunks) jsou skupina technicky zdatných rebelů, kteří se v 80. letech spojili, aby bojovali za individuální svobodu a občanská práva pomocí jednoho silného nástroje: kryptografie. Věřili, že schopnost šifrovat informace by lidem dala sílu vzít zpět kontrolu od centralizovaných autorit. Představte si, že můžete udržet vaši online komunikaci soukromou a bezpečnou před zvědavými očima - to je to, za co bojovali!
 
 Jedním z nejvýznamnějších výsledků Cypherpunks byl mailing list Cypherpunks, založený v roce 1992. Prostřednictvím seznamu mohli jednotlivci sdílet nápady a diskutovat o kryptografických technologiích, konceptech digitální měny a iniciativách zaměřených na soukromí. To vedlo k vytvoření komunity stejně smýšlejících jednotlivců, včetně vývojářů, aktivistů a výzkumníků.
 
-Dnes vizionářské nápady cypherpunks nadále formují vývoj naší digitální krajiny, posilují jednotlivce větší kontrolou nad jejich daty a komunikací. Jedním z jejich nejvýznamnějších odkazů je Bitcoin, jelikož výrazně čerpá z Hashcash - technologie vyvinuté cypherpunkem Adamem Backem v roce 1997 k boji proti emailovému spamu.
+Dnes vizionářské nápady cypherpunks nadále formují vývoj naší digitální krajiny, posilují jednotlivce větší kontrolou nad jejich daty a komunikací. Jedním z jejich nejvýznamnějších odkazů je Bitcoin, jelikož výrazně čerpá z [Hashcash](https://planb.academy/resources/glossary/hashcash) - technologie vyvinuté cypherpunkem Adamem Backem v roce 1997 k boji proti emailovému spamu.
 
 Další významní Cypherpunks zahrnují:
 
 - **Timothy May:** Zakládající člen mailing listu Cypherpunks a během 90. let a počátku 2000. let intenzivně psal o kryptografii a soukromí. Jeho psaní položilo základy pro diskuse o digitálním soukromí a elektronických platebních systémech.
 - **Eric Huges:** Další zakládající člen skupiny Cypherpunks a spoluautor "Manifestu Cypherpunků", který zdůrazňoval význam soukromí a anonymity v digitálním věku.
-- **Whitfield Diffie a Martin Hellman:** Vyvinuli koncept veřejného klíče kryptografie, který zrevolucionizoval bezpečnou internetovou komunikaci.
+- **Whitfield Diffie a Martin Hellman:** Vyvinuli koncept [veřejného klíče](https://planb.academy/resources/glossary/public-key) kryptografie, který zrevolucionizoval bezpečnou internetovou komunikaci.
 - **Julian Assange:** Zakladatel WikiLeaks, který zveřejňuje utajované a citlivé informace za účelem podpory transparentnosti a odpovědnosti.
-- **Bram Cohen:** Vytvořil BitTorrent, protokol pro sdílení souborů peer-to-peer, který decentralizoval distribuci obsahu a umožnil rychlejší stahování.
+- **Bram Cohen:** Vytvořil BitTorrent, protokol pro sdílení souborů [peer-to-peer](https://planb.academy/resources/glossary/peertopeer-p2p), který decentralizoval distribuci obsahu a umožnil rychlejší stahování.
 - **John Gilmore:** Podnikatel a libertarián, který spoluzakládal Electronic Frontier Foundation (EFF) a hájil digitální práva a soukromí online.
 
 ...a seznam pokračuje.
 
 #### David Chaum (Otec digitální měny)
 
-Na počátku 80. let David Chaum zrevolucionizoval svět digitálních měn svou průkopnickou prací na "zaslepených podpisech". To umožnilo kryptografické podepisování zprávy bez znalosti jejího obsahu, čímž zajistilo soukromí a bezpečnost v digitálních transakcích. V roce 1982 David Chaum koncipoval Ecash, anonymní elektronický peněžní systém využívající kryptografii, který byl později implementován prostřednictvím jeho společnosti Digicash.
+Na počátku 80. let David Chaum zrevolucionizoval svět digitálních měn svou průkopnickou prací na "[zaslepených podpisech](https://planb.academy/resources/glossary/blind-signature)". To umožnilo kryptografické podepisování zprávy bez znalosti jejího obsahu, čímž zajistilo soukromí a bezpečnost v digitálních transakcích. V roce 1982 David Chaum koncipoval [Ecash](https://planb.academy/resources/glossary/ecash-david-chaum), anonymní elektronický peněžní systém využívající kryptografii, který byl později implementován prostřednictvím jeho společnosti Digicash.
 
 Přestože byl Digicash používán jako mikroplatební systém v jedné americké bance od roku 1995 do roku 1998, Chaum nakonec vyhlásil bankrot. Jeho inovativní myšlenky nicméně inspirovaly další k průzkumu digitálních měn, čímž připravily půdu pro vývoj moderních kryptoměn, jako je například Bitcoin.
 
@@ -514,7 +514,7 @@ Přestože nakonec E-gold ztroskotal, byl klíčovým krokem v evoluci digitáln
 
 Vzhledem k meteorickému vzestupu Bitcoinu mnoho lidí mylně věří, že šlo o první digitální měnu, která kdy existovala. Jak doufám, že je nyní zřejmé, toto předpokládání je daleko od pravdy. Vznik Bitcoinu byl výsledkem desetiletí výzkumu a experimentů průkopníků v oblasti kryptografie. Bez příspěvků výše uvedených jednotlivců a mnoha dalších by Bitcoin možná nikdy nevznikl. Ačkoli tyto rané digitální měny nakonec selhaly, Bitcoin se poučil z jejich chyb a nakonec se stal digitální měnou, kterou známe dnes.
 
-To řečeno, kdyby nebylo jedné osoby... nebo skupiny (s jistotou nevíme), Bitcoin by neexistoval. A to je Satoshi Nakamoto. Tajemný tvůrce.
+To řečeno, kdyby nebylo jedné osoby... nebo skupiny (s jistotou nevíme), Bitcoin by neexistoval. A to je [Satoshi Nakamoto](https://planb.academy/resources/glossary/nakamoto-satoshi). Tajemný tvůrce.
 
 #### Satoshi Nakamoto
 
@@ -528,7 +528,7 @@ Tajemné zmizení Satoshiho Nakamota vedlo k různým teoriím o tom, kam šel. 
 
 Ačkoliv možná nevíme, kdo Satoshi je, máme jasnější představu o jeho záměrech za Bitcoinem. Vytvořil Bitcoin jako reakci na Globální finanční krizi v roce 2008 a následnou nedůvěru v tradiční bankovní systémy a měny kontrolované vládou.
 
-Ve své online komunikaci vyjádřil cynismus vůči centralizované povaze peněz a bankovnictví, zdůrazňující nebezpečí důvěřovat centrálním bankám, že neznehodnotí jejich měnu. Příkladem je text vepsaný do prvního bloku Bitcoinu:
+Ve své online komunikaci vyjádřil cynismus vůči centralizované povaze peněz a bankovnictví, zdůrazňující nebezpečí důvěřovat centrálním bankám, že neznehodnotí jejich měnu. Příkladem je text vepsaný do prvního [bloku](https://planb.academy/resources/glossary/block) Bitcoinu:
 
 "The Times 03/Jan/2009 Chancellor on brink of second bailout for banks."
 
@@ -545,7 +545,7 @@ Shrnutí, Bitcoin revolucionizoval způsob, jakým uvažujeme o penězích a hod
 
 - **Peer-to-Peer:** Bitcoin umožňuje jednotlivcům posílat a přijímat platby přímo bez potřeby prostředníků, jako jsou banky nebo platební procesory.
 - **Decentralizovaný:** Bitcoin funguje na decentralizované síti, což znamená, že nad měnou nemá kontrolu žádná centrální autorita.
-- **Bezpečný:** Transakce s Bitcoinem jsou zabezpečeny pomocí kryptografie, což ztěžuje padělání nebo dvojité utrácení mincí.
+- **Bezpečný:** Transakce s Bitcoinem jsou zabezpečeny pomocí kryptografie, což ztěžuje padělání nebo [dvojité utrácení](https://planb.academy/resources/glossary/double-spending-attack) mincí.
 - **Omezená nabídka & Dělitelnost:** Nabídka bitcoinu je konečná – existuje pouze 21 milionů mincí – zároveň je dělitelný na osm desetinných míst, což umožňuje transakce za zlomek centu. Tato vzácnost je navržena tak, aby měně dodala hodnotu a zabránila inflaci.
 - **Pseudonymní:** Ačkoliv transakce s Bitcoinem nejsou zcela anonymní, nabízejí úroveň soukromí a pseudonymity, kterou tradiční platební metody nenabízí.
 
@@ -574,7 +574,7 @@ Ve srovnání s tradičními bankovními systémy, ačkoliv Bitcoin funguje funk
 3. zajistit, že je vše aktuální, funguje hladce a bezpečně.
    Zatímco banky tyto role plní interně, což jim dává úplnou kontrolu nad procesem, Bitcoin vyžaduje spolupráci komunity k plnění těchto úkolů. Jinými slovy, aby Bitcoin mohl replikovat tyto procesy v decentralizovaném systému, musí každý z těchto úkolů outsourcovat, aby zajistil, že žádný jednotlivec nebo centralizovaná entita nemá nad systémem nepřiměřenou kontrolu.
 
-Pro dosažení tohoto revolučního úspěchu rozdělil Bitcoin tyto úkoly do tří klíčových rolí: uzly (nodes), těžaři (miners) a vývojáři (developers). Kde uzly ověřují transakce a stanovují a vynucují pravidla, těžaři řadí a potvrzují transakce a vývojáři udržují síť aktuální a navrhují vylepšení. Distribucí těchto úkolů mezi tyto klíčové hráče vytvořil Bitcoin systém, který je bezpečný, transparentní a zodpovědný všem uživatelům.
+Pro dosažení tohoto revolučního úspěchu rozdělil Bitcoin tyto úkoly do tří klíčových rolí: [uzly](https://planb.academy/resources/glossary/node) (nodes), [těžaři](https://planb.academy/resources/glossary/miner) (miners) a vývojáři (developers). Kde uzly ověřují transakce a stanovují a vynucují pravidla, těžaři řadí a potvrzují transakce a vývojáři udržují síť aktuální a navrhují vylepšení. Distribucí těchto úkolů mezi tyto klíčové hráče vytvořil Bitcoin systém, který je bezpečný, transparentní a zodpovědný všem uživatelům.
 
 Podívejme se tedy na každou z těchto rolí…
 
@@ -582,7 +582,7 @@ Podívejme se tedy na každou z těchto rolí…
 
 #### Uzly
 
-Uzly jsou zásadní pro integritu a bezpečnost sítě Bitcoin. Slouží jako strážci systému, zajišťují, že transakce jsou zpracovány přesně a podle pravidel. Každý uzel stahuje a lokálně ověřuje kompletní kopii blockchainu, což je v podstatě digitální účetní kniha, která zaznamenává každou transakci provedenou v síti Bitcoin. Prostřednictvím konsensu se uzly shodnou na platnosti každé transakce a zajišťují, že jsou dodržována pravidla. To znamená, že pokud se někdo pokusí systém oklamat, například odesláním více bitcoinů, než ve skutečnosti má, nebo pokusem utratit stejný bitcoin dvakrát, uzly transakci odmítnou.
+Uzly jsou zásadní pro integritu a bezpečnost sítě Bitcoin. Slouží jako strážci systému, zajišťují, že transakce jsou zpracovány přesně a podle pravidel. Každý uzel stahuje a lokálně ověřuje kompletní kopii blockchainu, což je v podstatě digitální účetní kniha, která zaznamenává každou transakci provedenou v síti Bitcoin. Prostřednictvím [konsensu](https://planb.academy/resources/glossary/consensus) se uzly shodnou na platnosti každé transakce a zajišťují, že jsou dodržována pravidla. To znamená, že pokud se někdo pokusí systém oklamat, například odesláním více bitcoinů, než ve skutečnosti má, nebo pokusem utratit stejný bitcoin dvakrát, uzly transakci odmítnou.
 
 Abychom dále rozvedli tuto myšlenku konsensu, když vývojáři navrhují změny nebo vylepšení Bitcoinu, uzly hrají roli v přijímání nebo odmítání těchto změn. Dělají to tak, že buď aktualizují svůj software na novou verzi, nebo pokračují v běhu staré verze. Tento proces často zahrnuje diskuse a debaty v rámci komunity Bitcoinu, aby bylo dosaženo konsensu. Nicméně konsensus Bitcoinu není tak černobílý jako hlasovací stroj. Většina nutně nevládne. Pokud s některými jednotlivci nesouhlasí se změnou, mohou spustit nový token odvozený od Bitcoinu. Nyní existuje původní Bitcoin bez změny a nový s touto změnou. Prostřednictvím kupování a prodávání je na komunitě, aby ukázala, kterou verzi považují za cennější. Tento mechanismus konsensu zajišťuje, že jakékoli změny provedené v protokolu Bitcoinu jsou schváleny celou komunitou, což ztěžuje jakékoli jednotlivci nebo skupině manipulovat se systémem ve svůj prospěch.
 
@@ -590,7 +590,7 @@ Je také důležité poznamenat, že uzlem je jednoduše kus softwaru, který m�
 
 #### Těžaři
 
-Těžaři Bitcoinu, na druhé straně, hrají klíčovou roli v záznamu dat, protože jsou zodpovědní za řazení a potvrzování transakcí. K tomu používají specializované počítače k provádění funkce nazývané hashing. Aniž bychom se ponořili do technických detailů hashingu, představte si to jako těžaře soutěžící mezi sebou o přidání nových transakcí do blockchainu, veřejné účetní knihy transakcí. Jako odměnu za svou práci jsou těžaři odměněni nově vytvořenými bitcoiny a transakčními poplatky za zpracované transakce. Proces těžby je navržen tak, aby byl obtížný, konkurenční a náhodný, s omezeným počtem nově vydávaných bitcoinů každý rok, což zajišťuje, že nabídka bitcoinů je omezená a jejich hodnota je udržována. Bez těžařů by transakce nebyly zpracovány.
+Těžaři Bitcoinu, na druhé straně, hrají klíčovou roli v záznamu dat, protože jsou zodpovědní za řazení a potvrzování transakcí. K tomu používají specializované počítače k provádění funkce nazývané [hashing](https://planb.academy/resources/glossary/hash-function). Aniž bychom se ponořili do technických detailů hashingu, představte si to jako těžaře soutěžící mezi sebou o přidání nových transakcí do blockchainu, veřejné účetní knihy transakcí. Jako odměnu za svou práci jsou těžaři odměněni nově vytvořenými bitcoiny a [transakčními poplatky](https://planb.academy/resources/glossary/transaction-fees) za zpracované transakce. Proces [těžby](https://planb.academy/resources/glossary/mining) je navržen tak, aby byl obtížný, konkurenční a náhodný, s omezeným počtem nově vydávaných bitcoinů každý rok, což zajišťuje, že nabídka bitcoinů je omezená a jejich hodnota je udržována. Bez těžařů by transakce nebyly zpracovány.
 Vzhledem k tomu, že těžaři musí soutěžit mezi sebou o zpracování transakcí a jsou za to odměňováni, tato soutěž minimalizuje šanci, že jakýkoliv jednotlivý těžař nebo entita může ovládnout síť, a motivuje těžaře jednat poctivě a dodržovat pravidla. Pokud se těžař pokusí podvádět nebo porušit pravidla, riskuje ztrátu své odměny, takže existuje silný podnět hrát podle pravidel.
 
 #### Vývojáři
@@ -609,9 +609,9 @@ Abychom pochopili, jak všichni tito hráči spolupracují, představme si jedno
 
 #### Iniciace transakce
 
-Každá Bitcoinová transakce začíná její iniciací, kdy odesílatel, v tomto případě Alice, vytvoří transakci určující příjemce, Boba, a částku, 0.00100000 bitcoinu. Uzel spojený s peněženkou Alice poté transakci vysílá do sítě, kde uzly potvrdí její platnost, a je odeslána těžařům ke schválení.
+Každá Bitcoinová transakce začíná její iniciací, kdy odesílatel, v tomto případě Alice, vytvoří transakci určující příjemce, Boba, a částku, 0.00100000 bitcoinu. Uzel spojený s [peněženkou](https://planb.academy/resources/glossary/wallet) Alice poté transakci vysílá do sítě, kde uzly potvrdí její platnost, a je odeslána těžařům ke schválení.
 
-V tomto okamžiku transakce vstupuje do takzvaného mempoolu, což je v podstatě čekárna pro transakce připravené k přidání do blockchainu. Můžete si to představit jako seznam čekajících transakcí, podobně jako ty, které vidíte na výpisu z kreditní karty, které byly zahájeny, ale čekají na zpracování. Jakmile byla transakce zahájena a je v mempoolu, je nyní v rukou těžařů.
+V tomto okamžiku transakce vstupuje do takzvaného [mempoolu](https://planb.academy/resources/glossary/mempool), což je v podstatě čekárna pro transakce připravené k přidání do blockchainu. Můžete si to představit jako seznam čekajících transakcí, podobně jako ty, které vidíte na výpisu z kreditní karty, které byly zahájeny, ale čekají na zpracování. Jakmile byla transakce zahájena a je v mempoolu, je nyní v rukou těžařů.
 
 #### Potvrzení transakce
 
@@ -672,7 +672,7 @@ Zatímco fiat měny jsou předmětem inflace a historicky se ukázalo, že kvůl
 Ačkoliv bitcoin ještě není globálně přijímán jako fiat měny, jeho peer-to-peer povaha, rychlé časy transakcí a nízké poplatky jej činí stále atraktivnějším prostředkem výměny, zejména pro mezinárodní transakce. To je umožněno tím, že je:
 
 - **Přenosný:** Bitcoin, jako digitální měna, umožňuje bezhraniční a bezprostřední převody mezi jednotlivci, což jej činí pohodlným a přístupným prostředkem výměny. Ačkoliv některé fiat měny také nabízejí digitální řešení, ti ve vývojových nebo válečných zemích mohou mít problém s přístupem k bankovním službám, které by splňovaly tuto potřebu. Decentralizovaná povaha bitcoinu jej činí přístupným pro každého s připojením k internetu, poskytující životaschopnou alternativu k tradičním bankovním systémům v oblastech s omezeným přístupem k finančním službám.
-- **Dělitelný:** Extrémní dělitelnost bitcoinu je jednou z jeho klíčových výhod jako měny. Každý bitcoin je dělitelný až na osm desetinných míst, přičemž nejmenší jednotka, Satoshi, má hodnotu pouhého zlomku centu. V závislosti na způsobu transakce, tj. vrstva jedna nebo dvě, to činí bitcoin vysoce přizpůsobivým pro transakce jakékoliv velikosti, od malých nákupů po velké investice.
+- **Dělitelný:** Extrémní dělitelnost bitcoinu je jednou z jeho klíčových výhod jako měny. Každý bitcoin je dělitelný až na osm desetinných míst, přičemž nejmenší jednotka, [Satoshi](https://planb.academy/resources/glossary/satoshi-sat), má hodnotu pouhého zlomku centu. V závislosti na způsobu transakce, tj. vrstva jedna nebo dvě, to činí bitcoin vysoce přizpůsobivým pro transakce jakékoliv velikosti, od malých nákupů po velké investice.
 - **Přijímaný:** Ačkoliv přijetí bitcoinu ještě není univerzální, jeho rostoucí adopce obchodníky, institucemi a jednotlivci po celém světě naznačuje, že se stává šířeji přijímanou jako legitimní forma platby.
 
 ### Jednotka účtu
@@ -744,7 +744,7 @@ V této sekci se ponoříme do různých vrstev transakcí, ať už v fiat měn�
 
 Blockchain Bitcoinu je složen z bloků, jak již název napovídá. Tyto bloky mají teoretickou maximální velikost 4 megabajty. _To řečeno, průměrná velikost bloku v době psaní tohoto textu je kolem 1,5mb._ Kvůli tomuto limitu existuje omezení, kolik transakcí Bitcoin může zpracovat za sekundu, což je mezi sedmi a deseti transakcemi za sekundu (tps).
 
-Proto se možná ptáte: Jak může blockchain Bitcoinu vůbec konkurovat sítím jako Visa nebo Mastercard, které transakují s [1,700 tps](https://towardsdatascience.com/the-blockchain-scalability-problem-the-race-for-visa-like-transaction-speed-5cce48f9d44)?
+Proto se možná ptáte: Jak může blockchain Bitcoinu vůbec konkurovat sítím jako Visa nebo Mastercard, které transakují s [1,700 tps](https://web.archive.org/web/20221120063743/https://towardsdatascience.com/the-blockchain-scalability-problem-the-race-for-visa-like-transaction-speed-5cce48f9d44)?
 
 Odpověď je jednoduchá. Nekonkuruje jim.
 Porovnávat blockchain Bitcoinu s Visa nebo Mastercard je jako porovnávat mezinárodní kontejnerovou loď s pokladnou v místním železářství. Kontejnerová loď je určena pro nečasté hromadné transakce, zatímco pokladna je postavena na vysokofrekvenčních, malých transakcích. Ačkoli obě přesouvají zboží, jejich porovnání je jako porovnávat jablka s pomeranči.
@@ -786,18 +786,18 @@ Jedním běžným příkladem custodial peněženky je účet na burze. Když ko
 Existuje také nespočet dalších řešení custodial peněženek dostupných pro mobilní zařízení, které vám umožňují snadný přístup k vašim bitcoinům. Tyto peněženky jsou obvykle uživatelsky přívětivé a nabízejí jednoduchý způsob, jak spravovat vaše bitcoiny, ale stále drží klíče k vašim bitcoinům.
 
 **Non-custodial peněženky (také známé jako self-custody)**
-Non-custodial peněženky jsou typem Bitcoinové peněženky, kde jste jediným správcem vašich prostředků, což znamená, že máte úplnou kontrolu nad vašimi soukromými klíči. Soukromé klíče jsou jako heslo k vaší peněžence a používají se k podepisování a autorizaci transakcí. Bez nich nemůžete přistupovat k vašim bitcoinům nebo je převádět.
+Non-custodial peněženky jsou typem Bitcoinové peněženky, kde jste jediným správcem vašich prostředků, což znamená, že máte úplnou kontrolu nad vašimi [soukromými klíči](https://planb.academy/resources/glossary/private-key). Soukromé klíče jsou jako heslo k vaší peněžence a používají se k podepisování a autorizaci transakcí. Bez nich nemůžete přistupovat k vašim bitcoinům nebo je převádět.
 
-Non-custodial peněženky nabízejí vyšší úroveň bezpečnosti a soukromí oproti custodial peněženkám, protože jste jediný zodpovědný za bezpečnost vašich prostředků. Příklady non-custodial peněženek zahrnují hardware peněženky jako [Coldcard](https://store.coinkite.com/store/coldcard) a [Trezor](https://trezor.io/), které jsou fyzická zařízení uchovávající vaše soukromé klíče offline a poskytují další úroveň bezpečnosti. Další populární non-custodial peněženky jsou software peněženky jako [Sparrow](https://sparrowwallet.com/), [Electrum](https://electrum.org/#home), a [Blockstream Green](https://blockstream.com/green/), které můžete stáhnout a nainstalovat na váš počítač nebo mobilní zařízení.
+Non-custodial peněženky nabízejí vyšší úroveň bezpečnosti a soukromí oproti custodial peněženkám, protože jste jediný zodpovědný za bezpečnost vašich prostředků. Příklady non-custodial peněženek zahrnují [hardware peněženky](https://planb.academy/resources/glossary/hardware-wallet) jako [Coldcard](https://store.coinkite.com/store/coldcard) a [Trezor](https://trezor.io/), které jsou fyzická zařízení uchovávající vaše soukromé klíče offline a poskytují další úroveň bezpečnosti. Další populární non-custodial peněženky jsou software peněženky jako [Sparrow](https://sparrowwallet.com/), [Electrum](https://electrum.org/#home), a [Blockstream Green](https://blockstream.com/green/), které můžete stáhnout a nainstalovat na váš počítač nebo mobilní zařízení.
 
 *Ačkoli nemůžeme doporučit konkrétní peněženku, důrazně doporučujeme převzít kontrolu nad vašimi bitcoiny prostřednictvím self-custody nebo spolupráce na správě, což zahrnuje výběr peněženky, která vyhovuje vašim potřebám a preferencím. Je nezbytné provést důkladný výzkum před rozhodnutím o peněžence, aby bylo zajištěno, že odpovídá vašim požadavkům na bezpečnost a použitelnost.*
-I když se úschovné peněženky mohou zdát pohodlné, přinášejí s sebou významná rizika. Tím, že svěříte péči o své soukromé klíče třetí straně, v podstatě jim dáváte kontrolu nad vašimi finančními prostředky. Pokud se úschovce stane neschopný splácet své dluhy, bude hacknut nebo ukončí činnost, můžete přijít o přístup k vašim bitcoinům. A to se stalo nesčetněkrát, s významnými příklady jako jsou hacky Mt. Gox a QuadrigaCX, které vedly ke ztrátě zákaznických fondů, nebo FTX, Voyager, BlockFi a Celsius, které zažily katastrofické neschopnosti splácet, což vedlo ke ztrátě jejich zákaznických fondů. Obzvláště pro úspory je klíčové praktikovat vlastní úschovu a převzít odpovědnost za ochranu vašich bitcoinů.
+I když se úschovné peněženky mohou zdát pohodlné, přinášejí s sebou významná rizika. Tím, že svěříte péči o své soukromé klíče třetí straně, v podstatě jim dáváte kontrolu nad vašimi finančními prostředky. Pokud se úschovce stane neschopný splácet své dluhy, bude hacknut nebo ukončí činnost, můžete přijít o přístup k vašim bitcoinům. A to se stalo nesčetněkrát, s významnými příklady jako jsou hacky Mt. Gox a QuadrigaCX, které vedly ke ztrátě zákaznických fondů, nebo FTX, Voyager, BlockFi a Celsius, které zažily katastrofické neschopnosti splácet, což vedlo ke ztrátě jejich zákaznických fondů. Obzvláště pro úspory je klíčové praktikovat [vlastní úschovu](https://planb.academy/resources/glossary/selfcustody) a převzít odpovědnost za ochranu vašich bitcoinů.
 
 #### Bezpečnostní tipy
 
 Jakmile se rozhodnete pro peněženku, zábava a hry ještě nekončí. Nyní je čas minimalizovat riziko ztráty. Aby jste ochránili své bitcoiny, zvažte tyto kroky po výběru vaší peněženky:
 
-1. Především, zazálohujte vaši peněženku při převzetí vlastní úschovy. Hardware peněženky jsou vybaveny obnovovací frází seed, což je sada slov, která může být použita k obnovení vašich soukromých klíčů v případě, že vaše zařízení je ztraceno nebo poškozeno. Vytvořte fyzickou kopii, jako je kovová deska se seed frází, této [seed fráze](https://coincodex.com/article/23147/best-metal-crypto-wallets-for-seed-phrase-storage/) a uložte ji na bezpečném místě. Je důležité udržet tuto obnovovací seed frázi v bezpečí. NIKDY ji nesdílejte s nikým.
+1. Především, zazálohujte vaši peněženku při převzetí vlastní úschovy. Hardware peněženky jsou vybaveny [obnovovací frází seed](https://planb.academy/resources/glossary/recovery-phrase), což je sada slov, která může být použita k obnovení vašich soukromých klíčů v případě, že vaše zařízení je ztraceno nebo poškozeno. Vytvořte fyzickou kopii, jako je kovová deska se seed frází, této [seed fráze](https://coincodex.com/article/23147/best-metal-crypto-wallets-for-seed-phrase-storage/) a uložte ji na bezpečném místě. Je důležité udržet tuto obnovovací seed frázi v bezpečí. NIKDY ji nesdílejte s nikým.
 2. Při ochraně významného množství bitcoinů, které přesahuje limit, který byste nechtěli ztratit, je důležité prozkoumat možnosti plánování dědictví pro nepředvídanou událost vašeho úmrtí. To zajistí, že vaše rodina a blízcí budou moci efektivně přistupovat k vašim bitcoinům a spravovat je.
 3. Buďte ostražití vůči pokusům o phishing a dalším podvodům. Podvodníci se často snaží přimět vás, abyste jim dali přístup k vašim bitcoinům, tím že se vydávají za důvěryhodnou společnost nebo jednotlivce. Žádná renomovaná společnost vás nikdy nepožádá o vaše soukromé klíče, takže nikdy nesdílejte vaše soukromé klíče s nikým a vždy ověřte pravost jakékoli webové stránky nebo jednotlivce před odesláním bitcoinů.
 
@@ -1055,14 +1055,14 @@ Pravděpodobně se ptáte: Kde je problém?
 
 Poslat peníze zpět do zahraničí prostřednictvím služby pro převod peněz, jako je Western Union, není zdarma. Stojí to peníze, a to ne jen málo, ale významnou částku.
 
-Odeslání 100 amerických dolarů zpět do Tongy stojí [12,61 dolaru](https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) plus další ztráta 8,60 dolaru kvůli nevýhodnému směnnému kurzu. To znamená, že více než 21% celkové odeslané částky jde na Western Union, nadnárodní korporaci. V důsledku toho značná suma, která mohla být v rukou zasloužilých tongánských rodin, skončí v kapsách poskytovatele služby převodu peněz.
+Odeslání 100 amerických dolarů zpět do Tongy stojí [12,61 dolaru](https://web.archive.org/web/20230322172617/https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) plus další ztráta 8,60 dolaru kvůli nevýhodnému směnnému kurzu. To znamená, že více než 21% celkové odeslané částky jde na Western Union, nadnárodní korporaci. V důsledku toho značná suma, která mohla být v rukou zasloužilých tongánských rodin, skončí v kapsách poskytovatele služby převodu peněz.
 Dokážete si představit výhody, které by přineslo přidání dalších 21% k vašemu příjmu?
 
 Navíc, vzhledem k tomu, že HDP Tongy bylo v roce 2021 [469](https://tradingeconomics.com/tonga/gdp) milionů dolarů a 45,5% z toho pochází z remitencí, znamenají exorbitantní poplatky za posílání peněz domů, že Tonga přichází o dalších 45,2 milionu dolarů. Tato částka by znamenala 9,6% nárůst HDP, kdyby nebylo těchto poplatků.
 
 A pokud si myslíte, že Tonga je v tomto sama, hádejte znovu.
 
-Zde je ukázka, kolik Western Union [účtuje](https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) za odeslání 100 amerických dolarů do některých dalších významných zemí:
+Zde je ukázka, kolik Western Union [účtuje](https://web.archive.org/web/20230322172617/https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) za odeslání 100 amerických dolarů do některých dalších významných zemí:
 
 - **Čína:** poplatek 21,21 dolaru + ztráta na směnném kurzu 2,60 dolaru (23,81% ztráta)
 - **Kanada, USA, Mexiko:** poplatek 16,86 dolaru + ztráta na směnném kurzu 1,20 dolaru (18,06% ztráta)
@@ -1270,8 +1270,8 @@ Ale Bitcoin také konkuruje metodám transakcí vrstvy dvě, s technologiemi jak
 #### Omyl šest: Bitcoin je hlavně používán pro nelegální aktivity
 
 Přes mnohé studie, které vyvracejí falešná tvrzení, je Bitcoin stále často kritizován jako primárně používaný pro nelegální aktivity. Opět, toto nemůže být dále od pravdy.
-Jedna [studie](https://cryptoforinnovation.org/resources/Analysis_of_Bitcoin_in_Illicit_Finance.pdf) provedená bývalým zástupcem ředitele CIA zjistila, že "obecné závěry o používání Bitcoinu pro nelegální financování jsou výrazně přehnané." Ve skutečnosti od roku 2016 bylo pro nelegální aktivity použito méně než 1 % celkového objemu transakcí Bitcoinu. Pro srovnání, "někteří odhadují podzemní ekonomiku na 11 % až 12 % hrubého domácího [produktu](https://www.investopedia.com/articles/markets/032916/how-big-underground-economy-america.asp) USA," přičemž většina je realizována prostřednictvím amerického dolaru.
-A podle zprávy společnosti Chainalysis v roce 2020 nelegální aktivity tvoří pouze asi [0,34 %](https://www.europol.europa.eu/cms/sites/default/files/documents/Europol Spotlight - Cryptocurrencies - Tracing the evolution of criminal finances.pdf) všech transakcí Bitcoinu.
+Jedna [studie](https://web.archive.org/web/20210413122400/https://cryptoforinnovation.org/resources/Analysis_of_Bitcoin_in_Illicit_Finance.pdf) provedená bývalým zástupcem ředitele CIA zjistila, že "obecné závěry o používání Bitcoinu pro nelegální financování jsou výrazně přehnané." Ve skutečnosti od roku 2016 bylo pro nelegální aktivity použito méně než 1 % celkového objemu transakcí Bitcoinu. Pro srovnání, "někteří odhadují podzemní ekonomiku na 11 % až 12 % hrubého domácího [produktu](https://www.investopedia.com/articles/markets/032916/how-big-underground-economy-america.asp) USA," přičemž většina je realizována prostřednictvím amerického dolaru.
+A podle zprávy společnosti Chainalysis v roce 2020 nelegální aktivity tvoří pouze asi [0,34 %](https://www.europol.europa.eu/cms/sites/default/files/documents/Europol%20Spotlight%20-%20Cryptocurrencies%20-%20Tracing%20the%20evolution%20of%20criminal%20finances.pdf Spotlight - Cryptocurrencies - Tracing the evolution of criminal finances.pdf) všech transakcí Bitcoinu.
 
 Přesto i přes tyto důkazy pokračují významné osobnosti ve výrokách, které jsou zavádějící, jako například americká ministryně financí Janet Yellenová [tvrdící](https://home.treasury.gov/news/press-releases/jy0023), "Kryptoměny byly použity k praní zisků z online obchodu s drogami; staly se nástrojem k financování terorismu."
 
@@ -1454,7 +1454,7 @@ Nakonec, budoucnost decentralizovaných financí spočívá v těch, kteří jso
 
 <chapterId>0b6f7ce6-69be-5735-b34c-b1822ff23356</chapterId>
 
-V dnešním globalizovaném světě je přístup k finančním službám klíčovým prvkem ekonomické účasti a nezávislosti. Přesto je stále příliš mnoho jedinců vyloučeno z tradičního bankovního systému, přičemž ženy často nesou největší břemeno této vyloučenosti. Překvapivě, ačkoliv je zbytečně [jedna čtvrtina](https://www.worldbank.org/en/publication/globalfindex) světové populace bez bankovního účtu, v zemích jako Saúdská Arábie [36,5%](https://content.11fs.com/article/financial-exclusion-and-the-gender-gap-in-the-middle-east#:~:text=In%20the%20last%20few%20years,63.5%25%20%2D%20a%20huge%20shift.) žen nemá přístup k základním bankovním službám, což jim brání plně se podílet na ekonomice a společnosti své země.
+V dnešním globalizovaném světě je přístup k finančním službám klíčovým prvkem ekonomické účasti a nezávislosti. Přesto je stále příliš mnoho jedinců vyloučeno z tradičního bankovního systému, přičemž ženy často nesou největší břemeno této vyloučenosti. Překvapivě, ačkoliv je zbytečně [jedna čtvrtina](https://www.worldbank.org/en/publication/globalfindex) světové populace bez bankovního účtu, v zemích jako Saúdská Arábie [36,5%](https://www.11fs.com/article/financial-exclusion-and-the-gender-gap-in-the-middle-east#:~:text=In%20the%20last%20few%20years,63.5%25%20%2D%20a%20huge%20shift.) žen nemá přístup k základním bankovním službám, což jim brání plně se podílet na ekonomice a společnosti své země.
 
 Zde jsou jen některé příklady podmínek, kterým ženy po celém světě stále čelí:
 

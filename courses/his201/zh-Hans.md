@@ -91,9 +91,9 @@ objectives:
 
 :::video id=fe306046-2245-43a7-9144-6fbafda3205e:::
 
-深入探讨比特币由中本聪创建的实际故事之前，我们需要讨论其前身。我们将分三个阶段来讨论这个话题：首先，我们将介绍 Chaumian 数字现金的概念，通常称为 *eCash*；然后，我们将讨论基于中心化系统的私人货币，如 e-gold；最后，我们将描述在实现比特币这一强大的分布式系统之前所想象的技术模型。
+深入探讨比特币由[中本聪](https://planb.academy/resources/glossary/nakamoto-satoshi)创建的实际故事之前，我们需要讨论其前身。我们将分三个阶段来讨论这个话题：首先，我们将介绍 Chaumian 数字现金的概念，通常称为 *[eCash](https://planb.academy/resources/glossary/ecash-david-chaum)*；然后，我们将讨论基于中心化系统的私人货币，如 e-gold；最后，我们将描述在实现比特币这一强大的分布式系统之前所想象的技术模型。
 
-让我们从第一个概念，eCash，开始。eCash 源自 David Chaum 的工作，他是一位出生于 1955 年的美国计算机科学家和密码学家，被认为匿名通信领域的先驱和密码朋克运动的前驱。他在 1980 年代对密码学的发展做出了重大的贡献。他同时开发了他的数字现金模型（被称为 "Chaumian"），并试图通过他的公司DigiCash 在 1990 年代实施它。
+让我们从第一个概念，eCash，开始。eCash 源自 David Chaum 的工作，他是一位出生于 1955 年的美国计算机科学家和[密码学](https://planb.academy/resources/glossary/cryptography)家，被认为匿名通信领域的先驱和[密码朋克](https://planb.academy/resources/glossary/cypherpunks)运动的前驱。他在 1980 年代对密码学的发展做出了重大的贡献。他同时开发了他的数字现金模型（被称为 "Chaumian"），并试图通过他的公司DigiCash 在 1990 年代实施它。
 
 David Chaum 的行动遵循了一个概念性的革命：1976 年 Whitfield Diffie 和 Martin Hellman 揭示了非对称密码学。数字货币的想法也源于这一开创性的发现。除了隐藏消息中包含的信息，非对称密码学还允许建立签名过程。这样，一个人就可以数学上证明他们是一定数量的数字账户单位的所有者。
 
@@ -101,15 +101,15 @@ David Chaum 的行动遵循了一个概念性的革命：1976 年 Whitfield Diff
 
 ### 现代密码学的出现
 
-密码学是旨在确保在恶意第三方存在的情况下通信安全的学科，通过确保传输信息的保密性、真实性和完整性。几个世纪以来，隐藏消息内容的唯一方法涉及到一种加密类型，它依赖于一个用于加密和解密消息的唯一密钥。这被称为*对称*密码学。[凯撒密码](https://zh.wikipedia.org/wiki/%E5%87%B1%E6%92%92%E5%AF%86%E7%A2%BC)，它涉及将文本中的每个字母替换为字母表中固定距离之外的另一个字母，是最著名的例子（选定的距离然后成为密钥）。随着 20 世纪电信的发展和第一台计算机和计算机的构建，加密算法变得更加复杂。然而，尽管这种类型的密码学工作得很好，但它有一个主要缺点：需要在通信发生之前以安全的方式交换密钥。
+密码学是旨在确保在恶意第三方存在的情况下通信安全的学科，通过确保传输信息的保密性、真实性和完整性。几个世纪以来，隐藏消息内容的唯一方法涉及到一种[加密](https://planb.academy/resources/glossary/encryption-encrypt)类型，它依赖于一个用于加密和解密消息的唯一密钥。这被称为*对称*密码学。[凯撒密码](https://zh.wikipedia.org/wiki/%E5%87%B1%E6%92%92%E5%AF%86%E7%A2%BC)，它涉及将文本中的每个字母替换为字母表中固定距离之外的另一个字母，是最著名的例子（选定的距离然后成为密钥）。随着 20 世纪电信的发展和第一台计算机和计算机的构建，加密算法变得更加复杂。然而，尽管这种类型的密码学工作得很好，但它有一个主要缺点：需要在通信发生之前以安全的方式交换密钥。
 
-为了解决这个问题，出现了*非对称*密码学，也称为公钥密码学。它依赖于两个不同的密钥：一个私钥，应该保持秘密，和一个公钥，从私钥派生出。理论上，私钥不能容易地从公钥中找到，这意味着后者可以毫无顾忌地与每个人共享。
+为了解决这个问题，出现了*非对称*密码学，也称为[公钥](https://planb.academy/resources/glossary/public-key)密码学。它依赖于两个不同的密钥：一个[私钥](https://planb.academy/resources/glossary/private-key)，应该保持秘密，和一个公钥，从私钥派生出。理论上，私钥不能容易地从公钥中找到，这意味着后者可以毫无顾忌地与每个人共享。
 
 这种类型的密码学允许实现加密算法和签名过程。非对称加密涉及使用公钥作为加密密钥，私钥作为解密密钥。用户生成一对密钥，保留私钥，并与他们的通信者共享公钥，以便他们可以发送消息。这种类型的加密类似于收件人用来接收信件的邮箱，而只有他们拥有邮箱的钥匙。
 
 ![非对称加密](assets/zh-Hans/001.webp)
 
-另一方面，数字签名依赖于使用私钥作为签名密钥，公钥作为验证密钥。用户生成一对密钥，用私钥签名消息，并将其发送给他们的通信对方，这些对方可以使用公钥验证其真实性。因此，他们永远不需要知道他的私钥。
+另一方面，[数字签名](https://planb.academy/resources/glossary/digital-signature)依赖于使用私钥作为签名密钥，公钥作为验证密钥。用户生成一对密钥，用私钥签名消息，并将其发送给他们的通信对方，这些对方可以使用公钥验证其真实性。因此，他们永远不需要知道他的私钥。
 
 ![数字签名](assets/zh-Hans/002.webp)
 
@@ -122,9 +122,9 @@ David Chaum 的行动遵循了一个概念性的革命：1976 年 Whitfield Diff
 
 Diffie 和 Hellman 的文章为众多创新铺平了道路。其中之一是[RSA 密码系统](https://people.csail.mit.edu/rivest/Rsapaper.pdf)，它由密码学家 Ronald Rivest、Adi Shamir 和 Leonard Adleman（以他们的名字命名）在 1977 年设计，并于1983年由 MIT 申请了专利。这个系统允许对消息进行加密和签名，这得益于密钥角色的互换。RSA 首次公开展示是在 1977 年 8月，《Scientific American》杂志上 Martin Gardner 发表的一篇文章中，标题为 《Mathematical Games：A new kind of cipher that would take millions of years to break》（“数学游戏：一种需要数百万年才能破解的新型密码”）。
 
-非对称密码学的发现也促进了单向函数的创建，其特点是使得计算一个图像（正向方向）非常容易，而获取一个预图像（反向方向）非常困难。特别是，它促进了第一批密码散列函数的开发，这些函数将可变大小的消息转换为固定大小的哈希值。在 1989 年到 1991 年间，Ronald Rivest 为 MIT 设计了几种散列算法（MD2、MD4 和 MD5）。
+非对称密码学的发现也促进了单向函数的创建，其特点是使得计算一个图像（正向方向）非常容易，而获取一个预图像（反向方向）非常困难。特别是，它促进了第一批密码[散列函数](https://planb.academy/resources/glossary/hash-function)的开发，这些函数将可变大小的消息转换为固定大小的哈希值。在 1989 年到 1991 年间，Ronald Rivest 为 MIT 设计了几种散列算法（MD2、MD4 和 MD5）。
 
-比特币的基本加密元素源自这项研究。ECDSA 签名方案允许授权传统交易的支出，这一方案于 1992 年为NIST 创建。SHA-256 哈希函数在协议的多个地方使用，它作为 SHA-2 算法套件的一部分，由 NSA 在2001 年公布。关于这个主题的更多信息，您可以参考由 Loïc Morel 写作的 CYP201 课程。
+比特币的基本加密元素源自这项研究。[ECDSA](https://planb.academy/resources/glossary/ecdsa) 签名方案允许授权传统交易的支出，这一方案于 1992 年为NIST 创建。[SHA-256](https://planb.academy/resources/glossary/sha256) 哈希函数在协议的多个地方使用，它作为 SHA-2 算法套件的一部分，由 NSA 在2001 年公布。关于这个主题的更多信息，您可以参考由 Loïc Morel 写作的 CYP201 课程。
 
 https://planb.academy/courses/46b0ced2-9028-4a61-8fbc-3b005ee8d70f
 
@@ -138,13 +138,13 @@ https://planb.academy/courses/46b0ced2-9028-4a61-8fbc-3b005ee8d70f
 在他的[基础文章](https://www.cs.ru.nl/~jhh/pub/secsem/chaum1985bigbrother.pdf)中，1985 年发表于*Communications of the ACM*的《Security Without Identification: Transaction Systems to Make Big Brother Obsolete》(无需识别的安全性：让大哥哥过时的交易系统）中，他写道：
 > “正在为一个档案社会奠定基础，在这个社会中，计算机可以用来从日常消费者交易中收集的数据推断个人的生活方式、习惯、行踪和关联。对数据能否保持安全不被维护或窃听者滥用的不确定性，可能会产生‘寒蝉效应’，导致人们改变他们的可观察活动。随着计算机化得更加普遍，这些问题的潜力将戏剧性增长。”
 
-这种对隐私保护的执着解释了他对加密学领域的兴趣，他早在 1979 年就对此做出了贡献。1981 年，他描述了通过混合网络实现匿名通信的基础，这将特为电子邮件中继服务（Mixmaster）和 Tor 匿名网络提供服务。1982 年，他参与了在年度 CRYPTO '82 大会上成立国际密码学研究协会（IACR）。同年（这也是我们这里感兴趣的），在一篇题为《Blind Signature for Untraceable Payments》(盲签名用于不可追踪的支付)的[文章](https://sceweb.sce.uhcl.edu/yang/teaching/csci5234WebSecurityFall2011/Chaum-blind-signatures.PDF)中，他发布了盲签名过程，这是他尊重隐私的数字货币模型：eCash 的核心。
+这种对隐私保护的执着解释了他对加密学领域的兴趣，他早在 1979 年就对此做出了贡献。1981 年，他描述了通过混合网络实现匿名通信的基础，这将特为电子邮件中继服务（Mixmaster）和 Tor 匿名网络提供服务。1982 年，他参与了在年度 CRYPTO '82 大会上成立国际密码学研究协会（IACR）。同年（这也是我们这里感兴趣的），在一篇题为《Blind Signature for Untraceable Payments》([盲签名](https://planb.academy/resources/glossary/blind-signature)用于不可追踪的支付)的[文章](https://chaum.com/wp-content/uploads/2022/01/Chaum-blind-signatures.pdf)中，他发布了盲签名过程，这是他尊重隐私的数字货币模型：eCash 的核心。
 
 正如 David Chaum 在 1996 年的一份[新闻稿](https://chaum.com/wp-content/uploads/2022/01/05-07-96-DigiCash_s-Ecash%E2%84%A2-to-be-Issued-by-Deutsche-Bank.pdf)中[解释](https://chaum.com/wp-content/uploads/2022/01/05-07-96-DigiCash_s-Ecash%E2%84%A2-to-be-Issued-by-Deutsche-Bank.pdf)的：
 
 > “Ecash 是一种在互联网上运作的数字形式的现金，而纸币无法做到这一点。就像现金一样，它为消费者在他们购买的商品中提供了真正的隐私。”
 
-eCash 模型是一种数字货币概念，允许客户进行相对保密的支付。它是现金的一种形式，因为用户可以直接持有数字票据，而不是存放在受信任的第三方管理的账户中。然而，该系统依赖于被称为银行或铸币方的服务器，这些服务器负责发行和替换用户每一笔交易中的票据。当票据被转移时，接收者将其发送给他们的银行，银行负责验证并返回一个或多个其他票据。各个银行都维护一个已花费票据的登记册，以防止双重支付。每个 eCash 系统都由一个中央权威机构监管，该机构负责发放授权。
+eCash 模型是一种数字货币概念，允许客户进行相对保密的支付。它是现金的一种形式，因为用户可以直接持有数字票据，而不是存放在受信任的第三方管理的账户中。然而，该系统依赖于被称为银行或铸币方的服务器，这些服务器负责发行和替换用户每一笔交易中的票据。当票据被转移时，接收者将其发送给他们的银行，银行负责验证并返回一个或多个其他票据。各个银行都维护一个已花费票据的登记册，以防止[双重支付](https://planb.academy/resources/glossary/double-spending-attack)。每个 eCash 系统都由一个中央权威机构监管，该机构负责发放授权。
 
 数字票据可以无担保发行，也可以有担保。在第一种情况下，它们构成了一种必须自身获得价值的基础货币。在第二种情况下，它们由另一种货币（通常是美元）支持，用户可以随时将他们的票据返回给银行，以回收相应的金额。
 
@@ -189,7 +189,7 @@ eCash 于 1995 年 10 月引入银行系统，开始了 DigiCash 与密苏里州
 ### David Chaum 模型的思想传承
 然而，eCash 模型的发展并非毫无成果。它为多个倡议奠定了基础。在 1990 年代中，其他技术解决方案利用eCash 开启的趋势，在互联网上进行支付：CyberCash、First Virtual 或 Open Market 就是这样的案例，它们受益于当时信用卡支付的不便、成本高昂和不安全。微支付系统也随之出现，如 CyberCoin（由CyberCash 管理）、NetBill 和 MilliCent。这些系统从未真正普及，但它们为 PayPal 自 1999 年起的发展铺平了道路，我们将在下一章中讨论这个案例。其他替代的中心化系统也相继出现，如 e-gold 和 Liberty Reserve。这些管理私有数字货币的系统受益于网络空间可能存在的法律模糊地带。我们也将在下一章讨论这个话题。
 
-然后，eCash 启发了密码朋克，他们开发了自己的模型，如 b-money、bit gold 和 RPOW（可重复使用的工作量证明）。他们加入了工作证明 (proof of work) 和其他元素，这些后来可在比特币中找到。我们将在第三章研究这些概念。
+然后，eCash 启发了密码朋克，他们开发了自己的模型，如 [b-money](https://planb.academy/resources/glossary/bmoney)、[bit gold](https://planb.academy/resources/glossary/bit-gold) 和 [RPOW](https://planb.academy/resources/glossary/rpow)（可重复使用的工作量证明）。他们加入了[工作证明](https://planb.academy/resources/glossary/proof-of-work) (proof of work) 和其他元素，这些后来可在比特币中找到。我们将在第三章研究这些概念。
 
 最终，David Chaum 的模型在他开发货币概念时对中本聪产生了重大影响。这一点通过[白皮书](https://github.com/PlanB-Network/bitcoin-educational-content/blob/dev/courses/his201/assets/bitcoin-20090324.pdf)中的多处引用得到证明（标题，第 2 部分中问题的描述，2008 年 8 月发送给魏戴的 PDF[链接](https://gwern.net/doc/bitcoin/2008-nakamoto)），以及他的私人和公开干预。从这个意义上说，eCash 是比特币的主要前身，即使它不是唯一的前身。
 
@@ -225,7 +225,7 @@ eCash 于 1995 年 10 月引入银行系统，开始了 DigiCash 与密苏里州
 2006 年 9 月，美国铸币局与司法部联合发布了一份[新闻稿](https://www.usmint.gov/news/press-releases/20060914-liberty-dollars-not-legal-tender-united-states-mint-warns-consumers)，其中得出结论，使用 NORFED 的硬币违反了美国法典第 18 篇第 486 节，并构成 “联邦犯罪”。因此，继 2007 年联邦调查局对 NORFED 的场所进行突袭后，NotHaus 及其同伙在 2009 年被逮捕，并于 2011 年 3 月受审。2014 年，Bernard von NotHaus 在上诉中被判处六个月的软禁和三年的缓刑。
 
 ### e-gold: 网络上的黄金
-私人电子货币的一个标志性例子是 e-gold 系统。它被称为 “数字黄金货币”，意味着电子转账的货币完全由等量的黄金支持，这些黄金被安全存储。它由 Douglas Jackson 和 Barry Downey 于 1996 年共同创立。Douglas Jackson 是佛罗里达州的一名美国肿瘤学家，他是奥地利经济学家 Friedrich von Hayek 的追随者，希望用 e-gold 创建一种 “[更好的货币](https://blog.bettermoney.com/)”。
+私人电子货币的一个标志性例子是 e-gold 系统。它被称为 “数字黄金货币”，意味着电子转账的货币完全由等量的黄金支持，这些黄金被安全存储。它由 Douglas Jackson 和 Barry Downey 于 1996 年共同创立。Douglas Jackson 是佛罗里达州的一名美国肿瘤学家，他是奥地利经济学家 Friedrich von Hayek 的追随者，希望用 e-gold 创建一种 “[更好的货币](https://web.archive.org/web/20250915190528/https://blog.bettermoney.com/)”。
 其原理是每个 e-gold 单位都可以兑换成真正的黄金。黄金储备由位于美国的一家名为 Gold & Silver Reserve Inc.（G&SR）的公司管理。计算机系统由第二家公司 e-gold Ltd.管理，该公司注册在加勒比海的圣基茨和尼维斯。黄金不是唯一涉及的金属：用户还可以持有和交换 e-silver、e-platinum 和 e-palladium，这些都是基于同一模型构建的。
 
 e-gold 系统利用了刚刚兴起的网络，特别是最近推出的 Netscape 浏览器。每个客户都可以从网站访问他们的账户，而不必操作专用软件。对于当时来说，该平台性能非常高，利用了受到银行间转账启发的实时全额结算系统。以下是 2005 年发送 e-gold 的样子（图片来自当时的[教程](https://www.geocities.ws/rizuan_mahrol/setpbystep.html)）：
@@ -240,7 +240,7 @@ e-gold 系统利用了刚刚兴起的网络，特别是最近推出的 Netscape 
 另一个中央化的私人货币系统例子是自由储备（Liberty Reserve），它允许用户持有和转移与美元、欧元或黄金挂钩的电子货币。这个系统由美国乌克兰裔的 Arthur Budovsky 和来自圣彼得堡的俄罗斯移民 Vladimir Kats 创立。2006 年，Arthur Budovsky 移民到哥斯达黎加，当时被视为一个 “避税天堂”，在那里他注册了他的公司，自由储备股份有限公司。
 
 ![2009 年自由储备标志](assets/zh-Hans/010.webp)
-2009 年自由储备标志（来源：[维基媒体](https://commons.wikimedia.org/wiki/File:LR_Logo-1-.webp)）
+2009 年自由储备标志（来源：[维基媒体](https://commons.wikimedia.org/wiki/File:LR_Logo-1-.jpg)）
 该系统与电子黄金（e-gold）非常相似，不同之处在于资金（主要是美元）被存放在海外银行账户中，而不是私人金库中。自从 2007 年 4 月 Douglas Jackson 及其合伙人被起诉后，e-gold 关闭，自由储备（Liberty Reserve）因此大受益。根据[美国司法部](https://www.justice.gov/sites/default/files/usao-sdny/legacy/2015/03/25/Liberty%20Reserve%2C%20et%20al.%20Indictment%20-%20Redacted_0.pdf) 2013 年 5 月的数据，该平台在全球拥有超过一百万用户，包括美国的 20 多万用户，并每年处理 1200 万笔金融交易，总额超过 14 亿美元。该平台主要用于犯罪活动，但[不仅限于此](https://web.archive.org/web/20150422023243/https://www.theatlantic.com/magazine/archive/2015/05/bank-of-the-underworld/389555/)：自由储备也被外汇交易者或用于海外转账。
 
 然而，该系统最终遭遇了与电子黄金相同的命运。2009 年，哥斯达黎加的 *Superintendencia General de Entidades Financieras*（金融监管总局）对自由储备有兴趣，要求其获得许可证（公司未能做到）。然后，在 2011 年 11 月，美国金融罪行执行网络（FinCEN）发布了一份[通知](https://www.justice.gov/sites/default/files/usao-sdny/legacy/2015/03/25/Liberty%20Reserve%2C%20et%20al.%20Indictment%20-%20Redacted_0.pdf#page=12)，声明该系统 “被犯罪分子用来进行匿名交易，以全球范围内转移资金。” 最终，在一次国际行动中，自由储备被关闭：2013 年 5 月 24 日，Arthur Budovsky 及其主要合伙人在不同的司法管辖区（西班牙、美国、哥斯达黎加）被起诉并逮捕，主要网站被司法部查封。2016 年，被引渡至美国后，Arthur Budovsky 因洗钱被判处 20 年监禁。
@@ -277,16 +277,16 @@ Peter Thiel 于 1999 年 10 月 20 日，在加利福尼亚州奥克兰为独立
 比特币代表了一种去中心化的数字货币模型。通过这种方式，它避免了对可信第三方的需求，这将构成系统中的单点故障。正如 eCash、数字黄金货币和自由储备金的例子所示，意图作为现有系统替代品的系统的中心化最终不可避免地导致其以某种方式关闭。
 然而，比特币并不是第一个被提出的去中心化货币概念。自 1990 年代末以来，这样的模型就已经被密码朋克们描述过，他们对互联网上个人的自由和隐私着迷，并且相信（像 David Chaum 一样）被监控的系统会导致一个反乌托邦的未来。他们[提倡](https://cypherpunks.venona.com/date/1993/03/msg00392.html)“编写代码”，并认为“电子货币”是他们理想中的一个重要元素。（*原文：“密码朋克写代码。（...）我们用密码学、匿名邮件转发系统、数字签名和电子货币来保护我们的隐私。”*）
 
-在本章中，我们将研究比特币后来使用的各种基础技术元素的出现：分布式共识、时间戳和工作量证明。然后，我们将分别讨论由密码朋克 Wei Dai、Nick Szabo 和 Hal Finney 设计的 b-money、bit gold 和 RPOW（可重用工作量证明）。最后，我们将讨论 Ripple 的案例，其模型略有不同，但在比特币创建的历史中占有一席之地。
+在本章中，我们将研究比特币后来使用的各种基础技术元素的出现：[分布式共识](https://planb.academy/resources/glossary/consensus)、[时间戳](https://planb.academy/resources/glossary/timestamp)和工作量证明。然后，我们将分别讨论由密码朋克 Wei Dai、Nick Szabo 和 Hal Finney 设计的 b-money、bit gold 和 RPOW（可重用工作量证明）。最后，我们将讨论 Ripple 的案例，其模型略有不同，但在比特币创建的历史中占有一席之地。
 
 ### 分布式共识
 
-随着 1950 年代计算机的出现，将它们相互连接的可能性出现了。这就是最初的计算机网络形成的方式，导致了1970 年代 “网络中的网络” 即互联网的发展。这些网络的基础设施问题不可避免地出现了。这就是为什么波兰裔美国计算机科学家 Paul Baran 在他的 1964 年的基础性文章中（描述了分组交换）列出了三种类型的网络：依赖单一节点的集中式网络；每个点都是节点的分布式网络；依赖多个节点的分布式网络的去中心化（非分布式）网络。
+随着 1950 年代计算机的出现，将它们相互连接的可能性出现了。这就是最初的计算机网络形成的方式，导致了1970 年代 “网络中的网络” 即互联网的发展。这些网络的基础设施问题不可避免地出现了。这就是为什么波兰裔美国计算机科学家 Paul Baran 在他的 1964 年的基础性文章中（描述了分组交换）列出了三种类型的网络：依赖单一[节点](https://planb.academy/resources/glossary/node)的集中式网络；每个点都是节点的分布式网络；依赖多个节点的分布式网络的去中心化（非分布式）网络。
 
 ![根据Paul Baran的定义，集中式、去中心化和分布式网络](assets/zh-Hans/012.webp)
 
-从这些考虑中可以衍生出两种纯粹的模型：客户端-服务器模型，其中中央服务器响应客户端的请求，以及对等网络模型，其中每个节点在系统中扮演相同的角色。后者模型在 2000 年代用于文件共享特别有用，随着 BitTorrent 和其他类似协议的创建。Tor 网络是去中心化的，不是纯粹的点对点网络。
-在分布式架构中遇到的一个问题是分布式共识的问题，通常被称为拜占庭将军问题，这个问题由 Leslie Lamport、Robert Shostak 和 Marshall Pease 在 1982 年发表的一篇[论文](https://lamport.azurewebsites.net/pubs/byz.pdf)中正式提出。这个问题涉及到点对点系统中传输可靠性和参与者真实性的挑战，并且适用于计算机系统的部分需要达成一致的情况。
+从这些考虑中可以衍生出两种纯粹的模型：客户端-服务器模型，其中中央服务器响应客户端的请求，以及[对等网络](https://planb.academy/resources/glossary/peertopeer-p2p)模型，其中每个节点在系统中扮演相同的角色。后者模型在 2000 年代用于文件共享特别有用，随着 BitTorrent 和其他类似协议的创建。Tor 网络是去中心化的，不是纯粹的点对点网络。
+在分布式架构中遇到的一个问题是分布式共识的问题，通常被称为[拜占庭将军问题](https://planb.academy/resources/glossary/byzantine-generals-problem)，这个问题由 Leslie Lamport、Robert Shostak 和 Marshall Pease 在 1982 年发表的一篇[论文](https://lamport.azurewebsites.net/pubs/byz.pdf)中正式提出。这个问题涉及到点对点系统中传输可靠性和参与者真实性的挑战，并且适用于计算机系统的部分需要达成一致的情况。
 
 问题以一种隐喻的形式陈述，涉及拜占庭帝国军队的将军们，他们正围攻一个敌人城市，打算发动攻击，并且只能通过信使进行通信。目标是找到一种策略（即算法），能够管理叛徒的存在并确保所有忠诚的将军就战斗计划达成一致，以便攻击成功。以下是一个插图（来源：*L'Élégance de Bitcoin*）：
 
@@ -305,13 +305,13 @@ Peter Thiel 于 1999 年 10 月 20 日，在加利福尼亚州奥克兰为独立
 ![认证时间戳的示例](assets/zh-Hans/014.webp)
 认证时间戳的示例（来源：[维基媒体](https://en.m.wikipedia.org/wiki/File:Trusted_timestamping.svg)）
 
-Haber 和 Stornetta 通过从 1992 年开始在《纽约时报》的分类广告中发布加密指纹（由有用数据的哈希结果产生）来实施他们的想法。然后，他们在 1994 年创立了自己的公司 Surety Technologies，旨在全身心投入这项活动。因此，他们以创建第一个时间戳链而[闻名](https://www.vice.com/en/article/j5nzx4/what-was-the-first-blockchain)，在计算要在报纸上发布的新指纹时考虑了之前的指纹，这预示了比特币区块链的出现。
-中本聪在[比特币白皮书](https://github.com/PlanB-Network/bitcoin-educational-content/blob/dev/courses/his201/assets/bitcoin-20090324.pdf)中引用了 Haber 和 Stornetta 的三篇论文：前面提到的 1991 年论文，一篇 1993 年的[论文](https://www.math.columbia.edu/~bayer/papers/Timestamp_BHS93.pdf)对早期提出的协议进行了改进，特别是通过使用哈希树，以及一篇 1997 年的[论文](https://cdn.nakamotoinstitute.org/docs/secure-names-bit-strings.pdf)介绍了使用单向函数为文件命名的方法。还引用了一篇 1999 年由比利时鲁汶天主教大学密码学研究小组的三位成员（Henri Massias、Xavier Serret-Avila 和 Jean-Jacques Quisquater）撰写的描述新时间戳系统的[论文](https://cdn.nakamotoinstitute.org/docs/secure-timestamping-service.pdf)。
+Haber 和 Stornetta 通过从 1992 年开始在《纽约时报》的分类广告中发布加密指纹（由有用数据的哈希结果产生）来实施他们的想法。然后，他们在 1994 年创立了自己的公司 Surety Technologies，旨在全身心投入这项活动。因此，他们以创建第一个时间戳链而[闻名](https://www.vice.com/en/article/j5nzx4/what-was-the-first-blockchain)，在计算要在报纸上发布的新指纹时考虑了之前的指纹，这预示了比特币[区块链](https://planb.academy/resources/glossary/blockchain)的出现。
+中本聪在[比特币白皮书](https://github.com/PlanB-Network/bitcoin-educational-content/blob/dev/courses/his201/assets/bitcoin-20090324.pdf)中引用了 Haber 和 Stornetta 的三篇论文：前面提到的 1991 年论文，一篇 1993 年的[论文](https://www.math.columbia.edu/~bayer/papers/Timestamp_BHS93.pdf)对早期提出的协议进行了改进，特别是通过使用[哈希树](https://planb.academy/resources/glossary/merkle-tree)，以及一篇 1997 年的[论文](https://cdn.nakamotoinstitute.org/docs/secure-names-bit-strings.pdf)介绍了使用单向函数为文件命名的方法。还引用了一篇 1999 年由比利时鲁汶天主教大学密码学研究小组的三位成员（Henri Massias、Xavier Serret-Avila 和 Jean-Jacques Quisquater）撰写的描述新时间戳系统的[论文](https://cdn.nakamotoinstitute.org/docs/secure-timestamping-service.pdf)。
 
 ### 工作量证明和 Hashcash
 
-工作量证明是一个过程，它允许计算机设备以客观和可量化的方式证明它已经耗费了能量，以便被选中访问服务或特权。它本质上是一种抵抗女巫攻击的机制，这使得攻击者难以过度增加身份以破坏或控制任何声誉系统。
-工作量证明（Proof of Work）的概念最初由计算机科学家 Cynthia Dwork 和 Moni Naor 在 1992 年描述，当时他们在位于加利福尼亚州圣何塞南部的 IBM Almaden 研究中心工作。在一篇名为 “通过处理定价或对抗垃圾邮件”（Pricing via Processing or Combatting Junk Mail）的[研究论文](https://www.wisdom.weizmann.ac.il/~naor/PAPERS/pvp.pdf)中，他们提出了一种对抗电子邮件收件箱中垃圾邮件的方法。该模型包括强迫用户为每封发送的电子邮件解决一个密码学难题，以限制发送大量电子邮件的能力，同时允许偶尔的发送者不受阻碍。然而，他们从未实施过他们的想法。随着互联网在 1990 年代的普及，不受欢迎的电子邮件问题变得越来越紧迫，包括在密码朋克（cypherpunks）的邮件列表上。这就是为什么 Dwork 和 Naor 的概念在 1997 年被年轻的英国密码朋克 Adam Back 通过 Hashcash 实现的原因，Hashcash 是一种使用哈希函数产生简单工作量证明的算法。更具体地说，它涉及找到某个哈希函数的部分碰撞，即获得两个具有以相同数据位开始的足迹的消息（注：从 2002 年发布的 1.0 版本开始，它涉及发现零印的部分碰撞，即找到一个前像，其足迹以确定数量的二进制零开始）。由于哈希函数是单向的，这样的成就只能通过逐一测试不同的可能性来实现，这需要能量消耗。
+工作量证明是一个过程，它允许计算机设备以客观和可量化的方式证明它已经耗费了能量，以便被选中访问服务或特权。它本质上是一种抵抗[女巫攻击](https://planb.academy/resources/glossary/sybil-attack)的机制，这使得攻击者难以过度增加身份以破坏或控制任何声誉系统。
+工作量证明（Proof of Work）的概念最初由计算机科学家 Cynthia Dwork 和 Moni Naor 在 1992 年描述，当时他们在位于加利福尼亚州圣何塞南部的 IBM Almaden 研究中心工作。在一篇名为 “通过处理定价或对抗垃圾邮件”（Pricing via Processing or Combatting Junk Mail）的[研究论文](https://www.wisdom.weizmann.ac.il/~naor/PAPERS/pvp.pdf)中，他们提出了一种对抗电子邮件收件箱中垃圾邮件的方法。该模型包括强迫用户为每封发送的电子邮件解决一个密码学难题，以限制发送大量电子邮件的能力，同时允许偶尔的发送者不受阻碍。然而，他们从未实施过他们的想法。随着互联网在 1990 年代的普及，不受欢迎的电子邮件问题变得越来越紧迫，包括在密码朋克（cypherpunks）的邮件列表上。这就是为什么 Dwork 和 Naor 的概念在 1997 年被年轻的英国密码朋克 Adam Back 通过 [Hashcash](https://planb.academy/resources/glossary/hashcash) 实现的原因，Hashcash 是一种使用哈希函数产生简单工作量证明的算法。更具体地说，它涉及找到某个哈希函数的部分碰撞，即获得两个具有以相同数据位开始的足迹的消息（注：从 2002 年发布的 1.0 版本开始，它涉及发现零印的部分碰撞，即找到一个前像，其足迹以确定数量的二进制零开始）。由于哈希函数是单向的，这样的成就只能通过逐一测试不同的可能性来实现，这需要能量消耗。
 
 ![Adam Back in 2001](assets/zh-Hans/015.webp)
 2001 年的 Adam Back（来源：[Adam Back 个人页面的存档](https://web.archive.org/web/20040404011747/http://www.cypherspace.org/adam/)）
@@ -336,7 +336,7 @@ Haber 和 Stornetta 通过从 1992 年开始在《纽约时报》的分类广告
 
 ### 比特金：比特币之前的数字黄金
 
-从密码朋克（cypherpunks）的想法中诞生的第二个模型是 Nick Szabo 在 1998 年构想的 bit gold（比特黄金）概念。后者是一位匈牙利裔美国计算机科学家，他曾在 DigiCash 担任顾问六个月。作为一名密码朋克，他以在 1995 年将 *smart contract*（智能合约）的概念正式化而闻名。
+从密码朋克（cypherpunks）的想法中诞生的第二个模型是 Nick Szabo 在 1998 年构想的 bit gold（比特黄金）概念。后者是一位匈牙利裔美国计算机科学家，他曾在 DigiCash 担任顾问六个月。作为一名密码朋克，他以在 1995 年将 *[smart contract](https://planb.academy/resources/glossary/smart-contract)*（智能合约）的概念正式化而闻名。
 1994年，Nick Szabo 创建了一个名为 libtech-l 的私人邮件列表，其目的如其名称所示，旨在主持关于解放技术的讨论，允许保护个人自由，抵御权威的侵犯。像 Wei Dai 和 Hal Finney 这样的密码朋克，以及经济学家 Larry White 和 George Selgin 都可以访问，他们是哈耶克货币竞争（Hayekian currency competition）和自由银行制度的支持者。
 ![Nick Szabo in 1997](assets/zh-Hans/017.webp)
 1997 年的 Nick Szabo（来源：[Adrien Chen](https://twitter.com/AdrianChen/status/456922865992863744/photo/1)）
@@ -361,7 +361,7 @@ Bit-gold 与比特币的相似之处是惊人的。系统的三个组成元素�
 
 ![RPOW中的交换](assets/zh-Hans/018.webp)
 
-Hal Finney 不仅设计了模型，而且还亲自实施了它。2004 年 8 月 15 日，他在密码朋克邮件列表上[宣布](https://lists.cpunks.org/pipermail/cypherpunks-legacy/2004-August/134945.html)了RPOW 系统的启动，并在专用网站（rpow.net）上记录了其操作。然后，他在旧金山举行的 2005 年 CodeCon 会议上[展示](https://web.archive.org/web/20050204193327/http://rpow.net/slides/slide001.html)了它，讨论了工作证明代币的潜在用途，即：价值转移、垃圾邮件调控、视频游戏中的商业活动、在线赌博如扑克，以及像 BitTorrent 的文件共享协议中的反吸血鬼策略。
+Hal Finney 不仅设计了模型，而且还亲自实施了它。2004 年 8 月 15 日，他在密码朋克邮件列表上[宣布](https://lists.cpunks.org/archives/list/cypherpunks-legacy@lists.cpunks.org/message/M2HERXWHTGPIOUFP3JXOXTGZXWBHFYC5/)了RPOW 系统的启动，并在专用网站（rpow.net）上记录了其操作。然后，他在旧金山举行的 2005 年 CodeCon 会议上[展示](https://web.archive.org/web/20050204193327/http://rpow.net/slides/slide001.html)了它，讨论了工作证明代币的潜在用途，即：价值转移、垃圾邮件调控、视频游戏中的商业活动、在线赌博如扑克，以及像 BitTorrent 的文件共享协议中的反吸血鬼策略。
 然而，RPOW 存在内在缺陷，这可能解释了为什么它没有达到预期的成功：
 
 - 其安全模型相当脆弱，因为它依赖于中心化服务器；
@@ -381,7 +381,7 @@ Ripple 的概念基于这样一个观点，即金钱本质上是由借据组成�
 
 :::video id=056364f2-a222-4d79-a4a1-cb0dc4cea751:::
 
-尽管社区对此充满热情并且拥有几千名用户，但 Ripple 存在重大缺陷，阻碍了其成功。特别是，它[遭受](https://fiatjaf.com/3cb7c325.html)了“去中心化承诺问题”：在支付过程中，参与者无法以安全的方式承诺以确保贷款链，这是一个后来由闪电网路（Lightning Network）解决的问题。（*原文：“the problem of the decentralized commit”*）
+尽管社区对此充满热情并且拥有几千名用户，但 Ripple 存在重大缺陷，阻碍了其成功。特别是，它[遭受](https://fiatjaf.com/3cb7c325.html)了“去中心化承诺问题”：在支付过程中，参与者无法以安全的方式承诺以确保贷款链，这是一个后来由[闪电网路](https://planb.academy/resources/glossary/lightning-network)（Lightning Network）解决的问题。（*原文：“the problem of the decentralized commit”*）
 
 看到他的项目无处可去，Ryan Fugger 在 2012 年 11 月将 Ripple 的控制权移交给了 OpenCoin Inc. 的领导人 Chris Larsen 和 Jed McCaleb。该公司在 2013 年更名为 Ripple Labs。他们将其改造成一个与最初概念显著不同的协议，基于共识算法和一种原生账户单位，即 XRP。Ryan Fugger 最终在2020年将他的概念验证更名为 [Rumplepay](https://rumplepay.com/)，以避免混淆。
 
@@ -390,7 +390,7 @@ Ripple 的概念基于这样一个观点，即金钱本质上是由借据组成�
 ### 比特币，一次探索的结晶
 因此，到了 2000 年代末，比特币的所有组成要素都已为人所知，且已有几次尝试将它们结合起来。然而，这些提议的组合并没有说服力。特别是密码朋克逐渐对这个问题失去了兴趣，他们认为设计一种真正去中心化的数字货币是不可能的。中本聪证明了他们是错误的。
 
-比特币确实构成了这些概念的巧妙组合。它基于数字签名，源自 Diffie 和 Hellmann 在 1976 年提出的非对称密码学。它是 David Chaum 在 90 年代实现的 eCash 模型所期望的 “电子现金”。通过其创新的共识算法，它稳健地解决了由 Lamport、Shostak 和 Pease 在 1982 年提出的拜占庭将军问题。通过在点对点网络上管理其区块链，它是一种 “分布式时间戳服务器”，重新审视了 Haber 和 Stornetta 从 1991 年开始的概念。对于交易区块的选择和单位的产生，它利用工作量证明，使用了一个类似于 Adam Back 在 1997 年提出的Hashcash 过程。最后，在其设计中，它回顾了 b-money、bit gold、RPOW 和 Ripple 的项目，中本聪以某种方式向它们致敬。
+比特币确实构成了这些概念的巧妙组合。它基于数字签名，源自 Diffie 和 Hellmann 在 1976 年提出的非对称密码学。它是 David Chaum 在 90 年代实现的 eCash 模型所期望的 “电子现金”。通过其创新的共识算法，它稳健地解决了由 Lamport、Shostak 和 Pease 在 1982 年提出的拜占庭将军问题。通过在点对点网络上管理其区块链，它是一种 “分布式时间戳服务器”，重新审视了 Haber 和 Stornetta 从 1991 年开始的概念。对于交易[区块](https://planb.academy/resources/glossary/block)的选择和单位的产生，它利用工作量证明，使用了一个类似于 Adam Back 在 1997 年提出的Hashcash 过程。最后，在其设计中，它回顾了 b-money、bit gold、RPOW 和 Ripple 的项目，中本聪以某种方式向它们致敬。
 
 因此，比特币形成了对网络货币的追求的高潮，这是一种完全存在于互联网上、不受国家控制的货币。在本课程的剩余部分，我们将讲述它是如何诞生的，以及它早期年份的重大事件。这个故事是独一无二的，如果您已经走到这一步，肯定会对您产生兴趣。请做好准备！
 
@@ -466,12 +466,12 @@ Hal Finney 2007年
 ### 货币政策和软件代码
 比特币使用一个分布式共识算法，其允许所有网络节点就账本的内容达成一致，Hal Finney 在他的第一封电子邮件中将其称为“区块链”，使用两个独立的单词（block chain）。被视为正确的区块链是拥有最多区块的那一个，而对竞争区块的冲突则按照这一简单原则解决。这一机制[后来](https://sourceforge.net/p/bitcoin/code/109/)被改进，以考虑累积的工作量而不只是区块的数量。
 
-这种共识机制允许在系统内强加各种规则和激励措施（使用白皮书的最后一句话）。由于比特币构成了一个分布式时间戳服务，因此也可以让这些规则与时间的流逝相互作用。因此出现了难度调整算法，用来调节新区块的产生及其关联的比特币：如果在给定期间内产生的区块数量过高，则生产难度增加；反之，则减少。因此，比特币与 RPOW（可重复使用工作量证明）不同，在 RPOW 中，工作证明本身构成了账户单位。多亏了这种难度调整，比特币因此可以有一种货币政策，意味着协议发行的新单位数量可以预先确定。最初，计划货币发行量保持恒定，以鼓励生产节点贡献其计算能力给网络，并且没有交易费用。正如中本聪在[白皮书](https://github.com/PlanB-Network/bitcoin-educational-content/blob/dev/courses/his201/assets/bitcoin-20081003.pdf)的“激励”部分所写：
+这种共识机制允许在系统内强加各种规则和激励措施（使用白皮书的最后一句话）。由于比特币构成了一个分布式时间戳服务，因此也可以让这些规则与时间的流逝相互作用。因此出现了[难度调整](https://planb.academy/resources/glossary/difficulty-adjustment)算法，用来调节新区块的产生及其关联的比特币：如果在给定期间内产生的区块数量过高，则生产难度增加；反之，则减少。因此，比特币与 RPOW（可重复使用工作量证明）不同，在 RPOW 中，工作证明本身构成了账户单位。多亏了这种难度调整，比特币因此可以有一种货币政策，意味着协议发行的新单位数量可以预先确定。最初，计划货币发行量保持恒定，以鼓励生产节点贡献其计算能力给网络，并且没有[交易费用](https://planb.academy/resources/glossary/transaction-fees)。正如中本聪在[白皮书](https://github.com/PlanB-Network/bitcoin-educational-content/blob/dev/courses/his201/assets/bitcoin-20081003.pdf)的“激励”部分所写：
 > “新货币按固定量稳定地增加就像金矿矿工消耗资源并增加黄金到流通领域一样。”
 
-这一属性，通过中本聪[在邮件列表上](https://www.metzdowd.com/pipermail/cryptography/2008-November/014831.html)和[在他的私人通信中](https://mmalmi.github.io/satoshi/#email-3)得到确认，James A. Donald并未忽视。11 月 9 日，他[批评](https://www.metzdowd.com/pipermail/cryptography/2008-November/014837.html)“追踪谁拥有什么”的工作（即，挖矿）是“通过铸币税支付”的，并且“需要通货膨胀”，尽管他指出，“可预测的通货膨胀比时不时地调整通货膨胀以将财富从一个投票群体转移到另一个投票群体更不令人反感。”（原文：“在提议的系统中，追踪谁拥有哪些硬币的工作是通过铸币税支付的，这需要通货膨胀。这不是一个无法容忍的缺陷 - 可预测的通货膨胀比时不时地调整通货膨胀以将财富从一个投票群体转移到另一个投票群体更不令人反感。”）此外，他[指出](https://www.metzdowd.com/pipermail/cryptography/2008-November/014841.html)一个忽略它不关注的所有支出的挖矿节点“不会遭受不利后果”，从而突出了审查制度的问题。（原文：“如果一个节点正在忽略所有它不关注的支出，它不会遭受不利后果。”）
-这些评论可能让中本聪意识到，他可以实现一个[交易费用机制](https://www.metzdowd.com/pipermail/cryptography/2008-November/014842.html)，通过替换新单位的创建和[鼓励](https://www.metzdowd.com/pipermail/cryptography/2008-November/014843.html)矿工“包含他们收到的所有付费交易”，来解决这两个问题。（*原文："节点会有动力将它们收到的所有付费交易都包含进去。"*）
-同时，他的对话者提出的问题促使他分享了他的模型源代码。11 月 16 日，中本聪将代码传输给了 Hal Finney、James A. Donald 和 Ray Dillinger。17 日，在回复邮件列表中 James A. Donald 的邮件时，他[写道](https://www.metzdowd.com/pipermail/cryptography/2008-November/014863.html)他已经发送给他“主要文件”，这些文件“目前可以通过请求获得”，并且他们的“完整发布”将“很快”发生。（*原文："经把主要文件发给你了。（目前可按要求提供，完整版即将发布）"*）在这部分代码中，2013 年由 Ray Dillinger [公开](https://bitcointalk.org/index.php?action=printpage;topic=382374.0)的部分，可以看到比特币的所有基础元素都存在：区块链（当时仍称为“时间链”）、工作量证明、钱币表示模型（UTXO）、交易可编程性、交易费用和减半。
+这一属性，通过中本聪[在邮件列表上](https://www.metzdowd.com/pipermail/cryptography/2008-November/014831.html)和[在他的私人通信中](https://mmalmi.github.io/satoshi/#email-3)得到确认，James A. Donald并未忽视。11 月 9 日，他[批评](https://www.metzdowd.com/pipermail/cryptography/2008-November/014837.html)“追踪谁拥有什么”的工作（即，[挖矿](https://planb.academy/resources/glossary/mining)）是“通过铸币税支付”的，并且“需要通货膨胀”，尽管他指出，“可预测的通货膨胀比时不时地调整通货膨胀以将财富从一个投票群体转移到另一个投票群体更不令人反感。”（原文：“在提议的系统中，追踪谁拥有哪些硬币的工作是通过铸币税支付的，这需要通货膨胀。这不是一个无法容忍的缺陷 - 可预测的通货膨胀比时不时地调整通货膨胀以将财富从一个投票群体转移到另一个投票群体更不令人反感。”）此外，他[指出](https://www.metzdowd.com/pipermail/cryptography/2008-November/014841.html)一个忽略它不关注的所有支出的挖矿节点“不会遭受不利后果”，从而突出了审查制度的问题。（原文：“如果一个节点正在忽略所有它不关注的支出，它不会遭受不利后果。”）
+这些评论可能让中本聪意识到，他可以实现一个[交易费用机制](https://www.metzdowd.com/pipermail/cryptography/2008-November/014842.html)，通过替换新单位的创建和[鼓励](https://www.metzdowd.com/pipermail/cryptography/2008-November/014843.html)[矿工](https://planb.academy/resources/glossary/miner)“包含他们收到的所有付费交易”，来解决这两个问题。（*原文："节点会有动力将它们收到的所有付费交易都包含进去。"*）
+同时，他的对话者提出的问题促使他分享了他的模型源代码。11 月 16 日，中本聪将代码传输给了 Hal Finney、James A. Donald 和 Ray Dillinger。17 日，在回复邮件列表中 James A. Donald 的邮件时，他[写道](https://www.metzdowd.com/pipermail/cryptography/2008-November/014863.html)他已经发送给他“主要文件”，这些文件“目前可以通过请求获得”，并且他们的“完整发布”将“很快”发生。（*原文："经把主要文件发给你了。（目前可按要求提供，完整版即将发布）"*）在这部分代码中，2013 年由 Ray Dillinger [公开](https://bitcointalk.org/index.php?action=printpage;topic=382374.0)的部分，可以看到比特币的所有基础元素都存在：区块链（当时仍称为“时间链”）、工作量证明、钱币表示模型（[UTXO](https://planb.academy/resources/glossary/utxo)）、交易可编程性、交易费用和[减半](https://planb.academy/resources/glossary/halving)。
 
 然而，一些参数有所不同，表明它们是即兴选择的，或者如[中本聪写道](https://plan99.net/~mike/satoshi-emails/thread1.html)，是基于“有根据的猜测”。（*原文："educated guess"*）区块时间，即每个区块之间的目标周期，是 15 分钟而不是 10 分钟。难度调整周期为 2,880 个区块（对于 15 分钟的区块时间来说相当于 30 天），而不是 2,016 个区块（对于 10 分钟的区块时间来说相当于 14 天）。减半机制，在 `GetBlockValue` 函数中规定，减半应该每 100,000 个区块发生一次，大约每 2 年 311 天：
 
@@ -490,7 +490,7 @@ Hal Finney 和 Ray Dillinger 对代码进行了彻底的审查。每个人都专
 
 ### 软件发布和网络启动
 
-2009 年 1 月 8 日 19:27，中本聪在 Metzdowd.com 邮件列表上发布了软件的第一个版本（编号为 0.1.0）。C++ 源代码在 MIT 许可下公开发布，以便任何人都可以复制、修改和使用它。它特别包含了创世区块的数据，这是链条必须扩展的第一个区块。该软件只能在 Windows 上运行。在他的[电子邮件](https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html)公告中，中本聪写道：
+2009 年 1 月 8 日 19:27，中本聪在 Metzdowd.com 邮件列表上发布了软件的第一个版本（编号为 0.1.0）。C++ 源代码在 MIT 许可下公开发布，以便任何人都可以复制、修改和使用它。它特别包含了[创世区块](https://planb.academy/resources/glossary/genesis-block)的数据，这是链条必须扩展的第一个区块。该软件只能在 Windows 上运行。在他的[电子邮件](https://www.metzdowd.com/pipermail/cryptography/2009-January/014994.html)公告中，中本聪写道：
 
 > "宣布比特币的首次发布，这是一个使用点对点网络防止双重支付的新型电子现金系统。它完全去中心化，没有服务器或中央权威。"
 
@@ -564,7 +564,7 @@ The Times 03/Jan/2009 Chancellor on brink of second bailout for banks
 
 几天后，Hal Finney 在邮件列表上对这种货币政策做出了积极反应，他对“系统可以配置为只允许生成一定最大数量的单位”这一事实感到兴奋。在他的电子邮件中，他估计，如果比特币成为“全球使用的主要支付系统”，那么每个单位的价值将达到“大约 1000 万美元”。他总结道，“今天用几分钱的计算时间生成单位”的可能性可能是“一个非常好的赌注”。即使这个估计是有争议的（因为它基于的是相当于全球总财富的比特币估值），这种推理是合理的。
 
-1 月 16 日，中本聪在发送给邮件列表的一封电子邮件中重申了“长期投资”的理念，他在其中描述了比特币的潜在用例。他当时[声明](https://www.metzdowd.com/pipermail/cryptography/2009-January/015014.html)，“如果它能流行起来，拥有一些可能是审慎的”，并且“如果有足够多的人有相同的想法，那就会成为一个自我实现的预言”。一个月后，他[重申](https://p2pfoundation.ning.com/xn/detail/2003008:Comment:9562)了这一断言，解释说有限的单位数量很可能创造一个“积极的反馈循环”，即“用户越多，价值增加越多，这可能会吸引更多渴望从不断增长的价值中受益的用户”。因此，投机因素从一开始就存在，目的是启动该系统。
+1 月 16 日，中本聪在发送给邮件列表的一封电子邮件中重申了“长期投资”的理念，他在其中描述了比特币的潜在用例。他当时[声明](https://www.metzdowd.com/pipermail/cryptography/2009-January/015014.html)，“如果它能流行起来，拥有一些可能是审慎的”，并且“如果有足够多的人有相同的想法，那就会成为一个自我实现的预言”。一个月后，他[重申](https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/3/)了这一断言，解释说有限的单位数量很可能创造一个“积极的反馈循环”，即“用户越多，价值增加越多，这可能会吸引更多渴望从不断增长的价值中受益的用户”。因此，投机因素从一开始就存在，目的是启动该系统。
 
 ### 监管、僵尸网络和生态
 
@@ -633,11 +633,11 @@ Martti 随后向中本聪发送了一封[电子邮件](https://mmalmi.github.io/
 
 - “通过互联网轻松转账，无需信任第三方。”
 - “没有第三方可以阻止或控制你的交易。”
-- “保护自己免受部分储备银行业务和中央银行糟糕政策造成的不稳定性。比特币系统货币供应的有限通胀是均匀分布的（通过计算能力），而不是被银行垄断。”
+- “保护自己免受[部分储备银行业务](https://planb.academy/resources/glossary/fractional-reserves)和中央银行糟糕政策造成的不稳定性。比特币系统货币供应的有限通胀是均匀分布的（通过计算能力），而不是被银行垄断。”
 - “随着比特币经济的增长速度超过通胀率，比特币的价值可能会增加 - 将比特币视为一项投资，并从今天开始运行节点！”
 中本聪[赞同](https://mmalmi.github.io/satoshi/#email-5)了这次演讲的整体内容，尽管他有一些保留意见。他[表示](https://mmalmi.github.io/satoshi/#email-19)对将比特币宣称为“投资”感到特别“不舒服”，可能是担心这样的声明会带来法律上的影响。该页面于 5 月 6 日[发布](https://mmalmi.github.io/satoshi/#email-9)，两天后，Martti Malmi 通过在 [Hackernews](https://news.ycombinator.com/item?id=599852) 和 [Reddit](https://www.reddit.com/r/business/comments/8itlf/bitcoin_a_peertopeer_network_based_anonymous/) 平台分享链接来推广它。这个描述的略微修改版本在 2009 年底[被发现](https://web.archive.org/web/20100106082749/http://www.bitcoin.org/)在主网站上。
 
-2009 年春季还见证了“加密货币”一词的出现，最初是用来指代比特币的。5 月 11 日，中本聪[写信](https://mmalmi.github.io/satoshi/#email-19)给 Martti Malmi：
+2009 年春季还见证了“[加密货币](https://planb.academy/resources/glossary/cryptocurrency)”一词的出现，最初是用来指代比特币的。5 月 11 日，中本聪[写信](https://mmalmi.github.io/satoshi/#email-19)给 Martti Malmi：
 
 > “有人想出了‘加密货币’这个词……也许这是我们应该用来描述比特币的词，你喜欢吗？”
 
@@ -757,9 +757,9 @@ Martti Malmi 还在 SourceForge 页面上设置了一个论坛和一个 wiki。�
 
 ![MyBitcoin网站存档中的MyBitcoin标志](assets/zh-Hans/034.webp)
 
-在那个时候，轻量级钱包（被称为 "SPV"）还不存在，所以中本聪自己认为使用这种类型的软件是可以接受的，即使这种使用违背了比特币核心的去中介化原则。2010 年 5 月 18 日，他在论坛上[写道](https://bitcointalk.org/index.php?topic=125.msg1149#msg1149)：
+在那个时候，轻量级钱包（被称为 "[SPV](https://planb.academy/resources/glossary/spv-node-light-node)"）还不存在，所以中本聪自己认为使用这种类型的软件是可以接受的，即使这种使用违背了比特币核心的去中介化原则。2010 年 5 月 18 日，他在论坛上[写道](https://bitcointalk.org/index.php?topic=125.msg1149#msg1149)：
 
-> "与此同时，像 [vekja.net](http://vekja.net) 和 [www.mybitcoin.com](http://www.mybitcoin.com) 的网站一直在尝试使用基于账户的系统。你在一个网站上创建一个账户，将你的比特币存放在那里，并进行转入转出。在网站上创建一个账户比安装软件和学习使用它要容易得多，对大多数人来说这是一种更熟悉的方法。唯一的缺点是你必须信任该网站，但对于用于小额支付和杂项开支的小额来说，这是可以接受的。这是一个容易上手的方式，如果收到的金额变得更加重要，你可以切换到实际的比特币软件。"
+> "与此同时，像 vekja.net 和 www.mybitcoin.com 的网站一直在尝试使用基于账户的系统。你在一个网站上创建一个账户，将你的比特币存放在那里，并进行转入转出。在网站上创建一个账户比安装软件和学习使用它要容易得多，对大多数人来说这是一种更熟悉的方法。唯一的缺点是你必须信任该网站，但对于用于小额支付和杂项开支的小额来说，这是可以接受的。这是一个容易上手的方式，如果收到的金额变得更加重要，你可以切换到实际的比特币软件。"
 
 最后，在 5 月 19 日，一个名为 Teppy 的用户开始[接受](https://bitcointalk.org/index.php?topic=30.msg1159#msg1159)比特币作为他管理的大型多人在线游戏《A Tale in the Dessert》的支付方式。
 
@@ -825,7 +825,7 @@ Laszlo 并没有真正注意这个警告，继续使用他的图形卡挖掘区�
 
 ![估计2009年1月至2010年7月中本聪计算能力相对于总功率的比例](assets/zh-Hans/038.webp)
 
-此外，中本聪挖矿主导地位的下降并非仅仅是被动的：在同一时期，他自己也放慢了自己的区块挖出速度。实际上，中本聪的明确目标是让每个人都参与进来：他不是为了财务收益而挖矿，而是为了确保网络运行，直到激励措施生效。因此，他在这个挖矿期间三次降低了他的哈希率（每秒执行的计算次数）：第一次从 4.5 MH/s 降到 2.5 MH/s（2009 年 6 月），第二次从 2.5 MH/s 降到 1 MH/s（2009 年 10 月），第三次从 1 MH/s 降到 0 MH/s （2010 年 5 月）。这里是他在此期间哈希率演变的图表（[Organofcorti](https://organofcorti.blogspot.com/2014/08/167-satoshis-hashrate.html)）：
+此外，中本聪挖矿主导地位的下降并非仅仅是被动的：在同一时期，他自己也放慢了自己的区块挖出速度。实际上，中本聪的明确目标是让每个人都参与进来：他不是为了财务收益而挖矿，而是为了确保网络运行，直到激励措施生效。因此，他在这个挖矿期间三次降低了他的[哈希率](https://planb.academy/resources/glossary/hashrate)（每秒执行的计算次数）：第一次从 4.5 MH/s 降到 2.5 MH/s（2009 年 6 月），第二次从 2.5 MH/s 降到 1 MH/s（2009 年 10 月），第三次从 1 MH/s 降到 0 MH/s （2010 年 5 月）。这里是他在此期间哈希率演变的图表（[Organofcorti](https://organofcorti.blogspot.com/2014/08/167-satoshis-hashrate.html)）：
 
 ![估计2009年1月至2010年5月中本聪的哈希率](assets/zh-Hans/039.webp)
 
@@ -864,10 +864,10 @@ Gavin Andresen 在澳大利亚昆士兰州汤斯维尔（图片来源：[CIO档�
 “作为我的第一个比特币编程项目，我决定做一些听起来真的很愚蠢的事情：我创建了一个分发比特币的网站。（...）为什么？因为我希望比特币项目成功，我认为如果人们可以得到少量单位来尝试，它成功的机会会更大。”
 
 尽管中本聪没有立即注意到这项服务的启动，但他对此反应积极。一周后，即 6 月 18 日，他[祝贺](https://bitcointalk.org/index.php?topic=183.msg1620#msg1620)该服务的创建者，写道这是“第一个项目的绝佳选择”，并且他“如果没有其他人做，就计划做完全相同的事情，所以当普通人很难生成50 BTC 时，新用户可以立即获得一些比特币来玩。”
-Gavin Andresen 的贡献并未止步。他深入研究比特币的工作原理，并开始解剖代码。他[发现](https://bitcointalk.org/index.php?topic=195.msg1606#msg1606)了协议中内置的脚本系统，这是他很快在论坛上分享的内容。他对这一功能表示担忧，因为它降低了系统的安全性（“复杂性是安全的敌人”），并使得开发第二个软件实现更加困难。中本聪[解释](https://bitcointalk.org/index.php?topic=195.msg1611#msg1611)了集成这一机制的原因，他称之为脚本：
+Gavin Andresen 的贡献并未止步。他深入研究比特币的工作原理，并开始解剖代码。他[发现](https://bitcointalk.org/index.php?topic=195.msg1606#msg1606)了协议中内置的[脚本](https://planb.academy/resources/glossary/script)系统，这是他很快在论坛上分享的内容。他对这一功能表示担忧，因为它降低了系统的安全性（“复杂性是安全的敌人”），并使得开发第二个软件实现更加困难。中本聪[解释](https://bitcointalk.org/index.php?topic=195.msg1611#msg1611)了集成这一机制的原因，他称之为脚本：
 > “比特币的本质是，一旦 0.1 版本发布，其核心设计就为其余生命周期内定型。因此，我希望设计它以支持我能想到的每一种可能的交易类型。（...）解决方案是脚本，它将问题概括化，以便交易双方可以将他们的交易描述为一个谓词，由节点网络评估。节点只需要理解交易到评估发送者的条件是否满足的程度。”
 
-Gavin 还参与了软件开发，[实现](https://sourceforge.net/p/bitcoin/code/101/)了 Linux 的自动启动，专注于 API（他将在 0.3.3 版本中因其改进而[获得认可](https://bitcointalk.org/index.php?topic=570.msg5707#msg5707)），并参与了测试网络的部署（他在 6 月 9 日[构思](https://bitcointalk.org/index.php?topic=240.msg2104#msg2104)了这一点）。他会与中本聪私下交换想法，逐渐成为他的得力助手，因为Martti Malmi 因为新的全职工作[非常忙碌](https://mmalmi.github.io/satoshi/#email-191)。
+Gavin 还参与了软件开发，[实现](https://sourceforge.net/p/bitcoin/code/101/)了 Linux 的自动启动，专注于 API（他将在 0.3.3 版本中因其改进而[获得认可](https://bitcointalk.org/index.php?topic=570.msg5707#msg5707)），并参与了[测试网络](https://planb.academy/resources/glossary/testnet)的部署（他在 6 月 9 日[构思](https://bitcointalk.org/index.php?topic=240.msg2104#msg2104)了这一点）。他会与中本聪私下交换想法，逐渐成为他的得力助手，因为Martti Malmi 因为新的全职工作[非常忙碌](https://mmalmi.github.io/satoshi/#email-191)。
 
 ### 充满基础事件的春天
 
@@ -959,7 +959,7 @@ Gavin 还参与了软件开发，[实现](https://sourceforge.net/p/bitcoin/code
 最后，我们可以提到 Jeff Garzik（在论坛上使用化名 jgarzik），他是一位美国开发者，在自由软件世界中做出了贡献，特别是对于 Red Hat 发行版，同时他也是奥地利经济学派的自由主义追随者。他通过在Slashdot 上发布的文章发现了比特币，并几乎立即参与到比特币网络中。
 
 ![Jeff Garzik in 2013](assets/zh-Hans/046.webp)
-2013 年的 Jeff Garzik（来源：[Benson Samuel](https://bensonsamuel.com/bitcoin-3/talking-bitcoin-with-jeff-garzik/)）
+2013 年的 Jeff Garzik（来源：[Benson Samuel](https://web.archive.org/web/20230607093908/https://bensonsamuel.com/bitcoin-3/talking-bitcoin-with-jeff-garzik/)）
 
 中本聪的首要目标是使软件和协议更加安全，以应对最近使用量的增加。他和 Gavin Andresen 一起考虑可能发生的各种攻击（包括拒绝服务攻击），并努力修正发现的漏洞。这就是 7 月 17 日添加检查点系统（[v0.3.2](https://bitcointalk.org/index.php?topic=437.msg3807#msg3807)）的原因，它阻止了在特定日期之前重写区块链的行为，并且在 7 月 25 日集成了工作概念（[v0.3.3](https://bitcointalk.org/index.php?topic=570.msg5707#msg5707)）以完善节点确定正确区块链的机制。
 
@@ -1338,7 +1338,7 @@ Hal Finney 在 2009 年 4 月退出比特币后，很快就得知自己在 2009 
 在启动几天后，Bitcoin.org 首页上的 “wiki” 链接被改为[指向](https://bitcointalk.org/index.php?topic=2321.msg30872#msg30872) Bitcoin.it。内容逐渐从 DokuWiki 版本转移过来。1 月 31 日，Martti 在论坛上[表示](https://bitcointalk.org/index.php?topic=293.msg42789#msg42789) Bitcoin.it 是新的wiki。
 
 第三个元素是比特币论坛。它由 Martti 管理，但他很快招募了版主。其中一位是 Theymos（真名 Michael Marquardt），他获得了额外的责任，特别是共同管理论坛。论坛运行在 Simple Machines Forum 引擎上，并且多年来外观没有变化。然而，其 URL 改变了两次。首先，在 5 月 17 日，论坛被[移动](https://bitcointalk.org/index.php?topic=8696.msg125963#msg125963)到forum.bitcoin.org。然后，在 8 月 1 日，它被[移动](https://bitcointalk.org/index.php?topic=33393.msg417531#msg417531)到一个新的顶级域名：bitcointalk.org。多年来，它将被命名为BitcoinTalk。
-随着 2011 年夏天价值的上升，Martti Malmi[出售](https://twitter.com/marttimalmi/status/1339908793736556544)了他的一部分比特币，以购买自己在赫尔辛基附近的舒适公寓。然后，他[离开](https://x.com/marttimalmi/status/1339908797968637952)了他的工作，去日本度过了几个月。他放弃了网站和论坛的维护，[留下](https://bitcointalk.org/index.php?topic=5129680.msg50617107#msg50617107) [它们](https://bitcointalk.org/index.php?topic=1603627.msg16115993#msg16115993)由 Theymos 和某个 Cøbra 共同管理，Martti 将 Cøbra [描述](https://forum.bitcoin.com/ama-ask-me-anything/i-m-martti-malmi-early-bitcoin-developer-and-the-original-founder-of-the-bitcointalk-org-forums-ama-t2770.html#p8222)为 “中本聪信任的某人”。这两个人在接下来的几年内将共同管理这两个平台。
+随着 2011 年夏天价值的上升，Martti Malmi[出售](https://twitter.com/marttimalmi/status/1339908793736556544)了他的一部分比特币，以购买自己在赫尔辛基附近的舒适公寓。然后，他[离开](https://x.com/marttimalmi/status/1339908797968637952)了他的工作，去日本度过了几个月。他放弃了网站和论坛的维护，[留下](https://bitcointalk.org/index.php?topic=5129680.msg50617107#msg50617107) [它们](https://bitcointalk.org/index.php?topic=1603627.msg16115993#msg16115993)由 Theymos 和某个 Cøbra 共同管理，Martti 将 Cøbra [描述](https://web.archive.org/web/20220821142738/https://forum.bitcoin.com/ama-ask-me-anything/i-m-martti-malmi-early-bitcoin-developer-and-the-original-founder-of-the-bitcointalk-org-forums-ama-t2770.html#p8222)为 “中本聪信任的某人”。这两个人在接下来的几年内将共同管理这两个平台。
 
 ### 大会和会议
 
@@ -1361,7 +1361,7 @@ Hal Finney 在 2009 年 4 月退出比特币后，很快就得知自己在 2009 
 在国际舞台上，第一次关于比特币的集体会议于 8 月 19 日至 21 日在纽约举行。这次会议由 Bruce Wagner 组织，汇集了如 Roger Ver、Jesse Powell、Jed McCaleb、Mark Karpelès 和 Charlie Lee 等人物。尽管 Wagner 承诺举办三天的活动，但只进行了四场演讲：他自己的演讲以及 Gavin Andresen、Jeff Garzik 和 Stefan Thomas 的演讲。
 :::video id=bca0217c-29ee-49b2-8d16-d9efe6f390da:::
 
-年底的 11 月，一场欧洲大会[将在布拉格举行](https://bitcointalk.org/index.php?topic=40272.msg490901#msg490901)。知名演讲者将包括开发者 Amir Taaki、瑞典 Private Party 创始人 Rick Falkvinge 和主持人 Max Keiser。次年，一个类似的活动将在[伦敦举办](https://blog.bitmex.com/london-2012-the-2nd-bitcoin-conference/)。
+年底的 11 月，一场欧洲大会[将在布拉格举行](https://bitcointalk.org/index.php?topic=40272.msg490901#msg490901)。知名演讲者将包括开发者 Amir Taaki、瑞典 Private Party 创始人 Rick Falkvinge 和主持人 Max Keiser。次年，一个类似的活动将在[伦敦举办](https://web.archive.org/web/20250912184600/https://blog.bitmex.com/london-2012-the-2nd-bitcoin-conference/)。
 
 ### 媒体报道
 

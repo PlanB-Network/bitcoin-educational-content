@@ -24,6 +24,10 @@ Tento kurz vytvořili Alekos a Bas a upravili melontwist a asi0. Odhaluje, jak j
 
 <chapterId>785ed2bc-94ae-4962-a26a-edf5742a3c72</chapterId>
 
+⚠️ **Kritické bezpečnostní upozornění (7. srpna 2026):** kritická zranitelnost postihující BTCPay Server je aktivně zneužívána a může vést ke ztrátě prostředků. Okamžitě aktualizujte svou instanci na **verzi 2.4.2** přes `Admin Dashboard > Server > Maintenance > Update` a poté ověřte, že se v patičce zobrazuje `2.4.2`. Pokud nemůžete aktualizovat ihned, svůj BTCPay Server vypněte. Po aktualizaci musíte také kompletně obnovit své macaroons a soubor `macaroons.db`, kompletně obnovit ověřovací řetězce jakéhokoli dalšího Lightning backendu, a pokud jste uvnitř BTCPay Server vygenerovali horkou on-chain peněženku, přesuňte z ní prostředky a peněženku vytvořte znovu. Integrátoři by měli rovněž aktualizovat NBXplorer na verzi 2.6.10. Zdroj: [Poznámky k vydání BTCPay Server 2.4.2](https://github.com/btcpayserver/btcpayserver/releases/tag/v2.4.2).
+
+https://planb.academy/tutorials/business/point-of-sale/btcpay-server-update-7033a305-8404-4cba-8324-4c7eb679016b
+
 
 Vítejte v kurzu POS 305 na serveru BTCPay!
 
@@ -74,7 +78,7 @@ Po Nicolasových slovech nastal čas začít stavět. Na tom, čemu nyní řík�
 Co znamená open source a co je součástí takového projektu?
 
 
-FOSS je zkratka pro Free & Open-Source Software. První z nich označuje podmínky, které umožňují komukoli kopírovat, upravovat a dokonce šířit verze softwaru (i za účelem zisku). Druhý termín označuje otevřené sdílení zdrojového kódu a podporuje veřejnost v jeho přispívání a vylepšování.
+[FOSS](https://planb.academy/resources/glossary/foss) je zkratka pro Free & Open-Source Software. První z nich označuje podmínky, které umožňují komukoli kopírovat, upravovat a dokonce šířit verze softwaru (i za účelem zisku). Druhý termín označuje otevřené sdílení zdrojového kódu a podporuje veřejnost v jeho přispívání a vylepšování.
 
 To přitahuje zkušené uživatele, kteří s nadšením přispívají k softwaru, který již používají a z něhož mají užitek, což se v konečném důsledku ukazuje jako úspěšnější způsob přijetí než u proprietárního softwaru. Je to v souladu s étosem Bitcoin, který říká, že "informace touží být zdarma" Sdružuje nadšené lidi, kteří tvoří komunitu, a je jednoduše zábavnější. Stejně jako Bitcoin je FOSS nevyhnutelný.
 
@@ -122,13 +126,13 @@ Nadace BTCPay Server Foundation, která Alekosovi a Basovi umožnila tento kurz 
 Jedná se o cvičení ve třídě, takže pokud tento kurz absolvujete sami, nemůžete ho provést, ale přesto si můžete toto cvičení projít. K provedení tohoto úkolu je zapotřebí minimálně 9 až 11 osob.
 
 
-Cvičení začíná po zhlédnutí úvodního filmu "Jak funguje Bitcoin a Blockchain" od BBC.
+Cvičení začíná po zhlédnutí úvodního filmu "Jak funguje Bitcoin a [Blockchain](https://planb.academy/resources/glossary/blockchain)" od BBC.
 
 
 :::video id=c20b6df7-0c3a-4785-94b9-42ef59093acc:::
 
 
-Toto cvičení vyžaduje minimálně devět účastníků. Cílem tohoto cvičení je fyzicky pochopit, jak funguje Bitcoin. Tím, že budete hrát jednotlivé role v síti, získáte interaktivní a hravý způsob učení. Toto cvičení se netýká sítě Lightning Network.
+Toto cvičení vyžaduje minimálně devět účastníků. Cílem tohoto cvičení je fyzicky pochopit, jak funguje Bitcoin. Tím, že budete hrát jednotlivé role v síti, získáte interaktivní a hravý způsob učení. Toto cvičení se netýká sítě [Lightning Network](https://planb.academy/resources/glossary/lightning-network).
 
 
 ### Příklad: Vyžaduje 9 / 11 osob
@@ -181,7 +185,7 @@ Zákazníci si v obchodě zakoupí produkt s kódem Bitcoin.
 - Každý z 9 počítačů má kompletní historický záznam všech transakcí, které kdy byly provedeny (tedy přesné zůstatky bez falšování), a také soubor pravidel:
   - Ověření správného podpisu transakce (thekeyfitsthelock)
   - Vysílání a přijímání platných transakcí partnerům v síti, zahazování neplatných transakcí (včetně těch, které se pokoušejí utratit stejné prostředky dvakrát)
-- Pravidelně aktualizujte/přidávejte záznamy s novými transakcemi přijatými z "náhodného" počítače, pokud jsou všechny obsahy platné (poznámka: pro zjednodušení prozatím ignorujeme komponentu Proof of Work), jinak je odmítněte a pokračujte jako dříve, dokud další "náhodný" počítač nepošle aktualizaci
+- Pravidelně aktualizujte/přidávejte záznamy s novými transakcemi přijatými z "náhodného" počítače, pokud jsou všechny obsahy platné (poznámka: pro zjednodušení prozatím ignorujeme komponentu [Proof of Work](https://planb.academy/resources/glossary/proof-of-work)), jinak je odmítněte a pokračujte jako dříve, dokud další "náhodný" počítač nepošle aktualizaci
   - Správná částka byla odměněna, pokud byl obsah platný.
 - Přehrajte sled událostí:
   - Zákazník - prohlíží si obchod online a najde položku za 25 dolarů, kterou chce, a informuje obchodníka, že by si ji rád koupil
@@ -192,7 +196,7 @@ Zákazníci si v obchodě zakoupí produkt s kódem Bitcoin.
   - Transakce je řádně podepsána ("odemčena" zákazníkem)
   - Pokud tomu tak není, transakce se po síti nerozšíří, a pokud ano, pak se rozšíří a čeká.
   - Obchodníci mohou zkontrolovat, že transakce čeká na vyřízení.
-- Jeden počítač je "náhodně" vybrán, aby navrhl dokončení navrhované transakce odvysíláním "bloku", který ji obsahuje; pokud se potvrdí, obdrží odměnu BTC.
+- Jeden počítač je "náhodně" vybrán, aby navrhl dokončení navrhované transakce odvysíláním "[bloku](https://planb.academy/resources/glossary/block)", který ji obsahuje; pokud se potvrdí, obdrží odměnu BTC.
   - VOLITELNĚ/VYLEPŠENO - namísto náhodného výběru počítače simulujte Mining tak, že počítače budou házet kostkami, dokud nedojde k nějakému předem určenému výsledku (např. bude vybrán ten, který jako první hodí dvě šestky)
   - Může také přehrát, co by se stalo, kdyby dva počítače vyhrály přibližně současně, což by vedlo k řetězovému rozdělení.
   - Počítače zkontrolují platnost, aktualizují/přidají záznamy do svých účetních knih, pokud jsou splněna pravidla, a odvysílají blok transakcí rovnocenným partnerům.
@@ -234,15 +238,15 @@ Definujte následující klíčové pojmy uvedené v předchozí části:
 
 
 - Uzel
-- Mempool
-- Obtížnost Cíl
+- [Mempool](https://planb.academy/resources/glossary/mempool)
+- [Obtížnost](https://planb.academy/resources/glossary/difficulty) Cíl
 - Blok
 
 
 **Diskutujte ve skupině o významu některých dalších pojmů:**
 
 
-Blockchain, Transakce, Dvojité výdaje, Byzantský generálský problém, Mining, Proof of Work (PoW), Hash Funkce, Block reward, Blockchain, Nejdelší řetězec, 51% útok, Výstup, Výstupní zámek, Změna, Satoshis, Veřejný/soukromý klíč, Address, Kryptografie veřejného klíče, Digitální podpis, Wallet
+Blockchain, Transakce, Dvojité výdaje, Byzantský generálský problém, Mining, Proof of Work (PoW), Hash Funkce, Block reward, Blockchain, Nejdelší řetězec, 51% útok, Výstup, Výstupní zámek, Změna, [Satoshis](https://planb.academy/resources/glossary/satoshi-sat), Veřejný/soukromý klíč, Address, [Kryptografie](https://planb.academy/resources/glossary/cryptography) veřejného klíče, [Digitální podpis](https://planb.academy/resources/glossary/digital-signature), Wallet
 
 
 # Představujeme server BTCPay
@@ -263,7 +267,7 @@ Blockchain, Transakce, Dvojité výdaje, Byzantský generálský problém, Minin
 Cílem tohoto bloku kurzu je získat obecné znalosti o softwaru BTCPay Server. Ve sdíleném prostředí se doporučuje sledovat ukázku instruktora a při sledování postupu spolu s učitelem nahlédnout do učebnice BTCPay Server Coursebook. Naučíte se, jak vytvořit Wallet pomocí několika metod. Příklady zahrnují nastavení Hot Wallet a hardwarové peněženky připojené prostřednictvím trezoru BTCPay Server. Tyto cíle se vyskytují v ukázkovém prostředí, které zobrazuje a ke kterému má přístup váš instruktor kurzu.
 
 
-Pokud tento kurz sledujete sami, seznam hostitelů třetích stran pro účely ukázky najdete na adrese https://directory.btcpayserver.org/filter/hosts. Důrazně nedoporučujeme používat tyto možnosti třetích stran jako produkční prostředí; slouží však správnému účelu pro seznámení s používáním Bitcoin a BTCPay Serveru.
+Pokud tento kurz sledujete sami, seznam hostitelů třetích stran pro účely ukázky najdete na adrese https://docs.btcpayserver.org/Deployment/ThirdPartyHosting/. Důrazně nedoporučujeme používat tyto možnosti třetích stran jako produkční prostředí; slouží však správnému účelu pro seznámení s používáním Bitcoin a BTCPay Serveru.
 
 
 Jako stážista BTCPay Server Rockstar můžete mít předchozí zkušenosti s nastavením uzlu Bitcoin. Tento kurz je speciálně přizpůsoben softwarovému zásobníku BTCPay Server.
@@ -573,7 +577,7 @@ V této části jste se dozvěděli:
 ### Co se děje při generování klíčů Bitcoin?
 
 
-Peněženky Bitcoin při vytvoření vytvářejí tzv. V posledním cíli jste vytvořili "seed", Řada slov vytvořených předtím je také známa jako fráze Mnemonic. Ze slovíčka seed se odvozují jednotlivé klíče Bitcoin a používají se k odesílání nebo přijímání slovíček Bitcoin. Fráze seed by nikdy neměly být sdíleny s třetími stranami nebo nedůvěryhodnými partnery.
+Peněženky Bitcoin při vytvoření vytvářejí tzv. V posledním cíli jste vytvořili "[seed](https://planb.academy/resources/glossary/seed)", Řada slov vytvořených předtím je také známa jako fráze Mnemonic. Ze slovíčka seed se odvozují jednotlivé klíče Bitcoin a používají se k odesílání nebo přijímání slovíček Bitcoin. Fráze seed by nikdy neměly být sdíleny s třetími stranami nebo nedůvěryhodnými partnery.
 
 
 Generování seed se provádí podle průmyslového standardu známého jako "hierarchický deterministický" (HD) rámec.
@@ -596,7 +600,7 @@ Klíč Address se odvozuje z veřejného klíče pomocí "hashovacího algoritmu
 
 
 
-- Adresy začínající `bc1...` se pomalu přesouvají mezi velmi běžné adresy. Tyto adresy se nazývají (nativní) adresy SegWit. Ty nabízejí lepší strukturu poplatků než ostatní zmíněné Adresy. Nativní adresy SegWit používají kódování Bech32 a umožňují psát pouze malá písmena.
+- Adresy začínající `bc1...` se pomalu přesouvají mezi velmi běžné adresy. Tyto adresy se nazývají (nativní) adresy [SegWit](https://planb.academy/resources/glossary/segwit). Ty nabízejí lepší strukturu poplatků než ostatní zmíněné Adresy. Nativní adresy SegWit používají kódování Bech32 a umožňují psát pouze malá písmena.
 
 
 
@@ -618,7 +622,7 @@ Veřejné klíče se dnes v praxi používají méně často. Postupem času je 
 
 
 
-- Peněženky HD však mají jinou strukturu. `xpub...`, `ypub...` nebo `zpub...` se nazývají rozšířené veřejné klíče neboli xpub. Tyto klíče se používají k odvození mnoha veřejných klíčů jako součást HD Wallet. Protože váš xpub obsahuje záznamy o celé vaší historii, tedy o minulých i budoucích transakcích, nikdy je nesdílejte s nedůvěryhodnými stranami.
+- Peněženky HD však mají jinou strukturu. `xpub...`, `ypub...` nebo `zpub...` se nazývají rozšířené veřejné klíče neboli [xpub](https://planb.academy/resources/glossary/xpub). Tyto klíče se používají k odvození mnoha veřejných klíčů jako součást HD Wallet. Protože váš xpub obsahuje záznamy o celé vaší historii, tedy o minulých i budoucích transakcích, nikdy je nesdílejte s nedůvěryhodnými stranami.
 
 
 ### Shrnutí dovedností
@@ -670,7 +674,7 @@ Peněženky Hot představují nejpohodlnější způsob interakce s Bitcoin pros
 Jednotlivci přesunou svůj klíč Bitcoin do Cold Wallet, protože ten dokáže izolovat soukromé klíče od internetu, a tím je chránit před potenciálními online hrozbami. Odstranění internetového připojení z rovnice snižuje riziko malwaru, spywaru a výměny SIM karet. Má se za to, že úložiště Cold je z hlediska bezpečnosti a autonomie lepší než úložiště Hot, pokud jsou přijata odpovídající opatření, aby se zabránilo ztrátě soukromých klíčů Bitcoin. Úložiště Cold je nejvhodnější pro velké množství klíčů Bitcoin, které se vzhledem ke složitosti nastavení Wallet nemají často utrácet.
 
 
-Existují různé způsoby ukládání klíčů Bitcoin do úložiště Cold, od papírových peněženek přes mozkové peněženky, hardwarové peněženky nebo od počátku soubor Wallet. Většina peněženek používá k zápisu BIP 39 do generate frázi seed. V rámci softwaru Bitcoin core však zatím nebylo dosaženo konsenzu o jeho používání. Software Bitcoin core bude stále generate soubor Wallet.dat, který je třeba uložit na bezpečné offline místo.
+Existují různé způsoby ukládání klíčů Bitcoin do úložiště Cold, od papírových peněženek přes mozkové peněženky, hardwarové peněženky nebo od počátku soubor Wallet. Většina peněženek používá k zápisu [BIP](https://planb.academy/resources/glossary/bip) 39 do generate frázi seed. V rámci softwaru Bitcoin core však zatím nebylo dosaženo konsenzu o jeho používání. Software Bitcoin core bude stále generate soubor Wallet.dat, který je třeba uložit na bezpečné offline místo.
 
 
 ### Shrnutí dovedností
@@ -717,7 +721,7 @@ BTCPay Server obsahuje následující standardní funkce Wallet:
 - Rescan
 - Tažení plateb
 - Výplaty
-- PSBT
+- [PSBT](https://planb.academy/resources/glossary/psbt)
 - Obecná nastavení
 
 
@@ -732,8 +736,8 @@ Správci mohou v zobrazení transakcí zobrazit příchozí a odchozí transakce
 | -------------- | ---------------------------------------------------- |
 | Aplikace       | Platba byla přijata prostřednictvím faktury vytvořené aplikací |
 | Faktura        | Platba byla přijata prostřednictvím faktury          |
-| Payjoin        | Nezaplaceno, časovač faktury dosud nevypršel         |
-| Payjoin-odhalen| UTXO bylo odhaleno prostřednictvím návrhu payjoin ve faktuře |
+| [Payjoin](https://planb.academy/resources/glossary/payjoin)        | Nezaplaceno, časovač faktury dosud nevypršel         |
+| Payjoin-odhalen| [UTXO](https://planb.academy/resources/glossary/utxo) bylo odhaleno prostřednictvím návrhu payjoin ve faktuře |
 | Žádost o platbu| Platba byla přijata prostřednictvím žádosti o platbu |
 | Výplata        | Platba byla odeslána prostřednictvím výplaty nebo vrácení peněz |
 
@@ -822,7 +826,7 @@ BTCPay Server podporuje BIP-329 pro správu štítků. Pokud převádíte z Wall
 Po kliknutí na tlačítko pro příjem na serveru BTCPay se vygeneruje nepoužitý účet Address, který lze použít pro příjem plateb. Správci mohou také vytvořit nový generate vytvořením nového "Invoice"
 
 
-Server BTCPay vás vždy vyzve, abyste generate následující dostupné Address, aby se zabránilo opakovanému použití Address. Po kliknutí na "generate další dostupný BTC Address" vygeneruje BTCPay Server nový Address a QR. Umožňuje vám také přímo nastavit štítek k Address pro lepší správu vašich adres.
+Server BTCPay vás vždy vyzve, abyste generate následující dostupné Address, aby se zabránilo opakovanému použití Address. Po kliknutí na "generate další dostupný BTC Address" vygeneruje BTCPay Server nový Address a QR. Umožňuje vám také přímo nastavit [štítek](https://planb.academy/resources/glossary/label) k Address pro lepší správu vašich adres.
 
 
 ![image](assets/en/018.webp)
@@ -1131,7 +1135,7 @@ V možnosti Lightning Wallet v levém panelu nabídek najdou správci serverů s
 #### Informace o interním uzlu
 
 
-Správci serverů mohou kliknutím na informace o interním uzlu zobrazit stav serveru (Online/Offline) a řetězec připojení pro Clearnet nebo Tor.
+Správci serverů mohou kliknutím na informace o interním uzlu zobrazit stav serveru (Online/Offline) a řetězec připojení pro Clearnet nebo [Tor](https://planb.academy/resources/glossary/tor).
 
 
 ![image](assets/en/033.webp)
@@ -2376,10 +2380,10 @@ bitcoin-lightning-cli.sh getlog
 #### Protokoly uzlu Bitcoin
 
 
-Kromě [prohlížení protokolů](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) kontejneru bitcoind můžete také použít některý z příkazů [bitcoin-cli](https://developer.Bitcoin.org/reference/RPC/index.html)
+Kromě [prohlížení protokolů](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) kontejneru bitcoind můžete také použít některý z příkazů [bitcoin-cli](https://developer.bitcoin.org/reference/rpc/index.html)
 
 
-[(otevře se nové okno)](https://developer.Bitcoin.org/reference/RPC/index.html) a získáte informace z uzlu Bitcoin. BTCPay obsahuje skript, který vám umožní snadno komunikovat s vaším uzlem Bitcoin.
+[(otevře se nové okno)](https://developer.bitcoin.org/reference/rpc/index.html) a získáte informace z uzlu Bitcoin. BTCPay obsahuje skript, který vám umožní snadno komunikovat s vaším uzlem Bitcoin.
 
 
 Ve složce btcpayserver-docker získejte informace o Blockchain pomocí svého uzlu:

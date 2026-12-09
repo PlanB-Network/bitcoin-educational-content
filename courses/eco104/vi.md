@@ -141,7 +141,7 @@ Khái niệm về một đồng tiền tốt có thể có vẻ phức tạp, nh
 
 **Khan hiếm - Scarce:** Khi một đồng tiền có sự khan hiếm, chúng ta biết rằng nguồn cung của nó có hạn. Điều này rất quan trọng cho một phương tiện lưu trữ giá trị vì nếu có quá nhiều tiền trên lưu thông, nó có thể bị giảm giá trị. Một đồng tiền khan hiếm có khả năng giữ giá trị theo thời gian, làm cho nó trở thành một phương tiện lưu trữ của cải đáng tin cậy. Hãy nghĩ về nó như một mặt hàng phiên bản giới hạn - nếu chỉ có một vài cái, chúng có giá trị và được săn đón hơn là nếu nó có một nguồn cung không giới hạn. Tương tự, một đồng tiền khan hiếm có khả năng giữ giá trị và duy trì sức mua của mình, làm cho nó trở thành một lựa chọn tốt hơn để lưu trữ của cải.
 
-**Bất biến - Immutable:** Để một đồng tiền có được sự bất biến, nó nên không thể bị đảo ngược hoặc thay đổi sau khi một giao dịch đã được thực hiện. Đây là một đặc điểm quan trọng của một phương tiện lưu trữ giá trị đáng tin cậy vì nó đảm bảo rằng giá trị của đồng tiền không bị ảnh hưởng bởi những thay đổi hoặc thao túng tùy ý. Ví dụ, nếu bạn mua một thứ gì đó bằng tiền mặt, bạn không thể sau đó thay đổi ý định và đảo ngược giao dịch. Tương tự, với các loại tiền điện tử như Bitcoin, một khi giao dịch đã được ghi lại trên blockchain, nó không thể được thay đổi hoặc đảo ngược. Sự bất biến này cung cấp một cảm giác an toàn và đáng tin cậy cho cả người mua và người bán trong các giao dịch tài chính.
+**Bất biến - Immutable:** Để một đồng tiền có được sự bất biến, nó nên không thể bị đảo ngược hoặc thay đổi sau khi một giao dịch đã được thực hiện. Đây là một đặc điểm quan trọng của một phương tiện lưu trữ giá trị đáng tin cậy vì nó đảm bảo rằng giá trị của đồng tiền không bị ảnh hưởng bởi những thay đổi hoặc thao túng tùy ý. Ví dụ, nếu bạn mua một thứ gì đó bằng tiền mặt, bạn không thể sau đó thay đổi ý định và đảo ngược giao dịch. Tương tự, với các loại [tiền điện tử](https://planb.academy/resources/glossary/cryptocurrency) như Bitcoin, một khi giao dịch đã được ghi lại trên [blockchain](https://planb.academy/resources/glossary/blockchain), nó không thể được thay đổi hoặc đảo ngược. Sự bất biến này cung cấp một cảm giác an toàn và đáng tin cậy cho cả người mua và người bán trong các giao dịch tài chính.
 
 #### Phương trung gian thanh toán
 
@@ -156,13 +156,13 @@ Khái niệm về một đồng tiền tốt có thể có vẻ phức tạp, nh
 
 Để một đồng tiền được sử dụng như một đơn vị đo lường chung về giá trị của hàng hóa và dịch vụ, nó phải:
 
-**Có khả năng đổi lẫn:** Khi một đồng tiền có khả năng đổi lẫn, mỗi đơn vị của đồng tiền đó là tương đương nhau và có thể đổi lẫn với đơn vị cùng giá trị khác. Nói một cách đơn giản, điều này có nghĩa là các đồng tiền có đơn vị giống nhau thì đồng nhất và giống hệt nhau, không phụ thuộc vào nó đến từ đâu hoặc ai đang sở hữu nó. Ví dụ, nếu bạn nợ ai đó 10 đô la và bạn đưa họ một tờ 10 đô la, không quan trọng tờ tiền đó đến từ ví của bạn hay ví của người khác, miễn rằng đó là một tờ 10 đô la thật, nó được coi là có giá trị ngang bằng. Khái niệm về khả năng đổi lẫn quan trọng vì nó cho phép một đồng tiền hoạt động hiệu quả như một đơn vị đo lường chung, làm cho các giao dịch trở nên đơn giản và hiệu quả hơn.
+**Có khả năng [đổi lẫn](https://planb.academy/resources/glossary/fungibility):** Khi một đồng tiền có khả năng đổi lẫn, mỗi đơn vị của đồng tiền đó là tương đương nhau và có thể đổi lẫn với đơn vị cùng giá trị khác. Nói một cách đơn giản, điều này có nghĩa là các đồng tiền có đơn vị giống nhau thì đồng nhất và giống hệt nhau, không phụ thuộc vào nó đến từ đâu hoặc ai đang sở hữu nó. Ví dụ, nếu bạn nợ ai đó 10 đô la và bạn đưa họ một tờ 10 đô la, không quan trọng tờ tiền đó đến từ ví của bạn hay ví của người khác, miễn rằng đó là một tờ 10 đô la thật, nó được coi là có giá trị ngang bằng. Khái niệm về khả năng đổi lẫn quan trọng vì nó cho phép một đồng tiền hoạt động hiệu quả như một đơn vị đo lường chung, làm cho các giao dịch trở nên đơn giản và hiệu quả hơn.
 
 Kết luận
 
 Tiền tệ là một phần quan trọng và thú vị trong cuộc sống hàng ngày của chúng ta. Nó đóng vai trò như một trung gian, cho phép chúng ta trao đổi hàng hóa và dịch vụ với nhau. Tuy nhiên, không phải tất cả các loại tiền được tạo ra đều có chất lượng như nhau. Một số hình thái tiền tệ thể hiện phẩm chất tốt hơn khi đảm nhận vai trò kho lưu trữ giá trị, như đồng tiền vàng, trong khi những hình thái khác có thể hiệu quả hơn khi làm một phương tiện trung gian thanh toán, ví dụ đô la Mỹ. Tuy nhiên, khi những chức năng này được đáp ứng đầy đủ, nó cho phép chúng ta giao dịch một cách tự tin và dễ dàng, không chỉ giúp ích cho chúng ta ở góc độ cá nhân mà nó còn thúc đẩy sự tăng trưởng và sự thịnh vượng chung của nền kinh tế.
 
-Trong các mô-đun tiếp theo, chúng ta sẽ khám phá hai hình thức tiền tệ "nổi tiếng" hiện nay: Bitcoin và stablecoin. Bằng cách xem xét chúng qua các tiêu chí đã thảo luận trong phần này, chúng ta sẽ khám phá ra cách chúng đang thực hiện các chức năng tiền tệ của mình và cách mà chúng có thể mang lại lợi ích lớn lao cho xã hội.
+Trong các mô-đun tiếp theo, chúng ta sẽ khám phá hai hình thức tiền tệ "nổi tiếng" hiện nay: Bitcoin và [stablecoin](https://planb.academy/resources/glossary/stablecoin). Bằng cách xem xét chúng qua các tiêu chí đã thảo luận trong phần này, chúng ta sẽ khám phá ra cách chúng đang thực hiện các chức năng tiền tệ của mình và cách mà chúng có thể mang lại lợi ích lớn lao cho xã hội.
 
 Từ hình thức hàng đổi hàng cho đến sự phát minh ra tiền xu và tiền giấy, tiền tệ đã trải qua một loạt các biến đổi để thích nghi với nhu cầu thay đổi liên tục của xã hội. Đến với chương tiếp theo, chúng ta sẽ hướng sự chú ý của mình đến sự tiến hóa của tiền tệ.
 
@@ -188,8 +188,8 @@ Với tâm trí này, hãy xem xét các hình thức trao đổi chính hoặc 
 2. **Tiền hàng hóa - Commodity Money:** Dùng một loại hàng hoá được đồng ý - chấp nhận vai trò như là tiền để làm phương tiện trung gian thanh toán, như muối hoặc vỏ sò.
 3. **Tiền xu - Coin:** Sử dụng kim loại quý, như vàng hoặc bạc, dưới dạng tiền xu làm phương tiện trung gian thanh toán.
 4. **Tiền giấy được hỗ trợ bởi kim loại quý:** Tiền giấy được hỗ trợ bởi một hàng hóa vật lý, như vàng hoặc bạc.
-5. **Tiền pháp định - Fiat Money:** Đồng tiền không được hỗ trợ bởi một hàng hóa vật lý nhưng có giá trị vì một chính phủ tuyên bố nó là tiền tệ hợp pháp.
-6. **Tiền điện tử - Cryptocurrencies:** Các token kỹ thuật số hoặc ảo sử dụng mật mã học để bảo mật giao dịch và kiểm soát việc tạo ra các đơn vị tiền tệ mới.
+5. **[Tiền pháp định](https://planb.academy/resources/glossary/fiat) - Fiat Money:** Đồng tiền không được hỗ trợ bởi một hàng hóa vật lý nhưng có giá trị vì một chính phủ tuyên bố nó là tiền tệ hợp pháp.
+6. **Tiền điện tử - Cryptocurrencies:** Các token kỹ thuật số hoặc ảo sử dụng [mật mã học](https://planb.academy/resources/glossary/cryptography) để bảo mật giao dịch và kiểm soát việc tạo ra các đơn vị tiền tệ mới.
 
 Bây giờ, hãy cùng xem xét từng cái một để có cái nhìn tổng thể hơn về cách nhân loại đã đi đến được vị trí của ngày hôm nay trên nấc thang tiến hoá tiền tệ.
 
@@ -225,7 +225,7 @@ Mặc dù về mặt kỹ thuật vân là tiền hàng hóa, khi loài người
 
 Hơn nữa, các kim loại như vàng là một trong những nguyên tố trơ nhất trong bảng tuần hoàn, làm cho chúng cực kỳ bền và chống ăn mòn.
 
-Khi công nghệ tiến bộ, vàng và bạc đã trải qua quá trình biến đổi, được nấu chảy, tạo hình và đóng dấu thành tiền xu, làm tăng sự thuận tiện, dễ dàng trong giao dịch. Giá trị và dấu hiệu chuẩn hóa trên những đồng tiền này đã giảm đáng kể các chi phí liên quan đến việc xác minh trọng lượng và độ tinh khiết của kim loại quý. Nhưng, như với hầu hết những điều tốt đẹp khác, luôn có người tìm cách lợi dụng. Việc cắt xén tiền xu trở nên phổ biến, từ cả các cá nhân và từ cả các chính phủ, họ đã cắt bớt một phần của các đồng tiền xu để giảm trọng lượng kim loại quý trong khi cố gắng giữ giá trị bề mặt (giá trị danh nghĩa) của chúng. Đây là hình thức phá giá tiền tệ đầu tiên, điều này gây ra lạm phát.
+Khi công nghệ tiến bộ, vàng và bạc đã trải qua quá trình biến đổi, được nấu chảy, tạo hình và đóng dấu thành tiền xu, làm tăng sự thuận tiện, dễ dàng trong giao dịch. Giá trị và dấu hiệu chuẩn hóa trên những đồng tiền này đã giảm đáng kể các chi phí liên quan đến việc xác minh trọng lượng và độ tinh khiết của kim loại quý. Nhưng, như với hầu hết những điều tốt đẹp khác, luôn có người tìm cách lợi dụng. Việc cắt xén tiền xu trở nên phổ biến, từ cả các cá nhân và từ cả các chính phủ, họ đã cắt bớt một phần của các đồng tiền xu để giảm trọng lượng kim loại quý trong khi cố gắng giữ giá trị bề mặt (giá trị danh nghĩa) của chúng. Đây là hình thức phá giá tiền tệ đầu tiên, điều này gây ra [lạm phát](https://planb.academy/resources/glossary/inflation).
 
 Tệ hơn, khi thế giới trở nên toàn cầu hơn, vàng và bạc trở nên cồng kềnh để vận chuyển và giao dịch, đặc biệt là đối với những người đi biển.
 
@@ -239,7 +239,7 @@ Hãy nghĩ về điều này: không còn phải vác theo những túi vàng n�
 
 Nhưng giống như bất kỳ công nghệ mới nào, vấn đề bắt đầu xuất hiện.
 
-Đầu tiên, các kho vàng, nhận ra rằng khách hàng của họ hiếm khi quay lại để rút vàng, bắt đầu phát hành thêm nhiều tờ giấy chứng nhận không không được đảm bảo bằng vàng, dẫn đến việc tạo ra hệ thống ngân hàng dự trữ một phần đầu tiên, một cách bí mật (các ngân hàng chỉ giữ một phần của tiền gửi của khách hàng dưới dạng dự trữ và cho vay phần còn lại). Và ngay cả khi các quốc gia cố gắng dùng vàng để đảm bảo cho tiền tệ của mình, họ thường lạm dụng hệ thống, dẫn đến những rối loạn kinh tế.
+Đầu tiên, các kho vàng, nhận ra rằng khách hàng của họ hiếm khi quay lại để rút vàng, bắt đầu phát hành thêm nhiều tờ giấy chứng nhận không không được đảm bảo bằng vàng, dẫn đến việc tạo ra hệ thống ngân hàng [dự trữ một phần](https://planb.academy/resources/glossary/fractional-reserves) đầu tiên, một cách bí mật (các ngân hàng chỉ giữ một phần của tiền gửi của khách hàng dưới dạng dự trữ và cho vay phần còn lại). Và ngay cả khi các quốc gia cố gắng dùng vàng để đảm bảo cho tiền tệ của mình, họ thường lạm dụng hệ thống, dẫn đến những rối loạn kinh tế.
 
 Thứ hai, tiền giấy được đảm bảo bằng kim loại không miễn nhiễm với việc làm giả. Ngay cả với các tính năng bảo mật tiên tiến (chất lượng giấy, mực in, hoạ tiết, công nghệ in...), kẻ làm giả vẫn có thể tạo ra những tờ tiền giả khó bị phát hiện.
 
@@ -473,9 +473,9 @@ Chào mừng đến với Mô-đun số 2, nơi chúng ta sẽ khám phá thế 
 
 ### Bitcoin là cái gì?
 
-Bitcoin là một loại tiền tệ số phi tập trung, không cần tin cậy và không cần phép. Điều đó nghe có vẻ khó hiểu, vì vậy chúng ta hãy giải thích. Vì không có chính phủ hay tổ chức nào kiểm soát Bitcoin, bạn không cần phải tin tưởng bất kỳ bên thứ ba nào hoặc cần sự cho phép của bất kỳ ai để có thể sử dụng nó. Thay vào đó, nó được duy trì bởi một mạng lưới người dùng trên toàn thế giới, những người xác nhận và xử lý các giao dịch trên cái được gọi là blockchain.
+Bitcoin là một loại tiền tệ số phi tập trung, không cần tin cậy và không cần phép. Điều đó nghe có vẻ khó hiểu, vì vậy chúng ta hãy giải thích. Vì không có chính phủ hay tổ chức nào kiểm soát Bitcoin, bạn không cần phải tin tưởng bất kỳ bên thứ ba nào hoặc cần sự cho phép của bất kỳ ai để có thể sử dụng nó. Thay vào đó, nó được duy trì bởi một mạng lưới người dùng trên toàn thế giới, những người xác nhận và xử lý các [giao dịch](https://planb.academy/resources/glossary/transaction-tx) trên cái được gọi là blockchain.
 
-Hãy nghĩ về blockchain như một cuốn sổ cái (ledger) khổng lồ hoặc một bảng tính kỹ thuật số lưu trữ bản ghi của mọi giao dịch được thực hiện thông qua mạng lưới Bitcoin. Vì bất kỳ ai trên toàn cầu có kết nối internet đều có thể theo dõi, xác nhận hoặc xử lý giao dịch, điều đó đảm bảo rằng loại tiền tệ này an toàn và không thể làm giả.
+Hãy nghĩ về blockchain như một cuốn [sổ cái](https://planb.academy/resources/glossary/ledger) (ledger) khổng lồ hoặc một bảng tính kỹ thuật số lưu trữ bản ghi của mọi giao dịch được thực hiện thông qua mạng lưới Bitcoin. Vì bất kỳ ai trên toàn cầu có kết nối internet đều có thể theo dõi, xác nhận hoặc xử lý giao dịch, điều đó đảm bảo rằng loại tiền tệ này an toàn và không thể làm giả.
 
 Bitcoin cũng độc đáo ở chỗ nó có nguồn cung hạn chế. Sẽ chỉ có (xấp xỉ) 21 triệu bitcoin được tạo ra, điều này tạo ra sự khan hiếm, giống như vàng và các kim loại quý khác. Sự khan hiếm này là một phần của những gì tạo nên giá trị cho bitcoin.
 
@@ -489,26 +489,26 @@ Trước khi Bitcoin được tạo ra, một số người tiên phong đã đ�
 
 #### Các Cypherpunks
 
-Các Cypherpunks là một nhóm những người yêu công nghệ nổi loạn đã tập hợp cùng nhau vào những năm 80 để đấu tranh cho tự do cá nhân và quyền tự do dân sự bằng một công cụ mạnh mẽ: mật mã học. Họ tin rằng khả năng mã hóa thông tin sẽ cho mọi người lấy lại được quyền kiểm soát từ các cơ quan quyền lực tập trung. Hãy tưởng tượng bạn có thể giữ thông tin liên lạc trực tuyến của mình riêng tư và an toàn khỏi những ánh mắt tò mò - đó là điều họ đang đấu tranh cho!
+Các [Cypherpunks](https://planb.academy/resources/glossary/cypherpunks) là một nhóm những người yêu công nghệ nổi loạn đã tập hợp cùng nhau vào những năm 80 để đấu tranh cho tự do cá nhân và quyền tự do dân sự bằng một công cụ mạnh mẽ: mật mã học. Họ tin rằng khả năng mã hóa thông tin sẽ cho mọi người lấy lại được quyền kiểm soát từ các cơ quan quyền lực tập trung. Hãy tưởng tượng bạn có thể giữ thông tin liên lạc trực tuyến của mình riêng tư và an toàn khỏi những ánh mắt tò mò - đó là điều họ đang đấu tranh cho!
 
 Một trong những kết quả đáng chú ý nhất của các Cypherpunks là danh sách gửi thư Cypherpunks (Cypherpunks mailing list), được thành lập vào năm 1992. Thông qua danh sách này, các cá nhân có thể chia sẻ ý tưởng và thảo luận về công nghệ mật mã, khái niệm tiền tệ số và các sáng kiến tập trung vào quyền riêng tư. Điều này dẫn đến sự hình thành của một cộng đồng những người có cùng chí hướng, bao gồm các nhà phát triển - lập trình viên, nhà hoạt động và nhà nghiên cứu.
 
-Ngày nay, những ý tưởng tiên phong của các Cypherpunks tiếp tục định hình sự phát triển mảng kỹ thuật số của chúng ta, trao quyền cho cá nhân với sự kiểm soát lớn hơn đối với dữ liệu và thông tin liên lạc của họ. Một trong những di sản quan trọng nhất của họ là Bitcoin, vì nó kế thừa rất nhiều từ Hashcash— một công nghệ được phát triển bởi Adam Back, một cypherpunk, vào năm 1997 để chống lại thư rác.
+Ngày nay, những ý tưởng tiên phong của các Cypherpunks tiếp tục định hình sự phát triển mảng kỹ thuật số của chúng ta, trao quyền cho cá nhân với sự kiểm soát lớn hơn đối với dữ liệu và thông tin liên lạc của họ. Một trong những di sản quan trọng nhất của họ là Bitcoin, vì nó kế thừa rất nhiều từ [Hashcash](https://planb.academy/resources/glossary/hashcash)— một công nghệ được phát triển bởi Adam Back, một cypherpunk, vào năm 1997 để chống lại thư rác.
 
 Những Cypherpunks đáng chú ý khác bao gồm:
 
 - **Timothy May:** Thành viên sáng lập của Cypherpunks mailing list và đã viết rất nhiều về mật mã học và quyền riêng tư trong suốt những năm 90 và đầu những năm 2000. Các bài viết của ông đã đặt nền móng cho các cuộc thảo luận về quyền riêng tư số và hệ thống tiền mặt điện tử.
 - **Eric Huges:** Một thành viên sáng lập của nhóm Cypherpunks và đồng tác giả của "Bản Tuyên Ngôn Cypherpunk," nhấn mạnh tầm quan trọng của sự riêng tư và ẩn danh trong kỷ nguyên số.
-- **Whitfield Diffie và Martin Hellman:** Phát triển khái niệm về mật mã hóa khóa công khai, cách mạng hóa hoạt động giao tiếp an toàn trên internet.
+- **Whitfield Diffie và Martin Hellman:** Phát triển khái niệm về mật mã hóa [khóa công khai](https://planb.academy/resources/glossary/public-key), cách mạng hóa hoạt động giao tiếp an toàn trên internet.
 - **Julian Assange:** Người sáng lập WikiLeaks, nơi công bố thông tin mật và nhạy cảm để thúc đẩy sự minh bạch và trách nhiệm giải trình.
-- **Bram Cohen:** Tạo ra BitTorrent, một giao thức chia sẻ tệp ngang hàng giúp phân phối nội dung phi tập trung và tăng tốc độ tải xuống.
+- **Bram Cohen:** Tạo ra BitTorrent, một giao thức chia sẻ tệp [ngang hàng](https://planb.academy/resources/glossary/peertopeer-p2p) giúp phân phối nội dung phi tập trung và tăng tốc độ tải xuống.
 - **John Gilmore:** Một doanh nhân theo chủ nghĩa tự do, đồng sáng lập Quỹ tiền phương điện tử (Elecotronic Frontier Foundation - EFF) và ủng hộ quyền kỹ thuật số và quyền riêng tư trực tuyến.
 
 ...và danh sách còn tiếp tục.
 
 #### David Chaum (Cha đẻ của tiền kỹ thuật số)
 
-Vào đầu những năm 1980, David Chaum cách mạng hóa thế giới tiền kỹ thuật số với công trình nghiên cứu tiên phong về "chữ ký mù." Điều này cho phép ký mã hoá một thông điệp mà không cần biết nội dung của nó, đảm bảo sự riêng tư và an toàn trong giao dịch số. Năm 1982, David Chaum đã đưa ra ý tưởng về Ecash, một hệ thống tiền mặt điện tử ẩn danh sử dụng mật mã học, sau đó được triển khai thông qua công ty Digicash của ông.
+Vào đầu những năm 1980, David Chaum cách mạng hóa thế giới tiền kỹ thuật số với công trình nghiên cứu tiên phong về "[chữ ký mù](https://planb.academy/resources/glossary/blind-signature)." Điều này cho phép ký mã hoá một thông điệp mà không cần biết nội dung của nó, đảm bảo sự riêng tư và an toàn trong giao dịch số. Năm 1982, David Chaum đã đưa ra ý tưởng về [Ecash](https://planb.academy/resources/glossary/ecash-david-chaum), một hệ thống tiền mặt điện tử ẩn danh sử dụng mật mã học, sau đó được triển khai thông qua công ty Digicash của ông.
 
 Mặc dù Digicash đã được sử dụng như một hệ thống thanh toán vi mô tại một ngân hàng ở Mỹ từ năm 1995 đến 1998, Chaum cuối cùng đã phải nộp đơn xin phá sản. Tuy nhiên, những ý tưởng đổi mới của ông đã truyền cảm hứng cho người khác khám phá về tiền kỹ thuật số, mở đường cho sự phát triển của các loại tiền tệ mã hóa hiện đại, như Bitcoin.
 
@@ -522,7 +522,7 @@ Mặc dù cuối cùng không thành công, E-gold là một bước tiến quan
 
 Với sự tăng trưởng vũ bão của Bitcoin, nhiều người lầm tưởng rằng đó là loại tiền kỹ thuật số đầu tiên từng tồn tại. Tuy nhiên, như bạn có thể thấy, giả định này hoàn toàn không đúng sự thật. Sự xuất hiện của Bitcoin là kết quả của hàng thập kỷ nghiên cứu và thử nghiệm bởi những người tiên phong trong lĩnh vực mật mã học. Không có những đóng góp của các cá nhân trên và nhiều người khác, Bitcoin có thể đã không bao giờ được tạo ra. Mặc dù những loại tiền kỹ thuật số sớm này cuối cùng đã thất bại, Bitcoin đã học hỏi từ những sai lầm của họ, cuối cùng trở thành loại tiền kỹ thuật số mà chúng ta biết đến ngày nay.
 
-Và cũng phải nói rằng, nếu không có một cá nhân... hoặc nhóm (chúng ta không chắc chắn), Bitcoin sẽ không tồn tại. Đó chính là Satoshi Nakamoto. Người sáng tạo bí ẩn.
+Và cũng phải nói rằng, nếu không có một cá nhân... hoặc nhóm (chúng ta không chắc chắn), Bitcoin sẽ không tồn tại. Đó chính là [Satoshi Nakamoto](https://planb.academy/resources/glossary/nakamoto-satoshi). Người sáng tạo bí ẩn.
 
 #### Satoshi Nakamoto
 
@@ -536,7 +536,7 @@ Sự biến mất bí ẩn của Satoshi Nakamoto đã dẫn đến nhiều lý 
 
 Mặc dù chúng ta có thể không biết Satoshi là ai, chúng ta có một bức tranh rõ ràng hơn về ý định của ông đằng sau Bitcoin. Ông đã tạo ra Bitcoin như là cách để phản ứng lại với Cuộc khủng hoảng tài chính toàn cầu năm 2008 và sự mất lòng tin vào hệ thống ngân hàng truyền thống và tiền tệ do chính phủ kiểm soát.
 
-Trong các giao tiếp trực tuyến của mình, ông đã bày tỏ sự hoài nghi đối với bản chất tập trung của tiền tệ và ngân hàng, làm nổi bật sự nguy hiểm của việc tin rằng các ngân hàng trung ương sẽ không làm mất giá tiền tệ của họ. Thông điệp được gắn vào khối Bitcoin đầu tiên - Bitcoin Genesis Block, là:
+Trong các giao tiếp trực tuyến của mình, ông đã bày tỏ sự hoài nghi đối với bản chất tập trung của tiền tệ và ngân hàng, làm nổi bật sự nguy hiểm của việc tin rằng các ngân hàng trung ương sẽ không làm mất giá tiền tệ của họ. Thông điệp được gắn vào [khối](https://planb.academy/resources/glossary/block) Bitcoin đầu tiên - Bitcoin Genesis Block, là:
 
 "The Times 03/Jan/2009 Thủ tướng chuẩn bị đưa ra gói cứu trợ thứ hai cho các ngân hàng."
 
@@ -553,7 +553,7 @@ Tóm lại, Bitcoin đã cách mạng hóa cách chúng ta tư duy về tiền t
 
 - **Ngang hàng:** Bitcoin cho phép các cá nhân gửi và nhận thanh toán trực tiếp mà không cần qua trung gian, như ngân hàng hay công ty xử lý thanh toán.
 - **Phi tập trung:** Bitcoin hoạt động trên một mạng lưới phi tập trung, nghĩa là không có một cơ quan hay quyền lực tập trung nào kiểm soát đồng tiền này.
-- **An toàn:** Các giao dịch Bitcoin được bảo mật bằng cách sử dụng mã hóa, rất khó để làm giả hoặc lặp chi đồng tiền này.
+- **An toàn:** Các giao dịch Bitcoin được bảo mật bằng cách sử dụng mã hóa, rất khó để làm giả hoặc [lặp chi](https://planb.academy/resources/glossary/double-spending-attack) đồng tiền này.
 - **Nguồn cung hạn chế & Có thể chia nhỏ:** Nguồn cung bitcoin là có hạn—chỉ với xấp xỉ 21 triệu đồng tiền sẽ tồn tại—đồng thời, nó có thể được chia nhỏ đến tám chữ số thập phân, cho phép thực hiện giao dịch chỉ với một phần nhỏ của một cent. Sự khan hiếm này được thiết kế để tạo giá trị cho đồng tiền và ngăn chặn lạm phát.
 - **Bán ẩn danh:** Mặc dù các giao dịch Bitcoin không hoàn toàn ẩn danh, chúng cung cấp một mức độ riêng tư và ẩn danh mà các phương thức thanh toán truyền thống không có.
 
@@ -575,14 +575,14 @@ Hãy bắt đầu!
 
 Như đã thảo luận trong phần giới thiệu của mô-đun này, Bitcoin độc đáo ở chỗ đây là lần đầu tiên trong lịch sử chúng ta có một đồng tiền kỹ thuật số ngang hàng phi tập trung thực sự hoạt động và được sử dụng rộng rãi. Điều này có nghĩa là thay vì dựa vào một thực thể tập trung như ngân hàng hay chính phủ để quản lý giao dịch, nó được quản lý bởi một mạng lưới các bên tham gia làm việc cùng nhau. Cách tiếp cận đổi mới này cho phép chúng ta giao dịch với nhau mà không cần đến các bên trung gian.
 
-Khi so sánh với các hệ thống ngân hàng truyền thống, mặc dù Bitcoin hoạt động khác biệt về mặt chức năng, nhưng các vai trò mà nó phải thực hiện không khác biệt. Ví dụ, cả ngân hàng và Bitcoin đều phải:
+Khi so sánh với các hệ thống ngân hàng truyền thống, mặc dù Bitcoin hoạt động khác biệt về mặt chức năng, nhưng các vai trò mà nó phải thực hiện không khác biệt. [Ví](https://planb.academy/resources/glossary/wallet) dụ, cả ngân hàng và Bitcoin đều phải:
 
 1. Xác thực và xử lý giao dịch,
 2. Giám sát giao dịch để đảm bảo không có gian lận hay hành vi xấu,
 3. Đảm bảo mọi thứ được cập nhật, hoạt động mượt mà và an toàn.
    Trong khi các ngân hàng thực hiện những chức năng này một cách nội bộ, giúp họ kiểm soát hoàn toàn quy trình, Bitcoin lại yêu cầu sự hợp tác của cộng đồng để thực hiện những chức năng này. Nói cách khác, để Bitcoin có thể tái tạo những quy trình này trong một hệ thống phi tập trung, Bitcoin phải giao khoán việc thực hiện từng nhiệm vụ này để đảm bảo rằng không có cá nhân hay thực thể tập trung nào kiểm soát quá mức hệ thống.
 
-Để đạt được thành tựu cách mạng này, Bitcoin đã chia những nhiệm vụ này thành ba vai trò chính: các nốt (nodes), thợ đào (miners) và các nhà phát triển (developers). Ở đó, các nốt xác minh giao dịch, thiết lập và thực thi các quy tắc, thợ đào sắp xếp và xác nhận giao dịch, và các nhà phát triển giữ cho mạng lưới được cập nhật và đề xuất các nâng cấp. Bằng cách phân phối những nhiệm vụ này cho những thành phần tham gia chính, Bitcoin đã tạo ra một hệ thống an toàn, minh bạch và có trách nhiệm với tất cả người dùng.
+Để đạt được thành tựu cách mạng này, Bitcoin đã chia những nhiệm vụ này thành ba vai trò chính: các [nốt](https://planb.academy/resources/glossary/node) (nodes), [thợ đào](https://planb.academy/resources/glossary/miner) (miners) và các nhà phát triển (developers). Ở đó, các nốt xác minh giao dịch, thiết lập và thực thi các quy tắc, thợ đào sắp xếp và xác nhận giao dịch, và các nhà phát triển giữ cho mạng lưới được cập nhật và đề xuất các nâng cấp. Bằng cách phân phối những nhiệm vụ này cho những thành phần tham gia chính, Bitcoin đã tạo ra một hệ thống an toàn, minh bạch và có trách nhiệm với tất cả người dùng.
 
 Vì vậy, hãy cùng xem xét từng vai trò này…
 
@@ -590,7 +590,7 @@ Vì vậy, hãy cùng xem xét từng vai trò này…
 
 #### Các nốt - Node
 
-Các nốt là thành phần thiết yếu đối với tính toàn vẹn và an toàn của mạng lưới Bitcoin. Chúng đóng vai trò là những người canh giữ cánh cổng của hệ thống, đảm bảo rằng các giao dịch được xử lý chính xác và theo các quy tắc đồng thuận đặt trước. Mỗi nốt tải xuống và xác minh một bản sao đầy đủ của blockchain ở máy tính của mình, đó chính là một sổ cái số ghi lại mọi giao dịch từng được thực hiện trên mạng lưới Bitcoin. Thông qua sự đồng thuận, các nốt đồng ý về tính hợp lệ của từng giao dịch và đảm bảo rằng các quy tắc đang được tuân thủ. Điều này có nghĩa là nếu ai đó cố gắng gian lận hệ thống, ví dụ như gửi nhiều bitcoin hơn số họ thực sự có hoặc cố gắng chi tiêu cùng một bitcoin hai lần - lặp chi, các nốt sẽ từ chối giao dịch đó.
+Các nốt là thành phần thiết yếu đối với tính toàn vẹn và an toàn của mạng lưới Bitcoin. Chúng đóng vai trò là những người canh giữ cánh cổng của hệ thống, đảm bảo rằng các giao dịch được xử lý chính xác và theo các quy tắc [đồng thuận](https://planb.academy/resources/glossary/consensus) đặt trước. Mỗi nốt tải xuống và xác minh một bản sao đầy đủ của blockchain ở máy tính của mình, đó chính là một sổ cái số ghi lại mọi giao dịch từng được thực hiện trên mạng lưới Bitcoin. Thông qua sự đồng thuận, các nốt đồng ý về tính hợp lệ của từng giao dịch và đảm bảo rằng các quy tắc đang được tuân thủ. Điều này có nghĩa là nếu ai đó cố gắng gian lận hệ thống, ví dụ như gửi nhiều bitcoin hơn số họ thực sự có hoặc cố gắng chi tiêu cùng một bitcoin hai lần - lặp chi, các nốt sẽ từ chối giao dịch đó.
 
 Để làm rõ hơn về ý tưởng này của sự đồng thuận, khi những nhà phát triển đề xuất các thay đổi hoặc nâng cấp cho Bitcoin, các nốt đóng vai trò trong việc chấp nhận hoặc từ chối những thay đổi này. Họ làm điều này bằng cách nâng cấp phần mềm của mình lên phiên bản mới hoặc tiếp tục chạy phiên bản cũ. Quá trình này thường liên quan đến các cuộc thảo luận và tranh luận trong cộng đồng Bitcoin để đạt được sự đồng thuận. Tuy nhiên, sự đồng thuận của Bitcoin không đen trắng như một máy bỏ phiếu. Đa số không nhất thiết là người chiến thắng. Nếu một số cá nhân không đồng ý với sự thay đổi, họ có thể khởi xướng một đồng tiền mới được phái sinh từ Bitcoin. Bây giờ, Bitcoin gốc tồn tại mà không có sự thay đổi và một cái mới ra đời với sự thay đổi. Thông qua việc mua và bán, cộng đồng quyết định phiên bản nào họ coi là có giá trị hơn. Cơ chế đồng thuận này đảm bảo rằng bất kỳ thay đổi nào được thực hiện đối với giao thức Bitcoin đều được cả cộng đồng đồng ý, việc bất kỳ cá nhân hoặc nhóm nào thao túng hệ thống cho lợi ích của riêng họ là rất khó xảy ra.
 
@@ -598,7 +598,7 @@ Cũng quan trọng là phải lưu ý rằng một nốt chỉ đơn giản là 
 
 #### Thợ đào
 
-Ngược lại, thợ đào Bitcoin đóng một vai trò quan trọng trong việc ghi chép, vì họ chịu trách nhiệm sắp xếp và xác nhận các giao dịch. Để làm điều này, thợ đào sử dụng máy tính chuyên dụng để thực hiện một chức năng gọi là băm (hashing). Không đi sâu vào chi tiết kỹ thuật của việc băm, hãy tập trung vào việc thợ đào cạnh tranh với nhau để thêm các giao dịch mới vào blockchain, sổ cái công khai của các giao dịch. Đổi lại, thợ đào được thưởng bằng bitcoin mới tạo và phí giao dịch cho bất kỳ giao dịch nào được xử lý. Quy trình đào coin được thiết kế để có độ khó, sự cạnh tranh và tính ngẫu nhiên, với chỉ một số lượng hạn chế bitcoin mới được phát hành mỗi năm, đảm bảo rằng nguồn cung bitcoin được hạn chế và giá trị của chúng được duy trì. Không có thợ đào, các giao dịch sẽ không được xử lý.
+Ngược lại, thợ đào Bitcoin đóng một vai trò quan trọng trong việc ghi chép, vì họ chịu trách nhiệm sắp xếp và xác nhận các giao dịch. Để làm điều này, thợ đào sử dụng máy tính chuyên dụng để thực hiện một chức năng gọi là [băm](https://planb.academy/resources/glossary/hash-function) (hashing). Không đi sâu vào chi tiết kỹ thuật của việc băm, hãy tập trung vào việc thợ đào cạnh tranh với nhau để thêm các giao dịch mới vào blockchain, sổ cái công khai của các giao dịch. Đổi lại, thợ đào được thưởng bằng bitcoin mới tạo và [phí giao dịch](https://planb.academy/resources/glossary/transaction-fees) cho bất kỳ giao dịch nào được xử lý. Quy trình [đào coin](https://planb.academy/resources/glossary/mining) được thiết kế để có độ khó, sự cạnh tranh và tính ngẫu nhiên, với chỉ một số lượng hạn chế bitcoin mới được phát hành mỗi năm, đảm bảo rằng nguồn cung bitcoin được hạn chế và giá trị của chúng được duy trì. Không có thợ đào, các giao dịch sẽ không được xử lý.
 Xét rằng các thợ đào phải cạnh tranh với nhau để xử lý giao dịch và được thưởng cho việc làm này, sự cạnh tranh này giảm thiểu khả năng một thợ đào đơn lẻ hoặc một thực thể nào đó có thể kiểm soát mạng lưới và khuyến khích các thợ đào hành động một cách trung thực và tuân theo các quy tắc. Nếu một thợ đào cố gắng gian lận hoặc phá vỡ các quy tắc, họ sẽ đối mặt với nguy cơ mất phần thưởng của mình, vì vậy có một động lực mạnh mẽ để họ tuân theo các quy tắc.
 
 #### Nhà phát triển
@@ -619,7 +619,7 @@ _**Ghi chú bên lề:** Quan trọng là phải nhấn mạnh rằng bản ch�
 
 Mọi giao dịch Bitcoin bắt đầu với việc khởi tạo, khi người gửi, trong trường hợp này là Alice, tạo ra một giao dịch và chỉ định người nhận, Bob, và số lượng, 0.00100000 bitcoin. Nốt liên kết với ví của Alice sau đó truyền phát giao dịch đến mạng lưới, nơi các nốt xác nhận tính hợp lệ của nó, và nó được gửi đến các thợ đào để xác nhận.
 
-Tại thời điểm này, giao dịch được nhập vào cái gọi là mempool, cơ bản là phòng chờ cho các giao dịch sẵn sàng được thêm vào blockchain. Hãy nghĩ đến nó như là một danh sách các giao dịch đang chờ được xử lý, giống như những giao dịch bạn thấy trên bảng sao kê thẻ tín dụng của mình, đã được khởi xướng nhưng đang chờ được xử lý. Một khi giao dịch đã được khởi xướng và đang ở trong mempool, nó giờ đây nằm trong tay của các thợ đào.
+Tại thời điểm này, giao dịch được nhập vào cái gọi là [mempool](https://planb.academy/resources/glossary/mempool), cơ bản là phòng chờ cho các giao dịch sẵn sàng được thêm vào blockchain. Hãy nghĩ đến nó như là một danh sách các giao dịch đang chờ được xử lý, giống như những giao dịch bạn thấy trên bảng sao kê thẻ tín dụng của mình, đã được khởi xướng nhưng đang chờ được xử lý. Một khi giao dịch đã được khởi xướng và đang ở trong mempool, nó giờ đây nằm trong tay của các thợ đào.
 
 #### Xác nhận giao dịch
 
@@ -682,7 +682,7 @@ Trong khi các đồng tiền pháp định dễ bị lạm phát và đã thể
 Mặc dù bitcoin chưa được chấp nhận rộng rãi như tiền pháp định, nhưng bản chất ngang hàng, thời gian giao dịch nhanh và phí thấp làm cho nó ngày càng trở thành một phương tiện trung gian thanh toán hấp dẫn, đặc biệt là cho các giao dịch xuyên biên giới. Điều này có được là nhờ:
 
 - **Di động - Portable:** Bitcoin, với tính chất kỹ thuật số của mình, có khả năng dịch chuyển xuyên biên giới và không cần thông qua trung gian bởi các cá nhân, làm cho nó trở thành một phương tiện trung gian thanh toán thuận tiện và dễ tiếp cận. Mặc dù một số đồng tiền pháp định cũng cung cấp giải pháp kỹ thuật số, nhưng những người ở các quốc gia đang phát triển hoặc bị chiến tranh có thể gặp khó khăn trong việc tiếp cận các dịch vụ ngân hàng đáp ứng nhu cầu này. Bản chất phi tập trung của Bitcoin làm cho nó có thể tiếp cận bởi bất kỳ ai có kết nối internet, cung cấp một lựa chọn thay thế khả thi cho các hệ thống ngân hàng truyền thống ở những khu vực có sự hạn chế về tiếp cận dịch vụ tài chính.
-- **Dễ chia nhỏ - Divisible:** Khả năng dễ chia nhỏ tốt của bitcoin là một trong những ưu điểm chính của nó để trở thành tiền tệ. Mỗi bitcoin có thể chia nhỏ đến 8 chữ số thập phân, đơn vị nhỏ nhất, một Satoshi, chỉ đáng giá một phần nhỏ của một cent. Tùy thuộc vào phương thức giao dịch, tức là lớp cơ sở hoặc lớp thứ hai, điều này làm cho bitcoin rất linh hoạt để thích ứng với các giao dịch ở mọi kích cỡ, từ những mua sắm nhỏ đến các khoản đầu tư lớn.
+- **Dễ chia nhỏ - Divisible:** Khả năng dễ chia nhỏ tốt của bitcoin là một trong những ưu điểm chính của nó để trở thành tiền tệ. Mỗi bitcoin có thể chia nhỏ đến 8 chữ số thập phân, đơn vị nhỏ nhất, một [Satoshi](https://planb.academy/resources/glossary/satoshi-sat), chỉ đáng giá một phần nhỏ của một cent. Tùy thuộc vào phương thức giao dịch, tức là lớp cơ sở hoặc lớp thứ hai, điều này làm cho bitcoin rất linh hoạt để thích ứng với các giao dịch ở mọi kích cỡ, từ những mua sắm nhỏ đến các khoản đầu tư lớn.
 - **Được chấp nhận rộng rãi - Accepted:** Mặc dù sự chấp nhận bitcoin chưa phải là phổ biến, nhưng việc ngày càng được nhiều thương nhân, tổ chức và cá nhân trên toàn thế giới áp dụng cho thấy rằng nó đang trở nên được chấp nhận rộng rãi hơn như một hình thức thanh toán hợp lệ.
 
 ### Đơn vị kế toán
@@ -756,7 +756,7 @@ Trong phần này, chúng ta sẽ khám phá các lớp giao dịch, dù là b�
 
 Blockchain của Bitcoin được cấu thành từ các khối, như tên gọi của nó. Những khối này có kích thước tối đa theo lý thuyết là 4 megabyte. _Tuy nhiên, kích thước khối trung bình tại thời điểm viết bài là khoảng 1.5mb._ Do giới hạn này, chỉ có một số lượng hạn chế các giao dịch mà Bitcoin có thể xử lý mỗi giây, là từ bảy đến mười giao dịch mỗi giây (tps).
 
-Vì vậy, bạn có thể tự hỏi: Làm thế nào mà blockchain của Bitcoin có thể cạnh tranh với các mạng lưới như Visa hay Mastercard, vốn có thể xử lý các giao dịch ở mức [1,700 tps](https://towardsdatascience.com/the-blockchain-scalability-problem-the-race-for-visa-like-transaction-speed-5cce48f9d44)?
+Vì vậy, bạn có thể tự hỏi: Làm thế nào mà blockchain của Bitcoin có thể cạnh tranh với các mạng lưới như Visa hay Mastercard, vốn có thể xử lý các giao dịch ở mức [1,700 tps](https://web.archive.org/web/20221120063743/https://towardsdatascience.com/the-blockchain-scalability-problem-the-race-for-visa-like-transaction-speed-5cce48f9d44)?
 
 Câu trả lời đơn giản. Nó không cạnh tranh với các mạng lưới đó.
 So sánh blockchain của Bitcoin với Visa hoặc Mastercard giống như so sánh một con tàu công-te-nơ (container) quốc tế với quầy thanh toán tại một cửa hàng vật lý ở địa phương. Con tàu container được thiết kế cho các giao dịch kích thước lớn không thường xuyên, trong khi quầy thanh toán được dựng nên để xử lý các giao dịch nhỏ với tần suất cao. Mặc dù cả hai đều di chuyển hàng hóa, việc so sánh chúng giống như so sánh táo với cam.
@@ -786,7 +786,7 @@ Bây giờ, chúng ta chuyển đến nghiên cứu những gì bạn nên làm 
 
 ### Bảo vệ an toàn cho bitcoin của bạn
 
-Điều làm cho Bitcoin trở thành một cuộc cách mạng là lần đầu tiên trong lịch sử, chúng ta có thể tự quản lý tài sản kỹ thuật số. Điều này không phải là sự nhấn mạnh quá mức! Giống như cách chúng ta có thể cất giữ tiền mặt dưới gối, chúng ta cũng có thể làm điều tương tự với bitcoin, nhưng bằng cách kỹ thuật số. Tuy nhiên, mức độ kiểm soát mới này cũng đi kèm với những trách nhiệm mới cho chúng ta. Để giữ an toàn cho bitcoin của mình, chúng ta phải học cách bảo mật nó một cách đúng đắn. Điều này có nghĩa là phải thực hiện các bước để bảo vệ chống sự mất mát, trộm cắp và các nỗ lực hack.
+Điều làm cho Bitcoin trở thành một cuộc cách mạng là lần đầu tiên trong lịch sử, chúng ta có thể [tự quản lý](https://planb.academy/resources/glossary/selfcustody) tài sản kỹ thuật số. Điều này không phải là sự nhấn mạnh quá mức! Giống như cách chúng ta có thể cất giữ tiền mặt dưới gối, chúng ta cũng có thể làm điều tương tự với bitcoin, nhưng bằng cách kỹ thuật số. Tuy nhiên, mức độ kiểm soát mới này cũng đi kèm với những trách nhiệm mới cho chúng ta. Để giữ an toàn cho bitcoin của mình, chúng ta phải học cách bảo mật nó một cách đúng đắn. Điều này có nghĩa là phải thực hiện các bước để bảo vệ chống sự mất mát, trộm cắp và các nỗ lực hack.
 
 #### Lưu trữ bitcoin của bạn ở đâu
 
@@ -800,9 +800,9 @@ Một ví dụ phổ biến của ví lưu ký là tài khoản trên sàn giao 
 Ngoài ra, có có vô số giải pháp ví lưu ký khác dành cho thiết bị di động giúp bạn dễ dàng truy cập vào bitcoin của mình. Những ví này thường thân thiện với người dùng và mang đến một phương pháp đơn giản để bạn quản lý bitcoin của mình, nhưng chúng vẫn giữ chìa khóa của bitcoin của bạn.
 
 **Ví không lưu ký - Ví không giữ hộ - Ví tự quản**
-Ví tự quản là loại ví Bitcoin mà bạn là người duy nhất quản lý tài sản của mình, nghĩa là bạn có toàn quyền kiểm soát các khóa riêng tư của mình. Khóa riêng tư giống như mật khẩu của ví và được sử dụng để ký và khởi tạo giao dịch. Không có chúng, bạn không thể truy cập hoặc chuyển bitcoin của mình.
+Ví tự quản là loại ví Bitcoin mà bạn là người duy nhất quản lý tài sản của mình, nghĩa là bạn có toàn quyền kiểm soát các [khóa riêng tư](https://planb.academy/resources/glossary/private-key) của mình. Khóa riêng tư giống như mật khẩu của ví và được sử dụng để ký và khởi tạo giao dịch. Không có chúng, bạn không thể truy cập hoặc chuyển bitcoin của mình.
 
-Ví tự quản mang lại một mức độ bảo mật và riêng tư cao hơn so với ví giữ hộ vì bạn là người duy nhất chịu trách nhiệm về sự an toàn cho tài sản của mình. Ví dụ về ví tự quản bao gồm ví cứng như [Coldcard](https://store.coinkite.com/store/coldcard) và [Trezor](https://trezor.io/), là các thiết bị vật lý lưu trữ khóa riêng tư của bạn ngoại tuyến và cung cấp một lớp bảo mật bổ sung. Các ví tự quản phổ biến khác là ví phần mềm như [Sparrow](https://sparrowwallet.com/), [Electrum](https://electrum.org/#home), và [Blockstream Green](https://blockstream.com/green/), có thể được tải xuống và cài đặt trên máy tính hoặc thiết bị di động của bạn.
+Ví tự quản mang lại một mức độ bảo mật và riêng tư cao hơn so với ví giữ hộ vì bạn là người duy nhất chịu trách nhiệm về sự an toàn cho tài sản của mình. Ví dụ về ví tự quản bao gồm [ví cứng](https://planb.academy/resources/glossary/hardware-wallet) như [Coldcard](https://store.coinkite.com/store/coldcard) và [Trezor](https://trezor.io/), là các thiết bị vật lý lưu trữ khóa riêng tư của bạn ngoại tuyến và cung cấp một lớp bảo mật bổ sung. Các ví tự quản phổ biến khác là ví phần mềm như [Sparrow](https://sparrowwallet.com/), [Electrum](https://electrum.org/#home), và [Blockstream Green](https://blockstream.com/green/), có thể được tải xuống và cài đặt trên máy tính hoặc thiết bị di động của bạn.
 
 Mặc dù không thể khuyến nghị một ví cụ thể ở khoá học này, chúng tôi rất khuyến khích bạn kiểm soát bitcoin của mình thông qua giải pháp tự quản lý hoặc quản lý hợp tác, bao gồm việc chọn một ví phù hợp với nhu cầu và sở thích của bạn. Việc nghiên cứu kỹ lưỡng trước khi quyết định lựa chọn một ví nào đó là rất quan trọng để đảm bảo rằng nó phù hợp với yêu cầu về bảo mật và khả năng sử dụng của bạn.\_
 Mặc dù ví giữ hộ có vẻ tiện lợi, nhưng chúng đi kèm với những rủi ro đáng kể. Bằng cách giao quyền kiểm soát chìa khóa riêng tư của mình cho một bên thứ ba, bạn thực sự đang trao quyền kiểm soát số tiền của mình cho họ. Nếu người giữ quyền kiểm soát mất khả năng thanh toán, bị hack, hoặc đóng cửa, bạn có thể mất quyền truy cập vào bitcoin của mình. Và điều này đã xảy ra không ít lần, với những ví dụ nổi bật như vụ hack Mt. Gox và QuadrigaCX dẫn đến mất tiền của khách hàng, hoặc FTX, Voyager, BlockFi, và Celsius đã sụp đổ thảm khốc, dẫn đến việc mất tiền của khách hàng. Đặc biệt đối với việc tiết kiệm, việc tự quản lý ví và chịu trách nhiệm bảo vệ bitcoin của bản thân là rất quan trọng.
@@ -811,7 +811,7 @@ Mặc dù ví giữ hộ có vẻ tiện lợi, nhưng chúng đi kèm với nh�
 
 Sau khi bạn đã lựa chọn được một ví, cuộc vui chưa kết thúc. Bây giờ là lúc để giảm thiểu rủi ro mất mát. Để bảo vệ bitcoin của mình, hãy xem xét những bước sau sau khi chọn ví của mình:
 
-1. Đầu tiên và quan trọng nhất, sao lưu ví của bạn khi tự quản lý. Ví phần cứng đi kèm với một cụm từ khôi phục (recovery seed phrase), một tập hợp các từ có thể được sử dụng để khôi phục chìa khóa riêng tư của bạn trong trường hợp thiết bị bị mất hoặc hỏng. Tạo một bản sao vật lý, như một tấm lưu trữ hạt giống bằng kim loại, của cụm từ khôi phục này và lưu trữ nó ở một nơi an toàn. Việc giữ cụm từ khôi phục này an toàn là rất quan trọng. KHÔNG BAO GIỜ chia sẻ nó với bất kỳ ai.
+1. Đầu tiên và quan trọng nhất, sao lưu ví của bạn khi tự quản lý. Ví phần cứng đi kèm với một [cụm từ khôi phục](https://planb.academy/resources/glossary/recovery-phrase) (recovery seed phrase), một tập hợp các từ có thể được sử dụng để khôi phục chìa khóa riêng tư của bạn trong trường hợp thiết bị bị mất hoặc hỏng. Tạo một bản sao vật lý, như một tấm lưu trữ hạt giống bằng kim loại, của cụm từ khôi phục này và lưu trữ nó ở một nơi an toàn. Việc giữ cụm từ khôi phục này an toàn là rất quan trọng. KHÔNG BAO GIỜ chia sẻ nó với bất kỳ ai.
 2. Khi bảo vệ một lượng lớn bitcoin vượt quá ngưỡng bạn không muốn mất, việc tìm hiểu các lựa chọn lập kế hoạch di sản cho những sự kiện không lường trước được như việc bạn qua đời là rất quan trọng. Điều này đảm bảo rằng gia đình và người thân của bạn có thể truy cập và quản lý bitcoin của bạn một cách hiệu quả.
 3. Hãy cảnh giác với các nỗ lực lừa đảo và các trò bịp bợm khác. Kẻ lừa đảo thường cố gắng lừa bạn cung cấp quyền truy cập vào bitcoin của mình bằng cách giả mạo là một công ty hoặc cá nhân đáng tin cậy. Không có công ty uy tín nào mà lại đi yêu cầu bạn cung cấp chìa khóa riêng tư của mình cả, vì vậy đừng bao giờ chia sẻ chìa khóa riêng tư của bạn với bất kỳ ai và luôn xác minh tính xác thực của bất kỳ trang web hoặc cá nhân nào trước khi gửi bitcoin.
 
@@ -1072,14 +1072,14 @@ Bạn có thể tự hỏi: Vấn đề ở đây là gì?
 
 Gửi tiền về nước qua dịch vụ chuyển tiền như Western Union không hề miễn phí. Nó tốn phí, và không chỉ một ít, mà là một khoản tiền đáng kể.
 
-Gửi 100 đô la Mỹ về Tonga phải chịu một khoản phí [12.61 đô la](https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) cộng thêm mất 8.60 đô la do tỷ giá hối đoái bất lợi. Điều này có nghĩa là hơn 21% tổng số tiền gửi đi vào túi của Western Union, một tập đoàn đa quốc gia. Kết quả là, một khoản tiền đáng kể xứng đáng thuộc về các gia đình Tonga lại chảy vào túi của nhà cung cấp dịch vụ chuyển tiền.
+Gửi 100 đô la Mỹ về Tonga phải chịu một khoản phí [12.61 đô la](https://web.archive.org/web/20230322172617/https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) cộng thêm mất 8.60 đô la do tỷ giá hối đoái bất lợi. Điều này có nghĩa là hơn 21% tổng số tiền gửi đi vào túi của Western Union, một tập đoàn đa quốc gia. Kết quả là, một khoản tiền đáng kể xứng đáng thuộc về các gia đình Tonga lại chảy vào túi của nhà cung cấp dịch vụ chuyển tiền.
 Bạn có thể tưởng tượng được lợi ích khi có thêm 21% thu nhập không?
 
 Hơn nữa, xét đến việc GDP của Tonga là [469 triệu đô la](https://tradingeconomics.com/tonga/gdp) vào năm 2021, và 45.5% trong số đó đến từ kiều hối, phí chuyển tiền cao ngất ngưởng có nghĩa là Tonga đang mất thêm 45.2 triệu đô la. Số tiền này sẽ tăng GDP của đất nước thêm 9.6% nếu không mất đi vì trả phí chuyển kiều hối.
 
 Và nếu bạn nghĩ Tonga là trường hợp duy nhất, hãy nghĩ lại.
 
-Dưới đây là một số ví dụ về số tiền mà Western Union [tính phí](https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) khi gửi 100 đô la Mỹ đến một số quốc gia khác:
+Dưới đây là một số ví dụ về số tiền mà Western Union [tính phí](https://web.archive.org/web/20230322172617/https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) khi gửi 100 đô la Mỹ đến một số quốc gia khác:
 
 - **Trung Quốc:** phí 21.21 đô la + mất 2.60 đô la do tỷ giá (mất 23.81%)
 - **Canada, Mỹ, Mexico:** phí 16.86 đô la + mất 1.20 đô la do tỷ giá (mất 18.06%)
@@ -1291,8 +1291,8 @@ Nhưng Bitcoin cũng cạnh tranh với các phương thức giao dịch lớp h
 #### Hiểu lầm thứ sáu: Bitcoin chủ yếu được sử dụng cho các hoạt động bất hợp pháp
 
 Mặc dù đã có nhiều nghiên cứu bác bỏ các tuyên bố sai lầm này, Bitcoin vẫn thường xuyên bị chỉ trích là chủ yếu chỉ được sử dụng cho hoạt động bất hợp pháp. Một lần nữa, điều này rất xa rời với thực tế.
-Một [nghiên cứu](https://cryptoforinnovation.org/resources/Analysis_of_Bitcoin_in_Illicit_Finance.pdf) do cựu phó giám đốc CIA thực hiện đã phát hiện ra rằng "những phát biểu chung chung về việc sử dụng Bitcoin trong các hoạt động tài chính phi pháp được phóng đại đáng kể." Thực tế, kể từ năm 2016, ít hơn 1% tổng khối lượng giao dịch của Bitcoin được sử dụng cho các hoạt động phi pháp. Đối chiếu lại, "một số người ước tính nền kinh tế ngầm chiếm 11% đến 12% [tổng sản phẩm quốc nội](https://www.investopedia.com/articles/markets/032916/how-big-underground-economy-america.asp) của Mỹ," phần lớn được thực hiện qua đồng đô la Mỹ.
-Và theo một báo cáo của Chainalysis vào năm 2020, hoạt động phi pháp chỉ chiếm khoảng [0.34%](https://www.europol.europa.eu/cms/sites/default/files/documents/Europol Spotlight - Cryptocurrencies - Tracing the evolution of criminal finances.pdf) tổng số giao dịch Bitcoin.
+Một [nghiên cứu](https://web.archive.org/web/20210413122400/https://cryptoforinnovation.org/resources/Analysis_of_Bitcoin_in_Illicit_Finance.pdf) do cựu phó giám đốc CIA thực hiện đã phát hiện ra rằng "những phát biểu chung chung về việc sử dụng Bitcoin trong các hoạt động tài chính phi pháp được phóng đại đáng kể." Thực tế, kể từ năm 2016, ít hơn 1% tổng khối lượng giao dịch của Bitcoin được sử dụng cho các hoạt động phi pháp. Đối chiếu lại, "một số người ước tính nền kinh tế ngầm chiếm 11% đến 12% [tổng sản phẩm quốc nội](https://www.investopedia.com/articles/markets/032916/how-big-underground-economy-america.asp) của Mỹ," phần lớn được thực hiện qua đồng đô la Mỹ.
+Và theo một báo cáo của Chainalysis vào năm 2020, hoạt động phi pháp chỉ chiếm khoảng [0.34%](https://www.europol.europa.eu/cms/sites/default/files/documents/Europol%20Spotlight%20-%20Cryptocurrencies%20-%20Tracing%20the%20evolution%20of%20criminal%20finances.pdf Spotlight - Cryptocurrencies - Tracing the evolution of criminal finances.pdf) tổng số giao dịch Bitcoin.
 
 Tuy nhiên, ngay cả với những bằng chứng này, những phát biểu sai lệch vẫn tiếp tục được những người có quyền lực đưa ra, như Bộ trưởng Tài chính Mỹ Janet Yellen [tuyên bố](https://home.treasury.gov/news/press-releases/jy0023), "Tiền mã hóa đã được sử dụng để rửa tiền lợi nhuận từ hoạt động buôn bán ma túy trực tuyến; chúng đã trở thành công cụ tài trợ cho khủng bố."
 
@@ -1476,7 +1476,7 @@ Cuối cùng, tương lai của tài chính phi tập trung nằm ở những ng
 
 <chapterId>0b6f7ce6-69be-5735-b34c-b1822ff23356</chapterId>
 
-Trong thế giới toàn cầu hóa ngày nay, việc tiếp cận dịch vụ tài chính là một yếu tố quan trọng để tham gia và đạt được sự độc lập về kinh tế. Mặc dù vậy, quá nhiều cá nhân vẫn bị loại trừ khỏi hệ thống ngân hàng truyền thống, và phụ nữ thường chịu đựng nhiều nhất từ sự loại trừ này. Đáng chú ý, [một phần tư](https://www.worldbank.org/en/publication/globalfindex) dân số toàn cầu vẫn không có tài khoản ngân hàng, ở các quốc gia như Ả Rập Saudi, [36.5%](https://content.11fs.com/article/financial-exclusion-and-the-gender-gap-in-the-middle-east#:~:text=In%20the%20last%20few%20years,63.5%25%20%2D%20a%20huge%20shift.) phụ nữ thiếu quyền tiếp cận các dịch vụ ngân hàng cơ bản, ngăn cản họ tham gia đầy đủ vào nền kinh tế và xã hội của đất nước mình.
+Trong thế giới toàn cầu hóa ngày nay, việc tiếp cận dịch vụ tài chính là một yếu tố quan trọng để tham gia và đạt được sự độc lập về kinh tế. Mặc dù vậy, quá nhiều cá nhân vẫn bị loại trừ khỏi hệ thống ngân hàng truyền thống, và phụ nữ thường chịu đựng nhiều nhất từ sự loại trừ này. Đáng chú ý, [một phần tư](https://www.worldbank.org/en/publication/globalfindex) dân số toàn cầu vẫn không có tài khoản ngân hàng, ở các quốc gia như Ả Rập Saudi, [36.5%](https://www.11fs.com/article/financial-exclusion-and-the-gender-gap-in-the-middle-east#:~:text=In%20the%20last%20few%20years,63.5%25%20%2D%20a%20huge%20shift.) phụ nữ thiếu quyền tiếp cận các dịch vụ ngân hàng cơ bản, ngăn cản họ tham gia đầy đủ vào nền kinh tế và xã hội của đất nước mình.
 
 Dưới đây là chỉ một vài ví dụ về những điều kiện mà phụ nữ trên thế giới vẫn phải chịu đựng ngày nay:
 

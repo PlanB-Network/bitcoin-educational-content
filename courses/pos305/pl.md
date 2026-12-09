@@ -24,6 +24,10 @@ Stworzony przez Alekosa i Basa, a zaadaptowany przez melontwist i asi0, ten kurs
 
 <chapterId>785ed2bc-94ae-4962-a26a-edf5742a3c72</chapterId>
 
+⚠️ **Krytyczny alert bezpieczeństwa (7 sierpnia 2026):** krytyczna podatność dotycząca BTCPay Server jest aktywnie wykorzystywana i może prowadzić do utraty środków. Natychmiast zaktualizuj swoją instancję do **wersji 2.4.2** przez `Admin Dashboard > Server > Maintenance > Update`, a następnie sprawdź, czy w stopce wyświetla się `2.4.2`. Jeśli nie możesz zaktualizować od razu, wyłącz swój BTCPay Server. Po aktualizacji musisz również całkowicie odświeżyć swoje macaroons oraz plik `macaroons.db`, całkowicie odświeżyć ciągi uwierzytelniające wszelkich innych backendów Lightning, a jeśli wygenerowałeś gorący portfel on-chain wewnątrz BTCPay Server — przenieś te środki i utwórz portfel od nowa. Integratorzy powinni dodatkowo zaktualizować NBXplorer do wersji 2.6.10. Źródło: [Informacje o wydaniu BTCPay Server 2.4.2](https://github.com/btcpayserver/btcpayserver/releases/tag/v2.4.2).
+
+https://planb.academy/tutorials/business/point-of-sale/btcpay-server-update-7033a305-8404-4cba-8324-4c7eb679016b
+
 
 Witamy w kursie POS 305 na serwerze BTCPay!
 
@@ -74,7 +78,7 @@ Po słowach wypowiedzianych przez Nicolasa nadszedł czas, aby rozpocząć budow
 Co oznacza open source i co składa się na taki projekt?
 
 
-FOSS oznacza Wolne i Otwarte Oprogramowanie. Pierwszy z nich odnosi się do warunków, które pozwalają każdemu kopiować, modyfikować, a nawet rozpowszechniać wersje oprogramowania (nawet w celach zarobkowych). Drugi odnosi się do otwartego udostępniania kodu źródłowego, zachęcając społeczeństwo do jego współtworzenia i ulepszania.
+[FOSS](https://planb.academy/resources/glossary/foss) oznacza Wolne i Otwarte Oprogramowanie. Pierwszy z nich odnosi się do warunków, które pozwalają każdemu kopiować, modyfikować, a nawet rozpowszechniać wersje oprogramowania (nawet w celach zarobkowych). Drugi odnosi się do otwartego udostępniania kodu źródłowego, zachęcając społeczeństwo do jego współtworzenia i ulepszania.
 
 Przyciąga to doświadczonych użytkowników entuzjastycznie nastawionych do współtworzenia oprogramowania, którego już używają i z którego czerpią wartość, co z czasem okazuje się być korzystniejsze niż oprogramowanie prawnie zastrzeżone. Jest to zgodne z etosem Bitcoin, że "informacja pragnie być wolna" Łączy ludzi z pasją, którzy tworzą społeczność i jest po prostu zabawniejszy. Podobnie jak Bitcoin, FOSS jest nieunikniony.
 
@@ -122,13 +126,13 @@ Fundacja BTCPay Server, która umożliwiła Alekosowi i Basowi napisanie tego ku
 Jest to ćwiczenie w klasie, więc jeśli sam bierzesz udział w tym kursie, nie możesz go wykonać, ale możesz przejść przez to ćwiczenie. Aby ukończyć to zadanie, minimalna liczba osób wynosi od 9 do 11.
 
 
-Ćwiczenie rozpoczyna się po obejrzeniu wprowadzenia "Jak działa Bitcoin i Blockchain" BBC.
+Ćwiczenie rozpoczyna się po obejrzeniu wprowadzenia "Jak działa Bitcoin i [Blockchain](https://planb.academy/resources/glossary/blockchain)" BBC.
 
 
 :::video id=c20b6df7-0c3a-4785-94b9-42ef59093acc:::
 
 
-To ćwiczenie wymaga udziału co najmniej dziewięciu osób. Ćwiczenie to ma na celu fizyczne zapoznanie się z działaniem Bitcoin. Odgrywając każdą rolę w sieci, będziesz mieć interaktywny i zabawny sposób nauki. To ćwiczenie nie obejmuje Lightning Network.
+To ćwiczenie wymaga udziału co najmniej dziewięciu osób. Ćwiczenie to ma na celu fizyczne zapoznanie się z działaniem Bitcoin. Odgrywając każdą rolę w sieci, będziesz mieć interaktywny i zabawny sposób nauki. To ćwiczenie nie obejmuje [Lightning Network](https://planb.academy/resources/glossary/lightning-network).
 
 
 ### Przykład; Wymaga 9 / 11 osób
@@ -192,7 +196,7 @@ Klienci kupują produkt w sklepie z Bitcoin.
   - Transakcja została prawidłowo podpisana ("odblokowana" przez klienta)
   - Jeśli tak nie jest, transakcja nie zostanie rozpropagowana w sieci, a jeśli tak, to zostanie rozpropagowana i wstrzymana w oczekiwaniu.
   - Sprzedawcy mogą sprawdzić, czy transakcja jest oczekująca.
-- Jeden komputer jest "losowo" wybierany, aby zaproponować sfinalizowanie proponowanej transakcji poprzez nadanie zawierającego ją "bloku"; jeśli się sprawdzi, otrzyma nagrodę w postaci BTC.
+- Jeden komputer jest "losowo" wybierany, aby zaproponować sfinalizowanie proponowanej transakcji poprzez nadanie zawierającego ją "[bloku](https://planb.academy/resources/glossary/block)"; jeśli się sprawdzi, otrzyma nagrodę w postaci BTC.
   - OPCJONALNE/ZAAWANSOWANE - zamiast losowo wybierać komputer, symuluj Mining poprzez rzucanie kośćmi przez komputery, aż do uzyskania z góry określonego wyniku (np. wybrany zostanie ten, który jako pierwszy wyrzuci podwójną szóstkę)
   - Może również odtworzyć, co by się stało, gdyby dwa komputery wygrały w przybliżeniu jednocześnie, powodując podział łańcucha.
   - Komputery sprawdzają ważność, aktualizują / dodają rekordy do swoich ksiąg, jeśli reguły są spełnione, i transmitują blok do rówieśników.
@@ -234,7 +238,7 @@ Zdefiniuj następujące kluczowe terminy wprowadzone w poprzedniej sekcji:
 
 
 - Węzeł
-- Mempool
+- [Mempool](https://planb.academy/resources/glossary/mempool)
 - Docelowy poziom trudności
 - Blok
 
@@ -242,7 +246,7 @@ Zdefiniuj następujące kluczowe terminy wprowadzone w poprzedniej sekcji:
 **Omówić znaczenie niektórych dodatkowych terminów jako grupa:**
 
 
-Blockchain, transakcja, podwójny wydatek, bizantyjski problem generałów, Mining, Proof of Work (PoW), funkcja Hash, Block reward, Blockchain, najdłuższy łańcuch, atak 51%, wyjście, blokada wyjścia, zmiana, satoshis, klucz publiczny/prywatny, Address, kryptografia klucza publicznego, podpis cyfrowy, Wallet
+Blockchain, transakcja, podwójny wydatek, bizantyjski problem generałów, Mining, Proof of Work (PoW), funkcja Hash, Block reward, Blockchain, najdłuższy łańcuch, atak 51%, wyjście, blokada wyjścia, zmiana, [satoshis](https://planb.academy/resources/glossary/satoshi-sat), [klucz publiczny](https://planb.academy/resources/glossary/public-key)/prywatny, Address, [kryptografia](https://planb.academy/resources/glossary/cryptography) klucza publicznego, [podpis cyfrowy](https://planb.academy/resources/glossary/digital-signature), Wallet
 
 
 # Przedstawiamy serwer BTCPay
@@ -263,7 +267,7 @@ Blockchain, transakcja, podwójny wydatek, bizantyjski problem generałów, Mini
 Celem tego bloku kursu będzie ogólne zrozumienie oprogramowania BTCPay Server. W środowisku współdzielonym zaleca się śledzenie demonstracji instruktora i podążanie za podręcznikiem BTCPay Server, aby podążać za nauczycielem. Dowiesz się, jak utworzyć Wallet za pomocą wielu metod. Przykłady obejmują konfiguracje Hot Wallet i portfele sprzętowe połączone za pośrednictwem BTCPay Server Vault. Cele te występują w środowisku demonstracyjnym, wyświetlanym i udostępnianym przez instruktora kursu.
 
 
-Jeśli śledzisz ten kurs samodzielnie, możesz znaleźć listę hostów innych firm do celów demonstracyjnych na stronie https://directory.btcpayserver.org/filter/hosts. Zdecydowanie odradzamy korzystanie z tych opcji innych firm jako środowisk produkcyjnych, ale służą one właściwym celom jako wprowadzenie do korzystania z Bitcoin i BTCPay Server.
+Jeśli śledzisz ten kurs samodzielnie, możesz znaleźć listę hostów innych firm do celów demonstracyjnych na stronie https://docs.btcpayserver.org/Deployment/ThirdPartyHosting/. Zdecydowanie odradzamy korzystanie z tych opcji innych firm jako środowisk produkcyjnych, ale służą one właściwym celom jako wprowadzenie do korzystania z Bitcoin i BTCPay Server.
 
 
 Jako stażysta BTCPay Server Rockstar możesz mieć wcześniejsze doświadczenie w konfigurowaniu węzła Bitcoin. Ten kurs będzie specjalnie dostosowany do stosu oprogramowania BTCPay Server.
@@ -573,7 +577,7 @@ W tej sekcji dowiedziałeś się:
 ### Co jest zaangażowane w generowanie kluczy Bitcoin?
 
 
-Portfele Bitcoin po utworzeniu tworzą tak zwany "seed". W ostatnim celu utworzyłeś "seed", Seria słów wygenerowanych wcześniej jest również znana jako frazy Mnemonic. seed służy do uzyskiwania indywidualnych kluczy Bitcoin i jest używany do wysyłania lub odbierania Bitcoin. Frazy seed nigdy nie powinny być udostępniane stronom trzecim lub niezaufanym partnerom.
+Portfele Bitcoin po utworzeniu tworzą tak zwany "[seed](https://planb.academy/resources/glossary/seed)". W ostatnim celu utworzyłeś "seed", Seria słów wygenerowanych wcześniej jest również znana jako frazy Mnemonic. seed służy do uzyskiwania indywidualnych kluczy Bitcoin i jest używany do wysyłania lub odbierania Bitcoin. Frazy seed nigdy nie powinny być udostępniane stronom trzecim lub niezaufanym partnerom.
 
 
 Generowanie seed odbywa się zgodnie ze standardem branżowym znanym jako "Hierarchical Deterministic" (HD).
@@ -596,7 +600,7 @@ Address jest wyprowadzany z klucza publicznego za pomocą "algorytmu haszująceg
 
 
 
-- Adresy zaczynające się od `bc1...` powoli przechodzą do bardzo popularnych adresów. Są one znane jako (natywne) adresy SegWit. Oferują one lepszą strukturę opłat niż inne wspomniane adresy. Natywne adresy SegWit używają kodowania Bech32 i pozwalają tylko na małe litery.
+- Adresy zaczynające się od `bc1...` powoli przechodzą do bardzo popularnych adresów. Są one znane jako (natywne) adresy [SegWit](https://planb.academy/resources/glossary/segwit). Oferują one lepszą strukturę opłat niż inne wspomniane adresy. Natywne adresy SegWit używają kodowania Bech32 i pozwalają tylko na małe litery.
 
 
 
@@ -618,7 +622,7 @@ Klucze publiczne są obecnie rzadziej używane w praktyce. Z czasem użytkownicy
 
 
 
-- Portfele HD używają jednak innej struktury. `xpub...`, `ypub...` lub `zpub...` są nazywane rozszerzonymi kluczami publicznymi, a raczej xpub. Klucze te są używane do wyprowadzania wielu kluczy publicznych, ponieważ są częścią HD Wallet. Ponieważ xpub przechowuje zapisy całej historii użytkownika, co oznacza przeszłe i przyszłe transakcje, nigdy nie należy udostępniać ich niezaufanym stronom.
+- Portfele HD używają jednak innej struktury. `xpub...`, `ypub...` lub `zpub...` są nazywane rozszerzonymi kluczami publicznymi, a raczej [xpub](https://planb.academy/resources/glossary/xpub). Klucze te są używane do wyprowadzania wielu kluczy publicznych, ponieważ są częścią HD Wallet. Ponieważ xpub przechowuje zapisy całej historii użytkownika, co oznacza przeszłe i przyszłe transakcje, nigdy nie należy udostępniać ich niezaufanym stronom.
 
 
 ### Podsumowanie umiejętności
@@ -670,7 +674,7 @@ Portfele Hot to najwygodniejszy sposób interakcji z Bitcoin za pośrednictwem o
 Osoby fizyczne przenoszą swoje Bitcoin do Cold Wallet, ponieważ mogą odizolować klucze prywatne od Internetu. Usunięcie połączenia internetowego z równania zmniejsza ryzyko złośliwego oprogramowania, oprogramowania szpiegującego i zamiany kart SIM. Uważa się, że pamięć Cold jest lepsza od pamięci Hot pod względem bezpieczeństwa i autonomii, o ile podjęte zostaną odpowiednie środki ostrożności w celu uniknięcia utraty kluczy prywatnych Bitcoin. Pamięć Cold jest najbardziej odpowiednia dla dużych ilości Bitcoin, które nie są przeznaczone do częstego wydawania ze względu na złożoność konfiguracji Wallet.
 
 
-Istnieją różne metody przechowywania kluczy Bitcoin w pamięci Cold, od portfeli papierowych po portfele mózgowe, portfele sprzętowe lub, od początku, plik Wallet. Większość portfeli używa BIP 39 do generate frazy seed. Jednak w ramach podstawowego oprogramowania Bitcoin nie osiągnięto jeszcze konsensusu w sprawie jego używania. Oprogramowanie Bitcoin Core nadal generate plik Wallet.dat, który należy przechowywać w bezpiecznej lokalizacji offline.
+Istnieją różne metody przechowywania kluczy Bitcoin w pamięci Cold, od portfeli papierowych po portfele mózgowe, portfele sprzętowe lub, od początku, plik Wallet. Większość portfeli używa [BIP](https://planb.academy/resources/glossary/bip) 39 do generate frazy seed. Jednak w ramach podstawowego oprogramowania Bitcoin nie osiągnięto jeszcze konsensusu w sprawie jego używania. Oprogramowanie Bitcoin Core nadal generate plik Wallet.dat, który należy przechowywać w bezpiecznej lokalizacji offline.
 
 
 ### Podsumowanie umiejętności
@@ -717,7 +721,7 @@ BTCPay Server składa się z następujących standardowych funkcji Wallet:
 - Rescan
 - Pull Payments
 - Wypłaty
-- PSBT
+- [PSBT](https://planb.academy/resources/glossary/psbt)
 - Ustawienia ogólne
 
 
@@ -732,8 +736,8 @@ Administratorzy mogą zobaczyć transakcje przychodzące i wychodzące dla On-Ch
 | --------------- | -------------------------------------------------- |
 | Aplikacja       | Płatność została otrzymana za pośrednictwem faktury utworzonej przez aplikację |
 | Faktura         | Płatność została otrzymana za pośrednictwem faktury |
-| Payjoin         | Nieopłacone, licznik czasu faktury jeszcze nie wygasł |
-| Payjoin-ujawniony | UTXO został ujawniony poprzez propozycję payjoin w fakturze |
+| [Payjoin](https://planb.academy/resources/glossary/payjoin)         | Nieopłacone, licznik czasu faktury jeszcze nie wygasł |
+| Payjoin-ujawniony | [UTXO](https://planb.academy/resources/glossary/utxo) został ujawniony poprzez propozycję payjoin w fakturze |
 | Żądanie płatności | Płatność została otrzymana za pośrednictwem żądania płatności |
 | Wypłata         | Płatność została wysłana poprzez wypłatę lub zwrot |
 
@@ -1131,7 +1135,7 @@ W opcji Lightning Wallet na lewym pasku menu administratorzy serwerów znajdą �
 #### Informacje o węźle wewnętrznym
 
 
-Administratorzy serwerów mogą kliknąć informacje o węźle wewnętrznym i sprawdzić status serwera (Online / Offline) oraz ciąg połączenia dla Clearnet lub Tor.
+Administratorzy serwerów mogą kliknąć informacje o węźle wewnętrznym i sprawdzić status serwera (Online / Offline) oraz ciąg połączenia dla Clearnet lub [Tor](https://planb.academy/resources/glossary/tor).
 
 
 ![image](assets/en/033.webp)
@@ -2379,10 +2383,10 @@ bitcoin-lightning-cli.sh getlog
 #### Dzienniki węzła Bitcoin
 
 
-Oprócz [przeglądania dzienników](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) kontenera bitcoind, można również użyć dowolnego z [poleceń bitcoin-cli](https://developer.Bitcoin.org/reference/RPC/index.html)
+Oprócz [przeglądania dzienników](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) kontenera bitcoind, można również użyć dowolnego z [poleceń bitcoin-cli](https://developer.bitcoin.org/reference/rpc/index.html)
 
 
-[(otwiera nowe okno)](https://developer.Bitcoin.org/reference/RPC/index.html), aby uzyskać informacje z węzła Bitcoin. BTCPay zawiera skrypt umożliwiający łatwą komunikację z węzłem Bitcoin.
+[(otwiera nowe okno)](https://developer.bitcoin.org/reference/rpc/index.html), aby uzyskać informacje z węzła Bitcoin. BTCPay zawiera skrypt umożliwiający łatwą komunikację z węzłem Bitcoin.
 
 
 W folderze btcpayserver-docker pobierz informacje Blockchain za pomocą węzła:

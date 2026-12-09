@@ -755,7 +755,7 @@ Muri make, gukurikirana Wallet birakora ataco bigutera ku nzira ya pruned iyo ur
 
 
 
-Igikoresho ca SPV (*Simplified Payment Verification*), canke igikoresho gifise uburemere buke, kigumya gusa imitwe y’amabuye, atari amakuru y’ibikorwa, kandi cizigira izindi node zishitse kugira ngo kironke ikimenyamenya c’uko ibikorwa biri mu gice (ibimenyamenya vya Merkle biciye ku biti) gifise umutwe. Iciyumviro co kugenzura amahera yoroshe si gishasha, kuko cashikirijwe na Satoshi Nakamoto ubwiwe mu gice ca 8 c’Igitabu Cera.
+Igikoresho ca [SPV](https://planb.academy/resources/glossary/spv-node-light-node) (*Simplified Payment Verification*), canke igikoresho gifise uburemere buke, kigumya gusa imitwe y’amabuye, atari amakuru y’ibikorwa, kandi cizigira izindi node zishitse kugira ngo kironke ikimenyamenya c’uko ibikorwa biri mu gice (ibimenyamenya vya [Merkle](https://planb.academy/resources/glossary/merkle-tree) biciye ku biti) gifise umutwe. Iciyumviro co kugenzura amahera yoroshe si gishasha, kuko cashikirijwe na Satoshi Nakamoto ubwiwe mu gice ca 8 c’Igitabu Cera.
 
 
 
@@ -809,7 +809,7 @@ Umuntu akoresha PC yo hagati arashobora gushiramwo urudodo rwa pruned kugira ngo
 
 
 
-Full node iguma ari umuti mwiza nimba ushaka kwigenga mu gukoresha Bitcoin kandi ntugaruke mu nyuma ku gukoresha biteye imbere nk'indexer, Lightning node, canke mbere Block explorer. Ivyo nyene ni vyo tuzokwihweza muri iki cigwa!
+Full node iguma ari umuti mwiza nimba ushaka kwigenga mu gukoresha Bitcoin kandi ntugaruke mu nyuma ku gukoresha biteye imbere nk'indexer, [Lightning](https://planb.academy/resources/glossary/lightning-network) node, canke mbere Block explorer. Ivyo nyene ni vyo tuzokwihweza muri iki cigwa!
 
 
 
@@ -870,7 +870,7 @@ https://planb.academy/tutorials/node/bitcoin/bitcoin-core-mac-windows-9684ab02-e
 
 
 
-[Bitcoin Knots ni Fork ya Bitcoin core], icungiwe na Luka Dashjr. Ni umukiriya nyamukuru w’ubundi buryo bwo gushitsa amasezerano ya Bitcoin. Ihuye neza n’ibindi bice vy’urubuga (ntabwo ari Hard Fork nka Bitcoin Cash), naho biri ukwo itanga ibindi bintu, harimwo n’amahitamwo y’ingingo ngenderwako y’ugutanga amakuru ataboneka muri Core, canke ikoreshwa cane cane ku buryo busanzwe kugira ngo igabanye ivyo bamwe babona ko ari spam.
+[Bitcoin Knots ni Fork ya Bitcoin core](https://bitcoinknots.org/), icungiwe na Luka Dashjr. Ni umukiriya nyamukuru w’ubundi buryo bwo gushitsa amasezerano ya Bitcoin. Ihuye neza n’ibindi bice vy’urubuga (ntabwo ari Hard Fork nka Bitcoin Cash), naho biri ukwo itanga ibindi bintu, harimwo n’amahitamwo y’ingingo ngenderwako y’ugutanga amakuru ataboneka muri Core, canke ikoreshwa cane cane ku buryo busanzwe kugira ngo igabanye ivyo bamwe babona ko ari spam.
 
 
 
@@ -989,7 +989,7 @@ https://planb.academy/tutorials/node/bitcoin/mynode-a481fef3-2fd3-4df3-91c0-112c
 
 
 
-[RaspiBlitz ni umugambi w’inkomoko yuguruye 100%](uruhusha rwa MIT) rwo gushiramwo urudodo rwa Bitcoin n’urudodo rwa Lightning kuri Raspberry Pi. Gusa n’uwukureho ishusho, uyifungure, hanyuma ukurikire umupfumu kugira ngo ugire urudodo rukora-mu-gasanduku kuri Raspberry Pi yawe. Ivyo bikoresho vy’imbere y’igihe na vyo nyene biraboneka ku bandi, akenshi bikaba biri hagati y’amadolari 300 n’amadolari 400, bivanye n’ibikoresho. RaspiBlitz kandi itanga urutonde rw’ibindi bikoresho vy’inyongera, vyoroshe gushiramwo.
+[RaspiBlitz ni umugambi w’inkomoko yuguruye 100%](https://docs.raspiblitz.org/)(uruhusha rwa MIT) rwo gushiramwo urudodo rwa Bitcoin n’urudodo rwa Lightning kuri Raspberry Pi. Gusa n’uwukureho ishusho, uyifungure, hanyuma ukurikire umupfumu kugira ngo ugire urudodo rukora-mu-gasanduku kuri Raspberry Pi yawe. Ivyo bikoresho vy’imbere y’igihe na vyo nyene biraboneka ku bandi, akenshi bikaba biri hagati y’amadolari 300 n’amadolari 400, bivanye n’ibikoresho. RaspiBlitz kandi itanga urutonde rw’ibindi bikoresho vy’inyongera, vyoroshe gushiramwo.
 
 
 
@@ -1434,7 +1434,7 @@ Umbrel itanga uburyo bubiri butandukanye:
 
 
 
-- [**Ingoro y’Umutaka**](https://umutaka.com/umutaka-inzu): iyi ni mini-server yiteguye gukoreshwa, yateguwe kandi itunganijwe neza na umbrelOS. Igizwe n’ibintu bikomeye, ntibivuga, bihuye na Ethernet, bifise NVMe SSD (ishobora gushika kuri 4TB), 16GB RAM, na CPU y’ibihimba bine. Urabisaba, ukabishiramwo, hanyuma ukaja kuri `umbrel.local`. Ushobora kugira Umutaka ukora mu minota mikeyi. Ukwo ni kwo guhitamwo gutera no gukina.
+- [**Ingoro y’Umutaka**](https://umbrel.com/umbrel-home): iyi ni mini-server yiteguye gukoreshwa, yateguwe kandi itunganijwe neza na umbrelOS. Igizwe n’ibintu bikomeye, ntibivuga, bihuye na Ethernet, bifise NVMe SSD (ishobora gushika kuri 4TB), 16GB RAM, na CPU y’ibihimba bine. Urabisaba, ukabishiramwo, hanyuma ukaja kuri `umbrel.local`. Ushobora kugira Umutaka ukora mu minota mikeyi. Ukwo ni kwo guhitamwo gutera no gukina.
 
 
 
@@ -1444,7 +1444,7 @@ Umbrel itanga uburyo bubiri butandukanye:
 
 
 
-- [**umbrelOS**](https://umbrelOS**](https://umbrel.com/umbrelos): iyi ni yo nzira yo gukoresha ushobora kwishiramwo wewe nyene ku bikoresho vyawe bwite (mini-PC, NUC, umunara, laptop yihariye...). Ufise Interface imwe n’iyi App Store nk’iyo uri ku nzu y’umutaka.
+- [**umbrelOS**](https://umbrel.com/umbrelos): iyi ni yo nzira yo gukoresha ushobora kwishiramwo wewe nyene ku bikoresho vyawe bwite (mini-PC, NUC, umunara, laptop yihariye...). Ufise Interface imwe n’iyi App Store nk’iyo uri ku nzu y’umutaka.
 
 
 
@@ -1518,7 +1518,7 @@ Kimwe mu vyiza bihambaye vya Umbrel ku bandi bayihiganwa ni umuryango wayo munin
 
 
 
-Kode ya Umbrel iraboneka ku mugaragaro (ushobora kuyibona, Fork, no kuyihindura), ariko ntabwo iri munsi y’uruhusha nyarwo rw’inkomoko yuguruye. Nkako, umbrelOS ikwiragizwa hakurikijwe uruhusha rwa [*PolyForm 1.0.0*](https://polyformproject.org/licenses/noncommercial/1.0.0/), naho nyene ibikoresho bimwebimwe bijanye n’iterambere biboneka hakurikijwe uruhusha rwa MIT.
+Kode ya Umbrel iraboneka ku mugaragaro (ushobora kuyibona, Fork, no kuyihindura), ariko ntabwo iri munsi y’uruhusha nyarwo rw’inkomoko yuguruye. Nkako, umbrelOS ikwiragizwa hakurikijwe uruhusha rwa [*PolyForm 1.0.0*](https://polyformproject.org/licenses/noncommercial/1.0.0), naho nyene ibikoresho bimwebimwe bijanye n’iterambere biboneka hakurikijwe uruhusha rwa MIT.
 
 
 
@@ -1616,7 +1616,7 @@ Imbere yo gushiramwo UmbrelOS ku mashine yawe, uzokenera gukora urufunguzo rwa U
 
 
 
-Genda kuri [urubuga rwemewe rwa Umbrel kugira ngo ubone ishusho ya ISO](https://gukuraho. Raba neza ko uhisemwo verisiyo ihuye n'ubwubatsi bwa x86_64 (dosiye yitwa `umbrelos-amd64-usb-installer.iso`). Gukuraho ishusho bishobora gutwara umwanya, kuko ishusho ari nini cane.
+Genda kuri [urubuga rwemewe rwa Umbrel kugira ngo ubone ishusho ya ISO](https://download.umbrel.com/release/latest/umbrelos-amd64-usb-installer.iso). Raba neza ko uhisemwo verisiyo ihuye n'ubwubatsi bwa x86_64 (dosiye yitwa `umbrelos-amd64-usb-installer.iso`). Gukuraho ishusho bishobora gutwara umwanya, kuko ishusho ari nini cane.
 
 
 
@@ -2039,7 +2039,7 @@ Urabe maso kugira ngo ntuhe agaciro kanini cane ku mashine yawe. Iyo RAM iriho k
 
 
 
-Kugira ngo umenye vyinshi ku ngaruka z’umurongo wa `dbcache` ku guhuza kwa mbere, ndagusavye gukora iyi nseguro yakozwe na Jameson Lopp: [*Ingaruka z’Ingano ya DBcache ku Muvuduko wo Guhuza Node ya Bitcoin*]
+Kugira ngo umenye vyinshi ku ngaruka z’umurongo wa `dbcache` ku guhuza kwa mbere, ndagusavye gukora iyi nseguro yakozwe na Jameson Lopp: [*Ingaruka z’Ingano ya DBcache ku Muvuduko wo Guhuza Node ya Bitcoin*](https://blog.lopp.net/effects-dbcache-size-Bitcoin-node-sync-speed/)
 
 
 
@@ -2846,7 +2846,7 @@ IBD imaze kurangira, iyo node yinjira mu buryo bwayo busanzwe bwo gukora: Itangu
 
 
 
-Bitcoin core ishiramwo uburyo bugenewe kugabanya igihe gikenewe imbere y’uko urudodo rukora neza, mu gihe rugumya ingingo ngenderwako y’ukugenzura yigenga: AssumeValid.
+Bitcoin core ishiramwo uburyo bugenewe kugabanya igihe gikenewe imbere y’uko urudodo rukora neza, mu gihe rugumya ingingo ngenderwako y’ukugenzura yigenga: [AssumeValid](https://planb.academy/resources/glossary/assume-valid).
 
 
 
@@ -3343,7 +3343,7 @@ Ku rugero rw'urubuga, turafise kandi:
 
 
 
-Ku mburabuzi, urudodo rwawe ruvugana kuri clearnet, Tor, na I2P. Ivyo bisigura ko abo mu runganwe rwayo bashobora kubona IP yawe ya bose Address, kandi ISP yawe izoshobora kumenya ko uriko ukoresha node ya Bitcoin (naho P2P Transport V2 ituma ISP igora cane gutega yompi). Ivyo si ngombwa ngo bibe ikibazo, ariko niwaba ushaka kwirinda gusohoka kw’ayo makuru, urashobora gufatanya node yawe gusa biciye ku rubuga rwa Tor.
+Ku mburabuzi, urudodo rwawe ruvugana kuri clearnet, Tor, na I2P. Ivyo bisigura ko abo mu runganwe rwayo bashobora kubona IP yawe ya bose Address, kandi ISP yawe izoshobora kumenya ko uriko ukoresha node ya Bitcoin (naho [P2P Transport V2](https://planb.academy/resources/glossary/p2p-transport-v2) ituma ISP igora cane gutega yompi). Ivyo si ngombwa ngo bibe ikibazo, ariko niwaba ushaka kwirinda gusohoka kw’ayo makuru, urashobora gufatanya node yawe gusa biciye ku rubuga rwa Tor.
 
 
 

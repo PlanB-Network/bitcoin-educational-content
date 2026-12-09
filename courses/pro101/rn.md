@@ -12,6 +12,9 @@ objectives:
 Ni iki gikenewe kugira ngo wubake kuri Bitcoin? Iri somo ry'amasaha 20 rigukurikiza munsi y'ubuso bwa Bitcoin na Lightning Network, ukamenya protocole zikorera ibikorwa remezo by'imari bikomeye cyane ku isi. Waba ushaka kugira uruhare mu mishinga ifunguye cyangwa kubaka icyiciro gikurikira cy'porogaramu za Bitcoin, uzabona ubujyakuzimu bukomeye bukenewe kugira ngo utangire gukora witonze muri iyi ecosystem.
 
 Yafashwe mu gihe cya bootcamp ya CUBO+ 2023 muri El Salvador, iri somo rihuza ibitekerezo by'abatunganyabikorwa ba Bitcoin bakomeye n'abarimu bagize ikoranabuhanga. Igice cyiza cyane? Ni ubuntu rwose, bishobokaye biturutse kuri Fulgure Ventures, Bitcoin Office na DecouvreBitcoin. Niba waba wari ufite amatsiko yo kumenya uko Bitcoin ikora mu rwego rwa protocole, iyi ni amahirwe yawe yo kubimenya.
+
+Iciyumviro: Amavidewo y'iri somo aboneka mu congereza gusa.
+
 +++
 # Intangamarara n'amashure yo kwitegura
 
@@ -70,14 +73,14 @@ _Igitigiri c'abantu kw'isi yose kitagira amabanki_
 ### Bitcoin: umwidegemvyo w’ivy’amahera n’ingaruka zawo kuri El Salvador
 
 
-Iyi nyigisho, **"Igituma El Salvador ikeneye Bitcoin,"** itanga icegeranyo c'amasezerano ya Bitcoin**, imizi yayo mu **muhari wa Cypherpunk**, n'uruhara rwayo nk'igikoresho co kuronka umwidegemvyo—bishoboza **amahera atagenzuwe**, **ugushiramwo ivy'amahera**, n'ibindi vyinshi.
+Iyi nyigisho, **"Igituma El Salvador ikeneye Bitcoin,"** itanga icegeranyo c'amasezerano ya Bitcoin**, imizi yayo mu **muhari wa [Cypherpunk](https://planb.academy/resources/glossary/cypherpunks)**, n'uruhara rwayo nk'igikoresho co kuronka umwidegemvyo—bishoboza **amahera atagenzuwe**, **ugushiramwo ivy'amahera**, n'ibindi vyinshi.
 
 
 **Ibisobanuro:**
 
 
 - _Protocole ya Bitcoin:_ Amategeko n’imiterere bigenga ingene Bitcoin ikora nk’amahera y’ubuhinga bwa none yegerejwe.
-- _Cypherpunk movement:_ Umugwi uharanira gukoresha ubuhinga bwo gukingira amakuru kugira ngo umuntu agire ubuzima bwite n’umwidegemvyo mu bibanza vy’ubuhinga bwa none.
+- _Cypherpunk movement:_ Umugwi uharanira gukoresha [ubuhinga bwo gukingira amakuru](https://planb.academy/resources/glossary/cryptography) kugira ngo umuntu agire ubuzima bwite n’umwidegemvyo mu bibanza vy’ubuhinga bwa none.
 - _Ugushiramwo ivy'amafaranga:_ Gutanga uburyo bwo kuronka ubufasha bw'ivy'amafaranga abantu baciwe mu mice ya kera y'amabanki, akenshi bitwa "abatagira amabanki."
 - _Amahera atagenzuwe:_ Amahera adashobora kugenzurwa canke guhagarikwa n'intwaro canke ibigo vy'imari.
 
@@ -90,10 +93,10 @@ Urugendo rwa Rikki rwo kwinjira muri Bitcoin rushingiye ku gikorwa ciwe co kubur
 ### Insobanuro y’isi yose n’ingorane za Bitcoin
 
 
-Bitcoin ni ikintu kirenze cane amafaranga y’ubuhinga bwa none gusa. Ni igikoresho co kurinda ubuzima bwite no gutuma umuntu agira umwidegemvyo mu vy’amahera. Mu gukoresha **imfunguruzo z’ibanga**, zikora nk’amajambo y’ibanga y’ingenzi, abakoresha barashobora gucunga neza Bitcoin yabo, bafise ububasha bwose ku mahera yabo.
+Bitcoin ni ikintu kirenze cane amafaranga y’ubuhinga bwa none gusa. Ni igikoresho co kurinda ubuzima bwite no gutuma umuntu agira umwidegemvyo mu vy’amahera. Mu gukoresha **[imfunguruzo z’ibanga](https://planb.academy/resources/glossary/private-key)**, zikora nk’amajambo y’ibanga y’ingenzi, abakoresha barashobora gucunga neza Bitcoin yabo, bafise ububasha bwose ku mahera yabo.
 
 
-Mu ntwaro z’ubutegetsi bw’agahomerabunwa, aho uguhagarikwa kw’amahera ari ikintu gisanzwe, **uncensorable nature** ya Bitcoin ituma abantu bashobora gukorana ata bwoba bw’uko amahera yabo yoshobora gufungwa canke gufatwa. Kamere yayo **y’ugufungura** iremesha uruhara kw’isi yose, igatuma haba umuryango uguma utera imbere mu bijanye n’urubuga.
+Mu ntwaro z’ubutegetsi bw’agahomerabunwa, aho uguhagarikwa kw’amahera ari ikintu gisanzwe, **uncensorable nature** ya Bitcoin ituma abantu bashobora [gukorana](https://planb.academy/resources/glossary/transaction-tx) ata bwoba bw’uko amahera yabo yoshobora gufungwa canke gufatwa. Kamere yayo **y’[ugufungura](https://planb.academy/resources/glossary/foss)** iremesha uruhara kw’isi yose, igatuma haba umuryango uguma utera imbere mu bijanye n’urubuga.
 
 
 ![Image](assets/en/002.webp)
@@ -143,7 +146,7 @@ Mu ncamake, Bitcoin irafise umuhango munini wo guha ubushobozi mu vy’amahera n
 #### Ubutunzi bwa Otirishiya
 
 
-Muri ico gihe nyene, **Ubutunzi bwa Otirishiya** ni bwo bwatanze umushinge w’ingingo ngenderwako z’amahera za Bitcoin. Abahinga mu vy’ubutunzi nka **Ludwig von Mises** na **Friedrich Hayek** bavuze ko amahera meza akwiye kuba make, akamara igihe kirekire, kandi ko ari ububiko bwiza bw’agaciro—ingingo ngenderwako nyamukuru zatumye Bitcoin ihingura.
+Muri ico gihe nyene, **[Ubutunzi bwa Otirishiya](https://planb.academy/resources/glossary/austrian-school)** ni bwo bwatanze umushinge w’ingingo ngenderwako z’amahera za Bitcoin. Abahinga mu vy’ubutunzi nka **Ludwig von Mises** na **Friedrich Hayek** bavuze ko amahera meza akwiye kuba make, akamara igihe kirekire, kandi ko ari ububiko bwiza bw’agaciro—ingingo ngenderwako nyamukuru zatumye Bitcoin ihingura.
 
 
 **Insobanuro:**
@@ -221,7 +224,7 @@ Murakoze kwifatanya n’ibi bintu!
 
 :::video id=2c008198-7f4e-4e60-87a0-0af17528ad2f:::
 
-Mu nyigisho ya mbere y’inyigisho ‘Uko Bitcoin’, twatanguye gutohoza ikirundo c’ubuhinga bushingiye ku rubuga rwa Bitcoin. Twaravuze ingingo nk’iza **Hashcash**, **ibikorwa**, **Blockchain**, **Lightning Network**, n’ibindi bice nyamukuru vy’amasezerano ya Bitcoin.
+Mu nyigisho ya mbere y’inyigisho ‘Uko Bitcoin’, twatanguye gutohoza ikirundo c’ubuhinga bushingiye ku rubuga rwa Bitcoin. Twaravuze ingingo nk’iza **Hashcash**, **ibikorwa**, **[Blockchain](https://planb.academy/resources/glossary/blockchain)**, **[Lightning Network](https://planb.academy/resources/glossary/lightning-network)**, n’ibindi bice nyamukuru vy’amasezerano ya Bitcoin.
 
 
 ### Igice ca 2 c'ubuhinga bwa Bitcoin
@@ -234,13 +237,13 @@ Mu nyigisho ya kabiri y’‘Uko Bitcoin’, twakoze isuzuma ryinshi cane ry’i
 ### Bitcoin imibumbe
 
 
-Inkomoko ya Bitcoin ishingiye ku bintu bishasha vy’ingenzi vyinshi, guhera kuri **Hashcash ya Adam Back**, ubuhinga bwa Proof-of-Work (PoW) bwagenewe gukingira ubutumwa butari bwo bwo kuri email n’ibitero vyo kwanka gutanga ubufasha mu gusaba abarungika gukora ibikorwa vy’ubuhinga bwa none. Ico ciyumviro ca PoW carabaye ibuye ry’imfuruka ry’umutekano wa Bitcoin.
+Inkomoko ya Bitcoin ishingiye ku bintu bishasha vy’ingenzi vyinshi, guhera kuri **Hashcash ya Adam Back**, ubuhinga bwa [Proof-of-Work](https://planb.academy/resources/glossary/proof-of-work) (PoW) bwagenewe gukingira ubutumwa butari bwo bwo kuri email n’ibitero vyo kwanka gutanga ubufasha mu gusaba abarungika gukora ibikorwa vy’ubuhinga bwa none. Ico ciyumviro ca PoW carabaye ibuye ry’imfuruka ry’umutekano wa Bitcoin.
 
 
-Bitcoin yizigiye **imikono ya digitale** ikoresheje **ubuhinga bwo gukingira no kugenzura amafaranga. **Igikoresho co gusinya umukono w’ibarabara (ECDSA)** kiratuma uwufise uburenganzira bwo gukoresha Bitcoin ari we wenyene ashobora kwemerera amafaranga atamenyesheje imfunguruzo ziwe z’ibanga.
+Bitcoin yizigiye **[imikono ya digitale](https://planb.academy/resources/glossary/digital-signature)** ikoresheje **ubuhinga bwo gukingira no kugenzura amafaranga. **Igikoresho co gusinya umukono w’ibarabara ([ECDSA](https://planb.academy/resources/glossary/ecdsa))** kiratuma uwufise uburenganzira bwo gukoresha Bitcoin ari we wenyene ashobora kwemerera amafaranga atamenyesheje imfunguruzo ziwe z’ibanga.
 
 
-**Satoshi Nakamoto**, umuremyi w'izina ry'uruyeri rya Bitcoin, yaraguye kuri ivyo vyiyumviro mu guhindura uburyo bwa PoW bukaba **Blockchain** yegerejwe. Ivyo vyatumye habaho uruja n’uruza rw’ibice vy’umubiri bishobora kwemeza no kwandika amafaranga ata butegetsi buhambaye, bikaba ari ikimenyetso c’iterambere rikomeye ugereranije n’ivyo kera vyageragejwe gukoresha amafaranga y’ubuhinga bwa none.
+**Satoshi Nakamoto**, umuremyi w'izina ry'uruyeri rya Bitcoin, yaraguye kuri ivyo vyiyumviro mu guhindura uburyo bwa PoW bukaba **Blockchain** yegerejwe. Ivyo vyatumye habaho uruja n’uruza rw’[ibice vy’umubiri](https://planb.academy/resources/glossary/node) bishobora kwemeza no kwandika amafaranga ata butegetsi buhambaye, bikaba ari ikimenyetso c’iterambere rikomeye ugereranije n’ivyo kera vyageragejwe gukoresha amafaranga y’ubuhinga bwa none.
 
 
 **Ibisobanuro:**
@@ -252,16 +255,16 @@ Bitcoin yizigiye **imikono ya digitale** ikoresheje **ubuhinga bwo gukingira no 
 ### Blockchain ubuhinga n'ukwemeza ibikorwa
 
 
-Ibikorwa vya Bitcoin biremezwa kandi vyongerwa ku mabuye n’abacukuzi b’amabuye y’agaciro**, bagahiganwa gutorera umuti uruzitiro rw’ubuhinga bwa Proof-of-Work. Ivyo birimwo kurondera Hash ifise umubare wihariye w’ibiharuro vy’imbere mu guhindura agaciro ka **Nonce** ​​gushika Hash ibereye ivumbuwe.
+Ibikorwa vya Bitcoin biremezwa kandi vyongerwa ku mabuye n’abacukuzi b’amabuye y’agaciro**, bagahiganwa gutorera umuti uruzitiro rw’ubuhinga bwa Proof-of-Work. Ivyo birimwo kurondera [Hash](https://planb.academy/resources/glossary/hash-function) ifise umubare wihariye w’ibiharuro vy’imbere mu guhindura agaciro ka **[Nonce](https://planb.academy/resources/glossary/nonce)** ​​gushika Hash ibereye ivumbuwe.
 
 
-Buri **block** muri Blockchain igizwe n’**umutwe** (ufise amakuru nk’aya Hash y’i block ya mbere) n’urutonde rw’ibikorwa. Igipande ca mbere, kizwi kw’izina rya **Genesis Block**, ni ikidasanzwe kuko ataco cabanjirije.
+Buri **[block](https://planb.academy/resources/glossary/block)** muri Blockchain igizwe n’**[umutwe](https://planb.academy/resources/glossary/block-header)** (ufise amakuru nk’aya Hash y’i block ya mbere) n’urutonde rw’ibikorwa. Igipande ca mbere, kizwi kw’izina rya **[Genesis Block](https://planb.academy/resources/glossary/genesis-block)**, ni ikidasanzwe kuko ataco cabanjirije.
 
 
 ![Image](assets/en/004.webp)
 
 
-Imbere y’uko amafaranga ashirwa mu gice, aba muri **Mempool**, aho arindiriye kwemezwa. Iyo zimaze kwemezwa, izo nzira zongerwa ku gice gishasha c’amabuye y’agaciro hanyuma zigashirwa ku gice ca Blockchain.
+Imbere y’uko amafaranga ashirwa mu gice, aba muri **[Mempool](https://planb.academy/resources/glossary/mempool)**, aho arindiriye kwemezwa. Iyo zimaze kwemezwa, izo nzira zongerwa ku gice gishasha c’amabuye y’agaciro hanyuma zigashirwa ku gice ca Blockchain.
 
 
 **Ibisobanuro:**
@@ -274,13 +277,13 @@ Imbere y’uko amafaranga ashirwa mu gice, aba muri **Mempool**, aho arindiriye 
 ### Ugushobora gutera imbere, ubuzima bwite, n’iterambere muri Bitcoin
 
 
-Bitcoin irafise ingorane zijanye n’ugushobora gutera imbere n’ugukingira ubuzima bwite. Ubushobozi buke bwo gukora amafaranga bwa Blockchain butuma bigorana gukora amafaranga menshi. Inyishu nka **Lightning Network** Address izo ngorane mu gutuma amafaranga off-chain akoreshwa biciye mu nzira zo kwishura, ivyo bikaba bituma umuntu agira umuvuduko n’ubuzima bwite.
+Bitcoin irafise ingorane zijanye n’ugushobora gutera imbere n’ugukingira ubuzima bwite. Ubushobozi buke bwo gukora amafaranga bwa Blockchain butuma bigorana gukora amafaranga menshi. Inyishu nka **Lightning Network** Address izo ngorane mu gutuma amafaranga off-chain akoreshwa biciye mu [nzira zo kwishura](https://planb.academy/resources/glossary/payment-channel), ivyo bikaba bituma umuntu agira umuvuduko n’ubuzima bwite.
 
 
-Gukoresha **Full node** ni ngombwa kugira ngo haboneke ukwegereza ubutegetsi abaturage n’umutekano, ariko **Ivyuma vyoroshe vyo kugenzura ukwishyura (SPV)** bituma habaho uruhara rworoshe kubera umutekano kanaka.
+Gukoresha **[Full node](https://planb.academy/resources/glossary/full-node)** ni ngombwa kugira ngo haboneke ukwegereza ubutegetsi abaturage n’umutekano, ariko **Ivyuma vyoroshe vyo kugenzura ukwishyura (SPV)** bituma habaho uruhara rworoshe kubera umutekano kanaka.
 
 
-Iterambere rya Bitcoin ryarateye imbere kugira ngo ritere imbere mu bikorwa n’umutekano. Ivyiza bikomeye vyavuguruwe ni **Icabona gitandukanye (SegWit)**, kivuga ku bijanye n’uguhinduranya amafaranga no kwongera ubunini bw’ibice, na **Taproot**, kigatuma habaho ubuzima bwite kandi kigatuma habaho amasezerano akomeye cane hakoreshejwe **Ibiti vy’Inyandiko z’Imirongo (MAST)**.
+Iterambere rya Bitcoin ryarateye imbere kugira ngo ritere imbere mu bikorwa n’umutekano. Ivyiza bikomeye vyavuguruwe ni **Icabona gitandukanye ([SegWit](https://planb.academy/resources/glossary/segwit))**, kivuga ku bijanye n’uguhinduranya amafaranga no kwongera ubunini bw’ibice, na **[Taproot](https://planb.academy/resources/glossary/taproot)**, kigatuma habaho ubuzima bwite kandi kigatuma habaho amasezerano akomeye cane hakoreshejwe **Ibiti vy’Inyandiko z’Imirongo (MAST)**.
 
 
 **Ibisobanuro:**
@@ -325,7 +328,7 @@ Iciyumviro kitari co gikunda gufatwa ni uko **Bitcoin** na **Blockchain** ari ki
 ### Bitcoin n'ivy'ibanga
 
 
-Ikindi kintu nyamukuru gitandukanya ni uko **Bitcoin** yaremewe n’intumbero imwe gusa yo gutanga uburyo bw’amahera bushizwe ahantu hamwe, butagiramwo ubugenzuzi, butagira ubugenzuzi bw’ishirahamwe canke leta iyo ari yo yose. Mu buryo bunyuranye, amafaranga y’ibanga **shitcoins** akenshi akoreshwa n’ubugenzuzi bumwe, ahanini ariho kugira ngo atunge amashirahamwe ari inyuma yayo biciye mu migenzo y’ubusuma, imigambi yo gupompa no guta, canke ubuhendanyi butagiramwo uburyarya. Ivyo bimenyetso mu bisanzwe nta ntumbero nyayo bifise uretse gutuma ababiremye baronka inyungu yihuta kubera abashoramari batazi. Bitcoin, ariko, ihagaze yonyene nk’ifaranga ryonyene ry’ukuri ry’ubuhinga bwa none ry’ubuhinga bwa none ry’ubuhinga bwa none rifise ivyemezo vy’umutekano n’ukwihangana.
+Ikindi kintu nyamukuru gitandukanya ni uko **Bitcoin** yaremewe n’intumbero imwe gusa yo gutanga uburyo bw’amahera bushizwe ahantu hamwe, butagiramwo ubugenzuzi, butagira ubugenzuzi bw’ishirahamwe canke leta iyo ari yo yose. Mu buryo bunyuranye, amafaranga y’ibanga **[shitcoins](https://planb.academy/resources/glossary/shitcoin)** akenshi akoreshwa n’ubugenzuzi bumwe, ahanini ariho kugira ngo atunge amashirahamwe ari inyuma yayo biciye mu migenzo y’ubusuma, imigambi yo gupompa no guta, canke ubuhendanyi butagiramwo uburyarya. Ivyo bimenyetso mu bisanzwe nta ntumbero nyayo bifise uretse gutuma ababiremye baronka inyungu yihuta kubera abashoramari batazi. Bitcoin, ariko, ihagaze yonyene nk’ifaranga ryonyene ry’ukuri ry’ubuhinga bwa none ry’ubuhinga bwa none ry’ubuhinga bwa none rifise ivyemezo vy’umutekano n’ukwihangana.
 
 
 **Ibisobanuro:**
@@ -339,7 +342,7 @@ Ikindi kintu nyamukuru gitandukanya ni uko **Bitcoin** yaremewe n’intumbero im
 ### Ikoreshwa ry'inguvu n'ingaruka ku bidukikije
 
 
-Kimwe mu bintu abantu benshi banegura kuri Bitcoin ni **ukuntu ikoresha inguvu**. Naho Bitcoin Mining ikoresha inguvu, ikoresha inguvu zitari munsi ya 1% kw’isi yose, n’inguvu zikoreshwa ubusa zitari munsi ya 3%. Ikindi kandi, **Bitcoin Mining** akenshi ikoresha inguvu zitakoreshwa canke zishobora gusubirwamwo, bikaba bituma iba icatsi kibisi kuruta uko kenshi yerekanwa.
+Kimwe mu bintu abantu benshi banegura kuri Bitcoin ni **ukuntu ikoresha inguvu**. Naho [Bitcoin Mining](https://planb.academy/resources/glossary/mining) ikoresha inguvu, ikoresha inguvu zitari munsi ya 1% kw’isi yose, n’inguvu zikoreshwa ubusa zitari munsi ya 3%. Ikindi kandi, **Bitcoin Mining** akenshi ikoresha inguvu zitakoreshwa canke zishobora gusubirwamwo, bikaba bituma iba icatsi kibisi kuruta uko kenshi yerekanwa.
 
 
 **Ibisobanuro:**
@@ -356,7 +359,7 @@ Bitcoin akenshi iranegurwa kubera ko ikoreshwa mu bikorwa vy’ubugizi bwa nabi.
 ### Ubuzima bwite n'ubushobozi
 
 
-**Ubuzima bwite** na **ubushobozi bwo guhindura** ni ibiranga Bitcoin. Ubuzima bwite burinda abakoresha mu ntwaro zikandamiza, kandi fungibility ituma Bitcoin yose ingana, ata kuraba amateka yayo. Ivyo bituma Bitcoin iba uburyo bwo kwizigirwa kandi bubereye bw’amahera.
+**Ubuzima bwite** na **ubushobozi bwo guhindura** ni ibiranga Bitcoin. Ubuzima bwite burinda abakoresha mu ntwaro zikandamiza, kandi [fungibility](https://planb.academy/resources/glossary/fungibility) ituma Bitcoin yose ingana, ata kuraba amateka yayo. Ivyo bituma Bitcoin iba uburyo bwo kwizigirwa kandi bubereye bw’amahera.
 
 
 **Ibisobanuro:**
@@ -381,7 +384,7 @@ Gutahura ukuri kw’inguvu za Bitcoin, ibiranga ubuzima bwite, n’uruhara rwayo
 
 <chapterId>5f638ec9-a6c1-5716-b27f-d837ab896eb1</chapterId>
 
-<Id y'umwigisha>e7e63d59-ea19-4960-9446-61bd4dcc98f0</Id y'umwigisha>
+<professorId>e7e63d59-ea19-4960-9446-61bd4dcc98f0</professorId>
 
 
 ### Gushiramwo Bitcoin core
@@ -530,7 +533,7 @@ Ubwa mbere, fungura Bitcoin core iherutse gusohoka maze usuzume ama hashes ya do
 
 
 ```sh
-wget https://bitcoin.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
+wget https://bitcoincore.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
 sha256sum bitcoin-22.0-x86_64-linux-gnu.tar.gz
 # Compare the output hash with the official hash
 ```
@@ -641,8 +644,10 @@ Kuri iyi nyigisho, tuzokoresha isohoka rishasha, nk'akarorero, 22.11.1.
 
 
 ```sh
-wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.tar.gz
-sha256sum clightning-v22.11.1.tar.gz
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.zip
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS.asc
+sha256sum clightning-v22.11.1.zip
 # Verify the hash against the provided hash
 ```
 
@@ -654,7 +659,7 @@ Igihe cose suzuma ubutungane bwa dosiye yakuweho ukoresheje imfunguruzo za GPG.
 
 ```sh
 gpg --recv-keys <developer-key-id>
-gpg --verify clightning-v22.11.1.tar.gz.asc clightning-v22.11.1.tar.gz
+gpg --verify SHA256SUMS.asc SHA256SUMS
 ```
 
 
@@ -666,8 +671,8 @@ Shiraho ibikenewe bishingiyeko maze ushire hamwe C-Lightning kuva ku nkomoko.
 ```sh
 sudo apt-get update
 sudo apt-get install -y autoconf automake build-essential git libtool libgmp-dev \
-libsqlite3-dev python3 python3-mako net-tools zlib1g-dev
-tar -xzf clightning-v22.11.1.tar.gz
+libsqlite3-dev python3 python3-mako net-tools zlib1g-dev unzip
+unzip clightning-v22.11.1.zip
 cd clightning-v22.11.1
 ./configure
 make
@@ -1008,7 +1013,7 @@ Utwigoro two kwongereza ubushobozi bwa Bitcoin akenshi tuza kubera umutekano n�
 #### Ugushobora gutera imbere n'uguhuza ubuzima bwite
 
 
-Ugushobora gutera imbere n’ubuzima bwite akenshi birahushanye mu murongo wa Bitcoin. Ivyiza bituma umuntu ashobora gukora neza, nk’ama UTXO manini canke ukugabanya ububabare bw’ibanga, muri rusangi biragabanya ubuzima bwite. Ku rundi ruhande, ubuhinga bwibanda ku buzima bwite nk’imikono y’impeta ya Monero buratuma abakoresha batamenyekana ariko bukagira ingaruka mbi ku bijanye n’ugutera imbere. Ikindi, ugushiraho amasezerano ya Leta, nk’uko bigaragara muri Ethereum, bitanga ubushobozi bwo guhindura ibintu ku giciro c’ugugabanya umutekano n’ugushobora gutera imbere. Gushiramwo uburinganire muri ivyo bintu ni ingorane igoye cane isaba ko umuntu yiyumvira neza.
+Ugushobora gutera imbere n’ubuzima bwite akenshi birahushanye mu murongo wa Bitcoin. Ivyiza bituma umuntu ashobora gukora neza, nk’ama [UTXO](https://planb.academy/resources/glossary/utxo) manini canke ukugabanya ububabare bw’ibanga, muri rusangi biragabanya ubuzima bwite. Ku rundi ruhande, ubuhinga bwibanda ku buzima bwite nk’imikono y’impeta ya Monero buratuma abakoresha batamenyekana ariko bukagira ingaruka mbi ku bijanye n’ugutera imbere. Ikindi, ugushiraho amasezerano ya Leta, nk’uko bigaragara muri Ethereum, bitanga ubushobozi bwo guhindura ibintu ku giciro c’ugugabanya umutekano n’ugushobora gutera imbere. Gushiramwo uburinganire muri ivyo bintu ni ingorane igoye cane isaba ko umuntu yiyumvira neza.
 
 
 ### Ubuhinga bwo gucungera ubuzima bwite
@@ -1082,7 +1087,7 @@ Mu gusozera, gukomeza gutorera umuti izo ngorane zifunguye no gukora ibintu bish
 
 <chapterId>0b97af0c-015a-54e3-a7f0-0f62ceb96c07</chapterId>
 
-<Id y'umwigisha>7dfc5865-a0f6-4c3b-9b05-83e0d807ac59</Id y'umwigisha>
+<professorId>7dfc5865-a0f6-4c3b-9b05-83e0d807ac59</professorId>
 
 
 :::video id=08101af2-1ded-4f3a-b1db-d4477c6ab63e:::
@@ -1144,7 +1149,7 @@ Nk’akarorero, kugira ngo amatora akingirwe, hashobora gushirwa mu ngiro ubugen
 #### Igenzura ry'ukwizera
 
 
-Igenzura ry’ukwizigira rishobora kugereranywa n’igenzura rya PGP (Ibanga ryiza cane). Mu kugenzura ibimenyetso vy’intoke n’imikono y’imfunguruzo za PGP, abakoresha barashobora kwemeza ko ibimenyetso vy’ubuhinga bwa none ari ivy’ukuri. Ivyo bikorwa ni ngirakamaro mu kugenzura ubutungane bwa porogarama biciye mu guhuza Hash (nk’akarorero, SHA-256).
+Igenzura ry’ukwizigira rishobora kugereranywa n’igenzura rya PGP (Ibanga ryiza cane). Mu kugenzura ibimenyetso vy’intoke n’imikono y’imfunguruzo za PGP, abakoresha barashobora kwemeza ko ibimenyetso vy’ubuhinga bwa none ari ivy’ukuri. Ivyo bikorwa ni ngirakamaro mu kugenzura ubutungane bwa porogarama biciye mu guhuza Hash (nk’akarorero, [SHA-256](https://planb.academy/resources/glossary/sha256)).
 
 
 #### Gushinga inzira zo kwizigira
@@ -1156,7 +1161,7 @@ Kugira ngo umuntu yizigire umuntu ntibica bishika ubwo nyene; bisaba guhuza inzi
 #### Inkurikizi z'umutekano
 
 
-Gutahura uruhara rw’inkurikizi ni ikintu gihambaye cane mu kubungabunga umutekano. Nk’akarorero, uburyo bwo gucungera umutekano bwa Bitcoin bwishingikiriza ku nkunga z’abacukuzi b’amabuye y’agaciro no ku kwemeza kw’abaje mu nzira, bikaba vyerekana akamaro k’inkurikizi z’ubutunzi mu kurinda ibidukikije vy’ubuhinga bwa none.
+Gutahura uruhara rw’inkurikizi ni ikintu gihambaye cane mu kubungabunga umutekano. Nk’akarorero, uburyo bwo gucungera umutekano bwa Bitcoin bwishingikiriza ku nkunga z’[abacukuzi](https://planb.academy/resources/glossary/miner) b’amabuye y’agaciro no ku kwemeza kw’abaje mu nzira, bikaba vyerekana akamaro k’inkurikizi z’ubutunzi mu kurinda ibidukikije vy’ubuhinga bwa none.
 
 
 #### Gukingira amasakoshi ya Bitcoin
@@ -1179,7 +1184,7 @@ Mu gusozera, gutahura no gushiramwo ingingo ngenderwako z’umutekano n’ukwizi
 
 <chapterId>2c59d609-f1ef-53f4-9575-df62e4d066e9</chapterId>
 
-<Id y'umwigisha>7dfc5865-a0f6-4c3b-9b05-83e0d807ac59</Id y'umwigisha>
+<professorId>7dfc5865-a0f6-4c3b-9b05-83e0d807ac59</professorId>
 
 
 :::video id=4544ef7a-685e-4aaf-98a0-8a10dce06172:::
@@ -1249,7 +1254,7 @@ Mu gusozera, ubutunzi bwa porogarama zifunguye burongorwa n’intererano z’aba
 
 <chapterId>71867dd2-912c-55ad-b59c-9dbca8a39469</chapterId>
 
-<Id y'umwigisha>6cfd206c-53b8-47a0-bbf4-44fd84e6ee1d</Id y'umwigisha>
+<professorId>6cfd206c-53b8-47a0-bbf4-44fd84e6ee1d</professorId>
 
 
 :::video id=b482b0f0-4468-4eaf-bcd6-eb4748bdfa3a:::
@@ -1314,7 +1319,7 @@ Muri iki gice, tuzokwihweza ingene ivyo vyiyumviro bikoreshwa mu gutegura Bitcoi
 **Ingaruka ku mutekano**: Ingero z’amateka zirerekana ko hariho uguhomba kw’amahera kwinshi kubera gusubira gukoresha Nonce. Gutahura akamaro ko gutanga nonces zidasanzwe ni ikintu gihambaye cane. Gukoresha amasomero yizewe nka LibSecP256k1 bituma ibikorwa vy’ubuhinga bwo gukingira amakuru bikomera kandi bitekanye.
 
 
-**Ivyuma vy’imikono (ECC)**: Ivyiyumviro vy’imikono vyavuye mu mirongo ngenderwako y’akaranga bishika ku mirongo nk’imikono ya Schnorr, ubu ikoreshwa muri Bitcoin (BIP 340). Ubumenyi bw’imirongo y’uruzitiro n’imibare y’ibarabara ry’iherezo bituma habaho ugushirwa mu ngiro kw’ubuhinga bw’ibanga.
+**Ivyuma vy’imikono (ECC)**: Ivyiyumviro vy’imikono vyavuye mu mirongo ngenderwako y’akaranga bishika ku mirongo nk’imikono ya [Schnorr](https://planb.academy/resources/glossary/schnorr-protocol), ubu ikoreshwa muri Bitcoin ([BIP](https://planb.academy/resources/glossary/bip) 340). Ubumenyi bw’imirongo y’uruzitiro n’imibare y’ibarabara ry’iherezo bituma habaho ugushirwa mu ngiro kw’ubuhinga bw’ibanga.
 
 
 **Impanuro rusangi ku bategura**: Amasezerano y’ubuhinga bwa none ategerezwa gusubirwamwo neza n’abandi. Abahinguzi bategerezwa kuba abatomoye kandi batahura neza intambwe yose y’uburyo bwo gukora amakuru y’ibanga. Kumenya imitego isanzwe mu gushirwa mu ngiro kw’ubuhinga bwa none birashobora gukingira ubugoyagoye bukomeye.
@@ -1340,7 +1345,7 @@ Mu kumenya neza ivyo vyiyumviro no kwubahiriza ingendo nziza, uzoba ufise ibikor
 
 <chapterId>a30ec3e7-b290-5145-a9a9-042224ab20d2</chapterId>
 
-<Id y'umwigisha>7dfc5865-a0f6-4c3b-9b05-83e0d807ac59</Id y'umwigisha>
+<professorId>7dfc5865-a0f6-4c3b-9b05-83e0d807ac59</professorId>
 
 
 :::video id=91a38c17-5801-4a5c-baf2-c9e4cc24fd84:::
@@ -1363,10 +1368,10 @@ Bitcoin core n’ibindi bikoresho bifise ababibungabunga bajejwe gutegura no kub
 #### Amaforogo ya Soft n'amaforogo ya Hard
 
 
-Soft forks ni amahinduka akomeza amategeko asanzweho y’umurongo wa Bitcoin, agatuma amafaranga amwe amwe yari afise akamaro mbere adakora. Bihuye n’inyuma, bisobanura ko amanode atavuguruwe azoguma yemera amategeko mashasha. Akarorero ka Soft Fork ni ugukosora ikibazo c’ugusesa amaraso mu 2010, cabujije kurema amahera avuye mu kirere gitoya.
+[Soft forks](https://planb.academy/resources/glossary/soft-fork) ni amahinduka akomeza amategeko asanzweho y’umurongo wa Bitcoin, agatuma amafaranga amwe amwe yari afise akamaro mbere adakora. Bihuye n’inyuma, bisobanura ko amanode atavuguruwe azoguma yemera amategeko mashasha. Akarorero ka Soft Fork ni ugukosora ikibazo c’ugusesa amaraso mu 2010, cabujije kurema amahera avuye mu kirere gitoya.
 
 
-Hard forks ni amahinduka arekura amategeko yariho, akarekura ubwoko bushasha bw’ibikorwa. Ivyo ntibihuye n’inyuma, bisobanura ko amanode atavuguruwe atazokwemera amategeko mashasha. Akarorero ka Hard Fork koshobora gukenerwa ku ngorane y’Umwaka 2106 kugira ngo Bitcoin ikomeze gukora inyuma y’iri tariki.
+[Hard forks](https://planb.academy/resources/glossary/hard-fork) ni amahinduka arekura amategeko yariho, akarekura ubwoko bushasha bw’ibikorwa. Ivyo ntibihuye n’inyuma, bisobanura ko amanode atavuguruwe atazokwemera amategeko mashasha. Akarorero ka Hard Fork koshobora gukenerwa ku ngorane y’Umwaka 2106 kugira ngo Bitcoin ikomeze gukora inyuma y’iri tariki.
 
 
 ![Image](assets/en/020.webp)
@@ -1434,15 +1439,13 @@ Mu gusozera, kazoza ka Bitcoin n’ihinduka ryayo bigenwa n’ubushake rusangi b
 
 <chapterId>a4eacfc3-7b37-5fa3-abd1-b1fc48b645f0</chapterId>
 
-<Id y'umwigisha>e320ccda-be59-492b-a81b-243d9acb592f</Id y'umwigisha>
-
 
 :::video id=161d074d-4a81-48da-b2c9-9bde041a0da5:::
 
 #### Imenyekanisha
 
 
-Ajelex yibanda ku ruhande rw’ubudandaji rwa Bitcoin Mining, isuzuma ingamba zo kuguma ufise inyungu mw’isoko ry’amahiganwa. Ico kiganiro kirimwo ugusuzuma ibiciro vy’ibikorwa, ingero z’ubushobozi, n’ubutunzi bujana inganda ya Mining.
+Umwigisha yibanda ku ruhande rw’ubudandaji rwa Bitcoin Mining, isuzuma ingamba zo kuguma ufise inyungu mw’isoko ry’amahiganwa. Ico kiganiro kirimwo ugusuzuma ibiciro vy’ibikorwa, ingero z’ubushobozi, n’ubutunzi bujana inganda ya Mining.
 
 
 ### 1. Mining igoranye n'ibintu bituma umuntu aronka inyungu
@@ -1614,7 +1617,7 @@ Mu gusozera, isi ya Bitcoin Mining ni ikintu gikomeye, gifise imice myinshi gisa
 
 <chapterId>75ea1d88-ee6f-5f98-af90-e4758c55e606</chapterId>
 
-<Id y'umwigisha>6cfd206c-53b8-47a0-bbf4-44fd84e6ee1d</Id y'umwigisha>
+<professorId>6cfd206c-53b8-47a0-bbf4-44fd84e6ee1d</professorId>
 
 
 :::video id=6fae79f6-da81-4870-927b-923bd1672176:::
@@ -1766,7 +1769,7 @@ Gukoresha urudodo rwa Bitcoin ni uburyo bukomeye bwo kugira uruhara mu rubuga rw
 
 <chapterId>5ed314b1-8293-567d-bf03-730e8c9c774b</chapterId>
 
-<Id y'umwigisha>e7e63d59-ea19-4960-9446-61bd4dcc98f0</Id y'umwigisha>
+<professorId>e7e63d59-ea19-4960-9446-61bd4dcc98f0</professorId>
 
 
 :::video id=1790e5fb-33f5-4e0e-982e-41589cd02965:::
@@ -1843,7 +1846,7 @@ Igicuruzwa cose kiri mu gice ca Bitcoin kirimwo ibi bikurikira:
 - Ivyasohoka**: Birimwo Agaciro n'Urufunguzo rw'Inyandiko.
   - Agaciro**: Agaciro k'ibikorwa.
   - Uburebure bw'inyandiko ya PubKey**: Uburebure bw'inyandiko ya PubKey.
-  - PubKey script**: Irimwo urufunguzo rwa bose nk'imiterere yo gusaba igisohoka.
+  - PubKey [script](https://planb.academy/resources/glossary/script)**: Irimwo urufunguzo rwa bose nk'imiterere yo gusaba igisohoka.
 - Igihe co gufunga**: Kigaragaza uburebure bw'ibara canke Timestamp aho iyo nzira ishobora gushirwa mu ibara.
 
 
@@ -1979,7 +1982,7 @@ Yongerako ivyemezo kugira ngo ugenzure ko ata bytes zisigaye zitasesanguwe inyum
 #### Ibibazo bidasanzwe nk'ugucuruza kuri coinbase
 
 
-Ibikorwa vya Coinbase, ari vyo bikoresho vya mbere mu gice gikoreshwa mu gusaba Block reward, birafise ibiranga bidasanzwe. Turakeneye gufata neza ivyo bibazo bidasanzwe.
+Ibikorwa vya [Coinbase](https://planb.academy/resources/glossary/coinbase-transaction), ari vyo bikoresho vya mbere mu gice gikoreshwa mu gusaba Block reward, birafise ibiranga bidasanzwe. Turakeneye gufata neza ivyo bibazo bidasanzwe.
 
 
 ```Rust
@@ -2084,7 +2087,7 @@ Ikoreshwa ry’ibice bikomeye ubu rikoreshwa mu kwongerera ubushobozi bwo gutang
 #### Gukoresha amasomero asanzweho
 
 
-Ku bikorwa bihambaye vy'uguhurizako, birakenewe gukoresha amasomero asanzweho kugira ngo wirinde ibikoko kandi ubone umutekano nka [Rust-Bitcoin](https://docs.rs/Bitcoin/latest/Bitcoin/) canke [Igikoresho co gutegura Bitcoin](Ivyanditswe/BDK/ivya nyuma/BDK/). Gushira mu ngiro parser yawe bwite birashobora kuba inyigisho ariko kandi bishobora gutera ingorane mu bidukikije vy’ubuhinga.
+Ku bikorwa bihambaye vy'uguhurizako, birakenewe gukoresha amasomero asanzweho kugira ngo wirinde ibikoko kandi ubone umutekano nka [Rust-Bitcoin](https://docs.rs/Bitcoin/latest/Bitcoin/) canke [Igikoresho co gutegura Bitcoin](https://docs.rs/bdk/latest/bdk/). Gushira mu ngiro parser yawe bwite birashobora kuba inyigisho ariko kandi bishobora gutera ingorane mu bidukikije vy’ubuhinga.
 
 
 ![libraries](assets/en/035.webp)
@@ -2139,7 +2142,7 @@ Mu gusozera, gusesangura amabuye ya Bitcoin n’ibikorwa vyo muri Rust birimwo g
 
 <chapterId>96d64781-fc27-5209-88d8-2acf00d05ea8</chapterId>
 
-<Id y'umwigisha>0b05838c-24af-43ff-93be-896c907e0bc1</Id y'umwigisha>
+<professorId>0b05838c-24af-43ff-93be-896c907e0bc1</professorId>
 
 
 :::video id=1d148008-9197-446f-afb5-628d4c3a5015:::
@@ -2199,7 +2202,7 @@ Kugira umuntu aronke ubumenyi bujanye n’ibikorwa vya Bitcoin core, arashobora 
 
 
 
-- Gukoranya codebase kugira ngo ureme verisiyo ishobora gukorwa. [Bitcoin github](Bitcoin) gushika ku doc/build-\*.md kugira ngo ubone amabwirizwa.
+- Gukoranya codebase kugira ngo ureme verisiyo ishobora gukorwa. [Bitcoin github](https://github.com/bitcoin/bitcoin) gushika ku doc/build-\*.md kugira ngo ubone amabwirizwa.
 
 
 ```Bash
@@ -2211,7 +2214,7 @@ make install # optional
 
 
 
-- Gukora ibizame kugira ngo vyose bikore neza. Amabwirizwa ashobora kuyaboneka [hano]
+- Gukora ibizame kugira ngo vyose bikore neza. Amabwirizwa ashobora kuyaboneka [hano](https://github.com/bitcoin/bitcoin/blob/master/test/README.md)
 
 
 ```Bash
@@ -2226,7 +2229,7 @@ test/functional/test_runner.py
 
 
 
-- Guhingura no gushitsa ikigeragezo muri Python kugira ngo wemeze imikorere yihariye. Dosiye [akarorero.py](https://github.com/Bitcoin/Bitcoin/blob/master/ikigeragezo/ibikorwa/akarorero_ikigeragezo.py) ni akarorero kavuzwe cane k'ikibazo c'ikigeragezo gikoresha interfaces zompi RPC na P2P.
+- Guhingura no gushitsa ikigeragezo muri Python kugira ngo wemeze imikorere yihariye. Dosiye [akarorero.py](https://github.com/bitcoin/bitcoin/blob/master/test/functional/example_test.py) ni akarorero kavuzwe cane k'ikibazo c'ikigeragezo gikoresha interfaces zompi RPC na P2P.
 
 
 #### Ubundi buryo bwo gushirwa mu ngiro
@@ -2520,7 +2523,7 @@ Mu gutahura ivyo bihimba, kuva ku nzira za Bitcoin n’amasakoshi gushika ku gik
 
 <chapterId>a0b11c6e-c0ff-5e65-b809-b2ab9a2fc37b</chapterId>
 
-<Id y'umwigisha>880c7fa7-8d4c-4c9b-81b4-bc61ed256516</Id y'umwigisha>
+<professorId>880c7fa7-8d4c-4c9b-81b4-bc61ed256516</professorId>
 
 
 :::video id=b90f19a3-a95e-4cd1-8c55-41016f3339cb:::
@@ -2581,7 +2584,7 @@ Mu gusozera, gutahura ivy’amateka n’ingorane za Bitcoin, n’imiti mishasha 
 
 <chapterId>28be7b31-e6b2-5eea-a5ed-62ce0a154b6e</chapterId>
 
-<Id y'umwigisha>880c7fa7-8d4c-4c9b-81b4-bc61ed256516</Id y'umwigisha>
+<professorId>880c7fa7-8d4c-4c9b-81b4-bc61ed256516</professorId>
 
 
 :::video id=059a714b-4fe9-4266-acb0-6fe5af491662:::
@@ -2598,7 +2601,7 @@ Ku Address izo nzitizi, Manny Rosenfeld yateye imbere iciyumviro c’ama hops ah
 ### Igihe gipfutse Contract (HTLC) n'ugushirwa mu ngiro
 
 
-Imipaka n’intege nke z’amahope ashizwe hamwe vyasaba ko haba umuti utekanye kandi ushizwe ahantu hamwe. Ivyo vyatumye habaho ugutegura urufunguzo rw’igihe rwa Hashed Contract (HTLC), rwashikirijwe mu 2015 na Joseph Poon na Thaddeus Dreijer nk’igice ca Lightning Network. HTLCs zifatanya ingingo ngenderwako z’ugufunga igihe n’ugufunga Hash kugira ngo zibeho atomicity n’ukutagira icizigiro mu bikorwa. Ivyo bisigura ko igikorwa co gucuruza kirangira neza canke ntikibeho na gato, ivyo bikaba bigabanya ingorane zijanye n’ukwishura kudashitse.
+Imipaka n’intege nke z’amahope ashizwe hamwe vyasaba ko haba umuti utekanye kandi ushizwe ahantu hamwe. Ivyo vyatumye habaho ugutegura urufunguzo rw’igihe rwa Hashed Contract ([HTLC](https://planb.academy/resources/glossary/htlc)), rwashikirijwe mu 2015 na Joseph Poon na Thaddeus Dreijer nk’igice ca Lightning Network. HTLCs zifatanya ingingo ngenderwako z’ugufunga igihe n’ugufunga Hash kugira ngo zibeho atomicity n’ukutagira icizigiro mu bikorwa. Ivyo bisigura ko igikorwa co gucuruza kirangira neza canke ntikibeho na gato, ivyo bikaba bigabanya ingorane zijanye n’ukwishura kudashitse.
 
 
 Ivyo HTLC ikora birimwo intambwe nyinshi zituma umuntu ashobora guca mu nzira itekanye biciye ku bahuza benshi. Twibaze ko Alice ashaka kuriha Eric biciye ku bahuza Bob, Carol na Diana. Intambwe yose mu nzira ijana no kurema amafaranga y’ubudandaji ya Commitment n’ibifungurwa vy’igihe n’amahera bigabanutse. Niba ari ngombwa, intambwe ya nyuma irashobora gutangazwa ku rubuga rwa Bitcoin kugira ngo igikorwa co gucuruza kirangire.
@@ -2690,7 +2693,7 @@ Mu vy’ukuri, Lightning Network yuzuza urusobe rwa Bitcoin mu gutorera umuti im
 ### **Ibisobanuro vya Lightning Network**
 
 
-Iryo tegeko rya Lightning Network risobanurwa neza biciye ku bikoresho 10 vy’ubuhinga bwa none (Ishingiro ry’ubuhinga bw’umuravyo). Izo BOLTs zaremejwe mu nama yabereye i Milan kandi zikora nk'umushinge w'ugushirwa mu ngiro gutandukanye kwa Lightning Network.
+Iryo tegeko rya Lightning Network risobanurwa neza biciye ku bikoresho 10 vy’ubuhinga bwa none (Ishingiro ry’ubuhinga bw’umuravyo). Izo [BOLTs](https://planb.academy/resources/glossary/bolt) zaremejwe mu nama yabereye i Milan kandi zikora nk'umushinge w'ugushirwa mu ngiro gutandukanye kwa Lightning Network.
 
 
 ![bolt](assets/en/049.webp)_BOLT Diagram _
@@ -2764,7 +2767,7 @@ Ivyishyurwa birungikwa hakoreshejwe uburyo bwa Onion routing, ivyo bikaba birimw
 ### Invoice imiterere
 
 
-Inyemezabuguzi za Lightning Network (Bolt 11) zishizwe muri Bech32 kandi zirimwo amakuru nk’ukwishura Hash, insobanuro, n’igihe co guhera. Invoice yose itegerezwa gukoreshwa rimwe kugira ngo ntihagire ibibazo vyo gusubira gukoresha.
+[Inyemezabuguzi](https://planb.academy/resources/glossary/invoice-lightning) za Lightning Network (Bolt 11) zishizwe muri Bech32 kandi zirimwo amakuru nk’ukwishura Hash, insobanuro, n’igihe co guhera. Invoice yose itegerezwa gukoreshwa rimwe kugira ngo ntihagire ibibazo vyo gusubira gukoresha.
 
 
 ![Invoice structure](assets/en/051.webp)_BOLT11 Invoice_
@@ -3217,7 +3220,7 @@ Mu gutorera umuti izo ngorane, Lightning Network izobandanya gukura, ibe umuti u
 
 <chapterId>c06763dd-bb26-5fec-8ac4-3e446e9517cd</chapterId>
 
-<Id y'umwigisha>880c7fa7-8d4c-4c9b-81b4-bc61ed256516</Id y'umwigisha>
+<professorId>880c7fa7-8d4c-4c9b-81b4-bc61ed256516</professorId>
 
 
 :::video id=ab5f65f1-0b0d-4ca9-8ff7-d42764c1e915:::
@@ -3309,7 +3312,7 @@ Mu gutahura no gushima ivyo bintu, turashobora kwemera iterambere ry’imice myi
 
 <chapterId>f4d147bb-f146-5b36-a994-b9b70da83744</chapterId>
 
-<Id y'umwigisha>e7e63d59-ea19-4960-9446-61bd4dcc98f0</Id y'umwigisha>
+<professorId>e7e63d59-ea19-4960-9446-61bd4dcc98f0</professorId>
 
 
 :::video id=ffee9682-1bfa-4717-9f22-9bc1baff0722:::
@@ -3425,10 +3428,10 @@ Ukwagura no gushiramwo amafaranga y'umuravyo biciye mu mirongo ngenderwako itand
 
 <chapterId>f109f64f-9b73-5fbf-8870-5d34d5b69df8</chapterId>
 
-<Id y'umwigisha>6cfd206c-53b8-47a0-bbf4-44fd84e6ee1d</Id y'umwigisha>
+<professorId>6cfd206c-53b8-47a0-bbf4-44fd84e6ee1d</professorId>
 
 
 :::video id=b89f2064-f2e1-49c3-97d0-580891eee1dd:::
 
-Adam Gibson atanga ubumenyi ku bijanye na Joinmarket, asobanura neza ingene iyo nzira ya CoinJoin yongera ubuzima bwite bwa Bitcoin n’ubushobozi bwo kuyihindura. Avuga ingene Joinmarket yorohereza ubufatanye, Trustless, n’ubucuruzi butazwi mu bidukikije vya Bitcoin. Hanyuma mu gice ca kabiri, yerekana ingene umuntu akoresha Joinmarket muri Signet.
+Adam Gibson atanga ubumenyi ku bijanye na Joinmarket, asobanura neza ingene iyo nzira ya [CoinJoin](https://planb.academy/resources/glossary/coinjoin) yongera ubuzima bwite bwa Bitcoin n’ubushobozi bwo kuyihindura. Avuga ingene Joinmarket yorohereza ubufatanye, Trustless, n’ubucuruzi butazwi mu bidukikije vya Bitcoin. Hanyuma mu gice ca kabiri, yerekana ingene umuntu akoresha Joinmarket muri Signet.
 

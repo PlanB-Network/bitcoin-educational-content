@@ -42,15 +42,15 @@ Elements 學院的目的是介紹並解釋 Elements 的主要概念，Elements �
 
 :::video id=eae666b4-eddc-4e00-adea-2a5f94396044:::
 
-Elements 是一個開放原始碼、具備 Sidechain 功能的 Blockchain 平台，可存取社群成員開發的強大功能，例如 Confidential Transactions 和 Issued Assets。
+Elements 是一個開放原始碼、具備 Sidechain 功能的 [Blockchain](https://planb.academy/resources/glossary/blockchain) 平台，可存取社群成員開發的強大功能，例如 Confidential Transactions 和 Issued Assets。
 
-Elements 的核心是一個協定，它能夠圍繞交易歷史和規則形成共識，這些交易歷史和規則管理著分佈式 Blockchain Ledger 中儲存的資產的轉移和創建。
+Elements 的核心是一個協定，它能夠圍繞[交易](https://planb.academy/resources/glossary/transaction-tx)歷史和規則形成[共識](https://planb.academy/resources/glossary/consensus)，這些交易歷史和規則管理著分佈式 Blockchain Ledger 中儲存的資產的轉移和創建。
 
-有關 Elements 的更多背景資訊，可隨時瀏覽 Elements 計畫網站 (https://elementsproject.org/)、Liquid 官方部落格 (https://blog.Liquid.net/) 及開發人員入口網站(https://Liquid.net/devs)。
+有關 Elements 的更多背景資訊，可隨時瀏覽 Elements 計畫網站 (https://elementsproject.org/)、Liquid 官方部落格 (https://blog.Liquid.net/) 及開發人員入口網站(https://liquid.net/developers)。
 
 ### Elements
 
-Elements 於 2015 年推出，可降低內部開發及研究成本，並運用最新的 Blockchain 技術，開啟許多新的使用實例。基於 Elements 的 Blockchain 可作為獨立的 Blockchain 運作，或與另一個 Blockchain 掛接並作為 Sidechain 運行。將 Elements 作為 Sidechain 執行，可以在不同區塊鏈之間可驗證地轉讓資產。
+Elements 於 2015 年推出，可降低內部開發及研究成本，並運用最新的 Blockchain 技術，開啟許多新的使用實例。基於 Elements 的 Blockchain 可作為獨立的 Blockchain 運作，或與另一個 Blockchain 掛接並作為 Sidechain 運行。將 Elements 作為 Sidechain 執行，可以在不同[區塊](https://planb.academy/resources/glossary/block)鏈之間可驗證地轉讓資產。
 
 Elements 建立在 Bitcoin 的程式碼基礎上並加以擴充，讓熟悉 bitcoind API 的開發人員可以快速且符合成本效益地建立可用的區塊鏈，並測試概念驗證專案。Elements 建立在 Bitcoin 的程式碼基礎上，也讓 Elements 成為 Bitcoin 通訊協定本身變更的測試平台。
 
@@ -84,7 +84,7 @@ Elements 在 Bitcoin 核心程式碼基礎上增加了所有這些功能，擴�
 
 :::video id=7c8c7981-11e5-47a2-a257-ef998f4892f5:::
 
-Elements 為 Blockchain 使用者每天面臨的問題提供技術解決方案；交易延遲、缺乏隱私以及可替代性風險。
+Elements 為 Blockchain 使用者每天面臨的問題提供技術解決方案；交易延遲、缺乏隱私以及[可替代性](https://planb.academy/resources/glossary/fungibility)風險。
 
 Elements 透過使用 Federated block signing 和 Confidential Transactions 克服了這些問題。
 
@@ -108,7 +108,7 @@ Strong Federation 的成員可執行的動作分為兩種不同的角色，以�
 
 當這些參與者的角色結合起來時，Elements 就能同時提供快速的區塊創建（更快且最終的交易確認）和有保證的可轉讓資產（可直接連結到另一個 Blockchain 的掛鉤資產）。
 
-您可以在此閱讀強大聯盟白皮書： https://blockstream.com/strong-federations.pdf
+您可以在此閱讀強大聯盟[白皮書](https://planb.academy/resources/glossary/white-paper)： https://blockstream.com/strong-federations.pdf
 
 ### 區塊簽名
 
@@ -135,7 +135,7 @@ Federated block signing 包含幾個階段：
 
 Federated 2-Way Peg 功能允許資產與其他區塊鏈互通，並代表另一個 Blockchain 的原生資產。透過將您的 Blockchain 與其他資產掛鉤，您可以擴展 mainchain 的功能，並克服其某些固有的限制。
 
-從高層次來看，當有人將 mainchain 資產傳送到由多重簽章 watchmen Wallet 控制的 Address 時，就會發生轉入 Sidechain 的情況。這會有效凍結 mainchain 上的資產。然後 watchmen 會驗證交易，並釋放 Sidechain 內相關資產的相同金額。釋放的資產會傳送到 Sidechain Wallet，該 Wallet 可以證明對原始 mainchain 資產的索賠權。此流程有效地將資產從母鏈移至 Sidechain。
+從高層次來看，當有人將 mainchain 資產傳送到由多重簽章 watchmen [Wallet](https://planb.academy/resources/glossary/wallet) 控制的 Address 時，就會發生轉入 Sidechain 的情況。這會有效凍結 mainchain 上的資產。然後 watchmen 會驗證交易，並釋放 Sidechain 內相關資產的相同金額。釋放的資產會傳送到 Sidechain Wallet，該 Wallet 可以證明對原始 mainchain 資產的索賠權。此流程有效地將資產從母鏈移至 Sidechain。
 
 為了將資產轉移回 mainchain，使用者在 Sidechain 上進行特殊的掛出交易。此交易由 watchmen 檢查，然後由他們在 mainchain 上控制的多重簽章 Wallet 簽署交易支出。在 mainchain 交易生效之前，聯盟中必須有一定數量的參與者簽署。當 watchmen 將資產傳回 mainchain 時，他們也會銷毀 Sidechain 上的相應金額，有效地在區塊鏈間轉移資產。
 
@@ -147,7 +147,7 @@ Federated 2-Way Peg 功能允許資產與其他區塊鏈互通，並代表另一
 
 由於 Elements 是基於 Bitcoin 的程式碼基礎，因此構成運作中網路的元件非常相似。
 
-Elements 節點軟體本身稱為 `elementsd`，在使用者的機器上以 daemon 的方式執行。daemon (或 Windows 中的服務) 是一個以背景服務方式執行的程式，不需要登入使用者的直接控制。
+Elements [節點](https://planb.academy/resources/glossary/node)軟體本身稱為 `elementsd`，在使用者的機器上以 daemon 的方式執行。daemon (或 Windows 中的服務) 是一個以背景服務方式執行的程式，不需要登入使用者的直接控制。
 
 注意：在本文件中，我們會一直將 elementsd 稱為 daemon 版本，但只要啟用伺服器選項，一切都可以用 Elements-qt 來完成。
 
@@ -181,8 +181,8 @@ Elements 是一個開放原始碼專案，其原始碼可在 Elements GitHub 套
 - 支付網路交易費用時使用的資產。
 - Blockchain 資料檔案的儲存位置。
 - 用於連接 Bitcoin 節點的 RPC 認證。
-- 必須符合的 `n of m` 門檻，以及可以簽署區塊的有效公開金鑰。
-- 需要滿足的腳本，以便將資產轉入或轉出 Sidechain。
+- 必須符合的 `n of m` 門檻，以及可以簽署區塊的有效[公開金鑰](https://planb.academy/resources/glossary/public-key)。
+- 需要滿足的[腳本](https://planb.academy/resources/glossary/script)，以便將資產轉入或轉出 Sidechain。
 - 是否將 Bitcoin 節點當作 Sidechain 連線。
 
 這些規則有許多是網路共識規則的一部分，因此在啟動時應用於所有節點是很重要的。有些規則可以在鏈初始化之後變更，但有些則需要在用於鏈初始化之後修復。
@@ -286,7 +286,7 @@ e1-cli getrawtransaction <txid>
 
 前兩個 vout 部分顯示的是價值金額的「blinded 範圍」，以及作為實際交易金額和資產類型證明的 Commitment 資料。
 
-即使我們將 e2 的私人密碼匙匯入 e1 的 Wallet，它仍然無法看到交易的資產金額和種類，因為它仍然不知道 e2 所使用的保密密碼匙。我們會將 e2 的 Wallet 所使用的私人密碼匙匯入 e1 的 Wallet 來證明這一點。首先，我們需要從 e2 匯出金鑰
+即使我們將 e2 的[私人密碼匙](https://planb.academy/resources/glossary/private-key)匯入 e1 的 Wallet，它仍然無法看到交易的資產金額和種類，因為它仍然不知道 e2 所使用的保密密碼匙。我們會將 e2 的 Wallet 所使用的私人密碼匙匯入 e1 的 Wallet 來證明這一點。首先，我們需要從 e2 匯出金鑰
 
 ```
 e2-cli dumpprivkey <address>
@@ -346,7 +346,7 @@ Issued Assets 可在 Elements 網路參與者之間發行和轉移多種類型�
 
 第一步，我們需要存取兩個 Elements 節點，我們稱之為 e1 和 e2。這兩個節點的區塊鏈已經被重置，default asset 在它們之間被分割。
 
-這兩個節點位於相同的區域網路，彼此相連，因此在其交易 Mempool 中共享相同的交易，以及相同的區塊鏈。雖然它們運行在同一台機器上，但值得注意的是，它們並不共享相同的實際 Blockchain 檔案。每個節點都管理自己的本地 Blockchain 副本，其中包含相同的交易歷史，因為它們達成共識，彼此遵守相同的協定規則。
+這兩個節點位於相同的區域網路，彼此相連，因此在其交易 [Mempool](https://planb.academy/resources/glossary/mempool) 中共享相同的交易，以及相同的區塊鏈。雖然它們運行在同一台機器上，但值得注意的是，它們並不共享相同的實際 Blockchain 檔案。每個節點都管理自己的本地 Blockchain 副本，其中包含相同的交易歷史，因為它們達成共識，彼此遵守相同的協定規則。
 
 讓我們先檢查每個節點對於網路中現有資產發行的看法。
 
@@ -877,7 +877,7 @@ e1-cli importprivkey <priv-key-1>
 e2-cli importprivkey <priv-key-1>
 ```
 
-我們現在需要成熟兩個鏈上的一些區塊。區塊成熟是掛鉤過程的必要條件，因為它可以防止 mainchain 上的區塊重組導致 pegged asset Supply 在 Sidechain 中膨脹。
+我們現在需要成熟兩個鏈上的一些區塊。區塊成熟是掛鉤過程的必要條件，因為它可以防止 mainchain 上的區塊重組導致 pegged asset Supply 在 Sidechain 中[膨脹](https://planb.academy/resources/glossary/inflation)。
 
 為了讓本節專注於聯邦掛架，我們將不使用上一節介紹的 block signing 模型來產生區塊，而回到使用「generate」指令來建立新區塊。
 
@@ -1001,7 +1001,7 @@ e1-cli getwalletinfo
 
 ### FederatedPegScript
 
-為了讓 Elements 能以 Sidechain 的方式運作，其 Blockchain 中的 Genesis 區塊必須以 `fedpegscript` 的方式建立。這可在節點啟動時傳入 `fedpegscript` 參數。該腳本隨後將成為 Elements Blockchain 共識規則的一部分，並允許確認並執行 peg-in 和 peg-out 請求。
+為了讓 Elements 能以 Sidechain 的方式運作，其 Blockchain 中的 [Genesis 區塊](https://planb.academy/resources/glossary/genesis-block)必須以 `fedpegscript` 的方式建立。這可在節點啟動時傳入 `fedpegscript` 參數。該腳本隨後將成為 Elements Blockchain 共識規則的一部分，並允許確認並執行 peg-in 和 peg-out 請求。
 
 fedpegscript」是由授權執行掛鈎動作的人所控制的公開金鑰所組成。以下顯示 2 對 2 多重簽章 fedpegscript 的範例格式：
 

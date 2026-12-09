@@ -63,8 +63,6 @@ Snalaženje u složenom upravljačkom pejzažu Bitcoina zahteva više od tehnič
 
 Spremni da napravite sledeći korak na svom Bitcoin putovanju? Hajde da počnemo!
 
-***Napomena**: Ako tokom kursa naiđete na bilo koji nepoznat termin vezan za Bitcoin, molimo vas da pogledate [rečnik](https://planb.academy/resources/glossary) kako biste pronašli definicije.
-
 
 
 # Ključne vrednosti Bitcoina
@@ -78,7 +76,7 @@ Spremni da napravite sledeći korak na svom Bitcoin putovanju? Hajde da počnemo
 <chapterId>9397c84b-0038-5d0e-88d5-11767ce8182d</chapterId>
 
 
-Ovo poglavlje analizira šta je decentralizacija i zašto je ključna za funkcionisanje Bitcoina. Pravimo razliku između decentralizacija rudara i full node-ova (puni čvor – računar koji čuva kompletnu kopiju blockchaina i validira sve transakcije i blokove prema pravilima Bitcoina), i diskutujemo šta oni donose za otpornost na cenzuru, jedna od najvažnijih osobina Bitkoina.
+Ovo poglavlje analizira šta je decentralizacija i zašto je ključna za funkcionisanje Bitcoina. Pravimo razliku između decentralizacija [rudara](https://planb.academy/resources/glossary/mining) i [full node-ova](https://planb.academy/resources/glossary/full-node) (puni čvor – računar koji čuva kompletnu kopiju [blockchaina](https://planb.academy/resources/glossary/blockchain) i validira sve [transakcije](https://planb.academy/resources/glossary/transaction-tx) i [blokove](https://planb.academy/resources/glossary/block) prema pravilima Bitcoina), i diskutujemo šta oni donose za otpornost na cenzuru, jedna od najvažnijih osobina Bitkoina.
 
 
 Diskusija se zatim prebacuje na razumevanje neutralnosti - ili nepostojanja ograničenja prema korisnicima, rudarima i programerima - što je neophodno svojstvo svakog decentralizovanog sistema. Na kraju, dotičemo se koliko može biti teško shvatiti decentralizovani sistem kao što je Bitcoin, i predstavljamo neke mentalne modele koji vam mogu pomoći da ga razumete.
@@ -112,7 +110,7 @@ Decentralizacija rudara u Bitcoinu znači da *redosled transakcija* ne sprovodi 
 Ako bi Bitcoin bio centralizovan, bio bi ranjiv na one koji bi želeli da ga cenzurišu, kao što su vlade. Doživeo bi istu sudbinu kao raniji pokušaji stvaranja digitalnog novca. U uvodu [rada](https://www.blockstream.com/sidechains.pdf) pod nazivom "Omogućavanje Blockchain inovacija sa Pegged Sidechains (povezani sporedni lancovi)", autori objašnjavaju kako rane verzije digitalnog novca nisu bile opremljene za neprijateljsko okruženje (pogledajte i poglavlje o neprijateljskom razmišljanju u sledećem delu).
 
 
-David Chaum je uveo digitalni novac kao istraživačku temu 1983. godine, u okruženju sa centralnim serverom kojem se veruje da sprečava dvostruko trošenje (eng. double spending). Da bi ublažio rizik po privatnost pojedinaca od ove centralne pouzdane strane i da bi osigurao zamenjivost, Chaum je uveo slepi potpis (eng. blind signature), koji je koristio da obezbedi kriptografski način za sprečavanje povezivanja potpisa centralnog servera (koji predstavljaju novčiće), dok je i dalje omogućavao centralnom serveru da izvrši prevenciju dvostrukog trošenja.
+David Chaum je uveo digitalni novac kao istraživačku temu 1983. godine, u okruženju sa centralnim serverom kojem se veruje da sprečava [dvostruko trošenje](https://planb.academy/resources/glossary/double-spending-attack) (eng. double spending). Da bi ublažio rizik po privatnost pojedinaca od ove centralne pouzdane strane i da bi osigurao [zamenjivost](https://planb.academy/resources/glossary/fungibility), Chaum je uveo [slepi potpis](https://planb.academy/resources/glossary/blind-signature) (eng. blind signature), koji je koristio da obezbedi kriptografski način za sprečavanje povezivanja potpisa centralnog servera (koji predstavljaju novčiće), dok je i dalje omogućavao centralnom serveru da izvrši prevenciju dvostrukog trošenja.
 
 Zahtev za centralnim serverom postao je Ahilova peta digitalnog novca[Gri99]. Iako je moguće distribuirati ovu jedinstvenu tačku otkaza zamenom potpisa centralnog servera prag-potpisom (eng. threshold signature) više potpisnika, važno je za reviziju da potpisnici budu različiti i prepoznatljivi. Ovo i dalje ostavlja sistem ranjivim na otkazivanje, jer svaki potpisnik može otkazati, ili biti primoran da otkaže, jedan po jedan.
 
@@ -138,16 +136,16 @@ Ako uspeju, isti problemi će se najverovatnije ponovo pojaviti u nekom trenutku
 Nijedna od ovih opcija nije korisna za korisnika.
 
 
-Otpornost na cenzuru kroz decentralizaciju je ono što odvaja Bitcoin od drugih monetarnih sistema, ali to nije lako postići zbog *problema dvostrukog trošenja*. Ovaj problem se odnosi na to kako osigurati da niko ne može da potroši isti novčić dva puta, što je pitanje za koje su mnogi smatrali da je nemoguće rešiti na decentralizovan način. Satoshi Nakamoto piše u svom [Bitcoin white paper-u](https://planb.academy/bitcoin.pdf) o tome kako rešiti problem dvostrukog trošenja:
+Otpornost na cenzuru kroz decentralizaciju je ono što odvaja Bitcoin od drugih monetarnih sistema, ali to nije lako postići zbog *problema dvostrukog trošenja*. Ovaj problem se odnosi na to kako osigurati da niko ne može da potroši isti novčić dva puta, što je pitanje za koje su mnogi smatrali da je nemoguće rešiti na decentralizovan način. Satoshi [Nakamoto](https://planb.academy/resources/glossary/nakamoto-satoshi) piše u svom [Bitcoin white paper-u](https://planb.academy/bitcoin.pdf) o tome kako rešiti problem dvostrukog trošenja:
 
 
 > U ovom radu predlažemo rešenje za problem dvostrukog trošenja koristeći distribuiranog peer-to-peer servera sa vremenskim pečatom, koji generiše računarski dokaz hronološkog redosleda transakcija.
 
-Ovde koristi specifičan izraz „peer-to-peer distribuirani server sa vremenskim pečatom“. Ključna reč ovde je *distribuiran*, što u ovom kontekstu znači da ne postoji centralna tačka kontrole. Nakamoto zatim objašnjava kako je Proof-of-Work rešenje.
+Ovde koristi specifičan izraz „peer-to-peer distribuirani server sa vremenskim pečatom“. Ključna reč ovde je *distribuiran*, što u ovom kontekstu znači da ne postoji centralna tačka kontrole. Nakamoto zatim objašnjava kako je [Proof-of-Work](https://planb.academy/resources/glossary/proof-of-work) rešenje.
 
 Ipak, niko to ne objašnjava bolje od
 
-[Gregory Maxwell na Redditu](https://www.reddit.com/r/Bitcoin/comments/ddddfl/question_on_the_vulnerability_of_bitcoin/f2g9e7b/), gde odgovara nekome ko predlaže ograničavanje heš snage rudara kako bi se izbegli potencijalni 51% napadi:
+[Gregory Maxwell na Redditu](https://www.reddit.com/r/Bitcoin/comments/ddddfl/question_on_the_vulnerability_of_bitcoin/f2g9e7b/), gde odgovara nekome ko predlaže ograničavanje [heš snage](https://planb.academy/resources/glossary/hashrate) rudara kako bi se izbegli potencijalni 51% napadi:
 
 
 > Decentralizovani sistem kao što je Bitcoin koristi javne izbore. Ali ne možete jednostavno imati glasanje 'ljudi' u decentralizovanom sistemu jer bi to zahtevalo centralizovanu stranku da ovlasti ljude za glasanje. Umesto toga, Bitcoin koristi glasanje računarske snage jer je moguće verifikovati računarsku snagu bez pomoći bilo kakve centralizovane treća strana.
@@ -171,10 +169,10 @@ Zaključak je važan. Ako ljudi ne zaštite decentralizaciju Bitcoina, koja slu�
 U prethodnim pasusima, uglavnom smo govorili o decentralizaciji rudarenja i kako centralizacija rudara može omogućiti cenzuru. Ali postoji još jedan aspekt decentralizacije, naime *full node decentralizacija*.
 
 
-Značaj decentralizacije punih čvorova povezan je s tim da sistem ne zahteva poverenje.Pretpostavimo da korisnik obustavi pokretanje sopstvenog punog čvora, recimo usled prohibitivnog rasta operativnih troškova. U tom slučaju, moraće da komunicira sa Bitcoin mrežom na neki drugi način, moguće korišćenjem web novčanika ili laganih novčanika (eng. leightweight wallets), što zahteva određeni nivo poverenja u pružaoce ovih usluga.
+Značaj decentralizacije punih čvorova povezan je s tim da sistem ne zahteva poverenje.Pretpostavimo da korisnik obustavi pokretanje sopstvenog punog čvora, recimo usled prohibitivnog rasta operativnih troškova. U tom slučaju, moraće da komunicira sa Bitcoin mrežom na neki drugi način, moguće korišćenjem web [novčanika](https://planb.academy/resources/glossary/wallet) ili laganih novčanika (eng. leightweight wallets), što zahteva određeni nivo poverenja u pružaoce ovih usluga.
 
 
-Korisnik prelazi sa direktnog sprovođenja pravila konsenzusa mreže na poverenje da će to neko drugi učiniti. Sada pretpostavimo da većina korisnika delegira sprovođenje konsenzusa pouzdanom entitetu. U tom slučaju, mreža može brzo skliznuti u centralizaciju, a pravila mreže mogu biti promenjena od strane zlonamernih aktera koji se udruže.
+Korisnik prelazi sa direktnog sprovođenja [pravila konsenzusa](https://planb.academy/resources/glossary/consensus-rules) mreže na poverenje da će to neko drugi učiniti. Sada pretpostavimo da većina korisnika delegira sprovođenje [konsenzusa](https://planb.academy/resources/glossary/consensus) pouzdanom entitetu. U tom slučaju, mreža može brzo skliznuti u centralizaciju, a pravila mreže mogu biti promenjena od strane zlonamernih aktera koji se udruže.
 
 
 U [članku Bitcoin Magazine-a](https://bitcoinmagazine.com/technical/decentralist-perspective-Bitcoin-might-need-small-blocks-1442090446), Aaron van Wirdum intervjuiše Bitcoin developere o njihovim pogledima na decentralizaciju i rizicima povezanim sa povećanjem maksimalne veličine Bitcoin bloka. Ova diskusija bila je vruća tema tokom perioda 2014-2017, kada su se mnogi ljudi raspravljali o povećanju limita veličine bloka kako bi se omogućio veći protok transakcija.
@@ -299,7 +297,7 @@ Ljudi često kažu stvari poput "Bitcoin je sjajan jer je ne zahteva poverenje u
 Ukratko, reč *trustless* odnosi se na svojstvo Bitcoin protokola prema kojem može logički funkcionisati bez "bilo kakvih pouzdanih strana". Ovo je drugačije od poverenja koje neizbežno morate imati u softver ili hardver koji koristite. Više o ovom poslednjem aspektu poverenja biće diskutovano dalje u ovom poglavlju.
 
 
-U centralizovanim sistemima, oslanjamo se na reputaciju centralnog aktera kako bismo bili sigurni da će se pobrinuti za bezbednost ili povratiti stanje u slučaju problema, kao i na pravni sistem da sankcioniše bilo kakve prekršaje. Ovi zahtevi za poverenjem su problematični u pseudonimnim decentralizovanim sistemima - ne postoji mogućnost pravnog leka, tako da zapravo ne može biti poverenja. U uvodu [Bitcoin whitepaper-a](https://Bitcoin.org/Bitcoin.pdf), Satoshi Nakamoto opisuje ovaj problem:
+U centralizovanim sistemima, oslanjamo se na reputaciju centralnog aktera kako bismo bili sigurni da će se pobrinuti za bezbednost ili povratiti stanje u slučaju problema, kao i na pravni sistem da sankcioniše bilo kakve prekršaje. Ovi zahtevi za poverenjem su problematični u pseudonimnim decentralizovanim sistemima - ne postoji mogućnost pravnog leka, tako da zapravo ne može biti poverenja. U uvodu [Bitcoin whitepaper-a](https://bitcoin.org/bitcoin.pdf), Satoshi Nakamoto opisuje ovaj problem:
 
 
 > Trgovina na internetu se gotovo isključivo oslanja na finansijske institucije koje služe kao pouzdane treće strane za obradu elektronskih plaćanja.
@@ -312,7 +310,7 @@ U centralizovanim sistemima, oslanjamo se na reputaciju centralnog aktera kako b
 Da biste koristili Bitcoin na trustless način, morate pokrenuti Bitcoin čvor koji u potpunosti validira sve blokove. Tek tada ćete moći da verifikujete da blokovi koje primate od drugih prate pravila konsenzusa; na primer, da se raspored izdavanja novčića poštuje i da ne dolazi do dvostrukog trošenja na blockchainu. Ako ne pokrenete full node, prepuštate verifikaciju Bitcoin blokova nekome drugom i verujete im da vam kažu istinu, Bitcoin tada ne koristite na način koji ne zahteva poverenje.
 
 
-David Harding je autor [članka na veb-sajtu Bitcoin.org](https://Bitcoin.org/en/Bitcoin-core/features/validation) koji objašnjava kako pokretanje full node-a - ili korišćenje Bitcoina na način na koji ne zahteva poverenje - zapravo pomaže vama:
+David Harding je autor [članka na veb-sajtu Bitcoin.org](https://bitcoin.org/en/bitcoin-core/features/validation) koji objašnjava kako pokretanje full node-a - ili korišćenje Bitcoina na način na koji ne zahteva poverenje - zapravo pomaže vama:
 
 
 > Bitcoin valuta funkcioniše samo kada ljudi prihvataju bitkoine u razmenu za druge vredne stvari. To znači da su ljudi koji prihvataju bitkoine ti koji joj daju vrednost i koji odlučuju kako Bitcoin treba da funkcioniše.
@@ -494,7 +492,7 @@ Korišćenjem adresa, ili javnih ključeva, postižemo važne ciljeve, kao što 
 Blockchain privatnost odnosi se na informacije koje otkrivate prilikom transakcija na blockchain-u. Primjenjuje se na sve transakcije, one koje šaljete kao i one koje primate.
 
 
-Satoshi Nakamoto promišlja o on-chain privatnosti u sedmom odeljku svog rada [Bitcoin white paper-a](https://Bitcoin.org/Bitcoin.pdf):
+Satoshi Nakamoto promišlja o on-chain privatnosti u sedmom odeljku svog rada [Bitcoin white paper-a](https://bitcoin.org/bitcoin.pdf):
 
 
 > Kao dodatni firewall, novi par ključeva treba koristiti za svaku transakciju kako bi se sprečilo njihovo povezivanje sa zajedničkim vlasnikom. Neko povezivanje je i dalje neizbežno kod transakcija sa više ulaza, koje nužno otkrivaju da su njihovi ulazi pripadali istom vlasniku. Rizik je da, ako se otkrije vlasnik ključa, povezivanje može otkriti druge transakcije koje su pripadale istom vlasniku.
@@ -554,7 +552,7 @@ U članku koji je dat, Gregory Maxwell [navodi](https://bitcointalk.org/index.ph
 
 > Finansijska privatnost je suštinski element fungibilnosti u Bitcoin-u: ako možete značajno razlikovati jedan novčić od drugog, tada je njihova fungibilnost slaba. Ako je naša fungibilnost u praksi previše slaba, onda ne možemo biti decentralizovani: ako neko važan objavi listu ukradenih novčića koje neće prihvatiti, morate pažljivo proveriti novčiće koje prihvatate u odnosu na tu listu i vratiti one koji ne prođu. Svi su zaglavljeni proveravajući crne liste koje izdaju razne vlasti jer u tom svetu niko od nas ne bi želeo da ostane sa lošim novčićima. Ovo dodaje trenje i transakcione troškove i čini Bitcoin manje vrednim kao novac.
 
-Ovde, on govori o opasnostima koje proizlaze iz nedostatka fungibilnosti. Pretpostavimo da imate UTXO. Istorija tog UTXO se obično može pratiti unazad kroz nekoliko koraka, šireći se na mnoštvo prethodnih izlaza. Ako je bilo koji od tih izlaza bio uključen u bilo kakvu ilegalnu, nepoželjnu ili sumnjivu aktivnost, neki potencijalni primaoci vašeg novčića mogu ga odbiti. Ukoliko smatrate da će vaši primaoci potvrđivati validnost vaših novčića putem centralizovanog servisa sa belom ili crnom listom, možda će biti potrebno da i sami proveravate primljene novčiće, kako biste osigurali sigurnost transakcija. Rezultat je da će loša fungibilnost podržati još lošiju fungibilnost.
+Ovde, on govori o opasnostima koje proizlaze iz nedostatka fungibilnosti. Pretpostavimo da imate [UTXO](https://planb.academy/resources/glossary/utxo). Istorija tog UTXO se obično može pratiti unazad kroz nekoliko koraka, šireći se na mnoštvo prethodnih izlaza. Ako je bilo koji od tih izlaza bio uključen u bilo kakvu ilegalnu, nepoželjnu ili sumnjivu aktivnost, neki potencijalni primaoci vašeg novčića mogu ga odbiti. Ukoliko smatrate da će vaši primaoci potvrđivati validnost vaših novčića putem centralizovanog servisa sa belom ili crnom listom, možda će biti potrebno da i sami proveravate primljene novčiće, kako biste osigurali sigurnost transakcija. Rezultat je da će loša fungibilnost podržati još lošiju fungibilnost.
 
 
 Adam Back i Matt Corallo [održali su prezentaciju o fungibilnosti](https://btctranscripts.com/scalingbitcoin/milan-2016/fungibility-overview/) na Scaling Bitcoin u Milanu 2016. Razmišljali su u istom pravcu:
@@ -634,7 +632,7 @@ Da biste dobili pristojnu privatnost u Bitcoinu, morate preduzeti aktivne mere, 
 ![](assets/sr-Latn/006.webp)
 
 
-Ovo poglavlje istražuje ograničenje ponude Bitcoina sa limitom od 21 milion BTC, ili koliko je to zapravo? Govorimo o tome kako se ovaj limit sprovodi i šta neko može učiniti da potvrdi da se poštuje. Štaviše, zavirujemo u kristalnu kuglu i diskutujemo o dinamici koja će stupiti na scenu kada se nagrada za blok prebaci sa modela zasnovanog na subvenciji na model zasnovan na naknadama.
+Ovo poglavlje istražuje ograničenje ponude Bitcoina sa limitom od 21 milion BTC, ili koliko je to zapravo? Govorimo o tome kako se ovaj limit sprovodi i šta neko može učiniti da potvrdi da se poštuje. Štaviše, zavirujemo u kristalnu kuglu i diskutujemo o dinamici koja će stupiti na scenu kada se [nagrada za blok](https://planb.academy/resources/glossary/block-reward) prebaci sa modela zasnovanog na subvenciji na model zasnovan na naknadama.
 
 
 Dobro poznata konačna ponuda od 21 milion BTC smatra se osnovnom osobinom Bitcoina. Ali da li je zaista uklesana u kamenu?
@@ -645,7 +643,7 @@ Hajde da počnemo tako što ćemo pogledati šta trenutna pravila konsenzusa ka�
 
 > Ako saberete sve ove brojeve zajedno, dobijate 20999999.9769 BTC.
 
-Ali zbog brojnih razloga -- kao što su rani problemi sa coinbase transakcijama, rudari koji nenamerno potražuju manje nego što je dozvoljeno, i gubitak privatnih ključeva -- ta gornja granica nikada neće biti dostignuta. Wuille zaključuje:
+Ali zbog brojnih razloga -- kao što su rani problemi sa [coinbase transakcijama](https://planb.academy/resources/glossary/coinbase-transaction), rudari koji nenamerno potražuju manje nego što je dozvoljeno, i gubitak privatnih ključeva -- ta gornja granica nikada neće biti dostignuta. Wuille zaključuje:
 
 
 > Ovo nam ostavlja 20999817.31308491 BTC (uzimajući u obzir sve do bloka 528333)
@@ -675,7 +673,7 @@ Više od tačnog broja novčića u opticaju, važniji je način na koji se limit
 
 
 
-Nagrada za blok se sastoji od blok subvencije plus naknada za transakcije. Blok nagrada treba da pokrije troškove bezbednosti Bitcoina. Možemo sa sigurnošću reći da pod današnjim uslovima u vezi sa blok subvencijom, naknadama za transakcije, cenom bitkoina, veličinom mempool-a, snagom heša, stepenom decentralizacije itd., podsticaji za svakog igrača da igra po pravilima su dovoljno visoki da očuvaju siguran monetarni sistem.
+Nagrada za blok se sastoji od [blok subvencije](https://planb.academy/resources/glossary/block-subsidy) plus [naknada za transakcije](https://planb.academy/resources/glossary/transaction-fees). Blok nagrada treba da pokrije troškove bezbednosti Bitcoina. Možemo sa sigurnošću reći da pod današnjim uslovima u vezi sa blok subvencijom, naknadama za transakcije, cenom bitkoina, veličinom [mempool-a](https://planb.academy/resources/glossary/mempool), snagom heša, stepenom decentralizacije itd., podsticaji za svakog igrača da igra po pravilima su dovoljno visoki da očuvaju siguran monetarni sistem.
 
 
 Šta se dešava kada se subvencija za blok približi nuli? Da pojednostavimo, pretpostavimo da zapravo iznosi nula. U tom trenutku, troškovi sigurnosti sistema pokrivaju se isključivo kroz naknade za transakcije. Šta nas čeka u budućnosti kada se to desi, ne možemo znati. Faktori nesigurnosti su brojni i ostajemo prepušteni spekulacijama. Na primer, doprinos Paula Sztorca na ovu temu [u njegovom Truthcoin blogu](https://www.truthcoin.info/blog/security-budget/) je uglavnom spekulacija, ali on ima barem jednu čvrstu tačku (imajte na umu da je M2, kako ga Sztorc pominje, mera ponude fiat novca):
@@ -692,7 +690,7 @@ Danas, vlasnici snose troškove za sigurnost (putem monetarne inflacije). Sutra 
 Kako vreme prolazi, teret troškova bezbednosti će se prebaciti sa vlasnika na potrošače.
 
 
-Kada su naknade za transakcije glavna motivacija za rudarenje, podsticaji se menjaju. Najznačajnije, ako mempool nekog rudara ne sadrži dovoljno naknada za transakcije, moglo bi postati isplativije za tog rudara da prepravi istoriju Bitcoina umesto da je produži. Bitcoin Optech ima poseban [deo o ovom ponašanju](https://bitcoinops.org/en/topics/fee-sniping/), nazvan *fee sniping*, koji je napisao David Harding:
+Kada su naknade za transakcije glavna motivacija za rudarenje, podsticaji se menjaju. Najznačajnije, ako mempool nekog rudara ne sadrži dovoljno naknada za transakcije, moglo bi postati isplativije za tog rudara da prepravi istoriju Bitcoina umesto da je produži. Bitcoin Optech ima poseban [deo o ovom ponašanju](https://bitcoinops.org/en/topics/fee-sniping/), nazvan *[fee sniping](https://planb.academy/resources/glossary/fee-sniping)*, koji je napisao David Harding:
 
 
 > Fee sniping je problem koji može nastati kako se Bitcoin subvencija nastavlja smanjivati, a transakcione naknade počinju dominirati nagradama za Bitcoin blokove. Ako su transakcione naknade sve što je važno, onda rudari sa `x` procentom heš stope imaju `x` procenata šanse za rudarenje sledećeg bloka, tako da je očekivana vrednost za njih od poštenog rudarenja `x` procenata od [najbolje kombinacije transakcija po visini naknade](https://bitcoinops.org/en/newsletters/2021/06/02/#candidate-set-based-csb-block-template-construction) u njihovom mempool-u.
@@ -714,7 +712,7 @@ Nemoguće je reći, ali znamo nekoliko stvari:
 - Sa nultom subvencijom za blok i praznim ili skoro praznim mempool-om, stvari mogu postati nestabilne zbog fee snipinga.
 
 
-S obzirom na to da je prelazak na blokove nagrađivane samo transakcionim naknadama još uvek daleko u budućnosti, možda je pametnije ne donositi brzoplete zaključke i pokušati da se pozabavimo mogućim problemima dok još možemo. Na primer, Peter Todd smatra da postoji stvarni rizik da budžet za bezbednost Bitcoina neće biti dovoljan u budućnosti, te stoga zagovara malu stalnu Bitcoin inflaciju. Međutim, on takođe misli da nije dobra ideja raspravljati o takvom pitanju u ovom trenutku, kao što je rekao u [podcastu What Bitcoin Did](https://www.whatbitcoindid.com/podcast/peter-todd-on-the-essence-of-Bitcoin):
+S obzirom na to da je prelazak na blokove nagrađivane samo transakcionim naknadama još uvek daleko u budućnosti, možda je pametnije ne donositi brzoplete zaključke i pokušati da se pozabavimo mogućim problemima dok još možemo. Na primer, Peter Todd smatra da postoji stvarni rizik da budžet za bezbednost Bitcoina neće biti dovoljan u budućnosti, te stoga zagovara malu stalnu Bitcoin inflaciju. Međutim, on takođe misli da nije dobra ideja raspravljati o takvom pitanju u ovom trenutku, kao što je rekao u [podcastu What Bitcoin Did](https://www.youtube.com/watch?v=8yah3N9n84k):
 
 
 > Ali, to je rizik za 10, 20 godina u budućnosti. To je veoma dug period. I, do tada, ko zna kakvi će rizici biti?
@@ -773,10 +771,10 @@ Standard podržava kompatibilnost unapred ako proizvod koji je u skladu sa ranij
 Obrnuto, [kompatibilnost unazad](https://en.wikipedia.org/wiki/Backward_compatibility) odnosi se na situaciju kada se podaci iz starog softvera mogu koristiti na novijim softverima. Promena se smatra potpuno kompatibilnom ako je i unapred i unazad kompatibilna.
 
 
-Promena pravila Bitcoin konsenzusa naziva se *Soft Fork* ako je potpuno kompatibilna. Ovo je najčešći način za Bitcoin nadogradnju, iz više razloga koje ćemo dalje razmotriti u ovom poglavlju. Ako je promena pravila Bitcoin konsenzusa kompatibilna unazad, ali nije kompatibilna unapred, naziva se *Hard Fork*.
+Promena pravila Bitcoin konsenzusa naziva se *[Soft Fork](https://planb.academy/resources/glossary/soft-fork)* ako je potpuno kompatibilna. Ovo je najčešći način za Bitcoin nadogradnju, iz više razloga koje ćemo dalje razmotriti u ovom poglavlju. Ako je promena pravila Bitcoin konsenzusa kompatibilna unazad, ali nije kompatibilna unapred, naziva se *[Hard Fork](https://planb.academy/resources/glossary/hard-fork)*.
 
 
-Za tehnički pregled soft forkova i hard forkova, molimo pročitajte [poglavlje 11 Grokking Bitcoin](https://rosenbaum.se/book/grokking-Bitcoin-11.html). Poglavlje objašnjava ove pojmove i takođe ulazi u mehanizme nadogradnje. Preporučuje se, iako nije strogo neophodno, da se upoznate sa ovim pre nego što nastavite sa čitanjem.
+Za tehnički pregled soft forkova i hard forkova, molimo pročitajte [poglavlje 11 Grokking Bitcoin](https://rosenbaum.se/book/grokking-bitcoin-11.html). Poglavlje objašnjava ove pojmove i takođe ulazi u mehanizme nadogradnje. Preporučuje se, iako nije strogo neophodno, da se upoznate sa ovim pre nego što nastavite sa čitanjem.
 
 
 ### Istorijske nadogradnje
@@ -788,29 +786,29 @@ Bitcoin nije isti danas kao što je bio kada je Genesis blok kreiran. Tokom godi
 
 > Zapravo je postojao hard-fork u Bitcoin koji je Satoshi uradio na način na koji mi to nikada ne bismo uradili - to je prilično loš način da se to uradi. Ako pogledate opis git commit-a ovde [[757f076](https://github.com/Bitcoin/Bitcoin/commit/757f0769d8360ea043f469f3a35f6ec204740446)], on kaže nešto o vraćanju makefile.unix wx-config verzije 0.3.6. Tačno. To je sve što piše. Nema nikakvih naznaka da ima bilo kakvu promenu koja može da izazove probleme. U suštini je to sakrio tamo. Takođe je [objavio na bitcointalk](https://bitcointalk.org/index.php?topic=626.msg6451#msg6451) i rekao, molim vas, nadogradite na 0.3.6 što pre. Ispravili smo grešku u implementaciji gde je moguće da se lažne transakcije prikažu kao prihvaćene. Ne prihvatajte Bitcoin uplate dok ne nadogradite na 0.3.6. Ako ne možete odmah da nadogradite, najbolje bi bilo da ugasite vaš Bitcoin čvor dok to ne uradite. I povrh svega toga, ne znam zašto je odlučio da to uradi, odlučio je da doda neke optimizacije u istom kodu. Ispraviti grešku i dodati neke optimizacije.
 
-Ističe da je, bilo namerno ili ne, ovaj hard fork stvorio prilike za buduće soft forkove, naime Script operatore (opcodes) OP_NOP1-OP_NOP10. Više ćemo pogledati ovu promenu koda u cve-2010-5141. Ovi opkodi su do sada korišćeni za dva soft forka:
+Ističe da je, bilo namerno ili ne, ovaj hard fork stvorio prilike za buduće soft forkove, naime Script operatore ([opcodes](https://planb.academy/resources/glossary/opcodes)) OP_NOP1-OP_NOP10. Više ćemo pogledati ovu promenu koda u cve-2010-5141. Ovi opkodi su do sada korišćeni za dva soft forka:
 
 
 - [BIP65](https://github.com/Bitcoin/bips/blob/master/bip-0065.mediawiki) (OP_CHECKLOCKTIMEVERIFY)
 - [BIP113](https://github.com/Bitcoin/bips/blob/master/bip-0112.mediawiki) (OP_SEQUENCEVERIFY).
 
 
-Lombrozo takođe pruža pregled načina na koji su mehanizmi nadogradnje evoluirali tokom godina, sve do 2017. Od tada je implementirana samo još jedna velika nadogradnja, Taproot. Dug i donekle haotičan proces koji je doveo do njene aktivacije pomogao nam je da steknemo dodatne uvide o mehanizmima nadogradnje u Bitcoinu.
+Lombrozo takođe pruža pregled načina na koji su mehanizmi nadogradnje evoluirali tokom godina, sve do 2017. Od tada je implementirana samo još jedna velika nadogradnja, [Taproot](https://planb.academy/resources/glossary/taproot). Dug i donekle haotičan proces koji je doveo do njene aktivacije pomogao nam je da steknemo dodatne uvide o mehanizmima nadogradnje u Bitcoinu.
 
 
 #### SegWit nadogradnja
 
 
 
-Iako su sva unapređenja pre SegWit-a bila manje-više bezbolna, ovo je bilo drugačije. Kada je aktivacioni kod za SegWit objavljen, u oktobru 2016, činilo se da postoji ogromna podrška među Bitcoin korisnicima, ali iz nekog razloga rudari nisu signalizirali podršku za ovo unapređenje, što je zaustavilo aktivaciju bez rešenja na vidiku.
+Iako su sva unapređenja pre [SegWit](https://planb.academy/resources/glossary/segwit)-a bila manje-više bezbolna, ovo je bilo drugačije. Kada je aktivacioni kod za SegWit objavljen, u oktobru 2016, činilo se da postoji ogromna podrška među Bitcoin korisnicima, ali iz nekog razloga rudari nisu signalizirali podršku za ovo unapređenje, što je zaustavilo aktivaciju bez rešenja na vidiku.
 
 
-Aaron van Wirdum opisuje ovaj vijugavi put u svom članku u Bitcoin časopisu [The Long Road To SegWit](https://bitcoinmagazine.com/technical/the-long-road-to-SegWit-how-bitcoins-biggest-protocol-upgrade-became-reality). Počinje objašnjavajući šta je SegWit i kako se to odnosi na debatu o veličini bloka. Van Wirdum zatim iznosi tok događaja koji su doveli do njegove konačne aktivacije. U središtu ovog procesa bio je mehanizam nadogradnje nazvan *user activated soft fork*, ili skraćeno UASF, koji je predložio korisnik Shaolinfry:
+Aaron van Wirdum opisuje ovaj vijugavi put u svom članku u Bitcoin časopisu [The Long Road To SegWit](https://bitcoinmagazine.com/technical/the-long-road-to-SegWit-how-bitcoins-biggest-protocol-upgrade-became-reality). Počinje objašnjavajući šta je SegWit i kako se to odnosi na debatu o veličini bloka. Van Wirdum zatim iznosi tok događaja koji su doveli do njegove konačne aktivacije. U središtu ovog procesa bio je mehanizam nadogradnje nazvan *user activated soft fork*, ili skraćeno [UASF](https://planb.academy/resources/glossary/uasf), koji je predložio korisnik Shaolinfry:
 
 
 > Shaolinfry je predložio alternativu: korisnički aktiviran soft fork (UASF). Umesto heš aktivacije putem snage, korisnički aktiviran soft fork bi imao "'flag day activation', u prevodu 'aktivacija po datumu', gde čvorovi počinju sprovođenje u unapred određenom vremenu u budućnosti." Sve dok je takav UASF sproveden od strane ekonomske većine, to bi trebalo da primora većinu rudara da prate (ili aktiviraju) soft fork.
 
-Između ostalog, on navodi Shaolinfryjev email Bitcoin-dev mailing listi. Tom prilikom je Shaolinfry [izneo argumente protiv aktiviranih soft forkova od strane rudara](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2017-February/013643.html), navodeći niz problema s njima:
+Između ostalog, on navodi Shaolinfryjev email Bitcoin-dev mailing listi. Tom prilikom je Shaolinfry [izneo argumente protiv aktiviranih soft forkova od strane rudara](https://gnusha.org/pi/bitcoindev/jo5-7HCZX7tgdMpIQgK85HCPP14FWxvOIbjV_oerIfc-HOP1GbK3SxFX82Ls23yU1L7y95QsFFggddMNdo5Sxy7YhTJhRFN1f8d6PaA8b7s=@protonmail.ch/), navodeći niz problema s njima:
 
 
 > Prvo, ovo podrazumeva poverenje da će rudari sa svojom hash snagom nastaviti da vrše validaciju nakon aktivacije. BIP66 soft fork je bio slučaj gde je 95% hashrate signaliziralo spremnost, ali u stvarnosti oko polovine njih nije zapravo validiralo unapređena pravila i greškom je rudarila na nevažećem bloku.
@@ -843,7 +841,7 @@ Nakon SegWit implementacije, pojavila se diskusija o mehanizmima implementacije.
 
 > U nekom trenutku verovatno ćemo želeti da dodamo više funkcija u Bitcoin protokol. Ovo je veliko filozofsko pitanje koje postavljamo sebi. Da li da uradimo UASF za sledeći? Šta je sa hibridnim pristupom? Samostalna aktivacija od strane rudara je isključena. BIP9 nećemo ponovo koristiti.
 
-U januaru 2020. godine, Matt Corallo [poslao je email](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2020-January/017547.html) na Bitcoin-dev mejling listu kojim je započeo diskusiju o budućim mehanizmima implementacije soft forka. Naveo je pet ciljeva za koje je smatrao da su ključni u nadogradnji. David Harding ih [sumira u Bitcoin Optech biltenu](https://bitcoinops.org/en/newsletters/2020/01/15/#discussion-of-Soft-Fork-activation-mechanisms) kao:
+U januaru 2020. godine, Matt Corallo [poslao je email](https://gnusha.org/pi/bitcoindev/4a132f8a-22e3-8e31-e338-bed9ef46d2ef@mattcorallo.com/) na Bitcoin-dev mejling listu kojim je započeo diskusiju o budućim mehanizmima implementacije soft forka. Naveo je pet ciljeva za koje je smatrao da su ključni u nadogradnji. David Harding ih [sumira u Bitcoin Optech biltenu](https://bitcoinops.org/en/newsletters/2020/01/15/#discussion-of-Soft-Fork-activation-mechanisms) kao:
 
 
 > Mogućnost prekida ako se naiđe na ozbiljan prigovor na predložene promene pravila konsenzusa. Dodeljivanje dovoljno vremena nakon objavljivanja ažuriranog softvera kako bi se osiguralo da većina ekonomskih čvorova bude nadograđena za sprovođenje tih pravila. Pretpostavka da će hash stopa mreže ostati približno ista pre i posle promene, kao i tokom same tranzicije. Sprečavanje, koliko je to moguće, stvaranja blokova koji su nevažeći prema novim pravilima, što bi moglo dovesti do lažnih potvrda u nenadograđenim čvorovima i SPV klijentima. Garancija da mehanizmi za prekid (abort) ne mogu biti zloupotrebljeni od strane zlonamernih učesnika ili pristrasnih aktera da bi se sprečila široko željena nadogradnja koja nema poznatih problema.
@@ -907,7 +905,7 @@ Tokom tih sedam meseci, diskusija je trajala i činilo se da nema načina da se 
 ```
 
 
-Pristup "hajde da vidimo šta će se desiti" konačno je počeo da se uklapa u umove ljudi. Ovaj proces će kasnije biti označen kao "Speedy Trial" zbog svog kratkog perioda signalizacije. David Harding objašnjava ovu ideju široj zajednici u [emailu Bitcoin-dev mailing list](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2021-March/018583.html):
+Pristup "hajde da vidimo šta će se desiti" konačno je počeo da se uklapa u umove ljudi. Ovaj proces će kasnije biti označen kao "Speedy Trial" zbog svog kratkog perioda signalizacije. David Harding objašnjava ovu ideju široj zajednici u [emailu Bitcoin-dev mailing list](https://gnusha.org/pi/bitcoindev/20210306034343.fhwrxmq6gbb2os5m@ganymede/):
 
 > Ranija verzija ovog predloga je dokumentovana pre više od 200 dana, a osnovni Taproot kod je spojen u Bitcoin Core pre više od 140 dana. Da smo započeli Speedy Trial u vreme kada je Taproot spojen (što je pomalo nerealno), bili bismo ili manje od dva meseca udaljeni od implementacije Taproot ili bismo prešli na sledeći pokušaj aktivacije pre više od mesec dana.
 >
@@ -975,10 +973,10 @@ Da bi Bitcoin ostao u harmoniji, soft forkovi su se pokazali kao put napred, ali
 ![](assets/sr-Latn/008.webp)
 
 
-Ovo poglavlje razmatra razmišljanje u neprijateljskom okruženju, odnosno analitički pristup koji se fokusira na potencijalne neuspehe sistema i načine na koje bi protivnici mogli da deluju. Poglavlje započinjemo razmatranjem bezbednosnih pretpostavki i bezbednosnog modela Bitcoina, nakon čega objašnjavamo kako obični korisnici mogu unaprediti svoju samosuverenost i decentralizaciju punih čvorova u Bitcoinu kroz razmišljanje u neprijateljskom okruženju. Zatim se bavimo konkretnim pretnjama Bitcoinu, kao i načinom razmišljanja protivnika. Na kraju govorimo o *aksiomu otpora*, koji može pomoći da se razume zašto se ljudi uopšte bave razvojem Bitcoina.
+Ovo poglavlje razmatra razmišljanje u neprijateljskom okruženju, odnosno analitički pristup koji se fokusira na potencijalne neuspehe sistema i načine na koje bi protivnici mogli da deluju. Poglavlje započinjemo razmatranjem bezbednosnih pretpostavki i bezbednosnog modela Bitcoina, nakon čega objašnjavamo kako obični korisnici mogu unaprediti svoju samosuverenost i decentralizaciju punih [čvorova](https://planb.academy/resources/glossary/node) u Bitcoinu kroz razmišljanje u neprijateljskom okruženju. Zatim se bavimo konkretnim pretnjama Bitcoinu, kao i načinom razmišljanja protivnika. Na kraju govorimo o *aksiomu otpora*, koji može pomoći da se razume zašto se ljudi uopšte bave razvojem Bitcoina.
 
 
-Kada se diskutuje o bezbednosti unutar različitih sistema, važno je razumeti koje su bezbednosne pretpostavke. Tipična bezbednosna pretpostavka u Bitcoinu je "problem diskretnog logaritma je teško za rešavanje", što, jednostavno rečeno, znači da je praktično nemoguće pronaći privatni ključ koji odgovara određenom javnom ključu. Još jedna prilično jaka bezbednosna pretpostavka je da je većina mrežnog hashpower-a poštena, što znači da igraju po pravilima. Ako se ove pretpostavke pokažu pogrešnim, onda je Bitcoin u nevolji.
+Kada se diskutuje o bezbednosti unutar različitih sistema, važno je razumeti koje su bezbednosne pretpostavke. Tipična bezbednosna pretpostavka u Bitcoinu je "problem [diskretnog logaritma](https://planb.academy/resources/glossary/discrete-logarithm) je teško za rešavanje", što, jednostavno rečeno, znači da je praktično nemoguće pronaći [privatni ključ](https://planb.academy/resources/glossary/private-key) koji odgovara određenom [javnom ključu](https://planb.academy/resources/glossary/public-key). Još jedna prilično jaka bezbednosna pretpostavka je da je većina mrežnog hashpower-a poštena, što znači da igraju po pravilima. Ako se ove pretpostavke pokažu pogrešnim, onda je Bitcoin u nevolji.
 
 
 2015. godine Andrew Poelstra je [održao govor](https://btctranscripts.com/scalingbitcoin/hong-kong-2015/security-assumptions/) na konferenciji Scaling Bitcoin u Hong Kongu, tokom kojeg je analizirao sigurnosne pretpostavke Bitcoina. Počinje primećujući da mnogi sistemi do neke mere zanemaruju protivnike; na primer, zaista je teško zaštititi zgradu od svih vrsta neprijateljskih događaja. Umesto toga, generalno prihvatamo mogućnost da neko može zapaliti zgradu i do neke mere sprečavamo ovo i druga neprijateljska ponašanja kroz sprovođenje zakona itd.
@@ -1013,7 +1011,7 @@ Dakle, imamo sistem koji izgleda funkcioniše u praksi, ali koji ne možemo form
 
 
 
-Razmišljanje u neprijateljskom okruženju važno je, u određenoj meri, i za obične korisnike Bitcoina, ne samo za iskusne programere i eksperte. Ragnar Lifthasir pominje u [tweetstormu](https://bitcoinwords.github.io/tweetstorm-on-adversarial-thinking) kako pojednostavljeni narativi oko Bitcoina - na primer, "samo HODL" - mogu biti degradirajući za sam Bitcoin, i zaključuje
+Razmišljanje u neprijateljskom okruženju važno je, u određenoj meri, i za obične korisnike Bitcoina, ne samo za iskusne programere i eksperte. Ragnar Lifthasir pominje u [tweetstormu](https://bitcoinwords.github.io/tweetstorm-on-adversarial-thinking) kako pojednostavljeni narativi oko Bitcoina - na primer, "samo [HODL](https://planb.academy/resources/glossary/hodl)" - mogu biti degradirajući za sam Bitcoin, i zaključuje
 
 
 > Da bismo ojačali Bitcoin i nas same, moramo razmišljati kao softverski inženjeri koji doprinose Bitcoinu. Oni vrše međusobne recenzije, nemilosrdno tražeći nedostatke. Na svojim tehnološkim događajima razgovaraju o svim mogućim načinima na koje predlog može propasti. Razmišljaju suparnički. Oni su konzervativni.
@@ -1030,10 +1028,10 @@ Postoji mnogo poznatih slabosti u Bitcoinu, i mnoge od njih se aktivno eksploati
 
 > Ako napadač pokuša da popuni mrežu klijentima koje kontroliše, vrlo je verovatno da ćete se povezati samo sa napadačevim čvorovima. Iako Bitcoin nikada ne koristi brojanje čvorova za bilo šta, potpuno izolovanje čvora od poštene mreže može biti korisno u izvođenju drugih napada.
 
-Ova vrsta napada se naziva *Sybil napad*, i dešava se kada jedan entitet kontroliše više čvorova u mreži i koristi ih da se prikaže kao više entiteta.
+Ova vrsta napada se naziva *[Sybil napad](https://planb.academy/resources/glossary/sybil-attack)*, i dešava se kada jedan entitet kontroliše više čvorova u mreži i koristi ih da se prikaže kao više entiteta.
 
 
-Kao što citat takođe pominje, Sybil napad nije efikasan na Bitcoin mreži jer ne postoji glasanje putem čvorova ili drugih brojivih entiteta, već putem računarske snage. Ipak, ova ravna struktura ostavlja sistem podložnim drugim napadima. Bitcoin wiki stranica takođe opisuje druge moguće napade, kao što je skrivanje informacija (često se naziva *eclipse napad*), i način na koji Bitcoin Core implementira neke heurističke protivmere protiv takvih napada.
+Kao što citat takođe pominje, Sybil napad nije efikasan na Bitcoin mreži jer ne postoji glasanje putem čvorova ili drugih brojivih entiteta, već putem računarske snage. Ipak, ova ravna struktura ostavlja sistem podložnim drugim napadima. Bitcoin wiki stranica takođe opisuje druge moguće napade, kao što je skrivanje informacija (često se naziva *[eclipse napad](https://planb.academy/resources/glossary/eclipse-attack)*), i način na koji [Bitcoin Core](https://planb.academy/resources/glossary/bitcoin-core) implementira neke heurističke protivmere protiv takvih napada.
 
 
 Gore navedeni su primeri stvarnih pretnji koje treba rešiti.
@@ -1053,7 +1051,7 @@ Da biste bolje razumeli um protivnika, moglo bi biti korisno da zavirite u nači
 Na primer, postoji deo o tome kako infiltrator može da poremeti organizacije. Nije teško videti kako bi se takve taktike mogle koristiti za ciljanje procesa Bitcoin razvoja, koji je otvoren za učešće bilo koga. Posvećeni napadač može stalno odlagati napredak beskrajnim brigama o nebitnim pitanjima, cenjkati se oko preciznih formulacija i pokušavati da ponovo pokrene diskusije koje su već sveobuhvatno rešene. Napadač takođe može unajmiti vojsku trolova da umnoži sopstvenu efikasnost; ovo možemo nazvati društvenim Sybil napadom. Koristeći društveni Sybil napad, mogu učiniti da izgleda kao da postoji veći otpor protiv predložene promene nego što zapravo postoji.
 
 
-Ovo naglašava kako odlučna država može i hoće učiniti sve što je u njenoj moći da uništi neprijatelja, uključujući njegovo razbijanje iznutra. Pošto je Bitcoin oblik novca koji se takmiči sa uspostavljenim fiat valutama, postoji verovatnoća da će države smatrati Bitcoin neprijateljem.
+Ovo naglašava kako odlučna država može i hoće učiniti sve što je u njenoj moći da uništi neprijatelja, uključujući njegovo razbijanje iznutra. Pošto je Bitcoin oblik novca koji se takmiči sa uspostavljenim [fiat valutama](https://planb.academy/resources/glossary/fiat), postoji verovatnoća da će države smatrati Bitcoin neprijateljem.
 
 
 ### Aksiome otpora
@@ -1093,7 +1091,7 @@ Da biste održali Bitcoin sigurnim, morate znati njegove neprijatelje i njihove 
 ![](assets/sr-Latn/010.webp)
 
 
-Bitcoin je izgrađen koristeći softver otvorenog koda. U ovom poglavlju analiziramo šta to znači, kako funkcioniše održavanje softvera i kako softver otvorenog koda u Bitcoinu omogućava razvoj bez dozvola. Zaranjamo u *selektivnu kriptografiju*, koja se bavi izborom i korišćenjem biblioteka u kriptografskim sistemima. Poglavlje uključuje deo o procesu pregleda izmena u Bitcoinu, nakon čega sledi deo o načinima na koje programeri Bitcoin dobijaju finansiranje. Poslednji deo govori o tome kako kultura otvorenog koda Bitcoina može izgledati zaista čudno spolja, i zašto je ta percipirana čudnost zapravo znak dobrog zdravlja.
+Bitcoin je izgrađen koristeći softver otvorenog koda. U ovom poglavlju analiziramo šta to znači, kako funkcioniše održavanje softvera i kako softver otvorenog koda u Bitcoinu omogućava razvoj bez dozvola. Zaranjamo u *selektivnu [kriptografiju](https://planb.academy/resources/glossary/cryptography)*, koja se bavi izborom i korišćenjem biblioteka u kriptografskim sistemima. Poglavlje uključuje deo o procesu pregleda izmena u Bitcoinu, nakon čega sledi deo o načinima na koje programeri Bitcoin dobijaju finansiranje. Poslednji deo govori o tome kako kultura otvorenog koda Bitcoina može izgledati zaista čudno spolja, i zašto je ta percipirana čudnost zapravo znak dobrog zdravlja.
 
 
 Većina Bitcoin softvera, a posebno Bitcoin Core, je otvorenog koda. To znači da je izvorni kod softvera dostupan široj javnosti za pregled, eksperimentisanje, modifikaciju i redistribuciju. Definicija otvorenog koda na [](https://opensource.org/osd) uključuje, između ostalog, sledeće važne tačke:
@@ -1132,7 +1130,7 @@ U narednim odeljcima istražujemo neke druge zanimljive aspekte softvera otvoren
 
 
 
-Izvorni kod Bitcoin Core-a se održava u Git repozitorijumu koji je hostovan na [GitHub-u](https://github.com/Bitcoin/Bitcoin). Svako može klonirati taj repozitorijum bez traženja dozvole, a zatim ga pregledati, izgraditi ili napraviti izmene lokalno. To znači da postoje hiljade kopija repozitorijuma širom sveta. Sve su to kopije istog repozitorijuma, pa šta čini ovaj specifični GitHub Bitcoin Core repozitorijum tako posebnim? Tehnički gledano, nije uopšte poseban, ali društveno je postao žarište razvoja Bitcoina.
+Izvorni kod Bitcoin Core-a se održava u [Git](https://planb.academy/resources/glossary/git) repozitorijumu koji je hostovan na [GitHub-u](https://github.com/Bitcoin/Bitcoin). Svako može klonirati taj repozitorijum bez traženja dozvole, a zatim ga pregledati, izgraditi ili napraviti izmene lokalno. To znači da postoje hiljade kopija repozitorijuma širom sveta. Sve su to kopije istog repozitorijuma, pa šta čini ovaj specifični GitHub Bitcoin Core repozitorijum tako posebnim? Tehnički gledano, nije uopšte poseban, ali društveno je postao žarište razvoja Bitcoina.
 
 
 Bitcoin i stručnjak za bezbednost Jameson Lopp to vrlo dobro objašnjava u [blog postu](https://blog.lopp.net/who-controls-Bitcoin-core-/) pod nazivom "Ko kontroliše Bitcoin Core?":
@@ -1173,9 +1171,9 @@ Verovatno podjednako važno je da korisnici mogu slobodno razvijati sisteme na B
 
 
 
-- Lightning Network: Mreža plaćanja koja omogućava brzo plaćanje vrlo malih iznosa. Zahteva vrlo malo on-chain Bitcoin transakcija. Postoje razne interoperabilne implementacije, kao što su [Core Lightning](https://github.com/ElementsProject/lightning), [LND](https://github.com/lightningnetwork/LND), [Eclair](https://github.com/ACINQ/eclair), i [Lightning Dev Kit](https://github.com/lightningdevkit).
-- CoinJoin: Više strana sarađuje kako bi kombinovale svoje uplate u jednu transakciju, čime se otežava grupisanje adresa. Postoje različite implementacije.
-- Sidechains: Ovaj sistem može da zaključa novčić na Bitcoin blokčejnu kako bi ga otključao na nekom drugom blokčejnu. To omogućava da se bitcoini prebace na neki drugi blokčejn, odnosno na bočni lanac (sidechain), kako bi se koristile funkcionalnosti dostupne na tom bočnom lancu. Primeri uključuju [Blockstream's Elements](https://github.com/ElementsProject/Elements).
+- [Lightning Network](https://planb.academy/resources/glossary/lightning-network): Mreža plaćanja koja omogućava brzo plaćanje vrlo malih iznosa. Zahteva vrlo malo [on-chain](https://planb.academy/resources/glossary/onchain) Bitcoin transakcija. Postoje razne interoperabilne implementacije, kao što su [Core Lightning](https://github.com/ElementsProject/lightning), [LND](https://github.com/lightningnetwork/LND), [Eclair](https://github.com/ACINQ/eclair), i [Lightning Dev Kit](https://github.com/lightningdevkit).
+- [CoinJoin](https://planb.academy/resources/glossary/coinjoin): Više strana sarađuje kako bi kombinovale svoje uplate u jednu transakciju, čime se otežava grupisanje adresa. Postoje različite implementacije.
+- [Sidechains](https://planb.academy/resources/glossary/sidechain): Ovaj sistem može da zaključa novčić na Bitcoin blokčejnu kako bi ga otključao na nekom drugom blokčejnu. To omogućava da se bitcoini prebace na neki drugi blokčejn, odnosno na bočni lanac (sidechain), kako bi se koristile funkcionalnosti dostupne na tom bočnom lancu. Primeri uključuju [Blockstream's Elements](https://github.com/ElementsProject/Elements).
 - OpenTimestamps: Omogućava vam da [vremenski pečetirate dokument](https://opentimestamps.org/) na Bitcoin-ovom blockchain-u na privatan način. Zatim možete koristiti taj vremenski pečat da dokažete da je dokument morao postojati pre određenog vremena.
 
 
@@ -1204,7 +1202,7 @@ Mnogi programeri biraju ovu opciju radeći pod pseudonimom i pokušavajući da g
 > Ako se pitate da li da donirate ili ne, i pitate se koliki su moji troškovi života ili moj prihod, molim vas da razumete da, pravilno govoreći, treba da donirate meni na osnovu korisnosti koju pronalazite u mojim člancima i mom radu na Bitcoinu i Lightning mreži.
 
 
-U njegovom slučaju, razlog za korišćenje pseudonima je da bude ocenjen na osnovu svojih zasluga, a ne na osnovu toga ko je osoba ili osobe iza pseudonima. Zanimljivo je da je otkrio u [članku na CoinDesk-u](https://www.coindesk.com/markets/2020/06/29/many-Bitcoin-developers-are-choosing-to-use-pseudonyms-for-good-reason/) da je pseudonim stvoren iz drugačijeg razloga.
+U njegovom slučaju, razlog za korišćenje pseudonima je da bude ocenjen na osnovu svojih zasluga, a ne na osnovu toga ko je osoba ili osobe iza pseudonima. Zanimljivo je da je otkrio u [članku na CoinDesk-u](https://www.coindesk.com/markets/2020/06/29/many-bitcoin-developers-are-choosing-to-use-pseudonyms-for-good-reason/) da je pseudonim stvoren iz drugačijeg razloga.
 
 
 > Moj početni razlog [za korišćenje pseudonima] bio je jednostavno to što sam bio zabrinut [zbog] pravljenja ogromne greške; stoga je ZmnSCPxj prvobitno bio zamišljen kao jednokratni pseudonim koji bi mogao biti napušten u takvom slučaju. Međutim, čini se da je stekao uglavnom pozitivnu reputaciju, pa sam ga zadržao.
@@ -1267,7 +1265,7 @@ Na putu ka konačnom usvajanju, ideja obično prolazi kroz nekoliko faza diskusi
 
 
 - Ideja je postavljena na Bitcoin-dev mailing listu
-- Ideja je formalizovana u Bitcoin Predlog za poboljšanje (BIP)
+- Ideja je formalizovana u Bitcoin Predlog za poboljšanje ([BIP](https://planb.academy/resources/glossary/bip))
 - BIP je implementiran u pull request-u (PR) za Bitcoin Core
 - Raspravlja se o mehanizmima implementacije
 - Neki konkurentni mehanizmi za implementaciju su implementirani u pull zahtevima za Bitcoin Core
@@ -1278,7 +1276,7 @@ Na putu ka konačnom usvajanju, ideja obično prolazi kroz nekoliko faza diskusi
 U svakoj od ovih faza ljudi sa različitim tačkama gledišta i pozadinama pregledaju dostupne informacije, bilo da je to izvorni kod, BIP, ili samo labavo opisana ideja. Faze se obično ne izvode na strogo hijerarhijski način, zapravo, više faza može se odvijati istovremeno, a ponekad se krećete napred-nazad između njih. Različiti ljudi takođe mogu davati povratne informacije tokom različitih faza.
 
 
-Jedan od najplodnijih pregledalaca koda na Bitcoin Core je Jon Atack. Napisao je [blog post](https://jonatack.github.io/articles/how-to-review-pull-requests-in-Bitcoin-core) o tome kako pregledati pull zahteve u Bitcoin Core. On naglašava da se dobar pregledalac koda fokusira na to kako najbolje dodati vrednost.
+Jedan od najplodnijih pregledalaca koda na Bitcoin Core je Jon Atack. Napisao je [blog post](https://jonatack.github.io/articles/how-to-review-pull-requests-in-bitcoin-core) o tome kako pregledati pull zahteve u Bitcoin Core. On naglašava da se dobar pregledalac koda fokusira na to kako najbolje dodati vrednost.
 
 
 > Kao novajlija, cilj je pokušati dodati vrednost, sa prijateljstvom i skromnošću, dok učite što je više moguće.
@@ -1320,7 +1318,7 @@ Kompanije, pojedinci i organizacije koji su zainteresovani za nastavak Bitcoin u
 Ljudi ponekad stiču utisak da među razvojnim programerima Bitcoina ima mnogo unutrašnjih sukoba i beskrajnih žustrih rasprava, te da nisu sposobni donositi odluke.
 
 
-Na primer, mehanizam implementacije Taproot-a, o njemu se diskutovalo tokom dužeg vremenskog perioda tokom kojeg su se formirala dva "tabora". Jedan je želeo da "ne uspe" nadogradnja ako rudari nisu pretežno glasali za nova pravila nakon određenog trenutka, dok je drugi želeo da sprovede pravila nakon tog trenutka bez obzira na sve. Michael Folkson sumira argumente iz dva tabora u [emailu](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2021-February/018380.html) na Bitcoin-dev mejling listi.
+Na primer, mehanizam implementacije Taproot-a, o njemu se diskutovalo tokom dužeg vremenskog perioda tokom kojeg su se formirala dva "tabora". Jedan je želeo da "ne uspe" nadogradnja ako rudari nisu pretežno glasali za nova pravila nakon određenog trenutka, dok je drugi želeo da sprovede pravila nakon tog trenutka bez obzira na sve. Michael Folkson sumira argumente iz dva tabora u [emailu](https://gnusha.org/pi/bitcoindev/CAFvNmHSnd4OM+c0_L8fFXRNrxo23WdQpNdBjTJjhmGuHumgLDA@mail.gmail.com/) na Bitcoin-dev mejling listi.
 
 
 Debata je trajala naizgled zauvek, i bilo je stvarno teško videti bilo kakav konsenzus koji bi se formirao uskoro. To je ljude frustriralo i kao rezultat toga, tenzije su se pojačale. Gregory Maxwell (kao korisnik nullc) je zabrinut [na Redditu](https://www.reddit.com/r/Bitcoin/comments/hrlpnc/technical_taproot_why_activate/fyqbn8s/?utm_source=share&utm_medium=web2x&context=3) da bi duge diskusije mogle učiniti nadogradnju manje sigurnom:
@@ -1328,7 +1326,7 @@ Debata je trajala naizgled zauvek, i bilo je stvarno teško videti bilo kakav ko
 
 > U ovom trenutku, dodatno čekanje ne doprinosi većoj reviziji i sigurnosti. Umesto toga, dodatno odlaganje iscrpljuje inerciju i potencijalno povećava rizik jer ljudi počinju da zaboravljaju detalje, odlažu rad na daljoj upotrebi (kao što je podrška za novčanik) i ne ulažu toliko dodatnog napora u reviziju koliko bi ulagali da su sigurni u vremenski okvir aktivacije.
 
-Na kraju, ovaj spor je rešen zahvaljujući novom predlogu Davida Hardinga i Russela O'Connora nazvanom Speedy Trial, koji je podrazumevao relativno kraći period signalizacije za rudare da zaključe aktivaciju Taproot-a, ili brzo utvrdili neuspeh.. Ako bi ga aktivirali tokom tog vremenskog okvira, tada bi Taproot bio implementiran otprilike 6 meseci kasnije.
+Na kraju, ovaj spor je rešen zahvaljujući novom predlogu Davida Hardinga i Russela O'Connora nazvanom [Speedy Trial](https://planb.academy/resources/glossary/speedy-trial), koji je podrazumevao relativno kraći period signalizacije za [rudare](https://planb.academy/resources/glossary/miner) da zaključe aktivaciju Taproot-a, ili brzo utvrdili neuspeh.. Ako bi ga aktivirali tokom tog vremenskog okvira, tada bi Taproot bio implementiran otprilike 6 meseci kasnije.
 
 
 Neko ko nije navikao na razvojni proces Bitcoina verovatno bi pomislio da ove žustre rasprave izgledaju užasno loše, pa čak i toksično. Postoje najmanje dva faktora koja ih čine lošim u očima nekih ljudi:
@@ -1348,7 +1346,7 @@ Kao što je nagovešteno u poglavlju Pretnja, druga tačka iznad može biti veom
 Još jedna stvar koju vredi pomenuti je da, pošto je Bitcoin novac i Bitcoin Core obezbeđuje nesagledivu količinu novca, bezbednost u ovom kontekstu se ne shvata olako. Zbog toga iskusni Bitcoin Core programeri mogu delovati veoma strogo u stavovima, što je najčešće opravdano. Zaista, funkcionalnost iza koje stoji slabo obrazloženje neće biti prihvaćena. Isto važi i ako bi se time narušili reproducibilni buildovi, dodale nove zavisnosti ili ako kod ne bi bio u skladu sa [najboljim praksama](https://github.com/Bitcoin/Bitcoin/blob/master/doc/developer-notes.md).
 
 
-Novi (i stari) programeri mogu biti frustrirani ovim. Ali, kao što je uobičajeno u softveru otvorenog koda, uvek možete forkovati repozitorijum, spojiti šta god želite u svoj fork, i izgraditi i pokrenuti svoj sopstveni binarni fajl.
+Novi (i stari) programeri mogu biti frustrirani ovim. Ali, kao što je uobičajeno u softveru otvorenog koda, uvek možete [forkovati](https://planb.academy/resources/glossary/fork) repozitorijum, spojiti šta god želite u svoj fork, i izgraditi i pokrenuti svoj sopstveni binarni fajl.
 
 
 ### Zaključak o otvorenom kodu
@@ -1384,7 +1382,7 @@ U Bitcoin kontekstu, i za potrebe ove knjige, skaliranje definišemo kao *poveć
 
 - Smanjivanje broja bajtova koje koriste ulazi transakcije
 - Poboljšanje performansi verifikacije potpisa
-- Optimizacija peer-to-peer mreže za manju potrošnju mrežnog saobraćaja
+- Optimizacija [peer-to-peer](https://planb.academy/resources/glossary/peertopeer-p2p) mreže za manju potrošnju mrežnog saobraćaja
 - Grupisanje transakcija
 - Slojevita arhitektura
 
@@ -1396,12 +1394,12 @@ Uskoro ćemo se upustiti u različite pristupe skaliranju, ali hajde da počnemo
 
 
 
-Skaliranje je bilo centralna tema diskusija od samog nastanka Bitcoina. Prva rečenica [prvog emaila](https://www.metzdowd.com/pipermail/cryptography/2008-November/014814.html) kao odgovor na Satoshi-jevo objavljivanje Bitcoin whitepaper-a na Cryptography mailing listi zaista je bila o skaliranju:
+Skaliranje je bilo centralna tema diskusija od samog nastanka Bitcoina. Prva rečenica [prvog emaila](https://www.metzdowd.com/pipermail/cryptography/2008-November/014814.html) kao odgovor na Satoshi-jevo objavljivanje Bitcoin [whitepaper-a](https://planb.academy/resources/glossary/white-paper) na Cryptography mailing listi zaista je bila o skaliranju:
 
 > Satoshi Nakamoto je napisao:
 >
 
-> "Radio sam na novom elektronskom sistemu gotovine koji je potpuno peer-to-peer, bez pouzdane treće strane. Rad je dostupan na http://www.Bitcoin.org/Bitcoin.pdf"
+> "Radio sam na novom elektronskom sistemu gotovine koji je potpuno peer-to-peer, bez pouzdane treće strane. Rad je dostupan na http://www.bitcoin.org/bitcoin.pdf"
 >
 
 > Veoma, veoma nam je potreban takav sistem, ali kako ja razumem vaš predlog, čini se da ne može da se skalira na potrebnu veličinu.
@@ -1414,7 +1412,7 @@ Diskusije o skaliranju dostigle su vrhunac interesovanja oko 2015-2017, kada je 
 Godine 2015, konferencija pod nazivom [Scaling Bitcoin](https://scalingbitcoin.org/) održana je u Montrealu, sa naknadnom konferencijom šest meseci kasnije u Hong Kongu, a potom i na brojnim drugim lokacijama širom sveta. Pažnja je bila usmerena tačno na to kako rešiti problem skaliranja. Mnogi Bitcoin developeri i drugi entuzijasti okupili su se na ovim konferencijama kako bi diskutovali o raznim pitanjima skaliranja i predlozima. Većina ovih diskusija nije se vrtela oko povećanja veličine blokova, već oko dugoročnijih rešenja.
 
 
-Nakon konferencije u Hong Kongu u decembru 2015, Gregory Maxwell je [sumirao svoje viđenje](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2015-December/011865.html) o mnogim pitanjima koja su bila predmet rasprave, počevši sa opštom filozofijom skaliranja:
+Nakon konferencije u Hong Kongu u decembru 2015, Gregory Maxwell je [sumirao svoje viđenje](https://gnusha.org/pi/bitcoindev/CAAS2fgQyVs1fAEj+vqp8E2=FRnqsgs7VUKqALNBHNxRMDsHdVg@mail.gmail.com/) o mnogim pitanjima koja su bila predmet rasprave, počevši sa opštom filozofijom skaliranja:
 
 
 > Sa dostupnom tehnologijom, postoje osnovni kompromisi između skaliranja i decentralizacije. Ako je sistem previše skup, ljudi će biti primorani da veruju trećim stranama umesto da samostalno sprovodu pravila sistema. Ako je potrošnja resursa Bitcoin blockchaina, u odnosu na dostupnu tehnologiju, prevelika, Bitcoin gubi svoje konkurentske prednosti u poređenju sa starim sistemima jer će validacija biti preskupa (isključujući mnoge korisnike), primoravajući povratak poverenja u sistem. Ako kapacitet bude nedovoljan i metode transakcija neefikasne, pristup blockchainu radi rešavanja sporova biće previše skup, što opet gura poverenje nazad u sistem.
@@ -1449,7 +1447,7 @@ Pored negativnih efekata na decentralizaciju full node-a, vertikalno skaliranje 
 - Validacija bloka zahteva vreme.
 
 
-Dok se blok 7 propagira kroz mrežu, mnogi rudari će još uvek rudariti na vrhu bloka 6 jer još nisu primili i validirali blok 7. Tokom ovog vremena, ako bilo koji od ovih rudara pronađe novi blok na visini 7, postojaće dva konkurentna bloka na toj visini. Može postojati samo jedan blok na visini 7 (ili bilo kojoj drugoj visini), što znači da jedan od dva kandidata mora postati zastareo.
+Dok se blok 7 propagira kroz mrežu, mnogi rudari će još uvek rudariti na vrhu bloka 6 jer još nisu primili i validirali blok 7. Tokom ovog vremena, ako bilo koji od ovih rudara pronađe novi blok na visini 7, postojaće dva konkurentna bloka na toj visini. Može postojati samo jedan blok na visini 7 (ili bilo kojoj drugoj visini), što znači da jedan od dva kandidata mora postati [zastareo](https://planb.academy/resources/glossary/stale-block).
 
 
 Ukratko, zastareli blokovi se dešavaju zato što je potrebno vreme da se svaki blok propagira, a što duže traje propagacija, veća je verovatnoća za zastarele blokove.
@@ -1463,7 +1461,7 @@ Rudari ne vole da im blokovi postanu zastareli jer će izgubiti svoj nagradu za 
 
 
 - Odlaganje validacije dolaznog bloka, takođe poznato kao *validationless mining*. Rudari mogu jednostavno da provere dokaz rada (proof-of-work) u zaglavlju bloka i nastaviti sa rudarenjem na njemu, dok u međuvremenu preuzimaju ceo blok i validiraju ga.
-- Povezivanje sa rudarskim bazenom koji ima veći protok i povezanost.
+- Povezivanje sa [rudarskim bazenom](https://planb.academy/resources/glossary/pool-mining) koji ima veći protok i povezanost.
 
 
 Rudarenje bez validacije dodatno podriva decentralizaciju full node-a, jer se rudar oslanja na poverenje u dolazne blokove, barem privremeno. Takođe, to donekle narušava bezbednost jer deo računarske snage mreže potencijalno gradi na nevažećem blockchainu, umesto da gradi na najjačem i važećem lancu.
@@ -1479,7 +1477,7 @@ Druga tačka ima negativan efekat na decentralizaciju rudarenja, jer su obično 
 Horizontalno skaliranje odnosi se na tehnike koje dele radno opterećenje na više mašina. Iako je ovo rasprostranjen pristup skaliranju među popularnim vebsajtovima i bazama podataka, nije lako izvodljivo u Bitcoinu.
 
 
-Mnogi ljudi nazivaju ovaj Bitcoin pristup skaliranju *sharding*. U suštini, sastoji se u tome da svaki full node verifikuje samo deo blockchaina. Peter Todd je mnogo razmišljao o konceptu shardinga. Napisao je [blog post](https://petertodd.org/2015/why-scaling-Bitcoin-with-sharding-is-very-Hard) objašnjavajući sharding u opštim terminima, a takođe je predstavio svoju ideju nazvanu *treechains*. Članak je težak za čitanje, ali Todd iznosi neke tačke koje su prilično razumljive:
+Mnogi ljudi nazivaju ovaj Bitcoin pristup skaliranju *sharding*. U suštini, sastoji se u tome da svaki full node verifikuje samo deo blockchaina. Peter Todd je mnogo razmišljao o konceptu shardinga. Napisao je [blog post](https://petertodd.org/2015/why-scaling-bitcoin-with-sharding-is-very-hard) objašnjavajući sharding u opštim terminima, a takođe je predstavio svoju ideju nazvanu *treechains*. Članak je težak za čitanje, ali Todd iznosi neke tačke koje su prilično razumljive:
 
 
 > U šardovanim sistemima “full node odbrana” ne funkcioniše, barem ne direktno. Cela poenta je da ne poseduje svako sve podatke, tako da morate odlučiti šta se dešava kada nisu dostupni.
@@ -1520,7 +1518,7 @@ Različite linije predstavljaju različite verzije Bitcoin Core-a. Krajnja leva 
 Poboljšanja se mogu kategorizovati kao ušteda prostora (RAM, disk, propusni opseg, itd.) ili ušteda računarske snage. Obe kategorije doprinose poboljšanjima u dijagramu iznad.
 
 
-Dobar primer računarskog poboljšanja može se pronaći u biblioteci [libsecp256k1](https://github.com/Bitcoin-core/secp256k1), koja, između ostalog, implementira kriptografske primitive potrebne za kreiranje i verifikaciju digitalnih potpisa. Pieter Wuille je jedan od saradnika na ovoj biblioteci, i napisao je [Twitter niz](https://twitter.com/pwuille/status/1450471673321381896) koja prikazuje poboljšanja performansi postignuta kroz različite pull zahteve.
+Dobar primer računarskog poboljšanja može se pronaći u biblioteci [libsecp256k1](https://github.com/Bitcoin-core/secp256k1), koja, između ostalog, implementira kriptografske primitive potrebne za kreiranje i verifikaciju [digitalnih potpisa](https://planb.academy/resources/glossary/digital-signature). Pieter Wuille je jedan od saradnika na ovoj biblioteci, i napisao je [Twitter niz](https://twitter.com/pwuille/status/1450471673321381896) koja prikazuje poboljšanja performansi postignuta kroz različite pull zahteve.
 
 
 ![](assets/sr-Latn/013.webp)
@@ -1591,7 +1589,7 @@ Kako se ova početna transakcija kreira varira između protokola, ali zajedničk
 Jednom kada transakcija započne na blockchain-u, protokol može raditi ono što treba. Na primer, mogao bi omogućiti super brza plaćanja između učesnika, implementirati neke tehnike za poboljšanje privatnosti ili izvršiti naprednije skriptovanje koje ne bi bilo podržano od strane Bitcoin blockchain-a.
 
 
-Nećemo ulaziti u detalje kako tačno funkcionišu protokoli, ali kao što možete videti na prethodnoj slici, blockchain se retko koristi tokom životnog ciklusa protokola. Sva uzbudljiva akcija dešava se *off-chain*. Videli smo kako ovo može biti korisno za privatnost ako se pravilno uradi, ali takođe može biti prednost za skalabilnost.
+Nećemo ulaziti u detalje kako tačno funkcionišu protokoli, ali kao što možete videti na prethodnoj slici, blockchain se retko koristi tokom životnog ciklusa protokola. Sva uzbudljiva akcija dešava se *[off-chain](https://planb.academy/resources/glossary/offchain)*. Videli smo kako ovo može biti korisno za privatnost ako se pravilno uradi, ali takođe može biti prednost za skalabilnost.
 
 
 U [Reddit postu](https://www.reddit.com/r/Bitcoin/comments/438hx0/a_trip_to_the_moon_requires_a_rocket_with/) pod naslovom "Putovanje na Mesec zahteva raketu sa više faza, inače će vas jednačina rakete 'pojesti za ručak'... nagurati sve kao klovnove u mali auto i ubaciti ih u trebušet i nadajući se uspehu je potpuno pogrešno.", Gregory Maxwell objašnjava zašto je slojevitost naša najbolja šansa da Bitcoin skaliramo za redove veličine.
@@ -1656,7 +1654,7 @@ ranjivosti. Hakeri i naučnici za računarsku bezbednost smatraju da je njihova 
 To znači da ako pronađete sigurnosni problem, trebali biste ga prijaviti timu odgovornom za sistem. Ali šta to znači u Bitcoin kontekstu? Niko ne kontroliše Bitcoin, ali trenutno postoji fokusna tačka za razvoj Bitcoina, naime [Bitcoin Core Github repozitorijum](https://github.com/Bitcoin/Bitcoin). Održavaoci navedenog repozitorijuma su odgovorni za kod u njemu, ali nisu odgovorni za sistem u celini - niko nije. Ipak, opšta najbolja praksa je poslati email na security@bitcoincore.org.
 
 
-U [email prepisci](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2017-September/015002.html) pod naslovom "Odgovorno otkrivanje grešaka" iz 2017. godine, Anthony Towns je pokušao da sumira ono što je smatrao trenutnim najboljim praksama. Prikupio je informacije iz nekoliko izvora i od različitih ljudi kako bi oblikovao svoje mišljenje o toj temi.
+U [email prepisci](https://gnusha.org/pi/bitcoindev/20170914052740.GA2674@erisian.com.au/) pod naslovom "Odgovorno otkrivanje grešaka" iz 2017. godine, Anthony Towns je pokušao da sumira ono što je smatrao trenutnim najboljim praksama. Prikupio je informacije iz nekoliko izvora i od različitih ljudi kako bi oblikovao svoje mišljenje o toj temi.
 
 
 
@@ -1671,7 +1669,7 @@ U [email prepisci](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2017-
   - backport rešenja ili zaobilazno rešenje sa mastera na trenutno objavljenu verziju
 - Programeri će pokušati da osiguraju da objavljivanje ispravke ne otkrije prirodu ranjivosti tako što će predloženu ispravku dati iskusnim programerima koji nisu informisani o ranjivosti, reći im da ispravka rešava ranjivost i zamoliti ih da identifikuju ranjivost.
 - Devs mogu preporučiti da druge Bitcoin implementacije usvoje ispravke ranjivosti pre nego što ispravka bude objavljena i široko primenjena, ako to mogu učiniti bez otkrivanja ranjivosti; npr, ako ispravka ima značajne performanse koje bi opravdale njeno uključivanje.
-- Pre nego što ranjivost postane javna, programeri će generalno preporučiti prijateljskim altcoin programerima da bi trebalo da se ažuriraju sa ispravkama. Ali to je tek nakon što su ispravke široko primenjene u Bitcoin mreži.
+- Pre nego što ranjivost postane javna, programeri će generalno preporučiti prijateljskim [altcoin](https://planb.academy/resources/glossary/altcoin) programerima da bi trebalo da se ažuriraju sa ispravkama. Ali to je tek nakon što su ispravke široko primenjene u Bitcoin mreži.
 - Programeri obično neće obavestiti altcoin programere koji su se ponašali na neprijateljski način (npr. koristeći ranjivosti za napad na druge, ili koji krše embarga).
 - Bitcoin developeri neće otkriti detalje o ranjivosti dok >80% Bitcoin čvorova ne primeni ispravke. Otkrivači ranjivosti se ohrabruju i traži se da slede istu politiku. [1] [6]
 
@@ -1679,12 +1677,12 @@ U [email prepisci](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2017-
 Ova lista prikazuje koliko pažljiv neko mora biti prilikom objavljivanja zakrpa za Bitcoin, jer sama zakrpa može otkriti ranjivost. Četvrta stavka je posebno zanimljiva jer objašnjava kako testirati da li je zakrpa dovoljno dobro prikrivena. Zaista, ako nekoliko zaista iskusnih programera ne može uočiti ranjivost čak i znajući da zakrpa ispravlja jednu, verovatno će biti zaista teško za druge da je otkriju.
 
 
-Nit koja je dovela do ovog emaila raspravljala je o tome da li, kada i kako otkriti ranjivosti altcoin-ima i drugim implementacijama Bitcoina. Ovde nema jasnog odgovora. "Pomoći dobrim momcima" deluje kao razumna stvar, ali ko odlučuje ko su oni i gde se povlači granica? Bryan Bishop [je tvrdio](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2017-September/014983.html) da je pomaganje altcoin-ima, pa čak i scamcoin-ima, da se odbrane od sigurnosnih eksploatacija moralna dužnost:
+Nit koja je dovela do ovog emaila raspravljala je o tome da li, kada i kako otkriti ranjivosti altcoin-ima i drugim implementacijama Bitcoina. Ovde nema jasnog odgovora. "Pomoći dobrim momcima" deluje kao razumna stvar, ali ko odlučuje ko su oni i gde se povlači granica? Bryan Bishop [je tvrdio](https://gnusha.org/pi/bitcoindev/CABaSBawaN8GTES96yZBKa574A0TiDAHvukipYH9MGk0Euev6PA@mail.gmail.com/) da je pomaganje altcoin-ima, pa čak i scamcoin-ima, da se odbrane od sigurnosnih eksploatacija moralna dužnost:
 
 
 > Nije dovoljno braniti Bitcoin i njegove korisnike od aktivnih pretnji, postoji opštija odgovornost da se brane sve vrste korisnika i različiti softveri od mnogih vrsta pretnji u bilo kojim oblicima, čak i ako ljudi koriste glup i nesiguran softver koji lično ne održavate, ne doprinosite mu ili ga ne zagovarate. Rukovanje znanjem o ranjivosti je delikatna stvar i možda ćete primiti znanje sa ozbiljnijim direktnim ili indirektnim uticajem nego što je prvobitno opisano.
 
-Takođe, pre Town-ovog gorenavedenog email-a bio je [post](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2017-September/014977.html) od Gregory Maxwell-a, u kojem je tvrdio da bezbednosni propusti mogu biti ozbiljniji nego što izgledaju:
+Takođe, pre Town-ovog gorenavedenog email-a bio je [post](https://gnusha.org/pi/bitcoindev/CAAS2fgRD_poPjFaG6QD3L7R1GYKEO5LikrzXz+niBFBPbLCRQg@mail.gmail.com/) od Gregory Maxwell-a, u kojem je tvrdio da bezbednosni propusti mogu biti ozbiljniji nego što izgledaju:
 
 
 > Više puta sam video da se težak problem sa eksploatacijom ispostavi trivijalnim kada pronađete pravi trik, ili da se manji DoS problem ispostavi mnogo ozbiljnijim.
@@ -1732,7 +1730,7 @@ pc = pend;
 break;
 ```
 
-Efekat `pc = pend;` je bio da se ostatak programa preskoči, što znači da bi bilo koji locking script u scriptPubKey bio ignorisan. Popravka je podrazumevala promenu značenja `OP_RETURN`-a, tako da se izvršavanje odmah prekida neuspehom.
+Efekat `pc = pend;` je bio da se ostatak programa preskoči, što znači da bi bilo koji locking [script](https://planb.academy/resources/glossary/script) u scriptPubKey bio ignorisan. Popravka je podrazumevala promenu značenja `OP_RETURN`-a, tako da se izvršavanje odmah prekida neuspehom.
 
 
 ```
@@ -1870,7 +1868,7 @@ Postojao je veliki uslov uz ovo: podaci koje bi korisnici preuzeli od knightmb [
 Ponovo, činilo se da su se ljudi složili s tim, i poništavanje nevažećeg bloka i njegovih naslednika bilo je uspešno. Rudari su počeli da rade na novom nasledniku bloka [74637](https://Mempool.space/block/0000000000606865e679308edf079991764d88e8122ca9250aef5386962b6e84) i, prema vremenskom pečetu bloka, naslednik se pojavio u 23:53 UTC, oko 6 sati nakon što je problem otkriven. U 08:10 narednog dana, 16. avgusta, oko bloka 74689, novi lanac je pretekao stari lanac, te su svi neažurirani čvorovi reorganizovani da prate novi lanac. Ovo je najdublja reorganizacija - 52 bloka - u istoriji Bitcoina.
 
 
-U poređenju sa OP_RETURN problemo , ovaj problem je rešen na nešto čistiji način:
+U poređenju sa [OP_RETURN](https://planb.academy/resources/glossary/op-return-0x6a) problemo , ovaj problem je rešen na nešto čistiji način:
 
 
 - Nema izdanja zakrpe samo u binarnom obliku
@@ -1953,7 +1951,7 @@ BIP je aktiviran 4. jula 2015. Međutim, iako je gore navedeno tačno, BIP66 tak
 
 
 
-Potpuno otkrivanje ovog problema objavio je Pieter Wuille 28. jula 2015. u [email Bitcoin-dev mailing list](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2015-July/009697.html):
+Potpuno otkrivanje ovog problema objavio je Pieter Wuille 28. jula 2015. u [email Bitcoin-dev mailing list](https://gnusha.org/pi/bitcoindev/55B79146.70309@gmail.com/):
 
 
 > Zdravo svima,
@@ -1985,10 +1983,10 @@ Vremenska linija događaja oko BIP66. Stavke u crnom su objašnjene iznad.
 
 
 
-Bez da iko zna za problem, mogao je biti rešen povučenim BIP62, koji je bio predlog za smanjenje mogućnosti transakcione malleabilnosti (izmenjivost transakcije). Među predloženim promenama u BIP62 bilo je pooštravanje konsenzusnih pravila za kodiranje potpisa, ili "strogo DER kodiranje". Pieter Wuille je predložio neke izmene BIP-a u julu 2014. godine, koje bi rešile problem:
+Bez da iko zna za problem, mogao je biti rešen povučenim BIP62, koji je bio predlog za smanjenje mogućnosti transakcione [malleabilnosti](https://planb.academy/resources/glossary/malleability-transaction) (izmenjivost transakcije). Među predloženim promenama u BIP62 bilo je pooštravanje konsenzusnih pravila za kodiranje potpisa, ili "strogo [DER](https://planb.academy/resources/glossary/der) kodiranje". Pieter Wuille je predložio neke izmene BIP-a u julu 2014. godine, koje bi rešile problem:
 
 
-> 2014-Jul-18: Kako bi pravila za kodiranje Bitcoin potpisa bila nezavisna od specifičnog parsera OpenSSL-a, izmenio sam BIP62 predlog tako da zahtev za striktne DER potpise važi i za transakcije verzije 1. U to vreme, nijedan ne-DER potpis više nije bio rudaren u blokove, pa se pretpostavljalo da to neće imati nikakav uticaj. Pogledajte https://github.com/Bitcoin/bips/pull/90 i http://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2014-July/006299.html. U to vreme nije bilo poznato, ali ako bi se primenilo, ovo bi rešilo ranjivost.
+> 2014-Jul-18: Kako bi pravila za kodiranje Bitcoin potpisa bila nezavisna od specifičnog parsera OpenSSL-a, izmenio sam BIP62 predlog tako da zahtev za striktne DER potpise važi i za transakcije verzije 1. U to vreme, nijedan ne-DER potpis više nije bio rudaren u blokove, pa se pretpostavljalo da to neće imati nikakav uticaj. Pogledajte https://github.com/Bitcoin/bips/pull/90 i https://gnusha.org/pi/bitcoindev/CAPg+sBiTURdRAZbyk3guF5YzAAQebo8yY_TuXHUKYDEdLjDUdQ@mail.gmail.com/. U to vreme nije bilo poznato, ali ako bi se primenilo, ovo bi rešilo ranjivost.
 
 Zbog širine ovog BIP-a, koji je pokrivao znatno više od samo "strogo DER kodiranje", stalno se menjao i nikada nije bio blizu implementacije. BIP je kasnije povučen jer je Segregated Witness, BIP141, rešio malleability transakcija na drugačiji i potpuniji način.
 
@@ -1997,7 +1995,7 @@ Zbog širine ovog BIP-a, koji je pokrivao znatno više od samo "strogo DER kodir
 
 
 
-OpenSSL je objavio nove verzije svog softvera sa zakrpama koje bi, da su korišćene u Bitcoin-u od početka, rešile problem. Međutim, korišćenje bilo koje nove verzije OpenSSL-a samo u novom izdanju Bitcoin Core bi pogoršalo stvari. Gregory Maxwell to objašnjava u drugoj [email diskusiji](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2015-January/007097.html) u januaru 2015:
+OpenSSL je objavio nove verzije svog softvera sa zakrpama koje bi, da su korišćene u Bitcoin-u od početka, rešile problem. Međutim, korišćenje bilo koje nove verzije OpenSSL-a samo u novom izdanju Bitcoin Core bi pogoršalo stvari. Gregory Maxwell to objašnjava u drugoj [email diskusiji](https://gnusha.org/pi/bitcoindev/CAAS2fgR2a+3wb+He611pxy_Ypur0gq+o7SRjUHa4-R+xHLLnyA@mail.gmail.com/) u januaru 2015:
 
 
 > Iako je za većinu aplikacija generalno prihvatljivo da se unapred odbace neki potpisi, Bitcoin je konsenzusni sistem gde svi učesnici moraju generalno da se slože oko tačne validnosti ili nevalidnosti ulaznih podataka. U izvesnom smislu, doslednost je važnija od "ispravnosti".
@@ -2022,7 +2020,7 @@ Ključna pouka iz ovoga je da BIP-ovi treba da budu više ili manje *atomski*, �
 ##### Podele usled rudarenja bez validacije
 
 
-Nažalost, priča o BIP66 se tu nije završila. Kada je BIP66 aktiviran, ispostavilo se da je prilično neuredno jer neki rudari nisu verifikovali blokove koje su pokušavali da prošire. Ovo se naziva rudarenje bez validacije, ili SPV-rudarenje (kao u Simplified Payment Verification). Poruka upozorenja je poslata na Bitcoin čvorove sa linkom ka [web stranici koja opisuje problem](https://Bitcoin.org/en/alert/2015-07-04-spv-Mining):
+Nažalost, priča o BIP66 se tu nije završila. Kada je BIP66 aktiviran, ispostavilo se da je prilično neuredno jer neki rudari nisu verifikovali blokove koje su pokušavali da prošire. Ovo se naziva rudarenje bez validacije, ili SPV-rudarenje (kao u Simplified Payment Verification). Poruka upozorenja je poslata na Bitcoin čvorove sa linkom ka [web stranici koja opisuje problem](https://bitcoin.org/en/alert/2015-07-04-spv-mining):
 
 
 > Rano ujutru 4. jula 2015, prag od 950/1000 (95%) je dostignut. Nedugo zatim, mali procenat rudara (deo neažuriranih 5%) je iskopao nevažeći blok – što je bilo očekivano. Nažalost, ispostavilo se da je otprilike polovina mrežnog heš protoka bila rudarenje bez potpune validacije blokova (nazvana SPV rudarenje), i gradila je nove blokove na vrhu tog nevažećeg bloka.

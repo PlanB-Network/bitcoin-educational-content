@@ -65,8 +65,7 @@ Tout au long du cours, les participants utiliseront des outils clés qui facilit
 Bienvenue à la première conférence du programme éducatif **Cubo Plus**. Aujourd'hui, nous plongeons dans le monde de Bitcoin, avec Rikki, le fondateur du **Bitcoin Italia Podcast**. Rikki est un militant passionné des droits de l'homme qui utilise le Bitcoin comme outil de protection et de promotion des droits de l'homme. Avec plus de six ans d'expérience, Rikki a beaucoup voyagé, documentant l'adoption de Bitcoin dans des marchés émergents comme le Salvador et le Guatemala. Son travail ne se limite pas au podcast ; il est également actif sur YouTube (**Bitcoin Explorers**) et sur Twitter (**BTC Explorer**, **Rikki6**). L'engagement de Rikki envers Bitcoin vient de sa conviction que celui-ci offre la liberté financière et le respect de la vie privée, remettant en cause les systèmes bancaires traditionnels et centralisés.
 
 
-![Unbanked Population](assets/en/001.webp)
-*La population mondiale non bancarisée.*
+![Carte du monde de la population non bancarisée, cercles de 1 à 200 millions par pays, les plus grands en Inde, en Chine et en Indonésie](assets/en/001.webp "La population mondiale non bancarisée.")
 
 
 ### Bitcoin : la liberté financière et son impact sur le Salvador
@@ -96,7 +95,7 @@ Le Bitcoin est bien plus qu'une simple monnaie numérique. C'est un outil de pro
 Dans les régimes autoritaires, où la répression financière est courante, la nature **incensurable** de Bitcoin permet aux gens de faire des [transactions](https://planb.academy/resources/glossary/transaction-tx) sans craindre que leurs fonds soient gelés ou confisqués. Sa nature **[open source](https://planb.academy/resources/glossary/foss)** encourage la participation mondiale, en favorisant une communauté qui améliore continuellement le réseau.
 
 
-![Image](assets/en/002.webp)
+![Carte du monde avec une pièce de bitcoin reliée par des pointillés à des points sur chaque continent : bitcoin, réseau mondial](assets/en/002.webp)
 
 
 Malgré son potentiel, le Bitcoin est confronté à des défis importants. Dans des régions comme l'Afrique et l'Inde, les infrastructures de base telles que l'électricité et l'accès à internet font souvent défaut, ce qui en limite l'adoption. De plus, **l'inclusion numérique**, c'est-à-dire le fait de s'assurer que les personnes de tous âges et de tous niveaux d'éducation peuvent utiliser la technologie, reste un obstacle majeur.
@@ -177,7 +176,7 @@ En même temps, **l'économie [autrichienne](https://planb.academy/resources/glo
 L'adoption du Bitcoin par le Salvador reflète son potentiel en tant qu'outil de liberté financière, s'alignant sur **l'économie autrichienne** en promouvant l'adoption volontaire et la décentralisation. Cette initiative remet en question les systèmes financiers traditionnels en abordant des questions clés : la concurrence, le monopole et la confiscation.
 
 
-![Image](assets/en/003.webp)
+![Carte du Salvador avec une pièce de bitcoin en son centre, pour l’adoption du bitcoin par le pays](assets/en/003.webp)
 
 
 
@@ -251,7 +250,7 @@ Les transactions Bitcoin sont validées et ajoutées aux [blocs](https://planb.a
 Chaque **bloc** de la blockchain se compose d'un **[en-tête](https://planb.academy/resources/glossary/block-header)** (contenant des données telles que le hash du bloc précédent) et d'une liste de transactions. Le premier bloc, connu sous le nom de **[bloc Genesis](https://planb.academy/resources/glossary/genesis-block)**, est unique car il n'a pas de prédécesseur.
 
 
-![Image](assets/en/004.webp)
+![Trois blocs chaînés, n-1, n et n+1, chacun avec un en-tête contenant le hash du bloc précédent, l’horodatage, le nonce et la racine de Merkle](assets/en/004.webp)
 
 
 Avant d'être incluses dans un bloc, les transactions résident dans la **[Mempool](https://planb.academy/resources/glossary/mempool)**, où elles attendent d'être validées. Une fois validées, ces transactions sont ajoutées au nouveau bloc miné, puis à la blockchain.
@@ -278,7 +277,7 @@ Le développement de Bitcoin a évolué pour améliorer les performances et la s
 **Définitions :**
 
 - SegWit : Une mise à jour de Bitcoin qui sépare les données de signature des données de transaction, améliorant ainsi l'efficacité.
-- Taproot : Une mise à jour qui améliore la confidentialité et l'évolutivité de Bitcoin en permettant la mise en place de contrats intelligents plus complexes.
+- Taproot : Une mise à jour qui améliore la confidentialité et l'efficacité de Bitcoin en permettant la mise en place de contrats intelligents plus complexes.
 - Lightning Network : Une seconde couche pour des transactions Bitcoin plus rapides et moins chères par le biais de canaux de paiement.
 
 #### Conclusion
@@ -322,7 +321,7 @@ Une autre distinction clé est que **Bitcoin** a été créé dans le seul but d
 
 - Shitcoins : Les shitcoins sont des cryptomonnaies de faible valeur ou de qualité douteuse qui n'ont pas d'utilité réelle. Elles sont souvent hautement spéculatives et sont parfois créées à des fins frauduleuses ou sans but précis, en profitant de l'essor du marché des cryptomonnaies.
 
-![Image](assets/en/005.webp)
+![Perception et réalité : bitcoin vu comme une petite partie de la crypto, alors qu’en réalité bitcoin est à part et la crypto est dans le fiat](assets/en/005.webp)
 
 
 ### Consommation d'énergie et impact sur l'environnement
@@ -939,7 +938,7 @@ Ceci conclut notre cours sur la sécurité et la configuration des appareils pou
 Depuis plus d'une décennie, Bitcoin s'est avéré être une innovation transformatrice dans le monde financier, fonctionnant avec succès à l'échelle mondiale et ouvrant de nouvelles possibilités dans l'économie numérique. Cependant, il reste confronté à des défis qui nécessitent des solutions créatives et collaboratives. L'évolution continue de Bitcoin offre une opportunité unique à ceux qui souhaitent façonner l'avenir de la finance décentralisée.
 
 
-![Image](assets/en/006.webp)
+![Pièces de puzzle, deux assemblées et deux encore séparées, pour les problèmes que Bitcoin doit encore résoudre](assets/en/006.webp)
 
 
 #### Problèmes concernant la facilité d'utilisation de Bitcoin
@@ -977,7 +976,7 @@ La flexibilité du protocole Bitcoin est nécessaire pour améliorer la confiden
 #### Facilité d'utilisation vs. sécurité et confidentialité
 
 
-![Image](assets/en/007.webp)
+![Balance avec un poids marqué utilisabilité sur un plateau et un autre marqué sécurité sur l’autre : le compromis entre les deux](assets/en/007.webp)
 
 
 Les efforts visant à améliorer l'utilisation de Bitcoin se font souvent au détriment de la sécurité et de la confidentialité. Par exemple, les portefeuilles de garde, tels que **Wallet of Satoshi**, fournissent une interface accessible, mais compromettent considérablement la sécurité et la confidentialité. Les systèmes simplifiés peuvent améliorer la convivialité, mais peuvent entraîner des problèmes tels que la réutilisation d'adresses, qui porte atteinte à la confidentialité. Par conséquent, toute amélioration de la convivialité doit être soigneusement évaluée par rapport aux compromis potentiels en matière de sécurité et de respect de la vie privée.
@@ -1010,7 +1009,7 @@ L'adhésion à des pratiques standardisées dans le développement des portefeui
 Les phrases de sauvegarde traditionnelles de 12 mots, bien qu'efficaces pour l'utilisation de base de la Bitcoin, ne sont pas adaptées aux protocoles off-chain comme le Lightning Network. Les futures standards de sauvegarde doivent évoluer pour améliorer la sécurité et la convivialité de ces fonctions avancées, afin que les utilisateurs puissent gérer leurs actifs en toute sécurité à travers les différentes couches de l'écosystème Bitcoin.
 
 
-La simplification du processus de paiement grâce à des protocoles unifiés est essentielle pour améliorer l'expérience de l'utilisateur. Les protocoles existants tels que BIP70, BIP78 et Payneem offrent diverses solutions, mais il est possible d'innover davantage. Un protocole de paiement plus simple et plus convivial peut faciliter une adoption plus large et rendre l'utilisation plus intuitive.
+La simplification du processus de paiement grâce à des protocoles unifiés est essentielle pour améliorer l'expérience de l'utilisateur. Les protocoles existants tels que BIP70, BIP78 et PayNym offrent diverses solutions, mais il est possible d'innover davantage. Un protocole de paiement plus simple et plus convivial peut faciliter une adoption plus large et rendre l'utilisation plus intuitive.
 
 
 Le développement de meilleurs outils et matériels est essentiel pour améliorer la convivialité et la sécurité de Bitcoin. Les innovations telles que les portefeuilles matériels (Ledger et Trezor, par exemple) offrent des solutions de sécurité robustes, mais doivent continuer à évoluer pour faire face aux nouvelles menaces. Des outils améliorés peuvent rendre Bitcoin plus accessible et plus sûr pour un public plus large.
@@ -1025,10 +1024,7 @@ Simplifier les interactions des utilisateurs avec Bitcoin et le Lightning Networ
 La création de supports pédagogiques visant à améliorer l'utilisabilité, la sécurité et la confidentialité de Bitcoin a un impact considérable. En informant les utilisateurs sur les meilleures pratiques et les principes sous-jacents de Bitcoin, on leur permet de prendre des décisions éclairées et d'améliorer leur expérience globale avec le réseau.
 
 
-![Image](assets/en/008.webp)
-
-
-**Changement des couches 1 et 2**
+![Logo Bitcoin dessiné comme une puce électronique devant des baies de serveurs](assets/en/008.webp "Changement des couches 1 et 2")
 
 
 Les innovations au niveau de la première couche (*Layer 1*) sont difficiles mais essentielles pour l'évolution à long terme de Bitcoin. Les solutions de seconde couche (*Layer 2*), comme le Lightning Network, permettent des changements plus expérimentaux et sont plus flexibles en ce qui concerne l'évolutivité et la confidentialité. Les deux couches jouent un rôle crucial dans le développement continu de Bitcoin.
@@ -1086,7 +1082,7 @@ Bien que la sécurité et la fiabilité visent toutes deux à maintenir l'intég
 La construction d'un pont au XVIIIe siècle est un exemple typique d'ingénierie de la fiabilité. La qualité de l'acier utilisé, y compris sa composition et son processus de fabrication, a eu une influence déterminante sur la fiabilité du pont. Les ingénieurs devaient prendre en compte les points de défaillance uniques et utiliser les probabilités et les statistiques pour évaluer et garantir la fiabilité du pont dans le temps.
 
 
-![Image](assets/en/009.webp)
+![Le pont suspendu de Clifton à Bristol, ses chaînes de fer ancrées à une tour de pierre : un exemple d’ingénierie de la fiabilité](assets/en/009.webp)
 
 
 Contrairement à la fiabilité, la sécurité traite des menaces intentionnelles. Par exemple, une clé cryptographique de 256 bits offre une garantie mathématique de sécurité en raison de l'impossibilité de la pirater par force brute. Les mesures de sécurité doivent tenir compte de différents modèles de menace, de la manipulation physique aux cyberattaques sophistiquées.
@@ -1104,7 +1100,7 @@ Dans un autre scénario, imaginons une prise en charge à l'aéroport où un cha
 Au Guatemala, l'horodatage des résultats électoraux a joué un rôle essentiel pour garantir l'intégrité du processus électoral. En utilisant des méthodes cryptographiques pour horodater les données, les responsables électoraux ont pu fournir une preuve infalsifiable de l'authenticité des résultats, dissuadant ainsi les manipulateurs potentiels motivés par d'importantes incitations financières.
 
 
-![Image](assets/en/010.webp)
+![Page SimpleProof vérifiant un document horodaté sur la blockchain Bitcoin : son hash SHA256, le bloc 804134 et le fichier OTS](assets/en/010.webp)
 
 
 ### Identifier et atténuer les menaces potentielles
@@ -1192,7 +1188,7 @@ L'une des contributions majeures de Stallman a été le développement du projet
 Cette lacune a été comblée par la création du noyau Linux par Linus Torvalds en 1991. Le noyau de Torvalds, combiné aux composants GNU, a donné naissance à un système d'exploitation libre entièrement fonctionnel connu sous le nom de GNU/Linux. Cette collaboration entre l'engagement philosophique de Stallman pour la liberté des logiciels et la contribution pratique de Torvalds illustre la puissance de l'approche open source.
 
 
-![Image](assets/en/011.webp)
+![La tête de GNU et Tux le manchot au-dessus du mot GNU/Linux, le système libre né de GNU et du noyau Linux](assets/en/011.webp)
 
 
 Le mouvement du logiciel libre a profondément influencé l'industrie du logiciel, en promouvant l'idée que les logiciels devraient être libres afin que chacun puisse les utiliser, les modifier et les partager. Ses principes ont posé les bases d'un grand nombre de projets et de communautés open source qui prospèrent aujourd'hui.
@@ -1207,7 +1203,7 @@ Le financement et le maintien des projets de logiciels libres présentent des d�
 Un exemple de réussite est Bitcoin Core, un élément essentiel de l'infrastructure Bitcoin. Les développeurs qui travaillent sur Bitcoin Core sont souvent financés par des subventions, des dons et des parrainages d'organisations qui bénéficient de la réussite du projet. Ce modèle permet aux développeurs de se concentrer sur l'amélioration du logiciel sans les contraintes d'un financement commercial traditionnel.
 
 
-![Image](assets/en/012.webp)
+![Logo de Bitcoin Core](assets/en/012.webp)
 
 
 Le système d'exploitation Linux en est un autre exemple notable. De nombreuses entreprises, comme IBM, Red Hat et Intel, contribuent au développement de Linux parce que leurs produits et services dépendent d'un système d'exploitation robuste et sûr. Ces entreprises apportent un soutien financier, contribuent au code et offrent des ressources pour maintenir et améliorer l'écosystème Linux.
@@ -1216,7 +1212,7 @@ Le système d'exploitation Linux en est un autre exemple notable. De nombreuses 
 Les licences libres, telles que MIT, GPL et AGPL, jouent également un rôle crucial dans la dynamique économique des logiciels libres. Les licences permissives comme le MIT permettent une utilisation plus flexible du code, y compris la commercialisation. En revanche, les licences *copyleft* comme GPL garantissent que tout travail dérivé doit également être open source, ce qui favorise un environnement de collaboration.
 
 
-![Image](assets/en/013.webp)
+![Logiciel libre et open source : l’un met l’accent sur la liberté de l’utilisateur (AGPL, GPL, LGPL), l’autre sur les avantages pratiques (MIT, BSD, LGPL, Apache)](assets/en/013.webp)
 
 
 En conclusion, l'économie des logiciels libres repose sur les contributions de la communauté, les parrainages d'entreprises et les modèles de financement innovants. Ces mécanismes garantissent la durabilité et l'amélioration continue des projets de logiciels libres, au bénéfice des développeurs et des utilisateurs.
@@ -1241,13 +1237,13 @@ Bienvenue ! Aujourd'hui, nous allons nous plonger dans les aspects essentiels de
 Dans cette section, nous examinerons les concepts cryptographiques essentiels pour les développeurs de Bitcoin, notamment les fonctions de hachage, les [arbres de Merkle](https://planb.academy/resources/glossary/merkle-tree), les signatures numériques et les courbes elliptiques.
 
 
-![Image](assets/en/014.webp)
+![Tableau des menaces et des défenses : le hachage pour l’intégrité et l’engagement, les signatures pour l’authentification, le chiffrement pour le secret](assets/en/014.webp)
 
 
 **Fonctions de hachage** : Une fonction de hachage prend une entrée et produit une chaîne d'octets de longueur fixe. Dans Bitcoin, les fonctions de hachage sont fondamentales pour l'intégrité et la sécurité des données. Les fonctions de hachage cryptographiques doivent être efficaces, générer des résultats apparemment aléatoires et produire des résultats de longueur fixe quelle que soit la taille de l'entrée. Elles sont utilisées pour vérifier l'intégrité des fichiers et s'assurer que les données n'ont pas été modifiées de manière malveillante.
 
 
-![Image](assets/en/015.webp)
+![Alice envoie des fichiers à Oliver, qui attribue à chaque nom de fichier un nombre aléatoire en lançant un dé : une fonction de hachage vue comme un oracle aléatoire](assets/en/015.webp)
 
 
 **Propriétés de sécurité** : Les fonctions de hachage cryptographiques doivent respecter plusieurs propriétés de sécurité. La résistance à la préimage garantit qu'il est impossible, d'un point de vue informatique, d'effectuer une rétro-ingénierie de l'entrée originale à partir de la sortie de hachage. La deuxième résistance à la préimage signifie qu'il doit être difficile de trouver une entrée différente qui produise la même sortie de hachage. La résistance aux collisions garantit qu'il est improbable de trouver deux entrées différentes produisant le même résultat de hachage.
@@ -1256,7 +1252,7 @@ Dans cette section, nous examinerons les concepts cryptographiques essentiels po
 **Arbres de Merkel** : Un arbre de Merkle est une structure de données qui permet une vérification efficace et sûre de grands ensembles de données. Les éléments de données sont hachés par paires, les hachages résultants étant combinés itérativement pour former une racine unique de hachage. Dans Bitcoin, les arbres de Merkle sont essentiels à la création de blocs et à la vérification des transactions, en particulier pour les clients SPV (*Simplified Payment Verification*) et dans Taproot (Mast).
 
 
-![Image](assets/en/016.webp)
+![Arbre de Merkle sur cinq fruits : leurs hashs sont combinés deux à deux jusqu’à un unique hash racine](assets/en/016.webp)
 
 
 **Signatures numériques (ECDSA)** : L'algorithme de signature numérique à courbe elliptique (ECDSA) est utilisé pour garantir l'authenticité et l'intégrité des transactions Bitcoin. Il s'agit de générer une signature à l'aide d'une clé privée qui peut être vérifiée à l'aide de la clé publique correspondante. Les concepts clés comprennent la compréhension des corps finis, des logarithmes discrets et l'importance des nonces.
@@ -1265,7 +1261,7 @@ Dans cette section, nous examinerons les concepts cryptographiques essentiels po
 **Courbes elliptiques** : Les courbes elliptiques sont utilisées dans la cryptographie à clé publique en raison de leur efficacité et de leur sécurité. La sécurité de la cryptographie par courbe elliptique repose sur la difficulté de résoudre le problème du logarithme discret.
 
 
-![Image](assets/en/017.webp)
+![Graphe d’une courbe elliptique de la forme y² = x³ + Ax + B, le type de courbe utilisé dans la cryptographie de Bitcoin](assets/en/017.webp)
 
 
 ### Applications cryptographiques pratiques et pratiques de sécurité en Bitcoin
@@ -1277,7 +1273,7 @@ Dans cette section, nous allons explorer l'application de ces concepts dans le d
 **Cryptographie = danger** : La cryptographie est une arme à double tranchant. Bien qu'elle protège contre les dommages accidentels aux données et les actions malveillantes, une implémentation incorrecte peut entraîner de graves vulnérabilités. Les développeurs doivent comprendre en profondeur les mécanismes cryptographiques pour garantir à la fois une mise en oeuvre sûre et la capacité de résoudre les problèmes potentiels. Par exemple, la sortie 256 bits de SHA-2 garantit que les attaques par préimage nécessitent environ 2^256 opérations, avec une résistance aux collisions d'environ 2^128 opérations.
 
 
-![Image](assets/en/018.webp)
+![Fonctionnement d’une fonction de hachage : le message complété est découpé en blocs, passés tour à tour avec l’état précédent dans une fonction de compression](assets/en/018.webp)
 
 
 **Applications des arbres de Merkle** : Il est essentiel de comprendre la taille logarithmique de la preuve et de veiller à une conception minutieuse de l'arbre pour éviter les défauts, tels que la duplication de hachage dans la vérification des transactions. Les arbres de Merkle sont utilisés pour la création de blocs, la vérification des transactions et les améliorations telles que Taproot.
@@ -1286,7 +1282,7 @@ Dans cette section, nous allons explorer l'application de ces concepts dans le d
 **Cryptographie à clé publique** : Les logarithmes discrets et les corps finis sont fondamentaux dans les calculs cryptographiques de Bitcoin. Les protocoles de type "challenge-response" sont utilisés pour vérifier la connaissance d'une clé privée sans la révéler.
 
 
-![Image](assets/en/019.webp)
+![Schéma du white paper de Bitcoin : chaque propriétaire signe le hash de la transaction précédente et de la clé publique du propriétaire suivant](assets/en/019.webp)
 
 
 **Implications en matière de sécurité** : Des exemples historiques montrent des pertes financières importantes dues à la réutilisation de nonces. Il est essentiel de comprendre l'importance de la génération de nonces uniques. L'utilisation de bibliothèques de confiance comme LibSecP256k1 garantit des opérations cryptographiques robustes et sûres.
@@ -1341,16 +1337,16 @@ Bitcoin core et les implémentations alternatives ont des responsables qui super
 #### Soft forks vs hard forks
 
 
-Les *[soft forks](https://planb.academy/resources/glossary/soft-fork)* sont des modifications qui renforcent les règles existantes du protocole Bitcoin, rendant invalides certaines transactions précédemment valides. Elles sont rétrocompatibles, ce qui signifie que les nœuds non mis à jour reconnaîtront toujours les nouvelles règles. Un exemple de *soft fork* est la correction du bug de débordement en 2010, qui a empêché la création de bitcoins à partir de rien.
+Les *[soft forks](https://planb.academy/resources/glossary/soft-fork)* sont des modifications qui renforcent les règles existantes du protocole Bitcoin, rendant invalides certaines transactions précédemment valides. Elles sont rétrocompatibles, ce qui signifie que les nœuds non mis à jour n'appliquent pas les nouvelles règles, mais continuent d'accepter les nouveaux blocs comme valides. Un exemple de *soft fork* est la correction du bug de débordement en 2010, qui a empêché la création de bitcoins à partir de rien.
 
 
 Les *[hard forks](https://planb.academy/resources/glossary/hard-fork)* sont des modifications qui assouplissent les règles existantes, autorisant de nouveaux types de transactions. Elles ne sont pas rétrocompatibles, ce qui signifie que les nœuds non mis à jour ne reconnaîtront pas les nouvelles règles. Un exemple de *hard fork* pourrait être nécessaire pour le problème de l'année 2106 afin de s'assurer que Bitcoin continue à fonctionner au-delà de cette date.
 
 
-![Image](assets/en/020.webp)
+![Soft fork : une chaîne continue de croître, tandis que les blocs qui enfreignent les nouvelles règles finissent en courtes branches abandonnées](assets/en/020.webp)
 
 
-![Image](assets/en/021.webp)
+![Hard fork : à partir d’un bloc, la chaîne se scinde définitivement, et l’ancienne branche comme la nouvelle branche rouge continuent de croître](assets/en/021.webp)
 
 
 ### Exemples de gouvernance
@@ -1380,7 +1376,7 @@ L'exécution de noeuds permet de valider les règles de Bitcoin et participer au
 Le débat sur la taille des blocs a été une question de gouvernance importante, portant sur la question d'augmenter ou non la taille des blocs de Bitcoin. Cette controverse a été résolue par la mise en œuvre de SegWit, un soft fork qui a augmenté la taille effective des blocs et permis le développement du Lightning Network.
 
 
-![Image](assets/en/022.webp)
+![Tir à la corde entre deux équipes sous un drapeau Bitcoin et un drapeau Bitcoin Cash : le débat sur la taille des blocs](assets/en/022.webp)
 
 
 ### Changements forcés et règle de la majorité
@@ -1395,7 +1391,7 @@ Dans Bitcoin, la règle de la majorité joue un rôle essentiel. Si 60 % des min
 Passons brièvement en revue quelques concepts importants.
 
 
-**Soft Fork forcé** : Le concept d'implémenter des règles restrictives pour modifier Bitcoin peut conduire à d'autres divisions et à des problèmes de gouvernance. Cette approche illustre les complexités et les conflits potentiels au sein de la communauté Bitcoin.
+**Forçage par soft fork** : Le concept d'implémenter des règles restrictives pour modifier Bitcoin peut conduire à d'autres divisions et à des problèmes de gouvernance. Cette approche illustre les complexités et les conflits potentiels au sein de la communauté Bitcoin.
 
 
 **Attaque à 51 %** : Une attaque à 51 % décrit un scénario dans lequel une majorité de la puissance de hachage pourrait attaquer Bitcoin en minant des blocs vides. Cela pourrait effectivement compromettre le réseau à moins que la communauté n'adopte de nouvelles règles de consensus pour contrer l'attaque.
@@ -1434,7 +1430,7 @@ La complexité du minage dans le contexte de Bitcoin implique principalement les
 #### Facteurs clés de rentabilité
 
 
-![energy cost](assets/en/056.webp)
+![Coût de l’électricité pour les mineurs : la France à 0,28 $/kWh contre le Salvador à 0,1477 $/kWh](assets/en/056.webp)
 
 
 1. **Coût de l'électricité** : Le coût de l'électricité est l'un des facteurs les plus importants qui affectent la rentabilité du minage. Dans des régions comme la France, l'électricité peut être relativement chère par rapport à des pays comme le Salvador, où les coûts inférieurs constituent un avantage concurrentiel pour les mineurs.
@@ -1468,7 +1464,7 @@ Les mineurs sont confrontés à trois principaux obstacles : la disponibilité d
 En 2021, le gouvernement chinois a interdit le minage sur son territoire, ce qui a eu pour effet de priver les entreprises chinoises de minage de leur accès à l'énergie. Cela a entraîné une chute de **50%** du hashrate en deux semaines.
 
 
-![hashrate drop](assets/en/057.webp)
+![Hashrate de Bitcoin 2018–2024 : il chute de moitié, de 179 EH/s en mai 2021 à 88 EH/s en juin 2021, puis dépasse les 600 EH/s](assets/en/059.webp)
 
 
 ---
@@ -1482,7 +1478,7 @@ En 2021, le gouvernement chinois a interdit le minage sur son territoire, ce qui
 L'évolution du matériel de minage a été monumentale, depuis le simple minage par CPU jusqu'aux mineurs ASIC hautement spécialisés que nous utilisons aujourd'hui.
 
 
-![evolution hardware](assets/en/058.webp)
+![Le matériel de minage au fil du temps : CPU, GPU, FPGA, puis l’ASIC](assets/en/058.webp)
 
 
 1. **Minage CPU** : Dans les premiers temps, le minage était exécuté à l'aide de processeurs d'ordinateurs ordinaires (CPU). Cette méthode a été rapidement dépassée au fur et à mesure que le réseau se développait.
@@ -1502,7 +1498,7 @@ L'évolution du matériel de minage a été monumentale, depuis le simple minage
 - **Antminer S9** : Bien qu'il soit plus ancien et moins efficace, l'Antminer S9 reste populaire auprès des petites installations et des amateurs en raison de son prix abordable et de ses performances correctes.
 
 
-![s19j pro vs antminer s9](assets/en/059.webp)
+![Deux mineurs ASIC comparés : le S19J Pro à 100 TH/s et l’Antminer S9 à 13,5 TH/s](assets/en/057.webp)
 
 
 #### Efficacité de minage et apprentissage
@@ -1533,7 +1529,7 @@ La réglementation joue un rôle important dans l'évolution du secteur du minag
 
 1. **Disponibilité et coût du matériel** : Le prix et la disponibilité des mineurs ASIC sont influencés par le prix du marché de Bitcoin. Une forte demande pendant les marchés haussiers entraîne une pénurie et une augmentation des prix.
 
-2. **Valeur du hash et prix du hash** : Il est essentiel de comprendre la distinction entre la valeur du hash (les satoshis gagnés par terahash et par jour) et le prix du hash (la valeur monétaire du taux de hachage). Les deux sont influencés par la difficulté du réseau et le prix du marché de Bitcoin.
+2. **Valeur du hash et prix du hash** : Il est essentiel de comprendre la distinction entre la valeur du hash (les satoshis gagnés par terahash et par jour) et le prix du hash (la valeur monétaire du taux de hachage). Les deux sont influencés par la difficulté du réseau, et le prix du hash l'est aussi par le prix du marché de Bitcoin.
 
 
 #### Pools de minage et mécanismes de récompense
@@ -1548,14 +1544,14 @@ La réglementation joue un rôle important dans l'évolution du secteur du minag
    - **Paiement par action** (*Pay-Per-Share*) : Le paiement par action récompense les mineurs pour chaque action valide qu'ils soumettent, que la pool trouve ou non un bloc. Les ***Shares*** sont des unités qui prouvent que les mineurs ont effectué le travail requis, et la pool vérifie ces *shares*.
 
 
-![pps](assets/en/060.webp)
+![Exemple PPS avec un dé : un hash inférieur à 4 trouve un bloc et une share, inférieur à 99 une share, au-dessus de 99 ne rapporte rien](assets/en/061.webp)
 
 
 
    - **Proportionnelle** : La récompense dépend du fait que la pool mine un bloc, puis distribue la récompense en fonction de la contribution du mineur au hashrate total de la pool.
 
 
-![prop](assets/en/061.webp)
+![Paiement proportionnel : dans chaque pool, la récompense de bloc est partagée entre trois mineurs selon leur part du hashrate](assets/en/060.webp)
 
 
 #### L'avenir du minage
@@ -1628,7 +1624,7 @@ Faire tourner un nœud Bitcoin est essentiel pour plusieurs raisons :
 - **Maintient la liste des candidats valides ; Mempool** : Les nœuds doivent conserver une liste de transactions potentielles dans la mempool pour qu'elles puissent être incluses dans les blocs.
 
 
-![nodes network](assets/en/023.webp)
+![Réseau de nœuds reliés en pairs, chacun avec sa mempool et sa copie de la blockchain, qui relaient transactions et blocs](assets/en/040.webp)
 
 
 **NOTE** : La mempool est une zone de stockage temporaire pour les transactions qui ont été validées mais qui n'ont pas encore été incluses dans un bloc.
@@ -1640,7 +1636,7 @@ Faire tourner un nœud Bitcoin est essentiel pour plusieurs raisons :
 #### Modules Bitcoin Core
 
 
-![Bitcoin core modules](assets/en/024.webp)
+![Schéma des modules de Bitcoin Core : découverte des pairs, gestionnaire de connexions, mempool, moteur de validation, moteur de stockage, portefeuille, RPC et mineur](assets/en/041.webp)
 
 
 
@@ -1674,7 +1670,7 @@ bitcoin-cli gettxoutsetinfo
 ```
 
 
-![utxoset info command](assets/en/025.webp)
+![Sortie de bitcoin-cli gettxoutsetinfo : la hauteur, le nombre d’UTXO, le montant total et la taille sur disque de l’ensemble des UTXO](assets/en/042.webp)
 
 
 Nous pouvons vérifier que le nombre de bitcoins est correct.
@@ -1693,7 +1689,7 @@ Pour chaque UTXO, l'état de la chaîne contient :
 **IMPORTANT** : Les transactions ne sont pas identiques aux UTXOs.
 
 
-![Txs and UTXOs](assets/en/026.webp)
+![Tableau de transactions : la sortie de 3 BTC d’Alice est un UTXO, alors que celle de 1 BTC de Charles, dépensée comme entrée d’une autre transaction, ne l’est pas](assets/en/043.webp)
 
 
 #### Mempool
@@ -1786,7 +1782,7 @@ L'en-tête de bloc est la pierre angulaire d'un bloc Bitcoin et contient les cha
 **Note** : Seuls les 80 premiers octets (comprenant l'en-tête du bloc) sont hachés pendant le minage.
 
 
-![Block header structure](assets/en/027.webp)
+![Tableau des champs de l’en-tête de bloc : version, prev_block, merkle_root, timestamp, bits et nonce, avec leurs tailles et types de données](assets/en/023.webp)
 
 
 #### Simplifications
@@ -1824,13 +1820,13 @@ Chaque transaction d'un bloc Bitcoin contient les éléments suivants :
 - **Délai de verrouillage (*Lock Time*)** : Indique la hauteur du bloc ou l'horodatage à partir de laquelle cette transaction peut être incluse dans un bloc.
 
 
-![Transaction structure](assets/en/028.webp)
+![Tableau des champs d’une transaction, de version et des listes tx_in et tx_out jusqu’à lock_time, le drapeau SegWit et les témoins grisés](assets/en/024.webp)
 
-![TxIn structure](assets/en/029.webp)
+![Tableau des champs d’un TxIn : la sortie précédente sous forme d’outpoint, la longueur du script, le script de signature et la séquence](assets/en/025.webp)
 
-![Outpoint structure](assets/en/030.webp)
+![Tableau de la structure OutPoint : le hash de 32 octets de la transaction référencée et l’index de 4 octets de la sortie dans celle-ci](assets/en/026.webp)
 
-![TxOut structure](assets/en/031.webp)
+![Tableau des champs d’un TxOut : la valeur, la longueur du pk_script et le pk_script qui fixe les conditions pour dépenser la sortie](assets/en/027.webp)
 
 
 #### Techniques d'analyse syntaxique
@@ -2021,11 +2017,11 @@ _ => todo!()
 ```
 
 
-![op_checksig](assets/en/032.webp)
+![OP_CHECKSIG sur la pile : il prend la clé publique et la signature et laisse 1 si la signature est valide, 0 sinon](assets/en/028.webp)
 
-![op_hash160](assets/en/033.webp)
+![OP_HASH160 sur la pile : il prend la valeur du sommet et remet son hash à sa place](assets/en/029.webp)
 
-![op_push](assets/en/034.webp)
+![OP_PUSH sur la pile : une valeur est empilée au-dessus de ce qui s’y trouvait déjà](assets/en/030.webp)
 
 
 #### Défis de l'analyse syntaxique des scripts
@@ -2064,7 +2060,7 @@ Les blocs compacts sont actuellement utilisés pour améliorer l'efficacité de 
 Pour les applications critiques pour le consensus, il est recommandé d'utiliser des bibliothèques existantes pour éviter les bogues et garantir la sécurité, comme [Rust-Bitcoin](https://docs.rs/Bitcoin/latest/Bitcoin/) ou [Bitcoin-dev-kit](https://docs.rs/BDK/latest/BDK/). L'implémentation de votre propre analyseur peut être instructive mais aussi risquée dans les environnements de production.
 
 
-![libraries](assets/en/035.webp)
+![Logos de rust-bitcoin et de BDK, deux bibliothèques pour construire des logiciels Bitcoin](assets/en/031.webp)
 
 
 ### Efficacité et sécurité dans le minage de Bitcoin 
@@ -2087,7 +2083,7 @@ Le minage de blocs vides peut être plus efficaces pour les mineurs :
 Les blocs vides sont parfois minés en raison de problèmes de timing. Les mineurs peuvent ne pas avoir reçu la liste complète des transactions au moment où ils commencent à miner le bloc suivant, ils choisissent donc de miner un bloc vide à la place.
 
 
-![empty block](assets/en/036.webp)
+![Trois blocs sur un explorateur de blocs : le bloc 857116, entre deux blocs pleins, ne contient qu’une transaction et aucun frais, un bloc vide](assets/en/032.webp)
 
 
 #### Minage malveillant de blocs vides
@@ -2144,14 +2140,14 @@ Les nœuds Bitcoin constituent l'épine dorsale du réseau. Ils se connectent le
 - **Nœuds d'archivage (*Archival Nodes*)** : Sous-ensemble des nœuds complets, les nœuds d'archivage conservent toutes les données de la blockchain, ce qui les rend précieux pour l'analyse historique et le débogage.
 
 
-![archival node](assets/en/037.webp)
+![Un nœud d’archivage conserve toute la blockchain et peut l’envoyer, bloc par bloc, à un nouveau nœud](assets/en/033.webp)
 
 
 
 - **Nœuds élagués (*Pruned Nodes*)** : Les nœuds élagués économisent de l'espace disque en ne conservant qu'une partie de la blockchain, supprimant ainsi les anciennes données qui ne sont plus nécessaires à la validation.
 
 
-![pruned node](assets/en/038.webp)
+![Un nœud élagué supprime ses anciens blocs, il ne peut donc pas envoyer la blockchain à un nouveau nœud](assets/en/034.webp)
 
 
 #### Bitcoin Core
@@ -2166,7 +2162,7 @@ Bitcoin Core est l'implémentation de noeud complet la plus utilisée. Elle remp
 - **Langage** : Écrit en C++ avec des tests en Python, ce qui garantit des performances et une fiabilité élevées.
 
 
-![cli-gui](assets/en/039.webp)
+![CLI contre GUI : bitcoin-cli getwalletinfo dans un terminal à côté de la fenêtre du portefeuille Bitcoin Core, tous deux montrant un portefeuille vide](assets/en/035.webp)
 
 
 #### Explorer Bitcoin Core
@@ -2221,7 +2217,7 @@ Outre Bitcoin Core, il existe plusieurs autres implémentations de nœuds :
 L'utilisation de ces alternatives comporte ses propres risques, notamment en ce qui concerne les règles de consensus. S'écarter des règles de validation établies peut conduire à des bifurcations (*forks*) ou à des incohérences. Le projet Bitcoin Kernel vise à atténuer ces risques en centralisant le code de consensus, ce qui garantit l'uniformité des implémentations.
 
 
-![implementation](assets/en/040.webp)
+![Un nœud d’une autre implémentation juge le bloc 2 invalide et se bloque, tandis que Bitcoin Core l’accepte et suit la chaîne](assets/en/036.webp)
 
 
 ### Portefeuilles Bitcoin et sécurité
@@ -2296,21 +2292,21 @@ Quel que soit le type, chaque portefeuille Bitcoin remplit trois fonctions fonda
 - Les portefeuilles Bitcoin agissent comme des trousseaux de clés, contenant et générant des clés cryptographiques.
 
 
-![keychain](assets/en/041.webp)
+![Une clé menant à trois cadenas marqués adresse : un portefeuille détient des clés et en dérive des adresses](assets/en/037.webp)
 
 
 
 - Ils surveillent la blockchain pour les transactions entrantes.
 
 
-![monitor](assets/en/042.webp)
+![Un portefeuille veillant sur ses cinq UTXO et le montant en BTC de chacun](assets/en/038.webp)
 
 
 
   - Ils créent des transactions en sélectionnant des UTXOs (*Unspent Transaction Outputs*), en définissant des entrées (*inputs*) et des sorties (*outputs*), et en optimisant la confidentialité et les frais.
 
 
-![tx_builder](assets/en/043.webp)
+![Un portefeuille armé d’un marteau construit une transaction : l’entrée de 4 BTC de Bob devient 3 BTC pour Alice et 1 BTC de change rendu à Bob](assets/en/039.webp)
 
 
 #### Réutilisation de la logique de portefeuille
@@ -2535,7 +2531,7 @@ Si la décentralisation de Bitcoin est l'un de ses principaux atouts, elle pose 
 ### Les canaux de paiement comme solution
 
 
-![Gold coin](assets/en/044.webp)_Gold Standard Metaphor_
+![Un certificat or américain de 100 $ de 1922, payable en pièces d’or au porteur sur demande : la métaphore d’une créance réglée plus tard](assets/en/044.webp "Gold Standard Metaphor")
 
 
 Pour remédier aux inefficacités et aux problèmes de confidentialité de Bitcoin, les canaux de paiement ont été proposés comme une solution viable. Les canaux de micropaiement permettent d'effectuer des transactions off-chain, réduisant la nécessité d'un partage constant des données sur l'ensemble du réseau. Cela allège considérablement la charge qui pèse sur la blockchain, permettant des transactions plus rapides et moins chères.
@@ -2569,13 +2565,13 @@ Dans nos discussions précédentes, nous avons abordé les principes fondamentau
 ### Sauts centralisés
 
 
-Pour remédier à ces limites, Manny Rosenfeld a proposé en 2012 le concept de sauts centralisés. Ce modèle a introduit des processeurs de paiement centralisés, tels que TrustPay, pour acheminer les paiements entre les utilisateurs. Bien que cette méthode permette de réduire la nécessité de multiples canaux directs, elle présente d'importants inconvénients. Les sauts centralisés posent des problèmes de sécurité, de confiance, de respect de la vie privée, d'escroquerie, de censure et de fiabilité. Les utilisateurs doivent faire confiance à ces entités centralisées pour faciliter leurs transactions, ce qui est contraire à l'éthique de la décentralisation.
+Pour remédier à ces limites, Meni Rosenfeld a proposé en 2012 le concept de sauts centralisés. Ce modèle a introduit des processeurs de paiement centralisés, tels que TrustPay, pour acheminer les paiements entre les utilisateurs. Bien que cette méthode permette de réduire la nécessité de multiples canaux directs, elle présente d'importants inconvénients. Les sauts centralisés posent des problèmes de sécurité, de confiance, de respect de la vie privée, d'escroquerie, de censure et de fiabilité. Les utilisateurs doivent faire confiance à ces entités centralisées pour faciliter leurs transactions, ce qui est contraire à l'éthique de la décentralisation.
 
 
 ### Hashed Time-Lock Contract (HTLC) et implémentation
 
 
-Les limites et les inconvénients des sauts centralisés ont nécessité une solution plus sécurisée et décentralisée. Ce besoin a conduit au développement du contrat à verrou temporel haché (*Hashed TimeLock Contract*, [HTLC](https://planb.academy/resources/glossary/htlc)), proposé en 2015 par Joseph Poon et Thaddeus Dreijer dans le cadre du Lightning Network. Les HTLCs combinent les principes de verrou temporel (*time lock*) et de verrou de hachage (*hash lock*) pour garantir l'atomicité et l'absence de confiance dans les transactions. Cela signifie qu'une transaction est soit entièrement terminée, soit elle échoue, ce qui atténue les risques associés aux paiements incomplets.
+Les limites et les inconvénients des sauts centralisés ont nécessité une solution plus sécurisée et décentralisée. Ce besoin a conduit au développement du contrat à verrou temporel haché (*Hashed TimeLock Contract*, [HTLC](https://planb.academy/resources/glossary/htlc)), proposé en 2015 par Joseph Poon et Thaddeus Dryja dans le cadre du Lightning Network. Les HTLCs combinent les principes de verrou temporel (*time lock*) et de verrou de hachage (*hash lock*) pour garantir l'atomicité et l'absence de confiance dans les transactions. Cela signifie qu'une transaction est soit entièrement terminée, soit elle échoue, ce qui atténue les risques associés aux paiements incomplets.
 
 
 Le fonctionnement des HTLC implique un processus en plusieurs étapes qui garantit un acheminement sécurisé par le biais de plusieurs intermédiaires. Supposons que Alice veuille payer Éric par l'intermédiaire de Bob, Carol et Diana. Chaque étape du processus implique la création de transactions d'engagements avec des verrous temporels et des montants décroissants. Si nécessaire, la dernière étape peut être diffusée sur le réseau Bitcoin pour finaliser la transaction.
@@ -2584,7 +2580,7 @@ Le fonctionnement des HTLC implique un processus en plusieurs étapes qui garant
 Dans un HTLC, Alice bloque le paiement avec une hachage d'un secret "R". Bob, Carol et Diana créent chacun des contrats similaires avec leurs intermédiaires respectifs, garantissant qu'ils ne peuvent réclamer leurs fonds que si ils présentent le bon secret "R". Ce mécanisme garantit l'atomicité ; le paiement est entièrement effectué ou échoue, ce qui protège contre les pertes partielles de fonds.
 
 
-![Hash lock](assets/en/045.webp)_Hash lock function_
+![Verrou de hachage : les fonds ne sont dépensables qu’en révélant un secret s dont le hash est égal à la valeur x inscrite dans le script](assets/en/045.webp "Hash lock function")
 
 
 ### Considérations pratiques et dynamique du réseau
@@ -2605,7 +2601,7 @@ Les canaux mettent à jour leur état sur la base d'accords mutuels et de signat
 Le mécanisme HTLC garantit l'atomicité grâce à l'utilisation de verrous temporels et de signatures. Cette mesure de protection permet au protocole de paiement de garantir un succès ou un échec complet, protégeant ainsi contre les pertes partielles de fonds.
 
 
-![Time lock and signatures](assets/en/046.webp)_Combine restrictions_
+![Combiner les restrictions : une signature plus un verrou de hachage plus un verrou temporel, les trois conditions d’un HTLC](assets/en/046.webp "Combine restrictions")
 
 
 #### Incitations et responsabilités
@@ -2632,7 +2628,7 @@ Les nœuds du réseau peuvent soit faire partie d'un graphe de canaux annoncé p
 Alice doit connaître la topologie du réseau pour décider de l'itinéraire de paiement. Le routage à la source est utilisé pour préserver la confidentialité malgré la complexité de l'acheminement des paiements par de multiples intermédiaires.
 
 
-![Source Routing](assets/en/047.webp)_Source Routing Path_
+![Routage à la source sur un graphe de nœuds : l’expéditeur choisit tout le chemin A, C, F, K, L, Q jusqu’au destinataire](assets/en/047.webp "Source Routing Path")
 
 
 #### Conclusion
@@ -2658,7 +2654,7 @@ C'est là qu'intervient le Lightning Network, qui fonctionne comme une seconde c
 Pour mieux comprendre ce concept, prenons l'analogie d'une ardoise de bar. Lorsque vous ouvrez un compte dans un bar, vous pouvez commander des boissons en continu sans payer après chaque commande. Ensuite, vous réglez le montant total à la fin de la soirée. De même, un canal Lightning permet de multiples transactions off-chain, qui ne sont réglées on-chain que lorsque le canal est fermé. Une autre analogie est celle d'un aéroport, où l'acheminement d'un paiement à travers plusieurs nœuds s'apparente à prendre des vols de correspondance pour atteindre votre destination. Chaque nœud (ou "vol") aide à acheminer votre paiement vers sa destination, garantissant ainsi un routage efficace.
 
 
-![airport analogy](assets/en/048.webp)_The airport analogy of LN_
+![Analogie aéroportuaire de Lightning : un aéroport est un nœud, un contrat est un canal, changer de vol est le routage](assets/en/048.webp "The airport analogy of LN")
 
 
 En fait, le Lightning Network complète le réseau Bitcoin en remédiant à ses limites, le transformant d'un simple système de règlement en un système polyvalent capable de traiter efficacement les transactions quotidiennes.
@@ -2670,7 +2666,7 @@ En fait, le Lightning Network complète le réseau Bitcoin en remédiant à ses 
 Le protocole Lightning Network est méticuleusement défini à travers 10 [BOLTs](https://planb.academy/resources/glossary/bolt) (*Basis of Lightning Technology*). Ces BOLTs ont été adoptés lors d'une conférence à Milan et servent de base aux différentes implémentations du Lightning Network.
 
 
-![bolt](assets/en/049.webp)_BOLT Diagram _
+![La pile du protocole Lightning en couches, de la connexion réseau au paiement, chaque partie associée à son BOLT](assets/en/049.webp "BOLT Diagram")
 
 
 #### Bolt 1 (protocole de base)
@@ -2732,7 +2728,7 @@ Les transactions d'engagement intègrent des mécanismes tels que nLockTime, OPC
 ### Routage et routage en oignon
 
 
-![onion routing](assets/en/050.webp)_Onion Routing diagram _
+![Routage en oignon : le paiement enveloppé de couches pour le destinataire, le nœud 2 et le nœud 1, chacune ôtée avec la clé de ce saut](assets/en/050.webp "Onion Routing diagram")
 
 
 Les paiements sont acheminés à l'aide du routage en oignon, qui consiste à créer des paquets cryptés envoyés par l'intermédiaire de plusieurs nœuds. Les HTLC sécurisent la transaction, garantissant ainsi la confidentialité et la sécurité.
@@ -2744,7 +2740,7 @@ Les paiements sont acheminés à l'aide du routage en oignon, qui consiste à cr
 Les [factures](https://planb.academy/resources/glossary/invoice-lightning) (*invoice*) Lightning Network (Bolt 11) sont encodées en Bech32 et comprennent des détails tels que le hachage du paiement, la description et l'expiration. Chaque invoice ne doit être utilisé qu'une seule fois pour éviter les problèmes de réutilisation.
 
 
-![Invoice structure](assets/en/051.webp)_BOLT11 Invoice_
+![Une facture BOLT 11 avec son QR code : une demande de paiement à usage unique encodée en Bech32, partie lisible plus données](assets/en/051.webp "BOLT11 Invoice")
 
 
 #### Chiffrement et authentification
@@ -2799,7 +2795,7 @@ Les nœuds peuvent diffuser les fonctionnalités qu'ils prennent en charge, ce q
 #### Traitement des factures Bolt11
 
 
-Le réseau garantit l'unicité des factures Bolt 11 afin d'éviter les paiements multiples pour la même invoice. Si une invoice est réutilisée, les nœuds du réseau interceptent et empêchent les doubles paiements, préservant ainsi l'intégrité de la transaction.
+Les factures Bolt 11 sont faites pour n'être payées qu'une seule fois, mais le réseau ne l'impose pas : les nœuds doivent accepter plusieurs HTLC portant le même hachage de paiement, donc une invoice réutilisée peut être payée deux fois. Pire, une fois que le premier paiement a révélé la préimage, n'importe quel nœud qui l'a relayé peut régler lui-même un second paiement vers le même hachage, et le destinataire ne reçoit jamais l'argent. C'est pourquoi il faut générer une nouvelle invoice, avec un nouveau hachage de paiement, pour chaque paiement.
 
 
 ### Transmission de données vocales
@@ -2837,7 +2833,7 @@ Le Lightning Network (LN) représente une avancée significative en matière d'�
 Les portefeuilles Lightning sont conçus pour rendre le processus convivial, permettant même aux personnes ayant des connaissances techniques minimales de bénéficier des fonctionnalités avancées de Bitcoin. En permettant des microtransactions rapides et peu coûteuses, ces portefeuilles contribuent de manière significative à l'adoption plus large de Bitcoin pour les transactions quotidiennes.
 
 
-![LN Clients](assets/en/052.webp)_Lightning Wallets_
+![Logos de portefeuilles Lightning : Alby, Blink, Blixt Wallet, Breez, OBW, Phoenix, Swiss Bitcoin Pay, Wallet of Satoshi](assets/en/052.webp "Lightning Wallets")
 
 
 ### Portefeuilles Bitcoin vs. portefeuilles Lightning
@@ -2889,7 +2885,7 @@ Une gestion efficace de la liquidité est la pierre angulaire de la réussite de
 #### Exemple de gestion de liquidité 
 
 
-![Example of Liquidity](assets/en/053.webp)_Lightning Liquidity_
+![Liquidité Lightning : quatre nœuds avec le solde de chaque côté de leurs canaux, Bob ne pouvant pas payer 0,3 BTC à Charlie](assets/en/053.webp "Lightning Liquidity")
 
 
 Considérons un scénario impliquant Alice, Bob, Charlie et Dan - des utilisateurs typiques du LN interconnectés par divers canaux :
@@ -2900,7 +2896,7 @@ Considérons un scénario impliquant Alice, Bob, Charlie et Dan - des utilisateu
 - Si Bob dispose d'un solde suffisant et d'un canal avec Charlie, et que Charlie dispose d'un canal avec Dan, le paiement de Alice peut être acheminé via Bob et Charlie pour atteindre Dan.
 
 
-![Example of Liquidity](assets/en/054.webp)_Lightning Liquidity_
+![Liquidité Lightning : les mêmes quatre nœuds avec de nouveaux soldes et un tableau de la liquidité locale, distante et totale de chaque nœud](assets/en/054.webp "Lightning Liquidity")
 
 
 Toutefois, si l'un de ces canaux subit une déplétion de fonds ou des problèmes de connectivité, la transaction peut échouer. Cela illustre l'importance de maintenir une liquidité équilibrée sur l'ensemble du réseau.
@@ -2923,7 +2919,7 @@ Pour relever ces défis, les fournisseurs de services de liquidité (LSP, *Liqui
 Il existe plusieurs portefeuilles Lightning, chacun répondant aux différents besoins et préférences des utilisateurs. En voici quelques exemples :
 
 
-#### Wallet de Satoshi 
+#### Wallet of Satoshi 
 
 
 
@@ -2964,11 +2960,11 @@ Les portefeuilles peuvent être classés en fonction de qui détient les clés p
 
 
 
-- **Portefeuilles dépositaires (*Custodial*)** : Un tiers détient les clés privées et propose généralement une gestion automatique des liquidités. Exemple : Wallet de Satoshi.
+- **Portefeuilles dépositaires (*Custodial*)** : Un tiers détient les clés privées et propose généralement une gestion automatique des liquidités. Exemple : Wallet of Satoshi.
 - **Portefeuilles non dépositaires (*Non-custodial*)** : Les utilisateurs détiennent les clés privées, ce qui peut nécessiter une gestion manuelle des liquidités. Exemples : Breez et OBW.
 
 
-![Liquidity Lightning](assets/en/055.webp)_2x2 Matrix of LN Clients_
+![Matrice des portefeuilles Lightning par garde et gestion de la liquidité : pas de meilleur portefeuille, le bon dépend de l’usage](assets/en/055.webp "2x2 Matrix of LN Clients")
 
 
 ### Critiques et domaines d'amélioration
@@ -3295,7 +3291,7 @@ En comprenant et en appréciant ces développements, nous pouvons reconnaître l
 #### Comprendre les paiements Lightning
 
 
-Avant de se plonger dans les extensions et les intégrations des paiements Lightning, il est essentiel de comprendre le fonctionnement de base d'un paiement Lightning. Un paiement Lightning conventionnel implique plusieurs composants clés : le **payeur**, le **bénéficiaire** et le **Lightning Network** lui-même. Le payeur initie un paiement au bénéficiaire en générant une **invoice**, qui comprend des informations essentielles telles que le montant à payer et la destination (le nœud du bénéficiaire).
+Avant de se plonger dans les extensions et les intégrations des paiements Lightning, il est essentiel de comprendre le fonctionnement de base d'un paiement Lightning. Un paiement Lightning conventionnel implique plusieurs composants clés : le **payeur**, le **bénéficiaire** et le **Lightning Network** lui-même. Le payeur initie un paiement au bénéficiaire, qui génère une **invoice**, laquelle comprend des informations essentielles telles que le montant à payer et la destination (le nœud du bénéficiaire).
 
 
 Le processus repose sur des **Hashed TimeLock Contracts (HTLC)**, qui garantissent que les paiements ne peuvent être réclamés que par le bénéficiaire légitime dans un délai déterminé. Deux élements importants dans ce mécanisme sont **le routage en oignon** et la **chaîne HTLC** :
@@ -3398,5 +3394,24 @@ L'extension et l'intégration des paiements Lightning par le biais de divers pro
 
 :::video id=b89f2064-f2e1-49c3-97d0-580891eee1dd:::
 
+### Adam Gibson et Joinmarket
+
 Adam Gibson donne un aperçu de Joinmarket, détaillant comment cette implémentation de [CoinJoin](https://planb.academy/resources/glossary/coinjoin) améliore la confidentialité et la fongibilité de Bitcoin. Il explique comment Joinmarket facilite les transactions collaboratives, sans confiance et anonymes au sein de l'écosystème Bitcoin. Dans une seconde partie, il montre comment exécuter Joinmarket sur Signet.
 
+# Section finale
+<partId>4c725686-7c65-4d27-96cc-9c2765c15e4b</partId>
+
+## Critiques et évaluations
+<chapterId>54f019a4-7eff-41ea-9bd6-7a273857fb53</chapterId>
+
+<isCourseReview>true</isCourseReview>
+
+## Examen final
+<chapterId>a18a0ab9-76db-4b30-8d84-346c88456cb8</chapterId>
+
+<isCourseExam>true</isCourseExam>
+
+## Conclusion
+<chapterId>68f97fee-6b88-4676-9164-ba64dde4ab60</chapterId>
+
+<isCourseConclusion>true</isCourseConclusion>

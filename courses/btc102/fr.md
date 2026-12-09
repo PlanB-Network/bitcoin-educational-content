@@ -41,11 +41,11 @@ Pour cela, la formation BTC102 est structurée en plusieurs sections, chacune ab
 
 La première section, intitulée "Prérequis pour comprendre Bitcoin", vous prépare efficacement au parcours qui suit. Vous y apprendrez à identifier clairement les principaux pièges liés aux arnaques et fraudes financières qui peuvent exister dans l’écosystème Bitcoin. Nous vous enseignerons ensuite les bases essentielles de la sécurité en ligne. Enfin, je vous donnerai quelques conseils pratiques spécialement conçus pour les novices, destinés à éviter les erreurs fréquentes lors de vos premières interactions avec Bitcoin.
 
-![image](assets/fr/001.webp)
+![Diapo : l’industrie Bitcoin, pouce levé, face à l’industrie crypto, pouce baissé, un mur de logos d’altcoins.](assets/fr/001.webp)
 
 La deuxième section, "Comprendre dans quoi on se lance", vous permettra d'approfondir votre compréhension globale de Bitcoin. Nous commencerons par un rappel pour vous assurer que vous maîtrisez parfaitement les concepts essentiels. Puis, nous détaillerons précisément pourquoi Bitcoin revêt une importance fondamentale d'un point de vue technologique, économique et social, afin de renforcer vos convictions. Vous découvrirez ensuite l’industrie de Bitcoin dans sa globalité : ses acteurs, son organisation et son évolution au fil des années. Enfin, nous aborderons l'architecture en couches de l'écosystème Bitcoin, un concept important pour comprendre comment ce système continue sans cesse d'innover sans pour autant affaiblir le protocole de base.
 
-![image](assets/fr/002.webp)
+![Schéma : une transaction dans un bloc de la chaîne dépense un UTXO de 210 000 sats et crée deux nouveaux UTXO verrouillés par de nouveaux scripts.](assets/fr/002.webp)
 
 La troisième section, "Mise en place de votre plan", se focalise sur votre approche personnelle de Bitcoin. Nous commencerons par vous aider à définir votre profil d’utilisateur parmi quatre grandes catégories : 
 - *le hodler*, focalisé sur la détention de long terme ;
@@ -55,11 +55,11 @@ La troisième section, "Mise en place de votre plan", se focalise sur votre appr
 
 Vous serez accompagné pas à pas dans la mise en place d'une stratégie adaptée à votre profil personnel et à vos objectifs spécifiques.
 
-![image](assets/fr/003.webp)
+![Options de garde selon le risque de vol et de perte : ETF et portefeuilles custodiaux les plus risqués, multisig 3-sur-5 et Miniscript les plus sûrs.](assets/fr/003.webp)
 
 Enfin, la quatrième partie, "Protéger ses héritiers et son patrimoine", aborde un sujet crucial souvent oublié : comment assurer la transmission de vos bitcoins à vos proches en cas d’événement imprévu. Vous apprendrez concrètement à créer et à mettre en place un plan d’héritage Bitcoin, afin de garantir la pérennité de votre patrimoine au-delà de votre propre existence.
 
-![image](assets/fr/004.webp)
+![Dessin : un lapin tenant un œuf bitcoin dit qu’il vient d’acheter 0,1 BTC pour sa fille de 4 ans, qui se réjouit que son père stacke des sats.](assets/fr/004.webp)
 
 À l'issue de cette formation, vous disposerez de toutes les clés pratiques nécessaires pour évoluer sereinement dans l’écosystème Bitcoin et figurer ainsi parmi les utilisateurs les plus avancés !
 
@@ -87,7 +87,7 @@ Avant d’aller plus loin, il est important de distinguer clairement deux univer
 
 - **L’industrie des [cryptomonnaies](https://planb.academy/resources/glossary/cryptocurrency)**, beaucoup plus vaste, qui inclut des dizaines de milliers de projets différents, chacun avec son token. Cette industrie est davantage orientée vers l’innovation rapide, les effets de mode et la spéculation financière à court terme. Les projets y sont souvent centralisés, peu sécurisés, et beaucoup n’apportent aucune valeur réelle, malgré leur marketing agressif.
 
-![image](assets/fr/005.webp)
+![Schéma : on voit Bitcoin comme une petite partie de la crypto, mais Bitcoin est un monde à part, avec un mème télé répondant « vous êtes amis ? »](assets/fr/005.webp)
 
 Si vous souhaitez en savoir plus sur les origines de Bitcoin et sur ce qui distingue profondément ce protocole des autres, je vous recommande de suivre ultérieurement cette autre formation gratuite de deuxième année sur l'histoire de Bitcoin :
 
@@ -95,7 +95,7 @@ https://planb.academy/courses/a51c7ceb-e079-4ac3-bf69-6700b985a082
 
 Comme vous le savez, la plateforme Plan ₿ Academy est exclusivement dédiée à Bitcoin. Cependant, comprendre la distinction avec les autres cryptomonnaies vous permettra de mieux éviter les pièges liés aux projets inutiles, voire parfois frauduleux.
 
-![image](assets/fr/006.webp)
+![Trois arnaques célèbres : un homme se faisant passer pour Satoshi, le logo du Ponzi Bitconnect et un faux giveaway d’ETH demandant d’envoyer des coins d’abord.](assets/fr/006.webp)
 
 ### Les principales escroqueries à éviter
 
@@ -105,7 +105,7 @@ Voici les arnaques les plus courantes que vous rencontrerez dans votre parcours 
 
 Les pyramides financières et les systèmes de Ponzi figurent parmi les escroqueries les plus fréquentes dans l’écosystème crypto. Dans un système de Ponzi, les premiers investisseurs sont rémunérés avec l'argent des nouveaux entrants. Aucun produit ou valeur réelle n'est créé. La viabilité du système dépend uniquement de l’arrivée constante de nouveaux participants.
 
-![image](assets/fr/007.webp)
+![Système pyramidal : une image de The Office dessinant un « triangle d’opportunité », et l’argent qui remonte des nouveaux investisseurs au promoteur.](assets/fr/007.webp)
 
 Ces arnaques présentent généralement :
 - Des promesses de rendements garantis irréalistes (par exemple : 20 % de rendement garanti) ;
@@ -132,11 +132,11 @@ Cette autre escroquerie consiste à manipuler artificiellement le prix d’un ac
 - Au pic de la manipulation, les initiateurs vendent brutalement leurs actifs en masse, ce qui provoque l’effondrement du prix ;
 - Les investisseurs attirés par la manipulation subissent d’importantes pertes financières.
 
-![image](assets/fr/008.webp)
+![Graphique : un pump and dump, les initiés achètent, le battage et le FOMO font monter le prix, les initiés vendent au sommet, puis le prix s’effondre.](assets/fr/008.webp)
 
 Il est important de rappeler que les stratégies de Pump & Dump sont totalement illégales et considérées comme une manipulation des marchés financiers dans de nombreux pays. Mais malgré leur caractère frauduleux, ces techniques continuent de proliférer, notamment au sein de l'univers des cryptomonnaies. Je vous conseille donc d'éviter les groupes de "signaux" privés sur Telegram, Discord ou d'autres réseaux sociaux, souvent dirigés par des influenceurs ou des pseudo-experts qui exigent même parfois des frais d’adhésion pour y accéder. Ces groupes créent l’illusion de fournir des opportunités financières exclusives, mais la réalité est que seuls les organisateurs gagnent véritablement, tandis que les participants finissent généralement par perdre leur argent.
 
-![image](assets/fr/009.webp)
+![Graphique : le prix de Bitconnect s’envole à environ 460 dollars fin décembre 2017, puis s’effondre presque à zéro et la plateforme ferme.](assets/fr/009.webp)
 
 Il est vrai que certains participants peuvent temporairement tirer profit de ces manipulations, mais ce succès éphémère repose avant tout sur la chance et le timing. Sur le long terme, ces pratiques ne sont pas rentables, car elles nécessitent une prise de risque permanente et une participation répétée à des schémas frauduleux qui finissent toujours par échouer. Ces pratiques entretiennent une illusion dangereuse : celle qu'il est possible de gagner rapidement et facilement beaucoup d’argent sans comprendre les mécanismes financiers réels.
 
@@ -150,7 +150,7 @@ Des escrocs utilisent régulièrement l’identité de personnalités connues (c
 
 Parfois, ces escroqueries peuvent également prendre la forme d'une arnaque aux frais avancés. Cela consiste à vous promettre un gain ou un cadeau (argent, produit, service...), mais à exiger d'abord un paiement sous prétexte de couvrir des frais (livraison, taxes, frais de transaction...). Une fois le paiement effectué, l'escroc disparaît sans jamais envoyer ce qui était promis au départ.
 
-![image](assets/fr/010.webp)
+![Trois faux giveaways : une offre de 10 000 ETH, une campagne TRON de 20 millions de dollars et un faux tweet d’Elon Musk demandant d’abord des BTC.](assets/fr/010.webp)
 
 #### Shitcoins et cryptomonnaies offertes
 
@@ -166,7 +166,7 @@ Avant de cliquer sur un lien ou de prendre une quelconque action, assurez-vous t
 
 Bitcoin a subi plusieurs *hardforks* au fil du temps, donnant naissance à des versions alternatives de la monnaie originale. Concrètement, un *hardforks* correspond à une scission du réseau en deux blockchains distinctes partageant un historique commun jusqu'au moment de la séparation. Ces divisions surviennent généralement lorsqu'une partie des développeurs ou de la communauté Bitcoin souhaite apporter des modifications radicales au protocole original, mais n'obtient pas un consensus suffisant. Incapables de convaincre la majorité, ils choisissent alors de créer une version alternative de Bitcoin, avec des règles modifiées, en espérant que la communauté les suive.
 
-![image](assets/fr/011.webp)
+![Logos de trois forks célèbres de Bitcoin : Bitcoin Cash, Bitcoin SV et Bitcoin Gold.](assets/fr/011.webp)
 
 Certains *hardforks* ne sont pas directement des arnaques, car ils reposent simplement sur des désaccords techniques ou idéologiques au sein de la communauté, mais d'autres sont essentiellement motivés par des raisons commerciales, voire malhonnêtes. Les exemples les plus connus de ces hardforks sont **Bitcoin Cash (BCH)** et **Bitcoin Satoshi Vision (BSV)**. Apparues respectivement en 2017 et 2018, ces monnaies alternatives prétendent souvent être de meilleures versions du Bitcoin original en mettant en avant des avantages supposés, tels que des frais de transactions moins élevés ou des transactions plus rapides grâce à une taille de blocs augmentée. En réalité, ces modifications techniques comportent des compromis importants en matière de sécurité, de décentralisation et de robustesse, qui peuvent venir en contradiction avec les principes fondateurs de Bitcoin.
 
@@ -178,7 +178,7 @@ Pour éviter de tomber dans ce genre de piège, vérifiez toujours la monnaie qu
 
 Avec la popularité croissante des cryptomonnaies, une multitude d'influenceurs, de faux experts et de prétendus gourous sont apparus sur les réseaux sociaux. Si certains apportent parfois une valeur éducative réelle, beaucoup d'autres profitent malheureusement de leur visibilité pour promouvoir des projets douteux ou des stratégies de trading particulièrement risquées, voire frauduleuses. Ces individus sont généralement motivés par leurs intérêts financiers personnels, recevant souvent des rémunérations directes ou indirectes en échange de la promotion de certains tokens ou plateformes.
 
-![image](assets/fr/012.webp)
+![Photos de quatre figures controversées de la crypto : un faux Satoshi, Craig Wright, Richard Heart de HEX et Justin Sun de TRON.](assets/fr/012.webp)
 
 Ces influenceurs adoptent des tactiques éprouvées pour séduire les débutants : ils publient des résultats financiers impressionnants (souvent truqués ou impossibles à vérifier), vantent leur succès personnel à travers un mode de vie luxueux et présentent des stratégies d'investissement miraculeuses. Ils cherchent à susciter le FOMO, la peur de manquer une opportunité, afin d’inciter leurs abonnés à prendre des décisions impulsives et à investir sans réfléchir.
 
@@ -236,7 +236,7 @@ Un point souvent négligé est la mise à jour régulière de vos logiciels et d
 
 De même, l’utilisation d’un antivirus fiable est vivement recommandée. Sur Windows, Windows Defender (installé par défaut) peut convenir aux utilisateurs ordinaires ; si vous le souhaitez, vous pouvez opter pour un antivirus commercial (comme Kaspersky, par exemple). Sur Mac, la menace de malware est historiquement moindre, **mais reste possible** : il est toujours bon de prendre des précautions.
 
-![image](assets/fr/013.webp)
+![Hygiène informatique de base : logos d’antivirus, Windows Update indiquant que le système est à jour, et un tableau du cheval de Troie.](assets/fr/013.webp)
 
 En plus de ces points, méfiez-vous des téléchargements provenant de sites douteux ou de portails de téléchargement universels. Lorsque vous avez besoin d’un logiciel, privilégiez la source officielle. Cela réduit drastiquement les risques que des programmes malveillants soient embarqués dans ce que vous pensez être un fichier légitime. Une autre bonne pratique est de toujours vérifier l'authenticité et l'intégrité d'un logiciel avant de l'installer sur votre machine. Si vous ne savez pas comment le faire, nous avons un tutoriel dédié à ce sujet :
 
@@ -248,7 +248,7 @@ https://planb.academy/tutorials/computer-security/data/proton-drive-03cbe49f-6dd
 
 Une stratégie de sauvegarde généralement conseillée est la règle du "3-2-1". Elle vise à protéger vos données contre la perte accidentelle, les attaques informatiques ou les catastrophes naturelles. Cette règle implique de conserver au minimum **3 copies** de vos données importantes, stockées sur au moins **2 supports différents** (par exemple, un disque dur local et un stockage cloud), tout en gardant toujours **1 copie hors site** (physiquement éloignée de votre lieu principal). Cette méthode garantit une bonne résilience de vos données.
 
-![image](assets/fr/014.webp)
+![Photo de deux disques SSD externes, 128 Go et 256 Go, comme exemple de support de sauvegarde.](assets/fr/014.webp)
 
 ### La solution au cauchemar des identifiants
 
@@ -261,7 +261,7 @@ Un gestionnaire de mots de passe vous permet :
 
 Avec un gestionnaire de mot de passe, vous n’aurez plus jamais à cliquer sur "Mot de passe oublié" ou à inventer des mots de passe faibles. Vous pouvez facilement retrouver l'accès à tous vos identifiants. En prime, ces logiciels peuvent se synchroniser sur plusieurs appareils (ordinateur, téléphone, tablette) et facilitent la connexion automatique à vos sites habituels.
 
-![image](assets/fr/015.webp)
+![Logos de deux gestionnaires de mots de passe, KeePass et Bitwarden.](assets/fr/015.webp)
 
 De nombreux logiciels de gestion de mots de passe sont disponibles, mais je peux vous en recommander deux selon vos besoins. Si vous recherchez un logiciel facile à utiliser et synchronisable sur plusieurs appareils, Bitwarden est une excellente option :
 
@@ -275,19 +275,19 @@ https://planb.academy/tutorials/computer-security/authentication/keepass-f8073bb
 
 Même avec un mot de passe fort, le risque zéro n’existe pas. C’est pourquoi l’**authentification à deux facteurs** (2FA) est une couche de sécurité supplémentaire désormais considérée comme indispensable. Dès qu'il est possible de l'utiliser, vous devriez la mettre en place, surtout pour vos comptes sensibles.
 
-![image](assets/fr/016.webp)
+![Captures de deux invites 2FA demandant un code d’application d’authentification, sur Amazon et sur l’exchange Bitstamp.](assets/fr/016.webp)
 
-Le concept est très simple : après avoir entré votre mot de passe sur un site, vous devez fournir un code temporaire (composé de 6 chiffres en général) généré par une application sur votre téléphone (Google Authenticator, Authy...). Ainsi, un pirate qui détiendrait votre mot de passe mais pas l’accès physique à votre téléphone ne pourrait pas se connecter à votre compte.
+Le concept est très simple : après avoir entré votre mot de passe sur un site, vous devez fournir un code temporaire (composé de 6 chiffres en général) généré par une application sur votre téléphone (comme Aegis ou Ente Auth). Ainsi, un pirate qui détiendrait votre mot de passe mais pas l’accès physique à votre téléphone ne pourrait pas se connecter à votre compte.
 
-https://planb.academy/tutorials/computer-security/authentication/authy-a76ab26b-71b0-473c-aa7c-c49153705eb7
+https://planb.academy/tutorials/computer-security/authentication/ente-auth-1928e65a-3b43-40f3-9efd-457ee2d79bb9
 
-![image](assets/fr/017.webp)
+![Schéma : la 2FA vous connecte avec identifiant et mot de passe plus un code à usage unique d’une application d’authentification sur votre téléphone.](assets/fr/017.webp)
 
 Lorsque vous activez la 2FA, veillez à conserver la clé de récupération de votre application, afin de pouvoir recréer vos codes en cas de perte ou de changement de téléphone. Quant à la double authentification par SMS ou par email, elle reste mieux que rien, mais est nettement moins sûre : un simple vol ou clonage de carte SIM (*SIM swap*) peut la mettre en échec. 
 
-![image](assets/fr/018.webp)
+![Outils 2FA : les applications Google Authenticator et Authy, et des clés matérielles comme un Ledger et une YubiKey.](assets/fr/018.webp)
 
-Pour ceux qui souhaitent aller plus loin, il existe des solutions par clé physique (comme YubiKey) qui offre un degré de sécurité encore supérieur.
+Pour ceux qui souhaitent aller plus loin, une clé de sécurité physique comme une YubiKey offre un degré de sécurité encore supérieur et reste le premier choix, avec une application comme Aegis ou Ente Auth pour l'option logicielle.
 
 https://planb.academy/tutorials/computer-security/authentication/security-key-61438267-74db-4f1a-87e4-97c8e673533e
 
@@ -297,7 +297,7 @@ La protection de la vie privée et la cybersécurité sont étroitement liées�
 
 Un **VPN** (*Virtual Private Network*) peut déjà constituer un pas simple pour masquer votre adresse IP et chiffrer vos échanges sur internet. Cela ne vous rend pas invisible, puisque le fournisseur de VPN peut encore voir vos actions, mais cela rend la tâche plus compliquée à quiconque chercherait à vous espionner ou à cibler vos habitudes de navigation. L’important est de choisir un VPN de confiance, qui ne vous demande pas votre identité, qui permet un paiement du service en BTC et qui ne conserve pas de journaux d’activité.
 
-![image](assets/fr/019.webp)
+![Capture de l’application IVPN, connectée à un serveur à Amsterdam, avec pare-feu et liste de serveurs.](assets/fr/019.webp)
 
 Nous disposons de plusieurs tutoriels sur Plan ₿ Academy pour apprendre à configurer facilement un VPN. Je pourrais notamment vous recommander IVPN ou Mullvad :
 
@@ -308,7 +308,7 @@ https://planb.academy/tutorials/computer-security/communication/mullvad-968ec5f5
 Les gestes essentiels pour préserver sa confidentialité en ligne incluent également  :
 
 - L’utilisation de **messageries chiffrées** comme Signal, SimpleX ou encore Session ;
-- L’utilisation de **navigateurs** plus respectueux de la vie privée, tels que Firefox, Brave ou Tor (pour un anonymat renforcé) ;
+- L’utilisation de **navigateurs** plus respectueux de la vie privée, tels que Firefox, Mullvad Browser ou Tor (pour un anonymat renforcé) ;
 
 https://planb.academy/tutorials/computer-security/communication/tor-browser-a847e83c-31ef-4439-9eac-742b255129bb
 
@@ -332,7 +332,7 @@ En résumé : ne sous-estimez jamais la cybersécurité, prenez le temps d’i
 
 Je vous conseille également d'aller faire un tour sur [nos tutoriels dédiés à la sécurité informatique](https://planb.academy/tutorials/computer-security) sur Plan ₿ Academy.
 
-![image](assets/fr/020.webp)
+![Capture de la page des tutoriels Sécurité informatique sur Plan ₿ Academy, avec onglets authentification, communication, données et OS.](assets/fr/020.webp)
 
 Dans le prochain chapitre, je vais vous donner quelques conseils supplémentaires pour commencer votre parcours sur Bitcoin dans les meilleures conditions et pour vous éviter de tomber dans les nombreux pièges.
 
@@ -357,7 +357,7 @@ Voici le principaux conseils que nous allons détailler ensemble :
 - Gardez une attitude humble et discrète ;
 - Adoptez une vision à long terme.
 
-![image](assets/fr/021.webp)
+![Mises en garde contre les shitcoins : deux hommes en pulls Ethereum et Bitcoin, la flambée puis chute d’un token, et le logo de Mt. Gox.](assets/fr/021.webp)
 
 ### Les erreurs courantes à éviter
 
@@ -377,7 +377,7 @@ L'univers de Bitcoin est accessible à tous, mais cela ne signifie pas qu'il fau
 - **Oublier les implications fiscales :** Chaque pays a ses propres règles fiscales concernant le bitcoin. Ignorer ces règles peut vous exposer à des pertes financières importantes ;
 - **Céder au FOMO (*Fear Of Missing Out*) :** Acheter impulsivement parce que vous craignez de manquer une opportunité conduit souvent à des achats au pire moment.
 
-![image](assets/fr/022.webp)
+![Erreurs de débutant et leurs conséquences : un portefeuille vide, un visage choqué, un écran de plantage Windows et des poches vides.](assets/fr/022.webp)
 
 ### Définir une stratégie d’investissement
 
@@ -385,7 +385,7 @@ Avant d’acheter le moindre satoshi, il est important de savoir pourquoi et com
 
 En premier lieu, définissez avec précision votre **budget**. Il ne s’agit pas simplement de décider d’un montant approximatif : prenez le temps de calculer vos revenus mensuels, puis d’en soustraire vos charges fixes (loyer, emprunts, impôts, factures...), ainsi que les frais liés à votre vie courante (nourriture, transport, loisirs...). Le reste disponible constitue votre marge d’épargne ; c’est seulement sur cette partie que vous pouvez envisager d’investir. En procédant ainsi, vous vous assurez de ne pas engager des sommes qui mettraient en péril votre stabilité financière si le marché connaissait une forte correction.
 
-![image](assets/fr/023.webp)
+![Schéma : la boucle en cinq étapes de Ray Dalio, objectifs, problèmes, diagnostic, conception, action, pour fixer et ajuster une stratégie.](assets/fr/023.webp)
 
 Ensuite, pensez à la méthode d’investissement la plus adaptée pour vous. Le **Dollar Cost Averaging (DCA)** consiste à acheter du bitcoin (ou tout autre actif) à intervalles réguliers, toutes les semaines, tous les mois... Cette technique permet de lisser le prix d’achat au fil du temps et de réduire l’impact émotionnel des fluctuations importantes du marché. C’est un choix judicieux pour la majorité des investisseurs, surtout pour les débutants.
 
@@ -399,7 +399,7 @@ En cas de doute : commencez par vous informer. Plongez dans l'univers de Bitcoin
 
 Le bitcoin subit des variations de prix parfois spectaculaires. Il n’est pas rare de voir des mouvements de 10 %, 20 % ou même 50 % en l’espace de quelques jours. Une telle volatilité peut dérouter les débutants, qui, sous l’effet de la panique, pourraient vendre à perte ou, à l’inverse, se laisser emporter par la frénésie d’un marché haussier.
 
-![image](assets/fr/024.webp)
+![Graphique : de 2012 à 2019, Bitcoin a été bien plus volatil que l’or, le pétrole, les actions, l’immobilier et les devises.](assets/fr/024.webp)
 
 Pour éviter ces réactions impulsives, il est indispensable d’accepter la nature volatile du bitcoin avant même de se lancer. Ne considérez pas ces fluctuations comme une anomalie, mais comme une caractéristique inhérente à cet actif encore jeune. De fait, si ces hausses ou baisses subites vous empêchent de dormir ou vous incitent à prendre des décisions contre-productives, il se peut que vous ayez investi une somme trop importante. Dans ce cas, réévaluez votre plan et votre tolérance au risque, quitte à réduire votre exposition pour retrouver une certaine sérénité.
 
@@ -409,11 +409,11 @@ Il va de soi qu'il ne faut donc investir que ce que vous pouvez vous permettre d
 
 L’un des aspects les plus uniques de Bitcoin est la notion de **self-custody**. Vous pouvez disposer de votre propre portefeuille sur lequel vous êtes entièrement responsable. Celui-ci est généralement généré à partir d'une phrase mnémonique (une série de 12 ou 24 mots), qui vous donne un contrôle absolu sur vos BTC. Si vous la perdez ou si elle tombe entre de mauvaises mains, vos fonds deviennent irrécupérables.
 
-![image](assets/fr/025.webp)
+![Capture des tutoriels portefeuilles de Plan ₿ Academy, onglet hardware, listant BitBox02, Coldcard et Coldcard Q.](assets/fr/025.webp)
 
 Dès lors, la règle d’or sur Bitcoin est : "***Not your keys, not your coins***". Si vous ne possédez pas vous-même vos clés privées, vous n’êtes pas réellement propriétaire de vos bitcoins. Les plateformes d’échange peuvent être pratiques pour démarrer ou effectuer des transactions, mais elles conservent les clés de vos BTC ; si elles font faillite, se font pirater ou décident de geler votre compte, vous risquez de tout perdre.
 
-![image](assets/fr/026.webp)
+![Logo de Mt. Gox, l’exchange dont l’effondrement a montré le risque de laisser ses bitcoins sur une plateforme.](assets/fr/026.webp)
 
 Pour éviter ce scénario, il est vivement recommandé de configurer votre propre portefeuille, où vous seul détenez la phrase mnémonique. Cette dernière doit être notée à la main, sur un support physique, et conservée dans un lieu sûr, à l’abri. Certains optent même pour une double sauvegarde, conservée dans deux endroits géographiquement distincts. Quoi qu’il en soit, veillez à **ne jamais stocker votre phrase mnémonique sur un appareil connecté** à internet ou sur un service cloud, car un simple piratage ou une fuite de données pourrait se révéler catastrophique.
 
@@ -435,11 +435,11 @@ https://planb.academy/courses/65c138b0-4161-4958-bbe3-c12916bc959c
 
 En dépit de son statut de monnaie décentralisée, le bitcoin n’échappe pas aux réglementations et aux lois fiscales de votre pays. Chaque juridiction possède ses propres règles quant à la taxation des gains issus des cryptomonnaies. Certains pays imposent la plus-value lors de la revente, d’autres prévoient des déclarations spécifiques pour tout échange, et d’autres encore peuvent adopter des approches moins courantes (impôts sur la fortune, charges sociales, etc.).
 
-![image](assets/fr/027.webp)
+![Un formulaire fiscal américain, l’annexe 1 du formulaire 1040 pour 2019, demandant si vous avez reçu, vendu ou échangé de la monnaie virtuelle.](assets/fr/027.webp)
 
 Avant de réaliser des transactions importantes, il est vivement recommandé de vous renseigner auprès d’un professionnel ou de consulter les sites gouvernementaux. Une **planification fiscale** en amont vous évitera des déconvenues (amendes, régularisations, pénalités...), particulièrement si vous prévoyez des reventes conséquentes.
 
-![image](assets/fr/028.webp)
+![Dessin : un symbole bitcoin serre la main d’un document fiscal, crédit Cointelegraph.](assets/fr/028.webp)
 
 ### Différences entre trading, investissement et holding
 
@@ -476,7 +476,7 @@ En guise d’introduction à la logique d’investissement, l’ouvrage ***Rich 
 
 Pour aller plus loin, des émissions comme ***The Investors Podcast*** approfondissent la finance et l’économie. Si vous travaillez déjà dans le domaine de la finance ou si cela vous passionne, écoutez quelques-uns de leurs épisodes. Certains d'entre eux parlent de Bitcoin.
 
-![image](assets/fr/029.webp)
+![Le livre Rich Dad Poor Dad de Robert T. Kiyosaki et l’émission We Study Billionaires de The Investors Podcast.](assets/fr/029.webp)
 
 ### Règles d’or à retenir
 
@@ -513,13 +513,13 @@ Contrairement à ce que l’on pourrait penser, Bitcoin n’est pas simplement l
 
 C’est dans ce contexte qu’est publié, fin 2008, le **[White Paper](https://planb.academy/resources/glossary/white-paper) de Bitcoin** par un certain Satoshi Nakamoto (pseudonyme dont la véritable identité n’a jamais été révélée à ce jour). Au début de l’année 2009, Nakamoto lance le système Bitcoin et la première version fonctionnelle d'un logiciel client. Les idées majeures derrière cette invention s’inscrivent dans la lignée idéologique des **[Cypherpunks](https://planb.academy/resources/glossary/cypherpunks)**.
 
-![image](assets/fr/030.webp)
+![La première page du livre blanc de Bitcoin, « Bitcoin: A Peer-to-Peer Electronic Cash System », par Satoshi Nakamoto.](assets/fr/030.webp)
 
 Les Cypherpunks sont une communauté informelle et internationale de personnes promouvant l'utilisation de la [cryptographie](https://planb.academy/resources/glossary/cryptography) comme moyen d'assurer les libertés individuelles sur internet. Les cypherpunks défendent le droit fondamental pour l'individu de protéger sa vie privée, en particulier dans un contexte d'augmentation de la surveillance étatique et d'exploitation des données par des entités privées.
 
 Le mouvement des cypherpunks remonte au début des années 1990, lorsque des groupes de cryptographes, de programmeurs et de libertariens ont commencé à discuter des implications politiques de la cryptographie au cours de leurs premières réunions dans la Silicon Valley. La personnalité principale au sein de la communauté était Tim May, qui avait écrit le *Crypto Anarchist Manifesto* en 1988, texte fondateur du mouvement. Parmi les moments clés de l'histoire des cypherpunks, il y a la fondation, en 1992, de la *Cypherpunks mailing list*, une liste de diffusion de courrier électronique qui a servi pour ces discussions. La publication par Eric Hughes en 1993 du *Cypherpunk's Manifesto*, document exposant les objectifs et les actions des cypherpunks, a également été un moment important.
 
-![image](assets/fr/031.webp)
+![Chronologie : la préhistoire de Bitcoin, 40 ans de recherche du TCP/IP en 1973 au lancement de 2009, en passant par les Cypherpunks.](assets/fr/031.webp)
 
 L'idée d'une monnaie électronique qui ne s'établit pas sur une entité centrale, comme Bitcoin, est enracinée dans la philosophie des cypherpunks
 
@@ -529,11 +529,11 @@ Le contexte économique n’était pas anodin : fin 2008, la planète subissait 
 
 > The Times 03/Jan/2009 Chancellor on brink of second bailout for banks
 
-![image](assets/fr/032.webp)
+![Une du Times du 3 janvier 2009, titrée « Chancellor on brink of second bailout for banks », citée dans le bloc Genèse.](assets/fr/032.webp)
 
 Beaucoup y voient une référence à l’ambition de Bitcoin : proposer un système de transfert de valeur **sans intermédiaire** de confiance, régi par des règles transparentes, et non pas par les décisions souvent opaques de banques centrales ou de gouvernements.
 
-![image](assets/fr/033.webp)
+![Dessin de Nick Anderson : AIG, Citigroup et Bank of America font la queue à un stand de sauvetage où l’Oncle Sam distribue de l’argent.](assets/fr/033.webp)
 
 Pour approfondir vos connaissances sur les origines de Bitcoin, nous proposons une formation gratuite, très complète et documentée sur le sujet :
 
@@ -545,17 +545,17 @@ https://planb.academy/courses/a51c7ceb-e079-4ac3-bf69-6700b985a082
 
 Bitcoin se définit comme un "**système de cash électronique [pair-à-pair](https://planb.academy/resources/glossary/peertopeer-p2p)**" : tout utilisateur peut se connecter au réseau à l’aide du logiciel approprié (un [nœud](https://planb.academy/resources/glossary/node) Bitcoin) et communiquer directement avec les autres utilisateurs, sans passer par un serveur central unique. Cette décentralisation vise à éviter qu’une entité quelconque (banque, État, grande société...) puisse contrôler, censurer ou arrêter le système. Bitcoin est un **système d’échange de valeur** qui fonctionne 24 heures sur 24, 7 jours sur 7, partout sur la planète, accessible à tous sans condition.
 
-![image](assets/fr/034.webp)
+![Schéma : un réseau à serveur où chaque ordinateur passe par un seul serveur, à côté d’un réseau P2P où les pairs se relient directement.](assets/fr/034.webp)
 
 En pratique, chaque participant au réseau (chaque nœud) possède une copie complète du registre des transactions, appelé la **blockchain**. Dès qu’une nouvelle transaction est émise, elle est propagée à travers le réseau. Des [mineurs](https://planb.academy/resources/glossary/miner) confirment ensuite à intervalles réguliers ces transactions en les regroupant dans des blocs, ajoutés ensuite à la fin de la chaîne (d’où le nom de "blockchain").
 
-![image](assets/fr/035.webp)
+![Schéma : des ordinateurs reliés de pair à pair autour d’un logo bitcoin, près d’une chaîne de blocs contenant chacun des transactions et le hash du bloc précédent.](assets/fr/035.webp)
 
 #### La blockchain : un grand livre comptable
 
 Pour comprendre la blockchain, on peut la comparer à un registre comptable où chaque ligne représente une transaction. Dans un système bancaire classique, la base de données se trouve sur les serveurs d’une banque, qui peut, de manière unilatérale, apporter des modifications. À l’inverse, dans Bitcoin, **toutes les modifications sont validées de façon distribuée** : chaque nouveau bloc de transactions, une fois ajouté à la blockchain, est presque impossible à modifier à postériori.
 
-![image](assets/fr/036.webp)
+![Schéma : une transaction dans un bloc de la chaîne dépense un UTXO de 210 000 sats et crée deux nouveaux UTXO verrouillés par de nouveaux scripts.](assets/fr/036.webp)
 
 ### Le rôle des mineurs et la Proof-of-Work
 
@@ -567,7 +567,7 @@ Le [minage](https://planb.academy/resources/glossary/mining) est l’opération 
 
 Afin de garantir la rareté de Bitcoin, la subvention pour le minage subit une division programmée de moitié tous les **210 000 blocs** au niveau de la création de nouveaux bitcoins (environ tous les quatre ans). On appelle ce mécanisme le **halving**. Au lancement de Bitcoin, la subvention était de 50 BTC par bloc. Aujourd’hui, elle n’est plus que de 3,125 BTC (en 2025), et continuera à diminuer dans les années à venir, jusqu’à cesser complètement vers 2140, lorsque la quantité maximale d'environ 21 millions de bitcoins aura été mise en circulation. Cette courbe d’émission prévisible confère à Bitcoin une dimension de **rareté numérique** semblable à celle de l’or, d’où parfois le surnom d'or numérique.
 
-![image](assets/fr/037.webp)
+![Graphique : le taux d’inflation annuel de Bitcoin est divisé par deux par paliers tous les 210 000 blocs tandis que la courbe d’offre s’aplatit vers 21 millions.](assets/fr/037.webp)
 
 ### Les propriétés monétaires du bitcoin
 
@@ -583,7 +583,7 @@ Cette caractéristique suscite un fort intérêt, notamment auprès de celles et
 
 Il est important de souligner que **chaque bitcoin est divisible** jusqu’à la huitième décimale (unité appelée le "satoshi" ou "sats"). Cela signifie qu’il est parfaitement possible d’acheter ou d’envoyer de toutes petites fractions de BTC. Nul besoin de débourser des dizaines de milliers d’euros pour commencer à acquérir vos premiers sats.
 
-![image](assets/fr/038.webp)
+![Tableau : des satoshis aux BTC, de 1 sat = 0,00000001 BTC à 100 000 000 sats = 1 BTC, chaque ligne un facteur dix.](assets/fr/038.webp)
 
 ### Ouverture et transparence
 
@@ -591,7 +591,7 @@ Il est important de souligner que **chaque bitcoin est divisible** jusqu’à la
 
 Le protocole Bitcoin repose sur des clients qui sont **[open-source](https://planb.academy/resources/glossary/foss)** (le plus important est [Bitcoin Core](https://github.com/bitcoin/bitcoin)). Autrement dit, le code qui définit son fonctionnement est publié librement, si bien que tout développeur peut l’examiner, l’auditer, et éventuellement proposer des améliorations. Il devient alors très difficile de cacher une fonctionnalité malveillante ou d’opérer une manipulation secrète : chacun peut, en théorie, déployer sa propre implémentation tout en respectant les règles de [consensus](https://planb.academy/resources/glossary/consensus).
 
-![image](assets/fr/039.webp)
+![Schéma : avant, deux personnes paient via banques, PayPal, Venmo, Western Union ou cartes ; avec Bitcoin, elles se paient directement.](assets/fr/039.webp)
 
 Cette transparence contribue à la confiance dans le protocole, dans la mesure où elle évite qu’un groupe restreint de programmeurs ne manipule le réseau à son avantage. Bitcoin repose en effet sur le principe suivant : si vous n’êtes pas d’accord avec les modifications suggérées, vous pouvez tout simplement refuser de mettre à jour votre logiciel. Dans certains cas, vous pouvez rester synchronisé avec le reste du réseau, mais dans d'autres, cela peut provoquer ce que l'on appelle un "Hardfork". Cela créer un nouveau système Bitcoin distinct de l'original. C'est exactement ce qui s'est produit en 2017 avec la scission entre Bitcoin (BTC) et Bitcoin Cash (BCH).
 
@@ -625,7 +625,7 @@ Bitcoin peut être vu comme un "*Zero to One*" : une rupture radicale avec les p
 
 Quoi qu’il en soit, après plus d’une décennie d’existence, Bitcoin continue de susciter débats et passions. Son adoption progresse, des solutions de seconde couche (comme le Lightning Network) émergent pour améliorer la vitesse et réduire les frais, et des entreprises du monde entier expérimentent de nouveaux cas d’usage. Il est donc probable que Bitcoin influence durablement les systèmes de paiement et la perception même de la monnaie dans les décennies à venir.
 
-![image](assets/fr/040.webp)
+![Schéma : un paiement Lightning de 40 000 sats routé par des nœuds intermédiaires, le solde de chaque canal se déplaçant le long du chemin.](assets/fr/040.webp)
 
 Pour poursuivre votre apprentissage, vous pouvez suivre la formation BTC101 sur Plan ₿ Academy, où les fondements techniques et économiques de Bitcoin sont abordés de manière plus approfondie.
 
@@ -645,7 +645,7 @@ Pourquoi Bitcoin est-il si important ? C'est la question centrale de ce cours. Q
 
 ### Une monnaie universelle
 
-Barack Obama a un jour qualifié Bitcoin de "*banque suisse dans votre poche*". En effet, Bitcoin offre les mêmes opportunités à tous, indépendamment de votre statut. Que vous soyez un adolescent, un président, un manifestant à Hong Kong, ou un "gilet jaune" en France, chacun a accès de manière égale au même protocole et aux mêmes outils :
+À propos du chiffrement inviolable, Barack Obama avertissait en 2016 que "*tout le monde se promène avec un compte en banque suisse dans sa poche*", et Bitcoin rend cette image réelle. Bitcoin offre les mêmes opportunités à tous, indépendamment de votre statut. Que vous soyez un adolescent, un président, un manifestant à Hong Kong, ou un "gilet jaune" en France, chacun a accès de manière égale au même protocole et aux mêmes outils :
 
 - Création de comptes gratuits et illimités (sur Bitcoin, on ne parle pas vraiment de "compte" mais plutôt de "portefeuille").
 - Possibilité d'envoyer de l'argent partout et à n'importe qui.
@@ -655,33 +655,33 @@ Barack Obama a un jour qualifié Bitcoin de "*banque suisse dans votre poche*". 
 - Absence d'intermédiaires ou de frais cachés.
 - Bitcoin est natif d'internet, ce qui le rend accessible à quiconque a accès au web.
 
-![image](assets/fr/041.webp)
+![Deux dessins : banques et gouvernements mangent le gâteau, le peuple a les miettes ; une élite bancaire manipule entreprises et politiciens comme des pantins.](assets/fr/041.webp)
 
 Bitcoin peut être perçu comme la véritable "monnaie du peuple", un système monétaire alternatif qui ne dépend d’aucune autorité centrale et qui repose sur des règles immuables plutôt que sur des décisions arbitraires. Sa nature ouverte et accessible en fait un outil potentiellement révolutionnaire pour des milliards de personnes à travers le monde, qu’elles soient exclues du système bancaire traditionnel ou simplement en quête d’une alternative plus souveraine.
 
 Cela nous amène à une question fondamentale, presque philosophique, qui divise les bitcoiners en 2 grandes visions du monde. D’un côté, certains voient en Bitcoin une solution pour favoriser l’inclusion financière et permettre aux milliards de personnes non bancarisées d’accéder enfin à une infrastructure monétaire mondiale. De l’autre, certains considèrent Bitcoin comme un outil d’émancipation financière destiné à offrir une porte de sortie aux milliards d’individus qui sont déjà intégrés au système bancaire, mais qui souhaitent s’affranchir de sa dépendance et retrouver un contrôle total sur leur argent. Cette réflexion mérite notre attention, mais nous prendrons le temps d’y revenir plus en détail ultérieurement.
 
-![image](assets/fr/042.webp)
+![Dessin : une banque et un symbole bitcoin s’affrontent dans une arène de jeu vidéo de combat, les banques contre Bitcoin.](assets/fr/042.webp)
 
 ### Une protection contre les crises monétaires
 
 Depuis des siècles, l’histoire économique mondiale est jalonnée de crises monétaires aux conséquences souvent désastreuses pour les populations. Des milliards de personnes subissent encore aujourd’hui les effets dévastateurs de politiques monétaires mal gérées, où la manipulation de la masse monétaire et des taux d’intérêt entraîne des déséquilibres systémiques. Ces crises ne sont pas de simples accidents ponctuels : elles sont la conséquence directe d’un système basé sur l’interventionnisme et la manipulation de la valeur de la monnaie et de la valeur du temps.
 
-![image](assets/fr/043.webp)
+![Couverture du livre Big Debt Crises, une courbe de prix rouge qui plonge, illustrant les crises récurrentes de la dette et des monnaies.](assets/fr/043.webp)
 
 Les manifestations de ces crises prennent plusieurs formes. L’hyperinflation, par exemple, réduit une devise à néant en détruisant progressivement le pouvoir d’achat des citoyens, comme ce fut le cas au Zimbabwe ou au Venezuela par exemple. Le contrôle monétaire, quant à lui, limite l’accès aux capitaux et prive les individus de leur liberté économique, comme on l’a vu avec les restrictions bancaires en Grèce ou au Liban.
 
-![image](assets/fr/044.webp)
+![Photos du Venezuela : des liasses de bolivars à côté de papier toilette, d’un poulet et de tomates, le prix de chaque article en hyperinflation.](assets/fr/044.webp)
 
 Enfin, la dévaluation orchestrée des monnaies nationales érode l'épargne des populations en leur imposant une perte de richesse invisible mais constante. C'est une forme d'impôt caché. Tant que les gouvernements auront la mainmise sur la création monétaire, ces phénomènes continueront de se répéter.
 
-![image](assets/fr/045.webp)
+![Montage sur l’hyperinflation : le billet de 100 000 milliards de dollars du Zimbabwe, des piles de billets vénézuéliens et l’effondrement du mark de Weimar.](assets/fr/045.webp)
 
 Bitcoin offre une alternative radicale à cette instabilité chronique. Contrairement aux monnaies étatiques, il repose sur des règles immuables et mathématiques, imposées par le consensus, sans possibilité d’intervention extérieure. Son émission est prévisible et limitée à environ 21 millions d’unités, ce qui en fait une forme d'argent sain conçue pour préserver sa valeur sur le long terme. Sa résistance à la censure garantit à chacun la possibilité de stocker et transférer de la valeur sans dépendre d’une institution, tandis que sa divisibilité et sa portabilité en font un outil financier accessible et universel.
 
 **Le saviez-vous** ? Au cours de l'histoire, au moins 56 cas d’hyperinflation ont été recensés à travers le monde. Dans de nombreux cas, ces épisodes monétaires ont non seulement détruit l’économie des pays touchés, mais aussi anéanti les épargnes de millions de citoyens, entraînant des vagues de pauvreté extrême. Pire encore, l’effondrement des monnaies a souvent servi de catalyseur à des bouleversements politiques, conduisant parfois à l’instauration de régimes autoritaires, comme en Allemagne dans les années 1920 ou au Chili dans les années 1970.
 
-![image](assets/fr/046.webp)
+![Tableau des hyperinflations mondiales de Hanke et Krus, près de graphiques du volume LocalBitcoins en forte hausse en Argentine, au Venezuela, au Pérou et au Chili.](assets/fr/046.webp)
 
 Hanke, S. H., & Krus, N. (2013). *World Hyperinflations*. In R. Parker & R. Whaples (Eds.), The Handbook of Major Events in Economic History. Routledge Publishing. Retrieved from https://ssrn.com/abstract=2130109
 
@@ -691,7 +691,7 @@ La destruction des monnaies fiduciaires n’est pas une aberration historique, m
 
 Les inégalités économiques croissantes à travers le monde ont toujours été un terreau fertile pour l’instabilité sociale et la montée des extrémismes politiques. L’histoire a montré que lorsque les disparités de richesse deviennent trop profondes, elles entraînent des tensions qui peuvent mener à des crises, voire à l’établissement de régimes autoritaires. Face à ces dangers, la protection de sa liberté financière devient une nécessité pour quiconque souhaite préserver son autonomie et celle de sa famille.
 
-![image](assets/fr/047.webp)
+![Hyperinflation de Weimar : des enfants empilent des liasses de billets sans valeur, et un homme pousse une brouette pleine d’argent.](assets/fr/047.webp)
 
 Mais dans un monde où l’État peut exercer un contrôle total sur les biens et les transactions, quelles sont réellement les options disponibles pour mettre ses économies à l’abri ?
 
@@ -705,7 +705,7 @@ Bitcoin apporte une solution unique à toutes ces problématiques. En permettant
 
 Mais au-delà de sa simple utilité pratique, Bitcoin incarne aussi un acte de résistance pacifique. Adopter Bitcoin, c’est refuser de se soumettre à un système monétaire basé sur le contrôle, la manipulation et l’arbitraire. C’est affirmer son droit à l’indépendance financière et reprendre le pouvoir sur ses propres ressources. Dans un monde où l’argent est devenu un outil de coercition politique, Bitcoin représente une alternative permettant à chacun de choisir un système plus juste, fondé sur des règles transparentes et immuables plutôt que sur la volonté des puissants. Au-delà des lois existantes, Bitcoin se présente comme un outil jusnaturaliste, qui vous permet d'affirmer vos droits naturels en tant qu'individu.
 
-![image](assets/fr/048.webp)
+![Page WikiLeaks sur le blocus bancaire de 2010–2011 par Visa, Mastercard et PayPal, près d’un article intitulé « Les hodlers sont les révolutionnaires ».](assets/fr/048.webp)
 
 **Le saviez-vous** ? Bitcoin est pseudo-anonyme. Chaque utilisateur peut générer une adresse sans révéler son identité, ce qui lui permet de recevoir et d’envoyer des fonds en dehors du système bancaire traditionnel. Toutefois, contrairement aux idées reçues, Bitcoin n’est pas totalement anonyme : toutes les transactions sont inscrites dans un registre public, la blockchain, et peuvent être vérifiées par n’importe qui. Cela signifie que bien que les noms des utilisateurs ne soient pas directement visibles, leur activité financière peut être analysée si elle n’est pas protégée par des pratiques adéquates.
 
@@ -715,7 +715,7 @@ Les banques centrales, par leurs politiques monétaires expansionnistes, ne cess
 
 Si vous ne disposez pas d’un patrimoine non monétaire (via des placements immobiliers, des obligations, des actions...) votre épargne perdra inévitablement de la valeur au fil du temps. Pendant ce temps, ceux qui ont accès aux actifs financiers continueront à s’enrichir, ce qui creuse ainsi l’écart entre les élites économiques et le reste de la population. Loin d’être un simple dysfonctionnement du système, cette mécanique est une stratégie délibérée mise en place par les banques centrales et les gouvernements afin de stimuler artificiellement la croissance économique et d’inciter la population à consommer et à s’endetter toujours davantage.
 
-![image](assets/fr/049.webp)
+![Trois dessins sur la crise de 2008 : les subprimes font tomber l’économie comme des dominos, les sauvetages bancaires et les banksters « too big to fail ».](assets/fr/049.webp)
 
 Le modèle monétaire actuel repose sur un cercle vicieux où l’endettement est non seulement encouragé, mais presque inévitable. En contractant des crédits pour financer leur mode de vie, les individus se retrouvent prisonniers d’un système où ils doivent rembourser des intérêts à des banques qui, elles, créent de l’argent ex nihilo. Ce n’est pas un hasard, mais un choix structurel : un système conçu pour favoriser les institutions financières au détriment des citoyens.
 
@@ -725,7 +725,7 @@ Contrairement aux devises étatiques, Bitcoin est régi par des règles imposée
 
 Dans le passé, l’or remplissait ce rôle de rempart contre la création monétaire incontrôlée. Cependant, depuis l’abandon du standard or en 1971, plus aucune monnaie nationale (euro, dollar, yen, etc.) n’est adossée à un actif tangible. Dès lors, les banques centrales ont eu carte blanche pour imprimer autant d’argent qu’elles le souhaitaient, sans contrainte réelle. Ce débranchement de l’or a ouvert la voie à des décennies de création monétaire effrénée, favorisant les cycles de bulles économiques et de crises financières récurrentes.
 
-![image](assets/fr/050.webp)
+![L’enseigne de Lehman Brothers emportée en 2008, près de titres sur les distributeurs libanais refusant les cartes et les banques limitant les retraits.](assets/fr/050.webp)
 
 Si vous avez de l’argent sur un compte bancaire, sachez qu’il ne vous appartient plus réellement. En réalité, cet argent est un prêt que vous accordez à votre banque, qui l’utilise à son gré pour financer ses propres opérations. Ce modèle repose sur la confiance aveugle du public envers les institutions bancaires, mais il comporte des risques majeurs :
 
@@ -742,17 +742,17 @@ Bitcoin redéfinit le rapport de force entre l’individu et les institutions fi
 
 Les Bitcoiners viennent d’horizons variés, mais ils partagent une vision commune : celle d’un monde où la souveraineté monétaire est entre les mains des individus, et non des institutions. Parmi eux, on retrouve les cypherpunks, fervents défenseurs de la confidentialité et de la résistance aux systèmes de surveillance ; les citoyens opprimés, cherchant une échappatoire aux régimes autoritaires et aux restrictions monétaires ; les anarchistes, qui voient en Bitcoin un moyen de s’affranchir du contrôle étatique ; les adeptes de l’[école autrichienne d’économie](https://planb.academy/resources/glossary/austrian-school), qui prônent une monnaie saine et libre de toute manipulation gouvernementale ; ainsi que des ingénieurs, des financiers et des militants pour la liberté d’expression, conscients des implications profondes de ce nouveau paradigme monétaire.
 
-![image](assets/fr/051.webp)
+![Couverture de WIRED, mai/juin 1993, « Rebels with a Cause (Your Privacy) » : des cypherpunks masqués tenant un drapeau américain.](assets/fr/051.webp)
 
 Bitcoin, par sa nature, transcende les clivages politiques et idéologiques. Il n’est ni de gauche ni de droite, ni libertaire ni collectiviste. Il est un protocole neutre, régi par des règles immuables, appliquées de manière impartiale à tous ses utilisateurs. Pourtant, son existence même défie le statu quo du système financier mondial. Si Bitcoin est devenu un symbole de résistance, c’est avant tout parce que ses utilisateurs l’ont adopté comme une alternative aux monnaies étatiques et aux infrastructures financières traditionnelles, perçues comme injustes, centralisées et manipulables.
 
 Du point de vue des cypherpunks, Bitcoin représente bien plus qu’un simple actif numérique. Il s’oppose directement à l’érosion progressive de la vie privée dans un monde où la disparition des paiements en cash est souvent justifiée par des arguments sécuritaires. En permettant des transactions numériques résistantes à la censure et sans intermédiaire, Bitcoin offre une alternative concrète à un futur où chaque paiement serait scruté, analysé et potentiellement restreint par des autorités centrales. Dans cette optique, et comme le décrivait Nakamoto, Bitcoin peut être vu comme l’équivalent numérique du cash : un moyen d’échanger librement de la valeur sans avoir à demander la permission.
 
-![image](assets/fr/052.webp)
+![Article « Bitcoin est une protection contre la société sans cash », illustré par un arbre fait de caméras de surveillance.](assets/fr/052.webp)
 
 Ainsi, bien que Bitcoin ne soit ni une organisation ni un parti politique, il est indéniablement porteur d’un message philosophique puissant. Il redéfinit la relation entre l’individu et l’État, et remet en question le monopole des banques centrales sur la création monétaire et la gestion de l’économie. Qu’il soit adopté par des militants pour la liberté ou simplement par ceux qui cherchent une meilleure préservation de leur pouvoir d’achat, Bitcoin incarne une nouvelle ère où la souveraineté financière devient un droit fondamental accessible à tous.
 
-![image](assets/fr/053.webp)
+![Pochoir d’une fillette tendant la main vers un ballon en forme de cœur portant le symbole bitcoin, d’après Girl with Balloon de Banksy.](assets/fr/053.webp)
 
 Maintenant que nous avons étudié l'importance de l'invention de Satoshi Nakamoto, je vous invite dans le prochain chapitre à explorer l'incroyable industrie qui s'est développée au fil des ans autour de ce protocole.
 
@@ -772,7 +772,7 @@ Aujourd’hui, Bitcoin a franchi un seuil critique : un point de non-retour où 
 
 Bitcoin est une innovation radicale, un passage de **0 à 1**, qui ne peut être défait. Il représente une rupture complète avec le paradigme monétaire traditionnel. Certains y verront une menace existentielle, un bouleversement qui remet en cause leur pouvoir et leurs privilèges. Pour eux, Bitcoin est une boîte de Pandore qu’ils auraient préféré ne jamais voir s’ouvrir, et ils tenteront de le combattre par tous les moyens.
 
-![image](assets/fr/054.webp)
+![Gravure de Pandore ouvrant sa boîte et libérant un essaim d’esprits sombres, l’image de Bitcoin comme une boîte qu’on ne peut refermer.](assets/fr/054.webp)
 
 D’autres, au contraire, percevront Bitcoin comme une opportunité unique : un levier de liberté individuelle, un outil capable de transformer le système financier mondial et d’offrir une alternative plus juste et transparente. Ceux-là choisiront de l’adopter, de l’intégrer à leurs activités et de contribuer à son développement.
 
@@ -828,17 +828,17 @@ Alors que ces initiatives prétendent rivaliser avec Bitcoin, elles restent fond
 
 Le projet Libra de Facebook n’a jamais eu pour objectif de concurrencer Bitcoin. Il était conçu pour s’intégrer au système bancaire, pas pour le remplacer. À ce jour, aucune blockchain privée ou semi-centralisée n’a réussi à s’imposer à l’échelle mondiale, alors que Bitcoin continue de fonctionner de manière autonome, sécurisée et sans interruption depuis plus d’une décennie.
 
-![image](assets/fr/055.webp)
+![Schéma de trois modèles : des banques vérifiant un registre central, la blockchain ouverte sans permission de Bitcoin et une blockchain bancaire fermée à permission.](assets/fr/055.webp)
 
 ### Réglementations et postures gouvernementales
 
 Le protocole Bitcoin est, par nature, hors de portée des réglementations étatiques. Contrairement aux systèmes financiers traditionnels, il ne dépend d’aucune institution centrale et ne peut être censuré ou manipulé par une autorité unique. Cependant, si le protocole lui-même est immuable, les acteurs qui interagissent avec Bitcoin, comme les plateformes d’échange, les entreprises spécialisées et les utilisateurs, restent soumis aux lois et réglementations locales.
 
-![image](assets/fr/056.webp)
+![Audition au Congrès américain : un élu interroge la présidente de la Fed tandis qu’un homme derrière elle brandit une pancarte « Buy Bitcoin ».](assets/fr/056.webp)
 
 Étant donné que Bitcoin est un réseau mondial et décentralisé, chaque pays adopte une approche différente à son sujet. Certains gouvernements, comme la Chine, ont tenté à plusieurs reprises de restreindre, voire d’interdire son utilisation. À l’opposé, d’autres pays, comme le Canada, la Suisse ou Malte, ont adopté une posture plus ouverte. De nombreuses juridictions cherchent aujourd’hui à encadrer le secteur des cryptomonnaies, notamment en imposant des obligations de conformité aux entreprises qui permettent l’achat, la vente ou la conservation de bitcoins.
 
-![image](assets/fr/057.webp)
+![Carte : la légalité de Bitcoin par pays, légal dans la plupart des Amériques, de l’Europe et de l’Océanie, restreint ou illégal en Chine ou en Russie par exemple.](assets/fr/057.webp)
 
 Cependant, ces processus réglementaires sont lents et évolutifs, car les décideurs peinent à saisir pleinement la nature de Bitcoin et ses implications à long terme. Il est donc recommandé de mener des recherches approfondies sur la situation réglementaire de Bitcoin dans votre pays, notamment en ce qui concerne la fiscalité, l’achat et la détention de bitcoins, ainsi que les restrictions bancaires éventuelles.
 
@@ -860,12 +860,12 @@ Les plateformes d’échange jouent un rôle important dans l’écosystème Bit
 
 Les plateformes d’échange enregistrées et conformes aux réglementations locales doivent généralement respecter les obligations imposées par les autorités financières. Cela implique souvent l’application de procédures strictes de vérification d’identité, connues sous le nom de **KYC (*Know Your Customer*)**. Ces contrôles exigent que l’utilisateur fournisse des documents d'identification avant de pouvoir accéder aux services de la plateforme.
 
-![image](assets/fr/058.webp)
+![Logos de Kraken, Hodl Hodl et Bitstamp, exemples de plateformes pour acheter du bitcoin.](assets/fr/058.webp)
 
 **Prudence** : Les plateformes KYC collectent vos données personnelles sous prétexte de sécurité. Ces informations peuvent être exploitées par des gouvernements pour surveiller vos transactions financières et restreindre votre accès à certaines opérations.
 
 Toutefois, il existe des alternatives pour acquérir des bitcoins sans se soumettre à un KYC :
-- Les plateformes d'achat en P2P telles que Bisq, Robosat, LNP2PBot, Peach, Hodl Hodl, etc. ;
+- Les plateformes d'achat en P2P telles que Bisq 2 ou RoboSats ;
 - Les achats en direct contre du cash, par exemple lors de meetups Bitcoin locaux ;
 - Les plateformes d'achat régulées sans KYC, qui sont rares mais disponibles dans certains pays ;
 - Les distributeurs automatiques de bitcoins (ATM) ;
@@ -877,43 +877,43 @@ Il existe plusieurs types de plateformes, chacune répondant à des usages spéc
 
 - **Plateformes d’échange en pair-à-pair (P2P)**
 
-Ces plateformes permettent d’acheter et de vendre des bitcoins directement entre utilisateurs, sans intermédiaire centralisé. Elles offrent une plus grande confidentialité, notamment parce qu'elles fonctionnent sans KYC. Il est possible d’y trouver des vendeurs locaux avec qui réaliser des transactions en personne ou via divers modes de paiement en ligne (SEPA, Revolut, Wise...).
+Ces plateformes permettent d’acheter et de vendre des bitcoins directement entre utilisateurs, sans intermédiaire centralisé. Elles offrent une plus grande confidentialité, notamment parce qu'elles fonctionnent sans KYC. Il est possible d’y trouver des vendeurs locaux avec qui réaliser des transactions en personne ou via divers modes de paiement en ligne (SEPA, Revolut, Wise...). Exemples : Bisq 2 (sur ordinateur, ou sur mobile avec Bisq Easy) et RoboSats. Pour recevoir ce que vous achetez, il vous faut votre propre portefeuille : par exemple Phoenix pour RoboSats, qui fonctionne sur Lightning, ou Sparrow.
 
 **Attention :** pour toute transaction physique, privilégiez un lieu public et sécurisé afin d’éviter les tentatives d’escroquerie.
 
 https://planb.academy/tutorials/exchange/peer-to-peer/bisq-v2-c1c6a702-6c16-4101-8b90-62c424017b80
 
-https://planb.academy/tutorials/exchange/peer-to-peer/hodlhodl-d7344cd5-6b18-40f5-8e78-2574a93a3879
-
-https://planb.academy/tutorials/exchange/peer-to-peer/lnp2pbot-v2-e6bcb210-610b-487d-970c-7cce85273e3c
-
-https://planb.academy/tutorials/exchange/peer-to-peer/peach-c6143241-d900-4047-9b73-1caba5e1f874
+https://planb.academy/tutorials/exchange/peer-to-peer/bisq-easy-mobile-59b05226-9afc-4c6d-a54e-6f9e75111f9d
 
 https://planb.academy/tutorials/exchange/peer-to-peer/robosats-b60e4f7c-533a-4295-9f6d-5368152e8c06
 
+https://planb.academy/tutorials/wallet/mobile/phoenix-0f681345-abff-4bdc-819c-4ae800129cdf
+
+https://planb.academy/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7d1b0e262f5d
+
 - **Les plateformes d’échange Bitcoin-only**
 
-Ces plateformes adoptent une approche respectueuse des utilisateurs en leur offrant un service simple et transparent. Elles sont Bitcoin-only. Elles mettent souvent en place des solutions permettant d’acheter des bitcoins via un **Dollar-Cost Averaging (DCA)** et proposent des retraits automatiques vers un portefeuille personnel. Elles sont particulièrement adaptées aux débutants qui cherchent à accumuler des bitcoins de manière progressive et sécurisée. Exemples : Relai, Bull Bitcoin, StackinSat, Bitstack...
-
-https://planb.academy/tutorials/exchange/centralized/bitstack-29fd71be-9570-42c6-8f6f-cd355d62e746
+Ces plateformes adoptent une approche respectueuse des utilisateurs en leur offrant un service simple et transparent. Elles sont Bitcoin-only. Elles mettent souvent en place des solutions permettant d’acheter des bitcoins via un **Dollar-Cost Averaging (DCA)** et proposent des retraits automatiques vers un portefeuille personnel. Elles sont particulièrement adaptées aux débutants qui cherchent à accumuler des bitcoins de manière progressive et sécurisée. Exemples : Bull Bitcoin, Relai. Pour les bitcoins que vous accumulez, un hardware wallet comme un BitBox02 ou un Trezor est la bonne destination.
 
 https://planb.academy/tutorials/exchange/centralized/bull-bitcoin-europe-0ccf713e-efcd-44ec-8205-211f49ac7d53
 
 https://planb.academy/tutorials/exchange/centralized/relai-v2-30a9671d-e407-459d-9203-4c3eae15b30e
 
-https://planb.academy/tutorials/exchange/centralized/stackinsat-5af6a380-f3c6-4246-9f81-9957a16ab066
+https://planb.academy/tutorials/wallet/hardware/bitbox02-6af8940f-e19b-4008-8c83-81017032608c
+
+https://planb.academy/tutorials/wallet/hardware/trezor-safe-3-51d0d669-5d23-47c2-beb6-cc6fa0fb0ea0
 
 - **Les plateformes d’échange généralistes ou orientées trading**
 
-Ces plateformes permettent d'acheter du bitcoin, mais également de trader sur les cryptomonnaies en utilisant des outils avancés tels que l’effet de levier et les contrats dérivés. Évidemment, nous conseillons de ne pas faire de trading et de simplement acheter vos bitcoins puis les retirer de la plateforme. Le trading est un jeu risqué qui ne convient pas à ceux qui cherchent simplement à accumuler des bitcoins pour le long terme.  
+Ces plateformes permettent d'acheter du bitcoin, mais également de trader sur les cryptomonnaies en utilisant des outils avancés tels que l’effet de levier et les contrats dérivés. Exemples : Bitfinex et Kraken, qui proposent tous deux également des comptes pour les entreprises. Évidemment, nous conseillons de ne pas faire de trading et de simplement acheter vos bitcoins puis les retirer de la plateforme. Le trading est un jeu risqué qui ne convient pas à ceux qui cherchent simplement à accumuler des bitcoins pour le long terme.  
 
 https://planb.academy/tutorials/exchange/centralized/bitfinex-dc306d39-bd96-4ab9-a278-a322316716db
 
-https://planb.academy/tutorials/exchange/centralized/bitstamp-5a36c896-bff5-46d7-b505-ff069c3ac47c
+https://planb.academy/tutorials/business/others/bitfinex-pro-c8ef7476-5f60-4205-935e-a545ced0022a
 
 https://planb.academy/tutorials/exchange/centralized/kraken-1ef03e25-9b42-49bd-a47d-249e1a13cfc6
 
-https://planb.academy/tutorials/exchange/centralized/paymium-92603f76-b985-49ce-81e5-f4fa0df776e5
+https://planb.academy/tutorials/business/others/kraken-pro-07b1c16c-d517-4bf7-9a78-b42dc0f21785
 
 Les plateformes d’échange ne sont pas des portefeuilles sécurisés. En laissant vos bitcoins sur un exchange, vous prenez un risque considérable. Plusieurs scénarios peuvent entraîner la perte de vos fonds :
 - **Piratage** : Beaucoup de bitcoins ont été volés sur des plateformes compromises (exemple : MtGox) ;
@@ -936,7 +936,7 @@ Chaque portefeuille présente des caractéristiques propres qui influencent son 
 
 L’industrie des portefeuilles Bitcoin est structurée en plusieurs catégories distinctes :
 
-- Les créateurs de hardware wallets. Ces entreprises développent des dispositifs matériels dédiés au stockage sécurisé des clés privées. Certaines solutions sont open-source, tandis que d’autres proposent des appareils avec différentes fonctionnalités et niveaux de sécurité. Parmi les acteurs majeurs, on retrouve Ledger, Trezor, Coinkite, Foundation ou encore Shiftcrypto.
+- Les créateurs de hardware wallets. Ces entreprises développent des dispositifs matériels dédiés au stockage sécurisé des clés privées. Certaines solutions sont open-source, tandis que d’autres proposent des appareils avec différentes fonctionnalités et niveaux de sécurité. Parmi les acteurs majeurs, on retrouve Ledger, Trezor, Foundation ou encore Shiftcrypto.
 
 - Les créateurs de software wallets. Il s’agit de sociétés ou de développeurs indépendants qui conçoivent des portefeuilles logiciels pour mobiles et ordinateurs. Ces solutions varient en termes de sécurité et de facilité d’utilisation. Quelques exemples : Sparrow, Wizard Sardine, Galoy, Synonyme, Blockstream...
 
@@ -971,11 +971,11 @@ L’écosystème de développement de Bitcoin peut être divisé en plusieurs ca
 
 Tout le monde peut proposer une modification au code, mais contribuer au développement de Bitcoin Core est un processus exigeant. Modifier son code implique un travail de longue haleine, nécessitant de nombreuses validations et des débats au sein de la communauté. Beaucoup de développeurs consacrent des années à proposer des améliorations sous forme de [BIP](https://planb.academy/resources/glossary/bip) (*Bitcoin Improvement Proposals*), dont certaines ne seront jamais implémentées. C’est un environnement où l’innovation et la rigueur sont essentielles.
 
-![image](assets/fr/059.webp)
+![Photos de Hal Finney, Elizabeth Stark et d’un troisième bâtisseur, un échantillon des centaines de personnes qui contribuent à Bitcoin.](assets/fr/059.webp)
 
 Contrairement aux idées reçues, les mainteneurs et contributeurs de Bitcoin Core ne détiennent aucun pouvoir absolu sur le protocole. Ils ne peuvent pas imposer des modifications arbitraires.
 
-![image](assets/fr/060.webp)
+![Trois visualisations : les nœuds et canaux du Lightning Network en graphe, et le code de Bitcoin Core qui grandit en arbre de fichiers.](assets/fr/060.webp)
 
 Leur unique pouvoir réside dans la capacité de modifier le client majoritaire, Bitcoin Core. Théoriquement, ces modifications doivent obtenir le consensus des utilisateurs et des contributeurs avant d'être fusionnées. Toutefois, même si les mainteneurs décidaient d'agir de manière subreptice, il serait encore nécessaire que les nœuds du réseau Bitcoin acceptent d'implémenter ces modifications. Le code en lui-même est inutile s'il n'est pas exécuté sur une machine. Il est également important de mentionner l'existence de clients alternatifs qui implémentent le protocole Bitcoin, tels que Bitcoin Knots :
 
@@ -997,9 +997,9 @@ Parmi les principaux système de surcouches qui enrichissent l'écosystème Bitc
 
 - **Le Lightning Network** : 
 
-Une solution de seconde couche inventée par Thaddeus Dryja et Joseph Poon en 2016 qui permet d'effectuer des paiements à finalité presque instantanée et généralement à faible coût. Lightning permet de créer des [canaux de paiement](https://planb.academy/resources/glossary/payment-channel) entre les utilisateurs, au sein desquels les transactions peuvent être effectuées presque instantanément et avec des frais minimes, sans avoir à enregistrer chaque transaction individuellement sur la blockchain. Les canaux peuvent rester ouverts quasi indéfiniment, et ne nécessitent des transactions sur la blockchain que lors de leur ouverture et de leur clôture. Le Lightning Network vise à améliorer la scalabilité de Bitcoin et à rendre possible son utilisation pour des paiements de faible valeur et qui nécessite une finalité rapide.
+Une solution de seconde couche inventée par Thaddeus Dryja et Joseph Poon en 2015 qui permet d'effectuer des paiements à finalité presque instantanée et généralement à faible coût. Lightning permet de créer des [canaux de paiement](https://planb.academy/resources/glossary/payment-channel) entre les utilisateurs, au sein desquels les transactions peuvent être effectuées presque instantanément et avec des frais minimes, sans avoir à enregistrer chaque transaction individuellement sur la blockchain. Les canaux peuvent rester ouverts quasi indéfiniment, et ne nécessitent des transactions sur la blockchain que lors de leur ouverture et de leur clôture. Le Lightning Network vise à améliorer la scalabilité de Bitcoin et à rendre possible son utilisation pour des paiements de faible valeur et qui nécessite une finalité rapide.
 
-![image](assets/fr/061.webp)
+![Schéma : un canal Lightning entre Alice et Suzie, chaque transaction d’engagement répartissant 0,0013 BTC avec un HTLC de 40 000 sats en cours.](assets/fr/061.webp)
 
 Par exemple, si vous deviez payer un café en bitcoins en utilisant le système de base, pour que la transaction soit définitivement réglée, et donc que le commerçant soit assuré de votre paiement, il faudrait attendre au minimum que votre transaction soit incluse dans un bloc. Cela peut prendre plusieurs minutes, à condition que vous ayez choisi un taux de frais approprié. En théorie, le commerçant devrait même attendre 6 confirmations, soit en moyenne 1 heure, pour être totalement sûr que la transaction est réglée sur Bitcoin. Ce délai est inacceptable pour les paiements en magasin. Avec Lightning, la transaction en bitcoins est réglée en quelques secondes, ce qui permet ainsi au barman de vous servir votre café sans attendre qu'il ne refroidisse.
 
@@ -1025,7 +1025,7 @@ C'est un système de contrats intelligents décentralisé et confidentiel, conç
 
 Sur RGB, la résistance à la double dépense est assurée par l'utilisation de Single-use Seal, un mécanisme cryptographique qui tire parti du fait que les [UTXOs](https://planb.academy/resources/glossary/utxo) sur Bitcoin ne peuvent être utilisés qu'une seule fois. Quant à l'authenticité des jetons, elle est garantie par la vérification côté client de l'historique des états, depuis la création du contrat jusqu'à son état le plus récent.
 
-![image](assets/fr/062.webp)
+![Schéma : les transitions d’état d’un contrat RGB hors chaîne, chacune fermant un sceau à usage unique ancré à une transaction Bitcoin dans la blockchain.](assets/fr/062.webp)
 
 Pour approfondir vos connaissances sur RGB, nous proposons une formation de quatrième année (attention, elle est très technique) :
 
@@ -1035,7 +1035,7 @@ Voici les principaux protocoles de surcouche, mais il en existe évidemment de n
 
 Cette stratégie de développement, qui va à contre-courant de l'industrie crypto, présente l'avantage de ne pas complexifier Bitcoin, de le maintenir simple et donc sécurisé. Plus un système est simple, plus il est performant et sûr. En réduisant ses fonctionnalités à l'essentiel, on diminue sa surface d'attaque, et une surface d'attaque réduite signifie un système plus sécurisé. Bitcoin excelle dans une seule chose et la réalise parfaitement. Les autres utilisations se déploient sur des systèmes qui se connectent à Bitcoin et tentent, à divers degrés, de bénéficier de ses caractéristiques tout en en proposant d'autres.
 
-![image](assets/fr/063.webp)
+![Triangle scalabilité, décentralisation et confidentialité : Bitcoin se place près de la décentralisation, Lightning et RGB plus bas.](assets/fr/063.webp)
 
 **Le saviez-vous** ? Internet ne s'est pas construit en une seule étape. Il repose sur un empilement de couches de protocoles interdépendants, comme TCP/IP pour la communication réseau, HTTP pour le web, et d'autres protocoles spécialisés. Chacune de ces couches est optimisée pour une fonction précise, ce qui garantit un système efficace et modulaire. Bitcoin adopte la même approche, en s’appuyant sur son réseau principal comme base solide, tout en développant des solutions additionnelles pour répondre aux besoins spécifiques des utilisateurs.
 
@@ -1047,11 +1047,11 @@ Pour ceux qui préfèrent ne pas s'embêter et recevoir des fonds en monnaie fia
 
 https://planb.academy/tutorials/business/point-of-sale/open-node-e69a0c1c-47f7-4932-8494-e6f26c3c9784
 
-Pour les commerçants prêts à mettre les mains dans le cambouis et qui veulent contrôler entièrement le processus, le logiciel BTCPay Server est une excellente option. Cependant, l'inconvénient majeur de BTCPay Server est que sa mise en place et sa gestion prennent du temps, et nécessitent une certaine expertise technique :
+Pour les commerçants prêts à mettre les mains dans le cambouis et qui veulent contrôler entièrement le processus, le logiciel BTCPay Server est une excellente option. Cependant, l'inconvénient majeur de BTCPay Server est que sa mise en place et sa gestion prennent du temps, et nécessitent une certaine expertise technique, et les serveurs auto-hébergés sont des cibles fréquentes : gardez le vôtre sécurisé et à jour, ou recourez à un hébergeur de confiance :
 
 https://planb.academy/tutorials/business/point-of-sale/btcpay-server-928eb01e-824b-4b57-a3e8-8727633beddc
 
-Entre ces 2 solutions, il y a Swiss Bitcoin Pay qui est un compromis très intéressant entre facilité d'utilisation, fonctionnalités et sécurité. Cette solution convient aussi bien aux très petits commerces qu'aux plus grandes structures :
+Entre ces 2 solutions, il y a sattle.me (anciennement Swiss Bitcoin Pay) qui est un compromis très intéressant entre facilité d'utilisation, fonctionnalités et sécurité. Cette solution convient aussi bien aux très petits commerces qu'aux plus grandes structures :
 
 https://planb.academy/tutorials/business/point-of-sale/swiss-bitcoin-pay-2-a78b057e-ed11-47ac-860c-71019fcb451a
 
@@ -1073,7 +1073,7 @@ Bitcoin en tant que monnaie d’échange continue de gagner du terrain, avec une
 
 Nous sommes aujourd’hui à un stade où tout le monde peut s’impliquer dans l’écosystème Bitcoin. Que ce soit en l’utilisant dans la vie quotidienne, en l’intégrant dans un commerce, en participant à l’éducation, en contribuant au développement du code ou en innovant à travers de nouveaux usages, Bitcoin est devenu un phénomène inarrêtable.
 
-![image](assets/fr/064.webp)
+![Dessins de Punch des années 1900 : une charrette à cheval face à une automobile, puis des routes envahies par voitures et avions, le neuf dépassant l’ancien.](assets/fr/064.webp)
 
 ### Mon point de vue personnel
 
@@ -1107,7 +1107,7 @@ Bitcoin n’est pas un actif comme les autres. Il nécessite une approche réfl�
 
 Dans cette formation, nous partons du principe que vous êtes débutant sur Bitcoin. Ainsi, nous privilégierons des solutions simples, rapides à mettre en place et adaptées à une première expérience. Nous ne traiterons pas des méthodes d’exposition indirecte à Bitcoin, comme le minage, l’achat d’actions d’entreprises liées à Bitcoin ou les stratégies financières complexes. L’objectif est avant tout de vous aider à choisir un portefeuille adapté à votre situation et de trouver la meilleure méthode pour acquérir vos premiers bitcoins en toute sécurité.
 
-![image](assets/fr/065.webp)
+![Mème façon « Quel est ce Pokémon ? » disant « Quel est ce bitcoiner ? », ouvrant le chapitre sur le choix de son profil.](assets/fr/065.webp)
 
 ### Pourquoi définir votre profil d'utilisateur ?
 
@@ -1127,7 +1127,7 @@ Plusieurs éléments doivent être pris en compte pour déterminer la meilleure 
 
 Chacun de ces éléments impacte directement les solutions les plus adaptées à votre profil. Certains privilégieront la simplicité et la rapidité via des services régulés, tandis que d’autres opteront pour des méthodes plus autonomes et confidentielles.
 
-![image](assets/fr/066.webp)
+![Organigramme : l’argent passe de la banque à un exchange, achète du bitcoin, est retiré vers votre propre portefeuille, puis dépensé, avec les acteurs de chaque étape.](assets/fr/066.webp)
 
 C'est ce que nous allons étudier : quelles sont les différentes approches disponibles pour acquérir et sécuriser vos bitcoins, afin que vous puissiez faire des choix éclairés en fonction de votre profil et de vos objectifs ?
 
@@ -1135,7 +1135,7 @@ C'est ce que nous allons étudier : quelles sont les différentes approches disp
 
 Déterminer la meilleure stratégie pour acquérir et sécuriser vos bitcoins nécessite une analyse approfondie de votre situation personnelle. Plusieurs facteurs influencent ces choix, notamment les risques auxquels vous êtes exposés, votre mode de vie et l’usage que vous souhaitez faire de vos bitcoins.
 
-![image](assets/fr/067.webp)
+![Schéma : votre situation (vecteurs d’attaque, mode de vie, usages du bitcoin) mène aux solutions de stockage et d’achat qui vous conviennent.](assets/fr/067.webp)
 
 #### Risques potentiels et menaces
 
@@ -1153,7 +1153,7 @@ Le degré de sécurité nécessaire dépend des menaces spécifiques auxquelles 
 
 Pour mieux comprendre vos vulnérabilités, évaluez chaque risque sur une échelle de 0 (faible) à 10 (élevé). Cette analyse vous aidera à identifier les menaces prioritaires et à mettre en place les protections adéquates par la suite.
 
-![image](assets/fr/068.webp)
+![Curseurs d’auto-évaluation notant cinq risques : cyberattaques, menaces physiques, catastrophes naturelles, confiscation par l’État, perte de mémoire.](assets/fr/068.webp)
 
 #### Style de vie et habitudes personnelles
 
@@ -1184,19 +1184,19 @@ Pour simplifier ce processus, on peut le découper en quatre éléments principa
 - Votre méthode d'acquisition ;
 - Votre volume de transaction.
 
-![image](assets/fr/069.webp)
+![Diapo : les quatre décisions à prendre, choisir son portefeuille, définir sa stratégie de sécurité, choisir son exchange, fixer son volume de transactions.](assets/fr/069.webp)
 
 ### Portefeuilles et stratégies de sécurisation
 
 La sécurisation de vos clé privées donnant accès à vos bitcoins est l'élément central de votre stratégie d’investissement et d’utilisation. Contrairement à un compte bancaire traditionnel, où l'institution prend en charge la gestion de vos fonds, Bitcoin vous offre un contrôle total sur votre argent. Mais cette autonomie implique aussi une responsabilité : **si vous perdez vos clés privées, vos bitcoins sont définitivement perdus**. Il existe plusieurs types de portefeuilles, chacun présentant des avantages et des inconvénients en fonction de votre profil et de vos besoins.
 
-![image](assets/fr/070.webp)
+![Options de garde selon le risque de vol et de perte : ETF et portefeuilles custodiaux les plus risqués, multisig 3-sur-5 et Miniscript les plus sûrs.](assets/fr/070.webp)
 
-#### Hot wallet
+#### Portefeuille chaud
 
-Les portefeuilles chauds sont des logiciels connectés à internet, permettant d’envoyer et de recevoir des bitcoins. Ils stockent vos clés privées directement sur la machine où est installé le logiciel. Ils sont souvent utilisés pour les transactions quotidiennes ou pour de petites réserves de bitcoins. Exemples : Blue Wallet, Green Wallet, Sparrow Wallet...
+Les portefeuilles chauds sont des logiciels connectés à internet, permettant d’envoyer et de recevoir des bitcoins. Ils stockent vos clés privées directement sur la machine où est installé le logiciel. Ils sont souvent utilisés pour les transactions quotidiennes ou pour de petites réserves de bitcoins. Exemples : Sparrow Wallet, Electrum...
 
-Parmi ces solutions, on peut également inclure les portefeuilles qui prennent en charge le Lightning Network, par exemple : BitKit, Phoenix, Wallet of Satoshi...
+Parmi ces solutions, on peut également inclure les portefeuilles qui prennent en charge le Lightning Network, par exemple : Phoenix, Wallet of Satoshi...
 
 **Avantages** :
 - Facilité d’utilisation et accès rapide aux fonds pour les paiements courants ou une utilisation mobile ;
@@ -1209,7 +1209,7 @@ Les [hot wallet](https://planb.academy/resources/glossary/hot-wallet--software-w
 
 #### [Hardware Wallet](https://planb.academy/resources/glossary/hardware-wallet)
 
-Les hardware wallets sont des dispositifs physiques conçus pour générer et stocker vos clés privées hors ligne. Ils offrent un niveau de sécurité bien supérieur aux portefeuilles chauds, car ils ne sont pas connectés à internet et disposent d'une surface d'attaque réduite. Exemples : Ledger, Trezor, Jade, Coldcard, BitBox...
+Les hardware wallets sont des dispositifs physiques conçus pour générer et stocker vos clés privées hors ligne. Ils offrent un niveau de sécurité bien supérieur aux portefeuilles chauds, car ils ne sont pas connectés à internet et disposent d'une surface d'attaque réduite. Exemples : BitBox, Ledger, Trezor, Passport...
 
 **Avantages** :
 - Stockage hors ligne des clés privées, ce qui réduit les risques d’accès non autorisé.
@@ -1222,7 +1222,7 @@ Les hardware wallets sont fortement recommandés pour ceux qui souhaitent sécur
 
 #### Solutions multisignatures
 
-Les portefeuilles multisignatures nécessitent plusieurs clés privées pour autoriser une transaction. Ce modèle de sécurité avancé est particulièrement adapté pour protéger des fonds importants, notamment pour des entreprises, des institutions ou des individus soucieux d’avoir un stockage ultra-sécurisé. Grâce à Miniscript, il existe de nos jours des systèmes de multisignatures avec timelock qui offrent un niveau de sécurité très élevé. Exemples : Liana, Casa, Sparrow, Specter...
+Les portefeuilles multisignatures nécessitent plusieurs clés privées pour autoriser une transaction. Ce modèle de sécurité avancé est particulièrement adapté pour protéger des fonds importants, notamment pour des entreprises, des institutions ou des individus soucieux d’avoir un stockage ultra-sécurisé. Grâce à Miniscript, il existe de nos jours des systèmes de multisignatures avec timelock qui offrent un niveau de sécurité très élevé. Exemples : Sparrow, Electrum...
 
 **Avantages** :
 - Sécurité renforcée : même en cas de compromission d’une clé, les fonds restent protégés ;
@@ -1254,7 +1254,7 @@ L’adage **"Pas vos clés, pas vos bitcoins"** s’applique particulièrement i
 
 C'est pourquoi nous déconseillons ces solutions, même pour les débutants. Il est préférable de prendre le temps d'apprendre à sécuriser soi-même ses bitcoins et d'éviter ainsi tous ces risques inutiles, plutôt que d'opter pour la facilité en laissant ses bitcoins sur un exchange, avec tous les dangers que cela implique. Mais si vous êtes en train de lire ce cours qui vous apprend à sécuriser vos bitcoins, vous avez sûrement déjà saisi l'importance de ce principe.
 
-![image](assets/fr/071.webp)
+![Schéma : configurations de sécurité de la plus simple à la plus complexe, des ETF et portefeuilles custodiaux au single-sig, puis au multisig et à Miniscript.](assets/fr/071.webp)
 
 Ce choix du portefeuille et de la méthode de sécurisation dépend du montant stocké, de votre niveau de compétence et des menaces perçues. Mais une approche hybride peut également être judicieuse :
 - Utilisez un hot wallet sur mobile ou un portefeuille Lightning pour les transactions courantes ;
@@ -1262,7 +1262,7 @@ Ce choix du portefeuille et de la méthode de sécurisation dépend du montant s
 
 Si votre portefeuille chaud accumule trop de bitcoins, vous pouvez en transférer une partie vers votre portefeuille froid. Inversement, si vous avez besoin de plus de bitcoins pour vos dépenses courantes, vous pouvez en retirer de votre épargne sur le portefeuille froid.
 
-![image](assets/fr/072.webp)
+![Schéma : une config pour tous, un portefeuille Lightning au quotidien, un portefeuille chaud sous 5K ou 15 % de son patrimoine, un hardware wallet au-delà.](assets/fr/072.webp)
 
 Dans tous les cas, la sécurité repose principalement sur votre utilisation. Un bon hardware wallet ne vaut rien si la phrase mnémonique est perdue, divulguée ou compromise. La prudence et la discipline sont les meilleures protections contre la perte de bitcoins. Pour en savoir plus sur ce sujet, je vous conseille vivement de lire également cet article :
 
@@ -1272,7 +1272,7 @@ https://planb.academy/tutorials/wallet/backup/backup-mnemonic-22c0ddfa-fb9f-4e3a
 
 L’acquisition de bitcoins peut se faire de différentes manières, en fonction de votre besoin en confidentialité, de la réglementation en vigueur dans votre pays et du montant que vous souhaitez acquérir. Deux grandes approches existent :
 
-![image](assets/fr/073.webp)
+![Graphique : les moyens d’acheter du bitcoin classés KYC ou non-KYC et petits achats réguliers (DCA) ou gros achat unique, avec des plateformes en exemple.](assets/fr/073.webp)
 
 #### L'acquisition avec vérification d’identité (KYC)
 
@@ -1302,7 +1302,7 @@ Il est donc important de comprendre que se soumettre à un KYC n'est pas une dé
 L’achat de bitcoins sans divulguer son identité est une alternative pour ceux qui privilégient leur confidentialité. Cette approche peut reposer sur plusieurs méthodes :
 
 - **Le pair-à-pair (P2P) entre particuliers** : Acheter directement en cash auprès d’une personne de confiance (amis, famille, réseau local, meetups...) permet d’éviter tout enregistrement officiel de la transaction et de ne pas passer par le système bancaire. C'est sûrement la meilleure manière d'acquérir ou de vendre des bitcoins, même si elle implique des risques d'agression puisque l'on parle d'un échange physique.
-- **Les plateformes spécialisées en P2P** : Des plateformes comme Bisq, RoboSats ou encore Peach facilitent les échanges entre particuliers sans nécessiter de vérification d’identité, en utilisant des systèmes de dépôt fiduciaire (*escrow*) pour sécuriser les transactions. Ces plateformes présentent tout de même un risque de vol en cas de non coopération du pair, bien que ce risque soit réduit grâce aux systèmes de dépôts fiduciaires.
+- **Les plateformes spécialisées en P2P** : Des plateformes comme Bisq 2 et RoboSats facilitent les échanges entre particuliers sans nécessiter de vérification d’identité, en s'appuyant sur la réputation du vendeur ou sur des dépôts de garantie (*security bonds*) pour sécuriser les transactions. Ces plateformes présentent tout de même un risque de vol en cas de non coopération du pair, bien que ces mécanismes le réduisent.
 - **Les distributeurs automatiques de bitcoins (ATM)** : Certains guichets permettent d’acheter des bitcoins en espèces, bien que les frais soient généralement élevés et que certains imposent une identification au-delà d’un certain montant.
 - **Les plateformes d'échange sans KYC** : Certaines plateformes, notamment en Suisse, permettent l'achat de petites quantités de bitcoins sans nécessiter de vérification d'identité.
 - **Le minage** : Il est tout à fait possible pour un individu de participer au minage de Bitcoin. Des machines plus anciennes ou plus petites sont accessibles et peuvent offrir une méthode non conventionnelle pour acquérir des bitcoins sans passer par un KYC. En rejoignant un pool de minage, vous pouvez obtenir des revenus réguliers, même avec un équipement limité. Pour plus d'informations, [consultez nos tutoriels sur le minage](https://planb.academy/tutorials/mining).
@@ -1369,7 +1369,7 @@ Stratégie privilégiée :
 
 Ce profil est particulièrement adapté aux personnes vivant dans des environnements hostiles à Bitcoin, où la possession ou l’utilisation de BTC pourrait entraîner des sanctions. C’est une approche plus complexe, qui demande une certaine expertise technique et une discipline stricte pour éviter toute perte d’accès aux fonds.
 
-![image](assets/fr/074.webp)
+![Tableau des quatre profils : le stacker achète avec KYC en DCA, l’utilisateur sans KYC en DCA, le hodler avec KYC en une fois, le paranoïaque sans KYC.](assets/fr/074.webp)
 
 ### Quel profil vous correspond ?
 
@@ -1387,7 +1387,7 @@ Dans les prochains chapitres, nous étudierons en détail chaque profil afin que
 
 Dans la communauté Bitcoin, le terme "Hodler" désigne un investisseur qui adopte une stratégie d'investissement à très long terme. Issu d'un meme apparu sur le forum Bitcoin Talk il y a plusieurs années, le mot "hodl" est une déformation volontaire du mot "hold", qui symbolise l'idée de conserver ses bitcoins quoi qu'il arrive, sans se soucier des fluctuations à court terme du marché.
 
-![image](assets/fr/075.webp)
+![Capture du message Bitcointalk de 2013 « I AM HODLING » de GameKyuubi, la faute de frappe éméchée qui a donné leur nom aux hodlers.](assets/fr/075.webp)
 
 Le hodler est convaincu par la proposition de valeur de Bitcoin. Avec seulement 21 millions de bitcoins existants à terme, le hodler considère cet actif comme une réserve de valeur.
 
@@ -1405,11 +1405,11 @@ Le hodler adopte donc une approche d’investissement à long terme. Son objecti
 
 #### 1. Choisir et configurer un hardware wallet
 
-Un hodler doit avant tout sécuriser ses fonds en utilisant un hardware wallet, un dispositif permettant de stocker les clés privées donnant accès à ses bitcoins hors ligne, à l'abri des attaques informatiques. Voici plusieurs tutoriels complets sur des solutions qui conviendront au profil de hodler :
+Un hodler doit avant tout sécuriser ses fonds en utilisant un hardware wallet, un dispositif permettant de stocker les clés privées donnant accès à ses bitcoins hors ligne, à l'abri des attaques informatiques. Voici plusieurs tutoriels complets sur des solutions qui conviendront au profil de hodler, comme un Trezor, un Ledger, un Passport ou un BitBox02 :
 
-https://planb.academy/tutorials/wallet/hardware/coldcard-q-73e86d1a-6fe6-4d8b-bb15-8690298020e3
+https://planb.academy/tutorials/wallet/hardware/trezor-safe-3-51d0d669-5d23-47c2-beb6-cc6fa0fb0ea0
 
-https://planb.academy/tutorials/wallet/hardware/jade-plus-green-873099a4-35ec-4be8-b31a-6e7cd6a41ec0
+https://planb.academy/tutorials/wallet/hardware/trezor-safe-5-4413308a-a1b5-4ba4-bc49-72ae661cc4e0
 
 https://planb.academy/tutorials/wallet/hardware/ledger-nano-s-plus-75043cb3-2e8e-43e8-862d-ca243b8215a4
 
@@ -1423,15 +1423,15 @@ Une fois le portefeuille configuré, il est important de bien sauvegarder la phr
 
 https://planb.academy/tutorials/wallet/backup/backup-mnemonic-22c0ddfa-fb9f-4e3a-96f9-46e2a7954270
 
-Le hodler pourrait également vouloir renforcer la sécurité de son portefeuille sur le long terme. En fonction des montants à sécuriser, il pourrait opter pour un portefeuille multisignatures avec timelock :
+Le hodler pourrait également vouloir renforcer la sécurité de son portefeuille sur le long terme. En fonction des montants à sécuriser, il pourrait opter pour un portefeuille multisignatures, par exemple avec Sparrow :
 
-https://planb.academy/tutorials/wallet/desktop/liana-306ef457-700c-4fdd-b07a-8fb7a8a29f04
+https://planb.academy/tutorials/wallet/desktop/sparrow-multisig-5860333b-6dd8-4aaa-8ab6-89ebc6276f1f
 
 Ou bien, il pourrait mettre en place une passphrase BIP39 :
 
 https://planb.academy/tutorials/wallet/backup/passphrase-a26a0220-806c-44b4-af14-bafdeb1adce7
 
-![image](assets/fr/076.webp)
+![Diapo : hardware wallets pour le hodler (Passport, Coldcard, Ledger, Trezor, BitBox02, Jade) et outils multisig (Sparrow, Liana).](assets/fr/076.webp)
 
 #### 2. Acheter du Bitcoin sur une plateforme et le retirer
 
@@ -1443,11 +1443,11 @@ https://planb.academy/tutorials/exchange/centralized/bitfinex-dc306d39-bd96-4ab9
 
 https://planb.academy/tutorials/exchange/centralized/kraken-1ef03e25-9b42-49bd-a47d-249e1a13cfc6
 
-https://planb.academy/tutorials/exchange/centralized/bitstamp-5a36c896-bff5-46d7-b505-ff069c3ac47c
+https://planb.academy/tutorials/exchange/centralized/relai-v2-30a9671d-e407-459d-9203-4c3eae15b30e
 
 https://planb.academy/tutorials/exchange/centralized/bull-bitcoin-europe-0ccf713e-efcd-44ec-8205-211f49ac7d53
 
-![image](assets/fr/077.webp)
+![Diapo : exchanges à fort volume pour les gros achats, Bitfinex, Kraken, Bitstamp et Coinbase, à côté des tutoriels exchanges de Plan ₿ Academy.](assets/fr/077.webp)
 
 Le hodler peut également adopter un profil hybride avec le stacker. Au lieu de se limiter à des achats ponctuels, il pourrait aussi effectuer de petits achats réguliers. Dans ce cas, il pourrait mettre en place une stratégie d'acquisition en *Dollar-Cost Averaging* (DCA).
 
@@ -1478,7 +1478,7 @@ https://planb.academy/tutorials/wallet/mobile/blockstream-app-watch-only-66c3bc5
 
 Le plan d’investissement du hodler repose donc sur une stratégie simple mais rigoureuse : acheter, sécuriser, oublier. Son principal défi n’est pas technique, puisque la configuration d'un portefeuille est assez simple, mais psychologique : résister à la tentation de vendre trop tôt et ne pas se laisser influencer par la volatilité du marché.
 
-![image](assets/fr/078.webp)
+![Tableau : Stacker, Hodler, Utilisateur et Paranoïaque notés sur risque, temps d’installation, recherche, complexité et coût, colonne Hodler en évidence.](assets/fr/078.webp)
 
 ### Évaluer votre profil de hodler
 
@@ -1494,7 +1494,7 @@ Si vous vous reconnaissez dans ces traits de personnalité, vous êtes probablem
 
 - **Croyance en la technologie** : Le hodler ne voit pas Bitcoin comme un simple actif spéculatif. Il croit en sa technologie et en son potentiel disruptif sur le système monétaire. Son engagement dépasse souvent l’aspect financier : il considère Bitcoin comme une alternative au système bancaire traditionnel, une monnaie résiliente et apolitique, capable d’apporter plus de liberté et d’indépendance aux individus.
 
-![image](assets/fr/079.webp)
+![Diapo : les cinq traits du hodler, patience, autodiscipline, vision à long terme, résilience et foi en la technologie.](assets/fr/079.webp)
 
 
 Le hodling reste une stratégie simple, efficace et accessible à tous les investisseurs, même débutants. Dans le prochain chapitre, nous allons étudier un profil similaire à celui du hodler : le stacker.
@@ -1509,7 +1509,7 @@ Dans l’écosystème Bitcoin, un stacker est une personne qui adopte une approc
 
 L'idée est simple : il n'y aura qu'environ 21 millions de bitcoins, et chaque fraction de bitcoin compte ! La mission que se fixe le stacker est d'accumuler autant de sats que possible.
 
-![image](assets/fr/080.webp)
+![Illustration : un lapin sur une échelle empile des œufs bitcoin en un escalier qui grandit, le stacker ajoutant des sats petit à petit.](assets/fr/080.webp)
 
 ### Pourquoi adopter une stratégie de stacking ?
 
@@ -1535,29 +1535,29 @@ L'objectif du stacker est d’établir une stratégie durable, automatisée et s
 
 Un stacker doit penser à la fois simplicité d’usage et sécurisation des fonds à long terme. Le choix du portefeuille est donc une étape importante.
 
-- **Hot Wallet** : Idéal pour débuter, un wallet mobile ou sur ordinateur permet de recevoir facilement ses premiers satoshis et d’effectuer des paiements si besoin. C’est une solution adaptée aux petits montants uniquement. Le stacker pourrait envisager d'utiliser un portefeuille Lightning, mais la gestion des portefeuilles on-chain sur ces applications est généralement moins efficace. Je recommanderais donc de privilégier un véritable logiciel de portefeuille on-chain. Exemples : Green Wallet, Blue Wallet, Sparrow Wallet...
-
-https://planb.academy/tutorials/wallet/mobile/aqua-8e6d7dd3-8c03-45cc-90dd-fe3899a7d125
-
-https://planb.academy/tutorials/wallet/mobile/bitkit-a7224674-85c4-4045-9baf-37018d89550c
-
-https://planb.academy/tutorials/wallet/mobile/blockstream-app-onchain-e84edaa9-fb65-48c1-a357-8a5f27996143
-
-https://planb.academy/tutorials/wallet/desktop/blockstream-app-desktop-c1503adf-1404-4328-b814-aa97fcf0d5da
-
-https://planb.academy/tutorials/wallet/mobile/blue-wallet-2f4093da-6d03-4f26-8378-b9351d0dbc90
-
-https://planb.academy/tutorials/wallet/mobile/nunchuk-6cbcb406-ec84-478f-afac-bb4da366a6fa
-
-https://planb.academy/tutorials/wallet/desktop/proton-wallet-0bee0bba-ab62-4db0-8c63-b2ad698ca178
+- **Hot Wallet** : Idéal pour débuter, un wallet mobile ou sur ordinateur permet de recevoir facilement ses premiers satoshis et d’effectuer des paiements si besoin. C’est une solution adaptée aux petits montants uniquement. Le stacker pourrait envisager d'utiliser un portefeuille Lightning, mais la gestion des portefeuilles on-chain sur ces applications est généralement moins efficace. Je recommanderais donc de privilégier un véritable logiciel de portefeuille on-chain. Exemples : Sparrow Wallet ou Electrum sur ordinateur, Phoenix ou Wallet of Satoshi (custodial, ou en mode non-custodial) sur téléphone. Quel que soit votre choix, sauvegardez votre phrase de récupération, testez la sauvegarde et envisagez d'ajouter une passphrase.
 
 https://planb.academy/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7d1b0e262f5d
 
-- **Hardware Wallet** : À mesure que l’accumulation progresse, il devient important de sécuriser les fonds sur un portefeuille froid pour réduire au maximum les risques de vol. Un stacker sérieux transfère régulièrement ses fonds de son portefeuille chaud vers un hardware wallet. Exemples : Bitbox02, Trezor, Ledger, Coldcard, Jade...
+https://planb.academy/tutorials/wallet/desktop/electrum-efec9166-46b5-4937-8cee-6bc310975177
 
-https://planb.academy/tutorials/wallet/hardware/coldcard-q-73e86d1a-6fe6-4d8b-bb15-8690298020e3
+https://planb.academy/tutorials/wallet/mobile/phoenix-0f681345-abff-4bdc-819c-4ae800129cdf
 
-https://planb.academy/tutorials/wallet/hardware/jade-plus-green-873099a4-35ec-4be8-b31a-6e7cd6a41ec0
+https://planb.academy/tutorials/wallet/mobile/wallet-of-satoshi-39149d86-e42b-4e8f-ae9f-7e061e7784f7
+
+https://planb.academy/tutorials/wallet/mobile/wallet-of-satoshi-self-custodial-66e3193b-a821-4713-a380-8d8d607d7f2c
+
+https://planb.academy/tutorials/wallet/backup/backup-mnemonic-22c0ddfa-fb9f-4e3a-96f9-46e2a7954270
+
+https://planb.academy/tutorials/wallet/backup/recovery-test-5a75db51-a6a1-4338-a02a-164a8d91b895
+
+https://planb.academy/tutorials/wallet/backup/passphrase-a26a0220-806c-44b4-af14-bafdeb1adce7
+
+- **Hardware Wallet** : À mesure que l’accumulation progresse, il devient important de sécuriser les fonds sur un portefeuille froid pour réduire au maximum les risques de vol. Un stacker sérieux transfère régulièrement ses fonds de son portefeuille chaud vers un hardware wallet. Exemples : BitBox02, Trezor, Ledger, Passport.
+
+https://planb.academy/tutorials/wallet/hardware/trezor-safe-3-51d0d669-5d23-47c2-beb6-cc6fa0fb0ea0
+
+https://planb.academy/tutorials/wallet/hardware/trezor-safe-5-4413308a-a1b5-4ba4-bc49-72ae661cc4e0
 
 https://planb.academy/tutorials/wallet/hardware/ledger-nano-s-plus-75043cb3-2e8e-43e8-862d-ca243b8215a4
 
@@ -1569,7 +1569,7 @@ https://planb.academy/tutorials/wallet/hardware/bitbox02-6af8940f-e19b-4008-8c83
 
 La stratégie la plus simple pour le stacker est d'utiliser un portefeuille chaud en combinaison avec un hardware wallet. Le stacker gère donc 2 portefeuilles Bitcoin distincts. Le premier sert à recevoir les sats achetés régulièrement, chaque semaine ou chaque mois, depuis la plateforme d'échange (ou encore mieux : en P2P). Le portefeuille chaud est facile et pratique à utiliser. Il permet de rapidement prendre possession de ses bitcoins pour ne pas les laisser sur la plateforme où ils pourraient être exposés à des risques. Cependant, comparé à un hardware wallet, le portefeuille chaud offre beaucoup moins de sécurité. Le stacker doit donc régulièrement transférer ses fonds vers son portefeuille froid pour sécuriser son épargne à long terme et éviter de conserver trop de fonds dans le portefeuille chaud. Lors de cette opération, le stacker peut également consolider ses UTXOs, c'est-à-dire regrouper plusieurs petits morceaux de bitcoins acquis en DCA en un seul gros UTXO sur le portefeuille froid.
 
-![image](assets/fr/081.webp)
+![Diapo : portefeuilles du stacker, hardware wallets pour le long terme et portefeuilles chauds ou Lightning (Blue, Green, Zeus, Phoenix) au quotidien.](assets/fr/081.webp)
 
 #### 2. Mettre en place un plan d'achat en DCA
 
@@ -1581,39 +1581,39 @@ Le *Dollar-Cost Averaging* (DCA) est une stratégie d’investissement qui consi
 
 Ensuite, pour effectuer votre DCA, vous avez deux options : l'automatiser ou non. De nos jours, la plupart des plateformes d'échange régulées offrent la possibilité de mettre en place un DCA automatisé. Il vous suffit de disposer de suffisamment de monnaie fiat sur votre compte, et la plateforme exécutera automatiquement votre ordre d'achat selon les paramètres que vous avez définis. Il existe également de plus en plus de plateformes spécialisées dans l'automatisation du DCA, proposant des services supplémentaires comme le retrait automatique vers votre portefeuille en self-custody ou l'arrondi de vos dépenses quotidiennes. Si vous utilisez une plateforme régulée, je vous conseille vivement d'automatiser votre DCA pour une plus grande tranquillité d'esprit au quotidien.
 
-![image](assets/fr/082.webp)
+![Diapo : exchanges pour le DCA, Relai, Bull Bitcoin, StackinSat et Bitstack, à côté des tutoriels exchanges de Plan ₿ Academy.](assets/fr/082.webp)
 
-Voici des exemples de plateformes spécialisées dans le DCA :
-
-https://planb.academy/tutorials/exchange/centralized/bitstack-29fd71be-9570-42c6-8f6f-cd355d62e746
+Voici des exemples de plateformes spécialisées dans le DCA, et d'un portefeuille pour recevoir leurs retraits automatiques :
 
 https://planb.academy/tutorials/exchange/centralized/relai-v2-30a9671d-e407-459d-9203-4c3eae15b30e
 
-https://planb.academy/tutorials/exchange/centralized/stackinsat-5af6a380-f3c6-4246-9f81-9957a16ab066
+https://planb.academy/tutorials/exchange/centralized/bull-bitcoin-europe-0ccf713e-efcd-44ec-8205-211f49ac7d53
 
-Et voici quelques plateformes d'échange généralistes qui prennent en charge l'automatisation de DCA :
+https://planb.academy/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7d1b0e262f5d
+
+Et voici quelques plateformes d'échange généralistes qui prennent en charge l'automatisation de DCA (Bitfinex et Kraken, avec leurs comptes professionnels), ainsi qu'un hardware wallet comme un BitBox02 vers lequel retirer vos bitcoins :
 
 https://planb.academy/tutorials/exchange/centralized/bitfinex-dc306d39-bd96-4ab9-a278-a322316716db
 
-https://planb.academy/tutorials/exchange/centralized/bitstamp-5a36c896-bff5-46d7-b505-ff069c3ac47c
-
-https://planb.academy/tutorials/exchange/centralized/bull-bitcoin-europe-0ccf713e-efcd-44ec-8205-211f49ac7d53
+https://planb.academy/tutorials/business/others/bitfinex-pro-c8ef7476-5f60-4205-935e-a545ced0022a
 
 https://planb.academy/tutorials/exchange/centralized/kraken-1ef03e25-9b42-49bd-a47d-249e1a13cfc6
 
-https://planb.academy/tutorials/exchange/centralized/paymium-92603f76-b985-49ce-81e5-f4fa0df776e5
+https://planb.academy/tutorials/business/others/kraken-pro-07b1c16c-d517-4bf7-9a78-b42dc0f21785
 
-Le stacker peut également chercher à optimiser sa confidentialité, même si ce n'est pas son objectif principal. Dans ce cas, il devrait envisager d'utiliser une méthode d'acquisition en P2P, en dehors des plateformes régulées. Ces méthodes ne permettent pas d'automatiser l'achat en DCA. Par conséquent, il faudra faire preuve de discipline et suivre manuellement sa stratégie d'achat.
+https://planb.academy/tutorials/wallet/hardware/bitbox02-6af8940f-e19b-4008-8c83-81017032608c
+
+Le stacker peut également chercher à optimiser sa confidentialité, même si ce n'est pas son objectif principal. Dans ce cas, il devrait envisager d'utiliser une méthode d'acquisition en P2P, en dehors des plateformes régulées. Ces méthodes ne permettent pas d'automatiser l'achat en DCA. Par conséquent, il faudra faire preuve de discipline et suivre manuellement sa stratégie d'achat. Exemples : Bisq 2 (aussi sur mobile avec Bisq Easy) et RoboSats, avec votre propre portefeuille pour recevoir les sats, par exemple Phoenix pour RoboSats, qui fonctionne sur Lightning, ou Electrum.
 
 https://planb.academy/tutorials/exchange/peer-to-peer/bisq-v2-c1c6a702-6c16-4101-8b90-62c424017b80
 
-https://planb.academy/tutorials/exchange/peer-to-peer/hodlhodl-d7344cd5-6b18-40f5-8e78-2574a93a3879
-
-https://planb.academy/tutorials/exchange/peer-to-peer/lnp2pbot-v2-e6bcb210-610b-487d-970c-7cce85273e3c
-
-https://planb.academy/tutorials/exchange/peer-to-peer/peach-c6143241-d900-4047-9b73-1caba5e1f874
+https://planb.academy/tutorials/exchange/peer-to-peer/bisq-easy-mobile-59b05226-9afc-4c6d-a54e-6f9e75111f9d
 
 https://planb.academy/tutorials/exchange/peer-to-peer/robosats-b60e4f7c-533a-4295-9f6d-5368152e8c06
+
+https://planb.academy/tutorials/wallet/mobile/phoenix-0f681345-abff-4bdc-819c-4ae800129cdf
+
+https://planb.academy/tutorials/wallet/desktop/electrum-efec9166-46b5-4937-8cee-6bc310975177
 
 #### 3. Retirer ses bitcoins et les sécuriser
 
@@ -1629,7 +1629,7 @@ Quelques recommandations :
 - Se tenir informé des évolutions de Bitcoin (notamment techniques), sans être influencé par les médias traditionnels qui alimentent souvent la peur lors des baisses de marché ;
 - Mettre en place un suivi régulier des portefeuilles : Maintenant que vos portefeuilles sont configurés, il est important de mettre en place un suivi régulier. De manière périodique, vérifiez que votre phrase mnémonique est toujours présente à son lieu de stockage et que son enveloppe opaque n’a pas été ouverte. Lors de ces contrôles, vous pouvez également ouvrir l’enveloppe pour examiner l’état du support. Assurez-vous qu’il n’est pas endommagé et que la phrase reste parfaitement lisible. Si vous constatez les moindres signes de dégradation, il est préférable de créer une nouvelle copie à partir de votre hardware wallet. Vous pouvez également vérifier le bon fonctionnement de vos hardware wallets régulièrement.
 
-![image](assets/fr/083.webp)
+![Tableau : Stacker, Hodler, Utilisateur et Paranoïaque notés sur risque, temps d’installation, recherche, complexité et coût, colonne Stacker en évidence.](assets/fr/083.webp)
 
 Pour suivre plus facilement l'évolution de vos portefeuilles Bitcoin, il existe des outils permettant de mettre en place un wallet "watch-only". Cela vous permet, grâce aux clés publiques de votre portefeuille, de surveiller vos transactions et vos soldes, par exemple via une application mobile, sans compromettre la sécurité de vos clés privées qui restent stockées exclusivement sur votre hardware wallet.
 
@@ -1649,7 +1649,7 @@ La stratégie du stacker repose sur plusieurs qualités essentielles qui permett
 
 - **Vision à long terme** : Un stacker a une conviction forte dans le potentiel technologique de Bitcoin. Il ne se focalise pas sur les variations à court terme, mais sur la croissance progressive de son portefeuille au fil des années.
 
-![image](assets/fr/084.webp)
+![Diapo : les traits du stacker, stratégique et organisé, tourné vers ses objectifs, financièrement averti et proactif.](assets/fr/084.webp)
 
 En résumé, la stratégie du stacking convient à ceux qui souhaitent accumuler du bitcoin sur le long terme sans y passer trop de temps, et en réduisant les risques liés à la volatilité. Dans le prochain chapitre, nous allons étudier un profil de bitcoiner radicalement différent : l'utilisateur actif.
 
@@ -1661,7 +1661,7 @@ En résumé, la stratégie du stacking convient à ceux qui souhaitent accumuler
 
 Devenir un utilisateur actif de Bitcoin, c'est faire le choix d'intégrer cette monnaie dans son quotidien, bien au-delà de l'investissement à long terme. Contrairement au hodler ou au stacker, qui conservent leurs bitcoins sans les dépenser, l'utilisateur actif considère Bitcoin comme un véritable **moyen d'échange**, lui permettant d’effectuer des transactions, de payer des biens et services, et de participer à la contre-économie.
 
-![image](assets/fr/085.webp)
+![Mème : une voiture marquée bitcoiners quitte l’autoroute vers la sortie « Dépenser en BTC » au lieu de continuer vers « Dépenser en $ ».](assets/fr/085.webp)
 
 ### Pourquoi adopter une stratégie d'utilisateur actif ?
 
@@ -1681,22 +1681,22 @@ L’utilisation active de Bitcoin permet d’acquérir une expérience pratique,
 
 Cependant, il est important de prendre en compte certains défis : la complexité technique, la volatilité des prix qui peut affecter la valeur des dépenses, ainsi que la nécessité d’une bonne gestion de la sécurité pour éviter les pertes de fonds.
 
-![image](assets/fr/086.webp)
+![Tableau : Stacker, Hodler, Utilisateur et Paranoïaque notés sur risque, temps d’installation, recherche, complexité et coût, colonne Utilisateur en évidence.](assets/fr/086.webp)
 
 ### Plan d'investissement d'un utilisateur actif
 
 Adopter Bitcoin comme moyen de paiement quotidien nécessite une approche bien structurée. Contrairement à un hodler ou un stacker, l’utilisateur actif doit gérer à la fois la sécurité de ses fonds à long terme et la praticité des transactions au quotidien. Un bon équilibre entre stockage sécurisé à froid et accès rapide aux bitcoins est important pour optimiser cette stratégie.
 
-![image](assets/fr/087.webp)
+![Diapo : portefeuilles de l’utilisateur actif, hardware pour l’épargne et portefeuilles chauds ou Lightning comme Phoenix, Zeus, Bitkit et Wallet of Satoshi.](assets/fr/087.webp)
 
 #### 1. Séparation claire des portefeuilles
 
 L’utilisateur actif doit utiliser 2 types de portefeuilles distincts pour optimiser à la fois la sécurité et la praticité de ses transactions :
-- Un portefeuille froid (hardware wallet) pour sécuriser son épargne à long terme.
+- Un portefeuille froid (hardware wallet) pour sécuriser son épargne à long terme, comme un Trezor, un Ledger, un Passport (avec son application Envoy) ou un BitBox02, ainsi que les tutoriels sur leurs options de passphrase et de sauvegarde.
 
-https://planb.academy/tutorials/wallet/hardware/coldcard-q-73e86d1a-6fe6-4d8b-bb15-8690298020e3
+https://planb.academy/tutorials/wallet/hardware/trezor-safe-3-51d0d669-5d23-47c2-beb6-cc6fa0fb0ea0
 
-https://planb.academy/tutorials/wallet/hardware/jade-plus-green-873099a4-35ec-4be8-b31a-6e7cd6a41ec0
+https://planb.academy/tutorials/wallet/hardware/trezor-safe-5-4413308a-a1b5-4ba4-bc49-72ae661cc4e0
 
 https://planb.academy/tutorials/wallet/hardware/ledger-nano-s-plus-75043cb3-2e8e-43e8-862d-ca243b8215a4
 
@@ -1706,39 +1706,39 @@ https://planb.academy/tutorials/wallet/hardware/passport-74e53858-3fa2-43f9-b866
 
 https://planb.academy/tutorials/wallet/hardware/bitbox02-6af8940f-e19b-4008-8c83-81017032608c
 
-https://planb.academy/tutorials/wallet/hardware/portal-bd6e83f0-0100-4689-aeb3-513cca944ace
+https://planb.academy/tutorials/wallet/mobile/envoy-3ae5d6c7-623b-45b3-bb34-abcf9572b7cb
 
-https://planb.academy/tutorials/wallet/hardware/satochip-e9bc81d9-d59b-420d-9672-3360212237ba
+https://planb.academy/tutorials/wallet/backup/trezor-passphrase-0474b5bf-496f-4f97-aefe-445368fdca42
 
-https://planb.academy/tutorials/wallet/hardware/seedsigner-2b274bff-6fc8-407a-92d7-f6ec4d1fadfb
+https://planb.academy/tutorials/wallet/backup/passphrase-ledger-9ae6d9a2-7293-438a-8fe0-e59147ef2f49
 
-https://planb.academy/tutorials/wallet/hardware/tapsigner-ab2bcdf9-9509-4908-9a4a-2f2be1e7d5d2
+https://planb.academy/tutorials/wallet/backup/trezor-shamir-backup-7f98b593-face-48fb-a643-0e811b87c94e
 
-- Un ou plusieurs portefeuilles chauds sur mobile pour recevoir et envoyer des bitcoins facilement au quotidien. L'utilisateur actif aura souvent un portefeuille chaud on-chain et un portefeuille Lightning.
-
-https://planb.academy/tutorials/wallet/mobile/aqua-8e6d7dd3-8c03-45cc-90dd-fe3899a7d125
-
-https://planb.academy/tutorials/wallet/mobile/bitkit-a7224674-85c4-4045-9baf-37018d89550c
-
-https://planb.academy/tutorials/wallet/mobile/blink-7ea5f5a4-e728-4ff9-b3f9-cf20aa6fc2bd
-
-https://planb.academy/tutorials/wallet/mobile/blixt-04b319cf-8cbe-4027-b26f-840571f2244f
-
-https://planb.academy/tutorials/wallet/mobile/blockstream-app-onchain-e84edaa9-fb65-48c1-a357-8a5f27996143
-
-https://planb.academy/tutorials/wallet/mobile/blue-wallet-2f4093da-6d03-4f26-8378-b9351d0dbc90
-
-https://planb.academy/tutorials/wallet/mobile/breez-46a6867b-c74b-45e7-869c-10a4e0263c06
-
-https://planb.academy/tutorials/wallet/mobile/lipa-61019fbd-deb7-4b3c-8cda-0402a4b2e780
-
-https://planb.academy/tutorials/wallet/mobile/nunchuk-6cbcb406-ec84-478f-afac-bb4da366a6fa
+- Un ou plusieurs portefeuilles chauds pour recevoir et envoyer des bitcoins facilement au quotidien. L'utilisateur actif aura souvent un portefeuille chaud on-chain et un portefeuille Lightning : Phoenix ou Wallet of Satoshi (custodial, non-custodial, ou en point de vente) sur téléphone, Sparrow ou Electrum sur ordinateur. Les tutoriels ci-dessous couvrent aussi les dépenses privées et l'étiquetage d'UTXOs avec Sparrow, la sauvegarde et le test de la phrase de récupération, la passphrase et la préparation de l'héritage.
 
 https://planb.academy/tutorials/wallet/mobile/phoenix-0f681345-abff-4bdc-819c-4ae800129cdf
 
 https://planb.academy/tutorials/wallet/mobile/wallet-of-satoshi-39149d86-e42b-4e8f-ae9f-7e061e7784f7
 
-https://planb.academy/tutorials/wallet/mobile/zeus-embedded-advanced-3e89603c-501d-439c-8691-d4a0d0de459b
+https://planb.academy/tutorials/wallet/mobile/wallet-of-satoshi-self-custodial-66e3193b-a821-4713-a380-8d8d607d7f2c
+
+https://planb.academy/tutorials/business/point-of-sale/wallet-of-satoshi-pos-efc9f266-cb21-49a8-94a8-5fe15a82eb07
+
+https://planb.academy/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7d1b0e262f5d
+
+https://planb.academy/tutorials/wallet/desktop/electrum-efec9166-46b5-4937-8cee-6bc310975177
+
+https://planb.academy/tutorials/privacy/on-chain/sparrow-stonewall-6fcfd679-7038-4ee2-8bf7-de76a72f9392
+
+https://planb.academy/tutorials/privacy/on-chain/utxo-labelling-d997f80f-8a96-45b5-8a4e-a3e1b7788c52
+
+https://planb.academy/tutorials/wallet/backup/backup-mnemonic-22c0ddfa-fb9f-4e3a-96f9-46e2a7954270
+
+https://planb.academy/tutorials/wallet/backup/recovery-test-5a75db51-a6a1-4338-a02a-164a8d91b895
+
+https://planb.academy/tutorials/wallet/backup/passphrase-a26a0220-806c-44b4-af14-bafdeb1adce7
+
+https://planb.academy/tutorials/wallet/backup/inheritance-plan-9398be37-d716-462a-abb3-ce2160833114
 
 Cette séparation permet de limiter les risques en cas de compromission du portefeuille utilisé pour les paiements quotidiens.
 
@@ -1754,7 +1754,7 @@ https://planb.academy/tutorials/node/bitcoin/bitcoin-knots-e04b2196-4df2-4246-86
 
 https://planb.academy/tutorials/node/bitcoin/raspiblitz-d8cdba2e-a682-46cf-9fdc-d8602fbeac02
 
-https://planb.academy/tutorials/node/bitcoin/mynode-a481fef3-2fd3-4df3-91c0-112cffa094eb
+https://planb.academy/tutorials/node/bitcoin/umbrel-8b0e3b5b-d3cf-4a1e-8bb8-1ad2db4dd848
 
 https://planb.academy/tutorials/node/bitcoin/start9-8c8b6827-8423-4929-bcba-89057670ed6a
 
@@ -1766,41 +1766,41 @@ https://planb.academy/tutorials/node/lightning-network/alby-hub-62e6356c-6a6d-41
 
 Un utilisateur actif doit maintenir un équilibre entre son épargne et son stock de bitcoins utilisables au quotidien. 
 
-![image](assets/fr/088.webp)
+![Diapo : où l’utilisateur actif achète du bitcoin, exchanges centralisés (Bitfinex, Kraken, Relai, Bull Bitcoin) et exchanges P2P (Peach, Bisq).](assets/fr/088.webp)
 
 Plusieurs méthodes permettent d’acquérir du Bitcoin en fonction du niveau de confidentialité recherché :
 
-- Achat classique via une plateforme régulée comme Bitfinex ou Bull Bitcoin, idéal pour recharger son portefeuille froid ;
+- Achat classique via une plateforme régulée comme Bitfinex et Kraken (également pour les entreprises), Bull Bitcoin ou Relai, idéal pour recharger son portefeuille froid, comme un BitBox02 ou un Trezor ;
 
 https://planb.academy/tutorials/exchange/centralized/bitfinex-dc306d39-bd96-4ab9-a278-a322316716db
 
-https://planb.academy/tutorials/exchange/centralized/bitstack-29fd71be-9570-42c6-8f6f-cd355d62e746
-
-https://planb.academy/tutorials/exchange/centralized/bitstamp-5a36c896-bff5-46d7-b505-ff069c3ac47c
-
-https://planb.academy/tutorials/exchange/centralized/bull-bitcoin-europe-0ccf713e-efcd-44ec-8205-211f49ac7d53
+https://planb.academy/tutorials/business/others/bitfinex-pro-c8ef7476-5f60-4205-935e-a545ced0022a
 
 https://planb.academy/tutorials/exchange/centralized/kraken-1ef03e25-9b42-49bd-a47d-249e1a13cfc6
 
-https://planb.academy/tutorials/exchange/centralized/paymium-92603f76-b985-49ce-81e5-f4fa0df776e5
+https://planb.academy/tutorials/business/others/kraken-pro-07b1c16c-d517-4bf7-9a78-b42dc0f21785
+
+https://planb.academy/tutorials/exchange/centralized/bull-bitcoin-europe-0ccf713e-efcd-44ec-8205-211f49ac7d53
 
 https://planb.academy/tutorials/exchange/centralized/relai-v2-30a9671d-e407-459d-9203-4c3eae15b30e
 
-https://planb.academy/tutorials/exchange/centralized/stackinsat-5af6a380-f3c6-4246-9f81-9957a16ab066
+https://planb.academy/tutorials/wallet/hardware/bitbox02-6af8940f-e19b-4008-8c83-81017032608c
 
-- Acquisition non-KYC via des solutions pair-à-pair comme Peach, Robosats ou encore les ATM Bitcoin, permettant d’alimenter son portefeuille sans divulguer d’informations personnelles ;
+https://planb.academy/tutorials/wallet/hardware/trezor-safe-3-51d0d669-5d23-47c2-beb6-cc6fa0fb0ea0
+
+- Acquisition non-KYC via des solutions pair-à-pair comme Bisq 2 ou RoboSats (avec votre propre portefeuille pour recevoir, par exemple Phoenix pour RoboSats, ou Sparrow), ou encore les ATM Bitcoin, permettant d’alimenter son portefeuille sans divulguer d’informations personnelles ;
 
 https://planb.academy/tutorials/exchange/peer-to-peer/bisq-v2-c1c6a702-6c16-4101-8b90-62c424017b80
 
-https://planb.academy/tutorials/exchange/peer-to-peer/hodlhodl-d7344cd5-6b18-40f5-8e78-2574a93a3879
-
-https://planb.academy/tutorials/exchange/peer-to-peer/lnp2pbot-v2-e6bcb210-610b-487d-970c-7cce85273e3c
-
-https://planb.academy/tutorials/exchange/peer-to-peer/peach-c6143241-d900-4047-9b73-1caba5e1f874
+https://planb.academy/tutorials/exchange/peer-to-peer/bisq-easy-mobile-59b05226-9afc-4c6d-a54e-6f9e75111f9d
 
 https://planb.academy/tutorials/exchange/peer-to-peer/robosats-b60e4f7c-533a-4295-9f6d-5368152e8c06
 
-- Paiement en bitcoins pour ses revenus : Être un utilisateur actif de Bitcoin ne se limite pas seulement à dépenser des bitcoins, mais également à en gagner en échange de son travail. Si vous êtes dirigeant d'une entreprise, vous pouvez choisir d'accepter le bitcoin comme moyen de paiement. Si vous êtes salarié, vous pouvez envisager de recevoir tout ou une partie de votre salaire en BTC si votre entreprise le propose.
+https://planb.academy/tutorials/wallet/mobile/phoenix-0f681345-abff-4bdc-819c-4ae800129cdf
+
+https://planb.academy/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7d1b0e262f5d
+
+- Paiement en bitcoins pour ses revenus : Être un utilisateur actif de Bitcoin ne se limite pas seulement à dépenser des bitcoins, mais également à en gagner en échange de son travail. Si vous êtes dirigeant d'une entreprise, vous pouvez choisir d'accepter le bitcoin comme moyen de paiement, par exemple avec sattle.me (anciennement Swiss Bitcoin Pay), OpenNode ou BTCPay Server (si vous hébergez vous-même BTCPay Server, gardez-le sécurisé et à jour, car les serveurs auto-hébergés sont des cibles fréquentes, ou recourez à un hébergeur de confiance). Si vous êtes salarié, vous pouvez envisager de recevoir tout ou une partie de votre salaire en BTC si votre entreprise le propose.
 
 https://planb.academy/tutorials/business/point-of-sale/swiss-bitcoin-pay-2-a78b057e-ed11-47ac-860c-71019fcb451a
 
@@ -1808,7 +1808,7 @@ https://planb.academy/tutorials/business/point-of-sale/open-node-e69a0c1c-47f7-4
 
 https://planb.academy/tutorials/business/point-of-sale/btcpay-server-928eb01e-824b-4b57-a3e8-8727633beddc
 
-![image](assets/fr/089.webp)
+![Panneau : « bitcoin accepté ici », le genre d’autocollant qu’affiche un commerçant pour prendre les paiements en bitcoin.](assets/fr/089.webp)
 
 #### 4. Gestion active des dépenses
 
@@ -1841,7 +1841,7 @@ Le protocole Bitcoin, les système de surcouche comme le Lightning Network et to
 
 - **Discipline financière :** Vous êtes rigoureux dans la gestion de vos dépenses et de votre épargne Bitcoin. Vous comprenez l'importance de séparer clairement vos fonds destinés à l'utilisation quotidienne et ceux réservés à l'épargne à long terme.
 
-![image](assets/fr/090.webp)
+![Diapo : les traits de l’utilisateur actif, pragmatique et engagé, compétent en technologie, flexible et adaptable.](assets/fr/090.webp)
 
 En conclusion, l'utilisateur actif contribue directement à la dynamique de l’écosystème Bitcoin. En intégrant Bitcoin dans ses habitudes quotidiennes, il soutient son adoption et développe sa propre expertise.
 
@@ -1857,7 +1857,7 @@ Le bitcoiner paranoïaque fait de la confidentialité une priorité absolue. Il 
 
 Pour lui, chaque interaction avec Bitcoin doit être pensée pour minimiser les traces laissées derrière lui. Il sait que chaque achat, chaque transaction et chaque erreur peut compromettre son anonymat et rendre son identité traçable. Son objectif est d'utiliser Bitcoin sans jamais révéler qui il est, où il se trouve, ni combien il possède.
 
-![image](assets/fr/091.webp)
+![Dessin : des personnages en costume et un extraterrestre autour d’une table sur le globe, légendé « Nous vous surveillons » : la hantise de la surveillance du paranoïaque.](assets/fr/091.webp)
 
 ### Pourquoi adopter une stratégie de paranoïaque ?
 
@@ -1881,29 +1881,29 @@ Cette approche demande du temps, des connaissances et de la rigueur, mais elle g
 
 L’approche du paranoïaque repose sur une stratégie stricte visant à préserver son anonymat et à sécuriser ses fonds de manière maximale. Ce type d’utilisateur cherche à minimiser son exposition aux plateformes régulées (KYC), éviter toute traçabilité des transactions et garantir une protection optimale contre les menaces externes (surveillance gouvernementale, attaques informatiques, confiscations...).
 
-![image](assets/fr/092.webp)
+![Tableau : Stacker, Hodler, Utilisateur et Paranoïaque notés sur risque, temps d’installation, recherche, complexité et coût, colonne Paranoïaque en évidence.](assets/fr/092.webp)
 
 #### 1. Configurer ses portefeuilles et ses nœuds
 
 Un paranoïaque ne mélange jamais ses fonds en fonction de leur origine et de leur usage. Il adopte une gestion cloisonnée de ses bitcoins en utilisant plusieurs portefeuilles distincts :
 
-- **Un portefeuille froid (air-gapped et/ou DIY)** pour le stockage à long terme de ses bitcoins. L'utilisateur paranoïaque favorisera des solutions avancées, open-source ou avec code source disponible, telles que Jade, Coldcard, SeedSigner, Portal, ou encore Passport... Si possible, il achètera son hardware wallet de manière anonyme, soit en cash ou en bitcoins dans un magasin physique spécialisé, soit en le commandant en ligne auprès d'une boutique spécialisée qui offre des options de livraison anonyme en locker et un paiement en bitcoins. Par exemple, en France, le [Bitcoin Bazar](https://bitcoinbazar.fr/) propose ce type de service. Vérifiez dans votre propre pays l'existence de telles boutiques.
+- **Un portefeuille froid (air-gapped et/ou DIY)** pour le stockage à long terme de ses bitcoins. L'utilisateur paranoïaque favorisera des solutions avancées, open-source ou avec code source disponible, telles qu'un ordinateur hors ligne avec Electrum, un BitBox02, un Passport (air-gapped par carte microSD ou QR code) ou un Trezor... Si possible, il achètera son hardware wallet de manière anonyme, soit en cash ou en bitcoins dans un magasin physique spécialisé, soit en le commandant en ligne auprès d'une boutique spécialisée qui offre des options de livraison anonyme en locker et un paiement en bitcoins. Par exemple, en France, le [Bitcoin Bazar](https://bitcoinbazar.fr/) propose ce type de service. Vérifiez dans votre propre pays l'existence de telles boutiques.
 
-https://planb.academy/tutorials/wallet/hardware/jade-plus-sparrow-938abf16-e10a-4618-860d-cd771373a262
+https://planb.academy/tutorials/wallet/desktop/electrum-airgap-62b5a4c6-a221-4d41-9a62-4618c53d8223
 
-https://planb.academy/tutorials/wallet/hardware/coldcard-q-advanced-b8cc3f29-eea9-48fe-a953-b003d5b115e0
+https://planb.academy/tutorials/wallet/hardware/bitbox02-6af8940f-e19b-4008-8c83-81017032608c
 
 https://planb.academy/tutorials/wallet/hardware/passport-74e53858-3fa2-43f9-b866-573297546236
 
-https://planb.academy/tutorials/wallet/hardware/portal-bd6e83f0-0100-4689-aeb3-513cca944ace
+https://planb.academy/tutorials/wallet/hardware/trezor-safe-5-4413308a-a1b5-4ba4-bc49-72ae661cc4e0
 
 - **Un portefeuille chaud pour les transactions quotidiennes**, intégrant des outils avancés de confidentialité tels que Ashigaru, Wasabi Wallet ou Sparrow Wallet. Ces outils offrent de nombreuses options de confidentialité, notamment les transactions de dépense mini-coinjoin, les payjoins, potentiellement des outils de coinjoin, le coin control, l'étiquetage d'UTXOs, ou encore la possibilité de se connecter via son propre nœud Bitcoin.
 
 https://planb.academy/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7d1b0e262f5d
 
-https://planb.academy/tutorials/wallet/desktop/wasabi-a0b51540-32d2-4ed2-98aa-801da5d35cf6
+https://planb.academy/tutorials/wallet/desktop/electrum-efec9166-46b5-4937-8cee-6bc310975177
 
-![image](assets/fr/093.webp)
+![Diapo : portefeuilles froids pour le paranoïaque (Coldcard, SeedSigner, Passport, Jade) et logiciels de coin control (Sparrow, Specter, Liana, Green Desktop).](assets/fr/093.webp)
 
 - **Un nœud Bitcoin** pour éviter toute dépendance aux nœuds publics et garantir un contrôle total sur ses transactions. Avoir son propre nœud Bitcoin protège la confidentialité des transactions lors de leur diffusion, élimine la nécessité de faire confiance à un tiers pour les données de la blockchain Bitcoin, empêche la censure de vos transactions, et vous permet de participer à la définition des règles de standardisation et de consensus du système. C'est donc un outil indispensable pour l'utilisateur paranoïaque, et, plus généralement, pour tout utilisateur de Bitcoin suffisamment expérimenté.
 
@@ -1915,7 +1915,7 @@ https://planb.academy/tutorials/node/bitcoin/bitcoin-knots-e04b2196-4df2-4246-86
 
 https://planb.academy/tutorials/node/bitcoin/raspiblitz-d8cdba2e-a682-46cf-9fdc-d8602fbeac02
 
-https://planb.academy/tutorials/node/bitcoin/mynode-a481fef3-2fd3-4df3-91c0-112cffa094eb
+https://planb.academy/tutorials/node/bitcoin/umbrel-8b0e3b5b-d3cf-4a1e-8bb8-1ad2db4dd848
 
 https://planb.academy/tutorials/node/bitcoin/start9-8c8b6827-8423-4929-bcba-89057670ed6a
 
@@ -1923,7 +1923,7 @@ https://planb.academy/tutorials/node/bitcoin/start9-8c8b6827-8423-4929-bcba-8905
 
 https://planb.academy/tutorials/node/lightning-network/alby-hub-62e6356c-6a6d-4134-8f22-c3b6afb9882a
 
-![image](assets/fr/094.webp)
+![Diapo : portefeuilles chauds axés confidentialité (Green, Blue, Ashigaru, Cake Wallet) et outils de nœud Lightning (Core Lightning, LND, Phoenix, Zeus).](assets/fr/094.webp)
 
 L'utilisateur paranoïaque choisira également des outils avancés pour sécuriser ses portefeuilles. Pour la gestion de ses phrases mnémoniques, il optera pour des supports en métal accompagnés d'enveloppes opaques scellées, afin de se protéger contre les catastrophes naturelles et de vérifier régulièrement que personne n'a accédé à ses phrases.
 
@@ -1953,7 +1953,7 @@ https://planb.academy/tutorials/computer-security/operating-system/ubuntu-78a3be
 
 - Ses systèmes d'authentification ;
 
-https://planb.academy/tutorials/computer-security/authentication/authy-a76ab26b-71b0-473c-aa7c-c49153705eb7
+https://planb.academy/tutorials/computer-security/authentication/ente-auth-1928e65a-3b43-40f3-9efd-457ee2d79bb9
 
 https://planb.academy/tutorials/computer-security/authentication/bitwarden-0532f569-fb00-4fad-acba-2fcb1bf05de9
 
@@ -1987,17 +1987,17 @@ https://planb.academy/courses/99c46148-7080-4915-a7e0-9df0e145cd47
 
 L’un des objectifs majeurs du paranoïaque est d’acquérir ses bitcoins sans passer par une plateforme KYC, afin d’éviter toute liaison entre son identité et ses activités onchain. Pour cela, il privilégie plusieurs solutions :
 
-- Les plateformes d'achat en P2P telles que Bisq, Robosats, LNP2PBot, Peach, Hodl Hodl, etc. ;
+- Les plateformes d'achat en P2P telles que Bisq 2 (aussi sur mobile avec Bisq Easy) ou RoboSats, avec votre propre portefeuille pour recevoir les sats, par exemple Phoenix pour RoboSats, qui fonctionne sur Lightning, ou Sparrow ;
 
 https://planb.academy/tutorials/exchange/peer-to-peer/bisq-v2-c1c6a702-6c16-4101-8b90-62c424017b80
 
-https://planb.academy/tutorials/exchange/peer-to-peer/hodlhodl-d7344cd5-6b18-40f5-8e78-2574a93a3879
-
-https://planb.academy/tutorials/exchange/peer-to-peer/lnp2pbot-v2-e6bcb210-610b-487d-970c-7cce85273e3c
-
-https://planb.academy/tutorials/exchange/peer-to-peer/peach-c6143241-d900-4047-9b73-1caba5e1f874
+https://planb.academy/tutorials/exchange/peer-to-peer/bisq-easy-mobile-59b05226-9afc-4c6d-a54e-6f9e75111f9d
 
 https://planb.academy/tutorials/exchange/peer-to-peer/robosats-b60e4f7c-533a-4295-9f6d-5368152e8c06
+
+https://planb.academy/tutorials/wallet/mobile/phoenix-0f681345-abff-4bdc-819c-4ae800129cdf
+
+https://planb.academy/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7d1b0e262f5d
 
 - Les achats en direct contre du cash, par exemple lors de meetups Bitcoin locaux ;
 
@@ -2015,7 +2015,7 @@ https://planb.academy/tutorials/mining/hardware/bitaxe-d317e1a7-d775-401d-85df-5
 
 Le paranoïaque évite systématiquement l'utilisation de plateformes d'échange centralisées afin de se prémunir contre les risques associés à ces entités.
 
-![image](assets/fr/095.webp)
+![Diapo : moyens non-KYC d’obtenir du bitcoin, plateformes P2P (Peach, Bisq, HodlHodl, RoboSats), meetups locaux, minage domestique et distributeurs.](assets/fr/095.webp)
 
 #### 3. Éviter le traçage onchain
 
@@ -2057,7 +2057,7 @@ Adopter une stratégie de paranoïaque n’est pas une démarche anodine. Elle d
 
 Si vous vous reconnaissez dans ces traits, alors cette stratégie vous conviendra probablement. Le chemin est exigeant et demande un effort constant, mais il garantit une souveraineté financière totale et une sécurité renforcée face aux risques de surveillance, de saisie ou de traçabilité de vos fonds.
 
-![image](assets/fr/096.webp)
+![Diapo : les traits du paranoïaque, vigilant, indépendant, méfiant envers le KYC, studieux et appliqué, et pragmatique.](assets/fr/096.webp)
 
 Cette approche est particulièrement pertinente si vous détenez des montants importants, si vous êtes exposé à des régimes autoritaires, ou si vous souhaitez protéger votre anonymat pour des raisons personnelles ou idéologiques. Même si cela peut sembler extrême pour certains, ces précautions deviennent essentielles pour ceux qui exigent le plus haut niveau de confidentialité et de protection de leurs bitcoins.
 
@@ -2102,7 +2102,7 @@ Le chapitre qui suit est directement inspiré du travail de [Pamela Morgan](http
 
 [Pamela Morgan](https://x.com/pamelawjd) a généreusement autorisé l’utilisation de [ses travaux](https://www.amazon.com/gp/product/1947910116/) pour cette formation, et son approche servira de fil conducteur pour établir un exemple concret de plan d’héritage Bitcoin. Dans ce chapitre, nous nous concentrerons uniquement sur la première partie de son livre.
 
-![image](assets/fr/097.webp)
+![Le profil Twitter de Pamela Morgan et les couvertures avant et arrière de son livre Cryptoasset Inheritance Planning, la source de ce chapitre.](assets/fr/097.webp)
 
 Pour illustrer l’élaboration d’un plan de succession Bitcoin, nous suivrons le parcours de Cédric, un utilisateur typique de Bitcoin, qui doit organiser la transmission de son patrimoine en cas d’imprévu.
 
@@ -2115,7 +2115,7 @@ Son profil :
 
 L’objectif est de créer un plan simple et efficace, adapté à son profil, avant d’explorer des scénarios plus complexes avec d’autres types d’utilisateurs.
 
-![image](assets/fr/098.webp)
+![Dessin : un lapin tenant un œuf bitcoin dit qu’il vient d’acheter 0,1 BTC pour sa fille de 4 ans, qui se réjouit que son père stacke des sats.](assets/fr/098.webp)
 
 ### Prérequis avant de commencer
 
@@ -2130,7 +2130,7 @@ Assurez-vous de disposer d’un environnement calme et sans distractions, puis r
 - Un téléphone ou un carnet d’adresses ;
 - Un ordinateur (optionnel).
 
-![image](assets/fr/099.webp)
+![Bandeau photo : ce qu’il faut pour le plan, 30 minutes, des feuilles de papier, un stylo, deux enveloppes, un téléphone et un ordinateur.](assets/fr/099.webp)
 
 #### Les idées reçues sur la planification successorale
 
@@ -2189,9 +2189,9 @@ Utilisez un tableau pour structurer cet inventaire. L’idée n’est pas de sto
 
 | Général               | Type de stockage | Actifs détenus | Localisation                      | Sauvegarde de la phrase mnémonique                                       | Mot de passe (PIN, passphrase...)                                                               | Notes                                                                                                           |
 | --------------------- | ---------------- | -------------- | --------------------------------- | ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| Plateforme d’échange  | Bitfinex         | BTC & Euros    | Accessible en ligne               | Aucune (plateforme custodiale)                                           | Gestionnaire de mots de passe Bitwarden & 2FA avec l'application Authy sur mon téléphone.        | J’ai acheté mes BTC ici. Les fonds doivent être retirés après achat.                                            |
-| Portefeuille physique | Jade Plus        | BTC            | Coffre-fort personnel au domicile | Copie chez mon oncle Bob et dans un coffre de banque chez la BNP Paribas | Passphrase stockée chez ma mère. Code PIN stocké sur le gestionnaire de mot de passe Bitwarden. | J’utilise 2 portefeuilles distincts : un normal avec uniquement la phrase mnémonique et un avec une passphrase. |
-| Portefeuille mobile   | Green Wallet     | BTC            | Sur mon téléphone Iphone 15       | Copie de la seed dans mon coffre au domicile                             | Code PIN stocké sur le gestionnaire de mot de passe Bitwarden.                                  | L’application est en mode caché.                                                                                |
+| Plateforme d’échange  | Bitfinex         | BTC & Euros    | Accessible en ligne               | Aucune (plateforme custodiale)                                           | Gestionnaire de mots de passe Bitwarden & 2FA avec l'application Ente Auth sur mon téléphone.        | J’ai acheté mes BTC ici. Les fonds doivent être retirés après achat.                                            |
+| Portefeuille physique | BitBox02         | BTC            | Coffre-fort personnel au domicile | Copie chez mon oncle Bob et dans un coffre de banque chez la BNP Paribas | Passphrase stockée chez ma mère. Code PIN stocké sur le gestionnaire de mot de passe Bitwarden. | J’utilise 2 portefeuilles distincts : un normal avec uniquement la phrase mnémonique et un avec une passphrase. |
+| Portefeuille mobile   | Phoenix          | BTC            | Sur mon téléphone Iphone 15       | Copie de la seed dans mon coffre au domicile                             | Code PIN stocké sur le gestionnaire de mot de passe Bitwarden.                                  | L’application est en mode caché.                                                                                |
 
 
 Vous pourriez ressentir à cette étape l’envie de modifier immédiatement la répartition de vos fonds, d’améliorer votre sécurité, ou encore de vendre ou d'acheter plus de bitcoins. Ne faites rien pour l’instant ! L’objectif ici n’est pas d’agir, mais d’établir une photographie de votre situation actuelle. Vous pourrez toujours améliorer votre plan plus tard, mais pour le moment, restez focalisé sur l’inventaire et complétez-le de manière la plus exhaustive possible.
@@ -2239,13 +2239,13 @@ Contactez toutes ces personnes et croisez leurs avis avant de prendre les décis
 
 Voici un inventaire précis de mes avoirs, de leur emplacement et des méthodes d’accès.
 
-- J'utilise mon téléphone (Samsung Galaxy S8) pour accéder à mon portefeuille Samourai. La phrase mnémonique permettant de restaurer le portefeuille est sauvegardée en deux exemplaires : l'un est stocké dans le coffre de la banque, l'autre chez Oncle Bob. Le code PIN nécessaire pour déverrouiller à la fois mon téléphone et le portefeuille est conservé à mon domicile ainsi que chez ma grand-mère.
+- J'utilise mon téléphone (iPhone 15) pour accéder à mon portefeuille Phoenix. La phrase mnémonique permettant de restaurer le portefeuille est sauvegardée en deux exemplaires : l'un est stocké dans le coffre de la banque, l'autre chez Oncle Bob. Le code PIN nécessaire pour déverrouiller à la fois mon téléphone et le portefeuille est conservé à mon domicile ainsi que chez ma grand-mère.
 
 - J'accède à la plateforme d'échange en ligne Bitfinex via mon ordinateur Dell 2018. Il est possible que des bitcoins ou des dollars y soient encore présents. Pour récupérer ces fonds, vous devrez soit contacter directement Bitfinex, soit essayer d'accéder à mon compte. (*Faites attention, cela peut être illégal - vérifiez votre législation locale*).
 
-- J'ai sécurisé l'accès à mes comptes en ligne à l'aide d'un gestionnaire de mots de passe. Une sauvegarde de ce gestionnaire est stockée dans le coffre de la banque. Mon compte Bitfinex est également protégé par une authentification à deux facteurs, accessible soit via mon téléphone (Samsung Galaxy S8, application Authy), soit grâce au code de secours que j'ai conservé à mon domicile.
+- J'ai sécurisé l'accès à mes comptes en ligne à l'aide d'un gestionnaire de mots de passe. Une sauvegarde de ce gestionnaire est stockée dans le coffre de la banque. Mon compte Bitfinex est également protégé par une authentification à deux facteurs, accessible soit via mon téléphone (iPhone 15, application Ente Auth), soit grâce au code de secours que j'ai conservé à mon domicile.
 
-- Je possède un portefeuille matériel Trezor Model One, accessible depuis mon PC via le logiciel Sparrow Wallet. La phrase mnémonique permettant de restaurer ce portefeuille est stockée en deux exemplaires : l'un dans le coffre de la banque, l'autre chez Oncle Bob. Le code PIN nécessaire pour l'utiliser est conservé à mon domicile ainsi que chez ma mère. Quant à l'appareil lui-même, il est probablement rangé dans un coffre-fort à mon bureau. J'utilise une passphrase BIP39 sur mon Trezor Model One. Cette passphrase est indispensable pour accéder aux fonds stockés sur l’appareil. Une sauvegarde est conservée en deux endroits : à mon domicile et chez ma mère.
+- Je possède un portefeuille matériel BitBox02, accessible depuis mon PC via le logiciel Sparrow Wallet. La phrase mnémonique permettant de restaurer ce portefeuille est stockée en deux exemplaires : l'un dans le coffre de la banque, l'autre chez Oncle Bob. Le code PIN nécessaire pour l'utiliser est conservé à mon domicile ainsi que chez ma mère. Quant à l'appareil lui-même, il est probablement rangé dans un coffre-fort à mon bureau. J'utilise une passphrase BIP39 sur mon BitBox02. Cette passphrase est indispensable pour accéder aux fonds stockés sur l’appareil. Une sauvegarde est conservée en deux endroits : à mon domicile et chez ma mère.
 
 Prenez toutes les précautions nécessaires avant de manipuler ces fonds. Ne divulguez jamais la phrase de récupération complète à une seule personne et ne partagez ces informations qu’en cas d’absolue nécessité.
 
@@ -2285,7 +2285,7 @@ Avant de conclure, assurez-vous d’avoir bien inclus :
 
 En fonction de ce que vous estimez nécessaire dans votre situation personnelle, réalisez plusieurs copies de cette lettre à la main et conservez-les dans des endroits sécurisés (coffre-fort, chez un proche de confiance...). Informez vos héritiers de l'existence de ce plan d'héritage, sans nécessairement leur en dévoiler le contenu immédiatement. Vous pouvez également utiliser une pochette opaque inviolable pour vous assurer que votre plan d'héritage n'a pas été consulté sans votre consentement.
 
-![image](assets/fr/100.webp)
+![Photo de sachets de sécurité inviolables, qui montrent si quelqu’un a ouvert l’enveloppe contenant votre lettre de succession.](assets/fr/100.webp)
 
 Si besoin, consultez un avocat spécialisé ou un notaire pour intégrer ce plan dans un cadre légal officiel.
 
@@ -2309,7 +2309,7 @@ Même si vous n'avez pas encore concrétisé toutes ces démarches, mais que vou
 
 Depuis mes débuts en tant qu’éducateur sur Bitcoin, l'écosystème a profondément évolué, tout comme moi-même d’ailleurs. Cette formation a été entièrement révisée pour vous offrir le meilleur de l'écosystème Bitcoin actuel. Quel voyage incroyable nous avons parcouru ensemble !
 
-![image](assets/fr/101.webp)
+![Affiche : un soldat serre sa femme et son enfant sous « Il contrôle ses propres clés Bitcoin, et ils adorent ça », une parodie de guerre de Phneepers.](assets/fr/101.webp)
 
 ### Quel avenir pour Bitcoin ?
 
@@ -2323,7 +2323,7 @@ Pourtant, de nombreux défis subsistent : régulation, protection de la vie priv
 
 La véritable certitude est que Bitcoin continuera simplement à exister, à produire un nouveau bloc environ toutes les 10 minutes, inlassablement, jour après jour, année après année. Il y aura sûrement toujours plus d'utilisateurs, de portefeuilles, de plateformes d'échange, mais aussi plus de régulation, de défis techniques, de crises et d’innovations.
 
-![image](assets/fr/102.webp)
+![Capture de mempool.space montrant les blocs à venir et récents, un nouveau bloc environ toutes les 10 minutes, avec frais et difficulté.](assets/fr/102.webp)
 
 À mesure que notre monde deviendra plus complexe, que les crises financières se succéderont et que l'inflation grignotera le pouvoir d’achat des monnaies fiduciaires, Bitcoin attirera encore davantage de personnes en quête de liberté financière et de souveraineté individuelle. Cette dynamique permettra à Bitcoin de continuer à se renforcer, et d'attirer de nouveaux talents qui feront progresser le protocole, les surcouches et la couche applicative vers plus de sécurité, de confidentialité et d'utilité au quotidien.
 

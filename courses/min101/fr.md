@@ -63,25 +63,33 @@ Prêt à découvrir le minage de Bitcoin ? C’est parti !
 ## Le minage de Bitcoin expliqué simplement
 <chapterId>278577a6-98bb-4659-86c7-f6c4f6d5fa3e</chapterId>
 
+### Une première image mentale
+
 Avant de passer à l’explication détaillée et plus technique du [minage](https://planb.academy/resources/glossary/mining) de Bitcoin, je vous propose une vue d’ensemble de son principe, volontairement simple et schématique. Si vous disposez déjà de ces quelques connaissances de base, vous pouvez passer directement au vif du sujet dans le chapitre suivant, après avoir répondu aux questions du quiz. Ce chapitre s’adresse avant tout aux débutants, afin de commencer en douceur.
 
 Imaginez Bitcoin comme un grand cahier public, partagé par tout le monde, où l’on écrit qui a envoyé des bitcoins à qui. Ce cahier s’appelle la [blockchain](https://planb.academy/resources/glossary/blockchain). Il ne peut pas être tenu par une seule personne, sinon il faudrait lui faire confiance. À la place, Bitcoin fonctionne de façon collective : des milliers d’ordinateurs vérifient et conservent la même version de ce cahier.
 
-![Image](assets/fr/049.webp)
+![Trois nœuds Bitcoin reliés en réseau, chacun gardant sa propre copie du carnet partagé, la blockchain.](assets/fr/049.webp)
+
+### Des transactions aux blocs
 
 Dans Bitcoin, quand vous faites un paiement, vous créez une [transaction](https://planb.academy/resources/glossary/transaction-tx). Cette transaction n’est pas ajoutée instantanément dans le cahier. Elle est d’abord envoyée au réseau, puis elle attend d’être intégrée au prochain paquet de transactions. Ce paquet s’appelle un [bloc](https://planb.academy/resources/glossary/block).
 
-![Image](assets/fr/050.webp)
+![Un bloc dessiné comme une boîte remplie de transactions de tailles diverses, marquées TX : un bloc est un ensemble de transactions groupées.](assets/fr/050.webp)
 
 Un bloc, c’est donc simplement un ensemble de transactions regroupées. Quand un bloc est prêt, il ne suffit pas de le publier. Il faut prouver au réseau que ce bloc mérite d’être ajouté au cahier commun. C’est là qu’intervient le minage.
+
+### Le minage et la validation des blocs
 
 Le minage, c’est le travail qui consiste à valider un bloc en dépensant de l’énergie. Des acteurs appelés [mineurs](https://planb.academy/resources/glossary/miner) utilisent des ordinateurs spécialisés. Ces machines consomment de l’électricité pour effectuer un très grand nombre d'essais, en boucle, jusqu’à trouver une preuve que le réseau accepte. Quand un mineur trouve cette preuve, son bloc est considéré comme valide.
 
 Une fois le bloc validé, il est diffusé au réseau. Les autres [nœuds](https://planb.academy/resources/glossary/node) vérifient rapidement qu’il respecte bien les règles, puis ils l’ajoutent à la suite des blocs précédents. C’est pour cela qu’on parle de "blockchain" : chaque nouveau bloc vient se placer après les autres, dans un ordre séquentiel, et cette chaîne grandit petit à petit.
 
-![Image](assets/fr/051.webp)
+![Une chaîne de blocs numérotés de 2 à 5, avec une pioche qui ajoute au bout de la chaîne le bloc 6 fraîchement miné.](assets/fr/051.webp)
 
 Pour résumer, on a donc d’abord des transactions qui sont créées. Ensuite, elles sont regroupées dans un bloc. Ensuite, un mineur valide ce bloc en dépensant de l’électricité. Enfin, ce bloc est ajouté à la blockchain, et les transactions qu’il contient deviennent [confirmées](https://planb.academy/resources/glossary/confirmation).
+
+### Pourquoi les mineurs minent
 
 Si des mineurs consomment de l’électricité, ce n’est pas par bénévolat. Ils le font parce qu’il y a une récompense. Quand un mineur valide un bloc, il reçoit deux types de revenus. D’un côté, il reçoit des bitcoins nouvellement créés. De l’autre, il récupère les [frais](https://planb.academy/resources/glossary/transaction-fees) payés par les utilisateurs dans les transactions incluses dans le bloc. Autrement dit, le mineur est rémunéré à la fois par une création monétaire programmée, et par un marché de frais.
 
@@ -99,11 +107,11 @@ Avant de comprendre ce qu'est le minage de Bitcoin, il faut d’abord suivre le 
 
 Sur Bitcoin, une transaction est une structure de données qui transfère la propriété de bitcoins d'un utilisateur à un autre. Concrètement, elle consomme des `outputs` de transactions passées (ce qu'on appelle des [UTXOs](https://planb.academy/resources/glossary/utxo)) en les référençant comme `inputs`, puis elle crée de nouveaux `outputs` qui définissent à qui appartiennent désormais ces bitcoins et sous quelles conditions ils pourront être dépensés plus tard.
 
-![Image](assets/fr/001.webp)
+![Deux transactions : un output de TX #1, 110 000 sats, est dépensé comme input de TX #2, qui crée deux nouveaux outputs.](assets/fr/001.webp)
 
 Un point important sur Bitcoin est l’autorisation de dépenser. Les bitcoins ne sont pas dans un compte, comme pourrait l'être votre argent à la banque, mais ils sont verrouillés par des conditions de dépense. Lorsqu’un [portefeuille](https://planb.academy/resources/glossary/wallet) veut utiliser un UTXO comme `input`, il doit fournir une preuve cryptographique qui atteste qu'il a bien le droit de le déverrouiller. Cette preuve prend souvent la forme d’une [signature numérique](https://planb.academy/resources/glossary/digital-signature) produite à partir d’une [clé privée](https://planb.academy/resources/glossary/private-key). C’est pour cette raison que les bitcoiners insistent sur la nécessité de sécuriser vos clés privées : ce sont elles qui permettent de déverrouiller l’accès à vos bitcoins et, par conséquent, de les dépenser.
 
-![Image](assets/fr/002.webp)
+![Un UTXO de 110 000 sats verrouillé par une clé publique, et la clé privée correspondante qui le déverrouille pour le dépenser.](assets/fr/002.webp)
 
 La signature numérique dans Bitcoin joue ainsi deux rôles importants :
 - **Autoriser la dépense** : elle prouve que l’utilisateur possède la clé privée attendue par la condition de dépense de l’UTXO ;
@@ -124,7 +132,7 @@ Quand vous envoyez une transaction depuis un portefeuille, celui-ci la transmet 
 
 Si la transaction passe tous ces contrôles, le nœud la propage aux autres nœuds du réseau avec lesquels il est connecté. Eux-mêmes la vérifient à leur tour et la relaient, et ainsi de suite. En quelques secondes, la transaction est propagée et devient connue de l’ensemble, ou du moins d’une large partie, du réseau Bitcoin.
 
-![Image](assets/fr/003.webp)
+![Un portefeuille envoie une transaction à un nœud, qui la relaie à ses pairs, qui la relaient à leur tour dans le réseau.](assets/fr/003.webp)
 
 ### La mempool : la salle d’attente des transactions
 
@@ -132,7 +140,7 @@ Entre le moment où une transaction est diffusée et le moment où elle est conf
 
 Point important : il n’existe pas une mempool unique, mais des mempools. En effet, chaque nœud maintient la sienne, avec ses propres contraintes locales. Cela implique qu’à un instant donné, deux nœuds peuvent avoir des contenus de mempool légèrement différents (selon ce qu’ils ont reçu, ce qu’ils ont rejeté ou ce qu’ils ont purgé).
 
-![Image](assets/fr/004.webp)
+![Trois nœuds connectés, chacun avec sa propre mempool de transactions en attente : il n’existe pas de mempool unique.](assets/fr/004.webp)
 
 À ce stade, on a donc un réseau qui connaît la transaction, l’a vérifiée, et la garde en mémoire en attendant qu’elle soit confirmée. Mais la confirmation de cette transaction n'arrivera que lorsqu'un mineur l’insère dans un bloc et que ce bloc est accepté par le réseau.
 
@@ -148,7 +156,7 @@ C’est le rôle de la blockchain : un registre public qui contient l’historiq
 
 Ce registre ne peut pas être réécrit grâce à un principe simple : chaque bloc inclut l’empreinte cryptographique (le [hash](https://planb.academy/resources/glossary/hash-function)) du bloc précédent. Ainsi, les blocs s’enchaînent : si vous modifiez un bloc du passé, son empreinte change, ce qui casse le lien avec le bloc suivant, ce qui casse le lien avec le bloc d’après, etc. C’est cette chaîne de dépendances qui donne son nom à la "*blockchain*".
 
-![Image](assets/fr/005.webp)
+![Trois blocs de transactions chaînés, chacun contenant l’empreinte du bloc précédent, ce qui les lie en une blockchain.](assets/fr/005.webp)
 
 Une fois que l'on a compris ces principes de base de Bitcoin, on peut décrire l’objectif d’un mineur de manière plus concrète : construire un nouveau bloc qui prolonge la chaîne existante, en y inscrivant des transactions en attente, puis tenter de le rendre valide (c'est la fameuse "*[preuve de travail](https://planb.academy/resources/glossary/proof-of-work)*" que l'on étudiera dans un prochain chapitre). Mais d'abord, découvrons ensemble dans le chapitre suivant comment est construit un bloc candidat.
 
@@ -170,7 +178,7 @@ Un bloc Bitcoin se compose donc de deux grandes parties :
 * une liste de transactions ;
 * une entête de bloc, qui sert, en quelque sorte, de carte d’identité du bloc.
 
-![Image](assets/fr/006.webp)
+![Un bloc Bitcoin en deux parties : un entête en haut, suivi de la liste des transactions.](assets/fr/006.webp)
 
 L’entête est essentielle, car c’est elle qui est utilisée comme base pour la preuve de travail : dans Bitcoin, on ne mine pas directement un bloc entier ; on mine uniquement l’entête d'un bloc, qui résume les informations nécessaires pour lier le bloc à la chaîne et engager son contenu. Pour que l’entête puisse représenter l’ensemble des transactions, Bitcoin utilise un outil cryptographique : l’[arbre de Merkle](https://planb.academy/resources/glossary/merkle-tree).
 
@@ -183,7 +191,7 @@ Le principe est le suivant :
 * on regroupe ces empreintes deux par deux, on les met bout à bout, puis on les hache de nouveau pour obtenir une nouvelle couche d’empreintes ;
 * on répète cette opération jusqu’à obtenir une seule empreinte finale : la racine de Merkle.
 
-![Image](assets/fr/007.webp)
+![Arbre de Merkle : quatre transactions sont hachées, les empreintes appariées, concaténées et rehachées jusqu’à une racine de Merkle.](assets/fr/007.webp)
 
 Ainsi, si une seule transaction change, même d’un seul bit, cela entraîne une modification de son empreinte, laquelle se propage jusqu'à la racine de Merkle. Or cette racine est incluse dans l’entête du bloc. Donc modifier une transaction passée revient à modifier l’entête du bloc dans lequel elle est incluse, et donc l’empreinte du bloc, puis le lien avec les blocs suivants.
 
@@ -237,21 +245,21 @@ Comprendre le processus du minage, c'est assez simple. Cela tient en 3 notions q
 
 Une fonction de hachage est un outil qui prend un message en entrée et produit une sortie de taille fixe, qu'on appelle "*empreinte*" ou "*hash*".
 
-![Image](assets/fr/010.webp)
+![Le message Plan ₿ Academy passe dans SHA256 et en ressort sous forme d’empreinte de taille fixe, dad570...71838b.](assets/fr/010.webp)
 
 La fonction de hachage est intéressante dans des systèmes informatiques, car elle dispose de certaines propriétés :
 
 * Si vous changez un seul bit de l’entrée, l’empreinte obtenue en sortie change totalement et de manière imprévisible ;
 
-![Image](assets/fr/011.webp)
+![Plan ₿ Academy et plan ₿ Academy ne diffèrent que par la casse de la première lettre, mais SHA256 donne deux empreintes totalement différentes.](assets/fr/011.webp)
 
 * Il est impossible de remonter de la sortie vers l’entrée : la fonction est irréversible ;
 
-![Image](assets/fr/012.webp)
+![SHA256 transforme Plan ₿ Academy en dad570...71838b, mais la flèche de retour barrée montre que l’empreinte est irréversible.](assets/fr/012.webp)
 
 * Il est impossible de trouver deux messages différents qui donnent exactement la même empreinte.
 
-![Image](assets/fr/013.webp)
+![Deux messages différents, m1 et m2, donnant la même empreinte : la collision qu’une fonction de hachage doit rendre introuvable.](assets/fr/013.webp)
 
 La fonction de hachage utilisée dans Bitcoin pour le minage est `SHA256`, appliquée deux fois de suite. On parle de double [SHA256](https://planb.academy/resources/glossary/sha256), noté `SHA256d`. C’est cette double application qui produit l’empreinte du bloc.
 
@@ -261,7 +269,7 @@ hash = SHA256(SHA256(message))
 
 Dans notre cas, le `message` correspond en fait à l’entête du bloc, que vous avez vu au chapitre précédent. Pour rappel, l’entête est une petite structure qui résume tout ce qu'il y a dans le bloc.
 
-![Image](assets/fr/014.webp)
+![SHA256d : l’entête du bloc est haché avec SHA256, puis le résultat est haché une seconde fois avec SHA256.](assets/fr/014.webp)
 
 ### La preuve de travail : trouver une empreinte inférieure à une cible
 
@@ -278,7 +286,7 @@ Autrement dit, un bloc est valide si :
 SHA256d(block_header) <= target
 ```
 
-![Image](assets/fr/015.webp)
+![L’entête du bloc passe dans SHA256d : si son empreinte est au-dessus de la cible, le bloc est invalide ; égale ou inférieure, il est valide.](assets/fr/015.webp)
 
 La cible est un nombre de 256 bits. Comme l’empreinte produite par `SHA256d` fait aussi 256 bits, on peut les comparer comme deux nombres. Plus la cible est basse, plus la condition à remplir est difficile, car il existe moins de résultats possibles en dessous de ce seuil. À l’inverse, plus la cible est élevée, plus la condition est facile à satisfaire, et plus le minage d’un bloc devient simple. Nous détaillerons dans les prochains chapitres comment cette cible est déterminée.
 
@@ -294,7 +302,7 @@ Reste une question pratique : si l'entête du bloc candidat construit par le min
 
 Rappelez-vous la première propriété d’une fonction de hachage : modifier un seul bit de l’entrée suffit à produire une empreinte de sortie totalement différente et imprévisible. Chaque calcul de hash s’apparente donc à un tirage aléatoire.
 
-![Image](assets/fr/016.webp)
+![Plan ₿ Academy et plan ₿ Academy ne diffèrent que par la casse de la première lettre, mais SHA256 donne deux empreintes totalement différentes.](assets/fr/016.webp)
 
 Pour tenter à nouveau sa chance, le mineur n’a pas besoin de modifier entièrement l’entête de son bloc candidat : il lui suffit d’en changer une infime partie, car le moindre bit différent entraînera une empreinte complètement nouvelle, et potentiellement valide si elle est inférieure à la cible.
 
@@ -307,7 +315,7 @@ Le processus de minage est donc très simple :
 - il recommence ;
 - etc.
 
-![Image](assets/fr/017.webp)
+![Boucle de minage : si l’empreinte de l’entête dépasse la cible, le bloc est invalide, alors le mineur change le nonce et rehache.](assets/fr/017.webp)
 
 En réalité, le nonce n’est pas le seul champ que l’on peut modifier. Toute modification au sein des transactions d'un bloc entraîne un changement de la racine de l’arbre de Merkle, et donc une modification de l’entête de ce bloc. Avec la puissance de calcul moderne, parcourir les 4,29 milliards de valeurs possibles du nonce peut se faire relativement rapidement. C’est pourquoi il existe un autre champ, que l’on appelle généralement "*[extra-nonce](https://planb.academy/resources/glossary/extra-nonce)*", qui permet de démultiplier encore les possibilités de variation de l’entête. Nous reviendrons plus en détail sur ce mécanisme dans un prochain chapitre.
 
@@ -329,7 +337,7 @@ La preuve de travail permet également à Bitcoin d’obtenir un consensus sans 
 
 Dans Bitcoin, la "*majorité*" n’est pas le plus grand nombre de participants, mais la **chaîne qui cumule le plus de travail**. Comme l’écrit Satoshi, c’est un principe "*un CPU = une voix*", c’est-à-dire un vote pondéré par la puissance de calcul réellement dépensée pour produire des blocs valides. Ainsi, déployer des milliers de nœuds n’apporte aucun avantage en soi sur Bitcoin. Sans puissance de calcul supplémentaire, on n’accumule pas davantage de preuve de travail, et l’[attaque Sybil](https://planb.academy/resources/glossary/sybil-attack) devient inutile, tandis que la règle de décision reste objective et ne nécessite aucune identification des participants.
 
-![Image](assets/fr/018.webp)
+![Section 4, Proof-of-Work, du white paper de Bitcoin : le nonce, les blocs chaînés et la règle « un CPU, une voix ».](assets/fr/018.webp)
 
 [Nakamoto, S. (2008). *Bitcoin: A Peer-to-Peer Electronic Cash System.*](https://bitcoin.org/bitcoin.pdf)
 
@@ -348,13 +356,13 @@ La preuve de travail n’a pas été inventée pour Bitcoin. [Satoshi Nakamoto](
 
 À la fin des années 1990, le problème du spam des e-mails devient important. En effet, si envoyer un e-mail coûte presque zéro, un spammeur peut en envoyer des millions. Mais si chaque message exige un petit effort de calcul, envoyer un seul message légitime reste facile pour un utilisateur normal, tandis qu’envoyer des millions de messages devient très cher.
 
-C’est l’objectif de [Hashcash](https://planb.academy/resources/glossary/hashcash), proposé par Adam Back en 1997, que l'on considère comme l'invention du principe de preuve de travail. Le principe de Hashcash ressemble fortement au minage : produire un hash qui respecte une condition (avoir un certain nombre de zéros en début d’empreinte). La preuve accompagne ensuite le message et peut être vérifiée très rapidement par le destinataire. En cas de réception d’un e-mail ne contenant pas cette preuve, celui-ci peut être immédiatement considéré comme du spam, et donc filtré. Les spammeurs sont alors contraints de dépenser une quantité d’énergie considérable pour envoyer des millions de messages, ce qui réduit drastiquement (voire annule complètement) la rentabilité de ce type d’opérations, qu’elles soient marketing ou frauduleuses.
+C’est l’objectif de [Hashcash](https://planb.academy/resources/glossary/hashcash), proposé par Adam Back en 1997, que l'on considère comme la première application pratique du principe de preuve de travail. Le principe de Hashcash ressemble fortement au minage : produire un hash qui respecte une condition (avoir un certain nombre de zéros en début d’empreinte). La preuve accompagne ensuite le message et peut être vérifiée très rapidement par le destinataire. En cas de réception d’un e-mail ne contenant pas cette preuve, celui-ci peut être immédiatement considéré comme du spam, et donc filtré. Les spammeurs sont alors contraints de dépenser une quantité d’énergie considérable pour envoyer des millions de messages, ce qui réduit drastiquement (voire annule complètement) la rentabilité de ce type d’opérations, qu’elles soient marketing ou frauduleuses.
 
 De nos jours, Hashcash n’est pas utilisé pour les e-mails. Le filtrage du spam repose désormais en grande partie sur des systèmes centralisés. L’intérêt de Hashcash par rapport aux solutions actuelles réside dans le fait qu’il ne nécessite aucune centralisation du filtrage : chacun pourrait en ajuster les paramètres selon ses propres critères. Il ne requiert pas non plus d’identification, puisque la recherche d’un hash peut être effectuée de manière anonyme, et surtout, il ne s’appuie pas sur un système de réputation, lequel tend rapidement à introduire des formes de filtrage subjectives.
 
 Hashcash ne cherchait pas à créer de la monnaie. Il cherchait à imposer un coût marginal à une action numérique facilement automatisable.
 
-![Image](assets/fr/008.webp)
+![Hashcash : un email envoyé avec une preuve de travail est accepté, celui d’un spammeur sans preuve est rejeté.](assets/fr/008.webp)
 
 ### Bit Gold
 
@@ -366,7 +374,7 @@ Bit Gold n’a pas abouti à un système déployé comme Bitcoin, mais il contie
 
 Hal Finney propose en 2004 RPOW (*Reusable Proofs of Work*). L’idée est de produire des preuves de travail qui pourraient ensuite être échangées, plutôt que d’être simplement consommées. RPOW visait à créer des jetons numériques basés sur la preuve de travail, avec un système permettant de vérifier et de transférer ces jetons sans les dupliquer. RPOW, là encore, ne résout pas de façon satisfaisante le problème d’un registre totalement décentralisé comme Bitcoin le fera plus tard, mais il reste l'un des grands précurseurs de Bitcoin.
 
-![Image](assets/fr/009.webp)
+![La page web Reusable Proofs of Work de Hal Finney, présentant les jetons RPOW basés sur hashcash et indiquant la fin du projet.](assets/fr/009.webp)
 
 Hashcash, Bit Gold et RPOW utilisent la preuve de travail pour imposer un coût et créer une forme de rareté. Bitcoin reprend ce mécanisme, mais lui donne un rôle central et collectif : la preuve de travail ne sert pas seulement à créer quelque chose, elle sert à départager qui a le droit d’écrire la prochaine page du registre (le prochain bloc), et à rendre ce registre coûteux à falsifier.
 
@@ -377,7 +385,7 @@ Dans les chapitres précédents, vous avez vu le cœur de la preuve de travail :
 
 Bitcoin vise un rythme moyen d’un bloc trouvé toutes les 10 minutes. Ce rythme n’est évidemment pas une promesse à la seconde près. En pratique, certains blocs sont trouvés quelques secondes après le précédent, quand d’autres le sont après plus d'une heure. Ce qui importe ici, c’est la moyenne sur une période suffisamment longue.
 
-![Image](assets/fr/019.webp)
+![Une chaîne de blocs avec 10 minutes indiquées entre chacun : Bitcoin vise un bloc toutes les 10 minutes en moyenne.](assets/fr/019.webp)
 
 Cette variabilité découle du caractère probabiliste du minage : chaque hachage est un essai indépendant, avec une probabilité constante (à cible inchangée) de produire un résultat inférieur à la cible. On peut donc le comparer à une loterie au tirage continu : plus les mineurs effectuent de hachages par seconde, plus le délai attendu avant l’apparition d’un bloc valide diminue, mais sans jamais supprimer l’aléa d’un tirage à l’autre.
 
@@ -387,15 +395,15 @@ Même si l'on n'a aucune preuve de cela, Satoshi Nakamoto a sûrement choisi 10 
 
 Lorsqu’un mineur trouve un bloc valide, il le diffuse immédiatement à ses pairs. Les nœuds qui le reçoivent vérifient sa validité (transactions, preuve de travail, règles de consensus...), puis le relaient à leur tour. Cette propagation prend un certain temps, limité par la latence d'Internet, la bande passante, et la capacité de chaque nœud à vérifier le bloc.
 
-![Image](assets/fr/020.webp)
+![Un mineur diffuse son nouveau bloc à ses pairs, qui le relaient de proche en proche ; les nœuds éloignés ne l’ont pas encore reçu.](assets/fr/020.webp)
 
 Si, durant ce délai de diffusion, un autre mineur découvre lui aussi un bloc valide à la même hauteur, le réseau peut se retrouver temporairement scindé : une partie des nœuds et des mineurs se base sur le bloc A, tandis que l’autre se base sur le bloc B. C'est une division temporaire du réseau.
 
-![Image](assets/fr/021.webp)
+![Deux mineurs trouvent un bloc en même temps : les nouveaux blocs A et B se propagent dans deux parties du réseau, qui se divise.](assets/fr/021.webp)
 
 Ces divisions ne sont pas catastrophiques. Le consensus de Nakamoto prévoit qu’à terme, une seule branche l’emportera : celle qui accumule le plus de travail. En effet, dès qu’un nouveau bloc est miné par-dessus le bloc A par exemple, l’ensemble du réseau se resynchronise sur cette branche et abandonne le bloc B, qui devient alors un "*[stale block](https://planb.academy/resources/glossary/stale-block)*", parfois appelé à tort un "*bloc orphelin*" dans le langage courant.
 
-![Image](assets/fr/022.webp)
+![Une bifurcation au bloc 4 : la chaîne s’allonge sur le bloc 4 A avec les blocs 5 et 6, tandis que le bloc 4 B est abandonné (stale).](assets/fr/022.webp)
 
 En revanche, elles ont un coût : pendant quelques minutes, une fraction des mineurs travaille sur une branche qui sera abandonnée. Ce travail est alors gaspillé du point de vue de la sécurité globale, car il n’a pas contribué à la chaîne finale. Plus l'intervalle entre chaque bloc est rapide, plus la probabilité de ces divisions augmente, puisque le temps de propagation représente une part plus importante du temps entre chaque bloc.
 
@@ -417,7 +425,7 @@ Bitcoin résout ce problème avec un mécanisme d’ajustement périodique de la
 
 L’objectif de ce mécanisme est de ramener le temps moyen de production d’un bloc autour de 10 minutes, alors que le hashrate global du réseau varie en permanence, en raison de machines qui se débranchent ou, au contraire, de nouvelles machines qui sont ajoutées.
 
-![Image](assets/fr/023.webp)
+![L’empreinte de l’entête est comparée à une cible ajustée tous les 2016 blocs : au-dessus, le bloc est invalide, en dessous, valide.](assets/fr/023.webp)
 
 Le calcul se fait à partir du temps observé pour la période écoulée :
 * si les 2016 derniers blocs ont été trouvés trop vite, cela signifie que le hashrate a augmenté pendant cette période ; Bitcoin rend alors la condition plus difficile en abaissant la cible pour la prochaine période ;
@@ -492,7 +500,7 @@ C’est précisément cet événement (l’ajout effectif du bloc à la blockcha
 - **la [subvention de bloc](https://planb.academy/resources/glossary/block-subsidy)** ;
 - **les frais de transaction**.
 
-![Image](assets/fr/024.webp)
+![La récompense de bloc se compose de deux parties additionnées : la subvention de bloc et les frais de transaction.](assets/fr/024.webp)
 
 Voyons ensemble à quoi correspondent ces deux parties de la récompense.
 
@@ -511,7 +519,7 @@ Le second rôle est lié à la distribution de la monnaie. Toute nouvelle monnai
 
 En revanche, puisque ces bitcoins sont créés à partir de rien, leur valeur ne provient pas de nulle part. En augmentant la quantité de monnaie en circulation, la subvention dilue mécaniquement la valeur des bitcoins déjà existants. Elle introduit donc une forme d’inflation monétaire. Nous verrons toutefois dans le prochain chapitre que cette subvention est destinée à disparaître progressivement, et qu’à terme, cette inflation cessera.
 
-![Image](assets/fr/025.webp)
+![L’offre en circulation passe de quatre à huit bitcoins, chacun dessiné plus petit : la nouvelle émission dilue les pièces existantes.](assets/fr/025.webp)
 
 ### Les frais de transaction
 
@@ -530,11 +538,11 @@ Autrement dit, l’utilisateur engage en inputs des bitcoins qui lui appartienne
 
 Prenons un exemple. Une transaction consomme deux inputs, l’un de `100 000 sats` et l’autre de `150 000 sats`, et crée trois outputs de `35 000 sats`, `42 000 sats` et `170 000 sats`.
 
-![Image](assets/fr/027.webp)
+![Une transaction avec deux inputs de 100 000 et 150 000 sats et trois outputs de 35 000, 42 000 et 170 000 sats.](assets/fr/027.webp)
 
 La somme des inputs est donc de `250 000 sats`, tandis que la somme des outputs est de `247 000 sats`. Cela signifie que `3 000 sats` ont été consommés en inputs sans être recréés en outputs : ce montant correspond aux frais proposés par cette transaction.
 
-![Image](assets/fr/028.webp)
+![Même transaction : 250 000 sats en inputs, 247 000 en outputs ; la différence de 3 000 sats constitue les frais laissés au mineur.](assets/fr/028.webp)
 
 Si un mineur inclut cette transaction dans un bloc valide, il aura le droit de récupérer ces `3 000 sats`, en plus des frais de toutes les autres transactions incluses dans le bloc. En revanche, il n’existe aucun lien direct on-chain entre la transaction qui paie les frais et les sats effectivement perçus par le mineur. Techniquement, les `3 000 sats` de frais sont détruits, et, en contrepartie, le mineur obtient le droit de recréer la même somme pour lui-même.
 
@@ -542,7 +550,7 @@ Si un mineur inclut cette transaction dans un bloc valide, il aura le droit de r
 
 Un bloc n’est pas limité par le nombre de transactions, mais par sa capacité totale (aujourd’hui, en pratique, par le poids du bloc). Certaines transactions prennent plus de place que d’autres : une transaction avec de nombreux inputs et outputs sera plus volumineuse qu’une transaction simple avec un seul input et deux outputs. Les scripts utilisés vont aussi influencer la taille.
 
-![Image](assets/fr/026.webp)
+![Deux transactions d’un bloc : l’une à 1 input et 2 outputs prend peu de place, l’autre à 3 inputs et 4 outputs davantage.](assets/fr/026.webp)
 
 Deux transactions peuvent donc payer le même montant de frais en valeur absolue, mais ne pas être équivalentes économiquement du point de vue du mineur. Si l’une est deux fois plus grosse, elle coûte deux fois plus d’espace dans le bloc. Or l’espace est rare : le mineur cherche donc à maximiser ses revenus par unité d’espace.
 
@@ -581,7 +589,7 @@ Le halving est un événement programmé dans le protocole Bitcoin qui réduit d
 
 Lors du lancement de Bitcoin en 2009, la subvention de bloc était fixée à 50 BTC pour chaque bloc miné. Depuis, cette subvention a été divisée par deux à plusieurs reprises, lors de chaque halving.
 
-![Image](assets/fr/029.webp)
+![La subvention de bloc divisée par deux à chaque halving, montrée par une pile de bitcoins réduite de 50 à 25 puis à 12,5.](assets/fr/029.webp)
 
 Le halving n’est pas déclenché par une date, mais par la hauteur de bloc. Il est exécuté **tous les 210 000 blocs**. Comme Bitcoin vise un intervalle moyen d’environ 10 minutes par bloc, 210 000 blocs correspondent à peu près à quatre ans.
 
@@ -632,7 +640,7 @@ L’arrêt définitif de la subvention de bloc interviendra à la hauteur de blo
 
 Comme la subvention de bloc suit une suite géométrique de raison 1/2 à chaque halving, la création monétaire a été extrêmement élevée aux débuts de Bitcoin, puis décroît très rapidement. Dès le 7ᵉ halving, plus de 99 % des bitcoins auront déjà été mis en circulation. Le franchissement de ce seuil des 99 % devrait avoir lieu entre 2032 et 2036. Cela veut dire qu'il faudra ensuite plus de 100 ans pour miner le dernier 1 % des bitcoins restants. Si l’inflation monétaire était donc très forte au lancement de Bitcoin afin de permettre une distribution large de la monnaie, elle est aujourd’hui très faible et continuera de décroître, jusqu’à atteindre une véritable monnaie dure, dont l’offre en circulation ne pourra plus augmenter.
 
-![Image](assets/fr/030.webp)
+![Graphique par hauteur de bloc : la subvention est divisée par deux tous les 210 000 blocs, l’offre plafonne vers 21 millions de BTC.](assets/fr/030.webp)
 
 ### Pourquoi il n’y aura jamais 21 millions de BTC ?
 
@@ -662,7 +670,7 @@ Il reste toutefois une question : par quel mécanisme le mineur perçoit-il cett
 
 Nous l’avons vu dans la première partie du cours : chaque bloc Bitcoin contient une liste de transactions en attente qu’il va venir confirmer. La toute première d’entre elles est toujours la [transaction coinbase](https://planb.academy/resources/glossary/coinbase-transaction). C’est elle qui permet au mineur gagnant de percevoir sa récompense.
 
-![Image](assets/fr/031.webp)
+![La première transaction d’un bloc, la coinbase, verse au mineur la subvention de bloc plus les frais des transactions du bloc.](assets/fr/031.webp)
 
 À première vue, elle ressemble à une transaction Bitcoin classique : elle possède un [TXID](https://planb.academy/resources/glossary/txid-transaction-identifier), des outputs, et elle est incluse dans l’arbre de Merkle du bloc. Toutefois, elle se distingue par un point important : elle ne dépense aucun véritable UTXO existant.
 
@@ -670,7 +678,7 @@ Dans une transaction Bitcoin classique, les `inputs` référencent des outputs n
 
 C’est précisément ce mécanisme qui permet à la fois d’introduire de nouveaux bitcoins en circulation via la subvention de bloc, et de créditer le mineur des frais associés aux transactions incluses dans le bloc. La transaction coinbase ne peut pas référencer de véritable UTXO existant (en réalité, elle référence un UTXO fictif), puisque son rôle est justement de créer une partie de la valeur (la subvention) et de récupérer l’autre partie (les frais), sans les recevoir d’une transaction précédente. Pour que l’ensemble reste cohérent, la part correspondant aux frais doit exactement égaler la somme des bitcoins consommés en inputs mais non recréés en outputs dans les autres transactions du bloc.
 
-![Image](assets/fr/032.webp)
+![Une transaction coinbase sans véritable input, dont les outputs créent de nouveaux bitcoins.](assets/fr/032.webp)
 
 Cette transaction n’est pas optionnelle. Un bloc qui ne contient pas de transaction coinbase est invalide et sera systématiquement rejeté par les nœuds du réseau.
 
@@ -701,7 +709,7 @@ Directement suivi du faux index :
 0xffffffff
 ```
 
-![Image](assets/fr/033.webp)
+![Hexadécimal brut d’une transaction coinbase, son faux input surligné : un TXID entièrement à zéro suivi de l’index ffffffff.](assets/fr/033.webp)
 
 Dans le protocole Bitcoin de base, tel que décrit par Satoshi Nakamoto, ce faux input constitue la seule contrainte imposée à la transaction coinbase.
 
@@ -717,13 +725,13 @@ Au fil du temps, la transaction coinbase est devenue un point d’insertion part
 
 #### Le BIP-34
 
-Le [BIP-34](https://planb.academy/resources/glossary/bip0034) est un [soft fork](https://planb.academy/resources/glossary/soft-fork) déployé en mars 2013, à partir du bloc 227 930, qui a introduit la version 2 des blocs Bitcoin. Cette nouvelle version impose que chaque bloc inclue, dans le `scriptSig` de la transaction coinbase, la hauteur du bloc en cours de création.
+Le [BIP-34](https://planb.academy/resources/glossary/bip0034) est un [soft fork](https://planb.academy/resources/glossary/soft-fork) déployé en mars 2013, à partir du bloc 227 931, qui a introduit la version 2 des blocs Bitcoin. Cette nouvelle version impose que chaque bloc inclue, dans le `scriptSig` de la transaction coinbase, la hauteur du bloc en cours de création.
 
 Cette évolution permet, d’une part, de clarifier la manière dont le réseau s’accorde pour faire évoluer la structure des blocs et les règles de consensus. D’autre part, elle force l’unicité de chaque bloc ainsi que de chaque transaction coinbase.
 
 Ainsi, le `scriptSig` de la coinbase n’est pas totalement libre. Depuis l’activation du BIP-34, il est simplement contraint de commencer par la hauteur du bloc dans lequel cette transaction coinbase est incluse.
 
-![Image](assets/fr/035.webp)
+![Une transaction coinbase dont l’input contient désormais la hauteur du bloc, 932214, comme l’exige BIP-34.](assets/fr/035.webp)
 
 #### L’extra-nonce
 
@@ -731,7 +739,7 @@ Nous l’avons vu dans les premiers chapitres de ce cours : dans l’entête de 
 
 Comme la transaction coinbase offre un champ libre via le `scriptSig` de son input, la solution utilisée pour étendre l’espace du nonce consiste à exploiter une partie de ce `scriptSig`. C’est ce que l’on appelle généralement l’extra-nonce. En modifiant l’extra-nonce, le mineur modifie le `scriptSig` de la coinbase, donc l’identifiant de cette transaction, puis la racine de Merkle du bloc, et enfin l’entête du bloc lui-même. Il obtient ainsi un nouvel espace de recherche de hachages à explorer, sans avoir à toucher aux autres composantes de son bloc candidat.
 
-![Image](assets/fr/036.webp)
+![La même transaction coinbase, son input contenant désormais la hauteur de bloc 932214 plus un extra-nonce.](assets/fr/036.webp)
 
 #### L’identification des pools et des mineurs
 
@@ -739,7 +747,7 @@ Aujourd’hui, une part très importante du hashrate mondial est organisée au s
 
 Pour des raisons opérationnelles, les pools de minage exploitent également le champ libre du `scriptSig` de l’input de la coinbase pour y insérer différentes informations. Celles-ci varient selon les pools et selon le protocole réseau utilisé, mais on y retrouve généralement un identifiant unique (souvent un extra-nonce structuré en plusieurs sous-parties) attribué à chaque hacheur afin d’éviter la duplication du travail au sein de la pool. On y ajoute généralement un tag d’identification de la pool, utilisé pour l’attribution publique des blocs trouvés, les statistiques de minage, et d’autres besoins de suivi.
 
-![Image](assets/fr/037.webp)
+![La même transaction coinbase, son input contenant désormais la hauteur de bloc, un extra-nonce et le tag de pool F2Pool.](assets/fr/037.webp)
 
 #### L’engagement de SegWit
 
@@ -747,11 +755,11 @@ Depuis le soft fork SegWit activé en 2017, les données de témoins (c’est-à
 
 Pour cela, les témoins sont regroupés au sein d’un autre arbre de Merkle dédié, dont la racine est ensuite engagée dans la transaction coinbase via un output `OP_RETURN`.
 
-![Image](assets/fr/038.webp)
+![La même transaction coinbase avec un second output, un OP_RETURN qui porte l’engagement des témoins SegWit.](assets/fr/038.webp)
 
 Je ne détaillerai pas davantage ce mécanisme dans ce cours, car il sort de son périmètre, mais retenez simplement que depuis l’introduction de SegWit, la transaction coinbase sert de support pour ancrer dans le bloc une empreinte résumant l’ensemble des témoins SegWit. Les témoins sont placés dans un arbre de Merkle indépendant, la racine de cet arbre est inscrite dans un output de la transaction coinbase, et cette transaction coinbase est elle-même incluse dans l’arbre de Merkle principal avec toutes les autres transactions, dont la racine figure dans l’entête du bloc. C'est de cette manière qu'on engage les témoins, pourtant séparés, dans l'entête.
 
-![Image](assets/fr/039.webp)
+![Bloc SegWit : la racine de l’arbre de Merkle des témoins va dans la coinbase, feuille de l’arbre dont la racine est dans l’entête.](assets/fr/039.webp)
 
 #### Les messages arbitraires
 
@@ -765,19 +773,19 @@ Ce message, présent dans le bloc de Genèse (le tout premier bloc de Bitcoin) e
 5468652054696d65732030332f4a616e2f32303039204368616e63656c6c6f72206f6e206272696e6b206f66207365636f6e64206261696c6f757420666f722062616e6b73
 ```
 
-![Image](assets/fr/034.webp)
+![La une du Times du 3 janvier 2009, « Chancellor on brink of second bailout for banks », citée dans le bloc de genèse.](assets/fr/034.webp)
 
 ### La période de maturité
 
 Une fois le bloc miné et diffusé, la transaction coinbase apparaît dans la blockchain comme n’importe quelle autre transaction. Elle crée des UTXOs au bénéfice du mineur gagnant, lui permettant de récupérer sa récompense. Toutefois, ces UTXOs ne sont pas immédiatement dépensables : ils sont soumis à une [période de maturité](https://planb.academy/resources/glossary/maturity-period). Cette maturité est fixée à 100 blocs après le bloc qui contient la coinbase. Concrètement, la transaction coinbase doit donc totaliser 101 confirmations pour que ses outputs deviennent dépensables par le mineur gagnant.
 
-![Image](assets/fr/040.webp)
+![La même transaction coinbase, ses outputs de récompense bloqués par un cadenas et un sablier pendant 100 blocs, la période de maturité.](assets/fr/040.webp)
 
 L’objectif de cette règle est de limiter l’impact des réorganisations de chaîne sur l’économie. Comme nous l’avons vu dans les chapitres précédents, il arrive qu’à une même hauteur, deux blocs valides distincts soient trouvés presque simultanément par des mineurs différents. Pendant un court instant, le réseau peut alors se scinder : certains nœuds reçoivent d’abord le bloc A, tandis que d’autres voient d’abord le bloc B. Puis, au fil des blocs suivants, l’une des deux branches accumule davantage de travail et devient la branche de référence. L’autre branche est abandonnée et ses blocs deviennent obsolètes. Les transactions qu’elle contenait peuvent alors, en théorie, retourner dans les mempools en attente de confirmation.
 
 Dans la pratique, cela arrive rarement, car le marché des frais conduit souvent à retrouver quasiment les mêmes transactions dans deux blocs concurrents à une même hauteur. C’est notamment pour cette raison qu’il est courant de considérer qu’une transaction Bitcoin devient immuable après six confirmations : les réorganisations de plus de six blocs sont si peu probables qu’on peut raisonnablement les considérer comme impossibles.
 
-![Image](assets/fr/041.webp)
+![Une chaîne divisée au bloc 4 : la branche A s’allonge avec les blocs 5 et 6, tandis que le bloc concurrent 4 B est abandonné.](assets/fr/041.webp)
 
 Le problème posé par ces réorganisations dans le cas de la transaction coinbase est qu’il ne s’agit pas d’une transaction ordinaire. Elle introduit des bitcoins tous neufs en circulation. Si la récompense de bloc pouvait être dépensée immédiatement, une situation problématique en cascade pourrait apparaître :
 - un mineur dépense des bitcoins issus d’une coinbase,
@@ -824,9 +832,7 @@ Assez vite, des mineurs ont compris que le goulot d’étranglement n’était p
 
 C’est à ce moment-là que la difficulté de minage commence à exploser. Entre mi-2010 et mi-2011, elle est même multipliée par 1 000. Mécaniquement, la spécialisation s’amorce, tout comme les premières formes d’industrialisation, et les utilisateurs normaux, qui se contentent de faire tourner le logiciel Bitcoin sur leur ordinateur personnel, n’ont désormais plus qu’une probabilité très faible de trouver un bloc valide.
 
-![Image](assets/fr/044.webp)
-
-*Source: [CoinWarz.com](https://www.coinwarz.com/mining/bitcoin/hashrate-chart)*
+![Graphique CoinWarz du hashrate de Bitcoin d’août 2010 à août 2011, passant de presque zéro à environ 15 TH/s à l’ère des GPU.](assets/fr/044.webp "Source: CoinWarz.com")
 
 Entre l’ère GPU et l’ère moderne des [ASICs](https://planb.academy/resources/glossary/asic), on observe une phase intermédiaire : l’utilisation de FPGA. Un FPGA est un composant reprogrammable : il peut être configuré pour implémenter directement un circuit logique dédié à un calcul particulier, ici `SHA256d`. L’intérêt est de s’éloigner encore davantage du matériel généraliste (CPU/GPU) pour gagner en efficacité énergétique. Mais rapidement, les améliorations réalisées virtuellement sur les FPGA seront appliquées physiquement aux puces elles-mêmes : c'est l'arrivée des ASICs.
 
@@ -834,9 +840,7 @@ Entre l’ère GPU et l’ère moderne des [ASICs](https://planb.academy/resourc
 
 L’étape finale de la spécialisation du matériel de minage est l’apparition des ASICs (*Application-Specific Integrated Circuits*). Un ASIC est une puce conçue pour une tâche unique. Dans le cas du minage Bitcoin, cette tâche est précisément l’exécution de `SHA256d` à une vitesse maximale et avec une efficacité énergétique optimale. Contrairement à un GPU, un ASIC ne sert pas à faire tourner des jeux, du rendu 3D ou de l’IA. Il sert à hacher, et c'est tout.
 
-![Image](assets/fr/045.webp)
-
-*ASIC S21 XP fabriqué par l'entreprise Bitmain.*
+![Photo d’un Bitmain Antminer S21 XP, une machine de minage ASIC dotée de grands ventilateurs.](assets/fr/045.webp "ASIC S21 XP fabriqué par l'entreprise Bitmain.")
 
 Cette spécialisation a deux conséquences majeures :
 - La première est un saut de performance et d’efficacité. À génération équivalente, un ASIC produit un nombre de hachages par seconde très supérieur à un GPU, pour une consommation plus maîtrisée. Rapidement, miner avec un GPU devient non compétitif : même si cela fonctionne techniquement, le coût électrique dépasse largement les revenus espérés dans la plupart des contextes ;
@@ -860,13 +864,11 @@ Une [ferme de minage](https://planb.academy/resources/glossary/mining-farm), dan
 * filtrer la poussière, contrôler l’humidité, nettoyer ;
 * surveiller en temps réel la performance des machines (températures, erreurs matérielles, baisse de hashrate...).
 
-![Image](assets/fr/043.webp)
-
-*L’un des sept bâtiments dédiés au minage de Bitcoin sur le site de Rockdale de Riot Platforms, à proximité d’Austin, au Texas. Celui-ci est spécifiquement dédié au minage par immersion.*
+![Intérieur d’un grand bâtiment de minage de Riot Platforms à Rockdale, Texas : de longues rangées de cuves d’immersion remplies d’ASIC.](assets/fr/043.webp "L’un des sept bâtiments dédiés au minage de Bitcoin sur le site de Rockdale de Riot Platforms, à proximité d’Austin, au Texas. Celui-ci est spécifiquement dédié au minage par immersion.")
 
 Le minage est désormais porté par des acteurs industriels, parfois cotés en bourse, qui construisent et exploitent des fermes à très grande échelle. On peut notamment citer MARA Holdings (Nasdaq : `MARA`) ou Riot Platforms (Nasdaq : `RIOT`).
 
-![Image](assets/fr/042.webp)
+![Logos de MARA et Riot, deux sociétés cotées qui exploitent de grandes fermes de minage de Bitcoin.](assets/fr/042.webp)
 
 Même sans entrer dans les détails des modèles de rentabilité, il est important de comprendre pourquoi le minage a pris cette forme. La preuve de travail est un mécanisme compétitif : la probabilité de trouver un bloc, et donc de gagner de l'argent, est proportionnelle à la part de hashrate que l’on déploie. Par conséquent, la pression est permanente pour augmenter la puissance de calcul, réduire le coût par unité de calcul et limiter les pertes. Dès lors, les environnements qui offrent de l’électricité moins chère, un climat favorable au refroidissement, ou une infrastructure énergétique abondante, deviennent naturellement plus attractifs.
 
@@ -895,7 +897,7 @@ Les participants à une pool de minage sont alors souvent désignés comme des "
 
 Attention de ne pas confondre la pool de minage avec la ferme de minage. Ce sont deux concepts différents. Comme nous l'avons vu dans le chapitre précédent, une ferme est un site physique où une même entité opère de nombreuses machines de minage. Une pool, elle, est avant tout un regroupement virtuel : des milliers de machines, souvent dispersées géographiquement, travaillent sous une coordination commune. Une ferme peut toutefois participer à une pool, et c’est même souvent le cas.
 
-![Image](assets/fr/048.webp)
+![Une pool de minage qui trouve un bloc, encaisse sa récompense et la répartit en bitcoins entre ses nombreux mineurs.](assets/fr/048.webp)
 
 ### Réduire la variance des revenus
 
@@ -924,7 +926,7 @@ Nous l'avons vu dans le chapitre précédent, au tout début, le minage pouvait 
 
 Les premières pools apparaissent précisément pour répondre à cette nouvelle réalité. Braiins Pool (anciennement Slush Pool / Bitcoin.cz) est la première pool de minage de Bitcoin : elle a miné son premier bloc le 16 décembre 2010. Le succès de cette première pool de minage est rapide, puisqu'en quelques jours seulement, elle obtient près de 3,5 % du hashrate global.
 
-![Image](assets/fr/047.webp)
+![Message de forum de slush du 16 décembre 2010 annonçant son serveur de minage mutualisé, la première pool de minage Bitcoin.](assets/fr/047.webp)
 
 Côté technique, les pools se sont ensuite structurées autour de protocoles de communication spécialisés entre la pool et les mineurs (par exemple [Stratum](https://planb.academy/resources/glossary/stratum), puis Stratum V2), afin d’orchestrer efficacement le travail distribué. Nous évoquerons plus précisément tous ces concepts dans la formation MIN 201.
 
@@ -934,7 +936,7 @@ Côté technique, les pools se sont ensuite structurées autour de protocoles de
 
 Voici un classement, à date, des principales pools de minage et de leur part respective du hashrate. Ce classement est susceptible d’évoluer au moment où vous lirez ce cours. Pour consulter des données actualisées, vous pouvez vous rendre sur le site de [mempool.space](https://mempool.space/graphs/mining/pools).
 
-![Image](assets/fr/046.webp)
+![Camembert de la part de hashrate par pool de minage, mené par Foundry USA à environ 30 %, puis AntPool, ViaBTC et F2Pool.](assets/fr/046.webp)
 
 | Classement | Pool           | Blocs trouvés | Part du hashrate |
 | ---------: | -------------- | ------------: | ---------------: |

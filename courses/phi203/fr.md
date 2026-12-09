@@ -47,7 +47,7 @@ Bienvenue dans ce nouveau cours, je suis heureux que vous ayez pu le suivre.
 Pourquoi intituler ce cours *La liberté en tant que projet social* ? Parce que **la liberté n'est pas une utopie abstraite imaginée par des théoriciens déconnectés.** La tradition libérale française des XVIIIe et XIXe siècles, des physiocrates et de Turgot à Frédéric Bastiat, Gustave de Molinari, Benjamin Constant et Paul Leroy-Beaulieu, a construit un édifice intellectuel extraordinaire sur cette idée. Leurs œuvres, longtemps enfouies sous des décennies de consensus interventionniste, méritent d'être redécouvertes.
 
 
-Ce cours, développé par l'Institut Coppet et présenté par Benoît Malbranc, vous invite à un voyage à travers les fondements, l'histoire et les mécanismes pratiques de la liberté. Nous ne nous contenterons pas de définir la liberté dans l'abstrait, nous l'ancrerons dans les réalités concrètes de l'existence humaine, nous retracerons sa conquête progressive à travers les siècles et nous confronterons les sophismes qui ont été déployés pour justifier sa suppression.
+Ce cours, développé par l'Institut Coppet et présenté par Benoît Malbranque, vous invite à un voyage à travers les fondements, l'histoire et les mécanismes pratiques de la liberté. Nous ne nous contenterons pas de définir la liberté dans l'abstrait, nous l'ancrerons dans les réalités concrètes de l'existence humaine, nous retracerons sa conquête progressive à travers les siècles et nous confronterons les sophismes qui ont été déployés pour justifier sa suppression.
 
 
 ### Ce que vous apprendrez
@@ -70,7 +70,7 @@ En bref, ce cours vous dote d'une boîte à outils intellectuelle pour naviguer 
 ### Programme d'études
 
 
-Le cours est organisé en cinq parties :
+Le cours est organisé en six parties :
 
 
 **Nous commençons par les faits humains qui donnent naissance à la liberté et à la propriété : l'existence corporelle, la finitude des ressources, l'individualité des perceptions, la propriété de soi et les limites naturelles de la raison. De ces faits découlent la liberté de pensée, la liberté de la presse, la liberté du travail, le principe de non-agression et les contradictions internes de tous les systèmes de contrainte.**
@@ -79,7 +79,10 @@ Le cours est organisé en cinq parties :
 **Nous retracerons ensuite la longue marche de la liberté depuis le communisme préhistorique jusqu'à l'abolition de l'esclavage et du servage, en examinant comment le progrès technique et intellectuel a progressivement remplacé l'autorité par le contrat. Nous verrons pourquoi l'histoire des civilisations est, au fond, l'histoire de l'émancipation.**
 
 
-**Nous explorons ici les mécanismes concrets d'une société libre : l'autogestion, la production et l'échange, le rôle des profits et des prix, l'harmonie des intérêts et les échecs structurels de la non-liberté, de la fiscalité et du protectionnisme à l'effondrement programmé de la planification centrale.**
+**Nous explorons ici les mécanismes concrets d'une société libre : l'autogestion, la production et l'échange, le rôle des profits et des prix et l'harmonie des intérêts.**
+
+
+**Nous examinons ensuite les échecs structurels de la non-liberté, de la fiscalité et du protectionnisme à l'effondrement programmé de la planification centrale.**
 
 
 **Les ennemis de la liberté ne s'appuient pas uniquement sur la force, ils s'appuient sur des sophismes. Nous disséquerons les sophismes intellectuels, démocratiques, économiques, sociaux et internationaux qui soutiennent les systèmes de contrainte, en suivant la méthode dévastatrice de Bastiat qui consiste à exposer ce qui est vu et ce qui n'est pas vu.**
@@ -106,7 +109,7 @@ Plongeons dans le vif du sujet.
 Ce cours a été développé par **[Benoît Malbranque](https://planb.academy/professors/benoit-malbranque)**, directeur de l'Institut Coppet, la principale institution consacrée à la redécouverte et à la publication de la tradition libérale française. Au cours de la dernière décennie, l'Institut Coppet a réédité des dizaines d'ouvrages des XVIIIe et XIXe siècles qui étaient tombés dans un oubli quasi total. Malbranque est l'auteur du [*Dictionnaire de la tradition libérale française*](https://planb.academy/resources/books/dictionnaire-tradition-liberale-francaise-0b3b933f-4305-4c07-86ef-e64ff97a4851) et l'éditeur de nombreuses éditions critiques de Bastiat, Molinari, Leroy-Beaulieu et d'autres. Sa profonde familiarité avec ces sources primaires confère à ce cours une authenticité unique : vous n'apprendrez pas seulement "sur" ces penseurs, vous les lirez dans leurs propres mots.
 
 
-![Benoît Malbranque, Dictionnaire de la tradition libérale française](assets/en/076.webp)
+![Benoît Malbranque, auteur du cours, à côté de la couverture de son Dictionnaire de la tradition libérale française](assets/en/076.webp)
 
 
 ### Cours connexes
@@ -262,7 +265,7 @@ Le cours s'appuie sur un ensemble remarquable de sources primaires, presque excl
 
 - [L'Inventeur (1867)](https://planb.academy/resources/books/linventeur-778169ff-cf16-4c9f-9be9-62c783c810bb)
 - [La Propriété : Origine et Évolution (1895)](https://planb.academy/resources/books/la-propriete-origine-evolution-72a0dd96-c0ed-4120-ba81-6c60ceb27b56)
-- [La Tyrannie collectiviste (1893)](https://planb.academy/resources/books/la-tyrannie-collectiviste-ebe666d6-3a27-4b6e-8fd3-74729817652c)
+- [La Tyrannie socialiste (1893), rééditée sous le titre La Tyrannie collectiviste](https://planb.academy/resources/books/la-tyrannie-collectiviste-ebe666d6-3a27-4b6e-8fd3-74729817652c)
 
 
 **Édouard Laboulaye**
@@ -279,7 +282,7 @@ Le cours s'appuie sur un ensemble remarquable de sources primaires, presque excl
 
 - [Le travail des femmes au XIXe siècle (1873)](https://planb.academy/resources/books/travail-femmes-xixe-siecle-54948668-2c21-4343-9c31-3c8dfd9a7dfc)
 - [Essai sur la répartition des richesses (1881)](https://planb.academy/resources/books/essai-repartition-richesses-c5b307dc-eed4-493f-a76a-b23321a81c99)
-- [Le Collectivisme : Examen critique du nouveau socialisme (1883)](https://planb.academy/resources/books/le-collectivisme-d79dc3a7-7b77-4698-89e6-440312e2da2c)
+- [Le Collectivisme : Examen critique du nouveau socialisme (1884)](https://planb.academy/resources/books/le-collectivisme-d79dc3a7-7b77-4698-89e6-440312e2da2c)
 - [L'État moderne et ses fonctions (1889)](https://planb.academy/resources/books/letat-moderne-fonctions-7f41f6c6-8cf6-4902-b931-7ce9bf132621)
 
 
@@ -319,7 +322,7 @@ Le cours s'appuie sur un ensemble remarquable de sources primaires, presque excl
 - [Les Lois naturelles de l'économie politique](https://planb.academy/resources/books/lois-naturelles-economie-politique-4a4c1f91-b31b-43c1-93aa-16772f9bda1f)
 
 
-**Nicolas Oresme** (1320-1382)
+**Nicole Oresme** (vers 1320-1382)
 
 
 
@@ -402,7 +405,7 @@ Avec ces bases posées et ces guides à vos côtés, embarquons pour le voyage.
 La tradition libérale française des XVIIIe et XIXe siècles constitue **l'un des chapitres les plus riches et les plus injustement négligés** du patrimoine intellectuel occidental. L'Institut Coppet, qui a développé ce cours, s'est attaché à réhabiliter les œuvres des grands économistes et philosophes libéraux français : les œuvres complètes de Gustave de Molinari, les écrits de Turgot, l'ami des Physiocrates, et bien d'autres encore.
 
 
-![Complete works of Gustave de Molinari, Institut Coppet editions](assets/en/001.webp)
+![Œuvres complètes de Gustave de Molinari, éditions de l’Institut Coppet](assets/en/001.webp)
 
 
 Pourquoi cette tradition mérite-t-elle notre attention ? Pour trois raisons. D'abord, les idées de liberté reviennent dans le débat contemporain, et il était temps. Deuxièmement, cette tradition est profondément enracinée dans la culture francophone, dans nos propres catégories de pensée, ce qui la rend particulièrement accessible au monde francophone. Troisièmement, et surtout, elle a une vocation universaliste. Dès le XVIIIe siècle, ces penseurs ont conçu l'être humain en tant qu'être humain, et non en tant que citoyen d'un pays ou d'une époque. L'influence d'un Frédéric Bastiat, par exemple, dépasse largement les frontières de la France et reste d'une actualité frappante.
@@ -417,7 +420,7 @@ Les théoriciens ont toujours fait l'objet d'un certain mépris. Ils sont consid
 Réfléchissez : **chacun de nos actes quotidiens repose sur des théories implicites**. Lorsque nous montons un escalier, lorsque nous prenons un objet et le tendons à quelqu'un, nous appliquons inconsciemment la théorie de la gravitation. Sans théorie, même tacite, nous ne pouvons tout simplement pas agir. La vraie question n'est donc pas de savoir s'il faut être théoricien ou praticien, mais de savoir si nous avons de bonnes théories, fondées sur des faits observables, ou de mauvaises théories, construites sur des sophismes.
 
 
-![Portrait of Turgot (1727-1781), French economist and statesman](assets/en/002.webp)
+![Portrait de Turgot (1727-1781), économiste et homme d’État français](assets/en/002.webp)
 
 
 Une version particulièrement préjudiciable de ce préjugé opère dans le domaine politique. La liberté, en tant qu'idéal abstrait, est presque universellement acceptée, c'est l'un des dogmes fondateurs des démocraties modernes. Pourtant, le libéralisme, la théorie systématique de la liberté, est rejeté comme étant trop abstrait, trop conceptuel. Cela conduit à un classement arbitraire des libertés en "bonnes" et "mauvaises" catégories : la liberté politique est valorisée ; la liberté économique est mise en doute. Mais considérons : **Les mêmes principes qui sous-tendent la tolérance religieuse et le suffrage universel** devraient logiquement conduire à la reconnaissance de la liberté économique. Si je suis capable de choisir entre des idées concurrentes en matière de conscience, et entre des candidats concurrents en matière de politique, pourquoi devrais-je être déclaré incompétent lorsqu'il s'agit de choisir ce que j'achète, où je travaille, ou avec qui je fais du commerce ?
@@ -432,7 +435,7 @@ Sans cette cohérence, la liberté se réduit à la simple faculté de choisir p
 Pendant la Révolution française et le Premier Empire, un groupe remarquable d'intellectuels connus sous le nom d'Idéologues, Destutt de Tracy, Cabanis, Volney, a cherché à ancrer la théorie de la liberté dans l'observation rigoureuse des faits. Loin d'être des universitaires déconnectés, **ils étaient eux-mêmes des praticiens** : Pierre-Jean-Georges Cabanis (1757-1808) est médecin ; Antoine Destutt de Tracy (1754-1836), ancien officier d'artillerie devenu agronome et philosophe, consacre ses dernières années à l'agriculture et à l'étude de l'économie politique.
 
 
-![Newton and the apple tree: every action rests on implicit theories](assets/en/003.webp)
+![Newton et le pommier : toute action repose sur des théories implicites](assets/en/003.webp)
 
 
 C'est Napoléon qui leur a donné le qualificatif péjoratif d'"idéologues", ironiquement, puisque c'est Bonaparte lui-même qui, à Sainte-Hélène, avoua que lorsque ses ministres lui demandaient le but de toutes ses conquêtes et de toutes ses ambitions, il ne le savait pas, et avoua qu'ils étaient étonnés de cet aveu. Le soi-disant praticien agissait sans direction ; **les soi-disant idéologues possédaient une compréhension cohérente de l'action humaine**.
@@ -447,7 +450,7 @@ Quels faits les idéologues ont-ils identifiés ? Commençons par là où ils on
 L'être humain est avant tout un corps parmi d'autres corps, une entité qui occupe nécessairement un espace physique. Considérons le simple fait de dormir dans un lit. Même dans une société collectiviste, le lit appartient au dormeur *de facto* tant qu'il l'occupe. On peut imaginer un système de propriété collective, mais quand on dort, on dort dans *son propre* lit, on l'occupe par le simple fait de s'y allonger. **La propriété, dans sa forme la plus élémentaire, n'est pas une construction sociale arbitraire.** Elle est une conséquence directe et inéluctable de notre existence corporelle.
 
 
-![Portrait of Antoine Destutt de Tracy (1754-1836)](assets/en/004.webp)
+![Portrait d’Antoine Destutt de Tracy (1754-1836)](assets/en/004.webp)
 
 
 Plus fondamentalement, l'appropriation est requise par la nature. Manger une pomme, c'est nécessairement se l'approprier. Respirer, c'est s'approprier l'air. Toute action humaine nécessite l'appropriation de quelque chose. **La propriété est donc une réalité ancrée dans notre existence physique**, comme la gravité, comme la nécessité de poser ses deux pieds sur le sol, et non une convention que l'on peut décréter ou abolir à volonté.
@@ -459,7 +462,7 @@ Plus fondamentalement, l'appropriation est requise par la nature. Manger une pom
 La finitude du monde entraîne une autre conséquence : la concurrence. C'est précisément parce que les pommes ne sont pas en nombre infini qu'il faut se les approprier. On peut critiquer la concurrence, on peut la déplorer, mais on ne peut pas l'éliminer.
 
 
-![Leonardo da Vinci, Vitruvian Man: the human body as starting point](assets/en/005.webp)
+![Léonard de Vinci, L’Homme de Vitruve : le corps humain comme point de départ](assets/en/005.webp)
 
 
 **Les systèmes collectivistes n'abolissent pas la concurrence** ; ils la réorientent simplement vers des canaux politiques, des files d'attente, des privilèges administratifs, des luttes entre factions, souvent à un coût bien plus élevé en termes d'efficacité et de justice. La vraie question n'est pas de savoir si la concurrence existera, mais quelles règles doivent la régir.
@@ -471,7 +474,7 @@ La finitude du monde entraîne une autre conséquence : la concurrence. C'est pr
 Lorsque nous nous tournons du monde extérieur vers l'être humain lui-même, nous rencontrons une autre donnée fondamentale : **l'individualité radicale de nos sensations**. J'ai faim, j'ai soif, je vois, *moi*, l'individu, directement et personnellement. On ne peut pas ressentir la faim à travers une autre personne, ni voir à travers les yeux d'une autre personne.
 
 
-![Destutt de Tracy, Traite de la Volonte et de ses Effets (1815)](assets/en/006.webp)
+![Page de titre du Traité de la volonté et de ses effets de Destutt de Tracy, Paris, 1815](assets/en/006.webp)
 
 
 **Les décisions fondées sur une perception personnelle directe contiennent des informations que les décisions collectives ne peuvent pas reproduire.** Si j'ai faim et que j'agis pour satisfaire ma faim, les effets sont immédiats et précisément adaptés à ma situation. En revanche, une décision collective concernant la nourriture doit agréger les perceptions de nombreux individus, chacun ayant des besoins différents en termes de délai, d'intensité et de préférence. Ses résultats seront inévitablement moins adaptés à la situation réelle de chaque personne.
@@ -491,7 +494,7 @@ Destutt de Tracy, dans ses *Éléments d'idéologie* (1815), a exprimé cette id
 
 > "Il semble, à entendre certains philosophes et certains législateurs, qu'à un moment précis, on ait spontanément et sans raison imaginé de dire 'à moi' et 'à toi', et qu'on aurait pu et même dû s'en passer. Mais le " tiens " et le " mien " n'ont jamais été inventés ; ils ont été reconnus le jour où l'on a pu dire " tu " et " je ". Et l'idée de "moi" et de "toi", ou plutôt de "moi" et d'"autre que moi", est née, sinon le jour même où l'être sensible a éprouvé des impressions, du moins le jour où, en conséquence de ces impressions, il a éprouvé le sentiment de vouloir, la possibilité d'agir qui en découle, et une résistance à ce sentiment et à cet acte."
 
-![P.J.G. Cabanis, Rapports du Physique et du Moral de l’Homme (1802)](assets/en/007.webp)
+![Page de titre des Rapports du physique et du moral de l’homme de P.J.G. Cabanis, tome premier, Paris, 1802](assets/en/007.webp)
 
 
 En d'autres termes, **la propriété et la liberté ne sont pas des inventions des législateurs**. Ce sont des reconnaissances de faits aussi anciens que la conscience humaine elle-même.
@@ -506,7 +509,7 @@ La nature ne produit pas des êtres identiques. Dès les premières observations
 **Cette diversité naturelle a des conséquences directes sur la liberté : les individus ont des volontés différentes et doivent donc avoir la liberté d'agir selon leurs propres inclinations. Cela vaut pour l'éducation : les enfants doivent être éduqués en fonction de leurs aptitudes et de leurs goûts, et non de manière uniforme. Il en va de même pour la liberté de travail : on ne peut pas hériter par tradition du métier de son père ou de son grand-père s'il ne correspond pas à ses propres capacités. Il en va de même pour la liberté de choix dans la consommation, car la satisfaction que procurent les biens et les services dépend de cette diversité irréductible.**
 
 
-![Portrait of Rene Descartes](assets/en/008.webp)
+![Portrait de René Descartes](assets/en/008.webp)
 
 
 Enfin, un fait que Descartes a mis en lumière et que les physiocrates et les économistes libéraux français du 19e siècle ont développé jusqu'au bout : les limites de la raison humaine. Descartes a utilisé l'exemple du *chiliogon*, un polygone à mille côtés, pour montrer que l'esprit humain ne peut pas le visualiser. Notre raison est un outil puissant, mais elle a des limites.
@@ -558,9 +561,9 @@ Nous rencontrons ici une idée fondamentale : l'inviolabilité de la conscience.
 Benjamin Constant (1767-1830), le grand libéral franco-suisse, a consacré une grande partie de sa carrière à défendre la liberté de la presse et les libertés individuelles dans le contexte des bouleversements politiques de la France post-révolutionnaire. Dans ses [*Principes de politique*](https://planb.academy/resources/books/principes-de-politique-282bc3de-f218-4103-903a-5280d7b99108) (1815), il a exprimé les implications de cette propriété intellectuelle avec une force caractéristique :
 
 
-> "Erreur ou vérité, la pensée de l'homme est sa propriété la plus sacrée ; erreur ou vérité, les tyrans sont également coupables lorsqu'ils l'attaquent. Celui qui proscrit la superstition au nom de la philosophie, et celui qui proscrit la raison indépendante au nom de Dieu, méritent également l'exécration de tous les hommes de bonne volonté."
+> "Erreur ou vérité, la pensée de l'homme est sa propriété la plus sacrée ; erreur ou vérité, les tyrans sont également coupables lorsqu'ils l'attaquent. Celui qui proscrit la superstition spéculative au nom de la philosophie, et celui qui proscrit la raison indépendante au nom de Dieu, méritent également l'exécration de tous les hommes de bien."
 
-![Benjamin Constant, Principes de politique (1814-1815)](assets/en/010.webp)
+![Couverture des Principes de politique (1814-1815) de Benjamin Constant, Œuvres complètes IX, De Gruyter](assets/en/010.webp)
 
 
 En d'autres termes, l'individu étant le seul propriétaire de sa pensée, la supprimer au nom d'une prétendue raison supérieure, qu'elle soit religieuse ou rationaliste, est fondamentalement injuste. **La propriété de la pensée appartient au penseur**, et aucun tribunal extérieur, aussi bien intentionné soit-il, n'est compétent pour statuer sur le contenu de l'esprit d'un autre homme.
@@ -575,7 +578,7 @@ Pourquoi, au-delà de la simple reconnaissance d'un droit naturel, devrions-nous
 Nicolas de Condorcet (1743-1794), au carrefour des philosophes des Lumières et des économistes physiocrates, ami proche de Turgot, a écrit son œuvre maîtresse, l'[*Esquisse d'un tableau historique des progrès de l'esprit humain*](https://planb.academy/resources/books/esquisse-tableau-historique-progres-esprit-humain-ab87cd62-445d-4620-a3ad-7af31ba17c3f), dans des circonstances extraordinaires. Dans la clandestinité, sur le point d'être arrêté et exécuté pendant la Terreur, sans livres, il a composé dans une seule pièce une vision globale du progrès humain à travers les âges.
 
 
-![Condorcet, Esquisse d'un Tableau Historique des Progres de l'Esprit Humain](assets/en/011.webp)
+![Page de titre de l’Esquisse d’un tableau historique des progrès de l’esprit humain, ouvrage posthume de Condorcet](assets/en/011.webp)
 
 
 La thèse centrale était révolutionnaire : contrairement à la doctrine chrétienne de la chute, qui postule une descente de la perfection originelle, la civilisation humaine est ascendante. Chaque génération transmet ses découvertes à la suivante, et l'humanité progresse de siècle en siècle. **Les idées nouvelles, audacieuses, pionnières, souvent rejetées dans un premier temps, doivent être librement communiquées. Le découvreur doit pouvoir enseigner ses conceptions aux autres, à ses descendants, à la société dans son ensemble, afin que ce qui était considéré comme trop audacieux soit testé, accepté et mis en pratique.**
@@ -609,7 +612,7 @@ Réfléchissez : si nous acceptons la liberté d'expression, n'en découle-t-il 
 
 
 
-![Edouard Laboulaye, Le Parti liberal and La Liberte d'enseignement](assets/en/013.webp)
+![Édouard Laboulaye, Le Parti libéral et La Liberté d’enseignement](assets/en/013.webp)
 
 
 Édouard Laboulaye (1811-1883), l'un des grands défenseurs de la liberté d'enseignement à l'époque des réformes de Jules Ferry, a mené ce combat avec passion, et l'a malheureusement perdu. Les libéraux perdront à nouveau de manière plus décisive dans les décennies suivantes. Pourtant, les arguments restent irréfutables.
@@ -641,7 +644,7 @@ Nous passons maintenant des libertés civiles aux libertés économiques, propri
 
 
 
-![Jules Simon, collected works: La Liberte Civile, Le Devoir, La Liberte Politique](assets/en/014.webp)
+![Jules Simon, recueil d’ouvrages : La Liberté civile, Le Devoir, La Liberté politique](assets/en/014.webp)
 
 
 Jules Simon (1814-1896), philosophe et homme d'État, a démontré dans une remarquable série d'ouvrages, notamment [*La Liberté civile*](https://planb.academy/resources/books/la-liberte-civile-53b5dadb-e838-4802-acca-b00f8c4b00d7) et [*La Liberté*](https://planb.academy/resources/books/la-liberte-simon-8166fd17-86ec-4e1f-9928-77155f0e3d88) (1859), que les notions économiques les plus complexes, telles que le capital ou la liberté du travail, reposent en définitive sur des faits humains simples : la libre réflexion et la propriété de sa propre pensée. De la sensation au jugement, du jugement à l'action, de l'action à la production, la chaîne est ininterrompue et la propriété de soi en est le premier maillon.
@@ -664,7 +667,7 @@ Mais la propriété s'étend au-delà de la consommation de biens périssables, 
 Le même principe s'applique au capital. Préserver et accroître son capital est une forme de travail négatif, qui exige de résister à la tentation constante de la consommation immédiate et d'orienter judicieusement ses investissements. Nombreux sont ceux qui perdent leur capital, que ce soit en le gaspillant dans la consommation ou en se lançant dans des entreprises malavisées qui ne parviennent pas à reproduire en valeur ce qu'elles ont coûté en investissement initial.
 
 
-![Frederic Bastiat, Oeuvres Completes (7 volumes)](assets/en/015.webp)
+![Les sept volumes reliés en cuir des Œuvres complètes de Frédéric Bastiat](assets/en/015.webp)
 
 
 Frédéric Bastiat, dans ses Œuvres complètes, a exprimé ce lien entre travail et propriété avec une précision caractéristique :
@@ -682,7 +685,7 @@ En d'autres termes, **la propriété n'est pas une invention des législateurs**
 Si la propriété n'était qu'une convention sociale, on s'attendrait à trouver des sociétés qui en sont dépourvues. Or, c'est le contraire qui est vrai : **la propriété s'observe à tous les âges et dans toutes les sociétés**, à différents niveaux de développement.
 
 
-![Yves Guyot vs Paul Lafargue, La Propriete: Origine et Evolution (1895)](assets/en/016.webp)
+![Yves Guyot contre Paul Lafargue, La Propriété, origine et évolution (1895)](assets/en/016.webp)
 
 
 Nous pouvons même l'observer chez les animaux, qui revendiquent et défendent des territoires, des terriers, des sites de nidification, des terrains de chasse, et qui reconnaissent, au moins sous une forme rudimentaire, la propriété d'autres individus. Les corps ne peuvent vivre que sous un régime de propriété.
@@ -698,7 +701,7 @@ Même à l'âge de pierre, les grottes et les ressources étaient considérées 
 Quels sont les faits à l'origine de la liberté du travail ? Tout d'abord, la réalité des besoins humains. Les besoins ne sont pas imaginaires ou fictifs, ils sont ressentis, réels et incontournables. On ne peut pas vivre sans les satisfaire. Et ils sont individuels : c'est *moi* qui ressens la faim, *moi* qui souffre d'un logement mal abrité, *moi* qui connais l'intensité de mon propre malaise.
 
 
-![Henri Baudrillart, La Liberte du Travail, Institut Coppet edition](assets/en/017.webp)
+![Henri Baudrillart, La Liberté du travail, édition de l’Institut Coppet](assets/en/017.webp)
 
 
 **De ce besoin individuel découle la nécessité d'un plan d'action individuel**, c'est-à-dire d'un travail. Je dois répondre à mes besoins en utilisant mon propre corps, mes propres facultés, ma propre intelligence. Le plan de conduite que j'élabore est le mien par définition : il naît de mes propres sensations et de mon propre raisonnement sur la meilleure façon de les satisfaire.
@@ -718,7 +721,7 @@ Le moteur de toute cette activité est l'intérêt personnel, un fait identifié
 
 > "Il y a une réflexion à faire : c'est que tout le commerce de la terre, en gros et en détail, et même l'agriculture, n'est gouverné que par l'intérêt des entrepreneurs, qui n'ont jamais songé à rendre service ni à obliger ceux avec qui ils traitent ; et tout aubergiste qui vend du vin aux voyageurs n'a jamais eu l'intention de leur être utile, ni les voyageurs qui s'arrêtent chez lui de faire le voyage dans la crainte de perdre leurs provisions. C'est cette utilité réciproque qui fait l'harmonie du monde et le maintien des états ; chacun pense à procurer son intérêt personnel au plus haut degré et avec la plus grande facilité possible."
 
-![Pierre de Boisguilbert, Ecrits Economiques, Institut Coppet edition](assets/en/018.webp)
+![Pierre de Boisguilbert, Écrits économiques, tome deuxième, édition de l’Institut Coppet](assets/en/018.webp)
 
 
 **L'intérêt personnel n'est pas un défaut moral à surmonter** ; c'est un fait de la nature humaine, enraciné dans l'individualité de nos sensations. C'est parce que je souffre, parce que je cherche le plaisir qui m'atteindra individuellement, que j'élabore des plans et des actions pour améliorer ma condition. Et c'est précisément cette recherche, multipliée par des millions d'individus, qui produit l'harmonie du monde.
@@ -732,7 +735,7 @@ Nicolas Baudeau (1730-1792), économiste physiocrate, a tiré la conséquence ul
 
 > "De quel droit, si vous le voulez bien, par quel motif et pour quelle utilité décidez-vous que tel travail durable sera fait de telle manière et non d'une autre, par telle personne et non par une autre ? Car soit je trouve mon plaisir et mon avantage à jouir des choses ainsi, soit je les trouve à en jouir autrement, moi, le légitime possesseur d'un bien acquis par mon travail, qui peut l'employer à mon bien-être. Si je trouve mon plaisir et mon avantage à consommer tel ou tel objet, à faire travailler tel ou tel ouvrier pour moi et à le faire travailler ainsi, vos règlements et vos privilèges lui sont tout à fait inutiles. Si je ne les trouve pas là, si je les trouve au contraire dans l'objet que vous interdisez, dans la personne que vous excluez, vous violez manifestement ma liberté, ma propriété ; vous empêchez, vous restreignez mes jouissances. Voilà précisément le mal moral, l'offense, l'usurpation, voilà précisément ce que l'autorité doit empêcher"
 
-![Nicolas Baudeau, Oeuvres, Institut Coppet edition](assets/en/019.webp)
+![Nicolas Baudeau, Œuvres, édition de l’Institut Coppet](assets/en/019.webp)
 
 
 Le libre-échange est le prolongement logique de tous ces principes. Si je suis le propriétaire légitime d'un bien, acquis par mon travail ou par un échange antérieur, qui a le pouvoir de m'empêcher de l'échanger contre un autre bien qui me plaît davantage ? **Les économistes libéraux des XVIIIe et XIXe siècles n'ont pas inventé de théorie, ils ont observé des faits de la nature humaine et en ont tiré les conséquences avec une cohérence rigoureuse.**
@@ -752,7 +755,7 @@ Le libre-échange est le prolongement logique de tous ces principes. Si je suis 
 Qu'est-ce qui définit la limite de la liberté d'une personne ? La réponse commence par un fait aussi universel qu'élémentaire : la douleur. C'est par la douleur, transmise par le système nerveux, ressentie dans le corps, que les atteintes à notre liberté et à notre intégrité corporelle deviennent perceptibles. Sans douleur, nous ne pourrions pas reconnaître une agression. Cette réalité physiologique établit une limite naturelle à la liberté de chacun : **Toute action qui cause de la douleur à autrui constitue une atteinte à la propriété de soi**.
 
 
-![Gustave de Molinari and his work La Morale Economique (Institut Coppet edition)](assets/en/020.webp)
+![Gustave de Molinari et son ouvrage La Morale économique (édition de l’Institut Coppet)](assets/en/020.webp)
 
 
 Gustave de Molinari (1819-1912), l'un des penseurs les plus profonds de la tradition libérale française, dont la carrière s'étend sur près d'un siècle, de l'époque de Louis-Philippe à la veille de la Première Guerre mondiale, a développé une deuxième dimension de cette analyse dans sa [*Morale économique*](https://planb.academy/resources/books/la-morale-economique-8b419025-3d46-48a8-9d8f-0254596406f8). Au-delà de la douleur, il y a la peur : l'anticipation du mal et l'inhibition de l'action qui en découle. Lorsque d'autres empiètent sur nos droits ou représentent une menace crédible, nous sommes contraints de reconsidérer et d'ajuster nos plans. Nous ne pouvons pas agir comme nous l'aurions fait en l'absence de menace. **Notre liberté effective est diminuée, avant même qu'une agression physique ne se produise.**
@@ -773,7 +776,7 @@ Frédéric Bastiat et Gustave de Molinari ont souvent résumé leur doctrine lib
 L'harmonie d'une société libre s'enracine dans la plus simple des relations économiques : celle entre le client et le fournisseur. **Le client a besoin de son fournisseur pour obtenir les biens désirés ; le fournisseur a besoin que son client soit prospère**, car un commerçant rationnel préfère des clients riches capables d'acquérir ses produits à des clients appauvris qui ne peuvent rien acheter. Cette logique s'applique à tous les niveaux : au sein d'une famille, d'une ville, entre les nations. Elle crée des relations mutuellement bénéfiques qui engendrent naturellement la coopération et la paix.
 
 
-![Abbé de Saint-Pierre (1658-1743) and his work Projet pour rendre la Paix perpétuelle en Europe (Institut Coppet edition)](assets/en/021.webp)
+![L’abbé de Saint-Pierre (1658-1743) et son ouvrage Projet pour rendre la paix perpétuelle en Europe (édition de l’Institut Coppet)](assets/en/021.webp)
 
 
 L'abbé de Saint-Pierre, grand pacifiste du début du XVIIIe siècle, très étudié par la suite par Molinari, a identifié une autre donnée à la base de cette harmonie : le besoin universel de sécurité. Aucun individu, aussi fort soit-il, n'est assez fort pour se protéger seul. L'homme le plus fort du monde n'était pas fort dans son enfance, ne le sera pas dans sa vieillesse et ne l'est pas à chaque instant : il dort, il tombe malade, il s'affaiblit. **Cette vulnérabilité fondamentale crée un besoin universel de sécurité collective**, qui ne peut être satisfait que par l'État de droit : des règles convenues qui protègent la liberté et la propriété de chacun, permettant des échanges pacifiques.
@@ -791,7 +794,7 @@ La liberté politique, bien qu'elle soit un moyen plutôt qu'une fin, repose sur
 Benjamin Constant, que nous avons déjà rencontré en tant que défenseur de la liberté de pensée, a été l'un des plus ardents défenseurs de la décentralisation. Son argument est simple : **on ne peut pas planifier, organiser ou diriger une société à partir d'un centre** en ignorant la diversité irréductible de ses membres. L'impossibilité de la planification centrale, que nous avons rencontrée plus haut dans les limites de la raison humaine, réapparaît ici dans la sphère politique.
 
 
-![Slide image from chapter 1.4](assets/en/022.webp)
+![Couverture de Commentaire sur l’ouvrage de Filangieri, de Benjamin Constant, édition de l’Institut Coppet](assets/en/022.webp)
 
 
 Le suffrage universel trouve sa justification dans les mêmes faits. Les plaisirs et les douleurs sont individuels : Je ressens les effets d'une loi en moi-même, directement et personnellement. D'autres ressentent des effets différents et forment des jugements différents. La perception de chacun doit donc compter, car chacun apporte des informations qu'aucune autorité centrale ne pourrait posséder. La loi juste est celle qui agrège ces jugements individuels, et non celle qui est imposée par une minorité qui prétend mieux savoir.
@@ -803,7 +806,7 @@ Le suffrage universel trouve sa justification dans les mêmes faits. Les plaisir
 Nous avons déjà établi les fondements factuels de la liberté d'expression et de la tolérance religieuse : ils découlent de l'individualité de la personnalité humaine et de la diversité des jugements qui découle de la propriété de soi. Parce que les personnalités diffèrent, les jugements diffèrent aussi et doivent différer. **Cette diversité n'est pas un obstacle à la vérité mais le moteur même de la perfectibilité humaine** : c'est par la confrontation de jugements différents que les meilleures idées émergent et que la civilisation progresse.
 
 
-![Destutt de Tracy and his work De l'amour (Vrin edition)](assets/en/023.webp)
+![Destutt de Tracy et son ouvrage De l’amour (édition Vrin)](assets/en/023.webp)
 
 
 Prenons un autre exemple : le choix du conjoint. Il y a, comme le dit l'adage, mille nuances de beauté et mille façons d'être heureux. Les perceptions esthétiques et émotionnelles sont profondément individuelles, enracinées dans la constitution physiologique unique et l'expérience de vie de chaque personne. **La liberté de choisir qui aimer et qui épouser n'est pas un luxe** ; c'est une conséquence directe des mêmes faits humains qui sont à la base de toutes les autres libertés.
@@ -826,7 +829,7 @@ Nous avons ainsi achevé notre tour d'horizon des principaux faits qui fondent l
 Nous commençons par le slogan le plus célèbre du mouvement anti-propriété : Pierre-Joseph Proudhon : "la propriété, c'est le vol" Bastiat n'a pas eu de mal à démonter cette formule, car elle est à première vue auto-contradictoire : **Si la propriété est un vol, alors le vol est une propriété**, ce qui est légitime est illégitime, et ce qui est illégitime est légitime. La phrase semble révolutionnaire, mais elle ne dit rien de cohérent. Bastiat, dans ses Œuvres complètes, est revenu systématiquement sur l'origine de la propriété, du travail, de la propriété de soi, des facultés humaines, et a démontré qu'elle est ancrée dans les faits de toutes les sociétés et de toutes les époques.
 
 
-![Portrait of Frédéric Bastiat (1801-1850), French liberal economist](assets/en/024.webp)
+![Portrait de Frédéric Bastiat (1801-1850), économiste libéral français](assets/en/024.webp)
 
 
 Les systèmes de non-liberté postulent une spoliation originelle : toutes les meilleures terres, affirment-ils, ont été saisies par la force à l'aube de l'histoire, et les propriétaires actuels ne font que jouir sans travail de ce que leurs ancêtres ont volé. Mais ce récit contient deux erreurs fatales.
@@ -844,7 +847,7 @@ Deuxièmement, si la spoliation originelle était réelle, on s'attendrait à vo
 Les lois uniformes et la centralisation administrative sont en contradiction directe avec la diversité naturelle des êtres humains. Ces systèmes imposent des modes uniformes de travail, de jouissance des biens et d'organisation de la vie, alors que la propriété, par nature, devrait conférer la liberté d'en user comme on l'entend, dans les limites des droits d'autrui. Sous les régimes de non-liberté, **le propriétaire nominal devient un simple usufruitier : le véritable propriétaire est l'État**. Nous sommes ramenés, sans le vouloir, aux principes de l'Ancien Régime, lorsque le roi était le propriétaire ultime de toutes les terres. Les systèmes de non-liberté sont, au fond, toujours rétrogrades, ils reviennent au passé qu'ils prétendent dépasser.
 
 
-![Slide image from chapter 1.5](assets/en/025.webp)
+![Couverture de De la démocratie en Amérique, d’Alexis de Tocqueville, édition abrégée, Institut Coppet](assets/en/025.webp)
 
 
 L'affaiblissement de l'intérêt personnel est une autre contradiction fondamentale. Chaque être humain naît avec une personnalité distincte qui s'approfondit tout au long de la vie. La liberté permet à l'intérêt personnel de trouver ses propres satisfactions, volontairement et paisiblement, à son rythme. **La non-liberté impose des satisfactions standardisées qui ne correspondent aux besoins réels de personne.**
@@ -859,7 +862,7 @@ Le rejet de l'amour parental dans l'éducation est particulièrement grave. L'é
 Les tentatives de contrôle de la pensée prennent de multiples formes : presse subventionnée, éducation nationale monopolistique, limitation de la liberté religieuse, démocratie réglementée. Toutes sont des attaques contre la nature même de la pensée humaine, qui se forme à l'intérieur, appartient intimement à chaque individu et est l'expression la plus pure de la propriété de soi. **Les systèmes de coercition tentent de rompre le lien naturel entre les idées d'une personne et leur expression pacifique**, privant ainsi la société de la confrontation créative des opinions d'où émerge la vérité.
 
 
-![Slide image from chapter 1.5](assets/en/026.webp)
+![Couverture de Le Collectivisme, examen critique du nouveau socialisme, de Paul Leroy-Beaulieu (texte de 1884), Institut Coppet](assets/en/026.webp)
 
 
 Cela révèle un profond malentendu. **Les systèmes qui imposent une orthodoxie intellectuelle finissent par étouffer l'innovation et le progrès dont dépend l'avancement de la civilisation.**
@@ -871,7 +874,7 @@ Cela révèle un profond malentendu. **Les systèmes qui imposent une orthodoxie
 La concurrence est une donnée fondamentale de l'existence humaine, rendue inéluctable par la finitude des ressources. Les systèmes de non-liberté lui livrent une guerre impossible, ne réalisant pas que **la concurrence ne peut être supprimée, mais seulement réorientée**. Au cours de l'histoire, elle a existé sous deux formes principales : la concurrence violente (où des groupes s'emparent des ressources par la force) et la concurrence pacifique (où les individus échangent librement). La concurrence politique, l'acquisition des ressources par le vote de la majorité, est, par essence, une continuation de la concurrence violente sous un déguisement démocratique : un groupe acquiert ce qu'un autre a produit, non pas par l'échange mais par la contrainte légale.
 
 
-L'aspiration à l'abolition de la loi de l'offre et de la demande est tout aussi vaine. Paul Leroy-Beaulieu (1843-1916), l'un des rares libéraux élus à l'Assemblée nationale, racontait avoir assisté à des réunions publiques socialistes où on lui reprochait d'avoir "voté" la loi de l'offre et de la demande, comme s'il s'agissait d'un acte législatif ! Or **la loi de l'offre et de la demande n'est que l'expression naturelle de la libre action humaine** : lorsqu'un prix augmente, les individus réduisent leur consommation ; lorsqu'il baisse, ils l'augmentent. Ce comportement est universel, il découle de la structure des sensations et des choix humains. Aucun décret ne peut l'abolir.
+L'aspiration à l'abolition de la loi de l'offre et de la demande est tout aussi vaine. Yves Guyot (1843-1928), l'un des rares libéraux élus à la Chambre des députés, racontait avoir assisté à des réunions publiques socialistes où on lui reprochait d'avoir "voté" la loi de l'offre et de la demande, comme s'il s'agissait d'un acte législatif ! Or **la loi de l'offre et de la demande n'est que l'expression naturelle de la libre action humaine** : lorsqu'un prix augmente, les individus réduisent leur consommation ; lorsqu'il baisse, ils l'augmentent. Ce comportement est universel, il découle de la structure des sensations et des choix humains. Aucun décret ne peut l'abolir.
 
 
 Le rêve d'abolir la propriété privée se heurte à une contradiction similaire. Leroy-Beaulieu, dans [*Le Collectivisme*](https://planb.academy/resources/books/le-collectivisme-d79dc3a7-7b77-4698-89e6-440312e2da2c), l'expliquait avec force aux ouvriers et aux paysans séduits par l'idéal de la collectivisation : la jouissance de la propriété commune est profondément appauvrie par rapport à la propriété privée. Chaque citoyen est théoriquement propriétaire d'un soixante-cinq millionième d'une forêt nationale ou d'un monument public, mais lorsqu'il le visite (s'il a le droit de le faire), il se sent à peine propriétaire. **La collectivisation détruit ce que les libéraux appelaient "l'œil du maître"**, cette attention particulière, cette incitation personnelle à l'amélioration et à l'entretien, que seul le véritable propriétaire possède. Le résultat inévitable est la négligence et l'utilisation sous-optimale des ressources.
@@ -904,7 +907,7 @@ Ces contradictions pourraient être multipliées à l'infini. Mais le schéma es
 Après avoir examiné, dans la première partie, les faits humains qui fondent la doctrine de la liberté, nous nous tournons maintenant vers l'histoire. Car **la liberté n'est pas simplement un ensemble de faits, mais une construction historique**. Les conditions de la liberté humaine sont plus fortes et plus nombreuses aujourd'hui qu'elles ne l'étaient aux premiers âges de l'histoire humaine. Pour comprendre pourquoi la liberté est un projet pour le XXIe siècle, il faut retracer comment elle s'est construite, comment elle est devenue de plus en plus praticable et pourquoi elle était si difficile à exercer dans l'Antiquité.
 
 
-![Portrait of Benjamin Constant (1767-1830) and his work De la liberte des anciens comparee a celle des modernes (1819)](assets/en/027.webp)
+![Portrait de Benjamin Constant (1767-1830) et son ouvrage De la liberté des anciens comparée à celle des modernes (1819)](assets/en/027.webp)
 
 
 Ce sujet a toujours fait l'objet de débats, et la tradition libérale française du XIXe siècle a produit l'un de ses échanges les plus éclairants. Germaine de Staël (1766-1817), dans son opposition à Napoléon, a inventé cette phrase mémorable : "La liberté est ancienne, le despotisme est moderne" Comme si la pratique du pouvoir par Bonaparte était une nouveauté qui avait bouleversé une tradition séculaire de liberté. Benjamin Constant a adopté le point de vue opposé et, à notre avis, le plus juste. La liberté dans les siècles précédents, et dans l'Antiquité en particulier, n'était ni réelle ni complète. Une longue lignée de penseurs libéraux du XIXe siècle a prolongé cette analyse, démontrant que les conditions historiques du passé n'étaient pas propices à une liberté totale et que, au contraire, **chaque siècle, avec ses améliorations techniques et ses transformations économiques, a rendu la liberté plus praticable** et plus fermement ancrée dans les faits de la vie moderne.
@@ -920,7 +923,7 @@ L'histoire de la liberté a toujours été accompagnée de mythes, et deux des p
 Le premier est le mythe du "bon sauvage" de Jean-Jacques Rousseau, qui introduit l'idée que la liberté, l'autonomie, l'indépendance et la plénitude de la puissance humaine se trouvent dans le passé. C'est l'âge d'or éternel, partagé par les philosophes et les penseurs religieux à travers les siècles : la conviction que l'humanité est tombée d'un état originel de perfection. Les libéraux du XVIIIe siècle, à l'époque de Rousseau lui-même, puis à travers la Révolution et tout le XIXe siècle, ont systématiquement combattu cette idée fausse. **Les conditions réelles d'existence des sociétés primitives ne ressemblent en rien à l'idylle** du noble sauvage.
 
 
-![Portrait of Jean-Jacques Rousseau (1712-1778), Genevan philosopher](assets/en/028.webp)
+![Portrait de Jean-Jacques Rousseau (1712-1778), philosophe genevois](assets/en/028.webp)
 
 
 Le second mythe est celui du contrat social, selon lequel la société aurait été fondée par un accord primitif entre des individus libres. Mais les éléments nécessaires à un tel contrat manquaient à l'époque supposée de sa création : un langage développé, la conception même d'une société au-delà de la famille. **La société n'est pas une création volontaire née d'un accord conscient** ; elle existe d'emblée comme condition naturelle de l'existence humaine. On ne crée pas une société, on y naît. Ce sont des contradictions et des erreurs historiques que les libéraux ont identifiées et qui nous permettent de développer une vision plus juste de l'histoire de la liberté.
@@ -932,10 +935,10 @@ Le second mythe est celui du contrat social, selon lequel la société aurait é
 Comment comprendre la propriété de soi à la préhistoire ou dans l'Antiquité ? Dans ces sociétés, comme l'ont également confirmé les voyageurs des XVIIIe et XIXe siècles lorsqu'ils ont rencontré des sociétés archaïques subsistant dans des régions reculées, **l'enfant était la propriété du père**. Il n'avait aucune liberté jusqu'à l'âge où il pouvait porter les armes et subvenir à ses besoins. De même, la femme est considérée comme la propriété de son mari ou de son père ; elle peut être vendue, donnée en héritage ou échangée comme bien matériel.
 
 
-L'abbé de Saint-Pierre explique cette situation par **l'extrême faiblesse du pouvoir productif de l'époque**. La production se limitait à la chasse, à la pêche et à la cueillette ; la sécurité était inexistante. Il y a un besoin impérieux de l'appui des hommes adultes. Si une femme souhaitait, comme le dit l'abbé, "goûter à la liberté" et fuir son campement, elle s'exposait à une mort certaine dans la nature, car elle ne disposait d'aucune capacité de production indépendante. On ne peut tout simplement pas créer des conditions qui n'existent pas encore.
+L'abbé de Saint-Pierre explique cette situation par **l'extrême faiblesse du pouvoir productif de l'époque**. La production se limitait à la chasse, à la pêche et à la cueillette ; la sécurité était inexistante. Il y a un besoin impérieux de l'appui des hommes adultes. Si une femme souhaitait, comme le dit l'abbé, "tâter de la solitude" et quitter la cabane, elle s'exposait à une mort certaine dans la nature, car elle ne disposait d'aucune capacité de production indépendante. On ne peut tout simplement pas créer des conditions qui n'existent pas encore.
 
 
-![French liberal tradition book cover](assets/en/029.webp)
+![Yves Guyot contre Paul Lafargue, La Propriété, origine et évolution (1895)](assets/en/029.webp)
 
 
 De même, l'individu est entièrement soumis à la tribu. Un ensemble de règles régissait chaque action, y compris la plus personnelle. La sphère privée que nous définissons aujourd'hui comme un espace de liberté n'existait pas. Ces sociétés pratiquaient le sacrifice systématique des individus considérés comme incapables ou faibles : l'avortement, le sacrifice des veuves et des vieillards étaient des pratiques régulières, souvent sanctionnées par les lois et les religions. Les circonstances qui expliquent tout cela sont, tout d'abord, une nature ingrate et improductive, rendant extraordinairement difficile l'obtention de ressources et de richesses dans les premiers âges de l'histoire humaine. Il y avait aussi les aléas climatiques et les dangers des autres tribus ; la sécurité n'existait tout simplement pas. On était complètement soumis aux caprices de la nature, bien plus qu'aujourd'hui, où l'on peut anticiper les risques et trouver des solutions pour en atténuer les effets. Le combat pour la vie, contre la nature et contre les tribus concurrentes, se déroulait sans protection particulière, sans sécurité à l'échelle des tribus ou des nations.
@@ -956,7 +959,7 @@ Cette propriété collective ne doit pas être confondue avec le communisme au s
 Charles Dunoyer (1786-1862), dans son remarquable ouvrage [*L'industrie et la morale considérées dans leurs rapports avec la liberté*](https://planb.academy/resources/books/industrie-morale-liberte-0ce13a70-e72b-4c5c-b527-fdb9b0a60aae) (1825), puis dans [*De la liberté du travail*](https://planb.academy/resources/books/de-la-liberte-du-travail-edf7f393-d110-4a18-96f4-fcc477f0b49c) (1845), a montré que **la liberté est une construction progressive**. Nous sommes plus libres dans les sociétés industrielles que dans les sociétés féodales, plus libres sous la féodalité que sous l'esclavage ancien, et plus libres sous l'esclavage que dans la préhistoire. Mais qu'est-ce que l'homme préhistorique était libre de faire ? Rien, car l'existence humaine était soumise à toutes les contraintes imaginables.
 
 
-![Charles Dunoyer and his work L'industrie et la morale (Institut Coppet edition)](assets/en/030.webp)
+![Charles Dunoyer et son ouvrage L’industrie et la morale (édition de l’Institut Coppet)](assets/en/030.webp)
 
 
 **L'absence de sécurité est un obstacle fondamental à la liberté d'action**. Pourquoi agir, pourquoi entreprendre, si les fruits et les effets de ses actions sont constamment compromis par le danger ? La toute-puissance de la coutume empêchait en outre toute liberté réelle. Devant l'absence de sécurité et la multiplicité des dangers, on jugea préférable d'imposer une direction à l'homme plutôt que de le laisser avec ses faibles lumières dans des circonstances trop difficiles pour le jugement individuel. La grande masse de la population se soumettait à la coutume, peut-être moins volontiers dans l'élite, mais largement et complètement, parce que les circonstances l'exigeaient.
@@ -994,7 +997,7 @@ Après avoir examiné la non-liberté imposée par les circonstances du passé l
 Les caractéristiques de la production individuelle dans le passé méritent notre attention. Les résultats étaient médiocres : on travaillait énormément, en employant une grande force physique, mais les résultats étaient extrêmement faibles et profondément incertains. La faiblesse des marchés aggravait cette difficulté. Même si l'on avait produit en abondance, comment transporter des denrées périssables ? Aujourd'hui, bien sûr, le marché est ouvert ; même les fruits et les légumes peuvent être expédiés à travers le monde. Dans les premiers temps, le transfert entre deux villages ou deux tribus était déjà extrêmement difficile, surtout lorsque les groupes humains vivaient à de grandes distances les uns des autres. La conservation n'existait pratiquement pas, à l'exception des viandes séchées et d'autres méthodes similaires. Le commerce était extrêmement limité et, par conséquent, les richesses étaient difficiles à obtenir en raison des aléas nombreux et puissants.
 
 
-![Slide image from chapter 2.2](assets/en/032.webp)
+![Couverture de Les Lois naturelles de l’économie politique, de Gustave de Molinari, édition de l’Institut Coppet](assets/en/032.webp)
 
 
 Dans cette existence précaire, l'esclavage a servi d'assurance contre les risques existentiels. Il permettait aux travailleurs de contribuer à la production sans avoir à risquer leur vie chaque jour dans les activités les plus dangereuses. L'esclavage a perduré dans ces sociétés parce que deux éléments le soutenaient : la violence et l'insécurité quotidiennes, et la médiocrité des résultats productifs qui nécessitaient l'organisation du travail par la force.
@@ -1009,7 +1012,7 @@ Aristote lui-même a fourni une justification rétrospective. **L'esclavage exis
 Cependant, l'esclavage, aussi fermement ancré dans les circonstances historiques des premiers âges de l'humanité, a commencé à se transformer au fur et à mesure que la production elle-même se transformait. Lorsque **l'activité économique est devenue plus intellectuelle, exigeant créativité et innovation, l'esclavage s'est révélé profondément inadapté**. **Un esclave répond au fouet et à la verge, mais il ne peut pas inventer**. Lorsqu'une société a besoin d'invention, lorsqu'elle a besoin d'employer la vigueur mentale de manière productive, l'esclavage devient inopérant. Dans le même temps, les circonstances devenant moins dangereuses, les individus ont trouvé en eux la capacité de gouverner leur propre conduite et la volonté d'assumer les risques d'une existence autonome.
 
 
-![Slide image from chapter 2.2](assets/en/033.webp)
+![Couverture de L’Évolution économique du XIXe siècle, théorie du progrès, de Gustave de Molinari, édition de l’Institut Coppet](assets/en/033.webp)
 
 
 Ces forces de transformation ont conduit à l'abolition progressive et à la mutation de l'esclavage, d'abord en servage, puis en d'autres formes de domination politique ou sociale moins contraignantes. Siècle après siècle, au gré des circonstances, la liberté individuelle est devenue de plus en plus possible. Cette évolution a été particulièrement visible dans les sociétés les plus touchées par le progrès technique et technologique, où les nouvelles circonstances ont apporté un soutien concret à l'expansion de la liberté.
@@ -1021,7 +1024,7 @@ Ces forces de transformation ont conduit à l'abolition progressive et à la mut
 Le maintien de l'esclavage en Amérique aux XVIIIe et XIXe siècles constitue un paradoxe historique majeur. Les penseurs libéraux français ont reconnu que l'esclavage pouvait avoir une certaine justification dans les sociétés les plus anciennes, dans l'Antiquité et dans les premiers temps de l'exploration coloniale. Mais **l'esclavage des Noirs à l'époque moderne n'avait aucune justification** ; c'était un système anti-productif maintenu artificiellement par l'autorité politique.
 
 
-![Gustave de Beaumont, Marie ou l'esclavage aux Etats-Unis, Institut Coppet edition](assets/en/034.webp)
+![Gustave de Beaumont, Marie ou l’esclavage aux États-Unis, édition de l’Institut Coppet](assets/en/034.webp)
 
 
 Gustave de Beaumont (1802-1866), qui entreprend son célèbre voyage aux États-Unis en 1831 aux côtés d'Alexis de Tocqueville, choisit à son retour de consacrer ses propres travaux à la réalité du massacre des Amérindiens et à la condition des Noirs dans la société américaine, qu'ils soient esclaves ou nominalement libres, tandis que Tocqueville se consacre à l'écriture de la *Démocratie en Amérique*.
@@ -1037,7 +1040,7 @@ Charles Comte (1782-1837) et d'autres auteurs libéraux ont identifié deux effe
 L'assujettissement politique trouve lui aussi ses racines dans les mêmes circonstances que l'esclavage. Dans les sociétés les plus anciennes, **le besoin impératif de sécurité exigeait une direction**. On ne pouvait aller à la chasse sans direction, car une chasse improductive, deux chasses improductives, signifiaient la famine et la mort. Au combat, lorsqu'une tribu en attaquait une autre, il fallait trouver une solution, faire des choix rapides et décisifs. Ce besoin de chefs et de domination politique s'est imposé, et nous voyons dans ces sociétés un pouvoir étendu de chefs et surtout de règlements couvrant presque tous les aspects de la vie.
 
 
-![Molinari, L'evolution politique et la revolution (1884)](assets/en/035.webp)
+![Page de titre de L’évolution politique et la révolution de Molinari, Paris, 1884](assets/en/035.webp)
 
 
 Le risque de guerre, combiné à l'extrême faiblesse de la sécurité, exige une protection politique à l'échelle nationale. L'étroitesse des marchés et la nullité des communications renforcent encore cette dépendance : **on ne peut s'émanciper de son groupe**, on ne peut rechercher la concurrence ou les idées nouvelles, car les communications sont trop faibles. On était donc soumis au pouvoir politique qui gouvernait, un pouvoir qui pouvait avoir une plus grande justification dans le passé, précisément parce que les circonstances étaient beaucoup plus dangereuses et décisives qu'elles ne le sont devenues aujourd'hui.
@@ -1066,7 +1069,7 @@ Commençons par les transformations de la production elle-même. Dans les premie
 Nous retrouvons ici Rousseau et sa fameuse image de l'homme qui, le premier, a enclos un terrain, devenant ainsi le premier spoliateur d'une terre supposée commune. Paul Leroy-Beaulieu (1843-1916), dans [*Le Collectivisme*](https://planb.academy/resources/books/le-collectivisme-d79dc3a7-7b77-4698-89e6-440312e2da2c), a démontré que cette image est fausse. La terre n'était pas commune à toute l'humanité ; elle était commune à l'intérieur d'un petit groupe humain, la tribu ou la famille, mais elle était considérée comme la propriété de ce groupe. Les conflits entre tribus étaient importants et réguliers. Personne n'imaginait que la terre appartenait en commun à tous les différents groupes ; ils se comportaient comme des animaux défendant leur territoire.
 
 
-![Slide image from chapter 2.3](assets/en/036.webp)
+![Couverture de Le Collectivisme, examen critique du nouveau socialisme, de Paul Leroy-Beaulieu (texte de 1884), Institut Coppet](assets/en/036.webp)
 
 
 L'homme qui, le premier, a clôturé un terrain n'est donc pas un spoliateur, mais un généreux bienfaiteur. **Il a transformé la production par destruction en véritable production**. En maîtrisant les éléments de la vie, par l'élevage et les débuts de l'agriculture, il a fait naître plus de ressources qu'il n'en consommait. Il a créé un véritable surplus de production, améliorant l'environnement dans lequel il vivait et tirant de nouvelles richesses qu'il n'a pas seulement accaparées mais véritablement créées. C'est une révolution, car des conditions entièrement nouvelles peuvent en découler : les risques peuvent être mieux compris et anticipés, la population peut croître, et les nouvelles ressources permettent de financer la protection collective, la sécurité et les prémices de l'ordre social.
@@ -1080,7 +1083,7 @@ Dupont de Nemours (1739-1817), l'un des grands économistes physiocrates qui a a
 
 > "Une culture sans produit net, quelque abondantes que soient les récoltes, ne peut faire vivre qu'un petit nombre de familles éparses, sans relations, sans commerce, sans communication les unes avec les autres, et par conséquent sans que ces familles puissent former une nation, même si elles habitaient un territoire aussi vaste que l'Europe ; car les hommes isolés qui cultiveraient cette terre n'auraient aucun garant pour assurer la propriété de leurs récoltes, ni même la sûreté de leurs personnes, puisqu'il leur serait impossible de faire aucune dépense pour l'entretien d'une autorité tutélaire assez puissante pour réprimer les désordres que la cupidité de ceux qui violeraient les droits d'autrui pourrait occasionner."
 
-![Pierre Samuel Du Pont de Nemours, Collected Works, Institut Coppet edition](assets/en/037.webp)
+![Pierre Samuel Du Pont de Nemours, Collected Works, édition de l’Institut Coppet](assets/en/037.webp)
 
 
 La logique de ce passage est claire : **les nouvelles ressources générées par une véritable production permettent d'introduire un plus haut degré de sécurité** dans les relations humaines. Il y a plus de ressources, donc plus d'échanges, et des relations pacifiques et contractuelles peuvent se développer bien plus que dans les sociétés guerrières de l'époque des chasseurs.
@@ -1096,7 +1099,7 @@ Or, nous rencontrons ici un paradoxe qui explique la lenteur historique du progr
 Le terme "capitalisme", bien qu'imprécis, permet d'identifier ce qui se cache derrière les progrès techniques et intellectuels émancipateurs de ces derniers siècles. Au fond, **le capitalisme, c'est la substitution de l'outil et de la machine à la force brute** comme élément central de la production. C'est la fin de la domination fondée sur la puissance physique, et le début de la production et de l'échange pacifiques.
 
 
-![Paul Leroy-Beaulieu, Le travail des femmes au XIXe siecle, Institut Coppet edition](assets/en/038.webp)
+![Paul Leroy-Beaulieu, Le travail des femmes au XIXe siècle, édition de l’Institut Coppet](assets/en/038.webp)
 
 
 Cette transformation a profondément modifié le statut des individus, et notamment des femmes. Dans les sociétés de chasseurs et de guerriers, la contribution productive des femmes était considérée comme secondaire, car elle dépendait d'une force physique dans laquelle elles étaient désavantagées. L'arrivée de machines et d'outils sophistiqués, nécessitant moins de force brute et plus d'esprit, de direction et de vigueur intellectuelle, a permis aux femmes d'augmenter considérablement leur productivité et de participer à la vie économique sur un pied d'égalité. **La propriété individuelle s'est développée avec le capitalisme et ses progrès techniques et technologiques**.
@@ -1134,7 +1137,7 @@ Faisons une pause pour rassembler les fils des leçons précédentes avant d'abo
 Tout d'abord, nous avons identifié un ensemble de faits qui, dans les sociétés les plus anciennes, ont empêché le plein établissement de la liberté et de la propriété. Les nombreux aléas de la production, l'extrême précarité et la maigreur des résultats, les conditions mêmes de l'activité productive, notamment la chasse, qui exigeaient de vastes territoires incompatibles avec la petite propriété privée, tout concourait à faire de la **liberté et de la propriété une aspiration lointaine plus qu'une réalité concrète**.
 
 
-![French liberal tradition book cover](assets/en/039.webp)
+![Page de titre de L’évolution politique et la révolution de Molinari, Paris, 1884](assets/en/039.webp)
 
 
 Puis nous avons identifié les faits qui ont permis l'émancipation : **la naissance de l'agriculture, qui a introduit la production pacifique et l'accumulation de surplus** ; la multiplication des échanges rendue possible par l'accroissement des ressources ; l'émergence des relations contractuelles, introduisant des interactions fondées sur l'accord mutuel plutôt que sur la force. De ces transformations matérielles sont nées de nouvelles idées et de nouvelles possibilités d'organisation humaine.
@@ -1146,7 +1149,7 @@ Puis nous avons identifié les faits qui ont permis l'émancipation : **la naiss
 Toutes les histoires nationales et mondiales peuvent être analysées à travers ce prisme, et il s'agit d'une approche profondément importante, bien que malheureusement négligée. Le récit conventionnel de l'histoire se concentre sur la conquête et la transmission du pouvoir : la montée et la chute des dynasties, la naissance des monarchies, la succession des régimes politiques. Cela n'a que peu d'intérêt. **Ce qui importe le plus, c'est la conquête progressive de la liberté** : comment elle progresse, pourquoi elle progresse et ce qui la fait avancer.
 
 
-![Slide image from chapter 2.4](assets/en/040.webp)
+![Photo du tome I des Œuvres de Turgot et documents le concernant, posé sur une table](assets/en/040.webp)
 
 
 Les sociétés anciennes, celles de l'Antiquité et du Moyen Âge, étaient organisées différemment, précisément parce que leurs techniques de production différaient radicalement. **Les systèmes politiques ne sont pas des impositions arbitraires, mais des réponses à des circonstances matérielles**. Plusieurs transitions majeures marquent cette progression : les débuts de l'agriculture et de la propriété privée, le passage de l'esclavage au servage et du servage au travail réglementé (une transition inégale, accomplie avec beaucoup de difficultés dans certaines sociétés, mais qui se poursuit siècle après siècle), la naissance de la petite industrie, les grandes inventions (la machine à vapeur surtout) et la découverte de nouveaux continents.
@@ -1198,7 +1201,7 @@ Le grand défaut des systèmes autoritaires d'éducation et de pensée est qu'il
 
 
 
-![Paul Leroy-Beaulieu, Essai sur la repartition des richesses (1883)](assets/en/041.webp)
+![Page de titre de l’Essai sur la répartition des richesses de Paul Leroy-Beaulieu, deuxième édition, Paris, 1883](assets/en/041.webp)
 
 
 Paul Leroy-Beaulieu, dans son [*Essai sur la répartition des richesses*](https://planb.academy/resources/books/essai-repartition-richesses-c5b307dc-eed4-493f-a76a-b23321a81c99), est l'un des auteurs libéraux français qui a le mieux analysé ces nouvelles circonstances et leurs implications futures. Il a montré que le caractère de plus en plus intellectuel du travail enrichit de nouvelles couches de la société, et transforme en particulier la situation des femmes. À mesure que le travail devient plus intellectuel, la valeur et la contribution productive des femmes augmentent de façon spectaculaire. On ne peut plus les confiner au ménage et à la famille sans priver la société de l'intelligence de la moitié de l'humanité, intelligence nécessaire à l'innovation, aux améliorations techniques et technologiques et au progrès général de la production.
@@ -1210,7 +1213,7 @@ Paul Leroy-Beaulieu, dans son [*Essai sur la répartition des richesses*](https:
 Le travail est également devenu beaucoup plus productif, ce qui entraîne une cascade de nouvelles circonstances. **L'augmentation de la productivité génère de nouvelles ressources** qui peuvent être utilisées, tout d'abord, pour l'épargne et l'autosuffisance individuelle. L'individu devient de plus en plus capable de subvenir à ses besoins et d'activer sa liberté individuelle en assumant les responsabilités qui en découlent, plutôt que de compter sur la sécurité de la servitude. Ces nouvelles ressources peuvent également financer la sécurité au niveau collectif : une police, une justice, bien plus efficaces et bien moins coûteuses, proportionnellement, que tout ce qui existait dans le passé.
 
 
-![Slide image from chapter 2.5](assets/en/042.webp)
+![Couverture de L’Évolution économique du XIXe siècle, théorie du progrès, de Gustave de Molinari, édition de l’Institut Coppet](assets/en/042.webp)
 
 
 Des ressources deviennent disponibles pour atténuer les risques : maladies, catastrophes naturelles et les innombrables incertitudes qui dominaient autrefois l'existence humaine. Dans les sociétés les plus anciennes, les communautés étaient entièrement à la merci de ces risques ; aujourd'hui, nous pouvons les anticiper, nous en protéger et consacrer des ressources à leur gestion.
@@ -1225,7 +1228,7 @@ Plus important encore peut-être, **de nouvelles ressources deviennent disponibl
 Les nouvelles circonstances comprennent également la mondialisation, l'ouverture des marchés qui permet l'harmonie des intérêts. Dans le monde moderne, nous sommes de plus en plus dans des relations entre producteurs et consommateurs, entre fournisseurs et clients, plutôt que dans l'opposition d'intérêts qui caractérisait les sociétés anciennes. Lorsque la production dépend de la saisie plutôt que de la création, lorsque deux groupes se disputent le même terrain de chasse, ils sont enfermés dans un conflit à somme nulle. Mais la **concurrence pacifique, rendue possible par l'élargissement des marchés, crée des bénéfices mutuels**.
 
 
-![Frederic Bastiat, Le Libre-Echange, Institut Coppet edition](assets/en/043.webp)
+![Frédéric Bastiat, Le Libre-échange, édition de l’Institut Coppet](assets/en/043.webp)
 
 
 La concurrence internationale rend également les effets des réglementations nuisibles, des impôts lourds et de la dette publique excessive beaucoup plus visibles et conséquents. Dans les sociétés fermées du passé, la domination politique pouvait être totale, parce qu'il n'y avait pas d'alternative ; il n'y avait pas de marché extérieur à l'aune duquel mesurer ses performances. Aujourd'hui, les nations les plus libérales tirent le plus grand profit du commerce, précisément parce qu'elles sont en concurrence avec des nations endettées, interventionnistes, accablées par des réglementations oppressives et une fiscalité lourde, et par conséquent moins productives. **Les conséquences de l'absence de liberté ne sont plus cachées** ; elles sont exposées par la comparaison implacable du commerce international.
@@ -1240,7 +1243,7 @@ Enfin, l'histoire de la technologie, qui remonte aux temps les plus anciens mais
 Considérons le recul du contrôle de la pensée. Les libéraux français du XIXe siècle, même à l'époque de Napoléon III, peinaient à s'écrire librement. La presse est contrôlée, la correspondance est surveillée. L'édition d'un livre nécessite de naviguer entre censure et réglementation ; un imprimeur ne peut se risquer à publier des ouvrages susceptibles d'être interdits, comme sous l'Ancien Régime, où il fallait une autorisation royale pour imprimer un volume. Aujourd'hui, **la technologie a considérablement réduit la capacité des gouvernements à contrôler la transmission des idées**. La création et la diffusion de nouvelles idées sont infiniment plus faciles qu'il y a deux siècles.
 
 
-![Cryptocurrency coins: Bitcoin and the new monetary circumstances](assets/en/044.webp)
+![Pièces de cryptomonnaie : Bitcoin et les nouvelles circonstances monétaires](assets/en/044.webp)
 
 
 On le voit aussi dans la protection de la vie privée, et dans le développement des monnaies numériques, qui permettent des échanges beaucoup moins contraints que ceux du passé. C'est sur ces éléments que je voudrais conclure cet examen des nouvelles circonstances. Le passé est bien plus profondément ancré dans les conditions de non-liberté que nous avons tendance à le réaliser, et aujourd'hui nous voyons de nouveaux éléments de la technologie, du travail productif et surtout intellectuel, une révolution d'une importance immense, qui rendent la liberté plus praticable que jamais auparavant.
@@ -1276,15 +1279,15 @@ Deux principes essentiels guident cet apprentissage. Le premier : ne pas se fair
 Au-delà de ces deux principes protecteurs, il existe une troisième exigence : utiliser la liberté avec le maximum d'effet utile. Cette optimisation de la liberté est rendue possible par les développements technologiques et techniques que nous avons retracés dans la partie précédente, fruits d'un long processus historique. Lorsque nous analysons les faits historiques, ce qui importe le plus n'est pas la succession des pouvoirs politiques ou les batailles territoriales, mais ce développement progressif de la liberté et l'apprentissage qui l'accompagne.
 
 
-![French liberal tradition book cover](assets/en/045.webp)
+![Couverture de L’industrie et la morale considérées dans leurs rapports avec la liberté, de Charles Dunoyer, édition de l’Institut Coppet](assets/en/045.webp)
 
 
 Charles Dunoyer (1786-1862), économiste politique, journaliste et proche collaborateur de Charles Comte, a passé la majeure partie de sa carrière à défendre l'idée que le développement moral et intellectuel était le véritable moteur du progrès de la civilisation. Son œuvre majeure, [*L'industrie et la morale considérées dans leurs rapports avec la liberté*](https://planb.academy/resources/books/industrie-morale-liberte-0ce13a70-e72b-4c5c-b527-fdb9b0a60aae) (1825), reste l'une des tentatives les plus ambitieuses pour fonder la théorie de la liberté sur les faits observables de la nature humaine. Il écrit, vers l'ouverture de cet ouvrage :
 
 
-> "La liberté n'est pas un don que les sociétés reçoivent tout fait des mains de la nature ou des législateurs. C'est une conquête, lente et douloureuse, qui exige des hommes qu'ils gouvernent leurs passions, disciplinent leurs impulsions et se soumettent au long apprentissage de la maîtrise de soi. Le sauvage n'est pas libre au sens propre du terme ; il est simplement ingouverné. Pour être vraiment libre, il faut être capable de se gouverner soi-même"
+> "La liberté n'est pas quelque chose de fixe et d'absolu [...]. Elle est susceptible de plus et de moins ; elle se proportionne au degré de culture. Ensuite, elle n'est pas une chose qu'on apporte en naissant. Il n'est pas vrai, en fait, que les hommes naissent libres ; ils naissent avec l'aptitude à le devenir ; mais l'instant de leur naissance est assurément celui où ils le sont le moins. [...] ce qu'il faut dire c'est qu'ils le deviennent d'autant plus qu'ils apprennent à faire de leurs facultés un usage plus étendu, plus moral et plus raisonnable."
 
-En d'autres termes, **la simple absence de contrainte extérieure n'est pas encore la liberté** : elle n'est que la condition préalable à la liberté, qui doit ensuite être construite de l'intérieur.
+En d'autres termes, **la liberté n'est pas un droit de naissance mais une acquisition** : elle croît à mesure que les hommes apprennent à bien user de leurs facultés, et doit donc être construite de l'intérieur.
 
 
 En effet, cette dimension intérieure de la liberté est ce qui distingue la tradition libérale française du libéralisme purement politique qui réduit la liberté à un ensemble d'arrangements constitutionnels. Pour Dunoyer et ses collègues, la liberté commence à l'intérieur de l'individu, avec la capacité de diriger ses propres facultés vers des fins utiles.
@@ -1296,13 +1299,13 @@ En effet, cette dimension intérieure de la liberté est ce qui distingue la tra
 Que se passe-t-il lorsque la liberté est exercée sans cette discipline intérieure ? L'alcoolisme est un exemple particulièrement éclairant d'un usage de la liberté qui finit par nuire à celui qui l'exerce. Il s'agit d'abord d'un acte libre, mais qui diminue progressivement la capacité de liberté de l'individu en le plaçant dans un état de dépendance. Aux effets immédiats d'une consommation excessive s'ajoutent des effets plus lointains : une perte de facultés, une diminution de la volonté, une diminution de la possession de soi et de ses propres forces.
 
 
-![Slide image from chapter 3.1](assets/en/046.webp)
+![Couverture de Projet pour rendre la paix perpétuelle en Europe, de l’abbé de Saint-Pierre, édition de l’Institut Coppet](assets/en/046.webp)
 
 
 Plus généralement, l'intempérance et toutes les actions ou habitudes qui dépravent, énervent ou brutalisent nos facultés sont des obstacles à la véritable liberté. Plus ces comportements altèrent nos capacités, moins nous sommes libres d'en faire un usage éclairé, voire un usage tout court. Dunoyer a décrit cette diminution auto-infligée avec une précision caractéristique :
 
 
-> "L'intempérance, la licence, l'oisiveté ne sont pas seulement des fautes morales aux yeux du prédicateur. Ce sont, au sens le plus rigoureux du terme, des destructions de capital. L'homme qui gaspille sa santé, ses facultés et son temps ne pèche pas seulement contre son âme ; il s'appauvrit de la façon la plus littérale et la plus matérielle, se privant des instruments mêmes avec lesquels il aurait pu gagner une plus grande indépendance."
+> "Nous sommes bien les maîtres, jusqu'à un certain point, d'exécuter des actions qui nous sont préjudiciables ; mais nous ne le sommes pas, en exécutant de telles actions, de ne rien perdre de notre liberté. Il est d'universelle expérience que ce qui déprave, énerve, abrutit nos facultés, nous ôte la liberté de nous en servir ; et de toutes les prétentions la plus absurde et la plus contradictoire serait sans doute de vouloir à la fois en abuser et les conserver saines, vivre dans la débauche et ne pas nuire à sa santé, prodiguer ses forces et n'en rien perdre, etc."
 
 En d'autres termes, **le libertin qui croit exprimer sa liberté la contracte**, heure après heure, jusqu'à ce qu'il ne reste plus rien du moi souverain qu'il s'imaginait être.
 
@@ -1319,7 +1322,7 @@ Lorsqu'un individu porte atteinte à autrui, que ce soit par des menaces, une mi
 L'abbé de Saint-Pierre (1658-1743), ecclésiastique d'origine normande et infatigable maître d'œuvre qui a consacré sa longue vie à l'organisation rationnelle de la paix entre les nations et les individus, a saisi cette logique avec une remarquable clarté. Dans son [*Projet pour rendre la paix perpétuelle en Europe*](https://planb.academy/resources/books/projet-paix-perpetuelle-europe-a9a43e52-3bab-4835-901a-f359c21afc87) (1713), il constate :
 
 
-> "L'homme qui vit de la violence contre ses voisins ne fait pas que les blesser, il se blesse lui-même. Il rompt la chaîne des services et des échanges mutuels dont découle toute richesse. Il substitue au travail productif qui aurait enrichi les deux parties, un conflit stérile qui les laisse plus pauvres qu'avant. La sécurité n'est pas seulement un bien moral, c'est la première condition de toute prospérité"
+> "J'ai fait faire réflexion sur la vie malheureuse des sauvages. Ils ne dépendent à la vérité d'aucun souverain, d'aucunes lois, d'aucune société ; mais [...] ce qui est de plus terrible dans leur dépendance, ils dépendent de leurs voisins qui sont autant de bêtes féroces qui peuvent tous les jours leur ôter impunément leurs biens et la vie même. Ils n'ont point le secours des arts et du commerce, parce qu'ils n'ont point de lois, ni de société permanente qui puissent punir les infracteurs de lois. [...] Nous dépendons à la vérité des lois et d'une société protectrice de ces lois ; mais nous ne dépendons plus les uns des autres ; nous ne sommes plus ennemis mortels [...] ; nos conventions sont observées, parce qu'on ne peut plus les enfreindre impunément ; ainsi nous avons les arts et le commerce ; et avec le secours des arts et du commerce, nous avons toute la sûreté et toute la sécurité, toutes les commodités et tous les agréments de la vie."
 
 En d'autres termes, **la paix et la sécurité ne sont pas des luxes sentimentaux** ajoutés à l'ordre économique : ils en sont le fondement même.
 
@@ -1330,10 +1333,10 @@ Charles Dunoyer, s'appuyant sur les récits de voyageurs et d'explorateurs ayant
 > "VORACITÉ. Lorsque les indigènes de la Nouvelle-Hollande ont tué un phoque, dit Péron, des cris de joie s'élèvent de toutes parts ; on ne pense plus qu'au festin ; les féroces vainqueurs se groupent autour de leur victime ; elle est déchirée de tous côtés à la fois ; chacun mange, dort, se réveille, mange et dort encore.
 >
 
-> INCONTINENCE. Le sauvage est peu enclin au plaisir. C'est l'effet des rigueurs de sa condition, de la faim qu'il endure, des fatigues épuisantes qu'il supporte. Mais le sauvage est froid sans être continent ; et là où une condition moins dure le rend plus disposé aux plaisirs de l'amour, la licence de ses mœurs est excessive.
+> INCONTINENCE. Le sauvage est peu enclin au plaisir. C'est l'effet des rigueurs de sa condition, de la faim qu'il endure, des fatigues épuisantes qu'il supporte. [...] Mais le sauvage est froid sans être continent ; et là où une condition moins dure le rend plus disposé aux plaisirs de l'amour, la licence de ses mœurs est excessive.
 >
 
-> IMPROVIDENCE. Le sauvage, dit Robertson, ne songe à construire une hutte que lorsqu'il est contraint par la rigueur du froid, et si le temps se radoucit pendant qu'il a la main à l'ouvrage, il abandonne sa tâche inachevée, sans songer que le froid peut revenir un jour. Quand le Caribe a dormi, il donnerait son hamac pour une bagatelle ; le soir, il sacrifierait tout pour le récupérer ; et le lendemain, il le donnerait encore pour rien, sans penser à ses regrets de la veille."
+> IMPROVIDENCE. [...] Le sauvage, dit Robertson, ne songe à construire une hutte que lorsqu'il est contraint par la rigueur du froid, et si le temps se radoucit pendant qu'il a la main à l'ouvrage, il abandonne sa tâche inachevée, sans songer que le froid peut revenir un jour. Quand le Caribe a dormi, il donnerait son hamac pour une bagatelle ; le soir, il sacrifierait tout pour le récupérer ; et le lendemain, il le donnerait encore pour rien, sans penser à ses regrets de la veille."
 
 Ces témoignages contredisent les représentations héritées de Rousseau et démontrent que **la liberté est une construction, un devenir, un apprentissage** qui dépend de la moralisation et de l'industrialisation des hommes.
 
@@ -1347,9 +1350,9 @@ C'est le progrès de l'autonomie qui a permis les grandes avancées depuis les �
 En quoi consiste concrètement ce progrès ? Il consiste en **la substitution progressive de l'autodiscipline à la contrainte extérieure**. Dunoyer l'a exprimé avec une admirable franchise :
 
 
-> "La grande transformation de la civilisation moderne peut se résumer ainsi : la discipline extérieure est remplacée par la discipline intérieure. Le fouet cède la place à la conscience ; le maître cède la place à l'homme libre qui s'est maîtrisé lui-même. Ce n'est pas une diminution de l'ordre social, c'est l'ordre social élevé à sa plus haute puissance, parce qu'il n'a plus besoin de l'appareil coûteux de la contrainte"
+> "Les hommes ne sont donc esclaves que parce qu'ils n'ont pas développé leurs facultés et appris à en régler l'usage. Ils ne sont libres que parce qu'ils les ont développées et réglées. Il est vrai de dire, à la lettre, qu'ils ne souffrent jamais d'autre oppression que celle de leur ignorance et de leurs mauvaises mœurs [...]. Plus ils sont incultes et moins ils peuvent agir ; plus ils sont cultivés, et plus ils sont libres : la vraie mesure de la liberté, c'est la civilisation."
 
-En d'autres termes, **les sociétés les plus libres ne sont pas celles où les contraintes ont disparu**, mais celles où elles ont migré vers l'intérieur, s'imposant d'elles-mêmes plutôt que d'être infligées de l'extérieur.
+En d'autres termes, **les sociétés les plus libres ne sont pas celles où toute contrainte a disparu**, mais celles dont les membres ont appris à régler l'usage de leurs propres facultés, de sorte que la discipline est auto-imposée plutôt qu'infligée de l'extérieur.
 
 
 En effet, cette évolution historique démontre que la liberté n'est pas un état naturel, mais le résultat d'un processus de civilisation. Ces conditions préalables étant posées, nous pouvons maintenant examiner les éléments factuels relatifs à la liberté elle-même : ses effets et son fonctionnement concret. Cette compréhension est essentielle si nous voulons faire de la liberté un projet de société cohérent et réalisable.
@@ -1369,13 +1372,13 @@ En effet, cette évolution historique démontre que la liberté n'est pas un ét
 La compréhension de la liberté économique est un enjeu majeur dans notre réflexion sur la liberté comme projet de société. La dimension économique de la liberté est souvent mal comprise, non pas parce qu'elle est intrinsèquement complexe, mais parce que l'éducation économique reste insuffisante, notamment en France. Pourtant, les mécanismes de production et d'échange sont relativement simples, et il faut les clarifier pour comprendre comment une société libérale est **essentiellement fondée sur le contrat, l'échange et la production pacifique**.
 
 
-![Jean-Baptiste Say and his Traite d'economie politique (1803, Institut Coppet edition)](assets/en/047.webp)
+![Jean-Baptiste Say et son Traité d’économie politique (1803, édition de l’Institut Coppet)](assets/en/047.webp)
 
 
-Jean-Baptiste Say (1767-1832), le fils du négociant en coton lyonnais qui devint l'économiste le plus lu au monde au cours des premières décennies du XIXe siècle, plaça la production au centre de son monumental [*Traité d'économie politique*](https://planb.academy/resources/books/traite-economie-politique-5e4bc84a-a7e4-4466-bfeb-d87a12e3b6c1) (1803). Say avait compris que l'analyse de la richesse ne devait pas commencer par la distribution mais par la création : comment les êtres humains produisent-ils les utilités qui constituent leur bien-être ? Sa réponse a jeté les bases de tout ce qui a suivi :
+Jean-Baptiste Say (1767-1832), le fils du négociant en soie lyonnais qui devint l'économiste le plus lu au monde au cours des premières décennies du XIXe siècle, plaça la production au centre de son monumental [*Traité d'économie politique*](https://planb.academy/resources/books/traite-economie-politique-5e4bc84a-a7e4-4466-bfeb-d87a12e3b6c1) (1803). Say avait compris que l'analyse de la richesse ne devait pas commencer par la distribution mais par la création : comment les êtres humains produisent-ils les utilités qui constituent leur bien-être ? Sa réponse a jeté les bases de tout ce qui a suivi :
 
 
-> "Produire n'est pas créer de la matière, car la matière est indestructible et aucune puissance humaine ne peut la faire naître du néant. Produire, c'est donner à la matière une forme, un lieu, un temps où elle est utile aux hommes. L'agriculteur qui récolte son blé, le marchand qui le transporte vers la ville affamée, le meunier qui le transforme en farine : chacun d'eux produit, car chacun d'eux rend un service qui n'existerait pas sans son intervention."
+> "La masse des matières dont se compose le monde n'augmente ni ne diminue jamais. Il ne se perd pas un atome : il ne s'en crée pas un seul. Les choses ne sont donc pas produites, mais seulement reproduites sous d'autres formes, et ce que nous appelons production, n'est, dans le fait, qu'une reproduction. [...] Production n'est point création ; c'est production d'utilité. [...] Ce qui précède nous explique comment les diverses industries, bien qu'elles ne tirent rien du néant, donnent cependant des produits ; et comment l'industrie manufacturière et l'industrie commerçante sont productives précisément dans le même sens que l'industrie agricole."
 
 En d'autres termes, **la production est la création d'utilité, pas la création de substance**. Cette distinction apparemment simple a des conséquences considérables : elle signifie que tout service qui rend la vie plus facile ou plus riche est du travail productif, et que la hiérarchie traditionnelle plaçant l'industrie manufacturière au-dessus du commerce et le commerce au-dessus du travail intellectuel est totalement dénuée de fondement.
 
@@ -1392,13 +1395,13 @@ La production elle-même représente une véritable conquête dans l'histoire de
 Adam Smith, parmi d'autres penseurs, a commis une erreur importante en faisant la distinction entre les travailleurs productifs et improductifs. Dans la catégorie "improductive", il plaçait les avocats, les artistes et les médecins, au motif que leur produit disparaîtrait immédiatement après avoir été livré. Mais cette distinction tient-elle la route ? Prenons un exemple : un avocat qui obtient l'exécution d'un contrat crée une utilité qui dure pendant toute la durée de ce contrat. Un médecin qui guérit un patient crée une utilité qui persiste pour le reste de la vie de ce patient. L'erreur est évidente.
 
 
-![French liberal tradition book cover](assets/en/048.webp)
+![Couverture de Les Lois naturelles de l’économie politique, de Gustave de Molinari, édition de l’Institut Coppet](assets/en/048.webp)
 
 
-Gustave de Molinari (1819-1912), économiste d'origine belge qui s'installa à Paris et devint, au cours d'une longue et prolifique carrière, l'une des voix les plus originales et les plus combatives de la tradition libérale française, a immédiatement perçu cette confusion. Dans son [*Cours d'économie politique*](https://planb.academy/resources/books/cours-economie-politique-molinari-75b4a66d-8127-4cf9-8a0a-53d8e353b203) (1855), il écrit :
+Gustave de Molinari (1819-1912), économiste d'origine belge qui s'installa à Paris et devint, au cours d'une longue et prolifique carrière, l'une des voix les plus originales et les plus combatives de la tradition libérale française, a immédiatement perçu cette confusion. Son [*Cours d'économie politique*](https://planb.academy/resources/books/cours-economie-politique-molinari-75b4a66d-8127-4cf9-8a0a-53d8e353b203) (1855) refuse de qualifier d'improductif le travail des professeurs, des médecins ou des soldats, et une exclamation qu'il a écrite en 1857 résume bien le propos :
 
 
-> "Quels bons outils que certains livres ! La *Richesse des nations*, par exemple, a généré plus de richesses réelles au cours des deux siècles qui ont suivi sa publication que la plupart des usines ne pourraient prétendre en avoir produites au cours de leur existence. N'est-ce pas là de la production ? Dire le contraire, c'est confondre le médium et le message, la forme et le fond."
+> "Quels bons outils que certains livres !"
 
 En d'autres termes, **la production immatérielle n'est pas une moindre forme de production** : c'est souvent la plus conséquente, puisque les idées se multiplient sans être consommées, diffusant leur utilité à un nombre indéfiniment grand de bénéficiaires.
 
@@ -1412,12 +1415,12 @@ Gustave de Molinari a observé à juste titre que le détaillant, en transféran
 Quelles sont les conditions qui rendent la production possible ? Les économistes libéraux en ont identifié trois qui sont indispensables, et leur analyse converge avec une étonnante unanimité sur ce point.
 
 
-La première condition est un choix approprié des moyens et des fins, ce qui implique une liberté éclairée et un sens de l'autonomie. Il faut être propriétaire de soi-même et être capable de choisir judicieusement parmi les différentes options qui s'offrent à nous. Cette capacité de choix implique la liberté de pensée et la liberté d'action. Say l'exprimait simplement :
+La première condition est un choix approprié des moyens et des fins, ce qui implique une liberté éclairée et un sens de l'autonomie. Il faut être propriétaire de soi-même et être capable de choisir judicieusement parmi les différentes options qui s'offrent à nous. Cette capacité de choix implique la liberté de pensée et la liberté d'action. Say avait déjà montré que le jugement fait partie de la production elle-même :
 
 
-> "L'homme qui ne choisit pas ne produit pas, il ne fait qu'exécuter. La production commence par le jugement que cette fin vaut la peine d'être poursuivie et que ce moyen est le meilleur disponible pour la poursuivre. Si l'on supprime la liberté de choix, on ne modifie pas seulement la forme de la production, on en détruit le principe moteur."
+> "Pour obtenir un produit quelconque, il a fallu d'abord étudier la marche et les lois de la nature relativement à ce produit. [...] Il a fallu ensuite appliquer ces connaissances à un usage utile, juger qu'en façonnant le fer d'une certaine façon, on pourrait clore une porte pour tout le monde, excepté pour celui qui en aurait la clé. Enfin il a fallu exécuter le travail manuel indiqué par les deux opérations précédentes [...]. Partout l'industrie se compose de la théorie, de l'application, de l'exécution."
 
-![French liberal tradition book cover](assets/en/049.webp)
+![Couverture de Projet pour rendre la paix perpétuelle en Europe, de l’abbé de Saint-Pierre, édition de l’Institut Coppet](assets/en/049.webp)
 
 
 La deuxième condition est l'utilisation possible des moyens, c'est-à-dire la propriété. Sans la propriété des choses, des outils, de son propre corps (tout commence par la propriété de soi), la production devient impossible. La troisième condition est la possibilité de rentabilité, qui est conditionnée par la sécurité. Sans sécurité, je ne peux pas entreprendre un projet de production viable, car je risque d'être entravé par la violence, les menaces ou le vol de mes ressources.
@@ -1449,7 +1452,7 @@ En effet, de cette analyse découle une conclusion fondamentale. Plus il y a de 
 Say lui-même a été explicite sur ce point :
 
 
-> "Le commerce n'est pas, comme certains l'ont supposé, un combat dans lequel l'une des parties doit être vaincue pour que l'autre triomphe. C'est, au contraire, une forme de coopération dans laquelle les deux parties apportent ce qu'elles ont en trop et reçoivent ce qui leur manque. Le commerçant n'est pas l'ennemi du producteur, il est son allié le plus nécessaire, le lien indispensable entre le lieu de production et le lieu de consommation."
+> "Et qu'on ne s'imagine point que cet échange vous soit onéreux parce que les gains que vos voisins font dans leurs échanges avec vous se font à vos dépens. On a déjà vu que de deux nations qui commercent ensemble, non seulement l'une ne perd point ce que l'autre gagne, mais que le plus souvent elles gagnent toutes les deux. Elles se partagent l'augmentation de valeur qu'acquièrent les marchandises qui, dans l'échange, passent de l'une à l'autre. Il en est de cela comme des profits que les habitants des villes font sur les gens de la campagne, et que ceux-ci font sur les premiers ; ils ne sont une perte ni pour les uns ni pour les autres."
 
 
 ## Le rôle des profits et des prix
@@ -1465,12 +1468,12 @@ Say lui-même a été explicite sur ce point :
 L'histoire de l'humanité peut se lire comme une transformation progressive des modes de concurrence entre les individus. Dans les premiers temps, la concurrence s'exerçait principalement par la guerre et la violence : l'appropriation des biens et des produits de subsistance obtenus par la chasse, la pêche et la cueillette. Le marché était extrêmement restreint et la production limitée. Le monde étant composé de ressources limitées, une certaine forme de concurrence pour celles-ci était inévitable. Mais le véritable progrès de la civilisation consistait à **remplacer cette concurrence violente par le contrat et l'échange volontaire**.
 
 
-Frédéric Bastiat (1801-1850), l'économiste et pamphlétaire gascon qui a compilé plus de clarté en moins de pages que presque n'importe quel auteur dans l'histoire de l'économie, a décrit cette transformation avec sa précision habituelle dans les [*Harmonies économiques*](https://planb.academy/resources/books/harmonies-economiques-66561d29-feb2-495c-815d-cea521b1930c) (1850) :
+Frédéric Bastiat (1801-1850), l'économiste et pamphlétaire gascon qui a compilé plus de clarté en moins de pages que presque n'importe quel auteur dans l'histoire de l'économie, a décrit cette transformation avec sa précision habituelle dans la seconde série de ses [*Sophismes économiques*](https://planb.academy/resources/books/sophismes-economiques-9ccb727f-d253-4188-9cc6-74c1e6ce6a16) (1848) :
 
 
-> "Il y a deux façons pour l'homme de satisfaire ses besoins : la production et le pillage. Certains hommes travaillent, d'autres attendent le fruit de leur travail et se l'approprient par la force. Il ne s'agit pas d'une alternative imaginaire, construite pour l'effet rhétorique. C'est le choix fondamental auquel sont confrontées toutes les sociétés humaines depuis le début de l'histoire. Et la civilisation n'est rien d'autre que l'œuvre lente, douloureuse, jamais achevée, de la substitution de la production au pillage"
+> "Il n'y a que deux moyens de se procurer les choses nécessaires à la conservation, à l'embellissement et au perfectionnement de la vie : la Production et la Spoliation. Quelques personnes disent : la Spoliation est un accident, un abus local et passager, flétri par la morale, réprouvé par la loi, indigne d'occuper l'Économie politique. [...] Je vais plus loin. Ce qui sépare l'ordre social de la perfection (du moins de toute celle dont il est susceptible), c'est le constant effort de ses membres pour vivre et se développer aux dépens les uns des autres."
 
-![Slide image from chapter 3.3](assets/en/050.webp)
+![Couverture de Le Collectivisme, examen critique du nouveau socialisme, de Paul Leroy-Beaulieu (texte de 1884), Institut Coppet](assets/en/050.webp)
 
 
 En d'autres termes, l'histoire de la civilisation est **l'histoire de la compétition elle-même en train de se civiliser** : de la transition de la compétition violente à la compétition contractuelle. Cette observation n'est pas anodine ; elle permet de comprendre pourquoi la liberté est importante d'un point de vue économique, et pas seulement d'un point de vue moral.
@@ -1485,9 +1488,9 @@ En effet, l'interventionnisme et le socialisme représentent un pas en arrière 
 Charles Coquelin (1802-1852), brillant économiste et contributeur au [*Dictionnaire de l'économie politique*](https://planb.academy/resources/books/dictionnaire-economie-politique-133b07d0-a058-44cb-a1fa-b58609e9b4a5) publié par Guillaumin en 1852, est mort prématurément avant d'avoir pu développer toutes les implications de son travail, mais il a laissé derrière lui des articles d'une clarté remarquable. Dans son article sur la concurrence, il exprime une vérité fondamentale qui est au cœur de la conception libérale des marchés :
 
 
-> "La loi de l'offre et de la demande n'est pas une convention arbitraire, ni une règle imposée par les économistes, ni un dispositif inventé par les théoriciens pour la commodité de leurs systèmes. C'est simplement une description de ce qui se passe lorsque des hommes libres sont laissés libres de poursuivre leurs propres intérêts de leur propre manière. Si l'on supprime cette liberté, on supprime la loi. Vous ne la remplacez pas par une meilleure loi ; vous la remplacez par la volonté arbitraire de quiconque détient le pouvoir"
+> "lorsque les économistes exposent les lois en vertu desquelles se déterminent les prix de tout ce qui se vend et s'achète, ce n'est pas ordinairement la concurrence qu'ils invoquent ; ils invoquent plutôt le principe de l'offre et de la demande [...]. Mais il faut prendre garde que le principe de l'offre et de la demande, tel qu'on le conçoit, suppose toujours l'action de la concurrence ; il la suppose même doublement, chez les vendeurs et chez les acheteurs ; car si l'on fait abstraction de la concurrence, le principe de l'offre et de la demande n'a plus de sens ; il cesse de produire aucun des beaux résultats qu'on lui attribue avec raison."
 
-![Coquelin and Guillaumin, Dictionnaire de l'economie politique (1852)](assets/en/051.webp)
+![Coquelin et Guillaumin, Dictionnaire de l’économie politique (1852)](assets/en/051.webp)
 
 
 En d'autres termes, **la loi de l'offre et de la demande n'est rien d'autre que le fonctionnement de la liberté économique elle-même**. Sans liberté, cette loi ne peut tout simplement pas fonctionner. Imaginez un citoyen recevant des tickets de rationnement : il n'a pas la possibilité de réduire ou d'augmenter sa demande en fonction de ses préférences. De même, les entreprises soumises à des décisions politiques de production ne peuvent pas faire varier leur offre en fonction des circonstances.
@@ -1496,12 +1499,12 @@ En d'autres termes, **la loi de l'offre et de la demande n'est rien d'autre que 
 Dans une économie libre, le prix joue un rôle essentiel de signal. Dans un vaste marché à forte population, les agents économiques ont besoin d'une boussole pour les guider dans la production : que produire, quand le produire, où le produire et comment le produire. Le prix fournit précisément cette information cruciale, en attribuant une valeur aux différentes combinaisons productives et, à mesure qu'il augmente ou diminue, en orientant l'intérêt personnel des individus vers les actions qui leur permettront d'obtenir une satisfaction maximale tout en répondant aux besoins réels de la société.
 
 
-Bastiat l'a saisi avec l'élégance qui le caractérise :
+Bastiat l'a saisi avec l'élégance qui le caractérise dans la première série de ses [*Sophismes économiques*](https://planb.academy/resources/books/sophismes-economiques-9ccb727f-d253-4188-9cc6-74c1e6ce6a16) (1845) :
 
 
-> "Le prix n'est fixé ni par le producteur, ni par le consommateur, ni par une quelconque autorité entre eux. Il émerge de la rencontre de leurs désirs et contraintes respectifs, modifiés par toutes les circonstances qui affectent l'offre et la demande dans le monde. Dans ce prix est codée, implicitement et instantanément, plus d'informations sur l'état du monde qu'aucun ministère de la planification ne pourrait jamais espérer rassembler."
+> "En entrant dans Paris, que je suis venu visiter, je me disais : Il y a là un million d'êtres humains qui mourraient tous en peu de jours si des approvisionnements de toute nature n'affluaient vers cette vaste métropole. [...] D'un autre côté, quatre-vingts départements ont travaillé aujourd'hui, sans se concerter, sans s'entendre, à l'approvisionnement de Paris. Comment chaque jour amène-t-il ce qu'il faut, rien de plus, rien de moins, sur ce gigantesque marché ? Quelle est donc l'ingénieuse et secrète puissance qui préside à l'étonnante régularité de mouvements si compliqués [...] ? Cette puissance, c'est un principe absolu, le principe de la liberté des transactions."
 
-Les bénéfices et les taux d'intérêt sont également des signaux : ils indiquent où se situent les besoins, et où se situent les manques, parmi les différents facteurs de production.
+Les prix sont le moyen par lequel cette puissance agit, et les bénéfices et les taux d'intérêt sont également des signaux : ils indiquent où se situent les besoins, et où se situent les manques, parmi les différents facteurs de production.
 
 
 ### L'aveuglement de la planification centralisée
@@ -1510,9 +1513,9 @@ Les bénéfices et les taux d'intérêt sont également des signaux : ils indiqu
 Paul Leroy-Beaulieu (1843-1916), le plus éminent économiste de la deuxième génération de libéraux français, qui a occupé la chaire d'économie politique au Collège de France pendant des décennies et dirigé l'*Économiste français* avec une énergie inlassable, a anticipé avec une remarquable clairvoyance les grands développements du communisme au XXe siècle. Dans [*Le Collectivisme*](https://planb.academy/resources/books/le-collectivisme-d79dc3a7-7b77-4698-89e6-440312e2da2c) (1884), il démontre que le socialisme, en rejetant le profit et en remplaçant le mécanisme des prix par une machine centralisée dirigeant à la fois la production et la consommation, se condamne à fonctionner dans l'obscurité la plus complète :
 
 
-> "L'État socialiste, ayant aboli la propriété privée du capital, se trouve dans l'impossibilité de calculer. Il sait ce qu'il a produit, il ne peut savoir ce qu'il doit produire. Il sait ce qu'il a distribué, il ne peut savoir ce qu'il faut distribuer. C'est un géant aveugle, doté d'un pouvoir immense et incapable de le diriger, trébuchant dans l'économie comme un éléphant dans un magasin de porcelaine, détruisant en une heure ce que des générations d'accumulation patiente avaient construit"
+> "Le rôle essentiel de la spéculation, c'est de proportionner partout les produits aux besoins de consommation ou du moins aux facultés de payer. La comptabilité et la statistique sont bien un de ses moyens d'information, mais ce n'est pas le plus rapide et le plus décisif, celui-ci est le prix. [...] Sans le prix et sans l'intérêt personnel, toutes les comptabilités et toutes les statistiques du monde sont des documents presque inutiles. Les comités directeurs de la production, à moins qu'ils ne soient conduits par la main secourable de la Providence, [...] ne pourraient éviter ni l'encombrement local, ni les déficits partiels."
 
-![Slide image from chapter 3.3](assets/en/052.webp)
+![Couverture de Les Lois naturelles de l’économie politique, de Gustave de Molinari, édition de l’Institut Coppet](assets/en/052.webp)
 
 
 En d'autres termes, sans le signal prix, **la gestion centralisée n'a aucun moyen de connaître les besoins humains réels**, ni de percevoir les effets des changements dans ces besoins ou dans l'offre de production. Cette absence de signaux rend inévitable l'échec de la production centralisée et de la distribution collectiviste.
@@ -1527,7 +1530,7 @@ Le fonctionnement de la liberté, en revanche, permet de produire en temps utile
 Quel est l'avantage décisif du système des prix libres ? C'est que la production n'est jamais ni trop précoce, ni trop tardive. Leroy-Beaulieu l'a expliqué avec une élégante simplicité :
 
 
-> "Lorsqu'un entrepreneur se trompe, en croyant à une demande qui n'existe pas, il perd de l'argent. Cette perte est sa punition et sa correction. Lorsqu'il réussit, en croyant qu'une demande existe et qu'elle existe, il réalise un profit. Ce profit est sa récompense et son encouragement. Le marché enseigne, constamment et sans pitié, ce dont le monde a réellement besoin. Aucun ministère, aucune commission, aucun comité d'experts ne peut reproduire cette fonction, parce qu'aucun d'entre eux ne supporte le coût personnel de l'erreur"
+> "Le thermomètre actuel, absolument sûr et précis, qui indique les besoins du commerce et de l'industrie, c'est-à-dire les insuffisances dans la satisfaction des besoins humains, c'est le profit qui est variable et le salaire qui l'est également. Rien n'égale la sensibilité de ce thermomètre. Dès que les profits ou les salaires haussent dans une branche de travail, c'est le signe que cette branche n'est pas encore assez développée pour satisfaire entièrement à tous les besoins auxquels elle doit pourvoir. C'est le signe contraire quand les profits et les salaires baissent. [...] Ce critérium manque absolument dans le système collectiviste."
 
 Dans un système de liberté, nous pouvons compter sur l'intérêt personnel et le libre arbitre des individus pour rechercher de nouvelles opportunités du mieux qu'ils peuvent. Cette recherche du profit implique naturellement des échecs et des tâtonnements, l'effort constant de distinguer les vraies opportunités de celles qui s'avèrent décevantes. L'interventionnisme, en revanche, organise tout en fonction de signaux politiques et d'impératifs électoraux. Il produit dans le temps politiquement utile, avec des "investissements stratégiques" fondés sur l'idée que l'État perçoit des besoins latents dans la société.
 
@@ -1554,7 +1557,7 @@ Alexis de Tocqueville (1805-1859), l'aristocrate normand devenu théoricien de l
 
 > "Les Américains aiment expliquer presque tous les actes de leur vie par le principe de l'intérêt personnel bien compris. Ils ont plaisir à montrer comment une considération éclairée pour eux-mêmes les incite constamment à s'entraider et les incline à sacrifier volontiers une partie de leur temps et de leurs biens au bien-être de l'État. Je crois qu'en cela ils ne se rendent pas souvent justice ; car, aux États-Unis comme ailleurs, on voit parfois les gens céder à ces impulsions désintéressées et spontanées qui sont naturelles à l'homme ; mais les Américains admettent rarement qu'ils cèdent à des émotions de ce genre ; ils sont plus soucieux de faire honneur à leur philosophie qu'à eux-mêmes"
 
-![Slide image from chapter 3.4](assets/en/053.webp)
+![Couverture de De la démocratie en Amérique, d’Alexis de Tocqueville, édition abrégée, Institut Coppet](assets/en/053.webp)
 
 
 En d'autres termes, les Américains pratiquaient **un intérêt personnel suffisamment large pour inclure la coopération sociale**, l'engagement civique et la prudence à long terme, tout en le théorisant dans le vocabulaire modeste de l'avantage personnel. Il ne s'agit pas d'hypocrisie, mais de réalisme en ce qui concerne les motivations humaines.
@@ -1569,21 +1572,21 @@ En effet, l'être humain est capable d'une large estime de soi qui commence par 
 L'intérêt personnel est une force propulsive. Il pousse à l'amélioration des processus et à la recherche du progrès. Pour s'enrichir et apporter de la satisfaction à soi-même et aux autres, il faut agir de manière utile, ce qui conduit naturellement à l'innovation.
 
 
-![Yves Guyot, L'Inventeur (1867)](assets/en/054.webp)
+![Yves Guyot, L’Inventeur (1867)](assets/en/054.webp)
 
 
 Yves Guyot (1843-1928), journaliste, économiste, puis ministre des Travaux publics sous la Troisième République, fut l'un des défenseurs les plus combatifs et les plus prolifiques du libéralisme de sa génération. Son premier livre, [*L'Inventeur*](https://planb.academy/resources/books/linventeur-778169ff-cf16-4c9f-9be9-62c783c810bb) (1867), consacré à la figure de l'inventeur comme moteur du progrès social, s'ouvre sur un passage qui touche au cœur de la théorie libérale de l'innovation :
 
 
-> "L'inventeur n'est pas un sage désintéressé qui travaille pour la postérité par pur amour du savoir. C'est un homme qui a vu un problème et croit pouvoir le résoudre ; qui a entrevu une opportunité et souhaite la saisir ; qui désire la reconnaissance, le confort, peut-être la gloire. Ce sont là des désirs humains tout à fait ordinaires. Et c'est précisément parce qu'ils sont ordinaires qu'ils sont fiables. L'inventeur travaille parce qu'il espère bénéficier de son invention. Supprimez cet espoir, et vous supprimez l'invention"
+> "Dans notre société étroite où la place de chacun est numérotée comme la case d'un bureau, où la caste égyptienne vit encore avec son odieux despotisme, où tout semble arrangé pour comprimer les forces de l'individu, [...] malheur à celui qui, se sentant plein de force et de vie, essaye de briser les entraves qui le retiennent et veut prendre une autre route que le sentier de la routine ! Notre société est effrayée par les hommes forts et essaye de les amoindrir autant que possible ; son idéal n'est pas le développement des forces individuelles, il est leur compression."
 
-En d'autres termes, la force motrice de l'innovation est **l'intérêt personnel au sens le plus large** : le désir de profit, de reconnaissance, d'un avenir meilleur. Ce n'est pas un défaut de la nature humaine à corriger, c'est le moteur du progrès à exploiter.
-
-
-En effet, l'innovation et le progrès sont la réponse aux circonstances changeantes de l'humanité : de nouveaux défis exigent constamment de nouvelles solutions. Chaque amélioration modifie l'environnement économique dans lequel l'homme vit, exigeant de nouvelles combinaisons, de nouvelles méthodes, de nouvelles entreprises. Les sociétés ne peuvent être figées ; elles doivent constamment innover. Guyot l'a reconnu avec une grande clarté :
+En d'autres termes, l'innovation a besoin que **l'intérêt personnel au sens le plus large** soit libéré : le désir de profit, de reconnaissance, d'un avenir meilleur. Une société qui comprime ces énergies étouffe son propre progrès ; mises à profit, elles en sont le moteur.
 
 
-> "La société dans son ensemble constate que les circonstances changent, que les conditions de production évoluent et qu'en y répondant de manière éclairée, des richesses supplémentaires deviennent accessibles. Cette reconnaissance des améliorations possibles rejoint la grande idée de la perfectibilité humaine : la conviction que l'âge d'or n'est pas dans le passé mais dans l'avenir"
+En effet, l'innovation et le progrès sont la réponse aux circonstances changeantes de l'humanité : de nouveaux défis exigent constamment de nouvelles solutions. Chaque amélioration modifie l'environnement économique dans lequel l'homme vit, exigeant de nouvelles combinaisons, de nouvelles méthodes, de nouvelles entreprises. Les sociétés ne peuvent être figées ; elles doivent constamment innover. Guyot, qui se rangeait du côté de ceux qui « ont foi dans la perfectibilité humaine et veulent de toutes leurs forces contribuer à créer un avenir meilleur », a prévu ce qu'apporteraient les énergies libérées :
+
+
+> "ceux qui, n'étant pas optimistes, ont foi dans la perfectibilité humaine et veulent de toutes leurs forces contribuer à créer un avenir meilleur [...]. Quoi qu'il en soit, malgré eux, malgré leurs efforts sacrilèges, il viendra un temps où nulle entrave ne gênant plus l'homme, où ses droits à la propriété, à l'instruction étant assurés, où le principe de l'association s'étant répandu et ayant triomphé de l'égoïsme, il n'aura plus besoin d'employer la plus grande partie de son existence, de consumer toute son énergie à se débattre dans les liens avec lesquels l'ont enserré les préjugés du despotisme, et il pourra user de toutes ses facultés, sans nulle déperdition de force, pour atteindre le but qu'il se sera posé. Et alors quel magnifique accroissement de vie ! quelle immense production ! quelle activité fiévreuse !"
 
 ### L'État n'innove pas
 
@@ -1594,12 +1597,12 @@ Mais l'État innove-t-il ? Il n'innove pas du tout. Et ce fait est d'une importa
 Les sociétés anciennes comme l'Egypte, où les métiers se transmettaient de père en fils, illustrent le phénomène des sociétés figées. L'État reproduit cette non-innovation par sa nature même de bureaucratie. Il repose sur l'activité de fonctionnaires qui n'ont **aucune initiative personnelle et aucune rémunération proportionnelle à leur innovation**. Tout est réglementé, il n'y a ni volonté ni intérêt à innover, et le système lui-même n'est pas conçu pour l'innovation.
 
 
-Paul Leroy-Beaulieu a anticipé en 1883, avec une précision extraordinaire, le fonctionnement concret des expériences communistes :
+Paul Leroy-Beaulieu a anticipé en 1884, avec une précision extraordinaire, le fonctionnement concret des expériences communistes :
 
 
-> "L'État collectiviste ne peut pas récompenser l'innovation, parce qu'il a aboli le mécanisme par lequel l'innovation est récompensée : le profit qui revient à celui qui, le premier, met sur le marché un nouveau produit ou une nouvelle méthode. Il ne peut pas punir l'absence d'innovation, parce qu'il a aboli le mécanisme par lequel cette absence est punie : la perte qui frappe celui qui persiste à utiliser des méthodes inférieures alors que de meilleures sont disponibles. Elle est donc condamnée, non par la méchanceté de ses administrateurs, mais par la logique de sa propre organisation, à reproduire indéfiniment les erreurs d'hier"
+> "Aucun esprit, doué de quelque impartialité, ne pourra nier que le régime collectiviste ne fût singulièrement plus défavorable à la naissance et à la propagation du progrès. [...] L'activité de l'esprit humain, dépourvue de quelques-uns des mobiles actuels les plus puissants, tels que l'appât de grosses fortunes rapidement gagnées, se trouverait notablement amortie. [...] Pour faire admettre un perfectionnement, une amélioration, un progrès quelconque, il faudrait convaincre, non quelques-uns, mais tout le monde. [...] Devant ce formidable obstacle, les neuf dixièmes des découvertes utiles échoueraient."
 
-![Slide image from chapter 3.4](assets/en/055.webp)
+![Couverture de Le Collectivisme, examen critique du nouveau socialisme, de Paul Leroy-Beaulieu (texte de 1884), Institut Coppet](assets/en/055.webp)
 
 
 En d'autres termes, le système étatique est **structurellement incapable d'innover**, non pas parce que les employés de l'État sont moins intelligents que les entrepreneurs privés, mais parce que la structure d'incitation qui rend l'innovation rationnelle est totalement absente. L'éducation nationale l'illustre parfaitement : elle n'est pas conçue pour améliorer les connaissances, mais simplement pour distribuer un corpus de connaissances conçu comme un actif fixe à diffuser.
@@ -1608,7 +1611,7 @@ En d'autres termes, le système étatique est **structurellement incapable d'inn
 Leroy-Beaulieu a ajouté une autre observation qui s'est avérée étonnamment exacte au siècle suivant :
 
 
-> "Dans les sociétés semi-collectivistes, l'innovation doit venir des secteurs libres, car il est impossible d'innover dans les secteurs monopolisés des services publics. La poste n'inventera pas le télégraphe, le chemin de fer d'Etat n'inventera pas l'automobile. Le progrès viendra toujours de l'extérieur, des interstices de liberté que le système n'a pas encore réussi à combler"
+> "Pour toutes ces branches d'industrie où les administrations de l'État se sont installées, elles copient, d'ailleurs, aujourd'hui presque fidèlement les administrations privées similaires ; c'est ce qui se rencontre surtout pour les chemins de fer des États. Néanmoins, les défauts des administrations publiques, même ainsi restreintes et ayant devant elles l'exemple des administrations privées, demeurent considérables et en quelque mesure irrémédiables : [...] enfin la lenteur des progrès et des améliorations, comme pour les mandats-poste au porteur, dont on demande la création en France depuis tant d'années."
 
 ### La rémunération du progrès dans les sociétés libres
 
@@ -1616,10 +1619,10 @@ Leroy-Beaulieu a ajouté une autre observation qui s'est avérée étonnamment e
 Comment, dès lors, le progrès est-il récompensé dans les systèmes de liberté ? La réponse est : de plusieurs manières complémentaires. Les profits industriels et commerciaux en sont la principale forme : lorsqu'un produit innovant arrive sur le marché, l'innovateur, qui est le premier à proposer une nouvelle solution qui satisfait mieux et à moindre coût les besoins des consommateurs, bénéficie d'une sorte de rente temporaire.
 
 
-Guyot a identifié une deuxième forme de rémunération que l'on oublie facilement : le prestige social accordé aux inventeurs et aux innovateurs dans les sociétés libres, un prestige totalement absent des sociétés anciennes et despotiques où l'innovateur était considéré avec méfiance :
+Guyot demandait que l'inventeur reçoive la gloire autant que la récompense, une deuxième forme de rémunération que l'on oublie facilement et qui a longtemps été refusée dans des sociétés où l'innovateur était considéré avec méfiance :
 
 
-> "À notre époque, le nom de Watt est aussi célèbre que celui de Wellington ; le nom de Stephenson est prononcé avec autant de respect que celui de n'importe quel général. C'est une nouveauté. Dans l'Égypte ancienne, l'inventeur d'un nouveau procédé devait le soumettre à l'approbation des prêtres, qui ne l'approuvaient que rarement. Dans le système des guildes du Moyen Âge, l'artisan qui introduisait une nouvelle technique était menacé de ruine et parfois de violence par ses confrères. La liberté a fait cela : elle a rendu le progrès honorable"
+> "Le voyez-vous seul avec sa pensée, la nuit, à la lueur de sa lampe, combinant, calculant, cherchant à harmoniser toutes les parties de son invention [...] ? Si vous vous figurez alors l'inventeur, méditant la nuit, courant et travaillant le jour, vous serez effrayé en songeant à l'immense dépense de force et d'activité qu'il est obligé de faire ; vous ne croirez plus qu'une invention n'est rien à produire ; vous aurez le vertige en comprenant son existence fiévreuse, et vous ne lui ménagerez plus ni gloire ni récompenses."
 
 Dans une société libre, **l'intérêt personnel mène à l'innovation et au progrès**. Dans un système de non-liberté, l'intérêt personnel est endigué et brisé au profit d'un intérêt social prédéfini. La marche de l'innovation comporte certes de nombreux échecs, mais aussi de nombreuses réussites qui, dans un système de liberté fondé sur le contrat et l'échange volontaire, conduisent à cette perfectibilité dont parlaient tous les libéraux du XVIIIe siècle.
 
@@ -1638,10 +1641,10 @@ Dans une société libre, **l'intérêt personnel mène à l'innovation et au pr
 La notion d'harmonie des intérêts est un pilier fondamental de la pensée libérale, mais elle est souvent rejetée avec scepticisme. Les adversaires du libéralisme la considèrent comme une utopie, un rêve naïf, en partant du principe que les intérêts humains sont fondamentalement antagonistes. Mais cette objection tient-elle la route ? Non, si l'on examine attentivement les conditions dans lesquelles les intérêts s'opposent réellement et celles dans lesquelles ils convergent naturellement.
 
 
-![Frederic Bastiat, Harmonies Economiques, Institut Coppet edition](assets/en/056.webp)
+![Frédéric Bastiat, Harmonies économiques, édition de l’Institut Coppet](assets/en/056.webp)
 
 
-C'est précisément à cette question que Frédéric Bastiat a consacré le dernier et le plus grand ouvrage de sa vie tragiquement courte. Il meurt de la tuberculose en 1850, à l'âge de 49 ans, laissant les [*Harmonies économiques*](https://planb.academy/resources/books/harmonies-economiques-66561d29-feb2-495c-815d-cea521b1930c) inachevées. Mais ce qu'il a achevé suffit à établir sa thèse : les conflits d'intérêts apparents qui remplissent les livres d'histoire ne sont pas la condition naturelle des hommes libres ; ils sont le produit de systèmes de privilèges, de monopoles et d'appropriation politique. Il écrit, dans les fameuses premières pages :
+C'est précisément à cette question que Frédéric Bastiat a consacré le dernier et le plus grand ouvrage de sa vie tragiquement courte. Il meurt de la tuberculose en 1850, à l'âge de 49 ans, laissant les [*Harmonies économiques*](https://planb.academy/resources/books/harmonies-economiques-66561d29-feb2-495c-815d-cea521b1930c) inachevées. Mais ce qu'il a achevé suffit à établir sa thèse : les conflits d'intérêts apparents qui remplissent les livres d'histoire ne sont pas la condition naturelle des hommes libres ; ils sont le produit de systèmes de privilèges, de monopoles et d'appropriation politique. Il a écrit, la même année, dans *La Loi* :
 
 
 > "Si les tendances naturelles de l'humanité sont si mauvaises qu'il n'est pas sûr de permettre aux gens d'être libres, comment se fait-il que les tendances de ces organisateurs soient toujours bonnes ? Les législateurs et les agents qu'ils ont désignés n'appartiennent-ils pas eux aussi à la race humaine ? Ou bien croient-ils qu'ils sont eux-mêmes faits d'une argile plus fine que le reste de l'humanité ?"
@@ -1663,18 +1666,18 @@ Pour comprendre cette harmonie, il faut d'abord se demander dans quelles circons
 Le monde moderne repose sur un principe radicalement différent : la production de nouvelles utilités. Dès l'apparition de l'agriculture, lorsque le champ de blé devient une véritable source de richesse, **des échanges réellement volontaires naissent qui enrichissent simultanément les deux parties**.
 
 
-Bastiat a exprimé cette transformation avec son don caractéristique pour l'illustration vivante :
+Bastiat a expliqué dans les [*Harmonies économiques*](https://planb.academy/resources/books/harmonies-economiques-66561d29-feb2-495c-815d-cea521b1930c) pourquoi l'échange enrichit tous ceux qui y participent :
 
 
-> "Considérons les deux hommes qui se trouvent devant nous. L'un a du blé, l'autre du tissu. Aucun des deux n'a ce dont l'autre a besoin sous sa forme la plus utile. Ils échangent. Après l'échange, chacun a plus de ce dont il a besoin qu'avant. Rien n'a été créé à partir de rien, et pourtant les deux sont plus riches. C'est le miracle de l'échange, le miracle qui a construit la civilisation, le miracle que les ennemis du commerce ont toujours échoué à comprendre"
+> "Or, union des forces implique Échange. Pour que les hommes consentent à coopérer, il faut bien qu'ils aient en perspective une participation à la satisfaction obtenue. Chacun fait profiter autrui de ses Efforts et profite des Efforts d'autrui dans des proportions convenues, ce qui est Échange. On voit ici comment l'Échange, sous cette forme, augmente nos Satisfactions. C'est que des efforts égaux en intensité aboutissent, par le seul fait de leur union, à des résultats supérieurs. [...] L'organisation sociale actuelle, à la condition de reconnaître l'échange libre, est la plus belle, la plus vaste des associations [...] puisque, par un mécanisme admirable, elle se concilie avec l'indépendance individuelle."
 
-![Gustave de Molinari, Grandeur et decadence de la guerre, Institut Coppet edition](assets/en/057.webp)
-
-
-Comme l'observait l'abbé de Saint-Pierre dans la tradition libérale française, les relations fondées sur le contrat, le respect des droits d'autrui et l'échange volontaire forment une "chaîne d'harmonie" reliant les individus, les communautés et les nations.
+![Gustave de Molinari, Grandeur et décadence de la guerre, édition de l’Institut Coppet](assets/en/057.webp)
 
 
-Cette harmonie s'est construite progressivement. L'ouverture du monde par la navigation, le développement des technologies de transport permettant des échanges plus réguliers et plus étendus, et la sécurité garantissant les relations commerciales ont construit ensemble un réseau d'interdépendance de plus en plus large entre les fournisseurs, les clients et tous les agents économiques. C'est en période de crise que cette interdépendance devient la plus visible. La guerre de Sécession des années 1860 en fournit une illustration frappante : en rompant le commerce du coton, le conflit a ruiné les industries textiles de toute l'Europe, en particulier à Lyon, alors que la France n'était pas belligérante. En d'autres termes, **l'appauvrissement d'un maillon de la chaîne appauvrit immédiatement tous les autres**.
+Dans l'esprit de la remarque de l'abbé de Saint-Pierre sur l'échange, citée plus haut, et qui traverse la tradition libérale française, les relations fondées sur le contrat, le respect des droits d'autrui et l'échange volontaire forment ce que ce cours appelle une chaîne d'harmonie, reliant les individus, les communautés et les nations.
+
+
+Cette harmonie s'est construite progressivement. L'ouverture du monde par la navigation, le développement des technologies de transport permettant des échanges plus réguliers et plus étendus, et la sécurité garantissant les relations commerciales ont construit ensemble un réseau d'interdépendance de plus en plus large entre les fournisseurs, les clients et tous les agents économiques. C'est en période de crise que cette interdépendance devient la plus visible. La guerre de Sécession des années 1860 en fournit une illustration frappante : en rompant le commerce transatlantique, le conflit a ruiné les industries textiles de toute l'Europe, en particulier à Lyon, alors que la France n'était pas belligérante. En d'autres termes, **l'appauvrissement d'un maillon de la chaîne appauvrit immédiatement tous les autres**.
 
 
 ### La paix internationale, condition de la prospérité
@@ -1683,10 +1686,10 @@ Cette harmonie s'est construite progressivement. L'ouverture du monde par la nav
 La nécessité d'une paix internationale découle logiquement de cette harmonie mondiale. Le commerce étant un jeu à somme positive dans lequel toutes les parties s'enrichissent mutuellement, il devient impératif de maintenir la sécurité à la fois au sein des sociétés et entre les nations. Toute perturbation de l'ordre économique mondial **produit des nuisances qui se répercutent sur l'ensemble de la chaîne des échanges**.
 
 
-Gustave de Molinari, qui a dirigé le *Journal des économistes* pendant des décennies et a survécu à presque tous ses contemporains, a consacré la fin de sa carrière à ce qu'il appelait une véritable "guerre contre la guerre" Dans son [*Grandeur et décadence de la guerre*](https://planb.academy/resources/books/grandeur-decadence-guerre-3bf120be-1536-4b6e-aa85-4a2a62edca7e) (1898), il argumente avec la rigueur qui le caractérise :
+Gustave de Molinari, qui a dirigé le *Journal des économistes* pendant des décennies et a survécu à presque tous ses contemporains, a consacré une grande partie de ses derniers travaux à la cause de la paix, une véritable guerre contre la guerre, selon l'expression de ce cours. Dans son [*Grandeur et décadence de la guerre*](https://planb.academy/resources/books/grandeur-decadence-guerre-3bf120be-1536-4b6e-aa85-4a2a62edca7e) (1898), il argumentait avec la rigueur qui le caractérise :
 
 
-> "La guerre était autrefois rationnelle, dans le sens étroit où les gains d'un pillage réussi pouvaient dépasser les coûts de la campagne. Ce n'est plus le cas aujourd'hui. L'économie mondiale est aujourd'hui si étroitement tissée que la destruction causée par la guerre retombe non seulement sur le vaincu, mais aussi sur le vainqueur, non seulement sur les belligérants, mais aussi sur tous leurs partenaires commerciaux. L'industriel qui applaudit à la victoire applaudit à la destruction de ses propres marchés. Il ne le voit pas parce qu'il ne voit que l'immédiat ; il ne voit pas les dommages invisibles et à long terme que le commerce dissimule"
+> "Malgré ces réformes limitatives du droit de la guerre, l'exercice de ce droit est devenu de plus en plus nuisible pour les neutres. Nous avons signalé déjà les dommages que la guerre de la sécession américaine a infligés aux populations auxquelles l'industrie cotonnière fournit leurs moyens d'existence et la crise générale qu'a fait éclater la guerre franco-allemande. Qu'une guerre mette aux prises les puissances qui font partie de la Double et de la Triple-Alliance, les neutres en subiront dans le monde entier le contre-coup et les dommages. C'est par milliards que se compteront les pertes causées par l'interruption de leur commerce et la baisse de leurs valeurs, et par millions les entrepreneurs, les employés et les ouvriers que la crise de guerre privera de leurs moyens d'existence."
 
 En effet, au XVe ou XVIe siècle, un conflit en Afrique ou en Asie n'aurait guère affecté les populations européennes, car la sphère des échanges restait étroite et les sociétés vivaient en relative autarcie. Aujourd'hui, cette isolation a disparu. Plus la chaîne des échanges est étendue, **plus sa rupture est dévastatrice**, ce qui constitue paradoxalement un puissant argument en faveur de la paix.
 
@@ -1694,7 +1697,7 @@ En effet, au XVe ou XVIe siècle, un conflit en Afrique ou en Asie n'aurait guè
 Molinari a été explicite quant à cette implication :
 
 
-> "Le libre-échange n'est pas seulement une politique économique, c'est une politique de paix. Les nations qui échangent des marchandises n'envoient pas d'armées les unes contre les autres, car le coût de la rupture est trop élevé pour les deux parties. Le protectionniste qui s'imagine défendre sa nation prépare en fait ses guerres"
+> "Cependant l'état de guerre affecte d'autres formes encore que celle du militarisme. Il apparaît, avec le même mobile intéressé sinon avec les mêmes procédés, dans le protectionnisme, l'étatisme et le socialisme. Une courte analyse de ces méthodes d'invasion du bien d'autrui nous en fournira la preuve."
 
 ### Le programme libéral pour la paix
 
@@ -1705,12 +1708,19 @@ La transition vers un monde pacifique est cependant un long apprentissage. Les s
 L'abbé de Saint-Pierre (1658-1743), l'un des premiers penseurs de la paix perpétuelle, a proposé des institutions internationales capables de garantir l'État de droit à l'échelle mondiale. Frédéric Passy (1822-1912), économiste et militant pacifiste qui devint le premier lauréat du prix Nobel de la paix en 1901, distinction remarquable pour un homme qui avait passé cinquante ans à défendre en termes économiques plutôt que sentimentaux l'incompatibilité du libre-échange et de la guerre, plaçait sa confiance dans l'opinion publique : si les peuples comprenaient que **leur prospérité dépendait de celle de leurs partenaires commerciaux**, l'exigence de paix deviendrait irrésistible.
 
 
-Bastiat, pour sa part, voyait dans le libre-échange le fondement le plus sûr de la paix. Lors de son célèbre débat avec le protectionniste Adolphe Thiers devant la Chambre des députés française, il est allé à l'essentiel :
+Bastiat, pour sa part, voyait dans le libre-échange le fondement le plus sûr de la paix, conviction qu'il a réaffirmée en 1849 dans *Protectionisme et communisme*, sa lettre ouverte au protectionniste Adolphe Thiers. S'exprimant à Lyon en août 1847, pendant sa campagne pour le libre-échange, il est allé à l'essentiel :
 
 
-> "Lorsque les marchandises ne franchissent pas les frontières, les armées le font. Ce n'est pas une métaphore, c'est l'histoire. Les périodes de grande ouverture commerciale sont les périodes de grande paix. Les périodes de plus grande restriction commerciale sont les périodes de plus grande guerre. La causalité va dans les deux sens : le libre-échange rend la guerre moins probable, et la guerre rend le libre-échange impossible. Il s'agit, au sens le plus profond du terme, d'oppositions"
+> "je vous ai fait voir que la restriction était un principe de guerre ; par cela même le libre-échange est un principe de paix. Qu'on dise que je suis un rêveur, un enthousiaste, peu m'importe, je soutiens qu'avec le libre-échange et l'entrelacement des intérêts qui en est la suite, nous n'avons plus besoin, pour maintenir notre indépendance, de transformer cinq cent mille laboureurs en cinq cent mille soldats. [...] Car le meilleur des boulevards, la plus efficace des fortifications, la moins dispendieuse des armées, c'est le libre-échange, qui fait plus que de repousser la guerre, qui la prévient ; qui fait mieux que de vaincre un ennemi, qui en fait un ami."
 
 Le libéralisme se présente ainsi comme **une grande chaîne harmonieuse d'échanges et de contrats**, fondée sur la liberté et la propriété, permettant le progrès et améliorant la situation de chacun. La "chaîne d'harmonie" que l'abbé de Saint-Pierre décrivait en théorie est devenue, grâce au développement du commerce mondial, une réalité palpable et matérielle.
+
+
+
+# Le fonctionnement de la non-liberté
+
+
+<partId>8b7408d4-3cd1-45f6-87cf-e124a21b8b05</partId>
 
 
 
@@ -1730,13 +1740,13 @@ Après avoir examiné les fondements de la liberté dans les faits de l'existenc
 **Le communisme primitif, qui organisait le partage de la terre et des outils au sein de petits groupes, était une réponse aux conditions de production et de sécurité des premières sociétés humaines. Dans sa forme moderne, le communisme représente une tentative de retour à cette condition archaïque, où l'individu ne comptait pour rien.**
 
 
-![French liberal tradition book cover](assets/en/058.webp)
+![Couverture de Le Collectivisme, examen critique du nouveau socialisme, de Paul Leroy-Beaulieu (texte de 1884), Institut Coppet](assets/en/058.webp)
 
 
-Paul Leroy-Beaulieu, dans la première édition de son ouvrage majeur [*Le Collectivisme*](https://planb.academy/resources/books/le-collectivisme-d79dc3a7-7b77-4698-89e6-440312e2da2c) (1883), a analysé ces différents systèmes socialistes avec la précision d'un médecin qui diagnostique une maladie :
+Paul Leroy-Beaulieu, dans la première édition de son ouvrage majeur [*Le Collectivisme*](https://planb.academy/resources/books/le-collectivisme-d79dc3a7-7b77-4698-89e6-440312e2da2c) (1884), a analysé ces différents systèmes socialistes avec la précision d'un médecin qui diagnostique une maladie :
 
 
-> "Les doctrines communistes parlent abondamment de la fin de l'exploitation capitaliste et de l'abondance future, mais le fonctionnement réel de cette grande administration qui posséderait toutes les terres, toutes les machines et gérerait toutes les usines, tout cela est très mal expliqué. Les théoriciens du communisme ont été généreux dans leur vision de la destination et remarquablement parcimonieux dans le récit du voyage. Cette réticence n'est pas accidentelle. Elle reflète une difficulté fondamentale que le communiste ne peut résoudre : l'impossibilité de calculer, de diriger et de coordonner la production sans les signaux que le mécanisme des prix fournit et que le communisme, en abolissant la propriété privée, détruit nécessairement"
+> "On ne se borne pas à des formules élastiques et vagues comme à chacun selon ses besoins, ou à chaque capacité suivant ses œuvres. Dans notre société positive et exacte le vague de ces formules serait la condamnation d'un système. L'esprit nuageux de Louis Blanc a pu se contenter de maximes aussi creuses ; aucun organisme économique ne s'en accommoderait. [...] Le procédé de répartition ne vaut donc guère mieux, dans le collectivisme, que la loi de répartition qui n'y existe pas ; et c'est avec raison que, recourant à sa candeur habituelle, Schœffle écrit que c'est là « le point le plus faible et le plus obscur du programme socialiste » ; si faible et si obscur, en effet, qu'aucun homme obéissant à la raison ne peut donner son adhésion à un pareil système et qu'aucune nation ayant conservé quelque prévoyance ne peut s'abandonner à une expérience environnée d'aussi épaisses obscurités."
 
 En effet, la forme extrême de la non-liberté se manifeste par l'assujettissement total de l'individu et la destruction de ses biens. Dans le système communiste, toute propriété est réglementée et contrôlée par d'autres, ce qui constitue une forme d'esclavage collectif. L'individu ne conserve que les quelques propriétés de lui-même qui ne peuvent être brisées : sa conscience inviolable, sa capacité à penser librement dans l'intimité de son esprit, puisque la pensée non-manifestée reste hors de portée de tout pouvoir. Mais toute autre liberté disparaît.
 
@@ -1744,7 +1754,7 @@ En effet, la forme extrême de la non-liberté se manifeste par l'assujettisseme
 L'analyse de Leroy-Beaulieu s'est avérée prophétique. Des décennies avant l'expérience soviétique, il a expliqué comment les systèmes communistes fonctionneraient en pratique :
 
 
-> "Spoliation organisée à l'échelle nationale : c'est la seule description honnête du système. Chaque homme devra livrer le fruit de son travail à l'administration centrale, qui décidera ensuite, selon des critères qu'elle définira et que personne ne pourra contester, de la part que chacun recevra en retour. C'est, en substance, de l'esclavage. L'esclave avait au moins la sécurité de l'intérêt de son maître ; le citoyen de l'État communiste n'a aucune garantie de ce genre."
+> "Il n'y a dans la société collectiviste ni salaires, ni profits : il n'y existe qu'une indemnité sociale due à chaque producteur. Cette indemnité, qui la fixera? Evidemment l'État, substitué à tous les patrons individuels, devenu patron unique et soustrait à toute concurrence. D'après quels principes déterminera-t-il cette indemnité? C'est là le grand point. [...] la loi de l'offre et de la demande étant supprimée, puisqu'il restera bien l'offre de 37 millions de bras, mais qu'il ne se produira plus qu'une seule demande en possession de tous les moyens de production et de tous les moyens de consommation, quelle pourra être, sous le régime de ce monopole absolu, la loi de répartition?"
 
 En d'autres termes, le communisme ne se contente pas d'appauvrir matériellement ses sujets ; **il détruit la structure même de l'individualité**, remplaçant la personne autodirigée par une unité administrative à traiter par la machine collective.
 
@@ -1758,12 +1768,12 @@ Le socialisme et l'interventionnisme représentent une forme plus modérée de n
 Ce que le socialisme partage fondamentalement avec le communisme, c'est **le remplacement du contrat, du libre choix et de l'autonomie individuelle par une direction politique.** Les échanges volontaires et mutuellement bénéfiques cèdent la place aux réglementations et aux soi-disant services publics. Le choix politique, nécessairement collectif et exprimé par des élections démocratiques, remplace les choix individuels que chacun peut contrôler directement.
 
 
-Leroy-Beaulieu a fait le parallèle avec l'acuité qui le caractérise :
+Leroy-Beaulieu a observé la même instabilité au sein du collectivisme lui-même, entre ses écoles partielle et totale :
 
 
-> "Le socialiste ne veut pas aller aussi loin que le communiste. Il recule devant les conclusions logiques des prémisses qu'il partage avec lui. Il souhaite conserver un peu de propriété ici, un peu de marché là, un peu de liberté dans ce coin, un peu de concurrence dans celui-là. Mais la logique de sa position l'entraîne, pas à pas, vers la destination à laquelle il prétend résister. C'est l'homme qui saute du dixième étage et qui se félicite, en passant au cinquième, de ne pas être tombé aussi bas qu'il le craignait"
+> "Il existe deux collectivismes, l'un partiel, l'autre total. Le premier se propose de mettre en commun, d'attribuer ou de restituer à la collectivité, c'est-à-dire en définitive à la nation, la terre, les mines, les chutes d'eau, toutes les richesses soit réellement naturelles, soit en apparence naturelles. [...] La seconde école, beaucoup plus radicale et plus logique, prétend mettre en commun tous les instruments de travail sans exception [...] car comme tout se tient dans l'industrie et dans la nature, si l'on permettait l'appropriation, sans condition, et l'usage arbitraire de l'aiguille, on serait amené à faire de même pour la machine à coudre, pour la pioche, pour une foule d'autres ustensiles, et l'unité du régime collectiviste serait rompue. [...] Ces deux sortes de collectivistes, les partiels et les totaux, ont l'une pour l'autre, on l'a vu, un profond dédain, ceux-ci considérant ceux-là comme puérils, pusillanimes, illogiques, et ceux-là répondant à ceux-ci qu'ils sont des utopistes et mènent le monde à la barbarie."
 
-![French liberal tradition book cover](assets/en/059.webp)
+![Couverture des Œuvres complètes de Frédéric Bastiat, tome 4 : Sophismes économiques, première partie, édition de l’Institut Coppet](assets/en/059.webp)
 
 
 En d'autres termes, **le socialisme n'est pas un équilibre stable, c'est une pente instable**.
@@ -1778,12 +1788,12 @@ Considérons la différence que Leroy-Beaulieu a identifiée entre le choix priv
 Une forme encore plus discrète de non-liberté persiste sous la forme d'impôts confiscatoires et de réglementations intrusives. Il convient ici de bien distinguer. Les impôts qui financent la justice et la police, garantissant la sécurité des personnes et des biens, sont des contributions légitimes, assimilables à un achat collectif. Mais les impôts qui opèrent une véritable confiscation, et les réglementations qui font des choix à la place des individus et délimitent les contrats selon les idées des gouvernants, représentent une véritable tutelle.
 
 
-Gustave de Molinari, avec sa verve habituelle, a montré que dans beaucoup de ces règlements, le propriétaire n'est plus vraiment le propriétaire :
+Gustave de Molinari, avec sa verve habituelle, a montré que dans beaucoup de ces règlements, le propriétaire n'est plus vraiment le propriétaire, mais un simple usufruitier de sa propre maison. Écrivant dans *L'Économiste belge* en 1855, il s'adressait à celui qui voulait bâtir :
 
 
-> "L'homme qui se croit propriétaire de sa maison découvre, lorsqu'il tente d'exercer son droit de propriété, qu'il n'en est que l'usufruitier. Il peut l'habiter, à condition de payer ses impôts. Il peut la peindre, sous réserve de l'approbation de l'autorité locale. Il peut le vendre, moyennant le prélèvement d'une succession de droits. Il peut le léguer à ses enfants, sous réserve d'un droit de succession progressif. À chaque étape, il constate qu'un droit antérieur a été enregistré, qu'un copropriétaire invisible l'accompagne partout, que l'État est le partenaire principal de chaque entreprise et le bénéficiaire silencieux de chaque actif. Ce partenaire silencieux, contrairement à tous les autres partenaires, n'apporte rien et ne consent à rien : il se contente de percevoir"
+> "mais vous êtes affligé du goût des bâtisses. [...] Il vous faudra soumettre le plan de votre maison à un architecte officiel, accepter les corrections et les modifications qu'il lui plaira d'y introduire, ajouter là une fenêtre, retrancher ici une porte, etc., le tout sous prétexte de symétrie. Mais, la maison est bâtie. Il s'agit de la peindre. Vous avez une préférence pour le vert, le bleu ou le pistache, et vous croyez qu'il vous sera permis de satisfaire librement ce goût qui vous paraît innocent. Détrompez-vous. Les administrations communales s'accordent à reconnaître que la liberté ne peut être tolérée, même en peinture, et elles ont rigoureusement limité le choix des couleurs. [...] Il est bien entendu que rien ne doit maculer cet uniforme municipal blanc ou jaune, et qu'un propriétaire serait fort mal venu s'il s'avisait de faire ou de laisser placarder des affiches sur son mur, en invoquant son « droit de propriété »."
 
-![French liberal tradition book cover](assets/en/060.webp)
+![Couverture du tome XXII des Œuvres complètes de Gustave de Molinari, édition de l’Institut Coppet](assets/en/060.webp)
 
 
 En d'autres termes, ce qui se présente comme une réglementation est souvent, en substance, **une forme de propriété partielle**. L'État régulateur n'est pas simplement un arbitre ; il est un participant, extrayant des rentes de chaque transaction qu'il supervise.
@@ -1798,18 +1808,18 @@ En effet, la liberté ne peut être dissociée de la propriété ou de l'égalit
 Les systèmes de non-liberté se caractérisent précisément par l'inégalité : certains individus jouissent librement de leurs biens, tandis que d'autres en sont dépossédés et voient leurs choix dictés par d'autres. Lorsque **la liberté n'existe que pour certains, nous sommes dans un système de non-liberté**, quelle que soit sa forme particulière.
 
 
-![Portrait of a 19th-century French liberal economist](assets/en/061.webp)
+![Portrait d’un économiste libéral français du XIXe siècle](assets/en/061.webp)
 
 
-Yves Guyot (1843-1928), journaliste, homme politique et l'un des libéraux français les plus combatifs de sa génération, a mené tous ces combats au début du siècle. Sur la question de l'émancipation des femmes, il écrivait :
+Yves Guyot (1843-1928), journaliste, homme politique et l'un des libéraux français les plus combatifs de sa génération, a mené tous ces combats au début du siècle. Sur la question de l'émancipation des femmes, répondant aux socialistes qui voulaient bannir les femmes mariées de l'atelier, il écrivait dans *La Tyrannie socialiste* (1893) :
 
 
-> "Un système qui exclut la moitié de l'humanité de la jouissance de ses propres facultés n'est pas un système de liberté mais de privilège, et le privilège est la négation de la liberté. Il n'y a pas de solution intermédiaire : soit les facultés de chaque individu appartiennent à cet individu, soit elles appartiennent à la collectivité. Le libéral ne peut accepter la seconde, il doit donc accepter la première, sans exception, sans réserve, et sans l'indulgence hypocrite qui permet à un homme de proclamer la liberté pour lui-même tout en la refusant à sa femme"
+> "En proclamant ses droits, ils oublient le premier de tous, le droit que chacun de nous a d'user de ses forces, de ses facultés, comme bon lui semble, droit qui n'est que l'exercice de la propriété personnelle que chacun a de soi-même ; droit dont on ne peut priver quelqu'un sans la plus monstrueuse tyrannie; droit qui s'appelle liberté du travail et que les socialistes méprisent comme le méprisaient les propriétaires d'esclaves! Défendre à la femme mariée de travailler et l'assurer simultanément qu'elle jouira des mêmes droits que l'homme est une aimable raillerie, ainsi que la promesse de son émancipation politique."
 
-Il a combattu le racisme et l'antisémitisme avec la même fermeté :
+Il a combattu le racisme et l'antisémitisme avec la même fermeté, traitant la campagne antisémite comme une revendication de plus de protection contre des concurrents (*La Morale de la concurrence*, 1896) :
 
 
-> "Si les Juifs souhaitent former leurs propres communautés, exercer leurs métiers ou professer leurs idées, il s'agit simplement de la liberté individuelle en action, protégée par la liberté de religion, d'expression et d'association. Restreindre ces activités, ce n'est pas défendre la nation, c'est violer les droits que la nation a été constituée pour protéger. Le libéral ne peut pas être sélectif quant à la liberté qu'il défend sans cesser d'être un libéral"
+> "Un siècle après la Révolution française, proclamant la liberté de conscience, l'égalité des Français devant la loi, il s'est produit un mouvement contre les juifs. Que leur reproche-t-on? Que quelques-uns d'entre eux aient obtenu de trop hautes situations dans la finance, dans le commerce, dans l'administration. M. Drumont veut protéger les chrétiens contre ces gens actifs et habiles. De même dans le Midi, les catholiques du Gard demandent protection contre les protestants. L'antisémitisme est une forme du mélinisme."
 
 En d'autres termes, l'**universalisme des principes libéraux n'admet aucune exception**. La liberté de travail, d'échange et de contrat doit s'appliquer à tous sans distinction ; toute autre chose n'est pas un libéralisme imparfait, mais sa contradiction.
 
@@ -1828,13 +1838,13 @@ En d'autres termes, l'**universalisme des principes libéraux n'admet aucune exc
 L'État a fait l'objet d'une remarquable mythologisation, notamment au cours du XIXe siècle sous l'influence des écrivains allemands. Ces auteurs l'ont présenté comme une sorte de divinité terrestre : un être intangible, supérieur, dépourvu de défauts humains, doté d'une capacité de prévision et de direction qu'aucun individu ne peut posséder.
 
 
-![Paul Leroy-Beaulieu, L'État moderne et ses fonctions (1889), Institut Coppet edition](assets/en/062.webp)
+![Paul Leroy-Beaulieu, L’État moderne et ses fonctions (1889), édition de l’Institut Coppet](assets/en/062.webp)
 
 
 Paul Leroy-Beaulieu, qui avait étudié en Allemagne dans sa jeunesse et connaissait intimement cette littérature, l'a affrontée de front dans [*L'État moderne et ses fonctions*](https://planb.academy/resources/books/letat-moderne-fonctions-7f41f6c6-8cf6-4902-b931-7ce9bf132621) (1890). À cette vision idéalisée, il oppose une analyse beaucoup plus terre à terre de ce qu'est l'État moderne :
 
 
-> "L'État n'est pas un roi philosophe, doté d'une sagesse surnaturelle et libéré de toute faiblesse humaine. C'est un groupe d'hommes, choisis par des méthodes qui n'ont aucun rapport nécessaire avec la compétence, exerçant des fonctions pour lesquelles ils ont rarement été formés, sous la pression d'intérêts souvent incompatibles avec le bien-être général. Parler de l'État comme s'il était un agent rationnel supérieur aux individus qui le composent, c'est commettre la plus élémentaire des erreurs sociologiques"
+> "En fait, l'expérience prouve que l'État est un organisme mis dans la main de certains hommes, que l'État ne pense pas et ne veut pas par lui-même, qu'il pense et qu'il veut seulement par la pensée et la volonté des hommes qui détiennent l'organisme. Il n'y a rien là d'analogue au cerveau. Ces hommes, se succédant et s'éliminant plus ou moins rapidement, qui détiennent l'État, qui parlent en son nom, ordonnent en son nom, agissent en son nom, n'ont pas une autre structure physique ou mentale que celle des autres hommes. Ils ne jouissent d'aucune supériorité naturelle, innée ou inculquée par la profession même. Les fonctions d'État n'illuminent pas nécessairement l'intelligence, et n'épurent pas nécessairement les cœurs."
 
 En d'autres termes, l'État démocratique ne fonctionne pas comme l'Ancien Régime, où le pouvoir découlait d'une lignée familiale héréditaire : sa réalité est bien plus humble. Des hommes organisés en partis se disputent la possession du pouvoir politique. Ces partis exercent un monopole d'autant plus néfaste qu'il est temporaire : jouissance hâtive des avantages du pouvoir, gaspillage des ressources publiques, lois élaborées par des individus qui ne sont pas toujours adaptés aux fonctions qu'ils assument.
 
@@ -1851,13 +1861,13 @@ Le processus électoral diffère fondamentalement du processus de jugement indiv
 Lorsqu'une personne prend une décision privée, qu'il s'agisse de conclure un contrat, d'effectuer un échange ou d'entreprendre une activité professionnelle, elle fait des observations et réfléchit attentivement avant d'agir. Cette délibération se déroule lentement et paisiblement au sein de son propre esprit. Dans la sphère politique, au contraire, les décisions émergent de l'agitation et de la fièvre électorale, dans un climat de court-termisme peu propice au jugement éclairé qu'exigeraient les questions complexes que l'État prétend traiter.
 
 
-![Slide image from chapter 4.2](assets/en/063.webp)
+![Couverture des Œuvres complètes de Frédéric Bastiat, tome 4 : Sophismes économiques, première partie, édition de l’Institut Coppet](assets/en/063.webp)
 
 
-Leroy-Beaulieu a décrit ce contraste avec une grande précision :
+Leroy-Beaulieu a décrit le côté électoral de ce contraste sans indulgence :
 
 
-> "Le consommateur sur le marché sait ce qu'il veut, parce qu'il a ressenti le besoin directement. Il sait ce qu'on lui offre, parce qu'il peut l'examiner. Il sait ce qu'il paie, parce que le prix est clairement indiqué. Et il sait immédiatement si l'échange l'a satisfait, parce qu'il en ressent le résultat. L'électeur ne sait rien de tout cela. Il n'a qu'une vague impression d'un candidat, filtrée par des journaux partisans et des discours publics conçus pour exciter plutôt que pour informer. Il ne peut pas savoir à l'avance si les politiques qu'il soutient le satisferont ; et lorsqu'il le découvre, son vote a été émis depuis longtemps et ne peut pas être rappelé"
+> "même alors elles seraient défectueuses, parce qu'il est conforme à la nature humaine que les élections soient toujours influencées par l'intrigue et par ce prestige dont jouissent les gens turbulents, les agités, les ambitieux, les politiciens professionnels auprès des âmes timides et molles qui forment, en définitive, la grande masse du corps électoral. Les élections se font dans le bruit, dans le vacarme, dans l'ahurissement. L'électeur moderne ressemble assez au pauvre diable que le sergent racoleur happait autrefois dans un carrefour, qu'il grisait de promesses et de vin, et auquel il faisait signer un engagement pour l'armée. Ce sont les mêmes procédés que l'on emploie."
 
 L'État démocratique sacrifie aussi **systématiquement les intérêts des minorités**. Comme les décisions émanent d'une majorité, celle-ci a naturellement tendance, en l'absence de contraintes constitutionnelles suffisantes, à empiéter sur les droits individuels des citoyens minoritaires. Pire encore, les générations futures se retrouvent taxées à l'avance, héritant de dettes et d'intérêts sur des dépenses auxquelles elles n'ont jamais consenti.
 
@@ -1868,12 +1878,12 @@ L'État démocratique sacrifie aussi **systématiquement les intérêts des mino
 Il faut bien distinguer **les fonctions légitimes de l'État de ses fonctions parasitaires**. Les lois qui garantissent la protection des individus par un système judiciaire et policier établissent la sécurité nécessaire aux échanges et aux contrats. C'est ce que Leroy-Beaulieu appelait les attributions "négatives" de l'État, c'est-à-dire des attributions qui se contentent de protéger sans intervenir sur le fond des choix individuels.
 
 
-Bastiat a exprimé cette distinction avec son économie de langage habituelle :
+Bastiat a tracé la même ligne entre une action négative et une action positive de la loi dans *La Loi* (1850) :
 
 
-> "La mission de la loi n'est pas de nous obliger à faire ce qui est bien, mais de nous empêcher de faire ce qui est mal. Elle n'est pas de nous rendre vertueux, mais de nous empêcher d'être méchants envers les autres. Il s'agit là, semble-t-il, d'ambitions modestes. Mais elles sont en réalité immenses, car la loi qui se limite à cette mission laisse une place infinie au libre développement des énergies et des talents individuels"
+> "Quand la loi et la Force retiennent un homme dans la Justice, elles ne lui imposent rien qu'une pure négation. Elles ne lui imposent que l'abstention de nuire. Elles n'attentent ni à sa Personnalité, ni à sa Liberté, ni à sa Propriété. Seulement elles sauvegardent la Personnalité, la Liberté et la Propriété d'autrui. [...] Il faudrait dire : Le but de la Loi est d'empêcher l'Injustice de régner. [...] Mais quand la Loi, — par l'intermédiaire de son agent nécessaire, la Force, — impose un mode de travail, une méthode ou une matière d'enseignement, une foi ou un culte, ce n'est plus négativement, c'est positivement qu'elle agit sur les hommes."
 
-![Slide image from chapter 4.2](assets/en/064.webp)
+![Couverture de Les Lois naturelles de l’économie politique, de Gustave de Molinari, édition de l’Institut Coppet](assets/en/064.webp)
 
 
 Malheureusement, beaucoup trop de lois entravent, empêchent et réglementent les activités des individus qui ne portent pas atteinte aux droits d'autrui. Ce sont les attributions "positives" de l'État, qui remplace le contrat et l'échange par la décision majoritaire et la réglementation administrative. L'individu est entravé dans sa propriété des choses, ou dans sa propriété de lui-même, sous prétexte d'un préjudice indéfini et indéfinissable à la société ou à certaines catégories de personnes.
@@ -1889,10 +1899,10 @@ En effet, c'est précisément ce **remplacement du contrat par la politique qui 
 Comparons directement les deux systèmes. Dans une société fondée sur le contrat, l'individu est responsable de son destin et maître de ses facultés. Il décide de satisfaire ses besoins, cherche des solutions pour améliorer son existence, s'engage dans un processus de découverte et de délibération qui fait partie intégrante de son individualité. La libre concurrence améliore constamment les alternatives proposées.
 
 
-Leroy-Beaulieu a articulé la comparaison avec précision :
+L'auteur du cours résume la comparaison avec ses propres mots (une paraphrase qui prolonge l'analyse de Leroy-Beaulieu, et non une citation de lui) :
 
 
-> "Sur le marché, chacun peut choisir librement entre des alternatives concurrentes ; le marché des idées politiques, en revanche, reste restreint et sous tutelle. En tant que consommateur, je peux juger immédiatement si un achat particulier a satisfait mes besoins ; mais comment puis-je juger si les grandes réformes de l'éducation nationale ou du service postal m'ont donné satisfaction ? Je ne suis pas un consommateur de tout, et mon expérience individuelle porte sur quelque chose qui me dépasse largement"
+> Sur le marché, chacun peut choisir librement entre des alternatives concurrentes ; le marché des idées politiques, en revanche, reste restreint et sous tutelle. En tant que consommateur, je peux juger immédiatement si un achat particulier a satisfait mes besoins ; mais comment puis-je juger si les grandes réformes de l'éducation nationale ou du service postal m'ont donné satisfaction ? Je ne suis pas un consommateur de tout, et mon expérience individuelle porte sur quelque chose qui me dépasse largement.
 
 En d'autres termes, le choix politique est toujours **une offre globale, imposée par la majorité et présentée sur une base à prendre ou à laisser** qu'aucun marché ne tolérerait. L'individu est contraint d'acquiescer à tout un programme, de s'engager dans des échanges qui peuvent lui être défavorables, alors que la liberté contractuelle lui permettrait de faire de ses facultés et de ses biens l'usage qu'il juge le meilleur selon ses propres critères.
 
@@ -1914,21 +1924,21 @@ Dans un système fondé sur le pouvoir politique, ce processus est tronqué à c
 La distinction fondamentale entre contribution et confiscation est le point de départ de toute réflexion honnête sur les pratiques de non-liberté. Qu'est-ce qui sépare un impôt légitime d'une forme de pillage organisé ? Les libéraux de tradition française ont répondu à cette question avec soin, et leur réponse reste instructive.
 
 
-![Pierre de Boisguilbert, Ecrits economiques, Institut Coppet edition](assets/en/065.webp)
+![Pierre de Boisguilbert, Écrits économiques, tome premier, édition de l’Institut Coppet](assets/en/065.webp)
 
 
 Pierre de Boisguilbert (1646-1714), magistrat normand qui consacra sa retraite à une critique dévastatrice du système fiscal de Louis XIV, fut l'un des premiers à identifier cette distinction avec précision. Dans son [*Détail de la France*](https://planb.academy/resources/books/detail-de-la-france-bc806d78-d4dd-4fab-9a6c-0274092a9f50) (1695), il écrit :
 
 
-> "Le prince qui prend à ses sujets plus qu'il n'est nécessaire pour maintenir l'ordre et la sécurité ne s'enrichit pas pour autant ; il devient seulement l'instrument de leur appauvrissement, et en les appauvrissant, il s'appauvrit lui-même. Car la richesse du souverain découle de la richesse de la nation, et la nation saignée à blanc n'a plus rien à donner. Le système fiscal français a franchi ce seuil : il ne finance plus l'État, il détruit la capacité productive dont seul l'État peut tirer ses revenus."
+> "Bien que la France soit le plus riche royaume du monde, [...] on maintient que le produit en est aujourd'hui à cinq ou six cents millions moins par an dans ses revenus, tant en fonds qu'en industrie, qu'il n'était il y a trente ans, que le mal augmente tous les jours, c'est-à-dire la diminution, parce que les mêmes causes subsistent toujours, et reçoivent même de l'accroissement [...]. Dans la troisième, on établira la facilité du remède, en fournissant quantité d'argent comptant au Roi, et lui augmentant ses revenus ordinaires, parce qu'on en fera autant de ceux de ses sujets, qui en sont le principe, les uns ne pouvant aller sans les autres"
 
 En d'autres termes, l'imposition confiscatoire va à l'encontre du but recherché, même dans ses propres termes : **Elle tue la poule aux œufs d'or**. Le souverain qui taxe au-delà de la marge de contribution légitime n'accumule pas de pouvoir, il le consomme.
 
 
-Frédéric Bastiat a développé cette idée d'échange de service contre service, en insistant sur le fait que les impôts doivent être lisibles, afin que chaque contribuable sache précisément ce qu'il reçoit en échange de sa contribution :
+Frédéric Bastiat a développé cette idée d'échange de service contre service, en insistant sur le fait que les impôts doivent être lisibles, afin que chaque contribuable sache précisément ce qu'il reçoit en échange de sa contribution. Dans ses *Harmonies économiques* (chapitre XVII, « Services privés, services publics »), il écrit :
 
 
-> "Un impôt légitime est simplement le prix d'un service : le service de la sécurité, de la justice, de l'exécution des contrats. Comme tout prix, il doit être proportionnel au service rendu et accepté par le payeur, au moins implicitement. L'impôt qui va au-delà et finance les préférences, les idéaux ou les projets des gouvernants n'est plus un prix, c'est un tribut. Et le tribut est une forme d'asservissement"
+> "Que je garde mon champ moi-même, que je paye l'homme qui le garde, que je paye l'État pour le faire garder, c'est toujours un sacrifice mis en regard d'un avantage. D'une manière ou de l'autre je perds l'effort, sans doute, mais je gagne la sécurité. Ce n'est pas une perte, c'est un échange. [...] Si l'impôt n'est pas nécessairement une perte, encore moins est-il nécessairement une spoliation. Sans doute, dans les sociétés modernes, la spoliation par l'impôt s'exerce sur une immense échelle."
 
 ### Déficit et dette : taxer ceux qui ne peuvent pas se défendre
 
@@ -1936,21 +1946,21 @@ Frédéric Bastiat a développé cette idée d'échange de service contre servic
 Alexis de Tocqueville, après son voyage aux États-Unis, a identifié avec une clarté particulière le problème démocratique des dépenses publiques. Le pouvoir politique, aussi bien intentionné soit-il, ne peut être économe. Le mécanisme fondamental est la rupture du lien entre jouissance et paiement : les individus ont une tendance naturelle à reporter les charges sur les autres tout en profitant eux-mêmes des avantages.
 
 
-Tocqueville l'a exprimé avec une mélancolie caractéristique dans ses notes sur la démocratie :
+Tocqueville l'a analysé dans *De la démocratie en Amérique* (1835), dans sa section sur les charges publiques sous la démocratie américaine :
 
 
-> "Le législateur démocratique est constitutionnellement incapable d'économie. Il représente les vivants et ne représente pas les enfants à naître. Il peut toujours trouver une majorité disposée à profiter d'une dépense et une minorité disposée à en différer le paiement. Le déficit n'est donc pas un accident de la gouvernance démocratique ; c'est sa tendance permanente, limitée seulement par des circonstances exceptionnelles ou par des dispositions constitutionnelles que la logique démocratique elle-même tend, avec le temps, à éroder"
+> "Les pays où les pauvres seraient exclusivement chargés de faire la loi ne pourraient donc espérer une grande économie dans les dépenses publiques : ces dépenses seront toujours considérables, soit parce que les impôts ne peuvent atteindre ceux qui les votent, soit parce qu'ils sont assis de manière à ne pas les atteindre. En d'autres termes, le gouvernement de la démocratie est le seul où celui qui vote l'impôt puisse échapper à l'obligation de le payer. [...] Quelquefois la démocratie veut mettre de l'économie dans ses dépenses, mais elle ne peut y parvenir, parce qu'elle n'a pas l'art d'être économe."
 
-![Slide image from chapter 4.3](assets/en/066.webp)
-
-
-En d'autres termes, les déficits et la dette permettent de **reporter le coût des services obtenus sur les générations futures**, qui ne sont pas en mesure de défendre leurs intérêts face à des décisions qui les engagent. Cette pratique constitue une contradiction majeure avec le principe démocratique selon lequel il n'y a pas de taxation sans représentation. Comme l'a vu Tocqueville, nos petits-enfants ne sont pas là pour défendre leurs poches. La démocratie, qui a déjà tendance à sacrifier les minorités, sacrifie donc aussi les générations futures.
+![Couverture de De la démocratie en Amérique, d’Alexis de Tocqueville, édition abrégée, Institut Coppet](assets/en/066.webp)
 
 
-Bastiat a exprimé le même point de vue de manière plus directe :
+En d'autres termes, les déficits et la dette permettent de **reporter le coût des services obtenus sur les générations futures**, qui ne sont pas en mesure de défendre leurs intérêts face à des décisions qui les engagent. Cette pratique constitue une contradiction majeure avec le principe démocratique selon lequel il n'y a pas de taxation sans représentation. En somme, nos petits-enfants ne sont pas là pour défendre leurs poches. La démocratie, qui a déjà tendance à sacrifier les minorités, sacrifie donc aussi les générations futures.
 
 
-> "L'État est la grande fiction par laquelle chacun essaie de vivre aux dépens de tous les autres. Le déficit est la preuve que cette fiction a été poussée à son extrême logique : nous essayons de vivre non seulement aux dépens de nos contemporains, mais aux dépens de nos descendants. Ce n'est pas une politique, c'est une faillite différée"
+Bastiat a exprimé le même point de vue de manière plus directe dans son essai *L'État* (1848) :
+
+
+> "L'État, c'est la grande fiction à travers laquelle tout le monde s'efforce de vivre aux dépens de tout le monde. [...] Ces deux promesses s'empêchent toujours et nécessairement l'une l'autre. User du crédit, c'est-à-dire dévorer l'avenir, est bien un moyen actuel de les concilier ; on essaie de faire un peu de bien dans le présent aux dépens de beaucoup de mal dans l'avenir. Mais ce procédé évoque le spectre de la banqueroute qui chasse le crédit."
 
 ### L'argent comme instrument de domination
 
@@ -1958,13 +1968,13 @@ Bastiat a exprimé le même point de vue de manière plus directe :
 Dans la logique de la domination politique, l'argent cesse d'être une marchandise ou un service comme les autres pour devenir un instrument de pouvoir. Mais qu'est-ce que l'argent, au sens propre ? Et qu'accomplit sa manipulation par le pouvoir politique ?
 
 
-![Nicole Oresme, Traictie de la premiere invention des monnoies, Institut Coppet edition](assets/en/067.webp)
+![Nicole Oresme, Traictié de la première invention des monnoies, édition de l’Institut Coppet](assets/en/067.webp)
 
 
-Nicolas Oresme (1320-1382), évêque normand et polymathe qui fut le précepteur du futur roi Charles V de France, s'est penché sur ces questions au XIVe siècle avec une clarté qui reste étonnante. Son [*Traictié de la première invention des monnoies*](https://planb.academy/resources/books/traictie-premiere-invention-monnoies-0d91d52c-ed04-4cdd-baa6-590b3544d40a) (vers 1360) est le premier traité systématique sur la théorie monétaire dans la tradition occidentale. Il écrit en s'adressant directement au roi :
+Nicole Oresme (vers 1320-1382), évêque normand et polymathe qui fut le précepteur du futur roi Charles V de France, s'est penché sur ces questions au XIVe siècle avec une clarté qui reste étonnante. Son [*Traictié de la première invention des monnoies*](https://planb.academy/resources/books/traictie-premiere-invention-monnoies-0d91d52c-ed04-4cdd-baa6-590b3544d40a) (vers 1360) est le premier traité systématique sur la théorie monétaire dans la tradition occidentale. Il écrit :
 
 
-> "La monnaie appartient à la communauté qui l'utilise, et non au prince qui la frappe. Le prince a le droit d'en réglementer l'usage ; il n'a pas le droit d'en altérer le contenu à son profit. Lorsqu'il avilit la monnaie, il commet un vol : un vol au détriment de tous ceux qui détiennent la monnaie, un vol diffusé à l'ensemble de la communauté, et donc un vol plus difficile à identifier et à combattre que le simple pillage d'un individu. C'est pour cette raison que l'avilissement monétaire est le plus dangereux de tous les abus du pouvoir politique"
+> "Jaçoit que pour l'utilité commune, le prince ait à signer la monnoie et aussi forger, comme dit est, toutesfoiz il ne s'ensuit pas que celluy Seigneur et prince soit et doibve estre propriétaire et seigneur de la monnoie courant en sa principaulté et seigneurie : car monnoie est légal instrument à permuer les Richesses naturelles d'entre les hommes [...] et ainsi, par ces raisons dessus alléguées, la monnoie appartient à la communaulté et aux personnes singulières [...] en oultre, en tant que le prince prent illec de gaing, il s'ensuit et est de nécessité que la communaulté y ait du dommaige."
 
 En d'autres termes, la manipulation monétaire n'est pas une question technique mais politique : **un instrument par lequel le dirigeant extrait la richesse** de la population sans la visibilité et la résistance que l'imposition directe provoquerait.
 
@@ -1972,10 +1982,10 @@ En d'autres termes, la manipulation monétaire n'est pas une question technique 
 L'avilissement monétaire produit de l'inflation et déstabilise les prix, car le signal monétaire devient incertain lorsque le maître des mesures de valeur peut en modifier arbitrairement le contenu. **Les lettres de change et les billets de banque, inventés au Moyen-Âge, et aujourd'hui monnaies privées, offrent aux parties contractantes des moyens d'échange volontairement acceptés, plutôt qu'une monnaie sans valeur intrinsèque utilisée principalement pour financer le pouvoir politique.**
 
 
-L'intuition d'Oresme a été reprise par les libéraux français du XIXe siècle, qui ont identifié le papier-monnaie de la période des assignats comme l'exemple moderne le plus extrême de spoliation monétaire :
+L'intuition d'Oresme a été reprise par les libéraux français du XIXe siècle. Bastiat, dans *Maudit argent !* (1849), met le papier-monnaie des assignats et les monnaies altérées exactement sur le même plan :
 
 
-> "L'assignat n'était pas de la monnaie au sens propre ; c'était un prêt forcé, imposé à tous les détenteurs de monnaie, remboursable selon le bon vouloir du gouvernement, et liquidé à la fin à une fraction de sa valeur nominale. C'était, en d'autres termes, un impôt : un impôt caché, régressif, inévitable, tombant le plus lourdement sur ceux qui sont le moins en mesure de se protéger en détenant des actifs réels"
+> "forcer les gens à prendre en paiement des chiffons de papier qu'on a officiellement baptisés francs, ou les forcer de recevoir comme pesant cinq grammes une pièce d'argent qui n'en pèse que deux et demi, mais qu'on a aussi officiellement appelée franc, c'est tout un, si ce n'est pis ; et tous les raisonnements qu'on peut faire en faveur des assignats ont été faits en faveur de la fausse monnaie légale. [...] Eh bien ! dans un cas comme dans l'autre, la dépréciation est infaillible. [...] cette dépréciation, qui, pour le papier, peut aller jusqu'à zéro, s'opère en faisant successivement des dupes parmi lesquelles les pauvres, les gens simples, les ouvriers, les campagnards occupent le premier rang."
 
 ### La guerre et le refus de la sécession
 
@@ -1983,21 +1993,21 @@ L'intuition d'Oresme a été reprise par les libéraux français du XIXe siècle
 Gustave de Molinari s'est particulièrement intéressé à la question de la guerre, observant la contradiction entre ce mode archaïque de relations internationales et les nouveaux phénomènes de production pacifique et de mondialisation. Qu'est-ce que la guerre, dépouillée de son cérémonial militaire ? C'est, au fond, **une manifestation des intérêts contradictoires des gouvernants eux-mêmes**, qui cherchent à étendre leur monopole de domination territoriale comme un industriel chercherait à accroître sa clientèle.
 
 
-Molinari s'est montré direct, comme à son habitude :
+Molinari a décrit cette logique dans *Grandeur et décadence de la guerre* (1898), à propos des États d'Europe à la veille de la Révolution française :
 
 
-> "La guerre est la continuation de l'imposition par d'autres moyens. De même que le percepteur extrait la richesse de la population nationale par la force de la loi, le général extrait la richesse de la population étrangère par la force des armes. Les deux opérations diffèrent par leur statut juridique ; elles ne diffèrent pas par leur nature économique. Elles consistent toutes deux à transférer des ressources de ceux qui les ont produites à ceux qui détiennent le pouvoir sur elles"
+> "L'État appartenait à une maison ou à une oligarchie qui le gouvernait souverainement, comme le propriétaire d'une maison de commerce ou le conseil d'administration d'une société gouverne son établissement, en s'appliquant à augmenter sa clientèle et à en tirer le profit le plus élevé possible. [...] les guerres intestines de la civilisation, rendues plus coûteuses par les progrès combinés des outillages de la destruction et de la production, et plus dommageables par ceux de l'extension des marchés, ne profitaient plus, visiblement, qu'à la classe gouvernante, tout en appesantissant le fardeau des impôts et des dettes sur la multitude."
 
-![Slide image from chapter 4.3](assets/en/068.webp)
+![Couverture du tome XXII des Œuvres complètes de Gustave de Molinari, édition de l’Institut Coppet](assets/en/068.webp)
 
 
 Cette logique d'expansion est un vestige du système féodal, où l'État était conçu comme le propriétaire de la nation. L'histoire des transferts de territoires entre familles régnantes, par mariage ou par vente, illustre parfaitement cette conception. L'achat de la Louisiane, ou plus tard de l'Alaska, démontre la possibilité d'acquérir non seulement une terre mais aussi le droit de dominer ses habitants, qui n'ont pas eu leur mot à dire dans la transaction.
 
 
-La doctrine de la liberté oppose à cette logique le **principe de la sécession individuelle et collective** : le libre choix des individus qui s'appartiennent et qui décident eux-mêmes de l'organisation politique qui répondra à leurs besoins. Molinari a précisé :
+La doctrine de la liberté oppose à cette logique le **principe de la sécession individuelle et collective** : le libre choix des individus qui s'appartiennent et qui décident eux-mêmes de l'organisation politique qui répondra à leurs besoins. Molinari en a tiré cette conséquence dans le même livre, en imaginant un monde où la sécurité des nations serait garantie collectivement :
 
 
-> "Une région qui souhaite rejoindre un autre pays doit être libre de le faire, tout comme un client est libre de changer de fournisseur. Une communauté qui souhaite gérer ses propres affaires doit être libre de le faire, comme un entrepreneur est libre de créer sa propre entreprise. L'interdiction de la sécession n'est rien d'autre qu'un monopole de domination territoriale, aussi indéfendable dans son principe que n'importe quel autre monopole, et produisant les mêmes maux : prix élevés, mauvaise qualité, et frustration permanente de ceux qui préféreraient une alternative"
+> "aucun gouvernement ne peut plus invoquer la nécessité du salut commun pour interdire à l'une ou l'autre des parties de se séparer du tout en vue de constituer une nation autonome ou se réunir à quelque autre. On peut concevoir encore que sous ce régime de libre association politique, les nations adoptent un mode d'organisation de leurs services collectifs analogue à celui des industries qui pourvoient à la consommation individuelle de leurs membres, et que la concurrence agisse de même pour en améliorer la qualité et en abaisser le prix."
 
 Les constitutions modernes proclament une république une et indivisible, interdisant toute émancipation collective. Une région ne peut pas rejoindre un autre pays, ni devenir autonome pour gérer ses propres services publics. Cette contradiction fondamentale n'empêche nullement les États de chercher à conquérir de nouvelles clientèles politiques, perpétuant ainsi les pratiques de domination qu'ils prétendent proscrire.
 
@@ -2019,9 +2029,9 @@ Le protectionnisme est l'une des manifestations les plus significatives de la no
 Bastiat a identifié la nature fondamentale du protectionnisme avec une précision dévastatrice dans ses [*Sophismes économiques*](https://planb.academy/resources/books/sophismes-economiques-9ccb727f-d253-4188-9cc6-74c1e6ce6a16) (1845) :
 
 
-> "L'argument protectionniste, dépouillé de ses fioritures, se résume à ceci : nous voulons vendre sans acheter. Nous voulons recevoir sans donner. Nous voulons produire sans consommer, nous enrichir sans enrichir les autres. En un mot, nous voulons violer la loi fondamentale de l'échange, qui veut que les deux parties gagnent, en faisant en sorte que l'une gagne sans l'autre. Ce n'est pas une politique, c'est un souhait. Et c'est un souhait que, heureusement, la nature des choses fera toujours échouer"
+> "D'un autre côté, si chaque peuple est intéressé à vendre et à ne pas acheter, une action et une réaction violentes sont l'état naturel de leurs relations, car chacun cherchera à imposer ses produits à tous, et tous s'efforceront de repousser les produits de chacun. Une vente, en effet, implique un achat, et puisque, selon cette doctrine, vendre c'est bénéficier, comme acheter c'est perdre, toute transaction internationale implique l'amélioration d'un peuple et la détérioration d'un autre."
 
-![Slide image from chapter 4.4](assets/en/069.webp)
+![Frédéric Bastiat, Le Libre-échange, édition de l’Institut Coppet](assets/en/069.webp)
 
 
 Le protectionnisme apparaît comme une réponse à cette concurrence des méthodes, des idées et des produits. Il offre une solution à ceux qui ne veulent pas suivre le progrès et qui se sentent éclipsés par les individus plus entreprenants. Ces derniers ne cherchent pas seulement à se protéger, mais à extraire la richesse de la population entreprenante et à vivre à ses dépens.
@@ -2039,12 +2049,12 @@ En effet, Bastiat a identifié ce qu'il a appelé **"le vu et le non-vu"** comme
 Le protectionnisme en matière de commerce international est la forme la plus connue de cette notion. Or, la liberté appelle le libre-échange : la propriété des biens acquis par le travail confère légitimement le droit de les échanger contre d'autres produits et services. Le système libéral repose sur le libre-échange intégral, qui permet à chacun d'utiliser ses biens comme il l'entend par des échanges mutuellement bénéfiques, enrichissant la société et satisfaisant les besoins, tout en rendant le travail réellement rémunérateur.
 
 
-Les auteurs du XIXe siècle ont décrit les effets de la protection à l'aide d'une image frappante : "l'oreiller de la protection douanière" Les producteurs les moins entreprenants se reposent sur leurs lauriers, car la concurrence étrangère n'est pas autorisée. Bastiat l'a illustré par la célèbre pétition des chandeliers, qui ont demandé au Parlement français de bloquer le soleil au motif qu'il exerçait une concurrence déloyale sur l'industrie nationale de l'éclairage :
+Les auteurs du XIXe siècle ont décrit les effets de la protection à l'aide d'une image frappante : "l'oreiller de la protection douanière" Les producteurs les moins entreprenants se reposent sur leurs lauriers, car la concurrence étrangère n'est pas autorisée. Bastiat l'a illustré par la célèbre pétition des fabricants de chandelles, qui ont demandé au Parlement français de bloquer le soleil au motif qu'il exerçait une concurrence déloyale sur l'industrie nationale de l'éclairage :
 
 
-> "Nous souffrons de la concurrence ruineuse d'un rival étranger qui travaille dans des conditions de production tellement supérieures aux nôtres pour la production de lumière qu'il inonde le marché intérieur de cette lumière à un prix fabuleusement réduit. Ce rival, c'est le soleil. Nous vous demandons d'avoir la bonté d'adopter une loi exigeant la fermeture de toutes les fenêtres, lucarnes et rideaux, afin d'occulter la lumière du soleil et d'ouvrir ainsi un marché pour nos bougies"
+> "Nous subissons l'intolérable concurrence d'un rival étranger placé, à ce qu'il paraît, dans des conditions tellement supérieures aux nôtres, pour la production de la lumière, qu'il en inonde notre marché national à un prix fabuleusement réduit ; [...] Ce rival, qui n'est autre que le soleil, nous fait une guerre si acharnée, que nous soupçonnons qu'il nous est suscité par la perfide Albion [...]. Nous demandons qu'il vous plaise de faire une loi qui ordonne la fermeture de toutes fenêtres, lucarnes, abat-jour, contre-vents, volets, rideaux, vasistas, œils-de-bœuf, stores, en un mot, de toutes ouvertures, trous, fentes et fissures par lesquelles la lumière du soleil a coutume de pénétrer dans les maisons."
 
-![Ernest Martineau, Oeuvres, Institut Coppet edition](assets/en/070.webp)
+![Ernest Martineau, Œuvres, édition de l’Institut Coppet](assets/en/070.webp)
 
 
 En d'autres termes, lorsque des entrepreneurs étrangers découvrent des méthodes de production innovantes ou proposent de meilleurs produits à des prix inférieurs, les producteurs nationaux protégés par des droits de douane **peuvent dormir tranquillement sur leur oreiller protecteur**. Cela empêche les consommateurs nationaux d'acquérir de meilleurs produits et crée une forme de domination économique des producteurs nationaux sur leur propre population.
@@ -2059,24 +2069,24 @@ En effet, Frédéric Passy et Paul Leroy-Beaulieu ont tous deux souligné que le
 L'idée protectionniste s'étend bien au-delà du commerce international. Ce que les libéraux français du XIXe siècle appelaient les "coutumes des concours" relève de la même logique que celle appliquée à la liberté du travail. Ces limitations sont conçues pour protéger certaines professions en exigeant le passage par des examens administrés par l'État et des écoles approuvées par l'État avant de permettre à quiconque d'exercer.
 
 
-Charles Dunoyer, qui a consacré sa carrière à établir le lien entre liberté industrielle et liberté politique, a clairement identifié le mécanisme :
+Charles Dunoyer, qui a consacré sa carrière à établir le lien entre liberté industrielle et liberté politique, a clairement identifié le mécanisme dans *De la liberté du travail* (1845), à propos des diplômes exigés pour exercer la médecine :
 
 
-> "Le concours est la douane des professions libérales. Il dit au candidat : vous pouvez entrer dans cette profession, mais seulement après avoir payé un droit de douane. Ce péage ne prend pas la forme d'argent, mais de temps et de soumission : vous devez passer des années à apprendre ce que l'État a décidé qu'il fallait apprendre, de la manière dont l'État a décidé qu'il fallait l'enseigner, à la satisfaction d'examinateurs choisis par l'État. Le résultat est que la profession est protégée non pas de l'incompétence mais de l'innovation, non pas du charlatanisme mais du génie"
+> "Non-seulement le privilège exclusif donné à certains établissements de faire des médecins peut empêcher que l'art médical soit bien enseigné, mais il peut empêcher aussi qu'il soit bien appris. Quand c'est le diplôme qui fait le médecin, on se borne naturellement à faire ce qu'il faut pour obtenir le diplôme. [...] Moins il serait possible de devenir médecin par le brevet, et plus on serait obligé de chercher à le devenir par ses connaissances."
 
 En d'autres termes, les coutumes en matière d'examens **ne protègent pas le public contre les préjudices ; elles protègent les praticiens établis contre la concurrence**. La profession protégée de la concurrence par la routine des examens n'attire pas les génies, les innovateurs et les inventeurs qui l'amèneraient au niveau supérieur.
 
 
-![Arthur Mangin, De la liberte de la pharmacie, Institut Coppet edition](assets/en/071.webp)
+![Arthur Mangin, De la liberté de la pharmacie, édition de l’Institut Coppet](assets/en/071.webp)
 
 
 Cette approche substitue le système préventif au système répressif, seul accepté par le libéralisme. Le système répressif est fondé sur la responsabilité individuelle : si je porte atteinte aux droits d'autrui, je dois réparer. Le système préventif, au contraire, organise à l'avance des réglementations censées prévenir de telles atteintes, mais **il commence lui-même par une atteinte aux droits en interdisant l'usage non nuisible de la liberté**. Arthur Mangin, avec Charles Dunoyer et Charles Comte avant lui, a mené ce combat pour la liberté du travail, dans la continuité directe de la lutte de Turgot contre les corporations.
 
 
-L'exemple de la liberté de la médecine et de la pharmacie, une réalité en Angleterre et aux Etats-Unis mais vivement contestée sur le continent européen, illustre le principe dans sa forme la plus provocante :
+*De la liberté de la pharmacie* (1864) de Mangin, qui défend une liberté de la médecine et de la pharmacie réelle en Angleterre et aux États-Unis mais vivement contestée sur le continent européen, illustre le principe dans sa forme la plus provocante :
 
 
-> "En Angleterre, n'importe qui peut s'installer comme pharmacien. Le public anglais n'en a pas été empoisonné pour autant ; au contraire, les pharmaciens anglais se livrent une concurrence acharnée sur la qualité et les prix, et les Anglais consomment des médicaments de meilleure qualité à des prix inférieurs à ceux de leurs voisins français, protégés par un monopole d'entreprise qui ne sert que les monopoleurs"
+> "C'est presque un argument banal que de citer encore, en faveur de la liberté, l'exemple de l'Angleterre. Et pourtant cet exemple est tellement significatif, qu'il est impossible de n'en être pas frappé. [...] Il ne serait point étonnant qu'un certain nombre de pharmaciens, vaincus dans le champ clos de la concurrence, ou trouvant leurs rivaux trop nombreux, jugeassent plus commode un système qui les débarrasserait d'une partie de ces rivaux et leur permettrait de reposer sur le mol oreiller du privilège, à l'ombre d'une protection légale. La liberté ne fait pas le compte des paresseux."
 
 ### Protectionnisme du travail et lois anti-immigration
 
@@ -2084,13 +2094,13 @@ L'exemple de la liberté de la médecine et de la pharmacie, une réalité en An
 Une application moderne du protectionnisme concerne la restriction de l'immigration. Au XVIIIe siècle, il était courant que des étrangers occupent des fonctions publiques (le ministre Necker, par exemple) ou servent dans l'armée (les gardes suisses). Cette ouverture contraste fortement avec le retour au protectionnisme dans les fonctions publiques que l'on observe aujourd'hui.
 
 
-![La Societe d'economie politique: Une anthologie liberale (1841-1928)](assets/en/072.webp)
+![La Société d’économie politique : Une anthologie libérale (1841-1928)](assets/en/072.webp)
 
 
-La [*Société d'économie politique*](https://planb.academy/resources/books/societe-economie-politique-anthologie-3a48e3b5-ef74-4822-b1d9-b030e327b84e), qui réunissait les grands libéraux français du XIXe siècle lors de ses dîners mensuels à Paris, s'est intéressée de près aux lois anti-immigration qui émergeaient dans les sociétés anglo-saxonnes. Ces pays, après avoir dominé les populations autochtones, se retranchent et refusent la concurrence d'autres peuples qui souhaitent participer non par la conquête mais par le contrat et l'échange. Molinari a été l'un des critiques les plus virulents de cette tendance :
+La [*Société d'économie politique*](https://planb.academy/resources/books/societe-economie-politique-anthologie-3a48e3b5-ef74-4822-b1d9-b030e327b84e), qui réunissait les grands libéraux français du XIXe siècle lors de ses dîners mensuels à Paris, s'est intéressée de près aux lois anti-immigration qui émergeaient dans les sociétés anglo-saxonnes. Ces pays, après avoir dominé les populations autochtones, se retranchent et refusent la concurrence d'autres peuples qui souhaitent participer non par la conquête mais par le contrat et l'échange. Molinari, voyageant dans l'Ouest canadien en 1885, a décrit cette tendance dans une lettre au *Journal des Débats* :
 
 
-> "La loi anti-immigration est la forme suprême du protectionnisme du travail. Elle dit au travailleur étranger : ton travail ne peut pas concurrencer le nôtre, sous peine d'expulsion. Il s'agit en fait d'une loi de guilde étendue aux frontières de la nation. Son effet est identique à celui des anciennes guildes : il augmente le prix du travail pour ceux qui sont admis et réduit la quantité de production pour tous. La nation qui exclut les travailleurs étrangers s'appauvrit aussi sûrement que la guilde qui excluait les maîtres étrangers"
+> "Ces pauvres et laborieux Chinois n'en sont pas moins en butte aux fureurs protectionnistes de leurs frères ennemis, les ouvriers blancs. [...] Cependant peut-on se montrer bien sévère pour ce protectionnisme ouvrier ? Les propriétaires emploient leur influence à protéger leurs rentes et les manufacturiers leurs profits, n'est-il pas naturel que les ouvriers, de leur côté, veuillent protéger leurs salaires en s'efforçant d'exclure du marché des concurrents plus laborieux et moins exigeants ? N'est-ce pas la conclusion logique du système, et n'en est-ce pas aussi la condamnation ?"
 
 Alors que le protectionnisme des grandes entreprises vise à protéger les producteurs nationaux de la concurrence étrangère sur les produits, le protectionnisme des travailleurs cherche à protéger les travailleurs nationaux de la concurrence avec les travailleurs étrangers. La notion de protectionnisme révèle donc différentes nuances de non-liberté : dans l'échange de biens par le biais de droits de douane, dans la liberté de travail par le biais de concours, et dans la liberté de voyager et de travailler par le biais de lois anti-immigration.
 
@@ -2112,43 +2122,43 @@ En effet, la structure logique de toutes ces formes de protectionnisme est ident
 L'échec de la non-liberté a une longue histoire intellectuelle. Dès le milieu du XVIIIe siècle, les physiocrates ont ouvert un débat de fond sur la possibilité d'une société dans laquelle l'État, en organisant la non-liberté, prendrait les décisions à la place des individus pour créer un ordre économique et social supposé plus harmonieux.
 
 
-![Louis-Paul Abeille, Ecrits physiocratiques, Institut Coppet edition](assets/en/073.webp)
+![Louis-Paul Abeille, Écrits physiocratiques, édition de l’Institut Coppet](assets/en/073.webp)
 
 
-Louis-Paul Abeille (1719-1807), économiste et administrateur breton qui a joué un rôle clé dans le mouvement physiocratique avant de devenir administrateur financier sous l'Ancien Régime et au début de la Révolution, a exprimé l'idée centrale de l'école dans sa [*Lettre d'un négociant sur la nature du commerce des grains*](https://planb.academy/resources/books/lettre-negociant-commerce-grains-c9ae04c1-d19d-409d-aa37-d6498aafde59) (1763) :
+Louis-Paul Abeille (1719-1807), économiste né à Toulouse et administrateur, longtemps installé en Bretagne, qui a joué un rôle clé dans le mouvement physiocratique avant de devenir administrateur financier sous l'Ancien Régime et au début de la Révolution, a exprimé l'idée centrale de l'école dans sa [*Lettre d'un négociant sur la nature du commerce des grains*](https://planb.academy/resources/books/lettre-negociant-commerce-grains-c9ae04c1-d19d-409d-aa37-d6498aafde59) (1763) :
 
 
-> "Il y a mille circonstances qui déterminent le prix, le lieu et le moment où le grain doit être vendu. Le fermier qui l'a produit et le marchand qui désire l'acheter connaissent ces circonstances ; le fonctionnaire qui cherche à réglementer la transaction n'en connaît aucune. Il ne voit que la moyenne ; ils voient le particulier. Il agit sur la base des informations d'hier ; ils agissent sur la base de celles d'aujourd'hui. Il agit sur un principe général ; ils agissent sur un fait particulier. Le résultat de son intervention est donc nécessairement pire que le résultat de leur libre accord, non pas parce qu'il est moins intelligent, mais parce qu'il est moins informé"
+> "Chaque particulier compare le produit actuel de sa moisson avec le produit ordinaire. [...] Puisque l'augmentation du prix du blé avertit, non point du besoin réel et actuel, mais du besoin futur, le gouvernement doit choisir entre la prohibition ou la liberté du commerce, pour attirer des approvisionnements avant le temps où le besoin serait réel et actuel. [...] Ainsi on n'avance point un paradoxe en assurant que l'annonce d'une disette produit nécessairement l'abondance. C'est uniquement de l'intérêt qui fait rouler toute la machine du commerce, qu'on doit attendre un effet si salutaire ; tout autre motif de confiance serait illusoire."
 
-En d'autres termes, l'argument des physiocrates contre la réglementation des céréales n'était pas fondamentalement un argument moral, bien qu'ils aient également avancé des arguments moraux ; il s'agissait d'un argument épistémique. Les **informations nécessaires pour diriger efficacement la production sont dispersées entre des millions d'individus** et ne peuvent être rassemblées par aucune autorité centrale.
+En d'autres termes, l'argument des physiocrates contre la réglementation des céréales n'était pas fondamentalement un argument moral, bien qu'ils aient également avancé des arguments moraux ; il s'agissait d'un argument épistémique. Les prix portent le signal d'un besoin futur, et les **informations nécessaires pour diriger efficacement la production sont dispersées entre des millions d'individus** et ne peuvent être rassemblées par aucune autorité centrale.
 
 
 En effet, cet héritage intellectuel des physiocrates a été transmis aux libéraux français et à tous les économistes libéraux des XIXe et XXe siècles. Leur réflexion se cristallise autour de la grande question des grains : le blé est la ressource alimentaire majeure de l'époque, sa production et son commerce sont débattus tout au long du siècle. L'État fixe les prix, interdit les transferts entre régions, contrôle les agents économiques et tente d'organiser la distribution de cette denrée essentielle. Le résultat, comme l'ont montré les physiocrates, est toujours le même : **la rareté, la famine et le désordre social.**
 
 
-Turgot, le plus brillant des alliés des physiocrates au gouvernement, résume la leçon dans sa célèbre lettre au jeune Louis XVI :
+Turgot, le plus brillant des alliés des physiocrates au gouvernement, résume la leçon en 1770, alors qu'il était intendant de Limoges, dans ses *Lettres sur la liberté du commerce des grains* adressées à l'abbé Terray, contrôleur général :
 
 
-> "Sire, le commerce des grains n'exige d'autre réglementation que celle que la nature impose par le jeu des intérêts particuliers. Laissez-le libre, et il nourrira la France mieux qu'aucun édit ne peut le faire. Régulez-le, et vous produirez la pénurie que vous cherchez à éviter, car vous aurez détruit le seul mécanisme capable de répondre à la pénurie : l'intérêt personnel du marchand qui cherche à acheter là où le grain est bon marché et à vendre là où il est cher"
+> "Les règlements et les gênes ne produisent pas un grain de plus, mais ils empêchent que le grain surabondant dans un lieu ne soit porté dans les lieux où il est plus rare. La liberté, quand elle n'augmenterait pas la masse des grains en encourageant la production, aurait au moins l'avantage de répartir le plus promptement et le plus également qu'il soit possible les grains qui existent. C'est donc le défaut de liberté et non la liberté qui produit la disette."
 
-### La prophétie de Leroy-Beaulieu : "l'esclavage sans le pécule"
+### La prophétie de Leroy-Beaulieu : l'esclavage sans le pécule
 
 
 La tradition libérale française a prolongé cette analyse au XIXe siècle, notamment grâce à Paul Leroy-Beaulieu et à son ouvrage majeur [*Le Collectivisme*](https://planb.academy/resources/books/le-collectivisme-d79dc3a7-7b77-4698-89e6-440312e2da2c) (1883). Leroy-Beaulieu s'est attaché à analyser à l'avance le fonctionnement réel d'une société communiste, les théoriciens du communisme, au premier rang desquels Karl Marx, ayant été remarquablement avares de détails sur la société appelée à remplacer le capitalisme.
 
 
-La conclusion de Leroy-Beaulieu est dévastatrice. Selon lui, le communisme constituerait **une forme d'esclavage pire que l'esclavage traditionnel lui-même**
+La conclusion de Leroy-Beaulieu est dévastatrice. Selon lui, le communisme constituerait **une forme d'esclavage pire que l'esclavage traditionnel lui-même.**
 
 
-> "C'est un esclavage sans pécule, sans possibilité de rachat. L'esclave de l'Antiquité pouvait, dans certains systèmes, acheter sa liberté ; l'homme industrieux pouvait accumuler le prix de sa propre libération. Le citoyen de l'État communiste n'a pas cette possibilité. Il est privé de liberté, sans voie de libération, sans perspective de propriété personnelle, d'autonomie individuelle ou de liberté d'agir selon ses propres idées. Il est, au sens le plus littéral du terme, la propriété de l'État ; et contrairement au propriétaire d'esclaves, l'État est un propriétaire qui ne s'intéresse pas au bien-être de la personne qu'il possède."
+Dans la synthèse que Benoît Malbranque fait de cette analyse, il s'agit d'un esclavage sans pécule, sans possibilité de rachat : l'esclave de l'Antiquité pouvait, dans certains systèmes, acheter sa liberté avec ses économies, alors que le citoyen de l'État collectiviste, ne possédant rien, est privé de liberté sans voie de libération, sans perspective de propriété de soi, d'autonomie individuelle ni de liberté d'agir selon ses propres idées. Les propres mots de Leroy-Beaulieu, à propos des paysans qui deviendraient les salariés des fermiers de l'État une fois la terre nationalisée, sont tout aussi durs : "En vérité, je ne crois pas que l'on puisse inventer pour la population des campagnes un plus épouvantable régime d'oppression. La servitude de la glèbe était un paradis à côté de l'enfer que nous préparent les collectivistes et les écrivains à tendances collectivistes."
 
-![Slide image from chapter 4.5](assets/en/074.webp)
+![Couverture de Le Collectivisme, examen critique du nouveau socialisme, de Paul Leroy-Beaulieu (texte de 1884), Institut Coppet](assets/en/074.webp)
 
 
 La liberté politique serait nécessairement supprimée, car le fonctionnement démocratique ne permet pas de gérer durablement les processus de production et de distribution. Une puissance tutélaire permanente devient indispensable. Leroy-Beaulieu l'a dit avec une clarté prophétique :
 
 
-> "Le système communiste, une fois établi, ne peut tolérer d'opposition démocratique. Car la démocratie implique la possibilité que les opposants au système accèdent au pouvoir ; et s'ils accèdent au pouvoir, ils restaureront la propriété privée et annuleront la collectivisation. Le système doit donc abolir la démocratie qui l'a porté au pouvoir. Ce n'est pas un accident de la révolution bolchevique, c'est une nécessité logique du collectivisme"
+> "Encore doit-on remarquer que les collectivistes évitent de se prononcer sur ces élections, et que la plupart semblent médiocrement enclins à développer le régime représentatif. « Pour le socialisme réalisé, dit Schœffle, le suffrage universel n'est pas absolument nécessaire. Sans doute, pendant l'époque transitoire de la lutte avec le libéralisme, le socialisme ne renoncera pas à ce suffrage. » [...] toutes ces libertés qu'il énumère et auxquelles, par une sorte de courtoisie, il ne veut pas d'avance fermer complètement la porte de la cité, sont absolument contraires à l'idée et au fonctionnement du système qu'il préconise."
 
 En d'autres termes, le **communisme exige le despotisme**, non pas parce que ses fondateurs sont nécessairement cruels, mais parce que **la logique de sa propre organisation exige la suppression permanente de la liberté** qui, autrement, le détruirait.
 
@@ -2163,18 +2173,18 @@ Le principe de non-liberté dans la production et la distribution a des conséqu
 **Il n'y a pas de liberté de domicile dans un système collectiviste, car il n'y a pas de liberté de travail** : une décision supérieure dicte aux individus les branches de production auxquelles ils participeront et la manière dont ils travailleront. Comme on habite près de son lieu de travail et qu'on ne peut pas choisir son travail, on ne peut pas choisir son domicile.
 
 
-La liberté de la presse n'existe pas, pour deux raisons fondamentales. Leroy-Beaulieu a été explicite sur ce point :
+La liberté de la presse n'existe pas, pour deux raisons fondamentales : la liberté politique est sévèrement restreinte, puisque le système ne peut tolérer son propre abandon, et l'État, propriétaire des moyens de production, est le seul imprimeur. Leroy-Beaulieu a été explicite sur le second point :
 
 
-> "Tout d'abord, la liberté politique est fortement restreinte, car la critique du système est incompatible avec sa perpétuation. Deuxièmement, et plus fondamentalement, l'État est propriétaire des moyens de production ; il est donc propriétaire des presses. Sans propriété privée des imprimeries, il ne peut y avoir de presse privée ; sans presse privée, il ne peut y avoir de liberté d'expression, quelles que soient les déclarations qui la proclament. La liberté de la presse dans une société communiste est comme la liberté de l'oiseau dans une cage : parfaitement réelle dans les limites de la cage, et parfaitement insignifiante au-delà"
+> "Dans l'ordre intellectuel, la liberté serait non moins atteinte ; car les satisfactions de l'intelligence supposent aussi des objets sensibles qui sont des produits de l'industrie. L'État collectiviste serait le seul imprimeur, le seul libraire ; quelle censure de la presse ou des livres aurait jamais approché de ce régime ? [...] Mais, l'industrie et le commerce privés étant supprimés, l'État collectiviste possédant tous les caractères d'imprimerie, toutes les presses, tout le papier, tous les ateliers, toutes les maisons, tous les livres, donnant seul du travail, payant seul des salaires, distribuant seul à chaque être humain tous les matins ou du moins toutes les semaines sa pâture, quel est l'abri, l'asile qui resterait à cette pauvre conscience humaine ?"
 
 **Il n'y a pas de liberté de consommation**, puisque l'État décide de ce qui sera produit et en quelles quantités. Si l'État collectiviste décide que la production de fraises ne vaut pas le travail, il n'y aura tout simplement pas de fraises à consommer. Dans un système libéral, en revanche, le contrat entre acheteurs et producteurs consentants, librement formé et mutuellement bénéfique, satisferait cette demande sans qu'il soit nécessaire de recourir à une direction centrale.
 
 
-En effet, Leroy-Beaulieu a identifié ce qu'il a appelé la "cascade de suppressions" : chaque suppression d'une liberté entraîne logiquement la suppression des autres, car **les libertés ne sont pas une collection de privilèges séparés mais un système unique et interconnecté** :
+En effet, Leroy-Beaulieu a montré que chaque suppression d'une liberté entraîne logiquement la suppression des autres, car **les libertés ne sont pas une collection de privilèges séparés mais un système unique et interconnecté** :
 
 
-> "Supprimer la liberté de travail, c'est supprimer la liberté de domicile. Supprimez la liberté de domicile, et vous supprimez la liberté d'association. Supprimez la liberté d'association et vous supprimez la liberté de la presse. Supprimez la liberté de la presse, et vous supprimez la liberté de pensée. Chaque maillon de la chaîne de la liberté tient tous les autres ; et l'homme qui coupe un maillon a, qu'il le veuille ou non, détruit toute la chaîne"
+> "Quel degré de liberté serait, en effet, laissé à l'homme sous le régime collectiviste ? La liberté des consommations n'existerait plus, en fait, si ce n'est en droit, puisque l'État, seul producteur universel, n'approvisionnerait ses magasins sociaux que des objets qu'il jugerait utiles. [...] Quel serait le sort des autres grandes libertés qui constituent la supériorité des civilisations modernes sur les civilisations barbares : liberté des professions, liberté du travail, liberté du domicile. [...] la liberté de domicile suppose comme conditions essentielles la liberté du logement et la liberté des professions. Le domicile n'était pas libre au moyen âge, en grande partie parce que le travail ne l'était pas."
 
 ### Le vingtième siècle confirme la prophétie
 
@@ -2182,10 +2192,10 @@ En effet, Leroy-Beaulieu a identifié ce qu'il a appelé la "cascade de suppress
 Le vingtième siècle a apporté une confirmation éclatante aux prédictions des libéraux français. Le système communiste, une fois devenu réalité en Russie après 1917, **démontre avec une terrible précision la justesse des analyses** faites trois ou quatre décennies plus tôt.
 
 
-Leroy-Beaulieu avait écrit, en 1883 :
+Leroy-Beaulieu avait écrit, en 1884 :
 
 
-> "L'expérience communiste, lorsqu'elle sera faite, ne réfutera pas notre analyse, elle la confirmera. Elle montrera qu'une société sans propriété privée ne peut ni calculer, ni innover, ni se gouverner démocratiquement. Elle montrera que la tentative d'imposer l'égalité des conditions produit nécessairement, non pas l'égalité, mais une nouvelle hiérarchie : la hiérarchie de ceux qui contrôlent l'État contre ceux qui sont contrôlés par lui. Et il montrera que cette nouvelle hiérarchie se révélera bien plus résistante aux réformes que les anciennes hiérarchies de la naissance et de la richesse, parce qu'elle sera armée de tout le pouvoir de l'État et sanctifiée par la rhétorique du bien commun"
+> "Qu'on ne lance pas le genre humain dans cette aventure et cette gageure. La libre détermination des besoins ne peut exister qu'avec la production privée. La liberté humaine en ce qui concerne la consommation disparaîtra le jour où l'État sera le seul producteur. Si importante qu'elle soit par le nombre ou par l'intelligence, la minorité n'aura plus aucune garantie. La secte régnera et écrasera. [...] Au principe de la liberté dans la détermination et la satisfaction des besoins se substituera, si ce n'est immédiatement, du moins graduellement et à titre définitif, le principe d'autorité sans aucun contre-poids."
 
 Dans un système libéral, les contrats s'établissent librement entre producteurs et consommateurs dans une relation harmonieuse et pacifique. Le système collectiviste organise, au contraire, **une mise sous tutelle complète de l'individu, remplaçant la libre direction de soi par soi** par les décisions réglementaires et arbitraires d'un pouvoir politique, élu ou non.
 
@@ -2213,13 +2223,13 @@ Cette histoire intellectuelle et factuelle de l'échec de la non-liberté est un
 Nous arrivons à une question fondamentale : pourquoi la non-liberté continue-t-elle à dominer nos sociétés, alors qu'elle est démentie par les faits et qu'elle contredit le mouvement historique vers plus de liberté ? La réponse réside dans l'existence de **sophismes tenaces qui servent de fondement intellectuel aux systèmes de non-liberté**.
 
 
-![French liberal tradition book cover](assets/en/075.webp)
+![Couverture des Œuvres complètes de Frédéric Bastiat, tome 4 : Sophismes économiques, première partie, édition de l’Institut Coppet](assets/en/075.webp)
 
 
-Aucun penseur ne l'a mieux compris que Frédéric Bastiat (1801-1850), le brillant économiste bayonnais dont la vie a été tragiquement interrompue par la tuberculose avant qu'il ne puisse achever son plus grand ouvrage. Bastiat a consacré toute la force de son génie polémique à identifier et à démonter ces erreurs dans son célèbre [*Sophismes économiques*](https://planb.academy/resources/books/sophismes-economiques-9ccb727f-d253-4188-9cc6-74c1e6ce6a16) (1845). Sa conviction est que les socialistes et les interventionnistes de son époque sont dans l'erreur, mais avec de bonnes intentions. Comme le rappelle l'expression courante, l'enfer est pavé de bonnes intentions. Pour Bastiat, **l'adversaire du libéralisme n'est pas le sophiste lui-même, mais le sophisme** : une erreur de raisonnement ou une erreur factuelle qui doit être corrigée par la science économique.
+Aucun penseur ne l'a mieux compris que Frédéric Bastiat (1801-1850), le brillant économiste bayonnais dont la vie a été tragiquement interrompue par la tuberculose avant qu'il ne puisse achever son plus grand ouvrage. Bastiat a consacré toute la force de son génie polémique à identifier et à démonter ces erreurs dans son célèbre [*Sophismes économiques*](https://planb.academy/resources/books/sophismes-economiques-9ccb727f-d253-4188-9cc6-74c1e6ce6a16) (1845). Sa conviction est que les socialistes et les interventionnistes de son époque sont dans l'erreur, mais avec de bonnes intentions. Comme le rappelle l'expression courante, l'enfer est pavé de bonnes intentions. Pour Bastiat, **l'adversaire du libéralisme n'est pas le sophiste lui-même, mais le sophisme** : une erreur de raisonnement ou une erreur factuelle qui doit être corrigée par la science économique. Il en a tiré la leçon dans la conclusion de la première série des *Sophismes économiques* :
 
 
-> Nous sommes assaillis de sophismes. C'est bien. Combattons-les. Ne nous endormons pas devant l'erreur, car l'erreur ne s'endort pas devant la vérité.
+> "De ce qui précède il résulte deux choses : 1° Que les sciences sociales doivent abonder en sophismes beaucoup plus que les autres, parce que ce sont celles où chacun ne consulte que son jugement ou ses instincts ; 2° que c'est dans ces sciences que le sophisme est spécialement malfaisant, parce qu'il égare l'opinion en une matière où l'opinion c'est la force, c'est la loi. Il faut donc deux sortes de livres à ces sciences : ceux qui les exposent et ceux qui les propagent, ceux qui montrent la vérité et ceux qui combattent l'erreur."
 
 En d'autres termes, la bataille intellectuelle contre les fausses idées n'est pas facultative pour le libéral : elle est la condition préalable à toute victoire politique durable.
 
@@ -2234,10 +2244,10 @@ En effet, Bastiat a bien vu que **les sophismes les plus dangereux ne sont pas c
 La tradition libérale française du XIXe siècle offre un cadre conceptuel solide pour comprendre ce que signifie réellement la liberté. Examinons trois définitions qui convergent vers la même idée essentielle.
 
 
-Yves Guyot (1843-1928), l'infatigable économiste et homme politique qui a dirigé le *Journal des économistes* pendant plus de trois décennies, l'affirme avec une concision caractéristique :
+Yves Guyot (1843-1928), l'infatigable économiste et homme politique qui a dirigé le *Journal des économistes* pendant près de deux décennies, adopte, dans *Les Principes de 1789 et le socialisme* (1894), une définition qu'il emprunte au baron d'Holbach :
 
 
-> Les droits de l'homme consistent dans le libre usage de sa volonté et de ses facultés. Tout acte qui entrave ce libre usage sans être lui-même une défense contre une agression préalable constitue une injustice.
+> La définition de d'Holbach reste vraie : "Les droits de l'homme consistent dans le libre usage de ses volontés et de ses facultés."
 
 Cela correspond à **la propriété de soi et sa matérialisation dans les limites des droits d'autrui**. Paul Leroy-Beaulieu (1843-1916), le grand économiste qui occupa la chaire d'économie politique au *Collège de France* et dont l'œuvre encyclopédique a façonné toute une génération de la pensée libérale, apporte une précision essentielle :
 
@@ -2249,7 +2259,7 @@ En d'autres termes, **la liberté concerne le point de départ de l'action, et n
 
 > État d'une personne qui ne rencontre dans ses semblables aucun obstacle au développement régulier de son être ou à l'exercice innocent de ses facultés.
 
-![Benoit Malbranque, Dictionnaire de la tradition liberale francaise](assets/en/076.webp)
+![Benoît Malbranque, auteur du cours, à côté de la couverture de son Dictionnaire de la tradition libérale française](assets/en/076.webp)
 
 
 Ces trois définitions convergent vers une conception de la liberté enracinée dans la propriété de soi et dans le respect mutuel des droits individuels. Il ne s'agit pas de visions utopiques, mais de concepts juridiques précis, susceptibles d'être appliqués en droit et dans l'organisation sociale.
@@ -2265,21 +2275,21 @@ Face à ces définitions rigoureuses, la pensée politique recèle également de
 Mais cette définition résiste-t-elle à un examen approfondi ? Pas du tout. Si la liberté consiste simplement à faire ce que la loi permet, alors une société dans laquelle la loi interdit tout sauf de respirer serait toujours considérée comme libre, à condition que les citoyens obéissent scrupuleusement à leurs législateurs. La formule évacue tout contenu substantiel du concept de liberté et le remplace par une simple légalité.
 
 
-![French liberal tradition book cover](assets/en/077.webp)
+![Couverture de Commentaire sur l’ouvrage de Filangieri, de Benjamin Constant, édition de l’Institut Coppet](assets/en/077.webp)
 
 
-![Destutt de Tracy and his Commentaire sur l'Esprit des lois de Montesquieu (Vrin edition)](assets/en/100.webp)
+![Destutt de Tracy et son Commentaire sur l’Esprit des lois de Montesquieu (édition Vrin)](assets/en/100.webp)
 
 
-Les penseurs libéraux du XIXe siècle ont vivement critiqué Montesquieu sur ce point. Antoine Destutt de Tracy (1754-1836), ancien officier d'artillerie devenu philosophe de l'école Idéologue, a consacré un ouvrage entier à la correction de ces erreurs. Dans son [*Commentaire sur l'Esprit des lois*](https://planb.academy/resources/books/commentaire-esprit-des-lois-7f3a37a4-e731-4415-8308-21daf4a689c7) (1819), rédigé à la demande de Thomas Jefferson lui-même, Destutt de Tracy écrit :
+Les penseurs libéraux du XIXe siècle ont vivement critiqué Montesquieu sur ce point. Antoine Destutt de Tracy (1754-1836), ancien officier d'artillerie devenu philosophe de l'école Idéologue, a consacré un ouvrage entier à la correction de ces erreurs. Dans son [*Commentaire sur l'Esprit des lois*](https://planb.academy/resources/books/commentaire-esprit-des-lois-7f3a37a4-e731-4415-8308-21daf4a689c7) (1819), rédigé pour Thomas Jefferson et d'abord imprimé aux États-Unis en 1811, Destutt de Tracy écrit :
 
 
-> Montesquieu confond l'absence d'interdiction légale avec la présence d'une véritable liberté. Or, il s'agit de choses radicalement différentes. Un esclave est autorisé à faire tout ce que son maître ne lui interdit pas ; cela ne le rend pas libre. La vraie liberté commence non pas avec ce que la loi permet, mais avec ce que la loi n'a pas le droit de toucher.
+> "Si quelque chose a manqué aux lumières du grand homme que je commente, c'est surtout cette étude préliminaire. Aussi l'on peut voir combien est vague l'idée qu'il nous a donnée du sens du mot liberté, quoiqu'il ait consacré trois chapitres à le déterminer. [...] La liberté, dans le sens le plus général de ce mot, n'est donc autre chose que la puissance d'exécuter sa volonté, et d'accomplir ses désirs."
 
-Benjamin Constant (1767-1830), le grand libéral franco-suisse né à Lausanne et devenu l'un des plus éloquents défenseurs des droits individuels de toute l'histoire de la pensée politique, a développé une théorie distinguant clairement la sphère de l'action individuelle innocente et libre de la sphère du pouvoir. Dans son célèbre [*Principes de politique*](https://planb.academy/resources/books/principes-de-politique-282bc3de-f218-4103-903a-5280d7b99108) (1815), il écrit :
+Benjamin Constant (1767-1830), le grand libéral franco-suisse né à Lausanne et devenu l'un des plus éloquents défenseurs des droits individuels de toute l'histoire de la pensée politique, a développé une théorie distinguant clairement la sphère de l'action individuelle innocente et libre de la sphère du pouvoir. Dans son célèbre [*Principes de politique*](https://planb.academy/resources/books/principes-de-politique-282bc3de-f218-4103-903a-5280d7b99108) (1815), il a posé le principe que John Stuart Mill formulera plus tard en ces termes dans *De la liberté* (1859) :
 
 
-> L'autorité de la société sur ses membres ne s'étend qu'aux actions qui nuisent à autrui. Dans la sphère des actions qui ne concernent que l'individu lui-même, l'indépendance de l'individu est, de droit, absolue. Sur lui-même, sur son corps et son esprit, l'individu est souverain.
+> La seule partie de la conduite de chacun dont il soit comptable envers la société est celle qui concerne les autres. Pour la partie qui ne regarde que lui-même, son indépendance est, de droit, absolue. Sur lui-même, sur son propre corps et son propre esprit, l'individu est souverain.
 
 En d'autres termes, **la sphère de la liberté individuelle n'est pas ce que la loi ne parvient pas à interdire ; c'est ce qu'aucune loi n'a le droit d'interdire**. La distinction n'est pas simplement sémantique : c'est la différence entre le despotisme habillé de légalité et un véritable gouvernement constitutionnel.
 
@@ -2294,7 +2304,7 @@ Une distinction cruciale sous-tend l'ensemble du débat : celle entre la libert�
 La liberté négative se définit comme l'absence d'obstacles. L'individu ne rencontre aucune entrave dans l'expression de sa volonté, tant qu'il ne nuit pas directement à autrui. Ce concept est profondément ancré dans la notion de propriété : il désigne la liberté de faire un usage innocent de son corps, de ses facultés et des biens légitimement possédés. En effet, toute la tradition libérale, de Locke à Bastiat, repose sur cette conception. Elle est dite "négative" non pas parce qu'elle est inférieure, mais parce qu'elle **se définit par l'absence de contrainte extérieure plutôt que par la présence d'une assistance extérieure**.
 
 
-![French liberal tradition book cover](assets/en/078.webp)
+![Couverture de Le Collectivisme, examen critique du nouveau socialisme, de Paul Leroy-Beaulieu (texte de 1884), Institut Coppet](assets/en/078.webp)
 
 
 La liberté positive, en revanche, est conçue comme la capacité de faire et d'obtenir. Selon cette vision, l'individu est libre lorsqu'il peut obtenir les choses qu'il désire, que d'autres soient ou non obligés de les lui fournir. Cette conception rompt avec la notion de propriété et ouvre la porte aux justifications socialistes de l'intervention de l'État.
@@ -2303,7 +2313,7 @@ La liberté positive, en revanche, est conçue comme la capacité de faire et d'
 Paul Leroy-Beaulieu, dans [*Le Collectivisme*](https://planb.academy/resources/books/le-collectivisme-d79dc3a7-7b77-4698-89e6-440312e2da2c) (1884), démontre que le socialisme, même avec sa notion différente de la liberté, empêche les gens de faire des choses sans garantir les résultats promis :
 
 
-> L'État collectiviste promet à chaque citoyen la liberté de développer pleinement ses facultés. Mais en supprimant la propriété privée et la libre entreprise, il détruit précisément les conditions dans lesquelles ce développement est possible. Il n'offre ni la liberté conçue par les libéraux, ni la liberté promise par ses propres théories. L'individu, dépouillé de son autonomie, devient le fonctionnaire de la volonté collective, c'est-à-dire de celui qui détient le pouvoir politique.
+> "De même qu'aujourd'hui il s'adresse à des patrons pour en avoir l'usage, il serait alors obligé de s'adresser à la collectivité. Mais qu'est-ce que la collectivité ? C'est un être de raison qui, en fait, est représenté par des fonctionnaires. [...] Ces fonctionnaires, pour nous servir du mot heureux de Fourier, seraient de véritables omniarques, c'est-à-dire des despotes à un degré que jamais l'humanité n'a jusqu'ici connu. [...] Vous aurez beau imaginer les rouages les plus multipliés, les plus ingénieux, vous ne ferez jamais qu'un homme qui devra emprunter à la communauté, c'est-à-dire à des fonctionnaires, ses instruments de travail ; qui n'aura pas le choix entre plusieurs patrons ; qui ne pourra quitter soit sa profession, soit sa résidence, sans une permission ; vous ne pourrez pas faire que cet homme ne soit infiniment plus serf et plus dépendant que le serf du moyen âge !"
 
 En d'autres termes, **la liberté positive, poursuivie par le pouvoir de l'État, tend à détruire les conditions mêmes de l'épanouissement individuel** qu'elle prétend promouvoir. Le socialisme échoue donc doublement : il n'offre ni la liberté négative des libéraux, ni la liberté positive qu'il promet. La compréhension de ces distinctions fondamentales nous permet de comprendre comment les erreurs conceptuelles initiales dans la définition de la liberté donnent lieu à des sophismes dans les sphères économiques, sociales et internationales.
 
@@ -2325,12 +2335,12 @@ L'erreur de la tutelle des tutelles est l'une des contradictions les plus remarq
 Quel est exactement le principe de cette tutelle publique ? Il s'agit d'un postulat précis et rarement énoncé : **que les citoyens sont fondamentalement incapables de se gouverner eux-mêmes et qu'ils ont besoin d'une supervision préventive** pour éviter des actes potentiellement nuisibles. Plutôt que de réprimer les véritables violations des droits d'autrui, le système préfère anticiper et superviser, en partant du principe que les individus laissés à eux-mêmes feront des choix inappropriés, mal informés ou contradictoires avec leurs propres intérêts.
 
 
-Bastiat a dénoncé l'absurdité de cette position avec un esprit caractéristique. Dans [*Ce qu'on voit et ce qu'on ne voit pas*](https://planb.academy/resources/books/ce-quon-voit-et-ce-quon-ne-voit-pas-8eaa83b8-738a-49b9-a29e-fb48b8668fcf) (1850), il observe :
+Bastiat a dénoncé l'absurdité de cette position avec un esprit caractéristique. Dans *Propriété et spoliation* (1848), lettres publiées dans le *Journal des Débats*, il observe :
 
 
-> Il est étonnant que des hommes qui ne songeraient jamais à dire à leur voisin ce qu'il doit manger pour le dîner n'hésitent pas à dire à une nation entière quelles industries elle doit cultiver, quels salaires elle doit accepter, quels prix elle doit pratiquer et quels contrats elle doit conclure. La même pudeur qui les retient dans la vie privée les abandonne totalement lorsqu'ils entrent dans le domaine de la législation.
+> "Comment le croire, quand on voit que l'opinion publique elle-même pousse à tout faire faire par cet être fictif l'État, qui signifie une collection d'agents salariés ? Après avoir jugé tous les hommes sans exception capables de gouverner le pays, nous les déclarons incapables de se gouverner eux-mêmes. Bientôt il y aura deux ou trois agents salariés auprès de chaque Français, l'un pour l'empêcher de trop travailler, l'autre pour faire son éducation, un troisième pour lui fournir du crédit, un quatrième pour entraver ses transactions, etc., etc."
 
-![Frederic Bastiat, Sophismes economiques, Institut Coppet edition](assets/en/079.webp)
+![Frédéric Bastiat, Sophismes économiques (tome 5, seconde partie), édition de l’Institut Coppet](assets/en/079.webp)
 
 
 En d'autres termes, **l'esprit interventionniste applique à la collectivité une confiance dans la direction centrale qu'il n'appliquerait jamais aux affaires individuelles**, précisément là où la connaissance individuelle est la plus riche et la plus fiable.
@@ -2349,7 +2359,7 @@ Cette contradiction est d'autant plus frappante que le choix sur le marché éco
 Dans nos décisions de consommation, nous comparons quotidiennement les satisfactions ; le processus de décision est direct et les résultats sont immédiatement visibles. Nous observons les conséquences de nos choix et nous ajustons notre comportement à la lumière de l'expérience. Les connaissances nécessaires restent à notre portée, puisque nous consommons des biens que nous pouvons évaluer directement. Le mécanisme de rétroaction est continu et personnel.
 
 
-![Slide image from chapter 5.2](assets/en/080.webp)
+![Couverture de De la démocratie en Amérique, d’Alexis de Tocqueville, édition abrégée, Institut Coppet](assets/en/080.webp)
 
 
 Le marché politique présente des caractéristiques radicalement différentes. Les décisions sont espacées dans le temps et leurs conséquences sont collectives et donc difficiles à examiner pour un individu donné. Une mesure politique peut toucher des personnes totalement invisibles pour l'électeur, ce qui ne permet pas de saisir toutes les implications de son choix. Les élections sont des moments de fièvre collective, où les décisions portent sur des programmes entiers, complexes et difficiles à évaluer dans leur globalité. Sur le marché économique, si je ne suis pas satisfait d'un achat, je peux changer immédiatement de fournisseur. Sur le marché politique, je dois attendre des années et accepter les conséquences de choix que je n'aurais peut-être jamais voulus. **S'il existe une incapacité à choisir judicieusement, c'est précisément dans la sphère politique que cette incapacité devrait se manifester le plus fortement**.
@@ -2358,7 +2368,7 @@ Le marché politique présente des caractéristiques radicalement différentes. 
 Leroy-Beaulieu le précise dans [*L'État moderne et ses fonctions*](https://planb.academy/resources/books/letat-moderne-fonctions-7f41f6c6-8cf6-4902-b931-7ce9bf132621) (1890) :
 
 
-> Le législateur qui prétend savoir mieux que le consommateur ce dont celui-ci a besoin est dans la position d'un médecin qui n'a jamais examiné son patient mais qui prescrit des médicaments sur la base de la moyenne statistique de tous les patients du pays. Le consommateur connaît ses propres besoins, goûts et circonstances avec une intimité qu'aucune autorité centrale ne pourra jamais approcher. Le marché n'est pas un mécanisme d'exploitation, c'est un mécanisme de connaissance.
+> "l'État moderne sortant, par des délégations à courte échéance, de la masse des citoyens, non seulement n'est pas en principe plus intelligent qu'eux, surtout que les plus éclairés d'entre eux, mais qu'il est assujetti à tous les préjugés successifs qui dominent le genre humain et qui l'entraînent : il est la proie tour à tour de tous les engouements. [...] l'État moderne exprime pour quatre ans ou pour cinq ans la volonté, non pas de l'universalité de la nation, mais de la simple majorité, souvent d'une majorité purement apparente ; bien plus, il exprime cette volonté telle qu'elle s'est manifestée dans une période d'excitation et de fièvre. Les élections ne sont pas précédées de jeûnes, de prières, de retraites ; elles ne se font pas dans le silence et dans la méditation."
 
 
 ### Tocqueville et le despotisme démocratique
@@ -2367,21 +2377,21 @@ Leroy-Beaulieu le précise dans [*L'État moderne et ses fonctions*](https://pla
 Alexis de Tocqueville (1805-1859), aristocrate normand devenu sociologue politique, dont le périple américain a produit l'un des chefs-d'œuvre de la pensée politique moderne, a fameusement identifié, notamment dans la deuxième partie de [*De la démocratie en Amérique*](https://planb.academy/resources/books/de-la-democratie-en-amerique-7bc2962c-d9b7-4e34-9637-d704a90dfaf4) (1840), ce qu'il appelle le "despotisme démocratique" : la tendance à la réduction des libertés par la masse démocratique elle-même, lorsque l'État devient le metteur en scène de la société.
 
 
-![Portrait of Alexis de Tocqueville (1805-1859), French political thinker](assets/en/101.webp)
+![Portrait d’Alexis de Tocqueville (1805-1859), penseur politique français](assets/en/101.webp)
 
 
 L'analyse de Tocqueville est remarquable par sa prescience. Écrivant dans les années 1830, il observait déjà les germes d'un despotisme doux dans la démocratie la plus réussie de son époque :
 
 
-> Je vois une multitude innombrable d'hommes, semblables et égaux, qui tournent sans cesse en rond à la poursuite des plaisirs mesquins et banals dont ils gavent leur âme. Chacun d'eux, replié sur lui-même, ignore presque tout du sort des autres. Sur ces derniers s'élève une puissance immense, tutélaire, qui se charge seule d'assurer leur jouissance et de veiller sur leur sort. Cette puissance est absolue, minutieuse, régulière, prévoyante et douce. Elle ressemblerait à l'autorité parentale si, comme elle, elle avait pour objet de préparer les hommes à la virilité ; elle cherche, au contraire, à les maintenir dans une perpétuelle enfance.
+> Je vois une foule innombrable d'hommes semblables et égaux, qui tournent sans repos sur eux-mêmes pour se procurer de petits et vulgaires plaisirs, dont ils remplissent leur âme. Chacun d'eux, retiré à l'écart, est comme étranger à la destinée de tous les autres [...]. Au-dessus de ceux-là, s'élève un pouvoir immense et tutélaire, qui se charge seul d'assurer leurs jouissances, et de veiller sur leur sort. Il est absolu, détaillé, régulier, prévoyant et doux. Il ressemblerait à la puissance paternelle, si, comme elle, il avait pour objet de préparer les hommes à l'âge viril ; mais il ne cherche, au contraire, qu'à les fixer irrévocablement dans l'enfance.
 
 En d'autres termes, Tocqueville prévoyait que **le plus grand danger de la démocratie n'était pas une révolution violente mais un doux étouffement** : le lent remplacement de l'initiative individuelle par l'administration collective, jusqu'à ce que les citoyens perdent la capacité même d'auto-gouvernance que la démocratie présuppose.
 
 
-En effet, Tocqueville a longtemps été mal compris précisément en raison de sa position nuancée. Il reconnaissait le caractère inévitable du régime démocratique tout en restant lucide sur ses dangers, en particulier ses tendances dépensières et despotiques, qu'il observait déjà dans les États-Unis de son époque. Constant, pour sa part, avait prévenu que l'ancienne conception de la liberté comme autogestion collective pouvait devenir un instrument de tyrannie lorsqu'elle était appliquée aux sociétés de masse modernes :
+En effet, Tocqueville a longtemps été mal compris précisément en raison de sa position nuancée. Il reconnaissait le caractère inévitable du régime démocratique tout en restant lucide sur ses dangers, en particulier ses tendances dépensières et despotiques, qu'il observait déjà dans les États-Unis de son époque. Constant, pour sa part, avait prévenu dans sa conférence de 1819 *De la liberté des Anciens comparée à celle des Modernes* que l'ancienne conception de la liberté comme autogestion collective pouvait devenir un instrument de tyrannie lorsqu'elle était appliquée aux sociétés de masse modernes, et il voyait un danger de chaque côté :
 
 
-> Le danger de la liberté ancienne était que les hommes, attentifs uniquement aux moyens d'assurer leur participation politique, ne pensent pas assez aux droits et aux plaisirs de l'existence privée. Le danger de la liberté moderne est que, absorbés par la jouissance de notre indépendance privée et par la poursuite de nos intérêts particuliers, nous renoncions trop facilement à notre droit de participer au pouvoir politique.
+> Le danger de la liberté antique était qu'attentifs uniquement à s'assurer le partage du pouvoir social, les hommes ne fissent trop bon marché des droits et des jouissances individuelles. Le danger de la liberté moderne, c'est qu'absorbés dans la jouissance de notre indépendance privée, et dans la poursuite de nos intérêts particuliers, nous ne renoncions trop facilement à notre droit de partage dans le pouvoir politique.
 
 Son analyse conserve une résonance particulière aujourd'hui pour toutes les sociétés démocratiques confrontées aux mêmes défis.
 
@@ -2396,7 +2406,7 @@ Face à ces dangers, la pensée libérale, notamment celle de Benjamin Constant,
 Quel est donc le rôle propre d'un gouvernement démocratique ? C'est de garantir les droits de tous, et non de régir la vie de chacun. Bastiat le dit avec une admirable concision dans [*La Loi*](https://planb.academy/resources/books/la-loi-3f2e33c3-3d68-4561-b02c-84ecc94dd1a0) (1850) :
 
 
-> Le droit est l'organisation collective du droit individuel à la défense légitime. Chacun d'entre nous tient de Dieu le droit naturel de défendre sa personne, sa liberté et ses biens. La loi n'est que l'organisation de ce droit naturel préexistant. La loi ne peut être un instrument d'égalisation que dans la mesure où elle prend à certains pour donner à d'autres ; la loi ne peut être un instrument de charité que dans la mesure où elle oblige certains à être charitables. Mais dans les deux cas, c'est la loi qui opprime les uns au profit des autres.
+> Qu'est-ce donc que la Loi ? Ainsi que je l'ai dit ailleurs, c'est l'organisation collective du Droit individuel de légitime défense. Chacun de nous tient certainement de la nature, de Dieu, le droit de défendre sa Personne, sa Liberté, sa Propriété. [...] La loi ne peut être un instrument d'égalisation qu'autant qu'elle prend aux uns pour donner aux autres, et alors elle est un instrument de spoliation.
 
 En d'autres termes, **la loi qui dépasse sa fonction propre de protection des droits ne devient pas une force neutre** d'amélioration collective : elle devient un instrument d'oppression exercé par certains citoyens contre d'autres.
 
@@ -2418,12 +2428,12 @@ En effet, les systèmes interventionnistes et socialistes poussent la tutelle à
 Nous allons maintenant nous pencher sur les sophismes économiques qui constituent le fondement intellectuel des systèmes de non-liberté. Ces sophismes sous-tendent à la fois le communisme et les diverses formes de réglementation excessive et de fiscalité oppressive qui persistent aujourd'hui. Frédéric Bastiat a consacré l'essentiel de son œuvre, malheureusement interrompue par sa mort prématurée à Rome en décembre 1850, à l'identification et à la déconstruction de ces erreurs.
 
 
-Ses [*Sophismes économiques*](https://planb.academy/resources/books/sophismes-economiques-9ccb727f-d253-4188-9cc6-74c1e6ce6a16) (1845, deuxième série 1848) restent particulièrement pertinents, car **la liberté économique est encore largement contestée dans nos sociétés contemporaines**, permettant aux systèmes de compression et d'autorité de survivre. En effet, Bastiat avait compris que pour établir la liberté, il fallait d'abord détruire les systèmes concurrents fondés sur des raisonnements erronés :
+Ses [*Sophismes économiques*](https://planb.academy/resources/books/sophismes-economiques-9ccb727f-d253-4188-9cc6-74c1e6ce6a16) (1845, deuxième série 1848) restent particulièrement pertinents, car **la liberté économique est encore largement contestée dans nos sociétés contemporaines**, permettant aux systèmes de compression et d'autorité de survivre. En effet, Bastiat avait compris que pour établir la liberté, il fallait d'abord détruire les systèmes concurrents fondés sur des raisonnements erronés. Dans son dernier pamphlet, [*Ce qu'on voit et ce qu'on ne voit pas*](https://planb.academy/resources/books/ce-quon-voit-et-ce-quon-ne-voit-pas-8eaa83b8-738a-49b9-a29e-fb48b8668fcf) (1850), il a résumé la méthode :
 
 
-> Entre un bon et un mauvais économiste, il y a une différence : le mauvais économiste se limite à l'effet visible ; le bon économiste tient compte à la fois de l'effet visible et des effets à prévoir. Le sophisme est toujours construit sur ce qui est vu. La réfutation du sophisme consiste à montrer ce qui n'est pas vu.
+> Entre un mauvais et un bon Économiste, voici toute la différence : l'un s'en tient à l'effet visible ; l'autre tient compte et de l'effet qu'on voit et de ceux qu'il faut prévoir. Mais cette différence est énorme, car il arrive presque toujours que, lorsque la conséquence immédiate est favorable, les conséquences ultérieures sont funestes, et vice versa.
 
-![Portrait of Frédéric Bastiat (1801-1850) and his Sophismes économiques (Institut Coppet edition)](assets/en/081.webp)
+![Portrait de Frédéric Bastiat (1801-1850) et ses Sophismes économiques (édition de l’Institut Coppet)](assets/en/081.webp)
 
 
 En d'autres termes, **les sophismes économiques acquièrent leur force de persuasion précisément parce qu'ils attirent l'attention sur un avantage visible, immédiat et concentré** tout en dissimulant les coûts invisibles, dispersés et à long terme. Cette asymétrie de visibilité est le moteur de toutes les politiques protectionnistes et interventionnistes.
@@ -2442,12 +2452,12 @@ L'un des principaux sophismes économiques identifiés par Bastiat concerne l'in
 Les protectionnistes présentent le travail comme une fin en soi : ils cherchent à le défendre et à faire travailler davantage les gens. Cette perspective les conduit à valoriser le travail comme une dépense de force et d'énergie, sans se préoccuper des résultats concrets de cette activité. Ils célèbrent le coût pour l'individu, plutôt que de s'interroger sur ce qu'il accomplit. Dans [*Sophismes économiques*](https://planb.academy/resources/books/sophismes-economiques-9ccb727f-d253-4188-9cc6-74c1e6ce6a16), Bastiat fait la satire de cette logique avec une précision dévastatrice :
 
 
-> Protéger l'industrie, c'est empêcher l'échange. Empêcher l'échange, c'est obliger les hommes à produire plus laborieusement ce qu'ils pourraient obtenir plus facilement. Forcer les hommes à produire plus laborieusement, ce n'est pas créer de la richesse, c'est créer de la pauvreté. Le protectionniste, qui défend le travail en tant que tel, est comme un médecin qui prescrit la maladie comme un remède.
+> "Selon le premier système, la richesse est le résultat du travail. Elle s'accroît à mesure que s'accroît le rapport du résultat à l'effort. [...] Le second professe que c'est l'effort lui-même qui constitue et mesure la richesse. Progresser, c'est accroître le rapport de l'effort au résultat. Son idéal peut être représenté par l'effort à la fois éternel et stérile de Sisyphe. [...] Logiquement aussi le second appelle de ses vœux tout ce qui a pour effet d'augmenter la peine et de diminuer le produit : privilèges, monopoles, restrictions, prohibitions, suppressions de machines, stérilité, etc."
 
 Les libéraux adoptent une perspective radicalement différente, **en se concentrant sur les effets du travail plutôt que sur le travail lui-même**. Le véritable objectif est d'obtenir pour les travailleurs le maximum de satisfaction en échange d'une même quantité de travail, et non de maximiser le travail en perdant de vue sa finalité. Leroy-Beaulieu l'affirme avec force dans [*Essai sur la répartition des richesses*](https://planb.academy/resources/books/essai-repartition-richesses-c5b307dc-eed4-493f-a76a-b23321a81c99) (1881) :
 
 
-> La question n'est pas de savoir combien les hommes ont travaillé, mais combien ils ont obtenu pour leur travail. La civilisation ne consiste pas à multiplier le travail humain, elle consiste à diminuer le travail nécessaire pour satisfaire un besoin donné. Chaque invention, chaque amélioration de méthode, chaque extension du commerce est une réduction de la quantité de travail que la vie exige de nous. C'est cela le progrès.
+> "L'homme peut faire trois usages bien divers de l'accroissement des forces productives : il peut en tirer ou une augmentation de loisirs, ou une augmentation nouvelle de la production, particulièrement de celle des objets de luxe, ou une augmentation de la population. Pouvant produire autant en moins de temps et avec moins d'efforts, il lui est possible ou de travailler moins, ou de consommer plus, ou de se multiplier davantage ; il a le choix entre ces trois biens, si tant est que la multiplication indéfinie de la population soit un bien."
 
 En d'autres termes, **le protectionniste célèbre l'effort, le libéral célèbre le résultat**. L'un considère la dépense d'énergie comme une valeur en soi ; l'autre la considère comme un coût nécessaire à minimiser dans la poursuite d'un véritable bien-être humain. Cette inversion entre la fin et les moyens se retrouve fréquemment dans les arguments en faveur de la non-liberté. Nous l'avons déjà vue dans le cas de la liberté politique, qui est souvent présentée comme un but ultime alors qu'elle n'est qu'un moyen pour satisfaire la liberté civile, la liberté économique et la liberté d'action.
 
@@ -2456,10 +2466,10 @@ En d'autres termes, **le protectionniste célèbre l'effort, le libéral célèb
 ### Faux liens logiques et opposition fictive d'intérêts
 
 
-Un autre sophisme qui a beaucoup préoccupé Bastiat est le raisonnement qu'il résume par *post hoc, ergo propter hoc* : "après ceci, donc à cause de cela." Cela recouvre les inversions causales et les fausses connexions logiques établies par les socialistes et les protectionnistes :
+Un autre sophisme qui a beaucoup préoccupé Bastiat est le raisonnement qu'il a nommé, dans un chapitre de la seconde série des *Sophismes économiques* (1848), *post hoc, ergo propter hoc* : "après ceci, donc à cause de cela." Cela recouvre les inversions causales et les fausses connexions logiques établies par les socialistes et les protectionnistes :
 
 
-> Ils observent que dans le pays A, où les droits de douane sont élevés, l'industrie est florissante. Ils en concluent que les droits de douane sont la cause de cette prospérité. Mais ils oublient de poser la question suivante : l'industrie n'aurait-elle pas été encore plus florissante sans les droits de douane ? Ils oublient de demander : qu'est-ce qui a été détruit ou empêché ailleurs par les ressources détournées vers les industries protégées ? Ils voient l'usine protégée, ils ne voient pas l'atelier à naître.
+> "Des souffrances réelles se manifestent en Angleterre. Ce fait vient à la suite de deux autres : 1° La réforme douanière ; 2° La perte de deux récoltes consécutives. A laquelle de ces deux dernières circonstances faut-il attribuer la première ? Les protectionistes ne manquent pas de s'écrier : « C'est cette liberté maudite qui fait tout le mal. [...] Cum hoc, ergo propter hoc. » [...] Post hoc, ergo propter hoc ; méfiez-vous de ce sophisme."
 
 Ces penseurs construisent leur échafaudage théorique sur des bases factuelles fausses ou des concepts mal définis. L'opposition entre "intérêt général" et "intérêt particulier" sert fréquemment de prétexte à la remise en cause des droits individuels, en présentant cet intérêt général comme une entité supérieure qui autorise toutes les violations des libertés individuelles supposées inférieures.
 
@@ -2467,7 +2477,7 @@ Ces penseurs construisent leur échafaudage théorique sur des bases factuelles 
 Dans son œuvre maîtresse inachevée [*Les Harmonies économiques*](https://planb.academy/resources/books/harmonies-economiques-66561d29-feb2-495c-815d-cea521b1930c) (1850), Bastiat développe l'idée fondamentale que **les intérêts dans une société libérale sont harmoniques et non antagonistes** :
 
 
-> Je m'engage à prouver que les intérêts des hommes, dans une société libre, sont harmonieux et non contradictoires. Je m'engage à prouver que l'intérêt commun des producteurs et des consommateurs n'est pas de se priver, mais d'échanger. Ce qui est bon pour l'acheteur est bon pour le vendeur ; ce qui est bon pour la France est bon pour l'Angleterre ; ce qui crée la richesse dans un pays n'en appauvrit pas un autre. Telles sont les harmonies que le sophisme a occultées.
+> "Jeunes gens, vous trouverez le titre de ce livre bien ambitieux. Harmonies économiques ! [...] Non, certes ; mais je voudrais vous mettre sur la voie de cette vérité : Tous les intérêts légitimes sont harmoniques. C'est l'idée dominante de cet écrit, et il est impossible d'en méconnaître l'importance. [...] Les intérêts sont harmoniques, donc la solution est tout entière dans ce mot : Liberté."
 
 En d'autres termes, **tout l'édifice de la pensée protectionniste et socialiste repose sur l'hypothèse que la vie sociale est un jeu à somme nulle**, dans lequel mon gain doit être votre perte. Bastiat démontre qu'il s'agit là d'une relique de la pensée tribale archaïque, et non d'une analyse de la société commerciale moderne. En effet, lorsque les individus échangent et concluent des contrats volontaires, les deux parties en profitent. L'opposition des intérêts appartient aux conceptions du passé le plus lointain, où les conditions de production créaient effectivement des conflits, comme entre deux tribus se disputant le même terrain de chasse. Cette vision archaïque perdure malheureusement dans la pensée économique contemporaine, à travers la notion de balance commerciale ou l'idée qu'il ne faut pas "enrichir ses ennemis." Dans les relations entre clients et fournisseurs, le vocabulaire des ennemis et de l'enrichissement au détriment des autres n'a tout simplement pas sa place.
 
@@ -2479,10 +2489,10 @@ En d'autres termes, **tout l'édifice de la pensée protectionniste et socialist
 Bastiat insiste sur ce point car, à son époque, l'Angleterre est constamment présentée comme un ogre cherchant à dominer et à s'enrichir aux dépens de la France. Ce discours s'est perpétué tout au long des XIXe et XXe siècles, et nous l'entendons à nouveau au XXIe siècle avec la résurgence du protectionnisme. Les mêmes sophismes économiques continuent de le sous-tendre.
 
 
-Comment expliquer cette persistance obstinée d'idées réfutées ? Guyot, dans [*La Tyrannie collectiviste*](https://planb.academy/resources/books/la-tyrannie-collectiviste-ebe666d6-3a27-4b6e-8fd3-74729817652c) (1893), apporte une réponse qui donne à réfléchir :
+Comment expliquer cette persistance obstinée d'idées réfutées ? Guyot, dans [*La Tyrannie socialiste*](https://planb.academy/resources/books/la-tyrannie-collectiviste-ebe666d6-3a27-4b6e-8fd3-74729817652c) (1893, rééditée sous le titre *La Tyrannie collectiviste*), apporte une réponse qui donne à réfléchir, en pointant la demande de faveurs de l'État que partagent protectionnistes et socialistes :
 
 
-> Les sophismes ne survivent pas parce qu'ils sont vrais ; ils survivent parce qu'ils sont utiles à ceux qui détiennent le pouvoir. Chaque barrière tarifaire enrichit un producteur particulier aux dépens de tous les consommateurs. Ce producteur particulier est concentré, organisé et se fait entendre ; les consommateurs sont dispersés, inorganisés et silencieux. Le sophisme est le serviteur intellectuel des intérêts organisés. Il reviendra aussi longtemps que ces intérêts l'exigeront.
+> "Oui, vous êtes socialistes, grands et petits propriétaires, qui réclamez des tarifs de douanes, car que demandez-vous? sinon l'intervention de l'Etat pour garantir les revenus de votre propriété. [...] Et que demandez-vous tous, en définitive? sinon l'intervention de l'Etat pour vous protéger tous contre la concurrence, [...] en faisant peser, pour la fausser, sur la loi de l'offre et de la demande tout l'effort social, au profit arbitraire de telle ou telle catégorie de producteurs ou de travailleurs, et au détriment de l'ensemble des consommateurs et des contribuables qui sont tout le monde. [...] Ils commettent la même erreur. Ils sont victimes de la même illusion. Ces gens qui se croient ennemis sont des frères en doctrine. De là vient que toute recrudescence de protectionnisme engendre une recrudescence de socialisme."
 
 En effet, l'éradication de ces raisonnements fallacieux nécessite une éducation économique rigoureuse et, surtout, la diffusion de la pensée économique libérale, qui a identifié nombre de ces erreurs dans l'analyse des relations humaines sur le marché. En d'autres termes, **la bataille des idées doit être menée en permanence** : les sophismes économiques ne sont pas vaincus une fois pour toutes, mais doivent trouver une nouvelle réponse à chaque génération.
 
@@ -2501,12 +2511,12 @@ En effet, l'éradication de ces raisonnements fallacieux nécessite une éducati
 Pour comprendre le sophisme de l'exploitation capitaliste, il faut d'abord examiner la réalité historique des classes sociales. Les sociétés non libres ont traditionnellement fonctionné avec un degré élevé de stratification sociale, une caractéristique que l'on retrouve encore dans les sociétés communistes contemporaines. Cette stratification oppose fondamentalement ceux qui ont la liberté de choisir pour eux-mêmes et pour les autres, et ceux qui en sont privés.
 
 
-Charles Comte (1782-1837), juriste, journaliste et gendre de Jean-Baptiste Say, examine dans son [*Traité de législation*](https://planb.academy/resources/books/traite-de-legislation-90216321-9a58-49d9-b4d8-f78c61b1cb68) (1827) les différents états de la société pour montrer comment la liberté et la non-liberté ont fonctionné au cours de l'histoire. Bastiat considérait cet ouvrage comme son livre préféré, et il n'est pas difficile de comprendre pourquoi :
+Charles Comte (1782-1837), juriste, journaliste et gendre de Jean-Baptiste Say, examine dans son [*Traité de législation*](https://planb.academy/resources/books/traite-de-legislation-90216321-9a58-49d9-b4d8-f78c61b1cb68) (1827) les différents états de la société pour montrer comment la liberté et la non-liberté ont fonctionné au cours de l'histoire. Bastiat considérait cet ouvrage comme son livre préféré, et il n'est pas difficile de comprendre pourquoi. À propos des peuples agricoles des Amériques, il observe :
 
 
-> Dans toute société organisée sur le principe de la force, il y a deux classes : ceux qui pillent et ceux qui sont pillés. Le pilleur peut être un conquérant, un roi, une aristocratie, une théocratie, une majorité. La forme varie, le principe ne change pas. Partout où les hommes vivent sous des institutions qui permettent aux uns de s'emparer des fruits du travail des autres sans leur consentement, on retrouve cette division fondamentale. Appelez-la comme vous voulez : castes, ordres, classes. Le nom ne change rien. La réalité est la même.
+> "Mais en même temps que nous trouvons des peuples vivant au moyen des produits de leur agriculture, nous trouvons aussi que ces peuples sont composés de deux races d'hommes, ou que dans chaque état la population est divisée en deux castes : l'une qui cultive le sol et vit dans l'oppression ; l'autre qui vit sur ce que la première produit ou fait produire à la terre. Nous trouvons ici un régime social à peu près semblable à celui que nous verrons dans la plupart des îles du grand Océan, dans le centre de l'Afrique, et qui a longtemps existé dans la plupart des États de l'Europe."
 
-![Slide image from chapter 5.4](assets/en/082.webp)
+![Charles Comte, Traité de législation](assets/en/082.webp)
 
 
 En d'autres termes, **l'existence de classes sociales oppressives n'est pas une caractéristique du capitalisme mais de toutes les sociétés fondées sur la force** plutôt que sur le libre échange. En effet, dans les sociétés anciennes comme l'Égypte, l'Inde, la Grèce et Rome, les classes sociales sont restées relativement fixes. Certains groupes d'individus jouissaient de la liberté, d'autres en étaient privés, avec un fort degré de reproduction sociale où les métiers se transmettaient de père en fils. Au Moyen Âge, les relations entre serfs et seigneurs perpétuent cette stratification figée. La société moderne, depuis la Révolution française et même avant, se caractérise par **l'autonomie individuelle, l'égalité devant la loi et l'égalité d'accès à toutes les professions**. C'est précisément cette évolution qui distingue la modernité des sociétés antérieures.
@@ -2522,18 +2532,18 @@ L'interprétation socialiste et communiste affirme que les classes sociales pers
 Paul Leroy-Beaulieu (1843-1916), dont la productivité est légendaire, ayant produit au cours de sa longue carrière plus de quarante volumes sur l'économie, la politique coloniale et les questions sociales, tente dans [*Le Collectivisme*](https://planb.academy/resources/books/le-collectivisme-d79dc3a7-7b77-4698-89e6-440312e2da2c) (1884) de prendre au sérieux les revendications des socialistes en examinant leur vocabulaire opposant les "travailleurs" à l'élite détentrice des "moyens de production." Son analyse est dévastatrice :
 
 
-> Les socialistes nous demandent de diviser l'humanité en deux groupes : ceux qui possèdent les moyens de production et ceux qui ne les possèdent pas. Mais qui, précisément, appartient au premier groupe ? Le grand propriétaire d'usine, certes. Mais aussi l'artisan qui possède ses outils, le paysan qui possède sa charrue, le médecin qui possède ses instruments médicaux, l'avocat qui possède sa bibliothèque. Et qui appartient au deuxième groupe ? L'ouvrier d'usine, dit-on. Mais aussi, selon la même logique, le grand artiste qui n'a pas d'atelier, le journaliste distingué qui écrit pour le compte d'autrui, le savant célèbre qui travaille dans un laboratoire universitaire. Cette classification produit des absurdités à tout bout de champ.
+> "Est prolétaire tout homme qui ne possède pas son instrument de travail. Cette définition est ingénieuse, tirons-en les conséquences. Le capitaine d'un grand navire transatlantique, qui gagne 12 ou 15,000 fr. par an, est prolétaire. Le directeur d'une grande Compagnie de chemins de fer qui a des émoluments de toutes sortes s'élevant à 50, 60 ou 80,000 francs par an est prolétaire. [...] Sauf le peintre, qui avec une toile, quelques couleurs et quelques pinceaux, produit à lui seul son œuvre, tous les hommes dans le monde social actuel nous apparaissent comme des prolétaires : et l'écrivain [...] et jusqu'au ténor ou à la comédienne à la mode, gagnant plusieurs centaines de mille francs par an, qui ne peuvent faire usage de ces instruments si personnels, la voix, les gestes, la physionomie, qu'à la condition que tout un vaste appareil appartenant à autrui, une salle, des lumières, des décors, un ensemble de comédiens ou de chanteurs, soient mis à leur disposition. [...] Si tous ceux qui ne les possèdent pas sont des prolétaires, le nombre des prolétaires est infini et se confond presque avec le nombre des hommes."
 
-![Slide image from chapter 5.4](assets/en/083.webp)
+![Couverture de Le Collectivisme, examen critique du nouveau socialisme, de Paul Leroy-Beaulieu (texte de 1884), Institut Coppet](assets/en/083.webp)
 
 
 Ces notions s'avèrent extrêmement difficiles à appliquer dans la pratique. Les artistes et chanteurs fortunés ne possèdent pas les moyens de production. Un grand footballeur serait logiquement un prolétaire, puisque même le ballon n'appartient pas aux joueurs. Un journaliste, un grand scientifique ou un avocat seraient également des prolétaires, puisqu'ils travaillent avec leurs mains et leur intellect sans posséder les outils de leur métier.
 
 
-Dans son [*Essai sur la répartition des richesses*](https://planb.academy/resources/books/essai-repartition-richesses-c5b307dc-eed4-493f-a76a-b23321a81c99) (1881), Leroy-Beaulieu démontre que les sociétés modernes sont organisées autour du travail : nous devons constamment racheter nos richesses par le travail, et le développement du capital est lui-même un travail quotidien d'analyse du marché et d'investissement :
+Dans son [*Essai sur la répartition des richesses*](https://planb.academy/resources/books/essai-repartition-richesses-c5b307dc-eed4-493f-a76a-b23321a81c99) (1881), Leroy-Beaulieu démontre que les sociétés modernes sont organisées autour du travail : nous devons constamment racheter nos richesses par le travail, et le développement du capital est lui-même un travail quotidien d'analyse du marché et d'investissement. Il insiste aussi sur le fait que cette société reste ouverte à ceux qui partent du bas :
 
 
-> La distinction entre capitaliste et travailleur est beaucoup moins stable dans une société libre que ne l'imagine le socialiste. Le travailleur d'aujourd'hui devient le petit épargnant de demain ; le petit épargnant devient l'investisseur ; l'investisseur devient l'entrepreneur. Cette mobilité, si caractéristique des sociétés libres, est précisément ce que le socialisme veut supprimer. En la supprimant, il supprimerait le mécanisme même par lequel les hommes passent de la pauvreté à la prospérité.
+> "Est-il vrai que de cette organisation de plus en plus bureaucratique de la société moderne il résulte qu'il soit beaucoup plus difficile à un homme du peuple, à un simple ouvrier, de s'élever, de percer, aujourd'hui qu'il ne l'était autrefois? Cela n'est pas complètement exact, quoique ce soit une opinion vulgaire. [...] tout ouvrier qui a le goût du travail, de l'ordre, qui est persévérant, qui offre en un mot des garanties, est à peu près assuré de faire rapidement son chemin. L'industrie est devenue une sorte d'armée où l'avancement se fait toujours au choix, et où ceux qui sont chargés de faire ce choix ont d'ordinaire un intérêt personnel à ne pas se tromper. Aussi n'est-il pas rare de voir parvenir aux positions les plus élevées des hommes partis de fort bas. [...] La possibilité de s'élever, même très haut, n'est donc pas moindre aujourd'hui qu'autrefois."
 
 En d'autres termes, **les catégories marxistes, qui avaient un sens approximatif pour décrire les sociétés esclavagistes ou féodales, sont tout simplement inapplicables** à une société organisée autour du libre contrat et de l'égalité des droits. Cette réalité révèle l'inanité des catégories sociales marxistes dans une société fondée sur l'égalité des droits et la liberté du travail.
 
@@ -2548,9 +2558,9 @@ Contrairement à l'idée d'exploitation, certains groupes traditionnellement dé
 Leroy-Beaulieu, dans [*Le travail des femmes au XIXe siècle*](https://planb.academy/resources/books/travail-femmes-xixe-siecle-54948668-2c21-4343-9c31-3c8dfd9a7dfc) (1873), montre que les femmes sont parmi les plus grands bénéficiaires du progrès capitaliste :
 
 
-> Dans les sociétés anciennes, la position de la femme était celle d'un être fait pour le service, dépendant de la volonté arbitraire d'un père ou d'un mari. Son moindre pouvoir de production et l'insécurité générale de la vie la pénalisaient de manière disproportionnée. Dans la société commerciale moderne, fondée sur le contrat volontaire et l'État de droit, deux choses changent fondamentalement : la sécurité s'améliore, de sorte que la force physique devient moins décisive ; et comme le travail devient de plus en plus mécanique et intellectuel, la différence de capacité physique entre les hommes et les femmes perd de son importance économique. Le marché ne se préoccupe pas du sexe, il se préoccupe du service rendu.
+> "Nous croyons que la différence entre les salaires des hommes et les salaires des femmes s'affaiblira avec le temps, que les deux niveaux se rapprocheront. [...] La civilisation se raffine de plus en plus ; de plus en plus aussi elle a recours aux lumières de la science, c'est-à-dire que les travaux de force tendent sans cesse à se transformer en travaux d'adresse : les machines faisant les gros ouvrages, le rôle de la surveillance, de l'attention, de l'habileté devient de plus en plus accentué. Or, la femme est aussi capable d'habileté, d'attention et de surveillance que l'homme lui-même. [...] Devant le travail aux pièces, il n'y a plus d'inégalité de situation entre les deux sexes. [...] Avec une impartialité incontestée, le travail aux pièces paye chacun, homme ou femme, selon ses œuvres : c'est la loi de justice, aveugle, incorruptible et inexorable."
 
-![Slide image from chapter 5.4](assets/en/084.webp)
+![Paul Leroy-Beaulieu, Le travail des femmes au XIXe siècle, édition de l’Institut Coppet](assets/en/084.webp)
 
 
 Le sort des enfants s'améliore pour la même raison. Le travail devenant plus intellectuel, il devient impossible de mettre les enfants au travail immédiatement. La formation par l'éducation, lente et coûteuse, assure un meilleur sort et un plus grand respect des enfants. Sur les questions environnementales, les auteurs libéraux reconnaissent les nuisances des industries dangereuses et insalubres, de la déforestation et de la pollution, tout en insistant sur le fait qu'on ne peut pas nuire à autrui librement : il existe un périmètre de libre action, au-delà duquel la responsabilité pour nuisance avérée s'applique.
@@ -2566,21 +2576,21 @@ En d'autres termes, **le progrès de l'économie de marché n'est pas un progrè
 L'affirmation socialiste selon laquelle les pauvres deviennent de plus en plus pauvres dans les sociétés capitalistes est contredite par les faits. Mais que montrent les faits ?
 
 
-![Portrait of Paul Leroy-Beaulieu (1843-1916), French economist](assets/en/085.webp)
+![Portrait de Paul Leroy-Beaulieu (1843-1916), économiste français](assets/en/085.webp)
 
 
 Leroy-Beaulieu démontre dans [*Essai sur la répartition des richesses*](https://planb.academy/resources/books/essai-repartition-richesses-c5b307dc-eed4-493f-a76a-b23321a81c99) (1881) que la tendance réelle des sociétés fondées sur le contrat et l'échange volontaire est l'amélioration constante de la condition des masses :
 
 
-> Les critiques de l'ordre existant soulignent le luxe des riches comme preuve de l'exploitation. Mais ils négligent d'observer que les marchandises autrefois réservées aux rois sont aujourd'hui à la portée du travailleur ordinaire. La chemise en coton, la fenêtre en verre, le livre imprimé, l'outil en métal : c'étaient des luxes au Moyen-Âge. Ce sont des nécessités aujourd'hui. Voilà ce que le progrès de l'industrie et des échanges a accompli. Il n'a pas enrichi les riches aux dépens des pauvres ; il a enrichi les uns et les autres, et les pauvres proportionnellement plus, puisqu'ils ont eu accès à des biens qu'aucune richesse n'aurait pu acheter auparavant.
+> "la toile de coton écrue ou blanche, la percale ou le calicot, qui tiennent une si grande place dans le vêtement des femmes et dans le ménage, étaient évalués à 15 francs en moyenne le kilogramme en 1826 ; on ne les cotait plus que 4 francs en 1873. [...] De même encore les tapis vulgaires valent moitié moins qu'il y a cinquante ans. Il en est ainsi de la plupart des objets d'usage populaire, et l'on peut presque dire, seulement de ceux-là. Tout ce qui est article de luxe, de vrai luxe, à l'usage des classes élevées, a augmenté. [...] Les progrès de la mécanique, ce grand agent de la démocratie, ont permis, en outre, à la plus simple ouvrière, de se donner à bon marché des objets jadis de luxe qui autrefois excitaient sa convoitise."
 
 **Les biens de consommation sont disponibles à des prix de plus en plus bas et la productivité du travail augmente continuellement**. Pour s'en convaincre, il suffit d'observer la taille des logements, la qualité et le renouvellement fréquent des vêtements, ainsi que l'amélioration de l'alimentation.
 
 
-Cependant, les auteurs libéraux font également preuve d'une forte sensibilité à l'égard de la pauvreté et des faibles, héritée du siècle des Lumières. La lutte de Turgot pour la liberté du travail visait précisément à permettre à chacun de vivre de son travail, y compris les femmes exclues des guildes masculines. Bastiat, au XIXe siècle, a mené son combat pour la liberté du commerce explicitement en faveur des pauvres. Dans [*Sophismes économiques*](https://planb.academy/resources/books/sophismes-economiques-9ccb727f-d253-4188-9cc6-74c1e6ce6a16), il s'adresse directement aux protectionnistes :
+Cependant, les auteurs libéraux font également preuve d'une forte sensibilité à l'égard de la pauvreté et des faibles, héritée du siècle des Lumières. La lutte de Turgot pour la liberté du travail visait précisément à permettre à chacun de vivre de son travail, y compris les femmes exclues des guildes masculines. Bastiat, au XIXe siècle, a mené son combat pour la liberté du commerce explicitement en faveur des pauvres. Dans [*Sophismes économiques*](https://planb.academy/resources/books/sophismes-economiques-9ccb727f-d253-4188-9cc6-74c1e6ce6a16), il s'adresse aux travailleurs eux-mêmes :
 
 
-> Vous dites défendre le travailleur. Mais le travailleur est aussi un consommateur. Chaque tarif qui augmente le prix du fer augmente le prix de ses outils. Chaque tarif qui augmente le prix du blé augmente le prix de son pain. Toute restriction à l'échange est une taxe payée par le plus grand nombre au profit de quelques-uns. Si vous vous souciez vraiment des pauvres, vous les libérerez de ces fardeaux.
+> "De même, ouvriers, le monopole vous met à tous imperceptiblement des taxes sur les épaules, et puis, avec le produit de ces taxes, il vous fait travailler. [...] Ce n'est pas le percepteur qui vient vous demander votre part de l'impôt ; mais vous le payez à Mondor, maître de forges, chaque fois que vous achetez vos haches, vos truelles et vos rabots. [...] Tailleurs, cordonniers, charpentiers, menuisiers, maçons, forgerons, marchands, épiciers, horlogers, bouchers, boulangers, tapissiers, modistes, je vous mets au défi de me citer une seule manière dont la restriction vous profite et, quand vous voudrez, je vous en citerai quatre par où elle vous nuit."
 
 En d'autres termes, **le libéralisme n'est pas l'indifférence à la pauvreté** : c'est la conviction que l'amélioration systématique de la condition des pauvres passe par la liberté et non par la tutelle. Ces penseurs ont proposé des solutions libérales à la pauvreté fondées sur la liberté, le contrat, la sympathie humaine et l'association, cette dernière étant une extension de l'individu qui donne une nouvelle force à la volonté et à l'action individuelles.
 
@@ -2599,18 +2609,18 @@ En d'autres termes, **le libéralisme n'est pas l'indifférence à la pauvreté*
 La pensée socialiste et communiste adopte une position théorique particulièrement paradoxale à l'égard de la propriété. Ces courants de pensée s'attaquent régulièrement à la propriété privée, estimant que l'appropriation individuelle des choses et des terres est contraire à la justice. Selon cette vision, nous devrions vivre dans un monde où les richesses sont réparties de manière commune et égalitaire, ou selon une organisation collective et politique visant à équilibrer la répartition des ressources.
 
 
-![Charles Comte, Traite de la propriete (1834)](assets/en/086.webp)
+![Page de titre du Traité de la propriété de Charles Comte, tome premier, Paris, 1834](assets/en/086.webp)
 
 
 Charles Comte, dans son [*Traité de la propriété*](https://planb.academy/resources/books/traite-de-la-propriete-80de2b10-5ea1-4fb6-b9c7-b52b312bfa05) (1834), répond à cette attaque de front en fondant les droits de propriété sur les faits naturels de l'existence humaine :
 
 
-> La propriété n'est pas une invention des législateurs, ni une convention des citoyens. Elle est une conséquence de la nature de l'homme et de sa condition sur terre. L'homme doit manger pour vivre ; pour manger, il doit produire ; pour produire, il doit avoir l'usage de la terre et des outils ; pour faire un usage continu de la terre et des outils, il doit avoir l'assurance qu'il n'en sera pas dépossédé. La propriété n'est rien d'autre que cette assurance, élevée au rang de droit. La détruire, c'est détruire non pas l'inégalité, mais la production elle-même.
+> "Admettant que tout homme est maître de lui-même, qu'il ne peut se conserver et se reproduire qu'en consommant sans cesse l'utilité qui se trouve dans certaines choses, et que toute valeur à laquelle il donne l'existence est à lui, il s'ensuit que la propriété n'est qu'une conséquence de la nature de l'homme, et qu'on ne peut l'attaquer sans attaquer l'espèce humaine elle-même. [...] Le travail est donc le principe qui donne naissance aux propriétés ; presque toutes viennent de cette source [...]. Mais le travail est une peine, et les hommes ne s'imposent volontairement des peines qu'autant qu'ils espèrent d'en recueillir les fruits. Si donc les valeurs par eux produites leur étaient ravies à mesure qu'ils leur donneraient l'existence, ils cesseraient de travailler."
 
-En effet, la critique s'étend naturellement à l'héritage, considéré comme une transmission injuste de la richesse qui devrait être organisée politiquement plutôt que laissée à la libre décision des individus. Mais cette critique repose sur une confusion fondamentale. Pour les libéraux, **l'héritage est le prolongement logique du droit de propriété**. Si je suis vraiment propriétaire, j'ai la liberté de faire ce que je veux de mon patrimoine : le donner, le vendre ou le transmettre à mes héritiers. Guyot le dit avec une franchise caractéristique dans [*La Tyrannie collectiviste*](https://planb.academy/resources/books/la-tyrannie-collectiviste-ebe666d6-3a27-4b6e-8fd3-74729817652c) (1893) :
+En effet, la critique s'étend naturellement à l'héritage, considéré comme une transmission injuste de la richesse qui devrait être organisée politiquement plutôt que laissée à la libre décision des individus. Mais cette critique repose sur une confusion fondamentale. Pour les libéraux, **l'héritage est le prolongement logique du droit de propriété**. Si je suis vraiment propriétaire, j'ai la liberté de faire ce que je veux de mon patrimoine : le donner, le vendre ou le transmettre à mes héritiers. Guyot en tire la conséquence pour le droit avec une franchise caractéristique dans [*La Propriété : origine et évolution*](https://planb.academy/resources/books/la-propriete-origine-evolution-72a0dd96-c0ed-4120-ba81-6c60ceb27b56) (1895) :
 
 
-> Nier le droit d'héritage, c'est nier le droit de propriété. Car qu'est-ce que la propriété, sinon le pouvoir de disposer d'une chose à sa guise, y compris après sa mort ? Un droit de propriété qui s'éteint avec son titulaire n'est pas un droit de propriété, c'est un bail à vie accordé par l'État, révocable selon le bon vouloir du législateur. Appelez-le comme vous voulez, mais ne l'appelez pas propriété.
+> "Le législateur n'a pas à intervenir dans la répartition de la propriété. Il doit s'abstenir, même dans les lois successorales, sinon pour préserver les droits des mineurs, des incapables et des absents. Nous devons revenir, par étapes, à la liberté de tester."
 
 En d'autres termes, **le libre échange lui-même repose sur ce respect fondamental de la propriété des choses et de soi-même**. Transmettre tout ou partie de son patrimoine à ses héritiers ne porte en rien atteinte à l'égalité des droits d'autrui.
 
@@ -2628,7 +2638,7 @@ Comte, dans son [*Traité de la propriété*](https://planb.academy/resources/bo
 Le transfert d'un groupe humain vers une nouvelle région est semé d'embûches. Les hommes doivent survivre dans des conditions inconnues alors qu'ils savaient auparavant où puiser leurs moyens de subsistance. Il faut lutter contre le climat, les animaux de proie, l'incertitude d'un sol inconnu. Ce travail de prise de possession se paye souvent au prix de la vie. Comme l'observe Comte :
 
 
-> Les premiers possesseurs d'un territoire ne se sont pas contentés de l'occuper, ils l'ont créé, dans le seul sens qui compte économiquement. Ils ont transformé un espace sauvage en habitation, un désert en champ, une forêt en village. Leur travail est inscrit dans le paysage lui-même. Lorsque leurs descendants héritent de ce territoire, ils héritent non seulement de la terre, mais aussi du travail accumulé par des générations. Redistribuer ce territoire par décret politique, ce n'est pas rétablir la justice, c'est confisquer un héritage multigénérationnel.
+> "Dans les contrées les plus florissantes et les plus peuplées, il n'est pas une maison, pas un monument, dont tous les matériaux n'aient été tirés des entrailles de la terre ou du milieu des forêts ; il n'est pas un champ qui n'ait été inculte, à une époque plus ou moins reculée, et qui n'ait commencé à être mis en culture une première fois ; il n'est pas une clôture qui n'ait été formée par la main d'un homme ; il n'est pas un arbre propre à donner des fruits, qui soit venu sans le secours de l'industrie ; enfin, il n'est pas un moyen de communication facile, pas un canal, pas une route, pas un sentier qui n'ait été tracé par des hommes. [...] On se convaincra, par ces observations, que les individus qui les premiers se sont approprié des terres, en se livrant à la culture, non seulement n'ont rien enlevé à leurs semblables, mais leur ont rendu d'immenses services."
 
 Au fil des générations, ces groupes **non seulement tirent leur subsistance du territoire, mais l'améliorent** par l'agriculture, le creusement de canaux et la construction de routes. Ce processus ressemble exactement à celui par lequel un individu améliore sa propre propriété après en avoir pris possession et l'avoir défrichée.
 
@@ -2643,7 +2653,7 @@ La contradiction devient évidente lorsque l'on constate que **les socialistes e
 Dans les débats contemporains sur les guerres de conquête ou les attaques d'un pays contre un autre, ils se posent en défenseurs des frontières. Mais qu'est-ce qu'une frontière, sinon la reconnaissance des limites de la propriété collective d'un groupe sur son territoire ? Défendre les frontières, c'est reconnaître qu'un groupe d'individus mérite qu'on lui garantisse le respect de sa propriété, même au prix d'une intervention armée. Leroy-Beaulieu pousse cette contradiction avec précision dans [*Le Collectivisme*](https://planb.academy/resources/books/le-collectivisme-d79dc3a7-7b77-4698-89e6-440312e2da2c) (1884) :
 
 
-> Le socialiste défend la frontière de la France contre l'Allemand ; le socialiste défend le territoire de la commune contre la commune voisine. Il reconnaît, dans les deux cas, un droit de propriété collective qui permet au groupe d'exclure tous les autres. Pourtant, si j'applique le même principe à la famille, il hésite. Si je l'applique à l'individu, il proteste. Mais selon quelle logique le droit de propriété apparaît-il au niveau de la nation et disparaît-il au niveau de la personne ? Le socialiste n'a pas de réponse, parce qu'il n'y a pas de réponse rationnelle. Il est simplement plus à l'aise avec les grands collectifs qu'avec les petits.
+> "Le collectivisme est un principe incomplet, si on le borne à une commune, à un district, à une province, à une nation. Il n'y a pas de raison pour que la nation française refuse à la nation allemande ou à la nation russe ou aux Scandinaves leur part de jouissance des vignobles du Bordelais ou de la Bourgogne [...]. La propriété nationale repose sur le même principe que la propriété privée ; celle-ci étant enlevée, la nation n'a plus de raison d'être ; elle ne peut opposer aucun titre à l'envahisseur, car les seuls titres qu'elle pourrait faire valoir, c'est la longue possession, c'est l'amélioration du sol par les efforts des générations qui l'ont précédée ; mais comme ces titres n'ont pas de valeur pour les individus, pourquoi en auraient-ils pour les nations ?"
 
 Cette position devient particulièrement inconfortable au fur et à mesure que l'on descend dans l'échelle communautaire. Dans les micro-États, les socialistes respectent également la propriété collective. Mais jusqu'où ce respect s'étend-il ? À une communauté de mille personnes ? D'une centaine ? À une seule famille ? Le premier niveau est bien sûr l'individu. Si nous respectons les limites de la propriété au niveau du groupe, **pourquoi ne pas les respecter au niveau de l'individu** ?
 
@@ -2664,7 +2674,7 @@ Cette analyse permet également de comprendre comment les systèmes de non-liber
 **Les impôts, lorsqu'ils excèdent la contribution légitime du service pour le service, constituent une forme d'agression territoriale** contre la propriété individuelle. Bastiat identifie l'essentiel dans [*La Loi*](https://planb.academy/resources/books/la-loi-3f2e33c3-3d68-4561-b02c-84ecc94dd1a0) (1850) :
 
 
-> Lorsque le pillage devient un mode de vie pour un groupe d'hommes dans une société, ils se créent au fil du temps un système juridique qui l'autorise et un code moral qui le glorifie. Les biens spoliés par la loi ne le sont pas moins pour la formalité. L'homme dont les revenus sont saisis par le percepteur et transférés à une industrie protégée a été volé aussi sûrement que si un voleur l'avait visité dans la nuit. La seule différence est que le voleur légal a la police de son côté.
+> "Mais il n'en est pas ainsi. La Loi prend quelquefois parti pour elle. Quelquefois elle l'accomplit de ses propres mains, afin d'en épargner au bénéficiaire la honte, le danger et le scrupule. Quelquefois elle met tout cet appareil de magistrature, police, gendarmerie et prison au service du spoliateur, et traite en criminel le spolié qui se défend. En un mot, il y a la spoliation légale [...]. Comment la reconnaître ? C'est bien simple. Il faut examiner si la Loi prend aux uns ce qui leur appartient pour donner aux autres ce qui ne leur appartient pas. Il faut examiner si la Loi accomplit, au profit d'un citoyen et au détriment des autres, un acte que ce citoyen ne pourrait accomplir lui-même sans crime."
 
 La réglementation représente elle aussi une forme de dépossession : le propriétaire à qui l'on interdit de peindre sa maison de la couleur qu'il souhaite découvre que **sa prétendue propriété n'est qu'un usufruit**. Ces interventions nous dépossèdent de notre propre propriété, qu'il s'agisse de la propriété de nous-mêmes, des choses ou de la terre. En effet, le sophisme international révèle ainsi une reconnaissance de la propriété à géométrie variable, où les Etats et les nations bénéficient de la protection de leur propriété collective, tandis que l'individu qui acquiert des biens par le travail et l'échange doit subir la réglementation, la surveillance et la tutelle.
 
@@ -2692,13 +2702,13 @@ En d'autres termes, l'incohérence au cœur de la position socialiste sur la pro
 Quel est l'élément fondamental des sociétés libres ? C'est le contrat : **l'expression concrète et quotidienne de la libre disposition de soi** et des biens qui nous appartiennent légitimement. Parce que chaque individu est propriétaire de lui-même, il mobilise cette propriété dans ses engagements contractuels, liant sa volonté à celle des autres pour accomplir ensemble certaines actions. Les biens issus de travaux et d'échanges antérieurs peuvent également être engagés dans ces relations contractuelles, qui doivent être comprises non pas comme des luttes à somme nulle mais comme des jeux à somme positive dans lesquels chaque partie trouve un avantage certain à participer.
 
 
-![Slide image from chapter 6.1](assets/en/087.webp)
+![Frédéric Bastiat, Harmonies économiques, édition de l’Institut Coppet](assets/en/087.webp)
 
 
-Charles Dunoyer (1786-1862), le grand économiste libéral et l'un des fondateurs de la *Revue encyclopédique*, l'a compris avec une profondeur particulière. Ami intime de Charles Comte et infatigable défenseur de la société industrielle contre les vestiges des privilèges féodaux, il écrit dans son [*De la liberté du travail*](https://planb.academy/resources/books/de-la-liberte-du-travail-edf7f393-d110-4a18-96f4-fcc477f0b49c) (1845) :
+Charles Dunoyer (1786-1862), le grand économiste libéral et l'un des fondateurs du *Censeur*, l'a compris avec une profondeur particulière. Ami intime de Charles Comte et infatigable défenseur de la société industrielle contre les vestiges des privilèges féodaux, il a décrit dans son [*De la liberté du travail*](https://planb.academy/resources/books/de-la-liberte-du-travail-edf7f393-d110-4a18-96f4-fcc477f0b49c) (1845) la dernière étape de l'histoire de la liberté qu'il retrace, celle des peuples :
 
 
-> "Le Contrat n'est pas une simple formalité juridique. C'est le tissu vivant de la société civilisée. Là où le contrat gouverne, les hommes traitent entre eux d'égal à égal ; là où le commandement gouverne, une partie est l'instrument de la volonté d'une autre. Toute l'histoire du progrès est l'histoire de l'avance du contrat sur le commandement"
+> "Avec celle des peuples enfin chez qui l'autorité centrale aurait graduellement abandonné toute attribution abusive et dépouillé tout caractère de domination ; où l'activité universelle serait dirigée vers l'industrie ; où il n'y aurait plus dans la société que du travail et des échanges, et où le gouvernement lui-même ne serait plus qu'un travail fait par une portion de la société au nom et pour le compte de la société tout entière."
 
 En effet, le contrat volontaire est aussi le ciment de la société elle-même. La société peut être définie comme la multiplicité des échanges entre les individus : sans échange ni contrat, elle n'existe qu'en fait, comme une agrégation brute de corps en proximité. Elle ne prend forme, véritablement, que par le contrat et l'association volontaire. Ce fonctionnement contractuel est le fondement de l'harmonie et de la paix sociale, car il repose sur des relations mutuellement avantageuses et librement négociées. Lorsqu'une personne choisit de conclure un contrat, c'est précisément parce qu'elle trouve un avantage à effectuer la transaction plutôt qu'à s'abstenir. En d'autres termes, **tout échange volontaire est déjà la preuve que les deux parties y ont gagné** : l'acte même de contracter réfute l'idée d'exploitation.
 
@@ -2706,7 +2716,7 @@ En effet, le contrat volontaire est aussi le ciment de la société elle-même. 
 Frédéric Bastiat (1801-1850), l'économiste de Mugron dont les [*Harmonies économiques*](https://planb.academy/resources/books/harmonies-economiques-66561d29-feb2-495c-815d-cea521b1930c) restent l'une des plus puissantes défenses du marché libre jamais écrites, l'a exprimé avec l'élégance qui le caractérise :
 
 
-> "L'échange est la société elle-même. C'est le lien de sympathie qui unit les hommes entre eux, le grand moteur de la civilisation, puisque par lui chacun se met au service de tous, et tous au service de chacun. Restreindre l'échange, c'est restreindre la société ; abolir l'échange, c'est ramener l'humanité à la barbarie"
+> "L'Échange, c'est l'Économie politique, c'est la Société tout entière ; car il est impossible de concevoir la Société sans Échange ni l'Échange sans Société. [...] Si les hommes, comme les colimaçons, vivaient dans un complet isolement les uns des autres, s'ils n'échangeaient pas leurs travaux et leurs idées, s'ils n'opéraient pas entre eux de transactions, il pourrait y avoir des multitudes, des unités humaines, des individualités juxtaposées ; il n'y aurait pas de Société."
 
 En d'autres termes, **la propriété et la liberté, loin de s'opposer à la solidarité, en sont la condition même**. Le contrat n'est pas le froid instrument de calcul que ses détracteurs imaginent ; il est la forme que prend la coopération humaine volontaire lorsqu'elle respecte l'égale dignité des deux parties.
 
@@ -2717,13 +2727,13 @@ En d'autres termes, **la propriété et la liberté, loin de s'opposer à la sol
 Le travail est l'un des actes humains les plus fondamentaux, et sa liberté couvre un champ d'application remarquablement large. Que recouvre exactement la liberté du travail ? Bien plus que ce que l'on croit généralement. De nombreuses activités peuvent être considérées comme du travail : **La liberté d'expression, par exemple, est aussi une forme de liberté de travail**, puisque le journalisme, la presse et l'imprimerie sont des professions. La tolérance religieuse elle-même touche à cette liberté, puisque la célébration de la messe est un travail. Garantir la liberté du travail revient donc à garantir une liberté extrêmement complète, qui s'étend à tous les domaines de la vie humaine.
 
 
-![Slide image from chapter 6.1](assets/en/088.webp)
+![Arthur Mangin, De la liberté de la pharmacie, édition de l’Institut Coppet](assets/en/088.webp)
 
 
-Charles Dunoyer, dont les trois volumes [*De la liberté du travail*](https://planb.academy/resources/books/de-la-liberte-du-travail-edf7f393-d110-4a18-96f4-fcc477f0b49c) constituent le traitement le plus systématique de cette question dans toute la tradition libérale française, a écrit :
+Charles Dunoyer, dont les trois volumes [*De la liberté du travail*](https://planb.academy/resources/books/de-la-liberte-du-travail-edf7f393-d110-4a18-96f4-fcc477f0b49c) constituent le traitement le plus systématique de cette question dans toute la tradition libérale française, a défini l'objet de l'ouvrage dans la préface :
 
 
-> "Il n'y a peut-être pas de question d'économie politique plus importante ou moins bien comprise que celle de la liberté du travail. Les hommes parlent volontiers de la liberté dans l'abstrait ; ils sont beaucoup moins disposés à la reconnaître dans le domaine concret de l'industrie, du commerce et du travail. Et pourtant, c'est précisément là que la liberté est la plus nécessaire, la plus bénéfique et la plus constamment violée par les législateurs qui se croient ses amis"
+> "Cet ouvrage [...] n'a jamais eu, sous ces titres divers, qu'un objet unique et très simple : rechercher expérimentalement dans quelles conditions, suivant quelles lois, sous l'influence de quelles causes les hommes parviennent à se servir avec le plus de liberté, c'est-à-dire avec le plus de puissance, de ces forces, de ces facultés naturelles dont la mise en action constitue le travail humain."
 
 Cette liberté est justifiée par des faits incontournables. Les besoins humains varient d'un individu à l'autre, de même que les moyens de les satisfaire, et le travail est précisément le moyen de créer des satisfactions et des produits à échanger. Il existe une diversité fondamentale entre les forces et les aptitudes des différents individus, qui évoluent dans un environnement changeant qui exige des compétences différentes à différentes étapes de leur vie. En d'autres termes, **les arguments en faveur de la liberté du travail ne reposent pas uniquement sur un principe abstrait, mais sur la réalité empirique de la diversité humaine** : il n'y a pas deux travailleurs identiques, il n'y a pas deux situations identiques, et aucune autorité centrale ne peut savoir à l'avance ce que chaque personne est le mieux à même de faire.
 
@@ -2731,10 +2741,10 @@ Cette liberté est justifiée par des faits incontournables. Les besoins humains
 En effet, la liberté de travail a un caractère propulsif qui rend le progrès possible. La perfectibilité humaine est atteinte grâce à cette liberté, car la gestion centralisée ne fait que reproduire des schémas de production déjà connus. La liberté de travail permet de sortir des sentiers battus et d'avancer vers de nouvelles créations. Un programme cohérent de liberté du travail implique donc de lutter contre les professions réglementées, les "coutumes d'examen" et les monopoles publics, en reconnaissant la supériorité du système répressif, qui sanctionne les violations réelles des droits d'autrui, sur le système préventif, qui entrave a priori l'activité de chacun.
 
 
-Dunoyer a tiré la conclusion avec précision :
+Dunoyer, dans le même ouvrage, a décrit avec précision ce que le système préventif fait au gouvernement lui-même :
 
 
-> "Le système préventif commence toujours par une supposition d'incapacité ou de mauvaise foi de la part du citoyen. Le système répressif commence par supposer la compétence et la bonne volonté. L'un met la liberté sous tutelle, l'autre la met sous responsabilité. Entre ces deux systèmes, il y a toute la distance qui sépare la servitude de la dignité"
+> "Eh bien ! dans le système que nous examinons, le gouvernement soumet à des gênes infinies une multitude d'actions naturellement innocentes, et il réprime faiblement beaucoup d'actes nuisibles. Il perd doublement son objet de vue : il s'occupe trop de régler des faits innocents, sous prétexte qu'ils peuvent devenir nuisibles ; et pas assez de réprimer les actes nuisibles, absorbé qu'il est par le soin de réglementer des faits innocents."
 
 En d'autres termes, **réglementer à l'avance, c'est présumer de la culpabilité avant le fait ; punir après le préjudice, c'est respecter la présomption d'innocence**. Le choix libéral est toujours le second.
 
@@ -2745,13 +2755,13 @@ En d'autres termes, **réglementer à l'avance, c'est présumer de la culpabilit
 La liberté bancaire et monétaire est une application particulière de la liberté du travail, puisque la monnaie ne représente qu'un service rendu et un produit échangé sur le marché. Jean-Gustave Courcelle-Seneuil (1813-1892), économiste, professeur à l'université de Santiago du Chili et l'un des théoriciens les plus rigoureux de la liberté bancaire dans la tradition libérale française, ainsi que Charles Coquelin (1802-1852) et d'autres, ont contribué à revitaliser la théorie économique qui sous-tend cette liberté au XIXe siècle. Ces penseurs ont proposé une critique complète de la longue histoire de la manipulation monétaire, de la dévaluation et de l'inflation par l'État.
 
 
-![Courcelle-Seneuil, La Banque libre, Institut Coppet edition](assets/en/089.webp)
+![Courcelle-Seneuil, La Banque libre, édition de l’Institut Coppet](assets/en/089.webp)
 
 
 Courcelle-Seneuil, dans son ouvrage [*La Banque libre*](https://planb.academy/resources/books/la-banque-libre-cddc59e1-3778-4feb-b2c2-735dc18433b2) (1867), énonce le principe fondamental avec une franchise caractéristique :
 
 
-> "La monnaie n'est pas un instrument de souveraineté, c'est un instrument d'échange. L'État n'a pas plus créé la monnaie qu'il n'a créé la langue ou les poids et mesures que le commerce a spontanément adoptés bien avant que les rois ne songent à les réglementer. Accorder à l'État le monopole de la création monétaire, c'est donc confisquer à la société un outil qui lui appartient, et mettre au service du pouvoir ce que la nature a conçu pour le service de tous"
+> "Ainsi, il n'est pas vrai que le gouvernement ait le droit exclusif de battre monnaie, puisque ses fonctions en cette matière ne vont pas au delà des mesures jugées nécessaires pour assurer une fabrication uniforme. [...] Convenez donc avec nous que la faculté d'émettre des billets à vue et au porteur est abandonnée à la libre initiative des individus comme la faculté de vendre de la viande ou du pain. Et lorsque vous attribuez la faculté d'émettre des billets à vue au porteur à un seul établissement, à l'exclusion du reste des Français, convenez que vous constituez en sa faveur le monopole le mieux caractérisé."
 
 En effet, Courcelle-Seneuil affirme les idées de la Révolution française sur la liberté du travail et de la propriété, expliquant qu'il n'y a aucune raison de justifier un monopole public de la monnaie. **La liberté bancaire rendrait les services bancaires et monétaires accessibles à un plus grand nombre de personnes**, y compris les paysans qui étaient exclus du système à l'époque. Comme en Écosse et dans certains États américains de l'époque, la liberté bancaire et monétaire encourage l'innovation et le progrès, poussés par l'intérêt personnel qui motive les acteurs du marché à développer de nouvelles solutions pour satisfaire les consommateurs.
 
@@ -2759,7 +2769,7 @@ En effet, Courcelle-Seneuil affirme les idées de la Révolution française sur 
 Charles Coquelin, dans son [*Du crédit et des banques*](https://planb.academy/resources/books/du-credit-et-des-banques-4a34b98d-feda-4228-bf48-e14df159cf11) (1848), a renforcé l'argument sous un angle historique :
 
 
-> "Tout examen historique de la monnaie conduit à la même conclusion : les crises monétaires sont les enfants du monopole. Là où les banques se font librement concurrence, chacune est contrainte par la nécessité de maintenir la confiance ; là où une seule banque détient le privilège d'émission, elle n'est contrainte par rien, si ce n'est par l'intervention occasionnelle et tardive des gouvernements qui se retrouvent, en fin de compte, victimes du monstre même qu'ils ont créé."
+> "Que dirait-on cependant s'il était prouvé, en principe et en fait, que c'est précisément dans le privilège exclusif de la banque que tout le mal réside ; que les crises commerciales n'ont pas en général d'autre source que celle-là, et que l'unique remède à y apporter est dans cette liberté même que l'on repousse ? [...] En aucun lieu du monde les banques ne fonctionnent avec autant de régularité, avec autant de sécurité pour le public et pour elles-mêmes, que dans la Nouvelle-Angleterre. Or, nulle part la liberté n'est plus grande quant à l'institution des banques."
 
 En d'autres termes, **la liberté monétaire n'est pas une position théorique excentrique ; c'est la conclusion que toute lecture honnête de l'histoire monétaire nous impose**. Le potentiel d'innovation monétaire, dont nous ne percevons aujourd'hui que les premiers signes, est immense.
 
@@ -2775,10 +2785,10 @@ En d'autres termes, **la liberté monétaire n'est pas une position théorique e
 ### La réduction des pouvoirs de l'État
 
 
-Le programme politique de la liberté repose fondamentalement sur une réduction drastique des pouvoirs de l'État, notamment ceux considérés comme parasitaires. Cette idée traverse toute la tradition libérale française, depuis le marquis d'Argenson (1694-1757), qui écrivait dans ses "Considérations sur le gouvernement ancien et présent de la France" que "pour mieux gouverner, il faut moins gouverner", jusqu'aux physiocrates du XVIIIe siècle, avec leur célèbre principe du "laissez faire", en passant par les grands penseurs du XIXe siècle comme Paul Leroy-Beaulieu (1843-1916), rédacteur de "L'Économiste français" et auteur du monumental [*L'État moderne et ses fonctions*](https://planb.academy/resources/books/letat-moderne-fonctions-7f41f6c6-8cf6-4902-b931-7ce9bf132621) (1890). Si ces auteurs reconnaissent à l'État un certain nombre de pouvoirs nécessaires, notamment en matière de police, de justice et de certains aspects de l'exécution des contrats, ils s'accordent tous sur la nécessité de limiter strictement son champ d'action.
+Le programme politique de la liberté repose fondamentalement sur une réduction drastique des pouvoirs de l'État, notamment ceux considérés comme parasitaires. Cette idée traverse toute la tradition libérale française, depuis le marquis d'Argenson (1694-1757), qui notait, dans ses mémoires privés publiés après sa mort, que "pour mieux gouverner, il faudrait moins gouverner", jusqu'aux physiocrates du XVIIIe siècle, avec leur célèbre principe du "laissez faire", en passant par les grands penseurs du XIXe siècle comme Paul Leroy-Beaulieu (1843-1916), rédacteur de "L'Économiste français" et auteur du monumental [*L'État moderne et ses fonctions*](https://planb.academy/resources/books/letat-moderne-fonctions-7f41f6c6-8cf6-4902-b931-7ce9bf132621) (1890). Si ces auteurs reconnaissent à l'État un certain nombre de pouvoirs nécessaires, notamment en matière de police, de justice et de certains aspects de l'exécution des contrats, ils s'accordent tous sur la nécessité de limiter strictement son champ d'action.
 
 
-![Slide image from chapter 6.2](assets/en/090.webp)
+![Paul Leroy-Beaulieu, L’État moderne et ses fonctions (1889), édition de l’Institut Coppet](assets/en/090.webp)
 
 
 Quelle est la distinction fondamentale autour de laquelle tourne ce débat ? C'est **la distinction entre l'État en tant que gardien des droits et l'État en tant que producteur de services**. Tous les libéraux reconnaissent la légitimité du premier rôle. Le second fait l'objet d'un examen minutieux. D'un côté, il y a les attributions nécessaires : principalement l'établissement d'un État de droit, la protection de la liberté contractuelle, l'exécution des contrats et la défense des droits individuels contre les violations. D'autre part, il y a des fonctions auxiliaires, dont beaucoup sont parfaitement adaptées à l'initiative privée, à la libre association et à l'économie de marché. L'histoire montre, comme l'a démontré Leroy-Beaulieu à l'aide de nombreuses preuves empiriques, que les routes et les ponts, les canaux et les ouvrages hydrauliques ont souvent été construits et gérés par le secteur privé dans de nombreuses sociétés, avec d'excellents résultats.
@@ -2787,7 +2797,7 @@ Quelle est la distinction fondamentale autour de laquelle tourne ce débat ? C'e
 Leroy-Beaulieu écrit dans [*L'État moderne et ses fonctions*](https://planb.academy/resources/books/letat-moderne-fonctions-7f41f6c6-8cf6-4902-b931-7ce9bf132621) avec l'assurance d'un homme qui a étudié les statistiques d'une douzaine de nations :
 
 
-> "Plus on examine l'histoire des travaux publics, plus on constate que l'entreprise privée a précédé et dépassé l'action de l'État dans pratiquement tous les domaines. L'État est généralement intervenu là où le capital privé avait déjà démontré la rentabilité de l'entreprise, et il l'a fait à un coût plus élevé et avec moins d'efficacité. Il ne s'agit pas d'un accident, mais d'une caractéristique structurelle de toute organisation qui est à l'abri de la discipline de la concurrence et de la sanction du profit et de la perte"
+> "Dans presque tous les ordres de l'activité humaine, on aperçoit des groupements libres d'individus se chargeant à l'origine d'organiser divers services d'intérêt général, que l'État ensuite, au bout de bien des siècles parfois, régularise. Ainsi pour la viabilité : [...] Les associations privées faisaient le reste : les bacs, les ponts créés par ces confréries spéciales, [...] les routes à péage en Angleterre et dans bien d'autres contrées, les ponts à péage aussi, instruments primitifs si l'on veut, mais qui ont de longtemps précédé les travaux publics accomplis au moyen d'impôts."
 
 En d'autres termes, **l'expansion de l'État dans la vie économique n'est pas le signe d'un progrès mais d'une commodité politique** : les gouvernements s'attribuent le mérite d'activités que la libre entreprise aurait accomplies plus efficacement, et ce aux frais du contribuable.
 
@@ -2798,13 +2808,13 @@ En d'autres termes, **l'expansion de l'État dans la vie économique n'est pas l
 L'État, dans toutes ses manifestations économiques, est un mécanisme déficient et coûteux. Pourquoi en est-il ainsi ? La réponse réside dans la structure des incitations. **L'État ne s'appuie pas sur l'initiative et l'entreprise individuelles**, et ne permet pas à l'intérêt personnel de se développer pleinement. Le fonctionnarisme qui le caractérise génère une organisation peu progressiste et mal adaptée à l'évolution rapide de la société. Cette inadaptation devient particulièrement problématique dans un contexte d'innovation technique constante, où il faut anticiper le progrès et améliorer sans cesse la production de biens et de services.
 
 
-![Paul Leroy-Beaulieu, Essai sur la repartition des richesses (1883)](assets/en/091.webp)
+![Page de titre de l’Essai sur la répartition des richesses de Paul Leroy-Beaulieu, deuxième édition, Paris, 1883](assets/en/091.webp)
 
 
 Leroy-Beaulieu, dans son [*Essai sur la répartition des richesses*](https://planb.academy/resources/books/essai-repartition-richesses-c5b307dc-eed4-493f-a76a-b23321a81c99) (1883), a saisi le mécanisme avec précision :
 
 
-> "L'agent de l'État ne perd pas son propre argent lorsqu'il se trompe, il perd l'argent des autres. Il ne gagne pas lorsqu'il réussit au-delà des espérances ; il ne gagne que son salaire fixe. Il n'y a pas de relation directe et personnelle entre ses efforts et ses récompenses. C'est pourquoi l'État, quelles que soient les bonnes intentions de ses serviteurs, produira toujours à un coût plus élevé et avec moins d'inventivité que la libre entreprise qui place la fortune de chaque homme dans la dépendance directe de son intelligence, de son énergie et de son jugement"
+> "Le vice de la méthode actuelle, c'est d'éloigner des fonctions de l'État les hommes les plus actifs et les plus capables. [...] Il est vrai de dire que l'État, s'il se maintient dans les attributions qu'il a jusqu'ici exercées, peut très bien se passer d'hommes d'une capacité supérieure, du moins en temps de calme et de paix ; n'inventant pas, innovant peu, guidé par la tradition et par une sorte de routine, il peut accomplir convenablement sa tâche avec des agents de qualité moyenne, sans grand ressort, sans remarquable initiative."
 
 En effet, il est important de souligner que ce n'est pas l'individu seul qui remplace l'État, mais la libre association et la coordination des forces individuelles sur la base de l'échange et du contrat. L'individualisme ne remplace pas isolément le socialisme : c'est la libre entreprise et la coopération volontaire qui prennent le relais de manière bien plus efficace. L'erreur de certains critiques du libéralisme est d'imaginer que la réduction de l'État signifie l'abandon des individus à leur sort. En d'autres termes, **le choix n'est pas entre l'État et l'individu isolé, mais entre l'État et la vaste capacité créatrice et auto-organisatrice de la société civile libre**.
 
@@ -2815,10 +2825,10 @@ En effet, il est important de souligner que ce n'est pas l'individu seul qui rem
 Le programme de réduction des pouvoirs de l'État ne doit pas être confondu avec une simple décentralisation. Voici une distinction trop rarement faite : **la décentralisation transfère la localisation du pouvoir, elle n'en réduit pas la nature**. Si cette dernière a le mérite de reconnaître la variété de l'existence humaine et de rapprocher la prise de décision des personnes concernées, l'État local n'a pas plus de légitimité que l'État central pour intervenir de manière abusive et contraire aux libertés individuelles. Le simple transfert de compétences de l'État central vers les collectivités locales n'est pas une solution satisfaisante.
 
 
-Bastiat, avec la lucidité qui le caractérise, a observé :
+Bastiat, qui appelait pourtant à la décentralisation administrative, mettait néanmoins l'activité privée au premier rang :
 
 
-> "Un conseil municipal qui m'interdit d'ouvrir une boulangerie dans ma rue n'est pas moins tyrannique qu'une ordonnance royale qui l'interdit dans tout le royaume. Le tyran qui parle avec un accent local n'en est pas moins un tyran. La décentralisation est un changement de maître, pas une récupération de la liberté"
+> "nous voulons seulement faire cette remarque essentielle que plus l'État centralise, plus il transforme la responsabilité naturelle en solidarité factice [...]. Quand le gouvernement ne peut pas éviter de se charger d'un service qui devrait être du ressort de l'activité privée, il faut du moins qu'il laisse la responsabilité aussi rapprochée que possible de celui à qui naturellement elle incombe."
 
 En d'autres termes, **ce que les libéraux recherchent n'est pas une redistribution du pouvoir de l'État mais sa réduction radicale** : non pas un transfert de ces pouvoirs à la commune ou au canton, mais leur transfert au domaine de l'activité privée, à l'individu, à la libre association et à l'entreprise.
 
@@ -2829,10 +2839,10 @@ En d'autres termes, **ce que les libéraux recherchent n'est pas une redistribut
 L'éducation et les soins de santé sont des exemples parfaits des effets pervers de la monopolisation de l'État. Le paradoxe est le suivant : l'État déclare que ces services sont si essentiels, si précieux, qu'il ne peut les laisser aux seules forces du marché. Et pourtant, la conséquence même de cette monopolisation est de dévaloriser précisément ceux qui fournissent ces services essentiels. Paul Leroy-Beaulieu, dans son [*Essai sur la répartition des richesses*](https://planb.academy/resources/books/essai-repartition-richesses-c5b307dc-eed4-493f-a76a-b23321a81c99) (1885), prévoyait que les grands médecins et les professeurs d'élite deviendraient les privilégiés de demain dans une société fondée sur le contrat. La vie devenant de plus en plus précieuse pour les individus dans une civilisation avancée, ceux qui la protègent et l'enrichissent verront leur valeur reconnue à sa juste valeur.
 
 
-Écrivait Leroy-Beaulieu, avec une perspicacité que deux siècles d'expérience n'ont fait que confirmer :
+Écrivait Leroy-Beaulieu, avec une perspicacité que près d'un siècle et demi d'expérience n'ont fait que confirmer :
 
 
-> "Dans une société libre, le médecin qui guérit, le professeur qui forme les esprits, l'ingénieur qui construit, l'architecte qui crée la beauté, voilà la véritable aristocratie du talent, l'élite naturelle à laquelle le marché attribue spontanément une rémunération proportionnée aux services qu'elle rend. C'est l'État qui, en monopolisant leurs professions et en fixant leurs salaires par décret administratif, les condamne à une médiocrité incompatible avec la dignité de leur mission"
+> "Avec les artistes, les chirurgiens paraissent les enfants chéris de notre société démocratique. [...] Tant que la classe riche et aisée sera très nombreuse, l'homme qui, comme peintre, comme médecin, comme chirurgien, jouira d'une réputation de premier ordre exercera une sorte de droit de battre monnaie, du consentement universel."
 
 La réalité actuelle révèle une situation paradoxale. Les professionnels de l'éducation et de la santé, qui produisent des services extrêmement précieux, sont en fait les premiers sacrifiés par le système de service public, qui dévalorise leur travail et les empêche d'acquérir la place qui devrait être la leur dans la société. L'État considère ces branches comme si essentielles qu'il doit les monopoliser, mais c'est précisément parce qu'elles sont si utiles qu'elles seraient très appréciées dans un régime de liberté. En d'autres termes, **la justification la plus fervente de l'État pour ses monopoles est en même temps l'argument le plus puissant contre eux**.
 
@@ -2851,13 +2861,13 @@ La réalité actuelle révèle une situation paradoxale. Les professionnels de l
 La perspective libérale sur les questions sociales repose sur une conception particulière de l'existence humaine, centrée sur la liberté et la responsabilité individuelles. Mais cela signifie-t-il que le libéralisme est indifférent aux pauvres, aux malades, aux personnes âgées, aux personnes vulnérables ? C'est le reproche qui lui est le plus souvent adressé et qui repose sur un malentendu fondamental. Les relations humaines s'organisent naturellement autour du contrat, mais aussi de ce que l'on peut appeler la sympathie humaine et les associations naturelles de l'individu : le cercle familial, les parents et amis proches, ainsi que les associations libres et les entreprises dans lesquelles chacun évolue.
 
 
-![French liberal tradition book cover](assets/en/092.webp)
+![Henri Baudrillart, La Liberté du travail, édition de l’Institut Coppet](assets/en/092.webp)
 
 
 Gustave de Molinari (1819-1912), économiste d'origine belge qui a fait carrière à Paris et dont l'audace intellectuelle reste inégalée dans la tradition libérale, l'a bien compris. Dans ses [*Questions d'économie politique et de droit public*](https://planb.academy/resources/books/questions-economie-politique-964f1fe1-606f-49f4-a7e8-187cbf39d41f) (1861), il écrit :
 
 
-> "Il faut avoir une bien piètre opinion de l'humanité pour croire que, laissés libres d'organiser leur propre assistance, les hommes laisseraient leurs semblables périr de misère et de besoin. L'histoire des peuples libres montre précisément le contraire : partout où l'État n'a pas étouffé la charité volontaire en lui substituant la charité obligatoire, la solidarité volontaire s'est épanouie sous des formes d'une variété et d'une efficacité extraordinaires. Les sociétés de secours mutuels, les hôpitaux libres, les fondations charitables sont les produits naturels d'une société qui respecte l'initiative humaine"
+> "L'expérience de la charité publique a donc échoué en Belgique comme dans tous les pays où cette expérience a été faite. Il est bien constaté, chez nous comme partout, que la charité publique est chère et mauvaise ; qu'elle aggrave et qu'elle étend le mal du paupérisme, au lieu de le soulager et de le réduire. [...] On aurait dû se proposer pour but [...] de substituer progressivement la charité privée à la charité publique, de manière à arriver un jour à la non-intervention de l'État, de la province et de la commune dans le domaine de l'assistance, en d'autres termes à la liberté de la charité."
 
 En effet, cette organisation sociale permet l'émergence de solidarités volontaires qui peuvent prendre des proportions considérables. Les sociétés de secours mutuels qui se sont développées au XIXe siècle en sont une parfaite illustration. Ces organisations sont en fait les ancêtres de l'État-providence et des systèmes de sécurité sociale actuels, à la différence près qu'elles fonctionnaient sur la base de la concurrence et non du monopole d'État. Cette concurrence entre les établissements et les méthodes a permis une amélioration continue des pratiques, favorisant le succès des formes les plus efficaces et l'abandon de celles qui échouaient. En d'autres termes, **ils étaient soumis à la même discipline d'excellence que celle qui régit toutes les sphères de l'activité libre**.
 
@@ -2865,13 +2875,13 @@ En effet, cette organisation sociale permet l'émergence de solidarités volonta
 Le pouvoir de la libre association mérite une reconnaissance particulière. L'individu isolé s'est toujours trouvé en position de faiblesse face aux aléas de la vie et à l'évolution de ses capacités productives. C'est précisément pour cette raison que les êtres humains ont vécu en société depuis l'époque des tribus. L'association et l'entreprise privée, et non l'individu seul, doivent être la solution au déclin des pouvoirs de l'État. **L'assistance privée, contrairement à l'assistance publique réglementaire et bureaucratique, élève l'homme** en respectant son individualité et en le poussant au progrès, alors que l'assistance publique tend à le dégrader et à le maintenir dans une tutelle comparable à celle d'un serf.
 
 
-![French liberal tradition book cover](assets/en/095.webp)
+![Couverture du tome XXII des Œuvres complètes de Gustave de Molinari, édition de l’Institut Coppet](assets/en/095.webp)
 
 
-Frédéric Passy (1822-1912), économiste et militant pacifiste qui partagea le premier prix Nobel de la paix en 1901, a exprimé cette conviction avec éloquence dans ses [*Leçons d'économie politique*](https://planb.academy/resources/books/lecons-economie-politique-9eac36cc-15d5-4312-8ecc-2c57ac146e77) (1860) :
+Frédéric Passy (1822-1912), économiste et militant pacifiste qui partagea le premier prix Nobel de la paix en 1901, a exprimé cette conviction avec éloquence dans ses [*Leçons d'économie politique*](https://planb.academy/resources/books/lecons-economie-politique-9eac36cc-15d5-4312-8ecc-2c57ac146e77) (leçons de 1860-1861) :
 
 
-> "La charité obligatoire est une contradiction dans les termes. La charité extorquée par la loi à ceux qui ne l'auraient pas donnée librement n'est plus de la charité, c'est de l'impôt. Et l'impôt, aussi noble que soit son objectif déclaré, ne produit pas chez le contribuable les habitudes de générosité et de solidarité qui font une société véritablement humaine. La vraie solidarité naît de la liberté et non de la contrainte"
+> "Il ne faut pas même que la richesse se croie libre de toute obligation envers la pauvreté, et la charité ne cesse pas d'être un devoir parce que la propriété est un droit. Tout au contraire, sans propriété inviolable et sacrée, il n'y a pas de charité digne de ce nom, car il n'y a pas de sacrifice volontaire. La richesse tenue à restitution vis-à-vis des hommes subit un prélèvement obligatoire qui ne saurait lui être compté [...] ; la richesse tenue simplement à la gratitude envers Dieu et à la pitié envers ses enfants moins favorisés s'impose un retranchement agréable à Dieu et utile aux hommes."
 
 ### Féminisme et libéralisme
 
@@ -2879,13 +2889,13 @@ Frédéric Passy (1822-1912), économiste et militant pacifiste qui partagea le 
 L'analyse libérale du féminisme repose sur une étude historique et anthropologique de la condition des femmes dans différentes sociétés. Charles Comte (1782-1837), juriste, publiciste et gendre de Jean-Baptiste Say, dont le [*Traité de législation*](https://planb.academy/resources/books/traite-de-legislation-90216321-9a58-49d9-b4d8-f78c61b1cb68) (1827) reste l'un des grands monuments du libéralisme classique, examine la condition des différentes catégories de population dans les sociétés anciennes et dans celles récemment découvertes en Australie et en Nouvelle-Zélande. Son analyse révèle que dans les sociétés primitives, le sort des femmes était loin d'être enviable : elles étaient véritablement les esclaves de leur temps, traitées comme des biens, des instruments de travail, des objets d'échange entre les hommes.
 
 
-![French liberal tradition book cover](assets/en/093.webp)
+![Charles Comte, Traité de législation](assets/en/093.webp)
 
 
 Comte écrit, avec l'indignation posée d'un homme qui a étudié ses preuves avec soin :
 
 
-> "Chez les peuples sauvages, la femme travaille sans relâche pendant que l'homme se repose. Elle porte les fardeaux, soigne les animaux, prépare la nourriture, élève les enfants, tout en étant légalement comptée pour rien. Ce n'est pas la nature qui l'a rendue esclave, c'est l'absence de loi, le règne de la force brute qui l'a placée dans cette condition. Chaque pas que fait la civilisation est un pas vers l'égalité des sexes, car la civilisation n'est autre chose que la substitution progressive du droit à la force"
+> "Ici, comme sur la terre de Van-Diemen, les femmes sont les esclaves des hommes ; elles sont chargées de ramasser les coquillages, d'aller à la pêche, et de conduire les canots, même pendant le temps de l'allaitement ; étant traitées d'une manière dure et brutale, elles ont généralement l'air plus sombre que les hommes. [...] Plus le despotisme rapproche les peuples de l'état sauvage, plus le sort des êtres les plus faibles devient misérable."
 
 L'émancipation des femmes s'est faite par la liberté et par ce que nous appelons le capitalisme : l'utilisation d'outils et de machines qui ont progressivement donné aux femmes une capacité de production égale, voire supérieure, à celle des hommes. Ce développement technologique a mis l'accent sur la persévérance, les vertus morales et intellectuelles, là où les premières sociétés valorisaient la seule force brute. En d'autres termes, **le marché, en récompensant l'intelligence et la diligence plutôt que la force physique, a été le plus puissant moteur d'émancipation féminine** que l'histoire ait connu.
 
@@ -2899,13 +2909,13 @@ L'émancipation des femmes s'est faite par la liberté et par ce que nous appelo
 La question du racisme a fait l'objet de nombreux débats au sein de la [*Société d'économie politique*](https://planb.academy/resources/books/societe-economie-politique-anthologie-3a48e3b5-ef74-4822-b1d9-b030e327b84e) au XIXe siècle, qui réunissait les principaux intellectuels libéraux français sous la présidence de personnalités telles que Michel Chevalier (1806-1879) et Gustave de Molinari. Ces débats abordent les différentes manifestations du racisme, de l'antisémitisme et du sort des Juifs en Roumanie à la situation des travailleurs chinois en Californie et en Australie. La grande majorité des membres de la société voit d'un bon œil le mélange des groupes humains, estimant que la compétition est propulsive et que le travail des générations, combinant différents éléments de culture et d'intelligence, conduit au meilleur développement possible de la civilisation, à condition qu'il s'accomplisse sur la base d'un contrat et d'une coopération volontaire.
 
 
-![Slide image from chapter 6.3](assets/en/094.webp)
+![La Société d’économie politique : Une anthologie libérale (1841-1928)](assets/en/094.webp)
 
 
-Molinari, qui avait observé la question raciale en Amérique et en Europe, a exposé la position libérale avec une franchise caractéristique dans son *Économie de l'histoire* (1888) :
+Molinari, qui avait observé les mouvements de population en Amérique et en Europe, a exposé la position libérale sur l'immigration avec une franchise caractéristique dans ses *Notions fondamentales d'économie politique* (1891) :
 
 
-> "La doctrine de la race, dans ses applications politiques, n'est qu'un protectionnisme appliqué aux êtres humains. De même que l'industriel veut réserver le marché national à ses propres produits en excluant les marchandises étrangères, le nationaliste racial veut réserver le territoire national aux membres de son groupe en excluant ceux qui sont nés ailleurs. Dans les deux cas, l'argument est le même : nous sommes menacés par la concurrence. Et dans les deux cas, la réponse est la même : la concurrence profite au consommateur, au travailleur et à la civilisation"
+> "Comment donc s'expliquer la tendance restrictive de l'immigration qui se manifeste aujourd'hui dans un grand nombre de pays, particulièrement même dans ceux qu'elle a le plus contribué à enrichir ? Cette tendance n'est, il faut bien le remarquer, qu'une des manifestations du protectionnisme, actuellement en pleine recrudescence. Les ouvriers invoquent contre l'immigration du travail étranger les mêmes arguments que les industriels font valoir contre l'importation des produits similaires de leur industrie, et le but que poursuivent les uns et les autres est identique : c'est l'exhaussement des profits et des salaires au-dessus du niveau naturel de la concurrence."
 
 Le caractère individualiste des doctrines de la liberté contredit directement les représentations collectives des races ou des nations en tant que groupes homogènes. La question de l'immigration doit être abordée à partir des fondements libéraux de la propriété de soi et de la propriété des choses. Lorsque l'immigration est fondée sur l'échange volontaire, l'appropriation légitime des biens et l'égalité des contrats, la liberté d'immigration doit être affirmée. Gustave de Molinari, lui-même immigré belge ayant fait sa carrière en France, incarne cette position. Avec la grande majorité des libéraux français de son époque, il voit l'immigration d'un bon œil, reconnaissant que **la lutte contre l'immigration constitue une nouvelle forme de protectionnisme** : un protectionnisme du travail comparable à celui des industriels qui protègent leurs profits de la concurrence internationale.
 
@@ -2927,13 +2937,13 @@ En d'autres termes, de même que les industriels souhaitaient se réserver un ma
 La doctrine de la liberté repose sur un principe qui mérite d'être énoncé avec la plus grande clarté : **l'individu est le point de départ incontournable de toute réflexion sur la liberté**. Il ne s'agit pas d'une préférence ou d'un choix esthétique, mais d'une observation factuelle de la nature humaine. Nous n'apprécions pas les choses collectivement ; nous ne possédons pas une volonté collective innée, mais une volonté individuelle qui nous est propre. Par l'échange et le contrat, des décisions collectives peuvent émerger, mais le fondement premier reste toujours l'individu, et non la nation, le groupe ou toute autre catégorie collective.
 
 
-![French liberal tradition book cover](assets/en/096.webp)
+![Couverture de Commentaire sur l’ouvrage de Filangieri, de Benjamin Constant, édition de l’Institut Coppet](assets/en/096.webp)
 
 
 Benjamin Constant (1767-1830), le grand libéral franco-suisse, né à Lausanne et façonné par les bouleversements de la Révolution et de l'Empire, a consacré une grande partie de sa carrière à préciser les implications de ce fondement individualiste. Dans ses [*Principes de politique applicables à tous les gouvernements*](https://planb.academy/resources/books/principes-de-politique-282bc3de-f218-4103-903a-5280d7b99108) (1815), il écrit avec la précision d'un homme qui a vu ce qui se passe quand le collectif engloutit l'individuel :
 
 
-> "Il y a une partie de l'existence humaine qui, par nécessité, reste individuelle et indépendante, et qui est, de droit, en dehors de toute compétence sociale. La souveraineté n'existe que de manière limitée et relative. La juridiction de la société s'arrête là où commence l'indépendance individuelle. Si la société franchit cette limite, elle est aussi coupable de tyrannie que le despote qui n'a d'autre titre que le glaive"
+> "Il y a au contraire une partie de l'existence humaine qui, de nécessité, reste individuelle et indépendante, et qui est de droit hors de toute compétence sociale. La souveraineté n'existe que d'une manière limitée et relative. Au point où commence l'indépendance de l'existence individuelle, s'arrête la juridiction de cette souveraineté. Si la société franchit cette ligne, elle se rend aussi coupable que le despote qui n'a pour titre que le glaive exterminateur."
 
 Cette reconnaissance a des conséquences importantes sur l'organisation politique. La non-liberté se manifeste presque toujours par l'asservissement de l'individu au nom d'un prétendu intérêt collectif : la nation, la race, la classe, la volonté générale. Les lois doivent donc être fondées sur la reconnaissance des droits de l'homme et des libertés fondamentales, tout en encadrant cette liberté de manière à ce qu'elle ne porte pas atteinte aux libertés similaires d'autrui. Constant, dans son [*Commentaire sur l'ouvrage de Filangieri*](https://planb.academy/resources/books/commentaire-filangieri-8c7eb7d7-a94f-4a7c-b2d2-846e6052ad14) (1822), insiste sur le nécessaire silence de la loi lorsque l'individu fait un usage juste et légitime de sa liberté et de ses biens.
 
@@ -2941,10 +2951,10 @@ Cette reconnaissance a des conséquences importantes sur l'organisation politiqu
 En d'autres termes, **la loi n'a pas de voix légitime sur ce que je fais de mon propre corps, de mon propre temps et de mes propres biens**, tant que je ne porte préjudice à personne d'autre. Ce silence de la loi est un principe essentiel : la seule limitation admissible de la liberté individuelle réside dans la protection des libertés d'autrui.
 
 
-Constant a développé cette pensée avec une image qui n'a rien perdu de sa force :
+Dans le même *Commentaire*, Constant a tiré cette frontière en quelques phrases simples :
 
 
-> "Demandez-vous ce qui doit être du ressort de la société et du ressort de l'individu. La société a des droits sur les actions qui lui nuisent ; sur les actions qui nuisent aux autres ; sur les actions qui pourraient nuire à l'exercice des droits des autres. Mais sur les actions qui ne concernent que l'individu lui-même, la société n'a pas le droit de s'exprimer : ces actions ne sont pas de son ressort"
+> "La législation comme le gouvernement n'a que deux objets : le premier, de prévenir les désordres intérieurs ; le second, de repousser les invasions étrangères. Tout est usurpation par-delà cette borne. [...] dans tous les temps, les délits réels, c'est-à-dire les actes qui nuisent à autrui, doivent être réprimés, et ceux qui ne nuisent à personne ne doivent pas l'être."
 
 ### Les nations en tant qu'associations volontaires
 
@@ -2955,13 +2965,13 @@ La société libérale est fondée sur l'échange volontaire et le contrat, ce q
 Quels sont les véritables fondements de l'unité nationale ? L'histoire nous enseigne que les prétextes habituellement invoqués, tels que l'unité de langue, de culture ou d'histoire, ne résistent pas à une analyse impartiale. Les guerres qui ont agrandi certains territoires n'ont pas été menées sur la base d'affinités linguistiques ou culturelles, mais en fonction des opportunités d'expansion politique. Le grand mouvement de colonisation en est une parfaite illustration : La France a gouverné des populations parlant des centaines de langues sans revendiquer aucune affinité culturelle avec elles ; le critère était la puissance et non la parenté.
 
 
-![French liberal tradition book cover](assets/en/097.webp)
+![Couverture du tome XXII des Œuvres complètes de Gustave de Molinari, édition de l’Institut Coppet](assets/en/097.webp)
 
 
-Molinari, réfléchissant à la question de la nationalité dans son [*Cours d'économie politique*](https://planb.academy/resources/books/cours-economie-politique-molinari-75b4a66d-8127-4cf9-8a0a-53d8e353b203) (1863), a écrit :
+Molinari, analysant les gouvernements comme producteurs de sécurité dans son [*Cours d'économie politique*](https://planb.academy/resources/books/cours-economie-politique-molinari-75b4a66d-8127-4cf9-8a0a-53d8e353b203) (deuxième édition, 1863), a écrit :
 
 
-> "Qu'est-ce qu'une nation, si on l'examine sans préjugés ? Une société, une très grande société, constituée à l'origine pour se défendre mutuellement contre les agressions extérieures et les désordres intérieurs. Comme toutes les sociétés, elle n'est légitime que dans la mesure où l'on y adhère librement et où l'on en sort librement. Dès qu'elle place l'individu dans une condition analogue à celle d'un serf lié à la terre de son maître, elle cesse d'être une société pour devenir une prison"
+> "Produire de la sécurité, telle est en résumé la fonction essentielle des gouvernements. Dans ce but, ils établissent et ils entretiennent, d'une part, des tribunaux et une police, d'une autre part, une armée. [...] L'armée a pour mission de défendre la communauté contre les agressions ou les prétentions abusives des autres communautés comme aussi d'étendre au besoin la clientèle de la classe gouvernante par voie de conquête. [...] A l'origine, les sociétés se constituent par l'aggrégation d'un certain nombre de familles qui s'associent en vue de la protection et de l'assistance mutuelles."
 
 En d'autres termes, nous devons penser la politique différemment, en remplaçant progressivement le servage politique par des fondements de plus en plus contractuels et volontaires. **La nation n'est pas une entité mystique ayant des prétentions sur la vie et la fortune de ses membres** ; c'est une association d'individus qui tire sa légitimité des services qu'elle rend et du consentement de ceux qu'elle gouverne.
 
@@ -2972,13 +2982,13 @@ En d'autres termes, nous devons penser la politique différemment, en remplaçan
 La notion de sécession est la suite logique de cette réflexion. Si la nation est une association volontaire, le droit de la quitter doit, en principe, exister. Gustave de Molinari a particulièrement approfondi cette question au moment de la guerre de Sécession, un conflit qui a obligé les libéraux européens à se confronter à la tension entre deux principes auxquels ils étaient tous deux attachés : la liberté des peuples et l'abolition de l'esclavage.
 
 
-![French liberal tradition book cover](assets/en/098.webp)
+![Couverture de Projet pour rendre la paix perpétuelle en Europe, de l’abbé de Saint-Pierre, édition de l’Institut Coppet](assets/en/098.webp)
 
 
-Dans son analyse du conflit, Molinari pose la question à laquelle le libéralisme ne peut se soustraire :
+Dans son *Cours d'économie politique*, publié en 1863 alors que cette guerre faisait rage, Molinari tirait la conséquence à laquelle le libéralisme ne peut se soustraire :
 
 
-> "Qu'est-ce que l'esclavage, sinon la forme la plus radicale de la négation de la propriété de soi ? Et qu'est-ce que l'adhésion forcée à une union politique, si ce n'est un déni plus doux mais structurellement identique de ce même droit ? L'homme qui ne peut quitter une communauté politique sans le consentement de ceux qui la gouvernent n'est pas pleinement libre. Il est, pour reprendre le langage du droit, attaché au sol d'une juridiction particulière comme le serf était attaché au domaine de son seigneur"
+> "Mais sur ce point les faits devancent peut-être la théorie. Le « droit de sécession » qui se fraye aujourd'hui son chemin dans le monde aura pour conséquence nécessaire l'établissement de la liberté de gouvernement. Le jour où ce droit sera reconnu et appliqué, dans toute son étendue naturelle, la concurrence politique servira de complément à la concurrence agricole, industrielle et commerciale."
 
 **La véritable liberté contractuelle ne consiste pas simplement à être partie à un contrat social** ; elle implique la liberté de signer ou de ne pas signer, et donc de choisir d'entrer ou de sortir d'un groupe dans des conditions volontaires. La sécession collective permet à un groupe de personnes de se détacher d'une nation pour en former une autre, ou de rejoindre une entité déjà constituée. Les prétextes territoriaux ou géographiques ne sont pas plus valables que les prétextes linguistiques, comme le montre l'existence d'États enclavés et de groupes politiques partageant des langues différentes. En d'autres termes, la carte n'est pas un argument ; **le consentement des gouvernés est le seul fondement légitime de l'autorité politique**.
 
@@ -2992,10 +3002,10 @@ Dès 1713, l'abbé de Saint-Pierre (1658-1743) a identifié le besoin d'une séc
 Historiquement, la sécurité s'est établie progressivement : d'abord entre tribus, puis à l'échelle nationale avec la fin du servage et la création de vastes États. Aujourd'hui, la proportion des relations humaines menées sur une base internationale s'est considérablement accrue, rendant plus impératif encore l'établissement de la sécurité sur des frontières très larges. Le commerce, la correspondance et les voyages ont tissé une toile d'interdépendance humaine qu'aucun État ne peut englober.
 
 
-Molinari, dans son [*La Grandeur et décadence de la guerre*](https://planb.academy/resources/books/grandeur-decadence-guerre-3bf120be-1536-4b6e-aa85-4a2a62edca7e) (1898), écrit avec l'assurance d'un homme qui a consacré une longue vie à la réflexion sur l'économie de la paix :
+Molinari, dans son [*Grandeur et décadence de la guerre*](https://planb.academy/resources/books/grandeur-decadence-guerre-3bf120be-1536-4b6e-aa85-4a2a62edca7e) (1898), écrit avec l'assurance d'un homme qui a consacré une longue vie à la réflexion sur l'économie de la paix :
 
 
-> "La guerre est la plus coûteuse de toutes les entreprises humaines et la moins productive. Chaque coup de canon représente une quantité de capital détruit, chaque soldat tué représente une quantité d'intelligence, d'énergie et de capacité productive anéantie à jamais. Les nations qui se consacrent à la guerre s'appauvrissent ; celles qui se consacrent au commerce s'enrichissent. La leçon de l'histoire est claire : l'avenir appartient aux arts pacifiques et aux institutions qui les rendent possibles"
+> "Qu'une guerre mette aux prises les puissances qui font partie de la Double et de la Triple Alliance, les neutres en subiront dans le monde entier le contre-coup et les dommages. C'est par milliards que se compteront les pertes causées par l'interruption de leur commerce et la baisse de leurs valeurs, et par millions les entrepreneurs, les employés et les ouvriers que la crise de guerre privera de leurs moyens d'existence. Or si la guerre a cessé d'être utile à la communauté civilisée [...] les neutres ont le droit soit de réclamer une indemnité pour ces dommages, soit d'intervenir et de se liguer pour empêcher la guerre qui en est la source."
 
 Un état de droit international qui reconnaîtrait la liberté d'action tout en sanctionnant les atteintes à cette liberté n'existe pas encore à l'échelle mondiale. Il faut se préparer à son organisation, car l'histoire évolue vers un fonctionnement de plus en plus libéral des sociétés. La sécurité est une condition indispensable aux relations humaines volontaires, car sans elle, la liberté innocente ne peut être ni reconnue, ni mise en œuvre concrètement. En effet, **une liberté constamment en danger est une liberté détruite d'avance** : le marchand qui ne peut expédier ses marchandises sans risquer la piraterie, le voyageur qui ne peut franchir une frontière sans risquer l'emprisonnement, le travailleur qui ne peut changer d'employeur sans risquer la violence, aucune de ces personnes n'est vraiment libre.
 
@@ -3020,7 +3030,7 @@ Que révèle l'examen des conditions historiques ? Il révèle un processus prog
 Alexis de Tocqueville (1805-1859), dont le [*De la démocratie en Amérique*](https://planb.academy/resources/books/de-la-democratie-en-amerique-7bc2962c-d9b7-4e34-9637-d704a90dfaf4) (1835-1840) reste l'un des monuments de l'analyse politique libérale, a saisi ce mouvement avec sa double vision caractéristique, à la fois pleine d'espoir et de prudence :
 
 
-> "Les nations de notre temps ne peuvent empêcher l'égalité des conditions ; mais il dépend d'elles-mêmes que l'égalité les conduise à la servitude ou à la liberté, à la connaissance ou à la barbarie, à la prospérité ou à la misère. La marche est irrésistible, mais la destination n'est pas fixée d'avance. Cela dépend de nous."
+> "la providence n'a créé le genre humain ni entièrement indépendant, ni tout à fait esclave. Elle trace, il est vrai, autour de chaque homme un cercle fatal, dont il ne peut sortir ; mais dans ses vastes limites, l'homme est puissant et libre ; ainsi des peuples. Les nations de nos jours ne sauraient faire que dans leur sein les conditions ne soient pas égales ; mais il dépend d'elles que l'égalité les conduise à la servitude ou à la liberté, aux lumières ou à la barbarie, à la prospérité ou aux misères."
 
 ### La liberté fonctionne, la non-liberté échoue
 
@@ -3040,21 +3050,21 @@ Pour se maintenir malgré ses échecs répétés, la non-liberté doit s'appuyer
 Le programme de liberté qui émerge de cette analyse doit être audacieux, car il est fondé sur les vrais principes de la nature humaine : la propriété de soi, l'autonomie individuelle et le contrat. Il implique une réduction des pouvoirs de l'État et une transformation des services publics en services privés, en s'appuyant de plus en plus sur le libre échange. Mais la tradition libérale française enseigne d'une seule voix qu'il faut préférer les **réformes aux révolutions**. Tocqueville a magistralement démontré dans *L'Ancien Régime et la Révolution* (1856) que les bouleversements révolutionnaires coûtent cher sans transformer la société autant qu'ils le promettent, et qu'ils aboutissent souvent à la consolidation du pouvoir centralisateur qu'ils veulent détruire.
 
 
-![Portrait of Richard Cobden (1804-1865), British statesman and free-trade advocate](assets/en/102.webp)
+![Portrait de Richard Cobden (1804-1865), homme d’État britannique et défenseur du libre-échange](assets/en/102.webp)
 
 
 L'exemple de la campagne pour l'abolition des Corn Laws dans l'Angleterre du XIXe siècle illustre, mieux que tout argument théorique, la voie à suivre. Richard Cobden (1804-1865), le fabricant de coton devenu homme d'État, et John Bright (1811-1889), avec la Ligue contre les lois sur le maïs, ont remporté l'une des victoires les plus complètes et les plus durables de l'histoire de la cause libérale, non pas par une révolution ou une insurrection, mais par l'éducation patiente et méthodique de l'opinion publique.
 
 
-Frédéric Bastiat, qui a assisté aux réunions de la Ligue à Manchester et à Birmingham en 1845 et a été électrisé par ce qu'il a vu, en a rendu compte à ses lecteurs français avec un enthousiasme à peine contenu. Il décrit dans son [*Cobden et la Ligue*](https://planb.academy/resources/books/cobden-et-la-ligue-292d6271-1829-496a-992b-c0ca08138110) (1845) la scène qu'il a observée :
+Frédéric Bastiat avait fait connaître la Ligue en France en traduisant ses discours dans son [*Cobden et la Ligue*](https://planb.academy/resources/books/cobden-et-la-ligue-292d6271-1829-496a-992b-c0ca08138110) (1845), avant d'aller rencontrer Cobden à Londres et à Manchester en juillet de la même année. Dans l'introduction du livre, il tirait la leçon pour ses lecteurs français :
 
 
-> "Cobden a parlé pendant deux heures sans notes, sans effort, avec une simplicité et une précision qui ne me rappelaient rien tant qu'un mathématicien démontrant un théorème à des étudiants déjà convaincus de sa bonne foi. Il n'a pas flatté son auditoire, il l'a instruit. Il n'a pas enflammé les passions, il a éclairé la raison. Et quand il s'est assis, les applaudissements qui ont suivi n'étaient pas ceux d'une foule enivrée de rhétorique, mais ceux d'hommes qui sentent qu'ils ont compris quelque chose, et que ce qu'ils ont compris est vrai"
+> "une longue expérience a donné aux Anglais la connaissance, qui nous manque, des moyens par lesquels on arrive à faire triompher un principe, non par une échauffourée d'un jour, mais par une lutte lente, patiente, obstinée ; par la discussion approfondie, par l'éducation de l'opinion publique. [...] et, quand enfin le jour du triomphe est arrivé, le verdict parlementaire n'est pas une révolution, il n'est qu'une constatation de l'état des esprits ; la réforme de la loi suit la réforme des idées, et l'on peut être assuré que la conquête populaire est assurée à jamais."
 
-Richard Cobden lui-même, dans l'un de ses grands discours à la Ligue, a énoncé la question avec une simplicité que Bastiat a trouvée irrésistible :
+Richard Cobden lui-même, s'adressant à la Ligue à Manchester le 15 janvier 1846, regardait au-delà du prix du pain :
 
 
-> "Je ne doute pas que nous réussirons. Nous avons de notre côté les grands intérêts permanents de l'humanité : l'intérêt du consommateur à acheter au plus bas prix, l'intérêt de l'ouvrier à vendre son travail sur le plus grand marché possible, l'intérêt de la nation à substituer les arts pacifiques du commerce aux arts coûteux et destructeurs de la guerre. Ces intérêts n'ont pas besoin d'être fabriqués ou excités ; ils ne demandent qu'à être compris. Notre tâche n'est pas d'agiter, mais d'éduquer"
+> "Je crois que le gain matériel sera le moindre gain pour l'humanité du succès de ce principe. Je regarde plus loin ; je vois dans le principe du libre-échange ce qui agira sur le monde moral comme le principe de la gravitation dans l'univers, rapprochant les hommes, écartant l'antagonisme de race, de croyance et de langue, et nous unissant par les liens d'une paix éternelle."
 
 Cette méthode de conviction par le débat d'idées reste l'objectif à poursuivre aujourd'hui. Elle s'inscrit parfaitement dans les valeurs de concurrence, de liberté et de perfectibilité que défend le libéralisme. La marche de l'histoire nous conduit vers toujours plus de liberté. Il nous appartient de veiller à ce que cette marche s'accomplisse par le biais de réformes pacifiques et d'opinions éclairées plutôt que par la violence et les bouleversements. En effet, comme Cobden et sa Ligue l'ont démontré au-delà de tout doute raisonnable, **la raison patiemment appliquée à des esprits bien disposés est la force politique la plus puissante au monde**.
 

@@ -78,7 +78,7 @@ Comme le décrit [Satoshi Nakamoto](https://planb.academy/resources/glossary/nak
 
 Puisque Bitcoin est un système, il doit nécessairement être exécuté sur des ordinateurs. Et, du fait de son caractère pair-à-pair, ce sont les utilisateurs eux-mêmes qui assument la responsabilité de faire tourner ces machines. Ce que l'on appelle un "[nœud](https://planb.academy/resources/glossary/node) Bitcoin", c'est justement cet ordinateur sur lequel s’exécute un logiciel qui implémente le protocole Bitcoin (comme [Bitcoin Core](https://planb.academy/resources/glossary/bitcoin-core), mais nous y reviendrons plus tard). C’est ce qui permet à Bitcoin de fonctionner sans autorité centrale : la validation est assurée de manière [distribuée](https://planb.academy/resources/glossary/distributed), par des milliers de machines indépendantes appartenant à des milliers d'utilisateurs.
 
-![Image](assets/fr/047.webp)
+![Capture de la première page du White Paper de Bitcoin : son titre, son auteur Satoshi Nakamoto et le résumé.](assets/fr/047.webp)
 
 Nakamoto, S. (2008). *Bitcoin: A Peer-to-Peer Electronic Cash System*. https://bitcoin.org/bitcoin.pdf
 
@@ -86,7 +86,7 @@ Ce sont précisément ces utilisateurs qui assurent la sécurité de Bitcoin. Co
 
 Ce principe est facile à comprendre : si Bitcoin dépendait d’un unique nœud détenu par une seule personne, il suffirait d’emprisonner cette personne pour mettre fin au réseau, puisqu'elle assumerait seule tous les risques. Avec des dizaines de milliers de nœuds répartis dans le monde, le risque est disséminé : il faudrait neutraliser chacun de ces opérateurs pour éteindre Bitcoin.
 
-![Image](assets/fr/048.webp)
+![Schéma : de nombreux nœuds interconnectés, chacun à côté de son utilisateur, montrant que Bitcoin est opéré par de nombreux acteurs indépendants.](assets/fr/048.webp)
 
 On peut ainsi distinguer et nommer plusieurs concepts pour clarifier les choses pour la suite de ce cours :
 - La monnaie bitcoin : l’unité de compte utilisée pour les [transactions](https://planb.academy/resources/glossary/transaction-tx) au sein de ce système ;
@@ -104,7 +104,7 @@ Dès l’origine, Bitcoin a été conçu pour que chaque utilisateur exécute un
 
 ### Conserver la blockchain
 
-La première mission d’un nœud consiste à conserver une copie locale de la blockchain. Pour empêcher la [double dépense](https://planb.academy/resources/glossary/double-spending-attack) sur Bitcoin sans faire appel à une autorité centrale, chaque utilisateur doit vérifier l'inexistence d'une transaction dans le système. La seule manière d’en être certain est de connaître l’ensemble des transactions passées sur Bitcoin. C’est pourquoi toutes les transactions sont [horodatées](https://planb.academy/resources/glossary/timestamp) et regroupées dans des [blocs](https://planb.academy/resources/glossary/block), et chaque nœud stocke l’intégralité de la blockchain.
+La première mission d’un nœud consiste à conserver une copie locale de la blockchain. Pour empêcher la [double dépense](https://planb.academy/resources/glossary/double-spending-attack) sur Bitcoin sans faire appel à une autorité centrale, chaque utilisateur doit vérifier l'inexistence d'une transaction conflictuelle dans le système. La seule manière d’en être certain est de connaître l’ensemble des transactions passées sur Bitcoin. C’est pourquoi toutes les transactions sont [horodatées](https://planb.academy/resources/glossary/timestamp) et regroupées dans des [blocs](https://planb.academy/resources/glossary/block), et chaque nœud stocke l’intégralité de la blockchain.
 
 > Le seul moyen pour confirmer l’absence d’une transaction est d’être au courant de toutes les transactions.
 
@@ -112,7 +112,7 @@ Nakamoto, S. (2008). *Bitcoin: A Peer-to-Peer Electronic Cash System*. https://b
 
 La blockchain est donc un registre évolutif : à chaque nouveau bloc publié par un [mineur](https://planb.academy/resources/glossary/miner), le nœud en vérifie la validité avant de l’ajouter à sa propre copie locale de la chaîne. Aujourd’hui (juillet 2025), la blockchain complète dépasse les 675 Go, et cette taille continue d’augmenter, puisqu'un nouveau bloc est ajouté en moyenne toutes les 10 minutes.
 
-![Image](assets/fr/049.webp)
+![Graphique : taille de la blockchain Bitcoin de 2009 à 2025, en croissance régulière et approchant 700 Go.](assets/fr/049.webp)
 
 Le nœud conserve également, en local, l’ensemble des [UTXOs](https://planb.academy/resources/glossary/utxo) existants à un instant donné : il s’agit de ce que l’on appelle l’**[UTXO set](https://planb.academy/resources/glossary/utxo-set)**. Cette base de données rassemble tous les fragments de bitcoins en attente d’être dépensés. Nous reviendrons en détail sur ce sujet dans la dernière partie de la formation.
 
@@ -123,15 +123,15 @@ Le deuxième rôle d’un nœud est d’assurer la vérification et la propagati
 - la [signature](https://planb.academy/resources/glossary/digital-signature) doit être valide, et toutes les conditions de dépense doivent être respectées ([script](https://planb.academy/resources/glossary/script) valide) ;
 - le montant total des [outputs](https://planb.academy/resources/glossary/output) ne doit pas dépasser celui des [inputs](https://planb.academy/resources/glossary/input), ce qui signifie que les [frais](https://planb.academy/resources/glossary/transaction-fees) ne peuvent être négatifs…
 
-![Image](assets/fr/050.webp)
+![Schéma : un nœud, en orange, relaie une transaction aux pairs auxquels il est connecté sur le réseau Bitcoin.](assets/fr/050.webp)
 
-Après validation, la transaction est enregistrée dans la [mempool](https://planb.academy/resources/glossary/mempool) du nœud, un espace mémoire temporaire réservé aux transactions non confirmées, puis relayée aux autres pairs du réseau auxquels il est connecté. Ce mécanisme de [diffusion](https://planb.academy/resources/glossary/diffusion) et de validation se poursuit de nœud en nœud. Ainsi, la transaction se propage sur le réseau Bitcoin, et chaque nœud la conserve en mempool jusqu’à son inclusion dans un bloc valide par un mineur, qui actera alors sa première [confirmation](https://planb.academy/resources/glossary/confirmation).
+Après validation, la transaction est enregistrée dans la [mempool](https://planb.academy/resources/glossary/mempool) du nœud, un espace mémoire temporaire réservé aux transactions non confirmées, puis relayée aux autres pairs du réseau auxquels il est connecté. Ce mécanisme de [diffusion](https://planb.academy/resources/glossary/diffusion) et de validation se poursuit de nœud en nœud. Ainsi, la transaction se propage sur le réseau Bitcoin, et chaque nœud la conserve en mempool jusqu’à son inclusion dans un bloc valide par un mineur, ce qui lui donnera alors sa première [confirmation](https://planb.academy/resources/glossary/confirmation).
 
 ### Vérifier et diffuser les blocs
 
 Le troisième rôle du nœud concerne la gestion des blocs minés. Lorsqu’un mineur découvre un nouveau bloc doté d’une [preuve de travail](https://planb.academy/resources/glossary/proof-of-work) valide, il le diffuse sur le réseau. Les nœuds le reçoivent, en vérifient la conformité avec l’ensemble des règles du protocole, puis l’intègrent à leur propre copie locale de la blockchain s’il est valide. Comme pour les transactions, les nouveaux blocs validés sont ensuite relayés à l’ensemble des pairs connectés au nœud. Ce processus se poursuit jusqu’à ce que tous les nœuds du réseau Bitcoin aient connaissance de ce nouveau bloc.
 
-![Image](assets/fr/051.webp)
+![Schéma : un nœud, en orange, relaie un nouveau bloc aux pairs auxquels il est connecté sur le réseau Bitcoin.](assets/fr/051.webp)
 
 ## Quelle est la différence entre un nœud et un portefeuille ?
 <chapterId>de5af634-a628-4b90-b869-468c208e178b</chapterId>
@@ -145,9 +145,9 @@ Un nœud Bitcoin, comme nous l’avons évoqué précédemment, est un logiciel 
 
 Un portefeuille Bitcoin, quant à lui, est un logiciel dont la vocation première est de stocker et de gérer vos clés privées. Ces clés permettent de dépenser vos bitcoins en satisfaisant les scripts de verrouillage (généralement à l’aide d’une signature). Un portefeuille peut se connecter à un nœud (qu’il soit local ou distant) afin de consulter l’état de la blockchain et de diffuser les transactions qu’il construit, mais il n’est pas, en tant que tel, un participant du réseau.
 
-Dans certains cas, ces deux fonctions coexistent au sein d’un même logiciel, comme c’est le cas de Bitcoin Core qui fait office à la fois de [nœud complet](https://planb.academy/resources/glossary/full-node) et de portefeuille. Toutefois, beaucoup de logiciels de portefeuilles populaires (Sparrow, BlueWallet, etc.) doivent être connectés à un nœud externe (qu’il s’agisse du vôtre ou de celui d’un tiers) pour diffuser les transactions et connaitre le solde du portefeuille.
+Dans certains cas, ces deux fonctions coexistent au sein d’un même logiciel, comme c’est le cas de Bitcoin Core qui fait office à la fois de [nœud complet](https://planb.academy/resources/glossary/full-node) et de portefeuille. Toutefois, beaucoup de logiciels de portefeuilles populaires (Sparrow, Electrum, etc.) doivent être connectés à un nœud externe (qu’il s’agisse du vôtre ou de celui d’un tiers) pour diffuser les transactions et connaitre le solde du portefeuille.
 
-![Image](assets/fr/052.webp)
+![Schéma : un portefeuille (logo Sparrow) envoie sa transaction à un nœud, qui la relaie à ses pairs à travers le réseau Bitcoin.](assets/fr/052.webp)
 
 ## Quelle est la différence entre un nœud et un mineur ?
 <chapterId>d2992614-7ab7-4bf9-81b1-f548cda67257</chapterId>
@@ -158,7 +158,7 @@ Initialement, lorsque Bitcoin fut lancé par Satoshi Nakamoto en 2009, chaque ut
 
 Cependant, avec la popularisation progressive de Bitcoin et l'augmentation du nombre de mineurs, la concurrence dans le minage a radicalement changé la donne. Aujourd’hui, le minage est devenu une activité extrêmement compétitive, dominée par des acteurs industriels équipés d’infrastructures spécialisées. La puissance nécessaire pour miner un nouveau bloc est désormais si importante qu'il est pratiquement impossible pour un utilisateur particulier d'y parvenir en utilisant uniquement un ordinateur classique. Ainsi, le minage se fait désormais essentiellement à l'aide de machines spécialisées appelées [ASIC](https://planb.academy/resources/glossary/asic) (*Application Specific Integrated Circuits*). Ces puces sont optimisées exclusivement pour exécuter du double [SHA-256](https://planb.academy/resources/glossary/sha256), l'algorithme utilisé pour le minage sur Bitcoin.
 
-![Image](assets/fr/053.webp)
+![Graphique : hashrate de Bitcoin de 2009 à 2025, quasi nul jusqu’en 2017 puis s’envolant vers 1 000 EH/s, hors de portée des particuliers.](assets/fr/053.webp)
 
 Face à cette évolution, le rôle du nœud Bitcoin et celui du mineur se sont clairement distingués. Comme vu précédemment, le rôle du nœud Bitcoin est purement informationnel et validateur. Le rôle du mineur est différent :
 - Il sélectionne les transactions en attente dans la mempool ;
@@ -170,7 +170,7 @@ Un mineur a en effet obligatoirement besoin d'un nœud Bitcoin afin d'interagir 
 
 On différencie également parfois le rôle du mineur de celui du hacheur. Un hacheur est une machine qui a pour tâche de hacher des blocs templates fournis par le serveur d'une [pool](https://planb.academy/resources/glossary/pool-mining), en recherchant des hachages qui satisfont la cible de difficulté définie pour les shares, et non celle de Bitcoin. Le reste du processus de minage, qui inclut la construction effective des blocs, la sélection des transactions ou la recherche de la preuve de travail selon la difficulté propre à Bitcoin, ainsi que la diffusion, est effectué directement par les pools.
 
-![Image](assets/fr/054.webp)
+![Schéma : une pool ajoute un nouveau bloc à la chaîne, reçoit sa récompense en BTC et la partage entre les mineurs ASIC qui hachent pour elle.](assets/fr/054.webp)
 
 Enfin, il y a une différence importante en termes d'incitation économique entre le mineur et le nœud. Faire tourner un nœud Bitcoin ne procure aucun avantage pécuniaire direct. En revanche, participer au minage permet de percevoir des récompenses (subvention et frais de transactions) à chaque bloc trouvé.
 
@@ -185,11 +185,11 @@ Une implémentation est donc un logiciel de nœud : un programme capable de s’
 
 Parmi ces implémentations, une domine très largement : **Bitcoin Core**.
 
-![Image](assets/fr/055.webp)
+![Logo de Bitcoin Core.](assets/fr/055.webp)
 
 ### Une implémentation historique devenue référence
 
-Bitcoin Core est le logiciel de référence du protocole Bitcoin. Il est issu du code original écrit par Satoshi Nakamoto en 2008-2009 dont il constitue la continuité directe. Initialement connu sous le nom de "*Bitcoin*", puis "*Bitcoin QT*" (en raison de l’ajout d’une interface graphique via la bibliothèque Qt), il a été rebaptisé "*Bitcoin Core*" en 2014 pour bien différencier le logiciel du réseau. Depuis la version 0.5, il est distribué avec deux composants : `bitcoin-qt` (l’interface graphique) et `bitcoind` (l'interface en ligne de commande).
+Bitcoin Core est le logiciel de référence du protocole Bitcoin. Il est issu du code original écrit par Satoshi Nakamoto en 2008-2009 dont il constitue la continuité directe. Initialement connu sous le nom de "*Bitcoin*", puis "*Bitcoin-Qt*" (en raison de l’ajout d’une interface graphique via la bibliothèque Qt), il a été rebaptisé "*Bitcoin Core*" en 2014 pour bien différencier le logiciel du réseau. Depuis la version 0.5, il est distribué avec deux composants : `bitcoin-qt` (l’interface graphique) et `bitcoind` (l'interface en ligne de commande).
 
 Bitcoin Core ne représente théoriquement pas le protocole Bitcoin, mais seulement une implémentation parmi d’autres. Il se distingue toutefois par son adoption massive, son ancienneté, la robustesse de son code et la rigueur de son processus de développement. En conséquence, dans la pratique, les règles appliquées par Bitcoin Core sont de facto celles du protocole Bitcoin : les utilisateurs, développeurs, mineurs et services de l’écosystème s’y réfèrent presque exclusivement.
 
@@ -200,7 +200,7 @@ Selon [les données collectées en août 2025 par Luke Dashjr](https://luke.dash
 - **Bitcoin Knots** : 12,5 %
 - **Autres implémentations cumulées** : 0,2 % (btcsuite, Bcoin, BTCD...)
 
-![Image](assets/fr/056.webp)
+![Graphique : part des nœuds publics par implémentation, Bitcoin Core 87,3 %, Knots 12,5 % et autres 0,2 %.](assets/fr/056.webp)
 
 Autrement dit, environ 9 nœuds publics sur 10 font tourner Bitcoin Core. Le reste du réseau repose sur des clients plus marginaux (bien que la part de Knots ait fortement progressé ces derniers mois, notamment à la suite des débats concernant la limite de taille des `OP_RETURN`). Ces implémentations alternatives sont souvent maintenues par une seule personne ou une petite équipe.
 
@@ -211,9 +211,9 @@ Autrement dit, environ 9 nœuds publics sur 10 font tourner Bitcoin Core. Le res
 Bitcoin Core est un logiciel écrit en C++. C'est également un projet open source qui est maintenu par une communauté de développeurs bénévoles ou rémunérés par des entités diverses (souvent par des entreprises de l’écosystème qui ont intérêt à ce que le développement de Core se déroule favorablement). [Le code est hébergé sur GitHub](https://github.com/bitcoin/bitcoin) et le développement suit un modèle rigoureux :
 - Les **contributeurs** soumettent des propositions sous forme de _pull requests_ (PR). En principe, n'importe qui peut proposer une modification, mais celle-ci doit être testée, documentée et passer par un processus de relecture par les pairs ;
 - Les **mainteneurs** ont le droit d’approuver et de fusionner les PR. Ce sont eux qui garantissent la cohérence et la stabilité du projet. En juillet 2025, ils sont cinq : Hennadii Stepanov, Michael Ford, Andrew Chow, Gloria Zhao et Ryan Ofsky ;
-- Il n’existe plus de **mainteneur principal** depuis février 2023. Ce rôle avait été tenu naturellement par Satoshi Nakamoto au lancement de Bitcoin, puis par Gavin Andresen suite au départ de Nakamoto début 2011, et enfin par Wladimir J. Van Der Laan de 2014 à 2023.
+- Il n’existe plus de **mainteneur principal** depuis février 2023. Ce rôle avait été tenu naturellement par Satoshi Nakamoto au lancement de Bitcoin, puis par Gavin Andresen suite au départ de Nakamoto début 2011, et enfin par Wladimir J. van der Laan de 2014 à 2023.
 
-![Image](assets/fr/057.webp)
+![Capture de GitHub, dépôt bitcoin/bitcoin, onglet Statistiques, Contributeurs : commits hebdomadaires de 2009 à 2025 et principaux contributeurs.](assets/fr/057.webp)
 
 Le développement de Bitcoin Core suit une logique de méritocratie : les nouveaux contributeurs sont encouragés à relire et tester le code avant d’en proposer eux-mêmes. Les décisions sont fondées sur le consensus technique et les modifications importantes (notamment en matière de consensus) nécessitent des discussions en amont sur des canaux publics comme les mailing lists ou les clubs de revue de PR.
 
@@ -221,7 +221,7 @@ Le développement de Bitcoin Core suit une logique de méritocratie : les nouvea
 
 Bien que marginales en termes d’adoption, d’autres clients existent. Le principal est Bitcoin Knots, développé par Luke Dashjr. Il s’agit d’un fork de Bitcoin Core qui intègre des options supplémentaires et une vision plus conservatrice du développement. Il propose notamment des restrictions renforcées en matière de format de transaction.
 
-![Image](assets/fr/058.webp)
+![Logo de Bitcoin Knots, un B vert entrelacé sur un disque orange.](assets/fr/058.webp)
 
 On peut aussi mentionner :
 - **Libbitcoin** : une bibliothèque C++ modulaire développée par Amir Taaki et maintenue par Eric Voskuil ;
@@ -256,7 +256,7 @@ Lorsqu’un logiciel de portefeuille se connecte à un nœud externe, il transme
 
 En effet, comme souligné dans un chapitre précédent, les portefeuilles ne communiquent pas avec le réseau Bitcoin par magie : ils doivent obligatoirement se connecter à un nœud pour consulter le solde ou diffuser des transactions. Si vous n’avez jamais configuré votre propre nœud, cela signifie que votre portefeuille dépend de l’infrastructure d’un tiers (le plus souvent celle de l’entreprise à l’origine du logiciel). Or, ce tiers, surtout s’il s’agit d’une entreprise, peut observer, exploiter ou même divulguer ces données : que ce soit dans une logique commerciale, sous contrainte légale, ou à la suite d’un piratage.
 
-![Image](assets/fr/059.webp)
+![Schéma : un portefeuille (logo Sparrow) envoie sa transaction à un nœud, qui la relaie à ses pairs à travers le réseau Bitcoin.](assets/fr/059.webp)
 
 En utilisant votre propre nœud, vous diffusez directement vos transactions dans le réseau, sans passer par un intermédiaire. À condition de sécuriser correctement votre nœud (ce que nous aborderons plus loin) ou de respecter certains standards, aucune information n’est alors exposée : ni votre adresse IP, ni les détails de vos transactions ne transitent par une entité que vous ne contrôlez pas. Il s’agit donc d’un prérequis de base pour préserver votre confidentialité sur Bitcoin.
 
@@ -272,7 +272,7 @@ Pour les mêmes raisons que précédemment évoquées, un logiciel de portefeuil
 
 Sans nœud personnel, vous demeurez tributaire d’un tiers pour accéder aux informations : solde de vos adresses, état de confirmation d’une transaction, validité d’un bloc… Cela implique une confiance implicite dans l’exactitude et l’intégrité du nœud externe.
 
-![Image](assets/fr/060.webp)
+![Schéma : votre nœud, en orange, détient sa propre copie de la blockchain et peut donc vérifier les données lui-même au lieu de faire confiance aux autres nœuds.](assets/fr/060.webp)
 
 Faire fonctionner un nœud complet permet de vérifier soi-même l’ensemble des règles du protocole, pour chaque transaction et chaque bloc. Ainsi, le solde affiché par votre portefeuille n’est pas une donnée reçue d’un serveur distant, mais un résultat calculé localement à partir d’une copie complète de la blockchain, validée bloc après bloc. Cette démarche donne tout son sens à la maxime des bitcoiners :
 
@@ -308,7 +308,7 @@ Modifier ces règles équivaut à changer de protocole, donc de monnaie ([hard f
 
 Il s’agit des règles propres à chaque nœud Bitcoin, qui viennent s’ajouter aux règles de consensus afin de définir la structure des transactions non confirmées acceptées dans la mempool et relayées aux pairs. Chaque nœud configure et applique ces règles localement, ce qui explique qu’elles puissent différer d’un nœud à l’autre. Elles ne concernent que les transactions non confirmées : une transaction jugée "non standard" par un nœud ne sera acceptée que si elle figure déjà dans un bloc valide. Modifier ces règles n’exclut donc pas le nœud du système Bitcoin.
 
-Par exemple, une transaction sans frais est, selon les règles de consensus, parfaitement valide, mais elle sera rejetée par défaut selon la politique de relais de Bitcoin Core, car le paramètre `minRelayTxFee` est fixé à `0.00001` (en BTC/kB). Néanmoins, il est possible, sur votre propre nœud, d’abaisser ce seuil pour relayer des transactions avec moins de frais, ou, à l’inverse, d’augmenter la limite, par exemple à 2 sats/vB, pour ne pas relayer les transactions à faibles frais.
+Par exemple, une transaction sans frais est, selon les règles de consensus, parfaitement valide, mais elle sera rejetée par défaut selon la politique de relais de Bitcoin Core, car l’option `-minrelaytxfee` est fixée par défaut à `0.000001` (en BTC/kvB, soit 0,1 sat/vB, depuis Bitcoin Core 29.1 ; elle valait `0.00001` auparavant). Néanmoins, il est possible, sur votre propre nœud, d’abaisser ce seuil pour relayer des transactions avec moins de frais, ou, à l’inverse, d’augmenter la limite, par exemple à 2 sats/vB, pour ne pas relayer les transactions à faibles frais.
 
 Faire tourner votre propre nœud, c’est donc affirmer : *"je valide ce que je choisis de valider, selon les règles que j’ai moi-même adoptées"*. Vous devenez ainsi un acteur de la gouvernance du système, capable de rejeter une évolution qui vous semble inacceptable, ou d’approuver une mise à jour selon vos propres critères.
 
@@ -322,7 +322,7 @@ Prenons l’exemple où vous estimez que les transactions dont les frais sont in
 
 En effet, posséder un ou plusieurs nœuds configurés avec des règles de relais spécifiques revient à déterminer quelle part du réseau accepte de propager un type donné de transaction. La diffusion d’un message dans un graphe pair-à-pair, comme c’est le cas pour les transactions sur Bitcoin, suit la logique de la théorie de la percolation. Imaginez chaque nœud comme un site qui peut être actif (`p` = il relaie) ou inactif (`1 – p`). Dès lors que la proportion `p` franchit un seuil critique (`p_c`), une composante géante émerge : la transaction parvient à traverser le réseau et a toutes les chances d’atteindre un mineur. Dans un réseau comme Bitcoin où chaque nœud entretient en moyenne 8 connexions sortantes, le seuil `p_c` s’établit généralement autour de quelques pourcents seulement, d’autant plus bas si certains nœuds disposent de connexions très nombreuses.
 
-![Image](assets/fr/061.webp)
+![Schéma : la transaction d’un portefeuille se propage via les nœuds qui la relaient, est bloquée par ceux qui refusent, et atteint quand même un mineur.](assets/fr/061.webp)
 
 Le rapport de force autour des règles de relais ne relève donc pas d’un principe "un nœud = un vote", mais bien de la capacité à faire franchir au réseau ce seuil de percolation : tant que `p` demeure inférieur à `p_c`, une transaction reste confinée à des poches isolées et n’atteint pas un mineur ; dès que ce seuil est dépassé, elle se propage presque instantanément à l’ensemble du réseau.
 
@@ -338,7 +338,7 @@ Prenons l’exemple d’un village où de nombreux commerçants acceptent l’or
 
 Cette notion est importante pour appréhender les rapports de force à l’œuvre dans le système Bitcoin. Satoshi le précise : Bitcoin est un système de cash électronique, autrement dit il rend le service de proposer une forme de monnaie, le bitcoin (ou BTC). Lorsque les règles du protocole sont modifiées de façon non rétrocompatible (hard fork), cela revient à créer un nouveau système et donc une nouvelle monnaie. Le succès ou l’échec de ce fork dépend alors de la taille de son économie, qui est elle-même déterminée par le nombre de commerçants acceptant cette nouvelle forme de monnaie.
 
-![Image](assets/fr/062.webp)
+![Schéma : après un hard fork, la plupart des commerçants continuent d’accepter le bitcoin d’origine (orange) et peu le nouveau (vert).](assets/fr/062.webp)
 
 Prenons un exemple : supposons que Bitcoin subisse un hard fork. Il existerait alors 2 formes de monnaies distinctes : BTC-1 (la version originelle, inchangée) et BTC-2 (la nouvelle monnaie avec des règles de consensus différentes). Si l’ensemble des commerçants qui acceptaient BTC-1 continuent à le faire, mais refusent le BTC-2, alors ce dernier n’aura, en théorie, qu’une utilité monétaire très limitée. En tant qu’utilisateur, je n’aurais aucun intérêt à conserver et utiliser du BTC-2, sachant qu’aucun commerçant n’en voudra en échange de biens ou de services. À l’inverse, si 50 % des commerçants choisissent d’accepter exclusivement le BTC-2 et les 50 % restants ne prennent que le BTC-1, alors l'utilité du BTC-1 aura, en théorie, diminué de moitié. J’emploie le terme "en théorie", car l’utilité demeure subjective au niveau individuel, et dépend d’une multitude de facteurs (territoire, habitudes de consommation, etc.) difficiles à appréhender au cas par cas.
 
@@ -360,7 +360,7 @@ Un nœud Bitcoin est donc une machine sur laquelle on fait tourner une implémen
 
 Un nœud complet est simplement un nœud Bitcoin qui télécharge toute la blockchain depuis le bloc de Genèse, valide chaque bloc de manière indépendante et conserve localement l’historique de toute cette blockchain. C'est la forme "normale" d'un nœud Bitcoin, telle qu'imaginée par Satoshi Nakamoto.
 
-![Image](assets/fr/063.webp)
+![Schéma : un nœud complet stocke toute la blockchain, du bloc 0 au dernier bloc, et est connecté aux autres nœuds.](assets/fr/063.webp)
 
 Le nœud complet n’a besoin de faire confiance à personne, car il valide et connait toutes les informations du système. C’est le type de nœud qui vous procure le plus de garanties : vous savez, sans faire appel à un tiers, si un paiement est valide, si un bloc est valide, si une réorganisation est légitime, etc.
 
@@ -372,7 +372,7 @@ Selon vos besoins, vous pouvez adjoindre à votre nœud complet un indexeur. Bit
 
 Le [nœud élagué](https://planb.academy/resources/glossary/pruned-node) valide tout comme un nœud complet, depuis le bloc de Genèse jusqu'à la tête de chaîne disposant du plus de travail, mais il **ne conserve que la partie la plus récente des fichiers de blocs**. Une fois les anciens blocs vérifiés, il les supprime progressivement pour rester sous une limite d’espace que vous pouvez fixer. Cette configuration est idéale si vous avez des contraintes sur votre espace disque : vous gardez l’indépendance de validation des blocs, sans stocker l’archive historique complète de la blockchain. Cette option est notamment très utile si vous souhaitez simplement installer Bitcoin Core sur votre ordinateur personnel, sans utiliser une machine dédiée.
 
-![Image](assets/fr/064.webp)
+![Schéma : un nœud élagué ne garde que les derniers blocs, les plus anciens barrés comme supprimés, tout en restant connecté au réseau.](assets/fr/064.webp)
 
 Les implications techniques de cette option sont assez simples : le nœud élagué peut parfaitement diffuser vos transactions, participer au relais, vérifier les blocs et les transactions, et suivre la chaîne. En revanche, il ne peut pas servir de source d’historique ancien au-delà de sa limite pour d’autres applications (explorateur complet, indexeur, wallets...). Les fonctions qui exigent l’archive (ou un index global) ne seront donc pas disponibles.
 
@@ -384,7 +384,7 @@ En résumé, le suivi de votre wallet fonctionne sans problème sur un nœud él
 
 Un nœud [SPV](https://planb.academy/resources/glossary/spv-node-light-node) (*Simplified Payment Verification*), ou nœud léger, ne conserve que les en-têtes de blocs, pas le détail des transactions, et s’appuie sur d'autres nœuds complets pour obtenir la preuve qu’une transaction figure dans un bloc (preuves de [Merkle](https://planb.academy/resources/glossary/merkle-tree) via les arbres) dont il dispose de l'en-tête. Cette idée de la vérification de paiement simplifiée est très ancienne, puisqu’elle a été formulée par Satoshi Nakamoto lui-même dans la partie 8 du White Paper.
 
-![Image](assets/fr/066.webp)
+![Capture du White Paper de Bitcoin, section 8 Simplified Payment Verification, avec son schéma des en-têtes de bloc et d’une branche de Merkle.](assets/fr/066.webp)
 
 Nakamoto, S. (2008). *Bitcoin: A Peer-to-Peer Electronic Cash System*. https://bitcoin.org/bitcoin.pdf
 
@@ -392,7 +392,7 @@ Ce type de nœud est évidemment beaucoup plus léger en stockage et en CPU qu'u
 
 Le compromis est la confiance et la confidentialité : un client SPV ne vérifie pas lui-même les scripts ni les politiques de validation ; il suppose que la chaîne avec le plus de travail est valide, et il dépend d’un ou plusieurs nœuds complets pour les réponses. L’utilisation de ce type de nœud est donc une meilleure option que de se connecter à un nœud tiers, mais elle reste moins avantageuse que de disposer d’un nœud complet, voire même d’un nœud élagué.
 
-![Image](assets/fr/065.webp)
+![Schéma : un nœud SPV ne garde que les en-têtes de bloc, le reste de chaque bloc barré, et s’appuie sur les nœuds complets du réseau.](assets/fr/065.webp)
 
 ### Quel nœud pour quel besoin ?
 
@@ -465,7 +465,7 @@ Voici maintenant un tour d’horizon des principales solutions de *node-in-a-box
 
 [Umbrel](https://umbrel.com/) est aujourd’hui le leader des solutions de *node-in-a-box*. Son succès repose en grande partie sur la simplicité de son installation (à son lancement sur un simple Raspberry Pi), sur une interface élégante et intuitive, ainsi que sur un écosystème d’applications qui s’est rapidement développé et est désormais extrêmement vaste.
 
-![Image](assets/fr/067.webp)
+![Capture du site d’Umbrel présentant umbrelOS, l’OS de cloud domestique, et Umbrel Home, son serveur prêt à l’emploi vendu 419 $.](assets/fr/067.webp)
 
 Lancé en 2020 comme un simple nœud Bitcoin accompagné de quelques applications annexes, Umbrel a progressivement évolué pour devenir un véritable *home cloud* moderne et complet.
 
@@ -479,7 +479,7 @@ https://planb.academy/tutorials/node/bitcoin/umbrel-8b0e3b5b-d3cf-4a1e-8bb8-1ad2
 
 Du côté de Bitcoin, StartOS permet d’installer un nœud complet, un nœud Lightning, BTCPay Server, Electrs et de nombreux autres services. Mais l’intérêt de Start9 dépasse cela : il offre la possibilité de découvrir, configurer et exposer divers logiciels (cloud de fichiers, messagerie, monitoring...) de manière unifiée, avec un contrôle total. Le projet vise donc les utilisateurs souhaitant une plateforme robuste de *self-hosting*, et non pas uniquement un simple nœud Bitcoin. C’est probablement l’écosystème le plus complet après celui d’Umbrel.
 
-![Image](assets/fr/068.webp)
+![Capture du Start9 Registry listant des applications auto-hébergées pour StartOS, comme Bitcoin Core, electrs, Nextcloud et Mempool.](assets/fr/068.webp)
 
 La principale différence avec Umbrel réside dans l’interface. Umbrel mise sur une UX très soignée, tandis que Start9 propose une interface plus brute et fonctionnelle. L’écosystème applicatif de Start9 est moins riche que celui d’Umbrel, mais il compense par certains atouts techniques : l’accès aux paramètres avancés des applications est simplifié, là où Umbrel devient vite contraignant si l’option recherchée n’est pas prévue par l’interface. Start9 excelle également dans la gestion des sauvegardes : hormis la solution efficace d’Umbrel pour LND, il n’existe pas de mécanisme unifié, contrairement à Start9. De plus, il propose des outils de *monitoring* plus accessibles et une connexion à distance chiffrée (`https`), tandis que l’accès local à Umbrel se fait en `http`.
 
@@ -491,17 +491,17 @@ https://planb.academy/tutorials/node/bitcoin/start9-8c8b6827-8423-4929-bcba-8905
 
 [MyNode](https://mynodebtc.com/) est une distribution centrée exclusivement sur Bitcoin et Lightning, qui propose une interface Web, une marketplace d’applications et des mises à jour en un clic. Vous pouvez soit acheter du matériel prêt à l’emploi (*Model Two* disponible à 549 $), soit installer gratuitement MyNode sur votre propre machine. Le projet offre également une version *Premium* du logiciel (94 $) qui inclut un support prioritaire et des fonctionnalités avancées.
 
-![Image](assets/fr/069.webp)
+![Capture du tableau de bord MyNode : Bitcoin et Lightning actifs, estimations de frais et tuiles d’applications comme RTL, Electrum Server et BTCPay Server.](assets/fr/069.webp)
 
-En pratique, MyNode réunit toutes les briques de base nécessaires pour exploiter un nœud complet ainsi que les applications essentielles à l’utilisateur de Bitcoin. C’est donc une solution pertinente si vous n’avez pas besoin d’applications externes à l’écosystème Bitcoin, comme par exemple des apps de *self-hosting*, que l’on retrouve dans les systèmes Start9 et Umbrel.
+En pratique, MyNode réunit toutes les briques de base nécessaires pour exploiter un nœud complet ainsi que les applications essentielles à l’utilisateur de Bitcoin. C’est donc une solution pertinente si vous n’avez pas besoin d’applications externes à l’écosystème Bitcoin, comme par exemple des apps de *self-hosting*, que l’on retrouve dans les systèmes Start9 et Umbrel. Pour la plupart des lecteurs, toutefois, Umbrel ou Start9 restent les choix recommandés.
 
-https://planb.academy/tutorials/node/bitcoin/mynode-a481fef3-2fd3-4df3-91c0-112cffa094eb
+https://planb.academy/tutorials/node/bitcoin/start9-8c8b6827-8423-4929-bcba-89057670ed6a
 
 ### RaspiBlitz
 
 [RaspiBlitz](https://docs.raspiblitz.org/) est un projet 100 % open source (licence MIT) permettant de monter un nœud Bitcoin et un nœud Lightning sur Raspberry Pi. Il suffit de télécharger l’image, de démarrer, puis de suivre l’assistant pour disposer d’un *node-in-a-box* fonctionnel sur votre Raspberry Pi. Des kits préassemblés sont également proposés par des tiers, généralement entre 300 $ et 400 $ selon le matériel. RaspiBlitz met aussi à disposition quelques applications additionnelles faciles à installer.
 
-![Image](assets/fr/070.webp)
+![Capture de RaspiBlitz : son tableau de bord web avec solde et transactions, un Raspberry Pi à écran tactile et son menu d’options en terminal.](assets/fr/070.webp)
 
 Si vous possédez un Raspberry Pi, c’est une excellente option, car les systèmes plus complets comme Umbrel deviennent de plus en plus lourds pour ce type de mini-PC.
 
@@ -511,13 +511,13 @@ https://planb.academy/tutorials/node/bitcoin/raspiblitz-d8cdba2e-a682-46cf-9fdc-
 
 [RoninDojo](https://wiki.ronindojo.io/en/home) est un logiciel de *node-in-a-box* axé sur la confidentialité, qui automatise le déploiement de Samourai Dojo et Whirlpool, avec une interface dédiée et des plugins spécialement conçus pour l’écosystème Samourai.
 
-Le principe est simple : si vous utilisez Ashigaru Wallet (le fork successeur de Samourai Wallet à la suite de l’arrestation de ses développeurs) ou que vous souhaitez bénéficier d’outils de confidentialité avancés, RoninDojo est fait pour vous.
+Le principe est simple : si vous utilisez Ashigaru Wallet (le fork successeur de Samourai Wallet à la suite de l’arrestation de ses développeurs) ou que vous souhaitez bénéficier d’outils de confidentialité avancés, RoninDojo est fait pour vous, même si Umbrel et Start9 restent les choix recommandés pour la plupart des utilisateurs.
 
-![Image](assets/fr/071.webp)
+![Capture du tableau de bord RoninDojo : Dojo, Bitcoin Core et l’indexeur synchronisés à 100 % et actifs.](assets/fr/071.webp)
 
 Le projet proposait auparavant une machine préconfigurée appelée le Tanto, mais celle-ci est pour l’instant indisponible. Elle pourrait cependant revenir ultérieurement. En attendant, il est possible d’installer RoninDojo facilement sur un Rock5B+ ou un Rockpro64, voire de manière détournée sur un Raspberry Pi.
 
-https://planb.academy/tutorials/node/bitcoin/ronin-dojo-v2-0ddb3854-6f38-4466-b4e2-f66c028e0dd8
+https://planb.academy/tutorials/node/bitcoin/umbrel-8b0e3b5b-d3cf-4a1e-8bb8-1ad2db4dd848
 
 ### Nodl
 
@@ -525,7 +525,7 @@ Une autre solution de *node-in-a-box* est [Nodl](https://www.nodl.eu/). Comme po
 
 Sur le plan logiciel, Nodl intègre Bitcoin Core, LND, BTCPay Server, Electrs, Dojo et Whirlpool, Lightning Terminal, RTL, ainsi que BTC RPC Explorer, le tout avec une chaîne de mises à jour intégrées et un code ouvert sous licence MIT.
 
-![Image](assets/fr/072.webp)
+![Photo du Nodl, un boîtier métallique noir ventilé vendu comme nœud préconfiguré clé en main.](assets/fr/072.webp)
 
 Après avoir exploré les différentes solutions logicielles, il est désormais temps de choisir la machine qui hébergera votre nœud !
 
@@ -539,7 +539,7 @@ Maintenant que nous avons passé en revue l’ensemble des possibilités logicie
 
 Ces dernières années, une idée reçue s’est largement répandue chez les bitcoiners, notamment avec la popularisation des *node-in-a-box* au début des années 2020 : un nœud Bitcoin devrait forcément tourner sur une machine exclusivement dédiée à cet usage. Or, c’est faux. Vous n’avez pas nécessairement besoin d’un ordinateur dédié pour exécuter un nœud Bitcoin : Bitcoin Core peut tout à fait fonctionner sur votre PC du quotidien. Si vous disposez de suffisamment d’espace disque pour la blockchain, ou si vous activez l’élagage, vous pouvez valider la chaîne, connecter votre logiciel de portefeuille, et même fermer le programme une fois votre utilisation terminée. Cette approche présente un avantage considérable : zéro investissement initial et une complexité minimale.
 
-![Image](assets/fr/074.webp)
+![Capture d’une fenêtre de portefeuille d’un nœud Bitcoin, onglet Vue d’ensemble avec des soldes à zéro : un nœud peut tourner sur votre ordinateur de tous les jours.](assets/fr/074.webp)
 
 Cela dit, utiliser une machine dédiée reste souvent plus confortable. Elle peut tourner en continu (24/7), être accessible à distance à tout moment, ne pas monopoliser les ressources de votre machine principale, et surtout isoler les usages (bonne pratique de sécurité : si votre PC personnel rencontre un problème, votre nœud continue de fonctionner, et inversement). La question n’est donc pas "*faut-il obligatoirement dédier une machine ?*", mais plutôt "***ai-je besoin d’un nœud constamment en ligne, accessible par d’autres appareils et capable d’évoluer ?***" (Lightning, indexeurs, applications supplémentaires…). Si la réponse est oui, opter pour une machine à part rendra les choses bien plus simples.
 
@@ -557,7 +557,7 @@ Soyez toutefois vigilant si vous utilisez un ordinateur portable : la batterie p
 
 Le marché regorge de mini-PC d’entreprise reconditionnés tels que les *Lenovo ThinkCentre Tiny*, *HP EliteDesk Mini* ou *Dell OptiPlex Micro*. Ces machines sont solides, compactes, silencieuses et peu gourmandes en énergie. Leur prix est largement inférieur au neuf, et l’on trouve facilement des modèles équipés de processeurs i5/i7 de 6e à 10e génération avec 8 à 16 Go de RAM, le tout pour des tarifs très attractifs, généralement entre 70 € et 200 € selon la configuration. À mon sens, c’est probablement la meilleure option si vous souhaitez acquérir une nouvelle machine dédiée à votre nœud Bitcoin.
 
-![Image](assets/fr/075.webp)
+![Capture d’une annonce Amazon pour un HP EliteDesk 800 G2 Mini reconditionné avec Intel Core i5 et 8 Go de RAM, à 96 €.](assets/fr/075.webp)
 
 Il est également possible de trouver en ligne des PC fixes ou portables datant de quelques années, d’occasion, avec des configurations intéressantes et un excellent rapport qualité/prix.
 
@@ -575,7 +575,7 @@ Les mini-PC constituent, selon moi, le meilleur compromis pour héberger un nœu
 
 Personnellement, j’ai une préférence pour les *Lenovo ThinkCentre Tiny* : très répandus sur le marché de l’occasion (issus de flottes d’entreprise), ils sont particulièrement robustes et faciles à modifier. Mais il existe bien sûr de nombreux équivalents chez d’autres constructeurs : *Dell OptiPlex Micro*, *HP ProDesk / EliteDesk Mini / Micro*, *Intel NUC*, *Gigabyte BRIX*, *MSI Cubi*…
 
-![Image](assets/fr/001.webp)
+![Photo d’un mini-PC Lenovo ThinkCentre Tiny posé sur son socle, le type de machine recommandé pour héberger un nœud.](assets/fr/001.webp)
 
 **Points forts :** encombrement minimal, consommation modérée, bruit faible, évolutivité (selon modèle) et fiabilité.
 
@@ -585,7 +585,7 @@ Personnellement, j’ai une préférence pour les *Lenovo ThinkCentre Tiny* : tr
 
 C’est une excellente alternative low-cost au mini-PC : on trouve aujourd’hui des ordinateurs portables d’occasion ou même neufs à bas prix, équipés de processeurs corrects, de nombreux ports, ainsi que d’un écran et d’un clavier intégrés (très pratiques pour l’installation initiale). Surtout, la batterie joue le rôle d’onduleur naturel : en cas de micro-coupure électrique, le nœud ne s’éteint pas brutalement et peut même rester opérationnel plusieurs heures.
 
-![Image](assets/fr/076.webp)
+![Capture d’une annonce Amazon pour un portable Lenovo ThinkPad T460s reconditionné, Core i5-6200U, 8 Go de RAM, SSD 256 Go, à 175 €.](assets/fr/076.webp)
 
 **Points forts :** solution tout-en-un, batterie jouant le rôle d’UPS (pas de coupure), installation simplifiée grâce à l’écran et au clavier intégrés, carte Wi-Fi intégrée, vaste choix sur le marché de l’occasion comme du neuf (ce qui permet souvent de négocier les prix).  
 
@@ -599,7 +599,7 @@ Si vous choisissez cette solution, je vous recommande de surveiller attentivemen
 
 Au début des années 2020, avec l’essor des logiciels de *node-in-a-box*, est également apparue la mode des Raspberry Pi pour faire tourner un nœud Bitcoin. L’idée semblait séduisante : peu coûteuse, compacte et accessible.
 
-![Image](assets/fr/073.webp)
+![Photo d’un Raspberry Pi équipé d’un ventilateur et d’une carte d’extension, le matériel supplémentaire nécessaire pour y faire tourner un nœud.](assets/fr/073.webp)
 
 En pratique, si votre objectif est uniquement de faire tourner un nœud Bitcoin sans applications supplémentaires, un Raspberry Pi peut suffire. Mais dès que vous souhaitez utiliser Umbrel, Start9 ou un écosystème plus riche (explorateur de blocs, indexeur d’adresses, nœud Lightning, apps de *self-hosting*...), la machine atteint vite ses limites.
 
@@ -621,11 +621,11 @@ Techniquement, il est possible de faire tourner un nœud Bitcoin sur un HDD. Le 
 
 Le SSD change radicalement  votre expérience utilisateur : tout devient plus rapide et plus fluide, avec une fiabilité nettement supérieure. L’utilisation d’un SSD est donc (presque) obligatoire pour votre nœud, et vous ne le regretterez pas, d’autant plus que les modèles de grande capacité sont aujourd’hui relativement abordables.
 
-![Image](assets/fr/077.webp)
+![Illustration d’un SSD NVMe M.2, le format de disque recommandé pour un nœud Bitcoin.](assets/fr/077.webp)
 
 En termes de capacité, les 2 To s’imposent progressivement comme le nouveau minimum raisonnable. À l’été 2025, la blockchain avoisine déjà 700 Go, et si vous ajoutez Umbrel, un indexeur d’adresses et quelques applications, un SSD de 1 To sera rapidement saturé. Avec 2 To, vous disposez d’une marge confortable pour les années à venir (en estimation large, entre 5 et 15 ans). Vous pouvez également opter pour 4 To si vous prévoyez d’utiliser de nombreuses applications sur Umbrel, de stocker des fichiers volumineux en *self-hosting*, ou si vous souhaitez anticiper largement vos besoins en espace disque.
 
-![Image](assets/fr/078.webp)
+![Schéma : la blockchain qui grossit laisse une large marge sur un disque de 2 To mais remplit presque un disque de 1 To.](assets/fr/078.webp)
 
 Quant au format, il dépendra des ports disponibles sur votre machine, mais je vous recommande, si possible, de privilégier un SSD NVMe M.2.
 
@@ -649,7 +649,7 @@ Avant tout, il faut prévoir un SSD suffisamment grand pour accueillir la blockc
 
 À titre d’exemple, pour les besoins de ce cours, j’ai choisi le modèle suivant : *Samsung 990 EVO Plus NVMe M.2 SSD 2 To*, que l’on trouve autour de 120 € sur Amazon. Vous pouvez également opter pour d’autres marques réputées comme Crucial, Western Digital ou encore Kingston.
 
-![Image](assets/fr/046.webp)
+![Photo d’un SSD NVMe M.2 Samsung 990 EVO Plus 2 To, le modèle choisi pour cette formation.](assets/fr/046.webp)
 
 #### Configuration pour petit budget
 
@@ -657,7 +657,7 @@ Avant tout, il faut prévoir un SSD suffisamment grand pour accueillir la blockc
 
 Sinon, pour un budget d’entrée de gamme, je recommande le *HP EliteDesk 800 G2 Mini*. J’en ai trouvé un modèle reconditionné à 96 € sur Amazon, équipé d’un processeur Intel Core i5 de 6e génération et de 8 Go de RAM. C’est une option particulièrement intéressante pour débuter : ce processeur et cette quantité de mémoire suffisent largement pour faire tourner Core sur Umbrel, ainsi que plusieurs applications simultanément comme un indexeur Electrs, un nœud Lightning et une instance Mempool, à condition de ne pas allouer trop de cache à Core. De plus, ce type de mini-PC permet d’augmenter facilement la RAM, par exemple à 16 Go en cas de besoin (prévoyez environ 30 à 40 € supplémentaires pour une ou deux barrettes de qualité).
 
-![Image](assets/fr/045.webp)
+![Photo du mini-PC HP EliteDesk, la machine reconditionnée proposée pour une configuration petit budget.](assets/fr/045.webp)
 
 Il suffit ensuite d’ajouter le SSD au budget. En partant sur le Samsung 2 To à 120 €, on obtient un coût total de 216 € pour une machine complète et fonctionnelle.
 
@@ -665,7 +665,7 @@ Il suffit ensuite d’ajouter le SSD au budget. En partant sur le Samsung 2 To �
 
 Si vous disposez d’un budget moyen d’environ 300 € pour la machine qui hébergera votre nœud, je vous recommande par exemple un *Lenovo ThinkCentre Tiny*, équipé d’un processeur performant et d’une quantité de RAM suffisante. J’ai trouvé un modèle reconditionné sur Amazon à 180 €, doté d’un Intel Core i7 de 6e génération et de 16 Go de RAM. Avec l’ajout du SSD de 2 To à 120 €, le coût total s’élève donc à 300 €.
 
-![Image](assets/fr/044.webp)
+![Photo d’un mini-PC Lenovo ThinkCentre Tiny, la machine reconditionnée proposée pour une configuration budget moyen.](assets/fr/044.webp)
 
 Avec cette machine, vous avez une configuration confortable : une IBD rapide, et la possibilité de faire tourner sans difficulté de nombreuses applications sur votre Umbrel ou votre Start9. C’est d’ailleurs précisément la configuration que j’utilise pour ce cours BTC 202.
 
@@ -677,7 +677,7 @@ Si vous disposez d’un budget plus conséquent, les possibilités deviennent tr
 
 C’est une configuration extrêmement confortable, voire surdimensionnée si l’objectif initial est simplement de faire tourner un nœud Bitcoin. En revanche, si vous souhaitez exploiter pleinement toutes les applications de *self-hosting* disponibles sur Umbrel et Start9, ce niveau de puissance est adapté.
 
-![Image](assets/fr/043.webp)
+![Photo du mini-PC ASUS NUC 14 Pro, la machine proposée pour une configuration haut de gamme.](assets/fr/043.webp)
 
 Selon l’usage que vous prévoyez, vous pouvez opter soit pour un SSD de 2 To, comme dans les autres configurations, soit directement pour un SSD de 4 To à 260 € si vous souhaitez également stocker des fichiers personnels et étendre vos usages de *self-hosting*. Avec un SSD de 2 To, le coût total de la configuration s’élève à 660 €, tandis qu’avec un SSD de 4 To, il atteint 800 €.
 
@@ -718,15 +718,15 @@ Umbrel propose deux approches distinctes :
 
 - [**Umbrel Home**](https://umbrel.com/umbrel-home) : c'est un mini-serveur prêt à l’emploi, spécialement conçu et optimisé pour umbrelOS. Compact, silencieux, connecté en Ethernet, il est équipé d’un SSD NVMe (jusqu’à 4 To en option), de 16 Go de RAM et d’un CPU quad-core. Vous le commandez, vous le branchez, vous allez sur `umbrel.local`, et vous avez un Umbrel opérationnel en quelques minutes. C’est l'option "plug-and-play".
 
-![Image](assets/fr/081.webp)
+![Photo d’un Umbrel Home tenu dans une main : un petit boîtier carré noir au logo Umbrel, le mini-serveur prêt à l’emploi.](assets/fr/081.webp)
 
 - [**umbrelOS**](https://umbrel.com/umbrelos) : c'est le système d’exploitation que vous pouvez installer vous-même sur votre propre matériel (mini-PC, NUC, tour, laptop dédié…). Vous avez la même interface et le même App Store que sur Umbrel Home.
 
-![Image](assets/fr/080.webp)
+![Capture d’umbrelOS, application Fichiers avec les dossiers Documents, Téléchargements, Photos et Vidéos : la même interface que sur votre propre matériel.](assets/fr/080.webp)
 
 Dans les deux cas, l’expérience utilisateur est identique côté logiciel : administration via le navigateur, mises à jour en un clic, installation d’applications à la demande... La solution DIY est souvent plus économique que l’achat d’un Umbrel Home (selon la machine utilisée). Toutefois, je ne vous recommande pas forcément de toujours privilégier cette option DIY, car **acheter un Umbrel Home contribue directement à financer le développement du projet**, puisque son modèle économique repose sur la vente de hardware. Et honnêtement, à 389 € pour 2 To de stockage, le tarif reste très raisonnable au regard de la qualité de la machine proposée.  
 
-![Image](assets/fr/079.webp)
+![Photo des cartes de l’Umbrel Home : CPU Intel N150 quatre cœurs 3,6 GHz, 16 Go de RAM DDR5, SSD NVMe jusqu’à 4 To, Ethernet Gigabit, trois USB 3.0.](assets/fr/079.webp)
 
 Dans le prochain chapitre, nous verrons ensemble comment installer umbrelOS en DIY sur votre propre machine, mais vous pourrez tout à fait suivre ce cours BTC 202 de la même manière si vous avez opté pour un Umbrel Home.
 
@@ -736,11 +736,11 @@ Umbrel peut rester très minimaliste et centré uniquement sur Bitcoin, ou bien 
 
 - **Nœud Bitcoin simple** : c’est l’usage fondateur sur lequel Umbrel s’est appuyé dès le départ. Vous pouvez exécuter Bitcoin Core (ou Knots), connecter vos portefeuilles directement à votre nœud, exposer un serveur Electrum, héberger votre explorateur de blocs Mempool pour visualiser la blockchain et estimer les frais... C’est cet usage que nous allons approfondir en priorité dans cette formation.
 
-![Image](assets/fr/082.webp)
+![Capture de l’application Bitcoin Node d’Umbrel (Bitcoin Core 29.0.0) : blockchain synchronisée à 100 %, 11 pairs, derniers blocs listés.](assets/fr/082.webp)
 
 - **Lightning Network** : Umbrel permet aussi de déployer LND ou Core Lightning, deux implémentations du Lightning Network, afin de gérer votre propre nœud Lightning. Vous pourrez ainsi ouvrir des canaux, piloter votre liquidité, faire des paiements, automatiser son équilibrage, offrir des services, connecter un portefeuille distant, ou encore profiter d’une interface de gestion avancée grâce aux nombreuses applications disponibles. Nous étudierons ce cas d'usage sépcifique dans la prochaine formation LNP 202.
 
-![Image](assets/fr/083.webp)
+![Capture de l’application Lightning Node d’Umbrel (LND) dans un navigateur : soldes des portefeuilles Bitcoin et Lightning et canaux de paiement.](assets/fr/083.webp)
 
 - **Self-hosting généraliste** : avec Nextcloud, Immich, Jellyfin/Plex, les bloqueurs de publicité DNS-wide (Pi-hole/AdGuard), les VPN (WireGuard, Tailscale), la domotique (Home Assistant), les sauvegardes, la gestion de notes, les outils de bureautiques, les IA locales (Ollama + Open WebUI)... Umbrel peut devenir votre serveur personnel pour reprendre le contrôle de vos données. Vous hébergez vous-même les services que vous utilisez au quotidien, avec une expérience utilisateur soignée proche de celle des solutions externes, mais en conservant la maîtrise totale de vos données et de votre vie privée.
 
@@ -750,7 +750,7 @@ Grâce au déploiement des applications en conteneurs, vous pouvez façonner Umb
 
 L’un des grands atouts d’Umbrel par rapport à ses concurrents est sa vaste communauté d’utilisateurs très active. Vous pouvez la rejoindre principalement via [leur Discord](https://discord.gg/efNtFzqtdx) et [leur forum en ligne](https://community.umbrel.com/). Vous y trouverez non seulement des conseils pratiques, mais surtout des solutions pour résoudre vos problèmes ou corriger d’éventuels bugs. C’est un formidable point d’appui pour débuter, progresser et, à terme, apporter votre aide à d’autres utilisateurs, afin de ne pas rester seul dans votre coin.
 
-![Image](assets/fr/084.webp)
+![Capture du forum communautaire d’Umbrel : catégories comme Assistance et dépannage, Bitcoin et Lightning, et Guides, avec les derniers sujets.](assets/fr/084.webp)
 
 ### La licence d'umbrelOS
 
@@ -780,7 +780,7 @@ https://planb.academy/tutorials/node/bitcoin/umbrel-8b0e3b5b-d3cf-4a1e-8bb8-1ad2
 
 Comme évoqué dans la partie précédente, pour ma part, j’ai choisi de réaliser ce tutoriel sur un petit PC reconditionné que j'ai trouvé à un prix intéressant : un *Lenovo ThinkCentre M900 Tiny* équipé d’un processeur Intel Core i7 et de 16 Go de RAM. C’est une configuration très confortable pour exécuter Umbrel, surtout pour un nœud Bitcoin. Mais j'ai choisi cette configuration, car par la suite, je souhaite installer un nœud Lightning et diverses applications plus exigeantes. J’ai également ajouté un SSD de 2 To à mon ThinkCentre pour conserver l’intégralité de la blockchain tout en disposant d’une marge confortable. Avec cette configuration, le coût total s’élève à 270 € tout compris.
 
-![Image](assets/fr/001.webp)
+![Photo d’un mini-PC Lenovo ThinkCentre Tiny posé sur son socle, le type de machine recommandé pour héberger un nœud.](assets/fr/001.webp)
 
 J’apprécie particulièrement la gamme ThinkCentre Tiny de Lenovo, car il s’agit de machines compactes, silencieuses et très robustes. Ces ordinateurs sont très répandus dans les entreprises, et abondent donc sur le marché de l’occasion, ce qui permet de trouver des configurations intéressantes entre 70 € et 200 €.
 
@@ -806,13 +806,13 @@ Avant d’installer UmbrelOS sur votre machine, il vous faudra créer une clé U
 
 Rendez-vous sur [le site officiel d’Umbrel pour télécharger l’image ISO](https://download.umbrel.com/release/latest/umbrelos-amd64-usb-installer.iso) destinée à l’installation via une clé USB. Assurez-vous de choisir la version compatible avec l’architecture x86_64 (fichier intitulé `umbrelos-amd64-usb-installer.iso`). Le téléchargement peut être relativement long, puisque l’image est volumineuse.
 
-![Image](assets/fr/002.webp)
+![Capture de la page de version umbrelOS 1.4.2 sur GitHub, listant les liens de téléchargement dont umbrelos-amd64-usb-installer.iso.](assets/fr/002.webp)
 
 - Installez Balena Etcher :
 
 Pour créer la clé USB bootable, vous allez utiliser un outil simple et multiplateforme appelé [Balena Etcher](https://www.balena.io/etcher/). Téléchargez-le et installez-le sur votre ordinateur.
 
-![Image](assets/fr/003.webp)
+![Capture du site de balenaEtcher, l’outil qui écrit l’image du système sur une clé USB, avec son bouton Télécharger Etcher.](assets/fr/003.webp)
 
 - Insérez une clé USB vierge d’au moins 4 Go :
 
@@ -822,11 +822,11 @@ Branchez une clé USB dans votre ordinateur (celui sur lequel vous venez de tél
 
 Lancez Balena Etcher et sélectionnez le fichier ISO `umbrelos-amd64-usb-installer.iso` que vous venez de télécharger en cliquant sur le bouton "*Flash from file*". Puis, sélectionnez la clé USB comme périphérique cible et cliquez sur "*Flash!*" pour lancer l’écriture.
 
-![Image](assets/fr/004.webp)
+![Capture de balenaEtcher avec l’ISO umbrelOS et une clé USB SanDisk sélectionnées, prêt à cliquer sur le bouton Flasher.](assets/fr/004.webp)
 
 Une fois l’opération terminée, vous disposerez d’une clé USB bootable contenant UmbrelOS, prête à être utilisée pour démarrer et installer Umbrel sur votre machine.
 
-![Image](assets/fr/005.webp)
+![Capture de balenaEtcher annonçant la fin du flashage : l’image umbrelOS a bien été écrite sur la clé USB.](assets/fr/005.webp)
 
 ### Étape 3 : Démarrer l'ordinateur depuis la clé USB
 
@@ -838,7 +838,7 @@ Comme expliqué au début de ce chapitre, pour effectuer l’installation, vous 
 
 Umbrel nécessite évidemment une connexion internet. Branchez donc le câble Ethernet RJ45 entre votre appareil et votre routeur.
 
-![Image](assets/fr/006.webp)
+![Schéma : la machine Umbrel reliée à une clé USB, à l’alimentation, au routeur, à un écran et à un clavier pour l’installation.](assets/fr/006.webp)
 
 Allumez votre machine. Dans la majorité des cas, celle-ci devrait automatiquement détecter la clé USB et démarrer dessus. Vous verrez alors l’interface d’installation d’UmbrelOS apparaître à l’écran.
 
@@ -850,23 +850,23 @@ Une fois que l’appareil a démarré depuis la clé USB, vous allez être accue
 
 L’écran qui s’affiche liste tous les périphériques de stockage internes détectés par l’ordinateur. Chaque disque est accompagné d’un numéro, d’un nom et d’une capacité de stockage. Repérez le disque sur lequel vous souhaitez installer Umbrel. **Attention : tous les fichiers présents sur ce disque seront définitivement effacés.**
 
-![Image](assets/fr/007.webp)
+![Photo de l’écran umbrelOS USB Installer avertissant que le disque sera effacé et listant deux disques : 1) clé USB, 2) SSD Samsung 2 To.](assets/fr/007.webp)
 
 Une fois le bon disque identifié (généralement celui offrant la plus grande capacité, afin d’héberger la blockchain), notez le numéro qui lui est attribué. Par exemple, si le disque retenu apparaît sous le numéro `2`, il vous suffit de saisir `2`, puis d’appuyer sur la touche `Enter` du clavier.
 
-![Image](assets/fr/008.webp)
+![Photo de l’écran umbrelOS USB Installer avec 2 saisi pour installer sur le SSD Samsung 2 To plutôt que sur la clé USB.](assets/fr/008.webp)
 
 Le programme va formater le disque sélectionné, y installer UmbrelOS et configurer automatiquement le système. Cette étape peut durer quelques minutes. Laissez le processus se dérouler sans interruption.
 
-![Image](assets/fr/009.webp)
+![Photo de l’umbrelOS USB Installer copiant le système sur le SSD Samsung 2 To, installation en cours.](assets/fr/009.webp)
 
 Lorsque l’installation est terminée, un message vous invite à éteindre l’appareil. Appuyez sur n’importe quelle touche pour arrêter l’ordinateur.
 
-![Image](assets/fr/010.webp)
+![Photo de l’umbrelOS USB Installer annonçant qu’umbrelOS est installé : appuyer sur une touche pour éteindre, puis retirer la clé USB.](assets/fr/010.webp)
 
 Vous pouvez à présent retirer la clé USB, le clavier et l’écran ; ils ne sont plus nécessaires pour l’utilisation de votre Umbrel. Votre nœud ne doit donc rester connecté qu’à l’alimentation électrique et au câble Ethernet RJ45.
 
-![Image](assets/fr/011.webp)
+![Schéma : après l’installation, la machine Umbrel reste reliée seulement à l’alimentation et au routeur ; clé USB, écran et clavier sont débranchés.](assets/fr/011.webp)
 
 Avant de redémarrer l’appareil, vérifiez les deux points suivants :
 
@@ -901,7 +901,7 @@ Pour identifier l’adresse IP de votre Umbrel, il y a plusieurs méthodes, de l
 
 - Utilisez un logiciel de scan réseau tel qu’Angry IP Scanner pour détecter les appareils connectés et repérer l’adresse IP de votre Umbrel.
 
-![Image](assets/fr/012.webp)
+![Capture d’Angry IP Scanner (interface en français) listant les adresses IP locales, celle dont le nom d’hôte est UMBREL en surbrillance.](assets/fr/012.webp)
 
 https://planb.academy/tutorials/computer-security/communication/angry-ip-scanner-47f7c943-53b7-4098-b167-4cec8e747b5d
 
@@ -917,7 +917,7 @@ Vous êtes maintenant prêt à utiliser Umbrel !
 
 Pour commencer la configuration de votre Umbrel, cliquez sur le bouton "*Start*".
 
-![Image](assets/fr/013.webp)
+![Capture de l’écran d’accueil d’umbrelOS, avec le bouton Démarrer pour commencer la configuration.](assets/fr/013.webp)
 
 #### Créer un compte
 
@@ -931,11 +931,11 @@ https://planb.academy/tutorials/computer-security/authentication/keepass-f8073bb
 
 Un fois le mot de passe renseigné, cliquez sur le bouton "*Create*".
 
-![Image](assets/fr/014.webp)
+![Capture de l’écran de création de compte d’umbrelOS : champs nom, mot de passe et confirmation du mot de passe, puis le bouton Créer.](assets/fr/014.webp)
 
 La configuration de votre Umbrel est terminée.
 
-![Image](assets/fr/015.webp)
+![Capture d’umbrelOS confirmant que la configuration est terminée et que votre Umbrel est prêt, avec un bouton Suivant.](assets/fr/015.webp)
 
 #### Découverte de l'interface
 
@@ -943,15 +943,15 @@ L’interface d’Umbrel est assez intuitive :
 
 - Sur la page d’accueil, vous visualisez vos applications installées ainsi que vos widgets ;
 
-![Image](assets/fr/016.webp)
+![Capture de l’écran d’accueil d’umbrelOS invitant à installer une première application, avec des suggestions pour self-hosters, bitcoiners et streamers.](assets/fr/016.webp)
 
 - L’"*App Store*" permet d’installer de nouvelles applications ;
 
-![Image](assets/fr/017.webp)
+![Capture de l’App Store d’umbrelOS, onglet Découvrir, avec des catégories d’applications et des applications mises en avant comme Immich et AdGuard Home.](assets/fr/017.webp)
 
 - Le menu "*Files*" centralise tous les documents stockés sur votre Umbrel ;
 
-![Image](assets/fr/018.webp)
+![Capture du menu Fichiers d’umbrelOS, listant les dossiers Documents, Téléchargements, Photos et Vidéos stockés sur l’Umbrel.](assets/fr/018.webp)
 
 - Le menu "*Settings*" vous permet de modifier les paramètres de votre Umbrel et d’accéder à ses informations, notamment :
     - Mettre à jour, redémarrer ou arrêter votre machine ;
@@ -959,23 +959,23 @@ L’interface d’Umbrel est assez intuitive :
     - Changer le fond d’écran ;
     - Gérer l’accès à distance via Tor, activer le Wi-Fi ou le 2FA.
 
-![Image](assets/fr/019.webp)
+![Capture des Réglages d’umbrelOS : stockage, mémoire, CPU et température, redémarrer et éteindre, fond d’écran, Wi-Fi, interrupteurs 2FA et Tor.](assets/fr/019.webp)
 
 #### Paramètres de sécurité et de connexion
 
 Avant toute chose, je vous recommande vivement d’activer le 2FA. Cette mesure ajoute une couche supplémentaire de sécurité à votre mot de passe. Elle s’avère quasi indispensable si vous envisagez d’utiliser votre Umbrel pour stocker des fichiers personnels, exécuter un nœud Lightning ou toute autre activité sensible.
 
-https://planb.academy/tutorials/computer-security/authentication/authy-a76ab26b-71b0-473c-aa7c-c49153705eb7
+https://planb.academy/tutorials/computer-security/authentication/ente-auth-1928e65a-3b43-40f3-9efd-457ee2d79bb9
 
 Pour cela, cliquez sur la case correspondante dans les paramètres.
 
-![Image](assets/fr/020.webp)
+![Capture des Réglages d’umbrelOS défilés vers le bas, montrant l’interrupteur 2FA (encore désactivé) qui active l’authentification à deux facteurs.](assets/fr/020.webp)
 
 Scannez ensuite le QR code affiché à l’aide de votre application d’authentification. Saisissez enfin le code dynamique à 6 chiffres dans le champs prévu à cet effet sur votre Umbrel.
 
 Désormais, chaque nouvelle connexion à votre Umbrel nécessitera à la fois le mot de passe et le code à 6 chiffres généré par votre application 2FA.
 
-![Image](assets/fr/021.webp)
+![Capture de l’écran d’authentification d’umbrelOS demandant le code 2FA à 6 chiffres de votre application d’authentification.](assets/fr/021.webp)
 
 En ce qui concerne l’accès à distance via Tor, si vous n’en avez pas l’utilité, je vous recommande de laisser cette option désactivée afin de limiter la surface d’attaque de votre Umbrel. Par défaut, votre nœud n’est accessible que depuis une machine connectée au même réseau local. Activer l’accès via Tor vous permettra néanmoins de gérer votre Umbrel en déplacement.
 
@@ -985,7 +985,7 @@ En cas d’activation de cette option, veillez à avoir le 2FA activé, un mot d
 
 Il vous suffira alors de saisir cette adresse Tor dans le navigateur Tor pour accéder à l’interface d’Umbrel depuis n’importe quel réseau.
 
-![Image](assets/fr/026.webp)
+![Capture de Tor Browser ouvrant la page de connexion d’Umbrel via son adresse .onion, qui demande le mot de passe Umbrel.](assets/fr/026.webp)
 
 Enfin, sur cette page de paramètres, vous avez également la possibilité d’activer la connexion Wi-Fi. Si votre machine hébergeant Umbrel dispose d’une carte réseau Wi-Fi ou d’un dongle Wi-Fi, cela permet d’accéder à Internet sans utiliser le câble RJ45. Toutefois, selon votre configuration, cette solution risque de ralentir la connexion, ce qui peut affecter la synchronisation initiale (IBD) et l’utilisation future du nœud (par exemple pour des transactions Lightning). À titre personnel, je ne recommande pas cette option, car un nœud n’a pas vocation à être utilisé en mobilité : on y accède toujours à distance, donc autant le laisser branché.
 
@@ -993,15 +993,15 @@ Enfin, sur cette page de paramètres, vous avez également la possibilité d’a
 
 Maintenant qu’UmbrelOS est correctement installé et configuré sur votre machine, vous pouvez procéder à l’installation de votre nœud Bitcoin. Pour cela, rien de plus simple : rendez-vous dans l’App Store, ouvrez la catégorie "*Bitcoin*", puis sélectionnez l’application "*Bitcoin Node*" (il s’agit en réalité de Bitcoin Core).
 
-![Image](assets/fr/022.webp)
+![Capture de l’App Store d’umbrelOS, catégorie Bitcoin sélectionnée, montrant l’application Bitcoin Node propulsée par Bitcoin Core parmi d’autres.](assets/fr/022.webp)
 
 Cliquez ensuite sur le bouton "*Install*".
 
-![Image](assets/fr/023.webp)
+![Capture de la page de l’application Bitcoin Node dans l’App Store d’umbrelOS, avec le bouton Installer en haut à droite.](assets/fr/023.webp)
 
 Une fois l’installation terminée, votre nœud Bitcoin lancera son IBD (*Initial Block Download*) : il va télécharger et valider l’ensemble des transactions et des blocs depuis la création de Bitcoin en 2009.
 
-![Image](assets/fr/024.webp)
+![Capture de l’application Bitcoin Node d’Umbrel pendant l’IBD : synchronisation, 0,98 %, bloc 219291 sur 908749, 11 pairs.](assets/fr/024.webp)
 
 Cette étape est particulièrement longue : sa durée dépend de plusieurs facteurs, notamment la quantité de RAM allouée au cache du nœud, la rapidité du disque, la vitesse de la connexion Internet et la puissance du processeur. La fourchette de durée est donc très large en fonction des configurations. Avec un PC très performant (SSD NVMe, +32 Go de RAM, processeur puissant et bonne connexion internet) l’IBD peut se terminer en une dizaine d’heures. À l’inverse, un vieux processeur, peu de RAM ou, encore pire, un disque dur mécanique (fortement déconseillé) peuvent allonger cette opération à plusieurs semaines.
 
@@ -1009,7 +1009,7 @@ Avec un PC de configuration normale (processeur correct, 8 à 16 Go de RAM, SS
 
 Pour accélérer légèrement l’IBD, vous pouvez augmenter la RAM allouée au cache du nœud (utilisé notamment pour l’UTXO set, mais nous y reviendrons plus loin dans la formation), via le paramètre `dbcache`. Sur Umbrel, cette modification s’effectue dans les paramètres de votre nœud, dans l'onglet "*Optimization*".
 
-![Image](assets/fr/025.webp)
+![Capture des réglages Bitcoin Node d’Umbrel, onglet Optimisation : taille du cache (dbcache) à la valeur par défaut de 450 MiB.](assets/fr/025.webp)
 
 Par défaut, la valeur du paramètre `dbcache` dans Bitcoin Core est fixée à 450 MiB, soit environ 472 Mo. En augmentant cette valeur, vous pouvez accélérer légèrement l’IBD. Toutefois, je ne recommande pas forcément de pousser ce paramètre à des niveaux trop élevés : même en le réglant à 4 GiB, la synchronisation ne sera qu’environ 10 % plus rapide, et cela peut vous faire perdre du temps en cas d’interruption durant l’IBD.
 
@@ -1019,7 +1019,7 @@ Pour approfondir l’impact du paramètre `dbcache` sur la synchronisation initi
 
 Une fois l’IBD de votre nœud terminée (synchronisation à 100 %), vous disposez désormais d’un nœud complet Bitcoin pleinement opérationnel. Félicitations, vous faites désormais partie intégrante du réseau Bitcoin !
 
-![Image](assets/fr/027.webp)
+![Capture de l’application Bitcoin Node d’Umbrel après l’IBD : blockchain synchronisée à 100 %, 10 pairs, derniers blocs affichés.](assets/fr/027.webp)
 
 Dans la prochaine partie, nous aborderons l’utilisation concrète de votre nouveau nœud : comment y connecter votre portefeuille et quelles applications installer pour devenir un bitcoiner souverain ?
 
@@ -1041,11 +1041,11 @@ Pour vulgariser, c’est le même principe qu’un index dans un livre : si vo
 
 Dans un nœud Bitcoin comme Bitcoin Core, les données de la blockchain sont stockées sous une forme brute et chronologique. Chaque bloc contient des transactions, qui elles-mêmes contiennent des entrées et des sorties, sans aucun classement particulier par adresse, identifiant ou portefeuille. Cette organisation linéaire est optimisée pour la validation des blocs, mais très peu adaptée à des recherches ciblées. Par exemple, si vous souhaitez retrouver toutes les transactions liées à une adresse spécifique dans un nœud non indexé, vous devriez parcourir manuellement l’ensemble de la blockchain, bloc par bloc, transaction par transaction. C’est précisément là qu’intervient l'indexeur sur votre nœud Bitcoin.
 
-![Image](assets/fr/085.webp)
+![Schéma : la blockchain comme une chaîne de blocs numérotés par hauteur, de 0 à 902157, stockés bruts dans l’ordre chronologique.](assets/fr/085.webp)
 
 Un indexeur est un logiciel spécialisé qui va analyser cette masse de données brutes (la blockchain, la mempool, l'UTXO set…) et en extraire des clés : identifiants de transaction, adresses, hauteurs de blocs... À partir de ces clés, il construit son index qui associe chaque clé à l’endroit exact où se trouve l’information dans le stockage du nœud.
 
-![Image](assets/fr/086.webp)
+![Schéma : un indexeur parcourt la blockchain et construit une table reliant chaque script-hash aux hauteurs des blocs où il apparaît.](assets/fr/086.webp)
 
 L’indexation permet ainsi d’effectuer des recherches d’informations sur votre nœud de manière rapide, ciblée et efficace. Par exemple, lorsque vous connectez un portefeuille comme Sparrow à votre nœud, il peut afficher presque instantanément le solde d’une adresse. Concrètement, il interroge l’indexeur avec une requête du type : "_Quels UTXOs sont associés à ce script-hash ?_" L’indexeur répond presque aussitôt, sans avoir à relire l’ensemble de la blockchain, car cette donnée est déjà répertoriée dans sa base.
 
@@ -1083,7 +1083,7 @@ L’indexeur nécessite un certain temps de synchronisation (inférieur à celui
 
 Deux logiciels sont couramment utilisés pour construire ce type d’index d’adresses et le rendre accessible : **Electrs** et **Fulcrum**. Ces outils indexent la blockchain selon les script-hash (adresses), puis proposent une interface standardisée (le protocole Electrum), à laquelle se connectent de nombreux portefeuilles tels qu’Electrum Wallet, Sparrow ou encore Phoenix.
 
-![Image](assets/fr/087.webp)
+![Logos des deux indexeurs d’adresses courants : Electrs (à gauche) et Fulcrum (à droite).](assets/fr/087.webp)
 
 Pour faire simple, Electrs est assez compact : il indexe plus rapidement la blockchain et occupe moins d’espace disque, mais il est légèrement moins performant que Fulcrum lors des requêtes. À l’inverse, Fulcrum consomme davantage d’espace disque et requiert plus de temps pour l’indexation, mais il offre des performances supérieures lors des requêtes.
 
@@ -1100,11 +1100,11 @@ Pour la suite de cette formation BTC 202, j’utiliserai Electrs, mais vous po
 
 Pour installer Electrs (ou Fulcrum) sur votre Umbrel, la procédure est très simple : rendez-vous sur l’App Store, recherchez l’application concernée (elle figure dans l’onglet Bitcoin), puis cliquez sur le bouton "*Install*".
 
-![Image](assets/fr/028.webp)
+![Capture de la page d’Electrs dans l’App Store d’Umbrel, un serveur Electrum simple et efficace, avec le bouton Installer en haut à droite.](assets/fr/028.webp)
 
 Une fois l’installation terminée, Electrs procédera à une phase de synchronisation (indexation), qui peut durer plusieurs heures.
 
-![Image](assets/fr/029.webp)
+![Capture de l’application Electrs sur Umbrel, active et synchronisée à 16 %, avec les infos de connexion réseau local : adresse, port 50001, SSL désactivé.](assets/fr/029.webp)
 
 Une fois la synchronisation terminée, vous pourrez connecter vos logiciels de portefeuille à votre serveur Electrum hébergé sur Umbrel.
 
@@ -1123,11 +1123,11 @@ Nous prendrons l’exemple de Sparrow dans ce chapitre, mais la procédure est i
 
 Sur Sparrow, ouvrez l’onglet "*File*" puis rendez-vous dans le menu "*Settings*".
 
-![Image](assets/fr/030.webp)
+![Capture de Sparrow Wallet avec le menu Fichier ouvert et Réglages en surbrillance, l’accès aux réglages de connexion au serveur.](assets/fr/030.webp)
 
 Cliquez ensuite sur "*Server*" pour accéder aux paramètres de connexion.
 
-![Image](assets/fr/031.webp)
+![Capture des réglages Serveur de Sparrow : trois types de serveur, serveur public (jaune, sélectionné), Bitcoin Core (vert) et Electrum privé (bleu).](assets/fr/031.webp)
 
 Vous découvrirez alors trois options pour relier votre logiciel à un nœud Bitcoin :
 - *Public Server* (jaune) : par défaut, si vous ne possédez pas de nœud Bitcoin, cette option vous connecte à un nœud public ne vous appartenant pas (généralement celui d'une entreprise). Cette option n’est pas pertinente ici, puisque vous avez votre propre nœud sur Umbrel ;
@@ -1138,23 +1138,23 @@ Vous découvrirez alors trois options pour relier votre logiciel à un nœud Bit
 
 Si votre nœud Umbrel ne dispose pas d’un indexeur, cette option est celle que vous devez sélectionner. Sur Sparrow, cliquez sur "*Bitcoin Core*".
 
-![Image](assets/fr/032.webp)
+![Capture des réglages Serveur de Sparrow avec Bitcoin Core sélectionné : formulaire RPC vide avec URL 127.0.0.1, port 8332 et authentification par utilisateur et mot de passe.](assets/fr/032.webp)
 
 Vous devrez alors saisir plusieurs informations afin d’établir la connexion à votre nœud. Toutes ces données sont accessibles depuis l’application "*Bitcoin Node*" sur Umbrel, en cliquant sur le bouton "*Connect*" situé en haut à droite de l’interface.
 
-![Image](assets/fr/033.webp)
+![Capture de l’application Bitcoin Node sur Umbrel (Bitcoin Core 29.0.0), synchronisée à 100 % avec 11 pairs, avec le bouton Connecter en haut à droite.](assets/fr/033.webp)
 
 L’onglet "*RPC Details*" présente l’ensemble des informations nécessaires à la connexion. Choisissez la connexion via l'adresse Tor (en `.onion`).
 
-![Image](assets/fr/034.webp)
+![Capture de la fenêtre de connexion au Bitcoin Node d’Umbrel, onglet Détails RPC, connexion Tor : nom d’utilisateur, mot de passe masqué et hôte, port 8332.](assets/fr/034.webp)
 
 Renseignez ces éléments dans les champs correspondants sur Sparrow Wallet, puis cliquez sur le bouton "*Test Connection*".
 
-![Image](assets/fr/035.webp)
+![Capture des réglages Bitcoin Core de Sparrow remplis : URL .onion masquée, port 8332, identifiant et mot de passe RPC d’Umbrel, avant de tester la connexion.](assets/fr/035.webp)
 
 Si la connexion s’établit correctement, une coche verte accompagnée d’un message de confirmation apparaîtra.
 
-![Image](assets/fr/036.webp)
+![Capture des réglages Bitcoin Core de Sparrow après un test réussi : coche verte sur Tester la connexion et message confirmant la connexion à Cormorant 2.2.3.](assets/fr/036.webp)
 
 La coche située en bas à droite de l’interface Sparrow Wallet sera désormais verte (indiquant une connexion directe à Bitcoin Core).
 
@@ -1166,21 +1166,21 @@ Si votre nœud dispose d'un indexeur, il est préférable de vous y connecter pl
 
 Sur Sparrow, rendez-vous dans l’onglet "*Private Electrum*".
 
-![Image](assets/fr/037.webp)
+![Capture des réglages Serveur de Sparrow avec Electrum privé sélectionné : formulaire de serveur Electrum privé vide (URL, SSL, certificat, proxy).](assets/fr/037.webp)
 
 Vous devrez alors saisir plusieurs informations afin d’établir la connexion avec votre indexeur. Vous trouverez ces données dans l’application "*Electrs*" (ou, le cas échéant, "*Fulcrum*") sur Umbrel.
 
 Sélectionnez l’onglet "*Tor*" pour obtenir l’adresse de connexion en `.onion`. Si vous souhaitez connecter un logiciel de portefeuille sur mobile, vous pouvez également scanner directement le QR code.
 
-![Image](assets/fr/038.webp)
+![Capture de l’application Electrs sur Umbrel, synchronisée à 100 %, onglet Tor : adresse onion masquée, port 50001, SSL désactivé et un QR code.](assets/fr/038.webp)
 
 Renseignez simplement l’adresse Tor de votre serveur Electrum dans le champ "*URL*", puis cliquez sur le bouton "*Test Connection*".
 
-![Image](assets/fr/039.webp)
+![Capture des réglages Electrum privé de Sparrow avec l’adresse Tor d’Electrs (.onion, masquée) saisie dans le champ URL, avant de tester la connexion.](assets/fr/039.webp)
 
 Si la connexion s’établit correctement, une coche et un message de confirmation s’afficheront.
 
-![Image](assets/fr/040.webp)
+![Capture des réglages Electrum privé de Sparrow après un test réussi : coche verte et message confirmant la connexion à electrs/0.10.9.](assets/fr/040.webp)
 
 La coche située en bas à droite de l’interface Sparrow Wallet deviendra bleue (couleur associée à la connexion à un serveur Electrum).
 
@@ -1221,7 +1221,7 @@ Pour ma part, j’apprécie particulièrement Mempool.space, que j’ai donc ins
 
 Une fois l’application installée, il vous suffit de l’ouvrir pour accéder à votre propre explorateur.
 
-![Image](assets/fr/041.webp)
+![Capture de l’explorateur Mempool.space sur Umbrel : blocs à venir et récents, taux de frais par priorité, ajustement de difficulté, statistiques de la mempool.](assets/fr/041.webp)
 
 Pour approfondir l’utilisation de l'explorateur Mempool.space, je vous recommande de consulter ce tutoriel complet :
 
@@ -1243,11 +1243,11 @@ https://planb.academy/tutorials/node/lightning-network/ride-the-lightning-ca0076
 
 https://planb.academy/tutorials/node/lightning-network/thunderhub-16909a39-2484-408e-a118-4e34e249bb9a
 
-![Image](assets/fr/088.webp)
+![Capture promotionnelle de Ride The Lightning sur Umbrel, un tableau de bord personnel pour votre nœud Lightning : interface d’un nœud LND sur testnet.](assets/fr/088.webp)
 
 Enfin, je vous recommande l’application *Lightning Network+*, qui permet de trouver des pairs avec qui ouvrir des canaux, afin de disposer à la fois de liquidités sortantes et entrantes.
 
-![Image](assets/fr/089.webp)
+![Capture promotionnelle de Lightning Network+ sur Umbrel, qui offre de la liquidité gratuite en échangeant des canaux avec d’autres nœuds.](assets/fr/089.webp)
 
 Grâce à Umbrel, la gestion d’un nœud Lightning personnel est simplifiée, mais elle reste néanmoins relativement complexe. C’est pourquoi je vous recommande de suivre le cours LNP 202, qui constitue la suite logique de ce cours BTC 202, et dans lequel je vous accompagne pas à pas dans la mise en place et la gestion de votre nœud Lightning sur Umbrel.
 
@@ -1259,7 +1259,7 @@ Une autre application que j'apprécie particulièrement sur Umbrel est Tailscale
 
 Sur Umbrel, l’installation de Tailscale permet de connecter votre nœud Bitcoin à votre propre réseau privé virtuel. Une fois configuré, votre nœud obtient une adresse IP privée Tailscale, accessible uniquement depuis vos autres appareils reliés au même réseau Tailscale (ordinateur, smartphone, tablette...). Cette connexion est chiffrée de bout en bout et ne transite pas par le réseau public non protégé, ce qui renforce considérablement la sécurité par rapport à une connexion en clair.
 
-![Image](assets/fr/090.webp)
+![Capture promotionnelle de Tailscale sur Umbrel, pour accéder à votre Umbrel de partout dans le monde : le nœud connecté à son réseau privé.](assets/fr/090.webp)
 
 Concrètement, pour l'utilisation de votre Umbrel, Tailscale vous apporte plusieurs avantages :
 
@@ -1299,9 +1299,9 @@ https://planb.academy/tutorials/node/others/umbrel-nostr-7ae147e8-f5cd-46e1-861b
 
 L’architecture de BTCPay Server repose sur un nœud Bitcoin et, pour Lightning, sur une implémentation compatible (LND, Core Lightning…), ce qui en fait une des seules solutions de PoS totalement non custodiales. C'est également le logiciel le plus complet pour le suivi et la comptabilité.
 
-![Image](assets/fr/091.webp)
+![Capture promotionnelle de BTCPay Server sur Umbrel, pour devenir votre propre processeur de paiement : liste de factures et un paiement en attente.](assets/fr/091.webp)
 
-Si vous possédez un commerce et souhaitez accepter les paiements en bitcoins directement via votre nœud Umbrel, l’application BTCPay Server est idéale pour vous. Pour en savoir plus à ce sujet, je vous recommande de consulter les ressources suivantes :
+Si vous possédez un commerce et souhaitez accepter les paiements en bitcoins directement via votre nœud Umbrel, l’application BTCPay Server est idéale pour vous (les serveurs auto-hébergés sont des cibles fréquentes : gardez le vôtre sécurisé et à jour, ou faites appel à un hébergeur de confiance). Pour en savoir plus à ce sujet, je vous recommande de consulter les ressources suivantes :
 
 - Le cours BIZ 101 sur l'utilisation de Bitcoin dans votre entreprise :
 
@@ -1342,7 +1342,7 @@ Les mises à jour de votre nœud sont importantes pour trois raisons principales
 
 - Pour mettre à jour le système : Ouvrez le menu des paramètres, puis cliquez sur le bouton "*Check for Update*" à côté du paramètre "*UmbrelOS*".
 
-![Image](assets/fr/042.webp)
+![Capture des réglages d’umbrelOS : en bas, umbrelOS 1.4.2 est à jour, avec à côté le bouton pour rechercher une mise à jour.](assets/fr/042.webp)
 
 - Pour mettre à jour les applications : Rendez-vous dans l’App Store. Si certaines de vos applications requièrent une mise à jour, un bouton accompagné d’une bulle rouge apparaîtra en haut à droite de l'interface. Cliquez simplement dessus, puis mettez à jour chaque application.
 
@@ -1386,13 +1386,13 @@ Votre nœud Bitcoin démarre sans aucune connaissance préalable de l’historiq
 
 L’IBD consiste à télécharger et à vérifier un par un chaque bloc et chaque transaction, en appliquant les règles de consensus, pour construire sa propre version de la blockchain. L’objectif n’est pas simplement de récupérer une copie de données non vérifiées, mais bien d’aboutir, de façon totalement indépendante, à la même conclusion que la majorité honnête du réseau.
 
-![Image](assets/fr/092.webp)
+![Schéma : une chaîne de blocs du bloc 0 au 902157 ; un bloc ouvert montre son en-tête et les transactions qu’il contient, en arbre.](assets/fr/092.webp)
 
 ### Les grandes étapes de l’IBD
 
 La synchronisation débute par l’étape _**headers-first**_. Votre nœud demande à plusieurs pairs la suite des en-têtes de blocs et, pour chacun d’eux, vérifie la preuve de travail, l’[ajustement de la difficulté](https://planb.academy/resources/glossary/difficulty-adjustment), la syntaxe, ainsi que les règles relatives aux horodatages et aux numéros de version. En résumé, il s’assure que chaque en-tête reçu respecte bien les règles de consensus.
 
-![Image](assets/fr/093.webp)
+![Schéma : synchronisation headers-first, la chaîne du bloc 0 au 902157 avec seulement l’en-tête de chaque bloc téléchargé, les corps de blocs encore vides.](assets/fr/093.webp)
 
 Pour rappel, un bloc Bitcoin se compose d’un en-tête de 80 octets et d’une liste de transactions. L’empreinte du bloc est obtenue en appliquant un double hachage SHA-256 sur cet en-tête, lequel regroupe 6 champs :
 - version, 
@@ -1402,13 +1402,13 @@ Pour rappel, un bloc Bitcoin se compose d’un en-tête de 80 octets et d’une 
 - cible de difficulté,
 - [nonce](https://planb.academy/resources/glossary/nonce).
 
-![Image](assets/fr/094.webp)
+![Schéma : les six champs d’un en-tête de bloc, version, hash du bloc précédent, racine de Merkle, horodatage, cible de difficulté et nonce.](assets/fr/094.webp)
 
 Les transactions sont en effet engagées au sein d’un arbre de Merkle. C'est une structure qui résume un grand ensemble de données (ici, toutes les transactions du bloc) en agrégeant leurs hachages progressivement deux à deux jusqu’à une seule "racine", ce qui permet de prouver qu’un élément appartient à l’ensemble (et de détecter toute modification). Ainsi, toute modification d'une transaction modifie également la racine de l'arbre de Merkle et donc l’empreinte de l’en-tête du bloc. [SegWit](https://planb.academy/resources/glossary/segwit) a introduit un engagement supplémentaire distinct pour les témoins (signatures), placé dans la coinbase.
 
-![Image](assets/fr/095.webp)
+![Schéma : le champ racine de Merkle de l’en-tête de bloc relié à un arbre de Merkle dont les feuilles sont les transactions du bloc.](assets/fr/095.webp)
 
-Cette étape _**headers-first**_ permet au nœud d’identifier la branche cumulant le plus de travail (indépendamment de son nombre de blocs), qui est la branche sur laquelle les nœuds Bitcoin se synchronisent. Une fois cette branche repérée, le nœud télécharge le contenu des blocs en parallèle depuis plusieurs connexions, puis valide chaque transaction : format, validité des scripts (sauf `assumevalid=1`), montants et absence de double dépense. À chaque vérification réussie, l’état courant des pièces non dépensées (UTXO set) est mis à jour dans la base de données `chainstate/` : les sorties dépensées sont retirées, tandis que les nouvelles sorties valides sont ajoutées.
+Cette étape _**headers-first**_ permet au nœud d’identifier la branche cumulant le plus de travail (indépendamment de son nombre de blocs), qui est la branche sur laquelle les nœuds Bitcoin se synchronisent. Une fois cette branche repérée, le nœud télécharge le contenu des blocs en parallèle depuis plusieurs connexions, puis valide chaque transaction : format, validité des scripts (sauf ceux ignorés par `assumevalid`), montants et absence de double dépense. À chaque vérification réussie, l’état courant des pièces non dépensées (UTXO set) est mis à jour dans la base de données `chainstate/` : les sorties dépensées sont retirées, tandis que les nouvelles sorties valides sont ajoutées.
 
 La mempool, quant à elle, n’intervient qu’à l’approche de la pointe de la chaîne : tant que le nœud reste en retard, il n’a aucune transaction en attente à stocker.
 
@@ -1426,7 +1426,7 @@ Vous pouvez forcer la validation intégrale de tous les scripts en désactivant 
 
 ### AssumeUTXO
 
-`assumeutxo` est un autre paramètre existant, mais, contrairement à `assumevalid`, il n’est pas activé par défaut. Ce mécanisme permet au logiciel de charger un instantané de l’UTXO set, accompagné de ses métadonnées, et de le considérer provisoirement comme état de référence, après avoir vérifié que les en-têtes mènent bien à la blockchain avec le plus de travail.
+`assumeutxo` est un autre mécanisme existant, mais, contrairement à `assumevalid`, il n’est pas activé par défaut : on le déclenche avec la commande RPC `loadtxoutset`. Ce mécanisme permet au logiciel de charger un instantané de l’UTXO set (créé avec `dumptxoutset`), accompagné de ses métadonnées, et de le considérer provisoirement comme état de référence, après avoir vérifié que les en-têtes mènent bien à la blockchain avec le plus de travail.
 
 Le nœud devient ainsi rapidement opérationnel pour des usages courants (RPC, connexion de portefeuilles...), tout en lançant, en arrière-plan, la reconstruction complète et vérifiée de son propre UTXO set. Une fois cette étape terminée, l’instantané initial est remplacé par l’état reconstitué localement. Cette approche dissocie la mise à disposition rapide du nœud et la vérification intégrale, sans pour autant sacrifier cette dernière.
 
@@ -1434,7 +1434,7 @@ Le nœud devient ainsi rapidement opérationnel pour des usages courants (RPC, c
 
 Lors de son premier démarrage, un nœud ne connaît encore aucun pair. Pourtant, il doit impérativement trouver d’autres nœuds Bitcoin sur internet pour leur demander les en-têtes, puis les blocs, et ainsi réaliser son IBD. Pour amorcer ces connexions, Bitcoin Core suit une logique avec un ordre de priorité.
 
-![Image](assets/fr/096.webp)
+![Schéma : un nouveau nœud (orange) avec un point d’interrogation, isolé à côté d’un réseau de nœuds connectés qu’il ne sait pas encore joindre.](assets/fr/096.webp)
 
 Lorsque le nœud redémarre après avoir déjà été utilisé, Core commence par tenter de se reconnecter aux pairs sortants enregistrés avant l’arrêt, informations conservées dans le fichier `anchors.dat`. Puis, il consulte son carnet d’adresses IP **`peers.dat`**, qui conserve la liste des pairs rencontrés précédemment, afin de pouvoir s’y reconnecter. Il s’agit simplement d’un fichier local, mis à jour et conservé par Core. En revanche, pour un nouveau nœud qui vient d'être lancé, ces 2 fichiers sont vides, puisqu’il n’a encore jamais communiqué avec d’autres nœuds Bitcoin.
 
@@ -1451,11 +1451,11 @@ Dans ce cas, le logiciel interroge des _**[DNS seeds](https://planb.academy/reso
 
 Dans la grande majorité des cas, l’étape des *DNS seeds* suffit à établir les premières connexions avec d’autres nœuds. Si, exceptionnellement, ces serveurs ne répondent pas dans un délai de 60 secondes, le nœud passe à une autre méthode : [une liste statique de plus de 1 000 adresses](https://github.com/bitcoin/bitcoin/blob/master/src/chainparamsseeds.h) de _seed nodes_ est intégrée au code de Bitcoin Core et régulièrement mise à jour. Si les deux premières méthodes pour obtenir des adresses IP échouent, cette dernière solution permet d'établir une première connexion, à partir de laquelle le nœud pourra ensuite demander de nouvelles adresses IP.
 
-![Image](assets/fr/097.webp)
+![Capture de GitHub, fichier src/chainparamsseeds.h de Bitcoin Core : la liste codée en dur des nœuds seeds fixes, sérialisée en octets (BIP155).](assets/fr/097.webp)
 
 En ultime recours, il est possible de fournir manuellement des adresses IP via le fichier `peers.dat` afin de forcer des connexions spécifiques.
 
-Une fois l’amorçage effectué, le gestionnaire interne d’adresses veille à diversifier les sources (réseaux autonomes distincts, clearnet et Tor, zones géographiques variées...) pour réduire le risque d’isolement topologique. Le nœud établit ces connexions sortantes (connexions qu’il sélectionne lui-même, donc plus sûres).
+Une fois l’amorçage effectué, le gestionnaire interne d’adresses veille à diversifier les sources (systèmes autonomes distincts, clearnet et Tor, zones géographiques variées...) pour réduire le risque d’isolement topologique. Le nœud établit ces connexions sortantes (connexions qu’il sélectionne lui-même, donc plus sûres).
 
 Si votre nœud écoute sur un port ouvert (8333 par défaut), il accepte des connexions entrantes. Celles-ci renforcent la résilience globale du réseau en offrant un point de contact pour les nouveaux nœuds, sans apporter d’avantage particulier à votre propre IBD. Si votre nœud fonctionne sur Tor, la logique reste identique, mais les adresses utilisées sont alors des services `.onion`.
 
@@ -1474,7 +1474,7 @@ Lorsque votre nœud a terminé sa synchronisation initiale, il conserve localeme
 
 Par défaut, Bitcoin Core enregistre ses données dans un répertoire de travail spécifique. Sous GNU/Linux, il se trouve généralement dans `~/.bitcoin/`, sous Windows dans `%APPDATA%\Bitcoin\`, et sous macOS dans `~/Library/Application Support/Bitcoin/`. Si vous utilisez une solution packagée (par exemple au sein d’une distribution de nœud), ce répertoire peut être monté ailleurs mais sa structure reste la même. Les sous-dossiers et fichiers importants décrits ci-dessous s’y trouvent toujours.
 
-![Image](assets/fr/098.webp)
+![Capture de l’application Fichiers d’Umbrel dans le dossier de données de Bitcoin Core : bitcoin.conf, banlist.json, les dossiers blocks et chainstate, et plus.](assets/fr/098.webp)
 
 ### Les blocs
 
@@ -1486,7 +1486,7 @@ La blockchain est donc un ensemble de blocs. Un nœud complet conserve ces blocs
 
 Les blocs reçus et validés sont écrits dans des conteneurs séquentiels nommés `blkNNNNN.dat`, stockés dans le dossier `blocks/`. Chaque fichier est rempli à la suite jusqu’à atteindre une taille maximale de 128 Mio, puis Core ouvre le fichier suivant. À l’intérieur, chaque bloc est sérialisé en format réseau, précédé d’un identifiant magique et d’une longueur. Cette organisation permet une écriture rapide sur disque et facilite le service de blocs aux pairs qui se synchronisent.
 
-![Image](assets/fr/099.webp)
+![Capture de l’application Fichiers d’Umbrel dans le dossier blocks : blk00000.dat, blk00003.dat… fichiers de blocs bruts d’environ 134 Mo chacun.](assets/fr/099.webp)
 
 En mode élagué, le nœud conserve uniquement une fenêtre récente de ces fichiers pour limiter l’empreinte disque. Il supprime les plus anciens conteneurs `blk*.dat` dès que l’objectif d’espace configuré est atteint, tout en conservant suffisamment d’historique pour rester cohérent avec la meilleure chaîne connue. L’index et l’UTXO set restent normaux, ce qui permet la validation des prochaines transactions et des prochains blocs.
 
@@ -1494,13 +1494,13 @@ En mode élagué, le nœud conserve uniquement une fenêtre récente de ces fich
 
 Pour pouvoir revenir en arrière lors d’une réorganisation, Core enregistre, parallèlement à chaque fichier `blk`, un fichier `revNNNNN.dat` dans `blocks/`. Ce fichier contient les informations nécessaires pour défaire l’effet d’un bloc sur l’UTXO set : pour chaque sortie consommée par le bloc, on stocke l’état antérieur de l’UTXO correspondant (montant, script, hauteur...). En cas d’abandon de blocs, le nœud peut ainsi reconstituer l’état précédent rapidement sans rescanner toute la chaîne.
 
-![Image](assets/fr/100.webp)
+![Capture de l’application Fichiers d’Umbrel dans le dossier blocks : le dossier index et les fichiers d’annulation rev*.dat d’environ 20 Mo chacun.](assets/fr/100.webp)
 
 #### Index des blocs (blocks/index)
 
 Rechercher un bloc directement dans les fichiers plats serait trop long. Core maintient donc une base de données [LevelDB](https://planb.academy/resources/glossary/leveldb) dans `blocks/index/` qui répertorie, pour chaque bloc connu, des métadonnées comme le hash, la hauteur, le statut de validation, le fichier `blk` et l’offset où il se trouve. Lorsqu’un pair demande un bloc, ou lorsqu’un composant interne doit accéder à un bloc précis, cet index permet un accès rapide. Sans cet index, cela demanderai bien trop d'opérations.
 
-![Image](assets/fr/101.webp)
+![Capture de l’application Fichiers d’Umbrel dans blocks/index : les fichiers LevelDB de l’index des blocs (.ldb, .log, MANIFEST, CURRENT, LOCK).](assets/fr/101.webp)
 
 #### Index facultatifs (indexes/)
 
@@ -1512,15 +1512,15 @@ Certains index sont optionnels et désactivés par défaut, car ils augmentent l
 
 Le modèle UTXO (*Unspent Transaction Output*) est la représentation comptable de Bitcoin : chaque sortie non dépensée est une "pièce" disponible qui pourra servir d’entrée à une future transaction. 
 
-![Image](assets/fr/102.webp)
+![Schéma : une transaction dépense un input de 250 000 sats déverrouillé par scriptSig et crée des outputs de 150 000 et 100 000 sats verrouillés par scriptPubKey.](assets/fr/102.webp)
 
 L’ensemble de toutes ces pièces à un instant T constitue l’UTXO set : une grosse liste de toutes les pièces disponibles maintenant. C’est cet état que le nœud consulte pour décider si une transaction dépense des unités légitimes et non déjà utilisées dans une transaction antérieure (pour éviter la double dépense).
 
-![Image](assets/fr/103.webp)
+![Exemple d’UTXO set en JSON : chaque entrée donne son txid:vout, son montant, son scriptPubKey, la hauteur du bloc de création et un indicateur coinbase.](assets/fr/103.webp)
 
 L’UTXO set est conservé dans le dossier `chainstate/` sous la forme d’une base LevelDB compacte. Chaque pièce associe une clé dérivée du hash de la transaction et de l’index de sortie, à une valeur contenant : le montant, le `scriptPubKey` de verrouillage, la hauteur du bloc de création et un indicateur [coinbase](https://planb.academy/resources/glossary/coinbase-transaction).
 
-![Image](assets/fr/104.webp)
+![Capture de l’application Fichiers d’Umbrel dans le dossier chainstate : les fichiers .ldb de la base LevelDB qui contient l’UTXO set.](assets/fr/104.webp)
 
 Le nœud maintient un cache mémoire au-dessus de LevelDB afin d’absorber les lectures/écritures fréquentes. Le paramètre `dbcache` permet de modifier la taille de ce cache : plus il est grand, plus l’IBD et la validation courante bénéficient d’accès mémoire, au prix d’une consommation RAM plus grande. Lorsqu'un nouveau bloc est trouvé par un mineur, le nœud supprime de l'UTXO set les sorties dépensées (consommées) par les transactions incluses dans le bloc et ajoute les sorties nouvellement créées.
 
@@ -1528,7 +1528,7 @@ Théoriquement, on pourrait valider une transaction en rescannant l’historique
 
 Notons que L'UTXO set est souvent au cœur d'inquiétudes sur la décentralisation de Bitcoin, car sa taille augmente naturellement très rapidement. Cette hausse s’explique notamment par l’augmentation du prix du bitcoin, qui encourage la fragmentation des pièces, ainsi que par l’adoption croissante du système : plus il y a d’utilisateurs, plus la demande en UTXOs est importante.
 
-![Image](assets/fr/105.webp)
+![Graphique : croissance de l’UTXO set en nombre, de 2009 à 2025, hausse régulière puis bond en 2023–2024 jusqu’à environ 190 millions avant un léger recul.](assets/fr/105.webp)
 
 La croissance de l'UTXO set découle également de la structure des transactions de paiement simples sur Bitcoin. En effet, lorsque vous effectuez un paiement, vous consommez un seul UTXO en entrée et créez en sortie 2 nouveaux UTXOs (l’un pour le paiement et l’autre pour le change). Enfin, une heuristique d’analyse de chaîne, appelée [CIOH](https://planb.academy/resources/glossary/cioh) (*Common Input Ownership Heuristic*), est une incitation supplémentaire à éviter la consolidation de pièces.
 
@@ -1573,7 +1573,7 @@ Plusieurs autres fichiers au même niveau que `blocks/`, `chainstate/` et `index
 - `.lock` est le verrou du répertoire de données, qui empêche plusieurs instances d’écrire simultanément dans le même datadir ;
 - `guisettings.ini.bak` est la sauvegarde automatique des paramètres de la GUI (*Bitcoin Qt*) lorsque l’option `-resetguisettings` est utilisée.
 
-Comme nous l’avons vu dans les premières parties de ce cours BTC 202, Bitcoin Core est à la fois un logiciel de nœud Bitcoin et un logiciel de gestion de portefeuille. Cependant, ce n’est pas forcément la solution que je vous recommande pour gérer vos portefeuilles, car son interface reste sommaire et ses fonctionnalités limitées en comparaison de logiciels modernes comme Sparrow ou Liana. Core inclut donc également des fichiers destinés à gérer vos éventuels portefeuilles :
+Comme nous l’avons vu dans les premières parties de ce cours BTC 202, Bitcoin Core est à la fois un logiciel de nœud Bitcoin et un logiciel de gestion de portefeuille. Cependant, ce n’est pas forcément la solution que je vous recommande pour gérer vos portefeuilles, car son interface reste sommaire et ses fonctionnalités limitées en comparaison de logiciels modernes comme Sparrow ou Electrum. Core inclut donc également des fichiers destinés à gérer vos éventuels portefeuilles :
 
 - `wallets/` est le répertoire par défaut qui héberge un ou plusieurs portefeuilles ;
 - `wallets/<name>/wallet.dat` est la base SQLite du portefeuille (clés, descriptors, métadonnées de transactions...) ;
@@ -1666,11 +1666,11 @@ Comprendre cette séparation est très important : si une transaction ne respe
 Tout d’abord, il est important de distinguer clairement les 2 types de connexions qu’un nœud Bitcoin peut avoir :
 - Les connexions sortantes, qui sont initiées par notre nœud vers un autre nœud ;
 
-![Image](assets/fr/106.webp)
+![Schéma : notre nœud (orange) ouvre des connexions sortantes, des flèches partant de lui vers quatre nœuds du réseau.](assets/fr/106.webp)
 
 - Les connexions entrantes, qui sont initiées par un autre nœud vers le nôtre.
 
-![Image](assets/fr/107.webp)
+![Schéma : connexions entrantes, quatre nœuds du réseau ouvrent des connexions vers notre nœud (orange), flèches pointant vers lui.](assets/fr/107.webp)
 
 Ces deux types de connexions peuvent tout à fait échanger les mêmes données dans les deux sens ; il ne s’agit pas d’une limitation du sens du flux, mais uniquement d’une différence dans l’initiateur de la connexion. Du point de vue de notre nœud, les connexions sortantes sont généralement considérées comme plus sûres, car c’est nous qui en prenons l’initiative et choisissons précisément à quel nœud nous connecter, ce qui rend peu probable que cette connexion soit malveillante. Par défaut, Bitcoin Core maintient 10 connexions sortantes (8 "*full-relay*" + 2 "*block-relay-only*").
 
@@ -1690,7 +1690,7 @@ Niveau réseau, on a également :
 - `fixedseeds` : Autorise l’usage des *seed nodes* (liste d'adresses hardcodées) si les _DNS seeds_ échouent ou sont désactivés (par défaut : `1`) ;
 - `dns` : Autorise les résolutions DNS en général (par exemple pour `-addnode`/`-seednode`/`-connect`).
 
-Par défaut, votre nœud communique sur le clearnet, Tor et I2P. Cela implique que les pairs avec lesquels il se connecte en clearnet peuvent voir votre adresse IP publique, et que votre ISP (fournisseur d’accès à Internet) pourra probablement détecter que vous exploitez un nœud Bitcoin (même si [P2P Transport V2](https://planb.academy/resources/glossary/p2p-transport-v2) complique l’écoute passive par un FAI). Ce n’est pas nécessairement problématique, mais si vous souhaitez éviter toute fuite de ces informations, vous pouvez connecter votre nœud exclusivement via Tor.
+Par défaut, votre nœud communique sur le clearnet, et sur Tor ou I2P uniquement si un routeur Tor ou I2P est en cours d’exécution et configuré à cet effet. Cela implique que les pairs avec lesquels il se connecte en clearnet peuvent voir votre adresse IP publique, et que votre ISP (fournisseur d’accès à Internet) pourra probablement détecter que vous exploitez un nœud Bitcoin (même si [P2P Transport V2](https://planb.academy/resources/glossary/p2p-transport-v2) complique l’écoute passive par un FAI). Ce n’est pas nécessairement problématique, mais si vous souhaitez éviter toute fuite de ces informations, vous pouvez connecter votre nœud exclusivement via Tor.
 
 Pour être entièrement sous Tor, vous devez forcer Bitcoin Core à utiliser uniquement ce réseau et à créer un service caché pour les connexions entrantes (si vous voulez les activez). Dans le `bitcoin.conf`, il faut ajouter cette configuration : 
 - `onlynet=onion`,
@@ -1725,7 +1725,7 @@ Voici les paramètres de base que vous pouvez modifier sur votre `bitcoin.conf` 
 
 - `blocksonly=1` : Désactive l’acceptation et la retransmission de transactions non confirmées reçues des pairs (sauf permissions spéciales). Le nœud ne télécharge et n’annonce plus que des blocs. Les transactions créées localement peuvent encore être diffusées (pour utiliser votre nœud avec vos logiciels de portefeuille). Cela réduit fortement la bande passante et les besoins en RAM au prix d’une utilité moindre pour le relais et d'une méconnaissance totale de la mempool.
 
-- `minrelaytxfee=<n>` : Taux de frais minimal (en BTC/kvB) en-dessous duquel les transactions ne sont pas acceptées dans la mempool du nœud et pas relayées aux pairs (défaut : `0.00001` = 1 sat/vB). Plus cette valeur est élevée, plus votre nœud filtre agressivement les transactions à bas frais.
+- `minrelaytxfee=<n>` : Taux de frais minimal (en BTC/kvB) en-dessous duquel les transactions ne sont pas acceptées dans la mempool du nœud et pas relayées aux pairs (défaut : `0.000001` = 0,1 sat/vB depuis Bitcoin Core 29.1, `0.00001` = 1 sat/vB auparavant). Plus cette valeur est élevée, plus votre nœud filtre agressivement les transactions à bas frais.
 
 - `mempoolfullrbf=1` : Accepter les transactions RBF même sans signalisation explicite de RBF dans la transaction remplacée. Avec cette politique dite "*full-RBF*", une transaction offrant un taux de frais supérieur peut en remplacer une autre en mempool si les autres conditions de remplacement sont satisfaites.
 
@@ -1759,7 +1759,7 @@ Pour rappel : toutes ces règles de relais n’ont aucune incidence sur la valid
 
 ### Wallets
 
-Vous pouvez aussi ajuster, dans le fichier `bitcoin.conf`, la façon dont vos portefeuilles sont gérés. Si vous n’utilisez pas de wallet directement dans Core, mais plutôt un logiciel de gestion externe comme Sparrow ou Liana, ces paramètres auront peu d’importance :
+Vous pouvez aussi ajuster, dans le fichier `bitcoin.conf`, la façon dont vos portefeuilles sont gérés. Si vous n’utilisez pas de wallet directement dans Core, mais plutôt un logiciel de gestion externe comme Sparrow ou Electrum, ces paramètres auront peu d’importance :
 
 - `addresstype=<legacy|p2sh-segwit|bech32|bech32m>` : Définit le format des adresses générées par le portefeuille pour la réception.
 
@@ -1835,7 +1835,7 @@ Le fichier de configuration vous permet également d’ajuster les paramètres l
 
 Enfin, le `bitcoin.conf` vous permet aussi de configurer les paramètres d’accès à votre nœud. Soyez prudent avec ces réglages, surtout si vous débutez : ne les modifiez pas sans en comprendre parfaitement les implications, au risque d’introduire des vulnérabilités.
 
-- `server=1` : Active le serveur JSON-RPC. Indispensable si vous pilotez `bitcoind` via `bitcoin-cli` ou une application tierce. À désactiver (`0`) sur un nœud purement validant qui n’expose aucune API, ou qui utilise déjà un serveur Electrum.
+- `server=1` : Active le serveur JSON-RPC. Indispensable si vous pilotez `bitcoind` via `bitcoin-cli` ou une application tierce. À désactiver (`0`) sur un nœud purement validant qui n’expose aucune API et n’alimente pas de serveur Electrum.
 
 - `rpcbind=<addr>[:port]` : Adresse/port d’écoute du serveur RPC. Par défaut, l’écoute se fait seulement en local (`127.0.0.1` et `::1`). Ce paramètre est ignoré si `rpcallowip` n’est pas aussi défini. Servez-vous en pour borner explicitement l’interface.
 
@@ -1845,7 +1845,7 @@ Enfin, le `bitcoin.conf` vous permet aussi de configurer les paramètres d’acc
 
 - `rpcauth=<USERNAME>:<SALT>$<HASH>` : Méthode recommandée d’authentification RPC (mot de passe haché). Permet plusieurs entrées et évite de stocker un secret en clair.
 
-- `rpccookiefile=<path>` : Chemin du cookie d’authentification (par défaut : fichier `.cookie` sous le `datadir/`). C'est utilisé pour l’accès local d'un même utilisateur sans gérer de mots de passe persistants. Par exemple, vous pouvez l'utiliser pour connecter le logiciel de gestion de portefeuille Liana à votre Bitcoin Core sur la même machine.
+- `rpccookiefile=<path>` : Chemin du cookie d’authentification (par défaut : fichier `.cookie` sous le `datadir/`). C'est utilisé pour l’accès local d'un même utilisateur sans gérer de mots de passe persistants. Par exemple, vous pouvez l'utiliser pour connecter le logiciel de gestion de portefeuille Sparrow à votre Bitcoin Core sur la même machine.
 
 - `rpcuser=<user>` / `rpcpassword=<pw>` : Authentification RPC classique avec mot de passe en clair. À éviter au profit de `rpcauth` ou du cookie.
 

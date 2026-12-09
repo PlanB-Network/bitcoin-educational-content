@@ -67,9 +67,9 @@ Un [nœud Lightning](https://planb.academy/resources/glossary/lightning-node) es
 * de créer et gérer des canaux de paiement bidirectionnels avec d’autres nœuds ;
 * d'échanger des messages avec l’ensemble du réseau Lightning.
 
-![Image](assets/fr/001.webp)
+![Logos des quatre principales implémentations Lightning : LND, Core Lightning, Eclair et Lightning Dev Kit.](assets/fr/001.webp)
 
-### Nœud vs. Wallet Lightning : une distinction importante
+### Nœud vs. portefeuille Lightning : une distinction importante
 
 Sur Bitcoin (on-chain), on parle de "*wallet*" pour désigner un logiciel qui gère vos [clés privées](https://planb.academy/resources/glossary/private-key), calcule votre solde à partir de vos [UTXOs](https://planb.academy/resources/glossary/utxo) et construit vos transactions. Ce [portefeuille](https://planb.academy/resources/glossary/wallet) peut s’appuyer sur votre propre nœud Bitcoin ou sur un nœud d'une autre personne, mais aujourd’hui, le rôle du nœud et celui du portefeuille on-chain sont clairement distincts.
 
@@ -89,17 +89,17 @@ Dans cette section, je vous propose un rappel rapide du fonctionnement de Lightn
 
 Le cœur du réseau Lightning repose sur les canaux de paiement bidirectionnels. Un canal peut être ouvert (c’est-à-dire créé), mis à jour au fil des transactions Lightning, puis finalement fermé. Du point de vue on-chain, un canal n’est rien d’autre qu’une [sortie](https://planb.academy/resources/glossary/output) [multisignature](https://planb.academy/resources/glossary/multisig) 2/2.
 
-![Image](assets/fr/002.webp)
+![Schéma : onchain, un canal est un output multisig 2-of-2 de 130 000 sats qui exige les clés d’Alice et de Bob pour être déverrouillé.](assets/fr/002.webp)
 
 Du point de vue de Lightning, il s’agit d’un canal de paiement disposant de [liquidités](https://planb.academy/resources/glossary/liquidity-lightning) réparties entre les deux participants.
 
-![Image](assets/fr/003.webp)
+![Schéma : vu depuis Lightning, le même canal répartit sa liquidité, 100 000 sats du côté d’Alice et 30 000 du côté de Bob.](assets/fr/003.webp)
 
 - **Ouverture d’un canal :**
 
 Deux nœuds décident d’ouvrir un canal. L’un d’eux engage des bitcoins dans une transaction on-chain appelée *transaction de funding*. Cette transaction crée une sortie reposant sur un [script](https://planb.academy/resources/glossary/script) multisignature 2-of-2, ce qui signifie que dépenser ces fonds sur Bitcoin nécessite la [signature](https://planb.academy/resources/glossary/digital-signature) des deux nœuds du canal. Avant de diffuser cette transaction, la partie qui apporte les fonds demande à l’autre de signer une *transaction de retrait*, non publiée on-chain, mais qui lui permet de récupérer ses fonds en cas de problème.
 
-![Image](assets/fr/004.webp)
+![Transaction de financement : Alice dépense 0,002 BTC, bloque 0,0013 BTC dans un multisig 2-of-2 et récupère 0,0007 BTC de change.](assets/fr/004.webp)
 
 - **Transactions d’engagement :**
 
@@ -109,13 +109,13 @@ L’état du canal (c’est-à-dire la répartition des sats entre A et B) est r
 
 L’idée importante ici est qu’il existe en permanence une transaction Bitcoin signée, non diffusée on-chain, conservée par les nœuds, et qui permet de redistribuer les sats de chacun selon les paiements opérés sur le Lightning Network.
 
-![Image](assets/fr/005.webp)
+![Après qu’Alice a payé 30 000 sats à Bob, une nouvelle transaction d’engagement répartit les 0,0013 BTC : 0,001 à Alice, 0,0003 à Bob.](assets/fr/005.webp)
 
 - **Fermeture de canal :**
 
 Un canal peut être fermé proprement via une fermeture coopérative, lorsque les deux parties s’accordent sur l’état final du canal, ou de manière unilatérale (une fermeture forcée) si l’un des participants cesse de coopérer ou devient injoignable. Dans tous les cas, la fermeture prend la forme d’une transaction on-chain qui dépense la sortie 2/2 et répartit les fonds entre les participants selon le dernier état valide du canal.
 
-![Image](assets/fr/006.webp)
+![Fermeture du canal : la dernière transaction d’engagement, 0,001 BTC à Alice et 0,0003 BTC à Bob, est diffusée sur la blockchain.](assets/fr/006.webp)
 
 Lightning fonctionne ainsi comme une couche secondaire ancrée sur Bitcoin : seuls certains événements (l’ouverture et la fermeture des canaux) apparaissent sur la blockchain principale. Les paiements intermédiaires restent off-chain.
 
@@ -129,7 +129,7 @@ Un canal ne sert pas uniquement aux paiements entre deux nœuds : il s’inscrit
 
 Chaque nœud connaît, via le protocole de [gossip](https://planb.academy/resources/glossary/gossip), une carte de ce réseau : quels canaux existent, quels nœuds sont connectés par un canal bidirectionnel, et quelles capacités sont publiées. Pour envoyer un paiement à un destinataire sans canal direct, votre nœud calcule un itinéraire composé de plusieurs sauts : votre nœud → nœud X → nœud Y → nœud destinataire. À chaque saut, le paiement transite dans un canal qui doit disposer de suffisamment de liquidité dans le sens du paiement.
 
-![Image](assets/fr/007.webp)
+![Schéma d’un paiement de 40 000 sats routé en trois sauts, chaque canal ayant besoin d’assez de liquidité dans le sens du paiement.](assets/fr/007.webp)
 
 La liquidité d’un canal n’est donc pas symétrique : un côté peut être très chargé tandis que l’autre est presque vide. La gestion de cette liquidité, c'est-à-dire savoir où se trouvent les sats et dans quel sens ils peuvent circuler, constitue l’un des aspects les plus importants de l’exploitation d’un nœud Lightning. Nous aborderons cela en détail dans les chapitres pratiques à venir.
 
@@ -137,7 +137,7 @@ La liquidité d’un canal n’est donc pas symétrique : un côté peut être t
 
 Pour permettre aux paiements de transiter par des nœuds intermédiaires sans nécessiter de confiance, Lightning utilise des [contrats intelligents](https://planb.academy/resources/glossary/smart-contract) appelés *[HTLC](https://planb.academy/resources/glossary/htlc)* (*Hashed Time-Locked Contracts*). Pour faire simple, un HTLC conditionne le transfert de fonds à la révélation d’un secret et intègre une contrainte temporelle permettant de protéger l’expéditeur en cas d’échec de la transaction. Chaque paiement est donc soumis à la présentation d’une préimage (un secret dont le [hachage](https://planb.academy/resources/glossary/hash-function) correspond à une valeur convenue). Si le destinataire final fournit cette préimage, il peut réclamer les fonds, ce qui permet en cascade à chaque nœud intermédiaire de récupérer les siens.
 
-![Image](assets/fr/008.webp)
+![Schéma d’une route HTLC : 40 000 sats avancent de saut en saut sous condition de r, et le secret s revient pour que chaque nœud soit payé.](assets/fr/008.webp)
 
 Je vous épargne les détails techniques du fonctionnement des HTLCs, car ils ne sont pas indispensables dans le cadre de ce cours. Vous en trouverez une explication approfondie dans la formation théorique LNP 201. Retenez simplement que les HTLCs permettent d’effectuer des échanges atomiques (*atomic swaps*) : soit le transfert aboutit entièrement et personne n’est lésé dans le routage, soit il échoue et chaque participant récupère ses fonds initiaux. Il n’existe pas d’entre-deux possible.
 
@@ -149,25 +149,25 @@ Tout comme pour Bitcoin, il existe plusieurs implémentations du protocole Light
 
 LND est une implémentation complète du protocole Lightning, écrite en Go et développée par Lightning Labs.
 
-![Image](assets/fr/009.webp)
+![Logo de LND, l’implémentation Lightning développée par Lightning Labs.](assets/fr/009.webp)
 
 #### Core Lightning (*CLN*)
 
 Core Lightning (anciennement *C-Lightning*) est l’implémentation développée par Blockstream. Elle est écrite en C, avec certains composants en Rust.
 
-![Image](assets/fr/010.webp)
+![Logo de Core Lightning, l’implémentation Lightning développée par Blockstream.](assets/fr/010.webp)
 
 #### Eclair
 
 Eclair est une implémentation écrite en Scala et développée par l’entreprise française ACINQ. ACINQ exploite l’un des plus importants nœuds de routage du réseau Lightning avec Eclair, et utilise cette implémentation comme base logicielle pour ses propres produits, comme l’application Phoenix.
 
-![Image](assets/fr/011.webp)
+![Logo d’Eclair, l’implémentation Lightning développée par ACINQ.](assets/fr/011.webp)
 
 #### LDK (*Lightning Development Kit*)
 
 LDK (*Lightning Development Kit*) est un kit de développement en Rust, maintenu par Spiral (Block, ex-Square). Ce n’est pas un daemon prêt à l’emploi comme LND ou CLN, mais une bibliothèque destinée aux développeurs souhaitant intégrer Lightning directement dans leurs applications.
 
-![Image](assets/fr/012.webp)
+![Logo de LDK, Lightning Dev Kit, la bibliothèque Lightning maintenue par Spiral.](assets/fr/012.webp)
 
 Dans ce cours LNP 202, nous nous concentrerons principalement sur LND, car il s’agit de l’implémentation la plus utilisée dans les solutions clé en main destinées aux particuliers, comme Umbrel.
 
@@ -179,6 +179,8 @@ https://planb.academy/courses/34bd43ef-6683-4a5c-b239-7cb1e40a4aeb
 ## Pourquoi exploiter son propre nœud Lightning ?
 <chapterId>421db24e-511c-41ed-ad68-69b0662042ea</chapterId>
 
+### Garde et souveraineté
+
 Répondre à cette question est assez simple, puisqu’elle est rhétorique : sans son propre nœud, on n’utilise plus réellement Lightning, mais seulement l’illusion de Lightning au travers de l’infrastructure d’une entreprise.
 
 Utiliser un portefeuille Lightning custodial signifie que les bitcoins appartiennent techniquement à l’entreprise qui opère le nœud. Vous ne détenez pas les clés privées et vous ne contrôlez pas les canaux. Votre solde de portefeuille n’est qu’une ligne dans la base de données d’un prestataire. C’est certes très pratique pour les débutants, l’expérience utilisateur est souvent fluide, mais la question de fond est la suivante : quel est l’intérêt de se donner la peine d’utiliser Bitcoin et Lightning si l’on renonce précisément à ce qui les distingue des monnaies étatiques et des banques ?
@@ -189,11 +191,15 @@ Les deux principales propositions de valeur de Bitcoin sont la souveraineté mon
 
 *Satoshi Nakamoto, Bitcoin White Paper.*
 
+### Les inconvénients concrets des portefeuilles custodiaux
+
 Au-delà de la philosophie, les inconvénients plus concrets pour vous sont les suivants. D’abord, vous n’avez aucun moyen de vérifier que l’entreprise détient réellement les bitcoins correspondant aux soldes affichés. Elle peut fonctionner en réserve fractionnaire, être victime d’un piratage, faire faillite ou disparaître purement et simplement. Vous êtes alors un créancier parmi d’autres, sans garantie effective de récupération de vos fonds.
 
 Ensuite, l’entreprise est soumise à des risques réglementaires : injonctions, gel de fonds, demandes de blocage d’utilisateurs ou de transactions, surveillance renforcée, voire interdiction pure et simple d’activité dans certaines juridictions. Chaque contrainte qui pèse sur le prestataire se répercute mécaniquement sur vous.
 
 Sur le plan de la confidentialité, la situation n’est pas meilleure. Un opérateur custodial voit l’ensemble de vos flux : montants, fréquences, destinataires, soldes, habitudes de dépenses. Combinées à des informations données par l'application et éventuellement à l’analyse de chaîne sous-jacente sur Bitcoin, ces informations peuvent permettre de dresser un profil très précis de votre activité financière. Là encore, on s’éloigne totalement de l’objectif de réduction de la surveillance financière que permet Bitcoin.
+
+### Exploiter son propre nœud aujourd'hui
 
 La bonne nouvelle, c’est qu’aujourd’hui, exploiter son propre nœud Lightning n’est plus réservé à des experts techniques, comme ça pouvait être le cas à la fin des années 2010. Il existe des solutions relativement simples à mettre en place pour les particuliers que nous allons détailler dans le prochain chapitre.
 
@@ -209,7 +215,7 @@ La première solution consiste tout simplement à ne pas utiliser Lightning de m
 
 Le principe est le suivant : vos fonds restent en Bitcoin on-chain ou sur Liquid, dans un portefeuille dont vous détenez les clés de manière classique. Lorsque vous scannez une invoice Lightning, le portefeuille envoie une transaction (on-chain ou Liquid) vers un service d'atomic swap. Ce service se charge ensuite de réaliser le paiement Lightning depuis son propre nœud, en échange de vos bitcoins reçus on-chain ou via Liquid. En pratique, vous n’avez donc pas de canaux Lightning à gérer, mais vous pouvez tout de même régler des invoices Lightning.
 
-![Image](assets/fr/013.webp)
+![Schéma : Aqua et BULL Wallet détiennent les fonds onchain ou sur Liquid et paient en Lightning via un service de swap.](assets/fr/013.webp)
 
 L’avantage majeur de cette approche, par rapport à un portefeuille Lightning custodial classique, est que vous restez en possession de vos fonds à 100 % à chaque instant. Les bitcoins sont dans votre portefeuille on-chain ou Liquid, avec votre propre [phrase mnémonique](https://planb.academy/resources/glossary/seed). Même pendant le swap, vous restez en possession de vos fonds, car le swap est atomique. Il repose sur un mécanisme cryptographique qui garantit qu’il n’existe que deux issues possibles : soit le swap réussit entièrement, soit il échoue et le service ne peut pas s’approprier vos fonds.
 
@@ -229,7 +235,7 @@ La deuxième catégorie de solutions repose sur les nœuds Lightning embarqués 
 
 L’idée est simple : l’application exécute en réalité un nœud Lightning, mais toutes les opérations complexes sont gérées automatiquement en arrière-plan. Vous disposez d’une interface de "*wallet Lightning*" avec une phrase mnémonique pour la sauvegarde, vous voyez un solde et vous payez des invoices, mais vous ne gérez ni canaux, ni liquidité, ni la plupart des paramètres.
 
-![Image](assets/fr/014.webp)
+![Écran d’accueil d’un portefeuille mobile avec un nœud Lightning intégré : solde de 0 sat et une flèche vers le bouton Receive.](assets/fr/014.webp)
 
 Ces solutions sont toujours self-custodiales. Les clés qui contrôlent les fonds sont générées et stockées sur votre téléphone, et la sauvegarde passe par une seed ou un mécanisme équivalent. Vous n’êtes pas simplement titulaire d’un compte chez un prestataire, vous possédez réellement des bitcoins verrouillés dans des canaux qui vous appartiennent et ne peuvent pas vous être volés.
 
@@ -284,6 +290,8 @@ Vous êtes un utilisateur intermédiaire ou avancé, prêt à investir du temps 
 ## Installer LND avec Umbrel
 <chapterId>a0014bf3-1bd3-4311-b15b-5ef2354ec744</chapterId>
 
+### Installer l'application Lightning Node
+
 Maintenant que nous avons revu les bases de Lightning et les solutions disponibles, il est temps de passer à la pratique. Pour suivre ce cours, vous aurez besoin d’un nœud Bitcoin synchronisé sur Umbrel. Cette formation LNP 202 est la continuité de BTC 202 ; si vous n’avez pas encore de nœud Bitcoin, je vous invite à suivre cette autre formation avant de revenir ici une fois votre nœud synchronisé. Je vous recommande vivement de la consulter, car je ne reviendrai pas en détail sur son fonctionnement, sa configuration, ni sur les mesures de sécurité à appliquer.
 
 https://planb.academy/courses/3cd9cb94-82e8-417a-9c5a-02afc2589426
@@ -292,19 +300,21 @@ Dans ce premier chapitre, nous allons voir comment installer LND sur votre Umbre
 
 Depuis la page d’accueil, ouvrez l’`App Store` situé en bas de l’interface.
 
-![Image](assets/fr/015.webp)
+![Accueil d’Umbrel avec l’App Store ouvert sur l’onglet Discover, point de départ pour installer l’application Lightning Node.](assets/fr/015.webp)
 
 Dans la barre de recherche, saisissez `Lightning Node`, puis cliquez sur l’application.
 
-![Image](assets/fr/016.webp)
+![Recherche de lightning node dans l’App Store d’Umbrel, avec l’application Lightning Node en tête des résultats.](assets/fr/016.webp)
 
 Cliquez ensuite sur le bouton `Install` pour lancer l’installation.
 
-![Image](assets/fr/017.webp)
+![Page de l’application Lightning Node dans l’App Store d’Umbrel, avec le bouton Install en haut à droite.](assets/fr/017.webp)
+
+### Créer votre nœud
 
 Depuis la page d’accueil, cliquez sur l’application pour l’ouvrir, puis sélectionnez `Setup a new node`.
 
-![Image](assets/fr/018.webp)
+![Fenêtre d’accueil de Lightning Node sur Umbrel avec le bouton SETUP A NEW NODE, sous l’option de restauration d’un ancien nœud.](assets/fr/018.webp)
 
 Une phrase mnémonique de 24 mots vous est donnée. Conservez-la précieusement dans un endroit sûr. Nous verrons plus en détail dans le prochain chapitre comment récupérer l’accès à votre nœud Lightning (c'est un processus beaucoup plus complexe que pour un simple portefeuille Bitcoin) mais retenez pour le moment que cette phrase joue un rôle crucial et doit être sauvegardée avec le plus grand soin.
 
@@ -312,13 +322,15 @@ https://planb.academy/tutorials/wallet/backup/backup-mnemonic-22c0ddfa-fb9f-4e3a
 
 Sauvegardez cette phrase de la même manière qu’une phrase mnémonique classique : sur un support physique (papier ou métal) stocké dans un endroit sécurisé, puis cliquez sur le bouton `NEXT`.
 
-![Image](assets/fr/019.webp)
+![Fenêtre Note down your secret words de Lightning Node affichant la seed LND de 24 mots, masqués, avec le bouton NEXT.](assets/fr/019.webp)
 
 Saisissez ensuite les mots de votre phrase afin de vérifier que vous les avez correctement notés.
 
-![Image](assets/fr/020.webp)
+![Fenêtre Enter your secret words de Lightning Node avec 24 champs vides pour ressaisir la seed dans l’ordre et la vérifier.](assets/fr/020.webp)
 
 Un message d’avertissement vous rappellera que l’application est en version bêta et que le Lightning Network demeure une technologie expérimentale. Évidemment, n’engagez jamais sur votre nœud Lightning des montants que vous n’êtes pas prêt à perdre.
+
+### Découvrir le tableau de bord
 
 Vous arriverez ensuite sur l’interface principale de votre nœud Lightning. Sur la gauche, vous trouverez votre portefeuille Bitcoin on-chain hébergé sur votre nœud. C'est celui qui a été généré à partir de la phrase de 24 mots que vous venez de sauvegarder.
 
@@ -329,11 +341,13 @@ Sur la droite, vous verrez plusieurs informations importantes concernant votre n
 - Le total de vos liquidités sortantes, c’est-à-dire ce que vous pouvez théoriquement dépenser sur Lightning ;
 - Le total de vos liquidités entrantes, c’est-à-dire ce que vous pouvez théoriquement recevoir sur Lightning.
 
-![Image](assets/fr/021.webp)
+![Tableau de bord de Lightning Node sur Umbrel : portefeuille Bitcoin, portefeuille Lightning et résumé des pairs, canaux, max send et max receive.](assets/fr/021.webp)
+
+### Personnaliser votre nœud
 
 Nous allons commencer par personnaliser notre nœud. Cliquez sur les trois petits points en haut à droite de l’interface, puis sur `Advanced Settings`. Dans le sous-menu `Personalization`, vous pouvez définir un nom public pour votre nœud (évitez d’utiliser votre véritable nom) et choisir sa couleur.
 
-![Image](assets/fr/046.webp)
+![Advanced Settings de Lightning Node sur Umbrel : section Personalization pour définir le nom du nœud, ici LNP202-NODE, et sa couleur.](assets/fr/046.webp)
 
 Cliquez ensuite sur le bouton vert `SAVE AND RESTART` afin de redémarrer votre nœud et appliquer ces modifications.
 
@@ -354,7 +368,7 @@ Sur un nœud Lightning, il ne suffit pas de sauvegarder la seed et d’espérer 
 
 Lorsque vous initialisez LND, vous recevez une seed de 24 mots. Il s’agit d’un format spécifique à LND appelé "*aezeed*". Ce n’est pas une seed BIP39 classique, même si elle lui ressemble beaucoup. À partir de cette seed, LND dérive les clés privées de votre portefeuille on-chain associé au nœud Lightning, c’est-à-dire les adresses dans lesquelles vous pouvez recevoir ou vers lesquelles vous pouvez rapatrier des bitcoins suite à des fermetures de canaux.
 
-![Image](assets/fr/019.webp)
+![Fenêtre Note down your secret words de Lightning Node affichant la seed LND de 24 mots, masqués, avec le bouton NEXT.](assets/fr/019.webp)
 
 Cette seed permet donc de recréer le portefeuille on-chain associé à votre nœud et de retrouver les fonds qui ont déjà été rapatriés on-chain (par exemple après une fermeture de canal). En revanche, la seed seule ne suffit pas à restaurer vos canaux Lightning encore ouverts, car elle ne contient pas les informations nécessaires sur l'état de vos canaux.
 
@@ -435,7 +449,7 @@ https://planb.academy/tutorials/wallet/backup/backup-mnemonic-22c0ddfa-fb9f-4e3a
 
 Maintenant que vous avez compris le fonctionnement théorique, passons à la pratique. Depuis votre application `Lightning Node` (qui correspond en réalité à LND), cliquez en haut à droite sur les trois petits points.
 
-![Image](assets/fr/022.webp)
+![Menu de Lightning Node sous les trois points : Download channel backup file, avec les options Automatic backups et Backup over Tor activées.](assets/fr/022.webp)
 
 Trois éléments nous intéressent ici pour la sauvegarde :
 - Vérifiez que l’option `Automatic backups` est bien activée. C’est elle qui permet d’envoyer automatiquement votre SCB chiffré aux serveurs d’Umbrel.
@@ -465,7 +479,7 @@ Le mécanisme de pénalité ne fonctionne que si la partie lésée est en mesure
 * de déterminer si cette transaction correspond au dernier état valide ou à un état révoqué ;
 * en cas d’état révoqué, de diffuser à temps la transaction de justice qui utilise la clé de révocation pour récupérer l’intégralité des fonds avant l’expiration du timelock.
 
-![Image](assets/fr/023.webp)
+![Chaque transaction d’engagement paie son diffuseur après un timelock, ou le pair immédiatement avec la clé de révocation si elle est ancienne.](assets/fr/023.webp)
 
 Dans un scénario idéal, votre nœud Lightning est en ligne 24/7, synchronisé, et surveille la blockchain en continu. Il peut alors, à lui seul, détecter une tentative de triche et réagir. Mais en pratique, un nœud Lightning personnel peut s’éteindre, notamment en cas de coupure prolongée d’électricité ou de connexion internet.
 
@@ -482,7 +496,7 @@ Le fonctionnement d’une watchtower est conçu pour minimiser les informations 
 
 Comme le TXID transmis à la watchtower est incomplet, celle-ci ne peut pas déchiffrer la transaction de justice. En revanche, elle peut surveiller la blockchain à la recherche d’un TXID qui correspond à la partie qu’elle possède. Si elle détecte une telle transaction, elle tente alors d’utiliser le TXID complet de cette transaction pour déchiffrer votre transaction de pénalité. Si le déchiffrement réussit, elle sait qu’il s’agit d’une tentative de triche et publie immédiatement, à votre place, la transaction de justice.
 
-![Image](assets/fr/024.webp)
+![Votre nœud confie à la watchtower une transaction de révocation chiffrée ; si une fraude apparaît onchain, elle la déchiffre et la diffuse.](assets/fr/024.webp)
 
 La watchtower n’a donc aucune visibilité sur les détails de vos canaux : ni l’identité de vos pairs, ni les soldes, ni la structure des transactions. Elle ne voit que des paquets chiffrés. La seule information qu’elle peut déduire est le rythme de mise à jour de vos canaux, puisqu’elle reçoit un paquet à chaque nouvel état, mais sans pouvoir en connaître le contenu. En cas de triche, elle découvrira certes les informations du canal en déchiffrant la transaction de pénalité, mais au moins, vos sats seront sauvés.
 
@@ -520,25 +534,25 @@ Maintenant que nous disposons d’un service de watchtower altruiste, voyons com
 
 Depuis l’application `Lightning Node`, cliquez sur les trois points en haut à droite de l’interface, puis sélectionnez `Advanced Settings`.
 
-![Image](assets/fr/025.webp)
+![Menu de Lightning Node ouvert depuis les trois points en haut à droite, avec Advanced Settings parmi les options.](assets/fr/025.webp)
 
 Rendez-vous ensuite dans le menu `Watchtower`.
 
-![Image](assets/fr/026.webp)
+![Fenêtre Advanced Settings de l’application Lightning Node, avec la section Watchtower dans la liste.](assets/fr/026.webp)
 
 Activez l’option `Watchtower Client`, puis cliquez sur le bouton `SAVE AND RESTART NODE`. Patientez le temps que LND redémarre.
 
-![Image](assets/fr/027.webp)
+![Réglages Watchtower avec l’option Watchtower Client activée, un champ d’URI de watchtower vide et le taux de frais de sweep.](assets/fr/027.webp)
 
 Une fois le redémarrage terminé, retournez dans le même menu et renseignez l’identifiant de la watchtower altruiste de votre choix dans le champ prévu à cet effet. Cliquez ensuite sur le bouton `ADD` pour confirmer. Vous pouvez également ajuster le paramètre `Watchtower Client Sweep Fee Rate` : il s’agit du taux de frais que vous êtes prêt à payer pour une éventuelle transaction de justice diffusée par la watchtower. Inutile de choisir un taux excessivement élevé, mais évitez aussi un taux trop bas, au risque que la transaction de justice ne soit pas confirmée à temps.
 
 Redémarrez votre nœud à l’aide du bouton `SAVE AND RESTART NODE` afin d’appliquer ces modifications.
 
-![Image](assets/fr/028.webp)
+![Réglages Watchtower Client avec une URI de watchtower saisie dans le champ à côté d’ADD et le taux de frais de sweep fixé à 40 sat/vB.](assets/fr/028.webp)
 
 Si vous revenez dans ce même menu, vous pourrez constater que votre nœud Lightning est désormais protégé par la watchtower que vous venez d’ajouter.
 
-![Image](assets/fr/029.webp)
+![Réglages Watchtower Client listant la watchtower ajoutée sous WATCHTOWERS : le nœud est désormais protégé.](assets/fr/029.webp)
 
 Une watchtower altruiste est généralement suffisante, surtout si vous ne placez pas de montants trop importants sur votre nœud Lightning et si vous avez une bonne gestion de votre nœud (ne pas le laisser off trop longtemps). Pour renforcer encore votre sécurité, vous pouvez également en ajouter plusieurs en répétant ce même processus.
 
@@ -603,13 +617,13 @@ https://planb.academy/tutorials/node/lightning-network/amboss-37044cad-0f85-41eb
 
 Ici, je vous propose toutefois d’utiliser [l’outil Lightning Terminal de Lightning Labs](https://terminal.lightning.engineering/), qui fournit un classement (certes basé sur des critères en partie subjectifs) des nœuds Lightning jugés les plus pertinents pour ouvrir un canal.
 
-![Image](assets/fr/030.webp)
+![Page Explore de Lightning Terminal classant les nœuds Lightning par bons pairs, centralité, qualité entrante, capacité et âge.](assets/fr/030.webp)
 
 Le problème avec les très gros nœuds Lightning que l’on retrouve en tête de ce classement est que la plupart n’acceptent pas l’ouverture de canaux en dessous de montants très élevés. Beaucoup appliquent également des politiques strictes de gestion des pairs, ce qui peut conduire à la fermeture de votre canal. Par ailleurs, ces nœuds n’ont généralement aucun besoin de liquidité entrante au vu de leur nombre de connexions.
 
 Je vous conseille donc plutôt de descendre dans ce classement afin de trouver un nœud bien connecté, fiable et suffisamment central dans le graphe du réseau, sans être excessivement gros. Par exemple, j’ai ici identifié le nœud Lightning du site stacker.news, qui est très bien connecté, dispose de capacités importantes et occupe une position centrale dans le graphe du réseau.
 
-![Image](assets/fr/031.webp)
+![Profil Lightning Terminal du nœud stacker.news : capacité, âge, bons pairs, centralité, Node ID et bouton Open Channel.](assets/fr/031.webp)
 
 Une autre approche intéressante consiste à ouvrir un canal vers un nœud ayant besoin de liquidité entrante, comme un commerçant que vous connaissez, une association ou une communauté. Cette stratégie présente trois avantages :
 - L’entité choisie ayant besoin de liquidité entrante, elle sera logiquement moins incitée à fermer votre canal sans raison ;
@@ -624,45 +638,45 @@ Maintenant que nous avons identifié le nœud avec lequel ouvrir notre premier c
 
 Depuis l’interface principale de LND, repérez votre `Bitcoin Wallet`, puis cliquez sur le bouton `Deposit`. Une adresse de réception on-chain est alors générée : envoyez-y des sats. Le montant à transférer dépend de la capacité que vous souhaitez allouer à votre premier canal, mais gardez en tête qu’il faut envoyer légèrement plus que la capacité visée. Par exemple, si vous souhaitez ouvrir un canal de 500 000 sats, n’envoyez pas exactement 500 000 sats, mais un montant supérieur.
 
-![Image](assets/fr/032.webp)
+![Tableau de bord de Lightning Node avec un portefeuille Bitcoin vide et son bouton DEPOSIT, pour obtenir une adresse onchain et alimenter le nœud.](assets/fr/032.webp)
 
 Une fois la transaction diffusée, elle apparaît dans l’interface. Attendez qu’elle soit confirmée avant de procéder à l’ouverture du canal. Vous verrez une flèche vert à côté de celle-ci lorsque ce sera le cas.
 
-![Image](assets/fr/033.webp)
+![Tableau de bord de Lightning Node montrant le dépôt entrant dans le portefeuille Bitcoin, solde masqué, toujours 0 canal.](assets/fr/033.webp)
 
 Descendez sur l'interface principale, puis cliquez sur `+ OPEN CHANNEL`.
 
-![Image](assets/fr/034.webp)
+![Tableau de bord de Lightning Node défilé jusqu’au panneau Payment Channels vide et son bouton + OPEN CHANNEL.](assets/fr/034.webp)
 
 Renseignez le `Node ID` du nœud avec lequel vous souhaitez ouvrir un canal, indiquez le montant que vous voulez y bloquer, puis ajustez les frais de la transaction d’ouverture en fonction de l’état du marché des frais on-chain. Évidemment, assurez-vous de disposer, au préalable, d’un solde suffisant dans votre portefeuille on-chain LND.
 
 Une fois tous les paramètres complétés, cliquez sur le bouton `OPEN CHANNEL`.
 
-![Image](assets/fr/035.webp)
+![Fenêtre d’ouverture de canal : Node ID du pair, montant de 300 000 sats, curseur des frais de transaction, puis bouton OPEN CHANNEL.](assets/fr/035.webp)
 
 Patientez ensuite le temps que la transaction d’ouverture soit confirmée on-chain. Votre premier canal sera alors officiellement opérationnel : félicitations !
 
 On peut constater que, pour le moment, la liquidité du canal est à 100 % de mon côté : c’est normal, puisque c’est moi qui ai ouvert le canal. Au fil des paiements et du routage, cette répartition va évoluer, mais la capacité totale du canal restera toujours identique.
 
-![Image](assets/fr/036.webp)
+![Lightning Node sur Umbrel : le nouveau canal vers stacker.news affiche les 299 340 sats en Max Send et 0 sat en Max Receive.](assets/fr/036.webp)
 
 Maintenant que vous disposez d’un canal, vous pouvez effectuer vos premiers paiements sur Lightning, à condition que le nœud choisi soit correctement connecté au réseau. Nous verrons bien sûr, dans les chapitres suivants, comment mettre en place une méthode plus pratique pour payer des invoices Lightning depuis votre mobile. Mais pour l’instant, essayons d’effectuer un premier paiement directement depuis LND sur Umbrel.
 
 Pour cela, dans la section `Lightning Wallet`, cliquez sur le bouton `SEND`, puis collez l’invoice à régler.
 
-![Image](assets/fr/037.webp)
+![Lightning Node sur Umbrel : après un clic sur SEND dans le Lightning Wallet, un champ Paste Invoice vide apparaît.](assets/fr/037.webp)
 
 Le montant de l’invoice s’affiche. Validez le paiement en cliquant sur le bouton `SEND`.
 
-![Image](assets/fr/038.webp)
+![Lightning Node sur Umbrel : l’invoice collée indique un paiement de 5 000 sats, prêt à confirmer avec le bouton SEND.](assets/fr/038.webp)
 
 Si une route valide est trouvée, votre premier paiement Lightning devrait aboutir.
 
-![Image](assets/fr/039.webp)
+![Lightning Node sur Umbrel : une coche verte confirme que le paiement Lightning de 5 000 sats a été réglé.](assets/fr/039.webp)
 
 Si l’on observe ensuite la répartition des liquidités dans le canal, on voit que mon pair dispose désormais de 5 002 sats de son côté. Cela correspond aux 5 000 sats du paiement que je viens d’effectuer et qu’il a routé vers le nœud du destinataire. Les 2 sats supplémentaires représentent les frais de routage que j’ai payés, puisque le destinataire a bien reçu exactement 5 000 sats.
 
-![Image](assets/fr/040.webp)
+![Après le paiement, le canal stacker.news affiche 5 002 sats du côté du pair : les 5 000 sats plus 2 sats de frais.](assets/fr/040.webp)
 
 Pour améliorer la fiabilité de nos paiements, il sera évidemment nécessaire d’ouvrir d’autres canaux. En fonction de nos objectifs, nous devrons également trouver un moyen de disposer de liquidité entrante afin de pouvoir recevoir des paiements sur Lightning. Ce sera précisément le sujet de la prochaine partie.
 
@@ -732,23 +746,23 @@ https://planb.academy/tutorials/node/lightning-network/alby-hub-62e6356c-6a6d-41
 
 Ces logiciels peuvent tous être installés très facilement depuis l’App Store d’Umbrel. Comme je vous l’indiquais, nous allons utiliser ThunderHub ici, mais si vous souhaitez en tester un autre par la suite, la procédure sera similaire.
 
-![Image](assets/fr/041.webp)
+![Page de ThunderHub dans l’App Store d’Umbrel, avec le bouton Install en haut à droite.](assets/fr/041.webp)
 
 Umbrel vous fournit un mot de passe par défaut pour accéder à ThunderHub. Copiez-le : vous en aurez besoin juste après. Pensez également à l’enregistrer dans votre gestionnaire de mots de passe, car il vous sera demandé à chaque ouverture du logiciel.
 
-![Image](assets/fr/042.webp)
+![Fenêtre Umbrel Credentials for ThunderHub affichant le mot de passe par défaut à copier avant d’ouvrir l’application.](assets/fr/042.webp)
 
 Cliquez sur `Login`, puis collez le mot de passe fourni par Umbrel afin de vous connecter.
 
-![Image](assets/fr/043.webp)
+![Page de connexion ThunderHub : le mot de passe par défaut d’Umbrel collé dans le champ Password avant de cliquer sur Connect.](assets/fr/043.webp)
 
 Vous arrivez ensuite sur la page d’accueil de ThunderHub, qui affiche les principales informations relatives à votre nœud Lightning.
 
-![Image](assets/fr/044.webp)
+![Page d’accueil de ThunderHub : soldes Lightning et Bitcoin, clé publique du nœud et menu de gauche.](assets/fr/044.webp)
 
 Pour commencer, je vous recommande d’activer l'authentification à deux facteurs (2FA). Dans les paramètres, cliquez simplement sur `Enable` à côté de `Enable 2FA`, puis suivez le processus classique.
 
-![Image](assets/fr/045.webp)
+![Réglages de ThunderHub : le bouton Enable à côté d’Enable 2FA dans la section Security.](assets/fr/045.webp)
 
 ### Utiliser ThunderHub
 
@@ -772,11 +786,11 @@ https://planb.academy/tutorials/node/lightning-network/thunderhub-16909a39-2484-
 
 Le menu qui nous intéressera le plus ici est `Channels`. Il offre une vue détaillée de l’ensemble des canaux de votre nœud, avec leur répartition de liquidités. Vous pouvez notamment consulter les canaux ouverts dans `Open`, ceux en attente d’ouverture ou de fermeture dans `Pending`, et les canaux déjà fermés dans `Closed`.
 
-![Image](assets/fr/047.webp)
+![Page Channels de ThunderHub : le canal ouvert avec stacker.news, sa capacité, ses frais et sa barre de solde, onglets Open, Pending, Closed.](assets/fr/047.webp)
 
 Pour un canal donné, vous pouvez cliquer sur le nom du pair ou sur l’identifiant du canal afin d’ouvrir sa page Amboss et obtenir plus d’informations. Vous pouvez également cliquer sur l’icône en forme de crayon pour modifier les paramètres du canal, notamment la politique de frais appliquée à ce canal si votre nœud route des paiements vers celui de votre pair.
 
-![Image](assets/fr/048.webp)
+![Fenêtre Update Channel Policy de ThunderHub ouverte par l’icône crayon : frais de base, taux de frais, CLTV delta et limites HTLC.](assets/fr/048.webp)
 
 Si vous utilisez votre nœud Lightning principalement comme "*consommateur*", il n’est pas nécessaire de modifier ces frais : vous pouvez conserver les valeurs par défaut. En revanche, si vous souhaitez mieux comprendre le fonctionnement des frais de routage sur Lightning, je vous recommande la formation LNP 201, et en particulier le chapitre 4.1 :
 
@@ -786,15 +800,15 @@ En cliquant sur la petite croix à côté d’un pair, vous pouvez initier la fe
 
 Deux options s’offrent alors à vous. La première, toujours préférable, est la fermeture coopérative. En confirmant cette action, votre nœud demande à votre pair de fermer le canal de manière conjointe. S’il accepte, vous pouvez diffuser la transaction de fermeture on-chain et récupérer votre part des fonds. Les avantages de cette méthode sont que vous choisissez les frais on-chain de la transaction, ce qui évite ainsi des coûts inutiles, et que les fonds sont récupérés plus rapidement, sans aucun timelock.
 
-![Image](assets/fr/049.webp)
+![Fenêtre Close Channel de ThunderHub avec Force Close sur No, pour une fermeture coopérative où vous choisissez les frais onchain.](assets/fr/049.webp)
 
 La seconde option est la fermeture forcée. Dans ce cas, vous ne sollicitez pas l’accord du pair et diffusez directement la dernière transaction d’engagement en votre possession. Je vous déconseille cette méthode sauf en dernier recours, par exemple si le pair refuse systématiquement les fermetures coopératives ou ne répond plus. La fermeture forcée présente deux inconvénients majeurs : des frais souvent très élevés, car ils ont été définis à l’avance pour anticiper une hausse des frais on-chain, et un délai de récupération des fonds, puisqu'ils sont bloqués par un timelock. Ce timelock permet de laisser le temps à votre pair de réagir en cas de tentative de triche (ce n'est évidemment pas le cas ici, mais il faut tout de même attendre).
 
-![Image](assets/fr/050.webp)
+![Fenêtre Close Channel de ThunderHub avec Force Close sur Yes : pas de choix de frais, la dernière transaction d’engagement est diffusée.](assets/fr/050.webp)
 
 Enfin, pour ouvrir un nouveau canal, rendez-vous dans le menu `Home` et cliquez sur `Open a Channel` dans la section `Liquidity`. Vous pourrez alors renseigner l’identifiant du nœud choisi, la capacité du canal, les frais de routage Lightning souhaités, ainsi que les frais on-chain pour la transaction d’ouverture.
 
-![Image](assets/fr/051.webp)
+![Formulaire Open a Channel de ThunderHub : nœud pair, taille du canal, taux et frais de base de routage, et frais onchain d’ouverture.](assets/fr/051.webp)
 
 Voilà pour les principales actions dont vous aurez besoin sur ThunderHub. Nous découvrirons d’autres fonctionnalités au fil des besoins dans ce cours LNP 202.
 
@@ -817,41 +831,41 @@ Il existe de nombreuses méthodes pour acheter de la liquidité entrante. Celle 
 
 Rendez-vous sur [le site de Magma](https://magma.amboss.tech/buy), dans la section `Buy Channels`.
 
-![Image](assets/fr/052.webp)
+![Magma par Amboss, page Buy Channels : graphique de profondeur du marché et formulaire Buy Lightning Channels.](assets/fr/052.webp)
 
 Si vous le souhaitez, vous pouvez créer un compte afin de suivre vos différents achats, mais ce n’est pas obligatoire. Si vous ne créez pas de compte, Magma vous fournira simplement un identifiant de session, qui vous permettra de retrouver vos achats ultérieurement.
 
 Une fois sur le site, renseignez les informations nécessaires à l’achat de liquidité. Sélectionnez `One Time` pour un achat ponctuel, puis indiquez le montant que vous êtes prêt à payer pour obtenir de la liquidité entrante. Plus le montant payé est élevé, plus le canal ouvert vers votre nœud aura une grande capacité. Une estimation de la capacité du canal apparaît en dessous : il s’agit d’une approximation, car le montant final dépendra de la meilleure offre trouvée par Magma, qui est parfois supérieure, parfois inférieure.
 
-![Image](assets/fr/053.webp)
+![Formulaire Buy Lightning Channels de Magma, One Time sélectionné et 7 dollars saisis, pour une liquidité estimée d’environ 3,78 millions de sats.](assets/fr/053.webp)
 
 Renseignez ensuite l’identifiant de votre nœud. Vous pouvez le retrouver par exemple dans le menu `Node ID` de l’application `Lightning Node` sur Umbrel.
 
-![Image](assets/fr/054.webp)
+![Lightning Node sur Umbrel : la fenêtre Node ID où copier l’identifiant de votre nœud, avec son QR code.](assets/fr/054.webp)
 
 Une fois toutes les informations complétées, cliquez sur le bouton `Review & open order`.
 
-![Image](assets/fr/055.webp)
+![Formulaire Magma rempli avec l’identifiant du nœud destinataire, prêt pour le bouton Review & open order.](assets/fr/055.webp)
 
 Si vous n’avez pas créé de compte, Magma vous fournit une clé de session ainsi qu’un fichier de sauvegarde. Conservez soigneusement ces deux éléments, car ils vous permettront de retrouver cette commande ultérieurement ou de suivre son état en cas de problème. Une fois la sauvegarde effectuée, cliquez sur le bouton `Pay with Lightning`.
 
-![Image](assets/fr/056.webp)
+![Récapitulatif de commande Magma : clé de session, Download Backup File, résumé à 7 dollars et bouton Pay with Lightning.](assets/fr/056.webp)
 
 Magma génère alors une invoice Lightning correspondant au montant que vous avez choisi. Vous devez la payer. Si vous disposez déjà de canaux sur votre nœud Lightning, vous pouvez la payer directement depuis celui-ci, ou utiliser un autre portefeuille Lightning externe.
 
-![Image](assets/fr/057.webp)
+![Page de paiement BTCPay Server pour la commande de liquidité Magma : invoice Lightning avec QR code à payer.](assets/fr/057.webp)
 
 Une fois le paiement effectué, la transaction apparaît comme en cours de traitement dans l’interface Magma.
 
-![Image](assets/fr/058.webp)
+![Section My Magma : la commande de liquidité de 7 dollars pour LNP202-NODE affiche désormais le statut Confirmed.](assets/fr/058.webp)
 
 Après quelques minutes, la demande est traitée : un canal avec des sats est en cours d’ouverture vers votre nœud Lightning. Une fois la transaction d’ouverture confirmée on-chain, vous disposerez de la liquidité entrante correspondante.
 
-![Image](assets/fr/059.webp)
+![Pending Channels de ThunderHub : un canal entrant de Medium of Exchange en ouverture, environ 2,15 millions de sats côté distant.](assets/fr/059.webp)
 
 Magma est également intégré directement dans ThunderHub. Dans l’onglet `Home`, descendez jusqu’à la section `Liquidity` et cliquez sur `Buy Inbound Liquidity`. Il vous suffira alors d’indiquer le montant souhaité et de confirmer. Aucune invoice n’est à payer manuellement, car ThunderHub se charge automatiquement du paiement depuis votre nœud.
 
-![Image](assets/fr/060.webp)
+![Accueil de ThunderHub, section Liquidity : intégration Magma pour acheter depuis le nœud de la liquidité entrante pour un montant en dollars.](assets/fr/060.webp)
 
 Si vous êtes commerçant, ce type de service est particulièrement adapté, car il permet d’obtenir rapidement une quantité importante de liquidité entrante depuis des nœuds fiables, ce qui garantit que vos clients pourront vous payer sans difficulté. En revanche, si vous êtes un particulier ou si vous ne souhaitez pas payer pour disposer de liquidité entrante, il existe également des solutions gratuites. Voyons cela ensemble.
 
@@ -879,37 +893,37 @@ Pour utiliser Lightning Network +, deux options s’offrent à vous : soit passe
 
 Rendez-vous sur le site de [Lightning Network +](https://lightningnetwork.plus/) et cliquez sur le bouton `Login` en haut à droite de l’interface.
 
-![Image](assets/fr/061.webp)
+![Page d’accueil de Lightning Network+, avec le bouton Login en haut à droite.](assets/fr/061.webp)
 
 Pour vous authentifier, vous devez signer le message fourni à l’aide de la clé privée de votre nœud Lightning. Avec ThunderHub, cette opération est très simple. Commencez par copier le message affiché par LN+.
 
-![Image](assets/fr/062.webp)
+![Page Lightning sign in de Lightning Network+ : le message à usage unique à copier et à signer avec votre nœud.](assets/fr/062.webp)
 
 Dans ThunderHub, allez dans l’onglet `Tools`, puis cliquez sur le bouton `Sign` dans la section `Messages`.
 
-![Image](assets/fr/063.webp)
+![Onglet Tools de ThunderHub : le bouton Sign à côté de Sign Message dans la section Messages.](assets/fr/063.webp)
 
 Collez le message d’authentification fourni par LN+, puis cliquez sur `Sign`.
 
-![Image](assets/fr/064.webp)
+![Sign Message de ThunderHub : le message de connexion LN+ collé dans le champ Message, au-dessus du bouton Sign.](assets/fr/064.webp)
 
 ThunderHub signe alors ce message à l’aide de la clé privée de votre nœud. Copiez la signature générée.
 
-![Image](assets/fr/065.webp)
+![ThunderHub affiche la signature générée pour le message LN+, avec une notification Signature Copied.](assets/fr/065.webp)
 
 Collez cette signature dans le champ correspondant sur le site LN+, puis cliquez sur `Sign in`.
 
-![Image](assets/fr/066.webp)
+![Page de connexion de Lightning Network+ avec la signature ThunderHub collée dans le champ, prête pour Sign in.](assets/fr/066.webp)
 
 Vous êtes maintenant connecté à LN+ avec votre nœud Lightning. Ce processus permet à LN+ de vérifier que vous êtes bien le propriétaire légitime du nœud que vous revendiquez sur leur plateforme.
 
-![Image](assets/fr/067.webp)
+![Profil Lightning Network+ de LNP202-NODE après connexion : capacité, canaux publics, connexion Tor et rang.](assets/fr/067.webp)
 
 Si vous le souhaitez, vous pouvez personnaliser votre profil LN+, par exemple en ajoutant une courte biographie.
 
 Pour participer à votre première ouverture de canaux circulaires, rendez-vous dans le menu `Swaps` en haut de l’interface. Vous y trouverez l’ensemble des swaps actuellement disponibles en fonction des caractéristiques de votre nœud.
 
-![Image](assets/fr/068.webp)
+![Page Swaps de Lightning Network+ listant des swaps de liquidité, avec le bouton Start Liquidity Swap en haut.](assets/fr/068.webp)
 
 Pour rejoindre une offre de swap existante, il suffit de cliquer dessus puis de s’inscrire. Toutefois, sur LN+, le créateur d’un swap peut imposer certaines conditions aux participants, notamment un nombre minimal de canaux ou une capacité totale minimale du nœud. Il est donc possible, surtout au début, que peu d’offres soient accessibles à votre nœud. Dans mon cas, malgré quelques canaux déjà ouverts, aucune offre n’était disponible pour mon nœud. J’ai donc créé mon propre swap, et vous pouvez faire de même si vous êtes dans la même situation.
 
@@ -921,39 +935,39 @@ Cliquez sur `Start Liquidity Swap`, puis renseignez les paramètres de votre off
 
 Une fois tous les paramètres définis, cliquez sur le bouton `Start Liquidity Swap`.
 
-![Image](assets/fr/069.webp)
+![Formulaire Create New Liquidity Swap de Lightning Network+ : participants, capacité, durée en mois et restrictions facultatives.](assets/fr/069.webp)
 
 Votre offre de swap est maintenant créée. Il ne reste plus qu’à attendre que d’autres opérateurs de nœuds s’y inscrivent. Si vos conditions ne sont pas trop restrictives, cela ne devrait pas prendre trop de temps. Pensez à surveiller l’état de votre swap dans les heures ou les jours suivants.
 
-![Image](assets/fr/070.webp)
+![Page de swap de Lightning Network+ : le nouveau swap en triangle de 200 000 sats est ouvert aux candidatures, 2 places restant à pourvoir.](assets/fr/070.webp)
 
 Toutes les places du swap ont été prises : nous passons désormais à la phase d’ouverture des canaux. Chaque participant peut voir, depuis son interface LN+, vers quel nœud il doit ouvrir un canal Lightning.
 
-![Image](assets/fr/084.webp)
+![Swap LN+ au statut Opening Channels, indiquant vers quel nœud ouvrir un canal, avec son adresse et la capacité de 200 000 sats.](assets/fr/084.webp)
 
 De votre côté, ouvrez le canal en utilisant le Node ID fourni par LN+ et en respectant le montant indiqué. Comme nous l’avons vu dans les chapitres précédents, vous pouvez effectuer cette ouverture soit via ThunderHub, soit avec un autre gestionnaire de nœud Lightning, soit directement depuis l’interface de base de l’application `Lightning Node`.
 
-![Image](assets/fr/085.webp)
+![Formulaire d’ouverture de canal ThunderHub avec l’adresse du nœud pair et une taille de canal de 200 000 sats, avant de cliquer sur Open Channel.](assets/fr/085.webp)
 
 Une fois l’ouverture lancée, vous pouvez la voir apparaître dans la section des canaux en attente. Dans mon cas, il s’agit du canal avec le nœud `Plebian_fr`.
 
-![Image](assets/fr/086.webp)
+![Pending Channels de ThunderHub : le canal vers Plebians_fr en ouverture, à côté d’un canal entrant de Bifurcation Point.](assets/fr/086.webp)
 
 Vous pouvez ensuite retourner sur LN+ afin de confirmer que vous avez bien initié l’ouverture du canal. Cliquez simplement sur le bouton `Channel Opening Started`.
 
-![Image](assets/fr/087.webp)
+![Page de swap LN+ défilée jusqu’au bouton Channel Opening Started, à cliquer une fois la transaction d’ouverture diffusée.](assets/fr/087.webp)
 
 Lorsque tous les autres participants ont également ouvert le canal auquel ils s’étaient engagés, pensez à leur laisser un avis positif.
 
-![Image](assets/fr/088.webp)
+![Page de swap LN+ demandant de noter les pairs dont vous avez reçu un canal et vers qui vous en avez ouvert un, avec les boutons Happy et Sad.](assets/fr/088.webp)
 
 En cas de difficulté ou de retard, vous pouvez contacter vos pairs directement via la section commentaires située en bas de la page.
 
-![Image](assets/fr/089.webp)
+![Section Comments en bas de la page de swap LN+, pour contacter les autres participants.](assets/fr/089.webp)
 
 Il arrive que certains participants souhaitent rééquilibrer les canaux circulaires dès le départ, en effectuant un paiement vers eux-mêmes. Cela permet d’obtenir une répartition équilibrée des liquidités dans chaque canal. Si vous êtes dans un profil de "*consommateur*", ce n’est pas indispensable, mais vous pouvez soit effectuer ce rééquilibrage vous-même si vous le souhaitez, soit fixer temporairement les frais de vos canaux à zéro afin de faciliter l’opération pour le pair qui souhaite s’en charger. Parfois personne ne souhaite le faire.
 
-![Image](assets/fr/090.webp)
+![Encadré Optional Rebalancing de LN+, avec des boutons pour se porter volontaire au rééquilibrage des canaux du swap ou l’ignorer.](assets/fr/090.webp)
 
 
 # Libérer le potentiel de son nœud Lightning
@@ -985,59 +999,59 @@ Pour cette première méthode, nous allons avoir besoin de Tailscale. Il s’agi
 
 Pour l’utiliser, vous devez commencer par créer un compte. Rendez-vous sur le site de Tailscale, puis cliquez sur le bouton `Get Started`.
 
-![Image](assets/fr/071.webp)
+![Page d’accueil de Tailscale, avec le bouton Get started en haut à droite pour créer un compte.](assets/fr/071.webp)
 
 Choisissez ensuite un fournisseur d’identité pour votre compte Tailscale. Personnellement, j’ai utilisé l’un de mes comptes GitHub pour me connecter.
 
-![Image](assets/fr/072.webp)
+![Page d’inscription Tailscale proposant des fournisseurs d’identité : Google, Microsoft, GitHub, Apple ou OIDC.](assets/fr/072.webp)
 
 Une fois connecté, quelques questions vous seront posées concernant votre usage. Répondez-y brièvement afin de poursuivre.
 
-![Image](assets/fr/073.webp)
+![Questionnaire d’accueil de Tailscale sur votre raison de l’utiliser, votre rôle et votre VPN actuel ; répondez brièvement.](assets/fr/073.webp)
 
 Tailscale vous propose ensuite d’installer un client sur votre machine. Pour l’instant, ce n’est pas ce qui nous intéresse : rendez-vous directement sur Umbrel et installez l’application Tailscale depuis l’App Store.
 
-![Image](assets/fr/074.webp)
+![Page de l’application Tailscale dans l’App Store d’Umbrel, avec le bouton Install.](assets/fr/074.webp)
 
 À l’ouverture de l’application, cliquez sur `Log In`, puis suivez le processus d’authentification en utilisant la même méthode que lors de la création de votre compte.
 
-![Image](assets/fr/075.webp)
+![Application Tailscale sur Umbrel affichant l’écran Log in et son bouton Log In.](assets/fr/075.webp)
 
 Cliquez sur `Connect` pour confirmer. Votre Umbrel est maintenant connecté à votre réseau VPN.
 
-![Image](assets/fr/076.webp)
+![Page Connect device de Tailscale proposant d’ajouter l’appareil umbrel à votre tailnet, avec le bouton Connect.](assets/fr/076.webp)
 
 Téléchargez ensuite l’application Tailscale sur votre smartphone et connectez-vous de la même manière, avec le même compte. Attention : sur Android, il n’est pas possible d’utiliser deux VPN simultanément. Pour que Tailscale fonctionne, vous devrez donc désactiver tout autre VPN actif. De plus, chaque fois que vous souhaiterez utiliser votre nœud Lightning via Zeus, il faudra impérativement que le VPN Tailscale soit activé, sans quoi la connexion ne pourra pas s’établir.
 
-![Image](assets/fr/077.webp)
+![Tailscale sur smartphone : la page Connect device, puis l’application connectée listant le téléphone et umbrel avec leurs adresses.](assets/fr/077.webp)
 
 Sur le site de Tailscale, maintenant qu’au moins deux clients sont connectés, vous pouvez accéder à la console d’administration avec la liste de tous vos appareils connectés au réseau et leurs adresses IP Tailscale.
 
-![Image](assets/fr/078.webp)
+![Console d’administration Tailscale, onglet Machines, listant les deux appareils connectés, le téléphone et umbrel, avec leurs IP Tailscale.](assets/fr/078.webp)
 
 ### Connecter Zeus
 
 Installez l’application Zeus sur votre téléphone. À l’ouverture, sélectionnez `Advanced Setup`, puis `Create or connect a wallet`.
 
-![Image](assets/fr/079.webp)
+![Application Zeus : l’écran d’accueil avec Advanced Set-up, puis le menu avec Create or connect a wallet.](assets/fr/079.webp)
 
 Dans la section `Wallet interface`, choisissez `LND (REST)`. Renseignez ensuite l’adresse Tailscale de votre Umbrel, que vous pouvez retrouver depuis votre tableau de bord Tailscale ou directement dans l’application Tailscale sur Umbrel. Pour le port, indiquez `8080`.
 
-![Image](assets/fr/080.webp)
+![Wallet Configuration de Zeus : LND (REST), l’adresse Tailscale de l’Umbrel et le port 8080 renseignés, le champ Macaroon encore vide.](assets/fr/080.webp)
 
 Zeus vous demande ensuite de fournir un `Macaroon`. Il s’agit d’un jeton d’autorisation permettant de définir précisément les droits accordés à une application (en l’occurrence Zeus) pour interagir avec votre nœud Lightning. Il est possible de générer un macaroon depuis ThunderHub, dans le menu `Tools`, sous-menu `Bakery`, mais pour cet usage, le plus simple est de le récupérer directement depuis l’application `Lightning Node`.
 
 Cliquez sur les trois petits points en haut à droite de l’interface, puis sur `Connect Wallet`. Choisissez `REST (Local Network)`. Vous pourrez alors copier un macaroon disposant des droits appropriés.
 
-![Image](assets/fr/081.webp)
+![Application Lightning Node sur Umbrel, fenêtre Connect a wallet to your node avec REST (Local Network) choisi, pour copier le macaroon.](assets/fr/081.webp)
 
 Collez-le dans le champ correspondant dans Zeus, puis cliquez sur le bouton `SAVE WALLET CONFIG`.
 
-![Image](assets/fr/082.webp)
+![Wallet Configuration de Zeus, même formulaire avec le macaroon désormais collé, avant d’appuyer sur SAVE WALLET CONFIG.](assets/fr/082.webp)
 
 Vous avez maintenant accès à votre nœud Lightning depuis l’application Zeus. Vous pouvez ainsi générer des invoices pour recevoir des paiements directement sur votre nœud Lightning depuis votre smartphone, et également régler des invoices Lightning, où que vous soyez.
 
-![Image](assets/fr/083.webp)
+![Écran d’accueil de Zeus connecté au nœud, avec un pavé numérique et les boutons Request et Send pour recevoir ou payer des invoices Lightning.](assets/fr/083.webp)
 
 Astuce : Tailscale ne se limite pas à l’utilisation de votre nœud Lightning à distance. Il vous permet d’accéder à l’ensemble des outils de votre Umbrel depuis d’autres logiciels, même à distance. Par exemple, vous pouvez utiliser l’adresse IP Tailscale de votre Umbrel pour connecter votre nœud Bitcoin (via Electrs ou Fulcrum) à Sparrow Wallet, sans passer par Tor. Cela permet d’éviter, une fois de plus, les lenteurs inhérentes à Tor. Il suffit pour cela d'installer le client Tailscale sur votre ordinateur et de le connecter à votre réseau.
 
@@ -1066,19 +1080,19 @@ La différence de modèle de sécurité est également importante. Avec Tailscal
 
 Auparavant, il existait une application spécifiquement dédiée aux connexions NWC dans l’App Store d’Umbrel, mais elle n’est malheureusement plus disponible aujourd’hui. Il faut donc désormais passer par Alby Hub pour établir ce type de connexion. Pour cela, commencez par installer l’application Alby Hub directement depuis le store.
 
-![Image](assets/fr/091.webp)
+![Page de l’application Alby Hub dans l’App Store d’Umbrel, avec le bouton Install.](assets/fr/091.webp)
 
 À l’ouverture, passez les écrans d’introduction, puis cliquez sur le bouton `Get Started (LND)`. Il est important de vérifier qu’il est bien indiqué `LND`, et non `LDK`, entre parenthèses. Si `LND` apparaît, cela signifie qu’Alby Hub a correctement détecté votre nœud Lightning existant et va se configurer comme interface pour celui-ci. En revanche, si `LDK` est affiché, cela indique qu’Alby Hub n’a pas détecté votre nœud et s’apprête à en créer un nouveau, ce qui n’est pas l’objectif ici.
 
-![Image](assets/fr/092.webp)
+![Écran d’accueil d’Alby Hub ; le bouton Get Started indique LND, signe qu’il a détecté votre nœud existant.](assets/fr/092.webp)
 
 Il vous est ensuite proposé de connecter un compte Alby. Pour un usage limité à NWC, ce n’est pas nécessaire, mais vous pouvez le faire si vous souhaitez profiter des services spécifiques d’Alby. Si ce n’est pas le cas, cliquez sur `Maybe later` pour continuer.
 
-![Image](assets/fr/093.webp)
+![Configuration d’Alby Hub, écran Connect Your Alby Account listant ses avantages ; cliquez sur Maybe later pour passer.](assets/fr/093.webp)
 
 Choisissez ensuite un mot de passe fort et unique. Celui-ci protège l’accès à Alby Hub sur votre nœud. Pensez à l’enregistrer dans votre gestionnaire de mots de passe.
 
-![Image](assets/fr/094.webp)
+![Configuration d’Alby Hub, écran Create Password pour définir le mot de passe qui protège l’accès à Alby Hub.](assets/fr/094.webp)
 
 Vous arrivez alors sur l’interface d’Alby Hub. Il n’est pas nécessaire de procéder à l’ensemble de la configuration, sauf si vous souhaitez l’utiliser comme gestionnaire principal de votre nœud Lightning. Comme vu précédemment, Alby Hub peut en effet remplacer l’usage de ThunderHub pour l’administration de votre nœud. Si vous souhaitez en savoir plus sur les options d'Alby Hub, consultez notre tutoriel dédié :
 
@@ -1086,11 +1100,11 @@ https://planb.academy/tutorials/node/lightning-network/alby-hub-62e6356c-6a6d-41
 
 Rendez-vous dans le menu `Connections`.
 
-![Image](assets/fr/095.webp)
+![Menu Connections d’Alby Hub, App Store d’applications compatibles NWC, dont Alby Go et Zeus.](assets/fr/095.webp)
 
 Vous pouvez y voir toutes les applications pouvant se connecter à votre nœud Lightning via NWC. Parmi elles figure notamment Zeus, déjà évoquée dans le chapitre précédent. Ici, nous allons utiliser Alby Go. Cliquez donc sur Alby Go, puis sur le bouton `Connect to Alby Go` afin de lancer le processus de connexion.
 
-![Image](assets/fr/096.webp)
+![Page Alby Go dans Alby Hub, avec le bouton Connect to Alby Go en haut à droite.](assets/fr/096.webp)
 
 ### Installer et connecter Alby Go
 
@@ -1101,42 +1115,48 @@ Sur votre smartphone, installez l’application Alby Go :
 
 Dans Alby Hub, configurez ensuite les droits que vous souhaitez accorder à l’application Alby Go sur votre nœud Lightning. Vous pouvez par exemple définir des limites de dépenses par période, une date d’expiration pour le lien NWC ou bien laisser un contrôle total. Une fois les paramètres définis, cliquez sur le bouton `Next`.
 
-![Image](assets/fr/097.webp)
+![Configuration dans Alby Hub des droits d’Alby Go : Full Access, renouvellement mensuel du budget, expiration facultative, puis Next.](assets/fr/097.webp)
 
 Alby Hub génère alors un QR code permettant d’établir la connexion NWC entre votre nœud Lightning et Alby Go.
 
-![Image](assets/fr/098.webp)
+![Étape Finalize d’Alby Hub affichant le secret de connexion NWC en QR code, flouté, à scanner avec Alby Go.](assets/fr/098.webp)
 
 Sur l’application Alby Go, lors de la première ouverture, cliquez sur `Connect Wallet`, puis scannez le QR code fourni par Alby Hub.
 
-![Image](assets/fr/099.webp)
+![Application Alby Go : l’écran d’accueil avec Connect Wallet, puis le scanner pour lire le secret de connexion NWC.](assets/fr/099.webp)
 
 Choisissez un nom pour identifier ce wallet. Vous avez désormais accès à votre nœud Lightning à distance via Alby Go. Vous pouvez générer des invoices pour recevoir des sats sur votre nœud, ou régler des invoices Lightning directement avec celui-ci.
 
-![Image](assets/fr/100.webp)
+![Alby Go : le portefeuille nommé LNP202-NODE, puis l’écran d’accueil affichant le solde du nœud avec Receive et Send.](assets/fr/100.webp)
 
 Par exemple, j’ai envoyé 1543 sats depuis l’interface d’Alby Go.
 
-![Image](assets/fr/101.webp)
+![Alby Go confirmant un paiement de 1 543 sats envoyé depuis le nœud LNP202-NODE.](assets/fr/101.webp)
 
 Si je me rends sur l’interface de base de mon nœud Lightning sur Umbrel, je peux constater que ce paiement a bien été effectué par mon nœud.
 
-![Image](assets/fr/102.webp)
+![Application Lightning Node sur Umbrel, carte Lightning Wallet listant le paiement de 1 543 sats, preuve qu’il est passé par le nœud.](assets/fr/102.webp)
 
 Vous savez dorénavant comment utiliser facilement votre nœud Lightning depuis n'importe quel endroit.
 
 ## Pérenniser son autonomie sur Lightning
 <chapterId>691a0942-b46d-482a-8fbc-fe19b3814992</chapterId>
 
+### Maintenir votre nœud
+
 Nous arrivons maintenant à la fin de ce cours pratique LNP 202. Vous disposez désormais des bases nécessaires pour utiliser le Lightning Network de manière souveraine : vous comprenez le rôle réel d’un nœud, les compromis des différentes approches, et vous avez mis en place une instance LND sur Umbrel avec une stratégie de sauvegarde et de protection cohérente. Vous avez également ouvert vos premiers canaux, appris à gérer les liquidités, afin de rendre vos paiements fiables au quotidien.
 
 Pour la suite sur le plan opérationnel, votre nœud doit désormais entrer dans un rythme de maintenance. L’essentiel consiste à le surveiller (uptime, synchronisation, état des canaux, échecs de paiements...), à appliquer les mises à jour proposées par Umbrel lorsque des versions stables sont disponibles, et à vérifier périodiquement que vos sauvegardes et votre configuration de watchtower sont toujours actives.
+
+### Gérer les canaux
 
 Côté canaux, gardez une approche pragmatique : conservez ceux qui vous rendent service, fermez ceux qui sont durablement inactifs ou associés à des pairs instables, et réallouez progressivement votre capital vers une topologie plus robuste.
 
 **Attention toutefois :** l’un des pièges les plus courants à ce stade consiste à vouloir allouer trop de capital à son nœud Lightning. Gardez à l’esprit que votre nœud Lightning est beaucoup moins sécurisé qu'un hardware wallet, et que la disponibilité des fonds engagés dans vos canaux repose sur des mécanismes de sauvegarde qui restent imparfaits. Il est donc très important de rester sur des montants raisonnables, que vous pouvez vous permettre de perdre en cas de problème, et de toujours conserver la majorité de vos sats avec un hardware wallet on-chain.
 
 Concernant les outils, je vous recommande de rester curieux et attentif aux évolutions et aux nouveautés. Dans cette formation, nous en avons découvert plusieurs, que ce soit pour la gestion de votre nœud, sa connectivité ou l’usage à distance pour effectuer des paiements. Cependant, Lightning est un domaine particulièrement dynamique. Chaque année, de nouveaux outils pertinents voient le jour, et de nombreuses applications apparaissent également sur Umbrel. Se tenir informé de ces nouveautés peut vous permettre de découvrir des solutions plus performantes ou plus pratiques que celles présentées dans ce cours.
+
+### Continuer à apprendre
 
 Sur le plan pédagogique, si ce n’est pas encore fait, je vous conseille vivement de suivre le cours théorique LNP 201 de Fanis Michalakis, dédié au fonctionnement du Lightning Network. Il vous aidera à mieux comprendre les manipulations réalisées dans ce cours LNP 202 et vous apportera davantage de confiance dans la gestion quotidienne de votre nœud.
 
@@ -1145,6 +1165,8 @@ https://planb.academy/courses/34bd43ef-6683-4a5c-b239-7cb1e40a4aeb
 Dans un registre différent, mais tout aussi essentiel dans votre parcours de bitcoiner, je vous recommande également l’excellent cours de Ludovic Lars consacré à l’histoire de la création de Bitcoin.
 
 https://planb.academy/courses/a51c7ceb-e079-4ac3-bf69-6700b985a082
+
+### Laisser un avis
 
 Mais avant de passer à autre chose, vous pouvez donner votre avis sur ce cours LNP 202 et, bien entendu, passer le diplôme afin de valider que vous avez bien assimilé l’ensemble de son contenu.
 

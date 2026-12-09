@@ -64,9 +64,7 @@ Lorsqu'une institution financière détient une licence bancaire, cela signifie 
 
 Lors de l'achat de la maison, vous demandez à votre banquier de transférer de l'argent sur le compte du vendeur. Si le compte du vendeur est dans une autre banque, votre banquier informe le banquier correspondant de l'autre institution pour s'assurer que le compte du vendeur est crédité du montant correspondant, tout en débitant votre compte du montant correspondant.
 
-![image](assets/fr/001.webp)
-
-Figure 1 : Création d'argent sous forme d'entrées comptables
+![Schéma des bilans d’une banque centrale, d’une banque commerciale et du secteur privé : le prêt crée la monnaie, le remboursement la détruit, la banque centrale refinance les banques en réserves](assets/fr/001.webp "Création monétaire par des écritures comptables")
 
 > "Il est bien suffisant que les gens de notre nation ne comprennent pas notre système bancaire et monétaire, car s'ils le faisaient, je crois qu'il y aurait une révolution avant demain matin."
 >
@@ -78,21 +76,17 @@ Ce processus permet aux banques d'enregistrer toutes les transactions, y compris
 
 Le principal problème de ce système de réserve fractionnaire est que des retraits importants d'une banque particulière peuvent potentiellement conduire à sa faillite. Étant donné que les banques doivent répondre aux demandes de liquidités des clients tout en ne détenant qu'une réserve limitée de réserves bancaires, une ruée simultanée de nombreux clients pour retirer des fonds peut rendre la banque incapable de satisfaire ces demandes, entraînant sa faillite. Étant donné que de nombreuses personnes, entreprises et institutions ont leurs fonds déposés dans des banques, laisser une banque faire faillite pourrait avoir de graves conséquences économiques, telles qu'une récession ou même une dépression.
 
-Ce dilemme a donné naissance aux banques centrales modernes. Au XIXe siècle en Angleterre, des retraits massifs menaçaient la stabilité financière, ce qui a conduit à la création de la Banque d'Angleterre en tant que "prêteur en dernier ressort". La Banque d'Angleterre avait pour mission de prêter des fonds aux banques en difficulté lors de crises afin d'éviter un effet domino qui pourrait paralyser l'ensemble du système financier. Ce concept de banques centrales en tant que prêteurs en dernier ressort s'est depuis répandu dans le monde entier et est devenu courant.
+Ce dilemme a donné naissance aux banques centrales modernes. Au XIXe siècle en Angleterre, des retraits massifs menaçaient la stabilité financière, ce qui a conduit la Banque d'Angleterre (fondée en 1694) à jouer le rôle de "prêteur en dernier ressort". La Banque d'Angleterre avait pour mission de prêter des fonds aux banques en difficulté lors de crises afin d'éviter un effet domino qui pourrait paralyser l'ensemble du système financier. Ce concept de banques centrales en tant que prêteurs en dernier ressort s'est depuis répandu dans le monde entier et est devenu courant.
 
 En plus de maintenir la stabilité financière, les banques centrales sont responsables de la fixation des taux d'intérêt clés. Ces taux déterminent le coût auquel les banques agréées peuvent emprunter des fonds auprès de la banque centrale, définissant essentiellement le coût de la liquidité pour les institutions financières qui jouent un rôle crucial dans les prêts dans nos économies. Par conséquent, ces taux servent de référence pour l'ensemble du système financier. En tant qu'individu, les taux d'intérêt que vous payez sur votre prêt hypothécaire peuvent être décomposés en taux de politique monétaire et marge de la banque.
 
-![image](assets/fr/002.webp)
-
-Figure2: Faillite de Lehman Brothers (15/09/2008)
+![Deux hommes sur un trottoir portent une longue enseigne en acier marquée Lehman Brothers devant l’entrée de la maison de ventes Christie’s](assets/fr/002.webp "L’enseigne de Lehman Brothers portée devant Christie’s, après la faillite de la banque (15 septembre 2008)")
 
 Lors de la crise financière majeure de 2008, Lehman Brothers, une grande banque d'investissement, a déclaré faillite après avoir subi d'importantes pertes sur ses titres hypothécaires et avoir connu des retraits massifs de clients inquiets. En réponse à cette crise financière sans précédent, les banquiers centraux du monde entier ont injecté d'importantes quantités de liquidités sur les marchés financiers, fusionné des banques d'investissement en difficulté avec des banques commerciales et abaissé les taux d'intérêt (créant ainsi une politique monétaire à taux zéro) dans le but d'éviter un effondrement systémique.
 
 Bien que ces mesures aient empêché une vague de faillites en cascade, elles n'ont guère atténué le ralentissement économique qui a suivi. Des millions de personnes ont perdu leur emploi et leur logement, les dépenses des consommateurs ont chuté, les entreprises ont fait faillite et les banques ont subi d'importantes pertes. Malgré des taux d'intérêt historiquement bas, peu de personnes étaient disposées à emprunter, ce qui a entraîné un cercle vicieux où la diminution initiale des dépenses et des investissements se renforçait. Par conséquent, les banquiers centraux ont pris des mesures supplémentaires en mettant en œuvre des programmes d'assouplissement quantitatif (Quantitative Easing). Ces programmes impliquaient que les banques centrales achètent des obligations gouvernementales et des titres adossés à des créances hypothécaires auprès des banques commerciales avec des réserves de banque centrale.
 
-![image](assets/fr/003.webp)
-
-Figure3: Taux d'intérêt dans les principales économies / Source: BCE
+![Courbes des taux directeurs, 1985–2017 : le taux japonais tombe à zéro dès 1999, ceux des États-Unis et de la zone euro suivent après 2008, périodes d’assouplissement de la Banque du Japon en couleur](assets/fr/003.webp "Taux directeurs au Japon, aux États-Unis et dans la zone euro, 1985–2017 / Sources : Banque du Japon, Réserve fédérale, BCE")
 
 Contrairement à de nombreuses attentes, les programmes d'assouplissement quantitatif n'ont pas relancé de manière significative la croissance économique, mais ont fait grimper les actifs financiers à des niveaux historiques. Cela a principalement profité aux riches et aux institutions financières, car elles détenaient déjà des quantités importantes d'actifs, creusant ainsi les inégalités de richesse. Étant donné la structure du système bancaire expliquée précédemment, ce résultat n'est pas surprenant. Étant donné que les réserves bancaires ne peuvent pas facilement circuler dans l'économie réelle, les programmes d'assouplissement quantitatif ont principalement stimulé les prix des actifs sans améliorer efficacement la situation financière des individus moyens.
 
@@ -100,16 +94,12 @@ Contrairement à de nombreuses attentes, les programmes d'assouplissement quanti
 
 Néanmoins, un principe économique essentiel peut être tiré de cet épisode : lorsque de l'argent neuf est créé, il profite initialement à ceux qui sont les plus proches de sa source, au détriment de ceux qui en sont plus éloignés. Cette notion économique remonte au XVIIIe siècle, lorsque Richard Cantillon l'a exposée dans son "Essai sur la nature du commerce en général". On l'appelle maintenant familièrement l'"effet Cantillon".
 
-![image](assets/fr/004.webp)
-
-Figure4: L'effet Cantillon en un coup d'œil / Source: River Financial
+![Trois personnages dessinés : une personne triste avec un seul billet, un entrepreneur souriant avec quelques sacs d’argent, et un riche en haut-de-forme noyé sous les sacs, sous une planche à billets](assets/fr/004.webp "L’effet Cantillon en un coup d’œil / Source : River Financial")
 
 Dans ce cas, les banquiers, les dirigeants de banque, les propriétaires d'actions et d'obligations, les promoteurs et prêteurs immobiliers ainsi que toute personne détenant des actifs financiers ou immobiliers ont reçu une manne financière, tandis que le fardeau est tombé sur le reste de la population. Cette situation a perduré pendant des années et explique en grande partie l'accroissement des inégalités de richesse, le sentiment de marginalisation chez les travailleurs et la hausse inexorable des prix des actifs malgré une croissance économique anémique.
 En essence, le système est biaisé. Les banques sont intrinsèquement instables, mais leur faillite peut mettre en péril l'ensemble de l'économie. Ce risque moral incite les dirigeants de banque à prendre des risques excessifs pour maximiser les revenus de leur banque, sachant que la banque centrale les renflouera ultimement, transférant ainsi le coût aux contribuables. Dans de tels scénarios, les banquiers centraux créent les conditions d'un transfert massif du pouvoir d'achat des travailleurs et des épargnants vers les propriétaires d'actifs et ceux qui sont liés au système financier, dissociant ainsi le processus de création de richesse de l'accumulation de richesse.
 
-![image](assets/fr/005.webp)
-
-Figure 5 : Répartition de la richesse en Chine + Europe + États-Unis / Source : OCDE
+![Courbes de la part de la richesse mondiale, 1980–2050 : les 1 % les plus riches montent vers 39 %, les 0,1 % et 0,01 % aussi, tandis que les 40 % du milieu reculent](assets/fr/005.webp "Part de la richesse mondiale détenue par les 1 %, 0,1 % et 0,01 % les plus riches et par les 40 % du milieu en Chine, en Europe et aux États-Unis, 1980–2050 / Source : WID.world")
 
 ### Conséquences des politiques de taux d'intérêt nuls
 
@@ -117,15 +107,13 @@ Pendant de longues périodes de politiques de taux d'intérêt nuls (Zero Intere
 
 Une autre conséquence involontaire de la ZIRP est qu'elle encourage les gouvernements à engager des dépenses importantes. Étant donné que les gouvernements ne supportent aucun coût d'emprunt et peuvent compter sur les banques centrales pour acheter leurs obligations par le biais de programmes d'assouplissement quantitatif, ils ont une incitation naturelle à dépenser autant que possible, en particulier dans les contextes démocratiques où les dépenses peuvent rapporter des votes. Cette tendance néglige souvent les conséquences à long terme d'une telle prodigalité budgétaire qui entraîne une augmentation significative du niveau de la dette publique dans les économies développées depuis la crise financière mondiale (Global Finance Crisis).
 
-![image](assets/fr/006.webp)
-
-Figure 6 : Dette publique et privée en % du PIB (monde, pondéré par le PIB par pays) / Source : FMI
+![Histogramme empilé de la dette mondiale publique, des ménages et des entreprises en pourcentage du PIB, 1970–2020 : le total passe d’environ 110 % à 256 %, avec un bond en 2020](assets/fr/006.webp "Dette publique et privée en pourcentage du PIB, 1970–2020 (monde, pondérée par le PIB de chaque pays) / Source : FMI")
 
 Avec la hausse de l'[inflation](https://planb.academy/resources/glossary/inflation) en raison de la création monétaire importante en réponse aux confinements liés à la COVID, les banquiers centraux relèvent maintenant les taux d'intérêt dans le but de freiner l'inflation. Cependant, cela pose un défi important pour l'ensemble du système. Les banques sont plus endettées que jamais, les gouvernements portent des niveaux de dette historiquement élevés, la croissance économique est faible, les déficits s'accumulent et les consommateurs, confrontés à la hausse des prix des biens essentiels, ont du mal à joindre les deux bouts. Contrôler l'inflation nécessiterait de relever les taux à un niveau qui pourrait mettre les gouvernements en faillite, tandis que les banques risquent de perdre des déposants alors que les particuliers dépensent leurs économies pour des biens de première nécessité de plus en plus chers ou cherchent refuge dans des actifs tangibles et des fonds du marché monétaire pour se protéger contre l'inflation.
 
 ### Conclusion
 
-> "Par ce moyen (la banque à réserves fractionnaires), les gouvernements peuvent confisquer la richesse du peuple en secret et sans être détectés, et pas un homme sur un million ne détecterait le vol"
+> "Par un processus continu d'inflation, les gouvernements peuvent confisquer, en secret et sans être détectés, une part importante de la richesse de leurs citoyens."
 >
 > John Maynard Keynes
 
@@ -157,17 +145,15 @@ Ces questions ont occupé les économistes et les philosophes pendant de nombreu
 
 Après que la théorie de la valeur foncière des physiocrates, postulant que toute valeur provient de la terre, ait été réfutée par la théorie de la valeur du travail des économistes classiques, postulant que la valeur d'un bien découle de la quantité de travail nécessaire à sa production, c'était au tour de la théorie marginale de la valeur de supplanter cette dernière. Dans les années 1870, à la suite de Marx, le dernier économiste classique, trois nouvelles écoles de pensée économique ont émergé presque simultanément autour d'une théorie marginale de la valeur : l'école de Lausanne avec Léon Walras, l'école moderne ou néoclassique avec William Stanley Jevons, et l'école autrichienne avec Carl Menger. Cette révolution dans la théorie de la valeur a constitué un renouvellement significatif de la pensée économique.
 
-![image](assets/fr/007.webp)
-
-De gauche à droite : William Stanley Jevons, Carl Menger, Léon Walras
+![Trois portraits en noir et blanc d’économistes barbus du XIXe siècle côte à côte : William Stanley Jevons, Carl Menger avec des lunettes rondes, et Léon Walras](assets/fr/007.webp "De gauche à droite : William Stanley Jevons, Carl Menger, Léon Walras")
 
 La théorie marginale de la valeur soutient que la valeur économique correspond à ce qu'un agent est prêt à payer volontairement pour la prochaine unité d'un bien ou d'un service. Comme cette théorie met l'accent sur le fait que les prix se forment à la marge, c'est-à-dire pour la prochaine unité d'un bien donné, elle a été appelée "marginalisme".
 
-Il est courant de présenter le marginalisme de ces trois écoles comme similaire. En effet, Walras et Jevons sont très compatibles, mais la théorisation de Menger diverge profondément des autres. Dans son œuvre, considérée comme fondatrice de la théorie économique autrichienne, intitulée "Grundsätze des Volkswirtschaftlehre" (Principes d'économie politique), publiée en 1874, Menger propose une explication marginale, mais principalement subjective, de la valeur, contrairement à Walras et Jevons, qui considèrent la valeur comme un phénomène objectif et mesurable.
+Il est courant de présenter le marginalisme de ces trois écoles comme similaire. En effet, Walras et Jevons sont très compatibles, mais la théorisation de Menger diverge profondément des autres. Dans son œuvre, considérée comme fondatrice de la théorie économique autrichienne, intitulée "Grundsätze der Volkswirtschaftslehre" (Principes d'économie politique), publiée en 1871, Menger propose une explication marginale, mais principalement subjective, de la valeur, contrairement à Walras et Jevons, qui considèrent la valeur comme un phénomène objectif et mesurable.
 
 ### Valeur subjective
 
-![image](assets/fr/008.webp)
+![Carte de citation avec une photo en noir et blanc de Ludwig von Mises âgé, en costume : la valeur n’est pas dans les choses mais dans la manière dont les hommes agissent](assets/fr/008.webp)
 
 L'économiste autrichien réfute la conception des successeurs d'Adam Smith et abandonne l'idée que la valeur d'un bien provient de la quantité de travail utilisée dans sa production, au profit de l'idée que sa valeur est déterminée par l'individu, qui, dans chaque contexte, effectue un acte mental d'évaluation concernant une quantité spécifique d'un bien ou d'un service. Ce saut intellectuel fait par Menger remet en question l'objectivité de la valeur : pour lui, la valeur n'est pas une propriété objective des biens ; elle est simplement le résultat de la relation que l'individu entretient avec cette chose : "la valeur n'existe pas en dehors de la conscience humaine".
 
@@ -191,9 +177,7 @@ Cette conception subjective de la valeur, comprise comme une relation psychologi
 
 ### La division du travail
 
-![image](assets/fr/009.webp)
-
-Visite d'une fabrique de clous, Léonard Defrance (XVIIIe siècle)
+![Tableau sombre du XVIIIe siècle dans une forge : des messieurs en tricorne regardent des ouvriers en chemise blanche frapper sur des enclumes à la lueur d’un four](assets/fr/009.webp "« Visite d’une fabrique de clous », Léonard Defrance (XVIIIe siècle)")
 Chacun est unique et a une situation personnelle particulière. Par conséquent, chacun possède une capacité supérieure à accomplir certaines tâches par rapport à ses pairs (avantage absolu) ou une capacité supérieure à accomplir certaines tâches par rapport à d'autres (avantage comparatif). Il ne peut en être autrement ; nier ce fait élémentaire reviendrait à prétendre que tous les êtres humains sont égaux dans tous les aspects.
 
 Dans le cas où un individu a une capacité supérieure par rapport à ses pairs dans la production d'un bien donné (avantage absolu), il a intérêt à se spécialiser dans la production de ce bien et à échanger l'excédent obtenu contre les biens qu'il désire. En agissant ainsi, il satisfait son utilité subjective de manière plus économique que s'il devait se consacrer à la production de tous les biens qu'il désire.
@@ -256,7 +240,7 @@ Ce jeu illustre un problème fréquemment rencontré dans la vie réelle : en l'
 
 ### L'argent pour résoudre les problèmes de coordination
 
-![image](assets/fr/010.webp)
+![Carte de citation avec une photo sépia de Carl Menger : la monnaie n’est pas une invention de l’État, elle est née naturellement des relations économiques](assets/fr/010.webp)
 
 Ce problème a moins d'impact dans les petites communautés (comme la famille et les cercles d'amis) car, dans ces cas, tout le monde se connaît directement, ce qui permet de se souvenir des contributions de chacun. En supposant que quitter la communauté (la désertion) entraîne un coût, un système de réputation basé sur la mémoire des agents individuels est généralement suffisant pour éviter les pièges posés par le dilemme du prisonnier.
 
@@ -276,7 +260,7 @@ Aujourd'hui, malgré l'impraticabilité d'un tel système, nous pourrions utilis
 
 ### La double coïncidence des désirs et la monétisation
 
-![image](assets/fr/011.webp)
+![Frise de l’évolution de la monnaie : des icônes reliées par des flèches vont d’un coquillage au métal brut, aux pièces empilées, aux billets dans un portefeuille, aux cartes bancaires puis au bitcoin](assets/fr/011.webp)
 
 L'argent peut être considéré comme la solution découverte par nos ancêtres pour résoudre ce que les économistes appellent le problème de "double coïncidence des désirs". Ce problème a trois dimensions : spatiale, temporelle et interpersonnelle.
 
@@ -322,7 +306,7 @@ Cette évaluation subjective de la valeur des biens futurs par rapport aux biens
 
 Ce concept de valorisation relative des biens futurs par rapport aux biens présents est à la base du phénomène de l'intérêt. En effet, dans une économie avec des marchés du capital non manipulés, les taux d'intérêt de référence (considérés comme sans risque de défaut) sont déterminés à l'intersection de l'offre et de la demande de capital. Par conséquent, ces taux représentent l'état des préférences temporelles pour l'ensemble de l'économie : une augmentation du taux d'intérêt résulte d'une augmentation relative de la demande de capital par rapport à l'offre, indiquant des préférences temporelles plus élevées. À l'inverse, une baisse des taux d'intérêt se produit en raison d'une augmentation de l'épargne, c'est-à-dire une augmentation de l'offre de capital, indiquant une réduction des préférences temporelles.
 
-![image](assets/fr/012.webp)
+![Courbe du rendement selon l’échéance, d’un mois à 30 ans : les taux restent proches de zéro jusqu’à un an, puis montent régulièrement jusqu’à environ 3 %](assets/fr/012.webp "Exemple de courbe des taux où les taux d’intérêt augmentent avec l’échéance de l’instrument")
 
 Dans une économie où les taux d'intérêt ne sont pas manipulés par la banque centrale, nous avons tendance à observer une courbe des rendements croissante : plus la maturité de la dette est longue, plus le taux d'intérêt est élevé. La situation inverse ne peut pas se produire car cela impliquerait que l'avenir est plus certain que le présent, ce qui est une impossibilité logique.
 
@@ -330,7 +314,7 @@ Le concept de préférence temporelle et la façon dont nous exprimons notre pro
 
 ### Théorie du Capital
 
-![image](assets/fr/013.webp)
+![Carte de citation avec une photo sépia de Carl Menger : la valeur présente des biens d’ordre supérieur égale la valeur du produit futur moins les services du capital employé](assets/fr/013.webp)
 
 Au début de ce cours, nous avons vu que, pour Carl Menger, les biens ne sont considérés comme des biens économiques (valorisés) que parce qu'ils servent de moyens aux fins choisies et valorisées par les individus. Selon cette vision, toute analyse économique tourne autour de la consommation car c'est finalement l'objectif motivant derrière toute activité économique. Par conséquent, pour Menger, le point de départ de l'analyse économique est les biens de consommation, ou biens finaux, car ils représentent le but ultime de l'activité économique. Tous les autres biens de l'économie, que nous pouvons appeler "biens intermédiaires", n'ont de valeur que parce qu'ils permettent aux individus d'obtenir ces biens de consommation : ce sont des biens utilisés dans la production d'autres biens.
 
@@ -346,15 +330,11 @@ En raison de la nature séquentielle de l'action humaine, ces choix intertempore
 
 Pour illustrer ce point, revenons à l'exemple donné par Böhm-Bawerk, dans son ouvrage "Capital and Interest":
 
-![image](assets/fr/014.webp)
-
-Eugen von Böhm-Bawerk (1851-1914)
+![Portrait colorisé d’Eugen von Böhm-Bawerk, homme dégarni et barbu, lunettes rondes et costume sombre, sur un fond bleu](assets/fr/014.webp "Eugen von Böhm-Bawerk (1851–1914)")
 
 ### Robinson Crusoe et le détour de production :
 
-![image](assets/fr/015.webp)
-
-Robinson Crusoe débarquant des provisions du naufrage, John Alexander Gilfillan (1793-1864)
+![Tableau d’une baie montagneuse : Robinson Crusoé pousse à la perche un radeau chargé de coffres vers le rivage, un chien à bord, l’épave penchée derrière lui](assets/fr/015.webp "« Robinson Crusoé débarquant des provisions de l’épave », John Alexander Gilfillan (1793–1864)")
 
 Dans son livre, l'économiste autrichien nous invite à considérer les compromis intertemporels inhérents aux détours de production à travers une expérience de pensée basée sur Robinson Crusoé seul sur son île.
 
@@ -374,7 +354,7 @@ C'est un concept tentant, bien que simple : toute extension de la structure de p
 
 Maintenant, comme mentionné dans le premier chapitre, les taux d'intérêt ont été manipulés pendant des décennies par les banques centrales, tandis que les banques commerciales accordaient des crédits sans réserves préalables, ce qui signifie que les taux d'intérêt ne représentent pas notre préférence temporelle et donnent une illusion d'épargne abondante.
 Cela est parfaitement illustré par le graphique ci-dessous : les taux longs sont inférieurs aux taux courts. Tout d'abord, cela n'a absolument aucun sens, car cela impliquerait que l'avenir est plus certain que le présent. Deuxièmement, cela suscite une interrogation sur les conséquences pour l'allocation des capitaux : si tout le monde est incité à agir comme si l'épargne était abondante, alors que les épargnants sont introuvables car ils ne sont pas récompensés pour leur épargne, quelles conséquences cela pourrait-il avoir sur l'économie ?
-![image](assets/fr/016.webp)
+![Courbes des rendements américains par échéance : les taux courts, vers 5,5 %, dépassent les taux longs, vers 4,4 %, une courbe inversée ; six mois plus tôt elle était environ un point plus bas](assets/fr/016.webp "Courbe des taux du Trésor américain au 18 septembre 2023, comparée à celles d’un mois et de six mois plus tôt")
 
 C'est ce que nous découvrirons dans le prochain chapitre consacré à la théorie autrichienne du cycle économique !
 
@@ -406,7 +386,7 @@ Pour décrire ce phénomène de désynchronisation temporelle et ses conséquenc
 
 Pour faciliter notre explication, nous reviendrons à la classification des biens de Menger et représenterons la structure productive sur un diagramme composé d'un nombre arbitraire d'étapes:
 
-![image](assets/fr/017.webp)
+![Schéma de la structure de production : une colonne de moyens de production à côté d’un triangle d’étapes croissantes, des biens d’ordre supérieur jusqu’aux biens de premier ordre à la consommation](assets/fr/017.webp)
 
 Dans le diagramme ci-dessus, les ressources initiales passent par différentes étapes de production, subissant des transformations qui les rapprochent de l'état des biens de consommation finaux (par le biais de l'interaction avec les facteurs de production d'origine : le temps, la terre, le travail). La hauteur du côté droit du triangle représente schématiquement le PIB, car elle indique la somme de tous les biens de consommation vendus sur une période. L'écart entre chaque barre correspond à la valeur ajoutée (en termes monétaires) générée par chaque étape du processus. Cette différence peut également être considérée comme le revenu associé à chaque étape (revenus - coûts).
 
@@ -414,7 +394,7 @@ Si, au niveau agrégé, les agents économiques augmentent leur épargne, la qua
 
 Nous obtiendrons alors une structure de production étendue, un changement qui peut être représenté qualitativement par le diagramme suivant:
 
-![image](assets/fr/018.webp)
+![Triangle de la structure de production : cinq blocs croissants, des biens de cinquième ordre aux biens de premier ordre, la consommation au bout le plus haut](assets/fr/018.webp)
 
 Ici, la valeur monétaire des biens de consommation demandés a diminué, libérant des ressources pour la création d'une étape supplémentaire de production. Dans ce scénario où la baisse des taux d'intérêt est une conséquence de la diminution de la consommation, c'est-à-dire de l'augmentation de l'épargne, la surface du triangle, représentant la quantité d'argent en circulation, reste inchangée. La transformation de la structure de production (allongement) résulte simplement d'un transfert du pouvoir d'achat d'une partie de la structure à une autre.
 
@@ -429,7 +409,7 @@ Avec des taux d'intérêt plus bas, les entrepreneurs peuvent emprunter davantag
 
 Notez que c'est une conséquence logique de l'expansion du crédit. Dans la mesure où les banques produisent des médias fiduciaires en accordant des prêts, on peut naturellement s'attendre à ce que le pouvoir d'achat global augmente.
 
-![image](assets/fr/019.webp)
+![Triangle de la structure de production : cinq blocs croissants, des biens de cinquième ordre aux biens de premier ordre, la consommation au bout le plus haut](assets/fr/019.webp)
 
 Lorsque le crédit pénètre dans l'économie par le biais de prêts aux entrepreneurs, nous devrions observer une augmentation des profits dans les secteurs de production éloignés de la consommation, et une diminution proportionnelle des profits dans les secteurs plus proches de la consommation. Cette rentabilité accrue soutient alors une réallocation du capital vers ces nouvelles étapes plus intensives en capital (construction navale, automobile, construction, technologies avancées, etc.) et une diminution des investissements dans les secteurs plus proches de la consommation.
 
@@ -445,7 +425,7 @@ Un tel ajustement peut être considéré comme une période pendant laquelle la 
 
 Malheureusement, ce mécanisme dépressif est souvent interrompu par le pouvoir politique et les banques centrales qui cherchent à "stimuler" l'économie par des dépenses déficitaires et une politique monétaire accommodante.
 
-![image](assets/fr/020.webp)
+![Dessin de presse : l’Oncle Sam conduit une voiture rouge sur une route en boucle, sous les panneaux Expansion, Krach et Sauvetage, et cherche le dicton sur les leçons de l’histoire](assets/fr/020.webp "Dessin de Matt Wuerker (Politico) sur le cycle expansion, krach et sauvetage dans l’économie")
 
 Pour les monétaristes et les keynésiens, la cause de la dépression est un manque de demande globale, ils ne prêtent donc pas attention à l'évolution des prix relatifs, qui est pourtant au cœur du problème. Ainsi, ils croient que stimuler l'expansion du crédit (en abaissant les taux d'intérêt) et utiliser la capacité de déficit de l'État pour stimuler la demande relancera l'économie. À court terme, de telles mesures peuvent sembler produire les effets souhaités : le déficit soutient les dépenses, tandis que la baisse des taux d'intérêt entraîne une hausse des prix des actifs, ce qui encourage à son tour les détenteurs d'actifs à augmenter leurs dépenses. Cependant, cet effet de stimulation finit par s'estomper, tandis que le problème structurel persiste, voire s'aggrave, car l'attribution erronée des capitaux se poursuit grâce à des taux d'intérêt artificiellement bas.
 
@@ -478,7 +458,7 @@ Malgré les échecs répétés des régimes marxistes au cours du siècle dernie
 
 ### Le Débat sur le Calcul Économique
 
-Ce débat a été initialement déclenché par l'un des articles économiques les plus influents du XXe siècle, "Le Calcul Économique dans une Communauté Socialiste", rédigé par Ludwig von Mises et publié en 1920. À cette époque, le socialisme était en plein essor, avec la prise de pouvoir des bolcheviks en Russie, l'arrivée au pouvoir des socialistes dans la République de Weimar (Allemagne) et la montée en puissance des partis socialistes et communistes en Europe.
+Ce débat a été initialement déclenché par l'un des articles économiques les plus influents du XXe siècle, "Le Calcul Économique dans la Communauté Socialiste", rédigé par Ludwig von Mises et publié en 1920. À cette époque, le socialisme était en plein essor, avec la prise de pouvoir des bolcheviks en Russie, l'arrivée au pouvoir des socialistes dans la République de Weimar (Allemagne) et la montée en puissance des partis socialistes et communistes en Europe.
 
 Avant l'article de Mises, les débats sur le socialisme et le capitalisme tournaient principalement autour d'arguments moraux et du problème des incitations. Même si l'on supposait qu'une société organisée selon le principe marxiste "de chacun selon ses capacités, à chacun selon ses besoins" était moralement supérieure, la question pratique de "qui va sortir les poubelles" devait encore être abordée. La réponse courante était que le socialisme produirait des individus dépourvus d'instincts capitalistes, prêts à servir leurs pairs même en l'absence d'incitations monétaires.
 
@@ -486,7 +466,7 @@ Avec son article, Mises a introduit une nouvelle dimension dans le débat. En me
 
 ### Explication de l'Impossibilité du Calcul Économique
 
-![image](assets/fr/021.webp)
+![Carte de citation avec une photo en noir et blanc de Ludwig von Mises : le calcul économique exige un système monétaire à l’abri des ingérences de l’État](assets/fr/021.webp)
 
 La plupart des malentendus sur les arguments de Mises découlent d'une mauvaise compréhension des rôles joués par les classes dirigeantes et entrepreneuriales dans une économie capitaliste. Mises n'a jamais rejeté la capacité des gestionnaires à concevoir des plans de production efficaces au sein de leurs propres opérations. Au contraire, il a souligné l'importance des entrepreneurs et des actionnaires, qui, en tant que propriétaires des moyens de production, allouent des capitaux à différents secteurs, formant ainsi des prix qui servent d'inputs dans les calculs économiques des gestionnaires.
 
@@ -502,17 +482,17 @@ Ce processus est crucial car il valide ou invalide l'efficacité de diverses act
 
 De ce point de vue, une économie planifiée de manière centralisée connaîtra inévitablement une mauvaise allocation des capitaux. À court et moyen terme, de telles mauvaises allocations peuvent passer inaperçues car il n'y a pas de prix du marché ni de faillites pour les révéler. Cependant, en raison de l'absence de rétroaction (prix) et de mécanismes de réallocation (faillites), les erreurs s'accumuleront jusqu'à ce que le gaspillage devienne apparent par une baisse significative des conditions de vie.
 
-![image](assets/fr/022.webp)
+![Carte de citation avec une photo en noir et blanc de Friedrich Hayek, lunettes rondes : l’économie montre aux hommes combien ils savent peu de ce qu’ils croient pouvoir concevoir](assets/fr/022.webp)
 
 ### La perspective autrichienne et les échecs des autres écoles d'économie
 
-On pourrait soutenir que peindre un tel panorama a posteriori est facile. Après tout, nous sommes tous conscients des étagères vides en URSS, des difficultés du Venezuela et de la catastrophe humanitaire au Cambodge. Mais Mises avait prévu ces événements dès 1920. Pourtant, jusqu'à l'effondrement de l'URSS en 1989, de nombreux économistes, dont de nombreux lauréats du prix Nobel, louaient le miracle économique soviétique et prédisaient que l'économie soviétique dépasserait bientôt celle des États-Unis.
+On pourrait soutenir que peindre un tel panorama a posteriori est facile. Après tout, nous sommes tous conscients des étagères vides en URSS, des difficultés du Venezuela et de la catastrophe humanitaire au Cambodge. Mais Mises avait prévu ces événements dès 1920. Pourtant, jusqu'à l'effondrement de l'URSS en 1991, de nombreux économistes, dont de nombreux lauréats du prix Nobel, louaient le miracle économique soviétique et prédisaient que l'économie soviétique dépasserait bientôt celle des États-Unis.
 
 Malgré cette impressionnante prévision et de nombreuses démonstrations empiriques de l'impossibilité du calcul économique sous le socialisme, les dirigeants politiques du monde entier sont plus désireux que jamais de fixer les prix, de nationaliser des industries entières et de proposer des plans quinquennaux, souvent applaudis par des populations économiquement mal informées. Les conséquences d'un tel interventionnisme sont fortement ressenties par les habitants des pays occidentaux autrefois prospères qui assistent lentement au déclin de leur niveau de vie.
 
 ### La Théorie autrichienne du cycle économique en tant que cas spécifique de l'impossibilité du calcul économique sous le socialisme
 
-![image](assets/fr/023.webp)
+![Carte de citation avec une photo en noir et blanc de Ludwig von Mises : en régime socialiste, tout changement économique se fait à tâtons, c’est la fin de l’économie rationnelle](assets/fr/023.webp)
 
 Dans un chapitre précédent, nous avons élucidé la dynamique du surinvestissement et de la mauvaise allocation des capitaux résultant de la manipulation des taux d'intérêt par les banques centrales. Fondamentalement, ce que nous avons expliqué peut être considéré comme un cas spécifique de l'impossibilité du calcul économique sous le socialisme, appliqué au domaine des marchés monétaires. Lorsque les prix sont fixés en dehors de leurs valeurs marchandes, les entrepreneurs et les allocataires de capitaux sont incités à s'engager dans des investissements qui ne peuvent pas être soutenus à long terme en raison d'un manque d'épargne. En interférant avec le système des prix, les planificateurs centraux (dans ce cas, les banquiers centraux) créent une mauvaise coordination entre les agents économiques. Dans ce cas, la mauvaise coordination intertemporelle entraîne un surinvestissement dans les biens d'investissement de plus haut niveau et un sous-investissement dans les biens d'investissement de plus bas niveau, ce qui représente une manifestation spécifique de la mauvaise allocation des capitaux entre les industries.
 

@@ -12,13 +12,13 @@ objectives:
 ---
 # Construire sur Liquid et Elements
 
-Découvrez les fonctionnalités avancées de Liquid et de Elements, et apprenez à utiliser efficacement ces outils pour améliorer vos projets de développement. Cette formation fournit une base théorique et pratique complète, vous permettant de maîtriser des fonctionnalités telles que les transactions confidentielles, les actifs émis et la signature de blocs fédérés.
+Découvrez les fonctionnalités avancées de Liquid et d'Elements, et apprenez à utiliser efficacement ces outils pour améliorer vos projets de développement. Cette formation fournit une base théorique et pratique complète, vous permettant de maîtriser des fonctionnalités telles que les transactions confidentielles, les actifs émis et la signature de blocs fédérés.
 
 Liquid, basé sur le cadre Elements, est conçu pour améliorer la confidentialité, l'évolutivité et la fonctionnalité des solutions financières et techniques. Dans ce cours, vous acquerrez une expérience pratique de l'émission et de la gestion d'actifs, du Federated 2-Way Peg (ancrage bilatéral fédéré) et de l'utilisation d'outils tels que elementsd et elements-cli, ce qui vous permettra de créer des solutions innovantes adaptées à vos besoins.
 
 Ce cours est adapté aux développeurs de tous niveaux d'expérience. Les débutants et les utilisateurs intermédiaires trouveront des explications accessibles et des exemples pratiques, tandis que les utilisateurs avancés pourront approfondir les détails techniques et les fonctionnalités moins connues de Liquid et Elements.
 
-Rejoignez-nous pour améliorer vos compétences, libérer le plein potentiel de Liquid et de Elements, et créer des outils percutants pour l'avenir de l'innovation Liquid.
+Rejoignez-nous pour améliorer vos compétences, libérer le plein potentiel de Liquid et d'Elements, et créer des outils percutants pour l'avenir de l'innovation Liquid.
 
 +++
 # Introduction
@@ -33,25 +33,25 @@ Rejoignez-nous pour améliorer vos compétences, libérer le plein potentiel de 
 
 Bienvenue dans le cours SID202 !
 
-L'objectif de *Elements Académie* est de vous présenter et de vous expliquer les concepts clés de *Elements*, la plateforme open source sur laquelle est construite la sidechain Liquid. À l'issue de ce cours, vous devriez posséder une solide compréhension des fonctionnalités principales de Elements, comme les transactions confidentielles et les actifs émis, ainsi que des processus en jeu dans le fonctionnement d'Elements Core. Chaque section du cours comprend des leçons accompagnées de textes explicatifs et de vidéos, qui se concluent par un quiz.
+L'objectif de *Elements Académie* est de vous présenter et de vous expliquer les concepts clés de *Elements*, la plateforme open source sur laquelle est construite la sidechain Liquid. À l'issue de ce cours, vous devriez posséder une solide compréhension des fonctionnalités principales d'Elements, comme les transactions confidentielles et les actifs émis, ainsi que des processus en jeu dans le fonctionnement d'Elements Core. Chaque section du cours comprend des leçons accompagnées de textes explicatifs et de vidéos, qui se concluent par un quiz.
 
-Cette formation a donc pour objectif de vous apprendre à utiliser et à développer avec la plateforme open source Elements, en mettant l'accent sur le réseau Liquid. Vous découvrirez comment ces technologies peuvent améliorer la confidentialité, l’évolutivité et les fonctionnalités de vos projets de développement. Que vous soyez débutant ou développeur expérimenté, ce cours vous fournira une base solide pour maîtriser les concepts fondamentaux de Elements et de Liquid, ainsi que leurs applications pratiques.
+Cette formation a donc pour objectif de vous apprendre à utiliser et à développer avec la plateforme open source Elements, en mettant l'accent sur le réseau Liquid. Vous découvrirez comment ces technologies peuvent améliorer la confidentialité, l’évolutivité et les fonctionnalités de vos projets de développement. Que vous soyez débutant ou développeur expérimenté, ce cours vous fournira une base solide pour maîtriser les concepts fondamentaux d'Elements et de Liquid, ainsi que leurs applications pratiques.
 
 **Section 1 : Introduction**  
-Nous commencerons par un aperçu complet des concepts de Elements. Vous apprendrez comment cette plateforme a été conçue pour fournir une base modulaire et flexible pour la création de sidechains telles que Liquid. L’objectif est de comprendre la structure de Elements avant de plonger dans ses applications concrètes.
+Nous commencerons par un aperçu complet des concepts d'Elements. Vous apprendrez comment cette plateforme a été conçue pour fournir une base modulaire et flexible pour la création de sidechains telles que Liquid. L’objectif est de comprendre la structure d'Elements avant de plonger dans ses applications concrètes.
 
 **Section 2 : Elements**  
-Cette section se concentrera sur le fonctionnement de Elements. Vous apprendrez comment configurer un nœud Elements, le faire fonctionner en configuration autonome ou en tant que sidechain.
+Cette section se concentrera sur le fonctionnement d'Elements. Vous apprendrez comment configurer un nœud Elements, le faire fonctionner en configuration autonome ou en tant que sidechain.
 
-**Section 3 : Utilisation de Elements - Cas d'utilisation pratique**  
-Une fois les bases théoriques maîtrisées, nous aborderons des applications concrètes de Elements. Vous découvrirez comment réaliser des transactions confidentielles, émettre des actifs, et gérer la réémission d’actifs.
+**Section 3 : Utilisation d'Elements - Cas d'utilisation pratique**  
+Une fois les bases théoriques maîtrisées, nous aborderons des applications concrètes d'Elements. Vous découvrirez comment réaliser des transactions confidentielles, émettre des actifs, et gérer la réémission d’actifs.
 
 **Section 4 : Fédération dans Elements**  
-Nous approfondirons ici les mécanismes avancés, notamment la signature de blocs fédérés, l’utilisation de Elements en tant que sidechain, et la création de blockchains autonomes. Cette section vous permettra de comprendre comment assurer la sécurité, l’intégrité et l’interopérabilité des blockchains basées sur Elements.
+Nous approfondirons ici les mécanismes avancés, notamment la signature de blocs fédérés, l’utilisation d'Elements en tant que sidechain, et la création de blockchains autonomes. Cette section vous permettra de comprendre comment assurer la sécurité, l’intégrité et l’interopérabilité des blockchains basées sur Elements.
 
-Prêt à explorer le potentiel de Elements et de la sidechain Liquid ? C'est parti !
+Prêt à explorer le potentiel d'Elements et de la sidechain Liquid ? C'est parti !
 
-## Aperçu de Elements
+## Aperçu d'Elements
 
 <chapterId>7a7f2712-5300-4a6d-b1ed-05eab731bc35</chapterId>
 
@@ -65,23 +65,23 @@ De plus amples informations sur Elements sont disponibles sur le site web du pro
 
 ### Elements
 
-Lancé en 2015, Elements réduit les coûts de développement et de recherche internes et exploite la toute dernière technologie blockchain, ouvrant de nombreux nouveaux cas d'utilisation pour la mise en œuvre. Une blockchain basée sur Elements peut fonctionner comme une blockchain autonome ou être rattachée à une autre et fonctionner comme une Sidechain. L'exécution de Elements en tant que Sidechain permet de transférer des actifs de manière vérifiable entre différentes blockchains.
+Lancé en 2015, Elements réduit les coûts de développement et de recherche internes et exploite la toute dernière technologie blockchain, ouvrant de nombreux nouveaux cas d'utilisation pour la mise en œuvre. Une blockchain basée sur Elements peut fonctionner comme une blockchain autonome ou être rattachée à une autre et fonctionner comme une Sidechain. L'exécution d'Elements en tant que Sidechain permet de transférer des actifs de manière vérifiable entre différentes blockchains.
 
 Construit sur la base du code Bitcoin et étendant ce dernier, il permet aux développeurs familiarisés avec l'API Bitcoind de créer rapidement et à moindre coût des blockchains fonctionnelles et de tester des projets de validation de concept. Le fait d'être construit sur la base du code Bitcoin permet également à Elements de fonctionner comme un banc d'essai pour les changements apportés au protocole Bitcoin lui-même.
 
-Quelques-unes des principales caractéristiques de Elements sont énumérées ci-dessous.
+Quelques-unes des principales caractéristiques d'Elements sont énumérées ci-dessous.
 
 #### Transactions Confidentielles
 
-Par défaut, toutes les adresses de Elements sont masquées à l'aide des transactions confidentielles. L'aveuglement est le processus par lequel le montant et le type d'actif transféré sont cryptographiquement cachés à tout le monde, sauf aux participants et à ceux à qui ils choisissent de révéler la clé d'aveuglement.
+Par défaut, toutes les adresses d'Elements sont masquées à l'aide des transactions confidentielles. L'aveuglement est le processus par lequel le montant et le type d'actif transféré sont cryptographiquement cachés à tout le monde, sauf aux participants et à ceux à qui ils choisissent de révéler la clé d'aveuglement.
 
 #### Issued Assets (Actifs émis)
 
-Les actifs émis sur les éléments permettent d'émettre et de transférer plusieurs types d'actifs entre les participants au réseau. Un actif émis bénéficie également de transactions confidentielles et peut être réémis ou détruit par toute personne détenant le jeton de réémission correspondant.
+Les actifs émis sur les éléments permettent d'émettre et de transférer plusieurs types d'actifs entre les participants au réseau. Un actif émis bénéficie également de transactions confidentielles et peut être réémis par toute personne détenant le jeton de réémission correspondant, et détruit par toute personne détenant l'actif.
 
 #### Federated 2-Way Peg (Ancrage bilatéral fédéré)
 
-Elements est une plateforme blockchain à usage général qui peut également être "rattachée" à une blockchain existante (telle que Bitcoin) afin de permettre le transfert bidirectionnel d'actifs d'une chaîne à l'autre. La mise en œuvre de Elements en tant que sidechain vous permet de contourner certaines des propriétés inhérentes à la chaîne principale, tout en conservant un bon niveau de sécurité fourni par les actifs sécurisés sur la chaîne principale.
+Elements est une plateforme blockchain à usage général qui peut également être "rattachée" à une blockchain existante (telle que Bitcoin) afin de permettre le transfert bidirectionnel d'actifs d'une chaîne à l'autre. La mise en œuvre d'Elements en tant que sidechain vous permet de contourner certaines des propriétés inhérentes à la chaîne principale, tout en conservant un bon niveau de sécurité fourni par les actifs sécurisés sur la chaîne principale.
 
 #### Signed Blocks (Blocs Signés)
 
@@ -93,7 +93,7 @@ Elements ajoute toutes ces fonctionnalités à la base de code Bitcoin Core, ét
 
 <partId>ac68d611-be84-432f-a3a8-620d310e131c</partId>
 
-## Fonctionnement de Elements
+## Fonctionnement d'Elements
 
 <chapterId>05d88877-58b0-455b-9ae6-a72d19070525</chapterId>
 
@@ -103,13 +103,13 @@ Elements apporte une solution technique aux problèmes auxquels les utilisateurs
 
 Elements surmonte ces problèmes grâce à l'utilisation de la Signature par Blocs Fédérés et des Transactions Confidentielles.
 
-Contrairement au réseau Bitcoin, le processus de signature des blocs au sein de Elements ne repose pas sur les Dynamic Membership Multiparty Signatures (Signatures Multipartites à Adhésion Dynamique) et la preuve de travail (PoW). Au lieu de cela, Elements utilise une Fédération Forte de Signataires, appelés Signataires de Blocs, qui peuvent signer et créer des blocs de manière fiable et opportune. Cela permet d'éliminer la latence de transaction du processus d'extraction de la preuve de travail, qui est sujet à une grande variance de temps de bloc en raison de sa distribution de Poisson aléatoire. Le processus de Signature de Blocs Fédérés permet de créer des blocs fiables sans qu'il soit nécessaire de faire confiance à une tierce partie.
+Contrairement au réseau Bitcoin, le processus de signature des blocs au sein d'Elements ne repose pas sur les Dynamic Membership Multiparty Signatures (Signatures Multipartites à Adhésion Dynamique) et la preuve de travail (PoW). Au lieu de cela, Elements utilise une Fédération Forte de Signataires, appelés Signataires de Blocs, qui peuvent signer et créer des blocs de manière fiable et opportune. Cela permet d'éliminer la latence de transaction du processus d'extraction de la preuve de travail, qui est sujet à une grande variance de temps de bloc en raison de sa distribution de Poisson aléatoire. Le processus de Signature de Blocs Fédérés permet de créer des blocs fiables sans qu'il soit nécessaire de faire confiance à une tierce partie.
 
 Elements peut fonctionner en tant que sidechain d'une autre blockchain, telle que Bitcoin, ou en tant que blockchain autonome ne dépendant pas d'autres réseaux.
 
 Lorsqu'elle est utilisée comme sidechain, la Strong Federation (Fédérations Fortes) contient également des membres qui permettent le transfert sécurisé et contrôlé d'actifs entre une chaîne principale et une sidechain Elements. Le transfert contrôlé d'actifs est appelé Federated 2-Way Peg (ancrage bilatéral fédéré) et les membres qui jouent le rôle de transfert d'actifs sont appelés Watchmen.
 
-Les processus impliqués dans le fonctionnement d'un réseau Elements et les rôles des participants au réseau sont importants pour comprendre le fonctionnement de Elements.
+Les processus impliqués dans le fonctionnement d'un réseau Elements et les rôles des participants au réseau sont importants pour comprendre le fonctionnement d'Elements.
 
 Qu'il soit implémenté en tant que sidechain ou blockchain autonome, Elements utilise des Strong Federations of Block Signers (Fédérations Fortes de Signataires de Blocs) pour produire des blocs.
 
@@ -154,7 +154,7 @@ La fonction Federated 2-way Peg permet à un actif d'être interopérable avec d
 
 Afin de transférer des actifs vers la chaîne principale, un utilisateur effectue une transaction spéciale de retrait sur la chaîne secondaire. Cette transaction est vérifiée par les Watchmen, qui signent ensuite une dépense de transaction à partir du portefeuille multi-signature qu'ils contrôlent sur la chaîne principale. Un nombre seuil de participants à la fédération doit signer pour que la transaction sur la chaîne principale devienne valide. Lorsque les Watchmen renvoient un actif sur la chaîne principale, ils détruisent également le montant correspondant sur la chaîne secondaire, transférant ainsi efficacement les actifs entre les chaînes de blocs.
 
-## Configuration et Exécution de Elements
+## Configuration et Exécution d'Elements
 
 <chapterId>cc806e5a-81ab-457b-9531-9f863120a019</chapterId>
 
@@ -172,11 +172,11 @@ Le logiciel Elements comprend également un programme client appelé `elements-c
 
 Comme un nœud Elements peut être configuré en passant des paramètres au démarrage ou via un fichier de configuration, il est possible d'avoir plus d'une instance fonctionnant sur la même machine. Chaque nœud Elements possède sa propre copie des données de la blockchain, gère son propre pool de transactions valides non confirmées et écoute les requêtes RPC sur différents ports.
 
-### Le dépôt de code de Elements et la communauté
+### Le dépôt de code d'Elements et la communauté
 
 Elements est un projet open source dont le code source est disponible dans le dépôt GitHub Elements à l'adresse https://github.com/ElementsProject/elements. Ce dépôt contient les sources des programmes elementsd et elements-cli, ainsi que des outils d'installation et de construction, une suite de tests et une documentation didactique.
 
-Pour compléter le dépôt de code, il y a aussi le site web https://elementsproject.org, une ressource axée sur la communauté qui contient des explications sur ce qu'est Elements, comment il fonctionne et une section de tutoriel complète. Le tutoriel se concentre sur l'apprentissage de Elements à l'aide d'exemples de lignes de commande et vous montre comment créer des applications de bureau et Web simples à partir de Elements. Le site répertorie également les forums de discussion populaires de la communauté Elements et est lui-même hébergé sur GitHub, ce qui permet à la communauté de contribuer au contenu du site.
+Pour compléter le dépôt de code, il y a aussi le site web https://elementsproject.org, une ressource axée sur la communauté qui contient des explications sur ce qu'est Elements, comment il fonctionne et une section de tutoriel complète. Le tutoriel se concentre sur l'apprentissage d'Elements à l'aide d'exemples de lignes de commande et vous montre comment créer des applications de bureau et Web simples à partir d'Elements. Le site répertorie également les forums de discussion populaires de la communauté Elements et est lui-même hébergé sur GitHub, ce qui permet à la communauté de contribuer au contenu du site.
 
 Afin d'exécuter Elements sur votre machine, vous devrez d'abord cloner (télécharger une copie) le code source, installer toutes les dépendances du code et enfin construire les exécutables deamon et client. Le logiciel Elements est alors prêt à être configuré et exécuté.
 
@@ -184,7 +184,7 @@ Afin d'exécuter Elements sur votre machine, vous devrez d'abord cloner (téléc
 
 <chapterId>df1ec0aa-84ea-4149-af7a-b4523d67e1d9</chapterId>
 
-Les paramètres de configuration peuvent être transmis à un nœud de Elements au démarrage afin de modifier la façon dont il fonctionne, valide les données, se connecte à d'autres nœuds et initialise ses données de blockchain.
+Les paramètres de configuration peuvent être transmis à un nœud d'Elements au démarrage afin de modifier la façon dont il fonctionne, valide les données, se connecte à d'autres nœuds et initialise ses données de blockchain.
 
 Les paramètres sont soit chargés à partir du fichier `elements.conf` désigné, soit passés en tant que paramètres via la ligne de commande.
 
@@ -222,7 +222,7 @@ $HOME/elements/src/elements-cli -datadir=$HOME/elementsdir1 getnewaddress
 
 Ce que nous voyons ci-dessus est un appel au démarrage du deamon Elements ainsi qu'un appel aux programmes elements-cli situés dans le répertoire `$HOME/elements/src` et une valeur pour le paramètre `datadir`. Le paramètre `datadir` nous permet d'indiquer aux instances du deamon et du client où se trouvent leurs fichiers de configuration et, dans le cas du deamon, où stocker sa copie de la blockchain. Comme ils partagent un fichier de configuration, le client pourra faire des appels RPC au deamon.
 
-En exécutant à nouveau la commande ci-dessus, mais avec une valeur `datadir` différente, nous pouvons démarrer plus d'une instance de Elements, chacune avec sa propre copie de la blockchain et des paramètres de configuration. Par cette convention, nous utiliserons les alias `e2-dae` et `e2-cli` dans le cours pour faire référence à un répertoire datadir différent de celui de e1. Donc l'exemple ci-dessus pour notre seconde instance `e2` serait :
+En exécutant à nouveau la commande ci-dessus, mais avec une valeur `datadir` différente, nous pouvons démarrer plus d'une instance d'Elements, chacune avec sa propre copie de la blockchain et des paramètres de configuration. Par cette convention, nous utiliserons les alias `e2-dae` et `e2-cli` dans le cours pour faire référence à un répertoire datadir différent de celui de e1. Donc l'exemple ci-dessus pour notre seconde instance `e2` serait :
 
 ```
 $HOME/elements/src/elementsd -datadir=$HOME/elementsdir2
@@ -241,9 +241,9 @@ Cela nous permettra d'effectuer toutes sortes d'opérations telles que la transa
 
 :::video id=ea2121b6-24a8-458d-91e6-0c92eaf4dc65:::
 
-Dans cette section, vous apprendrez à utiliser la fonction Transactions Confidentielles de Elements.
+Dans cette section, vous apprendrez à utiliser la fonction Transactions Confidentielles d'Elements.
 
-Toutes les adresses de Elements sont, par défaut, masquées à l'aide de Transactions Confidentielles, qui rendent le montant et le type d'actifs transférés visibles uniquement aux participants à la transaction (et à ceux à qui ils choisissent de révéler la clé de masquage), tout en garantissant cryptographiquement qu'il n'est pas possible de dépenser plus de pièces qu'il n'y en a de disponibles.
+Toutes les adresses d'Elements sont, par défaut, masquées à l'aide de Transactions Confidentielles, qui rendent le montant et le type d'actifs transférés visibles uniquement aux participants à la transaction (et à ceux à qui ils choisissent de révéler la clé de masquage), tout en garantissant cryptographiquement qu'il n'est pas possible de dépenser plus de pièces qu'il n'y en a de disponibles.
 
 ### Adresses et Transactions Confidentielles
 
@@ -251,13 +251,13 @@ Par défaut, lorsque vous créez une nouvelle adresse dans Elements à l'aide de
 
 Afin de démontrer la nature confidentielle des transactions, nous allons demander à e2 de s'envoyer des fonds, puis d'essayer de voir la transaction depuis e1. Cela démontrera la nature confidentielle des transactions dans Elements.
 
-Chaque nouvelle adresse générée par un nœud de Elements est confidentielle par défaut. Nous pouvons le démontrer en demandant à e2 de générer une nouvelle adresse.
+Chaque nouvelle adresse générée par un nœud d'Elements est confidentielle par défaut. Nous pouvons le démontrer en demandant à e2 de générer une nouvelle adresse.
 
 ```
 e2-cli getnewaddress
 ```
 
-Notez que l'adresse commence par e1. Il s'agit donc d'une Adresse Confidentielle. Un examen plus approfondi de l'adresse à l'aide de la commande getaddressinfo permet d'obtenir plus de détails sur l'adresse.
+Notez que l'adresse commence par el1. Il s'agit donc d'une Adresse Confidentielle. Un examen plus approfondi de l'adresse à l'aide de la commande getaddressinfo permet d'obtenir plus de détails sur l'adresse.
 
 ```
 e2-cli getaddressinfo <address>
@@ -267,7 +267,7 @@ Vous pouvez voir qu'il existe une propriété confidential_key qui nous indique 
 
 La clé confidentielle est la clé publique masquée, qui est ajoutée à l'adresse confidentielle elle-même. C'est la raison pour laquelle une adresse confidentielle est si longue.
 
-Une adresse non confidentielle lui est également associée. Si vous souhaitez utiliser des transactions régulières et non confidentielles au sein de Elements, les actifs doivent être envoyés à cette adresse plutôt qu'à celle portant le préfixe lq1.
+Une adresse non confidentielle lui est également associée. Si vous souhaitez utiliser des transactions régulières et non confidentielles au sein d'Elements, les actifs doivent être envoyés à cette adresse plutôt qu'à celle portant le préfixe el1.
 
 Nous pouvons maintenant demander à e2 d'envoyer des fonds à l'adresse qu'il a générée. Cela montrera plus tard que e1, n'étant pas l'une des parties à la transaction, ne sera pas en mesure de voir les détails de la transaction.
 
@@ -341,7 +341,7 @@ e1-cli gettransaction <txid>
 
 Cela montre qu'avec l'importation de la clé masquée, nous pouvons maintenant voir la valeur réelle de 1 dans la transaction.
 
-Dans cette section, nous avons vu que l'utilisation d'une clé masquée permet de masquer le montant et le type d'actifs d'une transaction et qu'en important la bonne clé de blocage, il est possible de révéler ces valeurs. Dans la pratique, une clé de masquage peut, par exemple, être remise à un auditeur, s'il est nécessaire de vérifier les montants et les types d'actifs détenus par une partie. La fonction "Transactions Confidentielles" de Elements permet également d'effectuer des "range proofs" (preuves de fourchette). Ces preuves permettent de prouver qu'un montant d'actif est détenu dans une fourchette donnée, sans qu'il soit nécessaire d'exposer le montant réel lui-même.
+Dans cette section, nous avons vu que l'utilisation d'une clé masquée permet de masquer le montant et le type d'actifs d'une transaction et qu'en important la bonne clé de blocage, il est possible de révéler ces valeurs. Dans la pratique, une clé de masquage peut, par exemple, être remise à un auditeur, s'il est nécessaire de vérifier les montants et les types d'actifs détenus par une partie. La fonction "Transactions Confidentielles" d'Elements permet également d'effectuer des "range proofs" (preuves de fourchette). Ces preuves permettent de prouver qu'un montant d'actif est détenu dans une fourchette donnée, sans qu'il soit nécessaire d'exposer le montant réel lui-même.
 
 Nous avons également vu que les Transactions Confidentielles sont facultatives, mais qu'elles sont activées par défaut lorsqu'une nouvelle adresse est générée.
 
@@ -353,7 +353,9 @@ C'est tout pour cette leçon ; bonne chance pour le quiz et à la prochaine !
 
 :::video id=7ac63148-d730-496d-85d4-0032aaf09be1:::
 
-Dans cette section, vous apprendrez à utiliser la fonction "Issued Assets" de Elements.
+### Fonctionnement des actifs émis
+
+Dans cette section, vous apprendrez à utiliser la fonction "Issued Assets" d'Elements.
 
 Les  (actifs émis) permettent d'émettre et de transférer plusieurs types d'actifs entre les participants au réseau Elements. Tout nœud du réseau peut émettre ses propres actifs. Les émissions peuvent représenter la propriété fongible de n'importe quel actif, y compris des bons, des coupons, des devises, des dépôts, des obligations, des actions, etc. Issued Assets ouvre la voie à la construction d'échanges sans confiance, d'options et d'autres contrats intelligents avancés impliquant des actifs auto-émis.
 
@@ -375,6 +377,8 @@ e2-cli listissuances
 Comme vous pouvez le constater, les deux nœuds présentent le même historique d'émission. Ils affichent tous deux un actif, l'émission initiale de 21 millions de bitcoins qui ont été créés lors de l'initialisation de la chaîne. Vous pouvez voir l'identifiant hexadécimal de l'actif dans les résultats de l'exécution de la commande ci-dessus, ainsi que l'étiquette attribuée à l'actif, qui est "bitcoin".
 
 Il est intéressant de noter que l'actif par défaut reçoit toujours une étiquette lors de l'initialisation de la chaîne. Lorsque vous créez vos propres actifs, vous pouvez leur attribuer des étiquettes, ce que nous allons faire dans quelques instants. Avant de pouvoir le faire, nous devons créer notre propre actif.
+
+### Émettre un nouvel actif
 
 Nous allons demander à e1 d'émettre le nouvel actif. Cela se fait à l'aide de la commande issueasset.
 
@@ -413,6 +417,8 @@ Cela nous montre que e2 n'est pas au courant de l'émission d'actifs effectuée 
 En effet, e2 ignore et ne surveille pas l'adresse à laquelle le nouvel actif a été envoyé lorsqu'il a été émis par e1.
 
 Il convient de noter que même si e2 ne peut pas voir l'émission elle-même, e1 peut toujours envoyer à e2 une partie de l'actif. Le nouvel actif apparaîtrait alors comme un solde disponible dans le portefeuille de e2, même s'il n'est pas au courant de l'émission initiale.
+
+### Importer l'adresse et étiqueter
 
 Pour permettre à e2 de voir la délivrance effective (et donc le montant délivré), nous devons ajouter l'adresse à e2 en tant qu'adresse surveillée.
 
@@ -488,6 +494,8 @@ e2-cli listissuances
 
 Les étiquettes des actifs sont locales à chaque nœud, seul l'hexadécimal de l'actif est reconnu par les autres nœuds du réseau.
 
+### Transférer l'actif
+
 La correspondance entre l'étiquette et l'hexadécimal de l'actif est utile lors de l'exécution d'actions telles que les transactions et les requêtes sur le solde du portefeuille, car elle permet de faire référence à un actif de manière abrégée. Par exemple, si nous voulions envoyer une partie de notre nouvel actif (un montant de 10) de e1 à e2 sans utiliser l'étiquette.
 
 Nous devons d'abord obtenir une adresse à laquelle envoyer l'actif.
@@ -532,6 +540,8 @@ Dans cette section, nous avons vu comment émettre et étiqueter des actifs. Dan
 
 :::video id=7df967b0-ffff-42e1-b1d5-868e76289faf:::
 
+### Pourquoi réémettre des actifs
+
 Dans cette section, vous apprendrez comment émettre davantage d'un actif déjà émis et comment détruire une quantité donnée d'un actif émis.
 
 La nécessité de réémettre (créer plus) un actif ou de détruire un montant de l'actif est susceptible de se produire lorsque l'actif représente quelque chose qui n'a pas d'offre fixe. Cela peut s'appliquer à des actifs représentant de l'or détenu dans un coffre-fort par exemple ; lorsque des unités d'or entrent et sortent du coffre-fort, l'actif représentant l'offre du coffre-fort doit être ajusté à la hausse ou à la baisse en conséquence.
@@ -539,6 +549,8 @@ La nécessité de réémettre (créer plus) un actif ou de détruire un montant 
 La réémission d'une quantité d'un actif nécessite la possession du jeton associé qui a été créé en même temps que l'actif lors de son émission initiale.
 
 Lors de la création de nouvelles quantités d'un actif, le nœud qui a émis l'actif en premier lieu n'a pas d'importance, tant que le nœud qui réémet une quantité d'un actif est en possession de ce qui est communément appelé le jeton de réémission de l'actif. Nous verrons comment créer initialement le jeton de réémission, comment l'utiliser pour réémettre un montant d'actif et comment transférer le jeton de réémission à d'autres nœuds, afin qu'ils aient également la permission de réémettre l'actif.
+
+### Émettre avec un jeton de réémission
 
 Nous aurons besoin d'accéder à deux nœuds Elements, que nous appellerons e1 et e2. Les blockchains de ces nœuds ont été réinitialisées et l'actif par défaut a été réparti entre eux.
 
@@ -593,6 +605,8 @@ Notez également que e1 possède moins d'actifs par défaut qu'auparavant, car i
 e2-cli getwalletinfo
 ```
 
+### Réémettre et partager le jeton
+
 Comme e1 détient le jeton de réémission, il peut en réémettre d'autres. Pour ce faire, il utilise la commande reissueasset. Demandons à e1 de réémettre 100 autres exemplaires de l'actif.
 
 ```
@@ -623,7 +637,7 @@ e1-cli listissuances
 
 Notez l'indicateur `is_reissuance`.
 
-Si nous envoyons maintenant à e2 une quantité de jetons de réémission, il pourra réémettre lui-même une quantité de l'actif. Nous avons d'abord besoin d'une adresse pour l'envoyer. Il convient de noter que le jeton de réémission est traité de la même manière que tout autre actif au sein de Elements lors de l'envoi et de l'affichage des soldes et qu'il peut également être décomposé en plus petites unités comme tout autre actif, de sorte qu'il n'est pas nécessaire d'envoyer le jeton de réémission à e2 pour qu'il puisse réémettre l'actif. N'importe quelle unité suffira. Générons une adresse pour e2 afin qu'il reçoive le jeton de réémission.
+Si nous envoyons maintenant à e2 une quantité de jetons de réémission, il pourra réémettre lui-même une quantité de l'actif. Nous avons d'abord besoin d'une adresse pour l'envoyer. Il convient de noter que le jeton de réémission est traité de la même manière que tout autre actif au sein d'Elements lors de l'envoi et de l'affichage des soldes et qu'il peut également être décomposé en plus petites unités comme tout autre actif, de sorte qu'il n'est pas nécessaire d'envoyer le jeton de réémission à e2 pour qu'il puisse réémettre l'actif. N'importe quelle unité suffira. Générons une adresse pour e2 afin qu'il reçoive le jeton de réémission.
 
 ```
 e2-cli getnewaddress
@@ -661,10 +675,12 @@ e2-cli getwalletinfo
 
 Vous pouvez voir que e2 détient maintenant le montant réémis dans le solde de son portefeuille et que le RIT lui-même n'est pas consommé dans le processus de réémission de l'actif.
 
+### Détruire des actifs
+
 La destruction d'une quantité d'un actif est quelque chose que toute personne détenant au moins la quantité détruite peut faire, elle n'est pas régie par le jeton de réémission.
 
 ```
-e2-cli destroyamount <asset-id>
+e2-cli destroyamount <asset-id> 5
 e2-cli getwalletinfo
 ```
 
@@ -838,7 +854,7 @@ Une fois qu'un nombre seuil de signataires a signé le bloc proposé, celui-ci e
 
 :::video id=c15e7eaf-9b5d-4696-bb36-bd10e7b56967:::
 
-Elements est une plateforme blockchain open source à usage général qui peut également être "rattachée" à une blockchain existante, telle que Bitcoin. Lorsqu'il est rattaché à une autre blockchain, on dit que Elements fonctionne comme une "sidechain". Les sidechains permettent le transfert bidirectionnel d'actifs d'une chaîne à l'autre. La mise en œuvre de Elements en tant que sidechain vous permet de contourner certaines des limites inhérentes à la chaîne principale, tout en conservant un bon niveau de sécurité fourni par les actifs sécurisés sur la chaîne principale (mainchain).
+Elements est une plateforme blockchain open source à usage général qui peut également être "rattachée" à une blockchain existante, telle que Bitcoin. Lorsqu'il est rattaché à une autre blockchain, on dit que Elements fonctionne comme une "sidechain". Les sidechains permettent le transfert bidirectionnel d'actifs d'une chaîne à l'autre. La mise en œuvre d'Elements en tant que sidechain vous permet de contourner certaines des limites inhérentes à la chaîne principale, tout en conservant un bon niveau de sécurité fourni par les actifs sécurisés sur la chaîne principale (mainchain).
 
 Alors qu'une sidechain a connaissance de la mainchain et de l'historique de ses transactions, la mainchain n'a aucune connaissance de la sidechain et il n'est pas nécessaire qu'elle soit connue de la mainchain pour fonctionner. Cela permet aux sidechains d'innover sans restrictions ni délais associés aux propositions d'amélioration du protocole de la mainchain. Plutôt que d'essayer de le modifier directement, l'extension du protocole principal permet à la chaîne principale elle-même de rester sécurisée et spécialisée, ce qui sous-tend le bon fonctionnement de la chaîne secondaire.
 
@@ -888,7 +904,7 @@ Nous allons maintenant importer les clés privées que nous avons sauvegardées 
 
 ```
 e1-cli importprivkey <priv-key-1>
-e2-cli importprivkey <priv-key-1>
+e2-cli importprivkey <priv-key-2>
 ```
 
 Nous devons maintenant faire mûrir certains blocs sur les deux chaînes. La maturité des blocs est une exigence du processus de rattachement, car elle protège contre les réorganisations de blocs sur la chaîne principale conduisant à une [inflation](https://planb.academy/resources/glossary/inflation) de l'offre d'actifs rattachés dans la chaîne secondaire.
@@ -1230,7 +1246,7 @@ Dans ce cours, nous avons appris que Elements est un protocole de réseau open s
 
 Nous avons vu que le code source et le site web d'Elements (https://github.com/ElementsProject/elements) sont hébergés sur GitHub et qu'il existe des forums de discussion communautaires, tels que Build On L2 (https://community.liquid.net/c/developers/) ou Liquid Developers Telegram (https://t.me/liquid_devel), qui peuvent être utilisés pour en savoir plus sur le développement et le déploiement d'applications sur Elements et Liquid. Des fonctionnalités clés telles que les transactions confidentielles et les actifs émis ont été abordées, ainsi que la manière dont les membres d'une fédération forte permettent la signature fédérée des blocs et le mécanisme 2-Way Peg.
 
-La prochaine étape consiste à vous lancer un défi en répondant à un questionnaire qui couvre toutes les sections précédentes, puis à entamer votre parcours dans le terrier de Elements... bonne chance !
+La prochaine étape consiste à vous lancer un défi en répondant à un questionnaire qui couvre toutes les sections précédentes, puis à entamer votre parcours dans le terrier d'Elements... bonne chance !
 
 # Section finale
 
@@ -1241,6 +1257,11 @@ La prochaine étape consiste à vous lancer un défi en répondant à un questio
 <chapterId>beae23bd-2fd1-49fe-8f38-ed169acde51d</chapterId>
 
 <isCourseReview>true</isCourseReview>
+
+## Examen final
+<chapterId>c685bbc6-72c4-4059-a7f2-d19fa5a290f8</chapterId>
+
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 

@@ -91,7 +91,7 @@ Le survol de l'évolution de l'homme depuis l'Australopithèque à l'homme moder
 - **Il y a 3 millions d'années** – Apparition d'*Australopithecus*.
 - **Il y a 2 millions d'années** – Les homininés commencent à quitter l'Afrique.
 - **Il y a 1,6 million d'années** – Les homininés atteignent le sud de l'Europe et l'Asie.
-- **Il y a 1 million d'années** – Premières preuves de cuisson domestique au feu (os et restes végétaux carbonisés dans la grotte de Wonderwerk en Afrique du Sud).
+- **Il y a 1 million d'années** – Premières preuves de l'usage du feu (os et restes végétaux carbonisés dans la grotte de Wonderwerk en Afrique du Sud).
 - **Vers 400 000 ans av. J.-C.** – Les Néandertaliens habitent en Europe et en Asie.
 - **Vers 300 000 ans av. J.-C.** – Apparition d'*Homo sapiens*.
 - **Il y a 80 000 ans** – *Homo sapiens* commence à migrer vers toutes les régions du monde.
@@ -213,25 +213,25 @@ Vers 3500 avant notre ère, Uruk devint la plus grande ville du monde, atteignan
 
 ### L'invention de l'écriture cunéiforme
 
-L'écriture naquit vers 3000 av. J.-C. dans cette cité, motivée principalement par des besoins économiques. Face à la complexité grandissante de la société et de ses échanges, les administrateurs des temples et palais eurent besoin d'un outil fiable pour consigner précisément les transactions économiques, comme les livraisons de matériaux, les transferts internes et les stocks disponibles.
+L'écriture naquit vers 3300 av. J.-C. dans cette cité, motivée principalement par des besoins économiques. Face à la complexité grandissante de la société et de ses échanges, les administrateurs des temples et palais eurent besoin d'un outil fiable pour consigner précisément les transactions économiques, comme les livraisons de matériaux, les transferts internes et les stocks disponibles.
 
 Le système mis au point fut appelé "cunéiforme", du latin "cuneus" signifiant "coin", en référence à l'utilisation d'un stylet taillé en forme de coin pour imprimer des signes sur des tablettes d'argile humides.
 
 Ici, j'ai une copie d'une tablette avec de l'écriture cunéiforme dessus, donc ils avaient un espèce de stylet fait avec des roseaux, il me semble, et ils traçaient dans de l'argile humide les formes, l'écriture cunéiforme, pour noter sur ces tablettes.
 
-![image](assets/fr/001.webp)  
+![Petite tablette d’argile carrée gravée de trois rangées de signes cunéiformes, photographiée sur un tissu sombre](assets/fr/001.webp "Copie d’une tablette avec de l’écriture cunéiforme")
 
 J'ai aussi ce qui, je pense, est une vraie tablette sumérienne avec, au centre, une petite écriture cuneiforme. Sur cette tablette, on remarque des signatures qui sont faites en roulant un cylindre, que je vais vous montrer à l'instant.
 
 Ces marques avec des petits personnages étaient la forme de signature de l'époque quand on signait un contrat ou une lettre, tout simplement parce que les gens, évidemment, ne savaient pas écrire, il n'y avait que les scribes qui maîtrisaient cette technique.
 
-![image](assets/fr/002.webp)  
+![Fragment de tablette d’argile couvert d’empreintes de sceau-cylindre montrant des rangées de personnages debout, avec une ligne de cunéiforme entre elles](assets/fr/002.webp "Tablette sumérienne avec de l’écriture cunéiforme et des empreintes de sceau-cylindre")
 
 Et ici, j'ai ce fameux cylindre qui est en fait une pierre où on a gravé certaines formes et on roulait ce cylindre de signature, qu'on appelle un cylinder seal en anglais, pour signer des lettres et signifier que c'est nous, l'auteur, ou nous qui avons rédigé, ou que cette lettre a été rédigée en notre nom.
 
 Les scribes de l'époque utilisaient donc ce fameux stylet en forme de coin pour imprimer des signes sur des tablettes humides.
 
-![image](assets/fr/003.webp)  
+![Petit cylindre de pierre sombre gravé d’un personnage, roulé sur de l’argile humide pour imprimer un sceau](assets/fr/003.webp "Sceau-cylindre")
 
 Le cunéiforme n'était pas une langue, mais bien un système d'écriture permettant d'enregistrer les langues parlées. En anglais, on dirait «writing is written language», et puis on dirait que «cuneiforme is a script, not a language». Donc, on dirait en français que le cunéiforme n'est pas une langue, mais une façon de codifier un langage.
 
@@ -334,6 +334,8 @@ Cette période fondatrice révèle également les enjeux de pouvoir inhérents �
 <chapterId>fab9334c-7385-5d7c-ad40-7d152beb22a1</chapterId>
 :::video id=737e12e8-1033-4210-b1dd-b8a680f68b17:::
 
+### Qu'est-ce qu'une civilisation ?
+
 Dans cette section intitulée "Les grandes civilisations de l'âge du bronze", nous allons débuter avec un extrait du livre: *A History of Money: From Ancient Times to the Present Day par Glyn Davies.* Je trouve que cet extrait est une excellente introduction à cette section où on parle des grandes civilisations de l'Antiquité.
 
 > Toynbee identifie environ vingt-et-une "civilisations" différentes, mais, puisque quinze d'entre elles dérivaient directement ou indirectement d'exemples antérieurs, il réduit le nombre de civilisations indépendamment développées à six : la sumérienne, l'égyptienne, la minoenne, la chinoise, la maya et l'andine. Parmi celles-ci, seuls les Incas des Andes ont réussi à atteindre un haut degré de civilisation sans utiliser de monnaie, bien que paradoxalement, ils disposaient en abondance des matériaux généralement considérés comme les meilleurs pour servir de monnaie – l'or et l'argent.
@@ -343,11 +345,15 @@ Les Incas n'avaient pas de système monétaire, mais avait une abondance de mét
 > Plus une société est stratifiée, et plus son système de planification est méticuleusement efficace, moins l'utilisation de la monnaie est nécessaire pour sa population. Cela peut expliquer pourquoi les conquistadors espagnols découvrirent que les Mexicains, dont le gouvernement était relativement plus libéral, utilisaient régulièrement de la poudre d'or (conservée dans des tubes transparents) et des fèves de cacao (conservées pour de gros paiements en sacs de 24 000 unités) comme monnaie, tandis qu’à l'inverse, les Incas, organisés selon une hiérarchie beaucoup plus rigide, n'avaient aucune monnaie : une exception confirmée par une règle stricte. L'origine de la monnaie en Chine s’est faite de manière totalement indépendante des autres civilisations ; cependant, la proximité relative des civilisations sumérienne, égyptienne et minoenne laisse subsister des doutes quant à leur degré d'ignorance respective sur leurs pratiques monétaires, surtout compte tenu des échanges commerciaux importants établis dès des périodes très anciennes.
 
 
+### L'origine indépendante de la monnaie en Chine
+
 En Chine, les pièces de monnaie ont été développées avec une approche complètement différente des traditions occidentales. C'était du [fiat](https://planb.academy/resources/glossary/fiat) dès l'origine. C'était de la monnaie coulée.  
 Et ici, M. Davies mentionne des échanges. Il y avait en effet des échanges entre les Chinois et d'autres populations à certaines époques mais l'intermédiaire d'échange était plutôt la soie pour faire du commerce extérieur. Et on peut aussi noter qu'en Chine, et on le verra plus tard, que dans les régions frontalière, avec moins de population chinoises, on utilisait l'or. Et même pas pour le commerce international, pour ça, c'était la soie.
 
 Donc, j'imagine que peut-être pour le format des pièces, ils ont peut-être pu être influencés par d'autres civilisations de la même époque qui ont développé cette technologie.  
 Mais clairement, l'essence de la monnaie était complètement différente en Chine qu'en Occident. On va y revenir abondamment dans la section subséquente au sujet de la Chine.
+
+### Les grandes cités de Mésopotamie
 
 Concernant ces fameuses cités sumériennes, j'ai quelques notes ici. On peut parler de Uruk, qui était une cité très précoce et influente, célèbre pour sa taille considérable et sa culture avancée, notamment avec le développement de l'écriture et de l'urbanisme.
 
@@ -530,7 +536,7 @@ Donc ici, au lieu de dire que, la pièce de monnaie en or aurait une espèce de 
 
 En Chine, la monnaie n’avait pas nécessairement besoin de marque ou de garantie officielle. Son acceptation dépendait uniquement de la confiance collective, ce qui explique pourquoi des monnaies de bronze ou cuivre sans inscriptions spécifiques ont pu circuler librement pendant longtemps.
 
-![image](assets/fr/004.webp)
+![Pièce chinoise ronde en bronze à trou carré, dans un étui en carton dont l’étiquette manuscrite indique Yuanfeng et 1078–85](assets/fr/004.webp "Pièce chinoise du Moyen Âge, ère Yuanfeng (1078–1085)")
 
 Voici une pièce de monnaie de la Chrine qui date du Moyen Âge. Il s’agit d’une pièce coulée avec un trou carré au milieu. Cela permettait de passer une corde puis faire des espèces de bracelets ou des colliers, mais pas nécessairement pour porter, c'était plus pour la comptabilité. Ça permettait de les mettre ensemble et de former des sorte d’unités de compte sous forme de grandes ficelles avec les pièces imbriquées une sur une. Il n'y avait pas nécessairement des marques spécifiques, parfois c'était simplement des ronds de bronze.
 
@@ -640,7 +646,7 @@ Je trouve intéressant de mentionner ici qu’en Égypte ils ont continué de pe
 
 ### La diffusion géographique et les adaptations régionales
 
-![image](assets/fr/005.webp)
+![Pièce sombre usée au motif à peine lisible, dans un étui en carton](assets/fr/005.webp "Pièce de Bactriane, en Asie centrale")
 
 Pour illustrer cette époque, voici un pièce de la région de l'Indes, une pièces de la région Bactriane qui est un peu à l'Ouest de la péninsule indienne, proche de l'Afghanistan dans cette zone-là, on retrouvait des pièces qui étaient probablement inspirées des pièces grecques où figure une de leur personnalité royale.
 
@@ -655,7 +661,7 @@ Comme on ne peut pas séparer l'apparition des pièces de monnaie de la Lydie et
 
 J'ai ici une des premières pièces lydiennes qui représente une espèce de lion avec une proie à l'avant et on remarque qu'il y a souvent une étampe, une espèce de trou formé à l'arrière et certains pensent que c'est peut-être pour évaluer la pureté du métal pour éviter que ce soit juste une espèce de couche en superficie. Ça c'est une des premières pièces. Cette pièce-là, évidemment, c'est une copie. Toutes mes pièces en or ou en électrum sont des copies ou des recréations modernes pour éviter de passer toutes mes économies dans cette collection.
 
-![image](assets/fr/006.webp)
+![Minuscule morceau de métal ovale frappé d’un lion et de sa proie, dans un étui en carton](assets/fr/006.webp "Copie d’une des premières pièces lydiennes")
 
 Mais j'ai aussi une vraie pièce perse que l'on va voir à l'instant. C'est à quoi ressemblaient ces premières pièces. C'est comme des espèces de blobs, de lumps en anglais, de métaux qui étaient étampés à l'époque.
 
@@ -676,7 +682,7 @@ La monnaie lydienne connut une évolution importante sous le règne du célèbre
 
 Lorsqu'ils conquirent la Lydie en 546 av. J.-C., les Perses achéménides adoptèrent immédiatement cette innovation. Vers 500 av. J.-C., sous le règne de Darius Ier, les Perses établirent leur propre système monétaire avec des darics en or et des siglois en argent, portant souvent l'effigie royale dans des postures guerrières. Cette monnaie royale persane était principalement utilisée dans les régions hellénisées de l'Empire perse et se répandit progressivement, bien que son usage reste inégal, **certaines régions, comme l'Égypte, continuant de préférer l'échange en métal pesé (bullion).**.
 
-![image](assets/fr/007.webp)
+![Petite pièce d’argent ovale avec un personnage frappé peu visible et une profonde marque de poinçon, dans un étui en carton](assets/fr/007.webp "Siglos perse")
 
 J'ai ici un vrai sigloi ou siglos perse. Le petit design qu'on a ici représente un roi avec la trouche un peu effacée. C'est cette pièce en argent et contrairement au darik lui qui était en or. Ils étaient donc en mesure de séparer ces deux métaux, ce n'était plus des pièces d'électrum, ils ont séparé les pièces d'or et les pièces d'argent avec un bimétallisme, mais avec le même concept de blob de pièces de métal précieux avec un trou à l'arrière, encore là on suppose que c'était pour en vérifier la teneur en métal.
 
@@ -735,14 +741,14 @@ Cette manipulation, observable dès les premières pièces lydiennes, suggère q
 
 Donc comme nous venons de faire une section sur l'émergence des pièces de monnaie, je voulais faire une très courte section sur l'évolution de la fabrication les pièces. Comme nous l'avons vu, tout ça commence avec des blobs d'électrum et ensuite d'or et d'argent, où on marquait avec un poinçon les deux faces, soit avec la tronche du roi ou un trou à l'arrière pour vérifier la pureté.
 
-![image](assets/fr/008.webp)
+![Petite pièce d’argent ovale avec un personnage frappé peu visible et une profonde marque de poinçon, dans un étui en carton](assets/fr/008.webp "Siglos perse")
 
 Ensuite, ce qu'on va voir dans une section subséquente, les Grecs ont perfectionné cette technologie en faisant des pièces rondes qui étaient frappées au marteau sur les deux faces et donc on installait une pièce ronde, plate de métaux précieux qui était lisse et on frappait au marteau les deux côtés avec un modèle où on avait gravé à l'inverse la marque qu'on voulait inscrire et on cognait comme ça, à la main, les pièces.
 
 
 Et d'ailleurs cette technologie de frappe à la main, une par une, a probablement aidé à contrôler la notion d'inflation à cette époque, même si on diluait fortement les pièces de monnaie pour en produire plus. C'est ce qu'on va voir définitivement dans la période romaine et un peu dans la période grecque durant certaines guerres. Cette notion de fabrication de pièces une à la fois, limitait quand même la capacité de production de l'autorité et avait un effet, disons, positif sur le contrôle de l'inflation malgré les énormes dévaluations qu'on a pu voir. Donc on est passé d'un blob qui était poinçonné à une pièce ronde qui était frappée au marteau.
 
-![image](assets/fr/009.webp)
+![Petite pièce d’argent ronde frappée de deux visages côte à côte, dans un étui en carton](assets/fr/009.webp "Pièce ronde frappée au marteau")
 
 ### L'évolution médiévale 
 
@@ -763,9 +769,13 @@ Donc cette notion de frappe au balancier a aidé avec ce phénomène d'écrêtag
 <chapterId>7d699d4d-8c70-55b5-bf36-609f3fd90bcf</chapterId>
 :::video id=523c873f-501b-4954-b79f-7e74c0f685a5:::
 
+### Pourquoi cette question est importante
+
 Bienvenue dans ce segment qui est dédié aux différentes théories sur l'émergence de la monnaie et ses différentes définitions. Voici un court extrait du livre *Aux origines de la monnaie* qui, je trouve, résume assez bien et de manière très succincte les deux thèses principales auxquelles nous nous intéresserons dans cette section. 
 
 > Ce rapide préambule n'a d'autre but que de mettre en relief le contexte de l'enquête. Sur le plan conceptuel, le débat est ouvert entre les tenants de la thèse de K. Polanyi et les adeptes de celle de M. Weber. Pour les premiers, le don et la redistribution tiennent une place centrale, l'échange marchand ne jouant qu'un rôle marginal, principalement dans les échanges internationaux. Pour les autres, au contraire, le marché est au cœur du processus historique en cours.
+
+### Crédit et troc
 
 Par exemple, pour la Mésopotamie, une des théorie sur l’émergence est que le temple, l'autorité, crée l'unité de compte ou l'unité monétaire, l'impose, et ensuite, les marchands l'adoptent pour faire du commerce. La théorie opposée, c'est que non, cette unité monétaire émerge naturellement du marché pour permettre ce fameux commerce. Et on a des exemples bien sourcés de ça en Mésopotamie.
 
@@ -856,6 +866,9 @@ Cette vision moins contraignante de cette théorie permet notamment d’explique
 
 Posséder un jeton monétaire n’est pas une “créance” sur la société, c’est plutôt une espérance que ce jeton sera accepté, plus tard, à une valeur comparable.
 
+# Visions spontanée et anthropologique
+<partId>de4a0b0e-206a-4446-a3db-6e49c402c35e</partId>
+
 ## L’émergence spontanée de la monnaie 
 <chapterId>e3ef86b1-73b9-5140-a61e-2ab6a5b0b2d4</chapterId>
 :::video id=e543995f-d5e2-49d7-9133-e397b46e0833:::
@@ -910,7 +923,7 @@ C'est ce qui résume leur vision. On en discute avec Ulrich dans notre discussio
 
 Un exemple frappant est celui des pierres monumentales de l'île de Yap. Certaines de ces pierres, malgré leur immobilité voire leur disparition physique, continuaient à fonctionner pleinement comme monnaie grâce à un accord collectif, soulignant ainsi la dimension essentiellement sociale et symbolique de la monnaie.
 
-![image](assets/fr/010.webp)
+![Immense disque de pierre percé en son centre, exposé sur un socle dans un hall vitré moderne](assets/fr/010.webp "Pierre monumentale de l’île de Yap")
 
 C'est vraiment une analyse intéressante du cas des pierres de Yap. Saifedean Ammous mentionne aussi cet exemple dans son livre l’Étalon Bitcoin. C'est selon lui, le système qui ressemble le plus à bitcoin, une espèce de registre central qui est à la vue de tous, qui est public, qui tient les comptes, qui gère qui possède quoi. Et donc cette vision anthropologique récupère ce même exemple pour expliquer que tout ça ne représente qu'un accord, un consensus social dans cette société, c'est tout à fait vrai. Et je trouve cette mention des pierres perdues très intéressante. Ils allaient chercher les pierres en bateau à des centaines de kilomètres sur la mer avec des petits radeaux et ramenaient les pierres. Ça arrivait des fois que la pierre tombait au fond. Mais cette pierre avait toujours cours dans le système monétaire. Une personne pouvait dire "oui, donc la pierre qu'on a échappée, tu vois, à tel endroit, bien elle est à moi, donc on peut se l'échanger". Il n'y avait pas nécessairement un besoin de physicalité, de possession pour permettre de l'échange parce qu'en fait les pierres étaient tellement grosses qu'elles restaient souvent au même endroit. Donc, c'était plutôt le changement de main de ces pierres. Ça se faisait de manière transactionnelle, mais la possession changeait sans nécessairement qu'elle bouge. C'est une espèce de preuve du consensus. Je trouve ça super intéressant de le voir dans cette vision anthropologique de la monnaie.
 
@@ -1016,7 +1029,7 @@ Par contre, c'est certain qu'**au niveau de l'émergence, selon le théorème de
 Voilà. La valeur de la monnaie peut s’expliquer par la prime monétaire découlant de sa demande monétaire, que ce soit sous la forme de tablettes d’argile, de pièces en métaux précieux, de billets de banque ou de Bitcoin.
 La prime monétaire repose simplement sur la confiance qu’une personne échangera cet argent plus tard pour un prix comparable.
 
-![image](assets/fr/011.webp)
+![Barres de valeur de billets de dollars, d’une pièce d’or romaine et d’une pépite d’or : les billets sont presque tout prime monétaire, presque sans valeur d’usage, la pièce ajoute une prime d’autorité](assets/fr/011.webp)
 
 # Les différentes définitions de la monnaie
 <partId>77b7918a-8c3b-11f0-b688-6b2ab22378c9</partId>
@@ -1204,7 +1217,7 @@ Cette théorie ne s’applique qu’à une poignée de pays (voir tweet de Steph
 Et qu’est-ce qu’une vraie souveraineté monétaire? C'est qu'on peut lever sa dette dans sa propre monnaie. Il faut être en mesure d'avoir un surplus commercial pour avoir assez de réserves de monnaie, de devises étrangères pour ne pas être obligé de lever des fonds dans les devises étrangères pour pouvoir importer des denrées. Ça concerne une poignée de pays.  
 J'ai un tweet ici de, justement, Stéphanie Kelton, qui est une espèce de poster woman de ce mouvement, qui a écrit un livre qui s'appelle "The Deficit Myth", qui mentionne dans un de ses tweets que différents pays comme les États-Unis, le Japon, le Canada, l'Australie, le Royaume-Uni, ne peuvent pas manquer de monnaie.
 
-![image](assets/fr/012.webp)
+![Tweet de Stephanie Kelton répétant « n’a pas de crise de la dette » après les drapeaux des États-Unis, du Canada, de l’Australie, du Royaume-Uni, de la Chine et du Japon](assets/fr/012.webp "Tweet de Stephanie Kelton : « n’a pas de crise de la dette »")
 
 Étrangement, elle ne liste que six pays ? Pourquoi ? Parce qu'ils ont une vraie souveraineté monétaire. Mais il y a environ 200 pays sur la Terre et ils n'ont pas tous une souveraineté monétaire. Donc, ce que je reproche à cette théorie, en plus d'être un peu étrange et non fonctionnelle, c'est qu'elle ne fonctionne que pour quelques pays qui jouissent d'une vraie souveraineté monétaire, ceux qui peuvent émettre des bons du trésor dans leur propre monnaie. Et ça se fait un peu au détriment du reste du monde. C'est comme si, en créant cette monnaie, ils exportaient leur inflation ailleurs, comme les États-Unis font avec leur privilège exorbitant depuis des décennies. C'est presque une espèce de forme de colonialisme monétaire où les pays qui jouissent d'une confiance à l'échelle mondiale et d’une demande pour leur monnaie pour acheter des biens qu'ils produisent, peuvent imprimer de la monnaie autant qu'ils veulent sans trop causer l'inflation parce qu'en général, ils l'exportent. 
 
@@ -1269,12 +1282,12 @@ Vers **750 av. J.-C. : Lycurgue**, législateur mythique de Sparte, aurait étab
 **431-404 av. J.-C. : Guerre du Péloponnèse**  
  Conflit majeur opposant Athènes à Sparte, se concluant par la défaite d’Athènes.
 
-**431 av. J.-C.** : Athènes finance la guerre du Péloponnèse en diluant ses monnaies d'or et d'argent pour en augmenter la quantité en circulation, causant de l’inflation.
+**431 av. J.-C.** : Athènes finance la guerre du Péloponnèse, d'abord grâce à son trésor puis, à partir de 407 av. J.-C., en diluant ses monnaies d'or et d'argent pour en augmenter la quantité en circulation, causant de l’inflation.
 
 **Xénophon** (env. 430-355 av. J.-C.)  
  Écrivain, philosophe et général athénien, disciple de Socrate, auteur de l’*Anabase*.
 
-**414 av. J.-C.** : Athènes commence à perdre la guerre du Péloponnèse après une désastreuse expédition en Sicile.
+**413 av. J.-C.** : Athènes commence à perdre la guerre du Péloponnèse après une désastreuse expédition en Sicile.
 
 **405 av. J.-C. : Aristophane**, dans sa pièce *Les Grenouilles*, décrit explicitement la dévaluation de la drachme d'argent et l'apparition de pièces inférieures en bronze à Athènes, illustrant le principe connu aujourd’hui sous le nom de "Loi de Gresham".
 
@@ -1283,7 +1296,7 @@ Vers **750 av. J.-C. : Lycurgue**, législateur mythique de Sparte, aurait étab
 **Aristote** (384-322 av. J.-C.)  
 Philosophe grec majeur, élève de Platon, fondateur du Lycée, connu pour ses travaux en logique, en biologie et en philosophie politique.
 
-**327 av. J.-C.** : Alexandre le Grand conquiert Persépolis et les provinces orientales de l’empire perse, étendant ainsi considérablement son empire.
+**330 av. J.-C.** : Alexandre le Grand conquiert Persépolis et les provinces orientales de l’empire perse, étendant ainsi considérablement son empire.
 
 **323 av. J.-C.** : Alexandre meurt à Babylone sans héritier clair, provoquant des guerres entre ses généraux (diadoques) pour se partager l’empire.
 
@@ -1304,7 +1317,7 @@ L'histoire de la monnaie dans la Grèce antique commence aux alentours de 600 av
 
 Et j'ai la chance d'avoir une copie d'un drachme grec de l'époque avec cette fameuse chouette et une figure à l'arrière. C'est un tétradrachme qui était plus gros qu’un simple drachme.
 
-![image](assets/fr/013.webp)
+![Pièce d’argent montrant une chouette, un rameau d’olivier et les lettres grecques ΑΘΕ, dans un étui en carton](assets/fr/013.webp "Tétradrachme athénien, Vᵉ siècle av. J.-C.")
 
 Chaque cité grecque développa son propre rapport à la monnaie. À Athènes, la monnaie fut profondément liée à la puissance politique et économique. Le fameux décret athénien de la fin du Ve siècle av. J.-C. imposa l’usage exclusif de la monnaie athénienne dans ses territoires alliés, renforçant ainsi son hégémonie économique. Athènes accumulait aussi de grandes réserves d'or en cas d'urgence, conservées sur l'Acropole, peut-être un symbole de sa prudence économique. À l’inverse, Sparte, cité militaire aux valeurs rigoureuses, choisit de restreindre fortement l’usage de la monnaie, interdisant à ses citoyens la possession de pièces en or ou en argent. Sparte préférait utiliser de lourdes barres de fer afin de décourager le commerce extérieur et maintenir sa cohésion sociale.
 
@@ -1395,7 +1408,7 @@ La rencontre déterminante avec les Grecs d'Italie du Sud initie véritablement 
 
 On retrouve d’ailleurs plusieurs représentations de mythes fondateurs sur les pièces romaines de l’époque de la république. Et j'en ai une ici, une superbe pièce, c'est une vraie, du roi, du roi Tatius. Cette pièce illustre un mythe de l'enlèvement des femmes à Sabine. Donc ce fameux Tatius était le roi dans cette région. Il existait un mythe fondateur où les Romains seraient allés enlever les femmes à Sabine, un peuple qui vivait près des Romains. Et plus tard, le roi Tatius est devenu un co-roi avec un des fondateurs de Rome, le roi Romulus.
 
-![image](assets/fr/014.webp)
+![Pièce d’argent avec une tête barbue de profil et l’inscription SABIN, dans un étui en carton](assets/fr/014.webp "Pièce de la République romaine représentant le roi Tatius")
 
 ### L'origine du mot "monnaie" et le temple de Juno Moneta
 
@@ -1407,7 +1420,7 @@ Les conflits militaires influencent considérablement l'évolution monétaire ro
 
 Ici, on retrouve un concept qu'on a déjà énoncé avec les Grecs d'une fonte de métaux précieux qui étaient conservés dans un temple pour pallier à des crises économiques. Et pour parler de **Carthage**, j'ai ici une vraie pièce carthaginoise. Ces pièces carthaginoises arboraient un palmier d'un côté, on peut le voir ici, probablement qu'on le verra beaucoup mieux sur la photo en haute résolution, et de l'autre côté, c'était un cheval. Et sur cette pièce, le cheval n'est pas très reconnaissable, elle est très usée.
 
-![image](assets/fr/015.webp)
+![Petite pièce sombre si usée que son motif se devine à peine, dans un étui en carton](assets/fr/015.webp "Pièce carthaginoise, IIIᵉ siècle av. J.-C.")
 
 Donc, le poids des monnaies de bronze, AES, chuta également drastiquement, perdant près de 80 % en six ans. Donc, le poids de ces pièces en bronze, qui n'étaient pas un métal précieux et qui étaient utilisées dans le commerce courant, a diminué beaucoup, ce qui était un signe d'évaluation monétaire due à ces guerres.
 
@@ -1483,13 +1496,13 @@ Dans cette section sur l'Antiquité, nous en sommes déjà arrivés à l'Empire 
 
 Après l'assassinat de César en 44 av. J.-C., Octave (Auguste) prend le contrôle de Rome, établissant l’Empire en 27 av. J.-C. Son règne voit une réforme complète du système monétaire, stabilisant durablement l'économie romaine. Au temps d'Auguste, un aureus en or équivaut à 25 deniers d'argent, lui-même valant 4 sesterces en bronze. Cette stabilité monétaire se prolonge durant le premier siècle après Jésus-Christ, période souvent décrite comme un âge d’or économique pour Rome.  
 
-![image](assets/fr/016.webp)
+![Pièce d’or avec une tête laurée de profil et l’inscription A VITELLIVS GERMAN IMP, dans un étui en carton](assets/fr/016.webp "Aureus romain de Vitellius")
 
-![image](assets/fr/017.webp)
+![Petite pièce d’argent avec une tête laurée de profil, dans un étui en carton](assets/fr/017.webp "Denier romain")
 
-![image](assets/fr/018.webp)
+![Grande pièce de bronze usée avec une tête de profil et un bord fissuré, dans un étui en carton](assets/fr/018.webp "Sesterce romain")
 
-![image](assets/fr/019.webp)
+![Un petit denier d’argent à côté d’un sesterce de bronze bien plus grand, tous deux dans des étuis en carton](assets/fr/019.webp "Comparaison de la taille d’un denier romain et d’un sesterce romain")
 
 Cependant, à partir de Néron (54-68 ap. J.-C.), Rome amorce une lente dévaluation de ses monnaies, réduisant progressivement leur poids et leur pureté pour financer les dépenses impériales croissantes, notamment après le grand incendie de Rome en 64 ap. J.-C. Ces dévaluations entraînent des effets notables : les pièces plus pures sont retirées de la circulation par thésaurisation ou exportation, conformément à la loi de **Gresham**, tandis que des monnaies dévaluées prolifèrent, provoquant une hausse graduelle des prix.
 
@@ -1497,9 +1510,9 @@ Le troisième siècle marque un tournant dramatique avec une accélération spec
 
 Ça me permet d'introduire la dernière pièce de cette section, un antoninien. On ne sait pas comment cette pièce s'appelait à l'époque. Nous, on l'appelle un antoninien. Cette pièce a cette particularité de valoir deux deniers mais le problème, c'est qu'elle n'est 1.5 fois plus grosse qu’un denier. De plus, éventuellement, ce n'était que des pièces de billon, donc un alliage non pur d'argent et d'autres métaux. Les pièces étaient simplement recouvertes d'argent. C'était un bel exemple de déchéance monétaire.
 
-![image](assets/fr/020.webp)
+![Pièce usée de couleur argentée avec une tête portant une couronne radiée, dans un étui en carton](assets/fr/020.webp "Antoninien")
 
-![image](assets/fr/021.webp)
+![Un denier d’argent à tête laurée à côté d’un antoninien usé à couronne radiée, de taille semblable](assets/fr/021.webp "Comparaison de la taille d’un denier romain et d’un antoninien")
 
 Face à cette situation, l'empereur Aurélien (270-275) tente de stabiliser le système en revalorisant nominalement les monnaies, mais **cette réforme introduit en réalité un mécanisme inflationniste en fixant artificiellement la valeur des monnaies existantes à un niveau supérieur.**
 
@@ -1509,9 +1522,9 @@ C'est vraiment Aurélien qui a inventé cette forme de dévaluation qui est beau
 
 Une façon d'exprimer, de vous faire apprécier de manière visuelle cet extrême d'évaluation, j'ai trouvé des statistiques très intéressantes sur le prix du grain en Égypte à partir de 40 avant notre ère et jusqu'au 3e siècle, donc sur 300 ans. J'ai par exemple un tétradrachma grec. Il y avait l'équivalent en Égypte à l'époque, un tétradrachme égyptien sous occupation romaine au 3e siècle. En Égypte, ils utilisaient encore la dénomination drachmas et c'était l'équivalent d'un denier.
 
-![image](assets/fr/022.webp)
+![Petite pièce usée dont la surface terne et granuleuse cache presque tout le motif, dans un étui en carton](assets/fr/022.webp "Tétradrachme égyptien sous domination romaine, IIIᵉ siècle apr. J.-C.")
 
-![image](assets/fr/023.webp)
+![Une pièce terne et usée à tête laurée à côté d’une pièce d’argent brillante montrant une chouette et les lettres grecques ΑΘΕ](assets/fr/023.webp "Tétradrachme égyptien du IIIᵉ siècle apr. J.-C. (à gauche) et tétradrachme athénien (à droite)")
 
 Donc le tétradrachme égyptien que j'ai ici, était l'équivalent d'un denier. On voit que la pièce est en billon ou en bronze, qu’il n'y a aucun métal précieux. On peut le comparer au tetradrachm grec d’origine pour voir la dévaluation physique sur ces 300 ans. C'est une multiplication par un million du prix du grain en Égypte.
 
@@ -1541,6 +1554,8 @@ Pour conclure, j’aimerais vous partager cette citation de l’ouvrage *A Histo
 <chapterId>38d5781c-e900-53f7-baa7-413655d71754</chapterId>
 :::video id=3999256d-aafe-4502-9b72-dfa8491a2777:::
 
+### La dilution monétaire dans l'Empire romain
+
 Dans cette section, on va s'intéresser aux liens entre la dilution monétaire et l'inflation de ses causes aux conséquences. La dilution monétaire est l'un des phénomènes économiques majeurs de l’histoire monétaire romaine, avec des effets directs sur l’inflation. Dès le Ier siècle ap. J.-C., on observe une première phase lente de dilution de la monnaie d'argent (denier) à partir du règne de Néron (54-68 ap. J.-C.), accélérée par la suite lors de crises militaires et financières répétées, notamment sous Septime Sévère (193-211) puis sous Gallien (253-268).
 
 On note aussi une dévaluation plus graduelle de l’aureus. Cette différence entre le taux de dévaluation souligne deux choses:
@@ -1553,7 +1568,11 @@ Donc, ce qu'il faut comprendre ici, le phénomène est très intéressant, et on
 
 Et en passant, **c'est le même phénomène qui se crée aujourd'hui avec la dévaluation monétaire, qui permet aux actifs financiers de prendre de la valeur**, et donc c'est les gens qui se servent de la monnaie, donc les gens les plus pauvres qui s'appauvrissent, et ça enrichit par la bande, par la création monétaire, les actifs de ceux qui sont capables, qui ont les moyens de se protéger contre la dévaluation, et donc ça creuse les iniquités sociales. Voilà, c'était mon petit laïus politique.
 
+### L'effet Cantillon
+
 Ce que je viens de décrire, ça s'appelle l'effet Cantillon. On va le voir que ce monsieur vivait à l'époque de John Law, un sujet qu'on va couvrir aussi dans une section subséquente.
+
+### La réforme d'Aurélien
 
 La réforme initiée durant le règne d’Aurélien a permis à l’inflation de s’envoler. L’inflation de la valeur nominale de la monnaie n’était plus limitée par la capacité des maisons de la monnaie à produire des pièces, à la main. On pouvait maintenant apposer une simple marque aux pièces déjà frappées et ainsi faire augmenter plus rapidement la valeur nominale de la masse monétaire. 
 
@@ -1569,6 +1588,8 @@ Comme on l’aura compris, cette dévaluation de la monnaie qui servait d’unit
 
 Ce qu’il faut comprendre ici c’est que si il y a un lien entre le denier et l’aureus, même si tu dévalues le denier, si tu es encore capable d'échanger tes deniers contre des aureus à ce taux (25 deniers pour 1 aureus), les gens vont définitivement échanger leurs deniers contre tes aureus puisque les deniers vont être surévalués et l'oreus sous-évalué. Mais dans cette réforme ils ont enlevé ce lien. Les gens ne pouvaient donc plus échanger des deniers contre de l'argent métal dévalués contre de l’or. C'est à partir de là où ceux qui avaient accès à des pièces d'or pouvaient vraiment se protéger parce qu'on ne pouvait plus après permettre aux gens d'échanger de l'argent dévalué surévalué contre de l'or pur sous-évalué. C’est un moment très important de cette évolution de la monnaie.
 
+### Les effets de la réforme sur les prix
+
 Un exemple frappant des effets de cette réforme par Aurélien est parfaitement illustré par ces citations tirées du livre *Monetary Regimes and Inflation*:
 
 *«Entre les règnes des empereurs Claude (41–54 ap. J.-C.) et Constance (337–361 ap. J.-C.), le prix du blé sur le marché libre en Égypte, exprimé en drachmes, **a été multiplié par plus d’un million**. L’inflation spectaculaire des prix est l’un des faits économiques centraux des IIIe et IVe siècles ap. J.-C." (Lendon 1990, p. 106). Mais cette évolution est **moins dramatique qu’il n’y paraît**, car elle correspond à un **taux d’inflation annuel moyen de 4,4 %**. Et selon Wassink (1991, p. 482), l’inflation n’aurait en réalité commencé **qu’en 238 ap. J.-C.**»*
@@ -1581,6 +1602,9 @@ Comme on vient de le mentionner, ce phénomène est particulièrement évident �
 
 Ainsi, on observe un lien clair entre la dilution monétaire romaine et l’inflation, dont les causes sont essentiellement liées aux déficits fiscaux chroniques, aux dépenses militaires incessantes et à une mauvaise gestion économique étatique.
 
+
+# La chute de Rome et le Moyen Âge
+<partId>44ad5de1-8cb7-44ef-a311-e804e6e059e0</partId>
 
 ## La chute de l’Empire Romain
 <chapterId>b6ec0914-227b-509c-8108-b09eec9bb904</chapterId>
@@ -1602,7 +1626,7 @@ Les trésors monétaires découverts en archéologie révèlent cette anxiété 
 
 ### Constantin et le système dual 
 
-Constantin (310-337) tente de stabiliser l'empire par une réforme radicale. Il crée le solidus d'or, monnaie strictement contrôlée par l'administration. Des fonctionnaires vérifient systématiquement poids et pureté. L'émission reste limitée, liée aux butins de guerre. Cette monnaie devient l'instrument exclusif du pouvoir : les impôts se paient en solidus, les légions reçoivent leur solde en or.
+Constantin (306-337) tente de stabiliser l'empire par une réforme radicale. Il crée le solidus d'or, monnaie strictement contrôlée par l'administration. Des fonctionnaires vérifient systématiquement poids et pureté. L'émission reste limitée, liée aux butins de guerre. Cette monnaie devient l'instrument exclusif du pouvoir : les impôts se paient en solidus, les légions reçoivent leur solde en or.
 
 Parallèlement, le peuple utilise le nummus de bronze, constamment dévalué. En 445, un solidus vaut 7 000 nummi ; en 498, 16 800. Ce système dual institutionnalise l'effet Cantillon : ceux ayant accès au solidus - administration, propriétaires terriens - sont protégés de l'inflation. La plèbe, cantonnée au nummus, s'appauvrit inexorablement.
 
@@ -1628,6 +1652,8 @@ Cette transformation révèle la fragilité des civilisations complexes. La divi
 <chapterId>a5856873-6142-57be-8a73-1f9e3df83792</chapterId>
 :::video id=86b8da9b-3831-443d-b170-58c2bea3ad54:::
 
+### L'âge des ténèbres
+
 L'histoire et l'émergence de la monnaie au Moyen Âge sont marquées par des périodes de régression, d'innovation et de rétablissement économique.
 
 Par exemple, lorsque l’armée romaine quitte la Grande-Bretagne, plus aucune monnaie romaine n’entre sur l'île. Vers 435 après J.-C., l'utilisation de la monnaie disparut complètement en Grande-Bretagne, phénomène unique dans les anciennes provinces romaines. Pendant près de deux siècles, l'économie britannique se passe de monnaie jusqu'au VIIe siècle, où des monnaies d'inspiration mérovingienne et continentale refirent progressivement leur apparition.
@@ -1637,7 +1663,9 @@ En Angleterre, la monnaie connut un regain significatif avec la production du pe
 
 Comme premier artefact liés à cette période, je vous propose une reproduction d'un penny anglais de l'époque.
 
-![image](assets/fr/024.webp)
+![Penny d’argent avec un oiseau aux ailes déployées au centre et un anneau d’inscriptions, dans un étui en carton](assets/fr/024.webp "Reproduction d’un penny anglais médiéval")
+
+### Le haut Moyen Âge
 
 Durant le haut Moyen Âge, l'Europe bascula vers le féodalisme suite à l'effondrement du système monétaire romain. La majorité de la population utilisait des monnaies de faible valeur en cuivre ou en bronze, souvent sujettes à la dilution monétaire, limitant ainsi les échanges commerciaux sur de longues distances.
 
@@ -1647,6 +1675,8 @@ En Angleterre, le système monétaire fut protégé de la dilution grâce à des
 
 Cependant, la tentation du profit par la dilution monétaire mena à des crises, comme sous le règne d'Henri Ier au XIIe siècle, où la qualité des monnaies chuta dramatiquement. Des réformes sévères, parfois accompagnées de mesures violentes envers les monnayeurs, permirent de restaurer temporairement la confiance dans la monnaie.
 
+### Innovations financières et croisades
+
 Le Moyen Âge vit également l'apparition de pratiques financières sophistiquées, comme l'usage des bâtons de comptage (tally sticks) en Angleterre, permettant de contourner l'interdiction de l'usure et d'étendre le crédit. L'Église n'était pas très friande des prêts avec intérêt, donc on utilisait différentes techniques pour contourner cette prohibition sur l'utilisation des intérêts.
 
 Ces innovations répondaient au manque chronique de monnaie métallique et favorisèrent l’émergence d'un marché financier embryonnaire.
@@ -1655,7 +1685,9 @@ Les croisades, quant à elles, stimulèrent le commerce méditerranéen, favoris
 
 Et pour faire le lien avec les Templiers, j'ai ici une monnaie médiévale française, et on peut reconnaître au centre une belle croix. C'était assez commun pour les monnaies de cette époque d'arborer cette croix.
 
-![image](assets/fr/025.webp)
+![Petite pièce d’argent mince avec une croix au centre et des inscriptions usées autour, dans un étui en carton](assets/fr/025.webp "Monnaie médiévale française")
+
+### Les crises et la fin du Moyen Âge
 
 Enfin, les grandes crises, comme la Peste noire (1346-1353), provoquèrent de profondes transformations économiques. La forte baisse démographique entraîna une augmentation brutale des salaires, défiant les tentatives gouvernementales de maintenir les anciens niveaux de rémunération.
 
@@ -1680,21 +1712,21 @@ Nous en sommes déjà arrivés à la section du cours où nous parlons de cette 
 
 ### le Florin de Florence
 
-Le retour des monnaies d'or en Europe durant la Renaissance marque un tournant fondamental dans l'histoire monétaire. **Tout commence avec le Florin de Florence en 1252, première grande monnaie en or frappée en Europe depuis la chute de Rome**. Avec un poids et une pureté remarquablement constants (environ 3,5 grammes d'or pur), le florin se maintient inchangé pendant quatre siècles et devient rapidement une référence monétaire pan-européenne incontournable.
+Le retour des monnaies d'or en Europe durant la Renaissance marque un tournant fondamental dans l'histoire monétaire. **Tout commence avec le Florin de Florence en 1252, l'une des premières grandes monnaies en or frappées en Europe depuis la chute de Rome**. Avec un poids et une pureté remarquablement constants (environ 3,5 grammes d'or pur), le florin se maintient inchangé pendant quatre siècles et devient rapidement une référence monétaire pan-européenne incontournable.
 
 Et ici, j'ai une reproduction d'un Florin. Un Florin d'or fait en étain et estampé par un artiste français qui fait d'excellentes pièces, gravées et frappées à la main.
 
-![image](assets/fr/026.webp)
+![Petite pièce d’or montrant un saint auréolé debout et l’inscription S IOHANNES B, dans un étui en carton](assets/fr/026.webp "Reproduction d’un florin")
 
 Ce retour des monnaies d’or est motivé par un contexte précis : la chute du solidus byzantin et le déclin économique musulman causé par les invasions mongoles créent un vide monétaire pour les échanges internationaux.
 
-![image](assets/fr/027.webp)
+![Pièce sombre, usée et irrégulière avec de vagues personnages debout, dans un étui en carton](assets/fr/027.webp "Pièce byzantine")
 
-![image](assets/fr/028.webp)
+![Pièce sombre en forme de coupe couverte de personnages sous des arcades et des tours, dans un étui en carton](assets/fr/028.webp "Pièce hongroise médiévale")
 
 J'ai ici une pièce byzantine que je trouve intéressante. Je vais vous faire un parallèle avec une monnaie de l'époque, une monnaie de la Hongrie de l'époque. C'est une pièce qui est est en forme de coupe, comme un petit bol miniature. Et l'iconographie dessus, c'est une espèce de figure religieuse et des rois qui tiennent des croix dans leurs mains côte à côte. C'est le même genre de pièce sous forme de coupe et celle-là vient de Hongrie. C'était assez coutumier de copier les pièces des autres pays. Comme les pièces byzantines étaient globalement acceptées, ça arrivait que d'autres pays copient ces pièces. On peut voir quand on les compare côte à côte, ces pièces se ressemblent beaucoup.
 
-L'Italie du Nord, notamment Florence, Venise et Gênes, profite de ce contexte pour lancer de nouvelles monnaies dures, des monnaies dont la teneur en métaux précieux est stable. Venise suit l’exemple de Florence en frappant le ducat en 1270, une monnaie presque identique au florin et utilisée largement dans le commerce méditerranéen.
+L'Italie du Nord, notamment Florence, Venise et Gênes, profite de ce contexte pour lancer de nouvelles monnaies dures, des monnaies dont la teneur en métaux précieux est stable. Venise suit l’exemple de Florence en frappant le ducat en 1284, une monnaie presque identique au florin et utilisée largement dans le commerce méditerranéen.
 
 Le florin devient la première monnaie de réserve internationale, adoptée dans plus de 150 villes européennes avant la fin du XIVe siècle. Avec la création d'un réseau bancaire florentin d’envergure, mené par les Médicis, la gestion monétaire et comptable se modernise profondément, réduisant même le besoin de transporter physiquement l’or.
 
@@ -1709,7 +1741,7 @@ C'est aussi pendant cette période que l’Europe prend connaissance de l'existe
 
 On parle ici évidemment de la frappe au balancier auquel j’ai fait référence plus tôt dans le cours. Ça permettait de faire des pièces plus uniformes que la frappe au marteau, et ça permettait surtout d'écrire autour, un peu comme je vous ai déjà montré, sur le taler. C'est un taler européen de 1793, et donc on voit qu'il y a une écriture sur la frange.
 
-![image](assets/fr/029.webp)
+![Grande pièce d’argent datée de 1793 avec trois couronnes autour d’un emblème en croix et une inscription latine](assets/fr/029.webp "Taler européen, 1793")
 
 Au XVe siècle, toutefois, l'Europe connaît une grave crise monétaire avec une dégradation généralisée de la teneur en argent des monnaies européennes, qui tombe à moins de 5 % vers 1450\.
 
@@ -1747,7 +1779,7 @@ Au fil des siècles, plusieurs empires se sont succédé comme centres économiq
 
 Pour répondre à la soif d’or et d’argent en Europe, "la motivation constante des grandes découvertes fut le profit commercial et surtout la quête d’or et d’argent". Toutefois, l’Empire portugais, trop étendu et concurrencé par les Hollandais, Anglais et Français, déclina par la suite.
 
-![image](assets/fr/030.webp)
+![Petite pièce sombre usée au motif à peine visible, dans un étui en carton](assets/fr/030.webp "Demi-réal portugais")
 
 Voici un artefact, un demi-réal presto qui date de l'époque de ces conquêtes Maritime.
 
@@ -1756,13 +1788,13 @@ Voici un artefact, un demi-réal presto qui date de l'époque de ces conquêtes 
 
 Avec la conquête du Nouveau Monde, **l’Espagne** devint l’acteur dominant. Son monarque, contrôlant de gigantesques mines d’argent (Potosí en Bolivie, Zacatecas au Mexique), réussit à battre monnaie en argent pur, évitant ainsi de déprécier la sienne : le **Real Espagnol.**  
 
-![image](assets/fr/031.webp)
+![Pièce d’argent aux armes d’Espagne couronnées entre deux colonnes, percée près du haut, dans un étui en carton](assets/fr/031.webp "Réal espagnol, dit « piece of eight », 1814")
 
 Le réal espagnol, qu’on appelle aussi le « piece of eight ». Il est surnommé ainsi parce qu’on le coupait souvent en huit pour créer de la monnaie plus petite. On l’appelle aussi le **dollar espagnol**. La pièce que vous voyez ici date de 1814, donc c’est un exemplaire un peu plus récent. Les toutes premières pièces du dollar espagnol, elles, n’étaient pas aussi parfaites : c’étaient des pièces frappées au marteau, beaucoup moins rondes et moins nettes.
 
 Ce qui est vraiment intéressant, c’est que le dollar espagnol était la monnaie de réserve internationale à l’époque. L’autorité espagnol avait aussi sa monnaie locale, le maravedi, et pour ajuster la masse monétaire, il procédait à des rappels réguliers. Par exemple, une pièce en cuivre ou en bronze valant initialement un maravedi pouvait être rappelée et estampée avec un « 2 », puis plus tard avec un « 4 », et ainsi de suite jusqu’à « 8 ». Sur la photo haute définition, on voit clairement un « 8 » estampé. C’est une façon de faire grandir la masse monétaire… et forcément, ça créait de l’inflation.
 
-![image](assets/fr/032.webp)
+![Pièce sombre irrégulière, grossièrement frappée, aux marques à peine visibles, dans un étui en carton](assets/fr/032.webp "Maravedi, une pièce ibérique")
 
 Si on regarde l’histoire des monnaies de réserve, un point intéressant émerge : les empires n’inflationnaient pas leur monnaie tant qu’elle gardait ce statut de monnaie de réserve. **Ce n’est qu’à la fin de leur domination qu’ils finissaient par la dévaluer, perdant ce privilège, qui passait alors à un nouvel empire.**
 
@@ -1778,8 +1810,8 @@ Par la suite, l’Espagne fit face à de nombreux conflits militaires (Flandres,
 
 Après l’apogée ibérique, **les Pays-Bas** s’imposent comme nouvelle puissance commerciale au XVIIe siècle. Le commerce maritime, la VOC (Dutch East India Company) et la fondation de la **Bourse d’Amsterdam** (inspirée de celle d’Anvers) érigent cette république marchande au rang de plaque tournante.
 
-![image](assets/fr/033.webp)
-![image](assets/fr/034.webp)
+![Pièce d’argent datée de 1722 montrant un personnage debout et une inscription latine sur le pourtour, dans un étui en carton](assets/fr/033.webp "Gulden, 1722")
+![Petite pièce de cuivre frappée du monogramme VOC, dans un étui en carton](assets/fr/034.webp "Pièce émise par la VOC (Compagnie néerlandaise des Indes orientales)")
 
 Voici un Gulden de 1722, une belle pièce en argent ainsi qu’un pièce émise par la VOC
 
@@ -1803,11 +1835,11 @@ Lorsque cette méfiance s’est finalement estompée, autre fiasco du papier fra
 
 Des lois plus restrictives voulaient imposer l'assignat, mais sans succès. Le gouvernement a essayé de l'imposer en allant jusqu'à menacer de mort ceux qui ne l'acceptaient pas et en forçant les commerçants à rester ouverts. Mais évidemment, au final, ça n'a pas fonctionné.
 
-![image](assets/fr/035.webp)
+![Feuille non découpée de deux billets français portant domaines nationaux, assignat de cinquante sols, payable au porteur, chacun avec deux personnages assis](assets/fr/035.webp "Assignats de cinquante sols, loi du 23 mai 1793")
 
 Comme cette monnaie papier a fait disparaître toute la bonne monnaie en métaux précieux, conformément à cette fameuse loi de Gresham, ils se sont retrouvés avec une pénurie de pièces et pour frapper des pièces, ils ont utilisé le métal de cloche saisi au clergé. Voici une belle pièce de métal de cloche frappée à partir de ce cuivre récupéré, en faisant fondre les pièces saisies au clergé.
 
-![image](assets/fr/036.webp)
+![Pièce grise usée, noircie par la corrosion, au motif à peine visible, dans un étui en carton](assets/fr/036.webp "Pièce en métal de cloche")
 
 ### La domination britannique (XVIIIe – début XXe siècle)
 
@@ -1824,8 +1856,8 @@ Et comme artefact, ici, j'ai des belles pièces intéressantes. En fait, ce sont
 Et ça, les souverains, c'était une pièce monétaire qui est une pièce d'or qui valait un livre à l'origine. Et précédant ce fameux souverain, on retrouvait la Guinée, le même principe, une pièce de monnaie. Le Guinée était nommé ainsi parce que l'origine des métaux précieux qu'il contenait venait de ce pays, la Guinée.
 
 
-![image](assets/fr/037.webp)
-![image](assets/fr/038.webp)
+![Disque de laiton frappé poids courant, 5.2 et souverain, servant à vérifier le poids d’une pièce d’or, dans un étui en carton](assets/fr/037.webp "Poids monétaire pour vérifier un souverain")
+![Petite pièce de laiton à couronne entre les lettres G et R au-dessus d’un écu marqué une guinée, dans un étui en carton](assets/fr/038.webp "Pièce d’une guinée")
 
 ## L'émergence des banques centrales
 <chapterId>15777771-1e28-55f7-a400-69868a47079b</chapterId>
@@ -1839,7 +1871,7 @@ Dès le XIIIe siècle, les Italiens (Florence, Gênes, Venise…) développent d
 
 À Anvers on avait des foires marchandes où les marchands se rencontraient souvent pour faire des règlements de dette. Et à l'époque, on a inventé des nouveaux outils financiers. Celui est un peu plus récent, 1761, mais donc ça c'est un **billet à ordre**. On voit que c'est écrit à la main et on peut voir qu'il y a des inscriptions à l'arrière C'est un magnifique artefact de l'époque.
 
-![image](assets/fr/039.webp)
+![Lettre de change manuscrite française datée de Bordeaux, le 30 décembre 1761, ordonnant un paiement de 504 livres à Paris](assets/fr/039.webp "Lettre de change, Bordeaux, 1761")
 
 Cette effervescence suscita la création d’institutions bancaires plus sophistiquées. Les **banquiers lombards** puis les marchands hollandais perfectionnèrent les instruments de crédit (lettres de change, billets à ordre, etc.). Le système bancaire moderne repose sur cette idée : la monnaie peut être du crédit, et pas simplement du métal.
 
@@ -1922,40 +1954,40 @@ Ensuite, on a la panique de 1776. Tout le monde remonte la pyramide de la monnai
 
 Donc, on est passé du florin jusqu'à la banque d'Angleterre. Ensuite, évidemment, il y a eu l'étape de la Première Guerre, de la Deuxième Guerre, mais avant, là on est en 1796, de l'autre côté de l'Atlantique, on a les Américains. En 1776, c'était encore une colonie anglaise, britannique, et donc les colonies, ça c'est un billet du Connecticut, c'est un vrai, c'est un billet de deux shillings du Connecticut de 1776.
 
-![image](assets/fr/040.webp)
+![Billet déchiré et délavé de deux shillings, payable par le trésorier de la colonie du Connecticut, daté de Hartford, 1776](assets/fr/040.webp "Billet de deux shillings du Connecticut, 1776")
 
 C'est juste avant qu'ils déclarent la guerre à l'Angleterre et puissent éventuellement émettre leur propre monnaie. Entre-temps, il y avait cette monnaie-papier, mais ils utilisaient aussi le dollar espagnol pour les espèces, pour les pièces. D'ailleurs, le nom dollar est resté pour le dollar américain.
 
 Donc, je crois que c'est en 1792, si je ne dis pas de bêtises, qu'ils ont décrété une loi pour leur permettre de battre monnaie. Et pour vous donner un exemple, ça c'est un dollar américain moderne.
 
-![image](assets/fr/041.webp)
+![Pièce d’argent montrant la Liberté marchant vers le soleil levant, avec la devise En Dieu nous croyons et la date 2013](assets/fr/041.webp "Pièce américaine d’un dollar Silver Eagle, 2013")
 
 Bon, évidemment, ça ne vaut pas un dollar, il y a environ 30 ou 40 dollars de valeur, c'est un once en fait d'argent, donc dépendamment du cours de l'argent, ça vaut au moins 30 ou 40 dollars US. Aujourd'hui, évidemment, ça ne vaut plus qu'un dollar, mais ça représente précisément le format de l'époque. Le dollar américain démarre de cette valeur en argent.
 
 Ensuite, on peut passer à la guerre civile en Amérique. On avait les confédérés qui ont imprimé de l'argent. Cette monnaie a eu de l'hyperinflation. Ce n'est pas dans la liste officielle de Hanke-Krus parce que ça n'a pas atteint le 50 %, mais ça a atteint 40 % d'inflation mensuelle. Donc, ils en ont imprimé beaucoup durant la guerre.
 
-![image](assets/fr/042.webp)
+![Billet usé et déchiré de deux dollars des États confédérés d’Amérique, daté de Richmond, 1862, avec un portrait à droite](assets/fr/042.webp "Billet confédéré de deux dollars, Richmond, 1862")
 
 Et leurs opposants, au nord, avaient des dollars aussi. On vient de voir des dollars confédérés, et maintenant c'est les dollars du nord. Et ils s'appelaient le greenback parce que le dos était vert.
 
-![image](assets/fr/043.webp)
+![Verso d’un grand billet vert d’un dollar des États-Unis, usé et déchiré, dans une pochette en plastique](assets/fr/043.webp "Dollar « greenback » des États du Nord")
 
 Et je vous invite à comparer la différence de grandeur avec les billets modernes. Les billets à l'époque étaient étaient plus gros.
 
 Donc, c'est le nord qui a gagné. Le greenback est devenu la monnaie des Amériques. Et après, on a eu la fondation de la FED en 1913. Ensuite, on a eu la Première Guerre mondiale.  
 Et à la suite de la Première Guerre mondiale, dans la dernière série de billets imprimés, on voyait toujours la mention "redeemable in gold on demand". Donc, ces billets-là, en 1928, il faut quand même réaliser que 20 $ à l'époque, ça achetait près d'un once d'or. Le prix de l'or, c'était 20,67 $. Donc, on peut dire que 20,67 $ par once. Et donc, ce billet pouvait acheter un once d'or en 1928.  
 
-![image](assets/fr/044.webp)
+![Billet de 20 $ à l’effigie d’Andrew Jackson, remboursable en or sur demande au Trésor, scellé dans un boîtier de gradation](assets/fr/044.webp "Billet de 20 $ de la Réserve fédérale, série 1928")
 
 Et aujourd'hui, une once d'or, ça vaut 3 000 $ US. Et donc, on peut voir ici tout le pouvoir de la dévaluation, évidemment. Et ce billet est le dernier imprimé avec la mention "redeemable in gold". On verra tout de suite après qu'après le Order 6102, où ils ont saisi tout l'or. D'ailleurs, ils ont saisi l'or et ils ont aussi saisi les certificats d'or. Donc, ça, c'est un "gold certificate" de 1928.
 
-![image](assets/fr/045.webp)
+![« Gold certificate » de 20 $ à l’effigie d’Andrew Jackson, payable en pièces d’or au porteur à vue, en boîtier de gradation](assets/fr/045.webp "« Gold certificate » de 20 $, série 1928")
 
 Et lui, en plus d'être "redeemable in gold" comme le billet de 1928, ce l'était en pièces d'or. C'est vraiment écrit en pièces d'or. C'est vraiment un "gold certificate". Et ils ont tous été saisis. C'était illégal jusqu'en 1964 d'en posséder. Je suis très content d'en posséder un.  
-C'était illégal. Puis en 1964, c'était illégal de posséder de l'or jusqu'en 1974, si je ne m'abuse. Mais dans les années 70, ils ont permis aux gens d'accumuler de l'or après le choc Nixon qu'on va mentionner bientôt. Et donc, à partir de 1933, quand ils ont fait le "order 6102", l'ordre exécutif 6102, ils ont saisi l'or. C'était illégal d'en posséder. Il y avait de grosses peines de prison si vous étiez pris à garder votre or. À l'époque, chaque once d'or a été échangé pour un billet comme celui-là, après en 1934. Donc, en 1928, c'est encore écrit "redeemable in gold".  
+C'était illégal. Puis à partir de 1933, c'était illégal de posséder de l'or jusqu'en 1974, si je ne m'abuse. Mais dans les années 70, ils ont permis aux gens d'accumuler de l'or après le choc Nixon qu'on va mentionner bientôt. Et donc, à partir de 1933, quand ils ont fait le "order 6102", l'ordre exécutif 6102, ils ont saisi l'or. C'était illégal d'en posséder. Il y avait de grosses peines de prison si vous étiez pris à garder votre or. À l'époque, chaque once d'or a été échangé pour un billet comme celui-là, après en 1934. Donc, en 1928, c'est encore écrit "redeemable in gold".  
 En 1933, ils font l'ordre exécutif 6102. Ils saisissent tout l'or. Et après, ils donnent 20,67$ pour chaque once d'or. Et après, voici l'arnaque. Ils sortent des nouveaux billets en 1934 et c'est écrit dessus "this note is legal tender for all debt".
 
-![image](assets/fr/046.webp)
+![Billet de 20 $ à l’effigie d’Andrew Jackson, déclaré monnaie légale pour toutes les dettes, remboursable en monnaie légale, dans un boîtier de gradation](assets/fr/046.webp "Billet de 20 $ de la Réserve fédérale, série 1934 A : « ce billet a cours légal pour toutes les dettes »")
 
 Donc, on a la notion de cours légal ici qui apparaît, qui remplace le "redeemable in gold". Les deux billets se ressemblent, c'est juste la petite mention qui change. Et l'arnaque, c'est qu'ils ont dévalué le dollar à cette époque. C'est passé d'un once d'or pour 20,67$ à 35$ dollars l'once en 1934. C'était une dévaluation du dollar d'environ 40 %. Il y a eu une dévaluation du dollar à cette époque.
 
@@ -1993,7 +2025,7 @@ Avec la création des banques centrales au XVIIIᵉ siècle, une vraie révoluti
 
 Par ce système, Law lia monnaie papier et actions de sa compagnie. Plus de billets circulaient, plus les actions grimpaient, plus la banque semblait solide… jusqu’à ce que la spéculation dépasse de loin la réalité. La bulle éclata brutalement en 1720, ruinant nobles, bourgeois, et une bonne partie de l’Europe venue spéculer rue Quincampoix. Résultat : méfiance durable envers la monnaie papier en France, et première leçon européenne de bulle spéculative.
 
-![image](assets/fr/047.webp)
+![Gravure d’une rue de Paris bondée où des hommes en perruque échangent des actions, avec un cartouche indiquant Rue Quincampoix, 1720, et des vers néerlandais en dessous](assets/fr/047.webp "Rue Quincampoix en 1720, gravure d’A. Humblot")
 
 ### Quand le foncier devient « garantie »
 
@@ -2123,7 +2155,7 @@ On a développé une technologie financière pour pouvoir vendre le billet avant
 
 Donc ça, c'était une technologie financière qui a été développée à Anvers et à Amsterdam à cette époque. Après, on a vu l'évolution des banques centrales, la notion de prêteur de dernier recours. On peut penser que durant la Banque d'Amsterdam, on a délaissé l'usage des pièces au niveau du commerce international pour se concentrer sur la monnaie scripturale.
 
-Plus tard au 18e siècle, au niveau de la technologie financière, on peut parler des assurances. Donc on a une anecdote qui est très bien racontée dans le livre «The Ascent of Money» de Neil Ferguson. La première compagnie d'assurance qui est née s'appelle «**Scottish Widow**» puis essentiellement, c'était le clergé qui voulait développer une assurance pour les prêtres qui parfois mouraient plus tôt, mouraient subitement. Le clergé, à l'époque, s'occupait pendant un an de sa femme et de sa descendance en Écosse. Et donc le clergé trouvait ça peut-être un peu trop court et donc **ils ont inventé les calculs actuaires** pour calculer littéralement comment ça prenait de contribuable dans ce système pour que, dépendamment aussi de combien de prêtres mouraient subitement trop tôt.
+Plus tard au 18e siècle, au niveau de la technologie financière, on peut parler des assurances. Donc on a une anecdote qui est très bien racontée dans le livre «The Ascent of Money» de Niall Ferguson. La première compagnie d'assurance qui est née s'appelle «**Scottish Widow**» puis essentiellement, c'était le clergé qui voulait développer une assurance pour les prêtres qui parfois mouraient plus tôt, mouraient subitement. Le clergé, à l'époque, s'occupait pendant un an de sa femme et de sa descendance en Écosse. Et donc le clergé trouvait ça peut-être un peu trop court et donc **ils ont inventé les calculs actuaires** pour calculer littéralement comment ça prenait de contribuable dans ce système pour que, dépendamment aussi de combien de prêtres mouraient subitement trop tôt.
 
 Ils ont développé des calculs actuatiels pour dire «Bon, bien, chaque prêtre nous donne tel montant puis si le prêtre meurt, bien, l'assurance va couvrir pour assurer la survie de sa femme et ses enfants jusqu'à leur mort probablement.» Donc c'est la première compagnie d'assurance qui s'appelait «Scottish Widow» qui a inventé ce système et là ce système s'est déployé.
 
@@ -2168,6 +2200,11 @@ Il faut simplement réaliser que ce concept d'État-providence émane de la fina
 
 <isCourseReview>true</isCourseReview>
 
+
+## Examen final
+<chapterId>223c914b-e408-4523-bcab-290fe07e4e35</chapterId>
+
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 <chapterId>1094e793-b4c6-5782-aa4a-71cde00ce7c0</chapterId>

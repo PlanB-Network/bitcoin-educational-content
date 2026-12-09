@@ -441,7 +441,7 @@ La difficulté est définie comme la cible la plus basse / la cible actuelle, ce
 Tous les blocs de 2016, Bitcoin ajuste la difficulté pour cibler des intervalles de blocs d'environ 10 minutes. L'ajustement compare le temps réel des 2016 blocs précédents avec les deux semaines prévues. Les limites limitent les ajustements à un facteur de quatre. Des événements majeurs du monde réel, tels que l'interdiction du mining en Chine, ont démontré la résilience de ce mécanisme lorsque le taux de hachage a chuté brusquement et que la difficulté a été ajustée à la baisse pour compenser.
 
 
-### Subvention globale et total Supply
+### Subvention globale et offre totale
 
 
 La subvention à la hauteur h est calculée comme suit : subvention = 5_000_000_000 >> (h // 210_000). On obtient ainsi le calendrier de réduction de moitié qui converge vers une offre totale de ~21 millions de BTC. La somme des séries géométriques (50 + 25 + 12,5 + ...) × 210 000 explique le plafond. Les mineurs peuvent demander moins que la subvention autorisée, mais jamais plus, sinon le bloc devient invalide. Au fur et à mesure que les subventions diminuent, les frais de transaction deviennent une composante de plus en plus importante des revenus des mineurs et de la sécurité à long terme du réseau.
@@ -517,7 +517,7 @@ Cette session unifie la mise en réseau avancée P2P avec Segregated Witness, en
 Les [portefeuilles](https://planb.academy/resources/glossary/wallet) doivent détecter les paiements entrants en analysant les blocs à la recherche de sorties correspondant à leur clé scriptPubKey. La récupération de blocs entiers protège mieux la vie privée que la demande de transactions individuelles, qui révèle des signaux forts sur l'activité de l'utilisateur. Même les demandes de blocs peuvent donner lieu à des fuites d'informations sur les chaînes à faible volume, ce qui rend les filtres de blocs compacts (BIP158) essentiels pour les clients légers préservant la confidentialité. Les filtres peuvent produire des faux positifs mais jamais de faux négatifs, ce qui permet aux clients de ne télécharger que les blocs potentiellement pertinents sans révéler d'adresses spécifiques.
 
 
-### Trustless Interaction en réseau
+### Interaction sans confiance en réseau
 
 
 Le flux de travail `get_block` démontre une utilisation correcte du réseau : envoyer getdata, recevoir un bloc, puis vérifier indépendamment sa racine Merkle et son proof of work. Un bloc n'est accepté que si le hachage de l'en-tête reçu correspond au hachage demandé et si la racine Merkle calculée correspond à l'en-tête. Cette méthode incarne le principe "ne pas faire confiance, vérifier", garantissant que même des pairs malveillants ne peuvent pas inciter les nœuds à accepter des données modifiées.

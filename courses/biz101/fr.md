@@ -132,15 +132,13 @@ Les systèmes de paiement sont des méthodes et des infrastructures qui permette
     - L'accent est souvent mis sur la traçabilité, la documentation et la capacité à traiter des montants de transaction plus élevés.
     - L'utilisation de la carte existe mais tend à être moins courante en raison des frais et des limites de transaction plus élevés. Des solutions numériques telles que les plateformes de paiement intégrées apparaissent pour rationaliser et automatiser les processus de gestion des comptes clients et des comptes fournisseurs.
 
-![BIZ101](assets/fr/001.webp)
-
-*Graphique : Tendances mondiales des modes de paiement dans les points de vente (2023-2027), The Global Payments Report 2024, Worldpay.*
+![Graphique en barres, 2023 et 2027 : les portefeuilles numériques passent de 30 % à 46 % des paiements en magasin, tandis que cartes et espèces reculent.](assets/fr/001.webp "Graphique : Tendances mondiales des modes de paiement dans les points de vente (2023-2027), The Global Payments Report 2024, Worldpay.")
 
 ### La complexité d'un simple paiement par carte
 
 Lorsqu'un client utilise une carte de crédit dans un magasin, la carte est lue par le terminal de point de vente, qui transmet en toute sécurité les données de la transaction à la banque acquéreur du commerçant. L'acquéreur transmet ces informations au réseau concerné (par exemple, Visa ou Mastercard), qui achemine ensuite la demande à l'émetteur - la banque qui a fourni la carte du client. L'émetteur vérifie le compte ou la ligne de crédit du client et renvoie une autorisation par l'intermédiaire du réseau et de l'acquéreur, ce qui permet au commerçant d'accepter le paiement.
 
-![BIZ101](assets/fr/002.webp)
+![Schéma du paiement par carte : carte, terminal, magasin, acquéreur, Visa ou Mastercard, émetteur, leurs banques, compensation et banque centrale.](assets/fr/002.webp)
 
 Cette transaction apparemment simple comporte en réalité plus de 15 étapes, 7 intermédiaires et prend en moyenne entre 48 heures et 5 jours pour que le commerçant reçoive les fonds. Au cours des jours suivants, un processus de compensation et de règlement se met en place. Le réseau de cartes regroupe les transactions de la journée et coordonne l'échange de fonds entre l'acquéreur et l'émetteur. Une banque centrale garantit l'exactitude et la stabilité de ces règlements interbancaires. Finalement, le compte bancaire du commerçant reçoit le montant net (moins les frais) crédité par l'acquéreur, achevant ainsi le cycle de vie de la transaction.
 
@@ -181,6 +179,8 @@ Tout comme nous sommes passés du paiement à la minute pour les appels vocaux �
 
 <chapterId>4488fe33-663f-41a3-a668-e9ca2fb7122e</chapterId>
 
+### Comprendre Bitcoin
+
 **QU'EST-CE QUE LE BITCOIN ?**
 
 Le bitcoin est un **système d'échange de monnaie numérique de [pair à pair](https://planb.academy/resources/glossary/peertopeer-p2p)** (monnaie électronique). Le terme "bitcoin" désigne les éléments suivants :
@@ -192,19 +192,21 @@ Le bitcoin est un **système d'échange de monnaie numérique de [pair à pair](
 
 Ensemble, ils font du bitcoin **un actif au porteur** et une monnaie numérique **sans émetteur**. La propriété est garantie uniquement par la détention de la **[clé cryptographique privée](https://planb.academy/resources/glossary/private-key)**, ce qui permet un contrôle total **sans intermédiaire ni tiers de confiance**. En cas de transfert, la **finalité** de la propriété est immédiate : le nouveau détenteur en est pleinement propriétaire, sans dépendre d'une autorité centrale pour la protection ou la convertibilité. Les [transactions](https://planb.academy/resources/glossary/transaction-tx) sont **immuables** : une fois enregistrées sur la blockchain, elles ne peuvent être ni modifiées ni supprimées.
 
-![BIZ101](assets/fr/003.webp)
+![Schéma : une transaction Bitcoin dans un bloc dépense une entrée de 210 000 sats en deux nouvelles sorties verrouillées de 100 000 et 110 000 sats.](assets/fr/003.webp)
 
 Le Bitcoin a une politique monétaire fixe, avec un **maximum de 21 millions de bitcoins**, dont environ 19,8 (2024) millions ont déjà été minés. Cela le rend **déflationniste**, sa valeur augmentant au fil du temps à mesure que les utilisateurs y stockent leur épargne et leurs gains de productivité.
 
 Ses caractéristiques techniques dépassent celles de l'or et du dollar réunis, ce qui en fait l'actif financier le plus "dur" jamais créé. Le bitcoin est à la fois une réserve de valeur et un moyen d'échange, une monnaie en devenir. Imaginez que vous puissiez transférer de la valeur, depuis la trésorerie d'une entreprise à une autre, rapidement, sans intermédiaire, à un coût minime, sans fraude, 24 heures sur 24, 7 jours sur 7, et sans l'intervention d'une tierce partie.
 
-![BIZ101](assets/fr/004.webp)
+![Le logo de Bitcoin : le symbole ₿ dans un cercle orange à côté du mot bitcoin.](assets/fr/004.webp)
 
 Le bitcoin préserve efficacement sa valeur car son [grand livre de comptes](https://planb.academy/resources/glossary/ledger) est infalsifiable. Sa valeur augmente en raison de l'offre rare et limitée, combinée au nombre croissant d'opportunités d'échanges, induit par l'augmentation du nombre d'utilisateurs.
 
 Le bitcoin est perturbateur parce qu'il nous encourage à apprendre des concepts de mathématiques, de cryptographie, d'économie et d'histoire qui ne nous ont jamais été enseignés. Souvent perçu comme complexe, il s'agit en fait d'une innovation accessible par la pratique et l'expérimentation.
 
 Le bitcoin nous pousse à reconsidérer la nature même de l'argent. Pourriez-vous nous expliquer ce qu'est vraiment l'argent ? Un salarié ou un entrepreneur va passer 50 000 à 100 000 heures de sa vie à gagner de l'argent, mais combien **consacrent ne serait-ce que 100 heures à mieux le comprendre** et à le préserver ? Le bitcoin nous incite à nous interroger sur les raisons fondamentales de notre besoin d'argent et sur notre perspective temporelle. L'argent est-il un luxe immédiat ou une résilience à long terme ? Si nous disposions d'un actif qui s'apprécie et nous permettait de retarder nos achats, quels choix ferions-nous ? Quelles conversations souhaiterions-nous avoir avec nous-mêmes dans 20 ou 30 ans ?
+
+### Bitcoin en un coup d'œil
 
 **CARTE D'IDENTITÉ DE BITCOIN (en 2024)**
 
@@ -237,6 +239,8 @@ https://planb.academy/courses/2b7dc507-81e3-4b70-88e6-41ed44239966
 
 <chapterId>c095c7ad-5469-4c7b-9510-b6c0b86244e7</chapterId>
 
+### Comprendre Lightning
+
 **QU'EST-CE QUE LE LIGHTNING NETWORK?**
 
 Le [Lightning Network](https://planb.academy/resources/glossary/lightning-network) est **un protocole et un réseau** qui facilite les transactions Bitcoin avec une interaction minimale avec la blockchain principale de Bitcoin. Voici comment il fonctionne :
@@ -248,7 +252,7 @@ Le [Lightning Network](https://planb.academy/resources/glossary/lightning-networ
 - **Règlements sur la chaîne** : seul le **solde final** des transactions est publié sur la chaîne principale de Bitcoin (**"[on chain](https://planb.academy/resources/glossary/onchain)**"), ce qui permet à de nombreuses transactions de se produire entre-temps. Ce regroupement de paiements multiples réduit l'encombrement, et donc les frais, par rapport à la réalisation de nombreuses transactions sur la blockchain Bitcoin.
 - **Fermeture du canal:** Un utilisateur peut fermer son canal à tout moment et récupérer ses bitcoins en publiant le dernier état de la transaction. C'est le principe des transactions qui sont **"publiables" à tout moment mais "non publiées "** jusqu'à ce que cela soit nécessaire. La sortie (fermeture du canal) peut être unilatérale (décidée par l'une ou l'autre des deux parties à tout moment) ou décidée mutuellement (ce qui permet de réduire les frais sur la chaîne)
 
-![BIZ101](assets/fr/005.webp)
+![Le logo du Lightning Network : un éclair blanc dans un cercle orange à côté des mots lightning network.](assets/fr/005.webp)
 
 Cette approche permet d'éviter la lenteur et la complexité de l'exécution de chaque transaction directement sur la blockchain principale de Bitcoin, en n'enregistrant que les soldes finaux et en conservant sa sécurité. Le Lightning Network est une [couche](https://planb.academy/resources/glossary/layer) (réseau applicatif) "au-dessus" de Bitcoin mais reste ancré à celui-ci.
 
@@ -258,7 +262,7 @@ Le protocole crée un **réseau** de machines où les canaux forment un système
 
 Le Lightning Network permet l'échange instantané de valeurs à la vitesse de la lumière. C'est comme un protocole de courrier électronique appliqué aux paiements : un réseau de paiement de nouvelle génération. Il transforme radicalement la façon dont "l'argent" circule, en le rendant aussi gratuit et rapide que la transmission de données sur internet.
 
-![BIZ101](assets/fr/006.webp)
+![Schéma de routage Lightning : un paiement de 40 000 sats traverse trois canaux, le solde de chaque canal se déplaçant de ce montant.](assets/fr/006.webp)
 
 **Avantages clés:**
 
@@ -281,6 +285,8 @@ L'essor futur de l'"économie des machines intelligentes" nécessitera un systè
 
 Lightning offre un aperçu d'un avenir où toutes les entreprises basées sur internet le seront également sur bitcoin.
 
+### Lightning pour les commerçants
+
 **Paiements en bitcoins sur Lightning : Un cas d'utilisation typique pour un commerçant**
 
 Le Lightning Network est idéal pour les paiements en bitcoins dans les magasins physiques ou en ligne en raison de sa rapidité et de la finalité du paiement.
@@ -289,6 +295,8 @@ Le Lightning Network est idéal pour les paiements en bitcoins dans les magasins
 - **Vitesse:** Lightning (~500ms à quelques secondes) est nettement plus rapide que le réseau principal de Bitcoin, où les transactions peuvent prendre environ 30 minutes pour être confirmées. Pour les achats importants (bien plus de 1 000 dollars), le réseau principal de Bitcoin peut encore être préféré, car la vitesse est moins critique. Toutefois, ces détails sont souvent cachés à l'utilisateur lambda, car les applications gèrent ces décisions de manière transparente en arrière-plan.
 - **Finalité:** Une fois qu'un paiement est effectué sur Lightning, il est définitif. Il n'y a pas de possibilité de rétro-facturation par des tiers ou de litiges liés à la fraude.
 - **Frais:** Les frais de transaction sur le Lightning Network sont minimes et payés par l'utilisateur, pas par le commerçant. Les commerçants ne paient des frais que s'ils ont besoin de transférer leurs bitcoins vers un autre réseau ou service.
+
+### Lightning en un coup d'œil
 
 **CARTE D'IDENTITÉ DE LIGHTNING (en 2024)**
 
@@ -362,7 +370,7 @@ Commençons par une petite histoire :
 
 *Tout en consacrant son temps à la construction de la lance, il compte sur ses réserves, retardant volontairement une partie de son confort immédiat (ce qui reflète sa **préférence temporelle**). Après plusieurs jours de travail acharné, il achève une lance solide.*
 
-![BIZ101](assets/fr/007.webp)
+![Illustration : un pêcheur sur une plage taille une longue lance en bois, l’outil que ses poissons épargnés lui ont permis de fabriquer.](assets/fr/007.webp)
 
 *Grâce à la lance, il peut désormais attraper des poissons beaucoup plus rapidement et avec moins d'efforts. Il n'a plus besoin de s'épuiser comme avant et commence même à accumuler un surplus de poissons. Ce surplus lui ouvre de nouvelles possibilités : il peut le stocker, le partager ou l'investir dans d'autres projets sur l'île. En retardant sa consommation immédiate et en utilisant son capital, le pêcheur a considérablement amélioré son efficacité et ses perspectives d'avenir.*"
 
@@ -418,9 +426,7 @@ Le bitcoin offre un moyen d'accumuler et de préserver le capital à long terme 
 - **Milton Friedman** : Bien qu'il ne soit pas directement associé à l'école autrichienne, Friedman a soutenu de nombreuses idées libérales et favorables au marché. Sa politique monétariste diffère de la pensée autrichienne mais partage leur critique de l'intervention excessive de l'État dans l'économie.
 - **Frédéric Bastiat** : Économiste français du XIXe siècle, Bastiat a influencé l'école autrichienne par ses travaux sur le libre-échange et les conséquences invisibles des politiques économiques. Son essai _Ce que l'on voit et ce que l'on ne voit pas_ est un texte fondateur du libéralisme économique.
 
-![BIZ101](assets/fr/008.webp)
-
-*Attribution : L'Institut Ludwig von Mises*
+![Portraits de six économistes : Hayek, Rothbard, Menger, von Mises, Friedman et Bastiat.](assets/fr/008.webp "Attribution : L'Institut Ludwig von Mises")
 
 **Contributions et idées de base**
 
@@ -461,9 +467,9 @@ Ce manque de confiance entraîne une résurgence des actifs "au porteur" comme l
 
 ### Le bitcoin en tant qu'actif financier
 
-Le bitcoin offre une alternative radicale. Il s'agit d'un **actif au porteur, sans émetteur central**, presque impossible à saisir, et qui bénéficie des effets de réseau. Les "vrais" utilisateurs de Bitcoin choisissent de l'utiliser pour stocker le fruit de leur travail, car il est considéré comme une réserve de valeur résistante à la censure et à l'inflation. Grâce à l'effet de réseau, illustré par la loi de Metcalfe, chaque nouvel utilisateur convaincu augmente la valeur du réseau ; à mesure que le nombre de participants augmente, l'utilité du bitcoin croît de manière exponentielle. Ce modèle en fait une forme de capital originale et prometteuse, fondée sur l'adoption et la confiance des utilisateurs.
+Le bitcoin offre une alternative radicale. Il s'agit d'un **actif au porteur, sans émetteur central**, presque impossible à saisir, et qui bénéficie des effets de réseau. Les "vrais" utilisateurs de Bitcoin choisissent de l'utiliser pour stocker le fruit de leur travail, car il est considéré comme une réserve de valeur résistante à la censure et à l'inflation. Grâce à l'effet de réseau, illustré par la loi de Metcalfe, chaque nouvel utilisateur convaincu augmente la valeur du réseau ; à mesure que le nombre de participants augmente, la valeur du réseau croît avec le carré du nombre d'utilisateurs. Ce modèle en fait une forme de capital originale et prometteuse, fondée sur l'adoption et la confiance des utilisateurs.
 
-Le bitcoin est l'actif **le plus liquide au monde**, fonctionnant 24 heures sur 24 et 7 jours sur 7 sans interruption, contrairement aux marchés financiers traditionnels qui ont des heures de fermeture et des "coupe-circuits". Cette liquidité permet aux utilisateurs d'acheter ou de vendre des bitcoins à tout moment, que ce soit en réponse à une bonne ou à une mauvaise nouvelle (lancement de missiles, guerres, etc.).
+Le bitcoin est **l'un des actifs les plus liquides au monde**, fonctionnant 24 heures sur 24 et 7 jours sur 7 sans interruption, contrairement aux marchés financiers traditionnels qui ont des heures de fermeture et des "coupe-circuits". Cette liquidité permet aux utilisateurs d'acheter ou de vendre des bitcoins à tout moment, que ce soit en réponse à une bonne ou à une mauvaise nouvelle (lancement de missiles, guerres, etc.).
 
 En dix ans, le bitcoin a enregistré une croissance annuelle moyenne de plus de 60 %. Cette performance unique a permis aux détenteurs à long terme de préserver leur capital initial, contrairement à d'autres instruments.
 
@@ -473,9 +479,9 @@ Tout d'abord, **les performances passées ne garantissent pas les résultats fut
 
 Deuxièmement, le bitcoin a connu jusqu'à présent des cycles de **4 ans**, ce qui signifie qu'avec un horizon temporel de plus de 4 ans, le pari a toujours été rentable. Pour ceux qui considèrent le bitcoin comme un investissement, un horizon à court terme (<4 ans) peut être risqué.
 
-![BIZ101](assets/fr/009.webp)
+![Graphique en échelle logarithmique, 2015 à 2025 : le prix du bitcoin oscille autour d’une moyenne mobile sur 4 ans en hausse régulière.](assets/fr/009.webp)
 
-*MICHAEL SAYLOR : "Le meilleur signal de prix du Bitcoin est la moyenne mobile simple sur 4 ans "* Voir le graphique ci-dessus.
+*MICHAEL SAYLOR : "Le meilleur signal de prix du #bitcoin pour les technocrates ou les maximalistes est la moyenne mobile simple sur 4 ans."* (tweet, 7 juin 2022). Voir le graphique ci-dessus.
 
 En outre, il est conseillé de maintenir une exposition au bitcoin **proportionnelle** à son niveau de compréhension. Il est également important de ne pas être pressé ou d'essayer de prédire parfaitement le marché.
 
@@ -491,7 +497,7 @@ Les **Spot Bitcoin ETF**, lancés en janvier 2024, ont connu un succès phénom�
 
 Les ETF Bitcoin sont largement en tête en termes d'**adoption institutionnelle**, dépassant les dix ETF à la croissance la plus rapide, que ce soit en termes de nombre d'institutions impliquées ou de taille des actifs sous gestion (AUM). Le succès de ces ETF Bitcoin souligne la demande croissante d'instruments d'investissement liés aux actifs numériques, consolidant ainsi la place de Bitcoin dans le paysage financier traditionnel.
 
-Le bitcoin joue aujourd'hui sur le **marché de la réserve de valeur**. Il ne représente qu'une goutte d'eau en termes d'échelle : environ 1 800 milliards de dollars, contre 18 000 milliards pour l'or ou 500 000 milliards pour l'immobilier. Cependant, sa part de marché d'environ 0,1 % lui confère une énorme marge de croissance, d'autant plus que ses concurrents peinent à attirer de nouveaux utilisateurs.
+Le bitcoin joue aujourd'hui sur le **marché de la réserve de valeur**. Il ne représente qu'une goutte d'eau en termes d'échelle : environ 1 800 milliards de dollars (fin 2024), contre 18 000 milliards pour l'or ou environ 300 000 milliards pour l'immobilier. Cependant, sa part de marché bien inférieure à 1 % lui confère une énorme marge de croissance, d'autant plus que ses concurrents peinent à attirer de nouveaux utilisateurs.
 
 | Ticker    | flux 1D (M USD) | Flux 1W (M USD) | Flux 1M (M USD) | Flux 3M (M USD) | Flux YTD (M USD) |
 | --------- | --------------- | --------------- | --------------- | --------------- | ---------------- |
@@ -529,11 +535,11 @@ D'autres cas d'utilisation font du bitcoin un actif de trésorerie stratégique,
 
 ### Le bitcoin est-il trop cher ?
 
-Il n'est pas nécessaire d'acheter exactement 1 bitcoin, car le bitcoin est divisible en sous-unités appelées satoshis, nommées en l'honneur de son créateur anonyme. Un bitcoin équivaut à **100 millions de satoshis**, ce qui permet aux utilisateurs d'acheter, de vendre ou d'échanger même **de très petites fractions d'un bitcoin**. En fait, dans le code source de Bitcoin, toutes les transactions sont comptabilisées en satoshis, et le terme "bitcoin" n'apparaît que dans la "[coinbase](https://planb.academy/resources/glossary/coinbase-transaction)", la transaction spéciale que les mineurs créent pour recevoir leur récompense.
+Il n'est pas nécessaire d'acheter exactement 1 bitcoin, car le bitcoin est divisible en sous-unités appelées satoshis, nommées en l'honneur de son créateur anonyme. Un bitcoin équivaut à **100 millions de satoshis**, ce qui permet aux utilisateurs d'acheter, de vendre ou d'échanger même **de très petites fractions d'un bitcoin**. En fait, dans le code source de Bitcoin, tous les montants sont comptabilisés en satoshis, y compris la récompense que les mineurs perçoivent grâce à la "[coinbase](https://planb.academy/resources/glossary/coinbase-transaction)", la transaction spéciale qu'ils créent ; le "bitcoin" n'est qu'une unité d'affichage égale à 100 000 000 de satoshis.
 
 En outre, le total de 21 millions de bitcoins - ou **2,1 quadrillions de satoshis** - peut être efficacement représenté par un nombre entier de 64 bits. Cela signifie qu'en dépit d'un prix élevé par bitcoin entier, celui-ci reste accessible à un large éventail d'investisseurs grâce à sa divisibilité. Il n'est donc pas nécessaire d'acheter un bitcoin entier pour participer au réseau ou investir dans cet actif numérique.
 
-![BIZ101](assets/fr/010.webp)
+![Tableau : 1 sat vaut 0,00000001 BTC, et chaque multiplication par dix décale le 1 d’un rang vers la gauche, jusqu’à 100 000 000 sats pour 1 BTC.](assets/fr/010.webp)
 
 Rappelons que sa capitalisation boursière totale relativement faible, comparée à d'autres actifs tels que les actions, l'or ou l'immobilier, laisse intacte sa capacité d'appréciation. Avec une pénétration encore très faible (environ 1% de la population mondiale), on pense que nous ne sommes qu'au début de son ascension. Cela en fait **le pari le plus asymétrique de notre génération** : il y a désormais une très faible probabilité qu'il tombe à zéro à ce stade, et une forte probabilité qu'il continue à gagner du terrain.
 
@@ -541,7 +547,7 @@ Rappelons que sa capitalisation boursière totale relativement faible, comparée
 
 Le **processus de prise de décision** pour investir dans le bitcoin sera fortement influencé par votre position au sein de l'entreprise. Si vous êtes dirigeant **majoritaire, vous êtes libre** d'allouer les excédents de trésorerie selon votre propre jugement. En revanche, si vous êtes associé ou actionnaire au sein d'une structure de décision collective, vous devrez passer par des délibérations communes, ce qui peut compliquer les choses.
 
-Dans ce deuxième scénario, l'harmonisation des différents points de vue devient essentielle, car elle **dépend en grande partie de la compréhension de l'actif bitcoin par chaque partie prenante**. Comme le dit l'adage : "Bitcoin, c'est tout ce que les gens ne savent pas sur les ordinateurs combiné à tout ce qu'ils ne comprennent pas sur l'argent" Même si l'un des partenaires a fait l'effort de bien comprendre le bitcoin, il peut être difficile de transmettre ces connaissances aux autres. Dans ce cas, il est **conseillé de faire appel à une ressource extérieure** afin d'éviter que l'idée ne soit trop étroitement identifiée à une seule personne, ce qui pourrait susciter des résistances.
+Dans ce deuxième scénario, l'harmonisation des différents points de vue devient essentielle, car elle **dépend en grande partie de la compréhension de l'actif bitcoin par chaque partie prenante**. Comme l'a lancé John Oliver à propos des cryptomonnaies en 2018, c'est "tout ce que vous ne comprenez pas sur l'argent combiné à tout ce que vous ne comprenez pas sur les ordinateurs". Même si l'un des partenaires a fait l'effort de bien comprendre le bitcoin, il peut être difficile de transmettre ces connaissances aux autres. Dans ce cas, il est **conseillé de faire appel à une ressource extérieure** afin d'éviter que l'idée ne soit trop étroitement identifiée à une seule personne, ce qui pourrait susciter des résistances.
 
 Actuellement, le scénario d'un propriétaire majoritaire prenant la décision est le plus représentatif parmi les entreprises qui détiennent des bitcoins. Voici quelques exemples concrets :
 
@@ -570,7 +576,7 @@ En raison de ces différences, **certains propriétaires d'entreprises choisisse
 
 Il existe trois façons d'acquérir des bitcoins :
 
-![BIZ101](assets/fr/011.webp)
+![Trois icônes pour les trois façons d’obtenir des bitcoins : une boutique pour les biens ou services, une pioche pour le minage, des flèches pour l’échange.](assets/fr/011.webp)
 
 
 - **En échange de biens ou de services:**
@@ -597,7 +603,7 @@ https://planb.academy/tutorials/business/others/kraken-pro-07b1c16c-d517-4bf7-9a
 
 Pour en savoir plus sur les méthodes d'acquisition de bitcoins via un échange ou en peer-to-peer, vous pouvez [consulter la section "échange" de nos tutoriels](https://planb.academy/tutorials/exchange).
 
-![BIZ101](assets/fr/012.webp)
+![Écran de compte Bull Bitcoin : solde en euros, boutons pour déposer, retirer, acheter et vendre du bitcoin, graphique du prix et dernières transactions.](assets/fr/012.webp "Interface de la plateforme d'échange Bull Bitcoin (2025)")
 
 ### À quel prix ?
 
@@ -621,9 +627,7 @@ En réalité, le potentiel d'appréciation du bitcoin est tel que même si vous 
 
 Le secteur de l'immobilier répète souvent que "c'est toujours le bon moment pour acheter", oubliant que si l'immobilier perdait sa fonction de réserve de valeur - au profit d'actifs comme le bitcoin - les prix pourraient revenir plus près de leur valeur d'utilité (abri). Le bitcoin, en revanche, ne sert à rien d'autre qu'à stocker et échanger de la valeur, ce qui pourrait signifier que "c'est toujours le bon moment d'acheter". L'avenir nous le dira.
 
-![BIZ101](assets/fr/013.webp)
-
-*Crédit : [Bitcoin Office](https://bitcoin.gob.sv/)*
+![Tableau de bord du Bureau Bitcoin du Salvador : une trésorerie d’environ 6 044 BTC, l’historique de son solde en hausse, les frais et un fil d’actualités.](assets/fr/013.webp "Crédit : Bitcoin Office")
 
 ### Sous quelle forme acheter ? (Méthodes de garde)
 
@@ -648,11 +652,11 @@ Par exemple, une bourse ou un service d'achat peut créer un compte pour vous, c
 
 Il s'agit d'instruments financiers traditionnels qui représentent des fractions de bitcoin, reproduisant l'évolution de son cours. L'institution à l'origine du produit achète et détient théoriquement le bitcoin sous-jacent. Vos contributions et retraits sont effectués en monnaie traditionnelle (par exemple, en dollars ou en euros), et non en bitcoins. À l'exception de certains produits qui permettent un retrait en bitcoins réels (pour éviter un événement imposable dans certaines juridictions), ces instruments impliquent des frais de gestion annuels. Dans ce cas, vous dépendez de la sécurité de l'institution et êtes confronté au risque de contrepartie (par exemple, si un gouvernement décidait de saisir tous les bitcoins détenus par une institution, comme cela s'est produit pour l'or en 1933 en vertu de l'Executive Order 6102 des États-Unis). Leur principal avantage est leur facilité d'accès, puisqu'ils sont distribués par les canaux financiers traditionnels. Ils évitent la nécessité de sécuriser les clés cryptographiques, mais n'offrent aucune des propriétés inhérentes au bitcoin : il est impossible d'utiliser le réseau bitcoin 24 heures sur 24, 7 jours sur 7, pour déplacer librement de la valeur sans autorisation. Ils ne font que reproduire la performance financière, et non la fonctionnalité ou la souveraineté du bitcoin lui-même.
 
-![BIZ101](assets/fr/014.webp)
+![Échelle allant de facile à complexe à gérer : ETF et portefeuilles custodiaux, single-sig avec ou sans passphrase, multisig, Miniscript.](assets/fr/014.webp)
 
 En outre, la forme sous laquelle vous détenez des bitcoins a un impact significatif sur les mesures de sécurité requises pour protéger la trésorerie de votre entreprise. Que vous choisissiez l'[autodétention](https://planb.academy/resources/glossary/selfcustody), en utilisant des portefeuilles matériels à signature unique ou à [signatures multiples](https://planb.academy/resources/glossary/multisig), etc. pour garder le contrôle direct de vos clés, ou que vous déléguiez cette tâche à des services de conservation tiers ou à des ETF, chaque option comporte son propre profil de risque. Par exemple, l'autodétention offre un accès total mais exige des protocoles de sécurité internes rigoureux, tandis que les solutions de tiers réduisent la charge de gestion au prix d'un risque de contrepartie. Pour mieux illustrer ces distinctions, ce graphique présente le modèle de sécurité pour chaque type de conservation, afin de vous aider à choisir l'approche la plus adaptée aux besoins de votre organisation :
 
-![BIZ101](assets/fr/015.webp)
+![Options de garde selon le risque de vol et de perte : ETF et portefeuilles custodiaux les plus risqués, multisig 3-sur-5 et Miniscript les plus sûrs.](assets/fr/015.webp)
 
 ### À qui s'adresser ?
 
@@ -663,12 +667,12 @@ Si vous choisissez d'acheter des bitcoins par l'intermédiaire d'une place de ma
 
 - **Grandes plateformes internationales ou étrangères:**
 
-Il s'agit par exemple de Kraken, Coinbase ou Binance, historiquement utilisés par de nombreux particuliers. Certains ont rencontré des problèmes et il est difficile de faire une recommandation claire. Un conseil : si vous les utilisez, ne laissez pas vos bitcoins plus longtemps que nécessaire.
+Il s'agit par exemple de Kraken et Bitfinex, qui proposent tous deux également des comptes pour les entreprises. Un conseil : quelle que soit la plateforme utilisée, ne laissez pas vos bitcoins plus longtemps que nécessaire.
 
 
 - **Fournisseurs de services réglementés (fournisseurs de services de biens numériques enregistrés):**
 
-En France, par exemple, des plateformes comme Paymium (bourse) ou BullBitcoin (courtier) sont connues pour avoir à leur tête de véritables passionnés de Bitcoin et pour avoir acquis une solide expérience. Aux États-Unis, on trouve des prestataires de services comme River ou Swann. En général, il est important d'examiner le pedigree du fournisseur : sa réputation, ses antécédents, sa popularité au sein de la communauté Bitcoin et l'adéquation de son leadership avec les valeurs fondamentales de Bitcoin.
+En Europe, par exemple, des courtiers comme Bull Bitcoin ou Relai sont connus pour avoir à leur tête de véritables passionnés de Bitcoin et pour avoir acquis une solide expérience. Et si vous souhaitez acheter sans KYC, des plateformes pair à pair comme Bisq 2 ou RoboSats vous mettent directement en relation avec des vendeurs. En général, il est important d'examiner le pedigree du fournisseur : sa réputation, ses antécédents, sa popularité au sein de la communauté Bitcoin et l'adéquation de son leadership avec les valeurs fondamentales de Bitcoin.
 
 - **Bourse d'échange ou courtier:**
 
@@ -699,7 +703,7 @@ Au début, le réseau internet a permis de supprimer les intermédiaires des can
 
 Bitcoin est une infrastructure de confiance dont la première application est de supprimer les intermédiaires du stockage et de l'échange de valeur-monnaie. D'autres applications actuellement inimaginables émergeront de cette infrastructure. Votre présence initiale ici est l'équivalent d'un site web : une passerelle vers les paiements et les échanges de valeur de pair à pair.
 
-![BIZ101](assets/fr/016.webp)
+![Panneau avec le logo de Bitcoin et les mots « Bitcoin accepté ici ».](assets/fr/016.webp)
 
 Considérons maintenant le point de vue d'une entreprise pratique dont l'activité principale n'a rien à voir avec Bitcoin. Pourquoi choisirait-elle d'accepter les paiements en bitcoins ?
 
@@ -752,7 +756,7 @@ Pour simplifier le processus de prise de décision, nous avons défini quatre pr
 | **Interface Commerçant**            | Portefeuille Bitcoin Lightning simple : une application sur un téléphone mobile                                                                            |
 | **Interface Client**                | Code QR de paiement Bitcoin, scanné via le portefeuille personnel du client                                                                                |
 | **Frais**                           | Le client paie les frais de transaction Bitcoin Lightning ainsi que les éventuels frais de l'application                                                   |
-| **Dispositif de Point de Vente**    | Application mobile gratuite ou option pour un terminal physique (ex. Bitcoinize)                                                                           |
+| **Dispositif de Point de Vente**    | Application mobile gratuite ou option pour un terminal physique                                                                                     |
 | **Gestion et Rôles**                | Gestion via une application unique ; différenciation minimale des rôles                                                                                    |
 | **Exports Comptables**              | Liste basique de l'historique des transactions                                                                                                             |
 | **API**                             | Non                                                                                                                                                        |
@@ -767,11 +771,11 @@ Pour simplifier le processus de prise de décision, nous avons défini quatre pr
 | **Exemples de Types d'Activités** | Bars, restaurants, ventes semi-régulières de produits frais ou en circuit court, plusieurs magasins sous un même propriétaire, économie créative pour artistes |
 | **Type de Paiement**             | Généralement de quelques euros/dollars à quelques centaines par article ; moins de 300 par article et moins de 3 000 par mois         |
 | **Complexité des Paramètres**    | Minimale (application mobile)                                                                                                           |
-| **Exemple de Solution Recommandée** | Swiss Bitcoin Pay                                                                                                                      |
+| **Exemple de Solution Recommandée** | sattle.me (anciennement Swiss Bitcoin Pay)                                                                             |
 | **Interface Commerçant**         | Portefeuille Bitcoin Lightning simple : une application sur un téléphone mobile ; facturation simple avec détails minimaux             |
 | **Interface Client**             | Code QR de paiement Bitcoin, scanné via le portefeuille personnel du client                                                            |
 | **Frais**                        | Typiquement <1 % pour un envoi vers une adresse Bitcoin, et <1,5 % pour une conversion en monnaie fiduciaire                            |
-| **Dispositif de Point de Vente** | Application mobile gratuite ou option pour un terminal physique (ex. Bitcoinize)                                                       |
+| **Dispositif de Point de Vente** | Application mobile gratuite ou option pour un terminal physique                                                                 |
 | **Gestion et Rôles**             | Option pour un rôle de vente uniquement pour les employés ; tableau de bord en ligne pour l'administration                             |
 | **Exports Comptables**           | Export CSV avec détails complets des transactions                                                                                      |
 | **API**                          | Oui                                                                                                                                     |
@@ -786,7 +790,7 @@ Pour simplifier le processus de prise de décision, nous avons défini quatre pr
 | **Exemples de Types d'Activités**   | Sites e-commerce avec volume modéré, petites places de marché, groupes de magasins physiques (ex. Click & Collect), PME                                                            |
 | **Type de Paiement**                | Généralement de quelques euros/dollars à quelques centaines ; pas de limite de taille de paiement ; moins de 250 000 par an                                                        |
 | **Complexité des Paramètres**       | De léger à entièrement fonctionnel (hébergement local ou cloud), nécessite souvent une boutique e-commerce                                                                         |
-| **Exemple de Solution Recommandée** | BTC Pay Server pour e-commerce et/ou environnements physiques ; ZapRite, Musqet ou PayWithFlash pour le checkout, Be-BOP pour une boutique intégrée                                |
+| **Exemple de Solution Recommandée** | BTC Pay Server pour e-commerce et/ou environnements physiques (sécurisez et mettez à jour un serveur auto-hébergé, ou recourez à un hébergeur de confiance) ; OpenNode pour un checkout hébergé |
 | **Interface Commerçant**            | Site web (mobile et desktop) avec édition de factures, options de panier et création de bouton de paiement ; facturation automatisée avec intégration e-commerce                   |
 | **Interface Client**                | Code QR de paiement Bitcoin, scanné via le portefeuille personnel du client                                                                                                        |
 | **Frais**                           | Mix entre un backend open-source gratuit et des frais d'hébergement/service Lightning payants ; les frais côté client incluent les frais Bitcoin Lightning et <1,5 % de conversion |
@@ -819,77 +823,89 @@ Dans les chapitres suivants, nous détaillerons chaque profil d'entreprise et le
 
 <chapterId>7edda53d-5b9f-432a-8493-115de8c94a67</chapterId>
 
+### Les paiements à faible volume
+
 Le profil Débutant est conçu pour les entreprises, les créateurs et les particuliers qui souhaitent explorer les paiements en bitcoins sans engager de ressources ou d'expertise substantielles. Il s'agit généralement de personnes qui gèrent un très faible volume de transactions (peut-être quelques pourboires, dons ou ventes occasionnelles) et qui recherchent une introduction simple et légère à l'écosystème de Bitcoin et du Lightning Network. La principale valeur de l'approche Débutant réside dans son installation minimale : dans la plupart des cas, il suffit d'un smartphone ou d'une tablette équipé(e) d'un [portefeuille](https://planb.academy/resources/glossary/wallet) de base compatible avec Lightning.
 
-![BIZ101-profiles](assets/fr/017.webp)
+![Application de portefeuille Lightning sur un téléphone : le QR code d’une facture pour un café, 2 012 sats soit environ 2 euros, et un bouton de QR code réutilisable.](assets/fr/017.webp "Exemple de facture dans une application de portefeuille Lightning")
 
 L'une des caractéristiques de ce profil est qu'il se concentre sur les paiements à faible volume qui dépassent rarement quelques centaines d'euros ou de dollars par mois. Cette échelle modeste en fait un excellent choix pour tous ceux qui souhaitent tester le marché avec Bitcoin, sans les complexités inhérentes aux déploiements de volumes plus importants. En outre, elle permet un apprentissage pratique immédiat ; comme il y a moins de pressions opérationnelles et des enjeux monétaires moindres, les erreurs peuvent être contenues et les leçons sont tirées rapidement. Qu'il s'agisse d'artistes qui vendent de l'artisanat lors de foires du week-end ou de groupes à but non lucratif qui acceptent des dons ponctuels, les utilisateurs de cette catégorie privilégient souvent l'accessibilité et la facilité d'utilisation plutôt que les fonctionnalités avancées.
 
-Les deux configurations de portefeuille les plus courantes pour le profil "Débutant" impliquent de choisir entre des solutions avec ou sans dépositaire. Un portefeuille dépositaire (tel que Wallet of Satoshi ou Blink) permet à un service tiers de gérer les clés privées et les opérations de backend, réduisant ainsi les responsabilités techniques pour l'utilisateur. Cette formule est particulièrement attrayante pour ceux qui privilégient la commodité par-dessus tout et souhaitent une prise en main aussi simple que possible. D'autre part, les portefeuilles Lightning non-custodiaux (comme Phoenix ou Breez) placent les clés privées et le contrôle total entre les mains du propriétaire de l'entreprise, offrant une plus grande autonomie et une plus grande confidentialité en échange d'un effort initial légèrement plus important. Dans les deux cas, les interfaces modernes sont généralement si conviviales que n'importe qui peut effectuer les tâches essentielles (générer un code QR, saisir un montant de paiement et confirmer les transactions) en l'espace de quelques minutes.
+Les deux configurations de portefeuille les plus courantes pour le profil "Débutant" impliquent de choisir entre des solutions avec ou sans dépositaire. Un portefeuille dépositaire (tel que Wallet of Satoshi) permet à un service tiers de gérer les clés privées et les opérations de backend, réduisant ainsi les responsabilités techniques pour l'utilisateur. Cette formule est particulièrement attrayante pour ceux qui privilégient la commodité par-dessus tout et souhaitent une prise en main aussi simple que possible. D'autre part, les portefeuilles Lightning non-custodiaux (comme Phoenix, ou Wallet of Satoshi en mode non-custodial) placent les clés privées et le contrôle total entre les mains du propriétaire de l'entreprise, offrant une plus grande autonomie et une plus grande confidentialité en échange d'un effort initial légèrement plus important. Dans les deux cas, les interfaces modernes sont généralement si conviviales que n'importe qui peut effectuer les tâches essentielles (générer un code QR, saisir un montant de paiement et confirmer les transactions) en l'espace de quelques minutes.
 
-![BIZ101-profiles](assets/fr/018.webp)
+![Logos de quatre portefeuilles Lightning : Wallet of Satoshi, Bitkit, Zeus et Phoenix.](assets/fr/018.webp)
+
+### Sécurité et comptabilité
 
 Bien que les questions de sécurité puissent sembler moins urgentes lorsque les transactions sont peu importantes, il est néanmoins crucial de mettre en place des mesures de protection de base. Même un simple smartphone ou tablette utilisé pour recevoir des paiements en bitcoins devrait être verrouillé par un mot de passe ou une sécurité biométrique, et les procédures de sauvegarde (allant de la conservation des identifiants de connexion pour un portefeuille de garde à la sauvegarde d'une [phrase de semence](https://planb.academy/resources/glossary/recovery-phrase) pour un portefeuille sans garde) doivent être prises au sérieux. Les membres du personnel qui traitent les transactions dans un cadre physique gagneraient à connaître les principes de base : comment ouvrir l'application, comment présenter un code QR au client et comment vérifier si le paiement est bien arrivé.
 
 La comptabilité et l'établissement de rapports, bien que relativement simples dans le cadre du profil Débutant, méritent une attention particulière. Bien que les volumes de transactions puissent être minimes, la conservation d'enregistrements précis permet d'éviter toute confusion ultérieure et contribue à maintenir la transparence en cas d'audits financiers ou de déclarations fiscales. De nombreuses applications de portefeuilles permettent aux utilisateurs d'exporter un historique des transactions de base sous la forme d'un fichier CSV ; pour une petite entreprise ou un entrepreneur unique, l'enregistrement régulier de ces fichiers peut faciliter grandement le rapprochement des comptes. Il est également judicieux de suivre la valeur approximative en monnaie fiduciaire (par exemple, en euros ou en dollars) au moment où chaque transaction est reçue. Le cours du bitcoin pouvant fluctuer, il est très utile de disposer d'un registre des taux de conversion pour la tenue de la comptabilité et la conformité fiscale.
 
-![BIZ101-profiles](assets/fr/019.webp)
+![Historique des paiements d’un portefeuille Lightning pour décembre 2024 : paiements effectués en euros, montants masqués et un bouton d’export.](assets/fr/019.webp "Exemple d'historique des transactions dans un portefeuille Lightning")
 
-Pour les entreprises qui souhaitent compléter leurs paiements physiques ou en personne par des dons ou des pourboires en ligne, il est désormais facile d'intégrer un bouton de pourboire Lightning ou un widget de don sur un site web ou un blog. Des plateformes telles que BTCPay Server offrent des boutons de paiement faciles à configurer, tandis que certains médias sociaux et services de diffusion en direct prennent déjà en charge les pourboires Lightning avec adresses. Par conséquent, même une entreprise "Débutant" peut construire un réseau modeste mais mondial. Par ailleurs, ceux qui préfèrent ne pas détenir de bitcoins à long terme peuvent envisager une conversion partielle ou automatique en monnaie fiduciaire à l'aide de certains portefeuilles de dépôt ou de services tiers. Bien que cette option implique des frais supplémentaires et d'éventuelles obligations KYC, elle permet aux entreprises d'éviter la volatilité des taux de change et de maintenir leurs flux financiers existants avec un minimum de perturbations.
+Pour les entreprises qui souhaitent compléter leurs paiements physiques ou en personne par des dons ou des pourboires en ligne, il est désormais facile d'intégrer un bouton de pourboire Lightning ou un widget de don sur un site web ou un blog. Des plateformes telles que BTCPay Server offrent des boutons de paiement faciles à configurer (les serveurs auto-hébergés sont des cibles fréquentes : gardez le vôtre sécurisé et à jour, ou recourez à un hébergeur de confiance), tandis que certains médias sociaux et services de diffusion en direct prennent déjà en charge les pourboires Lightning avec adresses. Par conséquent, même une entreprise "Débutant" peut construire un réseau modeste mais mondial. Par ailleurs, ceux qui préfèrent ne pas détenir de bitcoins à long terme peuvent envisager une conversion partielle ou automatique en monnaie fiduciaire à l'aide de certains portefeuilles de dépôt ou de services tiers. Bien que cette option implique des frais supplémentaires et d'éventuelles obligations KYC, elle permet aux entreprises d'éviter la volatilité des taux de change et de maintenir leurs flux financiers existants avec un minimum de perturbations.
 
 Un cas d'utilisation simple illustre la façon dont tous ces éléments se combinent. Imaginons un artisan local qui vend des confitures maison sur un marché de producteurs le samedi. Armé d'un téléphone équipé d'un portefeuille Lightning, il fixe le prix de chaque pot en euros ; lorsqu'un client demande à payer en bitcoins, le commerçant saisit rapidement le montant en fiats correspondant, et l'application calcule automatiquement le montant dû. Le QR code résultant est scanné par le portefeuille du client, le paiement est effectué en quelques secondes et l'artisan sait instantanément que la transaction a réussi. À la fin de la journée, tous les détails de la transaction peuvent être exportés à des fins d'archivage, et le solde de la journée peut être envoyé en totalité ou en partie à une plateforme d'échange pour être converti en monnaie fiduciaire.
 
 En équilibrant les outils conviviaux, les exigences minimales en matière de matériel et la simplicité de l'enregistrement, les solutions '"Débutant"' fournissent l'essentiel sans submerger les entreprises débutantes. Si les volumes de transactions augmentent et que les exigences opérationnelles d'une entreprise évoluent, la mise à niveau vers les catégories plus avancées détaillées dans les chapitres suivants devient une progression naturelle.
 
+### Tutoriels recommandés
+
 Pour des tutoriels détaillés sur les portefeuilles recommandés et la configuration de base, veuillez consulter les guides suivants :
 
-**Portefeuilles/nœuds LN autonomes:**
+**Portefeuilles LN autonomes, puis portefeuilles pour mettre son épargne de côté :**
 
 https://planb.academy/tutorials/wallet/mobile/phoenix-0f681345-abff-4bdc-819c-4ae800129cdf
 
-https://planb.academy/tutorials/wallet/mobile/bitkit-a7224674-85c4-4045-9baf-37018d89550c
+https://planb.academy/tutorials/wallet/mobile/wallet-of-satoshi-self-custodial-66e3193b-a821-4713-a380-8d8d607d7f2c
 
-https://planb.academy/tutorials/wallet/mobile/breez-46a6867b-c74b-45e7-869c-10a4e0263c06
+https://planb.academy/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7d1b0e262f5d
 
-https://planb.academy/tutorials/wallet/mobile/blixt-04b319cf-8cbe-4027-b26f-840571f2244f
+https://planb.academy/tutorials/wallet/desktop/electrum-efec9166-46b5-4937-8cee-6bc310975177
 
-https://planb.academy/tutorials/wallet/mobile/zeus-embedded-advanced-3e89603c-501d-439c-8691-d4a0d0de459b
+https://planb.academy/tutorials/wallet/hardware/bitbox02-6af8940f-e19b-4008-8c83-81017032608c
 
-**Custodial LN wallets:**
+**Portefeuille LN custodial et son mode point de vente :**
 
 https://planb.academy/tutorials/wallet/mobile/wallet-of-satoshi-39149d86-e42b-4e8f-ae9f-7e061e7784f7
 
-https://planb.academy/tutorials/wallet/mobile/blink-7ea5f5a4-e728-4ff9-b3f9-cf20aa6fc2bd
+https://planb.academy/tutorials/business/point-of-sale/wallet-of-satoshi-pos-efc9f266-cb21-49a8-94a8-5fe15a82eb07
 
 ## L'essentiel
 
 <chapterId>89be421f-f7df-4bcc-a9e4-df96e39ef249</chapterId>
 
+### Un traitement des paiements hybride
+
 Le profil Essentiel convient aux petites et moyennes entreprises, éventuellement avec des employés, qui souhaitent accepter des bitcoins facilement et rapidement sans avoir besoin de connaissances techniques avancées, tout en disposant d'un système plus complet et plus professionnel qu'un simple portefeuille. Cette catégorie s'applique le plus souvent aux restaurants, cafés, bars ou petits commerces de détail qui ne reçoivent qu'une poignée de paiements en bitcoins par mois, mais qui souhaitent une interface à la fois simple et suffisamment robuste pour gérer les opérations quotidiennes sans interruption.
 
 Contrairement au profil Débutant, les entreprises Essentiel considèrent généralement les paiements en bitcoins comme une partie intégrante de leur flux de revenus plutôt que comme une simple expérience. Elles opèrent toujours avec des volumes de transactions relativement faibles, mais la fréquence est suffisante pour que les propriétaires et les employés bénéficient d'un système plus structuré et plus fiable. En même temps, le profil Essentiel reste axé sur la simplicité ; bien qu'il permette des tableaux de bord pratiques et une gestion limitée des rôles, il ne nécessite pas de ressources informatiques spécialisées ni d'intégrations complexes.
 
-Les recommandations technologiques dans ce segment se concentrent souvent sur **Swiss Bitcoin Pay**, une solution rationalisée permettant aux commerçants d'accepter facilement les paiements en bitcoins. Il s'agit d'une application pour de la vente physique (PoS) conviviale, qui ne nécessite aucune expertise technique de la part des employés. Contrairement aux portefeuilles Bitcoin standard, il se concentre uniquement sur la réception des paiements, ce qui permet aux employés d'utiliser l'appareil sans risque pour la sécurité. Plusieurs applications peuvent se connecter au même compte, utilisables sur des tablettes, des smartphones ou via une version web pour les ordinateurs, prenant en charge Android et iOS. Vous pouvez également créer un menu avec les articles que vous vendez et leurs prix associés, ce qui permet à l'employé de sélectionner simplement un panier d'articles pour le client sur le PdS, puis de facturer le total.
+Les recommandations technologiques dans ce segment se concentrent souvent sur **sattle.me (anciennement Swiss Bitcoin Pay)**, une solution rationalisée permettant aux commerçants d'accepter facilement les paiements en bitcoins. Il s'agit d'une application pour de la vente physique (PoS) conviviale, qui ne nécessite aucune expertise technique de la part des employés. Contrairement aux portefeuilles Bitcoin standard, il se concentre uniquement sur la réception des paiements, ce qui permet aux employés d'utiliser l'appareil sans risque pour la sécurité. Plusieurs applications peuvent se connecter au même compte, utilisables sur des tablettes, des smartphones ou via une version web pour les ordinateurs, prenant en charge Android et iOS. Vous pouvez également créer un menu avec les articles que vous vendez et leurs prix associés, ce qui permet à l'employé de sélectionner simplement un panier d'articles pour le client sur le PdS, puis de facturer le total.
 
-![BIZ101-profiles](assets/fr/020.webp)
+![Swiss Bitcoin Pay sur trois écrans de téléphone : un montant de 5 € saisi, un QR code pour le payer en Lightning ou on-chain, puis payé.](assets/fr/020.webp "Exemple de paiement avec Swiss Bitcoin Pay")
 
-Les paiements peuvent être soit retirés en bitcoins à une adresse spécifique, soit convertis en monnaie fiduciaire et déposés quotidiennement sur un compte bancaire. Swiss Bitcoin Pay automatise le processus, traitant les paiements en bitcoins et en Lightning Network sans intervention manuelle. Les fonds sont conservés pendant un maximum de 24 heures avant d'être transférés. Bien qu'il ne soit pas entièrement sans garde comme BTCPay Server, il équilibre la commodité et la sécurité, et ne nécessite pas de KYC.
+Les paiements peuvent être soit retirés en bitcoins à une adresse spécifique, soit convertis en monnaie fiduciaire et déposés quotidiennement sur un compte bancaire. sattle.me automatise le processus, traitant les paiements en bitcoins et en Lightning Network sans intervention manuelle. Les fonds sont conservés pendant un maximum de 24 heures avant d'être transférés. Bien qu'il ne soit pas entièrement sans garde comme BTCPay Server, il équilibre la commodité et la sécurité, et ne nécessite pas de KYC.
 
-![BIZ101-profiles](assets/fr/021.webp)
+![Tableau de bord marchand de Swiss Bitcoin Pay : solde en attente, frais de 0,21 %, adresse Bitcoin de versement et un QR code pour connecter l’application.](assets/fr/021.webp "Tableau de bord marchand de Swiss Bitcoin Pay")
 
-Les frais sont compétitifs : 0,21 % la première année, puis 1 % pour les paiements en bitcoins et 1,5 % pour les conversions en fiats, y compris les frais de transaction en bitcoins. Swiss Bitcoin Pay offre un juste milieu pratique entre les solutions de garde comme Open Node et les systèmes complexes auto-hébergés comme BTCPay Server, en privilégiant la simplicité, la sécurité et l'autonomie financière.
+Les frais sont compétitifs : 0,21 % la première année, puis 1 % pour les paiements en bitcoins et 1,5 % pour les conversions en fiats, y compris les frais de transaction en bitcoins. sattle.me offre un juste milieu pratique entre les solutions de garde comme Open Node et les systèmes complexes auto-hébergés comme BTCPay Server, en privilégiant la simplicité, la sécurité et l'autonomie financière.
 
 Ce type de configuration permet aux commerces en personne de générer rapidement des factures de paiement, de présenter des QR codes à leurs clients et d'accepter des transactions Lightning ou onchain avec un minimum de friction. Le personnel n'a besoin que d'une brève orientation pour traiter ces paiements, tandis que les gérants peuvent se connecter à un tableau de bord en ligne pour réconcilier les ventes quotidiennes et accéder aux rapports de base. La disponibilité d'une console administrative rationalisée aide également les petits établissements à suivre les revenus en monnaie fiduciaire et en crypto-monnaie à partir d'une seule interface, ce qui atténue la confusion et réduit le temps consacré à la tenue manuelle des comptes.
 
-![BIZ101-profiles](assets/fr/022.webp)
+![Activité Swiss Bitcoin Pay : deux paiements de 5 € et 1,20 € encaissés dans l’application, chacun suivi d’un retrait vers le portefeuille.](assets/fr/022.webp "Tableau de bord marchand de Swiss Bitcoin Pay : activité")
 
-Un autre avantage clé de l'approche Essentiel est l'accent mis sur un déploiement rapide et une perturbation minimale. Des solutions comme Swiss Bitcoin Pay peuvent être mises en place en quelques minutes plutôt qu'en quelques jours ou semaines. Pour le propriétaire ou le gérant d'un restaurant peu fréquenté, par exemple, l'objectif final est d'intégrer l'acceptation de Bitcoin sans causer de retards à la caisse ou de confusion parmi le personnel. Une fois le point de vente configuré, le gérant peut simplement fournir aux employés des instructions rapides sur l'affichage de la facture et la vérification de l'encaissement du paiement. Dans le meilleur des cas, la transaction d'un client est confirmée presque instantanément via le Lightning Network, et le panneau administratif de l'entreprise enregistre simultanément un nouveau paiement en temps réel.
+### Déploiement rapide et comptabilité
 
-Bien que le profil Essentiel n'exige pas de systèmes comptables très sophistiqués, il est tout de même judicieux de tenir des registres de transactions appropriés. Des outils tels que Swiss Bitcoin Pay offrent des fonctions d'exportation CSV, permettant aux gestionnaires de saisir la valeur équivalente en fiats de chaque vente de bitcoins et de la suivre avec d'autres sources de revenus. Ce niveau de documentation est suffisant pour la plupart des petites entreprises, et une compréhension rudimentaire des taux de change facilitera la déclaration d'impôts et la surveillance financière générale.
+Un autre avantage clé de l'approche Essentiel est l'accent mis sur un déploiement rapide et une perturbation minimale. Des solutions comme sattle.me peuvent être mises en place en quelques minutes plutôt qu'en quelques jours ou semaines. Pour le propriétaire ou le gérant d'un restaurant peu fréquenté, par exemple, l'objectif final est d'intégrer l'acceptation de Bitcoin sans causer de retards à la caisse ou de confusion parmi le personnel. Une fois le point de vente configuré, le gérant peut simplement fournir aux employés des instructions rapides sur l'affichage de la facture et la vérification de l'encaissement du paiement. Dans le meilleur des cas, la transaction d'un client est confirmée presque instantanément via le Lightning Network, et le panneau administratif de l'entreprise enregistre simultanément un nouveau paiement en temps réel.
 
-![BIZ101-profiles](assets/fr/023.webp)
+Bien que le profil Essentiel n'exige pas de systèmes comptables très sophistiqués, il est tout de même judicieux de tenir des registres de transactions appropriés. Des outils tels que sattle.me offrent des fonctions d'exportation CSV, permettant aux gestionnaires de saisir la valeur équivalente en fiats de chaque vente de bitcoins et de la suivre avec d'autres sources de revenus. Ce niveau de documentation est suffisant pour la plupart des petites entreprises, et une compréhension rudimentaire des taux de change facilitera la déclaration d'impôts et la surveillance financière générale.
 
-La solution hybride la plus adaptée à votre profil est probablement Swiss Bitcoin Pay :
+![Fenêtre d’export des transactions de Swiss Bitcoin Pay : une période et des cases à cocher pour choisir les champs du fichier comptable.](assets/fr/023.webp "Tableau de bord marchand de Swiss Bitcoin Pay : export pour la comptabilité")
+
+### Solutions recommandées
+
+La solution hybride la plus adaptée à votre profil est probablement sattle.me :
 
 https://planb.academy/tutorials/business/point-of-sale/swiss-bitcoin-pay-2-a78b057e-ed11-47ac-860c-71019fcb451a
 
@@ -897,43 +913,47 @@ Open Node est une autre solution facile à mettre en œuvre, mais qui présente 
 
 https://planb.academy/tutorials/business/point-of-sale/open-node-e69a0c1c-47f7-4932-8494-e6f26c3c9784
 
-Si vous êtes prêt à mettre les mains dans le cambouis et que vous souhaitez avoir un contrôle total sur le processus, le logiciel BTCPay Server est une excellente option. Cependant, le principal inconvénient de BTCPay Server est que sa configuration et sa gestion prennent du temps et nécessitent un certain niveau d'expertise technique, mais vous pouvez suivre nos guides :
+Si vous êtes prêt à mettre les mains dans le cambouis et que vous souhaitez avoir un contrôle total sur le processus, le logiciel BTCPay Server est une excellente option (les serveurs auto-hébergés sont des cibles fréquentes : gardez le vôtre sécurisé et à jour, ou recourez à un hébergeur de confiance). Cependant, le principal inconvénient de BTCPay Server est que sa configuration et sa gestion prennent du temps et nécessitent un certain niveau d'expertise technique, mais vous pouvez suivre nos guides :
 
 https://planb.academy/tutorials/business/point-of-sale/btcpay-server-928eb01e-824b-4b57-a3e8-8727633beddc
 
-Enfin, en complément des points de vente physiques, vous pouvez envisager de mettre en place [un point de vente Bitcoinize](https://bitcoinize.com/).
+Enfin, en complément des points de vente physiques, l'application de point de vente sattle.me peut fonctionner sur un simple téléphone ou une simple tablette au comptoir.
 
 ## Le professionnel
 
 <chapterId>4d5dfa50-c4d0-481c-ab95-1863a898750e</chapterId>
 
+### Les besoins d'un commerçant professionnel
+
 Le profil Professionnel s'adresse aux entreprises qui ont dépassé le stade des paiements bitcoins occasionnels ou de faible volume et qui recherchent désormais une infrastructure solide pour gérer de multiples transactions quotidiennes. Ces entreprises opèrent souvent sur plusieurs canaux (peut-être des points de vente, un site web dédié au commerce électronique, et même des ventes mobiles) et ont donc besoin de solutions de paiement qui peuvent être intégrées de manière transparente dans leurs flux de travail existants. Dans de nombreux cas, les entreprises de ce niveau gèrent déjà des systèmes de point de vente, des plateformes de gestion des commandes en ligne et des opérations de back-office qui exigent une approche fiable et évolutive.
 
 L'une des caractéristiques qui définissent le commerçant Professionnel est le besoin de **fonctionnalités avancées** et de **solutions personnalisables** qui maintiennent l'efficacité même lorsque les volumes de transactions augmentent. Contrairement aux utilisateurs Essentiel, qui peuvent se contenter d'un outil rationalisé qui s'intègre parfaitement dans une application pour smartphone, les commerçants Professionnel exigent généralement des fonctionnalités telles que la personnalisation détaillée des factures, des tableaux de bord sophistiqués et la possibilité d'attribuer plusieurs rôles administratifs.
 
-![BIZ101-profiles](assets/fr/024.webp)
+![Page des factures de BTCPay Server : une liste de factures avec date, numéro de commande, statut tel qu’expirée ou réglée, et montant en USD.](assets/fr/024.webp "Tableau de bord de BTCPay Server")
 
 Un groupe de restauration, par exemple, peut avoir des employés dédiés à la facturation et à la gestion des stocks, tandis qu'une équipe distincte supervise le référencement des produits et les campagnes de marketing. Dans cet environnement, une solution de paiement en bitcoins doit s'intégrer parfaitement à ces structures organisationnelles préexistantes.
 
-![BIZ101-profiles](assets/fr/025.webp)
+![Page des rôles de BTCPay Server : les rôles Owner et Guest, chacun avec sa liste de permissions sur la boutique, et un bouton Add Role.](assets/fr/025.webp "Tableau de bord de BTCPay Server : gestion des rôles")
 
-En ce qui concerne la technologie et les outils, des solutions comme **BTC Pay Server** constituent souvent le cœur d'une installation professionnelle. BTC Pay Server est une plateforme open-source qui peut être déployée sur site ou via un hébergement en cloud et qui offre des options d'intégration étendues pour les sites web et les plateformes de commerce électronique. En gérant leur propre instance, les entreprises conservent un haut degré de contrôle sur chaque aspect du flux de paiement, depuis les pages de paiement générées automatiquement jusqu'aux notifications qui déclenchent des processus internes une fois le paiement confirmé.
+### Outils et technologies
 
-![BIZ101-profiles](assets/fr/026.webp)
+En ce qui concerne la technologie et les outils, des solutions comme **BTC Pay Server** constituent souvent le cœur d'une installation professionnelle (les serveurs auto-hébergés sont des cibles fréquentes : gardez le vôtre sécurisé et à jour, ou recourez à un hébergeur de confiance). BTC Pay Server est une plateforme open-source qui peut être déployée sur site ou via un hébergement en cloud et qui offre des options d'intégration étendues pour les sites web et les plateformes de commerce électronique. En gérant leur propre instance, les entreprises conservent un haut degré de contrôle sur chaque aspect du flux de paiement, depuis les pages de paiement générées automatiquement jusqu'aux notifications qui déclenchent des processus internes une fois le paiement confirmé.
+
+![Le logo de BTCPay Server : un B vert formé de deux flèches dans un cercle vert foncé.](assets/fr/026.webp)
 
 En outre, des outils tels que [Zaprite](https://zaprite.com/) ou [Musqet](https://musqet.tech/) peuvent affiner l'expérience de paiement, en permettant une personnalisation plus granulaire (des choix de marque aux capacités de reporting sophistiquées). Ceux qui préfèrent un environnement de vente en ligne tout-en-un peuvent se tourner vers [Be-BOP](https://be-bop.io/), une solution de boutique en ligne conçue pour faciliter les paiements en bitcoins sans sacrifier la facilité d'utilisation.
 
-![BIZ101-profiles](assets/fr/027.webp)
+![Le logo de Zaprite : le mot zaprite en blanc sur un cercle vert.](assets/fr/027.webp)
 
 La mise en œuvre de ces technologies dans un cadre professionnel implique de prêter une attention particulière à la **complexité opérationnelle**. Les flux de facturation automatisés, les affichages multidevises et la synchronisation avec les systèmes d'inventaire existants sont autant de caractéristiques d'une plateforme bien intégrée. La possibilité d'exporter avec précision les données de transaction (que ce soit sous forme de fichiers CSV, d'appels API directs ou de formats personnalisés) aide les entreprises à réconcilier efficacement les ventes en bitcoins avec d'autres flux de revenus.
+
+### Sécurité et gestion des rôles
 
 La sécurité et la gestion des rôles constituent une autre considération essentielle pour les utilisateurs Professionnel. Au fur et à mesure que les transactions quotidiennes en bitcoin s'accumulent, le contrôle de l'accès aux fonctions administratives devient une mesure essentielle d'atténuation des risques. Dans de nombreuses solutions, les administrateurs peuvent attribuer différents niveaux d'autorisation (par exemple en limitant certains employés à la consultation de l'historique des transactions et à la génération de factures, tout en accordant à d'autres l'autorité de gérer l'inventaire ou de configurer les paramètres de l'ensemble du système...). Cette structure hiérarchique permet non seulement de protéger les données sensibles, mais aussi de rationaliser les opérations en précisant quels membres du personnel sont responsables de chaque segment de l'infrastructure de paiement.
 
 Pour ce qui est des exemples concrets, prenons l'exemple d'un magasin de commerce électronique de taille moyenne spécialisé dans les accessoires technologiques. L'entreprise pourrait intégrer BTC Pay Server dans sa vitrine en ligne existante, générant automatiquement des adresses de paiement en bitcoins lors de la validation de la commande. Les clients terminent leurs achats en scannant une adresse Lightning ou Bitcoin on-chain, et la plateforme du magasin confirme instantanément le paiement. Dans le même temps, un système interne met à jour le statut de la commande et déclenche les notifications d'expédition. Grâce aux fonctionnalités de reporting avancées, l'équipe financière peut facilement examiner les ventes quotidiennes en bitcoins, exporter un grand livre consolidé à des fins d'audit et suivre la valeur des avoirs en BTC que l'entreprise décide de conserver.
 
-![BIZ101-profiles](assets/fr/028.webp)
-
-*[Crédit : Boutique Bitcoin Bazar à Paris, France](https://bitcoinbazar.fr/)*
+![Paiement en ligne sur Bitcoin Bazar : BTCPay Server choisi comme moyen de paiement, à côté de carte, PayPal et Revolut, pour une commande de 45 €.](assets/fr/028.webp "Crédit : Boutique Bitcoin Bazar à Paris, France")
 
 Pour approfondir les spécificités de l'implémentation et explorer les configurations pratiques de BTC Pay Server, reportez-vous au cours suivant :
 
@@ -943,17 +963,23 @@ https://planb.academy/courses/6fc12131-e464-4515-9d3f-9255365d5fa1
 
 <chapterId>80fb2659-81ca-4a11-b492-72c7ae5774f9</chapterId>
 
+### Échelle et objectifs
+
 Le profil Entreprise se situe au sommet des implémentations de paiements Bitcoin, conçu spécifiquement pour les grandes entreprises, les principales places de marché et les entreprises établies qui exigent des solutions entièrement personnalisées. Contrairement aux déploiements à petite ou moyenne échelle, les opérations de niveau Entreprise intègrent les paiements Bitcoin dans un large éventail de flux de travail et de systèmes, allant des dispositifs de point de vente sur site aux vitrines de commerce électronique, en passant par les plateformes de comptabilité back office et les structures ERP sophistiquées.
 
 À cette échelle, l'objectif principal n'est pas simplement d'accepter les bitcoins, mais de le faire d'une manière qui soit totalement **alignée sur les processus fondamentaux de l'organisation**. Cet alignement peut nécessiter le développement d'un logiciel spécialisé, que la solution soit entièrement personnalisée ou orchestrée par une infrastructure SaaS soutenue par des *fournisseurs de services lightning* (LSP) tiers. Ces fournisseurs peuvent gérer des volumes de transactions élevés et des configurations de réseau complexes qui dépassent la capacité des outils conventionnels prêts à l'emploi. L'architecture qui en résulte intègre donc un large éventail de considérations techniques et commerciales, depuis les intégrations basées sur les API jusqu'aux capacités avancées de gestion de la trésorerie.
 
 Dans le contexte d'une entreprise, la complexité opérationnelle est particulièrement prononcée. Une grande entreprise peut avoir besoin d'accueillir plusieurs directions (ventes, marketing, devops, finances et comptabilité), chacune ayant des responsabilités et des besoins en données distincts. Dans ce scénario, une plateforme de paiement Bitcoin doit offrir une gestion des rôles très granulaire, permettant à chaque direction d'accéder précisément aux fonctions pertinentes pour leurs tâches tout en préservant un contrôle rigoureux de la sécurité et de l'intégrité des données. La capacité à personnaliser les flux de travail est tout aussi essentielle : par exemple, les paiements entrants peuvent déclencher des mises à jour dans les systèmes d'inventaire, envoyer des notifications automatisées aux responsables des ventes et mettre à jour les écritures du grand livre pour l'équipe financière, le tout en temps réel. Les terminaux de paiement eux-mêmes sont généralement adaptés à l'environnement de l'entreprise, avec des interfaces logicielles personnalisées qui correspondent à l'image de marque et aux besoins opérationnels de la société.
 
+### Sécurité et développement sur mesure
+
 **La sécurité** est primordiale pour les entreprises. Les volumes élevés de transactions et les sommes potentiellement importantes en bitcoins nécessitent une infrastructure robuste capable de se défendre contre les attaques malveillantes ou les menaces internes. Les meilleures pratiques comprennent souvent des configurations de trésorerie multi-signatures avec [timelocks](https://planb.academy/resources/glossary/timelock), des bases de code soigneusement auditées et une adhésion stricte aux cadres réglementaires pertinents. En outre, le respect des réglementations financières locales et internationales peut être essentiel pour préserver la réputation de l'entreprise et son autorisation d'exercer.
 
 Le **développement personnalisé** impliqué dans la création ou l'intégration d'une solution de paiement Bitcoin de niveau entreprise va au-delà du codage de quelques fonctionnalités d'application. Il nécessite généralement une conception architecturale, des protocoles de test approfondis et un déploiement structuré qui peut s'étendre sur plusieurs phases (programmes pilotes initiaux, tests de marché limités et, enfin, déploiement mondial).
 
 Sur le plan comptable, les transactions à haute fréquence exigent des **exportations personnalisées** et parfois une synchronisation en temps réel avec les logiciels financiers de l'entreprise. Les grandes entreprises peuvent s'appuyer sur des solutions de planification des ressources d'entreprise (ERP) telles que SAP ou Oracle, qui doivent à leur tour s'interfacer de manière transparente avec les données de paiement Bitcoin. Pour ce faire, les API de la plateforme choisie doivent être sophistiquées et flexibles, donnant aux équipes informatiques la liberté de créer des tableaux de bord personnalisés, de mettre en œuvre des processus de réconciliation automatisés et de générer des résumés financiers quotidiens ou même horaires.
+
+### Un scénario type
 
 Un scénario d'entreprise typique pourrait impliquer une grande place de marché de commerce électronique qui accueille des milliers de transactions chaque jour. Au-delà de la simple inscription de Bitcoin comme option de paiement, cette place de marché peut adapter chaque aspect de l'expérience utilisateur, de la façon dont le flux de paiement Bitcoin apparaît sur le site web orienté client à la façon dont les remboursements, les rétrocessions ou les résolutions de litiges sont gérés en back-end. Une équipe de développement dédiée, en collaboration avec les services financiers et juridiques, superviserait la maintenance continue, les correctifs de sécurité et les mises à jour de conformité. Si l'entreprise choisit de conserver une partie de ses revenus en bitcoins, un système de trésorerie interne permettra de suivre les avoirs en bitcoins de l'entreprise parallèlement aux réserves en devises traditionnelles.
 
@@ -978,7 +1004,7 @@ Si vous partez de zéro - pas de magasin, pas de logiciel de gestion des produit
     - Convient aux entreprises saisonnières, aux événements, aux restaurants ou aux magasins de détail.
     - Définir et gérer les produits pour les ventes physiques et en ligne.
     - Traitement des paiements en monnaie fiduciaire (par exemple, euros, dollars) via votre propre compte Stripe.
-    - Traitement des paiements en bitcoins via votre propre compte SwissBitcoinPay.
+    - Traitement des paiements en bitcoins via votre propre compte sattle.me (anciennement Swiss Bitcoin Pay).
 
 ### Comment progresse l'adoption du paiement Lightning ?
 
@@ -995,9 +1021,7 @@ Les nouvelles infrastructures réussissent parce qu'elles sont plus efficaces, e
 - **Gestion améliorée des nœuds et des canaux:** Les solutions individuelles et professionnelles ont été améliorées. Par exemple, BTC Pay Server prend désormais en charge de nombreux plugins pour se connecter à d'autres fournisseurs (PSP, rampes on/off, etc.). De nouveaux fournisseurs d'infrastructure, tels que LightSpark et Alby Hub, entrent également en production.
 - **Croissance de l'adoption par les marchands:** Les marchands comme BitRefill signalent une augmentation des paiements en bitcoins parmi leurs utilisateurs actifs, avec une nette préférence pour Bitcoin par rapport à Lightning. De plus, les frais très bas de Lightning en font le choix préféré pour les petits paiements (32 € en moyenne par transaction).
 
-![BIZ101-profiles](assets/fr/029.webp)
-
-*[Source : BTC Map](https://btcmap.org/)*
+![Carte du monde BTC Map : des grappes de lieux qui acceptent le bitcoin, plus denses en Europe et dans les Amériques.](assets/fr/029.webp "Source : BTC Map")
 
 
 - **Métriques du réseau:** Le nombre total de canaux et de bitcoins bloqués sur Lightning reste stable, avec environ 20 000 nœuds, 5 200 BTC et 60 000 canaux. Toutefois, ces chiffres ne reflètent qu'une partie du réseau et indiquent une rotation parmi les participants, avec moins de particuliers et plus de professionnels.
@@ -1007,7 +1031,7 @@ Les nouvelles infrastructures réussissent parce qu'elles sont plus efficaces, e
 
 Bitcoin et le Lightning Network achèvent la **révolution des portefeuilles numériques**. De nouveaux services web permettent désormais des **transactions sans qu'il soit nécessaire de créer un compte** - votre portefeuille devient votre identité ! Grâce à des protocoles tels que **Nostr Wallet Connect (NWC)** et **LN-URL-AUTH**, les portefeuilles peuvent authentifier les utilisateurs de manière transparente et permettre des transactions sans compte traditionnel. Fini le temps où l'on se fatiguait à ouvrir un compte pour de simples achats ou abonnements. Il n'est plus nécessaire de fournir des informations personnelles ou de paiement qui pourraient être piratées et vendues sur le dark web, comme nous le rappellent trop souvent les événements récents.
 
-![BIZ101](assets/fr/030.webp)
+![Page de connexion de LN Markets : un QR code pour se connecter avec un portefeuille Lightning, sans créer de compte.](assets/fr/030.webp "Exemple de connexion par Lightning sur LN Markets")
 
 Les commerçants de demain adopteront cette innovation et offriront à leurs clients une expérience plus sûre et plus transparente (en un seul clic), tout en respectant leur vie privée.
 
@@ -1160,6 +1184,8 @@ Les entreprises doivent s'assurer que les outils de **paiement** qu'elles utilis
 
 <chapterId>e7b31be5-1176-4835-944e-3cba1b7040fa</chapterId>
 
+### Outils de comptabilité
+
 Lorsqu'une entreprise décide d'intégrer Bitcoin dans sa comptabilité, divers outils et logiciels spécialisés simplifient la collecte et le traitement des données. Parmi les solutions les plus connues, on peut citer [CoinTracker](https://www.cointracker.io/), [Waltio](https://www.waltio.com/), [Cryptio](https://cryptio.co/), [Koinly](https://koinly.io/), [TokenTax](https://tokentax.co/), et [ZenLedger](https://zenledger.io/). Ces plateformes se concentrent principalement sur quatre aspects :
 
 
@@ -1170,9 +1196,11 @@ Lorsqu'une entreprise décide d'intégrer Bitcoin dans sa comptabilité, divers 
 
 Ils constituent souvent un complément judicieux pour les grandes organisations disposant de plusieurs portefeuilles et actifs sur différentes plateformes ou bourses.
 
-![BIZ101](assets/fr/031.webp)
+![Logos de six outils de comptabilité Bitcoin : CoinTracker, Waltio, Cryptio, Koinly, TokenTax et ZenLedger.](assets/fr/031.webp)
 
-Cependant, un simple fichier `.csv` contenant l'historique des transactions est souvent suffisant pour la plupart des petites entreprises. L'objectif est de documenter, pour chaque paiement, la date, le montant, la contre-valeur en euros/dollars, et les adresses Bitcoin concernées. La grande majorité des solutions de paiement en bitcoins (BTC Pay Server, Swiss Bitcoin Pay, etc.) ou des plateformes d'échange (Bitfinex, Kraken, Coinbase, etc.) proposent déjà un mécanisme d'exportation de l'historique des transactions. En fournissant ce fichier à un comptable, il devient possible de rationaliser la saisie des données et de distinguer clairement les flux entrants et sortants liés au bitcoin.
+### Rester simple
+
+Cependant, un simple fichier `.csv` contenant l'historique des transactions est souvent suffisant pour la plupart des petites entreprises. L'objectif est de documenter, pour chaque paiement, la date, le montant, la contre-valeur en euros/dollars, et les adresses Bitcoin concernées. La grande majorité des solutions de paiement en bitcoins (BTC Pay Server, sattle.me (anciennement Swiss Bitcoin Pay), etc.) ou des plateformes d'échange (Bitfinex, Kraken, Coinbase, etc.) proposent déjà un mécanisme d'exportation de l'historique des transactions. En fournissant ce fichier à un comptable, il devient possible de rationaliser la saisie des données et de distinguer clairement les flux entrants et sortants liés au bitcoin.
 
 Pour ceux qui conservent eux-mêmes leurs bitcoins, la gestion des UTXO (*Unspent Transaction Outputs*) est une étape importante. Un étiquetage correct des UTXO permet de retracer l'origine de chaque fragment de BTC, de différencier les transactions liées à l'activité professionnelle de celles liées aux dépenses personnelles, et de faciliter la traçabilité à des fins juridiques ou fiscales. La plupart des bons logiciels de portefeuille Bitcoin vous permettent d'importer votre portefeuille en utilisant votre fichier de sauvegarde (ou votre xpub, selon votre configuration) et d'étiqueter les UTXO en fonction de leur origine ou de leur destination. Pour vous aider, voici un tutoriel complet consacré à cette pratique :
 

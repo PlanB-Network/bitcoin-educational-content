@@ -60,13 +60,13 @@ Prêt à plonger dans ce parcours philosophique unique sur la quête de la liber
 
 Pourquoi intituler ce cours : une histoire de la liberté ? Parce que nous avons besoin de comprendre la relation entre les idées et les événements, pour mieux juger notre époque et agir avec discernement. C’est dans le passé que nous trouvons les éléments d'une meilleure compréhension de ce qu’est la liberté et des raisons pour lesquelles nous devons la chérir.
 
-![image](assets/fr/001.webp)
+![Portrait d’Alexis de Tocqueville à côté de sa citation : le passé n’éclairant plus l’avenir, l’esprit marche dans les ténèbres](assets/fr/001.webp)
 
 À la même époque, on trouve cette phrase d’Auguste Comte : « On ne connaît pas complètement une science tant qu'on n'en sait pas l'histoire ». On pourrait appliquer cette vérité à l’idée de liberté.
 
 En effet, la liberté n’est pas une idée nouvelle. C’est un héritage transmis par les générations. Toute l’histoire de la civilisation est le témoignage d’une lutte incessante pour la liberté.
 
-![image](assets/fr/002.webp)
+![La Liberté guidant le peuple de Delacroix : une femme brandit le drapeau français sur une barricade, entourée de Parisiens armés](assets/fr/002.webp "Delacroix, « La Liberté guidant le peuple »")
 
 Mais le but de ce cours n'est pas seulement d'éclairer le passé de la liberté, mais aussi et surtout de se former un jugement critique. En effet, l’histoire ne suffit pas pour juger le présent et l’avenir. Elle a besoin d’être accompagnée d’une réflexion critique et d’un jugement sur les erreurs du passé. Tel est l’apport de la philosophie. C’est pourquoi j’ai intitulé ce cours : une histoire philosophique de la liberté. Il s’agit en effet d’explorer la manière dont les philosophes ont conçu la liberté au cours des âges.
 
@@ -76,7 +76,7 @@ Depuis ses origines, elle est double :
 
 - Premièrement, elle consiste à donner un sens à des concepts flous et confus. Qu’est-ce que le bien, le vrai, le juste, le beau ? Autant l’histoire a pour fonction d’éclairer le passé, autant la philosophie est l’art de définir correctement les concepts. C’est pourquoi il nous faut commencer dans ce cours par comprendre ce qu’est la liberté.
 
-![image](assets/fr/003.webp)
+![Statue de marbre de Socrate assis et pensif, le menton dans la main, sur fond de ciel bleu](assets/fr/003.webp "Statue de Socrate")
 
 La liberté est un concept qui recouvre une multitude de variantes qui sont autant de déclinaisons possibles d’une même réalité : liberté politique, économique, liberté de conscience, de parole, liberté religieuse, d’association, etc. De quelle réalité s’agit-il ?
 
@@ -90,7 +90,7 @@ La notion de responsabilité est corollaire de la liberté, car tout choix a des
 
 De ce point de vue, il n’existe que deux sortes de philosophies politiques, et deux seulement : la philosophie de la liberté et la philosophie du pouvoir.
 
-![image](assets/fr/004.webp)
+![Pictogrammes : un personnage entre deux figures rouges qui se battent avec lance et bouclier et deux figures bleues qui se serrent la main](assets/fr/004.webp "Prendre par la force ou échanger librement")
 
 - La philosophie de la liberté est celle qui s’appuie sur le droit naturel de propriété et affirme que la loi n’a d’autre objet que de protéger la propriété privée et les contrats. Chacun devrait pouvoir faire ce qu’il veut avec ce qui lui appartient, à condition de n’agresser personne. C’est une philosophie qui défend une égale liberté pour tous de disposer de soi et de sa propriété, sous condition de responsabilité. C’est la philosophie du libre marché.
 - La philosophie du pouvoir justifie l’autorité de certaines entités collectives, comme l’État ou la société, pour décider des limites à donner au marché et à la propriété, donc à la liberté. Dans ce cadre, c’est à la loi d’organiser l’économie, la santé, le logement, la culture, l’éducation... Cette philosophie constructiviste a toujours eu ses défenseurs, au nom de l’intérêt collectif, de l’égalité, de la protection et du bien-être.
@@ -103,15 +103,15 @@ Ceux qui défendent la première philosophie en France sont les Physiocrates, av
 >
 > (_Propriété et Loi_, Frédéric Bastiat).
 
-![image](assets/fr/005.webp)
+![Portrait gravé de Frédéric Bastiat en habit sombre et cravate blanche](assets/fr/005.webp "Portrait de Frédéric Bastiat")
 
 Pour Turgot et Say, disciples de Quesnay, il existe une loi naturelle, indépendante du bon plaisir des législateurs, qui est valable pour tous les hommes et antérieure à toute société. C’est une philosophie qui provient en droite ligne de la scolastique médiévale, des stoïciens, d’Aristote et de Sophocle. Les lois non écrites sont à la fois antérieures et supérieures aux lois écrites, car elles découlent de la nature humaine et de la raison.
 
-![image](assets/fr/006.webp)
+![Couverture de l’Antigone de Sophocle, édition Libri, avec une gravure de deux jeunes femmes en costume antique](assets/fr/006.webp "Sophocle, « Antigone »")
 
 La seconde philosophie se retrouve chez des auteurs comme Rousseau, Robespierre ou Kant, qui incarnent la tradition républicaine pour laquelle la souveraineté de la volonté générale est la véritable source du droit. Contemporain de Quesnay, Rousseau est un anti-physiocrate. Pour lui, le législateur doit organiser la société, comme un mécanicien qui invente une machine à partir d’une matière inerte.
 
-![image](assets/fr/007.webp)
+![Photo en noir et blanc d’un buste de Jean-Jacques Rousseau en perruque et habit boutonné](assets/fr/007.webp "Statue de Jean-Jacques Rousseau")
 
 > Celui qui ose entreprendre d’instituer un peuple, dit Rousseau, doit se sentir en état de changer, pour ainsi dire, la nature humaine, de transformer chaque individu qui, par lui-même, est un tout parfait et solitaire, en partie d’un plus grand tout dont cet individu reçoive en quelque sorte sa vie et son être.
 >
@@ -140,7 +140,7 @@ Mais la réalité du pouvoir est tout autre selon Bastiat. Le pouvoir, c’est l
 >
 > ([_Incompatibilités parlementaires_](http://bastiat.org/fr/incompatibilites_parlementaires.html))
 
-C’est la soif du pouvoir qui est à l’origine de toutes les formes d’oppression dans l’histoire. Dans une lettre à Mme Chevreux, datée du 23 juin 1850, Bastiat indique quelles sont les phases de l’oppression : « Les temps de luttes, à qui s’emparera de l’État ; et les temps de trêve qui seront le règne éphémère d’une oppression triomphante, présage d’une lutte nouvelle. » D’abord la conquête du pouvoir par la guerre, puis l’établissement d’un État qui subsiste par le pillage des richesses de ses citoyens.
+C’est la soif du pouvoir qui est à l’origine de toutes les formes d’oppression dans l’histoire. Dans une lettre à Mme Cheuvreux, datée du 23 juin 1850, Bastiat indique quelles sont les phases de l’oppression : « Les temps de luttes, à qui s’emparera de l’État ; et les temps de trêve qui seront le règne éphémère d’une oppression triomphante, présage d’une lutte nouvelle. » D’abord la conquête du pouvoir par la guerre, puis l’établissement d’un État qui subsiste par le pillage des richesses de ses citoyens.
 
 L’histoire est donc une lutte entre deux principes : la liberté et l’oppression :
 
@@ -150,7 +150,7 @@ L’histoire est donc une lutte entre deux principes : la liberté et l’oppres
 
 ### Qu’est-ce que l’oppression ?
 
-![image](assets/fr/008.webp)
+![Page de titre de Propriété et spoliation de Bastiat, Guillaumin, Paris, 1850](assets/fr/008.webp "Frédéric Bastiat, « Propriété et spoliation »")
 
 En un mot, c’est la spoliation. Bastiat esquisse les principaux types de spoliation qui proviennent des élites dirigeantes : la guerre, l’esclavage, la théocratie et le monopole. En effet, selon lui : 
 
@@ -186,7 +186,7 @@ Dans [_Physiologie de la spoliation_](http://bastiat.org/fr/physiologie_de_la_sp
 
 ### Histoire de la spoliation
 
-![image](assets/fr/009.webp)
+![Buste de Frédéric Bastiat sur un piédestal de pierre à Mugron, dont les plaques énumèrent ses œuvres, devant un arbre](assets/fr/009.webp "Statue de Frédéric Bastiat à Mugron, dans les Landes")
 
 Historiquement, les élites dirigeantes ont toujours vécu de la spoliation. Bastiat note :
 
@@ -217,11 +217,11 @@ Quelques jours avant sa mort à Rome en 1850, Bastiat confiait à son ami Prospe
 
 On le sait, l’histoire est écrite par les vainqueurs. L'attention est souvent portée sur la conquête du pouvoir, sur la vie des dirigeants au pouvoir et sur les conflits qui les opposent à ceux qui souhaitent prendre leur place.
 
-![image](assets/fr/010.webp)
+![Photo en noir et blanc de Lord Acton de profil, avec une longue barbe blanche](assets/fr/010.webp "Lord Acton")
 
 Ceci est particulièrement vrai des manuels scolaires destinés aux écoles publiques et rédigés par des professeurs employés par l’État.
 
-Tel n’est pas le cas d’un ouvrage en deux tomes écrit par un historien de Cambridge au XIXᵉ siècle, [Lord Acton](https://www.lesbelleslettres.com/livre/9782251447858/le-pouvoir-corrompt). Son nom complet est John Emerich Edward Dalberg, baron of Acton (1834-1902). Il est l’auteur de _Histoire de la Liberté dans l'Antiquité Et le Christianisme_. Son travail est considéré comme l'un des plus importants sur le sujet et il y a consacré une grande partie de sa carrière. Son œuvre, bien qu’inachevée, est une mise en garde puissante contre les dangers de l'abus de pouvoir, et son plaidoyer pour la liberté et la responsabilité individuelle reste d’actualité.
+Tel n’est pas le cas d’un ouvrage en deux tomes écrit par un historien de Cambridge au XIXᵉ siècle, [Lord Acton](https://www.lesbelleslettres.com/livre/9782251447858/le-pouvoir-corrompt). Son nom complet est John Emerich Edward Dalberg-Acton, 1er baron Acton (1834-1902). Il est l’auteur de _Histoire de la Liberté dans l'Antiquité Et le Christianisme_. Son travail est considéré comme l'un des plus importants sur le sujet et il y a consacré une grande partie de sa carrière. Son œuvre, bien qu’inachevée, est une mise en garde puissante contre les dangers de l'abus de pouvoir, et son plaidoyer pour la liberté et la responsabilité individuelle reste d’actualité.
 
 Cet auteur est surtout connu pour sa maxime : « Le pouvoir tend à corrompre et le pouvoir absolu corrompt absolument ». Une formule qui fait écho à celle de Montesquieu dans [_L’esprit des lois_](https://fr.wikisource.org/wiki/Page:Montesquieu_-_Esprit_des_Lois_-_Tome_1.djvu/316) :
 
@@ -229,7 +229,7 @@ Cet auteur est surtout connu pour sa maxime : « Le pouvoir tend à corrompre et
 
 ### La thèse d’Acton
 
-![image](assets/fr/011.webp)
+![Couverture de L’Éthique de la liberté de Murray Rothbard, la statue de la Liberté en silhouette sur un ciel nuageux](assets/fr/011.webp "Murray Rothbard, « L’Éthique de la liberté »")
 
 Pour Acton, le conflit entre la liberté et le pouvoir est le fil rouge de l'histoire humaine, et la liberté est le moteur du progrès et de l'évolution des sociétés. Acton a voulu comprendre les facteurs qui ont contribué à l'essor de la liberté en Occident. Son objectif était de cerner les conditions nécessaires à sa préservation et à son développement. Il a étudié les idées philosophiques, les structures sociales et les contextes politiques qui ont favorisé son émergence au cours du temps.
 
@@ -253,7 +253,7 @@ Ainsi Voltaire, dans ses [_Lettres philosophiques_](https://fr.wikisource.org/wi
 >
 > ([Sur les presbytériens](https://fr.wikisource.org/wiki/Lettres_philosophiques/Lettre_6))
 
-![image](assets/fr/012.webp)
+![Portrait peint d’un jeune Voltaire souriant, en longue perruque, un livre à la main](assets/fr/012.webp "Portrait de Voltaire")
 
 Condorcet, dans son [_Esquisse pour un tableau historique des progrès de l'esprit humain_](https://fr.wikisource.org/wiki/Esquisse_d%E2%80%99un_tableau_historique_des_progr%C3%A8s_de_l%E2%80%99esprit_humain), attribue la structure décentralisée du pouvoir en Italie à la rivalité entre le pape et l'empereur, qui a permis la survie de nombreuses cités-États indépendantes.
 
@@ -268,7 +268,7 @@ On retrouve également cette thèse dans un ouvrage monumental datant de 1983 : 
 
 Une autre vision de l’histoire existe néanmoins. Elle a connu un certain succès et a longtemps bénéficié du soutien des intellectuels occidentaux et des représentants des pays du Sud. C’est la vision socialiste et marxiste de l’histoire.
 
-![image](assets/fr/013.webp)
+![Couverture du Manifeste du Parti communiste de Marx et Engels, Livre de Poche, un tableau d’hommes barbus lisant une feuille imprimée](assets/fr/013.webp "Marx et Engels, « Manifeste du parti communiste »")
 
 Elle explique l’extraordinaire croissance de l’Europe principalement par le progrès des techniques combiné avec l’« accumulation primitive » du capital, issue de l’impérialisme, de l’esclavage, du commerce triangulaire, de l’expropriation des petits paysans et de l’exploitation de la classe ouvrière. La conclusion apparaît clairement. Cette croissance européenne exceptionnelle se serait réalisée au détriment de millions et de millions d’esclaves et d’opprimés.
 
@@ -288,7 +288,7 @@ Cette analyse reflète une compréhension erronée de la plus-value et du caract
 
 En fait, l’analyse marxiste déforme la réalité historique de la révolution industrielle. Ludwig von Mises a clarifié cette question dans son traité d’économie [_L’Action humaine_](http://herve.dequengo.free.fr/Mises/AH/AHTDM.htm) (voir en particulier le chapitre intitulé "[Interprétation populaire de la révolution industrielle](http://herve.dequengo.free.fr/Mises/AH/AH21.htm#inter2))", ainsi que dans une série de conférences publiées sous le titre : [_Politique économique. Réflexions pour aujourd'hui et pour demain_](http://herve.dequengo.free.fr/Mises/PE/PE_TDM.htm). (À lire également, *La mentalité anticapitaliste* [ici](https://editions.institutcoppet.org/EL/Mises-Mentalite.pdf) et [ici](http://herve.dequengo.free.fr/Mises/MAC/MAC_TDM.htm)).
 
-![image](assets/fr/014.webp)
+![Photo en noir et blanc de Ludwig von Mises âgé, assis, en costume à fines rayures](assets/fr/014.webp "Ludwig von Mises")
 
 Mises explique que les emplois dans les usines, quoique misérables pour nous, représentaient pour les ouvriers de l’époque la meilleure opportunité possible.
 
@@ -306,7 +306,7 @@ Sur l’historiographie marxiste, nous pouvons aussi nous référer à Friedrich
 
 Avant la Révolution industrielle, la plupart des gens vivaient dans des sociétés rurales et dépendaient de l'agriculture pour leur survie. Ils avaient peu de choses à vendre sur le marché, ce qui limitait leurs opportunités et leur niveau de vie. Chacun s’attendait à vivre dans une pauvreté absolue et envisageait un sort similaire pour ses descendants. Personne ne s’indignait d’une situation qui semblait être fatale.
 
-![image](assets/fr/015.webp)
+![Couverture de Capitalism and the Historians, sous la direction de F. A. Hayek, avec une gravure de cheminées d’usine qui fument](assets/fr/015.webp "« Capitalism and the Historians », sous la direction de F. A. Hayek")
 
 Avec l'avènement de l'industrialisation, de nouvelles opportunités ont émergé, créant une demande croissante de main-d'œuvre. Pour la première fois, des personnes sans terre ou ressources importantes pouvaient vendre leur force de travail aux usines et aux manufactures en échange d'un salaire, garantissant une sécurité pour l’avenir.
 
@@ -326,13 +326,13 @@ En s’intéressant à l’histoire économique comparée, certains historiens c
 
 Comme le dit Jean Baechler, membre de l’Académie des sciences morales et politiques, dans _Les Origines du capitalisme_ (1971) :
 
-![image](assets/fr/016.webp)
+![Couverture de Le capitalisme, 1. Les origines de Jean Baechler, avec une miniature médiévale de marchands à une table de comptes](assets/fr/016.webp "Jean Baechler, « Les Origines du capitalisme »")
 
 > La première condition pour la maximisation de l'efficacité économique est la libération de la société civile à l'égard de l'État (...) L'expansion du capitalisme doit son origine et sa raison d'être à l'anarchie politique.
 
 Autrement dit, le grand « non-événement » qui a dominé le destin de l'Europe fut l'absence d'un empire hégémonique, comme celui qui a dominé la Chine.
 
-C'est cette Europe radicalement décentralisée qui a produit les parlements, les diètes et les États-Généraux. Elle a engendré les chartes comme la célèbre Magna Carta des Anglais, mais elle a aussi produit les villes libres d'Italie du Nord et des Flandres : Venise, Florence, Gênes, Amsterdam, Gand et Bruges. Enfin, elle a développé le concept de droit naturel, ainsi que le principe selon lequel même le Prince n'est pas au-dessus de la loi, une doctrine enracinée dans les universités médiévales de Bologne, d'Oxford et de Paris, jusqu’à Vienne et Cracovie.
+C'est cette Europe radicalement décentralisée qui a produit les parlements, les diètes et les États-Généraux. Elle a engendré les chartes comme la célèbre Magna Carta des Anglais, mais elle a aussi produit les villes libres d'Italie du Nord et des Pays-Bas : Venise, Florence, Gênes, Amsterdam, Gand et Bruges. Enfin, elle a développé le concept de droit naturel, ainsi que le principe selon lequel même le Prince n'est pas au-dessus de la loi, une doctrine enracinée dans les universités médiévales de Bologne, d'Oxford et de Paris, jusqu’à Vienne et Cracovie.
 
 En conclusion de ce chapitre, l’Europe ne doit pas son décollage économique et culturel à la conquête et à l’exploitation du reste du monde. Elle a dominé le monde grâce à ses progrès économiques. Ce que l’on a appelé l’« impérialisme » est la conséquence et non la cause du progrès économique de l’Europe. Mais pour revenir à Lord Acton, ce qui distingue plus encore la civilisation occidentale de toutes les autres, c'est son affirmation de la valeur de l'individu. En ce sens, la liberté de conscience, notamment en matière religieuse, a constitué un pilier fondamental de cette civilisation. Nous y reviendrons dans la section suivante.
 
@@ -345,7 +345,7 @@ En conclusion de ce chapitre, l’Europe ne doit pas son décollage économique 
 
 Dans le dernier chapitre de _Anatomy of the State_ (traduit en français _L’Anatomie de l’État_, aux éditions Résurgence), Murray Rothbard propose une théorie de l’histoire. Ce chapitre très court est intitulé : L’histoire, course entre pouvoir étatique et pouvoir social. Selon Rothbard, l'histoire peut être comprise comme un conflit permanent entre deux principes fondamentaux :
 
-![image](assets/fr/017.webp)
+![Couverture de L’Anatomie de l’État de Murray N. Rothbard, un dessin anatomique de torse écorché](assets/fr/017.webp "Murray Rothbard, « L’Anatomie de l’État »")
 
 - **La coopération pacifique et la production** qui représentent l'échange volontaire et la création de richesse par le travail et l'innovation.
 - **L'exploitation et la prédation coercitives** qui sont incarnées par la domination de l'État, qui s'approprie les fruits du travail des individus par la force.
@@ -371,7 +371,7 @@ Une constitution écrite a certainement de nombreux avantages, mais c’est une 
 
 ### Le XXᵉ siècle : un siècle de recul
 
-![image](assets/fr/018.webp)
+![Paquet de cigarettes Gauloises dont l’avertissement sanitaire est remplacé par : « L’abus d’État tue »](assets/fr/018.webp "Les abus de l’État tuent")
 
 Selon Rothbard, l'histoire n'est pas un processus linéaire, mais plutôt une oscillation entre l'avancée du pouvoir social et le regain de contrôle par l'État :
 
@@ -384,7 +384,7 @@ Du XVIIᵉ siècle au XIXᵉ siècle, dans de nombreux pays occidentaux, il y eu
 
 Qu’est-ce qu’une société libre finalement ? C’est une société sans monopole. Dans son ouvrage de philosophie politique, _L'Éthique de la liberté_ (1982), Rothbard répond : « une société dans laquelle il n’existe aucune possibilité légale d’agression coercitive contre la personne ou la propriété d’un individu ». C’est pourquoi, selon lui, la philosophie politique, qui doit définir les principes d’une société juste, se réduit à une et une seule question : « Qui est légitimement propriétaire de quoi ? »
 
-![image](assets/fr/019.webp)
+![Couverture de L’Éthique de la liberté de Murray Rothbard, la statue de la Liberté en silhouette sur un ciel nuageux](assets/fr/019.webp "Murray Rothbard, « L’Éthique de la liberté »")
 
 Pour Rothbard, l'ordre social peut régner s’il est le produit de la généralisation des procédures contractuelles de libre-échange des droits de propriété, en privatisant toutes les activités économiques et même régaliennes (banque centrale, tribunaux) et en recourant à la concurrence entre agences de protection.
 
@@ -406,7 +406,7 @@ Et il ajoute :
 
 L'expérience de la démocratie athénienne a marqué durablement l'histoire de la pensée politique et continue d'inspirer les idéaux de démocratie et de participation citoyenne dans le monde d'aujourd'hui.
 
-![image](assets/fr/020.webp)
+![Tableau de l’Acropole d’Athènes avec ses temples et une statue géante d’Athéna, une foule rassemblée en contrebas](assets/fr/020.webp "Tableau de l’Athènes antique")
 
 Or, la démocratie athénienne se caractérisait par un vif débat public sur les affaires de la cité, qui se tenait principalement sur l'agora, la place du marché. Ce mode de fonctionnement, fondé sur la raison et la discussion critique, tranchait nettement avec les pratiques antérieures, où les lois et les coutumes étaient considérées comme sacrées et immuables, léguées par les ancêtres et protégées par les dieux.
 
@@ -414,7 +414,7 @@ Or, la démocratie athénienne se caractérisait par un vif débat public sur le
 
 La démocratie athénienne représente une rupture majeure avec les traditions passées. En effet, dans les sociétés antérieures, il ne pouvait pas y avoir de « politique » au sens d’une discussion sur les règles sociales, puisque celles-ci étaient imposées de manière transcendante par le mythe.
 
-![image](assets/fr/021.webp)
+![Tableau de Périclès casqué s’adressant à une foule d’Athéniens, l’Acropole derrière lui](assets/fr/021.webp "Périclès sur l’agora")
 
 L’historien Jean-Pierre Vernant écrit :
 
@@ -422,7 +422,7 @@ L’historien Jean-Pierre Vernant écrit :
 >
 > (Jean-Pierre Vernant, _Les origines de la pensée grecque_, Paris, P.U.F, 1962)
 
-![image](assets/fr/022.webp)
+![Couverture rouge de Les origines de la pensée grecque de Jean-Pierre Vernant, avec une petite photo de l’auteur](assets/fr/022.webp "Jean-Pierre Vernant, « Les Origines de la pensée grecque »")
 
 Le mot grec « polis » qui va donner « politique » en français, signifie la « cité ». Quand Aristote écrit que « l’homme est par nature un animal politique », cela ne veut pas dire qu’il est fait pour le pouvoir. Il entend par politique la faculté qu’ont les hommes de délibérer sur la place publique pour déterminer le juste et l’injuste.
 
@@ -443,7 +443,7 @@ Et Jean-Pierre Vernant ajoute :
 
 L’harmonie sociale n’est pas produite par l’action intentionnelle des dieux, mais par l’obéissance de tous les citoyens à une même loi impersonnelle. Le pouvoir n’est plus l’affaire des prêtres, il est devenu l’affaire de tous. Ainsi émerge la notion d’égalité devant la loi : « _isonomia_ », mais aussi la rhétorique. La maîtrise de la parole était essentielle pour convaincre ses concitoyens dans les assemblées et les tribunaux.
 
-![image](assets/fr/023.webp)
+![Buste de marbre d’Aristote aux cheveux et à la barbe bouclés, sur fond noir](assets/fr/023.webp "Statue d’Aristote")
 
 Pour Aristote, la tyrannie c’est l’obéissance à un homme, et la liberté c’est l’obéissance à la loi. On lui attribue cette citation :
 
@@ -451,11 +451,11 @@ Pour Aristote, la tyrannie c’est l’obéissance à un homme, et la liberté c
 
 Selon lui, les lois, étant impersonnelles et permanentes, permettent de garantir la justice et l'égalité pour tous les citoyens.
 
-Cicéron, célèbre orateur et philosophe romain du Iᵉʳ siècle avant J.-C., a repris cette idée : « Nous sommes esclaves des lois pour pouvoir être libres » (_De Republica_, Livre III, chapitre 13). Dans ce passage, Cicéron développe un argumentaire en faveur d'une république gouvernée par les lois, plutôt que par un homme ou un petit groupe d'hommes.
+Cicéron, célèbre orateur et philosophe romain du Iᵉʳ siècle avant J.-C., a repris cette idée : « Nous sommes esclaves des lois pour pouvoir être libres » (_Pro Cluentio_, 146). Dans ce passage, Cicéron développe un argumentaire en faveur d'une république gouvernée par les lois, plutôt que par un homme ou un petit groupe d'hommes.
 
 L’idée de république est une idée qui vient de la philosophie grecque. Elle a même souvent été opposée à la démocratie, jugée trop risquée. Platon a intitulé son livre principal de philosophie politique : _La République_ et il juge très sévèrement la démocratie. Quand le peuple gouverne, il risque fort d’imposer la loi de ses désirs et de confondre le bien avec l’agréable. D’où la mort tragique de Socrate, condamné à mort par un jury populaire, manipulé par les sophistes. Platon en a tiré toutes les leçons.
 
-![image](assets/fr/024.webp)
+![Couverture de La République de Platon, édition GF, avec un guerrier grec dans le style à figures noires](assets/fr/024.webp "Platon, « La République »")
 
 Aristote reprendra le terme de république pour désigner la constitution juste, celle qui vise l’intérêt commun et traite les citoyens comme des hommes libres. Un véritable régime de liberté est un régime où la loi est générale, égale pour tous, anonyme, et non un commandement personnel.
 
@@ -465,7 +465,7 @@ On retrouvera également l’idée de liberté sous la loi dans le vocable anglo
 
 On peut affirmer que les Grecs ont inventé le concept de liberté politique, par opposition à la domination tyrannique. Les Grecs de cette époque considéraient que l’esclavage était une institution naturelle et que les esclaves n’avaient pas le même statut que les citoyens. Cela peut sembler contradictoire avec l’idée de liberté, mais pour eux, la liberté était liée à la citoyenneté et non à l’absence d’esclavage.
 
-Hérodote, dans _Historia_, et Eschyle dans sa tragédie _Les Perses_, illustrent avec brio le contraste entre la monarchie absolue et tyrannique de Xerxès et l'esprit de liberté des Grecs. Ce peuple, caractérisé par l'absence de maîtres et le refus de se soumettre à l'esclavage par des barbares, si nombreux soient-ils, trouve sa force dans la loi, le « nomos », son véritable maître, qui garantit sa liberté. Et cette loi émane de la volonté de tous.
+Hérodote, dans ses _Histoires_, et Eschyle dans sa tragédie _Les Perses_, illustrent avec brio le contraste entre la monarchie absolue et tyrannique de Xerxès et l'esprit de liberté des Grecs. Ce peuple, caractérisé par l'absence de maîtres et le refus de se soumettre à l'esclavage par des barbares, si nombreux soient-ils, trouve sa force dans la loi, le « nomos », son véritable maître, qui garantit sa liberté. Et cette loi émane de la volonté de tous.
 
 Selon Jacqueline de Romilly :
 
@@ -473,7 +473,7 @@ Selon Jacqueline de Romilly :
 >
 > (_La Grèce Antique à la découverte de la liberté_, Paris, Éditions de Fallois, 1989)
 
-![image](assets/fr/025.webp)
+![Couverture de La Grèce antique à la découverte de la liberté de Jacqueline de Romilly, avec une frise d’ornement grec](assets/fr/025.webp "Jacqueline de Romilly, « La Grèce antique à la découverte de la liberté »")
 
 Hérodote est convaincu qu’un peuple d’hommes libres est un peuple qui obéit à une loi et non à un maître, comme dans l’empire perse où un seul homme est libre et tous les autres sont esclaves. C’est vrai pour Athènes, une démocratie, mais c’est vrai aussi pour Sparte. Le roi ne crée pas la loi, il n’impose pas sa volonté. Il veille au respect de la loi, il est à son service et il meurt, s’il le faut, pour la défendre.
 
@@ -481,7 +481,7 @@ Hérodote est convaincu qu’un peuple d’hommes libres est un peuple qui obéi
 
 Se dégageant de la pensée mythologique, Thalès, Anaximandre, Anaximène, puis plus tard Démocrite et Empédocle, ont été les premiers à chercher à comprendre la *phusis* (nature) par la raison et non par des entités surnaturelles.
 
-![image](assets/fr/026.webp)
+![Portrait en gros plan, en noir et blanc, de Karl Popper âgé](assets/fr/026.webp "Karl Popper")
 
 Le principe fondamental posé par ces premiers philosophes présocratiques est que les éléments du *kosmos* (l’univers) tiennent en place parce qu’ils sont tous également soumis à une même « loi de la nature » (*phusis*) que l’on peut énoncer de manière universelle et nécessaire. L’univers est rationnel, il constitue un ensemble structuré, que l’homme peut découvrir avec sa raison (le « *logos* » par opposition au « *muthos* », le mythe).
 
@@ -489,7 +489,7 @@ D’après Karl Popper, on doit aux philosophes de la Grèce antique, en particu
 
 > Quant aux premiers indices de l’existence d’une attitude critique, d’une liberté de pensée nouvelles, c’est dans la critique de Thalès par Anaximandre qu’ils apparaissent. Il y a là un phénomène tout à fait singulier, le penseur qu’Anaximandre critique est son maître, son compatriote, l’un des Sept Sages, celui qui a fondé l’École ionienne. D’après la tradition, Anaximandre n’avait que quatorze ans de moins que Thalès, et il a vraisemblablement formulé ses critiques et exposé ses conceptions nouvelles du vivant de son maître (ils sont morts, semble-t-il, à quelques années d’intervalle). Or, on ne découvre dans les sources aucune trace de dissension, de querelle ni de schisme.
 
-![image](assets/fr/027.webp)
+![Couverture de Conjectures et réfutations, la croissance du savoir scientifique, de Karl R. Popper, Payot, sur une peinture abstraite](assets/fr/027.webp "Karl Popper, « Conjectures et réfutations »")
 
 Ces éléments indiquent, selon lui, que c’est Thalès qui est à l’origine de cette tradition de liberté nouvelle, fondée sur une relation originale entre maître et disciple. Thalès a su tolérer la critique et, plus encore, il a fondé la tradition prescrivant d’y faire droit. Popper identifie là une rupture par rapport à la tradition dogmatique, qui n’autorise qu’une seule doctrine d’école, afin de lui substituer le pluralisme et le faillibilisme.
 
@@ -513,7 +513,7 @@ L’Empire romain était une vaste entité cosmopolite. À son apogée, vers 117
 - Au sud, il bordait la mer Méditerranée, incluant l'Italie, la Grèce, les Balkans, l'Asie Mineure (actuelle Turquie), la Syrie, le Liban, la Palestine, l'Égypte et la Cyrénaïque (partie de l'actuelle Libye).
 - À l'est, il s'étendait jusqu'en Mésopotamie (actuel Irak) et en Arménie.
 
-![image](assets/fr/028.webp)
+![Carte de l’Empire romain autour de la Méditerranée : territoire à la mort d’Auguste, puis terres annexées aux Ier et IIe siècles de notre ère](assets/fr/028.webp "Carte de l’Empire romain")
 
 Dès lors, les Romains ont poussé très loin l’élaboration du droit contrairement aux Grecs qui vivaient dans de petites cités ethniquement homogènes. Sous la République romaine, on trouve déjà une protection juridique de la propriété et des droits individuels.
 
@@ -523,7 +523,7 @@ La propriété privée a pris une nouvelle dimension dans la civilisation romain
 
 Le droit romain deviendra le socle de tous les droits occidentaux modernes au cours du Moyen Âge et jusqu’à nos jours.
 
-![image](assets/fr/029.webp)
+![Le Colisée de Rome au lever du soleil, vu depuis les anciens pavés](assets/fr/029.webp "Le Colisée de Rome")
 
 ### La protection des droits individuels
 
@@ -533,7 +533,7 @@ Cette loi correspond de façon étonnante aux droits naturels fondamentaux tels 
 
 Certes, les femmes, les esclaves et les étrangers étaient encore exclus de la pleine protection de la loi. Néanmoins, la Loi des Douze Tables a constitué un progrès important et une base pour le développement ultérieur de droits individuels étendus à tous.
 
-![image](assets/fr/030.webp)
+![Statue de la Justice brandissant une balance d’une main et une épée de l’autre](assets/fr/030.webp "Statue de la Justice")
 
 La Loi des Douze Tables accorde notamment une importance particulière aux droits de propriété :
 
@@ -557,7 +557,7 @@ Un modèle d’équilibre dans la pensée est Sénèque, philosophe stoïcien ro
 
 Le Traité de la Vie Heureuse (_De Vita Beata_) est un plaidoyer pour la morale stoïcienne. Le bonheur, dit Sénèque, « c'est une âme libre \[...\] inaccessible à la crainte \[...\] pour qui le mal unique est l'indignité morale ». Disciple de Socrate, le sage stoïcien ne craint pas le mal physique, la mort ou même le fait de subir l’injustice. Pour lui, le seul mal c’est le mal moral. Par conséquent le souverain bien réside dans la vertu.
 
-![image](assets/fr/031.webp)
+![Couverture de La Vie heureuse et La Brièveté de la vie de Sénèque, édition GF, des pièces d’or tombant dans une main ouverte](assets/fr/031.webp "Sénèque, « De Vita Beata »")
 
 Pour autant, le plaisir n’est pas incompatible avec la vertu :
 
@@ -583,7 +583,7 @@ Aristote distingue une justice naturelle et une justice légale. La justice natu
 
 Le dramaturge Sophocle, dans sa pièce _Antigone_, met en scène un conflit entre la loi divine et la loi humaine. Antigone refuse d'obéir au décret du roi Créon, qui interdit l'inhumation de son frère, arguant que les lois divines, immuables et supérieures, priment sur les lois humaines.
 
-![image](assets/fr/032.webp)
+![Tableau de soldats saisissant Antigone agenouillée près du corps de son frère mort](assets/fr/032.webp "Un tableau d’Antigone")
 
 Quand Antigone désobéit à Créon, elle s’oppose au droit positif pour obéir à sa conscience morale et religieuse. S’il n’y a que le droit positif, dit Aristote, Créon a toujours raison, même quand il a tort. Mais si nous maintenons l’idée régulatrice d’un droit naturel ou divin, Antigone peut se dresser le moment venu et invoquer, contre une loi injuste, le droit supérieur de la loi non écrite.
 
@@ -591,7 +591,7 @@ Quand Antigone désobéit à Créon, elle s’oppose au droit positif pour obéi
 
 Cicéron a vécu au Iᵉʳ siècle avant Jésus-Christ et il est considéré comme le plus grand orateur de langue latine sous la République romaine. C’est aussi un philosophe moral et politique proche des stoïciens. Ses essais ont été lus par les Européens instruits durant de nombreux siècles.
 
-![image](assets/fr/033.webp)
+![Statue de marbre de Cicéron en toge, un bras tendu comme s’il parlait](assets/fr/033.webp "Statue de Cicéron")
 
 Dans son traité _Des Lois_ (_De Legibus_), il réfléchit au fondement du droit. Selon lui, le droit positif, l’ensemble des conventions ou des lois écrites adoptées par une société, ne saurait fonder une justice digne de ce nom. Il existe une justice naturelle, inscrite dans la raison humaine : « le droit a un fondement dans la nature même ». Dire que le juste et l'injuste sont le résultat d'une convention revient à dire que la vérité se décrète. Or la vérité ne se décrète pas, fût-ce à la majorité, elle guide nos jugements.
 
@@ -622,7 +622,7 @@ Pourquoi Rome a-t-elle décliné puis finalement chuté ? Beaucoup aiment à pen
 
 En 1734, dans ses _Considérations sur les causes de la grandeur des Romains et de leur décadence_, Montesquieu avait développé une thèse originale et unifiée pour expliquer l’ascension et la chute de la puissance romaine : la liberté gagnée sous la République puis perdue sous l’Empire. À partir du moment où s’étend la domination romaine, se perd la liberté et s’introduit la décadence.
 
-![image](assets/fr/034.webp)
+![Six volumes reliés cuir de Le déclin et la chute de l’Empire romain de Gibbon, l’un ouvert à côté](assets/fr/034.webp "Le déclin et la chute de l’Empire romain")
 
 L'Empire romain fut un régime militaire parasite, qui ne pouvait survivre que par un afflux permanent de richesses pillées à l’extérieur, de prisonniers réduits en esclavage et de terres volées.
 
@@ -630,7 +630,7 @@ En effet, l'enrichissement de l'aristocratie romaine ne provenait que du butin d
 
 ### Du pain et des jeux
 
-Vers 140, l’historien romain Fronto écrivait :
+Vers 140, le rhéteur romain Fronto écrivait :
 
 > La société romaine est préoccupée principalement par deux choses, ses ressources alimentaires et ses spectacles.
 
@@ -640,31 +640,31 @@ Sous le règne de l’empereur Antonin le Pieux (de 138 à 161), la bureaucratie
 
 Mais comme les revenus des impôts ne suffisaient pas à financer l'administration et les garnisons, les empereurs commencèrent à émettre de plus en plus de monnaie en réduisant la quantité d'argent dans chaque pièce.
 
-Le denarius, la monnaie principale de Rome, vit sa teneur en argent passer de 100 % à 0,5 % entre 235 et 284 après J.-C. Avec la dévaluation de la monnaie, les prix augmentèrent de manière incontrôlable, entraînant une baisse de la consommation, du commerce et de la confiance.
+Le denarius, la monnaie principale de Rome, vit sa teneur en argent passer d'environ 50 % à moins de 5 % entre 235 et 284 après J.-C. Avec la dévaluation de la monnaie, les prix augmentèrent de manière incontrôlable, entraînant une baisse de la consommation, du commerce et de la confiance.
 
 La chute de l’Empire romain fut un processus lent, directement relié à la faillite d’un système monétaire corrompu. L’hyperinflation qui en découla fit chuter l’économie et fit perdre la confiance du peuple dans la monnaie.
 
-Puis l'instabilité politique s’est ajoutée à l’instabilité économique, avec plus de 50 empereurs différents sur le trône en 50 ans.
+Puis l'instabilité politique s’est ajoutée à l’instabilité économique, avec quelque 26 empereurs différents sur le trône en 50 ans.
 
 ### Le contrôle des prix
 
 Un exemple classique d’interventionnisme a vu le jour à Rome lorsque l’empereur Dioclétien a voulu bloquer les prix. L'interventionnisme se définit comme l'action d’un pouvoir qui va au-delà de son rôle de maintien de l'ordre et de protection des citoyens. Il s'agit d'une tentative de contrôle du marché, visant à modifier les prix, les salaires, les taux d'intérêt et les profits.
 
-![image](assets/fr/035.webp)
+![Tableau d’un officier romain au casque à plumet menant au combat des légionnaires aux boucliers rouges, des corps au sol](assets/fr/035.webp "Soldats romains en guerre")
 
-Les émissions monétaires à répétition par les empereurs successifs pour faire face à l'augmentation des dépenses militaires avaient provoqué une flambée des prix. En 301, Dioclétien proclame l’édit du Maximum pour tenter de les plafonner. C’est un échec.
+Les émissions monétaires à répétition par les empereurs successifs pour faire face à l'augmentation des dépenses militaires avaient provoqué une flambée des prix. En 301, Dioclétien proclame l’édit sur les prix maximum pour tenter de les plafonner. C’est un échec.
 
 Ludwig von Mises décrit cet épisode qui illustre bien les effets néfastes de l'interventionnisme :
 
 > L'empereur romain Dioclétien, (est) bien connu pour avoir été le dernier empereur romain qui ait persécuté les Chrétiens. Les empereurs romains, dans la seconde partie du troisième siècle ne disposaient que d'une seule méthode financière, qui était de falsifier la monnaie. Dans ces âges primitifs, avant l'invention de la presse à imprimer, l'inflation elle-même était primitive, pour ainsi dire. Elle comportait une fraude au niveau de la frappe des pièces, en particulier de l'argent, jusqu'à ce que la couleur de l'alliage en soit changée et le poids considérablement réduit. Le résultat de cet avilissement des monnaies joint à l'augmentation corrélative de la circulation fut une hausse des prix, suivie par un édit de contrôle des prix. Et les empereurs romains n'y allaient pas de main morte pour faire appliquer les lois ; ils ne considéraient pas que la mort fût une peine trop lourde pour un homme qui avait demandé un prix trop élevé. Ils firent respecter le contrôle des prix, mais en conséquence ils firent crouler la société. Cela finit par la désintégration de l'empire romain, et celle aussi de la division du travail.
 >
-> ([*Politique économique, Réflexion pour aujourd’hui et pour demain*](http://herve.dequengo.free.fr/Mises/PE/PE_3.htm))
+> ([*Politique économique, Réflexions pour aujourd’hui et pour demain*](http://herve.dequengo.free.fr/Mises/PE/PE_3.htm))
 
 ### Du libéralisme au socialisme
 
 Dans le sillage de Montesquieu, Philippe Fabry démontre que Rome a connu une trajectoire qui va du libéralisme au socialisme. Philippe Fabry est historien du droit, des institutions et des idées politiques. Il a enseigné à l’Université Toulouse 1 Capitole et il est l’auteur de plusieurs livres dont _Rome, du libéralisme au socialisme_, 2014.
 
-![image](assets/fr/036.webp)
+![Denier romain en argent à la tête laurée d’Auguste, portant l’inscription CAESAR AUGUSTUS](assets/fr/036.webp "Denier romain en argent")
 
 Rome fut-elle la plus grande puissance libérale du monde antique ? Sombra-t-elle ensuite dans une forme de socialisme ? Définissons d’abord les termes :
 
@@ -674,7 +674,7 @@ Rome fut-elle la plus grande puissance libérale du monde antique ? Sombra-t-ell
 
 La thèse du livre de Philippe Fabry est que « la chute de l’Empire romain est la conséquence de l’impasse dans laquelle le socialisme impérial avait conduit le monde antique ». C’est le dirigisme de l’État impérial romain qui a conduit à son effondrement.
 
-La République romaine, qui fut la plus grande puissance libérale du monde antique, a duré de 510 avant J.-C. à 23 avant J.-C., soit près de 500 ans. Mais progressivement, la collégialité civique qui caractérisait la République romaine a disparu au profit d’un pouvoir personnel incarné par des empereurs qui adoptèrent le style de gouvernement des potentats orientaux de l'Égypte et de la Perse antique.
+La République romaine, qui fut la plus grande puissance libérale du monde antique, a duré de 510 avant J.-C. à 27 avant J.-C., soit près de 500 ans. Mais progressivement, la collégialité civique qui caractérisait la République romaine a disparu au profit d’un pouvoir personnel incarné par des empereurs qui adoptèrent le style de gouvernement des potentats orientaux de l'Égypte et de la Perse antique.
 
 Rompant avec une politique extérieure jusque-là modérée, Rome soumit soudainement par la guerre des populations immenses qui fournirent des flots d’esclaves aux riches investisseurs romains, ruinant les classes moyennes. La population romaine exigea en retour de plus en plus de subventions.
 
@@ -703,7 +703,7 @@ Et il ajoute :
 
 L’idée chrétienne de la liberté s’est développée dans la théologie médiévale de Saint Augustin au IVᵉ siècle, à Saint Thomas d’Aquin au XIIIᵉ siècle. Quelle est cette idée ?
 
-![image](assets/fr/037.webp)
+![Couverture de Rome, du libéralisme au socialisme de Philippe Fabry, une tête de marbre brisée enchaînée à un boulet près de pièces d’or](assets/fr/037.webp "Philippe Fabry, « Rome, du libéralisme au socialisme »")
 
 ### La liberté est impliquée dans l’idée de péché
 
@@ -729,7 +729,7 @@ En résumé, la liberté est un bien car elle permet de s’ordonner au bien et 
 
 Dans la théologie médiévale, la providence n'est pas une intervention permanente de Dieu dans la vie des hommes, comme si Dieu agissait à notre place et sans notre consentement. Au contraire, Dieu donne à chaque créature, selon sa nature, des facultés lui permettant de subvenir elle-même à ses besoins et atteindre ainsi son plein développement. Dieu ne fait pas le bien de la créature à sa place.
 
-![image](assets/fr/038.webp)
+![Cloître de pierre à arcades autour d’une pelouse, vu à travers ses arches sculptées sous un ciel bleu](assets/fr/038.webp "Cloître des Escuelas Menores, université de Salamanque")
 
 Et plus on s'élève dans l'échelle des êtres, du minéral à l'homme, plus Dieu délègue à sa créature le pouvoir d’agir elle-même. Il confie à l'homme la liberté de se gouverner lui-même et de gouverner le monde avec sa raison, selon la vertu de prudence.
 
@@ -737,7 +737,7 @@ Ainsi, Saint Thomas écrit (_Somme contre les Gentils_, III, 69 et 122) :
 
 > Retirer à la perfection des créatures, c'est retirer à la perfection du pouvoir divin (...) Dieu n'est offensé par nous que du fait que nous agissons contre notre propre bien.
 
-![image](assets/fr/039.webp)
+![La Création d’Adam de Michel-Ange : Dieu, porté par des anges, tend le doigt vers Adam allongé](assets/fr/039.webp "« La Création d’Adam » de Michel-Ange, chapelle Sixtine")
 
 La Providence nous donne donc les moyens d'être à nous-mêmes notre propre providence. Et il ajoute :
 
@@ -764,7 +764,7 @@ Il existe donc un droit antérieur à la formation de l'État, un ensemble de pr
 
 Au Moyen Âge, la raison et la foi sont en concurrence pour l'accès à la vérité. À la suite d’Abélard et d’Albert Le Grand, Thomas d’Aquin, au XIIIᵉ siècle, choisit de défendre les droits de la raison et son autonomie par rapport à la foi.
 
-![image](assets/fr/040.webp)
+![Tableau de saint Thomas d’Aquin auréolé, tenant une église d’une main et un livre ouvert de l’autre](assets/fr/040.webp "Saint Thomas d’Aquin")
 
 Il emprunte à la pensée d'Aristote l'idée d'un ordre naturel autonome, indépendant de l'ordre céleste. Cet ordre naturel est certes transcendé par l'ordre surnaturel, mais il existe cependant à part et lui est antérieur. Il y a donc pour lui deux manières d’accéder à la vérité sur le monde et en particulier sur Dieu :
 
@@ -791,7 +791,7 @@ C'est la position médiane, qui cherche à réconcilier foi et raison. Le vrai r
 
 Le Moyen Âge chrétien est marqué, au début du XIIIᵉ siècle, par la naissance et la multiplication des universités en Occident. Une université est une communauté d'étudiants et de maîtres d'une même ville sous le contrôle de l'Église et comportant en principe quatre facultés : arts, théologie, droit, médecine. La théologie est conçue comme une science, sur le modèle de la science grecque.
 
-![image](assets/fr/041.webp)
+![Miniature médiévale d’un maître lisant à un pupitre devant un groupe d’étudiants assis](assets/fr/041.webp "Maître et disciples au Moyen Âge")
 
 En 1200, Philippe Auguste crée l’Université de Paris qui devient très vite l’université la plus réputée d’Europe. En 1257, Robert de Sorbon fonde un collège de théologie à l’Université de Paris qui s’appellera plus tard la Sorbonne.
 
@@ -818,7 +818,7 @@ La question des rapports entre le politique et le religieux a pris forme avec l'
 
 > Deux amours ont donc fait deux cités : l'amour de soi jusqu'au mépris de Dieu, la cité terrestre ; l'amour de Dieu, jusqu'au mépris de soi, la cité céleste.
 
-![image](assets/fr/042.webp)
+![Cour à arcades de l’Archiginnasio de Bologne, ses voûtes peintes d’armoiries](assets/fr/042.webp "La plus ancienne université du monde occidental, l’université de Bologne")
 
 Nous avons donc :
 
@@ -827,7 +827,7 @@ Nous avons donc :
 
 Cependant, pour Augustin, cette cité terrestre est nécessaire. Elle est nécessaire car elle garantit la paix. Ainsi, la coexistence avec le religieux doit bien se faire et elle doit être réglée par une prédominance du pouvoir spirituel sur le pouvoir temporel. Mais il ne devrait pas y avoir de séparation radicale ni de conflit ouvert, et les deux entités devraient travailler ensemble. Les historiens ont appelé cette doctrine l’augustinisme politique.
 
-![image](assets/fr/043.webp)
+![Couverture de La Cité de Dieu 1, livres I à X, de saint Augustin, édition Points, sur une ville médiévale peinte](assets/fr/043.webp "Saint Augustin, « La Cité de Dieu »")
 
 ### La rivalité entre pouvoir temporel et pouvoir spirituel
 
@@ -866,19 +866,19 @@ De plus, puisque Dieu est créateur, nous voyons apparaître un nouveau concept,
 
 L'incarnation la plus connue de cette doctrine émergente est l'école de Salamanque, en Espagne au XVIᵉ siècle. Francisco de Vitoria, l’un de ses représentants, affirme que si tout homme est créé à l’image de Dieu, aucun homme ne peut être déclaré inférieur à un autre, ni le juif, ni l’esclave noir, ni l’indien.
 
-![image](assets/fr/044.webp)
+![Tableau d’un évêque en mitre blanche et vêtements dorés baptisant un jeune homme agenouillé, épaules nues, en manteau rouge, entouré de clercs](assets/fr/044.webp "Gyula Benczúr, « Le Baptême de Vajk »")
 
 La découverte des Amériques va constituer un véritable choc culturel, une première brèche dans l’unanimisme politico-religieux hérité de l’Antiquité. La fameuse querelle du droit des Indiens va en effet diviser les théologiens en deux camps opposés et irréconciliables.
 
 Dans un premier camp, il y a les tenants du monolithisme culturel et du principe de coercition. Pour eux, les Indiens ont vécu en dehors du message biblique. Cela peut signifier que Dieu n’a pas voulu se révéler à eux. Pourquoi ? Deux hypothèses sont alors envisageables : 1° Ils sont de grands pécheurs (cannibalisme) ; 2° Ils sont arriérés et plus proches de la bête que de l’homme. C’est pourquoi on a le droit alors de les traiter comme des esclaves et de leur prendre leurs terres par la force, au motif qu’ils sont à la fois infidèles et barbares.
 
-Dans l’autre camp, il y a les tenants du pluralisme et des libertés civiles : ce sont les théologiens de l’école de Salamanque, disciples de S. Thomas. Selon Francisco de Vitoria et Bartolomeo de Las Casas, des droits doivent être reconnus aux Indiens en tant qu'êtres humains, et non du fait qu'ils ont adhéré ou non à la foi catholique. Non seulement on ne doit pas les convertir par la force, mais on ne doit pas non plus prendre leurs biens ou les soumettre à une quelconque forme d’esclavage. Leur argumentation s’appuie sur la conception thomiste de la loi naturelle, distincte de la loi divine.
+Dans l’autre camp, il y a les tenants du pluralisme et des libertés civiles : ce sont les théologiens de l’école de Salamanque, disciples de S. Thomas. Selon Francisco de Vitoria et Bartolomé de Las Casas, des droits doivent être reconnus aux Indiens en tant qu'êtres humains, et non du fait qu'ils ont adhéré ou non à la foi catholique. Non seulement on ne doit pas les convertir par la force, mais on ne doit pas non plus prendre leurs biens ou les soumettre à une quelconque forme d’esclavage. Leur argumentation s’appuie sur la conception thomiste de la loi naturelle, distincte de la loi divine.
 
 Dans la _Somme théologique_, S. Thomas pose la question suivante : faut-il obéir à un prince infidèle, qui ne croit pas en Dieu ? Et il répond oui, car l’autorité légitime est de droit naturel et l’infidélité du prince ou son athéisme n’est pas un motif de rébellion. L’ordre politique est d’abord un ordre naturel. Il se demande encore : faut-il faire la guerre aux infidèles et leur imposer la foi ? Il répond non : une guerre n’est juste que si elle est défensive. Enfin, la foi ne peut être qu’un acte libre.
 
 Les scolastiques de Salamanque vont appliquer ce raisonnement au cas des Indiens : la propriété est de droit naturel. Par conséquent, prendre aux Indiens leurs terres, c’est commettre un vol, autant que s’ils étaient des chrétiens. Il n’est pas non plus permis de leur faire la guerre étant donné qu’il n’y a pas d’agression de leur part mais bien plutôt de la nôtre.
 
-![image](assets/fr/045.webp)
+![Couverture de Bartolomé de las Casas et le droit des Indiens de Marianne Mahn-Lot, Payot, un moine debout au-dessus d’Indiens à terre](assets/fr/045.webp "Marianne Mahn-Lot, « Bartolomé de Las Casas »")
 
 L’affaire des Indiens fut la première brèche dans le monolithisme politico-religieux. Elle montra que l’unité de la société politique pouvait reposer sur une autre base que l'unité religieuse des habitants d'un même territoire, sur la base d’une commune appartenance à la nature humaine.
 
@@ -903,7 +903,7 @@ Henri Pirenne, un historien belge du début du XXᵉ siècle, a consacré une pa
 
 > Tous les traits essentiels du capitalisme — l'entreprise individuelle, les progrès du crédit, les pro­fits commerciaux, la spéculation, etc. — existaient déjà à partir du XIIᵉ siècle dans les villes-états italiennes, Venise, Gênes ou Florence.
 
-![image](assets/fr/046.webp)
+![Arcade de pierre de l’université de Salamanque ouvrant sur une terrasse, la cathédrale à coupole s’élevant derrière les arbres](assets/fr/046.webp "Université de Salamanque, Espagne")
 
 Selon Pirenne, ces cités marchandes, à la faveur de leur dynamisme commercial et de leur position stratégique sur les routes maritimes, avaient développé des pratiques économiques caractéristiques du capitalisme naissant. Il met notamment en avant :
 
@@ -918,21 +918,21 @@ Pirenne observe que ces pratiques, bien que présentes dans d'autres régions d'
 
 Les Écritures condamnent le prêt à intérêt, appelé usure, considérant que prêter de l'argent contre intérêt revenait à exploiter les emprunteurs vulnérables. Toutefois, dans la pratique, l’Église fermait les yeux sur la question.
 
-![image](assets/fr/047.webp)
+![Les Villes du Moyen Âge d’Henri Pirenne, sa couverture une place médiévale animée, à côté de la page de titre de son Histoire de l’Europe](assets/fr/047.webp "Henri Pirenne, « Les Villes du Moyen Âge » et « Histoire de l’Europe »")
 
 Jacques Le Goff est un historien français spécialiste de la culture et des mentalités médiévales. À la suite de Pirenne, il reconnaît la présence de germes du capitalisme dès le Moyen Âge, notamment dans les villes italiennes, où des pratiques telles que l'entreprise individuelle, la recherche du profit et l'utilisation d'instruments de crédit étaient déjà présentes.
 
 Or Le Goff souligne dans _L'usure au Moyen Âge_ (1967, réédité en 1986 sous le titre : _La bourse et la vie ; Économie et religion au Moyen Âge_) que dès le XIIIᵉ siècle, saint Albert le Grand avait théorisé la notion « d’intérêt légitime » développée après lui par saint Thomas d’Aquin. Malgré les interdits religieux, la pratique du crédit existait et répondait à des besoins économiques réels. Longtemps avant Adam Smith, ils avaient compris que le prêt à intérêt n’était pas de l’usure mais une façon de permettre la rémunération du risque pour le prêteur et l’investissement pour l’emprunteur, qui sont à la base du capitalisme.
 
-![image](assets/fr/048.webp)
+![Couverture de La Bourse et la vie, économie et religion au Moyen Âge, de Jacques Le Goff, Pluriel, avec une miniature d’usurier](assets/fr/048.webp "Jacques Le Goff, « La Bourse et la Vie : économie et religion au Moyen Âge »")
 
 Toutefois, selon l’historien français, l'essor du capitalisme doit être replacé dans un contexte plus large de transformations économiques, sociales et culturelles qui se sont déroulées sur plusieurs siècles. Le Goff souligne notamment l'importance de la Révolution commerciale des XVᵉ et XVIᵉ siècles, marquée par l'expansion des échanges maritimes et la découverte de nouvelles routes commerciales, qui a stimulé l'accumulation de capitaux et la prépondérance de la logique marchande.
 
 ### Une critique des manipulations de la monnaie
 
-L'étude systématique des lois économiques commence au Haut Moyen Âge. Les premiers économistes sont les théologiens scolastiques de l'école de Paris. Le premier d'entre eux qui écrit un traité scientifique entièrement consacré à un sujet économique s'appelle Nicolas d'Oresme (1325-1382). Vers 1360, il rédige son _Traité sur l'origine, la nature, le droit et les mutations des monnaies_ qui résume et développe les idées des scolastiques de son temps.
+L'étude systématique des lois économiques commence au Bas Moyen Âge. Les premiers économistes sont les théologiens scolastiques de l'école de Paris. Le premier d'entre eux qui écrit un traité scientifique entièrement consacré à un sujet économique s'appelle Nicolas d'Oresme (1325-1382). Vers 1360, il rédige son _Traité sur l'origine, la nature, le droit et les mutations des monnaies_ qui résume et développe les idées des scolastiques de son temps.
 
-![image](assets/fr/049.webp)
+![Photo de Jacques Le Goff, une pipe à la bouche, devant des étagères chargées de livres](assets/fr/049.webp "Jacques Le Goff")
 
 Au cœur de son analyse monétaire se trouve le problème des « mutations » de la monnaie, c'est-à-dire des altérations du contenu métallique des pièces et de leur dénomination. Ces altérations ont lieu depuis l'aube des temps et sont bien documentées pour l'Antiquité et le Moyen Âge. Leur effet le plus visible est de changer le pouvoir d'achat de l'unité monétaire, en particulier de le diminuer. Il s'agit alors d'une forme primitive d'[inflation](https://planb.academy/resources/glossary/inflation) qu’Oresme condamne clairement comme un mal.
 
@@ -963,7 +963,7 @@ De plus, si deux monnaies différentes bénéficient du cours légal, les agents
 
 À partir de la Renaissance, l'Europe allait être ravagée par des guerres de religion. La tolérance fut donc un des grands combats des Lumières.
 
-![image](assets/fr/050.webp)
+![Couverture du Traité des monnaies de Nicolas Oresme et d’autres écrits monétaires du XIVe siècle, sur une gravure d’un savant à son bureau](assets/fr/050.webp "Nicole Oresme, « Traité des monnaies »")
 
 Pour certains, la méthode scientifique allait unifier les hommes par-delà les préjugés dans un même regard sur le monde. L'attraction universelle n'est-elle pas la même pour un catholique, un protestant, un juif ou un athée ? Ainsi, l’Encyclopédie de Diderot et d’Alembert constitue la tentative de promouvoir un savoir universel, capable d’unir les hommes.
 
@@ -975,7 +975,7 @@ Pour Voltaire, c’est d’abord la faillibilité de l’homme qui constitue le 
 
 > La tolérance est la conséquence nécessaire de la conscience que nous avons d’être faillible. L’erreur est humaine et nous faisons tous sans cesse des fautes. Pardonnons-nous mutuellement nos bêtises c’est la première loi de la nature.
 
-![image](assets/fr/051.webp)
+![L’Homme de Vitruve de Léonard de Vinci : un homme aux membres écartés dessiné dans un cercle et un carré](assets/fr/051.webp "Léonard de Vinci, « L’Homme de Vitruve »")
 
 Mais dans ses _Lettres Philosophiques_ (1734), Voltaire apporte un autre point de vue. Il observe qu’en Angleterre le commerce favorise la tolérance religieuse qui est une composante essentielle de la paix civile et donc du bonheur. Il écrit ces lettres pour critiquer les guerres de religion en France, attisées par un pouvoir politique absolu et intrusif. Il s’agit de la première critique radicale de l’Ancien Régime.
 
@@ -1003,15 +1003,15 @@ Dans la _Dixième Lettre_, « Sur le commerce », Voltaire décrit ainsi l’ét
 
 Pourtant, la France ne manquait pas de grands esprits. On le sait peu mais Anne Robert Jacques Turgot, baron de l'Aulne, fut d’abord un penseur de premier plan, avant de devenir contrôleur général des finances de Louis XVI. Il fut l’auteur d’un magistral traité d’économie politique, _Réflexions la formation et la distribution des richesses_ (1766), antérieur à _La Richesse des nations_ d’Adam Smith (1776).
 
-![image](assets/fr/052.webp)
+![Couverture des Lettres philosophiques de Voltaire, avec son portrait tenant un livre](assets/fr/052.webp "Voltaire, « Lettres philosophiques »")
 
 Ses premiers écrits témoignent de son engagement en faveur de la philosophie des Lumières. En 1754, il publie ses _Lettres sur la tolérance civile_ et, en 1757, plusieurs articles écrits pour _L’Encyclopédie_ de Diderot et d’Alembert.
 
 Dans ses lettres, Turgot avance une définition de la tolérance. Tolérer c’est refuser d’employer la violence contre l’erreur. Autrement dit, la tolérance n’est pas l’acceptation de l’erreur. On peut se battre contre elle mais avec les armes de la conviction et de la raison, pas avec la violence.
 
-Par la suite, Turgot s'efforça d'obtenir de Louis XVI la suppression de la formule : « Je jure de supprimer l'hérésie » dans le serment prêté le jour du sacre. Dans _Mémoire au roi sur la tolérance_ (1775), il écrit :
+Par la suite, Turgot s'efforça d'obtenir de Louis XVI la suppression, dans le serment prêté le jour du sacre, de l'engagement du roi de chasser les hérétiques. Dans _Mémoire au roi sur la tolérance_ (1775), il écrit :
 
-> Les défenseurs de l'intolérance diront-ils que le prince a droit de commander quand sa religion est vraie et qu'alors on doit lui obéir ? Non, même alors, on ne peut ni ne doit lui obéir ; car si l'on doit suivre la religion qu'il prescrit, ce n'est pas parce qu'il le commande, mais parce qu'elle est vraie ; et ce n'est pas, ni ne peut être, parce que le prince le prescrit qu'elle est vraie. Il n'y a aucun homme assez absurde pour croire une religion vraie par une pareille raison. Celui donc qui s'y soumet de bonne foi n'obéit pas au prince, il n'obéit qu'à sa conscience; et l'ordre du prince n'ajoute, ni ne peut ajouter, aucun poids à l'obligation que cette conscience lui impose. Que le prince croie ou ne croie pas une religion, qu'il commande ou ne commande pas de la suivre, elle n'en est ni plus ni moins ce qu'elle est, vraie ou fausse. L'opinion du prince est donc absolument étrangère à la vérité d'une religion, et par conséquent à l'obligation de la suivre : le prince n'a donc, comme prince, aucun droit de juger, aucun droit de commander à cet égard ; son incompétence est absolue sur les choses de cet ordre, qui ne sont point de son ressort, et dans lesquelles la conscience de chaque individu n'a et ne peut avoir que Dieu pour seul juge.
+> Les défenseurs de l'intolérance diront-ils que le prince n'a droit de commander que quand sa religion est vraie et qu'alors on doit lui obéir ? Non, même alors, on ne peut ni ne doit lui obéir ; car si l'on doit suivre la religion qu'il prescrit, ce n'est pas parce qu'il le commande, mais parce qu'elle est vraie ; et ce n'est pas, ni ne peut être, parce que le prince le prescrit qu'elle est vraie. Il n'y a aucun homme assez absurde pour croire une religion vraie par une pareille raison. Celui donc qui s'y soumet de bonne foi n'obéit pas au prince, il n'obéit qu'à sa conscience; et l'ordre du prince n'ajoute, ni ne peut ajouter, aucun poids à l'obligation que cette conscience lui impose. Que le prince croie ou ne croie pas une religion, qu'il commande ou ne commande pas de la suivre, elle n'en est ni plus ni moins ce qu'elle est, vraie ou fausse. L'opinion du prince est donc absolument étrangère à la vérité d'une religion, et par conséquent à l'obligation de la suivre : le prince n'a donc, comme prince, aucun droit de juger, aucun droit de commander à cet égard ; son incompétence est absolue sur les choses de cet ordre, qui ne sont point de son ressort, et dans lesquelles la conscience de chaque individu n'a et ne peut avoir que Dieu pour seul juge.
 
 En d’autres mots, être tolérant ce n’est pas être hostile à la religion. C’est considérer que la croyance religieuse ne relève pas du pouvoir politique mais de la conscience de chacun. La vérité requiert la liberté, elle ne doit jamais être imposée sous peine de se corrompre.
 
@@ -1026,7 +1026,7 @@ En d’autres mots, être tolérant ce n’est pas être hostile à la religion.
 
 On associe souvent le « libéralisme économique » à une tradition anglo-saxonne issue d’Adam Smith, pour l’opposer au « libéralisme politique » qui serait issu des Lumières continentales, en particulier de la France. Ce schéma est faux.
 
-![image](assets/fr/053.webp)
+![Portrait gravé de Turgot à côté d’un portrait en noir et blanc d’Adam Smith](assets/fr/053.webp "Robert Turgot et Adam Smith")
 
 C’est en réaction au mercantilisme et plus généralement aux idées de l’Ancien Régime qu’est née la science économique en France. Avec les Lumières s’ouvre une période dans laquelle des philosophes se font appeler « économistes », ce sont les Physiocrates.
 
@@ -1043,13 +1043,13 @@ On voit dès lors émerger au sein des Lumières deux conceptions très différe
 
 ### Contre le colbertisme
 
-Cette formule est apparue lorsque Jean-Baptiste Colbert, principal conseiller de Louis XIV, demanda un jour à des marchands : « Que puis-je faire pour vous ? » L’un d’eux, nommé François Legendre, lui répondit : « Laissez-nous faire ! »
+Cette formule est apparue lorsque Jean-Baptiste Colbert, principal conseiller de Louis XIV, demanda un jour à des marchands : « Que puis-je faire pour vous ? » L’un d’eux, un marchand nommé Legendre, lui répondit : « Laissez-nous faire ! »
 
-![image](assets/fr/054.webp)
+![Portrait peint de François Quesnay en perruque poudrée et cravate de dentelle, en gros plan](assets/fr/054.webp "François Quesnay")
 
-La formule fut reprise par les Physiocrates, François Quesnay, le marquis d’Argenson, puis par Vincent de Gournay : « Laissez-faire, laissez passer ». C’est devenu leur devise.
+La formule fut reprise par le marquis d’Argenson, qui raconta l’anecdote par écrit en 1751, puis par Vincent de Gournay, à qui l’on attribue généralement la formule complète « Laissez faire, laissez passer », et par les Physiocrates. C’est devenu leur devise.
 
-En référence au droit naturel (le terme vient de _phusis_, la nature, et de _cratos_, le pouvoir ou la règle), les Physiocrates estiment qu’il existe des lois économiques, qui ne dépendent pas du pouvoir politique ou religieux mais de la nature même de l’homme et des sociétés. L’ordre économique est l’ordre naturel des sociétés. Le pouvoir politique doit s’y soumettre.
+En référence au droit naturel (le nom de physiocratie vient de _phusis_, la nature, et de _kratos_, le pouvoir ou la règle), les Physiocrates estiment qu’il existe des lois économiques, qui ne dépendent pas du pouvoir politique ou religieux mais de la nature même de l’homme et des sociétés. L’ordre économique est l’ordre naturel des sociétés. Le pouvoir politique doit s’y soumettre.
 
 Les Physiocrates vont donc s’employer à démontrer que le mercantilisme, la politique économique en France comme en Angleterre, est non seulement inefficace mais aussi immorale. Colbert fut un des premiers étatistes modernes. Il était convaincu que la régulation gouvernementale pouvait engendrer la prospérité nationale. L’État est à la fois banquier, commerçant et nourricier. Il contrôle la monnaie, il dirige le commerce, il redistribue les richesses.
 
@@ -1063,13 +1063,13 @@ Jusqu’à la Révolution française, la société vit dans une économie aristo
 
 Pourtant depuis le Moyen Âge, comme nous l’avons vu, l’économie marchande se développe. Les marchands s’enrichissent et gagnent de plus en plus de liberté économique.
 
-![image](assets/fr/055.webp)
+![Portrait peint de Jean-Baptiste Colbert en manteau de soie noire et col de dentelle, à côté d’une statue d’Atlas portant un globe](assets/fr/055.webp "Jean-Baptiste Colbert")
 
 Le marché c’est l’échange volontaire à un prix débattu. Le marché améliore le sort matériel, intellectuel et politique de chacun car il permet d’acquérir des espaces d’autonomie et d’initiative.
 
 En effet, l’homme veut naturellement améliorer son sort et celui de ses proches, par l’échange de biens et de services. D’où la volonté de ces nouveaux philosophes, les « économistes », de permettre au peuple de se procurer par lui-même un revenu suffisant et ainsi d’accéder à ce que Kant appelle dans son opuscule _Qu’est-ce que les Lumières ?_ sa « majorité », son autonomie de décision et d’action.
 
-![image](assets/fr/056.webp)
+![Page de titre de Physiocratie, le recueil publié par Du Pont, Leyde et Paris, 1768, avec une vignette d’attelage de labour](assets/fr/056.webp "« Physiocratie », recueil de textes réunis par Dupont de Nemours")
 
 Pour les Physiocrates, la liberté ne divise pas. Combattre les privilèges politiques et lutter contre les rentes économiques ne font qu'un. La grande nouveauté des économistes modernes, à l’aube du XVIIIᵉ siècle, est qu’ils s’intéressent à chaque individu avec la volonté de lui rendre sa capacité d’action tout en réfléchissant à la manière de contenir les passions et les intérêts par le marché libre.
 
@@ -1100,11 +1100,11 @@ Lors de son court passage au ministère des finances (Contrôleur général), d�
 
 > Il faut, Sire, vous armer contre votre bonté, de votre bonté même, considérer d’où vous vient cet argent que vous pouvez distribuer à vos courtisans.
 
-![image](assets/fr/057.webp)
+![Couverture de Qu’est-ce que les Lumières ? d’Emmanuel Kant, sur un portrait peint du philosophe](assets/fr/057.webp "Emmanuel Kant, « Qu’est-ce que les Lumières ? »")
 
-En 1774 il publia ses Six Édits pour abolir les jurandes et maîtrises (les corporations qui étaient devenues des monopoles et des barrières à l’entrée dans le marché du travail), abolir les droits de douane internes sur le commerce du grain, abolir le travail forcé (la corvée) et établir la tolérance envers les protestants.
+En 1776 il publia ses Six Édits pour abolir les jurandes et maîtrises (les corporations qui étaient devenues des monopoles et des barrières à l’entrée dans le marché du travail), abolir les droits de douane internes sur le commerce du grain, abolir le travail forcé (la corvée) et établir la tolérance envers les protestants.
 
-Malheureusement l’envolée des prix du blé, suite à une mauvaise récolte, porta le soupçon sur ses réformes. Turgot écrivit pour sa défense :
+Malheureusement l’envolée des prix du blé, suite à une mauvaise récolte, porta le soupçon sur ses réformes. Turgot avait répondu d’avance à cette objection, comme intendant de Limoges, dans ses _Lettres sur le commerce des grains_ (septième lettre, 2 décembre 1770) :
 
 > Lorsque dans les provinces on verrait encore des disettes, il ne faudrait pas en faire une objection contre la liberté ; il faudrait seulement en conclure que la liberté n’est pas établie depuis assez longtemps pour avoir produit tous ses effets.
 
@@ -1126,7 +1126,7 @@ Consacrant un chapitre à « L’Éclat de Turgot », Murray Rothbard dans son h
 
 En 1776, le philosophe Étienne Bonnot de Condillac, publie _Le Commerce et le Gouvernement_, signant sans doute l’un des plus magnifiques plaidoyers de cette époque en faveur du libre-échange et de la liberté individuelle.
 
-![image](assets/fr/058.webp)
+![Portrait peint ovale de Turgot en perruque poudrée et jabot de dentelle, dans un cadre doré sculpté](assets/fr/058.webp "Robert Turgot")
 
 _Le Commerce et le Gouvernement_ contient ce qui sera appelé plus tard une théorie de la subjectivité de la valeur, ce qui lui vaudra tous les éloges des économistes autrichiens, à commencer par Menger. À la suite de Turgot, mais avec une plus grande clarté, Condillac affirme que la valeur réside non dans le travail mais dans le fait que chacun trouve un intérêt dans l’échange :
 
@@ -1140,7 +1140,7 @@ C’est également un traité de philosophie en ce qu’il démontre comment l�
 
 En 1776, un anglais nommé Thomas Paine publie en Amérique un pamphlet virulent qui critique la monarchie anglaise et plaide pour l'indépendance des colons américains : _Le Sens commun_ (en anglais _Common Sense)_.
 
-![image](assets/fr/059.webp)
+![Couverture de Le Commerce et le Gouvernement de Condillac, avec un tableau de changeur écrivant dans son registre près de pièces](assets/fr/059.webp "Condillac, « Le Commerce et le Gouvernement »")
 
 Paine y argumente que :
 
@@ -1160,15 +1160,15 @@ Thomas Paine, grâce à son pamphlet, a joué un rôle crucial dans la révoluti
 
 ### Le congrès de Philadelphie
 
-Le 4 juillet 1776, à Philadelphie, où ils sont réunis en congrès (en anglais, « Convention »), les représentants des Treize Colonies anglaises d'Amérique du Nord adoptent une résolution disposant que les « États-Unis sont, et doivent en droit être, des États libres et indépendants ». La résolution est appuyée par John Adams, (l'un des inspirateurs du Tea-Party) et Benjamin Franklin, délégués du Massachusetts. La déclaration d’Indépendance sera rédigée par Thomas Jefferson, délégué de la Virginie.
+Le 2 juillet 1776, à Philadelphie, où ils sont réunis au Congrès continental, les représentants des Treize Colonies anglaises d'Amérique du Nord adoptent une résolution disposant que les « États-Unis sont, et doivent en droit être, des États libres et indépendants ». La résolution est appuyée par John Adams, dont le cousin Samuel Adams fut l'un des inspirateurs du Tea Party, et par Benjamin Franklin, délégué de la Pennsylvanie. Thomas Jefferson, délégué de la Virginie, rédigea la déclaration d'Indépendance, adoptée le 4 juillet.
 
-![image](assets/fr/060.webp)
+![Couverture de Le sens commun de Thomas Paine, avec un portrait peint de l’auteur](assets/fr/060.webp "Thomas Paine, « Le Sens commun »")
 
 Au cours des années qui suivent, les Français La Fayette, Rochambeau, l'amiral de Grasse, le comte d'Estaing, le général Duportail, le marquis de la Rouerie, le commandant Pierre L'Enfant, l'écrivain Beaumarchais et bien d'autres combattirent aux côtés des Insurgents pour les libérer du joug du roi d’Angleterre.
 
-![image](assets/fr/061.webp)
+![Le tableau de Trumbull sur la Déclaration d’indépendance : le comité de rédaction présente son texte au Congrès](assets/fr/061.webp "Déclaration d’indépendance américaine, 4 juillet 1776")
 
-141 ans plus tard, le 4 juillet 1917, en pleine Guerre mondiale, une cérémonie est organisée pour les premiers soldats de l’AEF arrivés à Paris au cimetière de Picpus sur la tombe de La Fayette, le « héros des deux mondes ». À cette occasion, le capitaine Charles E. Stanton de l’état-major du général Pershing prononce un discours resté célèbre :
+141 ans plus tard, le 4 juillet 1917, en pleine Guerre mondiale, une cérémonie est organisée pour les premiers soldats de l’AEF arrivés à Paris au cimetière de Picpus sur la tombe de La Fayette, le « héros des deux mondes ». À cette occasion, le lieutenant-colonel Charles E. Stanton de l’état-major du général Pershing prononce un discours resté célèbre :
 
 > Je regrette de ne pas pouvoir m’adresser à la population française dans la belle langue de son loyal pays. Le fait ne peut pas être oublié que votre nation était notre amie quand l’Amérique s’est battue pour son existence, quand une poignée d’hommes courageux et patriotes ont été déterminés à défendre les droits de leur Créateur leur avait donné -- que la France en la personne de Lafayette est venue à notre aide en paroles et en actes. Ce serait de l’ingratitude de ne pas se souvenir de cela et l'Amérique ne fera pas défaut à ses obligations...
 >
@@ -1182,9 +1182,9 @@ En 1789, c’est encore La Fayette, avec Jefferson, qui vont jeter les première
 
 Adam Smith publie, en 1776, _Recherches sur la nature et les causes de la richesse des nations_. Une œuvre foisonnante qui le classe souvent comme économiste alors qu’il enseignait la philosophie morale à l’université de Glasgow. De façon caricaturale, on a retenu de lui qu’il était le père de l'économie moderne.
 
-![image](assets/fr/062.webp)
+![Portrait peint du marquis de La Fayette en uniforme bleu de général à galons dorés, un rouleau à la main](assets/fr/062.webp "Marquis de La Fayette")
 
-En réalité Smith doit beaucoup aux économistes Quesnay et Turgot qu’il a rencontrés lors d’un voyage de plus d’un an en France. Dans ce livre, il décrit notamment un « système simple de liberté naturelle » dans lequel les individus, poursuivant leurs propres intérêts, sont conduits « par une main invisible » à promouvoir le bien-être de la société dans son ensemble.
+En réalité Smith doit beaucoup aux économistes Quesnay et Turgot qu’il a rencontrés lors d’un séjour de plus de deux ans en France. Dans ce livre, il décrit notamment un « système simple de liberté naturelle » dans lequel les individus, poursuivant leurs propres intérêts, sont conduits « par une main invisible » à promouvoir le bien-être de la société dans son ensemble.
 
 Voici le passage le plus connu :
 
@@ -1219,7 +1219,7 @@ Jusqu’au XVIIIᵉ siècle, le problème politique principal pour ces philosoph
 
 L’idée est insufflée par Locke au XVIIᵉ puis reprise par Rousseau. Le pouvoir souverain doit non seulement provenir de la volonté libre du peuple mais aussi résider en elle. C’est la théorie rousseauiste de la souveraineté de la volonté générale, ce que l'on appelle aujourd’hui la démocratie.
 
-![image](assets/fr/063.webp)
+![Couverture de La Richesse des nations II d’Adam Smith, édition GF, avec un tableau de navires devant un port](assets/fr/063.webp "Adam Smith, « La Richesse des nations », tome II")
 
 Rousseau conçoit le peuple comme un individu autonome capable de se soumettre lui-même aux lois qu’il institue. La volonté libre du peuple constitue le seul fondement juste de la souveraineté. Rousseau développera jusque dans ses ultimes conséquences cet humanisme juridique, caractéristique de la modernité, en concevant le peuple comme un individu capable de s'autodéterminer librement ou comme une volonté générale. Ainsi, le contrat implique la soumission à des lois que l'homme, comme volonté générale, se donne à lui-même comme volonté particulière. La théorie de la volonté générale ou de la souveraineté du peuple permet ainsi de concilier liberté et soumission. L'auto-institution de la loi ou l'autonomie politique constitue bien depuis Rousseau une composante essentielle de la démocratie.
 
@@ -1229,7 +1229,7 @@ Mais la question de l’origine de la souveraineté n’est pas la seule. La ré
 
 L’un des philosophes des Lumières dont l’influence a été très forte en France et en Amérique est John Locke. Il fut l’inspirateur des Pères fondateurs des États-Unis, mais aussi de la Déclaration des droits de l’homme et du citoyen en 1789.
 
-![image](assets/fr/064.webp)
+![Portrait peint de Jean-Jacques Rousseau en perruque poudrée et habit bleu pâle](assets/fr/064.webp "Jean-Jacques Rousseau")
 
 Tous les systèmes précédents avaient considéré que les libertés n'étaient que des privilèges accordés par le pouvoir en vertu d’une autorisation qui pouvait être révoquée à tout moment. Pour Locke, la vie de l’homme est sienne en vertu d’un droit naturel (ce qui signifie : en vertu d’un principe moral inhérent à la nature humaine) et que le seul but moral d’un gouvernement est la protection des droits individuels.
 
@@ -1237,13 +1237,13 @@ Locke attribue à l’État la mission de défendre la propriété individuelle,
 
 > La plus grande et la principale fin que se proposent les hommes lorsqu’ils s’unissent en communauté et se soumettent à un gouvernement, c’est de conserver leurs propriétés.
 >
-> (Du gouvernement civil, § 87).
+> (Du gouvernement civil, § 124).
 
 Thomas Jefferson a inscrit la théorie lockéenne des droits inaliénables dans la Déclaration d'Indépendance :
 
 > Nous tenons ces vérités pour évidentes, que tous les hommes sont créés égaux, qu'ils sont dotés par leur Créateur de certains droits inaliénables, parmi eux, la vie, la liberté et la poursuite du bonheur.
 
-![image](assets/fr/065.webp)
+![Couverture du Traité du gouvernement civil de John Locke, édition GF, avec une gravure teintée de rouge d’un parlement en séance](assets/fr/065.webp "John Locke, « Deux Traités du gouvernement »")
 
 Enfin, l’article 2 de la Déclaration française des droits de 1789 s’inspire également de cette tradition lockéenne du droit naturel :
 
@@ -1255,11 +1255,11 @@ La Révolution américaine fut conduite par des hommes qui parlaient de droits f
 
 Au XIXᵉ siècle, Alexis de Tocqueville, philosophe politique français, a tenté de cerner ces différences entre deux révolutions sœurs. Il attribue la réussite de la Révolution américaine à plusieurs facteurs.
 
-![image](assets/fr/066.webp)
+![Portrait peint de Thomas Jefferson à la cravate blanche, de trois quarts](assets/fr/066.webp "Portrait de Thomas Jefferson")
 
 D’abord dans la manière de définir la république. La République française est une et indivisible. La République américaine est composée d'États souverains, possédant une juridiction particulière et des intérêts locaux. Le fédéralisme est considéré en France comme une trahison. En Amérique, la trahison consisterait à vouloir imposer l'unité. Jusqu’à la guerre civile américaine en tout cas, l'Union dans la diversité des États faisait la force de la Fédération.
 
-Il fait également valoir que la foi de l’Amérique en une loi supérieure a joué un rôle décisif. La Déclaration d’indépendance proclame que tous les hommes sont créés égaux, qu’ils sont dotés de certains droits inaliénables (vie, liberté, propriété et recherche du bonheur) et que le but d’un gouvernement est uniquement d’assurer ces droits. Il s’agissait de restaurer des principes et des idéaux qui étaient foulés aux pieds par la couronne britannique.
+Il fait également valoir que la foi de l’Amérique en une loi supérieure a joué un rôle décisif. La Déclaration d’indépendance proclame que tous les hommes sont créés égaux, qu’ils sont dotés de certains droits inaliénables (la vie, la liberté et la recherche du bonheur) et que le but d’un gouvernement est uniquement d’assurer ces droits. Il s’agissait de restaurer des principes et des idéaux qui étaient foulés aux pieds par la couronne britannique.
 
 Le premier amendement de la Constitution américaine, rédigé en 1789, énonce :
 
@@ -1271,7 +1271,7 @@ On trouve dans cette formulation une protection explicite contre la tyrannie de 
 
 L’abbé Sieyès (1748-1836) est considéré comme le père de la Révolution française. Il est l’auteur de _Qu'est-ce que le tiers-état ?_, en janvier 1789
 
-![image](assets/fr/067.webp)
+![Portrait en pied d’Alexis de Tocqueville en redingote noire, une main posée sur un fauteuil vert](assets/fr/067.webp "Portrait d’Alexis de Tocqueville")
 
 Le tiers-état est l'ensemble des personnes n'appartenant ni au clergé, ni à la noblesse. Dès les premières lignes de son célèbre pamphlet, l’abbé Sieyès fait l’éloge des libertés individuelles et de la libre concurrence :
 
@@ -1279,17 +1279,17 @@ Le tiers-état est l'ensemble des personnes n'appartenant ni au clergé, ni à l
 
 La nuit du 4 août 1789 est l’événement fondateur de la Révolution française, bien plus que le 14 juillet qu’on a retenu comme fête nationale. En effet, au cours de la séance qui se tenait alors, l'Assemblée constituante met fin au système féodal. Les privilèges furent abolis, ceux des nobles et ceux du clergé. En mars 1791, après plusieurs mois d’une sorte de flou juridique, les corporations furent également supprimées et l’entière liberté du travail fut instaurée. La Révolution entérinait l’œuvre de Turgot, mais pas pour longtemps…
 
-En France, fin 1791, la disette exacerbe l’agitation populaire. Les émeutes paralysent le commerce des grains, le pain manque. Un vaste mouvement réclame la loi agraire, c’est-à-dire la distribution par l’État de la production de blé. L’Assemblée résiste toutefois à cette tentative de collectivisation. Dans un premier temps, elle vote la confiscation des biens de l’Église, et dans un second temps la constitution civile du clergé.
+En France, fin 1791, la disette exacerbe l’agitation populaire. Les émeutes paralysent le commerce des grains, le pain manque. Un vaste mouvement réclame la loi agraire, c’est-à-dire la distribution par l’État de la production de blé. L’Assemblée résiste toutefois à cette tentative de collectivisation. Elle avait déjà voté la confiscation des biens de l’Église (1789) et, dans un second temps, la constitution civile du clergé (1790).
 
 La confiscation des biens de l’Église avait pour but de conjurer la crise financière, elle devait servir de gage pour les Assignats, c’est-à-dire une émission massive de papier-monnaie.
 
 Par ailleurs, comme Dupont de Nemours l’avait prédit, l’émission de fausse monnaie ne fit qu’aggraver la crise, provoquant une inflation généralisée et la chute brutale de la valeur des Assignats. En août 1792, les émeutes de la faim entrainèrent à leur tour l’insurrection de Paris, l’exécution de Louis XVI en janvier 1793, puis la Terreur.
 
-![image](assets/fr/068.webp)
+![Couverture jaune de Qu’est-ce que le tiers-état ? de Sieyès, Champs classiques, avec son portrait gravé](assets/fr/068.webp "Sieyès, « Qu’est-ce que le tiers état ? »")
 
 En 1795, cinq ans après la première émission, le papier-monnaie, avait perdu 99 % de sa valeur. La Révolution française s'est poursuivie sous le Directoire jusqu'en 1799, lorsque Napoléon a pris le pouvoir par un coup d'État. Il devient Premier Consul de la République française avant d'être couronné Empereur en 1804. Ce fut l’une des premières contradictions flagrantes avec la Déclaration des droits de l’homme qui proclamait pourtant que la propriété privée était inviolable.
 
-![image](assets/fr/069.webp)
+![Peinture naïve de l’exécution de Marie-Antoinette : la guillotine sur un échafaud au-dessus d’une foule et de soldats](assets/fr/069.webp "Exécution de Marie-Antoinette le 16 octobre 1793")
 
 En Amérique, il n'y eut pas de dirigisme économique, ni de faillite monétaire comme celle des Assignats. Et surtout, il n’y eut pas non plus de proscriptions, d'émigrations en masse, ni de guillotine, ni de massacres et ni de Terreur. On voit, tout de suite, la différence qui, dans leurs moyens d'action, sépare la Révolution américaine de la Révolution française.
 
@@ -1312,7 +1312,7 @@ C’est d’ailleurs le sens de la remarque de Friedrich Hayek dans son livre _L
 
 Selon Benjamin Constant, la liberté, dans nos sociétés modernes, ne peut plus se comprendre à la manière des sociétés de l’Antiquité comme participation directe aux affaires de la cité.
 
-![image](assets/fr/070.webp)
+![Assignat de quinze sols : Domaines nationaux, payable au porteur, loi du 23 mai 1793, l’an 2 de la République](assets/fr/070.webp "Un assignat de quinze sols, 1793")
 
 ### Liberté dans la vie privée
 
@@ -1322,7 +1322,7 @@ Chez les Anciens, l’individu est souverain dans les affaires publiques, mais e
 >
 > (_De la liberté des Anciens comparée à celle des Modernes_, 1819)
 
-![image](assets/fr/071.webp)
+![Portrait lithographié de Benjamin Constant, cheveux longs et cravate blanche](assets/fr/071.webp "Portrait de Benjamin Constant")
 
 La liberté moderne c’est la liberté civile, dont la liberté économique fait partie et qui repose sur le droit à la vie privée. C’est le droit de n’être soumis à aucun arbitraire, le droit d’expression, de réunion, de déplacement, de culte et d’industrie. Pas de liberté sans la possibilité de choisir son mode de vie et ses valeurs, donc pas de liberté sans la possibilité de se soustraire à la communauté et, par conséquent, pas de liberté sans une limitation de l’État pour permettre l'existence de cet espace privé. C’est une liberté qui correspond à ce que les Américains appellent les droits civiques.
 
@@ -1332,11 +1332,11 @@ On retrouve cette définition de la liberté chez John Stuart Mill :
 >
 > (_De la liberté_, 1859)
 
-![image](assets/fr/072.webp)
+![Couverture de De la liberté des Anciens comparée à celle des Modernes de Benjamin Constant, en grands caractères rouges et noirs](assets/fr/072.webp "Benjamin Constant, « De la liberté des Anciens comparée à celle des Modernes »")
 
 Mill trace les limites de la souveraineté de l’État : elle s’arrête là où commence celle de l’individu. Si une action individuelle n’a aucune conséquence néfaste sur autrui, alors l’individu est complètement libre de l’accomplir. L’État doit encadrer les relations interindividuelles, mais il ne peut aller au-delà, en faisant de l’ingérence dans la vie privée des individus. Si l’individu se nuit à lui-même, l’État ne peut rien faire, à part « lui faire des remontrances » ou essayer de le « raisonner » ou le « persuader » : il ne peut ni contraindre, ni punir. Car ajoute Mill : « La seule raison légitime pour laquelle un État peut user de la force contre un de ses membres, contre sa volonté, est d’empêcher que du mal soit fait à autrui. »
 
-![image](assets/fr/073.webp)
+![Portrait gravé rond de John Stuart Mill, chauve avec des favoris, son nom imprimé dessous](assets/fr/073.webp "Portrait de John Stuart Mill")
 
 Le pouvoir politique correspondant à la liberté des Modernes est donc un pouvoir limité : « Que l’autorité se borne à être juste, nous nous chargeons de notre bonheur », clame Benjamin Constant. Ce n’est pas à l’État de nous dire comment être heureux.
 
@@ -1356,7 +1356,7 @@ En effet, dans ses _Principes de politique_, Benjamin Constant affirme :
 
 C’est une nouvelle critique de Rousseau et du _Contrat Social_ : même une volonté générale est soumise à des limites et elle ne peut changer ce qui relève du droit naturel. Il existe un droit antérieur et supérieur à l’autorité politique : c’est le droit naturel. Ce droit fixe les bornes du pouvoir politique et limite les libertés individuelles.
 
-Dire que tout pouvoir légitime doit être fondé sur la volonté générale ne veut pas dire que tout ce que la volonté générale décide est légitime. Constant se rattache ainsi à la Déclaration des droits de l’homme de 1789, article II, qui stipule que l’État n’est institué que pour conserver les droits naturels, c’est-à-dire la liberté, la responsabilité et la propriété. Il y a donc des domaines dans lesquels le pouvoir politique n’a aucune influence : la morale et la religion, mais aussi les sciences qui relèvent de l’autorité du savoir et enfin l’industrie, ajoute Constant.
+Dire que tout pouvoir légitime doit être fondé sur la volonté générale ne veut pas dire que tout ce que la volonté générale décide est légitime. Constant se rattache ainsi à la Déclaration des droits de l’homme de 1789, article II, qui stipule que l’État n’est institué que pour conserver les droits naturels, c’est-à-dire la liberté, la propriété, la sûreté et la résistance à l’oppression. Il y a donc des domaines dans lesquels le pouvoir politique n’a aucune influence : la morale et la religion, mais aussi les sciences qui relèvent de l’autorité du savoir et enfin l’industrie, ajoute Constant.
 
 ### Liberté politique et liberté économique
 
@@ -1375,7 +1375,7 @@ Autrement dit, dans une société libre, il est nécessaire d'établir une front
 
 Alexis de Tocqueville fut un observateur attentif de la démocratie et un critique de l’individualisme démocratique.
 
-![image](assets/fr/074.webp)
+![Couverture de De la liberté de John Stuart Mill, folio essais, avec un collage de la statue de la Liberté et d’une ville du désert américain](assets/fr/074.webp "John Stuart Mill, « De la liberté »")
 
 L'analyse tocquevillienne de la démocratie ne fait que prolonger en un sens la distinction de Constant entre la liberté des Anciens et celle des Modernes. Dans un article de 1836 (_État social et politique de la France avant et depuis 1789_), Tocqueville établit une comparaison méthodique entre la liberté aristocratique et la liberté démocratique. La première se définit comme « La jouissance d'un privilège » et Tocqueville cite en exemple le citoyen romain qui tient sa liberté non de la nature mais de son appartenance à Rome.
 
@@ -1385,13 +1385,13 @@ La seconde notion, qui est « la notion juste de la liberté », consiste dans u
 
 Tocqueville est attentif à cerner tous les effets politiques et culturels de cette nouvelle manière d’être, typiquement moderne. Admirateur de Pascal, il veut dresser le tableau des grandeurs et des misères de la démocratie.
 
-![image](assets/fr/075.webp)
+![Portrait en pied d’Alexis de Tocqueville en redingote noire, une main posée sur un fauteuil vert](assets/fr/075.webp "Portrait d’Alexis de Tocqueville")
 
-En 1841, dans _La Démocratie en Amérique_, il analyse ce principe démocratique qui s'affirme dans l'égalisation des conditions contre la hiérarchie des classes et l’autorité des traditions. Et il constate que ce processus s'accompagne logiquement de la dissolution des influences sociales, des liens de dépendance et atomise le lien social, menaçant ainsi l'exercice même de la liberté et de la responsabilité politique du citoyen. De plus, la perte des grands idéaux antiques (la vertu, le bien commun) conduit à l'appauvrissement du sens de la vie, « aux petits et vulgaires plaisirs », à l'ennui et à l'inquiétude.
+En 1840, dans _La Démocratie en Amérique_, il analyse ce principe démocratique qui s'affirme dans l'égalisation des conditions contre la hiérarchie des classes et l’autorité des traditions. Et il constate que ce processus s'accompagne logiquement de la dissolution des influences sociales, des liens de dépendance et atomise le lien social, menaçant ainsi l'exercice même de la liberté et de la responsabilité politique du citoyen. De plus, la perte des grands idéaux antiques (la vertu, le bien commun) conduit à l'appauvrissement du sens de la vie, « aux petits et vulgaires plaisirs », à l'ennui et à l'inquiétude.
 
-En effet, l’égalité de condition, qui caractérise la démocratie, fait que chacun tend à se replier sur soi, sans lien qui le rattache aux autres. L'indépendance individuelle que consacre cette nouvelle liberté rend difficile l'exercice des vertus civiques en nourrissant l'indifférence au bien public. Du coup, les démocraties modernes s'exposent au despotisme « doux et régulier » de l'étatisme, cette nouvelle forme de servitude rendue possible par le désintérêt croissant du peuple pour la vie politique. La démocratie tend donc symétriquement vers deux excès qui se nourrissent l’un l’autre :
+En effet, l’égalité de condition, qui caractérise la démocratie, fait que chacun tend à se replier sur soi, sans lien qui le rattache aux autres. L'indépendance individuelle que consacre cette nouvelle liberté rend difficile l'exercice des vertus civiques en nourrissant l'indifférence au bien public. Du coup, les démocraties modernes s'exposent au despotisme « régulier, prévoyant et doux » de l'étatisme, cette nouvelle forme de servitude rendue possible par le désintérêt croissant du peuple pour la vie politique. La démocratie tend donc symétriquement vers deux excès qui se nourrissent l’un l’autre :
 
-D’une part l’individualisme, c’est-à-dire le « désintérêt pour les affaires publiques » et « l’amour des jouissances matérielles ». Tocqueville définit précisément l’individualisme comme un sentiment d’autosuffisance qui conduit le citoyen à s’isoler des autres et à se replier sur lui-même. C’est le narcissisme hédoniste.
+D’une part l’individualisme, c’est-à-dire l’indifférence aux affaires publiques et « l’amour des jouissances matérielles ». Tocqueville définit précisément l’individualisme comme un sentiment d’autosuffisance qui conduit le citoyen à s’isoler des autres et à se replier sur lui-même. C’est le narcissisme hédoniste.
 
 Et d’autre part, l’étatisme qui détruit les individus en les maintenant dans un état d’enfance. L’État « travaille volontiers à leur bonheur mais il veut en être l’unique agent ».
 
@@ -1415,13 +1415,13 @@ Dans ce discours, Tocqueville compare le socialisme à l’Ancien Régime, pour 
 
 ### La loi et ses dérives
 
-Que pensait Frédéric Bastiat de la démocratie ? Il a répondu dès 1846 :
+Que pensait Frédéric Bastiat de la démocratie ? Il a répondu en décembre 1847, dans son hebdomadaire _Le Libre-Échange_ :
 
 > Je suis de la démocratie, si vous entendez par ce mot : À chacun la propriété de son travail, liberté pour tous, égalité pour tous, justice pour tous, et paix entre tous.
 >
 > (_Libre-échange_).
 
-![image](assets/fr/076.webp)
+![Couverture de De la démocratie en Amérique, I, d’Alexis de Tocqueville, folio histoire, avec la statue d’un homme pensif](assets/fr/076.webp "Tocqueville, « De la démocratie en Amérique », tome I")
 
 Mais en 1848, après la révolution de Février, Bastiat est élu député des Landes dans une assemblée où les socialistes font une entrée triomphante. Ces derniers ne demandent qu’une seule chose : qu’on inscrive dans la loi le principe de la fraternité. Autrement dit, faire voter des lois pour fournir du travail, de l’éducation et des soins de santé à tous.
 
@@ -1437,9 +1437,9 @@ L’État devient alors, selon les propos de Bastiat :
 >
 > ([_L’État_](http://bastiat.org/fr/l_etat.html))
 
-Bastiat développe aussi l’idée que le conflit naît lorsque la loi sort de son juste rôle. Dans son célèbre pamphlet [_La Loi_](http://bastiat.org/fr/la_loi.html), il montre pourquoi et comment la loi est devenue « le champ de bataille de toutes les cupidités », c’est-à-dire une source de privilèges, de rentes de situation et d’arbitraire fiscal. Dès que l’on admet en principe que la loi peut être détournée de sa vraie mission, qu'elle peut violer les propriétés au lieu de les garantir, il s’ensuit nécessairement une lutte des classes, soit pour se défendre contre la spoliation, soit pour l'organiser aussi à son profit.
+Bastiat développe aussi l’idée que le conflit naît lorsque la loi sort de son juste rôle. Dans son célèbre pamphlet [_La Loi_](http://bastiat.org/fr/la_loi.html), il montre pourquoi et comment la loi est devenue « le champ de bataille de toutes les rêveries et de toutes les cupidités », c’est-à-dire une source de privilèges, de rentes de situation et d’arbitraire fiscal. Dès que l’on admet en principe que la loi peut être détournée de sa vraie mission, qu'elle peut violer les propriétés au lieu de les garantir, il s’ensuit nécessairement une lutte des classes, soit pour se défendre contre la spoliation, soit pour l'organiser aussi à son profit.
 
-![image](assets/fr/077.webp)
+![Peinture moderne du visage de Frédéric Bastiat dans des tons chauds, avec une cravate blanche](assets/fr/077.webp "Frédéric Bastiat")
 
 Dans les cas où la loi se contente de faire respecter les droits de chacun et de garantir « *l’organisation collective du droit individuel de légitime défense* », personne n’est dans la possibilité de l’instrumentaliser à son profit au détriment de tous, à tel point que la forme même du gouvernement devient une question secondaire.
 
@@ -1466,11 +1466,11 @@ Conclusion de Bastiat :
 
 C’est au cours du XIXᵉ siècle qu’émerge la critique du capitalisme, et en particulier la critique marxiste.
 
-![image](assets/fr/078.webp)
+![Couverture de La Loi de Bastiat, un essai, avec son portrait et un bandeau rouge disant : « La Loi est pervertie »](assets/fr/078.webp "Bastiat, « La Loi »")
 
 À quoi bon le droit de parler, d’écrire et de voter, s’écriait Marx, si la vie quotidienne est une lutte pour la survie ? À partir d’un certain seuil, la pauvreté équivaut à la servitude. L’ordre social ne profite donc à tous que si l’on applique le principe d’une juste répartition des biens. C’est cette critique du libéralisme qui conduisit Marx à envisager la nécessité d’une maîtrise rationnelle et planifiée de l’ordre social. Dès lors, à l’État minimal des libéraux doit succéder un État fort capable d’instaurer l’égalité réelle ce qui, selon Marx, va jusqu’à la suppression de la propriété privée et à sa collectivisation. Dans une version plus adoucie, la « social-démocratie », on demande à l’État de garantir non plus seulement les droits de l’homme abstraits, mais les droits de l’homme concrets. De nouveaux droits sont créés, les droits sociaux et économiques, garantis par l’État : droit au travail, droit au logement, droit à la santé (gratuite), droit à l’éducation (gratuite).
 
-![image](assets/fr/079.webp)
+![Photo en noir et blanc de Karl Marx assis dans un fauteuil, avec son épaisse barbe blanche](assets/fr/079.webp "Karl Marx")
 
 ### Le mythe de l’État impartial
 
@@ -1486,7 +1486,7 @@ Cette illusion politique du libéralisme est le versant profane de l’illusion 
 
 En fait, pour Marx et conformément au matérialisme historique, c’est l’aliénation économique qui est à la racine de l’aliénation politique comme de l’aliénation religieuse. Dans l’aliénation économique, fruit du capitalisme (défini comme la propriété privée des instruments de production), l’ouvrier est obligé de vendre sa force de travail comme une marchandise. De plus, il est dépossédé du produit de son travail, qui est la propriété du patron. Il est donc aliéné, c’est-à-dire séparé de lui-même, car son travail lui devient quelque chose d’étranger qu’il accomplit par force, pour survivre. Or le travail, pour Marx, est l’acte proprement humain, celui par lequel se réalise l’essence même de l’homme, à savoir la liberté. C’est pourquoi la libération du travail a aussi pour signification de rendre l’homme à sa dignité et à son humanité.
 
-![image](assets/fr/080.webp)
+![Couverture de Contribution à la critique de la philosophie du droit de Hegel de Karl Marx, avec les portraits de Hegel et du jeune Marx](assets/fr/080.webp "Karl Marx, « Contribution à la critique de la philosophie du droit de Hegel »")
 
 La révolution politique est donc une illusion, selon lui, tant qu’elle ne s’accompagne pas d’une révolution économique et sociale capable de libérer l’homme de la servitude capitaliste et de réaliser ainsi l’unité entre le travailleur et le citoyen, entre la société et l’État, la sphère privée et la sphère publique. La liberté et l’égalité formelles du citoyen deviendront ainsi réelles, dans la société sans classes.
 
@@ -1499,7 +1499,7 @@ La révolution politique est donc une illusion, selon lui, tant qu’elle ne s�
 
 L'École autrichienne d'économie, fondée par Carl Menger à la fin du XIXᵉ siècle, s'est opposée dès le départ aux théories de Karl Marx.
 
-![image](assets/fr/081.webp)
+![Couverture jaune de Le capital, Livre I, de Karl Marx, Champs classiques, avec sa photo de profil](assets/fr/081.webp "Karl Marx, « Le Capital », livre I")
 
 ### La lutte des classes
 
@@ -1513,7 +1513,7 @@ Par exemple, un employeur embauche un travailleur parce qu'il a besoin de ses co
 
 Ludwig von Mises souligne que Marx n’a pas su distinguer dans les droits de l’homme ce qui relève de l’idéologie bourgeoise et ce qu’ils signifient dans la pratique, ainsi que les bouleversements qu'ils impliquent dans la vie sociale. Beaucoup de penseurs critiques des droits de l’homme ont commis la même erreur. Ce fut aussi le cas de contre-révolutionnaires, comme Joseph de Maistre ou Louis de Bonald.
 
-![image](assets/fr/082.webp)
+![Portrait stylisé en tons gris de Carl Menger avec lunettes et barbe fournie](assets/fr/082.webp "Carl Menger")
 
 Dans _Éthique de la liberté_ et _Anatomie de l’État_, Murray Rothbard a expliqué que l'exploitation n'a de sens que comme une agression contre la propriété privée et que seul l’État obtient ses revenus par l’agression, c’est-à-dire par la fiscalité, par la dette, par la planche à billets et donc par l’inflation. En réalité, c'est l'intervention étatique, et non la lutte des classes, qui est la source de la violence et des conflits dans la société. L'État, en s'appropriant des ressources et en régulant l'économie, crée des distorsions et des injustices qui donnent lieu à des conflits et à la répression. En finir avec l'exploitation suppose donc de réduire les pouvoirs de la caste prédatrice : l’État.
 
@@ -1525,7 +1525,7 @@ Le concept de lutte des classes peut aussi conduire à l’idée que tout est pe
 
 Mises a inventé le concept de « polylogisme » pour expliquer ce sophisme. « Poly » signifie plusieurs et « logie » renvoie au discours rationnel et à la logique. Il y aurait donc, selon Marx, plusieurs logiques incompatibles, celle des prolétaires et celle des bourgeois.
 
-![image](assets/fr/083.webp)
+![Photo en couleur de Murray N. Rothbard souriant, en lunettes et nœud papillon rayé](assets/fr/083.webp "Murray N. Rothbard")
 
 Or, jusqu'au milieu du XIXᵉ siècle, personne n'osait contester le fait que la structure logique de l'esprit était identique et commune à tous les êtres humains. Toutes les relations humaines sont fondées sur l'hypothèse d'une structure logique uniforme. Les hommes peuvent entrer en discussion parce qu'ils peuvent faire appel à quelque chose de commun à tous, à savoir la structure logique de la raison.
 
@@ -1543,9 +1543,9 @@ C’est pourquoi Georges Sorel, l'importateur du marxisme en France, dira que la
 
 Les Autrichiens affirment que la théorie de la valeur-travail de Marx, selon laquelle la valeur d'une marchandise est déterminée par la quantité de travail nécessaire à sa production, est erronée. Ils soutiennent que la valeur est subjective et déterminée par les préférences des consommateurs, et non par les coûts de production.
 
-![image](assets/fr/084.webp)
+![Photo en noir et blanc de Ludwig von Mises en costume à fines rayures, devant des rayonnages de livres](assets/fr/084.webp "Ludwig von Mises")
 
-Eugen von Böhm-Bawerk, l'un des premiers économistes autrichiens, a critiqué la théorie de la valeur-travail de Marx dans son ouvrage _Wert, Kapital und Zins_ (1886). Böhm-Bawerk a soutenu que la théorie de Marx reposait sur une erreur fondamentale, à savoir que toutes les unités de travail sont identiques. En réalité, a-t-il argumenté, certains travaux sont plus pénibles ou plus productifs que d'autres, et c'est ce qui détermine la valeur d'une marchandise.
+Eugen von Böhm-Bawerk, l'un des premiers économistes autrichiens, a critiqué la théorie de la valeur-travail de Marx dans son ouvrage _Zum Abschluss des Marxschen Systems_ (1896). Böhm-Bawerk a soutenu que la théorie de Marx reposait sur une erreur fondamentale, à savoir que toutes les unités de travail sont identiques. En réalité, a-t-il argumenté, certains travaux sont plus pénibles ou plus productifs que d'autres, et c'est ce qui détermine la valeur d'une marchandise.
 
 Concernant la théorie du profit, Marx a soutenu que le profit est une forme de vol. C’est la notion d'exploitation, selon laquelle les capitalistes extraient une plus-value injuste du travail des ouvriers. Les Autrichiens réfutent cette idée en arguant que les salaires sont déterminés par la valeur que les travailleurs apportent aux entreprises, et que les profits sont la récompense des entrepreneurs qui prennent des risques et investissent efficacement. Le profit est donc une récompense pour l'entrepreneur qui prend des risques et investit dans de nouveaux produits et processus.
 
@@ -1555,7 +1555,7 @@ Friedrich Hayek a développé une théorie du profit basée sur le concept d'inc
 
 Les marxistes croient que le socialisme, un système économique dans lequel les moyens de production sont détenus et contrôlés par les travailleurs, est inévitablement supérieur au capitalisme. Les Autrichiens, en revanche, affirment que le socialisme est impossible à réaliser dans la pratique, car il nécessiterait un degré irréaliste de planification centrale.
 
-![image](assets/fr/085.webp)
+![Couverture de Karl Marx and the Close of His System d’Eugen von Böhm-Bawerk, avec sa photo](assets/fr/085.webp "Eugen von Böhm-Bawerk, « Karl Marx et la fin de son système »")
 
 Dès 1922, dans son livre _Le Socialisme,_ Ludwig von Mises démontre que le socialisme conduirait à une pénurie généralisée, car les planificateurs centraux ne seraient pas en mesure de faire des calculs économiques précis sans le système de prix fourni par le marché.
 
@@ -1568,7 +1568,7 @@ Dès 1922, dans son livre _Le Socialisme,_ Ludwig von Mises démontre que le soc
 
 Alarmé par la montée de l'interventionnisme des gouvernements dans les économies des démocraties occidentales, Hayek écrit _La Route de la Servitude_ (_The Road to Serfdom)_, comme une critique philosophique des collectivismes, qu’ils soient de droite ou de gauche. Tiré à plusieurs millions d’exemplaires, grâce au _Reader’s Digest_, ce livre a largement contribué à la notoriété de Hayek aux États-Unis.
 
-![image](assets/fr/086.webp)
+![Couverture Institut Coppet du Socialisme de Ludwig von Mises, avec une gravure sur bois d’un ouvrier se tenant la tête parmi des machines](assets/fr/086.webp "Ludwig von Mises, « Le Socialisme »")
 
 ### La séduction du collectivisme
 
@@ -1590,7 +1590,7 @@ C’est pourquoi, ajoute Hayek, l'État a un domaine d'activité incontestable :
 
 Dès les premières pages, Hayek établit un parallèle entre le triomphe des idéaux socialistes en Occident et le succès concomitant des utopies totalitaires.
 
-![image](assets/fr/087.webp)
+![Couverture de La Route de la Servitude de Friedrich A. Hayek, son portrait sur une photo teintée de rouge de Mao et d’autres dirigeants](assets/fr/087.webp "Friedrich A. Hayek, « La Route de la servitude »")
 
 > Peu de gens, prévient-il dans sa préface, sont prêts à reconnaître que l’ascension du fascisme et du nazisme a été non pas une réaction contre les tendances […] de la période antérieure, mais un résultat inévitable de ces tendances. C’est une chose que la plupart des gens ont refusé de voir, même au moment où l’on s’est rendu compte de la ressemblance qu’offraient certains traits négatifs des régimes intérieurs de la Russie communiste et de l’Allemagne nazie. Le résultat en est que bien des gens qui se considèrent très au-dessus des aberrations du nazisme et qui en haïssent très sincèrement toutes les manifestations, travaillent en même temps pour des idéaux dont la réalisation mènerait tout droit à cette tyrannie abhorrée.
 
@@ -1617,17 +1617,17 @@ Hayek appelle en conclusion ses contemporains à tourner le dos aux « folies »
 
 On accuse souvent le capitalisme d’être à l’origine de l’injonction : « Il faut produire toujours plus », ou bien de la formule : « Consommer est bon pour la croissance ». Pourtant, ces idées ne proviennent pas du capitalisme traditionnel, mais du keynésianisme qui règne depuis les années trente, dans la science économique et dans la classe politique.
 
-![image](assets/fr/088.webp)
+![Affiche nazie : trois hommes casqués de profil devant une croix gammée, sous les mots Le national-socialisme, la volonté organisée de la nation](assets/fr/088.webp "Affiche de propagande du parti nazi")
 
 ### L’analyse de la crise de 29
 
 Paru en 1936, le livre de John Maynard Keynes, _Théorie générale de l'emploi, de l'intérêt et de la monnaie_, a tout balayé sur son passage. S’interrogeant sur les causes de la Grande Dépression et les moyens d’en sortir, il décrit un nouveau paradigme économique, qui va convertir des générations d’économistes et d’hommes politiques.
 
-![image](assets/fr/089.webp)
+![Photo en noir et blanc de John Maynard Keynes assis dans un fauteuil à oreilles, un livre ouvert sur les genoux](assets/fr/089.webp "John Maynard Keynes")
 
 Pour résumer à grands traits, la dépense publique produit la croissance et pour soutenir le déficit budgétaire, il faut mettre en œuvre une politique monétaire de taux bas. Ainsi, dans un premier temps, l’augmentation discrétionnaire des dépenses publiques aurait un effet multiplicateur sur l’activité économique, de nature à limiter la récession et à accélérer la reprise. Puis, dans un second temps, la monnaie serait considérée comme un instrument de politique économique à utiliser par la puissance publique à des fins de stabilisation macroéconomique.
 
-![image](assets/fr/090.webp)
+![Couverture de Théorie générale de l’emploi, de l’intérêt et de la monnaie de J. M. Keynes, Payot, Paris, en caractères rouges](assets/fr/090.webp "John Maynard Keynes, « Théorie générale de l’emploi, de l’intérêt et de la monnaie », 1936")
 
 Le keynésianisme, c’est donc la prétention de fournir les moyens d’une forte croissance et du plein emploi par la dépense publique et la consommation. Et ce plan de croissance est fondé sur le contrôle de la monnaie.
 
@@ -1641,7 +1641,7 @@ Avec Keynes, le XXᵉ siècle est devenu le siècle de la confiance dans les exp
 
 Pour Keynes, l'intervention de l'État est nécessaire pour stimuler la demande et relancer la machine économique. Cette doctrine a triomphé dans les universités et les manuels scolaires. Pourtant, l’intervention étatique a ses failles et peut aggraver les crises sur le long terme au lieu de les résoudre.
 
-![image](assets/fr/091.webp)
+![Badge rond avec une photo de Franklin D. Roosevelt sous les mots Pour un New Deal](assets/fr/091.webp "Pour un New Deal")
 
 C’est pourquoi certains économistes, minoritaires, vont reprocher à Keynes son court-termisme et préconiser un retour aux mécanismes du marché comme meilleure alternative à l’intervention de l’État.
 
@@ -1649,11 +1649,11 @@ Ainsi, Friedrich Hayek a expliqué que la réduction continuelle des taux d’in
 
 Avec d’autres, il va également souligner le danger de centraliser et de manipuler la monnaie. C’est notamment le cas du Français Jacques Rueff, également disciple et ami de Ludwig von Mises.
 
-![image](assets/fr/092.webp)
+![Vidéo YouTube Fear the Boom and Bust: Keynes vs. Hayek, the original economics rap battle, deux acteurs devant une salle des coffres](assets/fr/092.webp "« Fear the Boom and Bust » : Keynes contre Hayek, la battle de rap économique originelle")
 
-Diplômé de l’École polytechnique en 1919, Rueff a exercé une carrière de haut fonctionnaire et fut le conseiller économique de nombreux gouvernements dans les années 20 et 30. Son ouvrage majeur parait en 1945 : _L’ordre social_, dans lequel il développe un argumentaire puissant en faveur du libre marché, tant du point de vue économique que philosophique et moral.
+Ancien élève de l’École polytechnique, où il est entré en 1919, Rueff a exercé une carrière de haut fonctionnaire et fut le conseiller économique de nombreux gouvernements dans les années 20 et 30. Son ouvrage majeur parait en 1945 : _L’ordre social_, dans lequel il développe un argumentaire puissant en faveur du libre marché, tant du point de vue économique que philosophique et moral.
 
-![image](assets/fr/093.webp)
+![Ludwig von Mises et Jacques Rueff discutant à une terrasse de café devant un restaurant, l’un tenant son chapeau](assets/fr/093.webp "Ludwig von Mises et Jacques Rueff")
 
 Ce livre comporte un chapitre clé qui s’intitule : « Monnaie saine ou État totalitaire ». Dans ce chapitre, il développe deux propositions. La première : « La fausse monnaie engendre le désordre social ». La seconde proposition découle de la première : « Le désordre social engendre l’esclavage social ». La fausse monnaie, c’est la monnaie-papier, décorrélée de toute réalité physique et manipulée par le pouvoir en place. Le désordre social, c’est l’inflation et le consumérisme qui en résultent. L’esclavage social, c’est la dépendance de la société vis-à-vis de l’État, la perte de toute autonomie, financière, morale et politique.
 
@@ -1663,7 +1663,7 @@ En 1947, soit cinq ans après la traduction en français de _La théorie génér
 
 À partir de 1958, une politique de redressement de l’économie française, inspirée par Jacques Rueff, sera conduite sous l’autorité du général de Gaulle. Elle conduira aux fameuses « Trente Glorieuses ».
 
-![image](assets/fr/094.webp)
+![Couverture de Monnaie saine ou État totalitaire de Jacques Rueff, avec les mots Il faut choisir, Éditions SEDIF, Paris](assets/fr/094.webp "Jacques Rueff, « Monnaie saine ou État totalitaire »")
 
 Dans _Le péché monétaire de l’Occident_, en 1971, Rueff écrit :
 
@@ -1671,7 +1671,7 @@ Dans _Le péché monétaire de l’Occident_, en 1971, Rueff écrit :
 
 Il ajoute : « L'inflation, c'est de subventionner des dépenses qui ne rapportent rien avec de l'argent qui n'existe pas ». Selon lui : «  On croirait, en observant l'évolution du système monétaire international, que l'Occident s'applique à mettre en œuvre le conseil de Lénine, suivant lequel : Pour détruire le régime bourgeois, il suffit de corrompre sa monnaie.
 
-![image](assets/fr/095.webp)
+![Couverture dorée unie de Le Péché monétaire de l’Occident de Jacques Rueff, Plon](assets/fr/095.webp "Jacques Rueff, « Le Péché monétaire de l’Occident », 1971")
 
 En 1976, il s’attaque une dernière une fois au keynésianisme dans un article du journal _Le Monde_ :
 
@@ -1692,7 +1692,7 @@ La monnaie est un outil qui a permis aux humains de sortir du troc, d’épargne
 
 Et il se trouve qu’une forme particulière de monnaie s’est progressivement détachée des autres pour devenir au cours des siècles l’étalon mondial de référence, c’est l’or.
 
-![image](assets/fr/096.webp)
+![Timbre français de 2,80 francs de 1996 en hommage à Jacques Rueff, 1896–1978, son portrait à côté d’une pièce d’un franc datée de 1960](assets/fr/096.webp "Timbre-poste français en hommage à Jacques Rueff, 1996")
 
 En effet, l’or est une monnaie dure, difficile à produire, coûteuse à falsifier. L’or a été élu par le marché comme la monnaie la plus fiable, la plus durable et la moins manipulable. L’histoire montre que lorsque les individus peuvent choisir la monnaie qu’ils utilisent, ils ont tendance à choisir l’or.
 
@@ -1712,15 +1712,15 @@ C’est pourquoi dès 1923, Keynes déclarait :
 
 Le système de Bretton Woods, conçu en 1944 et entré pleinement en vigueur en 1959, reposait à la fois sur l’or et sur le dollar, seule monnaie convertible en or. Il fallait donc accumuler des dollars pour pouvoir obtenir de l’or.
 
-![image](assets/fr/097.webp)
+![Lingots d’or empilés sur des billets de 100 dollars étalés](assets/fr/097.webp)
 
-À cette époque, avec la guerre du Vietnam notamment, l’augmentation des déficits du gouvernement américain poussa de nombreux pays étrangers, dont la France, à vouloir convertir leurs dollars en or auprès de la FED. Le 15 août 1971, le président Nixon décida l’annulation de la promesse de convertibilité du dollar en or, créant ainsi la première monnaie entièrement papier de l’histoire des États-Unis. On peut dater de ce jour le moment où l’argent est complètement passé sous le contrôle des banques centrales. Lors d’une interview, Richard Nixon aurait dit :
+À cette époque, avec la guerre du Vietnam notamment, l’augmentation des déficits du gouvernement américain poussa de nombreux pays étrangers, dont la France, à vouloir convertir leurs dollars en or auprès de la FED. Le 15 août 1971, le président Nixon décida l’annulation de la promesse de convertibilité du dollar en or, coupant ainsi le dernier lien entre le dollar et l’or. On peut dater de ce jour le moment où l’argent est complètement passé sous le contrôle des banques centrales. En janvier 1971, après une interview télévisée, Richard Nixon a déclaré au journaliste d’ABC Howard K. Smith :
 
-> Nous sommes tous keynésiens aujourd’hui.
+> Je suis maintenant keynésien en économie.
 
 En effet, pour de nombreux économistes keynésiens, l’abandon de l’étalon-or a donné aux gouvernements la flexibilité nécessaire pour répondre ou prévenir les crises économiques.
 
-![image](assets/fr/098.webp)
+![Photo en noir et blanc de Richard Nixon assis à un bureau couvert de papiers, parlant dans des micros](assets/fr/098.webp "Richard Nixon, président des États-Unis")
 
 Selon Alan Greenspan, ancien président de la FED, la banque centrale américaine, l'étalon-or est incompatible avec l’endettement étatique et le financement de l'État-providence :
 
@@ -1730,7 +1730,7 @@ Selon Alan Greenspan, ancien président de la FED, la banque centrale américain
 
 Au contraire, pour des gens comme Jacques Rueff, l’abandon du précieux métal est une erreur qui ne peut que provoquer une baisse continue du pouvoir d'achat, s'accompagnant d'une baisse du niveau de vie, d'une augmentation des inégalités de revenus et d'une instabilité économique croissante.
 
-![image](assets/fr/099.webp)
+![Couverture de Le Temps des turbulences d’Alan Greenspan, avec sa photo](assets/fr/099.webp "Alan Greenspan, « Le Temps des turbulences »")
 
 En février 1965, lors d’une conférence de presse télévisée, le général de Gaulle, directement inspiré par Rueff, avait proposé qu'on revienne à l'étalon-or. Il affirmait :
 
@@ -1738,9 +1738,9 @@ En février 1965, lors d’une conférence de presse télévisée, le général 
 
 ### Un marché monétaire sans monopole de l'État est possible
 
-En 1976, Hayek a proposé une alternative au monopole de la création monétaire par l’État : la concurrence entre les monnaies. Dans son livre, _Pour une vraie concurrence des monnaies_ (_The Denationalization of money_), il envisage un marché monétaire sans monopole de l'État dans lequel il existerait plusieurs monnaies privées. La création et la gestion de différentes monnaies par des entités privées permettraient aux individus de choisir la monnaie la plus stable et la plus fiable, encourageant ainsi la concurrence et la discipline des émetteurs.
+En 1976, Hayek a proposé une alternative au monopole de la création monétaire par l’État : la concurrence entre les monnaies. Dans son livre, _Pour une vraie concurrence des monnaies_ (_Denationalisation of Money_), il envisage un marché monétaire sans monopole de l'État dans lequel il existerait plusieurs monnaies privées. La création et la gestion de différentes monnaies par des entités privées permettraient aux individus de choisir la monnaie la plus stable et la plus fiable, encourageant ainsi la concurrence et la discipline des émetteurs.
 
-![image](assets/fr/100.webp)
+![Photo en noir et blanc du général de Gaulle gesticulant en parlant derrière un bureau, des étagères de livres derrière lui](assets/fr/100.webp "Le général de Gaulle")
 
 Il écrit :
 
@@ -1750,7 +1750,7 @@ Il écrit :
 
 Pour Hayek, l’instabilité passée de l’économie de marché résulte du fait que le régulateur le plus important des mécanismes de marché, à savoir la monnaie, n’a pas pu être lui-même le fruit d’un processus de marché.
 
-![image](assets/fr/101.webp)
+![Couverture bleue de Pour une vraie concurrence des monnaies de Friedrich Hayek, préface de Pascal Salin, PUF](assets/fr/101.webp "Friedrich Hayek, « Pour une vraie concurrence des monnaies »")
 
 Hayek pensait qu’un marché libre des monnaies privées mènerait à une plus grande stabilité monétaire. Près de 50 ans plus tard, une [cryptomonnaie](https://planb.academy/resources/glossary/cryptocurrency) comme Bitcoin incarne cette vision concurrentielle de Hayek en proposant une alternative décentralisée au système monopolistique des banques centrales. Bitcoin, avec sa limite d'émission à 21 millions d’unités, est une garantie contre l’inflation et l’arbitraire des régulateurs.
 
@@ -1761,7 +1761,7 @@ Hayek pensait qu’un marché libre des monnaies privées mènerait à une plus 
 
 La crise que nous traversons est une crise de civilisation, c’est-à-dire une crise intellectuelle aux conséquences morales, politiques et économiques.
 
-![image](assets/fr/102.webp)
+![Une pièce d’or frappée du logo bitcoin posée sur des billets en dollars](assets/fr/102.webp)
 
 On parle beaucoup de la crise du politique, du déclin de la démocratie parlementaire, du gouvernement représentatif et donc de la liberté. On impute un peu facilement cette crise au capitalisme et à la « dictature des marchés ».
 

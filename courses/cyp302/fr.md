@@ -97,6 +97,8 @@ Commençons notre exploration du domaine de la [cryptographie](https://planb.aca
 
 L'histoire des chiffres de Beale est, à mon avis, plus susceptible d'être une fiction qu'une réalité. Mais elle est censée s'être déroulée comme suit.
 
+### La légende du trésor
+
 À la fois durant l'hiver de 1820 et de 1822, un homme nommé Thomas J. Beale séjourna dans une auberge tenue par Robert Morriss à Lynchburg (Virginie). À la fin de son second séjour, Beale remit à Morriss une boîte en fer contenant des documents précieux à des fins de protection.
 
 Quelques mois plus tard, Morriss reçut une lettre de Beale datée du 9 mai 1822. Elle soulignait la grande valeur du contenu de la boîte en fer et comportait quelques instructions pour Morriss : si ni Beale ni aucun de ses associés ne revenaient jamais réclamer la boîte, il devait l'ouvrir précisément dix ans après la date de la lettre (soit le 9 mai 1832). Certains des documents à l'intérieur seraient écrits en texte ordinaire. Plusieurs autres, cependant, seraient "inintelligibles sans l'aide d'une clé". Cette "clé" devait ensuite être remise à Morriss par un ami non identifié de Beale en juin 1832.
@@ -109,14 +111,14 @@ Morriss tenta de déchiffrer les trois textes chiffrés pendant vingt ans. Cela 
 
 Vers la fin de sa vie, Morriss transmit la boîte à un ami en 1862. Cet ami publia ensuite un pamphlet en 1885, sous le pseudonyme J.B. Ward. Il contenait une description de l'histoire (supposée) de la boîte, des trois textes chiffrés, et une solution qu'il avait trouvée pour le deuxième texte chiffré. (Apparemment, il existe une clé pour chaque texte chiffré, et non une clé unique fonctionnant pour les trois textes chiffrés comme Beale semblait initialement l'indiquer dans sa lettre à Morriss.)
 
+### Déchiffrer le deuxième cryptogramme
+
 Vous pouvez voir le deuxième texte chiffré dans la *Figure 2* ci-dessous. [2] La clé de ce texte chiffré est la Déclaration d'Indépendance des États-Unis. La procédure de déchiffrement revient à appliquer les deux règles suivantes :
 
 - Pour tout nombre \(n\) dans le texte chiffré, localisez le \(n\)-ième mot dans la Déclaration d'Indépendance des États-Unis.
 - Remplacez le nombre \(n\) par la première lettre du mot trouvé.
 
-*Figure 1 : Chiffre de Beale n°2*
-
-![Figure 1 : Chiffre de Beale n°2.](assets/en/001.webp "Figure 1 : Chiffre de Beale n°2")
+![Une page remplie de lignes de nombres séparés par des virgules : le texte chiffré du deuxième chiffre de Beale](assets/en/001.webp "Figure 1 : Chiffre de Beale n°2")
 
 Par exemple, le premier nombre du deuxième texte chiffré est 115. Le 115e mot de la Déclaration d'Indépendance est "instituted", donc la première lettre du texte en clair est "i". Le texte chiffré n'indique pas directement les espaces entre les mots et les majuscules. Cependant, après avoir déchiffré les premiers mots, on peut logiquement en déduire que le premier mot du texte en clair était simplement "I". (Le texte en clair commence par la phrase "I have deposited in the county of Bedford.")
 
@@ -134,6 +136,8 @@ Après déchiffrement, le second message fournit le contenu détaillé du tréso
 
 Les histoires pittoresques comme celle des chiffres de Beale sont ce à quoi la plupart d'entre nous associent la cryptographie. Cependant, la cryptographie moderne diffère d'au moins quatre manières importantes de ces exemples historiques.
 
+### Au-delà du secret
+
 Premièrement, historiquement, la cryptographie ne s'est préoccupée que de la **confidentialité** (ou du secret). [3] Les textes chiffrés étaient créés pour s'assurer que seules certaines parties pouvaient avoir accès aux informations des textes en clair, comme dans le cas des chiffres de Beale. Pour qu'un schéma de chiffrement serve bien cet objectif, déchiffrer le texte chiffré ne doit être réalisable que si l'on possède la clé.
 
 La cryptographie moderne s'intéresse à un éventail plus large de thèmes que la simple confidentialité. Ces thèmes incluent principalement (1) **l'intégrité des messages** — c'est-à-dire garantir qu'un message n'a pas été modifié ; (2) **l'authenticité des messages** — c'est-à-dire garantir qu'un message provient réellement d'un expéditeur particulier ; et (3) **la non-répudiation** — c'est-à-dire garantir qu'un expéditeur ne peut pas nier faussement plus tard qu'il a envoyé un message. [4]
@@ -142,6 +146,8 @@ Il est donc important de bien distinguer un **schéma de chiffrement** d'un **sc
 
 Les thèmes de l'intégrité et de l'authenticité sont tout aussi importants que celui de la confidentialité. Nos systèmes de communication modernes ne pourraient pas fonctionner sans garanties concernant l'intégrité et l'authenticité des communications. La non-répudiation est également une préoccupation importante, par exemple pour les contrats numériques, mais elle est moins nécessaire de manière généralisée dans les applications cryptographiques que la confidentialité, l'intégrité et l'authenticité.
 
+### Schémas symétriques et asymétriques
+
 Deuxièmement, les schémas de chiffrement classiques comme les chiffres de Beale impliquaient toujours une clé partagée entre toutes les parties concernées. Cependant, de nombreux schémas cryptographiques modernes impliquent non pas une seule, mais deux clés : une **[clé privée](https://planb.academy/resources/glossary/private-key)** et une **[clé publique](https://planb.academy/resources/glossary/public-key)**. Alors que la première doit rester privée dans toutes les applications, la seconde est généralement une information publique (d'où leurs noms respectifs). Dans le domaine du chiffrement, la clé publique peut être utilisée pour chiffrer le message, tandis que la clé privée peut être utilisée pour le déchiffrer.
 
 La branche de la cryptographie qui traite des schémas où toutes les parties partagent une clé est appelée **cryptographie symétrique**. La clé unique dans un tel schéma est généralement appelée **clé privée** (ou clé secrète). La branche de la cryptographie qui traite des schémas nécessitant une paire clé privée-clé publique est connue sous le nom de **cryptographie asymétrique**. Ces branches sont parfois également appelées respectivement **cryptographie à clé secrète** et **cryptographie à clé publique** (bien que cela puisse prêter à confusion, car les schémas de cryptographie à clé publique possèdent également des clés privées).
@@ -149,6 +155,8 @@ La branche de la cryptographie qui traite des schémas où toutes les parties pa
 L'avènement de la cryptographie asymétrique à la fin des années 1970 a été l'un des événements les plus importants de l'histoire de la cryptographie. Sans elle, la plupart de nos systèmes de communication modernes, y compris Bitcoin, ne seraient pas possibles, ou du moins très impraticables.
 
 Il est important de noter que la cryptographie moderne ne se limite pas exclusivement à l'étude des schémas de cryptographie symétrique et asymétrique (bien que cela couvre une grande partie du domaine). Par exemple, la cryptographie s'intéresse également aux [fonctions de hachage](https://planb.academy/resources/glossary/hash-function) et aux générateurs de nombres pseudo-aléatoires, et vous pouvez construire des applications sur ces primitives qui ne sont pas liées à la cryptographie symétrique ou asymétrique.
+
+### Les preuves formelles de sécurité
 
 Troisièmement, les schémas de chiffrement classiques, comme ceux utilisés dans les chiffres de Beale, relevaient davantage de l'art que de la science. Leur sécurité perçue reposait principalement sur des intuitions concernant leur complexité. Ils étaient généralement corrigés lorsqu'une nouvelle attaque contre eux était découverte, ou totalement abandonnés si l'attaque était particulièrement grave. Cependant, la cryptographie moderne est une science rigoureuse avec une approche formelle et mathématique pour le développement et l'analyse des schémas cryptographiques. [5]
 
@@ -161,6 +169,8 @@ Plus précisément, la cryptographie moderne se concentre sur les **preuves form
 Quatrièmement, alors qu'historiquement la cryptographie était principalement utilisée dans des contextes militaires, elle a progressivement imprégné nos activités quotidiennes à l'ère numérique. Que vous fassiez des transactions bancaires en ligne, que vous postiez sur les réseaux sociaux, que vous achetiez un produit sur Amazon avec votre carte de crédit, ou que vous envoyiez des bitcoins à un ami, la cryptographie est le sine qua non de notre ère numérique.
 
 Compte tenu de ces quatre aspects de la cryptographie moderne, on pourrait caractériser la **cryptographie moderne** comme la science qui se consacre au développement formel et à l'analyse des schémas cryptographiques visant à sécuriser les informations numériques contre les attaques adverses. [6] La sécurité doit être comprise au sens large comme la prévention des attaques compromettant la confidentialité, l'intégrité, l'authentification et/ou la non-répudiation dans les communications.
+
+### Cryptographie et cybersécurité
 
 La cryptographie doit être considérée comme une sous-discipline de la **cybersécurité**, qui vise à prévenir le vol, les dommages et l'utilisation abusive des systèmes informatiques. Notez que de nombreux aspects de la cybersécurité ont peu ou seulement partiellement de rapport avec la cryptographie.
 
@@ -181,6 +191,8 @@ Autre exemple, les **attaques par hameçonnage (phishing)** sont un problème co
 
 ## Communications ouvertes
 <chapterId>cb23d0a6-ba9a-5dc6-a55a-258405ae4117</chapterId>
+
+### L'environnement des communications ouvertes
 
 La cryptographie moderne est conçue pour fournir des garanties de sécurité dans un environnement de **communications ouvertes**. Si notre canal de communication est si bien protégé que les espions n'ont aucune chance de manipuler ou même d'observer nos messages, alors la cryptographie est superflue. Cependant, la plupart de nos canaux de communication sont loin d'être aussi bien protégés.
 
@@ -272,9 +284,7 @@ Pour les discussions cryptographiques, vous n'avez besoin de comprendre que les 
 
 Les valeurs possibles et les probabilités associées pour une variable aléatoire peuvent être facilement visualisées par un graphique. Par exemple, considérons la variable aléatoire $X$ de la section précédente avec un ensemble de résultats $\{1, 2\}$, et $Pr [X = 1] = 0.5$ et $Pr [X = 2] = 0.5$. Nous représenterions généralement une telle variable aléatoire sous forme de diagramme en barres comme dans la *Figure 1*.
 
-*Figure 1 : Variable aléatoire X*
-
-![Figure 1 : Variable aléatoire X.](assets/en/002.webp)
+![Diagramme en barres de la probabilité par valeur : deux barres égales, 0,5 chacune, pour les valeurs 1 et 2](assets/en/002.webp "Figure 1 : Variable aléatoire X")
 
 Les barres larges dans la *Figure 1* ne suggèrent évidemment pas que la variable aléatoire $X$ est en réalité continue. Les barres sont rendues larges afin d'être plus esthétiques visuellement (une simple ligne verticale serait moins intuitive à visualiser).
 
@@ -310,9 +320,7 @@ Bien que deux résultats possibles aient effectivement une probabilité égale d
 
 Une représentation graphique de $Y$ est fournie dans la *Figure 2*.
 
-*Figure 2 : Variable aléatoire Y*
-
-![Figure 2 : Variable aléatoire Y.](assets/en/003.webp "Figure 2 : Variable aléatoire Y")
+![Diagramme en barres de la probabilité par valeur, de 1 à 10 : des barres inégales en 1, 2, 3, 8 et 10](assets/en/003.webp "Figure 2 : Variable aléatoire Y")
 
 Pour un dernier exemple, considérons la variable aléatoire $Z$. Elle a l'ensemble de résultats $\{1,3,7,11,12\}$ et la distribution de probabilité suivante :
 
@@ -338,9 +346,7 @@ $$
 
 Vous pouvez voir sa représentation dans la *Figure 3*. La variable aléatoire $Z$ est, contrairement à $Y$, une variable uniforme, puisque toutes les probabilités pour les valeurs possibles lors de l'échantillonnage sont égales.
 
-*Figure 3 : Variable aléatoire Z*
-
-![Figure 3 : Variable aléatoire Z.](assets/en/004.webp "Figure 3 : Variable aléatoire Z")
+![Diagramme en barres de la probabilité par valeur, de 1 à 12 : cinq barres de 0,2 en 2, 3, 9, 11 et 12](assets/en/004.webp "Figure 3 : Variable aléatoire Z")
 
 ### Probabilité conditionnelle
 
@@ -491,9 +497,13 @@ $$
 ## L'opération XOR
 <chapterId>22f185cc-c516-5b33-950b-0908f2f881fe</chapterId>
 
+### Travailler au niveau des bits
+
 Toutes les données informatiques sont traitées, stockées et transmises sur les réseaux au niveau des bits. Tous les schémas cryptographiques appliqués aux données informatiques fonctionnent également au niveau des bits.
 
 Par exemple, supposons que vous ayez tapé un e-mail dans votre application de messagerie. Tout chiffrement que vous appliquez ne se produit pas directement sur les caractères ASCII de votre e-mail. Il est plutôt appliqué à la représentation binaire des lettres et autres symboles de votre e-mail.
+
+### Fonctionnement du XOR
 
 Une opération mathématique essentielle à comprendre pour la cryptographie moderne, en plus de l'opération modulo, est celle de l’**opération XOR** ou « ou exclusif ». Cette opération prend en entrée deux bits et produit en sortie un autre bit. L'opération XOR sera simplement notée "XOR". Elle produit $0$ si les deux bits sont identiques et $1$ s'ils sont différents. Vous pouvez voir les quatre possibilités ci-dessous. Le symbole $\oplus$ représente "XOR" :
 
@@ -512,6 +522,8 @@ Il est facile de voir que l'opération XOR est commutative, c'est-à-dire que $m
 
 Une opération XOR sur deux chaînes de longueurs différentes peut avoir des interprétations différentes, selon le contexte. Nous ne nous préoccuperons pas ici des opérations XOR sur des chaînes de longueurs différentes.
 
+### XOR et opération modulo
+
 Une opération XOR est équivalente au cas particulier de l'exécution d'une opération modulo sur l'addition de bits lorsque le diviseur est $2$. Vous pouvez voir l'équivalence dans les résultats suivants :
 
 $(0 + 0) \mod 2 = 0 \oplus 0 = 0$
@@ -522,6 +534,8 @@ $(1 + 1) \mod 2 = 1 \oplus 1 = 0$
 
 ## Pseudoaléatoire
 <chapterId>20463fc5-3e92-581f-a1b7-3151279bd95e</chapterId>
+
+### Chaînes aléatoires et uniformes
 
 Dans notre discussion sur les variables aléatoires et uniformes, nous avons établi une distinction spécifique entre « aléatoire » et « uniforme ». Cette distinction est généralement maintenue en pratique lorsqu’on décrit des variables aléatoires. Cependant, dans notre contexte actuel, cette distinction doit être abandonnée et les termes « aléatoire » et « uniforme » sont utilisés de manière synonyme. Je vais expliquer pourquoi à la fin de cette section.
 
@@ -541,6 +555,8 @@ On peut également parler de chaînes aléatoires sans nécessairement faire ré
 
 En général, l’expression « une chaîne aléatoire », sans précision supplémentaire, se réfère à une chaîne sélectionnée aléatoirement parmi l’ensemble de toutes les chaînes de même longueur. C’est ainsi que nous l’avons décrite ci-dessus. Une chaîne de longueur $n$ peut, bien sûr, être sélectionnée aléatoirement à partir d'un ensemble différent. Par exemple, un ensemble qui ne constitue qu'un sous-ensemble de toutes les chaînes de longueur $n$, ou peut-être un ensemble qui comprend des chaînes de longueurs variées. Dans ces cas, cependant, nous ne parlerions pas d'une « chaîne aléatoire », mais plutôt d'une « chaîne sélectionnée aléatoirement dans un ensemble **S** ».
 
+### Chaînes pseudoaléatoires
+
 Un concept clé en cryptographie est celui de **pseudoaléatoirité**. Une **chaîne pseudoaléatoire** de longueur $n$ semble **comme si** elle résultait de l’échantillonnage d’une variable uniforme $S$ qui attribue à chaque chaîne de **$S_n$** une probabilité égale d'être sélectionnée. En réalité, cependant, la chaîne résulte de l’échantillonnage d’une variable uniforme $S'$ qui définit uniquement une distribution de probabilité — pas nécessairement uniforme — sur un sous-ensemble de **$S_n$**. L’élément crucial ici est qu’il est pratiquement impossible de distinguer des échantillons provenant de $S$ de ceux provenant de $S'$, même si vous en prenez de nombreux.
 
 Supposons, par exemple, une variable aléatoire $S$. Son ensemble de résultats est **$S_{256}$**, qui correspond à l’ensemble de toutes les chaînes binaires de longueur 256. Cet ensemble comporte $2^{256}$ éléments. Chaque élément a une probabilité égale d'être sélectionné, soit $1/2^{256}$, lors de l'échantillonnage.
@@ -550,6 +566,8 @@ En outre, supposons une variable aléatoire $S'$. Son ensemble de résultats ne 
 Imaginons maintenant que je prenne des milliers d’échantillons de $S$ et des milliers d’échantillons de $S'$, et que je vous remette ces deux ensembles de résultats. Je vous indique quel ensemble de résultats est associé à quelle variable aléatoire. Ensuite, je prends un échantillon d'une des deux variables aléatoires, sans vous dire laquelle. Si $S'$ est pseudoaléatoire, alors votre probabilité de deviner correctement de quelle variable aléatoire provient l’échantillon est pratiquement équivalente à $1/2$.
 
 En général, une chaîne pseudoaléatoire de longueur $n$ est produite en sélectionnant aléatoirement une chaîne de taille $n - x$, où $x$ est un entier positif, et en l’utilisant comme entrée pour un algorithme d’expansion. Cette chaîne aléatoire de taille $n - x$ est appelée la **graine**.
+
+### Pourquoi la pseudoaléatoirité compte
 
 Les chaînes pseudoaléatoires sont un concept clé pour rendre la cryptographie pratique. Prenons, par exemple, les chiffrements par flot. Avec un chiffrement par flot, une clé aléatoirement sélectionnée est insérée dans un algorithme d’expansion pour produire une chaîne pseudoaléatoire beaucoup plus grande. Cette chaîne pseudoaléatoire est ensuite combinée avec le texte en clair via une opération XOR pour produire un texte chiffré.
 
@@ -573,6 +591,8 @@ La raison de l’abandon de la distinction entre « aléatoire » et « uniforme
 ## Qu'est-ce que la théorie des nombres ?
 <chapterId>c0051c34-fd5d-539c-93e2-5c6dfd4c3355</chapterId>
 
+### Avant de commencer
+
 Ce chapitre traite d'un sujet plus avancé sur les fondements mathématiques de la cryptographie : la théorie des nombres. Bien que la théorie des nombres soit importante pour la cryptographie symétrique (comme dans le chiffrement Rijndael), elle joue un rôle particulièrement essentiel dans le cadre de la cryptographie à clé publique.
 
 Si vous trouvez les détails de la théorie des nombres fastidieux, je vous recommande d’en faire une première lecture globale. Vous pourrez toujours y revenir plus tard pour approfondir votre compréhension.
@@ -593,6 +613,8 @@ Les ensembles étudiés en algèbre abstraite peuvent traiter de nombreux types 
 ## Groupes
 <chapterId>3209b270-f9cd-5224-803e-0ed19fbf7826</chapterId>
 
+### Ensembles et opérations binaires
+
 Un concept fondamental en mathématiques est celui d'un ensemble d’éléments. Un ensemble est généralement noté par des accolades avec les éléments séparés par des virgules.
 
 Par exemple, l'ensemble de tous les entiers est $\{…, -2, -1, 0, 1, 2, …\}$. Les points de suspension indiquent ici qu'un certain motif se poursuit dans une direction particulière. Ainsi, l'ensemble de tous les entiers comprend également $3, 4, 5, 6$, et ainsi de suite, ainsi que $-3, -4, -5, -6$, et ainsi de suite. Cet ensemble de tous les entiers est habituellement noté par $\mathbb{Z}$.
@@ -606,6 +628,8 @@ Un autre concept fondamental en mathématiques est celui d'une opération binair
 Ces deux concepts mathématiques fondamentaux, les ensembles et les opérations binaires, sont utilisés pour définir la notion de groupe, la structure la plus essentielle en algèbre abstraite.
 
 Plus précisément, supposons une opération binaire $\circ$. De plus, supposons qu’un ensemble d’éléments **S** soit équipé de cette opération. Lorsque l'on dit qu'un ensemble est "équipé" d'une opération, cela signifie simplement que l'opération $\circ$ peut être effectuée entre n'importe quels deux éléments de l'ensemble **S**.
+
+### Les axiomes d'un groupe
 
 La combinaison $\langle \mathbf{S}, \circ \rangle$ est alors un **groupe** si elle satisfait quatre conditions spécifiques, appelées les axiomes de groupe.
 
@@ -629,6 +653,8 @@ Par exemple, supposons que $x = 22$. Quelle valeur $y$ de l'ensemble $\mathbb{Z}
 
 Si nous permettons aux nombres réels de faire partie de notre ensemble, alors ces problèmes disparaissent en grande partie. Pour tout élément $x$ dans l'ensemble, la multiplication par $1/x$ donne $1$. Comme les fractions sont incluses dans l'ensemble des nombres réels, un inverse peut être trouvé pour chaque nombre réel. L’exception est zéro, car toute multiplication par zéro ne donnera jamais l’élément neutre $1$. Ainsi, l'ensemble des nombres réels non nuls muni de l'opération de multiplication est bel et bien un groupe.
 
+### Groupes commutatifs et notation
+
 Certains groupes respectent une cinquième condition générale, connue sous le nom de **condition de commutativité**. Cette condition est formulée comme suit :
 
 *Supposons un groupe $G$ avec un ensemble **S** et un opérateur binaire $\circ$. Supposons que $a$ et $b$ sont des éléments de **S**. Si pour n'importe quels deux éléments $a$ et $b$ de **S**, on a $a \circ b = b \circ a$, alors $G$ respecte la condition de commutativité.*
@@ -643,6 +669,8 @@ Deuxièmement, pour la même raison que les signes “+” et “×” sont souv
 
 De nombreux ensembles différents et très importants en mathématiques, équipés de certaines opérations binaires, sont des groupes. Les applications cryptographiques, cependant, fonctionnent uniquement avec des ensembles d'entiers ou au moins avec des éléments qui peuvent être décrits par des entiers, c'est-à-dire dans le domaine de la théorie des nombres. Par conséquent, les ensembles contenant des nombres réels autres que des entiers ne sont pas utilisés dans les applications cryptographiques.
 
+### Un exemple tiré de Bitcoin
+
 Terminons par un exemple d’éléments qui peuvent être “décrits par des entiers”, même s’ils ne sont pas eux-mêmes des entiers. Un bon exemple est celui des points sur des courbes elliptiques. Bien qu’un point sur une courbe elliptique ne soit clairement pas un entier, un tel point est effectivement décrit par deux entiers.
 
 Les courbes elliptiques sont, par exemple, essentielles au fonctionnement de Bitcoin. Toute paire de clés privée et publique standard en Bitcoin est sélectionnée à partir de l'ensemble des points définis par la courbe elliptique suivante :
@@ -651,12 +679,14 @@ $$
 x^3 + 7 = y^2 \mod 2^{256} – 2^{32} – 29 – 28 – 27 – 26 - 24 - 1
 $$
 
-(qui est le plus grand nombre premier inférieur à $2^{256}$).
+(qui est un nombre premier juste en dessous de $2^{256}$).
 
 Les transactions en Bitcoin consistent généralement à verrouiller des sorties (outputs) sur une ou plusieurs clés publiques d'une certaine manière. La valeur de ces transactions peut alors être déverrouillée en créant des signatures numériques avec les clés privées correspondantes.
 
 ## Groupes cycliques
 <chapterId>bfa5c714-7952-5fef-88b1-ca5b07edd886</chapterId>
+
+### Groupes finis et exponentiation
 
 Une distinction majeure que l'on peut établir est celle entre un **groupe fini** et un **groupe infini**. Le premier possède un nombre fini d’éléments, tandis que le second en possède un nombre infini. Le nombre d’éléments dans tout groupe fini est appelé **ordre du groupe**. Toute cryptographie pratique utilisant des groupes repose sur des groupes finis (issus de la théorie des nombres).
 
@@ -668,6 +698,8 @@ Prenons un exemple. Supposons que $G = \langle \mathbb{Z} \mod 7, + \rangle$, et
 
 - $a^2 = [4 + 4 \mod 7] = [8 \mod 7] = 1 \mod 7$.
 - De même, $a^4$ correspond à $[4 + 4 + 4 + 4 \mod 7] = [16 \mod 7] = 2 \mod 7$.
+
+### Les générateurs
 
 Certains groupes abéliens possèdent un ou plusieurs éléments qui, par exponentiation continue, peuvent produire tous les autres éléments du groupe. Ces éléments sont appelés **générateurs** ou **éléments primitifs**.
 
@@ -707,11 +739,15 @@ $3^9 = 4 \mod 11$
 
 Au lieu de parcourir toutes les valeurs de $\langle \mathbb{Z}^* \mod 11, \cdot \rangle$, l’exponentiation de l’élément $3$ ne produit qu’un sous-ensemble de ces valeurs : $3, 9, 5, 4,$ et $1$. Après la cinquième exponentiation, ces valeurs commencent à se répéter.
 
+### Les groupes cycliques
+
 Nous pouvons maintenant définir un **groupe cyclique** comme étant tout groupe possédant au moins un générateur. C'est-à-dire qu'il existe au moins un élément du groupe à partir duquel on peut obtenir tous les autres éléments du groupe par exponentiation.
 
 Vous avez peut-être remarqué dans notre exemple précédent que $2^{10}$ et $3^{10}$ sont tous deux égaux à $1 \mod 11$. En fait, bien que nous n'effectuions pas tous les calculs, l’exponentiation par $10$ de n'importe quel élément du groupe $\langle \mathbb{Z}^* \mod 11, \cdot \rangle$ donnera $1 \mod 11$. Pourquoi en est-il ainsi ?
 
 C'est une question importante, mais y répondre demande un peu de travail.
+
+### Nombres premiers entre eux et théorème d'Euler
 
 Pour commencer, supposons deux entiers positifs $a$ et $N$. Un théorème important en théorie des nombres indique que $a$ possède un **inverse multiplicatif modulo $N$** (c'est-à-dire un entier $b$ tel que $a \cdot b = 1 \mod N$) si et seulement si le **plus grand commun diviseur** entre $a$ et $N$ est égal à $1$. Autrement dit, si $a$ et $N$ sont **premiers entre eux** (ou copremiers).
 
@@ -731,7 +767,7 @@ Le théorème d’Euler est un résultat essentiel. Pour commencer, il implique 
 
 De plus, le théorème d’Euler implique que nous pouvons toujours connaître le résultat de $a^{N - 1} \mod N$ pour tout groupe $\langle \mathbb{Z}^* \mod N, \cdot \rangle$ où $N$ est premier. Cela reste valable même si les calculs eux-mêmes peuvent être très complexes.
 
-Par exemple, supposons que notre groupe soit $\mathbb{Z}^* \mod 160,481,182$ (où $160,481,182$ est effectivement un nombre premier). Nous savons que tous les entiers de $1$ à $160,481,181$ sont des éléments de ce groupe, et que $\phi(N) = 160,481,181$. Bien que nous ne puissions pas effectuer tous les calculs, nous savons que des expressions telles que $514^{160,481,181}$, $2,005^{160,481,181}$, et $256,212^{160,481,181}$ doivent toutes être égales à $1 \mod 160,481,182$.
+Par exemple, supposons que notre groupe soit $\mathbb{Z}^* \mod 160,481,183$ (où $160,481,183$ est effectivement un nombre premier). Nous savons que tous les entiers de $1$ à $160,481,182$ sont des éléments de ce groupe, et que $\phi(N) = 160,481,182$. Bien que nous ne puissions pas effectuer tous les calculs, nous savons que des expressions telles que $514^{160,481,182}$, $2,005^{160,481,182}$, et $256,212^{160,481,182}$ doivent toutes être égales à $1 \mod 160,481,183$.
 
 **Notes :**
 
@@ -748,6 +784,8 @@ Formule de la fonction Phi d’Euler pour la factorisation en nombres premiers d
 
 Un groupe est la structure algébrique de base en algèbre abstraite, mais il en existe beaucoup d’autres. La seule autre structure algébrique dont vous devez être familier est celle d’un **corps**, en particulier celle d’un **corps fini**. Ce type de structure algébrique est fréquemment utilisé en cryptographie, par exemple dans l’algorithme **Advanced Encryption Standard (AES)**, qui est le principal schéma de chiffrement symétrique utilisé en pratique.
 
+### Qu'est-ce qu'un corps ?
+
 Un corps est dérivé de la notion de groupe. Plus précisément, un **corps** est un ensemble d’éléments **S** équipé de deux opérateurs binaires $\circ$ et $\diamond$, qui satisfait les conditions suivantes :
 
 1. L’ensemble **S** équipé de $\circ$ est un groupe abélien.
@@ -755,6 +793,8 @@ Un corps est dérivé de la notion de groupe. Plus précisément, un **corps** e
 3. L’ensemble **S** équipé des deux opérateurs satisfait ce que l’on appelle la condition de distributivité : Supposons que $a$, $b$ et $c$ sont des éléments de **S**. Alors **S** satisfait la propriété distributive lorsque $a \circ (b \diamond c) = (a \circ b) \diamond (a \circ c)$.
 
 Il est important de noter que, comme pour les groupes, la définition d’un corps est très abstraite. Elle ne précise rien sur les types d’éléments de **S**, ni sur les opérations $\circ$ et $\diamond$. Elle indique simplement qu’un corps est un ensemble d’éléments muni de deux opérations pour lesquelles les trois conditions ci-dessus sont vérifiées. (L’élément “zéro” dans le deuxième groupe abélien peut être interprété de manière abstraite.)
+
+### Un exemple de corps
 
 Quel pourrait être un exemple de corps ? Un bon exemple est l’ensemble $\mathbb{Z} \mod 7$, soit $\{0, 1, \ldots, 6\}$, défini avec l’addition standard (remplaçant $\circ$) et la multiplication standard (remplaçant $\diamond$).
 
@@ -784,6 +824,8 @@ Enfin, cet ensemble combiné avec les deux opérateurs semble satisfaire la cond
 
 Nous avons maintenant montré que $\mathbb{Z} \mod 7$ muni de l’addition et de la multiplication satisfait les axiomes d’un corps fini lorsqu’on teste avec des valeurs particulières. Bien sûr, cela peut aussi être démontré de manière générale, mais nous ne le ferons pas ici.
 
+### Corps finis et corps premiers
+
 Une distinction clé existe entre deux types de corps : les **corps finis** et les **corps infinis**.
 
 Un **corps infini** est un corps où l’ensemble **S** est infiniment grand. Par exemple, l’ensemble des nombres réels $\mathbb{R}$ muni de l’addition et de la multiplication est un corps infini. Un **corps fini**, également connu sous le nom de **corps de Galois**, est un corps où l’ensemble **S** est fini. Notre exemple précédent $\langle \mathbb{Z} \mod 7, +, \cdot \rangle$ est un corps fini.
@@ -793,6 +835,8 @@ En cryptographie, nous nous intéressons principalement aux corps finis. En gén
 Si un corps fini a un nombre premier d’éléments, on l’appelle un **corps premier**. Si le nombre d’éléments du corps fini est une puissance d’un nombre premier, alors le corps est appelé un **corps d’extension**. En cryptographie, nous nous intéressons à la fois aux corps premiers et aux corps d’extension. [2]
 
 Les principaux corps premiers d’intérêt en cryptographie sont ceux où l’ensemble de tous les entiers est modulé par un nombre premier, et les opérateurs sont l’addition et la multiplication standard. Cette classe de corps finis comprendrait $\mathbb{Z} \mod 2$, $\mathbb{Z} \mod 3$, $\mathbb{Z} \mod 5$, $\mathbb{Z} \mod 7$, $\mathbb{Z} \mod 11$, $\mathbb{Z} \mod 13$, etc. Pour tout corps premier $\mathbb{Z} \mod p$, l’ensemble des entiers du corps est : $\{0, 1, \ldots, p - 2, p - 1\}$.
+
+### Les corps d'extension
 
 En cryptographie, nous nous intéressons également aux corps d’extension, en particulier aux corps contenant $2^m$ éléments où $m > 1$. Ces corps finis sont, par exemple, utilisés dans le chiffrement Rijndael, qui constitue la base de l’**Advanced Encryption Standard (AES)**. Bien que les corps premiers soient relativement intuitifs, ces corps d’extension en base 2 peuvent sembler beaucoup moins intuitifs pour ceux qui ne sont pas familiers avec l’algèbre abstraite.
 
@@ -876,6 +920,8 @@ Pourquoi les corps d’extension en base $2$ sur des ensembles de polynômes, co
 ## Algèbre abstraite en pratique
 <chapterId>ed35b98d-18b4-5790-9911-1078e0f84f92</chapterId>
 
+### Pourquoi l'algèbre abstraite compte
+
 Bien que le langage formel et l’abstraction de la discussion puissent sembler complexes, le concept de groupe ne devrait pas être trop difficile à comprendre. Il s'agit simplement d'un ensemble d’éléments accompagné d’une opération binaire, où l’application de cette opération sur ces éléments respecte quatre conditions générales. Un groupe abélien possède simplement une condition supplémentaire appelée commutativité. Un groupe cyclique, quant à lui, est un type particulier de groupe abélien, à savoir celui qui possède un générateur. Un corps est simplement une construction plus complexe issue de la notion fondamentale de groupe.
 
 Mais si vous êtes une personne orientée vers la pratique, vous pourriez vous demander à ce stade : En quoi cela est-il utile ? Le fait de savoir qu’un ensemble d’éléments avec un opérateur est un groupe, ou même un groupe abélien ou cyclique, a-t-il une réelle importance pratique ? Le fait de savoir qu'il s'agit d'un corps est-il pertinent ?
@@ -908,11 +954,15 @@ Pour aller plus loin sur la théorie moderne des nombres, vous pouvez consulter 
 ## Alice et Bob
 <chapterId>47345330-be2d-5faf-afd0-d289a8d21bf1</chapterId>
 
+### Aperçu de la cryptographie symétrique
+
 L'une des deux principales branches de la cryptographie est la **cryptographie symétrique**. Elle comprend les schémas de chiffrement ainsi que les schémas relatifs à l’authentification et à l’intégrité. Jusqu’aux années 1970, toute la cryptographie se limitait aux schémas de chiffrement symétrique.
 
 La discussion principale commence par l'examen des schémas de chiffrement symétrique et par l'établissement de la distinction cruciale entre les **chiffrements par flot** et les **chiffrements par bloc**. Ensuite, nous aborderons les **codes d’authentification de message (MAC)**, qui sont des schémas destinés à garantir l’intégrité et l’authenticité des messages. Enfin, nous verrons comment les schémas de chiffrement symétrique et les MAC peuvent être combinés pour assurer une communication sécurisée.
 
 Ce chapitre aborde en passant divers schémas cryptographiques symétriques utilisés en pratique. Le chapitre suivant propose une exposition détaillée du chiffrement à l'aide d'un **chiffrement par flot (RC4)** et d'un **chiffrement par bloc (AES)**.
+
+### Une remarque sur Alice et Bob
 
 Avant de commencer notre discussion sur la cryptographie symétrique, je souhaite faire quelques remarques sur les illustrations d’Alice et Bob qui seront utilisées dans ce chapitre et les suivants.
 
@@ -933,6 +983,8 @@ Voici cinq points clés à garder à l’esprit concernant les exemples impliqua
 ## Schémas de chiffrement symétrique
 <chapterId>41bfdbe1-6d41-5272-98bb-81f24b2fd6af</chapterId>
 
+### Qu'est-ce qu'un schéma de chiffrement symétrique ?
+
 On peut définir grossièrement un **schéma de chiffrement symétrique** comme tout schéma cryptographique composé de trois algorithmes :
 
 1. Un **algorithme de génération de clé**, qui génère une clé privée.
@@ -945,6 +997,8 @@ Par exemple, considérons **Salsa20**, un schéma de chiffrement symétrique. Il
 
 Cependant, on ne dirait pas que l’utilisation de Salsa20 avec une clé de **128 bits** est un schéma de chiffrement différent de celui utilisant une clé de **256 bits**. L’algorithme de base reste le même. Ce n’est que lorsque l’algorithme de base change que l’on peut réellement parler de deux schémas de chiffrement différents.
 
+### Cas d'usage typiques
+
 Les schémas de chiffrement symétrique sont généralement utiles dans deux types de cas : (1) Ceux dans lesquels deux ou plusieurs agents communiquent à distance et souhaitent garder le contenu de leurs communications secret ; et (2) ceux dans lesquels un agent souhaite garder le contenu d’un message secret au fil du temps.
 
 Vous pouvez voir une représentation de la situation (1) dans la *Figure 1* ci-dessous. **Bob** veut envoyer un message $M$ à **Alice** à distance, mais il ne veut pas que d’autres puissent lire ce message.
@@ -955,18 +1009,15 @@ Vous pouvez voir une représentation de la situation (2) dans la *Figure 2* ci-d
 
 Bob chiffre le message $M$ à un moment donné $T_0$ avec la clé $K$ pour produire le texte chiffré $C$. À un moment ultérieur $T_1$, il a besoin d'accéder au message à nouveau, et déchiffre le texte chiffré $C$ avec la clé $K$. Tout attaquant qui aurait pu trouver le texte chiffré $C$ entre-temps ne devrait pas avoir été capable de déduire quoi que ce soit de significatif concernant $M$.
 
-*Figure 1 : Secret à travers l'espace*
+![Bob envoie un texte chiffré C à Alice ; tous deux détiennent le message M et la même clé K](assets/en/005.webp "Figure 1 : Secret à travers l'espace")
 
-![Figure 1 : Secret à travers l'espace](assets/en/005.webp "Figure 1 : Secret à travers l'espace")
-
-
-*Figure 2 : Secret à travers le temps*
-
-![Figure 2 : Secret à travers le temps](assets/en/006.webp "Figure 2 : Secret à travers le temps")
+![La même personne à l'instant T0 et à l'instant T1 : un texte chiffré C passe de l'un à l'autre, avec le message M et la clé K des deux côtés](assets/en/006.webp "Figure 2 : Secret à travers le temps")
 
 
 ## Un exemple : Le chiffre de décalage
 <chapterId>7b179ae8-8d15-5e80-a43f-22c970d87b5e</chapterId>
+
+### Fonctionnement du chiffre de décalage
 
 Dans le **Chapitre 2**, nous avons rencontré le **chiffre de décalage**, qui est un exemple très simple de schéma de chiffrement symétrique. Examinons-le à nouveau ici.
 
@@ -991,6 +1042,8 @@ Ce chiffre de décalage est un exemple de **chiffre de substitution monoalphabé
 
 Jusqu’aux années 1700, de nombreuses applications du chiffrement reposaient largement sur des chiffres de substitution monoalphabétiques, bien que ceux-ci fussent souvent beaucoup plus complexes que le chiffre de décalage. Par exemple, on pouvait sélectionner aléatoirement une lettre de l’alphabet pour chaque lettre du texte original sous la contrainte que chaque lettre n’apparaisse qu’une seule fois dans l’alphabet du texte chiffré. Cela signifie qu'il y aurait **26! (factorielle de 26)** clés privées possibles, ce qui représentait une quantité énorme à l’époque préinformatique.
 
+### Que signifie « chiffre » ?
+
 Il convient de noter que vous rencontrerez souvent le terme **chiffre** en cryptographie. Soyez conscient que ce terme a plusieurs significations. En fait, il existe au moins cinq sens distincts de ce terme en cryptographie.
 
 Dans certains cas, il se réfère à un schéma de chiffrement, comme c'est le cas pour le chiffre de décalage et le chiffre de substitution monoalphabétique. Cependant, le terme peut également désigner spécifiquement l’algorithme de chiffrement, la clé privée, ou simplement le texte chiffré d’un tel schéma de chiffrement.
@@ -1003,6 +1056,8 @@ Vous pourriez également rencontrer les termes **chiffrer** ou **déchiffrer**.
 ## Attaques par force brute et principe de Kerckhoffs
 <chapterId>2d73ef97-26c5-5d11-8815-0ddbe89c8003</chapterId>
 
+### Les attaques par force brute
+
 Le **chiffre de décalage** est un schéma de chiffrement symétrique très peu sécurisé, du moins dans le monde moderne. [1] Un attaquant pourrait simplement tenter de déchiffrer n'importe quel texte chiffré en testant les **26 clés possibles** pour voir laquelle produit un résultat cohérent. Ce type d’attaque, où l’attaquant teste toutes les clés possibles jusqu’à trouver la bonne, est appelé une **attaque par force brute** ou **recherche exhaustive de clés**.
 
 Pour qu'un schéma de chiffrement réponde à une notion minimale de sécurité, il doit posséder un ensemble de clés possibles, ou **espace de clés**, suffisamment vaste pour rendre les attaques par force brute irréalistes. Tous les schémas de chiffrement modernes respectent ce critère. Ce principe est connu sous le nom de **principe d'espace de clés suffisant**. Un principe similaire s'applique généralement aux différents types de schémas cryptographiques.
@@ -1010,6 +1065,8 @@ Pour qu'un schéma de chiffrement réponde à une notion minimale de sécurité,
 Pour vous donner une idée de l’énormité de l’espace de clés des schémas de chiffrement modernes, supposons qu’un fichier ait été chiffré avec une clé de **128 bits** en utilisant l’**Advanced Encryption Standard (AES)**. Cela signifie qu’un attaquant doit tester un ensemble de $2^{128}$ clés pour réussir une attaque par force brute. Obtenir une probabilité de succès de **0,78 %** avec cette stratégie nécessiterait de tester environ $2,65 \times 10^{36}$ clés.
 
 Supposons de manière optimiste qu'un attaquant puisse tester $10^{16}$ clés par seconde (soit **10 quadrillions de clés par seconde**). Pour tester **0,78 %** de toutes les clés de l'espace de clés, son attaque devrait durer environ $2,65 \times 10^{20}$ secondes. Cela représente environ **8,4 billions d'années**. Ainsi, même une attaque par force brute menée par un adversaire extrêmement puissant est irréaliste avec un schéma de chiffrement moderne utilisant une clé de **128 bits**. C'est ainsi que s'applique le **principe d'espace de clés suffisant**.
+
+### Le principe de Kerckhoffs
 
 Le chiffre de décalage est-il plus sécurisé si l’attaquant ne connaît pas l’algorithme de chiffrement ? Peut-être, mais pas de manière significative.
 
@@ -1019,6 +1076,8 @@ L’idée selon laquelle la sécurité d’un schéma de chiffrement symétrique
 
 Tel qu’il a été initialement conçu par **Kerckhoffs**, ce principe ne s’applique qu’aux schémas de chiffrement symétrique. Une version plus générale du principe, cependant, s’applique également à tous les autres types modernes de schémas cryptographiques : La conception d’un schéma cryptographique ne doit pas avoir besoin d’être secrète pour être sécurisée ; la confidentialité ne peut s’étendre qu’à une ou plusieurs chaînes d’informations, généralement une clé privée.
 
+### Pourquoi ce principe est important
+
 Le **principe de Kerckhoffs** est fondamental en cryptographie moderne pour quatre raisons. [2] Premièrement, il existe un nombre limité de schémas cryptographiques pour des applications spécifiques. Par exemple, la plupart des applications modernes de chiffrement symétrique utilisent le **chiffre de Rijndael (AES)**. Ainsi, la confidentialité concernant la conception d’un schéma est très limitée. En revanche, il est beaucoup plus facile de garder une clé privée pour le chiffre de Rijndael secrète.
 
 Deuxièmement, il est plus facile de remplacer une chaîne d'informations qu'un schéma cryptographique entier. Supposons que les employés d'une entreprise utilisent tous le même logiciel de chiffrement, et que chaque paire d’employés dispose d'une clé privée pour communiquer de manière confidentielle. Si une clé privée est compromise dans ce scénario, cela pose problème, mais au moins l'entreprise peut continuer à utiliser le logiciel malgré de telles failles de sécurité. Si la sécurité de l'entreprise reposait sur le secret du schéma lui-même, toute compromission de ce secret nécessiterait le remplacement complet du logiciel.
@@ -1026,6 +1085,8 @@ Deuxièmement, il est plus facile de remplacer une chaîne d'informations qu'un 
 Troisièmement, le **principe de Kerckhoffs** permet la standardisation et la compatibilité entre les utilisateurs des schémas cryptographiques. Cela présente des avantages considérables en termes d'efficacité. Par exemple, il est difficile d'imaginer comment des millions de personnes pourraient se connecter de manière sécurisée aux serveurs web de Google chaque jour, si cette sécurité exigeait de garder les schémas cryptographiques secrets.
 
 Quatrièmement, le **principe de Kerckhoffs** permet l’examen public des schémas cryptographiques. Ce type de vérification est absolument essentiel pour atteindre un niveau de sécurité adéquat. À titre d’illustration, l’algorithme central de la cryptographie symétrique, le **chiffre de Rijndael (AES)**, est le résultat d’un concours organisé par le **National Institute of Standards and Technology (NIST)** entre 1997 et 2000.
+
+### La sécurité par l'obscurité
 
 Tout système qui cherche à atteindre une **sécurité par l'obscurité** repose sur le maintien du secret des détails de sa conception et/ou de sa mise en œuvre. En cryptographie, cela correspondrait spécifiquement à un système qui repose sur le secret des détails de conception du schéma cryptographique. La sécurité par l'obscurité est donc en contradiction directe avec le **principe de Kerckhoffs**.
 
@@ -1046,10 +1107,15 @@ Bien que nous n'entrions pas dans tous les détails des différentes notions de 
 
 [3] **Eric Raymond**, « The Cathedral and the Bazaar », article présenté au Linux Kongress, Würzburg, Allemagne (27 mai 1997). Il existe plusieurs versions ultérieures disponibles ainsi qu'un livre. Les citations sont extraites de la page 30 du livre : **Eric Raymond**, _The Cathedral and the Bazaar: Musings on Linux and Open Source by an Accidental Revolutionary_, édition révisée (2001), O’Reilly : Sebastopol, CA.
 
+# Chiffrements et authentification
+<partId>8393e7b1-553b-4b20-83fe-6bb4ef612bd6</partId>
+
 ## Chiffrements par flot
 <chapterId>479aa6f4-45c4-59ca-8616-8cf8e61fc871</chapterId>
 
 Les schémas de chiffrement symétrique sont couramment subdivisés en deux types : **les chiffrements par flot** et **les chiffrements par bloc**. Cependant, cette distinction peut poser problème, car ces termes sont parfois utilisés de manière incohérente. Dans les prochaines sections, je présenterai cette distinction de la manière qui me semble la plus appropriée. Il est néanmoins important de noter que de nombreuses personnes peuvent employer ces termes différemment.
+
+### Qu'est-ce qu'un chiffrement par flot ?
 
 Commençons par les chiffrements par flot. Un **chiffrement par flot** est un schéma de chiffrement symétrique dans lequel le chiffrement consiste en deux étapes.
 
@@ -1059,11 +1125,11 @@ Ensuite, le flux de clé est combiné mathématiquement avec le texte en clair p
 
 Un chiffrement par flot basé sur XOR est représenté dans la *Figure 3*. Vous commencez par prendre une clé privée $K$ et l’utilisez pour générer un flux de clé. Le flux de clé est ensuite combiné avec le texte en clair via une opération XOR pour produire le texte chiffré. Toute personne qui reçoit le texte chiffré peut facilement le déchiffrer si elle possède la clé $K$. Tout ce qu’elle doit faire est de recréer un flux de clé de la même longueur que le texte chiffré selon la procédure spécifiée par le schéma, puis d’appliquer une opération XOR au texte chiffré.
 
-*Figure 3 : Un chiffrement par flot basé sur XOR*
-
-![Figure 3 : Un chiffrement par flot basé sur XOR](assets/en/007.webp "Figure 3 : Un chiffrement par flot basé sur XOR")
+![Une clé K produit un flux de clé ; le message en clair est combiné avec lui par XOR pour donner le texte chiffré](assets/en/007.webp "Figure 3 : Un chiffrement par flot basé sur XOR")
 
 Rappelons qu'un schéma de chiffrement est généralement un modèle de chiffrement utilisant un même algorithme de base, plutôt qu’une spécification exacte. Par extension, un chiffrement par flot est typiquement un modèle de chiffrement dans lequel on peut utiliser des clés de différentes longueurs. Bien que la longueur de la clé puisse modifier certains détails mineurs du schéma, elle n’affecte pas sa forme essentielle.
+
+### Chiffrements par flot historiques
 
 Le **chiffre de décalage** est un exemple très simple et peu sûr de chiffrement par flot. En utilisant une seule lettre (la clé privée), vous pouvez produire une chaîne de lettres de la même longueur que le message (le flux de clé). Ce flux de clé est ensuite combiné avec le texte en clair par une opération de modulo pour produire un texte chiffré. (Cette opération de modulo peut être simplifiée en une opération XOR lorsque les lettres sont représentées en bits).
 
@@ -1095,6 +1161,8 @@ Pour illustrer, supposons que votre clé privée soit **"GOLD"** et que vous sou
 
 Ainsi, le texte chiffré $c$ obtenu est : **"IFJSZCRUGDSB"**.
 
+### Le masque jetable
+
 Un autre exemple célèbre de chiffrement par flot est le **One-Time Pad** (chiffrement à usage unique). Avec ce système, vous créez simplement une chaîne de bits aléatoires de la même longueur que le message en clair, et vous produisez le texte chiffré via une opération **XOR**. Ainsi, dans le cas du One-Time Pad, la clé privée et le flux de clé sont équivalents.
 
 Alors que le chiffre de décalage et les chiffres de Vigenère sont très peu sécurisés à notre époque, le **One-Time Pad** est extrêmement sécurisé s’il est utilisé correctement. L’application la plus connue du One-Time Pad était, au moins jusqu’aux années 1980, pour la **ligne directe Washington-Moscou**. [4]
@@ -1106,6 +1174,8 @@ Essentiellement, le fonctionnement du One-Time Pad était le suivant : Washingto
 Washington et Moscou pouvaient alors communiquer secrètement en utilisant ces nombres aléatoires pour créer des One-Time Pads. Chaque fois qu'ils devaient communiquer, ils utilisaient la portion suivante des nombres aléatoires pour leur message.
 
 Bien que très sécurisé, le One-Time Pad présente des limitations pratiques importantes : la clé doit être aussi longue que le message, et aucune partie d'un One-Time Pad ne peut être réutilisée. Cela signifie qu'il faut suivre précisément l’endroit où l’on se trouve dans le One-Time Pad, stocker une quantité massive de bits, et échanger des bits aléatoires avec les autres parties de manière périodique. En conséquence, le One-Time Pad est rarement utilisé en pratique.
+
+### Chiffrements par flot pseudoaléatoires
 
 À la place, les chiffrements par flot prédominants en pratique sont les **chiffrements par flot pseudorandomisés**. **Salsa20** et sa variante étroitement liée appelée **ChaCha** sont des exemples courants de chiffrements par flot pseudorandomisés.
 
@@ -1139,17 +1209,15 @@ Un chiffre par bloc peut généralement accepter des chaînes d’entrée de lon
 
 Un schéma illustrant le fonctionnement d'un chiffre par bloc est présenté à la *Figure 4* ci-dessous. Un message $M$ de longueur $L$ et une clé $K$ servent d’entrées au chiffre par bloc. Il produit un message $M'$ de longueur $L$. La clé n'a pas nécessairement besoin d'être de la même longueur que $M$ et $M'$ pour la plupart des chiffrements par bloc.
 
-*Figure 4 : Un chiffrement par bloc*
-
-![Figure 4 : Un chiffrement par bloc](assets/en/008.webp "Figure 4 : Un chiffrement par bloc")
+![Un message M de longueur L et une clé K entrent dans un chiffrement par blocs, qui produit un bloc M' de même longueur](assets/en/008.webp "Figure 4 : Un chiffrement par bloc")
 
 Un chiffre par bloc seul n'est pas un schéma de chiffrement. Mais il peut être utilisé avec divers **modes de fonctionnement** pour produire différents schémas de chiffrement. Un mode de fonctionnement ajoute simplement des opérations supplémentaires en dehors du chiffre par bloc.
 
+### Le mode livre de codes électronique
+
 Pour illustrer comment cela fonctionne, supposons un chiffre par bloc (**BC**) qui nécessite une chaîne d’entrée de **128 bits** et une clé privée de **128 bits**. La *Figure 5* ci-dessous montre comment ce chiffre par bloc peut être utilisé avec le **mode Electronic Code Book** (**mode ECB**) pour créer un schéma de chiffrement. (Les points de suspension à droite indiquent que ce schéma peut être répété autant de fois que nécessaire).
 
-*Figure 5 : Un chiffrement par bloc avec le mode ECB*
-
-![Figure 5 : Un chiffrement par bloc avec le mode ECB](assets/en/009.webp "Figure 5 : Un chiffrement par bloc avec le mode ECB")
+![Trois blocs de message M1, M2, M3, chiffrés séparément par le chiffrement par blocs avec la même clé K en C1, C2, C3](assets/en/009.webp "Figure 5 : Un chiffrement par bloc avec le mode ECB")
 
 Le processus de chiffrement en **mode Electronic Code Book (ECB)** avec un chiffre par bloc est le suivant. Voyez si vous pouvez diviser votre message en clair en blocs de **128 bits**. Si ce n'est pas possible, ajoutez un **padding** (remplissage) au message, de sorte que le résultat puisse être divisé en blocs de **128 bits**. Cela constitue vos données utilisées pour le processus de chiffrement.
 
@@ -1161,11 +1229,11 @@ Bien que relativement simple, un chiffrement par bloc en mode **Electronic Code 
 
 Au lieu de cela, tout schéma de chiffrement construit à partir d'un chiffre par bloc devrait être **probabiliste** : c'est-à-dire que le chiffrement de tout message $M$, ou de tout segment spécifique de $M$, devrait généralement produire un résultat différent à chaque fois. [5]
 
+### Le mode de chaînage par blocs de chiffrement
+
 Le **mode de chaînage par blocs de chiffrement** (**mode CBC**) est probablement le mode le plus courant utilisé avec un chiffre par bloc. La combinaison, si elle est bien faite, produit un schéma de chiffrement probabiliste. Un schéma illustrant ce mode de fonctionnement est présenté dans la *Figure 6* ci-dessous.
 
-*Figure 6 : Un chiffrement par bloc avec le mode CBC*
-
-![Figure 6 : Un chiffrement par bloc avec le mode CBC](assets/en/010.webp "Figure 6 : Un chiffrement par bloc avec le mode CBC")
+![Trois blocs de message chaînés : chacun est combiné par XOR avec le bloc chiffré précédent (un IV pour le premier) avant le chiffrement par blocs](assets/en/010.webp "Figure 6 : Un chiffrement par bloc avec le mode CBC")
 
 Supposons que la taille des blocs soit à nouveau de **128 bits**. Pour commencer, vous devez vous assurer que votre message en clair d’origine reçoit le **padding** nécessaire.
 
@@ -1177,11 +1245,11 @@ Cette construction est bien plus sécurisée que le mode **Electronic Code Book 
 
 En d'autres termes, votre vecteur d’initialisation doit être un nombre aléatoire ou pseudorandomisé appelé **nonce** (pour "number used once" ou "nombre utilisé une seule fois"). Si vous respectez cette pratique, alors le mode **CBC** avec un chiffre par bloc garantit que deux blocs de texte en clair identiques seront généralement chiffrés différemment chaque fois.
 
+### Le mode de rétroaction de sortie
+
 Passons maintenant au **mode de rétroaction de sortie (Output Feedback Mode - OFB Mode)**. Une illustration de ce mode est présentée dans la *Figure 7*.
 
-*Figure 7 : Un chiffrement par bloc avec le mode OFB*
-
-![Figure 7 : Un chiffrement par bloc avec le mode OFB](assets/en/011.webp "Figure 7 : Un chiffrement par bloc avec le mode OFB")
+![Un IV est chiffré encore et encore avec la clé K pour produire des blocs de flux de clé, chacun combiné par XOR avec un bloc de message pour donner C1, C2, C3](assets/en/011.webp "Figure 7 : Un chiffrement par bloc avec le mode OFB")
 
 Avec le **mode OFB**, vous sélectionnez également un vecteur d’initialisation. Mais ici, pour le premier bloc, le vecteur d’initialisation est directement inséré dans le chiffre par bloc avec votre clé. Les **128 bits** résultants sont alors traités comme un flux de clé. Ce flux de clé est ensuite combiné par une opération **XOR** avec le texte en clair pour produire le texte chiffré correspondant au bloc. Pour les blocs suivants, vous utilisez le flux de clé du bloc précédent comme entrée du chiffre par bloc, puis vous répétez les étapes.
 
@@ -1192,6 +1260,8 @@ Dans la section précédente sur les chiffres par flot, j'ai mentionné que vous
 Notez qu’à l’instar du mode **CBC**, il est important de sélectionner un **nonce pseudorandomisé ou aléatoire** comme vecteur d’initialisation chaque fois que vous utilisez un chiffre par bloc en mode **OFB**. Sinon, la même chaîne de message de **128 bits** envoyée dans des communications différentes sera chiffrée de la même manière. C'est une façon de créer un chiffrement probabiliste avec un chiffre par flot.
 
 Certains chiffres par flot utilisent uniquement une clé privée pour créer un flux de clé. Pour ces chiffres par flot, il est essentiel d'utiliser un **nonce aléatoire** pour sélectionner la clé privée pour chaque instance de communication. Sinon, les résultats du chiffrement avec ces chiffres par flot seront également déterministes, ce qui entraînera des problèmes de sécurité.
+
+### Le chiffre Rijndael
 
 Le chiffre par bloc moderne le plus populaire est le **chiffre de Rijndael**. Il a été sélectionné parmi quinze soumissions lors d'un concours organisé par le **National Institute of Standards and Technology (NIST)** entre **1997 et 2000** afin de remplacer un ancien standard de chiffrement, le **Data Encryption Standard (DES)**.
 
@@ -1207,6 +1277,8 @@ Le chiffre par bloc **AES** sera expliqué en détail dans le **Chapitre 5**.
 
 ## Dissiper la confusion
 <chapterId>121c1858-27e3-5862-b0ce-4ff2f70f9f0f</chapterId>
+
+### Pourquoi on confond chiffrements par bloc et par flot
 
 La confusion concernant la distinction entre les **chiffrements par bloc** et les **chiffrements par flot** provient du fait que certaines personnes comprennent parfois le terme **chiffrement par bloc** comme faisant spécifiquement référence à un **chiffrement par bloc utilisant un mode de chiffrement par bloc**.
 
@@ -1224,13 +1296,13 @@ Bien que vous puissiez toujours construire facilement un chiffre par flot à par
 
 Grâce à cette discussion, vous devriez maintenant comprendre la **Figure 8**. Elle fournit un aperçu des **schémas de chiffrement symétriques**. Nous utilisons trois types de schémas de chiffrement : les chiffrements par flot primitifs, les chiffrements par flot basés sur des chiffres par bloc, et les chiffrements par bloc avec un mode de chiffrement par bloc (également appelés « chiffres par bloc » dans le diagramme).
 
-*Figure 8 : Aperçu des schémas de chiffrement symétriques*
-
-![Figure 8 : Aperçu des schémas de chiffrement symétriques](assets/en/012.webp "Figure 8 : Aperçu des schémas de chiffrement symétriques")
+![Arbre : les chiffrements par blocs en haut, et trois branches : chiffrements de flux primitifs, chiffrements de flux fondés sur les blocs, chiffrements par blocs](assets/en/012.webp "Figure 8 : Aperçu des schémas de chiffrement symétriques")
 
 
 ## Codes d’authentification de message (MAC)
 <chapterId>19fa7c00-db59-56a0-9654-5350a137939d</chapterId>
+
+### Pourquoi le secret ne suffit pas
 
 Le chiffrement concerne la confidentialité. Mais la cryptographie traite également de thèmes plus larges, tels que **l’intégrité des messages**, **l’authenticité** et la **non-répudiation**. Les **codes d’authentification de message (MAC)** sont des schémas cryptographiques symétriques qui soutiennent l’authenticité et l’intégrité dans les communications.
 
@@ -1241,15 +1313,17 @@ Pourquoi serait-il nécessaire de garantir autre chose que la confidentialité d
 
 Dans ces deux cas, l’attaquant n’a peut-être aucune idée du contenu des textes chiffrés (1) et (2). Mais elle pourrait tout de même causer des dommages importants de cette manière. C’est là que les **codes d’authentification de message (MAC)** deviennent essentiels.
 
+### Qu'est-ce qu'un code d'authentification de message ?
+
 Les **codes d’authentification de message (MAC)** sont définis de manière approximative comme des **schémas cryptographiques symétriques** comprenant trois algorithmes : un **algorithme de génération de clé**, un **algorithme de génération de tag**, et un **algorithme de vérification**. Un **MAC** sécurisé garantit que les tags sont **existentiellement infalsifiables** pour tout attaquant — c’est-à-dire qu'il est impossible de créer un tag valide pour un message sans posséder la clé privée.
 
 Bob et Alice peuvent contrer la manipulation d’un message particulier en utilisant un **MAC**. Supposons pour le moment qu’ils ne se préoccupent pas de la confidentialité. Ils veulent simplement s’assurer que le message reçu par Alice provient bien de Bob et n’a pas été modifié de quelque manière que ce soit.
 
 Le processus est illustré dans la *Figure 9*. Pour utiliser un **MAC** (**Code d’Authentification de Message**), ils commencent par générer une **clé privée $K$** qui est partagée entre eux deux. Bob crée un **tag $T$** pour le message en utilisant la clé privée $K$. Il envoie ensuite le message ainsi que le tag du message à Alice. Elle peut alors vérifier que Bob a bien généré le tag en passant la clé privée, le message et le tag dans un algorithme de vérification.
 
-*Figure 9 : Vue d'ensemble des schémas de chiffrement symétrique*
+![Bob envoie le message M et une étiquette T à Alice ; tous deux détiennent la même clé K](assets/en/013.webp "Figure 9 : Un code d'authentification de message")
 
-![Figure 9 : Vue d'ensemble des schémas de chiffrement symétrique](assets/en/013.webp "Figure 9 : Vue d'ensemble des schémas de chiffrement symétrique")
+### L'infalsifiabilité existentielle
 
 En raison de l’**existentielle infalsifiabilité**, un attaquant ne peut ni modifier le message $M$, ni créer son propre message avec un tag valide. Cela reste vrai même si l’attaquant observe les tags de nombreux messages échangés entre Bob et Alice utilisant la même clé privée. Au mieux, un attaquant pourrait bloquer Alice pour l’empêcher de recevoir le message $M$ (un problème que la cryptographie ne peut pas résoudre).
 
@@ -1262,6 +1336,8 @@ Bien que j’aie distingué **l’authenticité des messages** et **l’intégri
 <chapterId>33f2ec9b-9fb4-5c61-8fb4-50836270a144</chapterId>
 
 En général, vous souhaitez garantir à la fois la **confidentialité** et l’**authenticité** dans une communication, c’est pourquoi les **schémas de chiffrement** et les **schémas de MAC** sont souvent utilisés ensemble.
+
+### Combiner chiffrement et MAC
 
 Un **schéma de chiffrement authentifié** est un schéma qui combine le chiffrement avec un MAC de manière hautement sécurisée. Spécifiquement, il doit répondre aux normes d’**existentielle infalsifiabilité** ainsi qu’à une notion très stricte de confidentialité, à savoir une résistance aux **attaques par texte chiffré choisi**. [7]
 
@@ -1279,9 +1355,9 @@ Un **schéma de chiffrement authentifié** est illustré dans la *Figure 10*. Bo
 
 Alice commence par vérifier si le tag est valide, en tenant compte du texte chiffré $C$ et de la clé $K_T$. Si le tag est valide, elle peut ensuite déchiffrer le message en utilisant la clé $K_C$. Non seulement elle est assurée d’une confidentialité robuste dans leur communication, mais elle sait aussi que le message a bien été créé par Bob.
 
-*Figure 10 : Un schéma de chiffrement authentifié*
+![Bob envoie un texte chiffré C et une étiquette T à Alice ; tous deux détiennent deux clés, KC et KT](assets/en/014.webp "Figure 10 : Un schéma de chiffrement authentifié")
 
-![Figure 10 : Un schéma de chiffrement authentifié](assets/en/014.webp "Figure 10 : Un schéma de chiffrement authentifié")
+### Des MAC à partir de fonctions de hachage
 
 **Comment sont créés les MAC ?**
 
@@ -1293,9 +1369,7 @@ Le type de tag le plus couramment produit par une fonction de hachage cryptograp
 
 Il existe un ensemble de fonctions de hachage qui peuvent être utilisées pour créer un **HMAC**. La fonction de hachage la plus couramment utilisée est **SHA-256**.
 
-*Figure 11 : HMAC*
-
-![Figure 11 : HMAC](assets/en/015.webp "Figure 11 : HMAC")
+![Deux hachages enchaînés : la clé K1 et le message joint à C passent par H pour donner T', puis la clé K2 et T' passent par H pour donner l'étiquette T](assets/en/015.webp "Figure 11 : HMAC")
 
 **Notes :**
 
@@ -1307,6 +1381,8 @@ Il existe un ensemble de fonctions de hachage qui peuvent être utilisées pour 
 <chapterId>c7f7dcd3-bbed-53ed-a43d-039da0f180c5</chapterId>
 
 Supposons que deux parties soient engagées dans une session de communication où elles échangent plusieurs messages successivement.
+
+### Les attaques sur une session de communication
 
 Un schéma de chiffrement authentifié permet au destinataire d'un message de vérifier qu'il a bien été créé par son partenaire au cours de la session de communication (à condition que la clé privée ne soit pas compromise). Cela fonctionne correctement pour un seul message. Toutefois, lorsque deux parties échangent plusieurs messages au sein d’une session de communication, un simple schéma de chiffrement authentifié tel que décrit dans la section précédente ne suffit pas à garantir une sécurité adéquate.
 
@@ -1320,17 +1396,19 @@ Même si l’attaquant n’a aucune connaissance du texte chiffré et ne peut pa
 
 Imaginons, par exemple, qu’un message spécifique entre les deux parties implique un transfert de fonds. Une attaque par rejeu pourrait entraîner un transfert supplémentaire des fonds. Un simple schéma de chiffrement authentifié ne fournit aucune défense contre de telles attaques.
 
+### Prévenir les attaques
+
 Heureusement, ces types d’attaques peuvent être efficacement contrés dans une session de communication en utilisant des **identifiants** et des **indicateurs de temps relatifs**.
 
 Les identifiants peuvent être ajoutés au message en clair avant son chiffrement. Cela permet d'empêcher les attaques par réflexion. Un indicateur de temps relatif peut, par exemple, être un numéro de séquence dans une session de communication particulière. Chaque partie ajoute un numéro de séquence à un message avant de le chiffrer, permettant au destinataire de connaître l'ordre d'envoi des messages. Cela élimine la possibilité d’attaques par réorganisation et d’attaques par rejeu. Tout message qu’un attaquant essaierait de transmettre plus tard aurait un ancien numéro de séquence, ce qui permettrait au destinataire de savoir qu’il ne doit pas traiter ce message à nouveau.
+
+### Une session sécurisée en pratique
 
 Pour illustrer comment fonctionnent les sessions de communication sécurisées, prenons à nouveau l’exemple d’Alice et Bob. Ils échangent au total quatre messages. Le schéma de chiffrement authentifié avec identifiants et numéros de séquence fonctionne comme décrit ci-dessous dans la *Figure 12*.
 
 La session de communication commence par Bob qui envoie un texte chiffré $C_{0,B}$ à Alice accompagné d’un tag de message $T_{0,B}$. Le texte chiffré contient le message, ainsi qu'un identifiant (**BOB**) et un numéro de séquence (**0**). Le tag $T_{0,B}$ est calculé sur l'ensemble du texte chiffré. Lors de leurs communications suivantes, Alice et Bob suivent ce protocole en mettant à jour les champs nécessaires.
 
-*Figure 12 : Une session de communication sécurisée*
-
-![Figure 12 : Une session de communication sécurisée](assets/en/016.webp "Figure 12 : Une session de communication sécurisée")
+![Quatre trames de message empilées, chacune faite d'un nom d'expéditeur, d'un numéro de séquence et d'un message, suivie de son étiquette](assets/en/016.webp "Figure 12 : Une session de communication sécurisée")
 
 # RC4 et AES
 <partId>a48c4a7d-0a41-523f-a4ab-1305b4430324</partId>
@@ -1342,7 +1420,7 @@ Dans ce chapitre, nous allons examiner en détail un schéma de chiffrement util
 
 ___
 
-Pour comprendre comment fonctionnent les chiffrements par flot pseudorandomisés modernes, nous allons nous concentrer sur le chiffrement par flot RC4. C'est un chiffrement par flot pseudorandomisé qui a été utilisé dans les protocoles de sécurité pour les points d'accès sans fil WEP et WAP ainsi que dans TLS. Cependant, RC4 présente de nombreuses faiblesses avérées, ce qui a entraîné son abandon progressif. En effet, l’Internet Engineering Task Force interdit désormais l’utilisation de suites RC4 par les applications clientes et serveurs dans tous les cas de TLS. Néanmoins, RC4 reste un bon exemple pour illustrer le fonctionnement d’un chiffrement par flot primitif.
+Pour comprendre comment fonctionnent les chiffrements par flot pseudorandomisés modernes, nous allons nous concentrer sur le chiffrement par flot RC4. C'est un chiffrement par flot pseudorandomisé qui a été utilisé dans les protocoles de sécurité pour les points d'accès sans fil WEP et WPA ainsi que dans TLS. Cependant, RC4 présente de nombreuses faiblesses avérées, ce qui a entraîné son abandon progressif. En effet, l’Internet Engineering Task Force interdit désormais l’utilisation de suites RC4 par les applications clientes et serveurs dans tous les cas de TLS. Néanmoins, RC4 reste un bon exemple pour illustrer le fonctionnement d’un chiffrement par flot primitif.
 
 Pour commencer, nous allons chiffrer un message en clair en utilisant une version simplifiée du chiffrement RC4. Supposons que notre message en clair soit “SOUP”. Le chiffrement avec notre version simplifiée de RC4 se déroule en quatre étapes.
 
@@ -1455,10 +1533,7 @@ De plus, je suppose que l’AES est utilisé en **mode ECB (Electronic Code Book
 
 Appelons la clé $K_0$. La construction avec les paramètres ci-dessus ressemble alors à ce qui est montré dans la *Figure 1*, où $M_i$ représente une partie du message en clair de 128 bits et $C_i$ une partie du texte chiffré de 128 bits. Un **remplissage (padding)** est ajouté au texte en clair pour le dernier bloc si celui-ci ne peut pas être divisé de manière égale par la taille de bloc.
 
-
-*Figure 1 : AES-ECB avec une clé de 128 bits*
-
-![Figure 1 : AES-ECB avec une clé de 128 bits](assets/en/017.webp "Figure 1 : AES-ECB avec une clé de 128 bits")
+![Trois blocs de message M1, M2, M3, chiffrés chacun par Rijndael avec la même clé K0 en C1, C2, C3](assets/en/017.webp "Figure 1 : AES-ECB avec une clé de 128 bits")
 
 Chaque bloc de texte de 128 bits passe par dix tours dans le schéma de chiffrement de Rijndael. Cela nécessite une clé de tour distincte pour chaque tour ($K_1$ à $K_{10}$). Ces clés sont produites pour chaque tour à partir de la clé originale de 128 bits $K_0$ en utilisant un **algorithme d'expansion de clé**. Ainsi, pour chaque bloc de texte à chiffrer, nous utiliserons la clé originale $K_0$ ainsi que dix clés de tour distinctes. Notez que ces 11 clés sont utilisées pour chaque bloc de texte en clair de 128 bits nécessitant un chiffrement.
 
@@ -1616,11 +1691,15 @@ Nous commençons notre exploration par la découverte de la cryptographie asymé
 
 ___
 
+### Un exemple : Jim's Sporting Goods
+
 Imaginons que Bob souhaite acheter un nouvel imperméable chez Jim’s Sporting Goods, un détaillant en ligne d’articles de sport qui compte des millions de clients en Amérique du Nord. Ce sera son premier achat chez eux, et il souhaite utiliser sa carte de crédit. Bob doit donc commencer par créer un compte chez Jim’s Sporting Goods, ce qui nécessite l’envoi d’informations personnelles telles que son adresse et les détails de sa carte de crédit. Il pourra alors procéder aux étapes nécessaires pour acheter l’imperméable.
 
 Bob et Jim’s Sporting Goods souhaitent que leurs communications soient sécurisées tout au long de ce processus, étant donné qu’Internet est un système de communication ouvert. Ils veulent notamment s’assurer qu’aucun attaquant potentiel ne puisse obtenir les informations relatives à la carte de crédit et à l’adresse de Bob, ni qu’il puisse répéter ses achats ou en créer de faux en son nom.
 
 Un schéma avancé de chiffrement authentifié, comme celui décrit dans le chapitre précédent, pourrait certainement rendre les communications entre Bob et Jim’s Sporting Goods sécurisées. Cependant, il existe des obstacles pratiques évidents à la mise en œuvre d’un tel schéma.
+
+### Le problème de la distribution des clés
 
 Pour illustrer ces obstacles pratiques, imaginons que nous vivions dans un monde où seuls les outils de cryptographie symétrique existent. Que pourraient alors faire Jim’s Sporting Goods et Bob pour garantir une communication sécurisée ?
 
@@ -1629,6 +1708,8 @@ Dans de telles circonstances, ils seraient confrontés à des coûts considérab
 Une possibilité serait que Jim’s Sporting Goods établisse des points d’échange de clés spéciaux, où Bob et d’autres nouveaux clients pourraient récupérer une série de clés pour une communication sécurisée. Cela entraînerait évidemment des coûts organisationnels considérables et réduirait considérablement l'efficacité avec laquelle de nouveaux clients peuvent effectuer des achats.
 
 Alternativement, Jim’s Sporting Goods pourrait envoyer à Bob une paire de clés par l’intermédiaire d’un coursier hautement fiable. Cela serait probablement plus efficace que d’organiser des lieux spécifiques d’échange de clés. Cependant, cela entraînerait toujours des coûts considérables, en particulier si de nombreux clients n’effectuent qu’un ou quelques achats seulement.
+
+### Le problème de la gestion des clés
 
 Ensuite, un schéma symétrique de chiffrement authentifié obligerait également Jim’s Sporting Goods à stocker des ensembles de clés distincts pour chacun de ses clients. Cela représenterait un défi pratique important pour des milliers de clients, et encore plus pour des millions.
 
@@ -1642,6 +1723,8 @@ Par conséquent, Jim’s Sporting Goods devrait stocker une paire de clés pour 
 - Ces clés devraient être correctement sécurisées, car elles seraient une cible privilégiée pour les pirates. Toute violation de sécurité nécessiterait de répéter des échanges de clés coûteux, que ce soit dans des lieux spécifiques d’échange de clés ou par coursier.
 - Chaque client de Jim’s Sporting Goods devrait stocker en toute sécurité une paire de clés chez lui. Des pertes et des vols se produiront, nécessitant une répétition des échanges de clés. Les clients devraient également passer par ce processus pour tous les autres magasins en ligne ou autres entités avec lesquelles ils souhaitent communiquer et effectuer des transactions sur Internet.
 
+### Un problème fondamental jusqu'aux années 1970
+
 Ces deux défis majeurs décrits ci-dessus étaient des préoccupations fondamentales jusqu’à la fin des années 1970. Ils étaient connus sous le nom de **problème de distribution des clés** et de **problème de gestion des clés**, respectivement.
 
 Ces problèmes avaient toujours existé, bien sûr, et avaient souvent provoqué de sérieux désagréments dans le passé. Par exemple, les forces militaires devaient constamment distribuer des livres contenant des clés pour des communications sécurisées au personnel sur le terrain, ce qui impliquait des coûts et des risques importants. Mais ces problèmes prenaient une ampleur croissante à mesure que le monde se dirigeait vers un modèle de communication numérique à longue distance, en particulier pour des entités non gouvernementales.
@@ -1654,6 +1737,8 @@ Alors, que s’est-il passé dans les années 1970 ? Comment est-il possible que
 ## Nouvelles directions en cryptographie
 <chapterId>7a9dd9a3-496e-5f9d-93e0-b5028a7dd0f1</chapterId>
 
+### Diffie, Hellman et Merkle
+
 Dans les années 1970, les problèmes de distribution et de gestion des clés ont attiré l'attention d'un groupe de cryptographes académiques américains : Whitfield Diffie, Martin Hellman et Ralph Merkle. Malgré un scepticisme sévère de la part de la majorité de leurs pairs, ils ont entrepris de trouver une solution à ces problèmes.
 
 Au moins une des principales motivations de leur recherche était la prévoyance selon laquelle les communications informatiques ouvertes allaient profondément transformer notre monde. Comme le notaient Diffie et Hellman en 1976 :
@@ -1661,6 +1746,8 @@ Au moins une des principales motivations de leur recherche était la prévoyance
 > Le développement de réseaux de communication contrôlés par ordinateur promet un contact sans effort et peu coûteux entre des personnes ou des ordinateurs situés à l'autre bout du monde, remplaçant la plupart des courriers et de nombreux déplacements par des télécommunications. Pour de nombreuses applications, ces contacts doivent être protégés contre l'écoute clandestine et l'injection de messages illégitimes. Actuellement, cependant, la résolution des problèmes de sécurité accuse un retard considérable par rapport aux autres domaines de la technologie des communications. *La cryptographie contemporaine est incapable de répondre aux exigences, car son utilisation imposerait des inconvénients si sévères aux utilisateurs du système qu'elle éliminerait une grande partie des avantages de la télécommunication.* [1]
 
 La persévérance de Diffie, Hellman et Merkle a fini par porter ses fruits. Leurs premiers résultats ont été publiés dans un article de Diffie et Hellman en 1976 intitulé “New Directions in Cryptography.” Ils y présentaient deux manières originales d’aborder les problèmes de distribution et de gestion des clés.
+
+### L'échange de clés Diffie-Hellman
 
 La première solution qu'ils ont proposée était un *protocole d'échange de clés à distance*, c'est-à-dire un ensemble de règles permettant l'échange d'une ou plusieurs clés symétriques via un canal de communication non sécurisé. Ce protocole est désormais connu sous le nom d’*échange de clés de [Diffie-Hellman](https://planb.academy/resources/glossary/diffiehellman)* ou *échange de clés de Diffie-Hellman-Merkle*. [2]
 
@@ -1684,6 +1771,8 @@ Bien que la version de base de l'échange de clés Diffie-Hellman présentée da
 
 Il est important de noter que l'échange de clés Diffie-Hellman n'est pas un schéma asymétrique. En toute rigueur, il appartient plutôt au domaine de la cryptographie à clé symétrique. Cependant, comme l'échange de clés Diffie-Hellman et la cryptographie asymétrique reposent sur des fonctions mathématiques à sens unique avec portes dérobées (*trapdoors*), ils sont généralement abordés ensemble.
 
+### Les schémas asymétriques
+
 La deuxième méthode proposée par Diffie et Hellman dans leur article de 1976 pour résoudre les problèmes de distribution et de gestion des clés reposait bien entendu sur la cryptographie asymétrique.
 
 Contrairement à leur présentation de l'échange de clés Diffie-Hellman, ils n'ont fourni que les grandes lignes de la manière dont des schémas cryptographiques asymétriques pouvaient être plausiblement construits. Ils n'ont pas proposé de fonction à sens unique pouvant concrètement remplir les conditions nécessaires pour assurer une sécurité raisonnable dans de tels schémas.
@@ -1699,6 +1788,8 @@ Le **problème du logarithme discret** est un problème qui survient dans les gr
 Les schémas basés sur les logarithmes discrets reposent sur deux principaux types de groupes cycliques : les groupes multiplicatifs d'entiers et les groupes constitués des points sur des [courbes elliptiques](https://planb.academy/resources/glossary/elliptic-curve). L'échange de clés Diffie-Hellman original, tel que présenté dans *New Directions in Cryptography*, fonctionne avec un groupe cyclique multiplicatif d'entiers. L'algorithme de [signature numérique](https://planb.academy/resources/glossary/digital-signature) de Bitcoin et le schéma de [signature Schnorr](https://planb.academy/resources/glossary/schnorr-protocol) introduit récemment (2021) reposent tous deux sur le problème du logarithme discret pour un groupe cyclique particulier défini sur une courbe elliptique.
 
 Ensuite, nous allons examiner une vue d'ensemble des mécanismes de confidentialité et d'authentification dans le contexte asymétrique. Cependant, avant cela, nous devons faire une brève note historique.
+
+### Les découvertes secrètes du GCHQ
 
 Il semble maintenant plausible qu'un groupe de cryptographes et de mathématiciens britanniques travaillant pour le *Government Communications Headquarters* (GCHQ) ait découvert indépendamment les concepts mentionnés ci-dessus quelques années auparavant. Ce groupe comprenait James Ellis, Clifford Cocks et Malcolm Williamson.
 
@@ -1717,15 +1808,15 @@ Selon leurs propres témoignages et celui du GCHQ, c'est James Ellis qui aurait 
 ## Chiffrement et authentification asymétriques
 <chapterId>2f6f0f03-3c3d-5025-90f0-5211139bc0cc</chapterId>
 
+### Le chiffrement asymétrique
+
 Un aperçu de la **cryptographie asymétrique** avec l'aide de Bob et Alice est présenté dans *Figure 1*.
 
 Alice commence par créer une paire de clés, composée d'une clé publique ($K_P$) et d'une clé privée ($K_S$), où le “P” dans $K_P$ signifie “publique” et le “S” dans $K_S$ signifie “secrète”. Elle distribue ensuite librement cette clé publique à d'autres utilisateurs. Nous reviendrons plus tard sur les détails de ce processus de distribution. Pour l'instant, supposons que quiconque, y compris Bob, peut obtenir en toute sécurité la clé publique $K_P$ d'Alice.
 
 À un moment ultérieur, Bob souhaite écrire un message $M$ à Alice. Comme il contient des informations sensibles, il veut que le contenu reste secret pour tout le monde sauf Alice. Ainsi, Bob commence par chiffrer son message $M$ en utilisant $K_P$. Il envoie ensuite le ciphertext résultant $C$ à Alice, qui déchiffre $C$ avec $K_S$ pour retrouver le message original $M$.
 
-*Figure 1 : Cryptographie asymétrique*
-
-![Figure 1 : Cryptographie asymétrique](assets/en/018.webp "Figure 1 : Cryptographie asymétrique")
+![Alice détient une clé privée KS et une clé publique KP ; Bob chiffre M avec KP et envoie C ; Alice le déchiffre avec KS](assets/en/018.webp "Figure 1 : Cryptographie asymétrique")
 
 Tout adversaire qui écoute la communication entre Bob et Alice peut observer $C$. Il connaît également $K_P$ et l'algorithme de chiffrement $E(\cdot)$. Cependant, cette information ne permet pas à l'attaquant de déchiffrer $C$ de manière faisable. Le déchiffrement nécessite spécifiquement $K_S$, que l'attaquant ne possède pas.
 
@@ -1739,6 +1830,8 @@ Alors que Bob est capable de verrouiller le cadenas, ni lui ni aucune autre pers
 
 Un schéma de chiffrement asymétrique est, en termes simples, une version numérique de ce processus. Le cadenas est analogue à la clé publique et la clé du cadenas est analogue à la clé privée. Cependant, comme le cadenas est numérique, il est beaucoup plus facile et moins coûteux pour Alice de le distribuer à quiconque souhaite lui envoyer des messages secrets.
 
+### Les signatures numériques
+
 Pour l'authentification dans le cadre asymétrique, nous utilisons des **signatures numériques**. Celles-ci remplissent donc la même fonction que les codes d'authentification de message (MAC) dans le cadre symétrique. Un aperçu des signatures numériques est présenté dans *Figure 2*.
 
 Bob commence par créer une paire de clés, composée de la clé publique ($K_P$) et de la clé privée ($K_S$), puis distribue sa clé publique. Lorsqu'il souhaite envoyer un message authentifié à Alice, il prend d'abord son message $M$ et sa clé privée pour créer une **signature numérique** $D$. Bob envoie ensuite son message à Alice accompagné de la signature numérique.
@@ -1747,9 +1840,7 @@ Alice insère le message, la clé publique et la signature numérique dans un **
 
 Une signature numérique est, comme son nom l'indique clairement, l'équivalent numérique d'une signature manuscrite sur des lettres, des contrats, etc. En fait, une signature numérique est généralement beaucoup plus sécurisée. Avec un certain effort, il est possible de falsifier une signature manuscrite ; un processus facilité par le fait que les signatures manuscrites ne sont souvent pas rigoureusement vérifiées. Cependant, une signature numérique sécurisée est, tout comme un code d'authentification de message sécurisé, **existentiellement infalsifiable** : c'est-à-dire qu'avec un schéma de signature numérique sécurisé, personne ne peut créer de manière faisable une signature pour un message qui passe la procédure de vérification, à moins de posséder la clé privée.
 
-*Figure 2 : Authentification asymétrique*
-
-![Figure 2 : Authentification asymétrique](assets/en/019.webp "Figure 2 : Authentification asymétrique")
+![Bob détient une clé privée KS et une clé publique KP ; il envoie le message M et une signature S faite avec KS ; Alice la vérifie avec KP](assets/en/019.webp "Figure 2 : Authentification asymétrique")
 
 Comme pour le chiffrement asymétrique, nous voyons un contraste intéressant entre les signatures numériques et les codes d'authentification de message. Pour ces derniers, l'algorithme de vérification ne peut être utilisé que par l'une des parties participant à la communication sécurisée, car il nécessite une clé privée. Dans le cadre asymétrique, cependant, n'importe qui peut vérifier une signature numérique $S$ réalisée par Bob.
 
@@ -1767,6 +1858,8 @@ Actuellement, les transactions Bitcoin incluent de manière transparente toutes 
 
 Il existe parfois une confusion entre les signatures numériques et les signatures manuscrites capturées numériquement. Dans ce dernier cas, il s'agit simplement d'une image de votre signature manuscrite collée dans un document électronique tel qu'un contrat de travail. Cependant, cela ne constitue pas une signature numérique au sens cryptographique. Une véritable signature numérique est un nombre long qui ne peut être produit qu'en étant en possession d'une clé privée.
 
+### Combiner chiffrement et signatures
+
 Tout comme dans le cadre de la cryptographie symétrique, il est également possible d'utiliser conjointement des schémas de chiffrement et d'authentification asymétriques. Des principes similaires s'appliquent. Tout d'abord, il convient d'utiliser des paires de clés privées-publiques différentes pour le chiffrement et pour la création de signatures numériques. En outre, il est recommandé de chiffrer d'abord un message avant de l'authentifier.
 
 Il est important de noter que, dans de nombreuses applications, la cryptographie asymétrique n'est pas utilisée tout au long du processus de communication. En réalité, elle est généralement employée uniquement pour **échanger des clés symétriques** entre les parties qui vont réellement communiquer.
@@ -1774,6 +1867,8 @@ Il est important de noter que, dans de nombreuses applications, la cryptographie
 C'est notamment le cas lorsque vous achetez des biens en ligne. En connaissant la clé publique du vendeur, celui-ci peut vous envoyer des messages signés numériquement que vous pouvez vérifier pour en confirmer l’authenticité. Sur cette base, vous pouvez suivre un des nombreux protocoles d'échange de clés symétriques pour communiquer de manière sécurisée.
 
 La principale raison de cette approche courante est que la cryptographie asymétrique est beaucoup moins efficace que la cryptographie symétrique pour atteindre un certain niveau de sécurité. C'est l'une des raisons pour lesquelles nous avons toujours besoin de la cryptographie symétrique en complément de la cryptographie publique. En outre, la cryptographie symétrique est beaucoup plus adaptée pour certaines applications spécifiques, comme lorsqu'un utilisateur d'ordinateur chiffre ses propres données.
+
+### Résoudre le problème de la distribution des clés
 
 Alors, comment exactement les signatures numériques et le chiffrement à clé publique résolvent-ils les problèmes de distribution et de gestion des clés ?
 
@@ -1801,6 +1896,8 @@ Les fonctions de hachage sont omniprésentes en cryptographie. Elles ne relèven
 
 Nous avons déjà rencontré les fonctions de hachage au Chapitre 4, lors de la création de codes d’authentification basés sur des hachages. Elles sont également importantes dans le contexte des signatures numériques, bien que pour une raison légèrement différente : les signatures numériques sont en effet généralement créées sur la valeur de hachage d’un message (chiffré) plutôt que sur le message (chiffré) lui-même. Dans cette section, nous allons fournir une introduction plus approfondie aux fonctions de hachage.
 
+### Qu'est-ce qu'une fonction de hachage ?
+
 Commençons par définir ce qu’est une fonction de hachage. Une **fonction de hachage** est toute fonction calculable efficacement qui prend en entrée des données de taille arbitraire et produit une sortie de longueur fixe.
 
 Une **fonction de hachage cryptographique** est simplement une fonction de hachage qui est utile pour des applications en cryptographie. La sortie d’une fonction de hachage cryptographique est généralement appelée le **hachage**, la **valeur de hachage** ou le **digest du message**.
@@ -1815,10 +1912,14 @@ Un exemple de fonction de hachage populaire est **[SHA-256](https://planb.academ
 
 Toutes les sorties sont exactement de 256 bits, écrites en format hexadécimal (chaque chiffre hexadécimal peut être représenté par quatre chiffres binaires). Ainsi, même si vous insériez l’intégralité du livre *Le Seigneur des Anneaux* de Tolkien dans la fonction SHA-256, la sortie serait toujours de 256 bits.
 
+### Propriétés des fonctions de hachage
+
 Les fonctions de hachage comme SHA-256 sont utilisées à diverses fins en cryptographie. Les propriétés requises d'une fonction de hachage dépendent du contexte d'une application particulière. Cependant, il existe deux propriétés principales généralement attendues des fonctions de hachage en cryptographie : [6]
 
 1. **Résistance aux collisions**
 2. **Masquage**
+
+### La résistance aux collisions
 
 Une fonction de hachage $H$ est dite **résistante aux collisions** s’il est impossible de trouver deux valeurs, $x$ et $y$, telles que $x \neq y$, mais $H(x) = H(y)$.
 
@@ -1838,6 +1939,8 @@ Comment exactement ce processus de vérification protège-t-il contre ces probl�
 Si vous avez scrupuleusement vérifié les clés publiques que vous avez importées, vous pouvez être raisonnablement certain que ces clés leur appartiennent réellement et n'ont pas été compromises. Étant donné que les signatures numériques sont dotées de l’**inforgeabilité existentielle**, vous savez que seuls ces contributeurs ont pu créer une signature numérique sur les hachages officiels des packages présents dans le fichier de publication.
 
 Supposons que les signatures du fichier de publication que vous avez téléchargé soient valides. Vous pouvez alors comparer la valeur de hachage que vous avez calculée localement pour l'exécutable Windows que vous avez téléchargé avec celle incluse dans le fichier de publication correctement signé. Comme vous savez que la fonction de hachage SHA-256 est résistante aux collisions, une correspondance signifie que votre exécutable est exactement le même que l'exécutable officiel.
+
+### La propriété de dissimulation
 
 Passons maintenant à la deuxième propriété courante des fonctions de hachage : le **masquage** (hiding). Une fonction de hachage $H$ est considérée comme possédant la propriété de masquage si, pour toute valeur $x$ choisie au hasard dans un ensemble très large, il est pratiquement impossible de retrouver $x$ en ne connaissant que $H(x)$.
 
@@ -1869,6 +1972,8 @@ Bien que la résistance aux collisions et le masquage soient les principales pro
 ## Le problème de la factorisation
 <chapterId>a31a66e4-52ea-539c-9953-4769ad565d7e</chapterId>
 
+### Démystifier la cryptographie asymétrique
+
 Bien que la cryptographie symétrique soit généralement assez intuitive pour la plupart des gens, ce n'est généralement pas le cas de la cryptographie asymétrique. Bien que vous soyez probablement à l'aise avec la description générale présentée dans les sections précédentes, vous vous demandez probablement ce que sont précisément les fonctions à sens unique et comment elles sont utilisées pour construire des systèmes asymétriques.
 
 Dans ce chapitre, je vais lever une partie du mystère entourant la cryptographie asymétrique, en examinant plus en détail un exemple spécifique, à savoir le système cryptographique RSA. Dans la première section, je vais introduire le problème de la factorisation sur lequel repose le problème RSA. Ensuite, j'aborderai un certain nombre de résultats clés issus de la théorie des nombres. Dans la dernière section, nous mettrons ensemble ces informations pour expliquer le problème RSA, et comment celui-ci peut être utilisé pour créer des schémas cryptographiques asymétriques.
@@ -1878,6 +1983,8 @@ Approfondir cette discussion n'est pas une tâche facile. Cela nécessite l'intr
 Commençons donc par examiner le problème de la factorisation.
 
 ___
+
+### La factorisation en nombres premiers
 
 Chaque fois que vous multipliez deux nombres, disons $a$ et $b$, nous appelons ces nombres $a$ et $b$ des **facteurs**, et le résultat le **produit**. Tenter d'écrire un nombre $N$ comme la multiplication de deux ou plusieurs facteurs est appelé **factorisation** ou **décomposition en facteurs premiers**. [1] Tout problème nécessitant cela peut être appelé un **problème de factorisation**.
 
@@ -1900,6 +2007,8 @@ Prenons par exemple l'entier 84. Vous pouvez voir ci-dessous le processus pour d
 * Facteur premier = 3 : reste = 7 	($84 = 2 \cdot 2 \cdot 3 \cdot 7$)  
 * Comme 7 est un nombre premier, le résultat est $2 \cdot 2 \cdot 3 \cdot 7$, ou $2^2 \cdot 3 \cdot 7$.
 
+### Factoriser de grands entiers
+
 Supposons maintenant que $N$ soit très grand. Quelle serait la difficulté de réduire $N$ en ses facteurs premiers ?
 
 Cela dépend vraiment de $N$. Supposons, par exemple, que $N$ soit égal à 50 450 400. Bien que ce nombre semble intimidant, les calculs ne sont pas si compliqués et peuvent facilement être effectués à la main. Comme ci-dessus, vous commencez simplement par 2 et continuez. Vous trouverez ci-dessous le résultat de ce processus de manière similaire à l'exemple précédent.
@@ -1919,6 +2028,8 @@ Cela dépend vraiment de $N$. Supposons, par exemple, que $N$ soit égal à 50 4
 * Comme 13 est un nombre premier, le résultat est $2^5 \cdot 3^2 \cdot 5^2 \cdot 7^2 \cdot 11 \cdot 13$.
 
 Réaliser cette décomposition en facteurs premiers à la main prend un certain temps. Un ordinateur, bien sûr, pourrait effectuer tous ces calculs en une fraction de seconde. En fait, un ordinateur peut fréquemment factoriser des entiers extrêmement grands en une fraction de seconde.
+
+### Une instance difficile de factorisation
 
 Il existe cependant certaines exceptions. Supposons que nous sélectionnions d'abord aléatoirement deux nombres premiers très grands. Il est courant de les désigner par $p$ et $q$, et j'adopterai cette convention ici.
 
@@ -2082,6 +2193,8 @@ Nous disposons maintenant de tous les résultats issus de la théorie des nombre
 ## Le système cryptographique RSA
 <chapterId>0253c2f7-b8a4-5d0e-bd60-812ed6b6c7a9</chapterId>
 
+### Le problème RSA
+
 Nous sommes maintenant prêts à énoncer le problème RSA. Supposons que vous créez un ensemble de variables composé de $p$, $q$, $N$, $\phi(N)$, $e$, $d$, et $y$. Appelons cet ensemble $\Pi$. Il est créé comme suit :
 
 1. Générez deux nombres premiers aléatoires $p$ et $q$ de taille égale et calculez leur produit $N$.
@@ -2105,6 +2218,8 @@ Enfin, l'ordre pourrait être calculé indirectement à partir des facteurs prem
 En toute rigueur, même si le problème de factorisation dans un problème RSA est difficile, nous ne pouvons pas prouver que le problème RSA lui-même est difficile. Il peut en effet exister d'autres méthodes pour résoudre le problème RSA que par la factorisation. Cependant, il est généralement admis et supposé que si le problème de factorisation dans le problème RSA est difficile, alors le problème RSA lui-même l'est aussi.
 
 Si le problème RSA est effectivement difficile, alors il produit une fonction à sens unique avec une porte dérobée. La fonction ici est $f(g) = g^e \mod N$. Avec la connaissance de $f(g)$, n'importe qui pourrait facilement calculer une valeur $y$ pour une valeur particulière $g = x$. Cependant, il est pratiquement impossible de calculer une valeur particulière $x$ simplement en connaissant la valeur $y$ et la fonction $f(g)$. L'exception est lorsque vous disposez d'une information $d$, la porte dérobée. Dans ce cas, vous pouvez simplement calculer $y^d$ pour obtenir $x$.
+
+### Un exemple du problème RSA
 
 Voyons un exemple spécifique pour illustrer le problème RSA. Je ne peux pas sélectionner un problème RSA qui serait considéré comme difficile dans les conditions décrites ci-dessus, car les nombres seraient trop volumineux. Cet exemple est donc simplement destiné à illustrer comment fonctionne généralement le problème RSA.
 
@@ -2133,6 +2248,8 @@ $x = y^7 \mod 403 = 349^7 \mod 403 = 630,634,881,591,804,949 \mod 403 = 2 \mod 4
 Le problème est que vous n'avez pas reçu l'information que $d = 7$. Vous pourriez bien sûr calculer $d$ à partir du fait que $103 \cdot d = 1 \mod 360$. Le problème est que vous ne disposez pas non plus de l'information que l'ordre de $N = 360$. Enfin, vous pourriez aussi calculer l'ordre de 403 en déterminant le produit : $(p - 1) \cdot (q - 1)$. Mais on ne vous a pas dit que $p = 13$ et $q = 31$.
 
 Bien entendu, un ordinateur pourrait encore résoudre facilement le problème RSA pour cet exemple, car les nombres premiers impliqués ne sont pas grands. Mais lorsque les nombres premiers deviennent très grands, cela devient une tâche pratiquement impossible.
+
+### Du problème RSA aux schémas cryptographiques
 
 Nous avons maintenant présenté le problème RSA, un ensemble de conditions sous lesquelles il est difficile, ainsi que les mathématiques sous-jacentes. Comment cela aide-t-il concrètement à la cryptographie asymétrique ? Plus précisément, comment pouvons-nous transformer la difficulté du problème RSA dans certaines conditions en un schéma de chiffrement ou un schéma de signature numérique ?
 

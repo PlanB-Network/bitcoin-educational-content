@@ -362,7 +362,7 @@ Cependant, dans un tel scénario, nous ne tenons pas compte de l'inflation. Lors
 
 En supposant que nos revenus et notre potentiel d'économie restent les mêmes, après trois ans d'inflation de 10 %, la voiture coûterait maintenant 19 965 $. Nous sommes maintenant à 4 965 $ de moins, et au moment où nous économisons pendant une autre année et avons finalement les 19 965 $, elle coûte maintenant 21 961 $. La voiture devient rapidement de plus en plus hors de portée.
 
-Tout compte fait, en l'absence d'inflation, il faudrait trois ans pour économiser en vue d'acheter une voiture à 15 000 $ si nous sommes capables d'économiser 5 000 $ par an. Cependant, avec une inflation à 10 %, nous devons maintenant économiser pendant 4,5 ans. Cela représente 50 % de temps en plus ! 1,5 an de notre vie que nous ne récupérerons pas.
+Tout compte fait, en l'absence d'inflation, il faudrait trois ans pour économiser en vue d'acheter une voiture à 15 000 $ si nous sommes capables d'économiser 5 000 $ par an. Cependant, avec une inflation à 10 %, nous devons maintenant économiser pendant 4,7 ans. Cela représente environ 56 % de temps en plus ! 1,7 an de notre vie que nous ne récupérerons pas.
 
 Si notre salaire n'augmente pas avec l'inflation, nous gagnons moins d'argent au fil du temps. C'est parce que le coût de la vie augmente, mais notre salaire reste le même. Cela conduit à une diminution de notre pouvoir d'achat, rendant plus difficile de maintenir le même niveau de vie qu'auparavant.
 
@@ -380,7 +380,7 @@ Cependant, cette suppression des taux d'intérêt a un coût : elle rend le capi
 
 Cet acte d'équilibre ne se déroule pas tout à fait comme prévu…
 
-![image](assets/en/001.webp)
+![Graphique, 1972 à 2022 : les dettes fédérale, des ménages et des entreprises américaines croissent bien plus vite que le PIB, la dette fédérale le plus fortement depuis 2008.](assets/en/001.webp)
 
 Figure [Dette vs PIB](https://www.longtermtrends.net/us-debt-to-gdp/)
 
@@ -434,7 +434,7 @@ Figure: Performance par Classe d'Actifs ([Actions](https://finance.yahoo.com/quo
 
 Avec ce retard des salaires par rapport aux prix des actifs, nous avons assisté à l'un des plus grands transferts de richesse de la classe inférieure vers la classe supérieure dans l'histoire récente.
 
-![image](assets/en/002.webp)
+![Graphique FRED, 1990 à 2020 : la part du patrimoine net américain détenue par le top 1 % passe d’environ 23 % à 31 % et dépasse celle des 50e–90e centiles, en baisse.](assets/en/002.webp)
 
 Figure: Part de la [Valeur Nette](https://fred.stlouisfed.org/series/WFRBSN40188#0.) Totale
 
@@ -516,7 +516,7 @@ Aujourd'hui, les idées visionnaires des Cypherpunks continuent de façonner l'�
 Parmi les autres Cypherpunks notables figurent :
 
 - **Timothy May :** Membre fondateur de la liste de diffusion des Cypherpunks et a écrit abondamment sur la cryptographie et la vie privée tout au long des années 90 et au début des années 2000. Ses écrits ont jeté les bases des discussions sur la vie privée numérique et les systèmes de paiement électronique.
-- **Eric Hughes :** Un autre membre fondateur des Cypherpunks et co-auteur de "A Cypherpunk's Manifesto", qui soulignait l'importance de la vie privée et de l'anonymat à l'ère numérique.
+- **Eric Hughes :** Un autre membre fondateur des Cypherpunks et auteur de "A Cypherpunk's Manifesto", qui soulignait l'importance de la vie privée et de l'anonymat à l'ère numérique.
 - **Whitfield Diffie et Martin Hellman :** Ont développé le concept de cryptographie à [clé publique](https://planb.academy/resources/glossary/public-key), révolutionnant la communication sécurisée sur internet.
 - **Julian Assange :** Fondateur de WikiLeaks, qui publie des informations classifiées et sensibles pour promouvoir la transparence et la responsabilité.
 - **Bram Cohen :** Créateur de BitTorrent, un protocole de partage de fichiers en [pair-à-pair](https://planb.academy/resources/glossary/peertopeer-p2p) qui a décentralisé la distribution de contenu et permis des téléchargements plus rapides.
@@ -528,7 +528,7 @@ Parmi les autres Cypherpunks notables figurent :
 
 Au début des années 1980, David Chaum a révolutionné le monde des monnaies numériques avec son travail novateur sur les "[signatures aveugles](https://planb.academy/resources/glossary/blind-signature)". Cela a permis de signer cryptographiquement un message sans en connaître le contenu, assurant la confidentialité et la sécurité dans les transactions numériques. En 1982, David Chaum a conceptualisé [Ecash](https://planb.academy/resources/glossary/ecash-david-chaum), un système de monnaie électronique anonyme utilisant la cryptographie, qui a été plus tard mis en œuvre par sa société Digicash.
 
-Bien que Digicash ait été utilisé comme système de micropaiement dans une banque américaine de 1995 à 1998, Chaum a finalement déposé le bilan. Cela dit, ses idées innovantes ont inspiré d'autres à explorer les monnaies numériques, ouvrant la voie au développement de cryptomonnaies modernes, telles que Bitcoin.
+Bien que Digicash ait été utilisé comme système de micropaiement dans une banque américaine de 1995 à 1998, la société a finalement déposé le bilan. Cela dit, ses idées innovantes ont inspiré d'autres à explorer les monnaies numériques, ouvrant la voie au développement de cryptomonnaies modernes, telles que Bitcoin.
 
 #### E-gold
 
@@ -552,7 +552,7 @@ Satoshi Nakamoto a émergé sur internet en 2008 avec une idée révolutionnaire
 
 Cependant, après deux ans de travail sur le projet, Satoshi a disparu sans laisser de traces, avec [sa dernière communication crédible](https://plan99.net/~mike/satoshi-emails/thread5.html) le 23 avril 2011, où il déclarait qu'il était "passé à d'autres choses".
 
-La disparition mystérieuse de Satoshi Nakamoto a conduit à diverses théories sur son sort. Certains spéculent qu'il estimait avoir accompli ce qu'il s'était fixé, tandis que d'autres croient qu'il était mal à l'aise avec l'attention que Bitcoin attirait. En décembre [2010](https://www.forbes.com/sites/andygreenberg/2010/12/07/visa-mastercard-move-to-choke-wikileaks/?sh=614d78052cad), lorsque WikiLeaks a été banni de l'utilisation des méthodes de paiement traditionnelles, il s'est tourné vers Bitcoin pour son financement. Les préoccupations de Satoshi concernant l'attention accrue sur Bitcoin et les ramifications légales potentielles de la création d'une monnaie utilisée pour interférer avec les intérêts géopolitiques des États-Unis peuvent l'avoir incité à se retirer. Alternativement, il pourrait avoir déplacé son attention vers d'autres projets, pourrait encore contribuer à Bitcoin sous d'autres noms, ou même être décédé.
+La disparition mystérieuse de Satoshi Nakamoto a conduit à diverses théories sur son sort. Certains spéculent qu'il estimait avoir accompli ce qu'il s'était fixé, tandis que d'autres croient qu'il était mal à l'aise avec l'attention que Bitcoin attirait. En décembre [2010](https://www.forbes.com/sites/andygreenberg/2010/12/07/visa-mastercard-move-to-choke-wikileaks/?sh=614d78052cad), lorsque WikiLeaks a été banni de l'utilisation des méthodes de paiement traditionnelles, il s'est ensuite tourné vers Bitcoin pour son financement. Les préoccupations de Satoshi concernant l'attention accrue sur Bitcoin et les ramifications légales potentielles de la création d'une monnaie utilisée pour interférer avec les intérêts géopolitiques des États-Unis peuvent l'avoir incité à se retirer. Alternativement, il pourrait avoir déplacé son attention vers d'autres projets, pourrait encore contribuer à Bitcoin sous d'autres noms, ou même être décédé.
 
 Bien que nous ne puissions pas savoir qui est Satoshi, nous avons une image plus claire de ses intentions derrière Bitcoin. Il a créé Bitcoin en réponse à la crise financière mondiale de 2008 et à la méfiance résultante envers les systèmes bancaires traditionnels et les monnaies contrôlées par le gouvernement.
 
@@ -829,7 +829,7 @@ Il existe également d'innombrables autres solutions de portefeuilles de garde d
 
 Les portefeuilles non-custodiaux sont un type de portefeuille Bitcoin où vous êtes le seul gardien de vos fonds, ce qui signifie que vous avez un contrôle total sur vos [clés privées](https://planb.academy/resources/glossary/private-key). Les clés privées sont comme un mot de passe pour votre portefeuille et sont utilisées pour signer et autoriser les transactions. Sans elles, vous ne pouvez pas accéder ou transférer votre bitcoin.
 
-Les portefeuilles non-custodiaux offrent un niveau de sécurité et de confidentialité supérieur aux portefeuilles de garde puisque vous êtes le seul responsable de la sécurité de vos fonds. Des exemples de portefeuilles non-custodiaux incluent des [portefeuilles matériels](https://planb.academy/resources/glossary/hardware-wallet) comme [Coldcard](https://store.coinkite.com/store/coldcard) et [Trezor](https://trezor.io/), qui sont des dispositifs physiques qui stockent vos clés privées hors ligne et fournissent une couche supplémentaire de sécurité. D'autres portefeuilles non-custodiaux populaires sont des portefeuilles logiciels comme [Sparrow](https://sparrowwallet.com/), [Electrum](https://electrum.org/#home), et [Blockstream Green](https://blockstream.com/green/), qui peuvent être téléchargés et installés sur votre ordinateur ou appareil mobile.
+Les portefeuilles non-custodiaux offrent un niveau de sécurité et de confidentialité supérieur aux portefeuilles de garde puisque vous êtes le seul responsable de la sécurité de vos fonds. Des exemples de portefeuilles non-custodiaux incluent des [portefeuilles matériels](https://planb.academy/resources/glossary/hardware-wallet) comme [BitBox02](https://planb.academy/tutorials/wallet/hardware/bitbox02-6af8940f-e19b-4008-8c83-81017032608c), [Ledger](https://planb.academy/tutorials/wallet/hardware/ledger-nano-s-plus-75043cb3-2e8e-43e8-862d-ca243b8215a4), [Trezor](https://trezor.io/) ou [Passport](https://planb.academy/tutorials/wallet/hardware/passport-74e53858-3fa2-43f9-b866-573297546236), qui sont des dispositifs physiques qui stockent vos clés privées hors ligne et fournissent une couche supplémentaire de sécurité. D'autres portefeuilles non-custodiaux populaires sont des portefeuilles logiciels comme [Sparrow](https://sparrowwallet.com/), [Electrum](https://electrum.org/#home), qui peuvent être téléchargés et installés sur votre ordinateur, ou [Phoenix](https://planb.academy/tutorials/wallet/mobile/phoenix-0f681345-abff-4bdc-819c-4ae800129cdf) sur votre appareil mobile.
 
 *Bien que nous ne puissions recommander un portefeuille spécifique, nous vous conseillons vivement de prendre le contrôle de votre bitcoin par l'auto-garde ou la garde collaborative, ce qui implique de sélectionner un portefeuille qui répond à vos besoins et préférences. Il est essentiel de mener une recherche approfondie avant de décider d'un portefeuille pour s'assurer qu'il correspond à vos exigences de sécurité et d'utilisabilité.*
 
@@ -896,6 +896,8 @@ Maintenant que vous avez parcouru le Module "Un examen de la manière dont nous 
 
 <chapterId>427a72b5-8af7-503e-bc45-bb8b95483993</chapterId>
 
+### L'argent à l'ère numérique
+
 Comme discuté précédemment, l'argent a été une partie essentielle de l'humanité pendant des milliers d'années. Il nous a aidés à acheter des biens et des services, nous a permis de commercer les uns avec les autres et nous a assistés dans la conservation de la richesse.
 
 Mais à mesure que la société a évolué, notre relation avec l'argent a changé. Des pièces aux billets de banque et des comptes bancaires numériques à Bitcoin, notre argent a dû suivre le rythme du temps.
@@ -906,19 +908,23 @@ Au cours des dernières décennies, internet a révolutionné la manière dont n
 
 Il est facile de négliger ces faits jusqu'à ce que vous commenciez à faire les calculs.
 
+### Les limites du système bancaire
+
 Premièrement, [un quart](https://www.worldbank.org/en/publication/globalfindex) des individus à l'échelle mondiale sont considérés comme non bancarisés. Cela signifie qu'il y a bien plus d'un milliard d'individus qui ne peuvent pas effectuer de transactions numériquement, encore moins épargner de manière sécurisée.
 
 Et deuxièmement, considérant qu'il y a 8760 heures dans une année et que la banque moyenne n'opère que de 10h à 17h du lundi au samedi et est fermée les dimanches et jours fériés, la banque moyenne n'est ouverte que pour un maigre 2100 heures par an. Cela représente seulement 24% du temps !
 
 Ainsi, en dehors des milliards de personnes incapables d'accéder aux services bancaires et aux services bancaires en ligne qui ne nécessitent pas d'assistance, accéder à l'argent de manière efficace et rapide reste un défi pour beaucoup.
 
-Pour aggraver les choses, à moins que nous ne recourions au liquide, tous nos fonds sont soumis aux contraintes de la banque traditionnelle. Cela présente un risque significatif si notre gouvernement impose une réforme bancaire oppressante, comme cela a été vu lors de la faillite du gouvernement grec en 2015.
+Pour aggraver les choses, à moins que nous ne recourions au liquide, tous nos fonds sont soumis aux contraintes de la banque traditionnelle. Cela présente un risque significatif si notre gouvernement impose une réforme bancaire oppressante, comme cela a été vu lors du contrôle des capitaux imposé par le gouvernement grec en 2015.
 
 Pendant cette crise, les banques étaient fermées, les retraits aux distributeurs automatiques étaient limités à seulement 67 $ par jour, et après tout cela, le gouvernement a encore retiré une [partie](https://cointelegraph.com/news/greek-banks-plan-for-bail-in-withdrawals-from-consumer-deposits) significative des dépôts bancaires des individus pour financer leur irresponsabilité fiscale.
 
 Bien que le liquide puisse offrir une solution de contournement à une telle crise, se reposer sur la monnaie physique dans un monde où les transactions numériques sont une nécessité n'est pas une solution viable à long terme.
 
 Cela soulève la question : Étant donné les frictions avec la banque traditionnelle et que la volatilité à court terme du bitcoin peut être vue comme un obstacle pour ceux ayant des économies minimales, comment pouvons-nous effectuer des transactions sécurisées à l'ère numérique sans faire face à ces risques et limitations ?
+
+### Pour une monnaie numérique stable
 
 Nous avons besoin d'une monnaie liée à quelque chose de valeur relative, nativement numérique et disponible chaque fois que nous en avons besoin, indépendamment de l'heure ou du jour de la semaine.
 
@@ -962,6 +968,8 @@ _**Note latérale :** Ne vous inquiétez pas si certains de ces termes ne sont p
 
 <chapterId>174e2cab-ef14-5e14-99c8-8457b6fc5fee</chapterId>
 
+### De bitUSD à l'USDt
+
 Les stablecoins sont devenus un sujet populaire dans le monde des cryptomonnaies, offrant une alternative moins volatile à court terme par rapport à des cryptomonnaies comme Bitcoin. Comme détaillé dans l'introduction de ce module, les stablecoins sont des actifs numériques qui sont adossés à un actif stable comme la monnaie fiduciaire ou les métaux précieux, conçus pour maintenir une valeur stable. Explorons donc l'histoire des stablecoins et examinons de plus près certains des premiers stablecoins, y compris l'USDt de Tether, le stablecoin le plus connu et le plus utilisé.
 
 _**Le saviez-vous ?** Au moment de la rédaction, l'USDt de Tether affiche un volume de transactions quotidien moyen de 20 milliards de dollars. Cela dépasse le volume quotidien récent de Bitcoin de 15 milliards de dollars. De plus, l'USDt occupe la troisième position pour la plus grande capitalisation boursière derrière Bitcoin et Ethereum._
@@ -974,9 +982,11 @@ Malgré ces premières tentatives, ce n'est qu'avec le lancement de l'USDt de Te
 
 Initialement, Tether était principalement utilisé par les traders pour transférer des fonds entre les bourses sans avoir besoin de les convertir en monnaie fiduciaire. Cependant, à mesure que de plus en plus de personnes ont commencé à utiliser Tether, il a gagné sa propre dynamique et popularité. Aujourd'hui, Tether est le stablecoin le plus utilisé au monde, traitant plus de 30 milliards de dollars par jour. Pour mettre ce chiffre en perspective, [MasterCard](https://www.cardrates.com/advice/number-of-credit-card-transactions-per-day-year/#:~:text=4%20billion%20transactions%20were%20processed,a%20Japanese%20credit%20card%20company) et [Visa](https://blog.unibulmerchantservices.com/processing-24000-visa-transactions-per-second-how-its-done/#:~:text=VisaNet%2C%20the%20card%20network's%20payment,24%2C000%20Visa%20transactions%20per%20second.) traitent, en [moyenne](https://www.statista.com/statistics/279249/purchase-transactions-on-general-purpose-cards-worldwide/), 8,1 milliards de dollars et 12 milliards de dollars par jour, respectivement. Essentiellement, 50% plus de dollars américains sont transigés quotidiennement sur USDt que par Visa et Mastercard combinés.
 
+### Controverses et résilience
+
 Malgré son utilisation répandue, Tether n'a pas été à l'abri des controverses. En 2017, Tether et BitFinex, tous deux détenus par iFinex Inc, ont été accusés d'augmenter artificiellement le prix du bitcoin. Ces accusations étaient liées à l'allégation selon laquelle Tether et BitFinex émettaient de nouveaux jetons d'USDt sans avoir le montant correspondant de dollars américains pour les soutenir. Cela augmenterait l'offre d'USDt, qui à son tour était prétendument utilisé pour gonfler artificiellement le prix du bitcoin.
 
-Tether a constamment nié de telles allégations. En fait, un audit indépendant réalisé en 2017 n'a trouvé aucune preuve de tentatives de manipulation des prix. De plus, considérez ceci : si Bitfinex avait l'intention de créer des USD apparemment de nulle part pour augmenter artificiellement la valeur du bitcoin et gonfler sa propre valeur, ne serait-il pas plus simple de le faire de manière privée et déniable au sein de ses propres comptes internes en USD, rendant la détection plus difficile par rapport à l'exécution de telles actions sur un grand livre public comme USDt ?
+Tether a constamment nié de telles allégations. En fait, une revue indépendante de ses soldes bancaires a été réalisée en 2017, sans toutefois examiner la manipulation des prix. De plus, considérez ceci : si Bitfinex avait l'intention de créer des USD apparemment de nulle part pour augmenter artificiellement la valeur du bitcoin et gonfler sa propre valeur, ne serait-il pas plus simple de le faire de manière privée et déniable au sein de ses propres comptes internes en USD, rendant la détection plus difficile par rapport à l'exécution de telles actions sur un grand livre public comme USDt ?
 
 Cependant, les critiques continuent de se demander si Tether dispose de suffisamment de dollars américains pour soutenir tous les USDt en circulation. Pour répondre à ces préoccupations et augmenter la transparence, Tether publie désormais des rapports de réserve trimestriels réalisés par le cabinet comptable international BDO. Ces rapports fournissent des informations détaillées sur les réserves de Tether. Bien que certains aient encore des doutes sur les pratiques de réserve de Tether, les efforts de l'entreprise pour améliorer la transparence ont aidé à construire la confiance avec ses utilisateurs et la communauté des cryptomonnaies plus largement.
 
@@ -1079,6 +1089,8 @@ Bien que les stablecoins soient souvent considérés comme sûrs en raison de le
 
 <chapterId>a6806b45-b92e-5791-8f5f-804098a522b2</chapterId>
 
+### L'histoire d'Adanna
+
 Rencontrez Adanna, une jeune femme vivant dans un village rural africain où le Franc CFA, qui a perdu un stupéfiant [99,5 %](https://bitcoinmagazine.com/culture/bitcoin-a-currency-of-decolonization) de son pouvoir d'achat au cours des 70 dernières années, est la seule monnaie disponible—rendant l'épargne, une impossibilité.
 
 Adanna a toujours été intriguée par l'idée de contrôler son argent, mais cela est resté un rêve impossible jusqu'à récemment. La monnaie qu'elle utilise est supervisée par des individus qui ont montré qu'ils n'avaient pas à cœur les meilleurs intérêts de leur peuple, et sa localisation rurale limite son accès aux services bancaires. Par conséquent, Adanna n'a d'autre choix que de compter sur l'argent physique, la laissant vulnérable au vol et à la perte en plus de la détérioration de son pouvoir d'achat.
@@ -1090,6 +1102,8 @@ Un jour, un ami lui a présenté Bitcoin et USDt, ces nouvelles monnaies numéri
 C'est une révolution pour Adanna. Avec la capacité de stocker et d'accéder en toute sécurité à ses fonds, elle n'a plus à s'inquiéter des risques associés au transport d'espèces ou à la dévaluation excessive de la monnaie. Et plus important encore, elle peut maintenant effectuer des achats en ligne et envoyer de l'argent à des membres de sa famille dans d'autres parties de l'Afrique sans avoir à faire face aux tracas des banques traditionnelles.
 
 Au fur et à mesure qu'elle continue d'explorer les possibilités offertes par l'USDt, Adanna réalise que cette technologie peut potentiellement transformer la vie des personnes dans des situations similaires. Avec l'USDt, tout le monde a accès à la liberté et à la sécurité financières qui ont été principalement hors de portée pour tant de personnes.
+
+### Les principaux avantages des stablecoins
 
 Voici deux des nombreux avantages associés aux stablecoins, comme l'USDt :
 
@@ -1134,11 +1148,9 @@ Examinons comment les offres de stablecoin de Tether apportent de la stabilité 
 
 Comme l'histoire d'Adanna l'a démontré, l'inflation est une réalité douloureuse pour d'innombrables individus dans le monde entier, en particulier ceux résidant dans des nations aux économies instables. Cependant, alors que l'inflation significative était autrefois uniquement un problème dans les nations en développement, au cours des deux dernières années, les taux d'inflation ont doublé dans [37 sur 44](https://www.weforum.org/agenda/2022/06/inflation-stats-usa-and-world/) économies avancées. Cela signifie qu'en octobre 2022, [81](https://www.visualcapitalist.com/mapped-which-countries-have-the-highest-inflation/) pays signalent désormais une inflation à deux chiffres. C'est presque la moitié de tous les pays rapportant l'inflation !
 
-Pour illustrer l'effet d'une inflation à deux chiffres, un taux d'inflation de 10 %, comme celui vécu par l'Europe en octobre 2022, signifierait une perte de pouvoir d'achat de 61,5 % sur dix ans.
+Pour illustrer l'effet d'une inflation à deux chiffres, un taux d'inflation de 10 %, proche des 10,6 % vécus par la zone euro en octobre 2022, signifierait une perte de pouvoir d'achat de 61,5 % sur dix ans.
 
-![image](assets/en/003.webp)
-
-_**Figure :** Effet de l'Inflation sur le [Pouvoir d'Achat](https://anilsaidso.gumroad.com/)_
+![Schéma : plus le taux d’inflation est élevé, 2 %, 5 % ou 10 % par an, plus le pouvoir d’achat chute vite au fil des années.](assets/en/003.webp "Figure : Effet de l'Inflation sur le Pouvoir d'Achat")
 
 L'inflation ne laisse pas seulement des millions de personnes en difficulté pour suivre l'augmentation des coûts des biens et services quotidiens, mais elle érode également leur pouvoir d'achat, rendant de plus en plus difficile d'économiser de l'argent pour l'avenir. De plus, elle touche souvent les plus vulnérables le plus durement, y compris les familles à faible revenu, les retraités à revenu fixe et les individus avec un accès limité aux services financiers.
 
@@ -1322,7 +1334,7 @@ Deuxièmement, Bitcoin est construit sur le consensus, ce qui signifie que peu i
 
 Enfin, bien qu'il existe des milliers d'autres cryptomonnaies offrant différents avantages, Bitcoin ne cherche pas à être tout pour tout le monde. Au lieu de cela, il essaie de faire une chose incroyablement bien : être une monnaie décentralisée, sans confiance et sans permission. Et... il fait cela mieux que quiconque, comme en témoigne sa capitalisation boursière, qui est multiple de celle de n'importe quelle autre cryptomonnaie.
 
-Cependant, il convient de noter que le paysage de la "cryptomonnaie" est souvent rempli de mots à la mode, dont beaucoup sont enracinés dans des idées proposées, testées et par la suite abandonnées par les cryptographes OG et les développeurs de Bitcoin. Une série d'exemples souligne cette tendance : La technologie zero-knowledge (ZK) maintenant très médiatisée trouve son origine dans les discussions de Satoshi lui-même en 2010 et de Gregory Maxwell en 2013. Des concepts comme les transactions confidentielles (CT) et bulletproof, désormais intégraux à Monero et Grin, ont été élaborés et réalisés sur deux sidechains de Bitcoin, Elements et Liquid. La notion de "tressage" — entrelacer ou lier plusieurs chaînes de blocs ensemble pour atteindre certains avantages ou fonctionnalités — a été initialement proposée par les développeurs de Bitcoin comme une solution potentielle à certains défis de scalabilité et d'interopérabilité et est maintenant employée par Kaspa, Byteball, Nano et Hedera. L'origine de nombreuses innovations "NFT" remonte aux efforts pionniers de Bitcoin en 2013/14/15. Même le "Proof of Stake" (Preuve d'enjeu) largement commercialisé, qui a gagné en notoriété grâce à Peercoin, Bitshares, NXT et Ethereum, est un concept ravivé dérivé du deuxième protocole b-money de Wei Dai, conçu à l'origine en 1998 — bien que Satoshi l'ait finalement rejeté, préférant le Proof of Work (Preuve de travail). Bien qu'il ne soit pas nécessaire de se plonger dans chaque détail, il est évident que l'"innovation" sous-jacente à de nombreuses monnaies alternatives trouve ses racines dans l'évolution de Bitcoin lui-même.
+Cependant, il convient de noter que le paysage de la "cryptomonnaie" est souvent rempli de mots à la mode, dont beaucoup sont enracinés dans des idées proposées, testées et par la suite abandonnées par les cryptographes OG et les développeurs de Bitcoin. Une série d'exemples souligne cette tendance : La technologie zero-knowledge (ZK) maintenant très médiatisée était déjà discutée dans les cercles Bitcoin par Satoshi lui-même en 2010 et par Gregory Maxwell en 2013. Des concepts comme les transactions confidentielles (CT) et bulletproof, désormais intégraux à Monero et Grin, ont été élaborés et réalisés sur deux sidechains de Bitcoin, Elements et Liquid. La notion de "tressage" — entrelacer ou lier plusieurs chaînes de blocs ensemble pour atteindre certains avantages ou fonctionnalités — a été initialement proposée par les développeurs de Bitcoin comme une solution potentielle à certains défis de scalabilité et d'interopérabilité et est maintenant employée par Kaspa, Byteball, Nano et Hedera. L'origine de nombreuses innovations "NFT" remonte aux efforts pionniers de Bitcoin en 2013/14/15. Même le "Proof of Stake" (Preuve d'enjeu) largement commercialisé, qui a gagné en notoriété grâce à Peercoin, Bitshares, NXT et Ethereum, est un concept ravivé dérivé du deuxième protocole b-money de Wei Dai, conçu à l'origine en 1998 — bien que Satoshi l'ait finalement rejeté, préférant le Proof of Work (Preuve de travail). Bien qu'il ne soit pas nécessaire de se plonger dans chaque détail, il est évident que l'"innovation" sous-jacente à de nombreuses monnaies alternatives trouve ses racines dans l'évolution de Bitcoin lui-même.
 
 Par conséquent, une fois de plus, l'argument selon lequel Bitcoin est obsolète est infondé. Il peut ne pas être parfait pour tout le monde, mais il continue d'évoluer et de s'améliorer.
 
@@ -1415,9 +1427,7 @@ Cependant, désormais, les producteurs d'énergie ont un moyen de capitaliser su
 
 Enfin, les mineurs de Bitcoin sont motivés à rechercher des sources d'énergie bon marché puisque leurs profits dépendent du coût de l'énergie. Par conséquent, ils recherchent activement de l'énergie excédentaire ou d'autres formes d'énergie qui seraient autrement inutilisées. Un exemple notable est le gaz de torchère, qui est libéré lorsque les compagnies pétrolières extraient du pétrole du sol. Le gaz de torchère est un sous-produit de ce processus et est typiquement brûlé en raison du coût élevé associé à sa capture. Cette pratique, connue sous le nom de torchage, entraîne non seulement un gaspillage d'énergie mais aussi libère du méthane et divers autres gaz dans l'atmosphère.
 
-![image](assets/en/004.webp)
-
-_**Figure :** Gaz de [Torchère](https://arstechnica.com/science/2022/09/oil-industry-flaring-less-effective-than-thought-study/)_
+![Photo d’un champ pétrolier qui torche du gaz : flammes et fumée noire s’élèvent de plusieurs cheminées, le gaz brûlé comme un déchet.](assets/en/004.webp "Figure : Gaz de Torchère")
 
 Cependant, avec Bitcoin, les ingénieurs ont conçu un moyen d'utiliser ce gaz naturel autrement gaspillé en le convertissant en énergie pour alimenter les mineurs de Bitcoin. Cette percée offre non seulement un flux de revenus supplémentaire pour ces entreprises, mais présente également des avantages environnementaux significatifs. En exploitant le gaz de torchère pour générer de l'électricité pour le minage de Bitcoin, ces entreprises peuvent [réduire les émissions](https://batcoinz.com/quantifying-the-impact-of-using-stranded-methane-on-the-bitcoin-network/) qui autrement pollueraient l'air que nous respirons. En essence, Bitcoin est carbonégatif dans ce scénario en offrant un moyen de réduire les émissions et de faire un usage productif de sources d'énergie précédemment écartées.
 
@@ -1535,6 +1545,8 @@ En fin de compte, l'avenir de la finance décentralisée repose sur ceux qui son
 
 <chapterId>0b6f7ce6-69be-5735-b34c-b1822ff23356</chapterId>
 
+### Les obstacles à l'accès financier
+
 Dans le monde globalisé d'aujourd'hui, l'accès aux services financiers est un composant critique de la participation économique et de l'indépendance. Malgré cela, bien trop d'individus sont encore exclus du système bancaire traditionnel, les femmes portant souvent le poids de cette exclusion. Il est choquant de constater qu'[un quart](https://www.worldbank.org/en/publication/globalfindex) de la population mondiale reste non bancarisée, dans des pays comme l'Arabie Saoudite, [36,5%](https://www.11fs.com/article/financial-exclusion-and-the-gender-gap-in-the-middle-east#:~:text=In%20the%20last%20few%20years,63.5%25%20%2D%20a%20huge%20shift.) des femmes n'ont pas accès aux services bancaires de base, les empêchant de participer pleinement à l'économie et à la société de leur pays.
 
 Voici juste quelques exemples des conditions que les femmes dans le monde endurent encore aujourd'hui :
@@ -1550,13 +1562,15 @@ Ce manque d'accès aux services fondamentaux rend incroyablement difficile pour 
 
 Prenons l'exemple de la manière dont Bitcoin a transformé la vie des femmes...
 
+### L'Afghanistan et Bitcoin
+
 L'Afghanistan est un pays qui a été ravagé par des conflits pendant des décennies, et la situation des femmes dans le pays est particulièrement précaire. Le régime oppressif des Talibans, qui a régné de 1996 à 2001, a privé les femmes de leurs droits fondamentaux, y compris le droit à l'éducation et le droit de travailler. Même après la chute des Talibans, les femmes en Afghanistan continuent de faire face à des défis significatifs, y compris un accès limité à l'éducation et aux opportunités d'emploi, ainsi qu'un manque d'indépendance financière.
 
 Cependant, ces dernières années, Bitcoin est apparu comme un outil puissant pour l'émancipation financière, en particulier pour les femmes souvent marginalisées. Une personne qui a profité du potentiel de Bitcoin est [Roya Mahboob](https://twitter.com/royamahboob), une entrepreneure afghane qui a utilisé la monnaie numérique pour aider les femmes de son pays à accéder aux services financiers et à retrouver leur dignité.
 
 Alors que le monde regardait avec horreur les Talibans prendre le contrôle de l'Afghanistan en [1996](https://bitcoinmagazine.com/culture/bitcoin-financial-freedom-in-afghanistan#:~:text=She%20and%20the%20women%20liked,privacy%20and%20peace%20of%20mind.%E2%80%9D), cette jeune fille, Roya, vivait au cœur du conflit. À seulement sept ans, elle se retrouvait prise dans la tourmente et l'incertitude de la guerre alors que sa ville natale était envahie et occupée par les Talibans. Malgré le danger et l'adversité auxquels elle était confrontée, en plus du fait qu'elle ne pouvait pas aller à l'école, Roya refusait d'être vaincue. Au lieu de cela, elle s'est tournée vers l'éducation comme moyen de surmonter les limitations imposées par sa situation.
 
-![image](assets/en/005.webp) 
+![Portrait de Roya Mahboob, entrepreneuse afghane, bras croisés, avec un foulard et une veste rayée.](assets/en/005.webp) 
 
 ***Figure :** [Roya Mahboob](https://www.forbes.com/sites/emilydrewry/2017/08/31/seat-of-power-episode-4-roya-mahboob-on-using-bitcoin-to-empower-women/?sh=df9cbbb59724)*
 
@@ -1570,6 +1584,8 @@ Par conséquent, étant donné ses caractéristiques sans confiance, sans permis
 
 Roya Mahboob a reconnu ce potentiel dès le début et a commencé à l'incorporer dans son travail avec le Digital Citizen Fund. Elle a vu que le Bitcoin pouvait fournir un moyen pour les femmes en Afghanistan d'accéder aux services financiers et de prendre le contrôle de leur vie financière.
 
+### La Women's Annex Foundation
+
 L'une des manières dont Roya Mahboob a utilisé le Bitcoin est à travers un programme appelé la Women's Annex Foundation. La Women's Annex Foundation est une plateforme qui fournit des opportunités éducatives et d'emploi pour les femmes en Afghanistan. Elle donne aux femmes l'opportunité de créer du contenu tel que des blogs, des vidéos et des publications sur les réseaux sociaux. Ce contenu est ensuite partagé sur la plateforme Women's Annex, leur permettant de se connecter avec un public mondial et de gagner de l'argent sous forme de bitcoin en échange de leur travail. C'est quelque chose qui aurait été auparavant impossible avant l'émergence de Bitcoin.
 Depuis sa création, la Women's Annex Foundation a été un énorme succès, aidant d'innombrables femmes en Afghanistan à acquérir l'indépendance financière et à prendre le contrôle de leur vie financière. En gagnant du bitcoin, ces femmes peuvent contourner les institutions financières traditionnelles et accéder à des services financiers qui leur seraient autrement inaccessibles.
 
@@ -1582,11 +1598,16 @@ Dans l'ensemble, le Bitcoin a été un outil puissant pour l'autonomisation fina
 ## Mercedes
 
 <chapterId>dfa10b75-19f6-578a-9d14-a0a541806076</chapterId>
+
+### Une vie d'engagement
+
 Née au Mexique en 1949 dans des circonstances d'extrême pauvreté, Mercedes a été confrontée dès son plus jeune âge aux inégalités flagrantes qui rongeaient sa société. Tout au long de son enfance, elle a dû faire face à de nombreux défis, y compris la répression gouvernementale des mouvements étudiants et les luttes uniques vécues par les femmes en situation de pauvreté. De plus, l'énorme fossé entre les riches et les pauvres, combiné à un accès limité à une éducation de qualité, a piégé sa famille et d'innombrables autres dans la pauvreté. Frustrée par ces injustices, Mercedes s'est tournée vers le marxisme (communisme), plaidant pour un changement social et une réforme économique.
 
 Malgré ses fortes convictions marxistes, Mercedes en est finalement venue à reconnaître les contraintes inhérentes à ces systèmes traditionnels en matière de distribution du pouvoir et de la richesse. Cette prise de conscience l'a poussée à chercher ailleurs, moment auquel elle a découvert le Bitcoin et son potentiel pour remettre en question les systèmes financiers qu'elle avait longtemps critiqués. Motivée par la perspective de favoriser la libération financière et l'autonomisation, Mercedes a redirigé son énergie vers la promotion du potentiel transformateur de Bitcoin.
 
 Dans son Mexique natal, où la violence liée à la drogue et l'instabilité économique affectent de manière disproportionnée les femmes, Mercedes travaille sans relâche pour fournir à ces personnes un accès au bitcoin comme moyen sécurisé et alternatif de gérer leurs finances. En leur apprenant à configurer et à utiliser des portefeuilles numériques, elle leur permet de prendre davantage le contrôle de leur argent et de s'affranchir des cycles traditionnels de pauvreté et de criminalité.
+
+### Bitcoin et l'autonomisation des femmes
 
 Mercedes croit que l'autonomisation des femmes est la clé pour débloquer le plein potentiel de Bitcoin. En fournissant aux femmes du monde entier un accès au bitcoin et les outils nécessaires pour le comprendre et l'utiliser, elle espère leur permettre de s'affranchir de la pauvreté et de l'oppression, créant ainsi un avenir meilleur pour elles-mêmes et leurs familles.
 
@@ -1611,73 +1632,73 @@ Loc - Propriétaire d'un café, Vietnam
 
 “Dans mon café du district de Binh Thanh, nous servons une clientèle jeune et occasionnellement des touristes, offrant une variété de boissons, y compris du café, des boissons non alcoolisées et des cocktails. Tether est devenu notre solution privilégiée pour traiter les paiements des clients étrangers qui manquent de monnaie locale ou de comptes bancaires. Bien que les ventes via Tether soient actuellement modestes, cela nous offre un moyen pratique de combler le fossé monétaire et d'accueillir nos clients internationaux. Les clients sont souvent étonnés par notre ouverture à accepter les paiements en cryptomonnaie, laissant une impression durable sur leur expérience."
 
-![image](assets/en/006.webp)
+![Portrait de la retraitée de Thaïlande dont le témoignage suit, assise dans un café.](assets/en/006.webp)
 
 Parvinee Ratchaphokhinpiti - Retraité, Thaïlande
 
 “L'USDt a révolutionné mes transferts d'argent internationaux. En tant que retraité, je comptais auparavant sur les virements bancaires lents. Grâce à l'USDt, je peux maintenant envoyer de l'argent sans effort via une plateforme d'échange d'actifs numériques. En 30 minutes, ma sœur a reçu les fonds. Les avantages en termes de gain de temps sont inestimables, assurant des transactions rapides et sans tracas.”
 
-![image](assets/en/007.webp)
+![Portrait de la professeure de piano du Vietnam dont le témoignage suit, avec un chapeau et des lunettes.](assets/en/007.webp)
 
 Jamie Tran - Professeur de piano, Vietnam
 
 "Envoyer de l'argent à mes proches à l'étranger a été une nécessité fréquente, mais le processus de conversion de devises dans les bureaux de change locaux s'est avéré à la fois chronophage et coûteux. Pour relever ces défis, j'ai initié mes proches à la commodité d'utiliser l'USDt. Ce simple changement a permis à notre famille d'économiser beaucoup de temps et d'argent dans nos transactions financières. Avec l'USDt, nous profitons maintenant de transferts outre-mer simplifiés, assurant un soutien efficace et économique pour nos êtres chers."
 
-![image](assets/en/008.webp)
+![Portrait de l’expatrié russe vivant au Vietnam dont le témoignage suit.](assets/en/008.webp)
 
 Roman - Expatrié russe vivant au Vietnam
 
 “Vivant au Vietnam, j'envoie fréquemment du Tether à mes proches et cousins en Russie. Transférer de l'argent à l'étranger avec Tether est sans tracas comparé à l'utilisation des méthodes bancaires traditionnelles. Pas besoin de visiter les banques, de documents notariés, ou d'explications. Sans limites d'envoi, avec des frais minimaux et des transactions rapides, les fonds sont livrés en quelques minutes.”
 
-![image](assets/en/009.webp)
+![Portrait du professionnel de l’audiovisuel vénézuélien dont le témoignage suit, en train de filmer avec une caméra.](assets/en/009.webp)
 
 Luis Graterol - Audiovisuel, Venezuela
 
 “Je m'appelle Luis Graterol, et Tether m'a aidé à sécuriser mes économies d'une autre manière. Au Venezuela, nous souffrons à cause de la forte inflation, et Tether a beaucoup aidé. Son utilisation est simple, et dans de nombreux cas, vous pouvez effectuer des transactions sans aucun frais. L'USDt rend ma vie plus facile ! Cela m'aide également à éduquer et encourager son utilisation dans les médias audiovisuels ; depuis que j'ai découvert sa facilité, je reçois mes paiements en USDt, et j'économise le fastidieux fiat local qui affecte beaucoup d'entre nous !”
 
-![image](assets/en/010.webp)
+![Portrait de la patronne vénézuélienne d’une entreprise de livraison de petits-déjeuners dont le témoignage suit.](assets/en/010.webp)
 
 Dubraska Villanloga - PDG de Tu Cachapa Caricuao, Caracas, Venezuela
 
 “Je suis du Venezuela et je dirige une petite entreprise de livraison de petit-déjeuner. Tether USDt a été une solution viable pour le problème de l'argent physique pour moi. L'USDt m'a également aidé avec mes économies car si je gardais les comptes de mon entreprise en Bolivar vénézuélien, je n'aurais pas pu planifier à l'avance avec mes approvisionnements en nourriture en raison de la dévaluation constante.”
 
-![image](assets/en/011.webp)
+![Portrait de la responsable marketing et relations publiques au Costa Rica dont le témoignage suit.](assets/en/011.webp)
 
 Marcela Romero - Responsable Marketing et Relations Publiques, Guanacaste, Costa Rica
 
 "Il y a quelques années, j'ai déménagé dans le pays de mon mari. En raison de la pandémie, j'ai été confrontée à une condition migratoire unique, résultant en une longue attente pour obtenir la résidence ou la citoyenneté. Pendant près de trois ans, je n'ai pas eu accès à un compte bancaire et je ne pouvais pas travailler légalement dans le pays. Cependant, en tirant parti de mes capacités de travail en ligne et en recevant mon salaire en USDt, j'ai continué ma carrière à distance avec des entreprises internationales. Avec Tether, je peux instantanément envoyer de l'argent à ma famille sans frais élevés ni retards. Tether m'a permis de poursuivre mes objectifs professionnels et de maintenir mon indépendance financière malgré les restrictions gouvernementales."
 
-![image](assets/en/012.webp)
+![Portrait de l’ingénieure QA vénézuélienne vivant en Argentine dont le témoignage suit.](assets/en/012.webp)
 
 Simoneth Gomez - Ingénieure QA, Venezuela, vivant en Argentine
 
 "Bonjour, je m'appelle Simoneth Gomez. Je suis originaire du Venezuela, mais je vis actuellement à Buenos Aires, où je travaille en tant qu'analyste de la qualité logicielle. Lorsque je suis arrivée en Argentine, il y avait une distance de 12 km entre mon travail et l'endroit où je devais changer de l'argent pour envoyer à ma famille au Venezuela. J'ai donc été introduite à l'USDt et j'ai commencé à l'utiliser parce qu'au lieu de devoir faire ce trajet pour 5 ou 10 dollars en bus, je pouvais résoudre cela depuis mon bureau en deux minutes."
 
-![image](assets/en/013.webp)
+![Portrait du psychologue argentin dont le témoignage suit.](assets/en/013.webp)
 
 Carlos Caballero - Psychologue, Argentine
 
 "Tether a été la solution qui m'a permis de continuer à travailler dans ma profession pendant les années de pandémie. Le fait d'être une monnaie ancrée au dollar lui permet d'avoir une valeur de référence internationale. Et sa stabilité et sécurité face à la volatilité des autres cryptomonnaies est la principale raison qui m'a amené à la choisir."
 
-![image](assets/en/014.webp)
+![Portrait de la PDG brésilienne d’un studio de jeux vidéo dont le témoignage suit, en veste rouge dans un bureau.](assets/en/014.webp)
 
 Heloisa Passos - PDG de Sp4ce Games, Brésil
 
 "Je travaille à distance pour des entreprises internationales depuis environ cinq ans maintenant, et la plupart du temps, j'ai souffert des taux d'intérêt élevés des banques nationales, qui prélèvent un pourcentage important pour chaque envoi de fonds international, en plus du délai d'attente pour le déblocage des paiements via le système SWIFT (environ 24 heures). Quand j'ai commencé à recevoir mon salaire en Tether, j'ai réalisé combien de temps et d'argent j'ai commencé à économiser juste en étant payé en USDt."
 
-![image](assets/en/015.webp)
+![Portrait de l’homme d’une société de négoce nigériane dont le témoignage suit.](assets/en/015.webp)
 
 Samuel - Entreprise de Trading, Nigeria
 
 "Utiliser l'USDt a fait économiser beaucoup de temps à notre entreprise car, en tant qu'entreprise nigériane obtenant des USD nécessite d'aller à notre banque tout en passant un temps précieux à remplir des formulaires et à faire la queue pendant des heures pour effectuer des retraits ou des transferts. Avec l'USDt, cependant, nous pouvons l'échanger contre de la monnaie locale en moins de 5 minutes et exécuter toute transaction que nous pourrions avoir."
 
-![image](assets/en/016.webp)
+![Portrait de l’étudiant nigérian dont le témoignage suit.](assets/en/016.webp)
 
 Joshua - Étudiant, Nigeria
 
 "Tether m'a aidé de nombreuses manières. Gagner en Tether m'a aidé à surmonter la tension de l'inflation croissante dans le pays, et cela m'a aidé à réduire les dépenses inutiles. De plus, cela aide mes économies à conserver leur valeur car je ne suis pas gravement affecté par la dévaluation du Naira."
 
-![image](assets/en/017.webp)
+![Portrait de la femme d’une agence de RH nigériane dont le témoignage suit.](assets/en/017.webp)
 
 Esther - Agence RH, Nigeria
 
@@ -1703,6 +1724,8 @@ Maintenant que vous avez suivi le Module "Surmonter les Doutes", vous devrez tes
 
 <chapterId>2b27b4dd-10e1-56a7-978e-1e5085f9aaff</chapterId>
 
+### Ce que vous avez appris
+
 Félicitations pour être arrivé à la fin du cours ! Vous avez parcouru un long chemin. Tout au long de ce voyage, nous avons exploré un large éventail de sujets, incluant :
 
 - L'histoire fascinante de l'argent.
@@ -1710,6 +1733,8 @@ Félicitations pour être arrivé à la fin du cours ! Vous avez parcouru un lon
 - Le monde de Tether et ses différentes offres de stablecoins.
 - La séparation des faits et des fictions entourant les nombreuses idées fausses associées à Bitcoin et aux Stablecoins.
 - Divers exemples de la vie réelle montrant comment ces technologies sont activement utilisées dans notre monde dynamique et en constante évolution.
+
+### L'enseignement essentiel
 
 Cela dit, s'il y avait une prise de conscience primordiale de ce cours, elle tournerait autour de la compréhension de la distinction entre le Bitcoin et les stablecoins en reconnaissant les propositions de valeur uniques que chacune de ces technologies apporte à la table.
 
@@ -1733,6 +1758,11 @@ L'avenir est radieux !
 
 <chapterId>86e358bb-88f4-5d20-af53-93f0f3524590</chapterId>
 <isCourseReview>true</isCourseReview>
+
+## Examen final
+
+<chapterId>1df239a1-8fa4-4d0b-b548-1cdc29f8b7e9</chapterId>
+<isCourseExam>true</isCourseExam>
 
 ## Conclusion
 

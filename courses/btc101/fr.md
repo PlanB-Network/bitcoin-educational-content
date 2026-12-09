@@ -37,7 +37,7 @@ Le protocole utilise des technologies sous-jacentes telles que la cryptographie,
 
 Dans ce cours, nous aborderons certains aspects monétaires de Bitcoin, notamment la manière d'acheter et de vendre des bitcoins, de les stocker en toute sécurité dans des portefeuilles numériques et de les utiliser pour des transactions. Nous examinerons également le rôle des mineurs, qui sont essentiels pour créer de nouveaux bitcoins et sécuriser le réseau Bitcoin. Enfin, nous explorerons l'avenir de Bitcoin et la manière dont la technologie Lightning Network peut améliorer les transactions en bitcoins.
 
-![image](assets/fr/001.webp)
+![Illustration : un bitcoin au centre des domaines qu’il touche : minage, cryptographie, informatique, monnaie et or, et banque.](assets/fr/001.webp)
 
 Il est essentiel de comprendre que le Bitcoin est un nouveau système monétaire qui modifie complètement notre rapport à l'argent. Apprendre à l'utiliser est donc une compétence nécessaire pour quiconque souhaite contrôler ses propres fonds.
 
@@ -45,7 +45,7 @@ Avant de présenter la définition de la monnaie et sa fonction dans la sociét�
 
 Après tout, nous n'en sommes qu'au début de son adoption, puisque nous avons dépassé la phase de décollage : vous avez juste le temps d'acquérir autant de connaissances que vous le souhaitez sur cette importante innovation.
 
-![image](assets/fr/002.webp)
+![Graphique : l’adoption de Bitcoin en courbe en S, des cypherpunks et premiers adoptants au décollage, puis l’hyperbitcoinisation et un standard Bitcoin.](assets/fr/002.webp)
 
 L'important ici est de comprendre cette nouvelle technologie de manière générale. Nous espérons donc que vous apprécierez ce cours et que vous continuerez à progresser dans ce nouveau paradigme monétaire mondial.
 
@@ -62,7 +62,7 @@ Avant que le terme "Bitcoin" ne devienne synonyme de monnaie numérique et de tr
 
 ### Cypherpunks : visionnaires du monde numérique
 
-![image](assets/fr/003.webp)
+![Photo de la couverture de Wired de mai/juin 1993, « Rebels with a Cause (Your Privacy) » : trois cypherpunks masqués, l’un tenant un drapeau.](assets/fr/003.webp "Wired Magazine. (1993, May/June). Rebels with a Cause (Your Privacy). Wired, 1(4).")
 
 Au cœur de l'évolution technologique des années 1980 et 1990, un groupe de personnes a commencé à s'interroger sur le rôle de la vie privée et de la liberté à l'ère numérique. Ces personnes, qui seront plus tard connues sous le nom de "cypherpunks", croyaient fermement que la [cryptographie](https://planb.academy/resources/glossary/cryptography) pouvait servir d'outil pour protéger les droits individuels contre l'ingérence des gouvernements et des grandes entreprises.
 
@@ -70,7 +70,7 @@ Des figures emblématiques telles que Julian Assange, Wei Dai, Tim May et David 
 
 ### Les trois documents fondamentaux des Cypherpunks
 
-![image](assets/fr/004.webp)
+![Les trois textes fondateurs cypherpunks, de Timothy May (1988), Eric Hughes (1993) et John Perry Barlow (1996).](assets/fr/004.webp "May, T. C. (1988). The Crypto Anarchist Manifesto. Barlow, J. P. (1996). A Declaration of the Independence of Cyberspace. Hughes, E. (1993). A Cypherpunk’s Manifesto.")
 
 Le mouvement cypherpunk, profondément enraciné dans l'activisme numérique et la cryptographie, s'est appuyé sur plusieurs textes fondateurs pour articuler ses principes et sa vision de l'avenir. Parmi ces écrits, trois se distinguent particulièrement :
 
@@ -80,7 +80,7 @@ rédigé par Eric Hughes en 1993, le "Cypherpunk Manifesto" affirme que la vie p
 
 - Le "Manifeste crypto-anarchiste" :
 
-rédigé par Timothy C. May en 1992, ce document explique comment l'utilisation de la cryptographie pourrait conduire à une ère d'anarchie cryptographique où les gouvernements seraient incapables d'interférer dans les affaires privées des citoyens. May envisage un avenir où les gens échangeraient anonymement des informations et de l'argent sans l'intervention d'un tiers.
+rédigé par Timothy C. May en 1988, ce document explique comment l'utilisation de la cryptographie pourrait conduire à une ère d'anarchie cryptographique où les gouvernements seraient incapables d'interférer dans les affaires privées des citoyens. May envisage un avenir où les gens échangeraient anonymement des informations et de l'argent sans l'intervention d'un tiers.
 
 - La "Déclaration d'indépendance du cyberespace" :
 
@@ -94,7 +94,7 @@ Un autre précurseur important est la "[B-money](https://planb.academy/resources
 
 L'image ci-dessous illustre clairement l'évolution du mouvement à travers ses nombreuses innovations technologiques.
 
-![image](assets/fr/005.webp)
+![Infographie : chronologie des innovations cypherpunks, de la cryptographie à clé publique en 1976 au lancement de Bitcoin en 2009.](assets/fr/005.webp "cliffr2. Bitcoin and the Rise of Cypherpunks (infographic).")
 
 C'est dans cet environnement fertile que le mystérieux [Satoshi Nakamoto](https://planb.academy/resources/glossary/nakamoto-satoshi) a publié le [livre blanc](https://planb.academy/resources/glossary/white-paper) de Bitcoin en 2008. Dans ce document, il combine plusieurs idées issues du mouvement cypherpunk, telles que la [preuve de travail](https://planb.academy/resources/glossary/proof-of-work) et les [horodatages](https://planb.academy/resources/glossary/timestamp) cryptographiques, pour créer une monnaie numérique [décentralisée](https://planb.academy/resources/glossary/distributed) et résistante à la censure.
 
@@ -124,7 +124,7 @@ https://planb.academy/courses/a51c7ceb-e079-4ac3-bf69-6700b985a082
 
 L'évolution de la monnaie est un aspect fascinant de l'histoire de l'humanité qui reflète l'ingéniosité des civilisations à travers les âges pour répondre à des besoins économiques en constante évolution.
 
-![image](assets/fr/006.webp)
+![Illustration : l’évolution de la monnaie, des carottes aux pierres, à l’or, aux billets et enfin au bitcoin.](assets/fr/006.webp)
 
 ### Des coquillages aux comptes bancaires
 
@@ -132,7 +132,7 @@ L'évolution de la monnaie est un aspect fascinant de l'histoire de l'humanité 
 
 Ainsi, à mesure que les civilisations progressaient et que le commerce s'étendait à de nouvelles régions, le besoin d'un moyen d'échange universel s'est fait sentir. Les individus ont d'abord expérimenté des objets tels que les coquillages et les pierres précieuses, mais ils n'étaient pas aussi durables ou rares qu'ils le pensaient. Finalement, l'or est devenu la norme, en raison de sa rareté, de sa durabilité et de sa divisibilité. Il était, et reste encore aujourd'hui, un symbole de richesse et de pouvoir.
 
-![image](assets/fr/007.webp)
+![Illustration : des lapins soulèvent ensemble une pièce d’or géante, la monnaie comme convention née d’un consensus volontaire.](assets/fr/007.webp)
 
 ### Quel est le rôle de l'argent ?
 
@@ -149,11 +149,11 @@ Pour ces raisons, l'or en tant que monnaie est le résultat de 4 000 ans de darw
 - **Moyen d'échange** : la monnaie peut être utilisée pour échanger des biens et des services au lieu de faire du troc, ce qui permet d'éviter la coïncidence des besoins entre les commerçants ;
 - **Unité de compte** : la monnaie nous permet également de comparer la valeur de différents biens afin de mieux comprendre leur utilité relative.
 
-![image](assets/fr/008.webp)
+![Dessin : un lapin offre de l’or contre les carottes d’un autre, disant que l’or se garde comme réserve de valeur pour de futurs biens.](assets/fr/008.webp)
 
-![image](assets/fr/009.webp)
+![Dessin : un lapin espère échanger ses carottes avant qu’elles pourrissent contre de l’or, qui ne s’abîme pas : la monnaie réserve de valeur.](assets/fr/009.webp)
 
-![image](assets/fr/010.webp)
+![Dessin : un lapin vend des carottes à 1 pièce d’or l’une, l’étiquette de prix montrant l’or comme unité de compte.](assets/fr/010.webp)
 
 ### Les caractéristiques de la monnaie
 
@@ -163,7 +163,7 @@ L'or répond idéalement aux critères d'une monnaie efficace : sa rareté natur
 
 Pour mieux expliquer ce concept, nous allons explorer les caractéristiques d'une monnaie efficace :
 
-![image](assets/fr/011.webp)
+![Tableau : l’or n’est qu’une réserve de valeur, le fiat un moyen d’échange et une unité de compte, le bitcoin réserve de valeur et moyen d’échange.](assets/fr/011.webp)
 
 - **[Fongibilité](https://planb.academy/resources/glossary/fungibility)** : c'est-à-dire qu'il est interchangeable avec une autre unité de même nature sans perte de valeur ;
 - **Divisibilité** : car il peut être divisé en unités plus petites pour faciliter les transactions de volumes variables ;
@@ -183,7 +183,7 @@ D’autre part, le bitcoin ouvre de nouvelles perspectives. Ses propriétés, no
 
 <chapterId>25151d46-7db1-5b48-8bba-cbde1944555a</chapterId>
 
-> "Ceux qui ne se souviennent pas du passé sont condamnés à le répéter", disait George Santayana.
+> "Ceux qui ne se souviennent pas du passé sont condamnés à le répéter", a écrit George Santayana.
 > Une vérité qui résonne avec force lorsqu'il s'agit du système monétaire actuel.
 
 ### Fiduciaire = Confiance
@@ -192,7 +192,7 @@ Aujourd'hui, les grandes monnaies telles que l'euro et le dollar sont considér�
 
 Une monnaie fiduciaire est une forme de monnaie décrétée comme telle par une institution, c'est-à-dire un État, comme la Chine avec le yuan, ou une union politico-économique, comme l'Union européenne avec l'euro. L'entité chargée de son émission est la banque centrale (on peut citer par exemple la Banque populaire de Chine, la Réserve fédérale des États-Unis ou la Banque centrale de la République de Guinée). Ce sont précisément ces entités qui sont chargées de formuler la politique monétaire et donc de déterminer la quantité de monnaie à mettre en circulation ou à imprimer.
 
-![image](assets/fr/012.webp)
+![Graphique : depuis 1900, la création monétaire s’envole tandis que le pouvoir d’achat de la monnaie fiat chute de 100 % à environ 1 %.](assets/fr/012.webp)
 
 ### La dévaluation monétaire : une stratégie vieille comme l'Empire romain
 
@@ -202,19 +202,19 @@ Le mécanisme est simple et s'inspire de pratiques qui existent depuis les origi
 
 Cependant, ces dirigeants commencent alors à dévaluer progressivement la nouvelle monnaie, réduisant de facto sa valeur de quelques pour cent chaque année par rapport au prix initial de l'or. Cette dévaluation silencieuse est souvent justifiée par l'intérêt du peuple. En réalité, ceux qui épargnent dans cette monnaie fiduciaire voient la valeur de leur épargne s'éroder, tandis que l'État finance ses projets par l'inflation. De plus, cette dévaluation facilite le remboursement des dettes.
 
-![image](assets/fr/013.webp)
+![Illustration : un renard masqué, l’État, imprime des billets devant une banque en gardant pour lui la réserve d’or.](assets/fr/013.webp)
 
 À un moment critique, le dirigeant annonce que la monnaie n'est plus garantie par l'or. Le public, désormais habitué à la monnaie fiduciaire et souvent mal informé sur les questions financières, accepte cette réalité, ce qui permet à l'État de manipuler librement la masse monétaire et d'imprimer d'énormes sommes d'argent presque sans frais.
 
 L'impression monétaire conduit alors à l'inflation et à l'appauvrissement progressif de la population. Par ailleurs, le système financier est régulé et restreint pour éviter son effondrement, car toute perturbation pourrait provoquer une crise économique majeure. Contrairement aux masses, les institutions financières et les individus fortunés profitent largement de ce système, qui crée un fossé d'inégalité et favorise l'autoritarisme. Dans ce contexte, ils ne sont pas incités à opérer des changements radicaux, ce qui permet au système de poursuivre sa course jusqu'à une éventuelle implosion.
 
-Lorsqu'elle est bien exécutée, cette stratégie peut durer des décennies. Cependant, il est important de noter qu'une dévaluation très rapide ou une perte de confiance peut conduire à l'hyperinflation (voir chapitre suivant). L'histoire montre que le dollar a perdu 98 % de sa valeur en 100 ans, l'euro 30 % en 20 ans et la livre sterling 99 % depuis sa création.
+Lorsqu'elle est bien exécutée, cette stratégie peut durer des décennies. Cependant, il est important de noter qu'une dévaluation très rapide ou une perte de confiance peut conduire à l'hyperinflation (voir chapitre suivant). L'histoire montre que le dollar a perdu 96 % de sa valeur en 100 ans, l'euro 30 % en 20 ans et la livre sterling 99 % depuis sa création.
 
 À terme, la monnaie peut ne plus avoir de lien avec l'or, comme les pièces romaines à la fin de l'Empire, voire être réduite à une simple valeur numérique, déconnectée de la réalité tangible.
 
 Nous assistons aujourd'hui à un tournant historique. Le dollar, qui a longtemps dominé, semble être en déclin, tandis que l'or a perdu son rôle central. Nous sommes au seuil d'un nouveau cycle monétaire, qui nous rappelle que les leçons de l'histoire sont souvent oubliées.
 
-![image](assets/fr/014.webp)
+![Graphique : les monnaies de réserve se succèdent, Portugal, Espagne, Pays-Bas, France, Grande-Bretagne, États-Unis, puis Bitcoin.](assets/fr/014.webp)
 
 ### Le bitcoin est-il une solution ?
 
@@ -223,14 +223,14 @@ En raison de ces prémisses, la révolution du bitcoin prend de l'ampleur. Contr
 
 En fait, le bitcoin se présente comme une réponse à ces défis systémiques en proposant une solution décentralisée et un nouveau système monétaire parallèle. Historiquement, si l'or a été privilégié comme monnaie en raison de sa résistance à la contrefaçon, le bitcoin est lui aussi infalsifiable. De plus, il est limité à [21 millions](https://planb.academy/resources/glossary/limite-demission) d'unités, grâce à sa nature décentralisée et cryptographique. Le bitcoin est une monnaie qui mise sur la transparence et la neutralité, offrant une alternative intéressante au système monétaire centralisé actuel.
 
-![image](assets/fr/015.webp)
+![Illustration : des renards trônent sur une banque avec un sac d’argent, portée par des lapins qui supportent tout le système fiat sur leur dos.](assets/fr/015.webp)
 
 Une autre raison pour laquelle le bitcoin a attiré l'attention est l'émergence des monnaies numériques des banques centrales, ou CBDC, qui semble inévitable. Cette nouvelle forme de monnaie développerait une économie plus centralisée et pourrait à la fois entraver la liberté financière des individus et faciliter les abus autoritaires.
 
 Nous pouvons conclure ce chapitre par une citation du prix Nobel F.A Hayek en 1984 :
 
-> "Je ne crois pas que nous devrions avoir à nouveau une bonne monnaie avant d'avoir retiré la chose des mains du gouvernement. Si nous ne pouvons pas les retirer violemment des mains du
-> gouvernement, tout ce que nous pouvons faire, c'est d'introduire de manière sournoise ou détournée quelque chose qu'ils ne peuvent pas arrêter."
+> "Je ne crois pas que nous aurons jamais à nouveau une bonne monnaie avant d'avoir retiré la chose des mains du gouvernement, et puisque nous ne pouvons pas les retirer violemment des mains du
+> gouvernement, tout ce que nous pouvons faire, c'est d'introduire de manière sournoise et détournée quelque chose qu'ils ne peuvent pas arrêter."
 
 Pour en savoir plus sur les erreurs économiques et la liberté, nous vous invitons à découvrir notre cours ECO 102, qui retrace la vie et les idées de Frédéric Bastiat, un penseur français du 19ème siècle qui aurait certainement apprécié l'émergence de Bitcoin :
 
@@ -256,11 +256,11 @@ Lorsque l'hyperinflation se produit, il ne s'agit plus de 20 % par an, mais de 2
 
 Il est essentiel de comprendre que l'hyperinflation n'est pas le fruit du hasard, du capitalisme ou d'attaques politiques de la part d'opposants. L'hyperinflation est la conséquence directe des mauvaises décisions monétaires prises par les banquiers centraux et les politiciens. Ses séquelles affectent chaque citoyen et même les générations futures. Nous vous invitons à consacrer cinq minutes à la lecture du tableau suivant pour vous rendre compte de l'impact réel de ce phénomène (le cours ECO204 approfondit ce sujet). Comme vous pouvez le constater, aucun pays ni aucune monnaie n'est potentiellement à l'abri.
 
-![image](assets/fr/016.webp)
+![Le tableau des hyperinflations de Hanke-Krus : les pires épisodes de l’histoire, en tête la Hongrie en 1946, où les prix doublaient toutes les 15 heures.](assets/fr/016.webp)
 
 ### Quelles sont les phases de l'hyperinflation ?
 
-![image](assets/fr/017.webp)
+![Schéma : les quatre phases de l’hyperinflation, perte de confiance, effondrement de la monnaie, inflation accrue, puis reconstruction.](assets/fr/017.webp)
 
 Pour qu'il y ait hyperinflation, certains événements doivent se produire.
 
@@ -276,7 +276,7 @@ Phase 3 - Le cercle vicieux de la planche à billets
 
 - Il faut donc de plus en plus de billets pour acheter des biens, ce qui entraîne une pénurie de papier-monnaie. Les gouvernements réagissent en imprimant davantage de billets, ce qui alimente encore plus l'inflation.
 
-![image](assets/fr/018.webp)
+![Schéma : le cercle vicieux de la planche à billets, les prix montent, il faut plus de billets, l’État en imprime plus, les prix remontent.](assets/fr/018.webp)
 
 Phase 4 - L'émergence d'une nouvelle monnaie
 
@@ -294,9 +294,9 @@ L'Allemagne avait emprunté d'énormes sommes d'argent pour financer la guerre. 
 
 La monnaie allemande est devenue tellement inutile que certains citoyens préfèrent brûler leur papier-monnaie plutôt que du bois, parce que c'était moins cher. On raconte même que dans les restaurants, les serveurs devaient annoncer les prix du menu toutes les 30 minutes pour tenir compte de l'inflation.
 
-Finalement, les autorités créent une nouvelle monnaie, adossée aux dettes de l'Allemagne, de la France et de l'Angleterre, et garantie par les terres allemandes.
+Finalement, les autorités créent une nouvelle monnaie, le Rentenmark, adossée à une hypothèque sur les terres agricoles et industrielles allemandes.
 
-![image](assets/fr/019.webp)
+![Dessin : des lapins brûlent des liasses de billets comme combustible, comme les Allemands en 1923 quand le papier-monnaie coûtait moins que le bois.](assets/fr/019.webp)
 
 - Hongrie, 1945-1946
 
@@ -304,9 +304,9 @@ Le pays qui a connu la pire période d'hyperinflation à ce jour est de loin la 
 
 La Hongrie s'est retrouvée du côté des perdants du conflit, la majeure partie de sa capacité de production industrielle ayant été détruite. Le mois où l'inflation a été la plus forte a été juillet 1946, avec une hausse des prix stupéfiante de 41 900 000 000 000 000 000 %, soit 207 % par jour. Les prix doublaient toutes les 15 heures !
 
-Le dernier billet mis en circulation fut un 100 millions de milliards de pengo (100 000 000 000 000 000 000) en 1946.
+Le dernier billet mis en circulation fut un billet de 100 quintillions de pengő (100 000 000 000 000 000 000) en 1946.
 
-![image](assets/fr/020.webp)
+![Illustration : un lapin sur un tas de sacs d’argent derrière un billet géant à une douzaine de zéros, les billets absurdes de l’hyperinflation.](assets/fr/020.webp)
 
 - Zimbabwe, 2007-2008
 
@@ -335,15 +335,15 @@ https://planb.academy/courses/caa75343-ac90-4249-bcca-0e2e57c3a0f1
 
 Le bitcoin est une monnaie numérique décentralisée dont la quantité maximale prédéfinie est de **21 millions d'unités**. Cette caractéristique intrinsèque de rareté est déterminée par son code informatique et renforcée par le consensus de tous les utilisateurs participant au protocole.
 
-![image](assets/fr/021.webp)
+![Graphique : l’offre de bitcoins s’aplatit vers 21 millions, la récompense de bloc étant divisée par deux tous les 210 000 blocs, de 50 à 0,39 BTC.](assets/fr/021.webp)
 
-Son émission monétaire peut être illustrée par une courbe qui représente la quantité de bitcoins créés au fil du temps. Par exemple, en 2022, environ 18,5 millions de bitcoins étaient en circulation. Les prévisions indiquent qu'en 2025, il y aura environ 19,5 millions de bitcoins, représentant environ 93 % de l'offre totale, et qu'en 2037, ce chiffre atteindra 20,4 millions.
+Son émission monétaire peut être illustrée par une courbe qui représente la quantité de bitcoins créés au fil du temps. Par exemple, en 2022, environ 19,2 millions de bitcoins étaient en circulation. Les prévisions indiquent qu'en 2025, il y aura environ 19,8 millions de bitcoins, représentant environ 94 % de l'offre totale, et qu'en 2037, ce chiffre atteindra 20,8 millions.
 
 ### Comment les nouveaux bitcoins sont-ils créés ?
 
 La création de nouveaux bitcoins est le résultat du processus de [minage](https://planb.academy/resources/glossary/mining). En bref, les mineurs utilisent de puissants ordinateurs pour résoudre des problèmes mathématiques complexes, qui valident et sécurisent les transactions. Une fois le problème résolu, le mineur ajoute un nouveau [bloc](https://planb.academy/resources/glossary/block) de transactions à la blockchain, un grand livre décentralisé et distribué qui enregistre toutes les transactions effectuées sur le réseau. La blockchain garantit la transparence et la sécurité, car chaque bloc est lié au précédent, de sorte qu'il est pratiquement impossible de modifier des données antérieures sans le consensus du réseau.
 
-![image](assets/fr/022.webp)
+![Formule : l’offre totale additionne 33 périodes de halving de 210 000 blocs, chacune à récompense de 50 BTC divisée par deux à chaque fois, environ 21 millions.](assets/fr/022.webp)
 
 Une fois cette tâche accomplie avec succès, les mineurs sont récompensés par l'émission de nouveaux bitcoins toutes les dix minutes. Cette récompense est programmée pour être divisée par deux tous les 210 000 blocs, soit environ tous les quatre ans (un événement connu sous le nom de "[halving](https://planb.academy/resources/glossary/halving)"), ce qui donne à la courbe d'émission monétaire une forme d'escalier. En raison de ce mécanisme, on peut prédire mathématiquement que la création de nouveaux bitcoins cessera vers l'an 2140, lorsque le nombre total atteindra sa limite de 21 millions.
 
@@ -381,7 +381,7 @@ La limite de 21 millions est la base de la rareté du bitcoin et est garantie pa
 
 La difficulté de trouver un [hash](https://planb.academy/resources/glossary/hash-function) valide suit une sorte de cycle : si le nombre de mineurs augmente, cela signifie que le nombre de blocs qu'ils trouvent est plus élevé, ce qui entraîne une diminution du temps moyen pour trouver un bloc. De ce fait, la difficulté augmente. En conséquence, le nombre de blocs trouvés par les mineurs est réduit, ce qui signifie que le mécanisme revient à la moyenne de 10 minutes par bloc. Voir l'image ci-dessous pour une représentation visuelle.
 
-![image](assets/fr/023.webp)
+![Schéma : le cycle d’ajustement de la difficulté : plus de mineurs trouvent les blocs plus vite, la difficulté monte, et les blocs ralentissent à un toutes les 10 minutes.](assets/fr/023.webp)
 
 À l’inverse, si moins de mineurs travaillent et que les blocs prennent plus de temps à être extraits, la difficulté de minage diminue, ce qui accélère à nouveau le temps moyen de création des blocs.
 
@@ -391,7 +391,7 @@ Ainsi, lorsque le nombre de bitcoins émis s'approchera de la limite des 21 mill
 
 - La théorie des jeux est un concept mathématique qui repose sur la rationalité humaine. Elle suppose que les individus agissent de manière logique, en cherchant à maximiser leurs propres avantages tout en tenant compte des décisions potentielles des autres. Dans le système Bitcoin, la théorie des jeux permet de s'assurer que la majorité des mineurs et des utilisateurs agissent dans le meilleur intérêt du réseau. En effet, les changements de protocole étant votés par les utilisateurs, toute modification du protocole Bitcoin nécessiterait l'accord de l'ensemble de la communauté des utilisateurs, ce qui est très complexe. Ainsi, si quelqu'un voulait créer un bitcoin de 22 millions d'unités, il devrait convaincre tous les utilisateurs de dévaluer volontairement leurs propres économies, ce qui est peu probable car le Bitcoin est mondial et n'est pas gouverné par un groupe central.
 
-![image](assets/fr/024.webp)
+![Illustration : une foule de lapins brandit des pancartes oui et non, le consensus des utilisateurs qui rejetterait tout changement du plafond de 21 millions.](assets/fr/024.webp)
 
 L'idée de dévaluer la monnaie va à l'encontre de la philosophie fondamentale du bitcoin, et il est donc très peu probable qu'une modification de sa quantité globale se produise.
 
@@ -399,7 +399,7 @@ L'idée de dévaluer la monnaie va à l'encontre de la philosophie fondamentale 
 
 La rareté du bitcoin est un atout majeur, et la quantité maximale de 21 millions de bitcoins en circulation est publique et vérifiable par tous.
 
-En fait, n'importe qui peut le faire par l'intermédiaire d'un [nœud](https://planb.academy/resources/glossary/node) Bitcoin (c'est-à-dire un validateur de transaction) en entrant simplement la commande suivante : `bitcoin-cli gettxoutsetinfo`. Cette transparence renforce la confiance dans le système Bitcoin, qui ne repose pas sur des institutions centrales ou des individus, mais plutôt sur les garanties mathématiques et cryptographiques inhérentes à son protocole (vous apprendrez à le faire facilement dans le LNP201).
+En fait, n'importe qui peut le faire par l'intermédiaire d'un [nœud](https://planb.academy/resources/glossary/node) Bitcoin (c'est-à-dire un validateur de transaction) en entrant simplement la commande suivante : `bitcoin-cli gettxoutsetinfo`. Cette transparence renforce la confiance dans le système Bitcoin, qui ne repose pas sur des institutions centrales ou des individus, mais plutôt sur les garanties mathématiques et cryptographiques inhérentes à son protocole (vous apprendrez à le faire facilement dans le PRO101).
 
 ```json
 {
@@ -442,7 +442,7 @@ Un portefeuille Bitcoin peut prendre plusieurs formes : un logiciel sur votre or
 
 Les portefeuilles peuvent donc être classés en grandes familles d'utilisation, toujours centrées autour d'une question clé : êtes-vous le propriétaire des fonds ou laissez-vous le contrôle de votre argent à un tiers ? Nous explorerons ce sujet en détail dans le chapitre suivant, mais la question reste simple : l'argent est-il dans votre poche ou dans celle de votre banquier ?
 
-![image](assets/fr/025.webp)
+![Illustration : un lapin tient la clé d’un coffre de bitcoins : qui détient les clés contrôle les fonds.](assets/fr/025.webp)
 
 ### Comment fonctionne un portefeuille Bitcoin ?
 
@@ -464,21 +464,21 @@ Ces adresses sont créées automatiquement par votre portefeuille et peuvent êt
 
 En résumé, cette technologie nous permet de recevoir des bitcoins sans que le destinataire puisse voler nos fonds ! Une boîte aux lettres pourrait être une métaphore appropriée : les gens peuvent y déposer de l'argent, mais vous êtes le seul à pouvoir l'ouvrir.
 
-![image](assets/fr/026.webp)
+![Schéma : la clé privée donne la clé publique, qui donne l’adresse Bitcoin ; cela ne marche jamais à l’envers.](assets/fr/026.webp)
 
 ### Les bitcoins sont-ils dans le portefeuille ?
 
 Bien que vos clés soient stockées dans votre portefeuille, les bitcoins eux-mêmes sont en fait "stockés" dans la blockchain Bitcoin, qui est un grand livre distribué public au sein du réseau [pair-à-pair](https://planb.academy/resources/glossary/peertopeer-p2p) Bitcoin (nous y reviendrons dans la section 4). Cela signifie que la perte de l'appareil contenant votre portefeuille n'entraîne pas nécessairement la perte de vos bitcoins. Ce qui vous permet de recréer votre portefeuille et de dépenser vos bitcoins est en fait la clé privée, alors n'oubliez pas de la sécuriser correctement !
 
-![image](assets/fr/027.webp)
+![Illustration : le portefeuille ne contient que la clé, tandis que les bitcoins restent verrouillés dans la blockchain.](assets/fr/027.webp)
 
-Heureusement, depuis 2017, la clé privée peut être représentée par une simple liste de 12 ou 24 mots, connue sous le nom de "phrase mnémonique", qu'il est assez facile de sauvegarder. Cette phrase sert de sauvegarde à vos fonds et vous permet de recréer votre portefeuille à l'aide de n'importe quel logiciel ou application de portefeuille Bitcoin. Par conséquent, quiconque trouve cette liste de mots peut accéder à vos bitcoins.
+Heureusement, depuis 2013, la clé privée peut être représentée par une simple liste de 12 ou 24 mots, connue sous le nom de "phrase mnémonique", qu'il est assez facile de sauvegarder. Cette phrase sert de sauvegarde à vos fonds et vous permet de recréer votre portefeuille à l'aide de n'importe quel logiciel ou application de portefeuille Bitcoin. Par conséquent, quiconque trouve cette liste de mots peut accéder à vos bitcoins.
 
 ### Qu'en est-il des pirates informatiques ?
 
-Que se passe-t-il si quelqu'un devine accidentellement notre liste de 12 ou 24 mots ? La réponse courte est que c'est très peu probable, grâce à la cryptographie utilisée pour créer le portefeuille. Pour mettre les choses en perspective, découvrir accidentellement votre même phrase mnémotechnique revient à trouver le "bon" nombre entre 1 et 2^256, ce qui est presque équivalent à trouver le "bon" atome dans l'Univers. Toutefois, si vous n'êtes pas satisfait de cette sécurité par défaut, vous pouvez toujours l'améliorer en ajoutant une [phrase d'authentification](https://planb.academy/resources/glossary/passphrase-bip39) (un mot supplémentaire) à votre portefeuille Bitcoin.
+Que se passe-t-il si quelqu'un devine accidentellement notre liste de 12 ou 24 mots ? La réponse courte est que c'est très peu probable, grâce à la cryptographie utilisée pour créer le portefeuille. Pour mettre les choses en perspective, découvrir accidentellement votre même phrase mnémotechnique revient à trouver le "bon" nombre entre 1 et 2 puissance 128 (12 mots) ou 256 (24 mots), ce dernier cas étant presque équivalent à trouver le "bon" atome dans l'Univers. Toutefois, si vous n'êtes pas satisfait de cette sécurité par défaut, vous pouvez toujours l'améliorer en ajoutant une [phrase d'authentification](https://planb.academy/resources/glossary/passphrase-bip39) (un mot supplémentaire) à votre portefeuille Bitcoin.
 
-![image](assets/fr/028.webp)
+![Illustration : un renard masqué devant un ordinateur portable face à une chance sur 2^256, environ 10^-78, de deviner une phrase mnémonique.](assets/fr/028.webp)
 
 Ainsi, la probabilité de piratage de votre portefeuille Bitcoin est astronomiquement faible si vous suivez les bonnes pratiques de sécurité que nous détaillerons dans la section suivante.
 
@@ -505,7 +505,7 @@ Lorsque vous possédez des bitcoins, la sécurité de vos fonds est une préoccu
 
 Il n'y a pas de réponse ou de solution universelle. Prenez donc le temps de répondre à ces questions, car cela vous aidera à adapter vos mesures de sécurité à vos besoins.
 
-![image](assets/fr/029.webp)
+![Options de garde selon le risque de vol et de perte : ETF et portefeuilles custodiaux les plus risqués, multisig 3-sur-5 et Miniscript les plus sûrs.](assets/fr/029.webp)
 
 ### Penser les portefeuilles Bitcoin en termes de complexité
 
@@ -513,7 +513,7 @@ Ci-dessous, nous définirons plusieurs niveaux de sécurité :
 
 - **Niveau 0**, vous utilisez un "[service de garde](https://planb.academy/resources/glossary/custody)" où vous n'êtes pas le seul détenteur de vos bitcoins. Sachez que ce tiers de confiance peut restreindre votre accès à vos fonds à tout moment. Dans ce cas, votre niveau de souveraineté financière est similaire à celui d'un système bancaire traditionnel avec un compte en banque.
 
-![image](assets/fr/030.webp)
+![Illustration, niveau 0 : un lapin signe un formulaire KYC à la banque du renard, tandis que ses bitcoins dorment dans des coffres hors de sa portée.](assets/fr/030.webp)
 
 - **Niveau 1**, vous utilisez un portefeuille Bitcoin sur votre téléphone ou votre ordinateur, où vous êtes le seul détenteur de vos bitcoins et où vous pouvez facilement effectuer vos transactions. L'outil susmentionné est appelé "hot wallet", car la clé privée est stockée sur un appareil disposant d'un accès à internet. Dans ce cas, il est crucial de sauvegarder votre phrase mnémotechnique pour retrouver l'accès à vos fonds en cas de perte de votre téléphone ou de votre ordinateur.
 
@@ -523,15 +523,15 @@ https://planb.academy/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7
 
 - **Niveau 2**, vous utilisez un portefeuille physique et vous avez sécurisé votre liste de 12/24 mots. Ce type de portefeuille est souvent appelé "[cold Wallet](https://planb.academy/resources/glossary/cold-wallet)", car vos clés sont stockées sur un appareil qui n'est pas connecté à internet. Dans ce cas, vous devrez toujours signer chaque transaction avec votre appareil, ce qui rend vos fonds moins accessibles au quotidien.
 
-Par exemple, vous pouvez utiliser un Ledger, un Satochip ou un Tapsigner :
+Par exemple, vous pouvez utiliser un BitBox02, un Ledger ou un Trezor :
+
+https://planb.academy/tutorials/wallet/hardware/bitbox02-6af8940f-e19b-4008-8c83-81017032608c
 
 https://planb.academy/tutorials/wallet/hardware/ledger-nano-s-plus-75043cb3-2e8e-43e8-862d-ca243b8215a4
 
-https://planb.academy/tutorials/wallet/hardware/satochip-e9bc81d9-d59b-420d-9672-3360212237ba
+https://planb.academy/tutorials/wallet/hardware/trezor-safe-3-51d0d669-5d23-47c2-beb6-cc6fa0fb0ea0
 
-https://planb.academy/tutorials/wallet/hardware/tapsigner-ab2bcdf9-9509-4908-9a4a-2f2be1e7d5d2
-
-![image](assets/fr/031.webp)
+![Illustration : un lapin tient l’unique clé qui ouvre le cadenas de ses bitcoins, un portefeuille à clé unique.](assets/fr/031.webp)
 
 - **Niveau 3**, vous utilisez un portefeuille de niveau 1 ou 2, mais vous avez ajouté une phrase de passe supplémentaire. Dans ce cas, vous devez sauvegarder à la fois la liste des 12/24 mots **et** votre phrase de passe. Idéalement, ces deux informations sont stockées dans deux endroits différents.
 
@@ -539,11 +539,11 @@ Pour en savoir plus sur l'utilisation et le fonctionnement de la phrase de passe
 
 https://planb.academy/tutorials/wallet/backup/passphrase-a26a0220-806c-44b4-af14-bafdeb1adce7
 
-![image](assets/fr/032.webp)
+![Illustration, niveau 3 : un lapin ajoute une passphrase comme second verrou après la clé, pour protéger davantage de bitcoins.](assets/fr/032.webp)
 
 - **Niveau 4**, vous utilisez un ensemble de portefeuilles pour créer un portefeuille [multi-signature](https://planb.academy/resources/glossary/multisig) (multisig), ce qui signifie que plusieurs signatures sont nécessaires pour effectuer une transaction. Dans ce cas, il faut savoir que chaque partie de la multi-signature doit être stockée à des endroits différents. Cette approche est souvent considérée comme une utilisation avancée de Bitcoin, principalement pour la gestion de montants importants et pour les entreprises.
 
-![image](assets/fr/033.webp)
+![Illustration, niveau 4 : un portefeuille multisig, trois clés ouvrent chacune une porte sur le chemin d’un gros tas de bitcoins.](assets/fr/033.webp)
 
 Bien entendu, les portefeuilles Bitcoin diffèrent selon les cas d'utilisation et il n'existe pas de solution unique.
 
@@ -582,13 +582,13 @@ Vous devez littéralement prendre une feuille blanche ou imprimer ce [modèle](h
 
 Vous trouverez ci-dessous un exemple de la manière de rédiger le document : les mots sont faux, ne les utilisez donc pas !
 
-![image](assets/fr/034.webp)
+![Exemple de fiche de sauvegarde mnémonique écrite à la main : appareil, réseau et 24 mots numérotés sur deux colonnes, tous fictifs.](assets/fr/034.webp)
 
 ### Nos conseils pour bien faire
 
 Par ailleurs, veillez à ne pas faire d'erreur lors de la copie, sinon vos héritiers pourraient avoir du mal à la lire et ne pas pouvoir récupérer les fonds. En outre, une fois les mots sauvegardés, il est conseillé de créer une deuxième copie et de la conserver dans un endroit différent de la première. Vous disposerez ainsi d'une copie de sauvegarde en cas de perte ou de détérioration de l'original.
 
-![image](assets/fr/035.webp)
+![Illustration : deux copies de la fiche de sauvegarde mnémonique, numérotées 1 et 2, de part et d’autre d’une clé.](assets/fr/035.webp)
 
 Les listes de mots doivent être conservées dans un endroit sûr dont vous vous souviendrez facilement. Évitez de créer des plans de dissimulation trop compliqués qui pourraient vous conduire à les perdre.
 
@@ -616,7 +616,7 @@ Une méthode pour sécuriser vos bitcoins à long terme consiste à graver votre
 
 Différentes solutions sont disponibles : certaines sont peu coûteuses, comme le "Blockmit", tandis que d'autres peuvent nécessiter un équipement plus spécialisé. Vous pouvez approfondir ce sujet dans la section [tutoriels](https://planb.academy/tutorials/wallet) de notre académie.
 
-![image](assets/fr/036.webp)
+![Illustration : un lapin poinçonne ses mots dans des disques d’acier au marteau, puis teste la sauvegarde en acier dans le feu.](assets/fr/036.webp)
 
 ### Pensez à la prochaine génération !
 
@@ -624,7 +624,7 @@ Parallèlement à cette première pratique, la création d'un plan de succession
 
 Si vous souhaitez approfondir le sujet du plan d'héritage pour vos bitcoins, nous vous recommandons de lire le livre de Pamela Morgan [Cryptoasset Inheritance Plan](https://planb.academy/resources/books/28) ou de vous inscrire au cours BTC102, dans lequel nous fournissons des conseils sur la création de votre plan.
 
-![image](assets/fr/037.webp)
+![Dessin : un lapin trace une carte vers ses bitcoins cachés, en disant qu’il prépare un plan de succession pour ses petits-enfants.](assets/fr/037.webp)
 
 ### Le respect de la vie privée est important
 
@@ -666,40 +666,40 @@ Maintenant que nous avons abordé les bases des portefeuilles Bitcoin et les mei
 
 ### Commençons par un peu d'histoire
 
-![image](assets/fr/038.webp)
+![Capture de l’e-mail de Satoshi Nakamoto du 31 octobre 2008, « Bitcoin P2P e-cash paper », annonçant le livre blanc.](assets/fr/038.webp "Nakamoto, S. (2008, October 31). “Bitcoin P2P e-cash paper”, Cryptography Mailing List.")
 
-Le 31 octobre 2008 marque la naissance de la nouvelle technologie financière qu'est le Bitcoin. Ce jour-là, l'anonyme Satoshi Nakamoto a présenté son innovation au monde entier par l'intermédiaire d'un courriel envoyé à la liste de diffusion des cypherpunks, une communauté de passionnés de cryptographie qui se consacrent à la promotion de la vie privée sur internet. Ce courriel contenait un document appelé "Livre blanc", qui présentait le fonctionnement du Bitcoin.
+Le 31 octobre 2008 marque la naissance de la nouvelle technologie financière qu'est le Bitcoin. Ce jour-là, l'anonyme Satoshi Nakamoto a présenté son innovation au monde entier par l'intermédiaire d'un courriel envoyé à la Cryptography Mailing List, une communauté de passionnés de cryptographie qui se consacrent à la promotion de la vie privée sur internet. Ce courriel contenait un document appelé "Livre blanc", qui présentait le fonctionnement du Bitcoin.
 
 Cette initiative n'a pas immédiatement suscité l'enthousiasme, probablement en raison des échecs précédents des tentatives de création d'un système de monnaie numérique. Néanmoins, ce livre blanc est devenu une référence pour les utilisateurs de Bitcoin et a fait l'objet de nombreux débats dans l'écosystème Bitcoin au fil des ans.
 
-![image](assets/fr/039.webp)
+![Le livre blanc de Bitcoin, « Bitcoin: A Peer-to-Peer Electronic Cash System », mis en page sur une seule affiche.](assets/fr/039.webp "Nakamoto, S. (2008). Bitcoin: A Peer-to-Peer Electronic Cash System.")
 
 Le 3 janvier 2009, Satoshi a officiellement inauguré le réseau Bitcoin en créant le premier bloc, également connu sous le nom de "[bloc Genesis](https://planb.academy/resources/glossary/genesis-block)", qui a marqué le lancement de la blockchain Bitcoin. Ce bloc contient un message révélateur de la mission de Bitcoin : "03/jan/2009 Chancellor on brink of second bailout for banks".
 
-![image](assets/fr/040.webp)
+![Dump hexadécimal du bloc genèse, dont les données intègrent « The Times 03/Jan/2009 Chancellor on brink of second bailout for banks ».](assets/fr/040.webp "Bloc de genèse de Bitcoin (bloc 0), miné par Satoshi Nakamoto le 3 janvier 2009")
 
 > "Nous pouvons remporter une bataille majeure dans la course aux armements et gagner une place de choix dans l'histoire de l'Europe
 > nouveau territoire de liberté depuis plusieurs années" - Satoshi Nakamoto
 
-![image](assets/fr/041.webp)
+![Photo de la une du Times du 3 janvier 2009 : « Chancellor on brink of second bailout for banks », le titre repris dans le bloc genèse.](assets/fr/041.webp)
 
 ### Le protocole Bitcoin prend vie
 
-Le 9 janvier 2009, Satoshi a annoncé la sortie de la version 0.1.0 de Bitcoin. Peu après, Hal Finney prend en main le logiciel et rejoint le réseau, ce qui marque la présence de deux nœuds et donc de deux mineurs dans le réseau. Finney a même immortalisé cette étape en tweetant "Running bitcoin". Le 12 janvier 2009, la première transaction bitcoin de 10 BTC a été effectuée entre Satoshi et Hal Finney, et vous pouvez facilement la retrouver, si vous remontez au bloc 170.
+Le 8 janvier 2009, Satoshi a annoncé la sortie de la version 0.1.0 de Bitcoin. Peu après, Hal Finney prend en main le logiciel et rejoint le réseau, ce qui marque la présence de deux nœuds et donc de deux mineurs dans le réseau. Finney a même immortalisé cette étape en tweetant "Running bitcoin". Le 12 janvier 2009, la première transaction bitcoin de 10 BTC a été effectuée entre Satoshi et Hal Finney, et vous pouvez facilement la retrouver, si vous remontez au bloc 170.
 
-![image](assets/fr/042.webp)
+![Capture du tweet de Hal Finney « Running bitcoin », du 11 janvier 2009.](assets/fr/042.webp "Finney, H. [@halfin]. (2009, January 11). Running bitcoin [Tweet]. Twitter.")
 
 L'intérêt pour le Bitcoin s'est rapidement développé, amenant de nombreuses personnes à le tester, à participer à des débats, à résoudre des bogues et à réfléchir à ses aspects éthiques, économiques et philosophiques. Les gens étaient tellement captivés que Satoshi a créé le forum BitcoinTalk le 22 novembre 2009, afin de faciliter ce type de confrontation.
 
 Le forum est rapidement devenu le lieu de discussion privilégié des utilisateurs de Bitcoin, à tel point que des mèmes et symboles célèbres associés à Bitcoin en sont nés, tels que le [logo Bitcoin](https://bitcointalk.org/index.php?topic=64.0), le célèbre [Hodl](https://bitcointalk.org/index.php?topic=375643.0), ou encore le [Pizza day](https://bitcointalk.org/index.php?topic=137.msg1195).
 
-**Saviez-vous ?** Le 22 mai 2010, Laszlo Hanyecz est entré dans l'histoire en proposant d'acheter deux pizzas pour 10 000 BTC : c'était la première fois que des bitcoins étaient utilisés pour acheter des biens matériels.
+**Saviez-vous ?** Le 22 mai 2010, Laszlo Hanyecz est entré dans l'histoire en achetant deux pizzas pour 10 000 BTC : c'était la première fois que des bitcoins étaient utilisés pour acheter des biens matériels.
 
-![image](assets/fr/043.webp)
+![Capture du message BitcoinTalk de Laszlo Hanyecz « Pizza for bitcoins? », du 18 mai 2010, offrant 10 000 bitcoins pour deux pizzas.](assets/fr/043.webp "Hanyecz, L. [laszlo]. (2010, May 18). Pizza for bitcoins? Bitcointalk.org.")
 
 ### La disparition de Satoshi Nakamoto
 
-En 2010, alors que le Bitcoin commence à attirer l'attention des médias, Satoshi décide de prendre ses distances en annonçant son départ dans un post de forum le 12 décembre 2010. Le 23 avril 2011, il effectue son dernier échange privé connu par email, puis disparaît, laissant sa création aux mains de la communauté.
+En 2010, alors que le Bitcoin commence à attirer l'attention des médias, Satoshi décide de prendre ses distances : son dernier post de forum date du 12 décembre 2010. Le 23 avril 2011, il effectue son dernier échange privé connu par email, puis disparaît, laissant sa création aux mains de la communauté.
 
 > "Les gouvernements sont doués pour couper les têtes d'une économie centralisée
 > les réseaux contrôlés comme Napster, mais les réseaux P2P purs comme Napster
@@ -711,7 +711,7 @@ Pour certains, Bitcoin est défini comme une entité fongique telle qu'un [mycé
 
 Pour approfondir les écrits de Satoshi Nakamoto, je vous recommande la lecture de [*The Book of Satoshi*](https://planb.academy/resources/books/the-book-of-satoshi-61dea136-f12b-4a19-bdb4-0272bca2ab30) de Phil Champagne, qui rassemble et contextualise ses principaux textes, ainsi que le documentaire d’ARTE [*Le mystère Satoshi*](https://planb.academy/resources/movies/f48841f0-b9ab-4d44-96e7-84fd5b70e91c), qui propose une enquête accessible et bien documentée autour de son identité et de son héritage.
 
-![image](assets/fr/044.webp)
+![Photos de deux statues de Satoshi Nakamoto : une figure en bronze à capuche au visage-miroir sans traits, et une figure d’acier devant un ordinateur.](assets/fr/044.webp "À gauche : statue de Satoshi Nakamoto par R. Gergely et T. Gilly (2021), Graphisoft Park, Budapest, Hongrie. À droite : « Satoshi Nakamoto » de Valentina Picozzi, Satoshigallery, Lugano, Suisse")
 
 > "Le problème fondamental des monnaies conventionnelles est la confiance qu'il faut leur accorder pour qu'elles fonctionnent. Il faut faire confiance à la banque centrale pour qu'elle ne dévalorise pas la monnaie, mais l'histoire des monnaies fiduciaires est pleine d'abus de confiance. Il faut faire confiance aux banques pour détenir notre argent et le transférer électroniquement, mais elles le prêtent dans des vagues de bulles de crédit avec à peine une fraction en réserve" - [Satoshi Nakamoto](https://satoshi.nakamotoinstitute.org/posts/p2pfoundation/1/)
 
@@ -735,33 +735,33 @@ Ensuite, Bob effectue la transaction en ouvrant son portefeuille Bitcoin et en a
 
 Pour finaliser la transaction, Bob doit la signer avec sa clé privée afin de vérifier qu'il est bien le propriétaire des bitcoins qu'il souhaite transférer. Cette étape est généralement automatique sur les portefeuilles mobiles ou prend la forme d'une confirmation sur votre portefeuille physique : "Êtes-vous sûr de vouloir envoyer X à Y ? Oui ou non".
 
-![image](assets/fr/045.webp)
+![Illustration : les portefeuilles de Bob et d’Alice, avec cadenas et clé, au-dessus d’une note de transaction : Bob −1 BTC, Alice +1 BTC.](assets/fr/045.webp)
 
-Les frais sont essentiels pour créer un marché libre pour l'inclusion de transactions dans les blocs. En fait, un bloc a une taille de 1 Mo (qui a été portée à 4 Mo après la mise à jour [Segwit](https://planb.academy/resources/glossary/segwit)), de sorte que le nombre de transactions qui peuvent être "insérées" dans un bloc est limité à quelques milliers de transactions par bloc. La taille d'une transaction dépend de sa complexité. Par conséquent, les transactions les plus complexes entraînent généralement des frais plus élevés.
+Les frais sont essentiels pour créer un marché libre pour l'inclusion de transactions dans les blocs. En fait, un bloc était limité à 1 Mo (limite remplacée par 4 millions d'unités de poids, soit environ 4 Mo au maximum, avec la mise à jour [Segwit](https://planb.academy/resources/glossary/segwit)), de sorte que le nombre de transactions qui peuvent être "insérées" dans un bloc est limité à quelques milliers de transactions par bloc. La taille d'une transaction dépend de sa complexité. Par conséquent, les transactions les plus complexes entraînent généralement des frais plus élevés.
 
 ### Étape 2 : Propagation de la transaction à travers les nœuds
 
 À ce stade, la transaction a été créée et le portefeuille de Bob va la partager avec le réseau Bitcoin. Pour ce faire, son portefeuille communiquera avec un nœud du réseau Bitcoin, qui propagera cette information aux autres nœuds. Ce type de processus permet à l'ensemble du réseau de voir cette nouvelle transaction et de la prendre en compte.
 
-![image](assets/fr/046.webp)
+![Schéma : Bob passe sa transaction de son portefeuille à un nœud, elle se propage dans le réseau des nœuds Bitcoin et atteint le portefeuille d’Alice.](assets/fr/046.webp)
 
 À ce stade, même si cette transaction est connue de tous (via un outil appelé [Mempool](https://planb.academy/resources/glossary/mempool)), elle ne peut pas être considérée comme confirmée tant qu'elle n'est pas insérée dans un bloc par un mineur, qui est le seul à valider les transactions en les incluant dans la blockchain.
 
 En fait, les mineurs ont pour rôle de rassembler les transactions valides et non confirmées pour les compiler dans un bloc. En bref, ils doivent résoudre une énigme cryptographique dans le cadre d'un processus appelé "preuve de travail" pour que leur bloc soit le suivant dans la blockchain Bitcoin.
 
-![image](assets/fr/047.webp)
+![Illustration : un lapin mineur à la pioche travaille sur un nouveau bloc dans une grotte, avec des ASIC, un nœud complet et un coffre de bitcoins en récompense.](assets/fr/047.webp)
 
 ### Étape 3 : La transaction est extraite dans un bloc par un mineur
 
-Le système de preuve de travail nécessite de trouver un "hash" valide pour le bloc en question : pensez-y comme une empreinte digitale unique associée au bloc, composée de 256 caractères. La validité de ce hash dépend du taux de difficulté du réseau Bitcoin (nous entrerons dans les détails plus tard). Pour l'instant, considérons qu'un mineur a trouvé un bloc valide et que la transaction de Bob à Alice y est incluse. Le nouveau bloc valide est ensuite ajouté à la blockchain, le registre commun à tous les utilisateurs de Bitcoin.
+Le système de preuve de travail nécessite de trouver un "hash" valide pour le bloc en question : pensez-y comme une empreinte digitale unique associée au bloc, composée de 256 bits, soit 64 caractères hexadécimaux. La validité de ce hash dépend du taux de difficulté du réseau Bitcoin (nous entrerons dans les détails plus tard). Pour l'instant, considérons qu'un mineur a trouvé un bloc valide et que la transaction de Bob à Alice y est incluse. Le nouveau bloc valide est ensuite ajouté à la blockchain, le registre commun à tous les utilisateurs de Bitcoin.
 
-![image](assets/fr/048.webp)
+![Schéma : un nouveau bloc rejoint la blockchain, chaque bloc étant chaîné au précédent par son hash.](assets/fr/048.webp)
 
 ### Étape 4 : Le bloc est valide et vérifié par le nœud référent d'Alice
 
 À ce stade, la transaction est considérée comme valide : le mineur propage alors le nouveau bloc au réseau par l'intermédiaire de son nœud, et le portefeuille d'Alice est mis à jour.
 
-![image](assets/fr/049.webp)
+![Schéma : le mineur envoie le nouveau bloc à son nœud complet, il se propage dans le réseau et atteint le nœud du portefeuille d’Alice.](assets/fr/049.webp)
 
 **Note:** Même si Alice est informée qu'elle a reçu des bitcoins à l'une de ses adresses, il est conseillé de ne considérer la transaction comme immuable qu'après avoir reçu **six** [confirmations](https://planb.academy/resources/glossary/confirmation). Cela signifie que six blocs supplémentaires doivent être minés en plus du bloc contenant la transaction de Bob. En d'autres termes, plus une transaction est ancienne dans la blockchain, plus elle devient immuable.
 
@@ -792,7 +792,7 @@ Les nœuds sont un élément fondamental de l'architecture du réseau Bitcoin, c
 
 Par conséquent, tout appareil exécutant un logiciel Bitcoin, appelé nœud Bitcoin (utilisant souvent [Bitcoin Core](https://bitcoin.org/en/bitcoin-core/)), contribue à la décentralisation du réseau.
 
-![image](assets/fr/050.webp)
+![Illustration : un nœud complet Bitcoin marqué « Don’t trust, verify » flottant au-dessus d’un rocher, le cœur du réseau.](assets/fr/050.webp)
 
 ### Les nœuds sont le noyau central de Bitcoin
 
@@ -800,7 +800,7 @@ Chaque nœud détient une copie de la blockchain, qui permet de vérifier les tr
 
 Les nœuds sont capables de vérifier la validité des blocs et des transactions parce qu'ils suivent les règles du consensus de Bitcoin. Ces règles établissent la politique monétaire du bitcoin, comme le montant de la récompense des mineurs (que nous examinerons plus en détail dans la section suivante) et la quantité de bitcoins en circulation. D'une certaine manière, les nœuds agissent comme le système juridique du réseau, car tous les participants au réseau suivent les mêmes règles grâce à eux, ce qui garantit la neutralité du protocole Bitcoin. Les règles de consensus varient peu, voire pas du tout, car pour effectuer des changements, l'approbation de tous les nœuds est nécessaire.
 
-![image](assets/fr/051.webp)
+![Schéma : un vaste maillage de nœuds, les utilisateurs connectés chacun via leur propre nœud, envoyant et recevant à travers le réseau.](assets/fr/051.webp)
 
 La gouvernance au sein du protocole dépasse le cadre de ce cours de base, mais il est important de noter que chaque utilisateur gérant un nœud Bitcoin peut décider des règles à suivre. Un utilisateur peut choisir d'adhérer à des règles différentes (c'est-à-dire apporter des modifications au code), mais si ces modifications invalident les règles de consensus actuelles, ce nœud ne fera plus partie du réseau Bitcoin. Par conséquent, les modifications majeures sont rares et nécessitent une coordination importante entre des milliers de participants aux idéologies et aux intérêts divers, ce qui les oblige à fournir des mises à jour considérées comme "meilleures" par l'ensemble des utilisateurs de Bitcoin.
 
@@ -808,7 +808,7 @@ La gouvernance au sein du protocole dépasse le cadre de ce cours de base, mais 
 
 Plusieurs options s'offrent à vous lorsque vous souhaitez installer votre propre nœud, avec des coûts de maintenance différents. Vous pouvez simplement exécuter le logiciel Bitcoin Core sur votre ordinateur, mais cela nécessitera un espace de stockage important, car la blockchain pèse environ 660 Go. Pour surmonter cette contrainte, vous pouvez choisir de ne conserver que les N derniers blocs en mémoire en créant un "nœud élagué". Pour cette deuxième solution, le coût est négligeable car le nœud n'est actif que lorsque vous en avez besoin.
 
-![image](assets/fr/052.webp)
+![Photos de cinq appareils nœuds Bitcoin, dont The Bitcoin Machine, un boîtier Nodl et un Raspberry Pi dans un boîtier Bitcoin.](assets/fr/052.webp "Différents exemples de nœuds Bitcoin")
 
 Une deuxième option consiste à utiliser un matériel dédié à cet effet, tel qu'un Raspberry Pi 4 équipé d'un disque SSD suffisamment grand (environ 2 To). Cette autre option est plus coûteuse si vous devez acheter le matériel, mais elle représente un peu moins de 10,00 € par an en termes de consommation d'électricité.
 
@@ -820,9 +820,9 @@ Le coût abordable et l'accessibilité d'un nœud Bitcoin en termes de ressource
 
 En effet, tout le monde a une bonne raison de gérer un nœud ! Les coûts et les efforts sont minimes par rapport aux bénéfices obtenus. Il suffit de se lancer dans l'aventure et de rejoindre des milliers d'autres bitcoiners pour former ensemble le réseau Bitcoin.
 
-![image](assets/fr/053.webp)
+![Carte : les nœuds Bitcoin répartis dans le monde, plus denses en Amérique du Nord et en Europe, présents sur tous les continents.](assets/fr/053.webp "Répartition des nœuds Bitcoin dans le monde")
 
-Au contraire, si les blocs étaient 100 fois plus lourds, on pourrait certainement faire 100 fois plus de transactions toutes les 10 minutes, mais faire fonctionner un nœud Bitcoin nécessiterait un disque dur de 50TB, une bande passante de plus de 500GB/mois, et un matériel capable de valider des centaines de milliers de transactions en moins de 10 minutes. Dans cette situation hypothétique avec des blocs 100 fois plus grands, l'exploitation d'un nœud Bitcoin ne serait pas accessible au commun des mortels, ce qui compromettrait à la fois la décentralisation du protocole et l'immuabilité des transactions et des règles du consensus.
+Au contraire, si les blocs étaient 100 fois plus lourds, on pourrait certainement faire 100 fois plus de transactions toutes les 10 minutes, mais faire fonctionner un nœud Bitcoin nécessiterait un disque dur de 66TB, une bande passante de plus de 500GB/mois, et un matériel capable de valider des centaines de milliers de transactions en moins de 10 minutes. Dans cette situation hypothétique avec des blocs 100 fois plus grands, l'exploitation d'un nœud Bitcoin ne serait pas accessible au commun des mortels, ce qui compromettrait à la fois la décentralisation du protocole et l'immuabilité des transactions et des règles du consensus.
 
 Ainsi, les contraintes du protocole ont été conçues pour permettre au plus grand nombre de faire fonctionner leurs propres nœuds Bitcoin. L'année 2017 a d'ailleurs été marquée par une intense controverse connue sous le nom de " guerre de la taille des blocs ". Ce conflit a opposé ceux qui souhaitaient modifier le Bitcoin en augmentant la taille des blocs pour accroître la capacité de transaction (les mineurs, les plateformes d'échange et les institutions) à ceux qui cherchaient à préserver l'indépendance et le pouvoir des utilisateurs (les nœuds et les utilisateurs). C'est finalement le second qui a triomphé.
 
@@ -836,7 +836,7 @@ Suite à cette victoire, les nœuds ont activé une mise à jour appelée SegWit
 
 **Les mineurs sécurisent le réseau et ajoutent des transactions aux blocs. Ils utilisent de l'électricité grâce à des machines ASIC pour résoudre la preuve de travail de Bitcoin.**
 
-![image](assets/fr/054.webp)
+![Illustration : un lapin mineur devant un ordinateur portable face à un mur de machines de minage ASIC empilées.](assets/fr/054.webp)
 
 ### Explication de la preuve de travail
 
@@ -852,21 +852,21 @@ Les machines fonctionnent en continu et, après une moyenne de 10 minutes, un ga
 
 Tous les 2016 blocs (environ toutes les deux semaines), **l'ajustement de difficulté** rééquilibre le jeu minier global en fonction du nombre de participants. Cet ajustement est nécessaire car le nombre de mineurs et leur puissance de calcul combinée peuvent varier considérablement au fil du temps. Pour maintenir le temps de bloc cible, le réseau ajuste le niveau de difficulté en fonction de la rapidité avec laquelle les 2016 derniers blocs ont été extraits. S'ils ont été extraits trop rapidement, la difficulté augmente, ce qui rend plus difficile la recherche du hachage correct. Au contraire, s'ils ont été extraits trop lentement, la difficulté diminue, ce qui rend la tâche plus facile.
 
-![image](assets/fr/055.webp)
+![Schéma : le cycle d’ajustement de la difficulté : plus de mineurs trouvent les blocs plus vite, la difficulté monte, et les blocs ralentissent à un toutes les 10 minutes.](assets/fr/055.webp)
 
 ### L'exploitation minière est en constante évolution
 
 Au fil des ans, les mineurs se sont équipés de matériel informatique de plus en plus performant afin de produire autant de hachages que possible par seconde (HashRate) tout en consommant le moins d'énergie possible et de la manière la plus rentable possible. Les premiers mineurs, comme Satoshi ou Hal Finney, utilisaient uniquement leur processeur, puis d'autres ont commencé à utiliser leur carte graphique. Aujourd'hui, les mineurs utilisent des ASIC (Application-Specific Integrated Circuit) : des machines conçues uniquement pour appliquer l'algorithme SHA256.
 
-![image](assets/fr/056.webp)
+![Photos d’un mineur ASIC Bitmain S9 et d’une ferme de minage aux rangées d’étagères pleines de machines.](assets/fr/056.webp "Un mineur Bitmain S9 et une ferme de minage")
 
 Le Hashrate du réseau Bitcoin représente le nombre de tentatives effectuées par seconde pour trouver le prochain bloc. Aujourd'hui, il a même dépassé les 800 EH/s, soit 800,000,000,000 milliards de tentatives par seconde ! Plus le hashrate global est élevé, plus il est difficile pour un acteur malveillant de monopoliser les ressources nécessaires pour obtenir la majorité de la puissance minière et dépenser ses fonds plus d'une fois (problème de la [double dépense](https://planb.academy/resources/glossary/double-spending-attack)). Il est donc économiquement plus viable de suivre les règles du protocole Bitcoin que d'agir contre elles.
 
-![image](assets/fr/057.webp)
+![Graphique : le hashrate total de Bitcoin en forte hausse depuis 2016, à côté du prix de marché, jusqu’en 2025.](assets/fr/057.webp)
 
 ### Que trouve-t-on dans un bloc ?
 
-L'en-tête du bloc contient plusieurs éléments tels que l'heure, l'objectif de difficulté, le numéro du dernier bloc, la version utilisée et la racine de Merkle des transactions précédentes.
+L'en-tête du bloc contient plusieurs éléments tels que l'heure, l'objectif de difficulté, le hash du bloc précédent, la version utilisée et la racine de Merkle des transactions du bloc.
 
 La transaction **[coinbase](https://planb.academy/resources/glossary/coinbase-transaction)** est toujours la première à être incluse dans le bloc : elle contient la récompense du mineur pour avoir effectué le travail du validateur. Viennent ensuite les transactions validées. Les mineurs choisiront d'insérer les transactions qui leur rapportent le plus, à savoir les transactions de petite taille avec un maximum de frais.
 
@@ -881,11 +881,11 @@ Le montant de la subvention est défini par les règles du consensus et dépend 
 
 En effet, pour les premiers blocs, la subvention de bloc était de 50 bitcoins. Tous les 210 000 blocs (environ tous les 4 ans), ce montant est divisé par deux. Aujourd'hui (en 2025), nous sommes dans la 5ème époque, ce qui signifie que la subvention est de 3,125 bitcoins. En résumé, il s'agit du mécanisme automatique qui libère de nouveaux bitcoins dans le système. La subvention diminue avec le temps, jusqu'à ce qu'elle atteigne la limite d'émission de 21 millions de bitcoins. Il y a déjà plus de 19,8 millions de bitcoins en circulation, soit plus de 94 %.
 
-![image](assets/fr/058.webp)
+![Illustration : le mineur gagne la subvention de bloc plus les frais de transaction, tandis que la subvention diminue de moitié palier par palier.](assets/fr/058.webp)
 
 La deuxième méthode de compensation est définie par le montant choisi par les utilisateurs pour les frais de transaction, qui montre l'urgence pour l'utilisateur de voir sa transaction incluse dans le bloc suivant. Comme les mineurs veulent maximiser leurs revenus, ils auront tendance à donner la priorité aux transactions dont les frais de transaction sont élevés.
 
-![image](assets/fr/059.webp)
+![Graphique : plus le taux de frais en sat/vB est élevé, plus la transaction est confirmée vite, du bloc suivant à environ une semaine à 1 sat/vB.](assets/fr/059.webp)
 
 Pour stabiliser leur modèle économique, qui repose sur les récompenses qu'ils reçoivent pour chaque bloc valide, les mineurs créent souvent des groupes par le biais de "[pools de minage](https://planb.academy/resources/glossary/pool-mining)", où ils mettent en commun leurs ressources informatiques.
 
@@ -895,7 +895,7 @@ En résumé, l'innovation de Bitcoin est de proposer une solution au problème d
 
 Mais comment y parvenir sans intermédiaire de confiance ? Ce problème est bien décrit par le paradoxe des généraux byzantins, un problème de coordination de l'information dans un système où les différents acteurs ne sont pas dignes de confiance. Dans le problème des généraux byzantins, un groupe de généraux doit coordonner l'attaque d'une ville, mais certains d'entre eux peuvent être des traîtres qui tentent de perturber le plan. Le défi consiste pour les généraux loyaux à parvenir à un consensus sur l'attaque ou la retraite, malgré les messages potentiellement trompeurs des traîtres.
 
-![image](assets/fr/060.webp)
+![Schéma du problème des généraux byzantins : les généraux qui attaquent ensemble gagnent, les traîtres qui rompent les rangs mènent à la défaite.](assets/fr/060.webp)
 
 Le Bitcoin est donc une sorte de solution pour résoudre ce problème, ou du moins pour le contourner. Les "généraux" de Bitcoin, ou mineurs, produisent des blocs (d'informations) et les nœuds Bitcoin vérifient les transactions financières en utilisant les règles du consensus pour garantir l'authenticité des informations. L'asymétrie du coût énergétique entre la production et la vérification de l'information garantit la fiabilité de l'information, sans tiers de confiance.
 
@@ -927,7 +927,7 @@ Dans la section précédente, nous avons compris que la sécurité du protocole 
 
 Tout d'abord, évaluons qualitativement le coût environnemental de l'exploitation minière. Un mineur doit disposer d'une machine comme un ASIC et d'une source d'énergie sous forme d'électricité pour alimenter ces machines. Les ASIC sont principalement fabriqués en aluminium et peuvent être recyclés ou réutilisés à d'autres fins (comme le montre le projet Attakaï décrit dans notre cours MIN201, qui transforme un Antminer S9 en chauffage d'appoint). La principale préoccupation est donc la consommation d'énergie.
 
-![image](assets/fr/061.webp)
+![Photo d’un mineur S9, transformé en chauffage domestique, sur une table ensoleillée entre des plantes d’intérieur.](assets/fr/061.webp "Un mineur S9 transformé en chauffage domestique : le projet Attakaï de DécouvreBitcoin")
 
 La consommation d'électricité représente la quasi-totalité des coûts pour un mineur. Ils sont donc encouragés à trouver une source d'électricité bon marché, de sorte qu'ils peuvent se rendre dans des endroits où des centrales électriques sont installées mais ne sont pas encore connectées au réseau électrique du territoire. Dans ce cas, les mineurs agissent comme un acheteur de dernier recours, permettant aux centrales électriques d'obtenir un financement avant même d'être connectées au réseau électrique. Lorsqu'elles seront connectées, la demande d'électricité augmentera, ce qui fera monter le prix et rendra moins rentable pour les mineurs l'obtention d'électricité dans ces endroits. Comme les machines peuvent être facilement déplacées, les mineurs décideront alors de prendre leur installation et de s'installer plus loin, là où la demande est faible et le prix aussi, le plus souvent dans des zones où ils peuvent obtenir de l'énergie à partir de centrales électriques vertes.
 
@@ -937,11 +937,11 @@ Ainsi, le débat sur l'impact écologique de Bitcoin est souvent mal orienté, p
 
 Il est important de souligner que Bitcoin, en tant qu'invention révolutionnaire, permet aux personnes vivant sous l'oppression financière ou sous des régimes dictatoriaux de lutter pour leur liberté. En dernier recours, Bitcoin offre une voie vers l'indépendance financière en contournant la censure et les restrictions bancaires. Plus qu'une simple monnaie, le Bitcoin est une forme de communication et un symbole de liberté, et l'énergie dépensée par les mineurs joue un rôle crucial dans la défense de cette liberté, permettant de s'émanciper d'un système financier dominé par la dette et la création monétaire excessive des banques centrales.
 
-![image](assets/fr/062.webp)
+![Dessin : une planche à billets crache des billets et un lapin se réjouit de cet argent gratuit.](assets/fr/062.webp)
 
-![image](assets/fr/063.webp)
+![Dessin : les billets de la planche s’empilent et le lapin commence à s’inquiéter, se demandant d’où vient tout cet argent.](assets/fr/063.webp)
 
-![image](assets/fr/064.webp)
+![Dessin : les billets de la planche inondent maintenant toute la scène et le lapin crie que c’est de la folie.](assets/fr/064.webp)
 
 Pour ceux qui vivent dans des pays où les taux d'inflation sont élevés, le Bitcoin est une question de survie. Il permet de survivre dans des situations financières précaires. En outre, Bitcoin offre un système financier plus équitable et impartial, permettant à des milliards de personnes dans le monde d'accéder à des ressources financières. Dans cette perspective, la consommation d'énergie est-elle justifiée ?
 
@@ -951,13 +951,13 @@ Enfin, il est essentiel de discuter des conséquences économiques et environnem
 
 Si on le compare au système financier actuel, ce dernier, en raison de son encouragement à la surconsommation et à l'endettement, pose de sérieux problèmes. Des facteurs tels que l'accès facile au crédit, l'émission monétaire par les banques et la pratique des réserves fractionnaires contribuent au surendettement et, par conséquent, à la surconsommation.
 
-![image](assets/fr/065.webp)
+![Dessin d’une main sortant d’un tas de réfrigérateurs, cuisinières et appareils jetés, une image de la surconsommation.](assets/fr/065.webp)
 
 Il est nécessaire de réformer le système monétaire afin de refléter la rareté de nos ressources par la rareté de notre monnaie. Cela encouragera une consommation plus responsable et une vision à long terme. À l'inverse, l'inflation, en encourageant la consommation et l'investissement, a un impact négatif à long terme sur l'environnement.
 
 Le système financier actuel s'aligne sur les idées de l'économie keynésienne qui, contrairement à l'économie autrichienne, ne prend pas en compte les aspects temporels et dynamiques des situations et des ressources. En d'autres termes, une monnaie illimitée ne peut pas représenter efficacement les ressources limitées de notre planète.
 
-![image](assets/fr/066.webp)
+![Photo d’une fresque de rue parisienne : une fleur bitcoin pousse sur des tombes marquées des symboles de la livre, du dollar, du yen et de l’euro.](assets/fr/066.webp "Art urbain à Paris")
 
 D'autre part, les hommes politiques ont généralement une vision à court terme et ont besoin de la croissance économique pour être réélus, ils ne sont donc pas en mesure de résoudre les problèmes écologiques à long terme. À l'inverse, l'adoption d'une monnaie saine comme le bitcoin est une alternative potentielle qui pourrait permettre aux gens de s'émanciper économiquement.
 
@@ -989,7 +989,7 @@ Ainsi, le protocole Bitcoin est un système monétaire incensurable et imparable
 
 Le cours du bitcoin est souvent caractérisé par une importante volatilité. Sa valeur peut fluctuer considérablement en fonction des variations du marché ou des phases haussières et baissières, comme tout autre marché financier.
 
-![image](assets/fr/067.webp)
+![Dessin d’une foule de traders passant d’un « Vendre ? » hésitant à la vente panique, puis à une ruée frénétique à l’achat.](assets/fr/067.webp)
 
 Pour simplifier, les humains ont tendance à tout acheter en même temps et à tout vendre en même temps. **Le bitcoin n'échappe pas à la nature humaine.**
 
@@ -997,7 +997,7 @@ Pour simplifier, les humains ont tendance à tout acheter en même temps et à t
 
 Le développement et l'évolution de Bitcoin sont largement liés aux différents groupes d'acteurs qui ont progressivement intégré son écosystème.
 
-![image](assets/fr/068.webp)
+![Graphique : le prix BTC/USD de 2017 à 2024, avec des pics et des chutes brusques, jusqu’à environ 100 000 dollars.](assets/fr/068.webp)
 
 - Les croyants 
 
@@ -1013,7 +1013,7 @@ L'année 2017 a été marquée par une bulle spéculative importante dans le mon
 
 - La bulle des NFT et DeFi
 
-Puis en 2020, le marché a connu une nouvelle bulle spéculative qui a fait grimper le prix du bitcoin à 60 000 dollars. Cette bulle était différente des précédentes en raison de la plus grande diversification des investisseurs, y compris des institutions financières et des grandes entreprises. Cependant, comme pour les bulles précédentes, des corrections importantes ont tendance à suivre une fois que l'euphorie initiale s'estompe.
+Puis en 2020, le marché a connu une nouvelle bulle spéculative qui a fait grimper le prix du bitcoin au-dessus de 60 000 dollars. Cette bulle était différente des précédentes en raison de la plus grande diversification des investisseurs, y compris des institutions financières et des grandes entreprises. Cependant, comme pour les bulles précédentes, des corrections importantes ont tendance à suivre une fois que l'euphorie initiale s'estompe.
 
 ### Bitcoin et volatilité
 
@@ -1023,7 +1023,7 @@ Ces fluctuations importantes ont valu au bitcoin la réputation d'être un actif
 
 Cette volatilité importante est aujourd'hui pleinement acceptée par les acteurs du bitcoin et peut être atténuée par plusieurs solutions telles que des couvertures financières (stablecoins), une forte conviction à long terme (hodling), ou tout simplement éviter le risque d'investir 100% de ses fonds dans le bitcoin sans une compréhension solide. Il est donc essentiel de comprendre pourquoi le prix du bitcoin fluctue autant pour progresser dans ce secteur, car ce sont en fin de compte les mouvements et les cycles de prix qui contribuent à tempérer et à réguler le marché dans une certaine mesure. Toutefois, il est fondamental de noter qu'au fur et à mesure que le Bitcoin se développe et mûrit, la volatilité perd de son impact.
 
-![image](assets/fr/069.webp)
+![Graphique : la volatilité sur 60 jours du BTC/USD, bien au-dessus de l’or et de l’EUR/USD, en baisse progressive de 2011 à 2025.](assets/fr/069.webp)
 
 Bien que la paire btc/dollar fluctue à court terme, le bitcoin, du fait de sa quantité limitée à 21 millions de bitcoins et de son processus de division par deux (division par deux de la création monétaire tous les 4 ans en moyenne), suit une tendance générale à la hausse de manière quasi-mécanique. Bien entendu, comme tout actif financier, le bitcoin est soumis à des cycles économiques comprenant des périodes d'euphorie, des bulles spéculatives et des corrections. Ce phénomène est assez courant dans les technologies émergentes, où le marché n'est pas toujours rationnel ou efficace.
 
@@ -1031,11 +1031,11 @@ Bien que la paire btc/dollar fluctue à court terme, le bitcoin, du fait de sa q
 
 Ces cycles de bulles spéculatives sont tout à fait uniques au monde, car il est rare qu'un seul actif connaisse une telle série de bulles successives. Ce phénomène s'explique par le fait que le bitcoin n'est pas une simple bulle destinée à éclater. Il s'agit plutôt d'une monnaie activement utilisée dans le monde entier. Le protocole Bitcoin se distingue par sa capacité à fonctionner à l'échelle mondiale, 24 heures sur 24 et 7 jours sur 7, ce qui pose des défis importants aux autorités financières qui tentent de le réglementer.
 
-![image](assets/fr/070.webp)
+![Illustration : deux groupes de lapins crient acheter et vendre en de nombreuses langues, un marché qui tourne dans le monde entier.](assets/fr/070.webp)
 
 Aujourd'hui, le bitcoin continue de survivre et de se développer en s'intégrant de plus en plus dans le marché traditionnel. L'introduction des ETF bitcoin, une réglementation plus claire et l'amélioration des outils d'acquisition et de stockage contribuent à cette dynamique positive. Le bitcoin a une fois de plus survécu à sa bulle spéculative, alors peut-être que ce n'est pas seulement de l'air chaud après tout !
 
-![image](assets/fr/071.webp)
+![BD de Stonetoss : un sceptique répète que c’est une bulle tandis que la bulle bitcoin grandit, de la bulle de savon à un dôme dont il reste exclu.](assets/fr/071.webp)
 
 
 
@@ -1061,11 +1061,11 @@ Par ailleurs, un projet open-source et collaboratif a été lancé, [BTCMap](htt
 
 ### Pourquoi devrions-nous accepter le bitcoin au lieu de l'acheter ?
 
-Pour obtenir des bitcoins, vous pouvez les acheter sur des plateformes régulées par des organismes tels que l'AMF (Autorité des Marchés Financiers) en France, ou la SEC (Securities & Exchange Commission) aux Etats-Unis, mais cette solution implique la traçabilité de vos transactions. Une autre méthode pour obtenir des bitcoins est de les accepter comme moyen de paiement pour les produits ou services que vous proposez. Vous pouvez ainsi acquérir des bitcoins par votre travail sans vous préoccuper en permanence du cours du bitcoin.
+Pour obtenir des bitcoins, vous pouvez les acheter sur des plateformes régulées par des organismes tels que l'AMF (Autorité des Marchés Financiers) en France, ou le FinCEN (Financial Crimes Enforcement Network) aux Etats-Unis, mais cette solution implique la traçabilité de vos transactions. Une autre méthode pour obtenir des bitcoins est de les accepter comme moyen de paiement pour les produits ou services que vous proposez. Vous pouvez ainsi acquérir des bitcoins par votre travail sans vous préoccuper en permanence du cours du bitcoin.
 
 En outre, l'acceptation de Bitcoin en tant que marchand présente plusieurs avantages, notamment la résistance à la censure, la réduction des frais de transaction, l'efficacité accrue, la protection contre l'inflation, ainsi que la liberté et la souveraineté financières.
 
-![image](assets/fr/073.webp)
+![Schéma : une économie circulaire en BTC reliant dons, entrepreneurs, salariés et commerçants.](assets/fr/073.webp)
 
 ### Comment procéder ?
 
@@ -1077,11 +1077,11 @@ Nous aborderons ce sujet en détail dans un autre cours, mais pour rester simple
 
 https://planb.academy/tutorials/business/point-of-sale/open-node-e69a0c1c-47f7-4932-8494-e6f26c3c9784
 
-- Solution pour les commerçants amateurs : Swiss Bitcoin Pay
+- Solution pour les commerçants amateurs : sattle.me (anciennement Swiss Bitcoin Pay)
 
 https://planb.academy/tutorials/business/point-of-sale/swiss-bitcoin-pay-2-a78b057e-ed11-47ac-860c-71019fcb451a
 
-- Solution pour les grandes structures ou les bitcoiners passionnés : Serveur BTCpay
+- Solution pour les grandes structures ou les bitcoiners passionnés : Serveur BTCpay (les serveurs auto-hébergés sont des cibles fréquentes : gardez le vôtre sécurisé et à jour, ou faites appel à un hébergeur de confiance)
 
 Pour approfondir ce sujet, je vous recommande notre formation BIZ101 ! Découvrez comment intégrer efficacement le bitcoin dans votre trésorerie d'entreprise, accepter le bitcoin comme moyen de paiement selon le profil de votre organisation et comprendre les exigences fiscales et comptables associées :
 
@@ -1126,7 +1126,7 @@ Concrètement, il y a deux questions à se poser :
 
 Une stratégie graduelle implique des achats récurrents, c'est-à-dire l'achat de petites quantités de bitcoins à intervalles réguliers. Cette méthode permet de lisser le cours dans le temps et d'augmenter continuellement la quantité de bitcoins possédés. C'est une solution idéale pour l'épargne à long terme, qui permet d'éviter les inquiétudes liées à la volatilité du cours du bitcoin. Une fois le système mis en place, vous n'avez plus qu'à l'oublier pour voir votre investissement fructifier.
 
-![image](assets/fr/074.webp)
+![Illustration : un lapin sur une échelle empile des bitcoins colonne par colonne, épargnant un peu à la fois grâce au DCA.](assets/fr/074.webp)
 
 **Attention aux UTXO** : N'oubliez pas de consolider vos UTXO dans vos portefeuilles de temps en temps. Cette pratique est essentielle pour gérer efficacement vos bitcoins et éviter les frais inutiles lors des transactions.
 
@@ -1144,13 +1144,13 @@ Il existe plusieurs façons d'acquérir des bitcoins, chacune étant soumise à 
 
 - Plates-formes DCA
 
-Comme nous l'avons présenté ci-dessus, une méthode courante pour accumuler des bitcoins est le [Dollar Cost Averaging (DCA)](https://planb.academy/resources/glossary/dollar-cost-averaging-dca), qui consiste à acheter régulièrement de petites quantités. Plusieurs plateformes proposent ce service, comme celles listées sur notre [page dédiée](https://planb.academy/tutorials/exchange). Outre la simplicité de la mise en place d'un DCA, les retraits vers votre portefeuille sont généralement automatiques, ce qui signifie que vous gardez toujours le contrôle de vos actifs.
+Comme nous l'avons présenté ci-dessus, une méthode courante pour accumuler des bitcoins est le [Dollar Cost Averaging (DCA)](https://planb.academy/resources/glossary/dollar-cost-averaging-dca), qui consiste à acheter régulièrement de petites quantités. Plusieurs plateformes proposent ce service, comme Bull Bitcoin ou Relai, et d'autres listées sur notre [page dédiée](https://planb.academy/tutorials/exchange). Outre la simplicité de la mise en place d'un DCA, les retraits vers votre portefeuille sont généralement automatiques, ce qui signifie que vous gardez toujours le contrôle de vos actifs.
 
 Aujourd'hui, presque toutes les solutions de DCA sont relativement efficaces et ont des frais presque similaires, de sorte que le choix dépendra davantage de la disponibilité dans votre pays.
 
 - Plateformes de courtage
 
-Pour les investissements à grande échelle, les plateformes réglementées et reconnues telles que Kraken, Bitstamp et Paymium sont recommandées. Elles offrent un environnement sûr et sécurisé pour les transactions à haut volume.
+Pour les investissements à grande échelle, les plateformes réglementées et reconnues telles que Kraken ou Bitfinex sont recommandées. Elles offrent un environnement sûr et sécurisé pour les transactions à haut volume.
 
 Leur utilisation est simple et accessible à tous :
 
@@ -1162,7 +1162,7 @@ Leur utilisation est simple et accessible à tous :
 
 4. Retirer des bitcoins vers votre portefeuille
 
-![image](assets/fr/075.webp)
+![Schéma de l’achat sur une plateforme régulée : envoyer des dollars de la banque à l’exchange, acheter du bitcoin, le retirer vers son propre portefeuille.](assets/fr/075.webp)
 
 Après l'achat, il est conseillé de retirer immédiatement les bitcoins des plateformes d'échange afin de minimiser les risques de piratage et de blocage des fonds. Attention, les frais de retrait peuvent être élevés, parfois jusqu'à 25 euros selon les plateformes.
 
@@ -1178,10 +1178,10 @@ En outre, il existe plusieurs [places de marché](https://planb.academy/tutorial
 - DAB Bitcoin
 - Rencontres physiques avec d'autres passionnés de bitcoins
 - Plateformes illégales et non réglementées
-- Solutions de mise en relation pair-à-pair
+- Solutions de mise en relation pair-à-pair, comme Bisq 2 ou RoboSats
 - Les néobanques opérant dans des pays favorables au bitcoin
 
-![image](assets/fr/076.webp)
+![Illustration : deux lapins échangent directement bitcoin contre dollars, un échange de pair à pair sans plateforme.](assets/fr/076.webp)
 
 Enfin, il est important de noter que les obligations fiscales peuvent varier en fonction de la juridiction. Nous vous encourageons donc vivement à consulter les réglementations en vigueur dans votre pays avant d'entreprendre toute action susceptible de vous exposer à un risque.
 
@@ -1199,17 +1199,17 @@ https://planb.academy/courses/f3e3843d-1a1d-450c-96d6-d7232158b81f
 
 Comme toute nouvelle technologie, l'adoption de Bitcoin suit une courbe en S, illustrant la progression des premiers utilisateurs vers une acceptation plus large. Nous avons dépassé l'ère des premiers adeptes et les indicateurs suggèrent une démocratisation potentielle de Bitcoin. Après tout, il s'agit d'une technologie virale qui ne peut pas être facilement arrêtée. D'une part, le Salvador a pris l'initiative audacieuse d'adopter pleinement le bitcoin comme monnaie légale. D'un autre côté, d'autres pays ont réagi en l'interdisant et en criminalisant son utilisation, ce qui montre que l'adoption de Bitcoin est complexe et soumise à l'influence de facteurs culturels, historiques et nationaux.
 
-![image](assets/fr/077.webp)
+![Graphique : l’adoption de Bitcoin en courbe en S, des cypherpunks et premiers adoptants au décollage, puis l’hyperbitcoinisation et un standard Bitcoin.](assets/fr/077.webp)
 
 L'essor du Bitcoin oblige les entreprises, les universités, les régulateurs et les particuliers à prendre en compte cette nouvelle technologie. Il faut créer de nouveaux outils, adapter les services et continuer à innover pour assurer leur survie. Ce contexte soulève de nombreuses questions liées à différents domaines, notamment la cryptographie, la théorie des jeux, l'économie et la politique monétaire, l'informatique, la philosophie, l'énergie, les lois et la réglementation. En bref, Bitcoin est un sujet multidisciplinaire.
 
-![image](assets/fr/078.webp)
+![Illustration : un bitcoin au centre des domaines qu’il touche : minage, cryptographie, informatique, monnaie et or, et banque.](assets/fr/078.webp)
 
 ### Le bitcoin est une valeur de 0 à 1
 
 Au final, nous vous invitons à réfléchir à cette nouvelle révolution monétaire. Il y a tellement de choses à explorer avec le Bitcoin qu'il est compliqué de tout assimiler en même temps. Prenez votre temps, le Bitcoin ne va pas disparaître. Au contraire, la révolution ne fait que commencer. Nous croyons que nous sommes capables de créer le monde que nous voulons confier à nos enfants : un monde où la souveraineté humaine est un droit, où la vie privée est respectée par défaut, et où l'argent n'est pas manipulé. Nous espérons qu'ensemble, nous y parviendrons.
 
-![image](assets/fr/079.webp)
+![Puzzle des protocoles d’Internet (TCP, IP, HTTP, DNS, TLS…) où Bitcoin s’insère comme la pièce manquante, le protocole monétaire.](assets/fr/079.webp)
 
 Si vous souhaitez approfondir vos connaissances sur Bitcoin, c'est le bon moment : un grand nombre d'auteurs, de penseurs et d'essayistes ont créé des contenus pédagogiques sur Bitcoin. Depuis quelques années, nous répertorions et classons ces travaux afin d'offrir une [bibliothèque de ressources](https://planb.academy/resources) aux plus curieux d'entre vous. Dans cette section, vous trouverez les meilleurs podcasts, sites web, articles, tutoriels, livres et autres contenus.
 
@@ -1234,7 +1234,7 @@ Maintenant que vous connaissez les bases du protocole Bitcoin, nous allons intro
 La blockchain Bitcoin est conçue pour être vérifiable par le plus grand nombre, sans autorisation, et sans confiance. Cette exigence implique des limites structurelles : la blockchain ne peut pas traiter une quantité illimitée de transactions, car les blocs doivent rester raisonnables à télécharger, stocker et vérifier par des nœuds indépendants, sans avoir à investir dans du matériel trop couteux. C’est le compromis souvent résumé par le trilemme : décentralisation, sécurité, évolutivité. Un système basé sur une blockchain ne peut pas maximiser ces trois propriétés en même temps. Bitcoin privilégie la décentralisation et la sécurité, ce qui limite naturellement le débit de transactions [onchain](https://planb.academy/resources/glossary/onchain) possibles.
 
 
-![image](assets/fr/081.webp)
+![Schéma du trilemme : décentralisation, sécurité et scalabilité tirent les unes contre les autres.](assets/fr/081.webp)
 
 Sur Bitcoin, les développeurs ont fait des choix assumés afin de privilégier cela. D’une part, la taille des blocs limitée à 1 MB et le temps moyen de 10 minutes entre deux blocs permettent d’exécuter un nœud Bitcoin à faible coût, ce qui favorise la décentralisation du réseau. D’autre part, la production des blocs par preuve de travail rend toute tentative de fraude extrêmement coûteuse, tout en facilitant la vérification par les nœuds et en renforçant la sécurité globale du protocole.  
 
@@ -1246,7 +1246,7 @@ Concrètement, cela signifie 2 choses très importantes pour l’usage quotidien
 
 Le Lightning Network est justement une réponse à ces problématiques. L'idée de Lightning s’inscrit dans une approche en couches : Bitcoin reste la couche de base (la couche de règlement, robuste et très sécurisée), tandis que Lightning sert de couche de paiement rapide au-dessus.
 
-![image](assets/fr/080.webp)
+![Schéma : un canal Lightning s’ouvre par une transaction onchain, Alice et Bob échangent offchain, puis le canal se ferme onchain.](assets/fr/080.webp)
 
 ### Des canaux de paiement ancrés sur Bitcoin
 
@@ -1260,7 +1260,7 @@ Le mécanisme est donc le suivant :
 * l’ouverture et la fermeture d’un canal Lightning sont des transactions Bitcoin (donc publiées onchain) ;
 * les paiements entre l’ouverture et la fermeture sont des mises à jour offchain, que l'on ne voit pas sur la blockchain principale.
 
-![image](assets/fr/083.webp)
+![Illustration : des paiements vont et viennent dans un canal Lightning, figurés par des bouliers avec le solde à l’ouverture et à la fermeture.](assets/fr/083.webp)
 
 Ainsi, deux personnes qui partagent un canal Lightning peuvent effectuer un très grand nombre de paiements sans faire une transaction onchain à chaque fois. On retrouve ici une logique d’évolutivité : on réserve la blockchain aux opérations rares et importantes (ouverture et fermeture de canal, c'est-à-dire, le règlement final), et on déplace le reste des petits paiements intermédiaires dans une couche plus efficace.
 
@@ -1268,7 +1268,7 @@ Ainsi, deux personnes qui partagent un canal Lightning peuvent effectuer un trè
 
 Lightning n’est pas seulement une somme de canaux isolés. C’est un réseau : des milliers de nœuds sont reliés entre eux par des canaux, et forment ainsi un graphe de connexions.
 
-![image](assets/fr/082.webp)
+![Schéma : Alice paie Bob via Lightning saut par saut, le paiement routé par un nœud de routage central.](assets/fr/082.webp)
 
 Grâce à ce réseau, vous pouvez payer un destinataire même si vous n’avez pas de canal direct avec lui, à condition qu’il existe un chemin de canaux permettant d’acheminer le paiement. Celui-ci traverse alors plusieurs nœuds intermédiaires, de saut en saut.
 
@@ -1290,18 +1290,18 @@ Enfin, Lightning intègre un mécanisme de pénalité : si l’un des participan
 Sur Bitcoin onchain, un wallet est un logiciel qui gère des clés et construit des transactions. Sur Lightning, la situation est plus ambiguë, car une vraie utilisation non-custodiale repose sur un nœud Lightning (même si ce nœud est caché derrière une interface simple).
 
 Dans la pratique, il existe deux grandes catégories d’applications pour utiliser Lightning :
-* Les services custodiaux : l’application vous montre un solde, mais les fonds sont contrôlés par un prestataire. Votre solde est une écriture comptable dans leur système, comme sur une plateforme d’échange ;
-* Les solutions non-custodiales : vous contrôlez réellement les clés et la capacité à récupérer vos fonds. Cela peut être une application qui embarque un nœud dont la gestion est minimale, ce qui simplifie l’expérience utilisateur (par exemple Phoenix, Zeus...), ou bien un véritable nœud Lightning que vous gérez entièrement.
+* Les services custodiaux : l’application vous montre un solde, mais les fonds sont contrôlés par un prestataire. Votre solde est une écriture comptable dans leur système, comme sur une plateforme d’échange (par exemple Wallet of Satoshi dans son mode d’origine, custodial) ;
+* Les solutions non-custodiales : vous contrôlez réellement les clés et la capacité à récupérer vos fonds. Cela peut être une application qui embarque un nœud dont la gestion est minimale, ce qui simplifie l’expérience utilisateur (par exemple Phoenix), ou bien un véritable nœud Lightning que vous gérez entièrement.
+
+https://planb.academy/tutorials/wallet/mobile/wallet-of-satoshi-39149d86-e42b-4e8f-ae9f-7e061e7784f7
 
 https://planb.academy/tutorials/wallet/mobile/phoenix-0f681345-abff-4bdc-819c-4ae800129cdf
 
-https://planb.academy/tutorials/wallet/mobile/zeus-embedded-c67fa8bb-9ff5-430d-beee-80919cac96b9
+Il existe également de nos jours des portefeuilles self-custodiaux capables de prendre en charge les paiements sur Lightning de manière indirecte, en s’appuyant sur des swaps atomiques déclenchés à la demande pour chaque paiement entrant ou sortant (par exemple Wallet of Satoshi dans son mode self-custodial, qui s’appuie sur la couche Spark). Beaucoup de ces portefeuilles utilisent la sidechain Liquid comme couche de règlement (nous verrons dans le prochain chapitre à quoi cela correspond). Et si vous voulez faire tourner vous-même un nœud Lightning complet, le cours LNP 202 vous montre comment.
 
-Il existe également de nos jours des portefeuilles self-custodiaux capables de prendre en charge les paiements sur Lightning de manière indirecte, en s’appuyant sur des swaps atomiques déclenchés à la demande pour chaque paiement entrant ou sortant (par exemple Bull Bitcoin Wallet, Aqua…). Ces portefeuilles utilisent généralement la sidechain Liquid comme couche de règlement (nous verrons dans le prochain chapitre à quoi cela correspond).
+https://planb.academy/tutorials/wallet/mobile/wallet-of-satoshi-self-custodial-66e3193b-a821-4713-a380-8d8d607d7f2c
 
-https://planb.academy/tutorials/wallet/mobile/bull-bitcoin-2c72127c-a228-4f50-b833-c6183d56aaf6
-
-https://planb.academy/tutorials/wallet/mobile/aqua-8e6d7dd3-8c03-45cc-90dd-fe3899a7d125
+https://planb.academy/courses/593e483e-1785-4e83-aa7e-32b99056844c
 
 ### Cas d’usage concrets : ce que Lightning rend enfin possible
 
@@ -1323,7 +1323,7 @@ Lightning est souvent utilisé pour des micro-dons ou des mécanismes de récomp
 
 Les jeux vidéo et les environnements numériques se prêtent naturellement aux micro-transactions : petites mises, récompenses, objets virtuels... Introduire un enjeu monétaire minime peut aussi augmenter le coût du spam et de certains abus (bots), tout en restant accessible.
 
-![image](assets/fr/085.webp)
+![Illustration : deux lapins jouent à un jeu Lightning ; un tableau affiche un droit d’entrée de 500 sats et des prix en sats pour les places et les kills.](assets/fr/085.webp)
 
 ### Les principales implémentations de Lightning
 
@@ -1367,7 +1367,7 @@ L’intérêt d’une sidechain est d’offrir des fonctionnalités difficiles �
 
 La sidechain la plus connue sur Bitcoin est sûrement **Liquid**, développée par Blockstream. Elle est conçue notamment pour accélérer certains usages : transferts rapides entre plateformes, règlements plus fréquents, et émission d’actifs (stablecoins, titres...), avec une confidentialité renforcée. Sur Liquid, les bitcoins utilisés s’appellent L-BTC : ils sont conçus pour être liés 1 pour 1 au BTC, via un mécanisme d'ancrage bilatéral.
 
-![image](assets/fr/088.webp)
+![Schéma de la sidechain Liquid : des bitcoins verrouillés sur Bitcoin apparaissent en L-BTC sur Liquid, puis y sont retirés pour les déverrouiller.](assets/fr/088.webp)
 
 La différence majeure avec Bitcoin tient au modèle de sécurité et de décentralisation : Liquid ne repose pas sur la preuve de travail de Bitcoin, mais sur une fédération d’opérateurs (un groupe identifié) qui assure la production des blocs et le fonctionnement de ponts entre BTC et L-BTC.
 
@@ -1392,7 +1392,7 @@ Dit autrement :
 * les données détaillées (règles du contrat, états, transitions) circulent hors chaîne, entre les parties concernées ;
 * la vérification se fait localement, ce qui améliore la scalabilité et peut améliorer la confidentialité, car il n’existe pas de registre global de toutes les activités RGB visible par tout le monde.
 
-![image](assets/fr/089.webp)
+![Trilemme scalabilité, décentralisation, confidentialité : la blockchain penche vers la décentralisation, Lightning au milieu, RGB vers la confidentialité.](assets/fr/089.webp)
 
 RGB pourrait servir de base pour émettre et gérer une grande variété d’actifs : des tokens (y compris des stablecoins), des NFT ou des titres numériques, voire pour construire des logiques de contrats plus élaborées, le tout sans alourdir la couche de base.
 
@@ -1466,7 +1466,7 @@ La censure doit également être remise en question : qui a le savoir pour déci
 
 Nous sommes convaincus que la tolérance de la censure peut détruire la liberté d'expression et le droit de réunion, car elle peut avoir un impact négatif sur l'innovation et le libre arbitre. Il est techniquement difficile d'imposer la censure sans créer une dystopie complète. Par conséquent, quelle entité devrait avoir le pouvoir de censure ? La question est complexe et il est également difficile de décider qui doit être soumis à des restrictions ou non.
 
-Il y a 2,4 milliards de personnes dans le monde qui n'ont pas de compte bancaire, ce qui crée nécessairement des inégalités géographiques. En revanche, le bitcoin garantit l'égalité des transactions, indépendamment du statut social ou de la position politique. Le protocole est apolitique et n'accorde pas de privilèges spécifiques aux dirigeants ou autres personnalités influentes, ce qui garantit que tout le monde a les mêmes chances de faire avancer le développement, plutôt que de permettre à quelques-uns de rester au sommet tandis que d'autres sont laissés pour compte. Tout le monde devrait-il avoir accès à la même monnaie, quel que soit son statut social ? Il est essentiel de réfléchir au monde que nous voulons laisser à nos enfants, et nous aspirons à créer un monde ouvert où ils sont libres de gérer leur argent comme ils l'entendent.
+Il y a 1,4 milliard d'adultes dans le monde qui n'ont pas de compte bancaire, ce qui crée nécessairement des inégalités géographiques. En revanche, le bitcoin garantit l'égalité des transactions, indépendamment du statut social ou de la position politique. Le protocole est apolitique et n'accorde pas de privilèges spécifiques aux dirigeants ou autres personnalités influentes, ce qui garantit que tout le monde a les mêmes chances de faire avancer le développement, plutôt que de permettre à quelques-uns de rester au sommet tandis que d'autres sont laissés pour compte. Tout le monde devrait-il avoir accès à la même monnaie, quel que soit son statut social ? Il est essentiel de réfléchir au monde que nous voulons laisser à nos enfants, et nous aspirons à créer un monde ouvert où ils sont libres de gérer leur argent comme ils l'entendent.
 
 Le Bitcoin est important et ne doit pas être considéré comme un simple jeu de hasard. Il est donc essentiel de continuer à poser des questions sur le Bitcoin et ses conséquences sur le monde.
 

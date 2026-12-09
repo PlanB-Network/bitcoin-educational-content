@@ -16,7 +16,7 @@ objectives:
 Embarquez pour un voyage éducatif conçu pour fournir une compréhension approfondie du projet Liquid Network et Elements. Ce bootcamp combine théorie et pratique pour vous enseigner les fondamentaux techniques, architecturaux et commerciaux nécessaires à la mise en œuvre et à l'exploitation des capacités du Liquid. Des transactions confidentielles à la conception de l'écosystème, ce cours est idéal pour ceux qui cherchent à étendre leurs connaissances des outils avancés au sein de l'écosystème Bitcoin.
 
 
-Avec des présentations d'experts de l'industrie, le cours couvre des sujets tels que l'architecture Liquid, les applications de tokenisation, les concepts techniques de Elements, et des cas d'utilisation innovants comme le SDK Breez. Conçu pour être accessible aux débutants et aux utilisateurs intermédiaires, le cours offre également une valeur ajoutée aux développeurs expérimentés qui cherchent à maîtriser le Liquid en tant que plateforme pour optimiser leurs projets.
+Avec des présentations d'experts de l'industrie, le cours couvre des sujets tels que l'architecture Liquid, les applications de tokenisation, les concepts techniques d'Elements, et des cas d'utilisation innovants comme le SDK Breez. Conçu pour être accessible aux débutants et aux utilisateurs intermédiaires, le cours offre également une valeur ajoutée aux développeurs expérimentés qui cherchent à maîtriser le Liquid en tant que plateforme pour optimiser leurs projets.
 
 +++
 
@@ -32,7 +32,7 @@ Avec des présentations d'experts de l'industrie, le cours couvre des sujets tel
 <chapterId>3192ee7d-255b-4c4f-ba18-e08c5ab98577</chapterId>
 
 
-Bienvenue à l'atelier Liquid, une formation complète conçue pour vous doter des connaissances et des compétences nécessaires pour exploiter efficacement les projets Liquid Network et Elements. Ce cours offre une exploration complète des caractéristiques distinctives de Liquid, y compris Confidential Transactions, l'émission d'actifs, et son architecture de réseau fédéré, tout en introduisant également les concepts fondamentaux de Elements, le logiciel qui alimente Liquid.
+Bienvenue à l'atelier Liquid, une formation complète conçue pour vous doter des connaissances et des compétences nécessaires pour exploiter efficacement les projets Liquid Network et Elements. Ce cours offre une exploration complète des caractéristiques distinctives de Liquid, y compris Confidential Transactions, l'émission d'actifs, et son architecture de réseau fédéré, tout en introduisant également les concepts fondamentaux d'Elements, le logiciel qui alimente Liquid.
 
 
 Tout au long du camp d'entraînement, vous explorerez les applications pratiques du Liquid Network, de la mise en place et de l'exploitation des nœuds à la compréhension de son utilisation dans les marchés de capitaux et la tokenisation du Bitcoin. Grâce aux présentations d'experts du secteur, vous aurez également un aperçu des sujets avancés tels que les HTLC, le SDK Breez et le projet AMP de Blockstream.
@@ -63,7 +63,7 @@ Plongez dans le monde de la sidechain Liquid et libérez tout son potentiel dès
 ### Architecture et modèle de consensus du Liquid Network
 
 
-La Liquid Network est une chaîne latérale fédérée construite sur la base de code de la Elements, conçue pour étendre les capacités de la Bitcoin tout en s'appuyant sur sa sécurité fondamentale. Contrairement à la [Proof-of-Work](https://planb.academy/resources/glossary/proof-of-work) de la Bitcoin, la Liquid fonctionne selon un modèle de [consensus](https://planb.academy/resources/glossary/consensus) fédéré. Le réseau est géré par un groupe de membres répartis dans le monde entier, comprenant des bourses, des bureaux de négociation et des fournisseurs d'infrastructure. Parmi ces membres, quinze "fonctionnaires" sont sélectionnés pour agir en tant que signataires de [blocs](https://planb.academy/resources/glossary/block).
+La Liquid Network est une chaîne latérale fédérée construite sur la base de code d'Elements, conçue pour étendre les capacités de la Bitcoin tout en s'appuyant sur sa sécurité fondamentale. Contrairement à la [Proof-of-Work](https://planb.academy/resources/glossary/proof-of-work) de la Bitcoin, la Liquid fonctionne selon un modèle de [consensus](https://planb.academy/resources/glossary/consensus) fédéré. Le réseau est géré par un groupe de membres répartis dans le monde entier, comprenant des bourses, des bureaux de négociation et des fournisseurs d'infrastructure. Parmi ces membres, quinze "fonctionnaires" sont sélectionnés pour agir en tant que signataires de [blocs](https://planb.academy/resources/glossary/block).
 
 
 Ces fonctionnaires produisent des blocs selon une méthode déterministe de type round-robin, avec un nouveau bloc généré toutes les minutes. Ce calendrier précis contraste avec les intervalles probabilistes de dix minutes de la Bitcoin. Pour qu'un bloc soit valide, il doit être signé par au moins 11 des 15 fonctionnaires (seuil des deux tiers plus un). Ce mécanisme confère à la Liquid une "finalité à deux blocs", ce qui signifie qu'une fois qu'une [transaction](https://planb.academy/resources/glossary/transaction-tx) a reçu deux confirmations (environ deux minutes), il est mathématiquement impossible de réorganiser la chaîne. Cette rapidité et cette certitude sont essentielles pour l'arbitrage, le commerce automatisé et le règlement rapide entre les bourses.
@@ -100,7 +100,7 @@ Le processus de "peg-out" permet aux utilisateurs d'échanger des LBTC contre de
 La sécurité est strictement assurée par le matériel. Les fonctionnaires ne conservent pas les [clés privées](https://planb.academy/resources/glossary/private-key) sur des serveurs standard ; ils utilisent des modules de sécurité matériels (HSM). Ces dispositifs sont isolés de la logique du serveur hôte et sont programmés avec des règles strictes. Par exemple, un HSM refusera de signer un bloc si sa hauteur n'est pas supérieure à celle du bloc précédent, empêchant ainsi les réécritures de l'historique. Ce modèle de sécurité "contradictoire" suppose que le serveur hôte peut être compromis, ce qui garantit que les clés restent sécurisées même si l'emplacement physique est violé.
 
 
-## Principes de base de Elements
+## Principes de base d'Elements
 
 
 <chapterId>1e9cfbed-108e-4067-afb9-4cf950cb43d3</chapterId>
@@ -119,7 +119,7 @@ La relation est simple : Liquid est une "instance" spécifique d'une chaîne lat
 
 #### Émission d'actifs
 
-L'une des particularités de Elements est l'émission native d'actifs. Contrairement à Ethereum, où les jetons sont des contrats intelligents complexes, les actifs de Elements sont des citoyens de première classe créés via une simple commande RPC (`issueasset`).
+L'une des particularités d'Elements est l'émission native d'actifs. Contrairement à Ethereum, où les jetons sont des contrats intelligents complexes, les actifs d'Elements sont des citoyens de première classe créés via une simple commande RPC (`issueasset`).
 
 
 - Identifiants uniques:** Chaque bien reçoit un identifiant hexadécimal unique de 64 caractères.
@@ -175,7 +175,7 @@ L'écosystème Bitcoin a évolué vers une architecture multicouche, avec la Mai
 Un HTLC crée un [canal de paiement](https://planb.academy/resources/glossary/payment-channel) conditionnel qui relie des systèmes indépendants de manière atomique. Il fonctionne grâce à deux contraintes principales : un **serrure de [hachage](https://planb.academy/resources/glossary/hash-function)** et un **serrure de temps**.
 
 
-- La serrure Hash:** Les fonds peuvent être dépensés immédiatement si le destinataire révèle une "préimage" secrète qui correspond à un hachage cryptographique spécifique.
+- La serrure de hachage :** Les fonds peuvent être dépensés immédiatement si le destinataire révèle une "préimage" secrète qui correspond à un hachage cryptographique spécifique.
 - Le verrouillage temporel:** Si le destinataire ne révèle pas le secret dans un délai donné (hauteur du bloc), l'expéditeur initial peut récupérer les fonds.
 
 
@@ -204,7 +204,7 @@ Dans la pratique, ces protocoles permettent un échange transparent entre les co
 L'atomicité est appliquée lorsque le paiement est réglé. Pour réclamer le L-BTC, le prestataire de services doit avoir la préimage. Il n'obtient cette préimage que lorsqu'il paie avec succès la facture Lightning du client. Dès que le paiement Lightning est finalisé, la préimage est révélée, ce qui permet au prestataire de débloquer les fonds Liquid.
 
 
-#### Abstraction Wallet et gestion UTXO
+#### Abstraction de portefeuille et gestion UTXO
 
 Pour les utilisateurs finaux, cette complexité est entièrement abstraite. Les [portefeuilles](https://planb.academy/resources/glossary/wallet) modernes tels que Aqua gèrent la génération des clés, la création des factures et les processus de signature en arrière-plan. L'utilisateur "paie" simplement une facture Lightning en utilisant son solde Liquid. En coulisses, le service gère la consolidation [UTXO](https://planb.academy/resources/glossary/utxo), balayant périodiquement les petites sorties non réclamées ou remboursées pour maintenir l'efficacité wallet et minimiser l'impact des frais pendant les périodes de forte affluence.
 
@@ -320,7 +320,7 @@ La preuve la plus convaincante de l'utilité du Liquid nous vient de **Mayfell**
 
 
 
-- Plus de 25 000 billets à ordre ont été émis, représentant une valeur de plus de 1,5 milliard de dollars.
+- Plus de 25 000 billets à ordre ont été émis, représentant une valeur de plus d'1 milliard de dollars.
 - Confidentialité:** En utilisant le Liquid's Confidential Transactions, les montants des prêts ne sont visibles que par le prêteur et l'emprunteur, ce qui préserve la confidentialité commerciale tout en permettant aux auditeurs de vérifier l'intégrité du grand livre.
 - Impact:** En connectant les prêteurs non bancaires aux marchés de capitaux mondiaux via la blockchain, Mayfell a réduit les coûts et élargi l'accès au crédit pour les PME mexicaines, démontrant que la proposition de valeur de Liquid va bien au-delà du commerce spéculatif.
 
@@ -450,7 +450,7 @@ La réception du Lightning est le processus inverse. L'utilisateur génère une 
 Pour les transferts Liquid vers Bitcoin, l'architecture utilise un mécanisme de "double permutation". Les transactions de blocage ont lieu simultanément sur les deux chaînes. L'expéditeur réclame des fonds sur la Bitcoin, tandis que le destinataire réclame des fonds sur la Liquid. Cela permet un rapprochement sans confiance sans dépendre des federated peg-outs ou des échanges centralisés.
 
 
-### Développeur Interface et gestion automatisée
+### Gestion automatisée et interface pour les développeurs
 
 
 Le SDK Breez simplifie l'expérience du développeur en condensant les flux financiers complexes en un processus normalisé en trois étapes : **Connecter, Préparer et Exécuter**.

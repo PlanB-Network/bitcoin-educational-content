@@ -9,7 +9,7 @@ tags:
   - node
   - DIY
 
-category: node
+category: lightning-network
 
 level: intermediate
 
@@ -17,4 +17,13 @@ professor_id: f1a5468b-cf53-45e8-bb70-ae6a7b77c245
 
 license: CC-BY-SA-V4
 
+# Proofreading metadata
+
 original_language: en
+proofreading:
+  - language: en
+    last_contribution_date: '2026-06-22'
+    urgency: 1
+    contributor_names:
+      - 0orion
+    reward: 0

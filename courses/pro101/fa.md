@@ -12,6 +12,9 @@ objectives:
 چه چیزی برای ساخت روی بیت‌کوین لازم است؟ این دوره 20 ساعته شما را به زیر سطح بیت‌کوین و شبکه لایتنینگ می‌برد و پروتکل‌هایی را که قدرتمندترین زیرساخت مالی جهان را تامین می‌کنند، کاوش می‌کند. چه به دنبال مشارکت در پروژه‌های متن‌باز باشید یا ساخت نسل بعدی برنامه‌های بیت‌کوین، عمق فنی لازم برای شروع کار با اطمینان در این اکوسیستم را به دست خواهید آورد.
 
 ضبط شده در طول بوت‌کمپ CUBO+ 2023 در السالوادور، این دوره دیدگاه‌های توسعه‌دهندگان و مربیان برجسته بیت‌کوین را که این فناوری را شکل داده‌اند، گرد هم می‌آورد. بهترین بخش؟ کاملاً رایگان است، که توسط Fulgure Ventures، دفتر بیت‌کوین و DecouvreBitcoin امکان‌پذیر شده است. اگر کنجکاو بوده‌اید که بیت‌کوین واقعاً در سطح پروتکل چگونه کار می‌کند، این فرصت شماست تا آن را کشف کنید.
+
+توجه: ویدیوهای این دوره فقط به زبان انگلیسی در دسترس هستند.
+
 +++
 # مقدمه و دوره‌های مقدماتی
 
@@ -530,7 +533,7 @@ sudo systemctl status bitcoind
 
 
 ```sh
-wget https://bitcoin.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
+wget https://bitcoincore.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
 sha256sum bitcoin-22.0-x86_64-linux-gnu.tar.gz
 # Compare the output hash with the official hash
 ```
@@ -641,8 +644,10 @@ C-Lightning، که به عنوان Core-Lightning نیز شناخته می‌ش�
 
 
 ```sh
-wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.tar.gz
-sha256sum clightning-v22.11.1.tar.gz
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.zip
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS.asc
+sha256sum clightning-v22.11.1.zip
 # Verify the hash against the provided hash
 ```
 
@@ -654,7 +659,7 @@ sha256sum clightning-v22.11.1.tar.gz
 
 ```sh
 gpg --recv-keys <developer-key-id>
-gpg --verify clightning-v22.11.1.tar.gz.asc clightning-v22.11.1.tar.gz
+gpg --verify SHA256SUMS.asc SHA256SUMS
 ```
 
 
@@ -666,8 +671,8 @@ gpg --verify clightning-v22.11.1.tar.gz.asc clightning-v22.11.1.tar.gz
 ```sh
 sudo apt-get update
 sudo apt-get install -y autoconf automake build-essential git libtool libgmp-dev \
-libsqlite3-dev python3 python3-mako net-tools zlib1g-dev
-tar -xzf clightning-v22.11.1.tar.gz
+libsqlite3-dev python3 python3-mako net-tools zlib1g-dev unzip
+unzip clightning-v22.11.1.zip
 cd clightning-v22.11.1
 ./configure
 make
@@ -1458,7 +1463,6 @@ Bitcoin core و پیاده‌سازی‌های جایگزین دارای نگه�
 
 <chapterId>a4eacfc3-7b37-5fa3-abd1-b1fc48b645f0</chapterId>
 
-<professorId>e320ccda-be59-492b-a81b-243d9acb592f</professorId>
 
 
 :::video id=161d074d-4a81-48da-b2c9-9bde041a0da5:::
@@ -1466,7 +1470,7 @@ Bitcoin core و پیاده‌سازی‌های جایگزین دارای نگه�
 #### مقدمه
 
 
-Ajelex بر جنبه تجاری Bitcoin Mining تمرکز دارد و استراتژی‌های حفظ سودآوری در یک بازار رقابتی را بررسی می‌کند. این بحث شامل تجزیه و تحلیل هزینه‌های عملیاتی، اقدامات کارایی و اقتصاد محرک صنعت Mining است.
+سخنران بر جنبه تجاری Bitcoin Mining تمرکز دارد و استراتژی‌های حفظ سودآوری در یک بازار رقابتی را بررسی می‌کند. این بحث شامل تجزیه و تحلیل هزینه‌های عملیاتی، اقدامات کارایی و اقتصاد محرک صنعت Mining است.
 
 
 ### 1. عوامل پیچیدگی و سودآوری Mining

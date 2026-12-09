@@ -12,6 +12,9 @@ objectives:
 Cần gì để xây dựng trên Bitcoin? Khóa học 20 giờ này đưa bạn đi sâu vào bề mặt của Bitcoin và Mạng Lightning, khám phá các giao thức cung cấp sức mạnh cho cơ sở hạ tầng tài chính kiên cường nhất thế giới. Cho dù bạn đang tìm cách đóng góp cho các dự án mã nguồn mở hay xây dựng thế hệ ứng dụng Bitcoin tiếp theo, bạn sẽ có được chiều sâu kỹ thuật cần thiết để bắt đầu làm việc một cách tự tin trong hệ sinh thái này.
 
 Được ghi hình trong bootcamp CUBO+ 2023 tại El Salvador, khóa học này tập hợp các quan điểm từ các nhà phát triển và giáo viên Bitcoin hàng đầu đã định hình nên công nghệ. Phần tuyệt vời nhất? Nó hoàn toàn miễn phí, được thực hiện nhờ Fulgure Ventures, Bitcoin Office và DecouvreBitcoin. Nếu bạn tò mò về cách Bitcoin thực sự hoạt động ở cấp độ giao thức, đây là cơ hội để bạn tìm hiểu.
+
+Lưu ý: Video của khóa học này chỉ có sẵn bằng tiếng Anh.
+
 +++
 # Khóa học giới thiệu và dự bị
 
@@ -530,7 +533,7 @@ Trước tiên, hãy tải xuống bản phát hành Bitcoin core mới nhất v
 
 
 ```sh
-wget https://bitcoin.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
+wget https://bitcoincore.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
 sha256sum bitcoin-22.0-x86_64-linux-gnu.tar.gz
 # Compare the output hash with the official hash
 ```
@@ -641,8 +644,10 @@ Chúng ta hãy chuyển sang cài đặt C-Lightning.
 
 
 ```sh
-wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.tar.gz
-sha256sum clightning-v22.11.1.tar.gz
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.zip
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS.asc
+sha256sum clightning-v22.11.1.zip
 # Verify the hash against the provided hash
 ```
 
@@ -654,7 +659,7 @@ Luôn xác minh tính toàn vẹn của tệp đã tải xuống bằng khóa GP
 
 ```sh
 gpg --recv-keys <developer-key-id>
-gpg --verify clightning-v22.11.1.tar.gz.asc clightning-v22.11.1.tar.gz
+gpg --verify SHA256SUMS.asc SHA256SUMS
 ```
 
 
@@ -666,8 +671,8 @@ Cài đặt các phần phụ thuộc cần thiết và biên dịch C-Lightning
 ```sh
 sudo apt-get update
 sudo apt-get install -y autoconf automake build-essential git libtool libgmp-dev \
-libsqlite3-dev python3 python3-mako net-tools zlib1g-dev
-tar -xzf clightning-v22.11.1.tar.gz
+libsqlite3-dev python3 python3-mako net-tools zlib1g-dev unzip
+unzip clightning-v22.11.1.zip
 cd clightning-v22.11.1
 ./configure
 make
@@ -1434,7 +1439,6 @@ Tóm lại, tương lai và những thay đổi của Bitcoin được quyết �
 
 <chapterId>a4eacfc3-7b37-5fa3-abd1-b1fc48b645f0</chapterId>
 
-<professorId>e320ccda-be59-492b-a81b-243d9acb592f</professorId>
 
 
 :::video id=161d074d-4a81-48da-b2c9-9bde041a0da5:::
@@ -1442,7 +1446,7 @@ Tóm lại, tương lai và những thay đổi của Bitcoin được quyết �
 #### Giới thiệu
 
 
-Ajelex tập trung vào khía cạnh kinh doanh của Bitcoin và Mining, xem xét các chiến lược duy trì lợi nhuận trong một thị trường cạnh tranh. Nội dung thảo luận bao gồm phân tích chi phí vận hành, các biện pháp hiệu quả và các yếu tố kinh tế thúc đẩy ngành công nghiệp Mining.
+Diễn giả tập trung vào khía cạnh kinh doanh của Bitcoin và Mining, xem xét các chiến lược duy trì lợi nhuận trong một thị trường cạnh tranh. Nội dung thảo luận bao gồm phân tích chi phí vận hành, các biện pháp hiệu quả và các yếu tố kinh tế thúc đẩy ngành công nghiệp Mining.
 
 
 ### 1. Các yếu tố phức tạp và lợi nhuận của Mining

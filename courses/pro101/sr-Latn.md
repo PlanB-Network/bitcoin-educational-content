@@ -12,6 +12,9 @@ objectives:
 Šta je potrebno da biste gradili na Bitcoinu? Ovaj 20-časovni kurs vas vodi ispod površine Bitcoina i Lightning mreže, istražujući protokole koji pokreću najotporniju finansijsku infrastrukturu na svetu. Bilo da želite da doprinosite open-source projektima ili da gradite novu generaciju Bitcoin aplikacija, steći ćete tehničku dubinu potrebnu da počnete da radite sa samopouzdanjem u ovom ekosistemu.
 
 Snimljen tokom CUBO+ 2023 bootcamp-a u El Salvadoru, ovaj kurs okuplja perspektive vodećih Bitcoin programera i edukatora koji su oblikovali tehnologiju. Najbolji deo? Potpuno je besplatan, omogućen zahvaljujući Fulgure Ventures, Bitcoin Office i DecouvreBitcoin. Ako ste bili radoznali o tome kako Bitcoin zaista funkcioniše na nivou protokola, ovo je vaša prilika da saznate.
+
+Napomena: Video snimci za ovaj kurs dostupni su samo na engleskom jeziku.
+
 +++
 # Uvodni i pripremni kursevi
 
@@ -530,7 +533,7 @@ Prvo, preuzmite najnovije Bitcoin core izdanje i proverite hešove datoteka kako
 
 
 ```sh
-wget https://bitcoin.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
+wget https://bitcoincore.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
 sha256sum bitcoin-22.0-x86_64-linux-gnu.tar.gz
 # Compare the output hash with the official hash
 ```
@@ -641,8 +644,10 @@ Za ovo predavanje koristićemo najnovije stabilno izdanje, npr., 22.11.1.
 
 
 ```sh
-wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.tar.gz
-sha256sum clightning-v22.11.1.tar.gz
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.zip
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS.asc
+sha256sum clightning-v22.11.1.zip
 # Verify the hash against the provided hash
 ```
 
@@ -654,7 +659,7 @@ Uvek proverite integritet preuzetog fajla pomoću GPG ključeva.
 
 ```sh
 gpg --recv-keys <developer-key-id>
-gpg --verify clightning-v22.11.1.tar.gz.asc clightning-v22.11.1.tar.gz
+gpg --verify SHA256SUMS.asc SHA256SUMS
 ```
 
 
@@ -666,8 +671,8 @@ Instalirajte potrebne zavisnosti i kompajlirajte C-Lightning iz izvornog koda.
 ```sh
 sudo apt-get update
 sudo apt-get install -y autoconf automake build-essential git libtool libgmp-dev \
-libsqlite3-dev python3 python3-mako net-tools zlib1g-dev
-tar -xzf clightning-v22.11.1.tar.gz
+libsqlite3-dev python3 python3-mako net-tools zlib1g-dev unzip
+unzip clightning-v22.11.1.zip
 cd clightning-v22.11.1
 ./configure
 make
@@ -1454,7 +1459,6 @@ Zaključno, budućnost i promene Bitcoin određene su kolektivnom voljom njegovi
 
 <chapterId>a4eacfc3-7b37-5fa3-abd1-b1fc48b645f0</chapterId>
 
-<professorId>e320ccda-be59-492b-a81b-243d9acb592f</professorId>
 
 
 :::video id=161d074d-4a81-48da-b2c9-9bde041a0da5:::
@@ -1462,7 +1466,7 @@ Zaključno, budućnost i promene Bitcoin određene su kolektivnom voljom njegovi
 #### Uvod
 
 
-Ajelex se fokusira na poslovni aspekt Bitcoin Mining, ispitujući strategije za održavanje profitabilnosti na konkurentnom tržištu. Diskusija uključuje analizu operativnih troškova, mere efikasnosti i ekonomiju koja pokreće industriju Mining.
+Predavač se fokusira na poslovni aspekt Bitcoin Mining, ispitujući strategije za održavanje profitabilnosti na konkurentnom tržištu. Diskusija uključuje analizu operativnih troškova, mere efikasnosti i ekonomiju koja pokreće industriju Mining.
 
 
 ### 1. Faktori složenosti i profitabilnosti Mining

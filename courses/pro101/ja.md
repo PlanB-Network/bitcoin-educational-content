@@ -12,6 +12,9 @@ objectives:
 Bitcoinで構築するには何が必要でしょうか？この20時間のコースでは、BitcoinとLightning Networkの表面下に潜り込み、世界で最も回復力のある金融インフラを支えるプロトコルを探求します。オープンソースプロジェクトに貢献したい場合でも、次世代のBitcoinアプリケーションを構築したい場合でも、このエコシステムで自信を持って作業を開始するために必要な技術的深さを獲得できます。
 
 エルサルバドルでのCUBO+ 2023ブートキャンプ中に録画されたこのコースは、テクノロジーを形作ってきた主要なBitcoin開発者と教育者の視点を集めています。最高の部分は？Fulgure Ventures、Bitcoin Office、DecouvreBitcoinによって可能になった完全に無料です。Bitcoinがプロトコルレベルで実際にどのように機能するかについて興味を持っていた場合、これはあなたが知る機会です。
+
+注意：このコースの動画は英語のみで提供されています。
+
 +++
 # イントロダクションと準備コース
 
@@ -530,7 +533,7 @@ Bitcoin coreをクラウドVMにインストールする手順を簡単に説明
 
 
 ```sh
-wget https://bitcoin.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
+wget https://bitcoincore.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
 sha256sum bitcoin-22.0-x86_64-linux-gnu.tar.gz
 # Compare the output hash with the official hash
 ```
@@ -641,8 +644,10 @@ C-Lightningのインストールに移ろう。
 
 
 ```sh
-wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.tar.gz
-sha256sum clightning-v22.11.1.tar.gz
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.zip
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS.asc
+sha256sum clightning-v22.11.1.zip
 # Verify the hash against the provided hash
 ```
 
@@ -654,7 +659,7 @@ sha256sum clightning-v22.11.1.tar.gz
 
 ```sh
 gpg --recv-keys <developer-key-id>
-gpg --verify clightning-v22.11.1.tar.gz.asc clightning-v22.11.1.tar.gz
+gpg --verify SHA256SUMS.asc SHA256SUMS
 ```
 
 
@@ -666,8 +671,8 @@ gpg --verify clightning-v22.11.1.tar.gz.asc clightning-v22.11.1.tar.gz
 ```sh
 sudo apt-get update
 sudo apt-get install -y autoconf automake build-essential git libtool libgmp-dev \
-libsqlite3-dev python3 python3-mako net-tools zlib1g-dev
-tar -xzf clightning-v22.11.1.tar.gz
+libsqlite3-dev python3 python3-mako net-tools zlib1g-dev unzip
+unzip clightning-v22.11.1.zip
 cd clightning-v22.11.1
 ./configure
 make
@@ -1434,7 +1439,6 @@ Bitcoinでは多数決が重要な役割を果たす。60%のマイナーが新�
 
 <chapterId>a4eacfc3-7b37-5fa3-abd1-b1fc48b645f0</chapterId>
 
-<professorId>e320ccda-be59-492b-a81b-243d9acb592f</professorId>
 
 
 :::video id=161d074d-4a81-48da-b2c9-9bde041a0da5:::

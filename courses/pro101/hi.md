@@ -12,6 +12,9 @@ objectives:
 Bitcoin पर निर्माण करने के लिए क्या आवश्यक है? यह 20-घंटे का पाठ्यक्रम आपको Bitcoin और Lightning Network की सतह के नीचे ले जाता है, उन प्रोटोकॉल की खोज करता है जो दुनिया के सबसे लचीले वित्तीय बुनियादी ढांचे को शक्ति प्रदान करते हैं। चाहे आप ओपन-सोर्स परियोजनाओं में योगदान करना चाहते हों या Bitcoin अनुप्रयोगों की अगली पीढ़ी का निर्माण करना चाहते हों, आप इस पारिस्थितिकी तंत्र में आत्मविश्वास से काम शुरू करने के लिए आवश्यक तकनीकी गहराई प्राप्त करेंगे।
 
 अल साल्वाडोर में CUBO+ 2023 बूटकैंप के दौरान रिकॉर्ड किया गया, यह पाठ्यक्रम प्रमुख Bitcoin डेवलपर्स और शिक्षकों के दृष्टिकोण को एक साथ लाता है जिन्होंने प्रौद्योगिकी को आकार दिया है। सबसे अच्छी बात? यह पूरी तरह से मुफ्त है, जो Fulgure Ventures, Bitcoin Office और DecouvreBitcoin द्वारा संभव बनाया गया है। यदि आप इस बारे में उत्सुक रहे हैं कि Bitcoin वास्तव में प्रोटोकॉल स्तर पर कैसे काम करता है, तो यह आपका मौका है पता लगाने का।
+
+नोट: इस कोर्स के वीडियो केवल अंग्रेजी में उपलब्ध हैं।
+
 +++
 # परिचय और प्रारंभिक पाठ्यक्रम
 
@@ -530,7 +533,7 @@ sudo systemctl status bitcoind
 
 
 ```sh
-wget https://bitcoin.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
+wget https://bitcoincore.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
 sha256sum bitcoin-22.0-x86_64-linux-gnu.tar.gz
 # Compare the output hash with the official hash
 ```
@@ -641,8 +644,10 @@ prune=550
 
 
 ```sh
-wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.tar.gz
-sha256sum clightning-v22.11.1.tar.gz
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.zip
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS.asc
+sha256sum clightning-v22.11.1.zip
 # Verify the hash against the provided hash
 ```
 
@@ -654,7 +659,7 @@ sha256sum clightning-v22.11.1.tar.gz
 
 ```sh
 gpg --recv-keys <developer-key-id>
-gpg --verify clightning-v22.11.1.tar.gz.asc clightning-v22.11.1.tar.gz
+gpg --verify SHA256SUMS.asc SHA256SUMS
 ```
 
 
@@ -666,8 +671,8 @@ gpg --verify clightning-v22.11.1.tar.gz.asc clightning-v22.11.1.tar.gz
 ```sh
 sudo apt-get update
 sudo apt-get install -y autoconf automake build-essential git libtool libgmp-dev \
-libsqlite3-dev python3 python3-mako net-tools zlib1g-dev
-tar -xzf clightning-v22.11.1.tar.gz
+libsqlite3-dev python3 python3-mako net-tools zlib1g-dev unzip
+unzip clightning-v22.11.1.zip
 cd clightning-v22.11.1
 ./configure
 make
@@ -1434,7 +1439,6 @@ Bitcoin में, बहुमत का नियम महत्वपूर�
 
 <chapterId>a4eacfc3-7b37-5fa3-abd1-b1fc48b645f0</chapterId>
 
-<professorId>e320ccda-be59-492b-a81b-243d9acb592f</professorId>
 
 
 :::video id=161d074d-4a81-48da-b2c9-9bde041a0da5:::

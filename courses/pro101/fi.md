@@ -12,6 +12,9 @@ objectives:
 Mitä tarvitaan Bitcoinin päälle rakentamiseen? Tämä 20 tunnin kurssi vie sinut Bitcoinin ja Lightning Networkin pinnan alle, tutkien protokollia, jotka voimistavat maailman kestävintä rahoitusinfrastruktuuria. Olitpa sitten kiinnostunut osallistumaan avoimen lähdekoodin projekteihin tai rakentamaan seuraavan sukupolven Bitcoin-sovelluksia, saat teknisen syvyyden, jota tarvitset työskennelläksesi luottavaisesti tässä ekosysteemissä.
 
 Tallennettu CUBO+ 2023 bootcampin aikana El Salvadorissa, tämä kurssi kokoaa yhteen johtavien Bitcoin-kehittäjien ja kouluttajien näkökulmat, jotka ovat muovanneet teknologiaa. Paras osa? Se on täysin ilmainen, mahdollistettu Fulgure Venturesn, Bitcoin Officen ja DecouvreBitcoinin toimesta. Jos olet ollut utelias siitä, miten Bitcoin todella toimii protokollatasolla, tämä on tilaisuutesi selvittää se.
+
+Huomio: Tämän kurssin videot ovat saatavilla vain englanniksi.
+
 +++
 # Johdanto ja valmistavat kurssit
 
@@ -530,7 +533,7 @@ Lataa ensin uusin Bitcoin core-julkaisu ja tarkista tiedostojen hashit varmistaa
 
 
 ```sh
-wget https://bitcoin.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
+wget https://bitcoincore.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
 sha256sum bitcoin-22.0-x86_64-linux-gnu.tar.gz
 # Compare the output hash with the official hash
 ```
@@ -641,8 +644,10 @@ Tällä luennolla käytämme viimeisintä vakaata versiota, esimerkiksi 22.11.1.
 
 
 ```sh
-wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.tar.gz
-sha256sum clightning-v22.11.1.tar.gz
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.zip
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS.asc
+sha256sum clightning-v22.11.1.zip
 # Verify the hash against the provided hash
 ```
 
@@ -654,7 +659,7 @@ Varmista aina ladatun tiedoston eheys GPG-avaimilla.
 
 ```sh
 gpg --recv-keys <developer-key-id>
-gpg --verify clightning-v22.11.1.tar.gz.asc clightning-v22.11.1.tar.gz
+gpg --verify SHA256SUMS.asc SHA256SUMS
 ```
 
 
@@ -666,8 +671,8 @@ Asenna tarvittavat riippuvuudet ja käännä C-Lightning lähdekoodista.
 ```sh
 sudo apt-get update
 sudo apt-get install -y autoconf automake build-essential git libtool libgmp-dev \
-libsqlite3-dev python3 python3-mako net-tools zlib1g-dev
-tar -xzf clightning-v22.11.1.tar.gz
+libsqlite3-dev python3 python3-mako net-tools zlib1g-dev unzip
+unzip clightning-v22.11.1.zip
 cd clightning-v22.11.1
 ./configure
 make
@@ -1434,7 +1439,6 @@ Yhteenvetona voidaan todeta, että Bitcoin:n tulevaisuus ja muutokset määräyt
 
 <chapterId>a4eacfc3-7b37-5fa3-abd1-b1fc48b645f0</chapterId>
 
-<professorId>e320ccda-be59-492b-a81b-243d9acb592f</professorId>
 
 
 :::video id=161d074d-4a81-48da-b2c9-9bde041a0da5:::
@@ -1442,7 +1446,7 @@ Yhteenvetona voidaan todeta, että Bitcoin:n tulevaisuus ja muutokset määräyt
 #### Johdanto
 
 
-Ajelex keskittyy Bitcoin Mining:n liiketoiminnallisiin näkökohtiin ja tarkastelee strategioita kannattavuuden säilyttämiseksi kilpailluilla markkinoilla. Keskusteluun sisältyy analyysi toimintakustannuksista, tehostamistoimenpiteistä ja Mining-teollisuutta ohjaavista taloudellisista tekijöistä.
+Puhuja keskittyy Bitcoin Mining:n liiketoiminnallisiin näkökohtiin ja tarkastelee strategioita kannattavuuden säilyttämiseksi kilpailluilla markkinoilla. Keskusteluun sisältyy analyysi toimintakustannuksista, tehostamistoimenpiteistä ja Mining-teollisuutta ohjaavista taloudellisista tekijöistä.
 
 
 ### 1. Mining monimutkaisuus ja kannattavuustekijät

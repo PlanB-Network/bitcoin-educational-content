@@ -399,7 +399,7 @@ Ngày nay, bạn hoàn toàn có thể có được trải nghiệm người dù
 
 
 
-Giải pháp đầu tiên đơn giản là không sử dụng Lightning trực tiếp, mà sử dụng Bitcoin, [Liquid](https://planb.academy/resources/glossary/liquid-network) hoặc wallet tích hợp tính năng [hoán đổi nguyên tử](https://planb.academy/resources/glossary/atomic-swap). Ví dụ, các ứng dụng Aqua hoặc Bull Bitcoin Wallet sử dụng phương pháp này, cho phép bạn thanh toán [hóa đơn Lightning](https://planb.academy/resources/glossary/invoice-lightning) mà không cần tự vận hành nút Lightning, đồng thời vẫn duy trì quyền tự quản lý.
+Giải pháp đầu tiên đơn giản là không sử dụng Lightning trực tiếp, mà sử dụng Bitcoin, [Liquid](https://planb.academy/resources/glossary/liquid-network) hoặc wallet tích hợp tính năng [hoán đổi nguyên tử](https://planb.academy/resources/glossary/atomic-swap). Ví dụ, các ứng dụng Aqua hoặc BULL Wallet sử dụng phương pháp này, cho phép bạn thanh toán [hóa đơn Lightning](https://planb.academy/resources/glossary/invoice-lightning) mà không cần tự vận hành nút Lightning, đồng thời vẫn duy trì quyền tự quản lý.
 
 
 
@@ -415,7 +415,9 @@ Nguyên tắc rất đơn giản: tiền của bạn được lưu trữ trong B
 
 
 
-Hầu hết các danh mục đầu tư cung cấp loại chức năng này đều dựa vào [Boltz](https://boltz.exchange/) cho phần kỹ thuật của giao dịch hoán đổi.
+Hầu hết các danh mục đầu tư cung cấp loại chức năng này đều dựa vào Boltz cho phần kỹ thuật của giao dịch hoán đổi.
+
+> **Lưu ý (tháng 10 năm 2026):** Boltz đã tạm ngừng mọi giao dịch hoán đổi vào ngày 3 tháng 8 năm 2026 và trang web của Boltz hiện ngoại tuyến. Các ví dựa vào Boltz có thể không còn cung cấp tính năng này.
 
 
 

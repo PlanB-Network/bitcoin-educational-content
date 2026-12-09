@@ -12,6 +12,9 @@ objectives:
 Vad krävs för att bygga på Bitcoin? Denna 20-timmars kurs tar dig under ytan av Bitcoin och Lightning Network och utforskar de protokoll som driver världens mest motståndskraftiga finansiella infrastruktur. Oavsett om du vill bidra till open source-projekt eller bygga nästa generation av Bitcoin-applikationer, kommer du att få det tekniska djup som behövs för att börja arbeta med självförtroende i detta ekosystem.
 
 Inspelad under CUBO+ 2023 bootcamp i El Salvador samlar denna kurs perspektiv från ledande Bitcoin-utvecklare och utbildare som har format teknologin. Det bästa? Den är helt gratis, möjliggjord av Fulgure Ventures, Bitcoin Office och DecouvreBitcoin. Om du har varit nyfiken på hur Bitcoin verkligen fungerar på protokollnivå är detta din chans att ta reda på det.
+
+Obs: Videorna för denna kurs är endast tillgängliga på engelska.
+
 +++
 # Introduktion och förberedande kurser
 
@@ -530,7 +533,7 @@ Ladda först ner den senaste Bitcoin core-versionen och verifiera filhasharna f�
 
 
 ```sh
-wget https://bitcoin.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
+wget https://bitcoincore.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
 sha256sum bitcoin-22.0-x86_64-linux-gnu.tar.gz
 # Compare the output hash with the official hash
 ```
@@ -641,8 +644,10 @@ I den här föreläsningen använder vi den senaste stabila versionen, t.ex. 22.
 
 
 ```sh
-wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.tar.gz
-sha256sum clightning-v22.11.1.tar.gz
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.zip
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS.asc
+sha256sum clightning-v22.11.1.zip
 # Verify the hash against the provided hash
 ```
 
@@ -654,7 +659,7 @@ Kontrollera alltid integriteten för den nedladdade filen med GPG-nycklar.
 
 ```sh
 gpg --recv-keys <developer-key-id>
-gpg --verify clightning-v22.11.1.tar.gz.asc clightning-v22.11.1.tar.gz
+gpg --verify SHA256SUMS.asc SHA256SUMS
 ```
 
 
@@ -666,8 +671,8 @@ Installera de nödvändiga beroendena och kompilera C-Lightning från källan.
 ```sh
 sudo apt-get update
 sudo apt-get install -y autoconf automake build-essential git libtool libgmp-dev \
-libsqlite3-dev python3 python3-mako net-tools zlib1g-dev
-tar -xzf clightning-v22.11.1.tar.gz
+libsqlite3-dev python3 python3-mako net-tools zlib1g-dev unzip
+unzip clightning-v22.11.1.zip
 cd clightning-v22.11.1
 ./configure
 make
@@ -1434,7 +1439,6 @@ Sammanfattningsvis bestäms Bitcoin:s framtid och förändringar av dess använd
 
 <chapterId>a4eacfc3-7b37-5fa3-abd1-b1fc48b645f0</chapterId>
 
-<professorId>e320ccda-be59-492b-a81b-243d9acb592f</professorId>
 
 
 :::video id=161d074d-4a81-48da-b2c9-9bde041a0da5:::
@@ -1442,7 +1446,7 @@ Sammanfattningsvis bestäms Bitcoin:s framtid och förändringar av dess använd
 #### Inledning
 
 
-Ajelex fokuserar på affärsaspekten av Bitcoin Mining och undersöker strategier för att upprätthålla lönsamheten på en konkurrensutsatt marknad. Diskussionen omfattar en analys av driftskostnader, effektivitetsåtgärder och de ekonomiska faktorer som driver Mining-industrin.
+Talaren fokuserar på affärsaspekten av Bitcoin Mining och undersöker strategier för att upprätthålla lönsamheten på en konkurrensutsatt marknad. Diskussionen omfattar en analys av driftskostnader, effektivitetsåtgärder och de ekonomiska faktorer som driver Mining-industrin.
 
 
 ### 1. Mining komplexitets- och lönsamhetsfaktorer

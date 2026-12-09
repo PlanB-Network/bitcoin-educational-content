@@ -293,7 +293,6 @@ openssl rand -base64 32
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ openssl rand -base64 32
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| Аспект | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **Участники на пул** | 50-100 | 5-10 | Переменный (P2P) | **2-5** |
+| **Координатор** | Централизованный (закрыт 2024) | Централизованный (активный) | P2P maker/taker | **Отсутствует (Nostr)** |
+| **Устойчивость к цензуре** | Слабая | Средняя | Очень высокая | **Очень высокая** |
+| **Сборы координации** | Процент | Входная плата | Выплачено создателям | **Отсутствует** |
+| **Дискриминация UTXO** | Да (черные списки) | Нет | Нет | **Нет** |
 
 💡 **Другие активные растворы CoinJoin** :
 
@@ -649,7 +649,7 @@ Joinstr представляет собой по-настоящему децен
 
 
 
-- [Официальный сайт Joinstr](https://joinstr.xyz)
+- [Официальный сайт Joinstr](https://docs.joinstr.xyz/)
 - [Пользовательская документация](https://docs.joinstr.xyz/users/using-joinstr)
 - [Техническая документация](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [исходный код GitLab](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ Joinstr представляет собой по-настоящему децен
 
 
 
-- [Закладка Faucet](https://signetfaucet.com) - Бесплатные тестовые биткоины
 - [Альт Сигнет Faucet](https://alt.signetfaucet.com) - альтернатива Faucet
 - [Mempool.space](https://mempool.space) - Block explorer с анализом приватности

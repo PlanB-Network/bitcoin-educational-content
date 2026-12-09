@@ -60,7 +60,7 @@ Igihe co gukoresha JavaScript ni porogarama idasanzwe ikora izo dosiye.
 Igihe co gukoresha JavaScript gisanzwe ni NodeJS.
 
 
-Ushobora kuyishiramwo ukurikije [amabwirizwa yemewe](https://nodejs.org/ru/gukuraho).
+Ushobora kuyishiramwo ukurikije [amabwirizwa yemewe](https://nodejs.org/en/download).
 
 
 Paje yo gukuraho izoguha amabwirizwa y’ivyo bikoresho vyose bitatu bihambaye: Windows, Linux na MacOS. Bifata ko uzi gufungura terminal muri OS yawe.
@@ -5031,12 +5031,13 @@ counter += 1 // same as counter = counter + 1
 Akira ivyo bikunze gukoreshwa cane:
 
 
-| Operator | Meaning             |
+
+| Ibimenyetso | Inyigisho |
 | -------- | ------------------- |
-| `+=`     | add and assign      |
-| `-=`     | subtract and assign |
-| `*=`     | multiply and assign |
-| `/=`     | divide and assign   |
+| `+=` | ongerako wongere uhebe |
+| `-=` | kurako wongere uhebe |
+| `*=` | gwiza wongere uhebe |
+| `/=` | gabura wongere uhebe |
 
 Ingero:
 
@@ -6189,7 +6190,7 @@ Ibi nivyo biriko biraba muri kode:
 
 2. `http.remaServeri()` irema Serveri. Waciye kuri `http.remaServer()` gusubira guhamagara `(req, res) => {...}` kugira ngo ukore igihe cose umuntu ahuye.
 
-3. Washizeho code ya status ya 200 (yerekana ko igikorwa cakozwe neza) ku nyishu. Ushobora gusoma ivyerekeye amakode y'imiterere ya http [hano](https://umuhinguzi.mozilla.org/ru-Amerika/inyandiko/Urubuga/HTTP/Ishingiro/Imimerere)
+3. Washizeho code ya status ya 200 (yerekana ko igikorwa cakozwe neza) ku nyishu. Ushobora gusoma ivyerekeye amakode y'imiterere ya http [hano](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status)
 
 3. `res.end()` yohereza inyishu maze irangize ihuriro.
 
@@ -6524,36 +6525,36 @@ Aha ni akarorero ko kwandika kuri dosiye `target.txt` ukoresheje umugezi:
 
 
 ```javascript
-const fs = require("fs")
+const fs = require("fs");
 
-const stream = fs.createWriteStream("target.txt")
+const stream = fs.createWriteStream("target.txt");
 
-stream.write("First line\n")
-stream.write("Second line\n")
-stream.end("Finished writing\n")
+stream.on("error", (err) => {
+  console.error("Error:", err);
+});
 
 stream.on("finish", () => {
-console.log("All data written.")
-})
+  console.log("All data written.");
+});
 
-stream.on("error", err => {
-console.error("Error:", err)
-})
+stream.write("First line\n");
+stream.write("Second line\n");
+stream.end("Finished writing\n");
 ```
 
 
 Ehe ivyo bishika:
 
 
-1. `fs.remaUmugeziWandika()` irema umugezi wandikwa.
+1. `fs.createWriteStream()` ikora umuvuduko ushobora kwandikwaho.
 
-2. Turayindikako umwandiko dukoresheje `.write()`.
+2. Twandikisha abahinyanyuzi b'ibirori `error` na `finish`.
 
-3. Iyo tumaze guheza, duhamagaye `.end()` kugira ngo dufunge umugezi.
+3. Twandikamo amajambo dukoresheje `.write()`.
 
-4. Iyo amakuru yose yanditswe, igikorwa ca `finish` kirasohoka.
+4. Iyo turahejeje, duhamagara `.end()` kugira twugarire umuvuduko.
 
-5. Iyo hari ikintu kigenda nabi, ikintu `ikosa` kiravyuka.
+5. Iyo amakuru yose yashizwe mu bubiko (buffered) yahejeje gusohoka no kwandikwa, ikirori `finish` kirasohoka. Iyo hagize ikigenda nabi, ikirori `error` kirasohoka.
 
 
 Nka kurya kw’imigende isomwa, imigende yandikwa ni myiza ku makuru manini kuko ntikeneye kugumiza vyose mu mutwe icarimwe.

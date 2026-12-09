@@ -522,15 +522,16 @@ Aby Orion był szybki i prywatny:
 
 
 
-| Critère | Orion | Safari | Chrome | Firefox | Brave |
+
+| Kryterium | Orion | Safari | Chrome | Firefox | Brave |
 |---------|-------|--------|---------|----------|--------|
-| **Télémétrie** | Aucune | Minimale | Extensive | Modérée | Minimale |
-| **Bloqueur natif** | 99,9% efficace | Basique | Absent | Partiel | Complet |
-| **Extensions** | Chrome + Firefox | Limitées | Chrome uniquement | Firefox uniquement | Chrome uniquement |
-| **Performance Mac** | Excellente | Excellente | Bonne | Moyenne | Bonne |
-| **Consommation RAM** | Très faible | Faible | Élevée | Moyenne | Moyenne |
-| **Open Source** | Partiel | Partiel (WebKit) | Partiel | Complet | Complet |
-| **Plateformes** | Mac/iOS | Mac/iOS | Toutes | Toutes | Toutes |
+| **Telemetria** | Brak | Minimalna | Rozległa | Umiarkowana | Minimalna |
+| **Blokada natywna** | 99,9% efektywna | Podstawowa | Brak | Częściowa | Pełna |
+| **Rozszerzenia** | Chrome + Firefox | Ograniczone | Tylko Chrome | Tylko Firefox | Tylko Chrome |
+| **Wydajność Mac** | Doskonała | Doskonała | Dobra | Przeciętna | Dobra |
+| **Zużycie RAM** | Bardzo niskie | Niskie | Wysokie | Przeciętne | Przeciętne |
+| **Open Source** | Częściowa | Częściowa (WebKit) | Częściowa | Pełna | Pełna |
+| **Platformy** | Mac/iOS | Mac/iOS | Wszystkie | Wszystkie | Wszystkie |
 
 **W porównaniu do Safari**: Orion oferuje doskonałą ochronę dzięki zaawansowanemu blokerowi i obsłudze rozszerzeń, przy jednoczesnym zachowaniu wydajności WebKit.
 
@@ -642,8 +643,8 @@ Pamiętaj: ochrona prywatności nie zależy tylko od przeglądarki. Połącz Ori
 
 
 - **Oficjalna strona internetowa**: [kagi.com/orion](https://kagi.com/orion/)
-- **Pełne FAQ**: [browser.kagi.com/faq](https://browser.kagi.com/faq)
-- **Forum społeczności**: [community.kagi.com](https://community.kagi.com)
+- **Pełne FAQ**: [browser.kagi.com/faq](https://help.kagi.com/orion/faq/faq.html)
+- **Forum społeczności**: [community.kagi.com](https://help.kagi.com/orion/support-and-community/)
 - **Śledzenie błędów**: [orionfeedback.org](https://orionfeedback.org)
 - **GitHub Orion**: [github.com/OrionBrowser](https://github.com/OrionBrowser) - Komponenty open-source
 - **Blog Kagi**: [blog.kagi.com](https://blog.kagi.com) - Nowości i aktualizacje

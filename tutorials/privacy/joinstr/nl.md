@@ -293,7 +293,6 @@ Gebruik een openbare bladwijzer zoals :
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ Joinstr genereert momenteel pools van gemiddeld **2 tot 5 deelnemers**. Deze cij
 
 
 
+
 | Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **Deelnemers per pool** | 50-100 | 5-10 | Variabel (P2P) | **2-5** |
+| **Coördinator** | Gecentraliseerd (gesloten 2024) | Gecentraliseerd (actief) | P2P maker/taker | **Geen (Nostr)** |
+| **Censuurbestendigheid** | Zwak | Gemiddeld | Zeer hoog | **Zeer hoog** |
+| **Coördinatiekosten** | Percentage | Ingangsvergoeding | Betaald aan makers | **Geen** |
+| **UTXO-discriminatie** | Ja (zwarte lijsten) | Nee | Nee | **Nee** |
 
 💡 **Andere actieve CoinJoin oplossingen** :
 
@@ -649,7 +649,7 @@ Tegen een achtergrond van toenemende financiële controle worden gedecentralisee
 
 
 
-- [Officiële website van Joinstr](https://joinstr.xyz)
+- [Officiële website van Joinstr](https://docs.joinstr.xyz/)
 - [Gebruikersdocumentatie](https://docs.joinstr.xyz/users/using-joinstr)
 - [Technische documentatie](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [GitLab broncode](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ Tegen een achtergrond van toenemende financiële controle worden gedecentralisee
 
 
 
-- [Bladwijzer Faucet](https://signetfaucet.com) - Gratis test Bitcoins
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - Faucet alternatief
 - [Mempool.space](https://mempool.space) - Block explorer met privacy analyse

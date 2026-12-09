@@ -24,6 +24,10 @@ AlekosとBasによって作成され、melontwistとasi0によって改編され
 
 <chapterId>785ed2bc-94ae-4962-a26a-edf5742a3c72</chapterId>
 
+⚠️ **重大なセキュリティ警告（2026年8月7日）:** BTCPay Server に影響する重大な脆弱性が実際に悪用されており、資金の喪失につながるおそれがあります。直ちに `Admin Dashboard > Server > Maintenance > Update` から **バージョン 2.4.2** へ更新し、フッターに `2.4.2` と表示されていることを確認してください。すぐに更新できない場合は、BTCPay Server を停止してください。更新後は、macaroons および `macaroons.db` を完全に再生成し、その他の Lightning バックエンドの認証文字列もすべて完全に再生成する必要があります。また、BTCPay Server 内でホットな on-chain ウォレットを生成していた場合は、その資金を移動したうえでウォレットを作成し直してください。インテグレーターの方は NBXplorer もバージョン 2.6.10 へ更新してください。出典: [BTCPay Server 2.4.2 リリースノート](https://github.com/btcpayserver/btcpayserver/releases/tag/v2.4.2)。
+
+https://planb.academy/tutorials/business/point-of-sale/btcpay-server-update-7033a305-8404-4cba-8324-4c7eb679016b
+
 
 BTCPayサーバーのPOS 305コースへようこそ！
 
@@ -74,7 +78,7 @@ BTCPayサーバーをマスターし、ビジネスを成長させる準備は�
 オープンソースとは何を意味し、そのようなプロジェクトには何があるのか？
 
 
-FOSSとは、Free & Open-Source Softwareの略である。前者は、誰でもソフトウェアのコピー、変更、さらには配布（営利目的であっても）を許可する条件を指す。後者は、ソースコードをオープンに共有し、一般の人々に貢献や改良を促すことを指す。
+[FOSS](https://planb.academy/resources/glossary/foss)とは、Free & Open-Source Softwareの略である。前者は、誰でもソフトウェアのコピー、変更、さらには配布（営利目的であっても）を許可する条件を指す。後者は、ソースコードをオープンに共有し、一般の人々に貢献や改良を促すことを指す。
 
 これは、すでに使用し価値を得ているソフトウェアに貢献することに熱心な経験豊富なユーザーを引き付け、最終的にはプロプライエタリなソフトウェアよりも採用に成功することを証明します。それは、"情報は自由であることを切望する "というBitcoinの理念と一致している。それはコミュニティを形成する情熱的な人々を集め、単純により楽しい。Bitcoinのように、FOSSは必然なのです。
 
@@ -128,7 +132,7 @@ BBCによるイントロダクション「BitcoinとBlockchainの仕組み」を
 :::video id=c20b6df7-0c3a-4785-94b9-42ef59093acc:::
 
 
-この演習には最低9名の参加者が必要である。この演習の目的は、Bitcoinがどのように機能するかを体感的に理解することです。ネットワーク内の各役割を演じることで、インタラクティブで遊び心のある学習ができます。この演習ではLightning Networkは使用しません。
+この演習には最低9名の参加者が必要である。この演習の目的は、Bitcoinがどのように機能するかを体感的に理解することです。ネットワーク内の各役割を演じることで、インタラクティブで遊び心のある学習ができます。この演習では[Lightning Network](https://planb.academy/resources/glossary/lightning-network)は使用しません。
 
 
 ### 例9名/11名必要
@@ -192,7 +196,7 @@ BBCによるイントロダクション「BitcoinとBlockchainの仕組み」を
   - 取引が適切に署名されている（顧客によって「ロック解除」されている）
   - もしそうでなければ、そのトランザクションはネットワークを通じて伝搬されず、もしそうであれば、そのトランザクションは伝搬され、待機状態となる。
   - 加盟店は、取引が保留中であり、待機中であることを確認できる。
-- ランダムに」選ばれた1台のコンピュータが、その取引を含む「ブロック」をブロードキャストすることで、提案された取引の最終確認を提案し、それがチェックアウトされれば、BTCの報酬を受け取る。
+- ランダムに」選ばれた1台のコンピュータが、その取引を含む「[ブロック](https://planb.academy/resources/glossary/block)」をブロードキャストすることで、提案された取引の最終確認を提案し、それがチェックアウトされれば、BTCの報酬を受け取る。
   - OPTIONAL/ADVANCED - コンピューターをランダムに選択する代わりに、コンピューターにサイコロを振らせてMiningをシミュレートする。
   - また、2人のコンピュターがほぼ同時に勝利し、連鎖的な分裂が起きた場合のことも再現できる。
   - コンピュータは有効性をチェックし、ルールに合致していれば元帳にレコードを更新/追加し、取引ブロックをピアにブロードキャストする。
@@ -205,7 +209,7 @@ BBCによるイントロダクション「BitcoinとBlockchainの仕組み」を
   - 商品を送るマーチャント以外の）人々の間に信頼関係は必要なく、いろいろな意味で現金購入のようである。
   - お金は個人が直接所有している。
   - Bitcoin Ledgerはわかりやすいようにドルで描かれているが、実際はBTCである。
-  - ブロードキャストされる単一のトランザクションをシミュレートしているが、実際には複数のトランザクションがネットワーク内で保留されており、ブロックには一度に何千ものトランザクションが含まれる。ノードはまた、二重消費トランザクションが保留されていないことを検証する（この場合、1つを除いてすべて破棄する）。
+  - ブロードキャストされる単一のトランザクションをシミュレートしているが、実際には複数のトランザクションがネットワーク内で保留されており、ブロックには一度に何千ものトランザクションが含まれる。[ノード](https://planb.academy/resources/glossary/node)はまた、二重消費トランザクションが保留されていないことを検証する（この場合、1つを除いてすべて破棄する）。
 - 浮気のシナリオ
   - もし顧客が25BTCを持っていなかったら？
     - なぜなら、"ロック解除 "と "Ownership "は同じことであり、コンピュータはトランザクションが適切に署名されているかどうかをチェックするからである。
@@ -235,14 +239,14 @@ BBCによるイントロダクション「BitcoinとBlockchainの仕組み」を
 
 - ノード
 - Mempool
-- 難易度ターゲット
+- [難易度](https://planb.academy/resources/glossary/difficulty)ターゲット
 - ブロック
 
 
 **追加用語の意味をグループで話し合う。
 
 
-Blockchain, トランザクション, ダブルスペンド, ビザンチン将軍問題, Mining, Proof of Work (PoW), Hash 関数, Block reward, Blockchain, 最長連鎖, 51%攻撃, 出力, 出力ロック, 変更, さとし, 公開鍵/秘密鍵, Address, 公開鍵暗号, 電子署名, Wallet
+Blockchain, トランザクション, ダブルスペンド, ビザンチン将軍問題, Mining, Proof of Work (PoW), Hash 関数, Block reward, Blockchain, 最長連鎖, 51%攻撃, 出力, 出力ロック, 変更, さとし, [公開鍵](https://planb.academy/resources/glossary/public-key)/秘密鍵, Address, 公開鍵暗号, 電子署名, Wallet
 
 
 # BTCPayサーバーのご紹介
@@ -263,7 +267,7 @@ Blockchain, トランザクション, ダブルスペンド, ビザンチン将�
 このコースブロックの目的は、BTCPay Server ソフトウェアの一般的な理解を得ることです。共有環境では、講師のデモンストレーションに従い、BTCPay Server コースブックを参照し、講師と一緒に進めていくことをお勧めします。Walletを複数の方法で作成する方法を学びます。例として、Hot Wallet セットアップや BTCPay Server Vault を通して接続されたハードウェアウォレットがあります。これらの目標は、コースのインストラクターによって表示され、アクセスできるデモ環境で発生します。
 
 
-このコースに自分で参加する場合、https://directory.btcpayserver.org/filter/hosts にデモ用のサードパーティホストのリストがあります。これらのサードパーティオプションを本番環境として使用しないことを強くお勧めします。しかし、これらはBitcoinとBTCPay Serverの使用を紹介するための適切な目的を果たします。
+このコースに自分で参加する場合、https://docs.btcpayserver.org/Deployment/ThirdPartyHosting/ にデモ用のサードパーティホストのリストがあります。これらのサードパーティオプションを本番環境として使用しないことを強くお勧めします。しかし、これらはBitcoinとBTCPay Serverの使用を紹介するための適切な目的を果たします。
 
 
 BTCPay Server rockstarの研修生として、Bitcoinノードをセットアップした経験があるかもしれません。このコースは、特にBTCPayサーバーソフトウェアスタックに合わせています。
@@ -618,7 +622,7 @@ Addressは、「ハッシュ・アルゴリズム」によって公開鍵から�
 
 
 
-- しかし、HDウォレットは異なる構造を使用する。xpub...`、`ypub...`、`zpub...`は拡張公開鍵（xpub）と呼ばれる。これらの鍵は、HD Walletの一部として多くの公開鍵を導出するために使用される。xpubには、過去と未来の取引を意味するあなたの全履歴の記録が保存されているため、これらを信頼できない相手と決して共有しないでください。
+- しかし、HDウォレットは異なる構造を使用する。[xpub](https://planb.academy/resources/glossary/xpub)...`、`ypub...`、`zpub...`は拡張公開鍵（xpub）と呼ばれる。これらの鍵は、HD Walletの一部として多くの公開鍵を導出するために使用される。xpubには、過去と未来の取引を意味するあなたの全履歴の記録が保存されているため、これらを信頼できない相手と決して共有しないでください。
 
 
 ### スキル概要
@@ -649,7 +653,7 @@ Addressの再利用や公開鍵方式と比較して、トランザクション�
 seedフレーズを生成した後、本書で生成される12～24単語のリストは、Walletへのアクセスを回復する唯一の方法であるため、適切なバックアップとセキュリティが必要です。HDウォレットの構造と、単一のseedを使用してアドレスを決定論的に生成する方法は、seedまたはリカバリーフレーズを表すMnemonic単語のこの1つのリストを使用して、作成されたすべてのアドレスがバックアップされることを意味します。
 
 
-リカバリーフレーズを安全に保管してください。もし誰かが、特に悪意を持ってアクセスすれば、彼らはあなたの資金を動かすことができます。seedを安全に保管すること、同時にそれは相互のものであることを忘れないこと。Bitcoin秘密鍵の保管にはいくつかの方法があり、セキュリティ、プライバシー、利便性、物理的な保管など、それぞれに利点と欠点がある。秘密鍵の重要性から、Bitcoin の利用者は、銀行のような "保管 "サービスを利用するよりも、"自己保管 "で鍵を保管し、安全に保管する傾向がある。ユーザーによっては、Coldストレージ・ソリューションかHot Walletのどちらかを使用しなければならない。
+リカバリーフレーズを安全に保管してください。もし誰かが、特に悪意を持ってアクセスすれば、彼らはあなたの資金を動かすことができます。seedを安全に保管すること、同時にそれは相互のものであることを忘れないこと。Bitcoin秘密鍵の保管にはいくつかの方法があり、セキュリティ、プライバシー、利便性、物理的な保管など、それぞれに利点と欠点がある。[秘密鍵](https://planb.academy/resources/glossary/private-key)の重要性から、Bitcoin の利用者は、銀行のような "保管 "サービスを利用するよりも、"自己保管 "で鍵を保管し、安全に保管する傾向がある。ユーザーによっては、Coldストレージ・ソリューションかHot Walletのどちらかを使用しなければならない。
 
 
 ### BitcoinキーのHotおよびCold保管
@@ -670,7 +674,7 @@ Hotウォレットは、モバイル、ウェブ、またはデスクトップ�
 BitcoinをCold Walletに移行することで、秘密鍵をインターネットから隔離し、潜在的なオンラインの脅威から守ることができるからです。方程式からインターネット接続を取り除くことで、マルウェア、スパイウェア、SIMスワップのリスクを減らすことができる。Coldストレージは、Bitcoin秘密鍵の紛失を防ぐために十分な予防措置が取られれば、セキュリティと自律性においてHotストレージより優れていると考えられている。Coldストレージは、Walletのセットアップが複雑なため、頻繁に使用することを想定していない大量のBitcoinに最も適している。
 
 
-Bitcoinの鍵をColdのストレージに保存する方法は、ペーパーウォレット、ブレインウォレット、ハードウェアウォレット、あるいは最初からWalletファイルなど様々である。ほとんどのウォレットは、seedフレーズをgenerateするためにBIP 39を使用する。しかし、Bitcoin coreソフトウェアの中では、その使用についてまだコンセンサスが得られていません。Bitcoin coreソフトウェアはWallet.datファイルをgenerateします。
+Bitcoinの鍵をColdのストレージに保存する方法は、ペーパーウォレット、ブレインウォレット、ハードウェアウォレット、あるいは最初からWalletファイルなど様々である。ほとんどのウォレットは、seedフレーズをgenerateするために[BIP](https://planb.academy/resources/glossary/bip) 39を使用する。しかし、Bitcoin coreソフトウェアの中では、その使用についてまだコンセンサスが得られていません。Bitcoin coreソフトウェアはWallet.datファイルをgenerateします。
 
 
 ### スキル概要
@@ -717,24 +721,25 @@ BTCPayサーバーは、以下のWallet標準機能で構成されています�
 - 再スキャン
 - プルペイメント
 - 支払い
-- PSBT
+- [PSBT](https://planb.academy/resources/glossary/psbt)
 - 一般設定
 
 
 ### トランザクション
 
 
-管理者は、トランザクションビューで、この特定のストアに接続されている On-Chain Wallet の送受信トランザクションを確認できます。各トランザクションには、受信金額と送信金額の区別があります。受信トランザクションは Green となり、送信トランザクションは赤色となります。BTCPay サーバーのトランザクション・ビューでは、管理者は標準ラベルのセットも見ることができます。
+管理者は、トランザクションビューで、この特定のストアに接続されている On-Chain Wallet の送受信トランザクションを確認できます。各トランザクションには、受信金額と送信金額の区別があります。受信トランザクションは Green となり、送信トランザクションは赤色となります。BTCPay サーバーのトランザクション・ビューでは、管理者は標準[ラベル](https://planb.academy/resources/glossary/label)のセットも見ることができます。
 
 
-| Transaction Type | Description                                          |
-| ---------------- | ---------------------------------------------------- |
-| App              | Payment was received through an app-created invoice  |
-| invoice          | Payment was received through an invoice              |
-| payjoin          | Not paid, invoice timer still has not expired        |
-| payjoin-exposed  | UTXO was exposed through an invoice payjoin proposal |
-| payment-request  | Payment was received through a payment request       |
-| payout           | Payment was sent through a payout or refund          |
+
+| 取引タイプ | 説明                                               |
+| ------------ | -------------------------------------------------- |
+| アプリ        | アプリで作成された請求書を通じて支払いが受領されました |
+| 請求書        | 請求書を通じて支払いが受領されました               |
+| [Payjoin](https://planb.academy/resources/glossary/payjoin)       | 未払い、請求書のタイマーはまだ期限切れではありません |
+| Payjoin公開   | 請求書のPayjoin提案を通じて[UTXO](https://planb.academy/resources/glossary/utxo)が公開されました    |
+| 支払いリクエスト | 支払いリクエストを通じて支払いが受領されました |
+| 支払い        | 支払いまたは返金を通じて支払いが送信されました     |
 
 ### 送信方法
 
@@ -1805,28 +1810,30 @@ BTCPay Serverはデータを収集しないので、ストアオーナーはチ�
 BTCPay Serverでは、コードでフォームを構築することもできます。特にJSONです。ストアオーナーはエディターを見る代わりに、エディターのすぐ隣にあるCODEボタンをクリックしてフォームのコードに入ることができます。フィールド定義では以下のフィールドのみを設定できます。フィールドの値は Invoice のメタデータに保存されます：
 
 
-| Field                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+
+| フィールド | 説明 |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| .fields.constant      | If true, the .value must be set in the form definition, and the user will not be able to change the field's value. ( example: the form definition's version)                                                                                                                                                                                                                                                                                                       |
-| .fields.type          | The HTML input type text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel                                                                                                                                                                                                                                                                                                |
-| .fields.options       | If .fields.type is select, the list of selectable values                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.options.text  | The text displayed for this option                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| .fields.options.value | The value of the field if this option is selected                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| .fields.type=fieldset | Create a HTML fieldset around the children .fields.fields (see below)                                                                                                                                                                                                                                                                                                                                                                                              |
-| .fields.name          | The JSON property name of the field as it will appear in the invoice's metadata                                                                                                                                                                                                                                                                                                                                                                                    |
-| .fields.value         | The default value of the field                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| .fields.required      | if true, the field will be required                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| .fields.label         | The label of the field                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| .fields.helpText      | Additional text to provide an explanation for the field.                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.fields        | You can organize your fields in a hierarchy, allowing child fields to be nested within the invoice’s metadata. This structure can help you better organize and manage the collected information, making it easier to access and interpret. For example, if you have a form that collects customer information, you can group the fields under a parent field called customer. Within this parent field, you might have child fields like name, Email, and address. |
+| .fields.constant | true の場合、.value をフォーム定義で設定する必要があり、ユーザーはフィールドの値を変更できなくなります。（例：フォーム定義のバージョン） |
+| .fields.type | HTML 入力タイプ：text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel |
+| .fields.options | .fields.type が select の場合、選択可能な値のリスト |
+| .fields.options.text | このオプションに対して表示されるテキスト |
+| .fields.options.value | このオプションが選択された場合のフィールドの値 |
+| .fields.type=fieldset | 子要素 .fields.fields の周囲に HTML fieldset を作成します（以下を参照） |
+| .fields.name | 請求書のメタデータに表示されるフィールドの JSON プロパティ名 |
+| .fields.value | フィールドのデフォルト値 |
+| .fields.required | true の場合、フィールドは必須になります |
+| .fields.label | フィールドのラベル |
+| .fields.helpText | フィールドの説明を提供するための追加テキスト。 |
+| .fields.fields | フィールドを階層構造で整理し、請求書のメタデータ内に子フィールドをネストさせることができます。この構造により、収集した情報をより適切に整理・管理でき、アクセスや解釈が容易になります。たとえば、顧客情報を収集するフォームがある場合、customer という親フィールドの下に各フィールドをグループ化できます。この親フィールドの中に、name、Email、address といった子フィールドを含めることができます。 |
 
 フィールド名は、Invoice のメタデータにユーザー提供値を格納する JSON プロパティ名を表します。よく知られている名前は、Invoice の設定を調整するために解釈し、変更することができます。
 
 
-| Field name       | Description            |
+
+| フィールド名       | 説明                  |
 | ---------------- | ---------------------- |
-| invoice_amount   | The invoice's amount   |
-| invoice_currency | The invoice's currency |
+| invoice_amount   | 請求書の金額          |
+| invoice_currency | 請求書の通貨          |
 
 フォームのURLに"?your_field=value "のようなクエリー文字列を追加することで、Invoiceのフィールドを自動的にプリフィルすることができます。
 
@@ -2276,7 +2283,8 @@ docker logs --tail 100 generated_btcpayserver_1
 ```
 
 
-| Logs for     | Container Name                    |
+
+| ログ           | コンテナ名                         |
 | ------------ | --------------------------------- |
 | BTCPayServer | generated_btcpayserver_1          |
 | NBXplorer    | generated_nbxplorer_1             |
@@ -2372,10 +2380,10 @@ bitcoin-lightning-cli.sh getlog
 #### Bitcoinノードログ
 
 
-bitcoindコンテナの[ログを見る](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs)だけでなく、[bitcoin-cliコマンド](https://developer.Bitcoin.org/reference/RPC/index.html)を使うこともできる。
+bitcoindコンテナの[ログを見る](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs)だけでなく、[bitcoin-cliコマンド](https://developer.bitcoin.org/reference/rpc/index.html)を使うこともできる。
 
 
-Bitcoinノードから情報を取得するには、[(新しいウィンドウが開きます)](https://developer.Bitcoin.org/reference/RPC/index.html)をクリックしてください。BTCPayには、Bitcoinノードと簡単に通信できるスクリプトが含まれています。
+Bitcoinノードから情報を取得するには、[(新しいウィンドウが開きます)](https://developer.bitcoin.org/reference/rpc/index.html)をクリックしてください。BTCPayには、Bitcoinノードと簡単に通信できるスクリプトが含まれています。
 
 
 btcpayserver-dockerフォルダの中で、あなたのノードを使ってBlockchain情報を取得します：
@@ -2467,21 +2475,22 @@ BTCPay Serverの中核は、Bitcoin Invoice管理システムとして機能す�
 以下の表は、BTCPayの標準的なInvoiceステータスと、推奨される一般的なアクションを一覧にして説明しています。アクションはあくまで推奨事項です。各ユースケースやビジネスに最適なアクションを定義するのはユーザー次第です。
 
 
-| Invoice Status             | Description                                                                                                                             | Action                                                                                                                      |
+
+| 請求書ステータス | 説明 | アクション |
 | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| New                        | Not paid, invoice timer still has not expired                                                                                           | None                                                                                                                        |
-| New (paidPartial)          | Paid, not in full, invoice timer still has not expired                                                                                  | None                                                                                                                        |
-| Expired                    | Not paid, invoice timer expired                                                                                                         | None                                                                                                                        |
-| Expired (paidPartial) \*\* | Paid, not in full amount, and expired                                                                                                   | Contact buyer to arrange a refund or ask for them to pay their due. Optionally mark the invoice as settled or invalid           |
-| Expired (paidLate)         | Paid, in full amount, after the invoice timer has expired                                                                               | Contact buyer to arrange a refund or process order if late confirmations are acceptable.                                    |
-| Settled (paidOver)         | Paid more than the invoice amount, settled, received sufficient amount of confirmations                                                 | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing                 | Paid in full, but has not received sufficient amount of confirmations specified in the store settings                                   | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing (paidOver)      | Paid more than the invoice amount, not received sufficient amount of confirmations                                                      | Wait to be settled, then contact the  buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you |
-| Settled                    | Paid, in full, received sufficient amount of confirmations in store                                                                     | Fulfil the order                                                                                                            |
-| Settled (marked)           | Status was manually changed to settled from a processing or invalid status                                                             | Store admin has marked the payment as settled                                                                               |
-| Invalid\*                  | Paid, but failed to receive sufficient amount of confirmations within the time specified in store settings                              | Check the transaction on a blockchain explorer, if it received sufficient confirmations, mark as settled                    |
-| Invalid (marked)           | Status was manually changed to invalid from a settled or expired status                                                                 | Store admin has marked the payment as invalid                                                                               |
-| Invalid (paidOver)         | Paid more than the invoice amount, but failed to receive sufficient amount of confirmations within the time specified in store settings | Check the transaction on a blockchain explorer, if it received sufficient confirmations, mark as settled                    |
+| New | 未払い。請求書タイマーはまだ期限切れではありません | なし |
+| New (paidPartial) | 部分的な支払い済み。請求書タイマーはまだ期限切れではありません | なし |
+| Expired | 未払い。請求書タイマーが期限切れです | なし |
+| Expired (paidPartial) ** | 部分的な支払い済みですが、期限切れです | 購入者に連絡して返金を調整するか、不足分の支払いを依頼してください。オプションで請求書を settled または invalid に設定できます |
+| Expired (paidLate) | 請求書タイマーの期限切れ後に全額支払い済み | 購入者に連絡して返金を調整するか、遅延確認が許容される場合は注文を処理してください。 |
+| Settled (paidOver) | 請求額以上の支払い済み、決済完了、十分な承認数を受信済み | 購入者に連絡して超過分の返金を調整するか、オプションで購入者からの連絡を待ちます |
+| Processing | 全額支払い済みですが、ストア設定で指定された十分な承認数を受信していません | 購入者に連絡して超過分の返金を調整するか、オプションで購入者からの連絡を待ちます |
+| Processing (paidOver) | 請求額以上の支払い済みですが、十分な承認数を受信していません | 決済完了まで待ち、その後購入者に超過分の返金を調整するか、オプションで購入者からの連絡を待ちます |
+| Settled | 全額支払い済み。ストアで十分な承認数を受信しました | 注文を履行してください |
+| Settled (marked) | ステータスが processing または invalid から手動で settled に変更されました | ストア管理者が支払いを settled としてマークしました |
+| Invalid* | 支払い済みですが、ストア設定で指定された時間内に十分な承認数を受信できませんでした | ブロックチェーンエクスプローラーで取引を確認し、十分な承認がある場合は settled としてマークしてください |
+| Invalid (marked) | ステータスが settled または expired から手動で invalid に変更されました | ストア管理者が支払いを invalid としてマークしました |
+| Invalid (paidOver) | 請求額以上の支払い済みですが、ストア設定で指定された時間内に十分な承認数を受信できませんでした | ブロックチェーンエクスプローラーで取引を確認し、十分な承認がある場合は settled としてマークしてください |
 
 #### Invoice詳細
 

@@ -293,7 +293,6 @@ Použijte veřejnou záložku, například :
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ Společnost Joinstr v současné době vytváří v průměru skupiny **2 až 5 
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| Aspekt | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **Účastníci na fond** | 50-100 | 5-10 | Variabilní (P2P) | **2-5** |
+| **Koordinátor** | Centralizovaný (uzavřen 2024) | Centralizovaný (aktivní) | P2P maker/taker | **Žádný (Nostr)** |
+| **Odolnost vůči cenzuře** | Nízká | Střední | Velmi vysoká | **Velmi vysoká** |
+| **Poplatky za koordinaci** | Procento | Vstupní poplatek | Placeno výrobcům | **Žádný** |
+| **Diskriminace UTXO** | Ano (černé listiny) | Ne | Ne | **Ne** |
 
 💡 **Další aktivní roztoky CoinJoin** :
 
@@ -649,7 +649,7 @@ Na pozadí rostoucí finanční kontroly se decentralizované nástroje na ochra
 
 
 
-- [oficiální webové stránky Joinstr](https://joinstr.xyz)
+- [oficiální webové stránky Joinstr](https://docs.joinstr.xyz/)
 - [Uživatelská dokumentace](https://docs.joinstr.xyz/users/using-joinstr)
 - [Technická dokumentace](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [zdrojový kód GitLab](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ Na pozadí rostoucí finanční kontroly se decentralizované nástroje na ochra
 
 
 
-- [Záložka Faucet](https://signetfaucet.com) - Bezplatný test Bitcoins
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - alternativa Faucet
 - [Mempool.space](https://mempool.space) - Block explorer s analýzou soukromí

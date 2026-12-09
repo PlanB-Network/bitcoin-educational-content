@@ -522,15 +522,16 @@ För att hålla Orion snabbt och privat:
 
 
 
-| Critère | Orion | Safari | Chrome | Firefox | Brave |
+
+| Kriterium | Orion | Safari | Chrome | Firefox | Brave |
 |---------|-------|--------|---------|----------|--------|
-| **Télémétrie** | Aucune | Minimale | Extensive | Modérée | Minimale |
-| **Bloqueur natif** | 99,9% efficace | Basique | Absent | Partiel | Complet |
-| **Extensions** | Chrome + Firefox | Limitées | Chrome uniquement | Firefox uniquement | Chrome uniquement |
-| **Performance Mac** | Excellente | Excellente | Bonne | Moyenne | Bonne |
-| **Consommation RAM** | Très faible | Faible | Élevée | Moyenne | Moyenne |
-| **Open Source** | Partiel | Partiel (WebKit) | Partiel | Complet | Complet |
-| **Plateformes** | Mac/iOS | Mac/iOS | Toutes | Toutes | Toutes |
+| **Telemetri** | Ingen | Minimal | Omfattande | Måttlig | Minimal |
+| **Inbyggd blockerare** | 99,9% effektiv | Grundläggande | Frånvarande | Partiell | Fullständig |
+| **Tillägg** | Chrome + Firefox | Begränsad | Endast Chrome | Endast Firefox | Endast Chrome |
+| **Mac-prestanda** | Utmärkt | Utmärkt | Bra | Genomsnittlig | Bra |
+| **RAM-förbrukning** | Mycket låg | Låg | Höga | Genomsnittlig | Genomsnittlig |
+| **Open Source** | Partiell | Partiell (WebKit) | Partiell | Fullständig | Fullständig |
+| **Plattformar** | Mac/iOS | Mac/iOS | Alla | Alla | Alla |
 
 **I motsats till Safari**: Orion erbjuder ett överlägset skydd med avancerade blockerare och tilläggsstöd, samtidigt som WebKit-prestandan bibehålls.
 
@@ -642,8 +643,8 @@ Kom ihåg: att skydda din integritet beror inte bara på din webbläsare. Kombin
 
 
 - **Officiell webbplats**: [kagi.com/orion](https://kagi.com/orion/)
-- **Fullständig FAQ**: [browser.kagi.com/faq](https://browser.kagi.com/faq)
-- **Gemenskapsforum**: [community.kagi.com](https://community.kagi.com)
+- **Fullständig FAQ**: [browser.kagi.com/faq](https://help.kagi.com/orion/faq/faq.html)
+- **Gemenskapsforum**: [community.kagi.com](https://help.kagi.com/orion/support-and-community/)
 - **Buggspårning**: [orionfeedback.org](https://orionfeedback.org)
 - **GitHub Orion**: [github.com/OrionBrowser](https://github.com/OrionBrowser) - Komponenter med öppen källkod
 - **Blogg Kagi**: [blog.kagi.com](https://blog.kagi.com) - Nyheter och uppdateringar

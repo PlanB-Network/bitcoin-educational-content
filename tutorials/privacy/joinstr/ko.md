@@ -293,7 +293,6 @@ Bitcoin 코어가 처음 시작되면 북마크 블록체인을 다운로드하�
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ Joinstr은 현재 평균 **2~5명의 참가자** 풀을 생성합니다. 이 수
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| 측면 | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **풀당 참가자** | 50-100 | 5-10 | 가변 (P2P) | **2-5** |
+| **조정자** | 중앙화 (2024년 폐쇄) | 중앙화 (활성) | P2P maker/taker | **없음 (Nostr)** |
+| **검열 저항성** | 약함 | 중간 | 매우 높음 | **매우 높음** |
+| **조정 수수료** | 백분율 | 진입 수수료 | 메이커에게 지불 | **없음** |
+| **UTXO 차별** | 예 (블랙리스트) | 아니오 | 아니오 | **아니오** |
 
 💡 **기타 활성 CoinJoin 솔루션** :
 
@@ -649,7 +649,7 @@ https://planb.academy/courses/65c138b0-4161-4958-bbe3-c12916bc959c
 
 
 
-- [Joinstr 공식 웹사이트](https://joinstr.xyz)
+- [Joinstr 공식 웹사이트](https://docs.joinstr.xyz/)
 - [사용자 설명서](https://docs.joinstr.xyz/users/using-joinstr)
 - [기술 문서](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [깃랩 소스 코드](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ https://planb.academy/courses/65c138b0-4161-4958-bbe3-c12916bc959c
 
 
 
-- [북마크 Faucet](https://signetfaucet.com) - 무료 테스트 비트코인
 - [알트 시그넷 Faucet](https://alt.signetfaucet.com) - Faucet 대체품
 - [Mempool.space](https://mempool.space) - 개인정보 분석 기능이 있는 Block explorer

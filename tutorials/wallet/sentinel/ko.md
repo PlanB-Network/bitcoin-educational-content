@@ -11,10 +11,8 @@ description: Watch-only wallet이란 무엇이며 어떻게 사용하나요?
 **\*경고:** 4월 24일 사무라이 Wallet의 설립자가 체포되고 서버가 압수된 이후에도 센티넬 앱은 계속 작동하지만, **Blockchain 정보 및 방송 거래에 액세스하려면 **자신의 도장을 사용**해야 합니다.\*
 
 
-저희는 이 사건의 전개 상황과 관련 도구의 개발 상황을 면밀히 주시하고 있습니다. 새로운 정보가 입수되는 대로 이 튜토리얼을 업데이트할 예정이니 안심하세요
 
 
-이 튜토리얼은 교육 및 정보 제공 목적으로만 제공됩니다. 범죄 목적으로 이러한 도구를 사용하는 것을 보증하거나 권장하지 않습니다. 해당 관할 지역의 법률을 준수하는 것은 각 사용자의 책임입니다
 
 
 ---
@@ -40,7 +38,7 @@ Watch-only wallet 또는 읽기 전용 Wallet은 사용자가 해당 개인 키�
 ## 어떤 Watch-only wallet를 사용해야 하나요?
 
 
-현재 가장 포괄적인 시계 전용 애플리케이션은 사무라이 Wallet 팀이 개발한 [Sentinel](https://sentinel.watch/)입니다. 이 앱은 좋은 Watch-only wallet에 필요한 모든 필수 기능을 포함하고 있습니다:
+현재 가장 완성도 높은 watch-only 애플리케이션은 [Sentinel](https://github.com/wanderingking072/sentinel-android)로, 처음에는 Samourai Wallet 팀에 의해 개발되었으며 현재는 커뮤니티에 의해 유지되고 있습니다. 우수한 watch-only 지갑에 필수적인 모든 기능을 제공합니다:
 
 
 
@@ -56,7 +54,7 @@ Watch-only wallet 또는 읽기 전용 Wallet은 사용자가 해당 개인 키�
 멀티서명 Wallet을 추적하고자 하는 분들을 위해 제가 아는 한 이러한 유형의 지갑에 시계 전용 모드를 제공하는 애플리케이션은 Blue Wallet이 유일하며, Android와 iOS 모두에서 액세스할 수 있습니다.
 
 
-센티널의 대안을 찾는 iOS 사용자의 경우, [Green Wallet](https://blockstream.com/Green/) 또는 [Blue Wallet](https://bluewallet.io/watch-only/)가 옵션이 될 수 있지만 시계 전용 기능은 센티널만큼 포괄적이지는 않습니다.
+센티널의 대안을 찾는 iOS 사용자의 경우, [Green Wallet](https://blockstream.com/green/) 또는 [Blue Wallet](https://bluewallet.io/watch-only/)가 옵션이 될 수 있지만 시계 전용 기능은 센티널만큼 포괄적이지는 않습니다.
 
 ![watch-only](assets/notext/2.webp)
 
@@ -67,36 +65,31 @@ Watch-only wallet 또는 읽기 전용 Wallet은 사용자가 해당 개인 키�
 ### 설치 및 설정
 
 
-먼저 센티널 애플리케이션을 설치합니다. Google Play 스토어 또는 [공식 웹사이트에서 다운로드할 수 있는 APK](https://sentinel.watch/download/)를 사용하여 설치할 수 있습니다.
-
-
-![watch-only](assets/notext/3.webp)
-
-
-애플리케이션을 처음 열면 다음 중 하나를 선택할 수 있습니다:
+먼저 Sentinel 애플리케이션을 설치하세요. [프로젝트의 github 저장소에서 다운로드할 수 있는 APK](https://github.com/wanderingking072/sentinel-android/releases)를 사용하여 이 작업을 수행할 수 있습니다.
 
 
 
-- '도장에 연결'을 클릭합니다;
-- '사무라이 서버에 연결'을 클릭합니다.
 
 
-사무라이 팀이 개발한 Dojo는 독립적으로 설치하거나 [엄브렐](https://umbrel.com/) 및 [로닌도조](https://ronindojo.io/)와 같은 노드 인 박스 솔루션에 클릭 한 번으로 추가할 수 있는 풀 Bitcoin 노드 버전입니다.
 
 
-[**-> 라즈베리파이에 로닌도조 v2를 설치하는 방법을 알아보세요.**](https://planb.academy/tutorials/node/bitcoin/ronin-dojo-v2-0ddb3854-6f38-4466-b4e2-f66c028e0dd8)
 
 
-자신의 도장이 있는 경우, 이 단계에서 연결할 수 있습니다. 이렇게 하면 Bitcoin 네트워크 거래 정보를 확인할 때 최고 수준의 개인정보 보호 혜택을 누릴 수 있습니다.
 
+
+
+
+
+
+그런 다음 Samourai Wallet 서버를 더 이상 사용할 수 없으므로 반드시 자신의 Dojo에 연결해야 합니다. 아직 자신의 Dojo가 없다면 [The Dojo Bay](https://dojobay.pw/) 사이트에서 커뮤니티가 제공하는 Dojo를 사용하거나, 직접 설치하기 위한 튜토리얼을 따르실 수 있습니다 :
+
+https://planb.academy/tutorials/wallet/mobile/sentinel-9876f960-e964-4d20-8a6e-36231de1f4d9
 
 ![watch-only](assets/notext/4.webp)
 
 
-그렇지 않으면 사무라이의 기본 서버를 선택할 수 있습니다. 토르를 통해 연결할지 여부를 선택할 수도 있습니다.
 
 
-![watch-only](assets/notext/5.webp)
 
 
 그러면 Sentinel의 메인 페이지로 이동합니다.

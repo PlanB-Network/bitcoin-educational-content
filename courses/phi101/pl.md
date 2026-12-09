@@ -27,7 +27,7 @@ Od starożytności przez oświecenie wolność wzrastała, gdy społeczeństwa p
 :::video id=be186f5a-9867-4132-bf3e-2212db365a4b:::
 
 
-Witamy w PHI201!
+Witamy w PHI101!
 
 
 Kurs ten zaprasza do zbadania ewolucji wolności na przestrzeni dziejów poprzez analizę głównych szkół myślenia, które ją ukształtowały. Odkryjesz, w jaki sposób koncepcja wolności była konstruowana na przestrzeni wieków, w opozycji do władzy lub we współpracy z nią, poprzez historyczną podróż od starożytności po współczesne debaty.
@@ -344,7 +344,7 @@ Analiza ta odzwierciedla niezrozumienie wartości nadwyżkowej oraz kooperacyjne
 ### Rewolucja przemysłowa pod znakiem zapytania
 
 
-W rzeczywistości marksistowska analiza zniekształca historyczną rzeczywistość rewolucji przemysłowej. Ludwig von Mises wyjaśnił tę kwestię w swoim traktacie ekonomicznym [_Human Action_](http://herve.dequengo.free.fr/Mises/AH/AHTDM.htm) (zob. zwłaszcza rozdział zatytułowany [Popular Interpretation of the Industrial Revolution](http://herve.dequengo.free.fr/Mises/AH/AH21.htm#inter2)), jak również w serii wykładów opublikowanych pod tytułem: [_Economic Policy: Thoughts for Today and Tomorrow_](http://herve.dequengo.free.fr/Mises/PE/PE_TDM.htm). (Warto również przeczytać The Anti-Capitalistic Mentality [tutaj](https://www.institutcoppet.org/wp-content/uploads/2011/05/La-Mentalit%C3%A9-anticapitaliste.pdf) i [tutaj](http://herve.dequengo.free.fr/Mises/MAC/MAC_TDM.htm)).
+W rzeczywistości marksistowska analiza zniekształca historyczną rzeczywistość rewolucji przemysłowej. Ludwig von Mises wyjaśnił tę kwestię w swoim traktacie ekonomicznym [_Human Action_](http://herve.dequengo.free.fr/Mises/AH/AHTDM.htm) (zob. zwłaszcza rozdział zatytułowany [Popular Interpretation of the Industrial Revolution](http://herve.dequengo.free.fr/Mises/AH/AH21.htm#inter2)), jak również w serii wykładów opublikowanych pod tytułem: [_Economic Policy: Thoughts for Today and Tomorrow_](http://herve.dequengo.free.fr/Mises/PE/PE_TDM.htm). (Warto również przeczytać The Anti-Capitalistic Mentality [tutaj](https://editions.institutcoppet.org/EL/Mises-Mentalite.pdf) i [tutaj](http://herve.dequengo.free.fr/Mises/MAC/MAC_TDM.htm)).
 
 ![image](assets/pl/014.webp)
 
@@ -1217,7 +1217,7 @@ Systematyczne badania praw ekonomicznych rozpoczynają się w późnym średniow
 ![image](assets/pl/049.webp)
 
 
-W sercu jego analizy monetarnej leży problem "mutacji" pieniądza, czyli zmian w zawartości metalu w monetach i ich nominałach. Zmiany te miały miejsce od zarania dziejów i są dobrze udokumentowane w starożytności i średniowieczu. Ich najbardziej widocznym efektem jest zmiana siły nabywczej jednostki monetarnej, a zwłaszcza jej zmniejszenie. Jest to prymitywna forma inflacji, którą Oresme wyraźnie potępia jako zło.
+W sercu jego analizy monetarnej leży problem "mutacji" pieniądza, czyli zmian w zawartości metalu w monetach i ich nominałach. Zmiany te miały miejsce od zarania dziejów i są dobrze udokumentowane w starożytności i średniowieczu. Ich najbardziej widocznym efektem jest zmiana siły nabywczej jednostki monetarnej, a zwłaszcza jej zmniejszenie. Jest to prymitywna forma [inflacji](https://planb.academy/resources/glossary/inflation), którą Oresme wyraźnie potępia jako zło.
 
 
 Oresme natychmiast stawia kluczowe pytanie: czy inflacja jest korzystna dla społeczności? Odpowiada przecząco, argumentując, że inflacja nie czyni pieniądza mniej lub bardziej użytecznym w wymianie. Gospodarka może dobrze funkcjonować niezależnie od poziomu cen, a tym samym niezależnie od nominalnego pieniądza Supply.
@@ -1469,7 +1469,7 @@ Nie ma potrzeby udowadniać, że każda osoba jest jedynym sędzią w kwestii na
 W tym miejscu Turgot w dużej mierze antycypuje argument Misesa i Hayeka dotyczący niemożliwości jakiejkolwiek kalkulacji ekonomicznej w socjalistycznym systemie gospodarczym.
 
 
-Poświęcając rozdział "Błyskotliwości Turgota", Murray Rothbard w swojej historii gospodarczej z perspektywy austriackiej podkreśla, że "wpływ Turgota na późniejszą myśl ekonomiczną był poważnie ograniczony (...) przez następujący mit, że Adam Smith był założycielem ekonomii politycznej" I dodaje: "to na Francuza J.B. Saya, oficjalnie zwolennika Smitha, Turgot wywarł ostatecznie największy wpływ, zwłaszcza jego teoria wartości użytkowej"
+Poświęcając rozdział "Błyskotliwości Turgota", Murray Rothbard w swojej historii gospodarczej z perspektywy [austriackiej](https://planb.academy/resources/glossary/austrian-school) podkreśla, że "wpływ Turgota na późniejszą myśl ekonomiczną był poważnie ograniczony (...) przez następujący mit, że Adam Smith był założycielem ekonomii politycznej" I dodaje: "to na Francuza J.B. Saya, oficjalnie zwolennika Smitha, Turgot wywarł ostatecznie największy wpływ, zwłaszcza jego teoria wartości użytkowej"
 
 
 ### Arcydzieło Condillac
@@ -2286,7 +2286,7 @@ Dla Hayeka niestabilność gospodarki rynkowej w przeszłości wynikała z faktu
 ![image](assets/pl/101.webp)
 
 
-Hayek wierzył, że wolny rynek prywatnych walut doprowadzi do większej stabilności monetarnej. Prawie 50 lat później kryptowaluta taka jak Bitcoin ucieleśnia konkurencyjną wizję Hayeka, oferując zdecentralizowaną alternatywę dla monopolistycznego systemu banków centralnych. Bitcoin, z limitem emisji wynoszącym 21 milionów jednostek, jest gwarancją ochrony przed inflacją i arbitralnością organów regulacyjnych.
+Hayek wierzył, że wolny rynek prywatnych walut doprowadzi do większej stabilności monetarnej. Prawie 50 lat później [kryptowaluta](https://planb.academy/resources/glossary/cryptocurrency) taka jak Bitcoin ucieleśnia konkurencyjną wizję Hayeka, oferując zdecentralizowaną alternatywę dla monopolistycznego systemu banków centralnych. Bitcoin, z limitem emisji wynoszącym 21 milionów jednostek, jest gwarancją ochrony przed inflacją i arbitralnością organów regulacyjnych.
 
 
 

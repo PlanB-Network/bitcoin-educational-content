@@ -135,7 +135,7 @@ Kriptografinin büyüleyici dünyasını keşfetmeye hazır mısınız? Hadi ba�
 <chapterId>ae674346-4789-5ab1-9b6f-c8989d83be89</chapterId>
 
 
-Kriptografi alanındaki incelememize, tarihindeki en çekici ve eğlenceli bölümlerden biriyle başlayalım: Beale şifreleri. [1]
+[Kriptografi](https://planb.academy/resources/glossary/cryptography) alanındaki incelememize, tarihindeki en çekici ve eğlenceli bölümlerden biriyle başlayalım: Beale şifreleri. [1]
 
 
 Beale şifrelerinin hikayesi bana göre gerçek olmaktan ziyade kurgu olma olasılığı daha yüksektir. Ancak sözde olay şu şekilde gerçekleşmiştir.
@@ -1332,7 +1332,7 @@ Modern sayı teorisi hakkında daha fazla tartışma için kriptografi üzerine 
 [3] Bkz [YouTube Video](https://www.youtube.com/watch?v=NOMUnMuxDZY&feature=youtu.be)
 
 
-[4] Socratica, [Soyut Cebir](https://www.socratica.com/subject/abstract-algebra)
+[4] Socratica, [Soyut Cebir](https://www.youtube.com/playlist?list=PLi01XoE8jYoi3SgnnGorR_XOW3IcK-TP6)
 
 
 [5] Katz ve Lindell, *Introduction to Modern Cryptography*, 2nd edn, 2015 (CRC Press: Boca Raton, FL). Paar ve Pelzl, *Understanding Cryptography*, 2010 (Springer-Verlag: Berlin).
@@ -2464,7 +2464,7 @@ Girişimlerinin en azından birincil motivasyonu, açık bilgisayar iletişimini
 Diffie, Hellman ve Merkle'nin azmi sonuç verdi. Sonuçlarının ilk yayını Diffie ve Helmann'ın 1976 yılında yayınladıkları "Kriptografide Yeni Yönelimler" başlıklı makaleydi Bu makalede, anahtar dağıtımı ve anahtar yönetimi sorunlarına Address için iki orijinal yol sundular.
 
 
-Sundukları ilk çözüm uzaktan *key-Exchange protokolü*, yani güvensiz bir iletişim kanalı üzerinden bir veya daha fazla simetrik anahtarın Exchange'ü için bir dizi kuraldı. Bu protokol artık *Diffie-Helmann anahtarı Exchange* veya *Diffie-Helmann-Merkle anahtarı Exchange* olarak bilinmektedir. [2]
+Sundukları ilk çözüm uzaktan *key-Exchange protokolü*, yani güvensiz bir iletişim kanalı üzerinden bir veya daha fazla simetrik anahtarın Exchange'ü için bir dizi kuraldı. Bu protokol artık *[Diffie-Helmann](https://planb.academy/resources/glossary/diffiehellman) anahtarı Exchange* veya *Diffie-Helmann-Merkle anahtarı Exchange* olarak bilinmektedir. [2]
 
 
 Diffie-Helmann anahtarı Exchange ile, iki taraf önce internet gibi güvensiz bir kanalda bazı bilgileri herkese açık olarak Exchange eder. Daha sonra bu bilgilere dayanarak, güvenli iletişim için bağımsız olarak bir simetrik anahtar (veya bir çift simetrik anahtar) oluştururlar. Her iki taraf da anahtarlarını bağımsız olarak oluştururken, herkese açık olarak paylaştıkları bilgiler bu anahtar oluşturma sürecinin her ikisi için de aynı sonucu vermesini sağlar.
@@ -2515,7 +2515,7 @@ Asimetrik kriptografide (ve Diffie Helmann anahtar Exchange) kullanılan trapdoo
 **Ayrık logaritma problemi** döngüsel gruplarda ortaya çıkan bir problemdir. Belirli bir devirli grupta bir üreteç verildiğinde, üreteçten grupta başka bir eleman üretmek için gereken benzersiz üssün hesaplanmasını gerektirir.
 
 
-Ayrık logaritma tabanlı şemalar iki ana tür döngüsel gruba dayanır: tam sayıların çarpımsal grupları ve eliptik eğriler üzerindeki noktaları içeren gruplar. "Kriptografide Yeni Yönelimler "de sunulan orijinal Diffie Helmann anahtarı Exchange, tam sayıların döngüsel çarpımsal grubuyla çalışır. Bitcoin'un dijital imza algoritması ve yakın zamanda tanıtılan Schnorr imza şemasının (2021) her ikisi de belirli bir eliptik eğri döngüsel grubu için ayrık logaritma problemine dayanmaktadır.
+Ayrık logaritma tabanlı şemalar iki ana tür döngüsel gruba dayanır: tam sayıların çarpımsal grupları ve [eliptik eğriler](https://planb.academy/resources/glossary/elliptic-curve) üzerindeki noktaları içeren gruplar. "Kriptografide Yeni Yönelimler "de sunulan orijinal Diffie Helmann anahtarı Exchange, tam sayıların döngüsel çarpımsal grubuyla çalışır. Bitcoin'un [dijital imza](https://planb.academy/resources/glossary/digital-signature) algoritması ve yakın zamanda tanıtılan [Schnorr](https://planb.academy/resources/glossary/schnorr-protocol) imza şemasının (2021) her ikisi de belirli bir eliptik eğri döngüsel grubu için ayrık logaritma problemine dayanmaktadır.
 
 
 Daha sonra, asimetrik ortamda gizlilik ve kimlik doğrulamaya ilişkin üst düzey bir genel bakışa döneceğiz. Ancak bunu yapmadan önce kısa bir tarihsel not düşmemiz gerekiyor.
@@ -2686,7 +2686,7 @@ Bir **kriptografik Hash işlevi** sadece kriptografi uygulamaları için yararl�
 Kriptografi bağlamında, "Hash fonksiyonu" tipik olarak kriptografik bir Hash fonksiyonunu ifade eder. Bundan sonra bu uygulamayı benimseyeceğim.
 
 
-Popüler bir Hash işlevine örnek olarak **SHA-256** (güvenli Hash algoritması 256) verilebilir. Girdinin boyutu ne olursa olsun (örneğin, 15 bit, 100 bit veya 10.000 bit), bu işlev 256 bitlik bir Hash değeri verecektir. Aşağıda SHA-256 fonksiyonunun birkaç örnek çıktısını görebilirsiniz.
+Popüler bir Hash işlevine örnek olarak **[SHA-256](https://planb.academy/resources/glossary/sha256)** (güvenli Hash algoritması 256) verilebilir. Girdinin boyutu ne olursa olsun (örneğin, 15 bit, 100 bit veya 10.000 bit), bu işlev 256 bitlik bir Hash değeri verecektir. Aşağıda SHA-256 fonksiyonunun birkaç örnek çıktısını görebilirsiniz.
 
 
 "Merhaba": `185f8db32271fe25f561a6fc938b2e264306ec304eda518007d1764826381969`
@@ -2715,7 +2715,7 @@ Bir Hash fonksiyonu $H$, $x$ ve $y$ olmak üzere $x \neq y$, ancak $H(x) = H(y)$
 Çarpışmaya dayanıklı Hash işlevleri, örneğin yazılımın doğrulanmasında önemlidir. Bitcoin core 0.21.0'ın (Bitcoin ağ trafiğini işlemek için bir sunucu uygulaması) Windows sürümünü indirmek istediğinizi varsayalım. Yazılımın meşruiyetini doğrulamak için atmanız gereken ana adımlar aşağıdaki gibidir:
 
 
-1.	Öncelikle bir veya daha fazla Bitcoin core katılımcısının açık anahtarlarını indirmeniz ve dijital imzaları doğrulayabilen bir yazılıma (örneğin Kleopetra) aktarmanız gerekir. Bu açık anahtarları [burada] bulabilirsiniz (https://github.com/Bitcoin/Bitcoin/blob/master/contrib/builder-keys/keys.txt). Bitcoin core yazılımını birden fazla katılımcının açık anahtarları ile doğrulamanız önerilir.
+1.	Öncelikle bir veya daha fazla Bitcoin core katılımcısının açık anahtarlarını indirmeniz ve dijital imzaları doğrulayabilen bir yazılıma (örneğin Kleopetra) aktarmanız gerekir. Bu açık anahtarları [burada] bulabilirsiniz (https://github.com/bitcoin-core/guix.sigs/tree/main/builder-keys). Bitcoin core yazılımını birden fazla katılımcının açık anahtarları ile doğrulamanız önerilir.
 
 2.	Ardından, içe aktardığınız açık anahtarları doğrulamanız gerekir. Atmanız gereken en az bir adım, bulduğunuz açık anahtarların diğer çeşitli yerlerde yayınlananlarla aynı olduğunu doğrulamaktır. Örneğin, açık anahtarlarını içe aktardığınız kişilerin kişisel web sayfalarına, Twitter sayfalarına veya Github sayfalarına başvurabilirsiniz. Genellikle açık anahtarların bu karşılaştırması, parmak izi olarak bilinen açık anahtarın kısa bir Hash'i karşılaştırılarak yapılır.
 

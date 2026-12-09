@@ -388,15 +388,16 @@ To keep Orion fast and private:
 ## Comparison with alternatives
 
 
-| Critère | Orion | Safari | Chrome | Firefox | Brave |
+
+| Criterion | Orion | Safari | Chrome | Firefox | Brave |
 |---------|-------|--------|---------|----------|--------|
-| **Télémétrie** | Aucune | Minimale | Extensive | Modérée | Minimale |
-| **Bloqueur natif** | 99,9% efficace | Basique | Absent | Partiel | Complet |
-| **Extensions** | Chrome + Firefox | Limitées | Chrome uniquement | Firefox uniquement | Chrome uniquement |
-| **Performance Mac** | Excellente | Excellente | Bonne | Moyenne | Bonne |
-| **Consommation RAM** | Très faible | Faible | Élevée | Moyenne | Moyenne |
-| **Open Source** | Partiel | Partiel (WebKit) | Partiel | Complet | Complet |
-| **Plateformes** | Mac/iOS | Mac/iOS | Toutes | Toutes | Toutes |
+| **Telemetry** | None | Minimal | Extensive | Moderate | Minimal |
+| **Native Blocker** | 99.9% effective | Basic | Absent | Partial | Complete |
+| **Extensions** | Chrome + Firefox | Limited | Chrome only | Firefox only | Chrome only |
+| **Mac Performance** | Excellent | Excellent | Good | Average | Good |
+| **RAM Consumption** | Very low | Low | High | Average | Average |
+| **Open Source** | Partial | Partial (WebKit) | Partial | Complete | Complete |
+| **Platforms** | Mac/iOS | Mac/iOS | All | All | All |
 
 **Versus Safari**: Orion offers superior protection with its advanced blocker and extension support, while maintaining WebKit performance.
 
@@ -481,8 +482,8 @@ Remember: protecting your privacy doesn't just depend on your browser. Combine O
 
 
 - **Official website**: [kagi.com/orion](https://kagi.com/orion/)
-- **Full FAQ**: [browser.kagi.com/faq](https://browser.kagi.com/faq)
-- **Community forum**: [community.kagi.com](https://community.kagi.com)
+- **Full FAQ**: [browser.kagi.com/faq](https://help.kagi.com/orion/faq/faq.html)
+- **Community forum**: [community.kagi.com](https://help.kagi.com/orion/support-and-community/)
 - **Bug tracking**: [orionfeedback.org](https://orionfeedback.org)
 - **GitHub Orion**: [github.com/OrionBrowser](https://github.com/OrionBrowser) - Open-source components
 - **Blog Kagi**: [blog.kagi.com](https://blog.kagi.com) - News and updates

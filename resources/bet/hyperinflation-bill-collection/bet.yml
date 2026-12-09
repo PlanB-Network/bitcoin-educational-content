@@ -2,8 +2,8 @@ id: cc28280b-26de-41cb-979d-098d053da103
 type: Visual Content
 links:
   view:
-    - en: https://penpot.planb.network/#/view/c157057b-fd28-8042-8004-4f081b21defb?page-id=c157057b-fd28-8042-8004-4f081b21defc&section=interactions&index=0&share-id=7154756b-3ebd-8040-8004-6475c2af5889&zoom=fill
-  download: https://workspace.planb.network/s/ArR6YPPM3jpKJt4
+    - en: https://drive.planb.academy/s/ZprxTWcFzFWr8c2
+  download: https://drive.planb.academy/s/ZprxTWcFzFWr8c2
 contributor_names:
   - Rogzy-DB
 
@@ -15,7 +15,7 @@ proofreading:
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.12
+    reward: 0.13
   - language: de
     last_contribution_date:
     urgency: 1
@@ -36,7 +36,7 @@ proofreading:
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.12
+    reward: 0.13
   - language: fr
     last_contribution_date:
     urgency: 1
@@ -51,7 +51,7 @@ proofreading:
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.13
+    reward: 0.15
   - language: pt
     last_contribution_date:
     urgency: 1
@@ -61,62 +61,62 @@ proofreading:
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.12
+    reward: 0.13
   - language: vi
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.13
+    reward: 0.15
   - language: id
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.13
+    reward: 0.14
   - language: zh-Hans
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.13
+    reward: 0.14
   - language: et
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.12
+    reward: 0.13
   - language: nb-NO
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.12
+    reward: 0.13
   - language: hi
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.14
+    reward: 0.15
   - language: pl
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.12
+    reward: 0.13
   - language: sr-Latn
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.12
+    reward: 0.14
   - language: sw
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.12
+    reward: 0.13
   - language: zh-Hant
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.13
+    reward: 0.14
   - language: fa
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.12
+    reward: 0.13
   - language: sv
     last_contribution_date:
     urgency: 1
@@ -126,32 +126,32 @@ proofreading:
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.12
+    reward: 0.13
   - language: tr
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.13
+    reward: 0.14
   - language: ko
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.13
+    reward: 0.14
   - language: rn
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.13
+    reward: 0.15
   - language: bg
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.12
+    reward: 0.13
   - language: th
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.13
+    reward: 0.14
 tags:
   - historical
   - finance

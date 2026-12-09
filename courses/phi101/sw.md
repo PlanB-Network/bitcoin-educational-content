@@ -212,9 +212,9 @@ Kwa hivyo, Voltaire, katika [_Philosophical Letters_](https://fr.wikisource.org/
 > Iwapo kungekuwa na dini moja tu Uingereza, udhalimu wake ungekuwa wa kuogopwa; lau wangelikuwa wawili tu, wangekatana koo; lakini kuna thelathini, na wanaishi kwa amani na furaha. ([Kwenye Wapresbiteri](https://fr.wikisource.org/wiki/Lettres_philosophiques/Lettre_6))
 ![image](assets/sw/012.webp)
 
-Condorcet, katika [_Mchoro wa Taswira ya Kihistoria ya Maendeleo ya Akili ya Binadamu_](https://fr.wikisource.org/wiki/Esquisse_d%E2%80%99un_tableau_historique_des_progr%C3%A8s_de_l%E2%80%99) ilitoa mamlaka kwa Italia kwa utu wa kibinadamu. papa na maliki, jambo ambalo liliruhusu majimbo mengi ya majiji-huru kuishi.
+Condorcet, katika [_Mchoro wa Taswira ya Kihistoria ya Maendeleo ya Akili ya Binadamu_](https://fr.wikisource.org/wiki/Esquisse_d%E2%80%99un_tableau_historique_des_progr%C3%A8s_de_l%E2%80%99esprit_humain) ilitoa mamlaka kwa Italia kwa utu wa kibinadamu. papa na maliki, jambo ambalo liliruhusu majimbo mengi ya majiji-huru kuishi.
 
-Tasnifu hii pia inapatikana katika kazi kubwa iliyoanzishwa mwaka wa 1983: _Law and Revolution: The Formation of the Western Legal Tradition_, na Harold J. Berman ([Tafsiri ya Kifaransa ya Raoul Audouin](https://www.eyrolles.com/Entreprise/Livre/droit-et-revolution-978266034 University of Aioul Audouin) Duka la vitabu mnamo 2002). Uchambuzi wa Berman unaangazia jukumu muhimu la wingi wa kisheria katika historia ya Magharibi. Mfumo huu, mbali na kuwa chanzo cha utata, ulikuwa mchochezi wa maendeleo, uhuru, na uvumbuzi, ukitengeneza mila za kisheria za Magharibi kwa kudumu.
+Tasnifu hii pia inapatikana katika kazi kubwa iliyoanzishwa mwaka wa 1983: _Law and Revolution: The Formation of the Western Legal Tradition_, na Harold J. Berman ([Tafsiri ya Kifaransa ya Raoul Audouin](https://www.eyrolles.com/Entreprise/Livre/droit-et-revolution-9782903449667/) Duka la vitabu mnamo 2002). Uchambuzi wa Berman unaangazia jukumu muhimu la wingi wa kisheria katika historia ya Magharibi. Mfumo huu, mbali na kuwa chanzo cha utata, ulikuwa mchochezi wa maendeleo, uhuru, na uvumbuzi, ukitengeneza mila za kisheria za Magharibi kwa kudumu.
 
 ## Marx: Historia kama Mapambano ya Hatari
 
@@ -242,7 +242,7 @@ Uchambuzi huu unaonyesha kutokuelewana kwa thamani ya ziada na hali ya ushirika 
 
 ### Mapinduzi ya Viwanda katika Swali
 
-Kwa hakika, uchambuzi wa Umaksi unapotosha ukweli wa kihistoria wa Mapinduzi ya Viwanda. Ludwig von Mises alifafanua suala hili katika mkataba wake wa uchumi [_Human Action_](http://herve.dequengo.free.fr/Mises/AH/AHTDM.htm) (tazama hasa sura yenye kichwa [Tafsiri Maarufu ya Mapinduzi ya Viwanda](http://herve.dequengo.free.fr/Mises/AH/AH21.htm kama ilivyochapishwa katika mfululizo wa hotuba) [_Sera ya Kiuchumi: Mawazo ya Leo na Kesho_](http://herve.dequengo.free.fr/Mises/PE/PE_TDM.htm). (Inafaa pia kusoma, The Anti-Capitalistic Mentality [hapa](https://www.institutcoppet.org/wp-content/uploads/2011/05/La-Mentalit%C3%A9-anticapitaliste.pdf) na [hapa](http://herve.dequengo.free.fr/Mises/MACm)
+Kwa hakika, uchambuzi wa Umaksi unapotosha ukweli wa kihistoria wa Mapinduzi ya Viwanda. Ludwig von Mises alifafanua suala hili katika mkataba wake wa uchumi [_Human Action_](http://herve.dequengo.free.fr/Mises/AH/AHTDM.htm) (tazama hasa sura yenye kichwa [Tafsiri Maarufu ya Mapinduzi ya Viwanda](http://herve.dequengo.free.fr/Mises/AH/AH21.htm kama ilivyochapishwa katika mfululizo wa hotuba) [_Sera ya Kiuchumi: Mawazo ya Leo na Kesho_](http://herve.dequengo.free.fr/Mises/PE/PE_TDM.htm). (Inafaa pia kusoma, The Anti-Capitalistic Mentality [hapa](https://editions.institutcoppet.org/EL/Mises-Mentalite.pdf) na [hapa](http://herve.dequengo.free.fr/Mises/MAC/MAC_TDM.htm)
 
 ![image](assets/sw/014.webp)
 
@@ -272,7 +272,7 @@ Kwa kweli, unyonyaji unaleta maana kama uchokozi dhidi ya mali ya kibinafsi. Kwa
 
 ### "Muujiza wa Ulaya"
 
-Baadaye, uchanganuzi wa kina zaidi wa kihistoria kuliko ule wa Marx unaturuhusu kulipinga wazo la Uropa dhalimu, ambayo inadaiwa mafanikio yake kwa ubeberu na utumwa. Kwa kuzama katika historia linganishi ya uchumi, baadhi ya wanahistoria wa kisasa wametafuta chimbuko la maendeleo ya Uropa katika kile kilichoitofautisha na ustaarabu mwingine mkubwa, hasa wale wa China, India, na Uislamu. Sifa hizi zimegunduliwa na [David Landes](https://www.eyrolles.com/Entreprise/Livre/richesse-et-pauvrete-des-nations-9782226110381/), [Jean Baechler](https://academiesciencesmoralesetpolitiques.fr/publications/bacadeischler- Crouzet](https://www.cairn.info/revue-entreprises-et-histoire-2010-4-page-219.htm), na [Douglass North](https://www.iedm.org/fr/65134-douglass-north-l-un-des-economistes-les-plus-origino). Watafiti hawa wamejaribu kuelewa kile kinachojulikana kama "muujiza wa Ulaya." Walielekeza mawazo yao juu ya ukweli kwamba Ulaya ilikuwa ni eneo la mamlaka iliyogawanyika na kushindana, ambapo, baada ya kuanguka kwa Roma, hakuna mamlaka kuu ya kisiasa iliyokuwa na uwezo wa kulazimisha mapenzi yake.
+Baadaye, uchanganuzi wa kina zaidi wa kihistoria kuliko ule wa Marx unaturuhusu kulipinga wazo la Uropa dhalimu, ambayo inadaiwa mafanikio yake kwa ubeberu na utumwa. Kwa kuzama katika historia linganishi ya uchumi, baadhi ya wanahistoria wa kisasa wametafuta chimbuko la maendeleo ya Uropa katika kile kilichoitofautisha na ustaarabu mwingine mkubwa, hasa wale wa China, India, na Uislamu. Sifa hizi zimegunduliwa na [David Landes](https://www.eyrolles.com/Entreprise/Livre/richesse-et-pauvrete-des-nations-9782226110381/), [Jean Baechler](https://academiesciencesmoralesetpolitiques.fr/publications/publications-de-lacademie/jean-baechler/ Crouzet](https://www.cairn.info/revue-entreprises-et-histoire-2010-4-page-219.htm), na [Douglass North](https://www.iedm.org/fr/65134-douglass-north-l-un-des-economistes-les-plus-originaux/). Watafiti hawa wamejaribu kuelewa kile kinachojulikana kama "muujiza wa Ulaya." Walielekeza mawazo yao juu ya ukweli kwamba Ulaya ilikuwa ni eneo la mamlaka iliyogawanyika na kushindana, ambapo, baada ya kuanguka kwa Roma, hakuna mamlaka kuu ya kisiasa iliyokuwa na uwezo wa kulazimisha mapenzi yake.
 
 Kama Jean Baechler, mwanachama wa Chuo cha Sayansi ya Maadili na Siasa, asemavyo katika _The Origins of Capitalism_ (1971):
 
@@ -855,7 +855,7 @@ Utafiti wa utaratibu wa sheria za kiuchumi huanza katika Zama za Kati. Wanauchum
 
 ![image](assets/sw/049.webp)
 
-Kiini cha uchambuzi wake wa kifedha ni shida ya "mabadiliko" ya pesa, ambayo ni, mabadiliko katika yaliyomo kwenye metali ya sarafu na madhehebu yao. Mabadiliko haya yametokea tangu alfajiri ya wakati na yameandikwa vyema kwa Zama za Kale na Zama za Kati. Athari yao inayoonekana zaidi ni kubadilisha uwezo wa ununuzi wa kitengo cha fedha, haswa kupunguza. Hii ni aina ya mfumko wa bei ambayo Oresme inalaani waziwazi kama uovu.
+Kiini cha uchambuzi wake wa kifedha ni shida ya "mabadiliko" ya pesa, ambayo ni, mabadiliko katika yaliyomo kwenye metali ya sarafu na madhehebu yao. Mabadiliko haya yametokea tangu alfajiri ya wakati na yameandikwa vyema kwa Zama za Kale na Zama za Kati. Athari yao inayoonekana zaidi ni kubadilisha uwezo wa ununuzi wa kitengo cha fedha, haswa kupunguza. Hii ni aina ya [mfumko wa bei](https://planb.academy/resources/glossary/inflation) ambayo Oresme inalaani waziwazi kama uovu.
 
 Oresme mara moja anaibua swali kuu: je mfumuko wa bei una manufaa kwa jamii? Anajibu kwa hasi, akisema kuwa mfumuko wa bei haufanyi pesa zaidi au chini ya manufaa kwa kubadilishana. Uchumi unaweza kufanya kazi vizuri bila kujali kiwango cha bei, na na hivyo bila kujali kiasi cha fedha kinachotolewa (supply).
 
@@ -1033,7 +1033,7 @@ Sio lazima kuthibitisha kwamba kila mtu ndiye mwamuzi pekee wa matumizi ya manuf
 
 Hapa, Turgot anatarajia kwa kiasi kikubwa hoja ya Mises na Hayek juu ya kutowezekana kwa hesabu yoyote ya kiuchumi katika mfumo wa uchumi wa kijamaa.
 
-Akiweka wakfu sura ya "The Brilliance of Turgot," Murray Rothbard katika historia yake ya kiuchumi kutoka kwa mtazamo wa Austria, anasisitiza kwamba "ushawishi wa Turgot juu ya mawazo ya kiuchumi yaliyofuata ulizuiliwa sana (...) na hadithi ifuatayo kwamba Adam Smith alikuwa mwanzilishi wa uchumi wa kisiasa." Na anaongeza, "ilikuwa kwa Mfaransa J.B. Sema, mfuasi rasmi wa Smith, kwamba Turgot alikuwa na ushawishi mkubwa zaidi, haswa nadharia yake ya thamani ya matumizi."
+Akiweka wakfu sura ya "The Brilliance of Turgot," Murray Rothbard katika historia yake ya kiuchumi kutoka kwa mtazamo wa [Austria](https://planb.academy/resources/glossary/austrian-school), anasisitiza kwamba "ushawishi wa Turgot juu ya mawazo ya kiuchumi yaliyofuata ulizuiliwa sana (...) na hadithi ifuatayo kwamba Adam Smith alikuwa mwanzilishi wa uchumi wa kisiasa." Na anaongeza, "ilikuwa kwa Mfaransa J.B. Sema, mfuasi rasmi wa Smith, kwamba Turgot alikuwa na ushawishi mkubwa zaidi, haswa nadharia yake ya thamani ya matumizi."
 
 ### Kito cha Condillac
 
@@ -1391,7 +1391,7 @@ Ludwig von Mises anaangazia kwamba Marx alishindwa kutofautisha kati ya kile kin
 
 Katika _The Ethics of Liberty_ na _Anatomy of the State_, Murray Rothbard alieleza kuwa unyonyaji unaleta maana kama uchokozi dhidi ya mali ya kibinafsi na kwamba ni Serikali pekee inayopata mapato yake kupitia uchokozi, yaani, kupitia ushuru, deni, uchapishaji wa pesa, na hivyo kupitia mfumuko wa bei. Kiuhalisia, ni uingiliaji kati wa serikali, na sio mapambano ya kitabaka, ndio chanzo cha vurugu na migogoro katika jamii. Serikali, kwa kutumia rasilimali na kudhibiti uchumi, inazua upotoshaji na ukosefu wa haki unaosababisha migogoro na ukandamizaji. Kukomesha unyonyaji kwa hivyo kunahitaji kupunguza mamlaka ya tabaka la uporaji: Serikali.
 
-Kuhusu hatua hii, ona pia: _Uchambuzi wa Darasa la Kimarxist na Austria_, Hans Hermann Hoppe, Journal of Libertarian Studies, Vol IX No. 2, Fall 1990. [Tafsiri ya François Guillaumat](https://fr.liberpedia.org/L%E2%80%99analyse_de_ste_classe_marxiens_marxiens_marxiens). Imejumuishwa kama Sura ya 4 ya _Uchumi na Maadili ya Mali ya Kibinafsi_ (Boston: Kluwer Academic Publishers, 1993).
+Kuhusu hatua hii, ona pia: _Uchambuzi wa Darasa la Kimarxist na Austria_, Hans Hermann Hoppe, Journal of Libertarian Studies, Vol IX No. 2, Fall 1990. [Tafsiri ya François Guillaumat](https://fr.liberpedia.org/L%E2%80%99analyse_de_classe_marxiste_et_celle_des_Autrichiens). Imejumuishwa kama Sura ya 4 ya _Uchumi na Maadili ya Mali ya Kibinafsi_ (Boston: Kluwer Academic Publishers, 1993).
 
 ### Polylogism
 
@@ -1600,7 +1600,7 @@ Kwa Hayek, kuyumba kwa uchumi wa soko huko nyuma kunatokana na ukweli kwamba mdh
 
 ![image](assets/sw/101.webp)
 
-Hayek aliamini kuwa soko huria la sarafu za kibinafsi lingesababisha utulivu mkubwa wa kifedha. Takriban miaka 50 baadaye, sarafu-fiche kama Bitcoin inajumuisha maono ya ushindani ya Hayek kwa kutoa njia mbadala iliyogatuliwa kwa mfumo wa ukiritimba wa benki kuu. Bitcoin, ikiwa na kikomo chake cha utoaji wa vitengo milioni 21, ni dhamana dhidi ya mfumuko wa bei na uholela wa vidhibiti.
+Hayek aliamini kuwa soko huria la sarafu za kibinafsi lingesababisha utulivu mkubwa wa kifedha. Takriban miaka 50 baadaye, [sarafu-fiche](https://planb.academy/resources/glossary/cryptocurrency) kama Bitcoin inajumuisha maono ya ushindani ya Hayek kwa kutoa njia mbadala iliyogatuliwa kwa mfumo wa ukiritimba wa benki kuu. Bitcoin, ikiwa na kikomo chake cha utoaji wa vitengo milioni 21, ni dhamana dhidi ya mfumuko wa bei na uholela wa vidhibiti.
 
 ## Hitimisho: nguvu ya mawazo
 

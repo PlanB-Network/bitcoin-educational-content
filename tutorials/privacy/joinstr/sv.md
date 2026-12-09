@@ -293,7 +293,6 @@ Använd ett offentligt bokmärke som :
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bokmärke257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ Joinstr genererar för närvarande pooler med **2 till 5 deltagare** i genomsnit
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| Aspekt | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **Deltagare per pool** | 50-100 | 5-10 | Variabel (P2P) | **2-5** |
+| **Koordinator** | Centraliserad (stängd 2024) | Centraliserad (aktiv) | P2P maker/taker | **Ingen (Nostr)** |
+| **Censurbeständighet** | Svag | Medel | Mycket hög | **Mycket hög** |
+| **Koordineringsavgifter** | Procent | Inträdesavgift | Betalat till makers | **Ingen** |
+| **UTXO-diskriminering** | Ja (svarta listor) | Nej | Nej | **Nej** |
 
 💡 **Andra aktiva CoinJoin-lösningar** :
 
@@ -649,7 +649,7 @@ Mot bakgrund av den ökande finansiella granskningen blir decentraliserade verkt
 
 
 
-- [Joinstr officiella webbplats](https://joinstr.xyz)
+- [Joinstr officiella webbplats](https://docs.joinstr.xyz/)
 - [Användardokumentation](https://docs.joinstr.xyz/users/using-joinstr)
 - [Teknisk dokumentation](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [GitLab källkod](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ Mot bakgrund av den ökande finansiella granskningen blir decentraliserade verkt
 
 
 
-- [Bokmärke Faucet](https://signetfaucet.com) - Gratis test Bitcoins
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - Faucet alternativ
 - [Mempool.space](https://mempool.space) - Block explorer med integritetsanalys

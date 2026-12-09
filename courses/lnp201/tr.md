@@ -105,7 +105,7 @@ Lightning Network'un teknik mekanizmalarını ortaya çıkarmaya hazır mısın�
 
 
 
-Lightning Network, Bitcoin protokolü üzerine inşa edilmiş, hızlı ve düşük maliyetli işlemlere olanak sağlamayı amaçlayan bir ödeme kanalları ağıdır. Her bir işlemi Blockchain'e ayrı ayrı kaydetmek zorunda kalmadan, işlemlerin neredeyse anında ve minimum ücretlerle yapılabileceği katılımcılar arasında ödeme kanallarının oluşturulmasına olanak tanır. Böylece Lightning Network, Bitcoin'ün ölçeklenebilirliğini geliştirmeyi ve düşük değerli ödemeler için kullanılabilir hale getirmeyi amaçlamaktadır.
+[Lightning Network](https://planb.academy/resources/glossary/lightning-network), Bitcoin protokolü üzerine inşa edilmiş, hızlı ve düşük maliyetli işlemlere olanak sağlamayı amaçlayan bir [ödeme kanalları](https://planb.academy/resources/glossary/payment-channel) ağıdır. Her bir işlemi [Blockchain](https://planb.academy/resources/glossary/blockchain)'e ayrı ayrı kaydetmek zorunda kalmadan, işlemlerin neredeyse anında ve minimum ücretlerle yapılabileceği katılımcılar arasında ödeme kanallarının oluşturulmasına olanak tanır. Böylece Lightning Network, Bitcoin'ün [ölçeklenebilirliğini](https://planb.academy/resources/glossary/scalability) geliştirmeyi ve düşük değerli ödemeler için kullanılabilir hale getirmeyi amaçlamaktadır.
 
 
 "Ağ" yönünü keşfetmeden önce, Lightning'de **ödeme kanalı** kavramını, nasıl çalıştığını ve özelliklerini anlamak önemlidir. Bu, bu ilk bölümün konusudur.
@@ -120,7 +120,7 @@ Bir ödeme kanalı iki tarafın, burada **Alice** ve **Bob**, Lightning Network 
 ![LNP201](assets/en/001.webp)
 
 
-Örneğimizde, Alice'un kanalın kendi tarafında 100.000 satoshi ve Bob'ın 30.000 satoshi olmak üzere toplam 130.000 satoshi vardır ve bu da **kanal kapasitesini** oluşturur.
+Örneğimizde, Alice'un kanalın kendi tarafında 100.000 [satoshi](https://planb.academy/resources/glossary/satoshi-sat) ve Bob'ın 30.000 satoshi olmak üzere toplam 130.000 satoshi vardır ve bu da **[kanal kapasitesini](https://planb.academy/resources/glossary/lightning-channel-capacity)** oluşturur.
 
 
 **Ama Satoshi nedir?**
@@ -194,7 +194,7 @@ Bu bölüm biraz özel çünkü doğrudan Lightning'e değil, Bitcoin'a adanacak
 ### Bitcoin Adresler, Özel Anahtarlar ve Açık Anahtarlar
 
 
-Bir Bitcoin Address, kendisi de bir **özel anahtardan** hesaplanan bir **genel anahtardan** türetilen bir dizi karakterdir. Kesinlikle bildiğiniz gibi, bitcoinleri kilitlemek için kullanılır, bu da onları Wallet'imizde almaya eşdeğerdir.
+Bir Bitcoin Address, kendisi de bir **[özel anahtardan](https://planb.academy/resources/glossary/private-key)** hesaplanan bir **[genel anahtardan](https://planb.academy/resources/glossary/public-key)** türetilen bir dizi karakterdir. Kesinlikle bildiğiniz gibi, bitcoinleri kilitlemek için kullanılır, bu da onları Wallet'imizde almaya eşdeğerdir.
 
 
 Özel anahtar **asla paylaşılmaması gereken** gizli bir unsurdur, açık anahtar ve Address ise güvenlik riski olmaksızın paylaşılabilir (ifşa edilmeleri yalnızca gizliliğiniz için bir risk teşkil eder). İşte bu eğitim boyunca benimseyeceğimiz ortak bir gösterim:
@@ -221,7 +221,7 @@ En yaygın komut dosyası, Address ile ilişkili özel anahtarla bir imza gerekt
 ### UTXO'lar: Harcanmamış İşlem Çıkışları
 
 
-Bitcoin'de, aslında Exchange doğrudan bitcoin değil, **[UTXO](https://planb.academy/resources/glossary/utxo)s** (_Unspent Transaction Outputs_), yani "harcanmamış işlem çıktıları".
+Bitcoin'de, aslında Exchange doğrudan bitcoin değil, **UTXOs** (_Unspent Transaction Outputs_), yani "harcanmamış işlem çıktıları".
 
 
 Bir UTXO, herhangi bir değerde olabilen bir Bitcoin parçasıdır, örneğin **2.000 bitcoin**, **8 bitcoin** veya hatta **8.000 Sats**. Her UTXO bir komut dosyası tarafından kilitlenir ve harcamak için komut dosyasının koşullarını yerine getirmek gerekir, genellikle belirli bir alıcı Address'a karşılık gelen özel anahtarla bir imza.
@@ -431,7 +431,7 @@ Bu transferi doğrulamak için Alice ve Bob, çok-imzalı Address'tan Alice'ye *
 ### Transfer Süreci: Invoice
 
 
-Bob para almak istediğinde, Alice'ye 30.000 satoshis için bir **_[invoice](https://planb.academy/resources/glossary/invoice-lightning)_** gönderir. Alice daha sonra kanal içinde transferi başlatarak bu Invoice'ya ödeme yapmaya devam eder. Gördüğümüz gibi, bu süreç yeni bir **Commitment Transaction**'in oluşturulmasına ve imzalanmasına dayanır.
+Bob para almak istediğinde, Alice'ye 30.000 satoshis için bir **_invoice_** gönderir. Alice daha sonra kanal içinde transferi başlatarak bu Invoice'ya ödeme yapmaya devam eder. Gördüğümüz gibi, bu süreç yeni bir **Commitment Transaction**'in oluşturulmasına ve imzalanmasına dayanır.
 
 
 Her bir Commitment Transaction, transferden sonra kanaldaki yeni fon dağılımını temsil eder. Bu örnekte, işlemden sonra Bob'de 30.000 satoshis ve Alice'de 100.000 satoshis bulunmaktadır. İki katılımcıdan biri bu Commitment Transaction'u Blockchain'te yayınlamaya karar verirse, kanalın kapanmasına neden olur ve fonlar bu son dağıtıma göre dağıtılır.
@@ -738,7 +738,7 @@ Bu bölümde, bir ödeme kanalıyla doğrudan bağlı olmasalar bile Lightning N
 ### Ödeme Kanalları Ağı
 
 
-Lightning Network'te bir işlem, iki düğüm arasında bir fon transferine karşılık gelir. Önceki bölümlerde görüldüğü gibi, Lightning işlemlerini gerçekleştirmek için biriyle bir kanal açmak gerekir. Bu kanal, On-Chain bakiyesini geri almak için kapatmadan önce neredeyse sonsuz sayıda off-chain işlemine izin verir. Ancak bu yöntemin, para almak veya göndermek için diğer kişiyle doğrudan bir kanal gerektirmesi gibi bir dezavantajı vardır, bu da her kanal için bir açılış işlemi ve bir kapanış işlemi anlamına gelir. Bu kişiyle çok sayıda ödeme yapmayı planlıyorsam, bir kanal açmak ve kapatmak uygun maliyetli hale gelir. Tersine, yalnızca birkaç Lightning işlemi gerçekleştirmem gerekiyorsa, doğrudan bir kanal açmak avantajlı değildir, çünkü sınırlı sayıda off-chain işlemi için bana 2 On-Chain işlemine mal olacaktır. Bu durum, örneğin, geri dönmeyi planlamadan bir satıcıda Lightning ile ödeme yapmak istendiğinde ortaya çıkabilir.
+Lightning Network'te bir işlem, iki düğüm arasında bir fon transferine karşılık gelir. Önceki bölümlerde görüldüğü gibi, Lightning işlemlerini gerçekleştirmek için biriyle bir kanal açmak gerekir. Bu kanal, On-Chain bakiyesini geri almak için kapatmadan önce neredeyse sonsuz sayıda [off-chain](https://planb.academy/resources/glossary/offchain) işlemine izin verir. Ancak bu yöntemin, para almak veya göndermek için diğer kişiyle doğrudan bir kanal gerektirmesi gibi bir dezavantajı vardır, bu da her kanal için bir açılış işlemi ve bir kapanış işlemi anlamına gelir. Bu kişiyle çok sayıda ödeme yapmayı planlıyorsam, bir kanal açmak ve kapatmak uygun maliyetli hale gelir. Tersine, yalnızca birkaç Lightning işlemi gerçekleştirmem gerekiyorsa, doğrudan bir kanal açmak avantajlı değildir, çünkü sınırlı sayıda off-chain işlemi için bana 2 On-Chain işlemine mal olacaktır. Bu durum, örneğin, geri dönmeyi planlamadan bir satıcıda Lightning ile ödeme yapmak istendiğinde ortaya çıkabilir.
 
 
 Bu sorunu çözmek için Lightning Network, bir ödemenin çeşitli kanallar ve aracı düğümler üzerinden yönlendirilmesine olanak tanır, böylece diğer kişiyle doğrudan bir kanal olmadan bir işlem yapılmasını sağlar.
@@ -769,7 +769,7 @@ Alice'ün Bob'e **50.000 satoshis** göndermek istediğini varsayalım:
 ![LNP201](assets/en/038.webp)
 
 
-Böylece ödeme, her bir kanaldaki likidite hareketi yoluyla Bob'a yönlendirilir. İşlemin sonunda, Alice 50,000 Sats'e sahip olur. Başlangıçta 100.000'i olduğu için gerçekten de 50.000 Sats transfer etmiştir. Bob ise kendi tarafında ilave 50.000 Sats'e sahip olur. Suzie (ara düğüm) için bu işlem nötrdür: başlangıçta Alice ile olan kanalında 30.000 Sats ve Bob ile olan kanalında 250.000 Sats olmak üzere toplam 280.000 Sats vardı. Operasyondan sonra, Alice ile olan kanalında 80.000 Sats ve Bob ile olan kanalında 200.000 Sats bulundurmaktadır, bu da başlangıçtaki toplamla aynıdır.
+Böylece ödeme, her bir kanaldaki [likidite](https://planb.academy/resources/glossary/liquidity-lightning) hareketi yoluyla Bob'a yönlendirilir. İşlemin sonunda, Alice 50,000 Sats'e sahip olur. Başlangıçta 100.000'i olduğu için gerçekten de 50.000 Sats transfer etmiştir. Bob ise kendi tarafında ilave 50.000 Sats'e sahip olur. Suzie (ara düğüm) için bu işlem nötrdür: başlangıçta Alice ile olan kanalında 30.000 Sats ve Bob ile olan kanalında 250.000 Sats olmak üzere toplam 280.000 Sats vardı. Operasyondan sonra, Alice ile olan kanalında 80.000 Sats ve Bob ile olan kanalında 200.000 Sats bulundurmaktadır, bu da başlangıçtaki toplamla aynıdır.
 
 
 Dolayısıyla bu transfer, transfer yönündeki **mevcut likidite** ile sınırlıdır.
@@ -916,7 +916,7 @@ Bu bölümde, Lightning Network üzerinde ödeme yönlendirmesini inceledik. Anc
 :::video id=6f204b92-55a5-4939-9440-7c5b96a297bf:::
 
 
-Bu bölümde, Lightning'in **[HTLC](https://planb.academy/resources/glossary/htlc)** (_Hashed Time-Locked Contracts_) sayesinde ödemelerin aracı düğümlere güvenmeye gerek kalmadan geçmesine nasıl izin verdiğini keşfedeceğiz. Bu akıllı sözleşmeler, her bir aracı düğümün ödemeyi yalnızca nihai alıcıya iletmesi durumunda kendi kanalından fon almasını sağlar, aksi takdirde ödeme doğrulanmaz.
+Bu bölümde, Lightning'in **HTLC** (_Hashed Time-Locked Contracts_) sayesinde ödemelerin aracı düğümlere güvenmeye gerek kalmadan geçmesine nasıl izin verdiğini keşfedeceğiz. Bu akıllı sözleşmeler, her bir aracı düğümün ödemeyi yalnızca nihai alıcıya iletmesi durumunda kendi kanalından fon almasını sağlar, aksi takdirde ödeme doğrulanmaz.
 
 
 Bu nedenle ödeme yönlendirmesi için ortaya çıkan sorun, aracı düğümlere ve aracı düğümlerin kendi aralarındaki gerekli güvendir. Bunu göstermek için 3 düğümlü ve 2 kanallı basitleştirilmiş Lightning Network örneğimizi tekrar ele alalım:
@@ -958,7 +958,7 @@ Bu sürecin Alice, Suzie ve Bob ile örneğimizde nasıl işlediği aşağıda a
 ![LNP201](assets/en/048.webp)
 
 
-**Sırrın oluşturulması**: Bob _s_ (ön görüntü) olarak belirtilen rastgele bir sır üretir ve _h_ olarak belirtilen Hash fonksiyonu ile _r_ olarak belirtilen Hash'ünü hesaplar. Elimizde:
+**Sırrın oluşturulması**: Bob _s_ (ön görüntü) olarak belirtilen rastgele bir sır üretir ve _h_ olarak belirtilen [Hash fonksiyonu](https://planb.academy/resources/glossary/hash-function) ile _r_ olarak belirtilen Hash'ünü hesaplar. Elimizde:
 
 
 $$
@@ -1116,7 +1116,7 @@ Lightning Network'in bu topolojisinde bile, herhangi bir anda kanallardaki likid
 ### Ağ Haritası Güncellemesi
 
 
-Ağ haritalarını güncel tutmak için düğümler, "**_gossip_**" adı verilen bir algoritma aracılığıyla düzenli olarak Exchange mesajları gönderir. Bu, ağdaki tüm düğümlere salgın bir şekilde bilgi yaymak için kullanılan ve birkaç iletişim döngüsünde kanalların Exchange ve Global State senkronizasyonunu sağlayan dağıtılmış bir algoritmadır. Her düğüm bilgiyi rastgele seçilen veya seçilmeyen bir veya daha fazla komşuya yayar, bunlar da bilgiyi diğer komşulara yayar ve böylece küresel olarak senkronize bir durum elde edilene kadar devam eder.
+Ağ haritalarını güncel tutmak için düğümler, "**_[gossip](https://planb.academy/resources/glossary/gossip)_**" adı verilen bir algoritma aracılığıyla düzenli olarak Exchange mesajları gönderir. Bu, ağdaki tüm düğümlere salgın bir şekilde bilgi yaymak için kullanılan ve birkaç iletişim döngüsünde kanalların Exchange ve Global State senkronizasyonunu sağlayan dağıtılmış bir algoritmadır. Her düğüm bilgiyi rastgele seçilen veya seçilmeyen bir veya daha fazla komşuya yayar, bunlar da bilgiyi diğer komşulara yayar ve böylece küresel olarak senkronize bir durum elde edilene kadar devam eder.
 
 
 Lightning düğümleri arasında değiş tokuş edilen 2 ana mesaj aşağıdaki gibidir:
@@ -1228,7 +1228,7 @@ Bir sonraki bölümde, Lightning Network'de kullanılan diğer bazı araçlara e
 :::video id=309c3412-506e-4189-ad46-5e5088c55008:::
 
 
-Bu bölümde, Lightning **faturalarının** işleyişine, yani alıcı düğüm tarafından gönderici düğüme gönderilen ödeme taleplerine daha yakından bakacağız. Amaç, Lightning'de nasıl ödeme yapılacağını ve ödeme alınacağını anlamaktır. Ayrıca klasik faturalara 2 alternatifi de tartışacağız: LNURL ve Keysend.
+Bu bölümde, Lightning **faturalarının** işleyişine, yani alıcı düğüm tarafından gönderici düğüme gönderilen ödeme taleplerine daha yakından bakacağız. Amaç, Lightning'de nasıl ödeme yapılacağını ve ödeme alınacağını anlamaktır. Ayrıca klasik faturalara 2 alternatifi de tartışacağız: [LNURL](https://planb.academy/resources/glossary/lnurl) ve Keysend.
 
 
 ![LNP201](assets/en/068.webp)
@@ -1591,6 +1591,10 @@ Yıldırım'da ödemelerin sorunsuz akışını sağlamak için likidite yöneti
 
 ![LNP201](assets/en/084.webp)
 
+
+Artık Lightning Network’ün teorik işleyişini anladığınıza göre, pratiğe geçebilir ve kullanımınızda daha fazla özerklik kazanmak için ilk Lightning düğümünüzü kurabilirsiniz. Bunun için LNP 202 kursunu takip edin:
+
+https://planb.academy/courses/593e483e-1785-4e83-aa7e-32b99056844c
 
 # Son Bölüm
 

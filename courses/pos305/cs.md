@@ -24,6 +24,10 @@ Tento kurz vytvořili Alekos a Bas a upravili melontwist a asi0. Odhaluje, jak j
 
 <chapterId>785ed2bc-94ae-4962-a26a-edf5742a3c72</chapterId>
 
+⚠️ **Kritické bezpečnostní upozornění (7. srpna 2026):** kritická zranitelnost postihující BTCPay Server je aktivně zneužívána a může vést ke ztrátě prostředků. Okamžitě aktualizujte svou instanci na **verzi 2.4.2** přes `Admin Dashboard > Server > Maintenance > Update` a poté ověřte, že se v patičce zobrazuje `2.4.2`. Pokud nemůžete aktualizovat ihned, svůj BTCPay Server vypněte. Po aktualizaci musíte také kompletně obnovit své macaroons a soubor `macaroons.db`, kompletně obnovit ověřovací řetězce jakéhokoli dalšího Lightning backendu, a pokud jste uvnitř BTCPay Server vygenerovali horkou on-chain peněženku, přesuňte z ní prostředky a peněženku vytvořte znovu. Integrátoři by měli rovněž aktualizovat NBXplorer na verzi 2.6.10. Zdroj: [Poznámky k vydání BTCPay Server 2.4.2](https://github.com/btcpayserver/btcpayserver/releases/tag/v2.4.2).
+
+https://planb.academy/tutorials/business/point-of-sale/btcpay-server-update-7033a305-8404-4cba-8324-4c7eb679016b
+
 
 Vítejte v kurzu POS 305 na serveru BTCPay!
 
@@ -74,7 +78,7 @@ Po Nicolasových slovech nastal čas začít stavět. Na tom, čemu nyní řík�
 Co znamená open source a co je součástí takového projektu?
 
 
-FOSS je zkratka pro Free & Open-Source Software. První z nich označuje podmínky, které umožňují komukoli kopírovat, upravovat a dokonce šířit verze softwaru (i za účelem zisku). Druhý termín označuje otevřené sdílení zdrojového kódu a podporuje veřejnost v jeho přispívání a vylepšování.
+[FOSS](https://planb.academy/resources/glossary/foss) je zkratka pro Free & Open-Source Software. První z nich označuje podmínky, které umožňují komukoli kopírovat, upravovat a dokonce šířit verze softwaru (i za účelem zisku). Druhý termín označuje otevřené sdílení zdrojového kódu a podporuje veřejnost v jeho přispívání a vylepšování.
 
 To přitahuje zkušené uživatele, kteří s nadšením přispívají k softwaru, který již používají a z něhož mají užitek, což se v konečném důsledku ukazuje jako úspěšnější způsob přijetí než u proprietárního softwaru. Je to v souladu s étosem Bitcoin, který říká, že "informace touží být zdarma" Sdružuje nadšené lidi, kteří tvoří komunitu, a je jednoduše zábavnější. Stejně jako Bitcoin je FOSS nevyhnutelný.
 
@@ -122,13 +126,13 @@ Nadace BTCPay Server Foundation, která Alekosovi a Basovi umožnila tento kurz 
 Jedná se o cvičení ve třídě, takže pokud tento kurz absolvujete sami, nemůžete ho provést, ale přesto si můžete toto cvičení projít. K provedení tohoto úkolu je zapotřebí minimálně 9 až 11 osob.
 
 
-Cvičení začíná po zhlédnutí úvodního filmu "Jak funguje Bitcoin a Blockchain" od BBC.
+Cvičení začíná po zhlédnutí úvodního filmu "Jak funguje Bitcoin a [Blockchain](https://planb.academy/resources/glossary/blockchain)" od BBC.
 
 
 :::video id=c20b6df7-0c3a-4785-94b9-42ef59093acc:::
 
 
-Toto cvičení vyžaduje minimálně devět účastníků. Cílem tohoto cvičení je fyzicky pochopit, jak funguje Bitcoin. Tím, že budete hrát jednotlivé role v síti, získáte interaktivní a hravý způsob učení. Toto cvičení se netýká sítě Lightning Network.
+Toto cvičení vyžaduje minimálně devět účastníků. Cílem tohoto cvičení je fyzicky pochopit, jak funguje Bitcoin. Tím, že budete hrát jednotlivé role v síti, získáte interaktivní a hravý způsob učení. Toto cvičení se netýká sítě [Lightning Network](https://planb.academy/resources/glossary/lightning-network).
 
 
 ### Příklad: Vyžaduje 9 / 11 osob
@@ -181,7 +185,7 @@ Zákazníci si v obchodě zakoupí produkt s kódem Bitcoin.
 - Každý z 9 počítačů má kompletní historický záznam všech transakcí, které kdy byly provedeny (tedy přesné zůstatky bez falšování), a také soubor pravidel:
   - Ověření správného podpisu transakce (thekeyfitsthelock)
   - Vysílání a přijímání platných transakcí partnerům v síti, zahazování neplatných transakcí (včetně těch, které se pokoušejí utratit stejné prostředky dvakrát)
-- Pravidelně aktualizujte/přidávejte záznamy s novými transakcemi přijatými z "náhodného" počítače, pokud jsou všechny obsahy platné (poznámka: pro zjednodušení prozatím ignorujeme komponentu Proof of Work), jinak je odmítněte a pokračujte jako dříve, dokud další "náhodný" počítač nepošle aktualizaci
+- Pravidelně aktualizujte/přidávejte záznamy s novými transakcemi přijatými z "náhodného" počítače, pokud jsou všechny obsahy platné (poznámka: pro zjednodušení prozatím ignorujeme komponentu [Proof of Work](https://planb.academy/resources/glossary/proof-of-work)), jinak je odmítněte a pokračujte jako dříve, dokud další "náhodný" počítač nepošle aktualizaci
   - Správná částka byla odměněna, pokud byl obsah platný.
 - Přehrajte sled událostí:
   - Zákazník - prohlíží si obchod online a najde položku za 25 dolarů, kterou chce, a informuje obchodníka, že by si ji rád koupil
@@ -192,7 +196,7 @@ Zákazníci si v obchodě zakoupí produkt s kódem Bitcoin.
   - Transakce je řádně podepsána ("odemčena" zákazníkem)
   - Pokud tomu tak není, transakce se po síti nerozšíří, a pokud ano, pak se rozšíří a čeká.
   - Obchodníci mohou zkontrolovat, že transakce čeká na vyřízení.
-- Jeden počítač je "náhodně" vybrán, aby navrhl dokončení navrhované transakce odvysíláním "bloku", který ji obsahuje; pokud se potvrdí, obdrží odměnu BTC.
+- Jeden počítač je "náhodně" vybrán, aby navrhl dokončení navrhované transakce odvysíláním "[bloku](https://planb.academy/resources/glossary/block)", který ji obsahuje; pokud se potvrdí, obdrží odměnu BTC.
   - VOLITELNĚ/VYLEPŠENO - namísto náhodného výběru počítače simulujte Mining tak, že počítače budou házet kostkami, dokud nedojde k nějakému předem určenému výsledku (např. bude vybrán ten, který jako první hodí dvě šestky)
   - Může také přehrát, co by se stalo, kdyby dva počítače vyhrály přibližně současně, což by vedlo k řetězovému rozdělení.
   - Počítače zkontrolují platnost, aktualizují/přidají záznamy do svých účetních knih, pokud jsou splněna pravidla, a odvysílají blok transakcí rovnocenným partnerům.
@@ -234,15 +238,15 @@ Definujte následující klíčové pojmy uvedené v předchozí části:
 
 
 - Uzel
-- Mempool
-- Obtížnost Cíl
+- [Mempool](https://planb.academy/resources/glossary/mempool)
+- [Obtížnost](https://planb.academy/resources/glossary/difficulty) Cíl
 - Blok
 
 
 **Diskutujte ve skupině o významu některých dalších pojmů:**
 
 
-Blockchain, Transakce, Dvojité výdaje, Byzantský generálský problém, Mining, Proof of Work (PoW), Hash Funkce, Block reward, Blockchain, Nejdelší řetězec, 51% útok, Výstup, Výstupní zámek, Změna, Satoshis, Veřejný/soukromý klíč, Address, Kryptografie veřejného klíče, Digitální podpis, Wallet
+Blockchain, Transakce, Dvojité výdaje, Byzantský generálský problém, Mining, Proof of Work (PoW), Hash Funkce, Block reward, Blockchain, Nejdelší řetězec, 51% útok, Výstup, Výstupní zámek, Změna, [Satoshis](https://planb.academy/resources/glossary/satoshi-sat), Veřejný/soukromý klíč, Address, [Kryptografie](https://planb.academy/resources/glossary/cryptography) veřejného klíče, [Digitální podpis](https://planb.academy/resources/glossary/digital-signature), Wallet
 
 
 # Představujeme server BTCPay
@@ -263,7 +267,7 @@ Blockchain, Transakce, Dvojité výdaje, Byzantský generálský problém, Minin
 Cílem tohoto bloku kurzu je získat obecné znalosti o softwaru BTCPay Server. Ve sdíleném prostředí se doporučuje sledovat ukázku instruktora a při sledování postupu spolu s učitelem nahlédnout do učebnice BTCPay Server Coursebook. Naučíte se, jak vytvořit Wallet pomocí několika metod. Příklady zahrnují nastavení Hot Wallet a hardwarové peněženky připojené prostřednictvím trezoru BTCPay Server. Tyto cíle se vyskytují v ukázkovém prostředí, které zobrazuje a ke kterému má přístup váš instruktor kurzu.
 
 
-Pokud tento kurz sledujete sami, seznam hostitelů třetích stran pro účely ukázky najdete na adrese https://directory.btcpayserver.org/filter/hosts. Důrazně nedoporučujeme používat tyto možnosti třetích stran jako produkční prostředí; slouží však správnému účelu pro seznámení s používáním Bitcoin a BTCPay Serveru.
+Pokud tento kurz sledujete sami, seznam hostitelů třetích stran pro účely ukázky najdete na adrese https://docs.btcpayserver.org/Deployment/ThirdPartyHosting/. Důrazně nedoporučujeme používat tyto možnosti třetích stran jako produkční prostředí; slouží však správnému účelu pro seznámení s používáním Bitcoin a BTCPay Serveru.
 
 
 Jako stážista BTCPay Server Rockstar můžete mít předchozí zkušenosti s nastavením uzlu Bitcoin. Tento kurz je speciálně přizpůsoben softwarovému zásobníku BTCPay Server.
@@ -573,7 +577,7 @@ V této části jste se dozvěděli:
 ### Co se děje při generování klíčů Bitcoin?
 
 
-Peněženky Bitcoin při vytvoření vytvářejí tzv. V posledním cíli jste vytvořili "seed", Řada slov vytvořených předtím je také známa jako fráze Mnemonic. Ze slovíčka seed se odvozují jednotlivé klíče Bitcoin a používají se k odesílání nebo přijímání slovíček Bitcoin. Fráze seed by nikdy neměly být sdíleny s třetími stranami nebo nedůvěryhodnými partnery.
+Peněženky Bitcoin při vytvoření vytvářejí tzv. V posledním cíli jste vytvořili "[seed](https://planb.academy/resources/glossary/seed)", Řada slov vytvořených předtím je také známa jako fráze Mnemonic. Ze slovíčka seed se odvozují jednotlivé klíče Bitcoin a používají se k odesílání nebo přijímání slovíček Bitcoin. Fráze seed by nikdy neměly být sdíleny s třetími stranami nebo nedůvěryhodnými partnery.
 
 
 Generování seed se provádí podle průmyslového standardu známého jako "hierarchický deterministický" (HD) rámec.
@@ -596,7 +600,7 @@ Klíč Address se odvozuje z veřejného klíče pomocí "hashovacího algoritmu
 
 
 
-- Adresy začínající `bc1...` se pomalu přesouvají mezi velmi běžné adresy. Tyto adresy se nazývají (nativní) adresy SegWit. Ty nabízejí lepší strukturu poplatků než ostatní zmíněné Adresy. Nativní adresy SegWit používají kódování Bech32 a umožňují psát pouze malá písmena.
+- Adresy začínající `bc1...` se pomalu přesouvají mezi velmi běžné adresy. Tyto adresy se nazývají (nativní) adresy [SegWit](https://planb.academy/resources/glossary/segwit). Ty nabízejí lepší strukturu poplatků než ostatní zmíněné Adresy. Nativní adresy SegWit používají kódování Bech32 a umožňují psát pouze malá písmena.
 
 
 
@@ -618,7 +622,7 @@ Veřejné klíče se dnes v praxi používají méně často. Postupem času je 
 
 
 
-- Peněženky HD však mají jinou strukturu. `xpub...`, `ypub...` nebo `zpub...` se nazývají rozšířené veřejné klíče neboli xpub. Tyto klíče se používají k odvození mnoha veřejných klíčů jako součást HD Wallet. Protože váš xpub obsahuje záznamy o celé vaší historii, tedy o minulých i budoucích transakcích, nikdy je nesdílejte s nedůvěryhodnými stranami.
+- Peněženky HD však mají jinou strukturu. `xpub...`, `ypub...` nebo `zpub...` se nazývají rozšířené veřejné klíče neboli [xpub](https://planb.academy/resources/glossary/xpub). Tyto klíče se používají k odvození mnoha veřejných klíčů jako součást HD Wallet. Protože váš xpub obsahuje záznamy o celé vaší historii, tedy o minulých i budoucích transakcích, nikdy je nesdílejte s nedůvěryhodnými stranami.
 
 
 ### Shrnutí dovedností
@@ -670,7 +674,7 @@ Peněženky Hot představují nejpohodlnější způsob interakce s Bitcoin pros
 Jednotlivci přesunou svůj klíč Bitcoin do Cold Wallet, protože ten dokáže izolovat soukromé klíče od internetu, a tím je chránit před potenciálními online hrozbami. Odstranění internetového připojení z rovnice snižuje riziko malwaru, spywaru a výměny SIM karet. Má se za to, že úložiště Cold je z hlediska bezpečnosti a autonomie lepší než úložiště Hot, pokud jsou přijata odpovídající opatření, aby se zabránilo ztrátě soukromých klíčů Bitcoin. Úložiště Cold je nejvhodnější pro velké množství klíčů Bitcoin, které se vzhledem ke složitosti nastavení Wallet nemají často utrácet.
 
 
-Existují různé způsoby ukládání klíčů Bitcoin do úložiště Cold, od papírových peněženek přes mozkové peněženky, hardwarové peněženky nebo od počátku soubor Wallet. Většina peněženek používá k zápisu BIP 39 do generate frázi seed. V rámci softwaru Bitcoin core však zatím nebylo dosaženo konsenzu o jeho používání. Software Bitcoin core bude stále generate soubor Wallet.dat, který je třeba uložit na bezpečné offline místo.
+Existují různé způsoby ukládání klíčů Bitcoin do úložiště Cold, od papírových peněženek přes mozkové peněženky, hardwarové peněženky nebo od počátku soubor Wallet. Většina peněženek používá k zápisu [BIP](https://planb.academy/resources/glossary/bip) 39 do generate frázi seed. V rámci softwaru Bitcoin core však zatím nebylo dosaženo konsenzu o jeho používání. Software Bitcoin core bude stále generate soubor Wallet.dat, který je třeba uložit na bezpečné offline místo.
 
 
 ### Shrnutí dovedností
@@ -717,7 +721,7 @@ BTCPay Server obsahuje následující standardní funkce Wallet:
 - Rescan
 - Tažení plateb
 - Výplaty
-- PSBT
+- [PSBT](https://planb.academy/resources/glossary/psbt)
 - Obecná nastavení
 
 
@@ -727,14 +731,15 @@ BTCPay Server obsahuje následující standardní funkce Wallet:
 Správci mohou v zobrazení transakcí zobrazit příchozí a odchozí transakce pro On-Chain Wallet připojené k tomuto konkrétnímu úložišti. U každé transakce jsou rozlišeny přijaté a odeslané částky. Přijaté budou mít barvu Green a odeslané transakce budou mít červenou barvu. V rámci zobrazení transakcí serveru BTCPay uvidí správci také sadu standardních štítků.
 
 
-| Transaction Type | Description                                          |
-| ---------------- | ---------------------------------------------------- |
-| App              | Payment was received through an app-created invoice  |
-| invoice          | Payment was received through an invoice              |
-| payjoin          | Not paid, invoice timer still has not expired        |
-| payjoin-exposed  | UTXO was exposed through an invoice payjoin proposal |
-| payment-request  | Payment was received through a payment request       |
-| payout           | Payment was sent through a payout or refund          |
+
+| Typ transakce | Popis                                                |
+| -------------- | ---------------------------------------------------- |
+| Aplikace       | Platba byla přijata prostřednictvím faktury vytvořené aplikací |
+| Faktura        | Platba byla přijata prostřednictvím faktury          |
+| [Payjoin](https://planb.academy/resources/glossary/payjoin)        | Nezaplaceno, časovač faktury dosud nevypršel         |
+| Payjoin-odhalen| [UTXO](https://planb.academy/resources/glossary/utxo) bylo odhaleno prostřednictvím návrhu payjoin ve faktuře |
+| Žádost o platbu| Platba byla přijata prostřednictvím žádosti o platbu |
+| Výplata        | Platba byla odeslána prostřednictvím výplaty nebo vrácení peněz |
 
 ### Jak odeslat
 
@@ -821,7 +826,7 @@ BTCPay Server podporuje BIP-329 pro správu štítků. Pokud převádíte z Wall
 Po kliknutí na tlačítko pro příjem na serveru BTCPay se vygeneruje nepoužitý účet Address, který lze použít pro příjem plateb. Správci mohou také vytvořit nový generate vytvořením nového "Invoice"
 
 
-Server BTCPay vás vždy vyzve, abyste generate následující dostupné Address, aby se zabránilo opakovanému použití Address. Po kliknutí na "generate další dostupný BTC Address" vygeneruje BTCPay Server nový Address a QR. Umožňuje vám také přímo nastavit štítek k Address pro lepší správu vašich adres.
+Server BTCPay vás vždy vyzve, abyste generate následující dostupné Address, aby se zabránilo opakovanému použití Address. Po kliknutí na "generate další dostupný BTC Address" vygeneruje BTCPay Server nový Address a QR. Umožňuje vám také přímo nastavit [štítek](https://planb.academy/resources/glossary/label) k Address pro lepší správu vašich adres.
 
 
 ![image](assets/en/018.webp)
@@ -1130,7 +1135,7 @@ V možnosti Lightning Wallet v levém panelu nabídek najdou správci serverů s
 #### Informace o interním uzlu
 
 
-Správci serverů mohou kliknutím na informace o interním uzlu zobrazit stav serveru (Online/Offline) a řetězec připojení pro Clearnet nebo Tor.
+Správci serverů mohou kliknutím na informace o interním uzlu zobrazit stav serveru (Online/Offline) a řetězec připojení pro Clearnet nebo [Tor](https://planb.academy/resources/glossary/tor).
 
 
 ![image](assets/en/033.webp)
@@ -1805,28 +1810,30 @@ Každý typ má své parametry, které je třeba vyplnit. Majitel obchodu si je 
 BTCPay Server také umožňuje vytvářet formuláře v kódu. Zejména JSON. Místo toho, aby se majitelé obchodů dívali do editoru, mohou kliknout na tlačítko CODE hned vedle editoru a dostat se do kódu svých Formulářů. V definici pole lze nastavit pouze následující pole; hodnoty polí jsou uloženy v metadatech Invoice:
 
 
-| Field                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+
+| Pole | Popis |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| .fields.constant      | If true, the .value must be set in the form definition, and the user will not be able to change the field's value. ( example: the form definition's version)                                                                                                                                                                                                                                                                                                       |
-| .fields.type          | The HTML input type text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel                                                                                                                                                                                                                                                                                                |
-| .fields.options       | If .fields.type is select, the list of selectable values                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.options.text  | The text displayed for this option                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| .fields.options.value | The value of the field if this option is selected                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| .fields.type=fieldset | Create a HTML fieldset around the children .fields.fields (see below)                                                                                                                                                                                                                                                                                                                                                                                              |
-| .fields.name          | The JSON property name of the field as it will appear in the invoice's metadata                                                                                                                                                                                                                                                                                                                                                                                    |
-| .fields.value         | The default value of the field                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| .fields.required      | if true, the field will be required                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| .fields.label         | The label of the field                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| .fields.helpText      | Additional text to provide an explanation for the field.                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.fields        | You can organize your fields in a hierarchy, allowing child fields to be nested within the invoice’s metadata. This structure can help you better organize and manage the collected information, making it easier to access and interpret. For example, if you have a form that collects customer information, you can group the fields under a parent field called customer. Within this parent field, you might have child fields like name, Email, and address. |
+| .fields.constant | Pokud je true, musí být .value nastaveno v definici formuláře a uživatel nebude moci hodnotu pole změnit. (příklad: verze definice formuláře) |
+| .fields.type | Typ vstupu HTML: text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel |
+| .fields.options | Pokud je .fields.type select, seznam volitelných hodnot |
+| .fields.options.text | Text zobrazený pro tuto možnost |
+| .fields.options.value | Hodnota pole, pokud je vybrána tato možnost |
+| .fields.type=fieldset | Vytvoří HTML fieldset kolem dceřiných prvků .fields.fields (viz níže) |
+| .fields.name | Název vlastnosti JSON pole, jak se objeví v metadatech faktury |
+| .fields.value | Výchozí hodnota pole |
+| .fields.required | pokud je true, pole bude povinné |
+| .fields.label | Popisek pole |
+| .fields.helpText | Dodatečný text poskytující vysvětlení k poli. |
+| .fields.fields | Pole můžete organizovat v hierarchii, což umožňuje vnoření dceřiných polí do metadat faktury. Tato struktura vám může pomoci lépe organizovat a spravovat shromážděné informace, což usnadňuje jejich přístup a interpretaci. Pokud máte například formulář, který shromažďuje informace o zákazníkovi, můžete pole seskupit pod nadřazené pole s názvem customer. V tomto nadřazeném poli můžete mít dceřiná pole jako name, Email a address. |
 
 Název pole představuje název vlastnosti JSON, která ukládá hodnotu zadanou uživatelem do metadat modulu Invoice. Některé dobře známé názvy lze interpretovat a upravit tak, aby bylo možné upravit nastavení zařízení Invoice.
 
 
-| Field name       | Description            |
+
+| Název pole       | Popis                 |
 | ---------------- | ---------------------- |
-| invoice_amount   | The invoice's amount   |
-| invoice_currency | The invoice's currency |
+| invoice_amount   | Částka faktury        |
+| invoice_currency | Měna faktury          |
 
 Pole formuláře Invoice můžete předvyplnit automaticky přidáním řetězců dotazů do adresy URL formuláře, například "?your_field=value".
 
@@ -2276,7 +2283,8 @@ docker logs --tail 100 generated_btcpayserver_1
 ```
 
 
-| Logs for     | Container Name                    |
+
+| Protokoly pro | Název kontejneru                   |
 | ------------ | --------------------------------- |
 | BTCPayServer | generated_btcpayserver_1          |
 | NBXplorer    | generated_nbxplorer_1             |
@@ -2372,10 +2380,10 @@ bitcoin-lightning-cli.sh getlog
 #### Protokoly uzlu Bitcoin
 
 
-Kromě [prohlížení protokolů](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) kontejneru bitcoind můžete také použít některý z příkazů [bitcoin-cli](https://developer.Bitcoin.org/reference/RPC/index.html)
+Kromě [prohlížení protokolů](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) kontejneru bitcoind můžete také použít některý z příkazů [bitcoin-cli](https://developer.bitcoin.org/reference/rpc/index.html)
 
 
-[(otevře se nové okno)](https://developer.Bitcoin.org/reference/RPC/index.html) a získáte informace z uzlu Bitcoin. BTCPay obsahuje skript, který vám umožní snadno komunikovat s vaším uzlem Bitcoin.
+[(otevře se nové okno)](https://developer.bitcoin.org/reference/rpc/index.html) a získáte informace z uzlu Bitcoin. BTCPay obsahuje skript, který vám umožní snadno komunikovat s vaším uzlem Bitcoin.
 
 
 Ve složce btcpayserver-docker získejte informace o Blockchain pomocí svého uzlu:
@@ -2467,21 +2475,22 @@ Pokud nepoužíváte vestavěný [Wallet](https://docs.btcpayserver.org/Wallet/)
 V následující tabulce jsou uvedeny a popsány standardní stavy Invoice v BTCPay spolu s navrhovanými běžnými kroky. Akce jsou pouze doporučení. Je na uživatelích, aby definovali nejlepší postup pro svůj případ použití a podnikání.
 
 
-| Invoice Status             | Description                                                                                                                             | Action                                                                                                                      |
+
+| Stav faktury | Popis | Akce |
 | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| New                        | Not paid, invoice timer still has not expired                                                                                           | None                                                                                                                        |
-| New (paidPartial)          | Paid, not in full, invoice timer still has not expired                                                                                  | None                                                                                                                        |
-| Expired                    | Not paid, invoice timer expired                                                                                                         | None                                                                                                                        |
-| Expired (paidPartial) \*\* | Paid, not in full amount, and expired                                                                                                   | Contact buyer to arrange a refund or ask for them to pay their due. Optionally mark the invoice as settled or invalid           |
-| Expired (paidLate)         | Paid, in full amount, after the invoice timer has expired                                                                               | Contact buyer to arrange a refund or process order if late confirmations are acceptable.                                    |
-| Settled (paidOver)         | Paid more than the invoice amount, settled, received sufficient amount of confirmations                                                 | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing                 | Paid in full, but has not received sufficient amount of confirmations specified in the store settings                                   | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing (paidOver)      | Paid more than the invoice amount, not received sufficient amount of confirmations                                                      | Wait to be settled, then contact the  buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you |
-| Settled                    | Paid, in full, received sufficient amount of confirmations in store                                                                     | Fulfil the order                                                                                                            |
-| Settled (marked)           | Status was manually changed to settled from a processing or invalid status                                                             | Store admin has marked the payment as settled                                                                               |
-| Invalid\*                  | Paid, but failed to receive sufficient amount of confirmations within the time specified in store settings                              | Check the transaction on a blockchain explorer, if it received sufficient confirmations, mark as settled                    |
-| Invalid (marked)           | Status was manually changed to invalid from a settled or expired status                                                                 | Store admin has marked the payment as invalid                                                                               |
-| Invalid (paidOver)         | Paid more than the invoice amount, but failed to receive sufficient amount of confirmations within the time specified in store settings | Check the transaction on a blockchain explorer, if it received sufficient confirmations, mark as settled                    |
+| New | Nezaplaceno, časovač faktury dosud nevypršel | Žádná |
+| New (paidPartial) | Zaplaceno, nikoliv v plné výši, časovač faktury dosud nevypršel | Žádná |
+| Expired | Nezaplaceno, časovač faktury vypršel | Žádná |
+| Expired (paidPartial) ** | Zaplaceno, nikoliv v plné výši, a vypršelo | Kontaktujte kupujícího a domluvte vrácení peněz nebo jej požádejte o doplatek. Volitelně označte fakturu jako settled nebo invalid |
+| Expired (paidLate) | Zaplaceno v plné výši po vypršení časovače faktury | Kontaktujte kupujícího a domluvte vrácení peněz nebo zpracujte objednávku, pokud jsou pozdní potvrzení přijatelná. |
+| Settled (paidOver) | Zaplaceno více než částka faktury, vyřízeno, přijat dostatečný počet potvrzení | Kontaktujte kupujícího a domluvte vrácení přeplatku, nebo volitelně počkejte, až vás kupující kontaktuje |
+| Processing | Zaplaceno v plné výši, ale nebylo přijato dostatečné množství potvrzení specifikovaných v nastavení obchodu | Kontaktujte kupujícího a domluvte vrácení přeplatku, nebo volitelně počkejte, až vás kupující kontaktuje |
+| Processing (paidOver) | Zaplaceno více než částka faktury, nebylo přijato dostatečné množství potvrzení | Počkejte na vyřízení, poté kontaktujte kupujícího a domluvte vrácení přeplatku, nebo počkejte, až vás kontaktuje |
+| Settled | Zaplaceno v plné výši, v obchodě přijat dostatečný počet potvrzení | Vyřiďte objednávku |
+| Settled (marked) | Stav byl ručně změněn na settled ze stavu processing nebo invalid | Správce obchodu označil platbu jako settled |
+| Invalid* | Zaplaceno, ale nepodařilo se získat dostatek potvrzení v čase určeném v nastavení obchodu | Zkontrolujte transakci v blockchainovém prohlížeči; pokud má dostatek potvrzení, označte ji jako settled |
+| Invalid (marked) | Stav byl ručně změněn na invalid ze stavu settled nebo expired | Správce obchodu označil platbu jako invalid |
+| Invalid (paidOver) | Zaplaceno více než částka faktury, ale nepodařilo se získat dostatek potvrzení v čase určeném v nastavení obchodu | Zkontrolujte transakci v blockchainovém prohlížeči; pokud má dostatek potvrzení, označte ji jako settled |
 
 #### Podrobnosti o Invoice
 

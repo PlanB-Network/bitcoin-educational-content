@@ -51,7 +51,7 @@ Raamatu tellis ja rahastas [Chaincode Labs](https://learning.chaincode.com/), ar
 <chapterId>28b7256b-9cb0-463e-a82d-d732be86c98c</chapterId>
 
 
-Tere tulemast sellele kursusele PHI 301 Bitcoin arengufilosoofia kohta.
+Tere tulemast sellele kursusele BTC 303 Bitcoin arengufilosoofia kohta.
 
 
 Bitcoin on midagi enamat kui lihtsalt krüptoraha, see kehastab filosoofilist nägemust detsentraliseerimisest, privaatsusest, usaldamatusest ja vastupidavusest. See kursus on mõeldud spetsiaalselt arendajatele, kes on juba tuttavad Bitcoin tehniliste alustega ja kes soovivad nüüd süvendada oma arusaamist Bitcoin disaini ja juhtimise aluseks olevatest põhimõtetest.
@@ -75,8 +75,6 @@ Bitcoin keerulisel juhtimismaastikul navigeerimine nõuab enamat kui tehnilisi t
 Kas olete valmis astuma järgmise sammu oma Bitcoin teekonnal? Alustame!
 
 
-***N.B.**: Kui kursuse käigus tekib mõni Bitcoin-ga seotud tundmatu termin, vaadake [sõnastik](https://planb.academy/resources/glossary), et leida definitsioonid.*
-
 
 
 
@@ -94,7 +92,7 @@ Kas olete valmis astuma järgmise sammu oma Bitcoin teekonnal? Alustame!
 
 Selles analüüsitakse, mis on detsentraliseerimine ja miks see on Bitcoin toimimiseks hädavajalik. Me eristame
 
-kaevurite detsentraliseerimine ja täisnoodide detsentraliseerimine ning arutame, mida nad toovad kaasa tsensuurivastasuse, mis on üks Bitcoin kõige kesksemaid omadusi.
+[kaevurite](https://planb.academy/resources/glossary/mining) detsentraliseerimine ja [täisnoodide](https://planb.academy/resources/glossary/full-node) detsentraliseerimine ning arutame, mida nad toovad kaasa tsensuurivastasuse, mis on üks Bitcoin kõige kesksemaid omadusi.
 
 
 Seejärel liigub arutelu neutraalsuse ehk kasutajate, kaevurite ja arendajate suhtes lubadusteta suhtumise mõistmisele, mis on iga detsentraliseeritud süsteemi vajalik omadus. Lõpuks käsitleme, kuidas Hard-sugust detsentraliseeritud süsteemi võib olla raske mõista, ning esitame mõned mentaalsed mudelid, mis võivad aidata teil seda mõista.
@@ -109,7 +107,7 @@ Detsentraliseerimine on vahend *tsensuurivastase võitluse* saavutamiseks.
 Bitcoin-s on kaks peamist detsentraliseerimise aspekti: Miner detsentraliseerimine ja Full node detsentraliseerimine.
 
 
-Miner detsentraliseerimine viitab asjaolule, et tehingu töötlemist ei tee ega koordineeri ükski keskne üksus. Full node detsentraliseerimine viitab asjaolule, et plokkide, st kaevurite poolt väljastatud andmete valideerimine toimub võrgu servas, lõppkokkuvõttes selle kasutajate, mitte mõne usaldusväärse asutuse poolt.
+Miner detsentraliseerimine viitab asjaolule, et [tehingu](https://planb.academy/resources/glossary/transaction-tx) töötlemist ei tee ega koordineeri ükski keskne üksus. Full node detsentraliseerimine viitab asjaolule, et [plokkide](https://planb.academy/resources/glossary/block), st kaevurite poolt väljastatud andmete valideerimine toimub võrgu servas, lõppkokkuvõttes selle kasutajate, mitte mõne usaldusväärse asutuse poolt.
 
 
 ![](assets/et/001.webp)
@@ -125,10 +123,10 @@ Enne Bitcoin oli tehtud katseid luua digitaalseid valuutasid, kuid enamik neist 
 Miner detsentraliseerimine Bitcoin-s tähendab, et *tehingute tellimist* ei vii läbi ükski üksus või üksuste fikseeritud kogum. Seda teostavad kollektiivselt kõik osalejad, kes soovivad selles osaleda; see kaevurite kollektiiv on dünaamiline kasutajate kogum. Igaüks võib soovi korral liituda või lahkuda. See omadus muudab Bitcoin tsensuurikindlaks.
 
 
-Kui Bitcoin oleks tsentraliseeritud, oleks see haavatav nende suhtes, kes soovivad seda tsenseerida, näiteks valitsused. Seda tabaks sama saatus nagu varasemaid katseid luua digitaalset raha. [artikli](https://www.blockstream.com/sidechains.pdf) pealkirjaga "Enabling Blockchain Innovations with Pegged Sidechains" sissejuhatuses selgitavad autorid, kuidas digitaalraha varajased versioonid ei olnud vastandlikuks keskkonnaks varustatud (vt ka peatükki "Vastandlik mõtlemine" järgmises osas).
+Kui Bitcoin oleks tsentraliseeritud, oleks see haavatav nende suhtes, kes soovivad seda tsenseerida, näiteks valitsused. Seda tabaks sama saatus nagu varasemaid katseid luua digitaalset raha. [artikli](https://www.blockstream.com/sidechains.pdf) pealkirjaga "Enabling [Blockchain](https://planb.academy/resources/glossary/blockchain) Innovations with Pegged Sidechains" sissejuhatuses selgitavad autorid, kuidas digitaalraha varajased versioonid ei olnud vastandlikuks keskkonnaks varustatud (vt ka peatükki "Vastandlik mõtlemine" järgmises osas).
 
 
-David Chaum tutvustas 1983. aastal digitaalset sularaha kui uurimisteemat, mille puhul kasutatakse keskserverit, mida usaldatakse Double-spending vältimiseks. Selleks et vähendada üksikisikute privaatsusriski, mis tuleneb sellest kesksest usaldusväärsest osapoolest, ja tagada asendatavus, võttis Chaum kasutusele pime allkirja, mida ta kasutas krüptograafilise vahendina, et vältida keskserveri allkirjade (mis esindavad münte) ühendamist, võimaldades samas keskserveril vältida topeltkulutusi.
+David Chaum tutvustas 1983. aastal digitaalset sularaha kui uurimisteemat, mille puhul kasutatakse keskserverit, mida usaldatakse [Double-spending](https://planb.academy/resources/glossary/double-spending-attack) vältimiseks. Selleks et vähendada üksikisikute privaatsusriski, mis tuleneb sellest kesksest usaldusväärsest osapoolest, ja tagada [asendatavus](https://planb.academy/resources/glossary/fungibility), võttis Chaum kasutusele [pime allkirja](https://planb.academy/resources/glossary/blind-signature), mida ta kasutas krüptograafilise vahendina, et vältida keskserveri allkirjade (mis esindavad münte) ühendamist, võimaldades samas keskserveril vältida topeltkulutusi.
 
 Nõue keskse serveri järele sai digitaalse sularaha Achilleuse kannaks[Gri99]. Kuigi on võimalik levitada seda ühte veapunkti, asendades keskserveri allkirja mitme allakirjutaja lävendallkirjaga, on kontrollitavuse seisukohalt oluline, et allakirjutajad oleksid erinevad ja tuvastatavad. See jätab süsteemi ikkagi haavatavaks, kuna iga allakirjutaja võib ükshaaval ebaõnnestuda või teda võidakse panna ebaõnnestuma.
 
@@ -154,17 +152,17 @@ Kui see õnnestub, tulevad samad probleemid tõenäoliselt mingil hetkel tulevik
 Ükski neist võimalustest ei ole kasutajale kasulik.
 
 
-Tsensuurikindlus detsentraliseerimise kaudu on see, mis eristab Bitcoin teistest rahasüsteemidest, kuid *Double-spending probleemi* tõttu ei ole seda lihtne saavutada. See on probleem, mis seisneb selles, et keegi ei saa sama münti kaks korda kulutada, probleem, mida paljud inimesed arvasid, et detsentraliseeritult on võimatu lahendada. Satoshi Nakamoto kirjutab oma [Bitcoin whitepaperis](https://planb.academy/bitcoin.pdf) sellest, kuidas lahendada Double-spending probleem:
+Tsensuurikindlus detsentraliseerimise kaudu on see, mis eristab Bitcoin teistest rahasüsteemidest, kuid *Double-spending probleemi* tõttu ei ole seda lihtne saavutada. See on probleem, mis seisneb selles, et keegi ei saa sama münti kaks korda kulutada, probleem, mida paljud inimesed arvasid, et detsentraliseeritult on võimatu lahendada. Satoshi [Nakamoto](https://planb.academy/resources/glossary/nakamoto-satoshi) kirjutab oma [Bitcoin whitepaperis](https://planb.academy/bitcoin.pdf) sellest, kuidas lahendada Double-spending probleem:
 
 
 > Käesolevas dokumendis pakume välja lahenduse Double-spending probleemile, kasutades võrdõiguslikust jaotatud Timestamp serveriga generate tehingute kronoloogilise järjestuse arvutuslikku tõestamist.
 
 
-Siinkohal kasutab ta omapäraselt kõlavat väljendit "peer-to-peer jaotatud Timestamp server". Võtmesõnaks on siin *hajutatud*, mis selles kontekstis tähendab, et puudub keskne kontrollpunkt. Seejärel selgitab Nakamoto, kuidas Proof-of-Work on lahendus.
+Siinkohal kasutab ta omapäraselt kõlavat väljendit "peer-to-peer jaotatud Timestamp server". Võtmesõnaks on siin *hajutatud*, mis selles kontekstis tähendab, et puudub keskne kontrollpunkt. Seejärel selgitab Nakamoto, kuidas [Proof-of-Work](https://planb.academy/resources/glossary/proof-of-work) on lahendus.
 
 Siiski ei selgita keegi seda paremini kui
 
-[Gregory Maxwell on Reddit](https://www.reddit.com/r/Bitcoin/comments/ddddfl/question_on_the_vulnerability_of_bitcoin/f2g9e7b/), kus ta vastab kellelegi, kes teeb ettepaneku piirata kaevurite Hash võimsust, et vältida võimalikke 51% rünnakuid:
+[Gregory Maxwell on Reddit](https://www.reddit.com/r/Bitcoin/comments/ddddfl/question_on_the_vulnerability_of_bitcoin/f2g9e7b/), kus ta vastab kellelegi, kes teeb ettepaneku piirata kaevurite [Hash](https://planb.academy/resources/glossary/hashrate) võimsust, et vältida võimalikke 51% rünnakuid:
 
 
 > Detsentraliseeritud süsteem nagu Bitcoin kasutab avalikke valimisi. Kuid detsentraliseeritud süsteemis ei saa lihtsalt "rahva" hääletust korraldada, sest selleks oleks vaja tsentraliseeritud osapoolt, kes volitaks inimesi hääletama. Selle asemel kasutab Bitcoin arvutusvõimsuse hääletust, sest arvutusvõimsust on võimalik kontrollida ilma ühegi tsentraliseeritud
@@ -189,10 +187,10 @@ Järeldus on oluline. Kui inimesed ei kaitse Bitcoin detsentraliseeritust, mis o
 Ülaltoodud lõigetes rääkisime peamiselt Miner detsentraliseerimisest ja sellest, kuidas kaevandajate tsentraliseerimine võib võimaldada tsensuuri. Kuid on ka teine detsentraliseerimise aspekt, nimelt *Full node detsentraliseerimine*.
 
 
-Full node detsentraliseerimise tähtsus on seotud usaldamatusega. Oletame, et kasutaja lõpetab oma Full node käitamise näiteks liiga kõrge tegevuskulu tõttu. Sellisel juhul peab ta Bitcoin võrguga suhtlema mõnel muul viisil, kasutades võib-olla veebikassasid või kergekaalu rahakotte, mis eeldab teatud usaldust nende teenuste pakkujate vastu.
+Full node detsentraliseerimise tähtsus on seotud usaldamatusega. Oletame, et kasutaja lõpetab oma Full node käitamise näiteks liiga kõrge tegevuskulu tõttu. Sellisel juhul peab ta Bitcoin võrguga suhtlema mõnel muul viisil, kasutades võib-olla [veebikassasid](https://planb.academy/resources/glossary/wallet) või kergekaalu rahakotte, mis eeldab teatud usaldust nende teenuste pakkujate vastu.
 
 
-Kasutaja läheb võrgu konsensusreeglite otsesest jõustamisest üle usaldusele, et keegi teine seda teeb. Oletame, et enamik kasutajaid delegeerib konsensuse jõustamise usaldusväärsele üksusele. Sellisel juhul võib võrk kiiresti tsentraliseeruda ja võrgu reegleid võivad muuta konspiratiivsed pahatahtlikud osalejad.
+Kasutaja läheb võrgu [konsensusreeglite](https://planb.academy/resources/glossary/consensus-rules) otsesest jõustamisest üle usaldusele, et keegi teine seda teeb. Oletame, et enamik kasutajaid delegeerib [konsensuse](https://planb.academy/resources/glossary/consensus) jõustamise usaldusväärsele üksusele. Sellisel juhul võib võrk kiiresti tsentraliseeruda ja võrgu reegleid võivad muuta konspiratiivsed pahatahtlikud osalejad.
 
 
 In [a
@@ -322,7 +320,7 @@ Mida nad Trustless all silmas peavad? Pieter Wuille selgitab seda laialdaselt ka
 Lühidalt öeldes viitab sõna *Trustless* Bitcoin protokolli omadusele, mille kohaselt võib see loogiliselt toimida ilma "usaldusväärsete osapoolteta". See erineb usaldusest, mida te paratamatult peate rakendatavale tarkvarale või riistvarale avaldama. Seda viimatinimetatud usalduse aspekti käsitletakse käesolevas peatükis lähemalt.
 
 
-Tsentraliseeritud süsteemides toetume kesksete osalejate mainele, et tagada, et nad hoolitsevad turvalisuse eest või võtavad probleemide korral tagasi, ning õigussüsteemile, et sanktsioneerida rikkumisi. Need usaldusnõuded on pseudonüümsetes detsentraliseeritud süsteemides problemaatilised - puudub võimalus pöörduda, seega ei saa tegelikult mingit usaldust olla. Satoshi Nakamoto kirjeldab seda probleemi [valge raamatu Bitcoin](https://Bitcoin.org/Bitcoin.pdf) sissejuhatuses:
+Tsentraliseeritud süsteemides toetume kesksete osalejate mainele, et tagada, et nad hoolitsevad turvalisuse eest või võtavad probleemide korral tagasi, ning õigussüsteemile, et sanktsioneerida rikkumisi. Need usaldusnõuded on pseudonüümsetes detsentraliseeritud süsteemides problemaatilised - puudub võimalus pöörduda, seega ei saa tegelikult mingit usaldust olla. Satoshi Nakamoto kirjeldab seda probleemi [valge raamatu Bitcoin](https://bitcoin.org/bitcoin.pdf) sissejuhatuses:
 
 
 > Interneti-kaubandus tugineb peaaegu eranditult finantsasutustele, kes on usaldusväärsed kolmandad osapooled elektrooniliste maksete töötlemisel.
@@ -335,7 +333,7 @@ Tundub, et meil ei saa olla detsentraliseeritud süsteemi, mis põhineb usalduse
 Bitcoin kasutamiseks Trustless viisil peate käivitama täielikult valideeriva Bitcoin sõlme. Ainult siis saate kontrollida, et teistelt saadud plokid järgivad konsensuseeskirju; näiteks, et mündi väljastamise ajakavast peetakse kinni ja et Blockchain-l ei toimu topeltkulutusi. Kui te ei käita Full node-i, annate Bitcoin-i plokkide kontrollimise kellegi teise ülesandeks ja usaldate, et nad teile tõtt räägivad, mis tähendab, et te ei kasuta Bitcoin-i usaldusväärselt.
 
 
-David Harding on kirjutanud [artikli Bitcoin.org veebilehel](https://Bitcoin.org/en/Bitcoin-core/features/validation), milles ta selgitab, kuidas Full node kasutamine - või Bitcoin usalduseta kasutamine - tegelikult aitab teid:
+David Harding on kirjutanud [artikli Bitcoin.org veebilehel](https://bitcoin.org/en/bitcoin-core/features/validation), milles ta selgitab, kuidas Full node kasutamine - või Bitcoin usalduseta kasutamine - tegelikult aitab teid:
 
 
 > Bitcoin valuuta toimib ainult siis, kui inimesed võtavad bitcoin'e Exchange-s vastu muude väärtuslike asjade eest. See tähendab, et inimesed, kes bitcoine vastu võtavad, annavad sellele väärtuse ja otsustavad, kuidas Bitcoin peaks töötama.
@@ -524,7 +522,7 @@ Aadresside ehk avalike võtmete kasutamisega saavutame olulisi eesmärke, näite
 Blockchain privaatsus viitab teabele, mida te Blockchain kaudu tehingutega avalikustate. See kehtib kõigi tehingute kohta, nii nende kohta, mida te saadate kui ka nende kohta, mida te saate.
 
 
-Satoshi Nakamoto mõtiskleb On-Chain privaatsuse üle oma [Bitcoin whitepaper](https://Bitcoin.org/Bitcoin.pdf) punktis 7:
+Satoshi Nakamoto mõtiskleb On-Chain privaatsuse üle oma [Bitcoin whitepaper](https://bitcoin.org/bitcoin.pdf) punktis 7:
 
 
 > Täiendava tulemüürina tuleks iga tehingu puhul kasutada uut võtmepaari, et vältida nende seostamist ühise omanikuga. Mõningane seostamine on siiski vältimatu mitme sisendiga tehingute puhul, mis ilmselgelt näitavad, et nende sisendid kuuluvad samale omanikule. Risk on, et kui võtme omanik paljastub, võib linkimine paljastada teised tehingud, mis kuulusid samale omanikule.
@@ -588,7 +586,7 @@ Artiklis, mida seal käsitleti, Gregory Maxwell [märkis](https://bitcointalk.or
 
 > Rahaline privaatsus on Bitcoin puhul asendatavuse oluline element: kui te suudate ühe mündi teistest oluliselt eristada, siis on nende asendatavus nõrk. Kui meie vahetatavus on praktikas liiga nõrk, siis ei saa me olla detsentraliseeritud: kui keegi oluline teatab nimekirja varastatud müntidest, millest ta ei võta vastu tuletatud münte, siis peate hoolikalt kontrollima münte, mida te aktsepteerite, selle nimekirjaga võrreldes ja tagastama need, mis ei vasta nõuetele.  Igaüks jääb kinni erinevate asutuste väljastatud mustade nimekirjade kontrollimisega, sest selles maailmas ei tahaks me kõik halbu münte kätte saada. See lisab hõõrdumist ja tehingukulusid ning muudab Bitcoin rahana vähem väärtuslikuks.
 
-Siinkohal räägib ta ohust, mis tuleneb asendatavuse puudumisest. Oletame, et teil on UTXO. Selle UTXO ajalugu saab tavaliselt jälgida mitu hopsu tagasi, laiutades hulgaliselt eelnevaid väljundeid. Kui mõni neist väljunditest oli seotud ebaseadusliku, soovimatu või kahtlase tegevusega, siis võivad mõned teie mündi potentsiaalsed vastuvõtjad selle tagasi lükata. Kui arvate, et teie makse saajad kontrollivad teie münte mõne tsentraliseeritud valge või musta nimekirja teenuse alusel, võiksite kindluse mõttes hakata ka teie saadud münte kontrollima. Tulemuseks on see, et halb asendatavus toetab veelgi halvemat asendatavust.
+Siinkohal räägib ta ohust, mis tuleneb asendatavuse puudumisest. Oletame, et teil on [UTXO](https://planb.academy/resources/glossary/utxo). Selle UTXO ajalugu saab tavaliselt jälgida mitu hopsu tagasi, laiutades hulgaliselt eelnevaid väljundeid. Kui mõni neist väljunditest oli seotud ebaseadusliku, soovimatu või kahtlase tegevusega, siis võivad mõned teie mündi potentsiaalsed vastuvõtjad selle tagasi lükata. Kui arvate, et teie makse saajad kontrollivad teie münte mõne tsentraliseeritud valge või musta nimekirja teenuse alusel, võiksite kindluse mõttes hakata ka teie saadud münte kontrollima. Tulemuseks on see, et halb asendatavus toetab veelgi halvemat asendatavust.
 
 
 Adam Back ja Matt Corallo [pidasid 2016. aastal Milanos toimunud Scaling Bitcoin konverentsil ettekande asendatavusest](https://btctranscripts.com/scalingbitcoin/milan-2016/fungibility-overview/). Nad mõtlesid samadel põhimõtetel:
@@ -674,7 +672,7 @@ Selleks, et saada Bitcoin-s korralik privaatsus, peate võtma aktiivseid meetmei
 ![](assets/et/006.webp)
 
 
-Selles peatükis vaadeldakse Bitcoin Supply piiri 21 miljonit BTC, või kui palju see tegelikult on? Räägime sellest, kuidas seda piirmäära jõustatakse ja mida saab teha, et kontrollida, kas sellest kinni peetakse. Lisaks heidame pilgu kristallkuuli ja arutame dünaamikat, mis tuleb mängu, kui Block reward läheb subsiidiumipõhiselt tasupõhiseks üle.
+Selles peatükis vaadeldakse Bitcoin Supply piiri 21 miljonit BTC, või kui palju see tegelikult on? Räägime sellest, kuidas seda piirmäära jõustatakse ja mida saab teha, et kontrollida, kas sellest kinni peetakse. Lisaks heidame pilgu kristallkuuli ja arutame dünaamikat, mis tuleb mängu, kui [Block reward](https://planb.academy/resources/glossary/block-reward) läheb subsiidiumipõhiselt tasupõhiseks üle.
 
 
 Bitcoin fundamentaalseks omaduseks peetakse tuntud piiratud Supply 21 miljonit BTC. Kuid kas see on tõesti kivisse raiutud?
@@ -685,7 +683,7 @@ Alustame sellest, mida ütlevad praegused konsensusreeglid Supply Bitcoin kohta 
 
 > Kui te summeerite kõik need numbrid kokku, saate 20999999.9769 BTC.
 
-Kuid mitmetel põhjustel - näiteks varajased probleemid coinbase'i tehingutega, kaevurid, kes tahtmatult nõuavad vähem kui lubatud, ja privaatvõtmete kadumine - ei jõua see ülempiir kunagi kohale. Wuille järeldab:
+Kuid mitmetel põhjustel - näiteks varajased probleemid [coinbase'i tehingutega](https://planb.academy/resources/glossary/coinbase-transaction), kaevurid, kes tahtmatult nõuavad vähem kui lubatud, ja privaatvõtmete kadumine - ei jõua see ülempiir kunagi kohale. Wuille järeldab:
 
 
 > See jätab meile 20999817.31308491 BTC (võttes arvesse kõike kuni plokki 528333)
@@ -718,7 +716,7 @@ Isegi kui mõned täielikud sõlmed pöörduvad pimedale poole ja otsustavad vas
 
 
 
-Block reward koosneb plokksubsiidiumist ja tehingutasudest. Block reward peab katma Bitcoin turvakulud. Me võime kindlalt öelda, et tänastes tingimustes, mis on seotud plokksubsiidiumi, tehingutasude, Bitcoin hinna, Mempool suuruse, Hash võimsuse, detsentraliseerituse määra jne, on stiimulid igale mängijale reeglite järgimiseks piisavalt suured, et säilitada turvaline rahasüsteem.
+Block reward koosneb [plokksubsiidiumist](https://planb.academy/resources/glossary/block-subsidy) ja tehingutasudest. Block reward peab katma Bitcoin turvakulud. Me võime kindlalt öelda, et tänastes tingimustes, mis on seotud plokksubsiidiumi, [tehingutasude](https://planb.academy/resources/glossary/transaction-fees), Bitcoin hinna, [Mempool](https://planb.academy/resources/glossary/mempool) suuruse, Hash võimsuse, detsentraliseerituse määra jne, on stiimulid igale mängijale reeglite järgimiseks piisavalt suured, et säilitada turvaline rahasüsteem.
 
 
 Mis juhtub, kui blokeeritud toetus läheneb nullile? Et asi oleks lihtne, oletame, et see on tegelikult võrdne nulliga. Sel hetkel kaetakse süsteemi turvakulud ainult tehingutasude kaudu. Mida toob meile tulevik, kui see juhtub, ei saa me teada. Ebakindlustegureid on palju ja me jääme spekuleerima. Näiteks Paul Sztorci panus antud teemasse [tema Truthcoini blogis](https://www.truthcoin.info/blog/security-budget/) on enamasti spekulatsioonid, kuid tal on vähemalt üks kindel punkt (pange tähele, et M2, millele Sztorc viitab, on fiatraha Supply mõõtühik):
@@ -735,7 +733,7 @@ Täna on omanikud need, kes maksavad turvalisuse eest (raha inflatsiooni kaudu).
 Aja möödudes nihkub julgestuskulude kandmine valdajatelt kulutajatele
 
 
-Kui tehingutasud on Mining peamine motivatsioon, muutuvad stiimulid. Eelkõige, kui Mempool Miner ei sisalda piisavalt tehingutasusid, võib selle Miner jaoks muutuda kasumlikumaks Bitcoin ajaloo ümberkirjutamine, selle asemel et seda pikendada. Bitcoin Optechil on konkreetne [seda käitumist käsitlev lõik](https://bitcoinops.org/en/topics/fee-sniping/), mida nimetatakse *fee sniping'iks*, mille on kirjutanud David Harding:
+Kui tehingutasud on Mining peamine motivatsioon, muutuvad stiimulid. Eelkõige, kui Mempool Miner ei sisalda piisavalt tehingutasusid, võib selle Miner jaoks muutuda kasumlikumaks Bitcoin ajaloo ümberkirjutamine, selle asemel et seda pikendada. Bitcoin Optechil on konkreetne [seda käitumist käsitlev lõik](https://bitcoinops.org/en/topics/fee-sniping/), mida nimetatakse *[fee sniping'iks](https://planb.academy/resources/glossary/fee-sniping)*, mille on kirjutanud David Harding:
 
 
 > Tasude kärpimine on probleem, mis võib tekkida, kui Bitcoin toetus jätkab vähenemist ja tehingutasud hakkavad domineerima Bitcoin plokkide preemiates. Kui tehingutasud on kõik, mis loeb, siis Miner, kellel on `x` protsenti Hash määrast, on `x` protsenti tõenäosus Mining järgmises plokis, seega on nende Mempool ausalt Mining oodatav väärtus `x` protsenti [parimast feerate tehingute kogumist](https://bitcoinops.org/en/newsletters/2021/06/02/#candidate-set-based-csb-block-template-construction).
@@ -757,7 +755,7 @@ Seda on võimatu öelda, kuid me teame mõningaid asju:
 - Kui plokkide toetus on null ja Mempool on tühi või peaaegu tühi, võib asi muutuda tasude kärpimise tõttu ebakindlaks.
 
 
-Kuna üleminek ainult tasu eest makstavale Block reward-le on nii kaugel tulevikus, oleks ehk mõistlik mitte teha ennatlikke järeldusi ja püüda võimalikke probleeme lahendada, kuni me veel saame. Näiteks Peter Todd arvab, et on olemas tegelik oht, et Bitcoin turvalisuse eelarve ei ole tulevikus piisav, ja sellest tulenevalt pooldab ta Bitcoin väikest igikestvat inflatsiooni. Samas arvab ta ka, et praegu ei ole hea mõte sellist küsimust arutada, nagu [ta ütles What Bitcoin Did podcastis](https://www.whatbitcoindid.com/podcast/peter-todd-on-the-essence-of-Bitcoin):
+Kuna üleminek ainult tasu eest makstavale Block reward-le on nii kaugel tulevikus, oleks ehk mõistlik mitte teha ennatlikke järeldusi ja püüda võimalikke probleeme lahendada, kuni me veel saame. Näiteks Peter Todd arvab, et on olemas tegelik oht, et Bitcoin turvalisuse eelarve ei ole tulevikus piisav, ja sellest tulenevalt pooldab ta Bitcoin väikest igikestvat inflatsiooni. Samas arvab ta ka, et praegu ei ole hea mõte sellist küsimust arutada, nagu [ta ütles What Bitcoin Did podcastis](https://www.youtube.com/watch?v=8yah3N9n84k):
 
 
 > Kuid see on risk, mis jääb 10, 20 aasta kaugusele. See on väga pikk aeg. Ja kes kurat teab siis, millised on riskid?
@@ -816,10 +814,10 @@ Standard toetab edasiühilduvust, kui varasematele versioonidele vastav toode su
 Vastupidi, [tagasiühilduvus](https://en.wikipedia.org/wiki/Backward_compatibility) tähendab, et vana tarkvara andmed on kasutatavad uuemates tarkvarades. Muudatus on täielikult ühilduv, kui see on nii edasi- kui ka tagasiühilduv.
 
 
-Bitcoin konsensusreeglitesse tehtud muudatust nimetatakse *Soft Fork*, kui see on täielikult ühilduv. See on kõige tavalisem viis Bitcoin uuendamiseks mitmel põhjusel, mida me käesolevas peatükis veel arutame. Kui Bitcoin konsensusreeglite muudatus on tagasiühilduv, kuid mitte edasiühilduv, nimetatakse seda *Hard Fork*.
+Bitcoin konsensusreeglitesse tehtud muudatust nimetatakse *[Soft Fork](https://planb.academy/resources/glossary/soft-fork)*, kui see on täielikult ühilduv. See on kõige tavalisem viis Bitcoin uuendamiseks mitmel põhjusel, mida me käesolevas peatükis veel arutame. Kui Bitcoin konsensusreeglite muudatus on tagasiühilduv, kuid mitte edasiühilduv, nimetatakse seda *[Hard Fork](https://planb.academy/resources/glossary/hard-fork)*.
 
 
-Tehnilise ülevaate Soft ja Hard hargnemiste kohta leiate [Grokking Bitcoin 11. peatükist](https://rosenbaum.se/book/grokking-Bitcoin-11.html). Selles selgitatakse neid mõisteid ja süvenetakse ka uuendamismehhanismidesse. Soovitatav, kuigi mitte tingimata vajalik, on enne lugemise jätkamist sellega tutvuda.
+Tehnilise ülevaate Soft ja Hard hargnemiste kohta leiate [Grokking Bitcoin 11. peatükist](https://rosenbaum.se/book/grokking-bitcoin-11.html). Selles selgitatakse neid mõisteid ja süvenetakse ka uuendamismehhanismidesse. Soovitatav, kuigi mitte tingimata vajalik, on enne lugemise jätkamist sellega tutvuda.
 
 
 ### Ajaloolised uuendused
@@ -831,29 +829,29 @@ Bitcoin ei ole täna sama, mis oli Genesis ploki loomise ajal. Aastate jooksul o
 
 > Tegelikult oli Hard-Fork Bitcoin, mida Satoshi tegi, et me ei teeks seda kunagi nii - see on päris halb viis seda teha. Kui te vaatate git commit kirjeldust siin [[757f076](https://github.com/Bitcoin/Bitcoin/commit/757f0769d8360ea043f469f3a35f6ec204740446)], ütleb ta midagi reverted makefile.unix wx-config versiooni 0.3.6 kohta. Õige. See on kõik, mis seal kirjas on. Selles ei ole mingit märki, et see on üldse murranguline muudatus. Ta põhimõtteliselt peitis selle sinna sisse. Ta postitas ka [bitcointalki](https://bitcointalk.org/index.php?topic=626.msg6451#msg6451) ja ütles, et palun uuenda võimalikult kiiresti 0.3.6-le. Me parandasime rakendusviga, mille puhul on võimalik, et võltsitud tehinguid võidakse kuvada aktsepteerituna. Ärge võtke Bitcoin makseid vastu, kuni te ei ole uuendanud versiooni 0.3.6. Kui te ei saa kohe uuendada, siis oleks parim, kui te oma Bitcoin sõlme enne seda sulgeksite. Ja siis peale selle, ma ei tea, miks ta otsustas ka seda teha, otsustas ta lisada mõned optimeerimised samas koodis. Fikseerib vea ja lisab mõned optimeerimised.
 
-Ta juhib tähelepanu sellele, et kas tahtlikult või mitte, see Hard Fork lõi võimalused tulevaste Soft hargnemiste jaoks, nimelt skriptioperaatorite (opkoodide) OP_NOP1-OP_NOP10 jaoks. Me uurime seda koodimuudatust lähemalt dokumendis cve-2010-5141. Neid opkoode on seni kasutatud kahes Soft hargnemisel:
+Ta juhib tähelepanu sellele, et kas tahtlikult või mitte, see Hard Fork lõi võimalused tulevaste Soft hargnemiste jaoks, nimelt skriptioperaatorite ([opkoodide](https://planb.academy/resources/glossary/opcodes)) OP_NOP1-OP_NOP10 jaoks. Me uurime seda koodimuudatust lähemalt dokumendis cve-2010-5141. Neid opkoode on seni kasutatud kahes Soft hargnemisel:
 
 
 - [BIP65](https://github.com/Bitcoin/bips/blob/master/bip-0065.mediawiki) (OP_CHECKLOCKTIMEVERIFY)
 - [BIP113](https://github.com/Bitcoin/bips/blob/master/bip-0112.mediawiki) (OP_SEQUENCEVERIFY).
 
 
-Lombrozo annab ka ülevaate sellest, kuidas uuendamismehhanismid on aastate jooksul kuni 2017. aastani arenenud. Sellest ajast alates on kasutusele võetud ainult üks teine suurem uuendamine, Taproot. Pikk ja mõnevõrra kaootiline protsess, mis viis selle aktiveerimiseni, on aidanud meil saada täiendavaid teadmisi Bitcoin uuendamismehhanismide kohta.
+Lombrozo annab ka ülevaate sellest, kuidas uuendamismehhanismid on aastate jooksul kuni 2017. aastani arenenud. Sellest ajast alates on kasutusele võetud ainult üks teine suurem uuendamine, [Taproot](https://planb.academy/resources/glossary/taproot). Pikk ja mõnevõrra kaootiline protsess, mis viis selle aktiveerimiseni, on aidanud meil saada täiendavaid teadmisi Bitcoin uuendamismehhanismide kohta.
 
 
 #### SegWit uuendamine
 
 
 
-Kui kõik SegWit-le eelnenud uuendused olid olnud enam-vähem valutult, siis see oli teistsugune. Kui SegWit aktiveerimiskood avaldati 2016. aasta oktoobris, tundus, et Bitcoin kasutajate seas oli selle jaoks ülekaalukas toetus, kuid mingil põhjusel ei andnud kaevurid selle uuenduse toetusest märku, mis pidurdas aktiveerimist ilma lahendust nägemata.
+Kui kõik [SegWit](https://planb.academy/resources/glossary/segwit)-le eelnenud uuendused olid olnud enam-vähem valutult, siis see oli teistsugune. Kui SegWit aktiveerimiskood avaldati 2016. aasta oktoobris, tundus, et Bitcoin kasutajate seas oli selle jaoks ülekaalukas toetus, kuid mingil põhjusel ei andnud kaevurid selle uuenduse toetusest märku, mis pidurdas aktiveerimist ilma lahendust nägemata.
 
 
-Aaron van Wirdum kirjeldab seda käänulist teed oma Bitcoin Magazine'i artiklis [The Long Road To SegWit](https://bitcoinmagazine.com/technical/the-long-road-to-SegWit-how-bitcoins-biggest-protocol-upgrade-became-reality). Ta selgitab kõigepealt, mis on SegWit ja kuidas see haakub plokimõõtude aruteluga. Seejärel kirjeldab van Wirdum sündmuste käiku, mis viisid selle lõpliku aktiveerimiseni. Selle protsessi keskmes oli uuendamismehhanism nimega *kasutaja aktiveeritud Soft Fork* ehk lühendatult UASF, mille pakkus välja kasutaja Shaolinfry:
+Aaron van Wirdum kirjeldab seda käänulist teed oma Bitcoin Magazine'i artiklis [The Long Road To SegWit](https://bitcoinmagazine.com/technical/the-long-road-to-SegWit-how-bitcoins-biggest-protocol-upgrade-became-reality). Ta selgitab kõigepealt, mis on SegWit ja kuidas see haakub plokimõõtude aruteluga. Seejärel kirjeldab van Wirdum sündmuste käiku, mis viisid selle lõpliku aktiveerimiseni. Selle protsessi keskmes oli uuendamismehhanism nimega *kasutaja aktiveeritud Soft Fork* ehk lühendatult [UASF](https://planb.academy/resources/glossary/uasf), mille pakkus välja kasutaja Shaolinfry:
 
 
 > Shaolinfry pakkus välja alternatiivi: kasutaja aktiveeritud Soft Fork (UASF). Hash võimsuse aktiveerimise asemel oleks kasutaja aktiveeritud Soft Fork puhul ""lipupäeva aktiveerimine", kus sõlmede jõustamine algab eelnevalt kindlaks määratud ajal tulevikus" Niikaua kui selline UASF jõustatakse majandusliku enamuse poolt, peaks see sundima enamikku kaevandajatest järgima (või aktiveerima) Soft Fork.
 
-Muuhulgas tsiteerib ta Shaolinfry e-kirja Bitcoin-dev postiloendis. Sel korral väitis Shaolinfry [Miner aktiveeritud Soft hargnemiste vastu](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2017-February/013643.html), loetledes mitmeid nendega seotud probleeme:
+Muuhulgas tsiteerib ta Shaolinfry e-kirja Bitcoin-dev postiloendis. Sel korral väitis Shaolinfry [Miner aktiveeritud Soft hargnemiste vastu](https://gnusha.org/pi/bitcoindev/jo5-7HCZX7tgdMpIQgK85HCPP14FWxvOIbjV_oerIfc-HOP1GbK3SxFX82Ls23yU1L7y95QsFFggddMNdo5Sxy7YhTJhRFN1f8d6PaA8b7s=@protonmail.ch/), loetledes mitmeid nendega seotud probleeme:
 
 
 > Esiteks, see eeldab, et Hash võimsus kinnitatakse pärast aktiveerimist.  BIP66 Soft Fork oli juhtum, kus 95% Hashrate andis valmisolekut märku, kuid tegelikkuses umbes pool ei valideerinud tegelikult uuendatud reegleid ja kaevandas kogemata kehtetu ploki peale.
@@ -886,7 +884,7 @@ Pärast SegWit kasutuselevõttu tekkis arutelu kasutuselevõtu mehhanismide üle
 
 > Mingil hetkel tahame tõenäoliselt lisada Bitcoin protokollile rohkem funktsioone. See on suur filosoofiline küsimus, mida me endale esitame. Kas me teeme järgmiseks UASF-i? Kuidas oleks hübriidne lähenemine? Miner, mis on iseenesest aktiveeritud, on välistatud. bip9 me ei kavatse enam kasutada.
 
-2020. aasta jaanuaris saatis Matt Corallo [e-kirja](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2020-January/017547.html) Bitcoin-dev postiloendisse, mis käivitas arutelu Soft Fork tulevaste kasutuselevõtumehhanismide üle. Ta loetles viis eesmärki, mida ta pidas uuenduse puhul oluliseks. David Harding [võtab need Bitcoin Optechi uudiskirjas](https://bitcoinops.org/en/newsletters/2020/01/15/#discussion-of-Soft-Fork-activation-mechanisms) kokku järgmiselt:
+2020. aasta jaanuaris saatis Matt Corallo [e-kirja](https://gnusha.org/pi/bitcoindev/4a132f8a-22e3-8e31-e338-bed9ef46d2ef@mattcorallo.com/) Bitcoin-dev postiloendisse, mis käivitas arutelu Soft Fork tulevaste kasutuselevõtumehhanismide üle. Ta loetles viis eesmärki, mida ta pidas uuenduse puhul oluliseks. David Harding [võtab need Bitcoin Optechi uudiskirjas](https://bitcoinops.org/en/newsletters/2020/01/15/#discussion-of-Soft-Fork-activation-mechanisms) kokku järgmiselt:
 
 
 > Võimalus katkestada, kui on tõsiseid vastuväiteid kavandatud konsensusreeglite muudatuste kohta . Piisava aja eraldamine pärast uuendatud tarkvara vabastamist, et tagada, et enamik majandussõlmi on nende reeglite jõustamiseks ajakohastatud . Ootus, et võrgu Hash määr on enne ja pärast muudatust ning ka ülemineku ajal ligikaudu sama . Võimalikult suures ulatuses vältida uute reeglite kohaselt kehtetute plokkide loomist, mis võib põhjustada valekinnitusi uuendamata sõlmedes ja SPV-klientides . Kindlustus, et kurjategijad või partisanid ei saa katkestusmehhanisme kuritarvitada, et hoida tagasi laialdaselt soovitud uuendust, mille puhul ei ole teadaolevaid probleeme
@@ -958,7 +956,7 @@ Nende seitsme kuu jooksul jätkus arutelu ja tundus, et ei suudetud jõuda laiap
 
 "Vaatame, mis juhtub" lähenemine näis lõpuks inimeste mõtetes klappivat. Hiljem nimetati seda protsessi selle lühikese märgistusperioodi tõttu "Speedy Trial" (kiirmenetlus). David Harding selgitab seda ideed laiemale üldsusele ühes
 
-[e-kiri Bitcoin-dev postiloendis](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2021-March/018583.html):
+[e-kiri Bitcoin-dev postiloendis](https://gnusha.org/pi/bitcoindev/20210306034343.fhwrxmq6gbb2os5m@ganymede/):
 
 > Selle ettepaneku varasem versioon dokumenteeriti üle 200 päeva tagasi ja Taproot aluseks olev kood liideti Bitcoin Core'ile üle 140 päeva tagasi.Kui me oleksime alustanud Speedy Trial'i ajal, kui Taproot liideti (mis on veidi ebareaalne), oleksime Taproot valmimisest vähem kui kaks kuud eemal või oleksime üle kuu aja tagasi liikunud järgmise aktiveerimiskatse juurde.
 >
@@ -1029,7 +1027,7 @@ Bitcoin harmoonias hoidmiseks on Soft hargnemiskohad osutunud sobivaks lahenduse
 Selles peatükis käsitletakse *vastanduslikku mõtlemist*, mõtteviisi, mis keskendub sellele, mis võib valesti minna ja kuidas vastased võivad tegutseda. Alustame Bitcoin turvalisuse eelduste ja turvamudeli arutamisega, misjärel selgitame, kuidas tavakasutajad saavad oma enesevalitsust ja Bitcoin Full node detsentraliseerimist parandada, mõeldes vastandlikult. Seejärel vaatleme mõningaid tegelikke ohte Bitcoin-le ja ka vastase mõttemaailma. Lõpuks räägime *vastupanemise aksoomist*, mis võib aidata teil mõista, miks inimesed üldse Bitcoin kallal töötavad.
 
 
-Erinevate süsteemide turvalisuse üle arutledes on oluline mõista, millised on turvalisuse eeldused. Bitcoin tüüpiliseks turbeülesandeks on "diskreetse logaritmi probleem on Hard lahendatav", mis lihtsustatult öeldes tähendab, et on praktiliselt võimatu leida konkreetsele avalikule võtmele vastavat privaatvõtit. Teine üsna tugev turvaeeldus on see, et enamik võrgu hashpowerist on aus, mis tähendab, et nad mängivad reeglite järgi. Kui need eeldused osutuvad valeks, siis on Bitcoin hädas.
+Erinevate süsteemide turvalisuse üle arutledes on oluline mõista, millised on turvalisuse eeldused. Bitcoin tüüpiliseks turbeülesandeks on "[diskreetse logaritmi](https://planb.academy/resources/glossary/discrete-logarithm) probleem on Hard lahendatav", mis lihtsustatult öeldes tähendab, et on praktiliselt võimatu leida konkreetsele [avalikule võtmele](https://planb.academy/resources/glossary/public-key) vastavat [privaatvõtit](https://planb.academy/resources/glossary/private-key). Teine üsna tugev turvaeeldus on see, et enamik võrgu hashpowerist on aus, mis tähendab, et nad mängivad reeglite järgi. Kui need eeldused osutuvad valeks, siis on Bitcoin hädas.
 
 
 2015. aastal pidas Andrew Poelstra [ettekande](https://btctranscripts.com/scalingbitcoin/hong-kong-2015/security-assumptions/) Hongkongis toimunud konverentsil Scaling Bitcoin, mille käigus ta analüüsis Bitcoin turvalisuse eeldusi. Ta alustab sellest, et paljud süsteemid jätavad vastased mingil määral tähelepanuta; näiteks on tõesti Hard kaitsta hoonet igasuguste vastaste vastu. Selle asemel aktsepteeritakse üldiselt võimalust, et keegi võib hoone maha põletada, ja mingil määral ennetatakse seda ja muid vastase käitumist õiguskaitse jne. abil.
@@ -1066,7 +1064,7 @@ süsteemi enda keerukus.
 
 
 
-Vastupidise mõtlemise tähtsus laieneb mingil määral ka Bitcoin igapäevastele kasutajatele, mitte ainult Bitcoin hardcorearendajatele ja ekspertidele. Ragnar Lifthasir mainib [tweetstormis](https://bitcoinwords.github.io/tweetstorm-on-adversarial-thinking), kuidas lihtsustatud narratiivid Bitcoin ümber - näiteks "lihtsalt HODL" - võivad Bitcoin enda jaoks olla alandavad, ja lõpetab sõnadega, et
+Vastupidise mõtlemise tähtsus laieneb mingil määral ka Bitcoin igapäevastele kasutajatele, mitte ainult Bitcoin hardcorearendajatele ja ekspertidele. Ragnar Lifthasir mainib [tweetstormis](https://bitcoinwords.github.io/tweetstorm-on-adversarial-thinking), kuidas lihtsustatud narratiivid Bitcoin ümber - näiteks "lihtsalt [HODL](https://planb.academy/resources/glossary/hodl)" - võivad Bitcoin enda jaoks olla alandavad, ja lõpetab sõnadega, et
 
 
 > Bitcoin ja meie endi tugevdamiseks peame mõtlema nagu tarkvara insenerid, kes aitavad Bitcoin-le kaasa. Nad teevad vastastikust eksperdihinnangut, otsides halastamatult vigu. Nende tehnikaüritustel räägivad nad igast võimalusest, kuidas ettepanek võib ebaõnnestuda. Nad mõtlevad vastandlikult. Nad on konservatiivsed
@@ -1085,10 +1083,10 @@ Wallet vargused ja teenusetõrjerünnakud:
 
 > Kui ründaja üritab täita võrku enda kontrolli all olevate klientidega, siis on väga tõenäoline, et ühendute ainult ründaja sõlmedega. Kuigi Bitcoin ei kasuta kunagi sõlmede loendust millegi jaoks, võib sõlme täielik isoleerimine ausast võrgust olla kasulik teiste rünnakute teostamisel.
 
-Seda tüüpi rünnakut nimetatakse *Sybil-rünnakuks* ja see toimub alati, kui üks üksus kontrollib võrgus mitut sõlme ja kasutab neid selleks, et esineda mitme üksusena.
+Seda tüüpi rünnakut nimetatakse *[Sybil-rünnakuks](https://planb.academy/resources/glossary/sybil-attack)* ja see toimub alati, kui üks üksus kontrollib võrgus mitut sõlme ja kasutab neid selleks, et esineda mitme üksusena.
 
 
-Nagu tsitaadis ka mainitakse, ei ole Sybil-rünnak Bitcoin võrgus tõhus, sest hääletamine ei toimu sõlmede või muude arvuliste üksuste kaudu, vaid pigem arvutusvõimsuse kaudu. Sellele vaatamata jätab selline lame struktuur süsteemi vastuvõtlikuks teistele rünnakutele. Bitcoin wiki leheküljel kirjeldatakse ka teisi võimalikke rünnakuid, näiteks teabe varjamist (mida sageli nimetatakse *eklipsi rünnakuks*), ja seda, kuidas Bitcoin Core rakendab mõningaid heuristilisi vastumeetmeid selliste rünnakute vastu.
+Nagu tsitaadis ka mainitakse, ei ole Sybil-rünnak Bitcoin võrgus tõhus, sest hääletamine ei toimu sõlmede või muude arvuliste üksuste kaudu, vaid pigem arvutusvõimsuse kaudu. Sellele vaatamata jätab selline lame struktuur süsteemi vastuvõtlikuks teistele rünnakutele. Bitcoin wiki leheküljel kirjeldatakse ka teisi võimalikke rünnakuid, näiteks teabe varjamist (mida sageli nimetatakse *[eklipsi rünnakuks](https://planb.academy/resources/glossary/eclipse-attack)*), ja seda, kuidas [Bitcoin Core](https://planb.academy/resources/glossary/bitcoin-core) rakendab mõningaid heuristilisi vastumeetmeid selliste rünnakute vastu.
 
 
 Ülaltoodud on näited reaalsetest ohtudest, mille eest tuleb hoolitseda.
@@ -1110,7 +1108,7 @@ tõhusus.
 Näiteks on olemas lõik selle kohta, kuidas infiltraator võib organisatsioone häirida. Ei ole Hard näha, kuidas sellist taktikat saaks kasutada Bitcoin arendusprotsessi vastu, milles igaüks võib osaleda. Pühendunud ründaja võib pidevalt takistada edasiminekut ebaoluliste küsimuste lõputute probleemidega, tinkida täpsete sõnastuste üle ja püüda korrata arutelusid, mida on juba põhjalikult käsitletud. Ründaja võib palgata ka trolliarmee, et mitmekordistada oma tõhusust; võime seda nimetada sotsiaalseks Sybil-rünnakuks. Kasutades sotsiaalset Sybil-rünnakut, saavad nad jätta mulje, et kavandatava muudatuse vastu on rohkem vastupanu, kui tegelikult on.
 
 
-See toob esile, kuidas sihikindel riik suudab ja teeb kõik endast oleneva, et hävitada vaenlane, sealhulgas lõhkuda teda seestpoolt. Kuna Bitcoin on rahavorm, mis konkureerib väljakujunenud fiat-valuutadega, on tõenäoline, et riigid peavad Bitcoin vaenlaseks.
+See toob esile, kuidas sihikindel riik suudab ja teeb kõik endast oleneva, et hävitada vaenlane, sealhulgas lõhkuda teda seestpoolt. Kuna Bitcoin on rahavorm, mis konkureerib väljakujunenud [fiat-valuutadega](https://planb.academy/resources/glossary/fiat), on tõenäoline, et riigid peavad Bitcoin vaenlaseks.
 
 
 ### Vastupidavuse aksionoom
@@ -1168,14 +1166,14 @@ Bitcoin Core järgib seda määratlust, kuna seda levitatakse [MIT License](http
 
 
 ```
-The MIT License (MIT)
+MIT litsents (MIT)
 
-Copyright (c) 2009-2022 The Bitcoin Core developers
-Copyright (c) 2009-2022 Bitcoin Developers
+Copyright (c) 2009-2022 Bitcoin Core'i arendajad
+Copyright (c) 2009-2022 Bitcoini arendajad
 
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+Käesolevaga antakse tasuta luba igale isikule, kes saab selle tarkvara ja sellega seotud dokumentatsioonifailide ("Tarkvara") koopia, kasutada Tarkvara ilma piiranguteta, sealhulgas piiranguteta õigusi kasutada, kopeerida, muuta, ühendada, avaldada, levitada, all-litsentsida ja/või müüa Tarkvara koopiaid ning lubada isikutel, kellele Tarkvara antakse, teha sama, järgmistel tingimustel:
 
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+Ülaltoodud autoriõiguse teatis ja käesolev loateatis peavad sisalduma kõigis Tarkvara koopiates või olulistes osades.
 ```
 
 
@@ -1189,7 +1187,7 @@ Järgnevates osades käsitleme Bitcoin-s veel mõningaid huvitavaid avatud läht
 
 
 
-Bitcoin Core'i lähtekoodi hoitakse Git-repositooriumis, mis asub [GitHub](https://github.com/Bitcoin/Bitcoin). Igaüks saab kloonida just seda repositooriumi ilma luba küsimata ja seejärel seda kohapeal kontrollida, ehitada või muuta. See tähendab, et selle repositooriumi koopiaid on üle kogu maailma laiali tuhandeid. Need kõik on ühe ja sama repositooriumi koopiad, nii et mis teeb selle konkreetse GitHubi Bitcoin Core repositooriumi nii eriliseks? Tehniliselt ei ole see üldse eriline, kuid sotsiaalselt on sellest saanud Bitcoin arendamise keskpunkt.
+Bitcoin Core'i lähtekoodi hoitakse [Git](https://planb.academy/resources/glossary/git)-repositooriumis, mis asub [GitHub](https://github.com/Bitcoin/Bitcoin). Igaüks saab kloonida just seda repositooriumi ilma luba küsimata ja seejärel seda kohapeal kontrollida, ehitada või muuta. See tähendab, et selle repositooriumi koopiaid on üle kogu maailma laiali tuhandeid. Need kõik on ühe ja sama repositooriumi koopiad, nii et mis teeb selle konkreetse GitHubi Bitcoin Core repositooriumi nii eriliseks? Tehniliselt ei ole see üldse eriline, kuid sotsiaalselt on sellest saanud Bitcoin arendamise keskpunkt.
 
 
 Bitcoin ja turvalisuse ekspert Jameson Lopp selgitab seda väga hästi [blogipostituses](https://blog.lopp.net/who-controls-Bitcoin-core-/) pealkirjaga "Who Controls Bitcoin Core?":
@@ -1230,10 +1228,10 @@ Tõenäoliselt on sama oluline, et kasutajad võivad Bitcoin peal vabalt arendad
 
 
 
-- Lightning Network: Maksevõrk, mis võimaldab väga väikeste summade kiiret maksmist. See nõuab väga vähe On-Chain Bitcoin tehinguid. On olemas mitmesuguseid koostalitlusvõimelisi rakendusi, näiteks [Core Lightning](https://github.com/ElementsProject/lightning), [LND](https://github.com/lightningnetwork/LND), [Eclair](https://github.com/ACINQ/eclair) ja [Lightning Dev Kit](https://github.com/lightningdevkit).
-- CoinJoin: Mitu osapoolt teevad koostööd, et ühendada oma maksed üheks tehinguks, et Address klastrite moodustamine oleks raskem. On olemas erinevaid rakendusi.
-- Külgahelad: See süsteem võib lukustada mündi Bitcoin Blockchain-s, et avada see mõnes teises Blockchain-s. See võimaldab bitimünte viia mõnele teisele Blockchain-le, nimelt Sidechain-le, et kasutada selle Sidechain funktsioone. Näiteks [Blockstream'i Elements](https://github.com/ElementsProject/Elements).
-- OpenTimestamps: See võimaldab teil [Timestamp dokumenti](https://opentimestamps.org/) Bitcoin Blockchain privaatselt kasutada. Seejärel saate selle Timestamp abil tõestada, et dokument peab olema eksisteerinud enne teatavat aega.
+- [Lightning Network](https://planb.academy/resources/glossary/lightning-network): Maksevõrk, mis võimaldab väga väikeste summade kiiret maksmist. See nõuab väga vähe [On-Chain](https://planb.academy/resources/glossary/onchain) Bitcoin tehinguid. On olemas mitmesuguseid koostalitlusvõimelisi rakendusi, näiteks [Core Lightning](https://github.com/ElementsProject/lightning), [LND](https://github.com/lightningnetwork/LND), [Eclair](https://github.com/ACINQ/eclair) ja [Lightning Dev Kit](https://github.com/lightningdevkit).
+- [CoinJoin](https://planb.academy/resources/glossary/coinjoin): Mitu osapoolt teevad koostööd, et ühendada oma maksed üheks tehinguks, et Address klastrite moodustamine oleks raskem. On olemas erinevaid rakendusi.
+- Külgahelad: See süsteem võib lukustada mündi Bitcoin Blockchain-s, et avada see mõnes teises Blockchain-s. See võimaldab bitimünte viia mõnele teisele Blockchain-le, nimelt [Sidechain](https://planb.academy/resources/glossary/sidechain)-le, et kasutada selle Sidechain funktsioone. Näiteks [Blockstream'i Elements](https://github.com/ElementsProject/Elements).
+- OpenTimestamps: See võimaldab teil [Timestamp dokumenti](https://opentimestamps.org/) Bitcoin Blockchain privaatselt kasutada. Seejärel saate selle [Timestamp](https://planb.academy/resources/glossary/timestamp) abil tõestada, et dokument peab olema eksisteerinud enne teatavat aega.
 
 
 Ilma loata arenguta ei oleks paljud neist projektidest olnud võimalikud. Nagu neutraalsust käsitlevas peatükis öeldud, kui arendajad peaksid Bitcoin peal protokollide loomiseks luba küsima, arendataks ainult neid protokolle, mida keskne arendajaid lubav komitee lubab.
@@ -1262,7 +1260,7 @@ Paljud arendajad valivad selle võimaluse, tegutsedes pseudonüümi all ja püü
 artiklid ja minu töö Bitcoin ja Lightning Network kohta.
 
 
-Tema puhul tuleb pseudonüümi kasutamise põhjuseid hinnata tema teenete põhjal, mitte selle põhjal, kes on või kes on pseudonüümi taga olev isik või isikud. Huvitaval kombel avaldas ta [artiklis CoinDeskis](https://www.coindesk.com/markets/2020/06/29/many-Bitcoin-developers-are-choosing-to-use-pseudonyms-for-good-reason/), et pseudonüüm loodi hoopis teisel põhjusel.
+Tema puhul tuleb pseudonüümi kasutamise põhjuseid hinnata tema teenete põhjal, mitte selle põhjal, kes on või kes on pseudonüümi taga olev isik või isikud. Huvitaval kombel avaldas ta [artiklis CoinDeskis](https://www.coindesk.com/markets/2020/06/29/many-bitcoin-developers-are-choosing-to-use-pseudonyms-for-good-reason/), et pseudonüüm loodi hoopis teisel põhjusel.
 
 
 > Minu esialgne põhjus [pseudonüümi kasutamiseks] oli lihtsalt see, et ma olin mures [massiivse vea tegemise pärast]; seega oli ZmnSCPxj algselt mõeldud ühekordselt kasutatavaks pseudonüümiks, millest saaks sellisel juhul loobuda. Siiski tundub, et see on kogunud enamasti positiivset mainet, nii et ma olen selle säilitanud
@@ -1326,7 +1324,7 @@ Teel lõpliku vastuvõtmiseni läbib idee tavaliselt mitu arutelu- ja läbivaata
 
 
 - Idee on postitatud Bitcoin-dev postiloendis
-- Idee on vormistatud Bitcoin parendusettepanekuks (BIP)
+- Idee on vormistatud Bitcoin parendusettepanekuks ([BIP](https://planb.academy/resources/glossary/bip))
 - BIP on rakendatud tõmbetaotluses (PR) Bitcoin Core'ile
 - Arutatakse kasutuselevõtumehhanisme
 - Mõned konkureerivad kasutuselevõtumehhanismid on rakendatud Bitcoin Core'ile esitatud tõmbetaotlustes
@@ -1337,7 +1335,7 @@ Teel lõpliku vastuvõtmiseni läbib idee tavaliselt mitu arutelu- ja läbivaata
 Igas nimetatud etapis vaatavad erinevate seisukohtade ja taustaga inimesed läbi olemasoleva teabe, olgu see siis lähtekood, piiritletud lähteülesanne või lihtsalt vabalt kirjeldatud idee. Tavaliselt ei toimu need faasid rangelt ülalt-alla, tõepoolest võib mitu faasi toimuda samaaegselt ja mõnikord liigutakse nende vahel edasi-tagasi. Erinevate etappide ajal võivad tagasisidet anda ka erinevad inimesed.
 
 
-Üks kõige viljakamaid koodi ülevaatajaid Bitcoin Core'is on Jon Atack. Ta kirjutas [blogipostituse](https://jonatack.github.io/articles/how-to-review-pull-requests-in-Bitcoin-core) selle kohta, kuidas vaadata läbi tõmbepäringuid Bitcoin Core'is. Ta rõhutab, et hea koodi ülevaataja keskendub sellele, kuidas kõige paremini väärtust lisada.
+Üks kõige viljakamaid koodi ülevaatajaid Bitcoin Core'is on Jon Atack. Ta kirjutas [blogipostituse](https://jonatack.github.io/articles/how-to-review-pull-requests-in-bitcoin-core) selle kohta, kuidas vaadata läbi tõmbepäringuid Bitcoin Core'is. Ta rõhutab, et hea koodi ülevaataja keskendub sellele, kuidas kõige paremini väärtust lisada.
 
 
 > Uustulnukana on eesmärk püüda sõbralikult ja tagasihoidlikult lisaväärtust luua, õppides samal ajal võimalikult palju.
@@ -1382,7 +1380,7 @@ Ettevõtted, üksikisikud ja organisatsioonid, kes on huvitatud Bitcoin jätkuva
 Inimestele jääb mõnikord mulje, et Bitcoin arendajate seas on palju sisevõitlusi ja lõputuid tuliseid arutelusid ning et nad on võimetud otsuseid tegema.
 
 
-Näiteks Taproot kasutuselevõtumehhanismi üle arutati pikka aega, mille jooksul moodustusid kaks "laagrit". Üks tahtis "ebaõnnestuda" uuenduse puhul, kui kaevurid ei olnud pärast teatud hetke ülekaalukalt uute reeglite poolt hääletanud, samas kui teine tahtis reegleid pärast seda hetke igatahes jõustada. Michael Folkson võtab kahe leeri argumendid kokku [email](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2021-February/018380.html) postiloendis Bitcoin-dev.
+Näiteks Taproot kasutuselevõtumehhanismi üle arutati pikka aega, mille jooksul moodustusid kaks "laagrit". Üks tahtis "ebaõnnestuda" uuenduse puhul, kui [kaevurid](https://planb.academy/resources/glossary/miner) ei olnud pärast teatud hetke ülekaalukalt uute reeglite poolt hääletanud, samas kui teine tahtis reegleid pärast seda hetke igatahes jõustada. Michael Folkson võtab kahe leeri argumendid kokku [email](https://gnusha.org/pi/bitcoindev/CAFvNmHSnd4OM+c0_L8fFXRNrxo23WdQpNdBjTJjhmGuHumgLDA@mail.gmail.com/) postiloendis Bitcoin-dev.
 
 
 Arutelu kestis näiliselt igavesti ja see oli tõesti Hard, et näha, et selles küsimuses kujuneb üksmeel lähiajal. See tekitas inimestes pettumust ja selle tulemusena süvenes kuumus. Gregory Maxwell (kasutajana nullc) muretses [Redditis](https://www.reddit.com/r/Bitcoin/comments/hrlpnc/technical_taproot_why_activate/fyqbn8s/?utm_source=share&utm_medium=web2x&context=3), et pikad arutelud muudavad uuenduse vähem turvaliseks:
@@ -1390,7 +1388,7 @@ Arutelu kestis näiliselt igavesti ja see oli tõesti Hard, et näha, et selles 
 
 > Praegusel hetkel ei lisa täiendav ootamine rohkem ülevaatamist ja kindlustunnet. Selle asemel vähendab täiendav viivitus inertsust ja suurendab potentsiaalselt mõnevõrra riski, kuna inimesed hakkavad unustama üksikasju, lükkavad edasi tööd järgnevate kasutusviiside (nagu Wallet tugi) ja ei investeeri nii palju täiendavat läbivaatamist, kui nad investeeriksid, kui nad oleksid kindlad aktiveerimise ajakava suhtes.
 
-Lõpuks sai see vaidlus lahendatud tänu David Hardingi ja Russel O'Connori uuele ettepanekule nimega Speedy Trial, mis tähendas kaevurite jaoks suhteliselt lühemat signalisatsiooniperioodi, et lukustada Taproot aktiveerimine või ebaõnnestuda kiiresti. Kui nad aktiveeriksid selle ajaakna jooksul, siis Taproot võetaks kasutusele umbes 6 kuud hiljem.
+Lõpuks sai see vaidlus lahendatud tänu David Hardingi ja Russel O'Connori uuele ettepanekule nimega [Speedy Trial](https://planb.academy/resources/glossary/speedy-trial), mis tähendas kaevurite jaoks suhteliselt lühemat signalisatsiooniperioodi, et lukustada Taproot aktiveerimine või ebaõnnestuda kiiresti. Kui nad aktiveeriksid selle ajaakna jooksul, siis Taproot võetaks kasutusele umbes 6 kuud hiljem.
 
 
 Keegi, kes ei ole harjunud Bitcoin arendusprotsessiga, arvab ilmselt, et need tulised arutelud näevad kohutavalt halvad ja isegi mürgised välja. Mõne inimese silmis on vähemalt kaks tegurit, mis panevad need halvasti välja nägema:
@@ -1414,7 +1412,7 @@ arendajad võivad tunduda väga Hard-peaga, mis suhtumine on tavaliselt õigusta
 reprodutseeritavad buildid, lisati uusi sõltuvusi või kui kood ei järginud Bitcoin [parimaid tavasid](https://github.com/Bitcoin/Bitcoin/blob/master/doc/developer-notes.md).
 
 
-See võib uusi (ja vanu) arendajaid frustreerida. Kuid nagu avatud lähtekoodiga tarkvaras tavaks, võite alati Fork repositooriumi, ühendada mis iganes soovite oma Fork, ning ehitada ja käivitada oma binaarsüsteemi.
+See võib uusi (ja vanu) arendajaid frustreerida. Kuid nagu avatud lähtekoodiga tarkvaras tavaks, võite alati [Fork](https://planb.academy/resources/glossary/fork) repositooriumi, ühendada mis iganes soovite oma Fork, ning ehitada ja käivitada oma binaarsüsteemi.
 
 
 ### Kokkuvõte avatud lähtekoodist
@@ -1470,7 +1468,7 @@ Skaalamine on olnud arutelude keskmes alates Genesis Bitcoin-st. Kõige esimene 
 > Satoshi Nakamoto kirjutas:
 >
 
-> "Olen töötanud uue elektroonilise sularahasüsteemi kallal, mis on täielikult vastastikune, ilma usaldusväärse kolmanda osapooleta.  Töö on kättesaadav aadressil http://www.Bitcoin.org/Bitcoin.pdf"
+> "Olen töötanud uue elektroonilise sularahasüsteemi kallal, mis on täielikult vastastikune, ilma usaldusväärse kolmanda osapooleta.  Töö on kättesaadav aadressil http://www.bitcoin.org/bitcoin.pdf"
 >
 
 > Me vajame sellist süsteemi väga-väga palju, kuid nii nagu ma teie ettepanekust aru saan, ei tundu see olevat vajaliku suurusega.
@@ -1484,7 +1482,7 @@ Diskussioonid skaalumise üle saavutasid oma kõrgpunkti umbes aastatel 2015-201
 2015. aastal toimus Montrealis konverents [Scaling Bitcoin](https://scalingbitcoin.org/), mille järelkonverents toimus kuus kuud hiljem Hongkongis ja seejärel mitmes teises kohas üle maailma. Keskenduti just sellele, kuidas Address skaleerida. Paljud Bitcoin arendajad ja teised entusiastid kogunesid nendele konverentsidele, et arutada erinevaid skaleerimisküsimusi ja -ettepanekuid. Enamik neist aruteludest ei keerelnud mitte plokkide suuruse suurendamise, vaid pikemaajaliste lahenduste ümber.
 
 
-Pärast Hongkongi konverentsi 2015. aasta detsembris võttis Gregory Maxwell [oma seisukoha](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2015-December/011865.html) kokku paljude arutlusel olnud küsimuste kohta, alustades mõnest üldisest skaalamisfilosoofiast:
+Pärast Hongkongi konverentsi 2015. aasta detsembris võttis Gregory Maxwell [oma seisukoha](https://gnusha.org/pi/bitcoindev/CAAS2fgQyVs1fAEj+vqp8E2=FRnqsgs7VUKqALNBHNxRMDsHdVg@mail.gmail.com/) kokku paljude arutlusel olnud küsimuste kohta, alustades mõnest üldisest skaalamisfilosoofiast:
 
 
 > Olemasoleva tehnoloogia puhul on olemas põhimõttelised kompromissid mastaabi ja detsentraliseerimise vahel. Kui süsteem on liiga kulukas, on inimesed sunnitud usaldama kolmandaid osapooli, selle asemel et iseseisvalt süsteemi reegleid jõustada. Kui Bitcoin Blockchain ressursikasutus võrreldes olemasoleva tehnoloogiaga on liiga suur, kaotab Bitcoin oma konkurentsieelised võrreldes vanade süsteemidega, sest valideerimine muutub liiga kulukaks (hinnates paljud kasutajad välja), mis sunnib usaldust tagasi süsteemi.  Kui võimsus on liiga väike ja meie tehingumeetodid liiga ebatõhusad, on juurdepääs ahelale vaidluste lahendamiseks liiga kulukas, mis jällegi surub usalduse tagasi süsteemi.
@@ -1521,7 +1519,7 @@ Lisaks negatiivsetele mõjudele Full node detsentraliseerimisele võib vertikaal
 - Ploki valideerimine võtab aega.
 
 
-Kuigi plokk 7 levib võrgus, on paljud kaevurid ikka veel Mining ploki 6 peal, sest nad ei ole veel saanud ja valideerinud plokki 7. Kui mõni neist kaevuritest leiab selle aja jooksul uue ploki kõrgusel 7, on sellel kõrgusel kaks konkureerivat plokki. Kõrgusel 7 (või mõnel muul kõrgusel) võib olla ainult üks plokk, mis tähendab, et üks kahest kandidaadist peab muutuma aegunuks.
+Kuigi plokk 7 levib võrgus, on paljud kaevurid ikka veel Mining ploki 6 peal, sest nad ei ole veel saanud ja valideerinud plokki 7. Kui mõni neist kaevuritest leiab selle aja jooksul uue ploki kõrgusel 7, on sellel kõrgusel kaks konkureerivat plokki. Kõrgusel 7 (või mõnel muul kõrgusel) võib olla ainult üks plokk, mis tähendab, et üks kahest kandidaadist peab muutuma [aegunuks](https://planb.academy/resources/glossary/stale-block).
 
 
 Lühidalt öeldes, aegunud plokid tekivad, sest iga ploki levik võtab aega ja mida kauem levik kestab, seda suurem on aegunud plokkide tõenäosus.
@@ -1537,7 +1535,7 @@ stsenaarium. Meetmed, mida nad võivad võtta, hõlmavad järgmist:
 
 
 - Saabuva ploki valideerimise edasilükkamine, tuntud ka kui *valideerimata Mining*. Kaevandajad võivad lihtsalt kontrollida ploki päise Proof-of-Work ja kaevandada selle pealt, samal ajal kui nad laadivad vahepeal alla kogu ploki ja valideerivad selle.
-- Suurema ribalaiuse ja ühenduvuse Mining pool-ga ühendamine.
+- Suurema ribalaiuse ja ühenduvuse [Mining pool](https://planb.academy/resources/glossary/pool-mining)-ga ühendamine.
 
 
 Validatsioonita Mining õõnestab Full node detsentraliseerimist veelgi, kuna Miner kasutab vähemalt ajutiselt sissetulevate plokkide usaldamist. Samuti kahjustab see mingil määral turvalisust, sest osa võrgu arvutusvõimsusest ehitab potentsiaalselt kehtetu Blockchain peale, selle asemel et ehitada tugevaima ja kehtiva ahela peale.
@@ -1553,7 +1551,7 @@ Teine punkt avaldab Miner detsentraliseerimisele negatiivset mõju, sest tavalis
 Horisontaalne skaleerimine viitab tehnikatele, mis jagavad töökoormuse mitme masina vahel. Kuigi see on levinud skaleerimismeetod populaarsete veebisaitide ja andmebaaside puhul, ei ole seda Bitcoin puhul lihtne teha.
 
 
-Paljud inimesed nimetavad seda Bitcoin skaleerimismeetodit *shardinguks*. Põhimõtteliselt seisneb see selles, et iga Full node laseb kontrollida ainult osa Blockchain-st. Peter Todd on sharding'i kontseptsioonile palju mõelnud. Ta kirjutas [blogipostituse](https://petertodd.org/2015/why-scaling-Bitcoin-with-sharding-is-very-Hard), kus ta selgitab shardingi üldiselt ja tutvustab ka oma ideed nimega *treechains*. Artikkel on raske lugemine, kuid Todd toob välja mõned punktid, mis on üsna seeditavad:
+Paljud inimesed nimetavad seda Bitcoin skaleerimismeetodit *shardinguks*. Põhimõtteliselt seisneb see selles, et iga Full node laseb kontrollida ainult osa Blockchain-st. Peter Todd on sharding'i kontseptsioonile palju mõelnud. Ta kirjutas [blogipostituse](https://petertodd.org/2015/why-scaling-bitcoin-with-sharding-is-very-hard), kus ta selgitab shardingi üldiselt ja tutvustab ka oma ideed nimega *treechains*. Artikkel on raske lugemine, kuid Todd toob välja mõned punktid, mis on üsna seeditavad:
 
 
 > Sharded-süsteemides ei toimi "Full node kaitse", vähemalt otseselt. Kogu mõte on selles, et kõik andmed ei ole kõigil olemas, seega tuleb otsustada, mis juhtub, kui neid ei ole saadaval.
@@ -1594,7 +1592,7 @@ Erinevad read tähistavad Bitcoin Core'i erinevaid versioone. Kõige vasakpoolse
 Parandused võib liigitada kas ruumi (RAM, kettas, ribalaius jne) või arvutusvõimsuse säästmiseks. Mõlemad kategooriad aitavad kaasa eespool esitatud diagrammi parandustele.
 
 
-Hea näide arvutusliku täiustamise kohta on [libsecp256k1](https://github.com/Bitcoin-core/secp256k1) raamatukogu, mis muu hulgas rakendab digitaalallkirjade tegemiseks ja kontrollimiseks vajalikke krüptograafilisi algtõdesid. Pieter Wuille on üks selle raamatukogu toetajatest ja ta kirjutas [Twitteri teema](https://twitter.com/pwuille/status/1450471673321381896), kus ta tutvustab erinevate pull-päringute abil saavutatud jõudluse paranemist.
+Hea näide arvutusliku täiustamise kohta on [libsecp256k1](https://github.com/Bitcoin-core/secp256k1) raamatukogu, mis muu hulgas rakendab [digitaalallkirjade](https://planb.academy/resources/glossary/digital-signature) tegemiseks ja kontrollimiseks vajalikke krüptograafilisi algtõdesid. Pieter Wuille on üks selle raamatukogu toetajatest ja ta kirjutas [Twitteri teema](https://twitter.com/pwuille/status/1450471673321381896), kus ta tutvustab erinevate pull-päringute abil saavutatud jõudluse paranemist.
 
 
 ![](assets/et/013.webp)
@@ -1617,7 +1615,7 @@ On ka mitmeid häid näiteid ruumi kokkuhoiu paranduste kohta, mis aitasid kaasa
 Ruumi kokkuhoid erinevate kulutustüüpide, Taproot ja vanade versioonide puhul.
 
 
-2-ast-3 Multisig, mis kasutab originaalset SegWit, vajaks kokku 104,5+43 vB = 147,5 vB, samas kui Taproot kõige ruumisäästlikum kasutamine nõuaks standardkasutuse korral ainult 57,5+43 vB = 100,5 vB. Halvemal juhul ja harvaesinevatel juhtudel, näiteks kui standardallkirjastaja ei ole mingil põhjusel kättesaadav, kasutaks Taproot 107,5+43 vB = 150,5 vB. Te ei pea kõigist üksikasjadest aru saama, kuid see peaks andma teile ettekujutuse sellest, kuidas arendajad mõtlevad ruumi kokkuhoiust - iga väike bait loeb.
+2-ast-3 [Multisig](https://planb.academy/resources/glossary/multisig), mis kasutab originaalset SegWit, vajaks kokku 104,5+43 vB = 147,5 vB, samas kui Taproot kõige ruumisäästlikum kasutamine nõuaks standardkasutuse korral ainult 57,5+43 vB = 100,5 vB. Halvemal juhul ja harvaesinevatel juhtudel, näiteks kui standardallkirjastaja ei ole mingil põhjusel kättesaadav, kasutaks Taproot 107,5+43 vB = 150,5 vB. Te ei pea kõigist üksikasjadest aru saama, kuid see peaks andma teile ettekujutuse sellest, kuidas arendajad mõtlevad ruumi kokkuhoiust - iga väike bait loeb.
 
 
 Lisaks Bitcoin tarkvara sisemisele skaleerimisele on ka mõned viisid, kuidas kasutajad saavad sisemisele skaleerimisele kaasa aidata. Nad saavad teha oma tehinguid arukamalt, et säästa tehingutasusid, vähendades samal ajal oma jalajälge Full node nõuetele. Kahte tavaliselt kasutatavat meetodit sellise eesmärgi saavutamiseks nimetatakse tehingute pakkimiseks ja väljundi konsolideerimiseks.
@@ -1667,7 +1665,7 @@ See, kuidas see alustamistehing luuakse, on protokollides erinev, kuid ühine on
 Kui käivitamistehing on Blockchain-s, saab protokoll teha seda, mida ta peaks tegema. Näiteks võib see teha osalejate vahelisi ülikiireid makseid, rakendada mõningaid privaatsust suurendavaid tehnikaid või teha täiustatud skriptimist, mida Bitcoin Blockchain ei toeta.
 
 
-Me ei hakka üksikasjalikult kirjeldama, kuidas konkreetsed protokollid töötavad, kuid nagu eelmisest joonisest näha, kasutatakse Blockchain protokolli elutsükli jooksul harva. Kogu mahlakas tegevus toimub *off-chain*. Me nägime, kuidas see võib olla privaatsuse võit, kui seda õigesti teha, kuid see võib olla ka eelis skaleeritavuse jaoks.
+Me ei hakka üksikasjalikult kirjeldama, kuidas konkreetsed protokollid töötavad, kuid nagu eelmisest joonisest näha, kasutatakse Blockchain protokolli elutsükli jooksul harva. Kogu mahlakas tegevus toimub *[off-chain](https://planb.academy/resources/glossary/offchain)*. Me nägime, kuidas see võib olla privaatsuse võit, kui seda õigesti teha, kuid see võib olla ka eelis skaleeritavuse jaoks.
 
 
 Gregory Maxwell selgitab [Redditi postituses](https://www.reddit.com/r/Bitcoin/comments/438hx0/a_trip_to_the_moon_requires_a_rocket_with/) pealkirjaga "Reis Kuule nõuab mitmeastmelist raketti või muidu sööb raketi võrrand sinu lõunasöögi... pakkimine kõik klounautode stiilis trebuchetisse ja lootmine edule on õige out.", miks kihistumine on meie parim võimalus Bitcoin skaalale jõudmiseks suurusjärkude võrra.
@@ -1732,7 +1730,7 @@ haavatavused. Häkkerid ja arvutiturvalisuse teadlased on seisukohal, et nende s
 See tähendab, et kui leiate turvaprobleemi, peaksite sellest teatama süsteemi eest vastutavale meeskonnale. Kuid mida see tähendab Bitcoin kontekstis? Keegi ei kontrolli Bitcoin, kuid praegu on olemas Bitcoin arenduse keskpunkt, nimelt [Bitcoin Core Githubi repositoorium](https://github.com/Bitcoin/Bitcoin). Kõnealuse repositooriumi hooldajad vastutavad seal oleva koodi eest, kuid nad ei vastuta süsteemi kui terviku eest - keegi ei vastuta. Sellegipoolest on üldine parim tava saata e-kiri aadressile security@bitcoincore.org.
 
 
-2017. aasta [e-posti teemas](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2017-September/015002.html) pealkirjaga "Vastutustundlik vigade avalikustamine" üritas Anthony Towns kokku võtta, mida ta pidas praeguseks parimaks tavaks. Ta oli kogunud sisendit mitmest allikast ja erinevatelt inimestelt, et anda oma seisukohale sel teemal teavet.
+2017. aasta [e-posti teemas](https://gnusha.org/pi/bitcoindev/20170914052740.GA2674@erisian.com.au/) pealkirjaga "Vastutustundlik vigade avalikustamine" üritas Anthony Towns kokku võtta, mida ta pidas praeguseks parimaks tavaks. Ta oli kogunud sisendit mitmest allikast ja erinevatelt inimestelt, et anda oma seisukohale sel teemal teavet.
 
 
 
@@ -1747,7 +1745,7 @@ See tähendab, et kui leiate turvaprobleemi, peaksite sellest teatama süsteemi 
   - paranduse või lahenduse tagasiportimine master'ist praegusesse avaldatud versiooni
 - Arendajad püüavad tagada, et paranduse avaldamine ei paljastaks haavatavuse olemust, andes pakutud paranduse kogenud arendajatele, keda ei ole teavitatud haavatavusest, teatades neile, et see parandab haavatavuse, ja paludes neil tuvastada haavatavus.
 - Arendajad võivad soovitada teistele Bitcoin rakendustele haavatavuse paranduste vastuvõtmist enne paranduse avaldamist ja laialdast kasutuselevõttu, kui nad saavad seda teha ilma haavatavust avalikustamata; näiteks kui parandusel on märkimisväärne kasu jõudlusele, mis õigustab selle lisamist.
-- Enne haavatavuse avalikuks muutumist soovitavad arendajad üldiselt sõbralikele Altcoin arendajatele, et nad peaksid parandustega järele jõudma. Kuid seda alles pärast seda, kui parandused on Bitcoin võrgus laialdaselt kasutusel.
+- Enne haavatavuse avalikuks muutumist soovitavad arendajad üldiselt sõbralikele [Altcoin](https://planb.academy/resources/glossary/altcoin) arendajatele, et nad peaksid parandustega järele jõudma. Kuid seda alles pärast seda, kui parandused on Bitcoin võrgus laialdaselt kasutusel.
 - Üldiselt ei teavita Altcoin arendajaid, kes on käitunud vaenulikult (nt kasutavad haavatavusi teiste ründamiseks või rikuvad embargot).
 - Bitcoin arendajad ei avalikusta haavatavuse üksikasju enne, kui >80% Bitcoin sõlmedest on parandused kasutusele võtnud. Haavatavuse avastajatel soovitatakse ja palutakse järgida sama poliitikat. [1] [6]
 
@@ -1755,12 +1753,12 @@ See tähendab, et kui leiate turvaprobleemi, peaksite sellest teatama süsteemi 
 See nimekiri näitab, kui ettevaatlik tuleb olla Bitcoin paranduste avaldamisel, sest parandused ise võivad haavatavuse ära anda. Neljas punkt on eriti huvitav, sest seal selgitatakse, kuidas testida, kas parandus on piisavalt hästi varjatud. Tõepoolest, kui mõned tõesti kogenud arendajad ei suuda haavatavust märgata isegi teadmisega, et parandus parandab seda, siis tõenäoliselt on teistel tõesti Hard seda avastada.
 
 
-Teema, mis viis selle e-kirjani, käsitles seda, kas, millal ja kuidas avalikustada haavatavusi altcoinidele ja teistele Bitcoin rakendustele. Siin ei ole selget vastust. "Heade poiste aitamine" tundub olevat mõistlik, kuid kes otsustab, kes need on ja kuhu tõmmatakse piir? Bryan Bishop [väitis](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2017-September/014983.html), et altcoinide ja isegi scamcoinide kaitsmine turvaaukude vastu on moraalne kohustus:
+Teema, mis viis selle e-kirjani, käsitles seda, kas, millal ja kuidas avalikustada haavatavusi altcoinidele ja teistele Bitcoin rakendustele. Siin ei ole selget vastust. "Heade poiste aitamine" tundub olevat mõistlik, kuid kes otsustab, kes need on ja kuhu tõmmatakse piir? Bryan Bishop [väitis](https://gnusha.org/pi/bitcoindev/CABaSBawaN8GTES96yZBKa574A0TiDAHvukipYH9MGk0Euev6PA@mail.gmail.com/), et altcoinide ja isegi scamcoinide kaitsmine turvaaukude vastu on moraalne kohustus:
 
 
 > Ei piisa Bitcoin ja selle kasutajate kaitsmisest aktiivsete ohtude eest, on üldisem vastutus kaitsta igasuguseid kasutajaid ja erinevat tarkvara igasuguste ohtude eest, ükskõik millises vormis, isegi kui inimesed kasutavad rumalat ja ebaturvalist tarkvara, mida te isiklikult ei halda ega toeta ega propageeri. Haavatavuse teadasaamine on delikaatne asi ja te võite saada teadasaamist, millel on tõsisemad otsesed või kaudsed tagajärjed kui algselt kirjeldatud.
 
-Eespool toodud Towni e-kirjale eelnes ka Gregory Maxwelli [postitus](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2017-September/014977.html), milles ta väitis, et turvaaukud võivad olla tõsisemad, kui nad paistavad:
+Eespool toodud Towni e-kirjale eelnes ka Gregory Maxwelli [postitus](https://gnusha.org/pi/bitcoindev/CAAS2fgRD_poPjFaG6QD3L7R1GYKEO5LikrzXz+niBFBPbLCRQg@mail.gmail.com/), milles ta väitis, et turvaaukud võivad olla tõsisemad, kui nad paistavad:
 
 
 > Ma olen mitu korda näinud Hard kasutada küsimus osutub triviaalseks, kui leiate õige trikk, või väike dos küsimus omakorda meie palju tõsisemaks.
@@ -1797,7 +1795,7 @@ Bitcoin wikis on [nimekiri ühistest haavatavustest ja riskipunktidest](https://
 Probleem oli selles, et skriptioperaator `OP_RETURN` lihtsalt lõpetaks programmi täitmise, nii et kui scriptPubKey oli `<pubkey> OP_CHECKSIG` ja scriptSig oli `OP_1 OP_RETURN`, siis scriptPubKey-s olev programmiosa ei käivituks kunagi. Ainus asi, mis juhtuks, oleks `1`, mis pannakse virna ja seejärel `OP_RETURN` põhjustaks programmi väljumise. Mis tahes mittenullväärtus virna peal pärast programmi täitmist tähendab, et kulutamise tingimus on täidetud. Kuna virna ülemine element `1` ei ole null, siis on kulutamine korras.
 
 
-See oli koodi "OP_RETURN" käsitlemiseks:
+See oli koodi "[OP_RETURN](https://planb.academy/resources/glossary/op-return-0x6a)" käsitlemiseks:
 
 
 ```
@@ -2033,7 +2031,7 @@ Piirangutähis aktiveeriti 4. juulil 2015. Kuigi eespool öeldu vastab tõele, p
 
 Selle küsimuse täielik avalikustamine avaldati 28. juulil 2015 Pieter Wuille'i poolt välja antud
 
-[e-kiri Bitcoin-dev postiloendis](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2015-July/009697.html):
+[e-kiri Bitcoin-dev postiloendis](https://gnusha.org/pi/bitcoindev/55B79146.70309@gmail.com/):
 
 
 > Tere kõigile,
@@ -2065,10 +2063,10 @@ BIP66-i ümbritsevate sündmuste ajakava. Mustas kirjas olevad punktid on selgit
 
 
 
-Ilma, et keegi oleks sellest probleemist teadlik olnud, oleks seda saanud lahendada nüüdseks laialivalgunud BIP62, mis oli ettepanek vähendada tehingu vormistamise võimalusi. BIP62 kavandatavate muudatuste hulgas oli allkirjade kodeerimise konsensusreeglite karmistamine ehk "range DER-kodeerimine". Pieter Wuille pakkus 2014. aasta juulis välja mõned parandused BIPi, mis oleksid probleemi lahendanud:
+Ilma, et keegi oleks sellest probleemist teadlik olnud, oleks seda saanud lahendada nüüdseks laialivalgunud BIP62, mis oli ettepanek vähendada tehingu vormistamise võimalusi. BIP62 kavandatavate muudatuste hulgas oli allkirjade kodeerimise konsensusreeglite karmistamine ehk "range [DER](https://planb.academy/resources/glossary/der)-kodeerimine". Pieter Wuille pakkus 2014. aasta juulis välja mõned parandused BIPi, mis oleksid probleemi lahendanud:
 
 
-> 2014-Jul-18: Selleks, et Bitcoin allkirjade kodeerimise eeskirjad ei sõltuks OpenSSLi spetsiifilisest parserist, muutsin BIP62 ettepanekut nii, et selle range DER-allkirjade nõue kehtiks ka 1. versiooni tehingute suhtes. Sel ajal ei kaevandatud enam mitte-DER-allkirju plokkidesse, seega eeldati, et sellel ei ole mingit mõju. Vt https://github.com/Bitcoin/bips/pull/90 ja http://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2014-July/006299.html. Sel ajal ei olnud teada, kuid kui see oleks kasutusele võetud, oleks see lahendanud haavatavuse.
+> 2014-Jul-18: Selleks, et Bitcoin allkirjade kodeerimise eeskirjad ei sõltuks OpenSSLi spetsiifilisest parserist, muutsin BIP62 ettepanekut nii, et selle range DER-allkirjade nõue kehtiks ka 1. versiooni tehingute suhtes. Sel ajal ei kaevandatud enam mitte-DER-allkirju plokkidesse, seega eeldati, et sellel ei ole mingit mõju. Vt https://github.com/Bitcoin/bips/pull/90 ja https://gnusha.org/pi/bitcoindev/CAPg+sBiTURdRAZbyk3guF5YzAAQebo8yY_TuXHUKYDEdLjDUdQ@mail.gmail.com/. Sel ajal ei olnud teada, kuid kui see oleks kasutusele võetud, oleks see lahendanud haavatavuse.
 
 Kuna see piiritähis oli väga laiaulatuslik ja hõlmas oluliselt rohkem kui ainult "ranget DER-kodeerimist", muutus see pidevalt ja ei jõudnud kunagi kasutuselevõtu lähedale. Hiljem võeti see piiritähis tagasi, sest segregitud tunnistaja (BIP141) lahendas tehingu muutlikkuse teistsugusel ja täielikumal viisil.
 
@@ -2077,7 +2075,7 @@ Kuna see piiritähis oli väga laiaulatuslik ja hõlmas oluliselt rohkem kui ain
 
 
 
-OpenSSL andis välja uued versioonid oma tarkvarast koos parandustega, mis, kui neid oleks algusest peale Bitcoin-s kasutatud, oleks probleemi lahendanud. Kuid OpenSSLi mis tahes uue versiooni kasutamine ainult Bitcoin Core'i uues versioonis muudaks asja hullemaks. Gregory Maxwell selgitab seda teises [e-posti teemas](https://lists.linuxfoundation.org/pipermail/Bitcoin-dev/2015-January/007097.html) 2015. aasta jaanuaris:
+OpenSSL andis välja uued versioonid oma tarkvarast koos parandustega, mis, kui neid oleks algusest peale Bitcoin-s kasutatud, oleks probleemi lahendanud. Kuid OpenSSLi mis tahes uue versiooni kasutamine ainult Bitcoin Core'i uues versioonis muudaks asja hullemaks. Gregory Maxwell selgitab seda teises [e-posti teemas](https://gnusha.org/pi/bitcoindev/CAAS2fgR2a+3wb+He611pxy_Ypur0gq+o7SRjUHa4-R+xHLLnyA@mail.gmail.com/) 2015. aasta jaanuaris:
 
 
 > Kuigi enamiku rakenduste puhul on üldiselt vastuvõetav, et mõned allkirjad lükatakse innukalt tagasi, on Bitcoin konsensussüsteem, kus kõik osalejad peavad üldiselt nõustuma sisendandmete täpse kehtivuse või kehtetuse osas.  Mõnes mõttes on järjepidevus tähtsam kui "korrektsus".
@@ -2103,7 +2101,7 @@ Peamine järeldus sellest on, et piiripunktid peaksid olema enam-vähem *atomaar
 
 
 
-Kahjuks ei lõppenud BIP66 lugu sellega. Kui BIP66 aktiveeriti, osutus see üsna räpaseks, sest mõned kaevurid ei kontrollinud plokke, mida nad üritasid laiendada. Seda nimetatakse valideerimiseta Mining ehk SPV-Mining (nagu Simplified Payment Verification). Bitcoin sõlmedele saadeti hoiatussõnum koos lingiga [probleemi kirjeldavale veebilehele](https://Bitcoin.org/en/alert/2015-07-04-spv-Mining):
+Kahjuks ei lõppenud BIP66 lugu sellega. Kui BIP66 aktiveeriti, osutus see üsna räpaseks, sest mõned kaevurid ei kontrollinud plokke, mida nad üritasid laiendada. Seda nimetatakse valideerimiseta Mining ehk SPV-Mining (nagu Simplified Payment Verification). Bitcoin sõlmedele saadeti hoiatussõnum koos lingiga [probleemi kirjeldavale veebilehele](https://bitcoin.org/en/alert/2015-07-04-spv-mining):
 
 
 > 4. juuli 2015. aasta varahommikul saavutati 950/1000 (95%) künnis. Varsti pärast seda kaevandas väike Miner (osa uuendamata 5%) kehtetu ploki - see oli ootuspärane juhtum. Kahjuks selgus, et umbes pool võrgu Hash määrast oli Mining ilma täielikult valideerimata plokid (nn SPV Mining) ja ehitas selle kehtetu ploki peale uusi plokke.

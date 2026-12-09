@@ -293,7 +293,6 @@ Kasutage avalikku järjehoidjat nagu :
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ Joinstr genereerib praegu keskmiselt **2 kuni 5 osalejat**. Need arvud on väiks
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| Aspekt | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **Osalejad basseini kohta** | 50-100 | 5-10 | Muutuv (P2P) | **2-5** |
+| **Koordinaator** | Tsentraliseeritud (suletud 2024) | Tsentraliseeritud (aktiivne) | P2P maker/taker | **Puudub (Nostr)** |
+| **Tsensuuritakistus** | Nõrk | Keskmine | Väga kõrge | **Väga kõrge** |
+| **Koordinatsioonikulud** | Protsent | Sisengemaks | Maksutud tootjatele | **Puudub** |
+| **UTXO diskrimineerimine** | Jah (mustad nimekirjad) | Ei | Ei | **Ei** |
 
 💡 **Muud aktiivsed CoinJoin lahendused** :
 
@@ -649,7 +649,7 @@ Kasvava finantskontrolli taustal on detsentraliseeritud vahendid eraelu puutumat
 
 
 
-- [Joinstr ametlikul kodulehel](https://joinstr.xyz)
+- [Joinstr ametlikul kodulehel](https://docs.joinstr.xyz/)
 - [Kasutaja dokumentatsioon](https://docs.joinstr.xyz/users/using-joinstr)
 - [Tehniline dokumentatsioon](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [GitLabi lähtekood](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ Kasvava finantskontrolli taustal on detsentraliseeritud vahendid eraelu puutumat
 
 
 
-- [järjehoidja Faucet](https://signetfaucet.com) - Tasuta test Bitcoins
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - Faucet alternatiivne versioon
 - [Mempool.space](https://mempool.space) - Block explorer koos eraelu puutumatuse analüüsiga

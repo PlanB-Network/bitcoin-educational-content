@@ -293,7 +293,6 @@ Utiliza un marcador público como :
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ Joinstr genera actualmente pools de **2 a 5 participantes** de media. Estas cifr
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| Aspecto | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **Participantes por grupo** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
+| **Coordinador** | Centralizado (cerrado 2024) | Centralizado (activo) | P2P maker/taker | **Ninguno (Nostr)** |
+| **Resistencia a la censura** | Débil | Media | Muy alta | **Muy alta** |
+| **Cuotas de coordinación** | Porcentaje | Cuota de entrada | Pagado a los fabricantes | **Ninguno** |
+| **Discriminación UTXO** | Sí (listas negras) | No | No | **No** |
 
 💡 **Otras soluciones activas de CoinJoin** :
 
@@ -649,7 +649,7 @@ En un contexto de creciente escrutinio financiero, las herramientas descentraliz
 
 
 
-- [Sitio web oficial de Joinstr](https://joinstr.xyz)
+- [Sitio web oficial de Joinstr](https://docs.joinstr.xyz/)
 - [Documentación del usuario](https://docs.joinstr.xyz/users/using-joinstr)
 - [Documentación técnica](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [Código fuente de GitLab](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ En un contexto de creciente escrutinio financiero, las herramientas descentraliz
 
 
 
-- [Bookmark Faucet](https://signetfaucet.com) - Prueba gratis Bitcoins
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - Alternativa Faucet
 - [Mempool.space](https://mempool.space) - Block explorer con análisis de privacidad

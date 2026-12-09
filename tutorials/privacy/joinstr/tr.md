@@ -293,7 +293,6 @@ Gibi herkese açık bir yer imi kullanın:
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ Joinstr şu anda ortalama **2 ila 5 katılımcıdan** oluşan havuzlar oluşturm
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| Yönü | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **Havuz başına Katılımcılar** | 50-100 | 5-10 | Değişken (P2P) | **2-5** |
+| **Koordinatör** | Merkezi (2024 kapalı) | Merkezi (aktif) | P2P maker/taker | **Yok (Nostr)** |
+| **Sansüre Karşı Direnç** | Zayıf | Orta | Çok yüksek | **Çok yüksek** |
+| **Koordinasyon Ücretleri** | Yüzde | Giriş ücreti | Yapıcılara ödenen | **Yok** |
+| **UTXO Ayrımcılığı** | Evet (kara listeler) | Hayır | Hayır | **Hayır** |
 
 💡 **Diğer aktif CoinJoin çözümleri** :
 
@@ -649,7 +649,7 @@ Finansal incelemelerin arttığı bir ortamda, gizliliği korumaya yönelik merk
 
 
 
-- [Joinstr resmi web sitesi](https://joinstr.xyz)
+- [Joinstr resmi web sitesi](https://docs.joinstr.xyz/)
 - [Kullanıcı belgeleri](https://docs.joinstr.xyz/users/using-joinstr)
 - [Teknik dokümantasyon](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [GitLab kaynak kodu](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ Finansal incelemelerin arttığı bir ortamda, gizliliği korumaya yönelik merk
 
 
 
-- [Bookmark Faucet](https://signetfaucet.com) - Ücretsiz test Bitcoinleri
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - Faucet alternatifi
 - [Mempool.space](https://mempool.space) - Gizlilik analizi ile Block explorer

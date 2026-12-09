@@ -522,15 +522,16 @@ Da bi Orion ostao brz i privatan:
 
 
 
-| Critère | Orion | Safari | Chrome | Firefox | Brave |
+
+| Kriterijum | Orion | Safari | Chrome | Firefox | Brave |
 |---------|-------|--------|---------|----------|--------|
-| **Télémétrie** | Aucune | Minimale | Extensive | Modérée | Minimale |
-| **Bloqueur natif** | 99,9% efficace | Basique | Absent | Partiel | Complet |
-| **Extensions** | Chrome + Firefox | Limitées | Chrome uniquement | Firefox uniquement | Chrome uniquement |
-| **Performance Mac** | Excellente | Excellente | Bonne | Moyenne | Bonne |
-| **Consommation RAM** | Très faible | Faible | Élevée | Moyenne | Moyenne |
-| **Open Source** | Partiel | Partiel (WebKit) | Partiel | Complet | Complet |
-| **Plateformes** | Mac/iOS | Mac/iOS | Toutes | Toutes | Toutes |
+| **Telemetrija** | Nema | Minimalna | Obimna | Umerena | Minimalna |
+| **Ugrađeni blokator** | 99,9% efikasan | Osnovna | Nedostaje | Delimična | Potpuna |
+| **Proširenja** | Chrome + Firefox | Ograničena | Samo Chrome | Samo Firefox | Samo Chrome |
+| **Performanse Mac** | Odličan | Odličan | Dobar | Prosečan | Dobar |
+| **Potrošnja RAM** | Veoma niska | Niska | Visoka | Prosečna | Prosečna |
+| **Open Source** | Delimičan | Delimičan (WebKit) | Delimičan | Potpun | Potpun |
+| **Platforme** | Mac/iOS | Mac/iOS | Sve | Sve | Sve |
 
 **Versus Safari**: Orion nudi superiornu zaštitu sa svojim naprednim blokatorom i podrškom za ekstenzije, dok održava WebKit performanse.
 
@@ -642,8 +643,8 @@ Zapamtite: zaštita vaše privatnosti ne zavisi samo od vašeg pregledača. Komb
 
 
 - **Zvanična veb stranica**: [kagi.com/orion](https://kagi.com/orion/)
-- **Full FAQ**: [browser.kagi.com/faq](https://browser.kagi.com/faq)
-- **Zajednički forum**: [community.kagi.com](https://community.kagi.com)
+- **Full FAQ**: [browser.kagi.com/faq](https://help.kagi.com/orion/faq/faq.html)
+- **Zajednički forum**: [community.kagi.com](https://help.kagi.com/orion/support-and-community/)
 - **Praćenje grešaka**: [orionfeedback.org](https://orionfeedback.org)
 - **GitHub Orion**: [github.com/OrionBrowser](https://github.com/OrionBrowser) - Komponente otvorenog koda
 - **Blog Kagi**: [blog.kagi.com](https://blog.kagi.com) - Vesti i ažuriranja

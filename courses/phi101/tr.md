@@ -27,7 +27,7 @@ Antik Çağ'dan Aydınlanma'ya kadar, toplumlar hoşgörüyü ve ekonomik bağı
 :::video id=be186f5a-9867-4132-bf3e-2212db365a4b:::
 
 
-PHI201'e hoş geldiniz!
+PHI101'e hoş geldiniz!
 
 
 Bu ders sizi, özgürlüğü şekillendiren başlıca düşünce ekollerini analiz ederek özgürlüğün tarih boyunca geçirdiği evrimi keşfetmeye davet ediyor. Özgürlük kavramının yüzyıllar boyunca iktidara karşı ya da iktidarla işbirliği içinde nasıl evrildiğini Antik Çağ'dan çağdaş tartışmalara uzanan tarihsel bir yolculukla keşfedeceksiniz.
@@ -344,7 +344,7 @@ Bu analiz, artı değerin ve ekonomik hayatın işbirliğine dayalı ve dinamik 
 ### Sanayi Devrimi Sorgulanıyor
 
 
-Aslında Marksist analiz Sanayi Devrimi'nin tarihsel gerçekliğini çarpıtmaktadır. Ludwig von Mises bu konuya [_Human Action_](http://herve.dequengo.free.fr/Mises/AH/AHTDM.htm) adlı ekonomi incelemesinde (özellikle [Popular Interpretation of the Industrial Revolution](http://herve.dequengo.free.fr/Mises/AH/AH21.htm#inter2) başlıklı bölüme bakınız) ve [_Economic Policy: Thoughts for Today and Tomorrow_](http://herve.dequengo.free.fr/Mises/PE/PE_TDM.htm) başlığı altında yayınlanan bir dizi derste açıklık getirmiştir. (Ayrıca okumaya değer, The Anti-Capitalistic Mentality [burada](https://www.institutcoppet.org/wp-content/uploads/2011/05/La-Mentalit%C3%A9-anticapitaliste.pdf) ve [burada](http://herve.dequengo.free.fr/Mises/MAC/MAC_TDM.htm)).
+Aslında Marksist analiz Sanayi Devrimi'nin tarihsel gerçekliğini çarpıtmaktadır. Ludwig von Mises bu konuya [_Human Action_](http://herve.dequengo.free.fr/Mises/AH/AHTDM.htm) adlı ekonomi incelemesinde (özellikle [Popular Interpretation of the Industrial Revolution](http://herve.dequengo.free.fr/Mises/AH/AH21.htm#inter2) başlıklı bölüme bakınız) ve [_Economic Policy: Thoughts for Today and Tomorrow_](http://herve.dequengo.free.fr/Mises/PE/PE_TDM.htm) başlığı altında yayınlanan bir dizi derste açıklık getirmiştir. (Ayrıca okumaya değer, The Anti-Capitalistic Mentality [burada](https://editions.institutcoppet.org/EL/Mises-Mentalite.pdf) ve [burada](http://herve.dequengo.free.fr/Mises/MAC/MAC_TDM.htm)).
 
 ![image](assets/tr/014.webp)
 
@@ -1219,7 +1219,7 @@ Ekonomik yasaların sistematik olarak incelenmesi Yüksek Orta Çağ'da başlam�
 ![image](assets/tr/049.webp)
 
 
-Parasal analizinin merkezinde paranın "mutasyonları", yani sikkelerin metalik içeriğindeki ve değerindeki değişiklikler sorunu yatmaktadır. Bu değişiklikler zamanın başlangıcından beri meydana gelmiştir ve Antik Çağ ve Orta Çağ için iyi belgelenmiştir. Bunların en görünür etkisi, para biriminin satın alma gücünü değiştirmek, özellikle de azaltmaktır. Bu, Oresme'nin açıkça bir kötülük olarak kınadığı ilkel bir enflasyon biçimidir.
+Parasal analizinin merkezinde paranın "mutasyonları", yani sikkelerin metalik içeriğindeki ve değerindeki değişiklikler sorunu yatmaktadır. Bu değişiklikler zamanın başlangıcından beri meydana gelmiştir ve Antik Çağ ve Orta Çağ için iyi belgelenmiştir. Bunların en görünür etkisi, para biriminin satın alma gücünü değiştirmek, özellikle de azaltmaktır. Bu, Oresme'nin açıkça bir kötülük olarak kınadığı ilkel bir enflasyon [biçimidir](https://planb.academy/resources/glossary/inflation).
 
 
 Oresme hemen temel bir soruyu gündeme getiriyor: Enflasyon toplum için faydalı mıdır? Enflasyonun parayı mübadeleler için daha fazla ya da daha az kullanışlı hale getirmediğini savunarak olumsuz yanıt verir. Ekonomi, fiyat seviyesinden ve dolayısıyla nominal para Supply'ten bağımsız olarak iyi işleyebilir.
@@ -2289,7 +2289,7 @@ Hayek'e göre piyasa ekonomisinin geçmişteki istikrarsızlığı, piyasa mekan
 ![image](assets/tr/101.webp)
 
 
-Hayek, özel para birimlerinden oluşan serbest bir piyasanın daha fazla parasal istikrara yol açacağına inanıyordu. Yaklaşık 50 yıl sonra, Bitcoin gibi bir kripto para birimi, merkez bankalarının tekelci sistemine merkezi olmayan bir alternatif sunarak Hayek'in rekabetçi vizyonunu somutlaştırıyor. Bitcoin, 21 milyon birimlik sabit emisyon limiti ile enflasyona ve düzenleyicilerin keyfiliğine karşı bir koruma görevi görüyor.
+Hayek, özel para birimlerinden oluşan serbest bir piyasanın daha fazla parasal istikrara yol açacağına inanıyordu. Yaklaşık 50 yıl sonra, Bitcoin gibi bir [kripto para birimi](https://planb.academy/resources/glossary/cryptocurrency), merkez bankalarının tekelci sistemine merkezi olmayan bir alternatif sunarak Hayek'in rekabetçi vizyonunu somutlaştırıyor. Bitcoin, 21 milyon birimlik sabit emisyon limiti ile enflasyona ve düzenleyicilerin keyfiliğine karşı bir koruma görevi görüyor.
 
 
 

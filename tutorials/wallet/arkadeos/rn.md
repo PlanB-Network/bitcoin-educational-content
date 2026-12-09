@@ -101,7 +101,7 @@ Ushobora gushika kuri Arkade ukoresheje urubuga urwo ari rwo rwose rwo muri iki 
 
 
 
-- Sura urubuga rwemewe rw'iyi porogarama: **[amahera.arkade](https://amahera.arkade)**.
+- Sura urubuga rwemewe rw'iyi porogarama: **[amahera.arkade](https://arkade.money)**.
 
 
 
@@ -267,7 +267,7 @@ Suzuma ido n'ido ku mugaragaro wa "Gushira umukono ku giciro", hanyuma wemeze uk
 
 
 
-**Ibanga ry’isohoka rya on-chain**: Akarorero kari aha hepfo kerekana [Igikorwa c’isohoka ry’ubwato ku mempool.space] Turabona injiza igabanywa ku bisohoka 4 bitandukanye, nka CoinJoin. Ku muntu yihweza hanze, ntibishoboka kumenya umubare w’amahera ari uw’uwukoresha.
+**Ibanga ry’isohoka rya on-chain**: Akarorero kari aha hepfo kerekana [Igikorwa c’isohoka ry’ubwato ku mempool.space](https://mempool.space/fr/tx/153a70384d1c8a183c0e408e29b0a11820fd71a8bd5b4b00b12bc9b7f9decacb) Turabona injiza igabanywa ku bisohoka 4 bitandukanye, nka CoinJoin. Ku muntu yihweza hanze, ntibishoboka kumenya umubare w’amahera ari uw’uwukoresha.
 
 
 
@@ -372,14 +372,15 @@ Kugira ngo dutahure neza aho Arkade ihagaze, reka tuyigereranye n’izindi nzira
 
 
 
-| Critère | Arkade (Ark) | Lightning Network | Cashu (E-cash) |
+
+| Ibipimo | Arkade (Ark) | Lightning Network | Cashu (E-cash) |
 | :--- | :--- | :--- | :--- |
-| **Modèle** | UTXO partagé coordonné par serveur (ASP) | Réseau P2P de canaux de paiement | Jetons aveugles émis par une banque (Mint) |
-| **Custodie** | **Non-custodial** (vous avez les clés) | **Non-custodial** (vous avez les clés) | **Custodial** (le Mint a les fonds) |
-| **Confidentialité** | **Élevée** (CoinJoin natif, aveugle pour le public) | **Moyenne** (Routage en oignon, mais canaux visibles) | **Très Élevée** (Aveugle même pour le Mint) |
-| **Scalabilité** | Excellente (Batching massif on-chain) | Excellente (Transactions infinies off-chain) | Excellente (Simples signatures serveur) |
-| **Expérience** | Simple (proche d'un wallet on-chain) | Complexe (gestion de canaux, liquidité) | Très simple (comme du cash numérique) |
-| **Risque principal** | Disponibilité de l'ASP & Expiration | Gestion des canaux & Backups | Confiance dans le Mint (risque de vol) |
+| **Uburyo** | UTXO isangiwe ihagarariwe na seriveri (ASP) | Umuyoboro P2P w'inzira zo kwishura | Udutoke duhumye dusohorwa n'ibanki (Mint) |
+| **Ububiko** | **Ububiko bwawe** (ufise imfunguruzo) | **Ububiko bwawe** (ufise imfunguruzo) | **Ububiko bwa Mint** (Mint ifise amahera) |
+| **Ibanga** | **Riri hejuru** (CoinJoin karemano, amaso y'abantu ntabona) | **Riringaniye** (Inzira ya onion, ariko inzira ziragaragara) | **Riri hejuru cane** (Mint ubwayo ntibona) |
+| **Ukwaguka** | Vyiza cane (Gukusanya on-chain binini) | Vyiza cane (Iyandika ry'amahera ritagira urugero off-chain) | Vyiza cane (Igikono ca seriveri coroshe) |
+| **Ubukoreshi** | Vyoroheje (bimeze nk'agashakoshi on-chain) | Biragoye (gutubura inzira, amahera ahari) | Vyoroheje cane (nk'amahera y'intoke mu buhinga) |
+| **Ingorane nkuru** | Ukuhaba kwa ASP & Guhera | Gutubura inzira & Kubika | Kwizera Mint (ishobora kwiba) |
 
 **Arkade** ni co kintu ciza co gusenyera ku mugozi umwe: ukworoha n’ibanga rya Cashu, ariko n’ubusegaba (butagira ububiko) bwa Lightning.
 
@@ -472,7 +473,7 @@ Kugira ngo umenye vyinshi, raba ibitabu vyemewe:
 
 
 
-- Urubuga rwa Arkade**: [ibibanza vy'imikino.com]
-- Ivyanditswe**: [inyandiko.amashure.com](https://inyandiko.amashure.com)
-- Amasezerano ya Ark**: [amasezerano y'ubwato.org](https://amasezerano y'ubwato.org)
-- Kode y'inkomoko** : [Igikoresho ca GitHub]
+- Urubuga rwa Arkade**: [ibibanza vy'imikino.com](https://arkadeos.com)
+- Ivyanditswe**: [inyandiko.amashure.com](https://docs.arkadeos.com)
+- Amasezerano ya Ark**: [amasezerano y'ubwato.org](https://ark-protocol.org)
+- Kode y'inkomoko** : [Igikoresho ca GitHub](https://github.com/arkade-os)

@@ -522,15 +522,16 @@ OrionはChromeとFirefoxの拡張機能をネイティブサポートしてい�
 
 
 
-| Critère | Orion | Safari | Chrome | Firefox | Brave |
+
+| 基準 | Orion | Safari | Chrome | Firefox | Brave |
 |---------|-------|--------|---------|----------|--------|
-| **Télémétrie** | Aucune | Minimale | Extensive | Modérée | Minimale |
-| **Bloqueur natif** | 99,9% efficace | Basique | Absent | Partiel | Complet |
-| **Extensions** | Chrome + Firefox | Limitées | Chrome uniquement | Firefox uniquement | Chrome uniquement |
-| **Performance Mac** | Excellente | Excellente | Bonne | Moyenne | Bonne |
-| **Consommation RAM** | Très faible | Faible | Élevée | Moyenne | Moyenne |
-| **Open Source** | Partiel | Partiel (WebKit) | Partiel | Complet | Complet |
-| **Plateformes** | Mac/iOS | Mac/iOS | Toutes | Toutes | Toutes |
+| **テレメトリー** | なし | 最小 | 広範 | 中程度 | 最小 |
+| **ネイティブブロッカー** | 99.9% 効果的 | 基本的 | 欠落 | 部分的 | 完全 |
+| **拡張機能** | Chrome + Firefox | 制限付き | Chrome のみ | Firefox のみ | Chrome のみ |
+| **Mac パフォーマンス** | 優秀 | 優秀 | 良好 | 平均 | 良好 |
+| **RAM 消費** | 非常に低い | 低い | 高い | 平均 | 平均 |
+| **オープンソース** | 部分的 | 部分的 (WebKit) | 部分的 | 完全 | 完全 |
+| **プラットフォーム** | Mac/iOS | Mac/iOS | すべて | すべて | すべて |
 
 **対Safari**：Orionは、WebKitのパフォーマンスを維持しながら、高度なブロッカーと拡張機能のサポートにより、優れた保護を提供します。
 
@@ -642,8 +643,8 @@ MacやiPhoneで日常的に使う分には、アップルのエコシステム�
 
 
 - 公式サイト[kagi.com/orion](https://kagi.com/orion/)
-- 完全な **FAQ**：[browser.kagi.com/faq](https://browser.kagi.com/faq)
-- **コミュニティフォーラム**：[community.kagi.com](https://community.kagi.com)
+- 完全な **FAQ**：[browser.kagi.com/faq](https://help.kagi.com/orion/faq/faq.html)
+- **コミュニティフォーラム**：[community.kagi.com](https://help.kagi.com/orion/support-and-community/)
 - **バグ追跡**：[orionfeedback.org](https://orionfeedback.org)
 - **GitHub Orion**：[github.com/OrionBrowser](https://github.com/OrionBrowser) - オープンソースコンポーネント
 - ブログ**Kagi** ：[blog.kagi.com](https://blog.kagi.com) - ニュースと最新情報

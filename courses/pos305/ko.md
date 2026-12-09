@@ -24,6 +24,10 @@ Alekos와 Bas가 만들고 melontwist와 asi0가 각색한 이 과정은 개인�
 
 <chapterId>785ed2bc-94ae-4962-a26a-edf5742a3c72</chapterId>
 
+⚠️ **긴급 보안 경고(2026년 8월 7일):** BTCPay Server에 영향을 미치는 심각한 취약점이 현재 활발히 악용되고 있으며, 자금 손실로 이어질 수 있습니다. `Admin Dashboard > Server > Maintenance > Update`를 통해 즉시 인스턴스를 **version 2.4.2**로 업데이트한 뒤, 푸터에 `2.4.2`가 표시되는지 확인하십시오. 즉시 업데이트할 수 없다면 BTCPay Server를 종료하십시오. 업데이트 후에는 macaroons와 `macaroons.db`를 완전히 새로 발급하고, 다른 Lightning 백엔드의 인증 문자열도 모두 완전히 새로 발급해야 하며, BTCPay Server 내에서 핫 on-chain 지갑을 생성한 적이 있다면 해당 자금을 옮기고 지갑을 다시 생성하십시오. 통합 개발자는 NBXplorer도 version 2.6.10으로 업데이트해야 합니다. 출처: [BTCPay Server 2.4.2 릴리스 노트](https://github.com/btcpayserver/btcpayserver/releases/tag/v2.4.2).
+
+https://planb.academy/tutorials/business/point-of-sale/btcpay-server-update-7033a305-8404-4cba-8324-4c7eb679016b
+
 
 BTCPay 서버의 POS 305 과정에 오신 것을 환영합니다!
 
@@ -74,7 +78,7 @@ BTCPay 서버가 무엇이며 그 기원을 이해하는 것부터 시작하겠�
 오픈소스란 무엇이며, 이러한 프로젝트에는 어떤 것들이 포함되나요?
 
 
-FOSS는 무료 및 오픈 소스 소프트웨어의 약자입니다. 전자는 누구나 소프트웨어의 복사, 수정, 심지어 영리 목적의 배포까지 허용하는 용어를 말합니다. 후자는 소스 코드를 공개적으로 공유하여 대중이 기여하고 개선하도록 장려하는 것을 말합니다.
+[FOSS](https://planb.academy/resources/glossary/foss)는 무료 및 오픈 소스 소프트웨어의 약자입니다. 전자는 누구나 소프트웨어의 복사, 수정, 심지어 영리 목적의 배포까지 허용하는 용어를 말합니다. 후자는 소스 코드를 공개적으로 공유하여 대중이 기여하고 개선하도록 장려하는 것을 말합니다.
 
 이는 이미 사용하고 있는 소프트웨어에 기여하고 가치를 창출하는 데 열정적인 숙련된 사용자를 끌어들여 궁극적으로 독점 소프트웨어보다 더 성공적으로 채택될 수 있음을 증명합니다. 이는 "정보는 자유로워야 한다"는 Bitcoin의 정신과도 일치합니다 열정적인 사람들이 모여 커뮤니티를 형성하고 더 재미있게 일할 수 있습니다. Bitcoin과 마찬가지로 FOSS도 필연적입니다.
 
@@ -128,7 +132,7 @@ BTCPay 서버 과정을 통해 수강생은 Bitcoin의 기술적, 비기술적 �
 :::video id=c20b6df7-0c3a-4785-94b9-42ef59093acc:::
 
 
-이 연습에는 최소 9명의 참가자가 필요합니다. 이 연습은 Bitcoin의 작동 방식을 물리적으로 이해하는 것을 목표로 합니다. 네트워크에서 각 역할을 수행함으로써 상호 작용적이고 재미있는 방식으로 학습할 수 있습니다. 이 연습에는 Lightning Network이 포함되지 않습니다.
+이 연습에는 최소 9명의 참가자가 필요합니다. 이 연습은 Bitcoin의 작동 방식을 물리적으로 이해하는 것을 목표로 합니다. 네트워크에서 각 역할을 수행함으로써 상호 작용적이고 재미있는 방식으로 학습할 수 있습니다. 이 연습에는 [Lightning Network](https://planb.academy/resources/glossary/lightning-network)이 포함되지 않습니다.
 
 
 ### 예시: 9명/11명 필요
@@ -140,7 +144,7 @@ BTCPay 서버 과정을 통해 수강생은 Bitcoin의 기술적, 비기술적 �
 
 - 1 고객
 - 1 판매자
-- 7~9 Bitcoin 노드
+- 7~9 Bitcoin [노드](https://planb.academy/resources/glossary/node)
 
 
 **설정 방법은 다음과 같습니다**
@@ -192,7 +196,7 @@ BTCPay 서버 과정을 통해 수강생은 Bitcoin의 기술적, 비기술적 �
   - 거래가 올바르게 서명되었습니다(고객이 "잠금 해제")
   - 그렇지 않은 경우 트랜잭션은 네트워크를 통해 전파되지 않으며, 전파되는 경우 트랜잭션이 전파되어 대기 상태로 유지됩니다.
   - 판매자는 거래가 보류 중이며 대기 중인지 확인할 수 있습니다.
-- 한 대의 컴퓨터가 '무작위로' 선택되어 제안된 거래를 포함하는 '블록'을 브로드캐스트하여 거래를 완료할 것을 제안하고, 이를 승인하면 BTC 보상을 받게 됩니다.
+- 한 대의 컴퓨터가 '무작위로' 선택되어 제안된 거래를 포함하는 '[블록](https://planb.academy/resources/glossary/block)'을 브로드캐스트하여 거래를 완료할 것을 제안하고, 이를 승인하면 BTC 보상을 받게 됩니다.
   - 선택 사항/고급 - 컴퓨터를 무작위로 선택하는 대신 미리 정해진 결과가 나올 때까지 컴퓨터가 주사위를 굴리게 하여 Mining을 시뮬레이션합니다(예: 6을 두 번 굴린 첫 번째 컴퓨터가 선택됨)
   - 또한 두 대의 컴퓨터가 거의 동시에 승리하여 체인 분할이 발생하는 상황을 연출할 수도 있습니다.
   - 컴퓨터는 유효성을 확인하고, 규칙이 충족되면 원장에 기록을 업데이트/추가하며, 트랜잭션 블록을 피어에게 브로드캐스트합니다.
@@ -235,14 +239,14 @@ BTCPay 서버 과정을 통해 수강생은 Bitcoin의 기술적, 비기술적 �
 
 - 노드
 - Mempool
-- 난이도 목표
+- [난이도](https://planb.academy/resources/glossary/difficulty) 목표
 - 블록
 
 
 **그룹으로 몇 가지 추가 용어의 의미에 대해 토론하세요**
 
 
-Blockchain, 트랜잭션, 이중 지출, 비잔틴 장군의 문제, Mining, Proof of Work(작업 증명), Hash 함수, Block reward, Blockchain, 최장 체인, 51% 공격, 출력, 출력 잠금, 변경, 사토시, 공개/개인 키, Address, 공개 키 암호화, 디지털 서명, Wallet
+Blockchain, 트랜잭션, 이중 지출, 비잔틴 장군의 문제, Mining, Proof of Work(작업 증명), Hash 함수, Block reward, Blockchain, 최장 체인, 51% 공격, 출력, 출력 잠금, 변경, [사토시](https://planb.academy/resources/glossary/satoshi-sat), 공개/개인 키, Address, [공개 키](https://planb.academy/resources/glossary/public-key) 암호화, [디지털 서명](https://planb.academy/resources/glossary/digital-signature), Wallet
 
 
 # BTCPay 서버 소개
@@ -263,7 +267,7 @@ Blockchain, 트랜잭션, 이중 지출, 비잔틴 장군의 문제, Mining, Pro
 이 강의 블록의 목적은 BTCPay 서버 소프트웨어에 대한 전반적인 이해를 돕는 것입니다. 공유 환경에서는 강사의 데모를 따르고 BTCPay 서버 교재를 참조하여 강사와 함께 따라하는 것이 좋습니다. 여러 가지 방법을 통해 Wallet을 만드는 방법을 배우게 됩니다. 예시에는 Hot Wallet 설정과 BTCPay 서버 볼트를 통해 연결된 하드웨어 지갑이 포함됩니다. 이러한 목표는 데모 환경에서 이루어지며, 코스 강사가 표시하고 액세스 권한을 부여합니다.
 
 
-이 과정을 직접 따라하는 경우 데모용 타사 호스트 목록은 https://directory.btcpayserver.org/filter/hosts 에서 확인할 수 있습니다. 이러한 타사 옵션을 프로덕션 환경으로 사용하지 않는 것이 좋지만, Bitcoin 및 BTCPay 서버의 사용을 소개하는 데는 적합한 목적이 있습니다.
+이 과정을 직접 따라하는 경우 데모용 타사 호스트 목록은 https://docs.btcpayserver.org/Deployment/ThirdPartyHosting/ 에서 확인할 수 있습니다. 이러한 타사 옵션을 프로덕션 환경으로 사용하지 않는 것이 좋지만, Bitcoin 및 BTCPay 서버의 사용을 소개하는 데는 적합한 목적이 있습니다.
 
 
 BTCPay 서버 락스타 교육생은 Bitcoin 노드를 설정한 경험이 있을 수 있습니다. 이 과정은 BTCPay 서버 소프트웨어 스택에 맞게 특별히 맞춤화되어 있습니다.
@@ -618,7 +622,7 @@ Address은 "해싱 알고리즘"을 통해 공개 키에서 파생됩니다 그�
 
 
 
-- 그러나 HD 지갑은 다른 구조를 사용합니다. xpub...`, `ypub...` 또는 `zpub...`를 확장 공개 키 또는 xpub라고 합니다. 이러한 키는 HD Wallet의 일부로 많은 공개키를 파생하는 데 사용됩니다. Xpub에는 전체 기록, 즉 과거 및 미래의 거래 기록이 보관되므로 신뢰할 수 없는 당사자와 절대 공유하지 마세요.
+- 그러나 HD 지갑은 다른 구조를 사용합니다. [xpub](https://planb.academy/resources/glossary/xpub)...`, `ypub...` 또는 `zpub...`를 확장 공개 키 또는 xpub라고 합니다. 이러한 키는 HD Wallet의 일부로 많은 공개키를 파생하는 데 사용됩니다. Xpub에는 전체 기록, 즉 과거 및 미래의 거래 기록이 보관되므로 신뢰할 수 없는 당사자와 절대 공유하지 마세요.
 
 
 ### 기술 요약
@@ -649,7 +653,7 @@ Address은 "해싱 알고리즘"을 통해 공개 키에서 파생됩니다 그�
 seed 문구를 생성한 후 생성된 12~24개의 단어 목록은 Wallet에 대한 액세스를 복구하는 유일한 방법이기 때문에 적절한 백업과 보안이 필요합니다. HD 지갑의 구조와 단일 seed을 사용하여 결정론적으로 주소를 생성하는 방식은 생성된 모든 주소가 seed 또는 복구 문구를 나타내는 이 하나의 Mnemonic 단어 목록을 사용하여 백업된다는 것을 의미합니다.
 
 
-복구 문구를 안전하게 보관하세요. 특히 악의적인 의도를 가진 누군가가 액세스하면 자금을 이동할 수 있습니다. seed를 안전하게 보관하는 동시에 서로가 서로를 보호해야 한다는 점을 기억하세요. Bitcoin 개인 키를 저장하는 방법에는 보안, 개인정보 보호, 편의성 및 물리적 저장소 측면에서 각각 장단점이 있는 여러 가지 방법이 있습니다. 개인키의 중요성 때문에 Bitcoin 사용자는 은행과 같은 '보관' 서비스를 이용하기보다는 '자체 보관'에 개인키를 저장하고 안전하게 보관하는 경향이 있습니다. 사용자에 따라 Cold 스토리지 솔루션 또는 Hot Wallet를 사용해야 합니다.
+복구 문구를 안전하게 보관하세요. 특히 악의적인 의도를 가진 누군가가 액세스하면 자금을 이동할 수 있습니다. seed를 안전하게 보관하는 동시에 서로가 서로를 보호해야 한다는 점을 기억하세요. Bitcoin [개인 키](https://planb.academy/resources/glossary/private-key)를 저장하는 방법에는 보안, 개인정보 보호, 편의성 및 물리적 저장소 측면에서 각각 장단점이 있는 여러 가지 방법이 있습니다. 개인키의 중요성 때문에 Bitcoin 사용자는 은행과 같은 '보관' 서비스를 이용하기보다는 '자체 보관'에 개인키를 저장하고 안전하게 보관하는 경향이 있습니다. 사용자에 따라 Cold 스토리지 솔루션 또는 Hot Wallet를 사용해야 합니다.
 
 
 ### Bitcoin 키의 Hot 및 Cold 보관
@@ -670,7 +674,7 @@ Hot 지갑은 모바일, 웹 또는 데스크톱 소프트웨어를 통해 Bitco
 개인은 개인 키를 인터넷으로부터 분리하여 잠재적인 온라인 위협으로부터 보호할 수 있기 때문에 Bitcoin을 Cold Wallet로 옮깁니다. 인터넷 연결을 제거하면 멀웨어, 스파이웨어 및 SIM 스왑의 위험이 줄어듭니다. Bitcoin 개인 키 분실을 방지하기 위한 적절한 예방 조치를 취한다면 Cold 스토리지가 보안 및 자율성 측면에서 Hot 스토리지보다 우수하다고 여겨집니다. Cold 스토리지는 Wallet 설정의 복잡성으로 인해 자주 사용하지 않는 대량의 Bitcoin에 가장 적합합니다.
 
 
-종이 지갑부터 브레인 지갑, 하드웨어 지갑, 또는 처음부터 Wallet 파일에 이르기까지 Cold 스토리지에 Bitcoin 키를 저장하는 다양한 방법이 있습니다. 대부분의 지갑은 BIP 39에서 generate까지 seed 문구를 사용합니다. 그러나 Bitcoin core 소프트웨어 내에서는 아직 그 사용에 대한 합의가 이루어지지 않았습니다. Bitcoin core 소프트웨어는 여전히 Wallet.dat 파일을 generate으로 변환하며, 안전한 오프라인 위치에 저장해야 합니다.
+종이 지갑부터 브레인 지갑, 하드웨어 지갑, 또는 처음부터 Wallet 파일에 이르기까지 Cold 스토리지에 Bitcoin 키를 저장하는 다양한 방법이 있습니다. 대부분의 지갑은 [BIP](https://planb.academy/resources/glossary/bip) 39에서 generate까지 seed 문구를 사용합니다. 그러나 Bitcoin core 소프트웨어 내에서는 아직 그 사용에 대한 합의가 이루어지지 않았습니다. Bitcoin core 소프트웨어는 여전히 Wallet.dat 파일을 generate으로 변환하며, 안전한 오프라인 위치에 저장해야 합니다.
 
 
 ### 기술 요약
@@ -717,7 +721,7 @@ BTCPay 서버는 다음과 같은 표준 Wallet 기능으로 구성됩니다:
 - 재검색
 - 풀 결제
 - 지급금
-- PSBT
+- [PSBT](https://planb.academy/resources/glossary/psbt)
 - 일반 설정
 
 
@@ -727,14 +731,15 @@ BTCPay 서버는 다음과 같은 표준 Wallet 기능으로 구성됩니다:
 관리자는 트랜잭션 보기에서 이 특정 스토어에 연결된 On-Chain Wallet의 수신 및 발신 트랜잭션을 확인할 수 있습니다. 각 거래에는 수신 금액과 발신 금액이 구분되어 있습니다. 수신된 트랜잭션은 Green, 발신 트랜잭션은 빨간색으로 표시됩니다. BTCPay 서버 거래 보기에서 관리자는 일련의 표준 레이블도 볼 수 있습니다.
 
 
-| Transaction Type | Description                                          |
-| ---------------- | ---------------------------------------------------- |
-| App              | Payment was received through an app-created invoice  |
-| invoice          | Payment was received through an invoice              |
-| payjoin          | Not paid, invoice timer still has not expired        |
-| payjoin-exposed  | UTXO was exposed through an invoice payjoin proposal |
-| payment-request  | Payment was received through a payment request       |
-| payout           | Payment was sent through a payout or refund          |
+
+| 거래 유형 | 설명                                               |
+| --------- | -------------------------------------------------- |
+| 앱        | 앱에서 생성된 인보이스를 통해 결제가 수신되었습니다 |
+| 인보이스  | 인보이스를 통해 결제가 수신되었습니다              |
+| [Payjoin](https://planb.academy/resources/glossary/payjoin)   | 미결제, 인보이스 타이머가 아직 만료되지 않았습니다 |
+| Payjoin-노출 | 인보이스 Payjoin 제안을 통해 [UTXO](https://planb.academy/resources/glossary/utxo)가 노출되었습니다 |
+| 결제 요청 | 결제 요청을 통해 결제가 수신되었습니다            |
+| 지급      | 지급 또는 환불을 통해 결제가 전송되었습니다        |
 
 ### 보내는 방법
 
@@ -809,7 +814,7 @@ Replace-by-fee(RBF)은 이전에 브로드캐스트된 트랜잭션(아직 확�
 Coin 선택은 트랜잭션을 생성할 때 사용할 코인을 선택할 수 있는 고급 개인정보 보호 강화 기능입니다. 예를 들어, 컨조인 믹스에서 새로 생성된 코인으로 결제할 수 있습니다.
 
 
-Coin 선택은 기본적으로 Wallet 라벨 기능과 함께 작동합니다. 이를 통해 들어오는 자금에 라벨을 지정하여 UTXO을 보다 원활하게 관리하고 지출할 수 있습니다.
+Coin 선택은 기본적으로 Wallet [라벨](https://planb.academy/resources/glossary/label) 기능과 함께 작동합니다. 이를 통해 들어오는 자금에 라벨을 지정하여 UTXO을 보다 원활하게 관리하고 지출할 수 있습니다.
 
 
 BTCPay 서버는 라벨 관리를 위해 BIP-329를 지원합니다. BIP-329를 지원하고 레이블을 설정한 Wallet에서 이전하는 경우 BTCPay 서버가 자동으로 인식하여 가져옵니다. 서버를 마이그레이션할 때 이 정보를 내보내고 새 환경으로 가져올 수도 있습니다.
@@ -1805,28 +1810,30 @@ BTCPay 서버는 데이터를 수집하지 않으므로 스토어 소유자는 �
 BTCPay 서버를 사용하면 코드에서 양식을 작성할 수도 있습니다. 특히 JSON을 지원합니다. 스토어 소유자는 편집기를 보는 대신 편집기 바로 옆에 있는 코드 버튼을 클릭하고 양식의 코드로 들어갈 수 있습니다. 필드 정의에서는 다음 필드만 설정할 수 있으며, 필드 값은 Invoice의 메타데이터에 저장됩니다:
 
 
-| Field                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+
+| 필드 | 설명 |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| .fields.constant      | If true, the .value must be set in the form definition, and the user will not be able to change the field's value. ( example: the form definition's version)                                                                                                                                                                                                                                                                                                       |
-| .fields.type          | The HTML input type text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel                                                                                                                                                                                                                                                                                                |
-| .fields.options       | If .fields.type is select, the list of selectable values                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.options.text  | The text displayed for this option                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| .fields.options.value | The value of the field if this option is selected                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| .fields.type=fieldset | Create a HTML fieldset around the children .fields.fields (see below)                                                                                                                                                                                                                                                                                                                                                                                              |
-| .fields.name          | The JSON property name of the field as it will appear in the invoice's metadata                                                                                                                                                                                                                                                                                                                                                                                    |
-| .fields.value         | The default value of the field                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| .fields.required      | if true, the field will be required                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| .fields.label         | The label of the field                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| .fields.helpText      | Additional text to provide an explanation for the field.                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.fields        | You can organize your fields in a hierarchy, allowing child fields to be nested within the invoice’s metadata. This structure can help you better organize and manage the collected information, making it easier to access and interpret. For example, if you have a form that collects customer information, you can group the fields under a parent field called customer. Within this parent field, you might have child fields like name, Email, and address. |
+| .fields.constant | true인 경우, .value는 양식 정의에서 설정되어야 하며 사용자는 필드 값을 변경할 수 없습니다. (예: 양식 정의의 버전) |
+| .fields.type | HTML 입력 유형: text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel |
+| .fields.options | .fields.type이 select인 경우, 선택 가능한 값 목록 |
+| .fields.options.text | 이 옵션에 대해 표시되는 텍스트 |
+| .fields.options.value | 이 옵션이 선택되었을 때의 필드 값 |
+| .fields.type=fieldset | 하위 .fields.fields 주위에 HTML fieldset을 생성합니다 (아래 참조) |
+| .fields.name | 송장 메타데이터에 표시될 필드의 JSON 속성 이름 |
+| .fields.value | 필드의 기본값 |
+| .fields.required | true인 경우, 필드가 필수 항목이 됩니다 |
+| .fields.label | 필드의 라벨 |
+| .fields.helpText | 필드에 대한 설명을 제공하는 추가 텍스트. |
+| .fields.fields | 필드를 계층 구조로 구성하여 하위 필드를 송장 메타데이터 내에 중첩할 수 있습니다. 이 구조는 수집된 정보를 더 잘 정리하고 관리하는 데 도움이 되어 접근과 해석을 용이하게 합니다. 예를 들어, 고객 정보를 수집하는 양식이 있는 경우 customer라는 상위 필드 아래에 필드들을 그룹화할 수 있습니다. 이 상위 필드 내에 name, Email, address와 같은 하위 필드를 둘 수 있습니다. |
 
 필드 이름은 Invoice의 메타데이터에 사용자가 제공한 값을 저장하는 JSON 속성 이름을 나타냅니다. 일부 잘 알려진 이름을 해석하고 수정하여 Invoice의 설정을 조정할 수 있습니다.
 
 
-| Field name       | Description            |
+
+| 필드 이름         | 설명                  |
 | ---------------- | ---------------------- |
-| invoice_amount   | The invoice's amount   |
-| invoice_currency | The invoice's currency |
+| invoice_amount   | 청구서 금액           |
+| invoice_currency | 청구서 통화           |
 
 양식의 URL에 "?your_field=value"와 같은 쿼리 문자열을 추가하여 Invoice의 필드를 자동으로 미리 채울 수 있습니다.
 
@@ -2276,7 +2283,8 @@ docker logs --tail 100 generated_btcpayserver_1
 ```
 
 
-| Logs for     | Container Name                    |
+
+| 로그           | 컨테이너 이름                      |
 | ------------ | --------------------------------- |
 | BTCPayServer | generated_btcpayserver_1          |
 | NBXplorer    | generated_nbxplorer_1             |
@@ -2372,10 +2380,10 @@ bitcoin-lightning-cli.sh getlog
 #### Bitcoin 노드 로그
 
 
-bitcoind 컨테이너의 [로그 보기](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) 외에도 [bitcoin-cli 명령어](https://developer.Bitcoin.org/reference/RPC/index.html) 중 하나를 사용할 수도 있습니다
+bitcoind 컨테이너의 [로그 보기](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) 외에도 [bitcoin-cli 명령어](https://developer.bitcoin.org/reference/rpc/index.html) 중 하나를 사용할 수도 있습니다
 
 
-(새 창에서 열기)](https://developer.Bitcoin.org/reference/RPC/index.html)를 클릭해 Bitcoin 노드에서 정보를 얻으세요. BTCPay에는 Bitcoin 노드와 쉽게 통신할 수 있는 스크립트가 포함되어 있습니다.
+(새 창에서 열기)](https://developer.bitcoin.org/reference/rpc/index.html)를 클릭해 Bitcoin 노드에서 정보를 얻으세요. BTCPay에는 Bitcoin 노드와 쉽게 통신할 수 있는 스크립트가 포함되어 있습니다.
 
 
 Btcpayserver-docker 폴더에서 노드를 사용하여 Blockchain 정보를 가져옵니다:
@@ -2467,21 +2475,22 @@ BTCPay 서버의 핵심은 Bitcoin Invoice 관리 시스템으로 작동하는 �
 아래 표에는 BTCPay의 표준 Invoice 상태와 함께 권장되는 일반적인 조치가 나열되어 있으며 설명되어 있습니다. 조치는 권장 사항일 뿐입니다. 사용 사례와 비즈니스에 가장 적합한 조치를 정의하는 것은 사용자의 몫입니다.
 
 
-| Invoice Status             | Description                                                                                                                             | Action                                                                                                                      |
+
+| 송장 상태 | 설명 | 조치 |
 | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| New                        | Not paid, invoice timer still has not expired                                                                                           | None                                                                                                                        |
-| New (paidPartial)          | Paid, not in full, invoice timer still has not expired                                                                                  | None                                                                                                                        |
-| Expired                    | Not paid, invoice timer expired                                                                                                         | None                                                                                                                        |
-| Expired (paidPartial) \*\* | Paid, not in full amount, and expired                                                                                                   | Contact buyer to arrange a refund or ask for them to pay their due. Optionally mark the invoice as settled or invalid           |
-| Expired (paidLate)         | Paid, in full amount, after the invoice timer has expired                                                                               | Contact buyer to arrange a refund or process order if late confirmations are acceptable.                                    |
-| Settled (paidOver)         | Paid more than the invoice amount, settled, received sufficient amount of confirmations                                                 | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing                 | Paid in full, but has not received sufficient amount of confirmations specified in the store settings                                   | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing (paidOver)      | Paid more than the invoice amount, not received sufficient amount of confirmations                                                      | Wait to be settled, then contact the  buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you |
-| Settled                    | Paid, in full, received sufficient amount of confirmations in store                                                                     | Fulfil the order                                                                                                            |
-| Settled (marked)           | Status was manually changed to settled from a processing or invalid status                                                             | Store admin has marked the payment as settled                                                                               |
-| Invalid\*                  | Paid, but failed to receive sufficient amount of confirmations within the time specified in store settings                              | Check the transaction on a blockchain explorer, if it received sufficient confirmations, mark as settled                    |
-| Invalid (marked)           | Status was manually changed to invalid from a settled or expired status                                                                 | Store admin has marked the payment as invalid                                                                               |
-| Invalid (paidOver)         | Paid more than the invoice amount, but failed to receive sufficient amount of confirmations within the time specified in store settings | Check the transaction on a blockchain explorer, if it received sufficient confirmations, mark as settled                    |
+| New | 결제되지 않음, 송장 타이머가 아직 만료되지 않음 | 없음 |
+| New (paidPartial) | 일부 결제됨, 송장 타이머가 아직 만료되지 않음 | 없음 |
+| Expired | 결제되지 않음, 송장 타이머 만료됨 | 없음 |
+| Expired (paidPartial) ** | 일부 결제되었으나 만료됨 | 구매자에게 연락하여 환불을 진행하거나 미납금 결제를 요청하세요. 선택적으로 송장을 settled 또는 invalid로 표시할 수 있습니다 |
+| Expired (paidLate) | 송장 타이머 만료 후 전액 결제됨 | 환불을 위해 구매자에게 연락하거나, 늦은 승인이 허용되는 경우 주문을 처리하세요. |
+| Settled (paidOver) | 송장 금액보다 많이 결제됨, 정산됨, 충분한 승인 횟수 수신됨 | 초과 금액 환불을 위해 구매자에게 연락하거나, 선택적으로 구매자의 연락을 기다리세요 |
+| Processing | 전액 결제되었으나, 상점 설정에 지정된 충분한 승인 횟수를 수신하지 못함 | 초과 금액 환불을 위해 구매자에게 연락하거나, 선택적으로 구매자의 연락을 기다리세요 |
+| Processing (paidOver) | 송장 금액보다 많이 결제되었으나, 충분한 승인 횟수를 수신하지 못함 | 정산될 때까지 기다린 후, 초과 금액 환불을 위해 연락하거나 구매자의 연락을 기다리세요 |
+| Settled | 전액 결제됨, 상점에서 충분한 승인 횟수 수신됨 | 주문 이행 |
+| Settled (marked) | 상태가 processing 또는 invalid에서 수동으로 settled로 변경됨 | 상점 관리자가 결제를 settled로 표시함 |
+| Invalid* | 결제되었으나 상점 설정에 지정된 시간 내에 충분한 승인을 받지 못함 | 블록체인 탐색기에서 트랜잭션을 확인하고, 승인이 충분하면 settled로 표시하세요 |
+| Invalid (marked) | 상태가 settled 또는 expired에서 수동으로 invalid로 변경됨 | 상점 관리자가 결제를 invalid로 표시함 |
+| Invalid (paidOver) | 송장 금액보다 많이 결제되었으나 상점 설정 시간 내에 충분한 승인을 받지 못함 | 블록체인 탐색기에서 트랜잭션을 확인하고, 승인이 충분하면 settled로 표시하세요 |
 
 #### Invoice 세부 정보
 

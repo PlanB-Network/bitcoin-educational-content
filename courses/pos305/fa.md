@@ -24,6 +24,10 @@ objectives:
 
 <chapterId>785ed2bc-94ae-4962-a26a-edf5742a3c72</chapterId>
 
+⚠️ **هشدار امنیتی حیاتی (۷ اوت ۲۰۲۶):** یک آسیب‌پذیری حیاتی در BTCPay Server هم‌اکنون به‌طور فعال مورد سوءاستفاده قرار می‌گیرد و می‌تواند به از دست رفتن وجوه منجر شود. بی‌درنگ نمونه (instance) خود را از مسیر `Admin Dashboard > Server > Maintenance > Update` به **version 2.4.2** به‌روزرسانی کنید و سپس بررسی کنید که در پاورقی صفحه `2.4.2` نمایش داده شود. اگر امکان به‌روزرسانی فوری ندارید، BTCPay Server خود را خاموش کنید. پس از به‌روزرسانی، باید macaroons و `macaroons.db` خود را نیز به‌طور کامل بازسازی کنید، رشته‌های احراز هویت هر بک‌اند Lightning دیگری را کاملاً از نو بسازید، و اگر یک کیف‌پول داغ on-chain درون BTCPay Server ایجاد کرده‌اید، آن وجوه را منتقل کرده و کیف‌پول را از نو بسازید. یکپارچه‌سازان (Integrators) باید NBXplorer را نیز به version 2.6.10 به‌روزرسانی کنند. منبع: [یادداشت‌های انتشار BTCPay Server 2.4.2](https://github.com/btcpayserver/btcpayserver/releases/tag/v2.4.2).
+
+https://planb.academy/tutorials/business/point-of-sale/btcpay-server-update-7033a305-8404-4cba-8324-4c7eb679016b
+
 
 به دوره POS 305 در مورد BTCPay Server خوش آمدید!
 
@@ -74,7 +78,7 @@ objectives:
 منبع باز به چه معناست و چه چیزهایی در یک پروژه منبع باز دخیل هستند؟
 
 
-FOSS مخفف نرم‌افزار آزاد و متن‌باز است. مورد اول به شرایطی اشاره دارد که به هر کسی اجازه می‌دهد نسخه‌های نرم‌افزار را کپی، تغییر و حتی توزیع کند (حتی برای کسب سود). مورد دوم به اشتراک‌گذاری آزادانه کد منبع اشاره دارد و عموم را تشویق به مشارکت و بهبود آن می‌کند.
+[FOSS](https://planb.academy/resources/glossary/foss) مخفف نرم‌افزار آزاد و متن‌باز است. مورد اول به شرایطی اشاره دارد که به هر کسی اجازه می‌دهد نسخه‌های نرم‌افزار را کپی، تغییر و حتی توزیع کند (حتی برای کسب سود). مورد دوم به اشتراک‌گذاری آزادانه کد منبع اشاره دارد و عموم را تشویق به مشارکت و بهبود آن می‌کند.
 
 این کاربران با تجربه‌ای را جذب می‌کند که مشتاق به مشارکت در نرم‌افزاری هستند که از قبل استفاده می‌کنند و از آن ارزش می‌گیرند، و در طول زمان ثابت می‌کند که در پذیرش نسبت به نرم‌افزار مالکیتی برتری دارد. این با اصول Bitcoin که می‌گوید "اطلاعات می‌خواهند آزاد باشند" سازگار است. این افراد پرشوری را گرد هم می‌آورد که یک جامعه را تشکیل می‌دهند و به سادگی سرگرم‌کننده‌تر است. مانند Bitcoin، FOSS اجتناب‌ناپذیر است.
 
@@ -128,7 +132,7 @@ FOSS مخفف نرم‌افزار آزاد و متن‌باز است. مورد �
 :::video id=c20b6df7-0c3a-4785-94b9-42ef59093acc:::
 
 
-این تمرین نیاز به حداقل نه نفر برای شرکت دارد. این تمرین قصد دارد به صورت فیزیکی ایده‌ای از نحوه کار Bitcoin ارائه دهد. با بازی کردن هر نقش در شبکه، شما به صورت تعاملی و سرگرم‌کننده‌ای یاد خواهید گرفت. این تمرین شامل Lightning Network نمی‌شود.
+این تمرین نیاز به حداقل نه نفر برای شرکت دارد. این تمرین قصد دارد به صورت فیزیکی ایده‌ای از نحوه کار Bitcoin ارائه دهد. با بازی کردن هر نقش در شبکه، شما به صورت تعاملی و سرگرم‌کننده‌ای یاد خواهید گرفت. این تمرین شامل [Lightning Network](https://planb.academy/resources/glossary/lightning-network) نمی‌شود.
 
 
 ### مثال؛ نیاز به ۹ / ۱۱ نفر دارد
@@ -140,7 +144,7 @@ FOSS مخفف نرم‌افزار آزاد و متن‌باز است. مورد �
 
 - 1 مشتری
 - ۱ تاجر
-- ۷ تا ۹ گره Bitcoin
+- ۷ تا ۹ [گره](https://planb.academy/resources/glossary/node) Bitcoin
 
 
 **راه‌اندازی به شرح زیر است:**
@@ -234,15 +238,15 @@ FOSS مخفف نرم‌افزار آزاد و متن‌باز است. مورد �
 
 
 - گره
-- Mempool
-- هدف سختی
+- [Mempool](https://planb.academy/resources/glossary/mempool)
+- هدف [سختی](https://planb.academy/resources/glossary/difficulty)
 - بلوک
 
 
 **معنی برخی اصطلاحات اضافی را به صورت گروهی بحث کنید:**
 
 
-Blockchain، تراکنش، خرج کردن دوگانه، مسئله ژنرال‌های بیزانسی، Mining، Proof of Work (PoW)، تابع Hash، Block reward، Blockchain، طولانی‌ترین زنجیره، حمله 51٪، خروجی، قفل خروجی، تغییر، ساتوشی‌ها، کلید عمومی/خصوصی، Address، رمزنگاری کلید عمومی، امضای دیجیتال، Wallet
+Blockchain، تراکنش، خرج کردن دوگانه، مسئله ژنرال‌های بیزانسی، Mining، Proof of Work (PoW)، تابع Hash، Block reward، Blockchain، طولانی‌ترین زنجیره، حمله 51٪، خروجی، قفل خروجی، تغییر، [ساتوشی](https://planb.academy/resources/glossary/satoshi-sat)‌ها، [کلید عمومی](https://planb.academy/resources/glossary/public-key)/خصوصی، Address، [رمزنگاری](https://planb.academy/resources/glossary/cryptography) کلید عمومی، [امضای دیجیتال](https://planb.academy/resources/glossary/digital-signature)، Wallet
 
 
 # معرفی سرور BTCPay
@@ -263,7 +267,7 @@ Blockchain، تراکنش، خرج کردن دوگانه، مسئله ژنرال
 هدف این بخش از دوره، داشتن درک کلی از نرم‌افزار BTCPay Server خواهد بود. در یک محیط مشترک، توصیه می‌شود که نمایش مربی را دنبال کرده و همراه با کتاب دوره BTCPay Server پیش بروید تا معلم را دنبال کنید. شما یاد خواهید گرفت که چگونه یک Wallet را از طریق روش‌های متعدد ایجاد کنید. مثال‌ها شامل تنظیمات Hot Wallet و کیف پول‌های سخت‌افزاری متصل از طریق BTCPay Server Vault می‌باشند. این اهداف در محیط دمو رخ می‌دهند که توسط مربی دوره شما نمایش داده شده و به آن دسترسی داده می‌شود.
 
 
-اگر این دوره را به تنهایی دنبال کنید، می‌توانید فهرستی از میزبان‌های شخص ثالث برای اهداف نمایشی در https://directory.btcpayserver.org/filter/hosts پیدا کنید. ما به شدت توصیه می‌کنیم که از این گزینه‌های شخص ثالث به عنوان محیط‌های تولید استفاده نکنید، اما آن‌ها برای معرفی استفاده از Bitcoin و BTCPay Server مناسب هستند.
+اگر این دوره را به تنهایی دنبال کنید، می‌توانید فهرستی از میزبان‌های شخص ثالث برای اهداف نمایشی در https://docs.btcpayserver.org/Deployment/ThirdPartyHosting/ پیدا کنید. ما به شدت توصیه می‌کنیم که از این گزینه‌های شخص ثالث به عنوان محیط‌های تولید استفاده نکنید، اما آن‌ها برای معرفی استفاده از Bitcoin و BTCPay Server مناسب هستند.
 
 
 به عنوان یک کارآموز ستاره راک BTCPay Server، ممکن است تجربه قبلی در راه‌اندازی یک نود Bitcoin داشته باشید. این دوره به طور خاص به نرم‌افزار BTCPay Server اختصاص دارد.
@@ -608,7 +612,7 @@ https://Mainnet.demo.btcpayserver.org/login.
 
 
 
-- آدرس‌هایی که با `bc1...` شروع می‌شوند به آرامی به آدرس‌های بسیار رایج تبدیل می‌شوند. این‌ها به عنوان آدرس‌های (بومی) SegWit شناخته می‌شوند. این آدرس‌ها ساختار کارمزد بهتری نسبت به آدرس‌های دیگر ذکر شده ارائه می‌دهند. آدرس‌های بومی SegWit از کدگذاری Bech32 استفاده می‌کنند و فقط حروف کوچک را مجاز می‌دانند.
+- آدرس‌هایی که با `bc1...` شروع می‌شوند به آرامی به آدرس‌های بسیار رایج تبدیل می‌شوند. این‌ها به عنوان آدرس‌های (بومی) [SegWit](https://planb.academy/resources/glossary/segwit) شناخته می‌شوند. این آدرس‌ها ساختار کارمزد بهتری نسبت به آدرس‌های دیگر ذکر شده ارائه می‌دهند. آدرس‌های بومی SegWit از کدگذاری Bech32 استفاده می‌کنند و فقط حروف کوچک را مجاز می‌دانند.
 
 
 
@@ -630,7 +634,7 @@ https://Mainnet.demo.btcpayserver.org/login.
 
 
 
-- کیف پول‌های HD، با این حال، از ساختار متفاوتی استفاده می‌کنند. `xpub...`، `ypub...` یا `zpub...` به عنوان کلیدهای عمومی توسعه‌یافته شناخته می‌شوند که به آنها xpubs گفته می‌شود. این کلیدها برای استخراج بسیاری از کلیدهای عمومی استفاده می‌شوند زیرا بخشی از HD Wallet هستند. از آنجا که xpub شما سوابق کل تاریخچه شما، به معنای تراکنش‌های گذشته و آینده را نگه می‌دارد، هرگز این اطلاعات را با طرف‌های غیرقابل اعتماد به اشتراک نگذارید.
+- کیف پول‌های HD، با این حال، از ساختار متفاوتی استفاده می‌کنند. `xpub...`، `ypub...` یا `zpub...` به عنوان کلیدهای عمومی توسعه‌یافته شناخته می‌شوند که به آنها [xpubs](https://planb.academy/resources/glossary/xpub) گفته می‌شود. این کلیدها برای استخراج بسیاری از کلیدهای عمومی استفاده می‌شوند زیرا بخشی از HD Wallet هستند. از آنجا که xpub شما سوابق کل تاریخچه شما، به معنای تراکنش‌های گذشته و آینده را نگه می‌دارد، هرگز این اطلاعات را با طرف‌های غیرقابل اعتماد به اشتراک نگذارید.
 
 
 ### خلاصه مهارت‌ها
@@ -682,7 +686,7 @@ https://Mainnet.demo.btcpayserver.org/login.
 افراد Bitcoin خود را به یک Cold Wallet منتقل می‌کنند زیرا می‌تواند کلیدهای خصوصی را از اینترنت جدا کند. حذف اتصال اینترنت از معادله، خطر بدافزار، جاسوس‌افزار و تعویض سیم‌کارت را کاهش می‌دهد. ذخیره‌سازی Cold به‌عنوان برتر از ذخیره‌سازی Hot برای امنیت و خودمختاری در نظر گرفته می‌شود، به شرطی که اقدامات احتیاطی کافی برای جلوگیری از از دست دادن کلیدهای خصوصی Bitcoin انجام شود. ذخیره‌سازی Cold برای مقادیر زیادی از Bitcoin که به دلیل پیچیدگی تنظیمات Wallet قرار نیست اغلب خرج شوند، مناسب‌ترین است.
 
 
-روش‌های مختلفی برای ذخیره کلیدهای Bitcoin در ذخیره‌سازی Cold وجود دارد، از کیف پول‌های کاغذی تا کیف پول‌های ذهنی، کیف پول‌های سخت‌افزاری، یا از ابتدا، یک فایل Wallet. اکثر کیف پول‌ها از BIP 39 برای generate عبارت seed استفاده می‌کنند. با این حال، در نرم‌افزار اصلی Bitcoin، هنوز توافقی برای استفاده از آن حاصل نشده است. نرم‌افزار اصلی Bitcoin همچنان یک فایل Wallet.dat ایجاد می‌کند که باید در مکانی امن و آفلاین ذخیره کنید.
+روش‌های مختلفی برای ذخیره کلیدهای Bitcoin در ذخیره‌سازی Cold وجود دارد، از کیف پول‌های کاغذی تا کیف پول‌های ذهنی، کیف پول‌های سخت‌افزاری، یا از ابتدا، یک فایل Wallet. اکثر کیف پول‌ها از [BIP](https://planb.academy/resources/glossary/bip) 39 برای generate عبارت seed استفاده می‌کنند. با این حال، در نرم‌افزار اصلی Bitcoin، هنوز توافقی برای استفاده از آن حاصل نشده است. نرم‌افزار اصلی Bitcoin همچنان یک فایل Wallet.dat ایجاد می‌کند که باید در مکانی امن و آفلاین ذخیره کنید.
 
 
 ### خلاصه مهارت‌ها
@@ -729,24 +733,25 @@ https://Mainnet.demo.btcpayserver.org/login.
 - اسکن مجدد
 - پرداخت‌های کششی
 - پرداخت‌ها
-- PSBT
+- [PSBT](https://planb.academy/resources/glossary/psbt)
 - تنظیمات عمومی
 
 
 ### تراکنش‌ها
 
 
-مدیران می‌توانند تراکنش‌های ورودی و خروجی برای On-Chain Wallet متصل به این فروشگاه خاص را در نمای تراکنش‌ها مشاهده کنند. هر تراکنش تفاوتی بین دریافت شده و ارسال شده دارد. دریافت شده به صورت Green و تراکنش‌های خروجی به رنگ قرمز خواهند بود. در نمای تراکنش BTCPay Server، مدیران همچنین مجموعه‌ای از برچسب‌های استاندارد را مشاهده خواهند کرد.
+مدیران می‌توانند تراکنش‌های ورودی و خروجی برای On-Chain Wallet متصل به این فروشگاه خاص را در نمای تراکنش‌ها مشاهده کنند. هر تراکنش تفاوتی بین دریافت شده و ارسال شده دارد. دریافت شده به صورت Green و تراکنش‌های خروجی به رنگ قرمز خواهند بود. در نمای تراکنش BTCPay Server، مدیران همچنین مجموعه‌ای از [برچسب](https://planb.academy/resources/glossary/label)‌های استاندارد را مشاهده خواهند کرد.
 
 
-| Transaction Type | Description                                          |
-| ---------------- | ---------------------------------------------------- |
-| App              | Payment was received through an app created invoice  |
-| invoice          | Payment was received through an invoice              |
-| payjoin          | Not paid, invoice timer still has not expired        |
-| payjoin-exposed  | UTXO was exposed through an invoice payjoin proposal |
-| payment-request  | Payment was received through a payment request       |
-| payout           | Payment was sent through a payout or refund          |
+
+| نوع تراکنش | توضیحات                                            |
+| ------------ | -------------------------------------------------- |
+| برنامه        | پرداخت از طریق فاکتور ایجادشده توسط برنامه دریافت شد |
+| فاکتور        | پرداخت از طریق فاکتور دریافت شد                   |
+| پی‌جوین       | پرداخت نشده، زمان‌سنج فاکتور هنوز منقضی نشده است |
+| پی‌جوین-افشا  | [UTXO](https://planb.academy/resources/glossary/utxo) از طریق پیشنهاد پی‌جوین در فاکتور افشا شد    |
+| درخواست پرداخت | پرداخت از طریق درخواست پرداخت دریافت شد          |
+| پرداخت        | پرداخت از طریق تسویه یا بازپرداخت ارسال شد       |
 
 ### چگونه ارسال کنیم
 
@@ -898,7 +903,7 @@ BTCPAYGEN_EXCLUDE_FRAGMENTS="$BTCPAYGEN_EXCL UDE_FRAGMENTS;opt-mempoolfullrbf"
 سرور BTCPay دو روش برای تنظیم Wallet ارائه می‌دهد. یک روش وارد کردن یک Bitcoin Wallet موجود است. وارد کردن می‌تواند با اتصال یک Hardware Wallet، وارد کردن یک فایل Wallet، وارد کردن یک کلید عمومی توسعه‌یافته، اسکن کد QR یک Wallet، یا به عنوان آخرین گزینه، وارد کردن دستی یک Wallet بازیابی seed که قبلاً ایجاد شده است، انجام شود. در سرور BTCPay، همچنین امکان ایجاد یک Wallet جدید وجود دارد. دو روش ممکن برای پیکربندی سرور BTCPay هنگام تولید یک Wallet جدید وجود دارد.
 
 
-گزینه Hot Wallet در BTCPay Server امکان ویژگی‌هایی مانند 'PayJoin' یا 'Liquid' را فراهم می‌کند. با این حال، یک نقطه ضعف وجود دارد، seed بازیابی تولید شده برای این Wallet بر روی سرور ذخیره خواهد شد، جایی که هر کسی که کنترل Admin دارد می‌تواند seed بازیابی را دریافت کند. از آنجا که کلید خصوصی شما از seed بازیابی شما مشتق می‌شود، یک عامل مخرب می‌تواند به وجوه فعلی و آینده شما دسترسی پیدا کند!
+گزینه Hot Wallet در BTCPay Server امکان ویژگی‌هایی مانند '[PayJoin](https://planb.academy/resources/glossary/payjoin)' یا 'Liquid' را فراهم می‌کند. با این حال، یک نقطه ضعف وجود دارد، seed بازیابی تولید شده برای این Wallet بر روی سرور ذخیره خواهد شد، جایی که هر کسی که کنترل Admin دارد می‌تواند seed بازیابی را دریافت کند. از آنجا که کلید خصوصی شما از seed بازیابی شما مشتق می‌شود، یک عامل مخرب می‌تواند به وجوه فعلی و آینده شما دسترسی پیدا کند!
 
 
 برای کاهش چنین ریسکی در BTCPay Server، یک مدیر می‌تواند در تنظیمات سرور > سیاست‌ها > "اجازه به غیر مدیران برای ایجاد کیف‌پول‌های Hot برای فروشگاه‌هایشان" را به خیر تنظیم کند، همان‌طور که به‌طور پیش‌فرض است. برای افزایش امنیت این کیف‌پول‌های Hot، مدیر سرور باید احراز هویت دو مرحله‌ای را برای حساب‌هایی که اجازه داشتن کیف‌پول‌های Hot را دارند، فعال کند. ذخیره کلیدهای خصوصی روی یک سرور عمومی خطرناک است و با ریسک‌هایی همراه است. برخی از این ریسک‌ها مشابه ریسک‌های Lightning Network هستند (برای ریسک‌های Lightning Network به فصل بعدی مراجعه کنید).
@@ -1142,7 +1147,7 @@ BTCPay Server به اطلاعات اتصال نیاز دارد؛ راه‌حل �
 #### اطلاعات گره داخلی
 
 
-مدیران سرور می‌توانند روی اطلاعات نود داخلی کلیک کرده و به وضعیت سرور خود (آنلاین/ آفلاین) و رشته اتصال برای Clearnet یا Tor نگاهی بیندازند.
+مدیران سرور می‌توانند روی اطلاعات نود داخلی کلیک کرده و به وضعیت سرور خود (آنلاین/ آفلاین) و رشته اتصال برای Clearnet یا [Tor](https://planb.academy/resources/glossary/tor) نگاهی بیندازند.
 
 
 ![image](assets/en/033.webp)
@@ -1820,28 +1825,30 @@ BTCPay Server به اطلاعات اتصال نیاز دارد؛ راه‌حل �
 سرور BTCPay همچنین به شما امکان می‌دهد فرم‌ها را در کد بسازید. به‌ویژه JSON. به جای نگاه کردن به ویرایشگر، صاحبان فروشگاه می‌توانند روی دکمه CODE که درست در کنار ویرایشگر قرار دارد کلیک کنند و وارد کد فرم‌های خود شوند. در تعریف یک فیلد، تنها فیلدهای زیر می‌توانند تنظیم شوند؛ مقادیر فیلدها در متادیتای Invoice ذخیره می‌شوند:
 
 
-| Field                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+
+| فیلد | توضیحات |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| .fields.constant      | If true, the .value must be set in the form definition, and the user will not be able to change the field's value. ( example: the form definition's version)                                                                                                                                                                                                                                                                                                       |
-| .fields.type          | The HTML input type text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel                                                                                                                                                                                                                                                                                                |
-| .fields.options       | If .fields.type is select, the list of selectable values                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.options.text  | The text displayed for this option                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| .fields.options.value | The value of the field if this option is selected                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| .fields.type=fieldset | Create a HTML fieldset around the children .fields.fields (see below)                                                                                                                                                                                                                                                                                                                                                                                              |
-| .fields.name          | The JSON property name of the field as it will appear in the invoice's metadata                                                                                                                                                                                                                                                                                                                                                                                    |
-| .fields.value         | The default value of the field                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| .fields.required      | if true, the field will be required                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| .fields.label         | The label of the field                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| .fields.helpText      | Additional text to provide an explanation for the field.                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.fields        | You can organize your fields in a hierarchy, allowing child fields to be nested within the invoice’s metadata. This structure can help you better organize and manage the collected information, making it easier to access and interpret. For example, if you have a form that collects customer information, you can group the fields under a parent field called customer. Within this parent field, you might have child fields like name, Email, and address. |
+| .fields.constant | اگر true باشد، .value باید در تعریف فرم تنظیم شود و کاربر قادر به تغییر مقدار فیلد نخواهد بود. (مثال: نسخه تعریف فرم) |
+| .fields.type | نوع ورودی HTML شامل text، radio، checkbox، password، hidden، button، color، date، datetime-local، month، week، time، email، number، range، search، url، select، tel |
+| .fields.options | اگر .fields.type برابر select باشد، لیست مقادیر قابل انتخاب |
+| .fields.options.text | متنی که برای این گزینه نمایش داده می‌شود |
+| .fields.options.value | مقدار فیلد در صورتی که این گزینه انتخاب شود |
+| .fields.type=fieldset | ایجاد یک fieldset HTML در اطراف فرزندان .fields.fields (به زیر مراجعه کنید) |
+| .fields.name | نام ویژگی JSON فیلد آن‌طور که در متادیتای فاکتور ظاهر می‌شود |
+| .fields.value | مقدار پیش‌فرض فیلد |
+| .fields.required | اگر true باشد، فیلد اجباری خواهد بود |
+| .fields.label | برچسب فیلد |
+| .fields.helpText | متن اضافی برای ارائه توضیح درباره فیلد. |
+| .fields.fields | شما می‌توانید فیلدهای خود را در یک ساختار درختی سازماندهی کنید، که اجازه می‌دهد فیلدهای فرزند درون متادیتای فاکتور قرار گیرند. این ساختار به شما کمک می‌کند تا اطلاعات جمع‌آوری شده را بهتر سازماندهی و مدیریت کنید و دسترسی و تفسیر آن‌ها را آسان‌تر نمایید. برای مثال، اگر فرمی دارید که اطلاعات مشتری را جمع‌آوری می‌کند، می‌توانید فیلدها را تحت یک فیلد والد به نام customer گروه‌بندی کنید. در این فیلد والد، ممکن است فیلدهای فرزندی مانند name، Email و address داشته باشید. |
 
 نام فیلد نشان‌دهنده نام خاصیت JSON است که مقدار ارائه‌شده توسط کاربر را در متادیتای Invoice ذخیره می‌کند. برخی از نام‌های شناخته‌شده می‌توانند تفسیر شوند و تنظیمات Invoice را تغییر دهند.
 
 
-| Field name       | Description            |
+
+| نام فیلد         | توضیحات               |
 | ---------------- | ---------------------- |
-| invoice_amount   | The invoice's amount   |
-| invoice_currency | The invoice's currency |
+| invoice_amount   | مبلغ فاکتور           |
+| invoice_currency | ارز فاکتور            |
 
 می‌توانید فیلدهای فرم Invoice را به‌طور خودکار با افزودن رشته‌های پرس‌وجو به URL فرم، مانند "?your_field=value" پیش‌پر کنید.
 
@@ -2291,7 +2298,8 @@ docker logs --tail 100 generated_btcpayserver_1
 ```
 
 
-| Logs for     | Container Name                    |
+
+| گزارش‌ها برای | نام کانتیینر                        |
 | ------------ | --------------------------------- |
 | BTCPayServer | generated_btcpayserver_1          |
 | NBXplorer    | generated_nbxplorer_1             |
@@ -2387,10 +2395,10 @@ bitcoin-lightning-cli.sh getlog
 #### گزارش‌های گره Bitcoin
 
 
-علاوه بر [مشاهده لاگ‌ها](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) در کانتینر bitcoind خود، می‌توانید از هر یک از [دستورات bitcoin-cli](https://developer.Bitcoin.org/reference/RPC/index.html) نیز استفاده کنید.
+علاوه بر [مشاهده لاگ‌ها](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) در کانتینر bitcoind خود، می‌توانید از هر یک از [دستورات bitcoin-cli](https://developer.bitcoin.org/reference/rpc/index.html) نیز استفاده کنید.
 
 
-[(opens new window)](https://developer.Bitcoin.org/reference/RPC/index.html) برای به‌دست‌آوردن اطلاعات از نود Bitcoin شما. BTCPay شامل یک اسکریپت است که به شما اجازه می‌دهد به‌راحتی با نود Bitcoin خود ارتباط برقرار کنید.
+[(opens new window)](https://developer.bitcoin.org/reference/rpc/index.html) برای به‌دست‌آوردن اطلاعات از نود Bitcoin شما. BTCPay شامل یک اسکریپت است که به شما اجازه می‌دهد به‌راحتی با نود Bitcoin خود ارتباط برقرار کنید.
 
 
 در داخل پوشه btcpayserver-docker، اطلاعات Blockchain را با استفاده از نود خود دریافت کنید:
@@ -2482,21 +2490,22 @@ Invoice سندی است که فروشنده برای دریافت پرداخت �
 جدول زیر وضعیت‌های استاندارد Invoice در BTCPay را فهرست کرده و توصیف می‌کند و اقدامات رایج را پیشنهاد می‌دهد. اقدامات فقط توصیه‌ها هستند. تصمیم‌گیری در مورد بهترین اقدام برای استفاده و کسب‌وکار بر عهده کاربران است.
 
 
-| Invoice Status             | Description                                                                                                                             | Action                                                                                                                      |
+
+| وضعیت فاکتور | توضیحات | اقدام |
 | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| New                        | Not paid, invoice timer still has not expired                                                                                           | None                                                                                                                        |
-| New (paidPartial)          | Paid, not in full, invoice timer still has not expired                                                                                  | None                                                                                                                        |
-| Expired                    | Not paid, invoice timer expired                                                                                                         | None                                                                                                                        |
-| Expired (paidPartial) \*\* | Paid, not in full amount, and expired                                                                                                   | Contact buyer to arrange a refund or ask for them to pay their due. Optionally mark invoice as settled or invalid           |
-| Expired (paidLate)         | Paid, in full amount, after the invoice timer has expired                                                                               | Contact buyer to arrange a refund or process order if late confirmations are acceptable.                                    |
-| Settled (paidOver)         | Paid more than the invoice amount, settled, received sufficient amount of confirmations                                                 | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing                 | Paid in full, but has not received sufficient amount of confirmations specified in the store settings                                   | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing (paidOver)      | Paid more than the invoice amount, not received sufficient amount of confirmations                                                      | Wait to be settled then contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you |
-| Settled                    | Paid, in full, received sufficient amount of confirmations in store                                                                     | Fulfil the order                                                                                                            |
-| Settled (marked)           | Status was manually changed to settled from an processing or invalid status                                                             | Store admin has marked the payment as settled                                                                               |
-| Invalid\*                  | Paid, but failed to receive sufficient amount of confirmations within the time specified in store settings                              | Check the transaction on a blockchain explorer, if it received sufficient confirmations, mark as settled                    |
-| Invalid (marked)           | Status was manually changed to invalid from a settled or expired status                                                                 | Store admin has marked the payment as invalid                                                                               |
-| Invalid (paidOver)         | Paid more than the invoice amount, but failed to receive sufficient amount of confirmations within the time specified in store settings | Check the transaction on a blockchain explorer, if it received sufficient confirmations, mark as settled                    |
+| New | پرداخت نشده، زمان‌سنج فاکتور هنوز منقضی نشده است | هیچ |
+| New (paidPartial) | پرداخت شده (بخشی)، زمان‌سنج فاکتور هنوز منقضی نشده است | هیچ |
+| Expired | پرداخت نشده، زمان‌سنج فاکتور منقضی شده است | هیچ |
+| Expired (paidPartial) ** | پرداخت شده (بخشی) و منقضی شده | با خریدار برای بازپرداخت هماهنگ کنید یا بخواهید مابقی را بپردازد. اختیاری: فاکتور را settled یا invalid علامت بزنید |
+| Expired (paidLate) | پرداخت شده (کامل) پس از انقضای زمان‌سنج فاکتور | برای بازپرداخت هماهنگ کنید یا اگر تأییدیه‌های دیرکرد پذیرفته است، سفارش را پردازش کنید. |
+| Settled (paidOver) | پرداخت بیش از مبلغ فاکتور، تسویه شده، دریافت تعداد کافی تأییدیه | با خریدار برای بازپرداخت مبلغ اضافی هماهنگ کنید یا منتظر تماس خریدار بمانید |
+| Processing | پرداخت کامل، اما هنوز تعداد کافی تأییدیه (مطابق تنظیمات فروشگاه) دریافت نشده است | با خریدار برای بازپرداخت مبلغ اضافی هماهنگ کنید یا منتظر تماس خریدار بمانید |
+| Processing (paidOver) | پرداخت بیش از مبلغ فاکتور، عدم دریافت تعداد کافی تأییدیه | منتظر تسویه بمانید، سپس برای بازپرداخت مبلغ اضافی با خریدار تماس بگیرید یا منتظر تماس او باشید |
+| Settled | پرداخت کامل، دریافت تعداد کافی تأییدیه در فروشگاه | سفارش را تکمیل کنید |
+| Settled (marked) | وضعیت به صورت دستی از processing یا invalid به settled تغییر یافته است | مدیر فروشگاه پرداخت را به عنوان settled علامت زده است |
+| Invalid* | پرداخت شده، اما تأییدیه‌های کافی در زمان مشخص شده دریافت نشد | تراکنش را در اکسپلورر بلاک‌چین چک کنید؛ اگر تأییدیه کافی دارد، settled علامت بزنید |
+| Invalid (marked) | وضعیت به صورت دستی از settled یا expired به invalid تغییر یافته است | مدیر فروشگاه پرداخت را به عنوان invalid علامت زده است |
+| Invalid (paidOver) | پرداخت بیش از مبلغ، اما عدم دریافت تأییدیه‌های کافی در زمان مشخص شده در تنظیمات فروشگاه | تراکنش را در اکسپلورر بلاک‌چین چک کنید؛ اگر تأییدیه کافی دارد، settled علامت بزنید |
 
 #### جزئیات Invoice
 

@@ -57,11 +57,11 @@ Sẵn sàng khám phá tiềm năng của Elements và chuỗi phụ Liquid chư
 
 :::video id=eae666b4-eddc-4e00-adea-2a5f94396044:::
 
-Elements là một nền tảng công nghệ blockchain mã nguồn mở, có khả năng sử dụng chuỗi phụ, cung cấp quyền truy cập vào các tính năng mạnh mẽ do các thành viên cộng đồng phát triển, chẳng hạn như bảo mật giao dịch và Phát hành tài sản.
+Elements là một nền tảng công nghệ [blockchain](https://planb.academy/resources/glossary/blockchain) mã nguồn mở, có khả năng sử dụng chuỗi phụ, cung cấp quyền truy cập vào các tính năng mạnh mẽ do các thành viên cộng đồng phát triển, chẳng hạn như bảo mật [giao dịch](https://planb.academy/resources/glossary/transaction-tx) và Phát hành tài sản.
 
-Về cơ bản, Elements là một giao thức cho phép hình thành sự đồng thuận xung quanh lịch sử giao dịch và các quy tắc chi phối việc chuyển giao và tạo ra tài sản được lưu trữ trong sổ cái blockchain phân tán.
+Về cơ bản, Elements là một giao thức cho phép hình thành sự [đồng thuận](https://planb.academy/resources/glossary/consensus) xung quanh lịch sử giao dịch và các quy tắc chi phối việc chuyển giao và tạo ra tài sản được lưu trữ trong sổ cái blockchain phân tán.
 
-Bạn có thể dễ dàng tìm thấy thông tin cơ bản hơn về Elements trên trang web Elements Project (https://elementsproject.org/), blog chính thức của Liquid (https://blog.liquid.net/) và cổng thông tin dành cho lập trình viên (https://liquid.net/devs).
+Bạn có thể dễ dàng tìm thấy thông tin cơ bản hơn về Elements trên trang web Elements Project (https://elementsproject.org/), blog chính thức của Liquid (https://blog.liquid.net/) và cổng thông tin dành cho lập trình viên (https://liquid.net/developers).
 
 ### Elements
 
@@ -85,7 +85,7 @@ Elements là một nền tảng blockchain mục đích chung cũng có thể đ
 
 #### Khối đã ký
 
-Elements sử dụng Strong Federation (Liên bang bền vững) mẽ của những người ký tên, được gọi là Người ký khối, những người ký và tạo khối theo cách đáng tin cậy và kịp thời. Điều này loại bỏ độ trễ giao dịch của quy trình khai thác PoW, vốn chịu sự thay đổi lớn về thời gian khối do phân phối Poisson ngẫu nhiên của nó. Quy trình Liên bang ký khối đạt được khả năng tạo khối đáng tin cậy mà không cần đến sự tin tưởng của bên thứ ba hoặc khai thác dựa trên thuật toán `algorithm`.
+Elements sử dụng Strong Federation (Liên bang bền vững) mẽ của những người ký tên, được gọi là Người ký [khối](https://planb.academy/resources/glossary/block), những người ký và tạo khối theo cách đáng tin cậy và kịp thời. Điều này loại bỏ độ trễ giao dịch của quy trình khai thác PoW, vốn chịu sự thay đổi lớn về thời gian khối do phân phối Poisson ngẫu nhiên của nó. Quy trình Liên bang ký khối đạt được khả năng tạo khối đáng tin cậy mà không cần đến sự tin tưởng của bên thứ ba hoặc khai thác dựa trên thuật toán `algorithm`.
 
 Elements bổ sung tất cả các tính năng này vào cơ sở dữ liệu mã Bitcoin Core, mở rộng khả năng của giao thức chuỗi chính và cho phép các trường hợp sử dụng kinh doanh mới khi triển khai dưới dạng chuỗi phụ hoặc giải pháp chuỗi khối độc lập.
 
@@ -123,7 +123,7 @@ Các hành động mà thành viên của Strong Federation (Liên bang bền v�
 
 Khi kết hợp, vai trò của những người tham gia này cho phép Elements cung cấp cả khả năng tạo khối nhanh chóng (xác nhận giao dịch nhanh hơn và cuối cùng) và tài sản có thể chuyển nhượng được đảm bảo (tài sản được neo giá có thể liên kết trực tiếp với blockchain khác).
 
-Bạn có thể đọc báo cáo chính thức của Liên bang bền vữngs tại đây: https://blockstream.com/strong-federations.pdf
+Bạn có thể đọc [báo cáo chính thức](https://planb.academy/resources/glossary/white-paper) của Liên bang bền vữngs tại đây: https://blockstream.com/strong-federations.pdf
 
 ### Block Signers (Người ký khối)
 
@@ -150,7 +150,7 @@ Khi chạy như một chuỗi phụ, một số thành viên của Strong Federa
 
 Tính năng Neo 2 chiều liên bang cho phép một tài sản có thể tương tác với các blockchain khác và đại diện cho tài sản gốc của blockchain khác. Bằng cách gắn blockchain của bạn với blockchain khác, bạn có thể mở rộng khả năng của chuỗi chính và khắc phục một số hạn chế vốn có của nó.
 
-Ở cấp độ cao, việc chuyển vào chuỗi phụ xảy ra khi ai đó gửi tài sản chuỗi chính đến một địa chỉ được kiểm soát bởi ví Watchmen đa chữ ký. Điều này thực sự đóng băng tài sản trên chuỗi chính. Sau đó, Watchmen xác thực giao dịch và giải phóng cùng một lượng tài sản liên quan trong chuỗi phụ. Tài sản được giải phóng được gửi đến ví chuỗi phụ có thể chứng minh quyền sở hữu đối với tài sản chuỗi chính gốc. Quá trình này thực sự di chuyển tài sản từ chuỗi chính sang chuỗi phụ.
+Ở cấp độ cao, việc chuyển vào chuỗi phụ xảy ra khi ai đó gửi tài sản chuỗi chính đến một địa chỉ được kiểm soát bởi [ví](https://planb.academy/resources/glossary/wallet) Watchmen đa chữ ký. Điều này thực sự đóng băng tài sản trên chuỗi chính. Sau đó, Watchmen xác thực giao dịch và giải phóng cùng một lượng tài sản liên quan trong chuỗi phụ. Tài sản được giải phóng được gửi đến ví chuỗi phụ có thể chứng minh quyền sở hữu đối với tài sản chuỗi chính gốc. Quá trình này thực sự di chuyển tài sản từ chuỗi chính sang chuỗi phụ.
 
 Để chuyển tài sản trở lại chuỗi chính, người dùng thực hiện giao dịch chốt đặc biệt trên chuỗi phụ. Giao dịch này được kiểm tra bởi Watchmen, sau đó họ ký giao dịch chi tiêu từ ví đa chữ ký mà họ kiểm soát trên chuỗi chính. Một số lượng người tham gia bắt buộc trong liên đoàn phải ký trước khi giao dịch chuỗi chính có hiệu lực. Khi Watchmen gửi tài sản trở lại chuỗi chính, họ cũng hủy số tiền tương ứng trên chuỗi phụ, về cơ bản là chuyển tài sản giữa các blockchain.
 
@@ -162,7 +162,7 @@ Tính năng Neo 2 chiều liên bang cho phép một tài sản có thể tươn
 
 Vì Elements dựa trên cơ sở mã Bitcoin nên các thành tố tạo nên một mạng lưới hoạt động rất giống nhau.
 
-Bản thân phần mềm máy chủ Elements được gọi là `elementsd` và chạy như một daemon trên máy của người dùng. Daemon (hoặc dịch vụ trong Windows) là một chương trình chạy như một dịch vụ nền mà không cần sự kiểm soát trực tiếp của người dùng đã đăng nhập.
+Bản thân phần mềm [máy chủ](https://planb.academy/resources/glossary/node) Elements được gọi là `elementsd` và chạy như một daemon trên máy của người dùng. Daemon (hoặc dịch vụ trong Windows) là một chương trình chạy như một dịch vụ nền mà không cần sự kiểm soát trực tiếp của người dùng đã đăng nhập.
 
 Lưu ý: Trong suốt tài liệu này, chúng ta sẽ luôn gọi elementsd là phiên bản daemon, nhưng mọi thứ đều có thể thực hiện được bằng elements-qt, với điều kiện tùy chọn máy chủ được bật.
 
@@ -196,8 +196,8 @@ Một số thứ có thể thay đổi bằng cách sử dụng các thông số
 - Tài sản được sử dụng khi thanh toán phí giao dịch trên mạng.
 - Vị trí lưu trữ các tệp dữ liệu blockchain.
 - Thông tin xác thực RPC được sử dụng để kết nối với một máy chủ Bitcoin.
-- Ngưỡng `n of m` cần đạt được và khóa chung hợp lệ có thể ký các khối.
-- Tập lệnh cần phải thỏa mãn để có thể chuyển tài sản vào và ra khỏi chuỗi phụ.
+- Ngưỡng `n of m` cần đạt được và [khóa chung](https://planb.academy/resources/glossary/public-key) hợp lệ có thể ký các khối.
+- [Tập lệnh](https://planb.academy/resources/glossary/script) cần phải thỏa mãn để có thể chuyển tài sản vào và ra khỏi chuỗi phụ.
 - Có nên kết nối với một máy chủ Bitcoin như một chuỗi phụ hay không.
 
 Nhiều trong số này là một phần của các quy tắc đồng thuận của mạng, vì vậy điều quan trọng là chúng phải được áp dụng trên tất cả các máy chủ khi khởi động. Một số có thể được thay đổi sau khi chuỗi đã được khởi tạo nhưng một số cần được sửa sau khi chúng được sử dụng để khởi tạo chuỗi.
@@ -301,7 +301,7 @@ e1-cli getrawtransaction <txid>
 
 Hai phần vout đầu tiên hiển thị "phạm vi mù" của số tiền giá trị và dữ liệu cam kết đóng vai trò là bằng chứng về số tiền thực tế và loại tài sản được giao dịch.
 
-Ngay cả khi chúng ta nhập khóa riêng của e2 vào ví của e1, nó vẫn không thể thấy được số lượng và loại tài sản được giao dịch vì nó vẫn không biết khóa mù được e2 sử dụng. Chúng ta sẽ chứng minh điều này bằng cách nhập khóa riêng được e2 sử dụng vào ví của e1. Đầu tiên, chúng ta cần xuất khóa từ e2
+Ngay cả khi chúng ta nhập [khóa riêng](https://planb.academy/resources/glossary/private-key) của e2 vào ví của e1, nó vẫn không thể thấy được số lượng và loại tài sản được giao dịch vì nó vẫn không biết khóa mù được e2 sử dụng. Chúng ta sẽ chứng minh điều này bằng cách nhập khóa riêng được e2 sử dụng vào ví của e1. Đầu tiên, chúng ta cần xuất khóa từ e2
 
 ```
 e2-cli dumpprivkey <address>
@@ -361,7 +361,7 @@ Phát hành tài sản cũng được hưởng lợi từ bảo mật giao dịc
 
 Bước đầu tiên là chúng ta cần truy cập vào hai máy chủ Elements, chúng ta sẽ gọi là e1 và e2. Các máy chủ này đã được thiết lập lại blockchain và phân chia tài sản mặc định giữa chúng.
 
-Hai máy chủ nằm trên cùng một mạng cục bộ và được kết nối với nhau, do đó chia sẻ cùng các giao dịch trong mempool giao dịch và các blockchain giống hệt nhau. Mặc dù chúng chạy trên cùng một máy, nhưng cần lưu ý rằng chúng không chia sẻ cùng các tệp blockchain thực tế. Mỗi máy chủ quản lý bản sao blockchain cục bộ của riêng mình, chứa cùng lịch sử giao dịch vì chúng đồng thuận và tuân thủ cùng các quy tắc giao thức như nhau.
+Hai máy chủ nằm trên cùng một mạng cục bộ và được kết nối với nhau, do đó chia sẻ cùng các giao dịch trong [mempool](https://planb.academy/resources/glossary/mempool) giao dịch và các blockchain giống hệt nhau. Mặc dù chúng chạy trên cùng một máy, nhưng cần lưu ý rằng chúng không chia sẻ cùng các tệp blockchain thực tế. Mỗi máy chủ quản lý bản sao blockchain cục bộ của riêng mình, chứa cùng lịch sử giao dịch vì chúng đồng thuận và tuân thủ cùng các quy tắc giao thức như nhau.
 
 Chúng ta hãy bắt đầu bằng cách kiểm tra chế độ xem của từng máy chủ về các đợt phát hành tài sản hiện có trên mạng.
 
@@ -892,7 +892,7 @@ e1-cli importprivkey <priv-key-1>
 e2-cli importprivkey <priv-key-1>
 ```
 
-Bây giờ chúng ta cần hoàn thiện một số khối trên cả hai chuỗi. Sự hoàn thiện của các khối là yêu cầu của quy trình chốt vì nó bảo vệ chống lại việc tổ chức lại khối trên chuỗi chính dẫn đến lạm phát nguồn cung tài sản được chốt trong chuỗi phụ.
+Bây giờ chúng ta cần hoàn thiện một số khối trên cả hai chuỗi. Sự hoàn thiện của các khối là yêu cầu của quy trình chốt vì nó bảo vệ chống lại việc tổ chức lại khối trên chuỗi chính dẫn đến [lạm phát](https://planb.academy/resources/glossary/inflation) nguồn cung tài sản được chốt trong chuỗi phụ.
 
 Để phần này tập trung vào chốt liên bang, chúng ta sẽ tạo các khối mà không sử dụng mô hình ký khối đã xem xét ở phần trước và quay lại sử dụng lệnh 'generate' để tạo các khối mới.
 
@@ -1016,7 +1016,7 @@ Trong phần này chúng ta đã thấy cách:
 
 ### Lệnh kết nối liên bang - FederatedPegScript
 
-Để cho phép Elements hoạt động như một chuỗi phụ, khối genesis trong blockchain của nó phải được tạo bằng `fedpegscript`. Điều này được thực hiện bằng cách truyền tham số `fedpegscript` khi khởi động máy chủ. Sau đó, tập lệnh sẽ tạo thành một phần của các quy tắc đồng thuận của blockchain Elements và cho phép các yêu cầu peg-in và peg-out được xác thực và thực hiện.
+Để cho phép Elements hoạt động như một chuỗi phụ, [khối genesis](https://planb.academy/resources/glossary/genesis-block) trong blockchain của nó phải được tạo bằng `fedpegscript`. Điều này được thực hiện bằng cách truyền tham số `fedpegscript` khi khởi động máy chủ. Sau đó, tập lệnh sẽ tạo thành một phần của các quy tắc đồng thuận của blockchain Elements và cho phép các yêu cầu peg-in và peg-out được xác thực và thực hiện.
 
 `fedpegscript` được tạo thành từ các khóa chung được kiểm soát bởi những người được ủy quyền thực hiện các hành động chốt. Sau đây là ví dụ về định dạng của fedpegscript đa chữ ký 2 trong 2:
 

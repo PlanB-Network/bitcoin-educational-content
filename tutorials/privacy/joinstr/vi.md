@@ -293,7 +293,6 @@ Sử dụng dấu trang công khai như:
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ Joinstr hiện tạo ra các nhóm trung bình từ **2 đến 5 người tham g
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| Khía cạnh | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **Người tham gia trên mỗi hồ** | 50-100 | 5-10 | Biến đổi (P2P) | **2-5** |
+| **Người phối hợp** | Tập trung (đóng 2024) | Tập trung (hoạt động) | P2P maker/taker | **Không (Nostr)** |
+| **Khả năng chống lại kiểm duyệt** | Yếu | Trung bình | Rất cao | **Rất cao** |
+| **Phí phối hợp** | Phần trăm | Phí vào cửa | Trả cho các nhà sáng tạo | **Không** |
+| **Phân biệt UTXO** | Có (danh sách đen) | Không | Không | **Không** |
 
 💡 **Các giải pháp CoinJoin đang hoạt động khác**:
 
@@ -649,7 +649,7 @@ Trong bối cảnh giám sát tài chính ngày càng tăng, các công cụ phi
 
 
 
-- [Trang web chính thức của Joinstr](https://joinstr.xyz)
+- [Trang web chính thức của Joinstr](https://docs.joinstr.xyz/)
 - [Tài liệu hướng dẫn sử dụng](https://docs.joinstr.xyz/users/using-joinstr)
 - [Tài liệu kỹ thuật](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [Mã nguồn GitLab](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ Trong bối cảnh giám sát tài chính ngày càng tăng, các công cụ phi
 
 
 
-- [Đánh dấu Faucet](https://signetfaucet.com) - Dùng thử Bitcoin miễn phí
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - Lựa chọn thay thế cho Faucet
 - [Mempool.space](https://mempool.space) - Block explorer với phân tích quyền riêng tư

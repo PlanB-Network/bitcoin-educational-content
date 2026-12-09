@@ -143,7 +143,7 @@ GrapheneOS를 설치할 Pixel을 선택할 때 기기가 기본 [보안 업데�
 
 
 
-이러한 간단한 단계가 너무 어렵게 느껴진다면 GrapheneOS 소프트웨어가 [사전 설치된](https://ronindojo.io/en/roninmobile) Pixel을 구입하는 것도 고려해 볼 수 있습니다. 단, 공급업체에 약간의 신뢰가 필요하다는 점에 유의하세요.
+이러한 간단한 단계가 너무 어렵게 느껴진다면 GrapheneOS 소프트웨어가 사전 설치된 (there are companies that sell them) Pixel을 구입하는 것도 고려해 볼 수 있습니다. 단, 공급업체에 약간의 신뢰가 필요하다는 점에 유의하세요.
 
 
 ### 사전 설치된 앱
@@ -162,7 +162,7 @@ GrapheneOS를 설치할 Pixel을 선택할 때 기기가 기본 [보안 업데�
 
 
 
-- Auditor 앱](https://play.google.com/store/apps/details?id=app.attestation.auditor)은 하드웨어 기반 보안 기능을 사용하여 운영 체제의 진위 여부 및 무결성과 함께 기기의 신원을 확인합니다. 이 앱은 디바이스가 부트 로더가 잠긴 상태에서 기본 운영 체제를 실행하고 있는지, 운영 체제에 변조가 발생하지 않았는지 확인합니다.
+- Auditor 앱](https://play.google.com/store/apps/details?id=app.attestation.auditor.play)은 하드웨어 기반 보안 기능을 사용하여 운영 체제의 진위 여부 및 무결성과 함께 기기의 신원을 확인합니다. 이 앱은 디바이스가 부트 로더가 잠긴 상태에서 기본 운영 체제를 실행하고 있는지, 운영 체제에 변조가 발생하지 않았는지 확인합니다.
 - [바나듐](https://github.com/GrapheneOS/Vanadium)은 개인 정보 보호 및 보안이 강화된 크롬 웹 브라우저의 변형 버전입니다.
 
 
@@ -333,10 +333,10 @@ https://planb.academy/tutorials/computer-security/communication/mullvad-968ec5f5
 
 
 
-- [Signal](https://signal.org/)은 강력한 실적과 다양한 기능을 갖춘 가장 인기 있는 종단간 암호화(E2EE) 메신저 중 하나입니다. Signal은 가입 시 전화번호가 필요하므로 전화번호를 모르는 사람과 채팅할 계획이라면 다른 대안을 살펴보는 것도 좋습니다. Signal은 Aurora Store를 통해 다운로드해야 합니다.
+- [Signal](https://signal.org/)은 강력한 실적과 다양한 기능을 갖춘 가장 인기 있는 종단간 암호화(E2EE) 메신저 중 하나입니다. Signal은 가입 시 전화번호가 필요하므로 전화번호를 모르는 사람과 채팅할 계획이라면 다른 대안을 살펴보는 것도 좋습니다 **_[or hide your number in your profile settings](https://support.signal.org/hc/en-us/articles/6712070553754-Phone-Number-Privacy-and-Usernames)_**. Signal은 Aurora Store를 통해 다운로드해야 합니다.
 - [심플렉스](https://f-droid.org/en/packages/chat.simplex.app/)는 상당히 새로운 E2EE 메신저입니다. 사용자 ID가 없고 전화번호나 개인 정보가 필요하지 않습니다. 사람들은 개인 QR 코드를 스캔하거나 고유 링크를 방문하여 사용자를 찾습니다. 또한 심플렉스는 고급 사용자가 자체 서버를 운영할 수 있어 중앙 집중식 기관에 대한 의존도를 더욱 낮출 수 있습니다. Simplex에는 데스크톱 클라이언트가 없으므로 멀티 디바이스가 우선순위 목록에 있는 경우 적합하지 않을 수 있습니다. Android용 Simplex는 F-Droid를 통해 사용할 수 있습니다.
 - [Threema](https://threema.ch/en/faq/libre_installation)는 Simplex와 비슷한 경험을 제공하지만, 더 오래 사용되어 왔기 때문에 조금 더 세련된 느낌을 줍니다. Threema는 무료가 아니며 평생 라이선스는 $4.99이며 Bitcoin로 구입할 수 있습니다. Threema는 웹 클라이언트와 기본 데스크톱 애플리케이션을 제공합니다. Android 애플리케이션은 F-Droid를 통해 사용할 수 있습니다.
-- [텔레그램 FOSS](https://f-droid.org/en/packages/org.telegram.messenger/)는 안드로이드용 공식 텔레그램 앱의 비공식 FOSS Fork입니다. 텔레그램에는 E2EE '비밀대화'가 있지만, 기본 옵션은 비공개가 아닙니다. 텔레그램 FOSS는 F-Droid에서 다운로드 받을 수 있습니다.
+- [Mercurygram](https://f-droid.org/en/packages/it.belloworld.mercurygram/)는 안드로이드용 공식 텔레그램 앱의 비공식 FOSS Fork입니다. 텔레그램에는 E2EE '비밀대화'가 있지만, 기본 옵션은 비공개가 아닙니다. Mercurygram는 F-Droid에서 다운로드 받을 수 있습니다.
 
 
 ![image](assets/fr/9.webp)
@@ -359,14 +359,13 @@ https://planb.academy/tutorials/computer-security/communication/threema-24382d25
 
 
 - [Spotube](https://f-droid.org/packages/oss.krtirtho.spotube/)는 프리미엄 계정이 필요 없는 크로스 플랫폼 Spotify 클라이언트입니다. Spotube는 F-Droid를 통해 사용할 수 있습니다.
-- [ViMusic](https://f-droid.org/en/packages/it.vfsfitvnm.vimusic/)은 YouTube 음악에서 모든 음악을 무료로 스트리밍할 수 있는 환상적인 애플리케이션입니다. ViMusic은 F-Droid에서 구입할 수 있습니다.
 - [뉴파이프](https://f-droid.org/packages/org.schabi.newpipe/)는 성가신 광고와 의심스러운 권한 없이 YouTube를 시청할 수 있는 환경을 제공합니다. 뉴파이프를 사용하면 채널을 구독하고, 백그라운드에서 듣고, 다운로드하여 오프라인으로 시청할 수도 있습니다. 뉴파이프는 F-Droid를 통해 액세스할 수 있습니다.
 - [AntennaPod](https://f-droid.org/packages/de.danoeh.antennapod/)는 좋아하는 모든 프로그램을 구독하고 관리할 수 있는 팟캐스트 플레이어입니다. AntennaPod는 F-Droid를 통해 이용할 수 있습니다.
 
 
 ![image](assets/fr/11.webp)
 
-왼쪽: 스포튜브, 오른쪽: ViMusic
+Spotube
 
 
 ### 지도
@@ -404,7 +403,7 @@ https://planb.academy/tutorials/computer-security/communication/threema-24382d25
 
 
 
-- [Syncthing](https://f-droid.org/packages/com.nutomic.syncthingandroid/)은 파일 동기화 프로그램입니다. 두 대 이상의 기기 간에 파일을 실시간으로 동기화하며, 외부의 시선으로부터 안전하게 보호합니다. 내 데이터는 내 데이터이므로 저장 위치, 제3자와의 공유 여부, 인터넷을 통한 전송 방법을 선택할 권리가 있습니다. 동기화는 F-Droid를 통해 사용할 수 있습니다.
+- [Syncthing Fork](https://f-droid.org/en/packages/com.github.catfriend1.syncthingfork/)은 파일 동기화 프로그램의 Fork입니다. 두 대 이상의 기기 간에 파일을 실시간으로 동기화하며, 외부의 시선으로부터 안전하게 보호합니다. 내 데이터는 내 데이터이므로 저장 위치, 제3자와의 공유 여부, 인터넷을 통한 전송 방법을 선택할 권리가 있습니다. 동기화는 F-Droid를 통해 사용할 수 있습니다.
 - [KDE Connect](https://f-droid.org/packages/org.kde.kdeconnect_tp/)를 사용하면 홈 네트워크에 연결된 모든 기기가 서로 쉽게 대화할 수 있습니다. 모든 장치에서 파일, 사진, 클립보드 데이터를 쉽게 전송할 수 있습니다(iOS에서도!). KDE Connect는 F-Droid에서 다운로드할 수 있습니다.
 - [노트북](https://f-droid.org/en/packages/com.streetwriters.notesnook/)은 모든 장치에서 생각과 할 일 목록을 동기화할 수 있는 E2EE 노트 애플리케이션입니다. 무료 요금제로 대부분의 개인 사용 사례를 커버할 수 있습니다. Notesnook은 F-Droid에서 사용할 수 있습니다.
 - [표준 노트](https://f-droid.org/en/packages/com.standardnotes/)는 노트북과 매우 유사하지만 기능 세트에 맞는 유료 요금제를 사용해야 합니다. 스탠다드 노트는 F-Droid를 통해 이용할 수 있습니다.
@@ -421,7 +420,7 @@ https://planb.academy/tutorials/computer-security/communication/threema-24382d25
 
 
 
-- [기하학적 날씨](https://f-droid.org/en/packages/wangdaye.com.geometricweather/)는 아름답게 디자인된 오픈 소스 날씨 앱으로, F-Droid를 통해 이용할 수 있습니다. 또한 다양한 크기의 위젯을 지원하므로 홈 화면에서 바로 선택한 위치의 날씨를 확인할 수 있습니다.
+- [Breezy Weather](https://f-droid.org/en/packages/org.breezyweather/)는 Material 3 Expressive 인터페이스와 50개 이상의 소스를 갖춘 오픈 소스 날씨 앱으로, F-Droid를 통해 이용할 수 있습니다. 또한 다양한 크기의 위젯을 지원하므로 홈 화면에서 바로 선택한 위치의 날씨를 확인할 수 있습니다.
 - [번역해줘](https://f-droid.org/packages/com.bnyro.translate/)는 200개 이상의 언어를 지원하는 오픈 소스 및 개인정보 보호 번역 앱입니다. 번역해줘는 F-Droid를 통해 사용할 수 있습니다.
 - [프로톤 캘린더](https://proton.me/calendar/download)는 사용이 간편한 E2EE로, 프로톤 이메일 계정과 원활하게 연동됩니다. 프로톤 캘린더는 APK로 다운로드하거나 Aurora 스토어를 통해 다운로드할 수 있습니다.
 - [PassAndroid](https://f-droid.org/en/packages/org.ligi.passandroid/)는 탑승권, 쿠폰, 영화 티켓, 멤버십 카드 등을 표시하고 저장할 수 있는 앱입니다. 관련 `pkpass` 또는 `espass` 파일을 다운로드하고 앱으로 열기만 하면 됩니다. 패스안드로이드는 F-Droid를 통해 이용할 수 있습니다.
@@ -429,18 +428,18 @@ https://planb.academy/tutorials/computer-security/communication/threema-24382d25
 
 ![image](assets/fr/19.webp)
 
-왼쪽: 기하학적 날씨, 오른쪽: 양성자 달력
+왼쪽: Breezy Weather, 오른쪽: 양성자 달력
 
 
 ### 보안/개인 정보 보호
 
 
 
-- [Bitwarden](https://mobileapp.bitwarden.com/fdroid/)은 모든 디바이스에서 사용할 수 있는 무료 E2EE 크로스 플랫폼 비밀번호 관리자 솔루션을 제공합니다. 유료 서비스를 이용하면 앱에 2FA 코드를 통합할 수 있습니다. Bitwarden의 서버 쪽은 자체 호스팅이 가능하며 안드로이드 앱은 F-Droid를 통해 사용할 수 있습니다.
+- [Bitwarden](https://mobileapp.bitwarden.com/fdroid/repo)은 모든 디바이스에서 사용할 수 있는 무료 E2EE 크로스 플랫폼 비밀번호 관리자 솔루션을 제공합니다. 유료 서비스를 이용하면 앱에 2FA 코드를 통합할 수 있습니다. Bitwarden의 서버 쪽은 자체 호스팅이 가능하며 안드로이드 앱은 F-Droid를 통해 사용할 수 있습니다.
 - [프로톤 패스](https://proton.me/pass/download)는 비트워든과 유사한 무료 서비스를 제공하지만, [프로톤 무제한](https://proton.me/pricing) 고객은 추가적인 고급 기능을 이용할 수 있습니다. 프로톤 패스는 APK 또는 Aurora를 통해 이용할 수 있습니다.
 - [FreeOTP](https://f-droid.org/packages/org.fedorahosted.freeotp/)는 일회용 비밀번호 프로토콜을 사용하는 시스템을 위한 2단계 인증 애플리케이션입니다. QR 코드를 스캔하여 토큰을 쉽게 추가할 수 있습니다. FreeOTP는 F-Droid를 통해 사용할 수 있습니다.
 - [Aegis](https://f-droid.org/en/packages/com.beemdevelopment.aegis/)는 온라인 서비스를 위한 2단계 인증 토큰을 관리할 수 있는 안전한 무료 안드로이드용 오픈 소스 앱입니다. Aegis는 F-Droid를 통해 사용할 수 있습니다.
-- [크립토메이터](https://f-droid.org/en/packages/org.cryptomator.lite/)는 데이터를 로컬에서 암호화하여 선호하는 클라우드 서비스에 안전하게 업로드할 수 있는 유료 크로스 플랫폼 서비스입니다. 크립토메이터는 F-Droid를 통해 다운로드할 수 있습니다.
+- [크립토메이터](https://f-droid.org/en/packages/org.cryptomator.lite/)는 데이터를 로컬에서 암호화하여 선호하는 클라우드 서비스에 안전하게 업로드할 수 있는 무료 크로스 플랫폼 서비스입니다 (_Android에서는 Google Play를 통해서만 유료_). 크립토메이터는 F-Droid를 통해 다운로드할 수 있습니다.
 
 
 ![image](assets/fr/21.webp)
@@ -603,7 +602,6 @@ eSIM을 휴대폰 개인정보 보호를 위한 만병통치약으로 간주해�
 - [그래핀OS 공식 사용 가이드](https://grapheneos.org/usage) - 공식 웹사이트
 - [그래핀OS 포럼](https://discuss.grapheneos.org/) - 공식 웹사이트
 - [GrapheneOS 설정 마스터클래스](https://www.youtube.com/watch?app=desktop&v=GLJyD9MJgIQ) - 'The Privacy Wayfinder'의 동영상
-- [그래핀OS 일반 팟캐스트](https://www.youtube.com/watch?app=desktop&v=UCPX0mFFRNA) - '워치맨 프라이버시'의 팟캐스트
 
 
 *이 튜토리얼은 [MIT 라이선스 하에 Bitcoiner.Guide의 BitcoinQnA](https://github.com/BitcoinQnA/Bitcoiner.Guide/blob/main/grapheneos.md)에 게시된 원본 콘텐츠를 각색한 것으로, 최초 작성에 대한 모든 저작권은 해당 게시자에게 있습니다*

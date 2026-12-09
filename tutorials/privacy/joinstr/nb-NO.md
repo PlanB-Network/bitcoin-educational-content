@@ -293,7 +293,6 @@ Bruk et offentlig bokmerke som :
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bokmerke257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ Joinstr genererer for øyeblikket puljer med **2 til 5 deltakere** i gjennomsnit
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| Aspekt | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **Deltakere per pool** | 50-100 | 5-10 | Variabel (P2P) | **2-5** |
+| **Koordinator** | Sentralisert (lukket 2024) | Sentralisert (aktiv) | P2P maker/taker | **Ingen (Nostr)** |
+| **Sensurresistans** | Svak | Moderat | Veldig høy | **Veldig høy** |
+| **Koordineringsgebyr** | Prosentandel | Inngangsgebyr | Betalt til makers | **Ingen** |
+| **UTXO-diskriminering** | Ja (svartelister) | Nei | Nei | **Nei** |
 
 💡 **Andre aktive CoinJoin-løsninger** :
 
@@ -649,7 +649,7 @@ På bakgrunn av den økende økonomiske kontrollen blir desentraliserte verktøy
 
 
 
-- [Joinstrs offisielle nettside](https://joinstr.xyz)
+- [Joinstrs offisielle nettside](https://docs.joinstr.xyz/)
 - [Brukerdokumentasjon](https://docs.joinstr.xyz/users/using-joinstr)
 - [Teknisk dokumentasjon](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [GitLab kildekode](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ På bakgrunn av den økende økonomiske kontrollen blir desentraliserte verktøy
 
 
 
-- [Bokmerke Faucet](https://signetfaucet.com) - Gratis test Bitcoins
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - Faucet alternativ
 - [Mempool.space](https://mempool.space) - Block explorer med personvernanalyse

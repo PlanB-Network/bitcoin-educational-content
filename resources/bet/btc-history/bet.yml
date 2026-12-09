@@ -1,9 +1,9 @@
 id: d902950f-9ed3-4b58-9fe3-94a1e3cb6e35
 type: Visual Content
 links:
-  download: https://workspace.planb.network/s/jeLqDqNYZ8oS52i
+  download: https://drive.planb.academy/s/YQYN6ZR8TgQg5Ae
   view:
-    - en: https://penpot.planb.network/#/view/7154756b-3ebd-8040-8004-5028997c3cf8?page-id=7154756b-3ebd-8040-8004-5028997c3cf9&section=interactions&index=0&share-id=7154756b-3ebd-8040-8004-503d561678f0&zoom=fill
+    - en: https://drive.planb.academy/s/YQYN6ZR8TgQg5Ae
 contributor_names:
   - Rogzy-DB
 
@@ -15,7 +15,7 @@ proofreading:
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.11
+    reward: 0.12
   - language: de
     last_contribution_date:
     urgency: 1
@@ -26,7 +26,7 @@ proofreading:
     urgency: 1
     contributor_names:
       - Asi0Flammeus
-    reward: 0.05
+    reward: 0.06
   - language: es
     last_contribution_date:
     urgency: 1
@@ -36,7 +36,7 @@ proofreading:
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.11
+    reward: 0.12
   - language: fr
     last_contribution_date:
     urgency: 1
@@ -61,7 +61,7 @@ proofreading:
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.11
+    reward: 0.12
   - language: vi
     last_contribution_date:
     urgency: 1
@@ -81,12 +81,12 @@ proofreading:
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.11
+    reward: 0.12
   - language: nb-NO
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.11
+    reward: 0.12
   - language: hi
     last_contribution_date:
     urgency: 1
@@ -96,17 +96,17 @@ proofreading:
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.11
+    reward: 0.12
   - language: sr-Latn
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.11
+    reward: 0.12
   - language: sw
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.11
+    reward: 0.12
   - language: zh-Hant
     last_contribution_date:
     urgency: 1
@@ -116,7 +116,7 @@ proofreading:
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.11
+    reward: 0.12
   - language: sv
     last_contribution_date:
     urgency: 1
@@ -126,7 +126,7 @@ proofreading:
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.11
+    reward: 0.12
   - language: tr
     last_contribution_date:
     urgency: 1
@@ -146,7 +146,7 @@ proofreading:
     last_contribution_date:
     urgency: 1
     contributor_names:
-    reward: 0.11
+    reward: 0.12
   - language: th
     last_contribution_date:
     urgency: 1

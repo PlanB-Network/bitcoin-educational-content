@@ -119,9 +119,9 @@ Find the IPv4 address (format `192.168.x.x` or `10.0.x.x`)
 Locate your `bitcoin.conf` file:
 
 
-- Linux**: `~/.bitcoin/bitcoin.conf
-- macOS**: `~/Library/Application Support/Bitcoin/bitcoin.conf
-- Windows**: `%APPDATA%\Bitcoin\bitcoin.conf`
+- **Linux**: ~/.bitcoin/bitcoin.conf
+- **macOS**: ~/Library/Application Support/Bitcoin/bitcoin.conf
+- **Windows**: `%APPDATA%\Bitcoin\bitcoin.conf`
 
 
 ![CONTENU BITCOIN.CONF](assets/fr/02.webp)
@@ -177,7 +177,7 @@ rpcport=8332
 **Important** :
 
 
-- Signet is highly recommended** for your first tests: the application is still in development (beta), and bugs may still exist. Signet lets you test free of charge, without risking real funds
+- Signet is highly recommended for your first tests: the application is still in development (beta), and bugs may still exist. Signet lets you test free of charge, without risking real funds
 - Replace `192.168.1.0/24` with your network subnet (e.g. if your IP is `192.168.68.57`, use `192.168.68.0/24`)
 
 
@@ -210,7 +210,7 @@ When Bitcoin Core starts up for the first time, it will download and synchronize
 ![CRÉATION DE WALLET](assets/fr/04.webp)
 
 
-Once synchronized, create a new portfolio by clicking on "Create a new wallet". Give it an explicit name like `tuto_joinstr_signet`.
+Once synchronized, create a new wallet by clicking on "Create a new wallet". Give it an explicit name like `tuto_joinstr_signet`.
 
 
 ![WALLET CRÉÉ](assets/fr/05.webp)
@@ -231,7 +231,6 @@ To test Joinstr on bookmark, you need free test bitcoins :
 Use a public bookmark like :
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -266,9 +265,9 @@ On first launch, the Joinstr application will ask for permissions to control the
 The Joinstr application is organized into three main tabs:
 
 
-- Home**: Home screen
-- Pools**: Creating and managing CoinJoin pools
-- Settings**: Application configuration
+- Home: Home screen
+- Pools: Creating and managing CoinJoin pools
+- Settings: Application configuration
 
 
 ![CONFIGURATION SETTINGS](assets/fr/13.webp)
@@ -295,7 +294,7 @@ Configure settings in the "Settings" tab:
 **3. RPC Username** : The user name configured in `rpcuser=` on your bitcoin.conf
 
 
-- Example: `satoshi
+- Example: satoshi
 
 
 **4. RPC Password** : The password set in `rpcpassword=` on your bitcoin.conf
@@ -304,11 +303,11 @@ Configure settings in the "Settings" tab:
 **5. RPC Port** : RPC port depending on network
 
 
-- Mainnet** : `8332`
-- Bookmark**: `38332`
+- **Mainnet** : `8332`
+- **Bookmark**: `38332`
 
 
-**6. Wallet**: Select the Bitcoin Core portfolio containing the UTXOs to be mixed
+**6. Wallet**: Select the Bitcoin Core wallet containing the UTXOs to be mixed
 
 
 - Example: `tuto_joinstr_signet`
@@ -385,10 +384,10 @@ You can observe :
 
 
 
-- N entries**: One per participant (in our example, 2 entries)
-- N identical outputs**: exact amount of the denomination (here, 2 outputs of 0.00199800 BTC each)
-- Flow chart**: mempool.space visually displays the mix of inputs and outputs
-- Features** : The transaction can be identified as SegWit, Taproot, RBF, etc.
+- **N entries**: One per participant (in our example, 2 entries)
+- **N identical outputs**: exact amount of the denomination (here, 2 outputs of 0.00199800 BTC each)
+- **Flow chart**: mempool.space visually displays the mix of inputs and outputs
+- **Features** : The transaction can be identified as SegWit, Taproot, RBF, etc.
 
 
 As all main outputs have the same amount, it's **impossible to determine which belongs to whom**. This is the fundamental principle of CoinJoin: the indistinguishability of outputs.
@@ -415,19 +414,20 @@ Joinstr currently generates pools of **2 to 5 participants** on average. These f
 ### Joinstr vs. other CoinJoins
 
 
+
 | Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **Participants per pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
+| **Coordinator** | Centralized (closed 2024) | Centralized (active) | P2P maker/taker | **None (Nostr)** |
+| **Censorship resistance** | Weak | Medium | Very high | **Very high** |
+| **Coordination fees** | Percentage | Entry fee | Paid to makers | **None** |
+| **UTXO discrimination** | Yes (blacklists) | No | No | **No** |
 
 💡 **Other active CoinJoin solutions** :
 
 
-- Ashigaru**: Open-source implementation of the Whirlpool protocol with centralized coordinator but deployable in a decentralized way. Continues to operate after the seizure of Samourai Wallet in 2024.
-- JoinMarket**: Decentralized P2P solution with no central coordinator, based on a maker/taker business model where "makers" provide liquidity and are remunerated by "takers".
+- **Ashigaru**: Open-source implementation of the Whirlpool protocol with centralized coordinator but deployable in a decentralized way. Continues to operate after the seizure of Samourai Wallet in 2024.
+- **JoinMarket**: Decentralized P2P solution with no central coordinator, based on a maker/taker business model where "makers" provide liquidity and are remunerated by "takers".
 
 
 https://planb.academy/tutorials/privacy/on-chain/ashigaru-terminal-9a0d46d3-33b9-4c64-84c5-bfa25b3a0add
@@ -459,15 +459,15 @@ https://planb.academy/courses/65c138b0-4161-4958-bbe3-c12916bc959c
 
 
 
-- Variable liquidity**: Smaller pools, can wait for participants to come together
-- Project in progress**: Application in beta, bugs possible. Test first with small amounts on bookmark
-- Sybil attacks**: Possibility of one opponent controlling several pool participants
+- Variable liquidity: Smaller pools, can wait for participants to come together
+- Project in progress: Application in beta, bugs possible. Test first with small amounts on bookmark
+- Sybil attacks: Possibility of one opponent controlling several pool participants
 
 
 ## Best practices
 
 
-**UTXO isolation**: Never combine a mixed UTXO with an unmixed one. Use a separate portfolio for your anonymized outputs.
+**UTXO isolation**: Never combine a mixed UTXO with an unmixed one. Use a separate wallet for your anonymized outputs.
 
 
 **Multiple rounds essential**: Perform a minimum of 3 successive rounds with different participants. Vary amounts and timings to avoid patterns. Space rounds several hours apart.
@@ -485,7 +485,7 @@ https://planb.academy/courses/65c138b0-4161-4958-bbe3-c12916bc959c
 Joinstr represents a truly decentralized Bitcoin privacy solution. By using Nostr for coordination, it eliminates dependence on central coordinators while preserving user sovereignty.
 
 
-**For users who value resistance to censorship and are prepared to perform several rounds of CoinJoin to compensate for smaller pools.
+For users who value resistance to censorship and are prepared to perform several rounds of CoinJoin to compensate for smaller pools.
 
 
 Against a backdrop of increasing financial scrutiny, decentralized tools to protect privacy are becoming essential.
@@ -497,7 +497,7 @@ Against a backdrop of increasing financial scrutiny, decentralized tools to prot
 ### Official documentation
 
 
-- [Joinstr official website](https://joinstr.xyz)
+- [Joinstr official website](https://docs.joinstr.xyz/)
 - [User documentation](https://docs.joinstr.xyz/users/using-joinstr)
 - [Technical documentation](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [GitLab source code](https://gitlab.com/invincible-privacy/joinstr)
@@ -520,6 +520,5 @@ Against a backdrop of increasing financial scrutiny, decentralized tools to prot
 ### Additional tools
 
 
-- [Bookmark Faucet](https://signetfaucet.com) - Free test Bitcoins
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - Faucet alternative
 - [Mempool.space](https://mempool.space) - Block explorer with privacy analysis

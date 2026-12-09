@@ -10,7 +10,7 @@ ___
 
 
 
-*Iyi nyigisho ishingiye ku bintu vy’umwimerere vya Florian BURNEL vyasohowe kuri [IT-Connect](https://www.it-connect.fr/). Uruhusha [CC KURI-NC 4.0](ku rubuga rwacu/uruhusha/ku-NC/4.0/). Birashoboka ko hari ivyo bahinduye mu canditswe c’intango.*
+*Iyi nyigisho ishingiye ku bintu vy’umwimerere vya Florian BURNEL vyasohowe kuri [IT-Connect](https://www.it-connect.fr/). Uruhusha [CC KURI-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Birashoboka ko hari ivyo bahinduye mu canditswe c’intango.*
 
 
 
@@ -139,7 +139,7 @@ Ushobora kandi kugura **igikoresho ca OPNsense gishobora gushirwa ku ruhande** b
 
 
 
-Ukeneye kwitwararika ibikoresho bisabwa kugira ngo ukoreshe OPNsense. Ivyo biradondaguwe kuri [iyi paji y’inyandiko](https://inyandiko.opnsense.org/igitabu/ibikoresho.html).
+Ukeneye kwitwararika ibikoresho bisabwa kugira ngo ukoreshe OPNsense. Ivyo biradondaguwe kuri [iyi paji y’inyandiko](https://docs.opnsense.org/manual/hardware.html).
 
 
 
@@ -147,11 +147,12 @@ Ukeneye kwitwararika ibikoresho bisabwa kugira ngo ukoreshe OPNsense. Ivyo birad
 
 
 
-| Caractéristiques | Minimum | Recommandation |
+
+| Ibintu | Kinini | Umuvugizi |
 | --- | --- | --- |
-| Processeur | 1 GHz - 2 cœurs | 1.5 GHz - Multi-coeurs |
-| Mémoire vive (RAM) | 2 Go | 8 Go |
-| Espace de stockage pour le système | Disque dur, disque SSD ou carte SD (4 Go) | 120 Go en SSD |
+| Uburyo | 1 GHz - 2 buringanire | 1.5 GHz - Buringanire byinshi |
+| Inyanja y'isuzumabushobozi (RAM) | 2 Go | 8 Go |
+| Inzira y'iyikiza kurisosi | Gitara, SSD canke SD card (4 Go) | 120 Go ku SSD |
 
 Ubwa nyuma, **ivyo usaba ku bijanye n'ibikoresho vyawe bivana cane cane n'umubare w'amahuza azocungirwa**, rero n'ivyo usaba ku bijanye n'uburebure bw'uruja n'uruza**. Ikindi, ukeneye **kuguma mu muzirikanyi ibikorwa bizokora kandi bikoreshwe** (proxy, gutahura intrusion, etc...) kuko bishobora kuba bikeneye CPU na/canke RAM.
 
@@ -213,7 +214,7 @@ Uhejeje gukuraho, uronka **ububiko burimwo ishusho mu buryo bwa ".img "**. Ushob
 
 
 
-- [Gukuraho balenaEtcher](https://igitabu.balena.io/)
+- [Gukuraho balenaEtcher](https://etcher.balena.io/)
 
 
 

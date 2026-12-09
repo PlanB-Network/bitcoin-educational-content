@@ -525,17 +525,15 @@ The line has an unbalanced ** marker. Here's the corrected version:
 ## 与替代品的比较
 
 
-
-| Critère | Orion | Safari | Chrome | Firefox | Brave |
-|---------|-------|--------|---------|----------|--------|
-| **Télémétrie** | Aucune | Minimale | Extensive | Modérée | Minimale |
-| **Bloqueur natif** | 99,9% efficace | Basique | Absent | Partiel | Complet |
-| **Extensions** | Chrome + Firefox | Limitées | Chrome uniquement | Firefox uniquement | Chrome uniquement |
-| **Performance Mac** | Excellente | Excellente | Bonne | Moyenne | Bonne |
-| **Consommation RAM** | Très faible | Faible | Élevée | Moyenne | Moyenne |
-| **Open Source** | Partiel | Partiel (WebKit) | Partiel | Complet | Complet |
-| **Plateformes** | Mac/iOS | Mac/iOS | Toutes | Toutes | Toutes |
-
+| 标准                   | Orion            | Safari      | Chrome            | Firefox            | Brave             |
+| -------------------- | ---------------- | ----------- | ----------------- | ------------------ | ----------------- |
+| **遥测**               | 无                | 最少          | 广泛                | 适度                 | 最少                |
+| **原生阻止程序**           | 99.9% 有效         | 基础          | 不存在               | 部分                 | 完整                |
+| **扩展**               | Chrome + Firefox | 有限          | 仅 Chrome          | 仅 Firefox          | 仅 Chrome          |
+| **Mac 性能**           | 卓越               | 卓越          | 良好                | 平均                 | 良好                |
+| **RAM 消耗**           | 非常低              | 低           | 高                 | 平均                 | 平均                |
+| **开源**               | 部分               | 部分 (WebKit) | 部分                | 完整                 | 完整                |
+| **平台**               | Mac/iOS          | Mac/iOS     | 全部                | 全部                 | 全部                |
 **对比 Safari**：Orion 通过高级拦截器和扩展支持提供卓越的保护，同时保持 WebKit 性能。
 
 
@@ -646,8 +644,8 @@ Orion 浏览器代表着 macOS 和 iOS 上的隐私保护向前迈进了一大�
 
 
 - 官方网站：[kagi.com/orion](https://kagi.com/orion/)
-- 完整的常见问题：[browser.kagi.com/faq](https://browser.kagi.com/faq)
-- 社区论坛：[community.kagi.com](https://community.kagi.com)
+- 完整的常见问题：[browser.kagi.com/faq](https://help.kagi.com/orion/faq/faq.html)
+- 社区论坛：[community.kagi.com](https://help.kagi.com/orion/support-and-community/)
 - **错误跟踪**：[orionfeedback.org](https://orionfeedback.org)
 - **GitHub Orion**：[github.com/OrionBrowser](https://github.com/OrionBrowser) - 开放源码组件
 - 博客 **Kagi** ：[blog.kagi.com](https://blog.kagi.com) - 新闻和更新

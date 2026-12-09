@@ -21,6 +21,10 @@ Iliyoundwa na Alekos na Bas, na kurekebishwa na melontwist na asi0, kozi hii ina
 
 <chapterId>785ed2bc-94ae-4962-a26a-edf5742a3c72</chapterId>
 
+⚠️ **Tahadhari muhimu ya usalama (7 Agosti 2026):** udhaifu mkubwa unaoathiri BTCPay Server unatumiwa vibaya kwa sasa na unaweza kusababisha upotevu wa fedha. Sasisha mfumo wako hadi **version 2.4.2** mara moja kupitia `Admin Dashboard > Server > Maintenance > Update`, kisha hakiki kuwa sehemu ya chini ya ukurasa inaonyesha `2.4.2`. Ikiwa huwezi kusasisha papo hapo, zima BTCPay Server yako. Baada ya kusasisha, ni lazima pia uhuishe kabisa macaroons zako na `macaroons.db` yako, uhuishe kabisa nyuzi za uthibitishaji za mfumo wowote mwingine wa Lightning, na, ikiwa ulitengeneza pochi ya moto ya on-chain ndani ya BTCPay Server, hamisha fedha hizo na uunde upya pochi hiyo. Waunganishaji wanapaswa pia kusasisha NBXplorer hadi version 2.6.10. Chanzo: [Maelezo ya toleo la BTCPay Server 2.4.2](https://github.com/btcpayserver/btcpayserver/releases/tag/v2.4.2).
+
+https://planb.academy/tutorials/business/point-of-sale/btcpay-server-update-7033a305-8404-4cba-8324-4c7eb679016b
+
 Karibu kwenye kozi ya POS 305 kuhusu BTCPay Server!
 
 Lengo la mafunzo haya ni kukufundisha jinsi ya kusakinisha, kusanidi, na kutumia BTCPay Server katika biashara au shirika lako. BTCPay Server ni suluhisho huria linalokuwezesha kushughulikia malipo ya bitcoin kwa uhuru, usalama, na gharama nafuu. Kozi hii imelenga zaidi watumiaji wa hali ya juu wanaotaka kujifunza jinsi ya kuiweka BTCPay Server kwenye server zao kwa ajili ya matumizi ya kila siku.
@@ -53,7 +57,7 @@ Baada ya maneno yaliyosemwa na Nicolas, ilikuwa wakati wa kuanza kujenga. Kazi n
 
 Chanzo wazi kinamaanisha nini, na ni nini kinachoingia kwenye mradi kama huo?
 
-FOSS inawakilisha Programu ya Bure pia fungua-Chanzo. Ya kwanza inarejelea masharti ambayo huruhusu mtu yeyote kunakili, kurekebisha, na hata kusambaza matoleo (hata kwa faida) ya programu. Mwisho unarejelea kushiriki kwa uwazi msimbo wa chanzo, kuhimiza umma kuchangia na kuuboresha.
+[FOSS](https://planb.academy/resources/glossary/foss) inawakilisha Programu ya Bure pia fungua-Chanzo. Ya kwanza inarejelea masharti ambayo huruhusu mtu yeyote kunakili, kurekebisha, na hata kusambaza matoleo (hata kwa faida) ya programu. Mwisho unarejelea kushiriki kwa uwazi msimbo wa chanzo, kuhimiza umma kuchangia na kuuboresha.
 
 Hii huleta watumiaji wazoefu shauku ya kuchangia programu ambayo tayari wanatumia na kupata thamani kutoka kwayo, na hivyo kuthibitisha baada ya muda kushinda katika kupitishwa kwa programu inayomilikiwa. Inalingana na kanuni za Bitcoin kwamba "habari hutamani kuwa huru." Huleta pamoja watu wenye shauku wanaounda jumuiya na ni ya kufurahisha zaidi. Kama Bitcoin, FOSS haiwezi kuepukika.
 
@@ -87,11 +91,11 @@ Wakfu wa BTCPay Server, ulioruhusu Alekos na Bas kuandika kozi hii, uko Tokyo, J
 
 Hili ni zoezi la darasani kwa hivyo ikiwa unachukua kozi hii mwenyewe, huwezi kuifanya lakini unaweza kuendelea na mazoezi haya. Ili kukamilisha kazi hii, idadi ya chini ya watu ni kati ya 9 na 11.
 
-Zoezi hilo linaanza baada ya kutazama utangulizi "Jinsi Bitcoin na Blockchain zinavyofanya kazi" na BBC.
+Zoezi hilo linaanza baada ya kutazama utangulizi "Jinsi Bitcoin na [Blockchain](https://planb.academy/resources/glossary/blockchain) zinavyofanya kazi" na BBC.
 
 ![how bitcoin and the blockchain works](https://youtu.be/mhE_vvwAiRc)
 
-Zoezi hili linahitaji angalau watu tisa kushiriki. Zoezi hili linakusudia kupata wazo la jinsi Bitcoin inavyofanya kazi. Kwa kucheza kwa kila jukumu kwenye mtandao, utakuwa na njia shirikishi na ya kucheza na kujifunza. Zoezi hili halihusishi Lightning Network.
+Zoezi hili linahitaji angalau watu tisa kushiriki. Zoezi hili linakusudia kupata wazo la jinsi Bitcoin inavyofanya kazi. Kwa kucheza kwa kila jukumu kwenye mtandao, utakuwa na njia shirikishi na ya kucheza na kujifunza. Zoezi hili halihusishi [Lightning Network](https://planb.academy/resources/glossary/lightning-network).
 
 ### Mfano; Inahitaji watu 9/11
 
@@ -181,13 +185,13 @@ Bainisha maneno muhimu yafuatayo yaliyoletwa katika sehemu iliyotangulia:
 
 
 - node
-- Mempool
-- Lengo la Ugumu
+- [Mempool](https://planb.academy/resources/glossary/mempool)
+- Lengo la [Ugumu](https://planb.academy/resources/glossary/difficulty)
 - block
 
 **Jadili maana ya baadhi ya istilahi za ziada kama kikundi:**
 
-Blockchain, Transaction, Double-Spend, Byzantine Generals’ Problem, Mining, Proof of Work (PoW), Hash Function, Block reward, Blockchain, Longest Chain, 51% Attack, Output, Output Lock, Change, Satoshis, Public/Private GWKey5 Keygraphy Sahihi, Wallet
+Blockchain, Transaction, Double-Spend, Byzantine Generals’ Problem, Mining, Proof of Work (PoW), Hash Function, Block reward, Blockchain, Longest Chain, 51% Attack, Output, Output Lock, Change, [Satoshis](https://planb.academy/resources/glossary/satoshi-sat), Public/Private GWKey5 Keygraphy Sahihi, Wallet
 
 # Tunakuletea BTCPay Server
 
@@ -201,7 +205,7 @@ Blockchain, Transaction, Double-Spend, Byzantine Generals’ Problem, Mining, Pr
 
 Madhumuni ya kizuizi hiki cha kozi itakuwa Ni kuwa na uelewa wa jumla wa programu ya BTCPay Server. Katika mazingira ya pamoja, inashauriwa kufuata onyesho la mwalimu na kufuata pamoja na Kitabu cha Kozi cha BTCPay Server ili kumfuata mwalimu. Utajifunza jinsi ya kuunda  Wallet kupitia njia nyingi. Mifano ni pamoja na usanidi wa Hot Wallet na hardware wallet zilizounganishwa kupitia BTCPay Server Vault. Malengo haya hutokea katika mazingira ya Onyesho, yanayoonyeshwa na kupewa ufikiaji na mwalimu wako wa kozi.
 
-Ukifuata kozi hii peke yako, unaweza kupata orodha ya wapangishi wengine kwa madhumuni ya Onyesho kwenye https://directory.btcpayserver.org/filter/hosts. Tunashauri sana dhidi ya kutumia chaguo hili la wahusika wengine kama mazingira ya uzalishaji, lakini zinatumika kwa madhumuni yanayofaa kwa utangulizi wa kutumia Bitcoin na BTCPay Server.
+Ukifuata kozi hii peke yako, unaweza kupata orodha ya wapangishi wengine kwa madhumuni ya Onyesho kwenye https://docs.btcpayserver.org/Deployment/ThirdPartyHosting/. Tunashauri sana dhidi ya kutumia chaguo hili la wahusika wengine kama mazingira ya uzalishaji, lakini zinatumika kwa madhumuni yanayofaa kwa utangulizi wa kutumia Bitcoin na BTCPay Server.
 
 Kama mwanafunzi wa rockstar wa BTCPay Server, unaweza kuwa na uzoefu wa awali wa kusanidi node ya Bitcoin. Kozi hii itazungumza maalum kwa rafu ya Programu ya BTCPay Server.
 
@@ -415,7 +419,7 @@ Katika sehemu hii, umejifunza:
 
 ### Ni nini kinachohusika katika kutengeneza funguo za Bitcoin?
 
- Wallet za Bitcoin, zinapoundwa, tengeneza kinachojulikana kama "seed". Katika lengo la mwisho, uliunda "seed", Msururu wa maneno yaliyotolewa hapo awali pia hujulikana kama vifungu vya Mnemonic. seed inatumika kupata Funguo za Bitcoin kutoka na kutumika kutuma au kupokea Bitcoin. Vifungu vya seed havipaswi kamwe kushirikiwa na watu wengine au wenzao wasioaminika.
+ Wallet za Bitcoin, zinapoundwa, tengeneza kinachojulikana kama "[seed](https://planb.academy/resources/glossary/seed)". Katika lengo la mwisho, uliunda "seed", Msururu wa maneno yaliyotolewa hapo awali pia hujulikana kama vifungu vya Mnemonic. seed inatumika kupata Funguo za Bitcoin kutoka na kutumika kutuma au kupokea Bitcoin. Vifungu vya seed havipaswi kamwe kushirikiwa na watu wengine au wenzao wasioaminika.
 
 Kizazi cha seed kinafanywa kulingana na kiwango cha sekta kinachojulikana kama mfumo wa "Hierarchical Deterministic" (HD).
 
@@ -429,7 +433,7 @@ Address inatolewa kutoka kwa ufunguo wa Umma kupitia "algorithm ya hashing."  Wa
 
 
 - Address zinazoanza na `1.....` bado ni address za kawaida sana. Kama ilivyotajwa katika sura Kuunda duka jipya, hizi ni address za urithi. Aina hii ya Address inakusudiwa kwa shughuli za P2PKH. P2Pkh hutumia usimbaji wa Base58, ambao hufanya Address kuwa nyeti kwa kesi. Muundo wake unategemea ufunguo wa umma wenye tarakimu 1 ya ziada kama kitambulisho.
-- Address zinazoanza na `bc1...` zinahamia polepole hadi kwenye address za kawaida. Hizi zinajulikana kama (asili) Address za SegWit. Hizi hutoa muundo bora wa ada kuliko Address zingine zilizotajwa. Address za Asili za SegWit hutumia usimbaji wa Bech32 na huruhusu herufi ndogo pekee.
+- Address zinazoanza na `bc1...` zinahamia polepole hadi kwenye address za kawaida. Hizi zinajulikana kama (asili) Address za [SegWit](https://planb.academy/resources/glossary/segwit). Hizi hutoa muundo bora wa ada kuliko Address zingine zilizotajwa. Address za Asili za SegWit hutumia usimbaji wa Bech32 na huruhusu herufi ndogo pekee.
 - Address zinazoanza na `3...` bado hutumiwa na mabadilishano ya address za amana. Address hizi zimetajwa katika sura Kuunda duka jipya, address za SegWit zilizofungwa au zilizowekwa kiota. Walakini, zinaweza pia kufanya kazi kama "Sahihi nyingi". Inapotumika kama Address ya SegWit, kuna akiba kwa ada za muamala tena, chini ya hiyo ya SegWit ya Asili. Address za P2SH hutumia usimbaji wa Base58. Hii inafanya iwe Nyeti, kama Address iliyopitwa na wakati.
 - Address zinazoanza na `2...` ni address za Testnet. Zinakusudiwa kupokea Testnet Bitcoin (tBTC). Hupaswi kamwe kuchanganya hili na kutuma Bitcoin kwa address hizi. Kwa madhumuni ya maendeleo, unaweza kuzalisha  Wallet ya Testnet. Kuna mabomba mengi mtandaoni ili kupata Testnet Bitcoin. Kamwe usinunue Testnet Bitcoin. Testnet Bitcoin inachimbwa. Hii inaweza kuwa sababu ya msanidi programu kutumia Regtest badala yake. Haya ni mazingira ya uwanja wa michezo kwa wasanidi programu, kukosa vipengee fulani vya mtandao.Hata hivyo, kwa madhumuni ya maendeleo, ni muhimu sana.
 
@@ -439,7 +443,7 @@ Vifunguo vya umma vinatumika kidogo katika mazoezi leo. Baada ya muda watumiaji 
 
 
 - Kwanza, `02...` na `03...` ni vitambulishi vya kawaida vya vitufe vya umma vilivyosimbwa katika umbizo la SEC. Hizi zinaweza kuchakatwa na kugeuzwa kuwa address za kupokea, kutumika kuunda address za sahihi nyingi, au kuthibitisha sahihi. Shughuli za mapema za Bitcoin zilitumia vitufe vya umma kama sehemu ya shughuli za P2PK.
--  Wallet za HD, hata hivyo, hutumia muundo tofauti. `xpub...`, `ypub...` au `zpub...` huitwa funguo za umma zilizopanuliwa badala yake huitwa xpub. Vifunguo hivi hutumika kupata funguo nyingi za umma kwani ni sehemu ya  Wallet za HD . Kwa vile xpub yako inashikilia rekodi za historia yako yote, kumaanisha shughuli za awali na zijazo, usiwahi kushiriki hizi na watu wasioaminika.
+-  Wallet za HD, hata hivyo, hutumia muundo tofauti. `xpub...`, `ypub...` au `zpub...` huitwa funguo za umma zilizopanuliwa badala yake huitwa [xpub](https://planb.academy/resources/glossary/xpub). Vifunguo hivi hutumika kupata funguo nyingi za umma kwani ni sehemu ya  Wallet za HD . Kwa vile xpub yako inashikilia rekodi za historia yako yote, kumaanisha shughuli za awali na zijazo, usiwahi kushiriki hizi na watu wasioaminika.
 
 ### Muhtasari wa Ujuzi
 
@@ -474,7 +478,7 @@ Hot wallet ndiyo njia rahisi zaidi ya kuingiliana na Bitcoin kupitia simu, wavut
 
 Watu huhamisha Bitcoin yao hadi Cold Wallet kwa sababu inaweza kutenga funguo za faragha kutoka kwa mtandao. Kuondoa muunganisho wa intaneti kutoka kwa mlinganyo hupunguza hatari ya programu hasidi, vidadisi na  Exchange wa SIM. Hifadhi ya Cold inaaminika kuwa bora kuliko hifadhi ya Hot kwa usalama na uhuru, mradi tu tahadhari za kutosha zichukuliwe ili kuepuka kupoteza funguo za faragha za Bitcoin. Hifadhi ya Cold inafaa zaidi kwa kiasi kikubwa cha Bitcoin, ambayo haijakusudiwa kutumiwa mara nyingi kutokana na utata wa kuanzisha  Wallet.
 
-Kuna mbinu mbalimbali za jinsi ya kuhifadhi funguo za Bitcoin katika hifadhi ya Cold, kutoka kwa  wallet za karatasi hadi kwenye ubongo, hardware wallet, au, tangu mwanzo, faili ya  Wallet.  Wallet nyingi hutumia BIP 39 hadi uzalishaji wa maneno ya seed. Hata hivyo, ndani ya programu ya msingi ya Bitcoin, makubaliano bado hayajafikiwa kuhusu kuitumia. Programu ya Bitcoin Core bado itakuwa inazalisha faili ya  Wallet.dat unayohitaji kuhifadhi katika eneo salama la nje ya mtandao.
+Kuna mbinu mbalimbali za jinsi ya kuhifadhi funguo za Bitcoin katika hifadhi ya Cold, kutoka kwa  wallet za karatasi hadi kwenye ubongo, hardware wallet, au, tangu mwanzo, faili ya  Wallet.  Wallet nyingi hutumia [BIP](https://planb.academy/resources/glossary/bip) 39 hadi uzalishaji wa maneno ya seed. Hata hivyo, ndani ya programu ya msingi ya Bitcoin, makubaliano bado hayajafikiwa kuhusu kuitumia. Programu ya Bitcoin Core bado itakuwa inazalisha faili ya  Wallet.dat unayohitaji kuhifadhi katika eneo salama la nje ya mtandao.
 
 ### Muhtasari wa Ujuzi
 
@@ -505,21 +509,22 @@ BTCPay Server ina vipengele vifuatavyo vya kawaida vya  Wallet:
 - Changanua upya
 - Vuta Malipo
 - Malipo
-- PSBT
+- [PSBT](https://planb.academy/resources/glossary/psbt)
 - Mipangilio ya jumla
 
 ### Shughuli
 
-Wasimamizi wanaweza kuona miamala ya ndani na inayotoka ya  Wallet ya On-Chain iliyounganishwa kwenye duka hili mahususi katika mwonekano wa miamala. Kila muamala una tofauti kati ya kupokewa na kutumwa. Itakayopokelewa itakuwa Kijani na miamala inayotoka itakuwa nyekundu. Ndani ya mwonekano wa muamala wa BTCPay Server, wasimamizi pia wataona seti ya lebo za kawaida.
+Wasimamizi wanaweza kuona miamala ya ndani na inayotoka ya  Wallet ya On-Chain iliyounganishwa kwenye duka hili mahususi katika mwonekano wa miamala. Kila muamala una tofauti kati ya kupokewa na kutumwa. Itakayopokelewa itakuwa Kijani na miamala inayotoka itakuwa nyekundu. Ndani ya mwonekano wa muamala wa BTCPay Server, wasimamizi pia wataona seti ya [lebo](https://planb.academy/resources/glossary/label) za kawaida.
 
-| Aina ya Muamala | Maelezo                                                     |
-| --------------- | ----------------------------------------------------------- |
-| Programu        | Malipo yalipokelewa kupitia invoice iliyotengenezwa na programu |
-| invoice          | Malipo yalipokelewa kupitia invoice                          |
-| payjoin         | Haijalipwa, kipima muda cha invoice bado halijamalizika      |
-| payjoin-exposed | UTXO ilifunuliwa kupitia pendekezo la payjoin la invoice     |
-| ombi-la-malipo  | Malipo yalipokelewa kupitia ombi la malipo                  |
-| malipo-nje      | Malipo yalitumwa kupitia malipo-nje au marejesho            |
+
+| Aina ya Muamala | Maelezo                                          |
+| ---------------- | ------------------------------------------------ |
+| Programu         | Malipo yalipokelewa kupitia ankara iliyoundwa na programu |
+| Ankara           | Malipo yalipokelewa kupitia ankara               |
+| [Payjoin](https://planb.academy/resources/glossary/payjoin)          | Haijalipwa, kipima muda cha ankara bado hakijaisha |
+| Payjoin-imefunuliwa | [UTXO](https://planb.academy/resources/glossary/utxo) ilifunuliwa kupitia pendekezo la payjoin kwenye ankara |
+| Ombi la malipo   | Malipo yalipokelewa kupitia ombi la malipo       |
+| Malipo           | Malipo yalitumwa kupitia malipo au kurejeshewa   |
 
 ### Jinsi ya Kutuma
 
@@ -709,7 +714,7 @@ Unaweza pia kufuata kwa video kwa marejeleo ya kuunganisha Hardware Wallet.
 
 Pakua kuba ya BTCPay Server: https://github.com/btcpayserver/BTCPayServer.Vault/releases
 
-Hakikisha unapakua faili sahihi za mfumo wako. Watumiaji wa dirisha wanapaswa kupakua [BTCPayServerVault-2.0.5-setup.exe](https://github.com/btcpayserver/BTCPayServer.Vault/releases/download/Vault%2Fv2.0.5/BTCPayServerVault-2.0.5-setup.exe) kifurushi cha watumiaji wa Mac [BTCPayServerVault-osx-x64-2.0.5.dmg](https://github.com/btcpayserver/BTCPayServer.Vault/releases/download/Vault%2Fv2.0.5/BTCPayServerVault-osx-x64-2.0.5 watumiaji wa Linuxd. [BTCPayServerVault-Linux-2.0.5.tar.gz](https://github.com/btcpayserver/BTCPayServer.Vault/releases/download/Vault%2Fv2.0.5/BTCPayServerVault-Linux-2.0.5.tar.gz)
+Hakikisha unapakua faili sahihi za mfumo wako. Watumiaji wa dirisha wanapaswa kupakua [BTCPayServerVault-2.0.5-setup.exe](https://github.com/btcpayserver/BTCPayServer.Vault/releases/download/Vault%2Fv2.0.5/BTCPayServerVault-2.0.5-setup.exe) kifurushi cha watumiaji wa Mac [BTCPayServerVault-osx-x64-2.0.5.dmg](https://github.com/btcpayserver/BTCPayServer.Vault/releases/download/Vault%2Fv2.0.5/BTCPayServerVault-osx-x64-2.0.5.dmg watumiaji wa Linuxd. [BTCPayServerVault-Linux-2.0.5.tar.gz](https://github.com/btcpayserver/BTCPayServer.Vault/releases/download/Vault%2Fv2.0.5/BTCPayServerVault-Linux-2.0.5.tar.gz)
 
 Baada ya kusakinisha BTCPay Server Vault, anza programu kwa kubofya ikoni kwenye Eneo-kazi lako. Wakati Kuba ya BTCPay Server imesakinishwa vizuri na kuanza kwa mara ya kwanza, itaomba ruhusa ya kutumiwa na Programu za Wavuti. Itaomba kukupa ufikiaji kwa Server mahususi ya BTCPay unayofanya kazi nayo. Kubali masharti haya. BTCPay Server Vault sasa itatafuta kifaa cha maunzi. Kifaa kikishapatikana, BTCPay Server itatambua kuwa Kuba inafanya kazi na imeleta kifaa chako.
 
@@ -802,7 +807,7 @@ Ndani ya chaguo la  wallet ya Lightning katika upau wa menyu wa kushoto, wasimam
 
 #### Maelezo ya node ya ndani
 
-Wasimamizi wa server wanaweza kubofya maelezo ya node ya ndani na kutazama hali ya server zao (Mkondoni/ Nje ya Mtandao) na kamba ya muunganisho ya Clearnet au Tor.
+Wasimamizi wa server wanaweza kubofya maelezo ya node ya ndani na kutazama hali ya server zao (Mkondoni/ Nje ya Mtandao) na kamba ya muunganisho ya Clearnet au [Tor](https://planb.academy/resources/glossary/tor).
 
 ![image](assets/en/033.webp)
 
@@ -1289,27 +1294,29 @@ Kila aina inakuja na vigezo vyake vya kujaza. Mmiliki wa duka anaweza kuiweka kw
 
 BTCPay Server pia hukuruhusu kuunda Fomu kwa nambari. JSON, haswa. Badala ya kuangalia kihariri, wamiliki wa duka wanaweza kubofya kitufe cha CODE karibu kabisa na kihariri na kuingia katika msimbo wa Fomu zao. Katika ufafanuzi wa uga, ni sehemu zifuatazo pekee ndizo zinazoweza kuwekwa; thamani za sehemu zimehifadhiwa katika metadata ya Address ya ununuzi:
 
-| Sehemu                | Maelezo                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| .fields.constant      | Ikiwa ni kweli, .value lazima iwekwe katika ufafanuzi wa fomu, na mtumiaji hataweza kubadilisha thamani ya sehemu. (mfano: toleo la ufafanuzi wa fomu)                                                                                                                                                                                                                                                                                                      |
-| .fields.type          | Aina ya ingizo la HTML text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel                                                                                                                                                                                                                                                                                       |
-| .fields.options       | Ikiwa .fields.type ni select, orodha ya thamani zinazoweza kuchaguliwa                                                                                                                                                                                                                                                                                                                                                                                       |
-| .fields.options.text  | Maandishi yanayoonekana kwa chaguo hili                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| .fields.options.value | Thamani ya sehemu ikiwa chaguo hili limechaguliwa                                                                                                                                                                                                                                                                                                                                                                                                            |
-| .fields.type=fieldset | Tengeneza fieldset ya HTML kuzunguka .fields.fields za watoto (angalia chini)                                                                                                                                                                                                                                                                                                                                                                                |
-| .fields.name          | Jina la mali ya JSON ya sehemu kama itakavyoonekana katika metadata ya invoice                                                                                                                                                                                                                                                                                                                                                                                |
-| .fields.value         | Thamani ya kawaida ya sehemu                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| .fields.required      | ikiwa ni kweli, sehemu itahitajika                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.label         | Lebo ya sehemu                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| .fields.helpText      | Maandishi ya ziada kutoa maelezo kwa sehemu.                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| .fields.fields        | Unaweza kupanga sehemu zako katika mfumo wa ngazi, kuruhusu sehemu za watoto kuwekwa ndani ya metadata ya invoice. Muundo huu unaweza kukusaidia kupanga na kusimamia vyema taarifa zilizokusanywa, kuifanya iwe rahisi kufikia na kufasiri. Kwa mfano, ikiwa una fomu inayokusanya taarifa za wateja, unaweza kuweka sehemu kwenye kundi chini ya sehemu ya mzazi inayoitwa mteja. Ndani ya sehemu hii ya mzazi, unaweza kuwa na sehemu za watoto kama vile jina, Barua pepe, na address. |
+
+| Sehemu | Maelezo |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| .fields.constant | Ikiwa true, .value lazima iwekwe katika ufafanuzi wa fomu, na mtumiaji hataweza kubadilisha thamani ya sehemu hiyo. (mfano: toleo la ufafanuzi wa fomu) |
+| .fields.type | Aina ya ingizo ya HTML: text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel |
+| .fields.options | Ikiwa .fields.type ni select, orodha ya thamani zinazoweza kuchaguliwa |
+| .fields.options.text | Maandishi yanayoonyeshwa kwa chaguo hili |
+| .fields.options.value | Thamani ya sehemu ikiwa chaguo hili limechaguliwa |
+| .fields.type=fieldset | Unda fieldset ya HTML karibu na watoto .fields.fields (tazama hapa chini) |
+| .fields.name | Jina la mali ya JSON ya sehemu hiyo jinsi itakavyoonekana kwenye metadata ya ankara |
+| .fields.value | Thamani chaguomsingi ya sehemu |
+| .fields.required | ikiwa true, sehemu hiyo itahitajika |
+| .fields.label | Lebo ya sehemu |
+| .fields.helpText | Maandishi ya ziada kutoa maelezo kwa sehemu hiyo. |
+| .fields.fields | Unaweza kupanga sehemu zako katika mfumo wa daraja, kuruhusu sehemu tanzu kuwekwa ndani ya metadata ya ankara. Muundo huu unaweza kukusaidia kupanga na kudhibiti vyema habari iliyokusanywa, na kuifanya iwe rahisi kupata na kutafsiri. Kwa mfano, ikiwa una fomu inayokusanya taarifa za mteja, unaweza kuweka sehemu hizo chini ya sehemu kuu inayoitwa customer. Ndani ya sehemu hii kuu, unaweza kuwa na sehemu tanzu kama name, Email, na address. |
 
 Jina la sehemu hiyo linawakilisha jina la sifa ya JSON ambalo huhifadhi thamani iliyotolewa na mtumiaji katika metadata ya Address ya ununuzi. Majina mengine yanayojulikana yanaweza kufasiriwa na kurekebisha mipangilio ya Address ya ununuzi.
 
-| Jina la Sehemu    | Maelezo                |
-| ----------------- | ---------------------- |
-| invoice_amount    | Kiasi cha invoice       |
-| invoice_currency  | Sarafu ya invoice       |
+
+| Jina la sehemu   | Maelezo               |
+| ---------------- | ---------------------- |
+| invoice_amount   | Kiasi cha ankara      |
+| invoice_currency | Sarafu ya ankara      |
 
 Unaweza kujaza mapema sehemu za Address ya ununuzi kiotomatiki kwa kuongeza mifuatano ya hoja kwenye URL ya fomu, kama vile "?wako_uwanja=thamani".
 
@@ -1633,22 +1640,23 @@ docker ps
 docker logs --tail 100 generated_btcpayserver_1
 ```
 
-| Kumbukumbu za  | Jina la Chombo                      |
-| -------------- | ----------------------------------- |
-| BTCPayServer   | generated_btcpayserver_1            |
-| NBXplorer      | generated_nbxplorer_1               |
-| Bitcoind       | btcpayserver_bitcoind               |
-| Postgres       | generated_postgres_1                |
-| proxy          | letsencrypt-nginx-proxy-companion   |
-| Nginx          | nginx-gen                           |
-| Nginx          | nginx                               |
-| c-lightning    | btcpayserver_clightning_bitcoin     |
-| LND            | btcpayserver_lnd_bitcoin            |
-| RTL            | generated_lnd_bitcoin_rtl_1         |
-| Thunderhub     | generated_bitcoin_thub_1            |
-| LibrePatron    | librepatron                         |
-| Tor            | tor-gen                             |
-| Tor            | tor                                 |
+
+| Kumbukumbu   | Jina la kontena                    |
+| ------------ | --------------------------------- |
+| BTCPayServer | generated_btcpayserver_1          |
+| NBXplorer    | generated_nbxplorer_1             |
+| Bitcoind     | btcpayserver_bitcoind             |
+| Postgres     | generated_postgres_1              |
+| proxy        | letsencrypt-nginx-proxy-companion |
+| Nginx        | nginx-gen                         |
+| Nginx        | nginx                             |
+| c-lightning  | btcpayserver_clightning_bitcoin   |
+| LND          | btcpayserver_lnd_bitcoin          |
+| RTL          | generated_lnd_bitcoin_rtl_1       |
+| Thunderhub   | generated_bitcoin_thub_1          |
+| LibrePatron  | librepatron                       |
+| Tor          | tor-gen                           |
+| Tor          | tor                               |
 
 ###### Lightning Network LND - Docker
 
@@ -1711,9 +1719,9 @@ bitcoin-lightning-cli.sh getlog
 
 #### Kumbukumbu za node za Bitcoin
 
-Kando na [kuangalia kumbukumbu](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) ya chombo chako cha bitcoind, unaweza pia kutumia [amri za bitcoin-cli](https://developer.Bitcoin.org/reference/RPC)/index.html
+Kando na [kuangalia kumbukumbu](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) ya chombo chako cha bitcoind, unaweza pia kutumia [amri za bitcoin-cli](https://developer.bitcoin.org/reference/rpc)/index.html
 
-[(hufungua dirisha jipya)](https://developer.Bitcoin.org/reference/RPC/index.html) ili kupata maelezo kutoka kwa node yako ya Bitcoin. BTCPay inajumuisha hati ya kukuruhusu kuwasiliana na node yako ya Bitcoin kwa urahisi.
+[(hufungua dirisha jipya)](https://developer.bitcoin.org/reference/rpc/index.html) ili kupata maelezo kutoka kwa node yako ya Bitcoin. BTCPay inajumuisha hati ya kukuruhusu kuwasiliana na node yako ya Bitcoin kwa urahisi.
 
 Ndani ya folda ya btcpayserver-dokta, pata habari ya Blockchain ukitumia node yako:
 
@@ -1777,21 +1785,22 @@ Isipokuwa utumie [Wallet] iliyojengewa ndani (https://docs.btcpayserver.org/Wall
 
 Jedwali lililo hapa chini linaorodhesha na kufafanua hali za kawaida za Address za ununuzi katika BTCPay na kupendekeza vitendo vya kawaida. Vitendo ni mapendekezo tu. Ni juu ya watumiaji kufafanua njia bora zaidi ya matumizi ya kesi na biashara zao.
 
-| Hali ya invoice             | Maelezo                                                                                                                                | Hatua                                                                                                                      |
-| -------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- |
-| Mpya                       | Haijalipwa, kipima muda cha invoice bado halijamalizika                                                                                 | Hakuna                                                                                                                     |
-| Mpya (lilipiwaKiasi)       | Imelipwa, sio kwa kamili, kipima muda cha invoice bado halijamalizika                                                                   | Hakuna                                                                                                                     |
-| Imeisha muda               | Haijalipwa, kipima muda cha invoice kimemalizika                                                                                        | Hakuna                                                                                                                     |
-| Imeisha muda (lilipiwaKiasi) \*\* | Imelipwa, sio kwa kiasi kamili, na imeisha muda                                                                                   | Wasiliana na mnunuzi ili kupanga marejesho au umuombe alipe deni lake. Kwa hiari, weka invoice kama imesuluhishwa au batili |
-| Imeisha muda (lilipiwaKuchelewa) | Imelipwa, kwa kiasi kamili, baada ya kipima muda cha invoice kumalizika                                                              | Wasiliana na mnunuzi ili kupanga marejesho au shughulikia agizo ikiwa uthibitisho wa kuchelewa unakubalika                 |
-| Imesuluhishwa (lilipiwaZaidi) | Imelipwa zaidi ya kiasi cha invoice, imesuluhishwa, imepokea idadi ya kutosha ya uthibitisho                                          | Wasiliana na mnunuzi ili kupanga marejesho kwa kiasi cha ziada, au kwa hiari subiri mnunuzi awasiliane nawe                |
-| Inachakatwa                | Imelipwa kikamilifu, lakini haijapokea idadi ya kutosha ya uthibitisho iliyoainishwa katika mipangilio ya duka                         | Wasiliana na mnunuzi ili kupanga marejesho kwa kiasi cha ziada, au kwa hiari subiri mnunuzi awasiliane nawe                |
-| Inachakatwa (lilipiwaZaidi) | Imelipwa zaidi ya kiasi cha invoice, haijapokea idadi ya kutosha ya uthibitisho                                                         | Subiri isuluhishwe kisha wasiliana na mnunuzi ili kupanga marejesho kwa kiasi cha ziada, au kwa hiari subiri mnunuzi awasiliane nawe |
-| Imesuluhishwa              | Imelipwa, kikamilifu, imepokea idadi ya kutosha ya uthibitisho katika duka                                                             | Timiza agizo                                                                                                               |
-| Imesuluhishwa (imewekwa)   | Hali ilibadilishwa kimwili kuwa imesuluhishwa kutoka hali ya kuchakatwa au batili                                                      | Msimamizi wa duka ameweka malipo kama yamewekwa                                                                            |
-| Batili                   | Imelipwa, lakini imeshindwa kupokea idadi ya kutosha ya uthibitisho katika muda uliowekwa katika mipangilio ya duka                    | Angalia muamala kwenye kichunguzi cha blockchain, ikiwa imepokea uthibitisho wa kutosha, weka kama imesuluhishwa          |
-| Batili (imewekwa)          | Hali ilibadilishwa kimwili kuwa batili kutoka hali ya kusuluhishwa au kuisha muda                                                      | Msimamizi wa duka ameweka malipo kama batili                                                                               |
-| Batili (lilipiwaZaidi)     | Imelipwa zaidi ya kiasi cha invoice, lakini imeshindwa kupokea idadi ya kutosha ya uthibitisho katika muda uliowekwa katika mipangilio ya duka | Angalia muamala kwenye kichunguzi cha blockchain, ikiwa imepokea uthibitisho wa kutosha, weka kama imesuluhishwa          |
+
+| Hali ya Ankara | Maelezo | Hatua |
+| -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| New | Haijalipwa, kipima muda cha ankara bado hakijaisha | Hakuna |
+| New (paidPartial) | Imelipwa sehemu, kipima muda cha ankara bado hakijaisha | Hakuna |
+| Expired | Haijalipwa, kipima muda cha ankara kimeisha | Hakuna |
+| Expired (paidPartial) ** | Imelipwa sehemu, na muda umeisha | Wasiliana na mnunuzi kupanga urejesho au waombe walipe deni. Hiari: weka ankara kama settled au invalid |
+| Expired (paidLate) | Imelipwa kiasi chote, baada ya kipima muda cha ankara kuisha | Wasiliana na mnunuzi kupanga urejesho au shughulikia oda ikiwa uthibitisho wa kuchelewa unakubalika. |
+| Settled (paidOver) | Imelipwa zaidi ya kiasi cha ankara, imekamilika, imepata uthibitisho wa kutosha | Wasiliana na mnunuzi kupanga urejesho wa kiasi cha ziada, au hiari subiri mnunuzi awasiliane nawe |
+| Processing | Imelipwa yote, lakini haijapata uthibitisho wa kutosha kulingana na mipangilio | Wasiliana na mnunuzi kupanga urejesho wa kiasi cha ziada, au hiari subiri mnunuzi awasiliane nawe |
+| Processing (paidOver) | Imelipwa zaidi ya kiasi cha ankara, haijapata uthibitisho wa kutosha | Subiri iwe settled, kisha wasiliana na mnunuzi kurejesha ziada, au subiri mnunuzi awasiliane nawe |
+| Settled | Imelipwa yote, imepata uthibitisho wa kutosha dukani | Tekeleza oda |
+| Settled (marked) | Hali ilibadilishwa kwa mikono kuwa settled kutoka processing au invalid | Admin wa duka ameweka alama ya malipo kama settled |
+| Invalid* | Imelipwa, lakini imeshindwa kupata uthibitisho wa kutosha kwa muda uliopangwa | Angalia muamala kwenye blockchain explorer; ikipata uthibitisho wa kutosha, weka kama settled |
+| Invalid (marked) | Hali ilibadilishwa kwa mikono kuwa invalid kutoka settled au expired | Admin wa duka ameweka alama ya malipo kama invalid |
+| Invalid (paidOver) | Imelipwa zaidi ya ankara, lakini haijapata uthibitisho wa kutosha kwa muda uliowekwa | Angalia muamala kwenye blockchain explorer; ikipata uthibitisho wa kutosha, weka kama settled |
 
 #### Maelezo ya Address ya ununuzi
 

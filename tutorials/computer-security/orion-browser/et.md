@@ -522,15 +522,16 @@ Et Orion oleks kiire ja privaatne:
 
 
 
-| Critère | Orion | Safari | Chrome | Firefox | Brave |
+
+| Kriteerium | Orion | Safari | Chrome | Firefox | Brave |
 |---------|-------|--------|---------|----------|--------|
-| **Télémétrie** | Aucune | Minimale | Extensive | Modérée | Minimale |
-| **Bloqueur natif** | 99,9% efficace | Basique | Absent | Partiel | Complet |
-| **Extensions** | Chrome + Firefox | Limitées | Chrome uniquement | Firefox uniquement | Chrome uniquement |
-| **Performance Mac** | Excellente | Excellente | Bonne | Moyenne | Bonne |
-| **Consommation RAM** | Très faible | Faible | Élevée | Moyenne | Moyenne |
-| **Open Source** | Partiel | Partiel (WebKit) | Partiel | Complet | Complet |
-| **Plateformes** | Mac/iOS | Mac/iOS | Toutes | Toutes | Toutes |
+| **Telemeeter** | Pole | Minimaalne | Ulatuslik | Maandlik | Minimaalne |
+| **Omumaalne blokeeija** | 99,9% tõhus | Põhiline | Puudub | Osalinetmääruse | Täielik |
+| **Laiendused** | Chrome + Firefox | Piiratud | Ainult Chrome | Ainult Firefox | Ainult Chrome |
+| **Mac-i jõudlus** | Suurepärane | Suurepärane | Hea | Keskmine | Hea |
+| **RAM-i kasutamine** | Väga madal | Madal | Kõrge | Keskmine | Keskmine |
+| **Avatud lähtekood** | Osalinetmääruse | Osalinetmääruse (WebKit) | Osalinetmääruse | Täielik | Täielik |
+| **Platvormid** | Mac/iOS | Mac/iOS | Kõik | Kõik | Kõik |
 
 **Versus Safari**: Orion pakub täiustatud blokeerija ja laienduste toega paremat kaitset, säilitades samal ajal WebKiti jõudluse.
 
@@ -642,8 +643,8 @@ Pidage meeles: teie privaatsuse kaitsmine ei sõltu ainult teie brauserist. Opti
 
 
 - **Ametlik veebileht**: [kagi.com/orion](https://kagi.com/orion/)
-- **Täielik KKK**: [browser.kagi.com/faq](https://browser.kagi.com/faq)
-- **Ühenduse foorum**: [community.kagi.com](https://community.kagi.com)
+- **Täielik KKK**: [browser.kagi.com/faq](https://help.kagi.com/orion/faq/faq.html)
+- **Ühenduse foorum**: [community.kagi.com](https://help.kagi.com/orion/support-and-community/)
 - **Vigade jälgimine**: [orionfeedback.org](https://orionfeedback.org)
 - **GitHub Orion**: [github.com/OrionBrowser](https://github.com/OrionBrowser) - Avatud lähtekoodiga komponendid
 - **Blogi Kagi**: [blog.kagi.com](https://blog.kagi.com) - Uudised ja uuendused

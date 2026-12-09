@@ -26,25 +26,26 @@ Session igenewe canecane abakoresha bashira ibanga mu mutima w’ivyo bashira im
 
 
 
-| Application          | E2EE 1:1       | E2EE groupes   | Inscription anonyme | Licence client open-source | Licence serveur open-source | Serveur décentralisé | Année de création |
+
+| Porogaramu | E2EE 1:1 | E2EE amatsinda | Kwiyandikisha utazwi | Uruhushya rwa kiliya rufunguye | Uruhushya rwa seriveri rufunguye | Seriveri iteguye | Umwaka yatangiriye |
 | -------------------- | -------------- | -------------- | ------------------- | -------------------------- | --------------------------- | -------------------- | ----------------- |
-| WhatsApp             | ✅              | ✅              | ❌                   | ❌                          | ❌                           | ❌                    | 2009              |
-| WeChat               | ❌              | ❌              | ❌                   | ❌                          | ❌                           | ❌                    | 2011              |
-| Facebook Messenger   | ✅              | 🟡 (optionnel) | ❌                   | ❌                          | ❌                           | ❌                    | 2011              |
-| Telegram             | 🟡 (optionnel) | ❌              | 🟡                  | ✅                          | ❌                           | ❌                    | 2013              |
-| LINE                 | ✅              | ✅              | ❌                   | ❌                          | ❌                           | ❌                    | 2011              |
-| Signal               | ✅              | ✅              | ❌                   | ✅                          | ✅                           | ❌                    | 2014              |
-| Threema              | ✅              | ✅              | ✅                   | ✅                          | ❌                           | ❌                    | 2012              |
-| Element (Matrix)     | ✅              | ✅              | ✅                   | ✅                          | ✅                           | 🟡 (fédéré)          | 2016              |
-| Delta Chat           | ✅              | ✅              | ✅                   | ✅                          | N/A                         | 🟡 (via email)       | 2017              |
-| Conversations (XMPP) | ✅              | ✅              | ✅                   | ✅                          | ✅                           | 🟡 (fédéré)          | 2014              |
-| Session              | ✅              | ✅              | ✅                   | ✅                          | ✅                           | ✅                    | 2020              |
-| SimpleX              | ✅              | ✅              | ✅                   | ✅                          | ✅                           | ✅                    | 2021              |
-| Olvid                | ✅              | ✅              | ✅                   | ✅                          | ❌                           | 🟡(pas d'annuaire)   | 2019              |
-| Keet                 | ✅              | ✅              | ✅                   | ❌                          | N/A                         | ✅                    | 2022              |
-| Jami                 | ✅              | ✅              | ✅                   | ✅                          | N/A                         | ✅                    | 2005              |
-| Briar                | ✅              | ✅              | ✅                   | ✅                          | N/A                         | ✅                    | 2018              |
-| Tox                  | ✅              | ✅              | ✅                   | ✅                          | N/A                         | ✅                    | 2013              |
+| WhatsApp | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | 2009 |
+| WeChat | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | 2011 |
+| Facebook Messenger | ✅ | 🟡 (ushaka) | ❌ | ❌ | ❌ | ❌ | 2011 |
+| Telegram | 🟡 (ushaka) | ❌ | 🟡 | ✅ | ❌ | ❌ | 2013 |
+| LINE | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | 2011 |
+| Signal | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | 2014 |
+| Threema | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | 2012 |
+| Element (Matrix) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 (yifatanije) | 2016 |
+| Delta Chat | ✅ | ✅ | ✅ | ✅ | N/A | 🟡 (ku mbuga) | 2017 |
+| Conversations (XMPP) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 (yifatanije) | 2014 |
+| Session | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 2020 |
+| SimpleX | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 2021 |
+| Olvid | ✅ | ✅ | ✅ | ✅ | ❌ | 🟡 (nta gitabo) | 2019 |
+| Keet | ✅ | ✅ | ✅ | ❌ | N/A | ✅ | 2022 |
+| Jami | ✅ | ✅ | ✅ | ✅ | N/A | ✅ | 2005 |
+| Briar | ✅ | ✅ | ✅ | ✅ | N/A | ✅ | 2018 |
+| Tox | ✅ | ✅ | ✅ | ✅ | N/A | ✅ | 2013 |
 
 *E2EE = Ugushiramwo amakuru kuva ku mpera kugeza ku mpera*
 
@@ -59,13 +60,13 @@ Session iraboneka ku mbuga zose. Ushobora gukuraho iyo porogaramu mu bubiko bwa 
 
 
 
-- [Ikiganiro ca Google](https://igikino.google.com/ububiko/amaporogarama/ibisobanuro?id=urubuga.loki.intumwa);
-- [Iduka ry'amaporogarama](https://amaporogarama.com/us/porogarama/intumwa-y'ibanga/id1470168868);
-- [F-Droid](ku rubuga rwacu).
+- [Ikiganiro ca Google](https://play.google.com/store/apps/details?id=network.loki.messenger);
+- [Iduka ry'amaporogarama](https://apps.apple.com/us/app/session-private-messenger/id1470168868);
+- [F-Droid](https://fdroid.getsession.org/).
 
 
 
-Kuri Android, birashoboka kandi [gushiramwo biciye kuri APK](https://github.com/ishingiro-ry'ikiganiro/ibiganiro-vya-android/ibisohoka).
+Kuri Android, birashoboka kandi [gushiramwo biciye kuri APK](https://github.com/session-foundation/session-android/releases).
 
 
 
@@ -259,7 +260,7 @@ Uwo muntu akimara kwemera ivyo wasavye, uzobona izina ryiwe ry'urubuga riboneka,
 
 
 
-Kugira ngo konti yawe ihuzwe kuri mudasobwa yawe, urakeneye gushiramwo iyo porogarama. [Uyikure ku rubuga rwemewe](https://getsession.org/uyikure). Ndaguhanura ngo usuzume ukuri kwayo n’ubutungane bwayo imbere y’uko uyishiramwo.
+Kugira ngo konti yawe ihuzwe kuri mudasobwa yawe, urakeneye gushiramwo iyo porogarama. [Uyikure ku rubuga rwemewe](https://getsession.org/download). Ndaguhanura ngo usuzume ukuri kwayo n’ubutungane bwayo imbere y’uko uyishiramwo.
 
 
 

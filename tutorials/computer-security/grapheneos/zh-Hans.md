@@ -90,7 +90,7 @@ _您可能还想采取额外的、可选但推荐的步骤，通过Auditor app�
 
 视频详细介绍了上述简单步骤
 
-如果这些简单的步骤看起来有些困难，您可以考虑购买已预装GrapheneOS软件的Pixel[预装版](https://ronindojo.io/en/roninmobile)。但请注意，这样做您需要对提供商有一定程度的信任。
+如果这些简单的步骤看起来有些困难，您可以考虑购买已预装GrapheneOS软件的Pixel（有公司销售它们）。但请注意，这样做您需要对提供商有一定程度的信任。
 
 ### 预装应用程序
 
@@ -101,7 +101,7 @@ _您可能还想采取额外的、可选但推荐的步骤，通过Auditor app�
 默认应用程序
 您可能不熟悉的两个术语是“审计员”和“钒”。
 
-- [审计员应用](https://play.google.com/store/apps/details?id=app.attestation.auditor)利用基于硬件的安全特性来验证设备的身份以及操作系统的真实性和完整性。它将验证设备是否运行着原厂操作系统、引导程序是否已锁定，以及操作系统是否未被篡改。
+- [审计员应用](https://play.google.com/store/apps/details?id=app.attestation.auditor.play)利用基于硬件的安全特性来验证设备的身份以及操作系统的真实性和完整性。它将验证设备是否运行着原厂操作系统、引导程序是否已锁定，以及操作系统是否未被篡改。
 - [钒](https://github.com/GrapheneOS/Vanadium)是基于Chromium网络浏览器的隐私和安全加固变体。
 
 ## 自定义
@@ -212,10 +212,10 @@ https://planb.academy/tutorials/computer-security/communication/mullvad-968ec5f5
 
 大多数对隐私领域不感兴趣的人可能会使用WhatsApp或iMessage。前者可以通过Aurora Store下载，但后者显然不适用于GrapheneOS！
 
-- [Signal](https://signal.org/) 是一款较为流行的端到端加密（E2EE）通讯应用，它有着强大的记录和丰富的功能集。Signal需要一个电话号码来注册，所以如果你打算与那些你宁愿他们不知道你电话号码的人聊天，或许可以考虑一些替代方案。Signal必须通过Aurora Store下载。
+- [Signal](https://signal.org/) 是一款较为流行的端到端加密（E2EE）通讯应用，它有着强大的记录和丰富的功能集。Signal需要一个电话号码来注册，所以如果你打算与那些你宁愿他们不知道你电话号码的人聊天，或许可以考虑一些替代方案**_[或在您的个人资料设置中隐藏您的号码](https://support.signal.org/hc/en-us/articles/6712070553754-Phone-Number-Privacy-and-Usernames)_**。Signal必须通过Aurora Store下载。
 - [Simplex](https://f-droid.org/en/packages/chat.simplex.app/) 是一款相对较新的E2EE通讯应用。它没有用户ID，不需要电话号码或个人信息。人们可以通过扫描你的个人二维码或访问你的独特链接来找到你。Simplex还允许高级用户运行自己的服务器，以进一步减少对任何中心化实体的依赖。Simplex没有桌面客户端，所以如果多设备是你的优先列表上的，它可能不适合。Simplex for Android可以通过F-Droid获得。
 - [Threema](https://threema.ch/en/faq/libre_installation) 提供了与Simplex类似的体验，但已经存在更长时间，因此感觉更加成熟一些。Threema不是免费的，终身许可费用为4.99美元，可以用比特币购买。Threema提供了网络客户端和原生桌面应用。Android应用可以通过F-Droid获得。
-- [Telegram FOSS](https://f-droid.org/en/packages/org.telegram.messenger/) 是官方Telegram应用的一个非官方FOSS分支，用于Android。Telegram拥有E2EE的“秘密聊天”，但默认选项并不私密。Telegram FOSS可以从F-Droid下载。
+- [Mercurygram](https://f-droid.org/en/packages/it.belloworld.mercurygram/) 是官方Telegram应用的一个非官方FOSS分支，用于Android。Telegram拥有E2EE的"秘密聊天"，但默认选项并不私密。Mercurygram可以从F-Droid下载。
 
 ![image](assets/fr/9.webp)
 左边：Threema; 右边：Simplex
@@ -232,14 +232,13 @@ https://planb.academy/tutorials/computer-security/communication/threema-24382d25
 
 ### 媒体
 - [Spotube](https://f-droid.org/packages/oss.krtirtho.spotube/) 是一个跨平台的Spotify客户端，不需要Premium账户即可使用。Spotube可以通过F-Droid获取。
-- [ViMusic](https://f-droid.org/en/packages/it.vfsfitvnm.vimusic/) 是一个出色的应用程序，可以免费从YouTube音乐流媒体任何音乐。ViMusic可以从F-Droid下载。
 - [Newpipe](https://f-droid.org/packages/org.schabi.newpipe/) 提供了一个没有烦人广告和可疑权限的YouTube体验。使用NewPipe，你可以订阅频道，后台听音乐，甚至下载视频以供离线观看。NewPipe可以通过F-Droid访问。
 - [AntennaPod](https://f-droid.org/packages/de.danoeh.antennapod/) 是一个播客播放器，允许你订阅并管理所有喜爱的节目。AntennaPod可以通过F-Droid获取。
 
 ![image](assets/fr/11.webp)
 
 左侧：Spotube
-右侧：ViMusic
+Spotube
 
 ### 地图
 
@@ -267,7 +266,7 @@ https://planb.academy/tutorials/computer-security/communication/threema-24382d25
 
 ### 生产力
 
-- [Syncthing](https://f-droid.org/packages/com.nutomic.syncthingandroid/) 是一个文件同步程序。它实时同步两个或更多设备之间的文件，安全地保护免受窥探。你的数据仅属于你自己，你有权选择数据的存储位置、是否与第三方共享以及如何通过互联网传输。Syncthing可以通过F-Droid获取。
+- [Syncthing Fork](https://f-droid.org/en/packages/com.github.catfriend1.syncthingfork/) 是文件同步程序的一个分支。它实时同步两个或更多设备之间的文件，安全地保护免受窥探。你的数据仅属于你自己，你有权选择数据的存储位置、是否与第三方共享以及如何通过互联网传输。Syncthing Fork可以通过F-Droid获取。
 - [KDE Connect](https://f-droid.org/packages/org.kde.kdeconnect_tp/) 允许您的所有设备在连接到家庭网络时轻松相互通信。轻松发送文件、照片、剪贴板数据到您的所有设备（甚至包括iOS设备！）。KDE Connect可以从F-Droid下载。
 - [Notesnook](https://f-droid.org/en/packages/com.streetwriters.notesnook/) 是一个端到端加密的笔记应用，用于在您所有的设备之间同步您的想法和待办事项列表。他们的免费计划应该覆盖大多数个人使用场景。Notesnook可通过F-Droid获得。
 - [Standard Notes](https://f-droid.org/en/packages/com.standardnotes/) 与Notesnook非常相似，但需要付费计划才能匹配其功能集。Standard Notes可以通过F-Droid下载。
@@ -281,22 +280,22 @@ https://planb.academy/tutorials/computer-security/communication/threema-24382d25
 
 ### 生活方式
 
-- [Geometric Weather](https://f-droid.org/en/packages/wangdaye.com.geometricweather/) 是一个设计精美的开源天气应用，可通过F-Droid获得。它还支持许多不同大小的小部件，因此您可以直接从主屏幕查看您选择的位置的天气。
+- [Breezy Weather](https://f-droid.org/en/packages/org.breezyweather/) 是一款功能丰富的开源天气应用，采用Material 3 Expressive界面；提供周到的可视化、预报、实时天气、空气质量、花粉、来自50多个来源的天气预警。
 - [Translate You](https://f-droid.org/packages/com.bnyro.translate/) 是一个开源且保护隐私的翻译应用，支持200多种语言。Translate You可通过F-Droid下载。
 - [Proton Calendar](https://proton.me/calendar/download) 是一个简单易用的端到端加密日历，与您的Proton电子邮件账户无缝交互。Proton Calendar可以作为APK下载或通过Aurora商店下载。
 - [PassAndroid](https://f-droid.org/en/packages/org.ligi.passandroid/) 是一个用于显示和存储登机牌、优惠券、电影票和会员卡等的应用。只需下载相关的`pkpass`或`espass`文件并用该应用打开。PassAndroid可通过F-Droid下载。
 
 ![image](assets/fr/19.webp)
-左侧：Geometric Weather
+左侧：Breezy Weather
 右侧：Proton Calendar
 
 ### 安全/隐私
 
-- [Bitwarden](https://mobileapp.bitwarden.com/fdroid/) 提供一个免费且端到端加密的跨平台密码管理解决方案，适用于您的所有设备。他们的付费服务允许您将2FA代码集成到应用中。Bitwarden的服务器端可以自托管，Android应用可通过F-Droid获得。
+- [Bitwarden](https://mobileapp.bitwarden.com/fdroid/repo) 提供一个免费且端到端加密的跨平台密码管理解决方案，适用于您的所有设备。他们的付费服务允许您将2FA代码集成到应用中。Bitwarden的服务器端可以自托管，Android应用可通过F-Droid获得。
 - [Proton Pass](https://proton.me/pass/download) 提供一个类似于Bitwarden的免费服务，但[Proton Unlimited](https://proton.me/pricing)客户能够访问额外的高级功能。Proton Pass可以通过APK或Aurora下载。
 - [FreeOTP](https://f-droid.org/packages/org.fedorahosted.freeotp/) 是一个用于支持一次性密码协议系统的双因素认证应用。用户可以通过扫描二维码轻松添加令牌。FreeOTP 可通过 F-Droid 获取。
 - [Aegis](https://f-droid.org/en/packages/com.beemdevelopment.aegis/) 是一个免费、安全且开源的 Android 应用，用于管理您在线服务的两步验证令牌。Aegis 可通过 F-Droid 获取。
-- [Cryptomator](https://f-droid.org/en/packages/org.cryptomator.lite/) 是一个付费的跨平台服务，它在本地加密您的数据，以便您可以安全地上传到您喜欢的云服务。Cryptomator 可通过 F-Droid 下载。
+- [Cryptomator](https://f-droid.org/en/packages/org.cryptomator.lite/) 是一个免费的跨平台服务（_仅在Android上通过Google Play付费_），它在本地加密您的数据，以便您可以安全地上传到您喜欢的云服务。Cryptomator 可通过 F-Droid 下载。
 
 ![image](assets/fr/21.webp)
 左侧：Proton Pass
@@ -407,7 +406,6 @@ GrapheneOS是一个任何人都可以轻松花费数周时间深入研究的领�
 - [GrapheneOS官方使用指南](https://grapheneos.org/usage) - 官方网站
 - [GrapheneOS论坛](https://discuss.grapheneos.org/) - 官方网站
 - [GrapheneOS设置大师班](https://www.youtube.com/watch?app=desktop&v=GLJyD9MJgIQ) - 'The Privacy Wayfinder'的视频
-- [GrapheneOS通用播客](https://www.youtube.com/watch?app=desktop&v=UCPX0mFFRNA) - 'Watchman Privacy'的播客
 
 *本教程改编自 [BitcoinQnA 在 Bitcoiner.Guide 上以 MIT 许可发布的原始内容](https://github.com/BitcoinQnA/Bitcoiner.Guide/blob/main/grapheneos.md)，其最初的撰写工作应全部归功于 BitcoinQnA。*
 

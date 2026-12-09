@@ -19,25 +19,26 @@ Ubu, Jami iraboneka ku bikoresho vyinshi. Ni izwi cane kubera ubushobozi bwayo, 
 
 
 
-| Application          | E2EE 1:1       | E2EE groupes   | Inscription anonyme | Licence client open-source | Licence serveur open-source | Serveur décentralisé | Année de création |
+
+| Porogaramu | E2EE 1:1 | E2EE imigwi | Kwiyandikisha utamenyekanye | Uruhushya rwa kiliya open-source | Uruhushya rwa seriveri open-source | Seriveri itegereye hamwe | Umwaka yatanguriye |
 | -------------------- | -------------- | -------------- | ------------------- | -------------------------- | --------------------------- | -------------------- | ----------------- |
-| WhatsApp             | ✅              | ✅              | ❌                   | ❌                          | ❌                           | ❌                    | 2009              |
-| WeChat               | ❌              | ❌              | ❌                   | ❌                          | ❌                           | ❌                    | 2011              |
-| Facebook Messenger   | ✅              | 🟡 (optionnel) | ❌                   | ❌                          | ❌                           | ❌                    | 2011              |
-| Telegram             | 🟡 (optionnel) | ❌              | 🟡                  | ✅                          | ❌                           | ❌                    | 2013              |
-| LINE                 | ✅              | ✅              | ❌                   | ❌                          | ❌                           | ❌                    | 2011              |
-| Signal               | ✅              | ✅              | ❌                   | ✅                          | ✅                           | ❌                    | 2014              |
-| Threema              | ✅              | ✅              | ✅                   | ✅                          | ❌                           | ❌                    | 2012              |
-| Element (Matrix)     | ✅              | ✅              | ✅                   | ✅                          | ✅                           | 🟡 (fédéré)          | 2016              |
-| Delta Chat           | ✅              | ✅              | ✅                   | ✅                          | N/A                         | 🟡 (via email)       | 2017              |
-| Conversations (XMPP) | ✅              | ✅              | ✅                   | ✅                          | ✅                           | 🟡 (fédéré)          | 2014              |
-| Session              | ✅              | ✅              | ✅                   | ✅                          | ✅                           | ✅                    | 2020              |
-| SimpleX              | ✅              | ✅              | ✅                   | ✅                          | ✅                           | ✅                    | 2021              |
-| Olvid                | ✅              | ✅              | ✅                   | ✅                          | ❌                           | 🟡(pas d'annuaire)   | 2019              |
-| Keet                 | ✅              | ✅              | ✅                   | ❌                          | N/A                         | ✅                    | 2022              |
-| **Jami**                 | ✅              | ✅              | ✅                   | ✅                          | N/A                         | ✅                    | 2005              |
-| Briar                | ✅              | ✅              | ✅                   | ✅                          | N/A                         | ✅                    | 2018              |
-| Tox              | ✅              | ✅              | ✅                   | ✅                          | N/A                         | ✅                    | 2013              |
+| WhatsApp | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | 2009 |
+| WeChat | ❌ | ❌ | ❌ | ❌ | ❌ | ❌ | 2011 |
+| Facebook Messenger | ✅ | 🟡 (ushaka) | ❌ | ❌ | ❌ | ❌ | 2011 |
+| Telegram | 🟡 (ushaka) | ❌ | 🟡 | ✅ | ❌ | ❌ | 2013 |
+| LINE | ✅ | ✅ | ❌ | ❌ | ❌ | ❌ | 2011 |
+| Signal | ✅ | ✅ | ❌ | ✅ | ✅ | ❌ | 2014 |
+| Threema | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ | 2012 |
+| Element (Matrix) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 (iyunze) | 2016 |
+| Delta Chat | ✅ | ✅ | ✅ | ✅ | N/A | 🟡 (muri email) | 2017 |
+| Conversations (XMPP) | ✅ | ✅ | ✅ | ✅ | ✅ | 🟡 (iyunze) | 2014 |
+| Session | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 2020 |
+| SimpleX | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | 2021 |
+| Olvid | ✅ | ✅ | ✅ | ✅ | ❌ | 🟡 (nta gitabo c'amazina) | 2019 |
+| Keet | ✅ | ✅ | ✅ | ❌ | N/A | ✅ | 2022 |
+| **Jami** | ✅ | ✅ | ✅ | ✅ | N/A | ✅ | 2005 |
+| Briar | ✅ | ✅ | ✅ | ✅ | N/A | ✅ | 2018 |
+| Tox | ✅ | ✅ | ✅ | ✅ | N/A | ✅ | 2013 |
 
 *E2EE = Ugushiramwo amakuru kuva ku mpera kugeza ku mpera*
 
@@ -82,7 +83,7 @@ Iryo koraniro rishobora kuronka ataco rihinduye kuri App Store canke kuri Play S
 
 
 
-Kugira ngo ushire Jami ku gikoresho cawe, ubanza kuja ku rubuga rwemewe rwa Jami. Ku bijanye n’ivyo, urubuga ruragaragaza porogarama ihuye n’ingene igikoresho cawe gikoresha, kandi urashobora gufyonda ata guca ku ruhande kuri buto yo gukuraho kugira ngo uyifungure. Ariko kandi, urashobora gukuraho igikoresho ca Windows ukoresheje [urupapuro rwo gukuraho](https://jami.net/gukuraho-jami-windows/).
+Kugira ngo ushire Jami ku gikoresho cawe, ubanza kuja ku rubuga rwemewe rwa Jami. Ku bijanye n’ivyo, urubuga ruragaragaza porogarama ihuye n’ingene igikoresho cawe gikoresha, kandi urashobora gufyonda ata guca ku ruhande kuri buto yo gukuraho kugira ngo uyifungure. Ariko kandi, urashobora gukuraho igikoresho ca Windows ukoresheje [urupapuro rwo gukuraho](https://jami.net/download-jami-windows/).
 
 
 
@@ -90,7 +91,7 @@ Kugira ngo ushire Jami ku gikoresho cawe, ubanza kuja ku rubuga rwemewe rwa Jami
 
 
 
-Ku bakoresha macOS, iyo dosiye iraboneka kandi kuri [paji yo gukuraho macOS](https://jami.net/gukuraho-jami-macos/).
+Ku bakoresha macOS, iyo dosiye iraboneka kandi kuri [paji yo gukuraho macOS](https://jami.net/download-jami-macos/).
 
 
 
@@ -118,7 +119,7 @@ Kugira ngo ushire Jami kuri Linux, ni vyiza ukoresheje umurongo w’amabwirizwa.
 
 
 
-Umaze guhitamwo uko utanga, urashobora gushiramwo iyo sisitemu. Uzokenera gushiramwo ibikenewe kugira ngo ukoreshe Jami kuri Linux OS yawe. Amabwirizwa araboneka ataco akora kuri [iyi paji](https://jami.net/gukura-jami-linux/).
+Umaze guhitamwo uko utanga, urashobora gushiramwo iyo sisitemu. Uzokenera gushiramwo ibikenewe kugira ngo ukoreshe Jami kuri Linux OS yawe. Amabwirizwa araboneka ataco akora kuri [iyi paji](https://jami.net/download-jami-linux/).
 
 
 
@@ -312,7 +313,7 @@ Ijambo banga rimaze kwinjira, ico gikoresho kizoca kija kuri konti maze kigakora
 
 
 
-Kimwe mu bintu bishimishije vya Jami ni ubushobozi bwayo bwo gushiramwo amahitamwo mashasha biciye ku vyo kwagura (plugins). Ivyo gushiramwo ni ibice vy’imvukira (C/C++); SDK itanga ibikoresho n'inyandiko (cane cane muri Python) kugira ngo ifashe mu kubirema. Hariho ibikoresho bimwe bimwe biboneka mu buryo butaziguye [hano](https://jami.net/ibindi/).
+Kimwe mu bintu bishimishije vya Jami ni ubushobozi bwayo bwo gushiramwo amahitamwo mashasha biciye ku vyo kwagura (plugins). Ivyo gushiramwo ni ibice vy’imvukira (C/C++); SDK itanga ibikoresho n'inyandiko (cane cane muri Python) kugira ngo ifashe mu kubirema. Hariho ibikoresho bimwe bimwe biboneka mu buryo butaziguye [hano](https://jami.net/extensions/).
 
 
 

@@ -1,5 +1,6 @@
 ---
-term: URUGERO RW'IGIHE
+term: Modèle temporel
+definition: Isubumiriza ry'ibihe itunshwa ry'amafaranga ryashiriweko kugira hamenyekane akaranga cyangwa aho umuntu akorera muri blockchain aherereye.
 ---
 
 Inyifato zimwe zimwe z’abantu ziramenyekana On-Chain. Kumbure ikintu gifise akamaro kuruta ibindi vyose mu gusuzuma uruhererekane ni ukuntu usinzira! Ego cane, iyo usinziriye, birashoboka ko udatangaza amakuru y’ubudandaji bwa Bitcoin. Muri rusangi, uryama nk’amasaha amwe amwe. Ni co gituma isesengura ry’igihe rikoreshwa cane mu gusesangura uruhererekane. Birimwo gusa kwandika ibihe amafaranga y’ikigo kinaka atangazwa ku rubuga rwa Bitcoin. Gusuzuma ivyo bigereranyo vy’igihe biratuma dushobora gukuramwo amakuru menshi cane.
@@ -11,4 +12,4 @@ Ica mbere, isesengura ry’igihe rimwe na rimwe rirashobora kugaragaza kamere y�
 Uretse kamere y’ikintu cihwejwe, urugero rw’igihe rurashobora kandi kwerekana hafi aho uwukoresha ari biciye mu bice vy’amasaha. Ivyo bituma dushobora guhuza ibindi bikorwa, no gukoresha Timestamp y’ivyo nk’inyongera y’ubuhinga bushobora gushirwa mu gusesangura uruhererekane.
 
 
-Mu gitabu gitandukanye, ni ubwo bwoko bw’isesengura ry’igihe bwatumye habaho iciyumviro c’uko Satoshi Nakamoto itariko irakora ivuye mu Buyapani, ariko vy’ukuri ivuye muri Leta Zunze Ubumwe za Amerika: [_The Time Zones of Satoshi]. Nakamoto_](ivyo-bice-vy'amasaha-vya-Satoshi-nakamoto-aa40f035178f).
+Mu gitabu gitandukanye, ni ubwo bwoko bw’isesengura ry’igihe bwatumye habaho iciyumviro c’uko Satoshi Nakamoto itariko irakora ivuye mu Buyapani, ariko vy’ukuri ivuye muri Leta Zunze Ubumwe za Amerika: [_The Time Zones of Satoshi](https://medium.com/@insearchofsatoshi/the-time-zones-of-satoshi-nakamoto-aa40f035178f). Nakamoto_](ivyo-bice-vy'amasaha-vya-Satoshi-nakamoto-aa40f035178f).

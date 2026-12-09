@@ -293,7 +293,6 @@ Bitcoinコアが初めて起動すると、ブックマーク・ブロックチ�
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ Joinstrは現在、平均**2～5人の参加者**のプールを生成してい�
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| 側面 | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **プール当たりの参加者** | 50-100 | 5-10 | 可変 (P2P) | **2-5** |
+| **コーディネーター** | 中央集約化 (2024年閉鎖) | 中央集約化 (アクティブ) | P2P maker/taker | **なし (Nostr)** |
+| **検閲耐性** | 弱い | 中程度 | 非常に高い | **非常に高い** |
+| **コーディネーション手数料** | パーセンテージ | エントリー手数料 | メーカーに支払済み | **なし** |
+| **UTXO差別** | はい (ブラックリスト) | いいえ | いいえ | **いいえ** |
 
 その他の活性型CoinJoin溶液** ：
 
@@ -649,7 +649,7 @@ Joinstrは真に分散型のBitcoinプライバシー・ソリューションで
 
 
 
-- [ジョインスト公式サイト](https://joinstr.xyz)
+- [ジョインスト公式サイト](https://docs.joinstr.xyz/)
 - [ユーザー・ドキュメント](https://docs.joinstr.xyz/users/using-joinstr)
 - [技術資料](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [GitLabソースコード](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ Joinstrは真に分散型のBitcoinプライバシー・ソリューションで
 
 
 
-- [ブックマーク Faucet](https://signetfaucet.com) - 無料テスト用ビットコイン
 - [アルト・シグネット Faucet](https://alt.signetfaucet.com) - Faucet 代替品
 - [Mempool.space](https://mempool.space) - Block explorer with プライバシー分析

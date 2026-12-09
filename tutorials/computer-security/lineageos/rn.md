@@ -150,7 +150,7 @@ Dushingiye ku mibare yemewe, ibikoresho bikoreshwa cane birimwo ibikoresho bitan
 
 
 - Igikoresho ca Android Flash**: Koresha igikoresho cemewe ca Google kugira ngo usubize mu buryo bworoshe igikoresho cawe ca Pixel kugira ngo ukoreshe Android ukoresheje umucukumbuzi wawe w'urubuga (Chrome/Edge irakenewe)
-- Ubundi**: Amashusho y'uruganda n'amaboko avuye kuri [abahinguzi.google.com/android/amashusho](https://abahinguzi.google.com/android/amashusho)
+- Ubundi**: Amashusho y'uruganda n'amaboko avuye kuri [abahinguzi.google.com/android/amashusho](https://developers.google.com/android/images)
 
 
 
@@ -176,7 +176,7 @@ Dushingiye ku mibare yemewe, ibikoresho bikoreshwa cane birimwo ibikoresho bitan
 
 
 
-**Ibikoresho vya ADB na Fastboot:** Kurikiza [uburongozi buzwi bwa LineageOS](uburongozi_burongoye_gufungura-adb-n'ugufungura vuba) kugira ngo ushiremwo Ibikoresho vy'Ikibanza ca Android SDK. Genzura gushirwaho na `verisiyo ya adb` na `verisiyo ya fastboot`.
+**Ibikoresho vya ADB na Fastboot:** Kurikiza [uburongozi buzwi bwa LineageOS](https://wiki.lineageos.org/adb_fastboot_guide#installing-adb-and-fastboot) kugira ngo ushiremwo Ibikoresho vy'Ikibanza ca Android SDK. Genzura gushirwaho na `verisiyo ya adb` na `verisiyo ya fastboot`.
 
 
 
@@ -249,7 +249,7 @@ Dushingiye ku mibare yemewe, ibikoresho bikoreshwa cane birimwo ibikoresho bitan
 
 
 
-- Build LineageOS**: [gukuraho.umurongo.org/ibikoresho/urubeya/yubaka](https://gukuraho.umurongo.org/ibikoresho/urubeya/yubaka)
+- Build LineageOS**: [gukuraho.umurongo.org/ibikoresho/urubeya/yubaka](https://download.lineageos.org/devices/flame/builds)
 - Dosiye zikenewe**: Kura amadosiye 3 asabwa kuri iyi paji (azokoreshwa mu ntambwe zikurikira):
   - `umuryango-22.2-YYYYMMDD-ijoro-imbeya-yashizweko umukono.zip` (ROM nyamukuru)
   - dtbo.img` (igiti c'igikoresho co gucapura)
@@ -685,13 +685,14 @@ Ivyo bihindurwa bihoraho ni ikintu gihambaye cane cane ku bikoresho vyahagaritsw
 
 
 
-| **Aspect** | **GrapheneOS** | **LineageOS** |
+
+| **Inzira** | **GrapheneOS** | **LineageOS** |
 |------------|----------------|---------------|
-| **Compatibilité** | Pixels uniquement | Centaines d'appareils |
-| **Sécurité** | Mitigations avancées | Sécurité AOSP standard |
-| **Google Play** | Sandboxé optionnel | Installation classique possible |
-| **Installation** | Interface web + USB | Procédure manuelle technique |
-| **Philosophie** | Sécurité avant tout | Équilibre et liberté de choix |
+| **Ubwiyunge** | Pixels gusa | Ibirahure byinshi |
+| **Umutekano** | Imbangurire z'ikigali | Umutekano wa AOSP ukarutare |
+| **Google Play** | Ubwiko bushobora guhitamo | Kwinjira kwa karite bishoboka |
+| **Kwinjira** | Impapuro y'inyandiko + USB | Inzira y'iyo y'ubwenge |
+| **Umpago** | Umutekano mbere yose | Ubwiyunge n'ubwishingizi bw'uhitamo |
 
 ### Impanuro zo gukoresha
 
@@ -722,9 +723,9 @@ LineageOS itanga uburyo bukomeye bwo gusubira kugenzura telefone yawe ngendanwa 
 
 
 
-- [Urubuga rwemewe rwa LineageOS](https://umuryango.org)
-- [UmurongoOS Wiki](https://wiki.umurongo.org) - Uburongozi bwo gushiramwo hakurikijwe urugero
-- [UmurongoOS wa microG](https://umuryango.microg.org) - Verisiyo ifise microG yunze ubumwe
+- [Urubuga rwemewe rwa LineageOS](https://lineageos.org)
+- [UmurongoOS Wiki](https://wiki.lineageos.org) - Uburongozi bwo gushiramwo hakurikijwe urugero
+- [UmurongoOS wa microG](https://lineage.microg.org) - Verisiyo ifise microG yunze ubumwe
 
 
 
@@ -733,8 +734,8 @@ LineageOS itanga uburyo bukomeye bwo gusubira kugenzura telefone yawe ngendanwa 
 
 
 
-- [Uruvyaro rw'Igihugu](Uruvyaro rw'Igihugu)
-- [Ikonti ya Mastodon @UmuryangoOS](urubuga rwa Mastodon.org/@UmuryangoOS)
+- [Uruvyaro rw'Igihugu](https://reddit.com/r/LineageOS)
+- [Ikonti ya Mastodon @UmuryangoOS](https://fosstodon.org/@LineageOS)
 
 
 

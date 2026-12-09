@@ -24,6 +24,10 @@ Ryakozwe na Alekos na Bas, kandi ryahinduwe na melontwist na asi0, iri somo rire
 
 <chapterId>785ed2bc-94ae-4962-a26a-edf5742a3c72</chapterId>
 
+⚠️ **Inkuru ihutirwa yerekeye umutekano (itariki 7 Myandagaro 2026):** hari ikinenge gikomeye kiri muri BTCPay Server kirimo gukoreshwa nabi n'abagizi ba nabi, kandi gishobora gutuma uta amahera yawe. Nuce ushira urubuga rwawe kuri **version 2.4.2** ata gutebagana, uciye kuri `Admin Dashboard > Server > Maintenance > Update`, hanyuma wihweze ko epfo y'urupapuro heretse `2.4.2`. Nimba udashobora kuvyagura ubu nyene, zimya BTCPay Server yawe. Iyo umaze kuvyagura, urakwiye kandi guhindura burundu macaroons yawe hamwe na `macaroons.db` yawe, guhindura burundu imirongo y'ukwemezwa (authentication strings) y'ubundi buryo bwose bwa Lightning ukoresha, kandi, nimba waratanguje ikibindi (hot wallet) co on-chain muri BTCPay Server, imura ayo mahera hanyuma wongere uremeko ikibindi gishasha. Abashira hamwe za sisiteme (integrators) bakwiye kandi kwagura NBXplorer bakayishira kuri version 2.6.10. Aho vyavuye: [Ivyanditswe ku gusohorwa kwa BTCPay Server 2.4.2](https://github.com/btcpayserver/btcpayserver/releases/tag/v2.4.2).
+
+https://planb.academy/tutorials/business/point-of-sale/btcpay-server-update-7033a305-8404-4cba-8324-4c7eb679016b
+
 
 Murakaze mu nyigisho ya POS 305 kuri Server ya BTCPay!
 
@@ -74,7 +78,7 @@ Inyuma y’amajambo Nicolas yavuze, igihe co gutangura kwubaka carashitse. Ibiko
 Open source bisobanura iki, kandi ni igiki kija muri uwo mugambi?
 
 
-FOSS ni ijambo risobanura Porogaramu y’Ubuntu n’Ifunguye. Iryo rya mbere ryerekeza ku majambo yemerera umuntu wese gukopa, guhindura, mbere no gukwiragiza amaverisiyo (mbere no kugira ngo aronke inyungu) y’iyo porogarama. Ivyo vya nyuma vyerekeye gusangira ku mugaragaro kode y’inkomoko, guhimiriza abantu bose gutanga umusanzu no kuyinoza.
+[FOSS](https://planb.academy/resources/glossary/foss) ni ijambo risobanura Porogaramu y’Ubuntu n’Ifunguye. Iryo rya mbere ryerekeza ku majambo yemerera umuntu wese gukopa, guhindura, mbere no gukwiragiza amaverisiyo (mbere no kugira ngo aronke inyungu) y’iyo porogarama. Ivyo vya nyuma vyerekeye gusangira ku mugaragaro kode y’inkomoko, guhimiriza abantu bose gutanga umusanzu no kuyinoza.
 
 Ivyo bikwegera abakoresha bazi utuntu n’utundi bafise igishika co gutanga umusanzu kuri porogarama bamaze gukoresha kandi bagakuramwo agaciro, amaherezo bikaba vyerekana ko baroraniwe mu kwemera kuruta porogarama z’abanyagihugu. Bihuye n’inyifato runtu ya Bitcoin ivuga ko “amakuru yipfuza kuba ataco amaze.” Bihuza abantu bafise urukundo rwinshi bagakora umuryango kandi biraryoshe cane. Cokimwe na Bitcoin, FOSS ntaco ishobora gukora.
 
@@ -106,8 +110,8 @@ Ishirahamwe ryitwa BTCPay Server Foundation, ryatumye Alekos na Bas bandika iryo
 
 
 
-- https://umushinge.btcpayserver.org
-- Injira mu mihora yemewe y'ibiganiro: https://ibiganiro.btcpayserver.org
+- https://foundation.btcpayserver.org
+- Injira mu mihora yemewe y'ibiganiro: https://chat.btcpayserver.org
 
 
 ## Intangamarara ya Bitcoin
@@ -128,7 +132,7 @@ Ivyo bizotangura inyuma yo kuraba intangamarara “Uko Bitcoin na Blockchain bik
 :::id ya videwo = c20b6df7-0c3a-4785-94b9-42ef59093acc:::
 
 
-Ico gikorwa gisaba abantu n’imiburiburi icenda. Iyi nyigisho igamije gutanga ugutahura kw’umubiri kw’ingene Bitcoin ikora. Mu gukina uruhara rumwe rumwe mu rubuga, uzogira uburyo bwo kwiga bujanye n’ugukorana n’abandi kandi bugakina. Ivyo bikorwa ntibirimwo Lightning Network.
+Ico gikorwa gisaba abantu n’imiburiburi icenda. Iyi nyigisho igamije gutanga ugutahura kw’umubiri kw’ingene Bitcoin ikora. Mu gukina uruhara rumwe rumwe mu rubuga, uzogira uburyo bwo kwiga bujanye n’ugukorana n’abandi kandi bugakina. Ivyo bikorwa ntibirimwo [Lightning Network](https://planb.academy/resources/glossary/lightning-network).
 
 
 ### Akarorero: Bisaba abantu 9 / 11
@@ -154,7 +158,7 @@ Abaguzi bagura ikintu mw’iduka bafise Bitcoin.
 
 
 - Gushinga:
-  - Raba ibishushanyo/ibisobanuro biri mu gishushanyo - [Igishushanyo c'Ibikorwa](Igishushanyo c'Ibikorwa](Igishushanyo c'Ibikorwa] (Umusi-wa-1-Ibikorwa-Vyo-Ishure?ubwoko=ikibaho cera&node-id=0-1&t=KR31of5SULX-0-1&t=KR361ofMaJ).
+  - Raba ibishushanyo/ibisobanuro biri mu gishushanyo - [Igishushanyo c'Ibikorwa](https://www.figma.com/file/ckmvMq02Jm2MegSsVCDFhc/Day-1-Classroom-Activity?type=whiteboard&node-id=0-1&t=KR31ofMaJX6S95UL-0) c'Ibikorwa](Igishushanyo c'Ibikorwa] (Umusi-wa-1-Ibikorwa-Vyo-Ishure?ubwoko=ikibaho cera&node-id=0-1&t=KR31of5SULX-0-1&t=KR361ofMaJ).
   - Uronke abanyeshure batatu b’intahemuka kugira ngo bagire uruhara rw’Umukiriya (Alice), Umucuruzi (Bob), n’Umubanki.
 - Gukina urutonde rw'ibintu vyabaye:
   - Umukiriya- agendagenda mw’iduka kuri Internet akabona ikintu c’amadolari 25, ico ashaka, akamenyesha Umucuruzi yipfuza kugura
@@ -176,12 +180,12 @@ Abaguzi bagura ikintu mw’iduka bafise Bitcoin.
 
 
 - Gushinga:
-  - Raba ibishushanyo/ibisobanuro biri mu gicapo - [Igishushanyo c'Ibikorwa](Igishushanyo c'Ibikorwa](Igishushanyo c'Ibikorwa]
+  - Raba ibishushanyo/ibisobanuro biri mu gicapo - [Igishushanyo c'Ibikorwa](https://www.figma.com/file/ckmvMq02Jm2MegSsVCDFhc/Day-1-Classroom-Activity?type=whiteboard&node-id=0-1&t=KR31ofMaJX6S95UL-0) c'Ibikorwa](Igishushanyo c'Ibikorwa]
   - Gusubiriza Banki abanyeshure icenda bazogira uruhara rwa Mudasobwa (Bitcoin Nodes/Miners) mu rubuga rwo gusubirira Banki.
 - Imwe muri izo mudasobwa 9 irafise inyandiko yuzuye y’amateka y’ibikorwa vyose vya kera vyigeze gukorwa (gutyo ni uburinganire butagiramwo uburyarya), hamwe n’amategeko:
   - Genzura ko ubucuruzi bwashizweko umukono neza (urufunguzo rujanye n'urufunguzo)
   - Gutangaza no kwakira amafaranga y’agaciro ku bagenzi bawe bo mu rubuga, guta ayatagira akamaro (harimwo n’ayo yose agerageza gukoresha amafaranga amwe amwe incuro zibiri)
-- Guhindura/Kwongerako amakuru mu bihe bitandukanye n’amafaranga mashasha yaronswe na mudasobwa “y’imburakimazi” igihe cose ibirimwo vyose bifise akamaro (iciyumviro: turiko turirengagiza, ubu, igice ca Proof of Work kuri ivyo vyose, kugira ngo vyorohe), ahandi ho ivyo ubihebe maze ukomeze nk’uko vyari kera gushika mudasobwa “imburakimazi” ikurikira yohereje ivugurura .
+- Guhindura/Kwongerako amakuru mu bihe bitandukanye n’amafaranga mashasha yaronswe na mudasobwa “y’imburakimazi” igihe cose ibirimwo vyose bifise akamaro (iciyumviro: turiko turirengagiza, ubu, igice ca [Proof of Work](https://planb.academy/resources/glossary/proof-of-work) kuri ivyo vyose, kugira ngo vyorohe), ahandi ho ivyo ubihebe maze ukomeze nk’uko vyari kera gushika mudasobwa “imburakimazi” ikurikira yohereje ivugurura .
   - Amahera akwiye yarahembwa iyo ibirimwo vyari bibereye.
 - Gukina urutonde rw'ibintu vyabaye:
   - Umukiriya- asuzumye iduka kuri internet akabona ikintu c’amadolari 25 ashaka, akamenyesha umucuruzi ko ashaka kugura
@@ -234,8 +238,8 @@ Sigura amajambo nyamukuru akurikira yashizwemwo mu gice c’imbere:
 
 
 - Urudodo
-- Mempool
-- Intumbero y'ingorane
+- [Mempool](https://planb.academy/resources/glossary/mempool)
+- Intumbero y'[ingorane](https://planb.academy/resources/glossary/difficulty)
 - Uruzitiro
 
 
@@ -263,7 +267,7 @@ Blockchain, Ibikorwa, Gukoresha Kabiri, Ikibazo c’Abajenerali b’Abanyabizant
 Intumbero y’iki gice c’amashure ni ukuronka ugutahura rusangi ku bijanye n’ubuhinga bwa BTCPay Server. Mu kibanza rusangi, ni vyiza gukurikira iyerekanwa ry’umwigisha no kuraba igitabu c’inyigisho ca BTCPay Server kugira ngo ukurikize hamwe n’umwigisha. Uzomenya ingene wokora Wallet biciye mu buryo bwinshi. Ingero ni nk’imiterere ya Hot Wallet n’ibikoresho vy’amasakoshi bihujwe biciye ku BTCPay Server Vault. Izo ntumbero ziboneka mu bidukikije vy’Iyerekanwa, zigaragazwa kandi zihabwa uburenganzira bwo kuzironka n’umwigisha wawe w’amashure.
 
 
-Niwakurikiza iyi nyigisho wewe nyene, urashobora kuronka urutonde rw’abashitsi b’abandi ku ntumbero z’Iyerekanwa kuri https://directory.btcpayserver.org/filter/hosts. Turahanura cane kudakoresha izo nzira z’uwundi muntu nk’ibidukikije vyo gukoreramwo; ariko rero, zikora intumbero ibereye yo gutanguza ikoreshwa rya Bitcoin na BTCPay Server.
+Niwakurikiza iyi nyigisho wewe nyene, urashobora kuronka urutonde rw’abashitsi b’abandi ku ntumbero z’Iyerekanwa kuri https://docs.btcpayserver.org/Deployment/ThirdPartyHosting/. Turahanura cane kudakoresha izo nzira z’uwundi muntu nk’ibidukikije vyo gukoreramwo; ariko rero, zikora intumbero ibereye yo gutanguza ikoreshwa rya Bitcoin na BTCPay Server.
 
 
 Nk’umumenyerezwa w’inyenyeri za BTCPay Server, ushobora kuba ufise ubumenyi bwa kera bwo gushinga urudodo rwa Bitcoin. Iyi nyigisho igenewe canecane porogarama za BTCPay Server.
@@ -326,7 +330,7 @@ Umwigisha wawe ashobora kuba yarakoranije imbere y’igihe imeyili Address maze 
 Igihe ufata amashure ata mwigisha, fungura konti yawe ukoresheje ibidukikije vy’iyerekanwa rya BTCPay Server; genda kuri
 
 
-https://Mainnet.iyerekanwa.btcpayserver.org/kwinjira.
+https://mainnet.demo.btcpayserver.org/login.
 
 
 Iyi konti ikwiye gukoreshwa gusa mu bijanye n’iyerekanwa/ugutoza abantu ntiyigere ikoreshwa mu bijanye n’ubudandaji.
@@ -436,9 +440,9 @@ Hashingiwe ku buhinga bwa telefone yawe ngendanwa (Android canke iOS), abakoresh
 1. Gukuraho igikoresho co kwemeza ko umuntu ari we afise ibintu bibiri.
 
 
-   - Uburenganzira bwa [Android](ibisobanuro?id=com.uburenganzira) canke [iOS](iOS]
-   - Igikoresho co kwemeza ivy'ukuri ca Microsoft kuri [Android](ibisobanuro?id=com.azure.igikoresho co kwemeza ivy'ukuri) canke [iOS]
-   - Igikoresho co kwemeza ivy'ukuri ca Google kuri [Android](ibisobanuro? id=com.google.iporogaramu.
+   - Uburenganzira bwa [Android](https://play.google.com/store/apps/details?id=com.authy.authy) canke [iOS](https://apps.apple.com/us/app/authy/id494168017)
+   - Igikoresho co kwemeza ivy'ukuri ca Microsoft kuri [Android](https://play.google.com/store/apps/details?id=com.azure.authenticator) canke [iOS](https://apps.apple.com/us/app/microsoft-authenticator/id983156458)
+   - Igikoresho co kwemeza ivy'ukuri ca Google kuri [Android](https://play.google.com/store/apps/details?id=com.google.android.apps.authenticator2&hl=e%C2%80) id=com.google.iporogaramu.
 
 2. Uhejeje gukuraho no gushiramwo App y’Ivyemezo.
 
@@ -573,7 +577,7 @@ Muri iki gice, mwarize:
 ### Ni igiki kijanye n’uguhingura imfunguruzo za Bitcoin?
 
 
-Amasakoshi ya Bitcoin, iyo aremwe, akora ico bita "seed". Mu ntumbero ya nyuma, wararemye "seed", Urutonde rw'amajambo yavutse imbere ruzwi kandi nk'amajambo ya Mnemonic. seed ikoreshwa mu gukuraho imfunguruzo za Bitcoin kandi ikoreshwa mu kohereza canke kwakira Bitcoin. Amajambo ya seed ntashobora kwigera asangizwa n’abandi canke abo mu runganwe rwawe batizigira.
+Amasakoshi ya Bitcoin, iyo aremwe, akora ico bita "[seed](https://planb.academy/resources/glossary/seed)". Mu ntumbero ya nyuma, wararemye "seed", Urutonde rw'amajambo yavutse imbere ruzwi kandi nk'amajambo ya Mnemonic. seed ikoreshwa mu gukuraho imfunguruzo za Bitcoin kandi ikoreshwa mu kohereza canke kwakira Bitcoin. Amajambo ya seed ntashobora kwigera asangizwa n’abandi canke abo mu runganwe rwawe batizigira.
 
 
 Igihugu ca seed gikorwa hakurikijwe ingingo ngenderwako y'inganda izwi kw'izina rya "Hierarchical Deterministic" (HD).
@@ -596,7 +600,7 @@ Address iva ku rufunguzo rwa bose biciye ku “buryo bwo gukora hashing.” Arik
 
 
 
-- Amaderesi atangura na `bc1...` ariko aragenda buhoro buhoro aja mu maderesi asanzwe cane. Ivyo bizwi kw’izina rya (akavukire) Aderesi za SegWit. Ivyo bitanga urutonde rwiza rw’amahera kuruta ayandi Maderesi yavuzwe. Amaderesi y'imvukira SegWit akoresha ubuhinga bwa Bech32 kandi yemera gusa inyuguti ntoya.
+- Amaderesi atangura na `bc1...` ariko aragenda buhoro buhoro aja mu maderesi asanzwe cane. Ivyo bizwi kw’izina rya (akavukire) Aderesi za [SegWit](https://planb.academy/resources/glossary/segwit). Ivyo bitanga urutonde rwiza rw’amahera kuruta ayandi Maderesi yavuzwe. Amaderesi y'imvukira SegWit akoresha ubuhinga bwa Bech32 kandi yemera gusa inyuguti ntoya.
 
 
 
@@ -618,7 +622,7 @@ Imfunguruzo za bose ntizikoreshwa cane mu bikorwa muri iki gihe. Igihe kirenze, 
 
 
 
-- Ariko rero, amasakoshi ya HD akoresha uburyo butandukanye. `xpub...`, `ypub...` canke `zpub...` vyitwa imfunguruzo za bose zagutse, canke xpubs. Izo mfunguruzo zikoreshwa mu gukura imfunguruzo nyinshi za bose nk'igice ca HD Wallet. Nk’uko xpub yawe ifise amakuru y’amateka yawe yose, bisobanura amafaranga yawe ya kera n’ayo muri kazoza, ntukigere ubisangira n’abantu utizigira.
+- Ariko rero, amasakoshi ya HD akoresha uburyo butandukanye. `xpub...`, `ypub...` canke `zpub...` vyitwa imfunguruzo za bose zagutse, canke [xpubs](https://planb.academy/resources/glossary/xpub). Izo mfunguruzo zikoreshwa mu gukura imfunguruzo nyinshi za bose nk'igice ca HD Wallet. Nk’uko xpub yawe ifise amakuru y’amateka yawe yose, bisobanura amafaranga yawe ya kera n’ayo muri kazoza, ntukigere ubisangira n’abantu utizigira.
 
 
 ### Incamake y'ubuhinga
@@ -670,7 +674,7 @@ Hot wallets ni uburyo bwiza bwo gukorana na Bitcoin biciye ku mbuga ngurukanabum
 Abantu ku giti cabo bimurira Bitcoin yabo mu Cold Wallet kuko ishobora gutandukanya imfunguruzo z’ibanga kuri internet, gutyo ikabakingira ibintu bishobora kubatera ubwoba kuri internet. Gukuraho uruja n’uruza rwa internet mu nzira y’ubuhinga bigabanya ingorane z’ubuhinga butari bwiza, ubuhinga bw’ubutasi, n’uguhindura SIM. Ububiko bwa Cold bwemerwa ko buruta ububiko bwa Hot ku bijanye n’umutekano n’ukwigenga, igihe cose hafashwe ingingo zihagije kugira ngo umuntu ntatakaze imfunguruzo z’ibanga za Bitcoin. Ububiko bwa Cold burabereye cane ku bipimo vyinshi vya Bitcoin, bitagenewe gukoreshwa kenshi kubera ukuntu Wallet igoranye.
 
 
-Hari uburyo butandukanye bwo kubika imfunguruzo za Bitcoin mu bubiko bwa Cold, kuva ku masakoshi y’impapuro gushika ku masakoshi y’ubwonko, ku masakoshi y’ibikoresho, canke, kuva mu ntango, dosiye ya Wallet. Ivyuma vyinshi bikoresha BIP 39 gushika generate ijambo seed. Ariko rero, muri porogarama ya Bitcoin core, nta n’umwe yemeranya ku bijanye n’ingene yokoreshwa. Porogaramu ya Bitcoin core izoguma generate dosiye ya Wallet.dat, ukeneye kubika ahantu hatagira umurongo.
+Hari uburyo butandukanye bwo kubika imfunguruzo za Bitcoin mu bubiko bwa Cold, kuva ku masakoshi y’impapuro gushika ku masakoshi y’ubwonko, ku masakoshi y’ibikoresho, canke, kuva mu ntango, dosiye ya Wallet. Ivyuma vyinshi bikoresha [BIP](https://planb.academy/resources/glossary/bip) 39 gushika generate ijambo seed. Ariko rero, muri porogarama ya Bitcoin core, nta n’umwe yemeranya ku bijanye n’ingene yokoreshwa. Porogaramu ya Bitcoin core izoguma generate dosiye ya Wallet.dat, ukeneye kubika ahantu hatagira umurongo.
 
 
 ### Incamake y'ubuhinga
@@ -717,7 +721,7 @@ BTCPay Server igizwe n'ibi bikurikira bimenyerewe Wallet:
 - Gusubira gupima
 - Gukuraho ukwishyura
 - Ivyo kwishura
-- PSBT
+- [PSBT](https://planb.academy/resources/glossary/psbt)
 - Amagenamiterere rusangi
 
 
@@ -727,14 +731,15 @@ BTCPay Server igizwe n'ibi bikurikira bimenyerewe Wallet:
 Abarongozi barashobora kubona amafaranga yinjira n’asohoka ya On-Chain Wallet ihuye n’iri duka ryihariye mu mbonerahamwe y’amafaranga. Igicuruzwa cose gifise itandukaniro hagati y’amahera yakiriwe n’ayoherejwe. Ivyo bizokwakirwa ni Green, kandi amahera azosohoka azoba ari umutuku. Mu mbonerahamwe y'ibikorwa vya BTCPay Server, abarongozi bazobona kandi urutonde rw'ibimenyetso bimenyerewe.
 
 
-| Transaction Type | Description                                          |
-| ---------------- | ---------------------------------------------------- |
-| App              | Payment was received through an app-created invoice  |
-| invoice          | Payment was received through an invoice              |
-| payjoin          | Not paid, invoice timer still has not expired        |
-| payjoin-exposed  | UTXO was exposed through an invoice payjoin proposal |
-| payment-request  | Payment was received through a payment request       |
-| payout           | Payment was sent through a payout or refund          |
+
+| Ubwoko bw'ikorwa | Insobanuro                                      |
+| ----------------- | ----------------------------------------------- |
+| Porogaramu        | Ubwishyu bwakiriwe binyuze kuri fagitire yakozwe na porogaramu |
+| Fagitire          | Ubwishyu bwakiriwe binyuze kuri fagitire         |
+| [Payjoin](https://planb.academy/resources/glossary/payjoin)           | Ntabwo yishyuwe, igihe ntarengwa cya fagitire ntikirarangira |
+| Payjoin-yagaragajwe | [UTXO](https://planb.academy/resources/glossary/utxo) yagaragajwe binyuze mu gitekerezo cya payjoin muri fagitire |
+| Gusaba kwishyura  | Ubwishyu bwakiriwe binyuze mu gusaba kwishyura  |
+| Kwishyura         | Ubwishyu bwoherejwe binyuze mu kwishyura cyangwa gusubizwa |
 
 ### Uko worungika
 
@@ -821,7 +826,7 @@ Serveri ya BTCPay ishigikira BIP-329 ku bijanye n’ugucungera ibimenyetso. Iyo 
 Iyo ukanda kuri buto yakira muri BTCPay Server, itanga Address itakoreshejwe ishobora gukoreshwa mu kwakira amahera. Abarongozi barashobora kandi generate Address nshasha mu guhingura “Invoice” nshasha.
 
 
-BTCPay Server izokwama igusaba gukoresha generate Address ikurikira iriho kugira ngo ntusubire gukoresha Address. Amaze gukanda “generate ikurikira BTC Address iboneka,” Server ya BTCPay yarasohoye Address n’i QR nshasha. Iragufasha kandi gushiramwo Label kuri Address kugira ngo ushobore gucunga neza amaderesi yawe.
+BTCPay Server izokwama igusaba gukoresha generate Address ikurikira iriho kugira ngo ntusubire gukoresha Address. Amaze gukanda “generate ikurikira BTC Address iboneka,” Server ya BTCPay yarasohoye Address n’i QR nshasha. Iragufasha kandi gushiramwo [Label](https://planb.academy/resources/glossary/label) kuri Address kugira ngo ushobore gucunga neza amaderesi yawe.
 
 
 ![image](assets/en/018.webp)
@@ -838,7 +843,7 @@ Igikoresho co gusubira gupima gishingiye kuri “Scantxoutset” ya Bitcoin core
 
 1. Ikibazo c’umupaka w’ibihengeri - Ama wallet menshi y’abandi ni ama wallet yoroshe asangira node hagati y’abakoresha benshi. Ivyuma vy’umuco n’ivy’i Full node bigabanya umubare (mu bisanzwe 20) w’amaderesi ata n’umubare bikurikirana kuri Blockchain kugira ngo ntihagire ibibazo vy’ibikorwa. Serveri ya BTCPay itanga Address nshasha kuri Invoice yose. Dufise ivyo bivugwa haruguru mu muzirikanyi, inyuma y’aho BTCPay Server isohoye amafagitire 20 akurikiranye atarishwe, Wallet yo hanze irahagarika gutora amafaranga, yiyumvira ko ata mafaranga mashasha yabaye. Wallet yawe yo hanze ntizovyerekana iyo amafagitire amaze kwishurwa ku wa 21, 22, n’ibindi. Ku rundi ruhande, imbere, BTCPay Server Wallet ikurikirana Address iyo ari yo yose itanga, hamwe n’urugero rw’agahenge rwo hejuru cane. Ntiyizigira uwundi muntu kandi irashobora kwama yerekana uburinganire bubereye.
 
-2. Umuti w’imipaka y’ikinogo - Nimba [Wallet yawe yo hanze/iriho](https://docs.btcpayserver.org/WalletSetup/#koresha-Wallet-iriho) yemera gutunganya ikinogo, igisubizo coroshe ni ukuyigwiza. Ariko rero, ama wallet menshi ntavyemera. Amasakoshi yonyene ubu ashigikira imiterere y'imipaka y'ibihengeri tuzi ni Electrum, Wasabi, na Sparrow wallet. Ikibabaje, birashoboka ko wohura n’ingorane n’izindi nkweto nyinshi. Kugira ngo ubone ubumenyi bwiza bw’abakoresha n’ubuzima bwite, niwiyumvire gukoresha Wallet yo mu mutima ya BTCPay Server aho gukoresha amasakoshi yo hanze.
+2. Umuti w’imipaka y’ikinogo - Nimba [Wallet yawe yo hanze/iriho](https://docs.btcpayserver.org/WalletSetup/#use-an-existing-wallet) yemera gutunganya ikinogo, igisubizo coroshe ni ukuyigwiza. Ariko rero, ama wallet menshi ntavyemera. Amasakoshi yonyene ubu ashigikira imiterere y'imipaka y'ibihengeri tuzi ni Electrum, Wasabi, na Sparrow wallet. Ikibabaje, birashoboka ko wohura n’ingorane n’izindi nkweto nyinshi. Kugira ngo ubone ubumenyi bwiza bw’abakoresha n’ubuzima bwite, niwiyumvire gukoresha Wallet yo mu mutima ya BTCPay Server aho gukoresha amasakoshi yo hanze.
 
 
 #### Serveri ya BTCPay ikoresha "ivyo vyose = 1"
@@ -999,10 +1004,10 @@ Ushobora kandi gukurikirana n'uburongozi bwa videwo ku bijanye no gufatanya Hard
 :::id ya videwo = 8e61664b-e0c0-416d-8ef9-b631bf28ec4d:::
 
 
-Kuvanaho Ububiko bwa Serveri ya BTCPay: https://github.com/Btcpay/BtCPay.Ububiko/ibisohoka
+Kuvanaho Ububiko bwa Serveri ya BTCPay: https://github.com/btcpayserver/BTCPayServer.Vault/releases
 
 
-Raba neza ko ukuraho amadosiye akwiye kuri sisitemu yawe yihariye. Abakoresha Windows bakwiye gukuraho [BTCPayServerVault-2.0.5-setup.exe] [BCPayServerVault-osx-x64-2.0.5.dmg](https://github.com/btcnupayserver/BTCPayServer.Vault/ibisohoka/gukuraho/Vault%2Fv2.0.5/BTCPpayServerVault-osx-x00.0.5 bikwiye gukuraho n'ibindi. [BTCPayServerVult-Linux-2.0.5.tar.gz](https://github.com/btcpayserver/BTCPpayServer.Ububiko/ibisohoka/gukuraho/Ububiko%2Fv2.0.5/BTCPayServerVault-Linux-2.0.5.
+Raba neza ko ukuraho amadosiye akwiye kuri sisitemu yawe yihariye. Abakoresha Windows bakwiye gukuraho [BTCPayServerVault-2.0.5-setup.exe](https://github.com/btcpayserver/BTCPayServer.Vault/releases/download/Vault%2Fv2.0.5/BTCPayServerVault-2.0.5-setup.exe) [BCPayServerVault-osx-x64-2.0.5.dmg](https://github.com/btcpayserver/BTCPayServer.Vault/releases/download/Vault%2Fv2.0.5/BTCPayServerVault-osx-x64-2.0.5.dmg) bikwiye gukuraho n'ibindi. [BTCPayServerVult-Linux-2.0.5.tar.gz](https://github.com/btcpayserver/BTCPayServer.Vault/releases/download/Vault%2Fv2.0.5/BTCPayServerVault-Linux-2.0.5.tar.gz)
 
 
 Uhejeje gushiramwo BTCPay Server Vault, tangura porogarama ukanda ku kimenyetso kiri ku biro vyawe. Igihe BTCPay Server Vault ishizweho neza kandi itanguye ku ncuro ya mbere, izosaba uruhusha rwo gukoreshwa n’Ibikoresho vyo ku Rubuga. Bizosaba kwemera uburenganzira bwo gukoresha Server ya BTCPay ukorana. Wemere ivyo bintu bisabwa. BTCPay Server Vault ubu izorondera igikoresho c'ibikoresho. Igihe igikoresho kibonetse, BTCPay Server izomenya ko Vault iriko irakora kandi ko yazanye igikoresho cawe.
@@ -1130,7 +1135,7 @@ Mu mahitamwo ya Lightning Wallet mu murongo w’ibikubiyemo w’ibubamfu, abaron
 #### Amakuru y'urudodo rw'imbere
 
 
-Abarongozi ba server bashobora gukanda ku makuru y'imbere kugira ngo babone uko server yabo imeze (Ku murongo/Ku murongo) n'urudodo rw'ihuriro rya Clearnet canke Tor.
+Abarongozi ba server bashobora gukanda ku makuru y'imbere kugira ngo babone uko server yabo imeze (Ku murongo/Ku murongo) n'urudodo rw'ihuriro rya Clearnet canke [Tor](https://planb.academy/resources/glossary/tor).
 
 
 ![image](assets/en/033.webp)
@@ -1805,28 +1810,30 @@ Ubwoko bwose buzana n’ibipimo vyabwo vyo kwuzuza. Nyir’iduka arashobora kuyi
 BTCPay Server nayo iragufasha kwubaka amafomu muri kode. JSON, cane cane. Aho kuraba umuhinduzi, ba nyen’amaduka barashobora gufyonda kuri buto ya CODE iri iruhande nyene y’umuhinduzi maze bakinjira muri kode y’amafomu yabo. Mu nsobanuro y'umurima, imirima ikurikira gusa ni yo ishobora gushirwaho; agaciro k'imirima kabitswe mu makuru y'imbere ya Invoice:
 
 
-| Field                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+
+| Ikibanza | Ibivunzwe |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| .fields.constant      | If true, the .value must be set in the form definition, and the user will not be able to change the field's value. ( example: the form definition's version)                                                                                                                                                                                                                                                                                                       |
-| .fields.type          | The HTML input type text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel                                                                                                                                                                                                                                                                                                |
-| .fields.options       | If .fields.type is select, the list of selectable values                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.options.text  | The text displayed for this option                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| .fields.options.value | The value of the field if this option is selected                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| .fields.type=fieldset | Create a HTML fieldset around the children .fields.fields (see below)                                                                                                                                                                                                                                                                                                                                                                                              |
-| .fields.name          | The JSON property name of the field as it will appear in the invoice's metadata                                                                                                                                                                                                                                                                                                                                                                                    |
-| .fields.value         | The default value of the field                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| .fields.required      | if true, the field will be required                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| .fields.label         | The label of the field                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| .fields.helpText      | Additional text to provide an explanation for the field.                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.fields        | You can organize your fields in a hierarchy, allowing child fields to be nested within the invoice’s metadata. This structure can help you better organize and manage the collected information, making it easier to access and interpret. For example, if you have a form that collects customer information, you can group the fields under a parent field called customer. Within this parent field, you might have child fields like name, Email, and address. |
+| .fields.constant | Nimba ari true, .value itegerezwa gushirwa mu nsobanuro y'ifomu, kandi uwukoresha ntazoshobora guhindura agaciro k'ikibanza. (akarorero: verisiyo y'insobanuro y'ifomu) |
+| .fields.type | Ubwoko bw'iyinjizwa rya HTML: text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel |
+| .fields.options | Nimba .fields.type ari select, urutonde rw'agaciro gashobora guhitwa |
+| .fields.options.text | Ivyanditse vyerekanywe kuri aya mahitamo |
+| .fields.options.value | Agaciro k'ikibanza nimba aya mahitamo ahitishijwe |
+| .fields.type=fieldset | Kora HTML fieldset ikikuje abana .fields.fields (raba musi) |
+| .fields.name | Izina ry'indangamutungo ya JSON y'ikibanza nk'uko rizoseruka mu metadata y'itike (invoice) |
+| .fields.value | Agaciro gasanzwe k'ikibanza |
+| .fields.required | nimba ari true, ikibanza kizoba gikenewe |
+| .fields.label | Ikiranga (label) c'ikibanza |
+| .fields.helpText | Ivyanditse vyongereweko kugira bitange insobanuro y'ikibanza. |
+| .fields.fields | Urashobora gutunganya ibibanza vyawe mu nzego, ukemerera ibibanza vy'abana gushirwa mu metadata y'itike. Uyu muvure urashobora kugufasha gutunganya neza no gucunga amakuru yakusanyijwe, bikatuma yorohera kuyashikirwa no kuyasobanura. Akarorero, nimba ufise ifomu ikusanya amakuru y'umukiliya, urashobora gushira hamwe ibibanza musi y'ikibanza c'umuvyeyi citwa customer. Muri iki kibanza c'umuvyeyi, urashobora kugira ibibanza vy'abana nka name, Email, na address. |
 
 Izina ry’umurima rigereranya izina ry’umutungo wa JSON ribika agaciro katanzwe n’ukoresha mu makuru ya Invoice. Amazina amwe amwe azwi cane arashobora gusobanurwamwo no guhindurwa kugira ngo ahindure imiterere ya Invoice.
 
 
-| Field name       | Description            |
+
+| Izina ry’umwanya | Insiguro              |
 | ---------------- | ---------------------- |
-| invoice_amount   | The invoice's amount   |
-| invoice_currency | The invoice's currency |
+| invoice_amount   | Igiciro ya fagitire   |
+| invoice_currency | Ifaranga rya fagitire |
 
 Ushobora kwuzuza mbere ivyicaro vya Invoice ubwo nyene wongeyeko imirongo y'ibibazo kuri URL y'ifomu, nka "?your_field=value".
 
@@ -2082,7 +2089,7 @@ Abarongozi ba server barashobora gufungura ibindi kugira ngo babone.
 #### LND (IRUHUKO)
 
 
-BTCPay igaragaza igikorwa ca LND’s REST kugira ngo abantu bakoreshe hanze; uzosanga amakuru y’ihuriro [hano]((https://docs.btcpayserver.org/FAQ/LightningNetwork/#how-to-find-node-info-and-open-a-direct-channel-with-a-store-using-btcpay); ama wallets ahuye n’ivyo biri [aha](https://docs.btcpayserver.org/FAQ/Wallet/#can-i-use-a-hardware-wallet-with-btcpay-server). Mu bikoresho bihuye n’ivyo bikoresho harimwo Joule, Alby na ZeusLN. BTCPay Server itanga kode ya QR yo guhuza, ishobora gucapurwa no gukoreshwa muri Wallet ihuye.
+BTCPay igaragaza igikorwa ca LND’s REST kugira ngo abantu bakoreshe hanze; uzosanga amakuru y’ihuriro [hano](https://docs.btcpayserver.org/FAQ/LightningNetwork/#how-to-find-node-info-and-open-a-direct-channel-with-a-store-using-btcpay); ama wallets ahuye n’ivyo biri [aha](https://docs.btcpayserver.org/FAQ/Wallet/#can-i-use-a-hardware-wallet-with-btcpay-server). Mu bikoresho bihuye n’ivyo bikoresho harimwo Joule, Alby na ZeusLN. BTCPay Server itanga kode ya QR yo guhuza, ishobora gucapurwa no gukoreshwa muri Wallet ihuye.
 
 
 
@@ -2222,7 +2229,7 @@ Imbere ya vyose, nugerageze kumenya igihe iyo ngorane izoshika. Gerageza gusubir
 ##### Kuvugurura serveri
 
 
-Suzuma verisiyo yawe ya Serveri ya BTCPay nimba ari iya kera cane kuruta [verisiyo nshasha](https://github.com/ibisohoka) ya Serveri ya BTCPay. Guhindura Server yawe bishobora gutorera umuti ikibazo.
+Suzuma verisiyo yawe ya Serveri ya BTCPay nimba ari iya kera cane kuruta [verisiyo nshasha](https://github.com/btcpayserver/btcpayserver/releases) ya Serveri ya BTCPay. Guhindura Server yawe bishobora gutorera umuti ikibazo.
 
 
 ##### Gusubira gutanguza server
@@ -2259,7 +2266,7 @@ Ivyanditswe birashobora gutanga amakuru ahambaye. Mu ngingo zikurikira, tuzodond
 Kuva v1.0.3.8, urashobora gushika ku bitabo vya BTCPay Server bitagoranye uri ku mpera y’imbere. Nimba uri umuyobozi wa server, genda kuri Server Settings > Inyandiko maze ufungure dosiye y’inyandiko. Niba utazi ico ikosa rimwe rimwe riri mu bitabo risobanura, rivuge igihe uriko uratorera umuti ingorane.
 
 
-Niba ushaka ibitabo vyinshi kandi ukoresha Docker, ushobora kubona ibitabo vy'ibikoresho vya Docker ukoresheje umurongo w'amabwirizwa. Raba aya [amabwirizwa yo ssh](https://inyandiko.btcpayserver.org/Ibibazo/Ivyagezwe/#ingene-wo-ssh-mu-btcpay-yanje-ikoreshwa-ku-vp%C2%80) mu nkuru ya BTCPay ikoreshwa kuri VPS.
+Niba ushaka ibitabo vyinshi kandi ukoresha Docker, ushobora kubona ibitabo vy'ibikoresho vya Docker ukoresheje umurongo w'amabwirizwa. Raba aya [amabwirizwa yo ssh](https://docs.btcpayserver.org/FAQ/ServerSettings/#how-to-ssh-into-my-btcpay-running-on-vp%C2%80) mu nkuru ya BTCPay ikoreshwa kuri VPS.
 
 
 Ku rupapuro rukurikira, urutonde rusangi rw'amazina y'ibikoresho bikoreshwa kuri BTCPay Server.
@@ -2276,7 +2283,8 @@ docker logs --tail 100 generated_btcpayserver_1
 ```
 
 
-| Logs for     | Container Name                    |
+
+| Ibigezane     | Izina rya dosiye                   |
 | ------------ | --------------------------------- |
 | BTCPayServer | generated_btcpayserver_1          |
 | NBXplorer    | generated_nbxplorer_1             |
@@ -2372,10 +2380,10 @@ bitcoin-lightning-cli.sh getlog
 #### Bitcoin Inyandiko z'urudodo
 
 
-Uretse [kuraba ibitabo](https://docs.btcpayserver.org/Gutorera umuti ingorane/#2-kuraba-mu-bitabo) vy’igikoresho cawe ca bitcoind, urashobora kandi gukoresha [bitcoin-cli] iyo ari yo yose. amabwirizwa] (umuhinguzi.Bitcoin.org/ibisobanuro/RPC/urutonde.html)
+Uretse [kuraba ibitabo](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) vy’igikoresho cawe ca bitcoind, urashobora kandi gukoresha [bitcoin-cli](https://developer.bitcoin.org/reference/rpc/index.html) iyo ari yo yose. amabwirizwa] (umuhinguzi.Bitcoin.org/ibisobanuro/RPC/urutonde.html)
 
 
-[(ifungura idirisha rishasha)](https://umuhinguzi.Bitcoin.org/ibisobanuro/RPC/index.html) kugira ngo uronke amakuru avuye ku nzira yawe ya Bitcoin. BTCPay irimwo inyandiko izogufasha kuvugana n’uruzitiro rwawe rwa Bitcoin mu buryo bworoshe.
+[(ifungura idirisha rishasha)](https://developer.bitcoin.org/reference/rpc/index.html) kugira ngo uronke amakuru avuye ku nzira yawe ya Bitcoin. BTCPay irimwo inyandiko izogufasha kuvugana n’uruzitiro rwawe rwa Bitcoin mu buryo bworoshe.
 
 
 Imbere muri dosiye ya btcpayserver-docker, rondera amakuru ya Blockchain ukoresheje urudodo rwawe:
@@ -2467,21 +2475,22 @@ Keretse ukoresheje [Wallet](https://docs.btcpayserver.org/Wallet/) yubatswemwo k
 Imbonerahamwe iri musi iratanga urutonde kandi idondora ivyerekeye Invoice mu BTCPay, hamwe n’ibikorwa rusangi vyerekanwa. Ibikorwa ni impanuro gusa. Ni abakoresha gusobanura inzira nziza yo gukora ku bijanye n’ikoreshwa ryabo n’ubucuruzi bwabo.
 
 
-| Invoice Status             | Description                                                                                                                             | Action                                                                                                                      |
+
+| Uko invoice imere | Ibivunzwe | Igikorwa |
 | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| New                        | Not paid, invoice timer still has not expired                                                                                           | None                                                                                                                        |
-| New (paidPartial)          | Paid, not in full, invoice timer still has not expired                                                                                  | None                                                                                                                        |
-| Expired                    | Not paid, invoice timer expired                                                                                                         | None                                                                                                                        |
-| Expired (paidPartial) \*\* | Paid, not in full amount, and expired                                                                                                   | Contact buyer to arrange a refund or ask for them to pay their due. Optionally mark the invoice as settled or invalid           |
-| Expired (paidLate)         | Paid, in full amount, after the invoice timer has expired                                                                               | Contact buyer to arrange a refund or process order if late confirmations are acceptable.                                    |
-| Settled (paidOver)         | Paid more than the invoice amount, settled, received sufficient amount of confirmations                                                 | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing                 | Paid in full, but has not received sufficient amount of confirmations specified in the store settings                                   | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing (paidOver)      | Paid more than the invoice amount, not received sufficient amount of confirmations                                                      | Wait to be settled, then contact the  buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you |
-| Settled                    | Paid, in full, received sufficient amount of confirmations in store                                                                     | Fulfil the order                                                                                                            |
-| Settled (marked)           | Status was manually changed to settled from a processing or invalid status                                                             | Store admin has marked the payment as settled                                                                               |
-| Invalid\*                  | Paid, but failed to receive sufficient amount of confirmations within the time specified in store settings                              | Check the transaction on a blockchain explorer, if it received sufficient confirmations, mark as settled                    |
-| Invalid (marked)           | Status was manually changed to invalid from a settled or expired status                                                                 | Store admin has marked the payment as invalid                                                                               |
-| Invalid (paidOver)         | Paid more than the invoice amount, but failed to receive sufficient amount of confirmations within the time specified in store settings | Check the transaction on a blockchain explorer, if it received sufficient confirmations, mark as settled                    |
+| New | Ntishuwe, igihe c'invoice ntikirarengana | Nta na kimwe |
+| New (paidPartial) | Ishuwe kumpande, igihe c'invoice ntikirarengana | Nta na kimwe |
+| Expired | Ntishuwe, igihe c'invoice cararenganye | Nta na kimwe |
+| Expired (paidPartial) ** | Ishuwe kumpande, kandi yararengeje igihe | Hamagara uwaguze muganire ivy'isubizwa ry'amahera canke umusabe kwishura ibisigaye. Hitamo kuyishira kuri settled canke invalid |
+| Expired (paidLate) | Ishuwe yose, inyuma y'uko igihe c'invoice camaze kurengana | Hamagara uwaguze muganire ivy'isubizwa ry'amahera canke utunganye komande nimba kwemeza kw'itevye kwemerwa. |
+| Settled (paidOver) | Ishuwe arenga ayari kw'invoice, yarangiye, yakiriye ivyemezo bikwiye | Hamagara uwaguze kugira umusubize ayarenze, canke urindire ko ari we aguhamagara |
+| Processing | Ishuwe yose, ariko ntiyakiriye ivyemezo bikwiye nk'uko biri mu bipimo vy'ishaka | Hamagara uwaguze kugira umusubize ayarenze, canke urindire ko ari we aguhamagara |
+| Processing (paidOver) | Ishuwe arenga ayari kw'invoice, ntiyakiriye ivyemezo bikwiye | Rindira ko ija kuri settled, ubone guhamagara uwaguze musubize ayarenze, canke urindire aguhamagare |
+| Settled | Ishuwe yose, yakiriye ivyemezo bikwiye mw'ishaka | Rungika ivyo yaguze |
+| Settled (marked) | Uko imere kwahinduwe n'intoke kuva kuri processing canke invalid uja kuri settled | Umuyobozi w'ishaka yashize amayeri ko ishuwe (settled) |
+| Invalid* | Ishuwe, ariko ntiyakiriye ivyemezo bikwiye mu gihe cashinzwe mu bipimo vy'ishaka | Raba iyo transaction kuri blockchain explorer, nimba yakiriye ivyemezo bikwiye, yishire kuri settled |
+| Invalid (marked) | Uko imere kwahinduwe n'intoke kuva kuri settled canke expired uja kuri invalid | Umuyobozi w'ishaka yashize amayeri ko ari invalid |
+| Invalid (paidOver) | Ishuwe arenga ayari kw'invoice, ariko ntiyakiriye ivyemezo bikwiye mu gihe cashinzwe | Raba iyo transaction kuri blockchain explorer, nimba yakiriye ivyemezo bikwiye, yishire kuri settled |
 
 #### Invoice ibisobanuro
 
@@ -2621,7 +2630,7 @@ Uwuronka amahera n’uwusaba barashobora kubona uko igisabwa co kwishura kimeze 
 Ibirimwo mu ndondoro bishobora guhindurwa hakoreshejwe umuhinduzi w’inyandiko y’ugusaba kwishura. Ivyo vyose biraboneka nimba ushaka gukoresha insanganyamatsiko z’amabara y’inyongera canke ubuhinga bwa CSS.
 
 
-Abakoresha batari abahinga mu vy’ubuhinga barashobora gukoresha [insanganyamatsiko y’ugutangura](https://docs.btcpayserver.org/Iterambere/Insanganyamatsiko/#2-insanganyamatsiko-z’ugutangura). Ibindi bishobora gukorwa mu gutanga kode ya CSS y’inyongera, nk’uko vyerekanwa aha hepfo.
+Abakoresha batari abahinga mu vy’ubuhinga barashobora gukoresha [insanganyamatsiko y’ugutangura](https://docs.btcpayserver.org/Development/Theme/#2-bootstrap-themes). Ibindi bishobora gukorwa mu gutanga kode ya CSS y’inyongera, nk’uko vyerekanwa aha hepfo.
 
 
 ```css
@@ -2670,13 +2679,13 @@ Bimeze gute iyo aho uwurungitse asunika amahera, uwurungitse areka uwuyakira aka
 ### Ivyo kwishura
 
 
-Ivyo kwishura biboshe ku [Gukuraho Ivyishyurwa](https://docs.btcpayserver.org/Gukuraho Ivyishyurwa/). Iyi nzira ishobora kugufasha gukora amafaranga yo kwishura muri BTCPay yawe. Iki kintu kigufasha gukora ivyo kwishura (gusubiza amahera, kwishura umushahara, canke gukura amahera).
+Ivyo kwishura biboshe ku [Gukuraho Ivyishyurwa](https://docs.btcpayserver.org/PullPayments/). Iyi nzira ishobora kugufasha gukora amafaranga yo kwishura muri BTCPay yawe. Iki kintu kigufasha gukora ivyo kwishura (gusubiza amahera, kwishura umushahara, canke gukura amahera).
 
 
 #### Akarorero ka 1: Gusubiza amahera
 
 
-Reka dutangure n’akarorero ko gusubizwa amahera. Umukiriya yaguze ikintu mw'iduka ryawe, ariko ikibabaje, bategerezwa kukigarura. Bashaka ko basubizwa amahera. Muri BTCPay, urashobora gukora [Gusubizwa](https://docs.btcpayserver.org/Gusubizwa/) maze ugaha umukiriya uruja n’uruza rwo gusaba amahera yiwe. Umukiriya amaze gutanga Address yiwe kandi akayisaba, izokwerekanwa mu gice c’Ivyishurwa.
+Reka dutangure n’akarorero ko gusubizwa amahera. Umukiriya yaguze ikintu mw'iduka ryawe, ariko ikibabaje, bategerezwa kukigarura. Bashaka ko basubizwa amahera. Muri BTCPay, urashobora gukora [Gusubizwa](https://docs.btcpayserver.org/Refund/) maze ugaha umukiriya uruja n’uruza rwo gusaba amahera yiwe. Umukiriya amaze gutanga Address yiwe kandi akayisaba, izokwerekanwa mu gice c’Ivyishurwa.
 
 
 Igitigiri ca mbere gifise ni Ukurindira Kwemererwa. Abakozi bo mu maduka barashobora kumenya nimba hari benshi barindiriye, hanyuma umaze guhitamwo, ukoresha buto Ibikorwa.
@@ -2700,7 +2709,7 @@ Ubu umukiriya araronka amakuru mashasha kuri paji y’Ibisabwa. Ashobora gukurik
 #### Akarorero ka 2: Umushahara
 
 
-None rero reka twinjire mu gutanga umushahara, kuko ivyo biva imbere mu iduka atari nk’uko Umukiriya asaba. Iciyumviro kiri mu vyo ni co kimwe; ikoresha amahera y’ugukwega. Ariko aho kurema ugusubizwa amahera, tuzokora [Ugukuraho Ukwishura](https://docs.btcpayserver.org/Ugukuraho/).
+None rero reka twinjire mu gutanga umushahara, kuko ivyo biva imbere mu iduka atari nk’uko Umukiriya asaba. Iciyumviro kiri mu vyo ni co kimwe; ikoresha amahera y’ugukwega. Ariko aho kurema ugusubizwa amahera, tuzokora [Ugukuraho Ukwishura](https://docs.btcpayserver.org/PullPayments/).
 
 
 Genda ku rubuga rw'Ivyishyurwa vy'Ivyishyurwa muri server yawe ya BTCPay. Hejuru iburyo, kanda kuri Buto Rema Gukura Ukwishura.
@@ -2750,7 +2759,7 @@ Ku wurungitse, turatanga uburyo bworoshe bwo gukoresha bwo gukoranya amahera men
 #### Ibara ry'icatsi kibisi API
 
 
-BTCPay Server itanga API yuzuye ku wohereza n'uwakira yanditswe kuri `/docs` paji y'instance yawe. (canke ku rubuga rw'inyandiko https://inyandiko.btcpayserver.org)
+BTCPay Server itanga API yuzuye ku wohereza n'uwakira yanditswe kuri `/docs` paji y'instance yawe. (canke ku rubuga rw'inyandiko https://docs.btcpayserver.org)
 
 
 Kubera ko API yacu yerekana ubushobozi bwose bwo gukura amahera, uwurungika arashobora kwishura ku vyo akeneye.
@@ -3299,7 +3308,7 @@ Muri iki gice, uzomenya LunaNode nk'umutanga ubucuti, umenye intambwe za mbere z
 Iyi ni imwe mu nzira nyinshi zo gukoresha Server ya BTCPay. Soma inyandiko zacu kugira ngo umenye vyinshi.
 
 
-https://inyandiko.btcpayserver.org.
+https://docs.btcpayserver.org.
 
 
 ### Serveri ya BTCPay - Gushiraho LunaNode
@@ -3362,7 +3371,7 @@ Ushobora gusubira kuri paji iriko Launcher, wuzuze ivyicaro n’urufunguzo rwawe
 Mu ntambwe ikurikira, urashobora gutanga izina ry’itongo. Niba usanzwe ufise indangarubuga kandi ushaka gukoresha iyi kuri BTCPay Server, urabe neza ko wongerako n'inyandiko ya DNS (Yitwa inyandiko ya `A`) ku rubuga rwawe. Niba udafise urwego, koresha urwego rwatanzwe na LunaNode aho (ushobora guhindura ivyo mu nyuma mu mitunganyirize ya BTCPay Server) hanyuma ukande Continue.
 
 
-Soma ibindi ku bijanye no gushinga canke guhindura inyandiko ya DNS ya BTCPay Server; https://inyandiko.btcpayserver.org/Ibibazo/Ikoreshwa/#ingene-wohindura-izina-ry'indangarubuga ryawe
+Soma ibindi ku bijanye no gushinga canke guhindura inyandiko ya DNS ya BTCPay Server; https://docs.btcpayserver.org/FAQ/Deployment/#how-to-change-your-btcpay-server-domain-name ryawe
 
 
 #### Gutanguza Serveri ya BTCPay kuri LunaNode
@@ -3374,7 +3383,7 @@ Tumaze gutera intambwe z’imbere, turashobora gushinga amahitamwo yose y’umuk
 Iyi nkuru ifise intumbero yo gushinga ibidukikije vya Mainnet (Bitcoin y’ukuri); ariko, LunaNode nayo iraguha uburenganzira bwo kuyishira kuri Testnet canke Regtest ku ntumbero z'iterambere. Tuzobisiga ku nzira ya Mainnet y’iyi nsiguro.
 
 
-Ushobora guhitamwo ugushirwa mu ngiro kwawe kw’Umuravyo. LunaNode itanga uburyo bubiri butandukanye bwo gushirwa mu ngiro, LND na Core Lightning. Kuri iyi nsiguro, tuzofata LND. Hariho ubudasa buke ariko ni ubw’ukuri mu gushirwa mu ngiro kwompi; kugira ngo umenye vyinshi kuri ivyo, turagusavye gusoma inyandiko nyinshi: https://docs.btcpayserver.org/Umuravyo#gutangura-na-server-ya-btcpay-n'umuravyo-w'ishimikiro
+Ushobora guhitamwo ugushirwa mu ngiro kwawe kw’Umuravyo. LunaNode itanga uburyo bubiri butandukanye bwo gushirwa mu ngiro, LND na Core Lightning. Kuri iyi nsiguro, tuzofata LND. Hariho ubudasa buke ariko ni ubw’ukuri mu gushirwa mu ngiro kwompi; kugira ngo umenye vyinshi kuri ivyo, turagusavye gusoma inyandiko nyinshi: https://docs.btcpayserver.org/LightningNetwork#getting-started-with-btcpay-server-and-core-lightning-cln
 
 
 ![image](assets/en/116.webp)
@@ -3426,7 +3435,7 @@ Uzomenya Voltage.cloud nk'umutanga ubucuti, umenye intambwe za mbere zo gukoresh
 
 Iyi ni imwe mu nzira nyinshi zo gukoresha Server ya BTCPay. Soma inyandiko zacu kugira ngo umenye vyinshi.
 
-https://inyandiko.btcpayserver.org.
+https://docs.btcpayserver.org.
 
 
 ### Serveri ya BTCPay - Gushiraho umuriro.igicu
@@ -3497,7 +3506,7 @@ Ni ibihe bintu nyamukuru bitandukanye hagati y’imiterere ya Voltage na LunaNod
 Iyo intambwe zirangiye, urashobora kwemera kwishura umuravyo ku bubiko bwawe bwa BTCPay ku rubuga rwawe rwo mu karere. Ivyo bizokora kandi iyo ukoresha umutaka mu restora canke mu bucuruzi. Niba ushaka gufatanya iri duka n’urubuga rwa bose, kurikiza umwimenyerezo w’Iterambere kugira ngo ugaragaze umutaka wawe ku bantu bose.
 
 
-https://umutaka.com/
+https://umbrel.com/
 
 
 ![image](assets/en/122.webp)

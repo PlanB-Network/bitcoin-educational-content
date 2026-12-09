@@ -293,7 +293,6 @@ openssl rand -base64 32
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ CoinJoin की दक्षता उसके **अनॉनसेट** से
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| पहलू | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **प्रति पूल प्रतिभागी** | 50-100 | 5-10 | चर (P2P) | **2-5** |
+| **समन्वयकर्ता** | केंद्रीकृत (2024 में बंद) | केंद्रीकृत (सक्रिय) | P2P maker/taker | **कोई नहीं (Nostr)** |
+| **सेंसरशिप प्रतिरोध** | कमजोर | मध्यम | बहुत अधिक | **बहुत अधिक** |
+| **समन्वय शुल्क** | प्रतिशत | प्रवेश शुल्क | निर्माताओं को भुगतान किया | **कोई नहीं** |
+| **UTXO भेदभाव** | हां (ब्लैकलिस्ट) | नहीं | नहीं | **नहीं** |
 
 💡 **अन्य सक्रिय CoinJoin समाधान** :
 
@@ -649,7 +649,7 @@ https://planb.academy/courses/65c138b0-4161-4958-bbe3-c12916bc959c
 
 
 
-- [Joinstr आधिकारिक वेबसाइट](https://joinstr.xyz)
+- [Joinstr आधिकारिक वेबसाइट](https://docs.joinstr.xyz/)
 - [उपयोगकर्ता दस्तावेज़](https://docs.joinstr.xyz/users/using-joinstr)
 - [तकनीकी दस्तावेज़ीकरण](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [GitLab स्रोत कोड](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ https://planb.academy/courses/65c138b0-4161-4958-bbe3-c12916bc959c
 
 
 
-- [बुकमार्क Faucet](https://signetfaucet.com) - मुफ़्त बिटकॉइन परीक्षण
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - Faucet का विकल्प
 - [Mempool.space](https://mempool.space) - गोपनीयता विश्लेषण के साथ Block explorer

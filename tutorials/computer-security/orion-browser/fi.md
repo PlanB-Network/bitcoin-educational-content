@@ -522,15 +522,16 @@ Orionin pitäminen nopeana ja yksityisenä:
 
 
 
-| Critère | Orion | Safari | Chrome | Firefox | Brave |
+
+| Kriteeri | Orion | Safari | Chrome | Firefox | Brave |
 |---------|-------|--------|---------|----------|--------|
-| **Télémétrie** | Aucune | Minimale | Extensive | Modérée | Minimale |
-| **Bloqueur natif** | 99,9% efficace | Basique | Absent | Partiel | Complet |
-| **Extensions** | Chrome + Firefox | Limitées | Chrome uniquement | Firefox uniquement | Chrome uniquement |
-| **Performance Mac** | Excellente | Excellente | Bonne | Moyenne | Bonne |
-| **Consommation RAM** | Très faible | Faible | Élevée | Moyenne | Moyenne |
-| **Open Source** | Partiel | Partiel (WebKit) | Partiel | Complet | Complet |
-| **Plateformes** | Mac/iOS | Mac/iOS | Toutes | Toutes | Toutes |
+| **Telemetria** | Ei mitään | Vähäinen | Laaja | Maltillinen | Vähäinen |
+| **Natiivi esto** | 99,9% tehokas | Perusyksinkertainen | Puuttuu | Osittainen | Täydellinen |
+| **Laajennukset** | Chrome + Firefox | Rajoitettu | Vain Chrome | Vain Firefox | Vain Chrome |
+| **Mac-suorituskyky** | Erinomainen | Erinomainen | Hyvä | Keskimääräinen | Hyvä |
+| **RAM-kulutus** | Hyvin alhainen | Alhainen | Korkea | Keskimääräinen | Keskimääräinen |
+| **Avoin lähdekoodi** | Osittainen | Osittainen (WebKit) | Osittainen | Täydellinen | Täydellinen |
+| **Alustat** | Mac/iOS | Mac/iOS | Kaikki | Kaikki | Kaikki |
 
 **Versus Safari**: Orion tarjoaa ylivoimaisen suojan kehittyneiden esto- ja laajennustukiensa ansiosta ja säilyttää samalla WebKit-suorituskyvyn.
 
@@ -642,8 +643,8 @@ Muista: yksityisyyden suojaaminen ei riipu vain selaimesta. Yhdistämällä Orio
 
 
 - **Virallinen verkkosivusto**: [kagi.com/orion](https://kagi.com/orion/)
-- **Täydellinen FAQ**: [browser.kagi.com/faq](https://browser.kagi.com/faq)
-- **Yhteisön foorumi**: [community.kagi.com](https://community.kagi.com)
+- **Täydellinen FAQ**: [browser.kagi.com/faq](https://help.kagi.com/orion/faq/faq.html)
+- **Yhteisön foorumi**: [community.kagi.com](https://help.kagi.com/orion/support-and-community/)
 - **Vikojen seuranta**: [orionfeedback.org](https://orionfeedback.org)
 - **GitHub Orion**: [github.com/OrionBrowser](https://github.com/OrionBrowser) - Avoimen lähdekoodin komponentit
 - **Blogi Kagi**: [blog.kagi.com](https://blog.kagi.com) - Uutiset ja päivitykset

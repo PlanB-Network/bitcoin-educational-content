@@ -1,6 +1,6 @@
 ---
 name: Dana Wallet
-description: Minimalist portfolio for Silent Payments (BIP-352)
+description: Minimalist wallet for Silent Payments (BIP-352)
 ---
 
 ![cover](assets/cover.webp)
@@ -86,7 +86,7 @@ The recommended method is to add Dana Wallet's dedicated F-Droid repository. Go 
 ### Installation via F-Droid
 
 
-Open the F-Droid application on your Android device, then access Settings via the icon at bottom right. Select "Repositories" to manage app sources. Press the "+" button to add a new repository, then scan the QR code or paste the `https://fdroid.silentpayments.dev/fdroid/repo` link. Once the repository has been added, you'll see the three versions of Dana Wallet available. Select "Dana Wallet - Bookmark" and press "Install".
+Open the F-Droid application on your Android device, then access Settings via the icon at bottom right. Select "Repositories" to manage app sources. Press the "+" button to add a new repository, then scan the QR code or paste the `https://fdroid.danawallet.app/fdroid/repo` link. Once the repository has been added, you'll see the three versions of Dana Wallet available. Select "Dana Wallet - Bookmark" and press "Install".
 
 
 ![Ajout du dépôt F-Droid et installation de Dana Wallet - Signet](assets/fr/02.webp)
@@ -106,7 +106,7 @@ On first launch, Dana Wallet displays a welcome screen introducing its mission: 
 - Email-like experience**: send and receive bitcoins as simply as an email
 
 
-You can choose between "Restore" to restore an existing portfolio or "Create new wallet" to create a new one. Press "Create new wallet".
+You can choose between "Restore" to restore an existing wallet or "Create new wallet" to create a new one. Press "Create new wallet".
 
 
 ![Premier lancement de Dana Wallet et création du portefeuille](assets/fr/03.webp)
@@ -118,7 +118,7 @@ The application then generates a recovery phrase, which you should carefully not
 ### Interface and parameters
 
 
-Once the portfolio has been created, you're taken to the main interface, divided into two tabs: "Transact" and "Settings".
+Once the wallet has been created, you're taken to the main interface, divided into two tabs: "Transact" and "Settings".
 
 
 The **Transact** tab displays your bitcoin balance (and its conversion to dollars), a list of recent transactions, and two action buttons: "Pay" to send funds, and a receive button (download icon).
@@ -243,7 +243,7 @@ Once sent, the transaction appears in your history with the status "Unconfirmed"
 
 
 - Pedagogical**: simplified interface focused on learning Silent Payments
-- Bidirectional**: supports both sending and receiving, unlike other portfolios
+- Bidirectional**: supports both sending and receiving, unlike other wallets
 - Open-source**: fully auditable code on GitHub
 - Dedicated Faucet**: makes it easier to obtain test funding
 - Without account**: no registration or personal data required
@@ -311,7 +311,7 @@ Silent Payments represent a significant step forward in reconciling ease of use 
 
 
 - Dana Wallet GitHub repository: https://github.com/cygnet3/danawallet
-- F-Cold deposit: https://fdroid.silentpayments.dev
+- F-Cold deposit: https://fdroid.danawallet.app/fdroid/repo/
 - Silent Payments community site: https://silentpayments.xyz
 - Specification BIP-352: https://bips.dev/352
 

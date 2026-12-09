@@ -24,6 +24,10 @@ Laget av Alekos og Bas, og tilpasset av melontwist og asi0, avslører dette kurs
 
 <chapterId>785ed2bc-94ae-4962-a26a-edf5742a3c72</chapterId>
 
+⚠️ **Kritisk sikkerhetsvarsel (7. august 2026):** en kritisk sårbarhet som rammer BTCPay Server utnyttes aktivt og kan føre til tap av midler. Oppdater instansen din til **versjon 2.4.2** umiddelbart via `Admin Dashboard > Server > Maintenance > Update`, og kontroller deretter at bunnteksten viser `2.4.2`. Hvis du ikke kan oppdatere med én gang, må du slå av BTCPay Server. Når du har oppdatert, må du også fornye macaroons og `macaroons.db` fullstendig, fornye autentiseringsstrengene til eventuelle andre Lightning-backender fullstendig, og hvis du har generert en varm on-chain-lommebok inne i BTCPay Server, må du flytte midlene og opprette lommeboken på nytt. Integratorer bør i tillegg oppdatere NBXplorer til versjon 2.6.10. Kilde: [Utgivelsesnotater for BTCPay Server 2.4.2](https://github.com/btcpayserver/btcpayserver/releases/tag/v2.4.2).
+
+https://planb.academy/tutorials/business/point-of-sale/btcpay-server-update-7033a305-8404-4cba-8324-4c7eb679016b
+
 
 Velkommen til POS 305-kurset på BTCPay Server!
 
@@ -74,7 +78,7 @@ Etter ordene fra Nicolas var det på tide å begynne å bygge. En betydelig meng
 Hva betyr åpen kildekode, og hva går inn i et slikt prosjekt?
 
 
-FOSS står for Free & Open-Source Software. Førstnevnte betyr at hvem som helst kan kopiere, endre og til og med distribuere versjoner av programvaren (til og med for å tjene penger). Sistnevnte betyr at kildekoden deles åpent, og at allmennheten oppfordres til å bidra og forbedre den.
+[FOSS](https://planb.academy/resources/glossary/foss) står for Free & Open-Source Software. Førstnevnte betyr at hvem som helst kan kopiere, endre og til og med distribuere versjoner av programvaren (til og med for å tjene penger). Sistnevnte betyr at kildekoden deles åpent, og at allmennheten oppfordres til å bidra og forbedre den.
 
 Dette tiltrekker seg erfarne brukere som er entusiastiske når det gjelder å bidra til programvaren de allerede bruker og har nytte av, noe som til syvende og sist viser seg å være mer vellykket enn proprietær programvare. Det er i tråd med Bitcoins etos om at "informasjon lengter etter å være gratis" Det samler lidenskapelige mennesker som danner et fellesskap, og det er rett og slett morsommere. I likhet med Bitcoin er FOSS uunngåelig.
 
@@ -128,7 +132,7 @@ Dette er en klasseromsøvelse, så hvis du tar dette kurset selv, kan du ikke ut
 :::video id=c20b6df7-0c3a-4785-94b9-42ef59093acc:::
 
 
-Denne øvelsen krever minst ni deltakere. Denne øvelsen har som mål å gi en fysisk forståelse av hvordan Bitcoin fungerer. Ved å spille hver rolle i nettverket får du en interaktiv og leken måte å lære på. Denne øvelsen involverer ikke Lightning Network.
+Denne øvelsen krever minst ni deltakere. Denne øvelsen har som mål å gi en fysisk forståelse av hvordan Bitcoin fungerer. Ved å spille hver rolle i nettverket får du en interaktiv og leken måte å lære på. Denne øvelsen involverer ikke [Lightning Network](https://planb.academy/resources/glossary/lightning-network).
 
 
 ### Eksempel: Krever 9 / 11 personer
@@ -140,7 +144,7 @@ Rollene er..:
 
 - 1 Kunde
 - 1 Kjøpmann
-- 7 til 9 Bitcoin-noder
+- 7 til 9 Bitcoin-[noder](https://planb.academy/resources/glossary/node)
 
 
 **Oppsettet er som følger:**
@@ -192,7 +196,7 @@ Kundene kjøper et produkt fra butikken med Bitcoin.
   - Transaksjonen er signert på riktig måte ("låst opp" av kunden)
   - Hvis dette ikke er tilfelle, vil ikke transaksjonen bli forplantet gjennom nettverket, og hvis så er tilfelle, vil den forplante seg og bli holdt i venteposisjon.
   - Forhandlere kan sjekke at transaksjonen er ventende og venter.
-- En datamaskin blir "tilfeldig" valgt til å foreslå å fullføre den foreslåtte transaksjonen ved å kringkaste "en blokk" som inneholder den; hvis den sjekker ut, vil de motta en BTC-belønning.
+- En datamaskin blir "tilfeldig" valgt til å foreslå å fullføre den foreslåtte transaksjonen ved å kringkaste "en [blokk](https://planb.academy/resources/glossary/block)" som inneholder den; hvis den sjekker ut, vil de motta en BTC-belønning.
   - VALGFRI/AVANSERT - i stedet for å velge en datamaskin tilfeldig, kan du simulere Mining ved å la datamaskinene kaste terninger til et forhåndsbestemt resultat inntreffer (f.eks. at den første som slår to seksere, blir valgt)
   - Den kan også spille ut hva som vil skje hvis to datamaskiner vinner omtrent samtidig, noe som resulterer i en kjededeling.
   - Datamaskiner sjekker gyldigheten, oppdaterer/legger til poster i hovedboken hvis reglene er oppfylt, og sender transaksjonsblokken til andre datamaskiner.
@@ -234,15 +238,15 @@ Definer følgende nøkkelbegreper som ble introdusert i forrige avsnitt:
 
 
 - Knutepunkt
-- Mempool
-- Vanskelighetsgrad Mål
+- [Mempool](https://planb.academy/resources/glossary/mempool)
+- [Vanskelighetsgrad](https://planb.academy/resources/glossary/difficulty) Mål
 - Blokk
 
 
 **Diskuter betydningen av noen flere begreper i fellesskap:**
 
 
-Blockchain, Transaksjon, Double-Spend, Bysantinske generalers problem, Mining, Proof of Work (PoW), Hash Funksjon, Block reward, Blockchain, Lengste kjede, 51 %-angrep, Utgang, Utgangslås, Endring, Satoshis, Offentlig/privat nøkkel, Address, Kryptografi med offentlig nøkkel, Digital signatur, Wallet
+Blockchain, Transaksjon, Double-Spend, Bysantinske generalers problem, [Mining](https://planb.academy/resources/glossary/mining), Proof of Work (PoW), Hash Funksjon, Block reward, Blockchain, Lengste kjede, 51 %-angrep, Utgang, Utgangslås, Endring, [Satoshis](https://planb.academy/resources/glossary/satoshi-sat), Offentlig/privat nøkkel, Address, [Kryptografi](https://planb.academy/resources/glossary/cryptography) med [offentlig nøkkel](https://planb.academy/resources/glossary/public-key), [Digital signatur](https://planb.academy/resources/glossary/digital-signature), Wallet
 
 
 # Vi introduserer BTCPay Server
@@ -263,7 +267,7 @@ Blockchain, Transaksjon, Double-Spend, Bysantinske generalers problem, Mining, P
 Målet med denne kursblokken er å få en generell forståelse av BTCPay Server-programvaren. I et delt miljø anbefales det å følge instruktørens demonstrasjon og se i kursboken BTCPay Server Coursebook for å følge med læreren. Du vil lære hvordan du oppretter en Wallet ved hjelp av flere metoder. Eksempler inkluderer Hot Wallet-oppsett og maskinvarelommebøker som er koblet til gjennom BTCPay Server Vault. Disse målene forekommer i demomiljøet, som vises og gis tilgang til av kursinstruktøren din.
 
 
-Hvis du følger dette kurset på egen hånd, kan du finne en liste over tredjepartsverter for demo-formål på https://directory.btcpayserver.org/filter/hosts. Vi fraråder på det sterkeste å bruke disse tredjepartsalternativene som produksjonsmiljøer, men de tjener det rette formålet for å introdusere bruken av Bitcoin og BTCPay Server.
+Hvis du følger dette kurset på egen hånd, kan du finne en liste over tredjepartsverter for demo-formål på https://docs.btcpayserver.org/Deployment/ThirdPartyHosting/. Vi fraråder på det sterkeste å bruke disse tredjepartsalternativene som produksjonsmiljøer, men de tjener det rette formålet for å introdusere bruken av Bitcoin og BTCPay Server.
 
 
 Som BTCPay Server rockstar-trainee har du kanskje tidligere erfaring med å sette opp en Bitcoin-node. Dette kurset er spesielt skreddersydd for BTCPay Server-programvarestakken.
@@ -573,7 +577,7 @@ I denne delen har du lært:
 ### Hva er involvert i generering av Bitcoin-nøkler?
 
 
-Bitcoin lommebøker, når de opprettes, skaper en såkalt "seed". I det siste målet opprettet du en "seed", Ordserien som ble generert før, er også kjent som Mnemonic-fraser. seed brukes til å utlede individuelle Bitcoin-nøkler og brukes til å sende eller motta Bitcoin. seed-fraser skal aldri deles med tredjeparter eller ikke-klarerte motparter.
+Bitcoin lommebøker, når de opprettes, skaper en såkalt "[seed](https://planb.academy/resources/glossary/seed)". I det siste målet opprettet du en "seed", Ordserien som ble generert før, er også kjent som Mnemonic-fraser. seed brukes til å utlede individuelle Bitcoin-nøkler og brukes til å sende eller motta Bitcoin. seed-fraser skal aldri deles med tredjeparter eller ikke-klarerte motparter.
 
 
 seed-generering utføres i henhold til industristandarden kjent som "Hierarchical Deterministic"-rammeverket (HD).
@@ -596,11 +600,11 @@ En Address blir avledet fra den offentlige nøkkelen gjennom en "hashing-algorit
 
 
 
-- Adresser som begynner med `bc1...` er i ferd med å bli svært vanlige adresser. Disse er kjent som (opprinnelige) SegWit-adresser. Disse tilbyr en bedre avgiftsstruktur enn de andre nevnte adressene. Native SegWit-adresser bruker Bech32-koding og tillater bare små bokstaver.
+- Adresser som begynner med `bc1...` er i ferd med å bli svært vanlige adresser. Disse er kjent som (opprinnelige) [SegWit](https://planb.academy/resources/glossary/segwit)-adresser. Disse tilbyr en bedre avgiftsstruktur enn de andre nevnte adressene. Native SegWit-adresser bruker Bech32-koding og tillater bare små bokstaver.
 
 
 
-- Adresser som begynner med `3...` brukes fortsatt ofte av børser for innskuddsadresser. Disse adressene er nevnt i kapittelet "Opprette en ny butikk", innpakkede eller nestede SegWit-adresser. De kan imidlertid også fungere som en "Multisig Address". Når de brukes som en SegWit Address, er det noen besparelser på transaksjonsgebyrer, men igjen mindre enn med innfødte SegWit. P2SH-adresser bruker Base58-koding. Dette gjør den case-sensitiv, som den eldre Address.
+- Adresser som begynner med `3...` brukes fortsatt ofte av børser for innskuddsadresser. Disse adressene er nevnt i kapittelet "Opprette en ny butikk", innpakkede eller nestede SegWit-adresser. De kan imidlertid også fungere som en "Multisig Address". Når de brukes som en SegWit Address, er det noen besparelser på [transaksjonsgebyrer](https://planb.academy/resources/glossary/transaction-fees), men igjen mindre enn med innfødte SegWit. P2SH-adresser bruker Base58-koding. Dette gjør den case-sensitiv, som den eldre Address.
 
 
 
@@ -618,7 +622,7 @@ Offentlige nøkler er mindre brukt i praksis i dag. Over tid har Bitcoin-brukere
 
 
 
-- HD-lommebøker bruker imidlertid en annen struktur. `xpub...`, `ypub...` eller `zpub...` kalles utvidede offentlige nøkler, eller xpubs. Disse nøklene brukes til å utlede mange offentlige nøkler som en del av HD Wallet. Ettersom xpuben din inneholder hele historikken din, det vil si tidligere og fremtidige transaksjoner, må du aldri dele disse med parter som ikke er til å stole på.
+- HD-lommebøker bruker imidlertid en annen struktur. `xpub...`, `ypub...` eller `zpub...` kalles utvidede offentlige nøkler, eller [xpubs](https://planb.academy/resources/glossary/xpub). Disse nøklene brukes til å utlede mange offentlige nøkler som en del av HD Wallet. Ettersom xpuben din inneholder hele historikken din, det vil si tidligere og fremtidige transaksjoner, må du aldri dele disse med parter som ikke er til å stole på.
 
 
 ### Oppsummering av ferdigheter
@@ -670,7 +674,7 @@ Hot-lommebøker er den mest praktiske måten å samhandle med Bitcoin på via mo
 Privatpersoner flytter Bitcoin til en Cold Wallet fordi den kan isolere de private nøklene fra internett, og dermed beskytte dem mot potensielle trusler på nettet. Ved å fjerne internettforbindelsen fra ligningen reduseres risikoen for skadelig programvare, spionprogrammer og SIM-bytte. Cold-lagring antas å være bedre enn Hot-lagring når det gjelder sikkerhet og autonomi, forutsatt at det tas tilstrekkelige forholdsregler for å hindre at de private nøklene i Bitcoin går tapt. Cold-lagring er best egnet for store mengder Bitcoin, som ikke er ment å bli brukt ofte på grunn av Wallet-oppsettets kompleksitet.
 
 
-Det finnes ulike metoder for å lagre Bitcoin-nøkler i Cold-lagring, fra papirlommebøker til hjernelommebøker, maskinvarelommebøker eller, fra begynnelsen av, en Wallet-fil. De fleste lommebøker bruker BIP 39 til generate seed frasen. Innenfor Bitcoin core-programvaren er det imidlertid ennå ikke oppnådd enighet om bruken av den. Bitcoin core-programvaren vil fortsatt generate en Wallet.dat-fil, som du må lagre på et sikkert frakoblet sted.
+Det finnes ulike metoder for å lagre Bitcoin-nøkler i Cold-lagring, fra papirlommebøker til hjernelommebøker, maskinvarelommebøker eller, fra begynnelsen av, en Wallet-fil. De fleste lommebøker bruker [BIP](https://planb.academy/resources/glossary/bip) 39 til generate seed frasen. Innenfor Bitcoin core-programvaren er det imidlertid ennå ikke oppnådd enighet om bruken av den. Bitcoin core-programvaren vil fortsatt generate en Wallet.dat-fil, som du må lagre på et sikkert frakoblet sted.
 
 
 ### Oppsummering av ferdigheter
@@ -717,7 +721,7 @@ BTCPay Server består av følgende standard Wallet-funksjoner:
 - Rescan
 - Trekk betalinger
 - Utbetalinger
-- PSBT
+- [PSBT](https://planb.academy/resources/glossary/psbt)
 - Generelle innstillinger
 
 
@@ -727,14 +731,15 @@ BTCPay Server består av følgende standard Wallet-funksjoner:
 Administratorer kan se innkommende og utgående transaksjoner for On-Chain Wallet som er koblet til denne spesifikke butikken i transaksjonsvisningen. Hver transaksjon har et skille mellom mottatte og sendte beløp. Mottatte vil være Green, og utgående transaksjoner vil være røde. I BTCPay Server-transaksjonsvisningen vil administratorer også se et sett med standardetiketter.
 
 
-| Transaction Type | Description                                          |
-| ---------------- | ---------------------------------------------------- |
-| App              | Payment was received through an app-created invoice  |
-| invoice          | Payment was received through an invoice              |
-| payjoin          | Not paid, invoice timer still has not expired        |
-| payjoin-exposed  | UTXO was exposed through an invoice payjoin proposal |
-| payment-request  | Payment was received through a payment request       |
-| payout           | Payment was sent through a payout or refund          |
+
+| Transaksjonstype | Beskrivelse                                      |
+| ----------------- | ------------------------------------------------ |
+| App               | Betaling ble mottatt via en app-opprettet faktura |
+| Faktura           | Betaling ble mottatt via en faktura               |
+| [Payjoin](https://planb.academy/resources/glossary/payjoin)           | Ikke betalt, fakturatimeren har ennå ikke utløpt  |
+| Payjoin-eksponert | [UTXO](https://planb.academy/resources/glossary/utxo) ble eksponert via et payjoin-forslag i en faktura |
+| Betalingsforespørsel | Betaling ble mottatt via en betalingsforespørsel |
+| Utbetaling        | Betaling ble sendt via en utbetaling eller refusjon |
 
 ### Hvordan sende
 
@@ -821,7 +826,7 @@ BTCPay Server støtter BIP-329 for etikettadministrasjon. Hvis du overfører fra
 Når du klikker på mottaksknappen i BTCPay Server, genereres det en ubrukt Address som kan brukes til å motta betalinger. Administratorer kan også generate en ny Address ved å opprette en ny "Invoice"
 
 
-BTCPay Server vil alltid be deg om å generate følgende tilgjengelige Address for å forhindre gjenbruk av Address. Etter å ha klikket på "generate neste tilgjengelige BTC Address", genererer BTCPay Server en ny Address og QR. Det lar deg også sette en etikett direkte til Address for bedre administrasjon av adressene dine.
+BTCPay Server vil alltid be deg om å generate følgende tilgjengelige Address for å forhindre gjenbruk av Address. Etter å ha klikket på "generate neste tilgjengelige BTC Address", genererer BTCPay Server en ny Address og QR. Det lar deg også sette en [etikett](https://planb.academy/resources/glossary/label) direkte til Address for bedre administrasjon av adressene dine.
 
 
 ![image](assets/en/018.webp)
@@ -1130,7 +1135,7 @@ I Lightning Wallet-alternativet i menylinjen til venstre finner serveradministra
 #### Intern nodeinformasjon
 
 
-Serveradministratorer kan klikke på den interne nodeinformasjonen for å se serverstatusen (online/offline) og tilkoblingsstrengen for Clearnet eller Tor.
+Serveradministratorer kan klikke på den interne nodeinformasjonen for å se serverstatusen (online/offline) og tilkoblingsstrengen for Clearnet eller [Tor](https://planb.academy/resources/glossary/tor).
 
 
 ![image](assets/en/033.webp)
@@ -1805,28 +1810,30 @@ Hver type har sine egne parametere som skal fylles ut. Butikkeieren kan stille d
 BTCPay Server lar deg også bygge skjemaer i kode. JSON, spesielt. I stedet for å se på redigeringsverktøyet kan butikkeiere klikke på CODE-knappen rett ved siden av redigeringsverktøyet og gå inn i koden til skjemaene sine. I en feltdefinisjon kan bare følgende felt angis; verdiene til feltene lagres i metadataene til Invoice:
 
 
-| Field                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+
+| Felt | Beskrivelse |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| .fields.constant      | If true, the .value must be set in the form definition, and the user will not be able to change the field's value. ( example: the form definition's version)                                                                                                                                                                                                                                                                                                       |
-| .fields.type          | The HTML input type text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel                                                                                                                                                                                                                                                                                                |
-| .fields.options       | If .fields.type is select, the list of selectable values                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.options.text  | The text displayed for this option                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| .fields.options.value | The value of the field if this option is selected                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| .fields.type=fieldset | Create a HTML fieldset around the children .fields.fields (see below)                                                                                                                                                                                                                                                                                                                                                                                              |
-| .fields.name          | The JSON property name of the field as it will appear in the invoice's metadata                                                                                                                                                                                                                                                                                                                                                                                    |
-| .fields.value         | The default value of the field                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| .fields.required      | if true, the field will be required                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| .fields.label         | The label of the field                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| .fields.helpText      | Additional text to provide an explanation for the field.                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.fields        | You can organize your fields in a hierarchy, allowing child fields to be nested within the invoice’s metadata. This structure can help you better organize and manage the collected information, making it easier to access and interpret. For example, if you have a form that collects customer information, you can group the fields under a parent field called customer. Within this parent field, you might have child fields like name, Email, and address. |
+| .fields.constant | Hvis true, må .value settes i skjema-definisjonen, og brukeren vil ikke kunne endre feltets verdi. (eksempel: skjema-definisjonens versjon) |
+| .fields.type | HTML-inputtypen text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel |
+| .fields.options | Hvis .fields.type er select, listen over valgbare verdier |
+| .fields.options.text | Teksten som vises for dette alternativet |
+| .fields.options.value | Verdien av feltet hvis dette alternativet er valgt |
+| .fields.type=fieldset | Opprett et HTML-fieldset rundt barna .fields.fields (se nedenfor) |
+| .fields.name | JSON-egenskapsnavnet til feltet slik det vil vises i fakturaens metadata |
+| .fields.value | Standardverdien for feltet |
+| .fields.required | hvis true, vil feltet være obligatorisk |
+| .fields.label | Ledeteksten (label) til feltet |
+| .fields.helpText | Tilleggstekst for å gi en forklaring av feltet. |
+| .fields.fields | Du kan organisere feltene dine i et hierarki, slik at underfelt kan nøstes inn i fakturaens metadata. Denne strukturen kan hjelpe deg med å organisere og administrere den innsamlede informasjonen bedre, noe som gjør den enklere å få tilgang til og tolke. For eksempel, hvis du har et skjema som samler inn kundeinformasjon, kan du gruppere feltene under et foreldrefelt kalt customer. Innenfor dette foreldrefeltet kan du ha underfelt som name, Email og address. |
 
 Feltnavnet representerer JSON-egenskapsnavnet som lagrer den brukerdefinerte verdien i Invoices metadata. Noen velkjente navn kan tolkes og endres for å justere Invoices innstillinger.
 
 
-| Field name       | Description            |
+
+| Feltnavn         | Beskrivelse           |
 | ---------------- | ---------------------- |
-| invoice_amount   | The invoice's amount   |
-| invoice_currency | The invoice's currency |
+| invoice_amount   | Fakturabeløp          |
+| invoice_currency | Fakturavaluta         |
 
 Du kan forhåndsutfylle feltene i et Invoice-skjema automatisk ved å legge til spørringsstrenger i skjemaets URL-adresse, for eksempel "?your_field=value".
 
@@ -2276,7 +2283,8 @@ docker logs --tail 100 generated_btcpayserver_1
 ```
 
 
-| Logs for     | Container Name                    |
+
+| Logg for      | Beholdernavn                       |
 | ------------ | --------------------------------- |
 | BTCPayServer | generated_btcpayserver_1          |
 | NBXplorer    | generated_nbxplorer_1             |
@@ -2372,10 +2380,10 @@ bitcoin-lightning-cli.sh getlog
 #### Bitcoin Node-logger
 
 
-I tillegg til å [se på logger](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) i bitcoind-containeren din, kan du også bruke noen av [bitcoin-cli-kommandoene](https://developer.Bitcoin.org/reference/RPC/index.html)
+I tillegg til å [se på logger](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) i bitcoind-containeren din, kan du også bruke noen av [bitcoin-cli-kommandoene](https://developer.bitcoin.org/reference/rpc/index.html)
 
 
-[(åpner nytt vindu)](https://developer.Bitcoin.org/reference/RPC/index.html) for å innhente informasjon fra Bitcoin-noden din. BTCPay inkluderer et skript som gjør det enkelt å kommunisere med Bitcoin-noden din.
+[(åpner nytt vindu)](https://developer.bitcoin.org/reference/rpc/index.html) for å innhente informasjon fra Bitcoin-noden din. BTCPay inkluderer et skript som gjør det enkelt å kommunisere med Bitcoin-noden din.
 
 
 I btcpayserver-docker-mappen henter du Blockchain-informasjonen ved hjelp av noden din:
@@ -2467,21 +2475,22 @@ Med mindre du bruker en innebygd [Wallet](https://docs.btcpayserver.org/Wallet/)
 Tabellen nedenfor viser og beskriver standard Invoice-statusene i BTCPay, sammen med forslag til vanlige tiltak. Handlingene er bare anbefalinger. Det er opp til brukerne å definere hva som er best for deres brukstilfelle og virksomhet.
 
 
-| Invoice Status             | Description                                                                                                                             | Action                                                                                                                      |
+
+| Fakturastatus | Beskrivelse | Handling |
 | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| New                        | Not paid, invoice timer still has not expired                                                                                           | None                                                                                                                        |
-| New (paidPartial)          | Paid, not in full, invoice timer still has not expired                                                                                  | None                                                                                                                        |
-| Expired                    | Not paid, invoice timer expired                                                                                                         | None                                                                                                                        |
-| Expired (paidPartial) \*\* | Paid, not in full amount, and expired                                                                                                   | Contact buyer to arrange a refund or ask for them to pay their due. Optionally mark the invoice as settled or invalid           |
-| Expired (paidLate)         | Paid, in full amount, after the invoice timer has expired                                                                               | Contact buyer to arrange a refund or process order if late confirmations are acceptable.                                    |
-| Settled (paidOver)         | Paid more than the invoice amount, settled, received sufficient amount of confirmations                                                 | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing                 | Paid in full, but has not received sufficient amount of confirmations specified in the store settings                                   | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing (paidOver)      | Paid more than the invoice amount, not received sufficient amount of confirmations                                                      | Wait to be settled, then contact the  buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you |
-| Settled                    | Paid, in full, received sufficient amount of confirmations in store                                                                     | Fulfil the order                                                                                                            |
-| Settled (marked)           | Status was manually changed to settled from a processing or invalid status                                                             | Store admin has marked the payment as settled                                                                               |
-| Invalid\*                  | Paid, but failed to receive sufficient amount of confirmations within the time specified in store settings                              | Check the transaction on a blockchain explorer, if it received sufficient confirmations, mark as settled                    |
-| Invalid (marked)           | Status was manually changed to invalid from a settled or expired status                                                                 | Store admin has marked the payment as invalid                                                                               |
-| Invalid (paidOver)         | Paid more than the invoice amount, but failed to receive sufficient amount of confirmations within the time specified in store settings | Check the transaction on a blockchain explorer, if it received sufficient confirmations, mark as settled                    |
+| New | Ikke betalt, fakturatimeren har ennå ikke utløpt | Ingen |
+| New (paidPartial) | Betalt, ikke fullt beløp, fakturatimeren har ennå ikke utløpt | Ingen |
+| Expired | Ikke betalt, fakturatimeren er utløpt | Ingen |
+| Expired (paidPartial) ** | Betalt, ikke fullt beløp, og utløpt | Kontakt kjøper for å avtale refusjon eller be dem betale restbeløpet. Marker eventuelt fakturaen som settled eller invalid |
+| Expired (paidLate) | Betalt, fullt beløp, etter at fakturatimeren er utløpt | Kontakt kjøper for å avtale refusjon eller behandle ordren dersom sene bekreftelser aksepteres. |
+| Settled (paidOver) | Betalt mer enn fakturabeløpet, oppgjort, mottatt tilstrekkelig antall bekreftelser | Kontakt kjøper for å avtale refusjon av det overskytende beløpet, eller vent på at kjøper kontakter deg |
+| Processing | Betalt fullt ut, men har ikke mottatt tilstrekkelig antall bekreftelser spesifisert i butikkinnstillingene | Kontakt kjøper for å avtale refusjon av det overskytende beløpet, eller vent på at kjøper kontakter deg |
+| Processing (paidOver) | Betalt mer enn fakturabeløpet, ikke mottatt tilstrekkelig antall bekreftelser | Vent til status blir settled, kontakt deretter kjøper for refusjon av overskytende beløp, eller vent på kontakt |
+| Settled | Betalt, fullt ut, mottatt tilstrekkelig antall bekreftelser i butikken | Fullfør ordren |
+| Settled (marked) | Status ble manuelt endret til settled fra en processing- eller invalid-status | Butikkadministrator har markert betalingen som settled |
+| Invalid* | Betalt, men mottok ikke tilstrekkelig antall bekreftelser innen tiden spesifisert i butikkinnstillingene | Sjekk transaksjonen på en blockchain-utforsker; hvis den har fått nok bekreftelser, marker som settled |
+| Invalid (marked) | Status ble manuelt endret til invalid fra en settled- eller expired-status | Butikkadministrator har markert betalingen som invalid |
+| Invalid (paidOver) | Betalt mer enn fakturabeløpet, men mottok ikke nok bekreftelser innen fristen i butikkinnstillingene | Sjekk transaksjonen på en blockchain-utforsker; hvis den har fått nok bekreftelser, marker som settled |
 
 #### Detaljer om Invoice
 

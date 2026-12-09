@@ -38,7 +38,7 @@ Hari impamvu zibiri nyamukuru zo gukoresha uwundi mukiriya nka Knots aho gukores
 ## None noshiramwo gute Bitcoin Knots?
 
 
-Genda kuri [urubuga rwemewe rwa Bitcoin Knots](https://bitcoinknots.org/#gukuraho) kugira ngo ubone verisiyo y’ivyo ukoresha. Ntimwibagire gukuraho urutoke n’imikono kugira ngo mugenzure neza iyo porogarama. Izo dosiye ziraboneka kandi [ku bubiko bwa Bitcoin Knots GitHub](Bitcoin).
+Genda kuri [urubuga rwemewe rwa Bitcoin Knots](https://bitcoinknots.org/#download) kugira ngo ubone verisiyo y’ivyo ukoresha. Ntimwibagire gukuraho urutoke n’imikono kugira ngo mugenzure neza iyo porogarama. Izo dosiye ziraboneka kandi [ku bubiko bwa Bitcoin Knots GitHub](https://github.com/bitcoinknots/Bitcoin).
 
 
 ![Image](assets/fr/02.webp)
@@ -317,10 +317,11 @@ Ntukibagire gusubira gufungura porogarama umaze guhindura ivyo.
 Hanyuma uje kuri porogaramu yawe yo gucunga Wallet (nk'akarorero Sparrow wallet canke Liana) maze winjize inzira ija muri dosiye yawe y'amakuru, akenshi iri muri dosiye imwe na `Bitcoin.conf`, bivanye n'uko ukoresha:
 
 
-|**macOS**|~/Library/Application Support/Bitcoin|
-|---|---|
-|**Windows**|%APPDATA%\Bitcoin|
-|**Linux**|~/.Bitcoin|
+
+| **macOS**   | ~/Library/Application Support/Bitcoin |
+| ----------- | ------------------------------------- |
+| **Windows** | %APPDATA%\Bitcoin                     |
+| **Linux**   | ~/.bitcoin                            |
 
 ![Image](assets/fr/35.webp)
 
@@ -345,10 +346,11 @@ server=1
 Uhejeje guhindura dosiye, urabe ko uyibika muri dosiye ibereye sisitemu yawe:
 
 
+
 |**macOS**|~/Library/Application Support/Bitcoin|
 |---|---|
 |**Windows**|%APPDATA%\Bitcoin|
-|**Linux**|~/.Bitcoin|
+|**Linux**|~/.bitcoin|
 
 Ivyo bishobora kandi gukorwa biciye ku bishushanyo vya Bitcoin-QT vya Interface. Genda kuri "*Ivyagezwe*", hanyuma "*Amahitamwo...*", hanyuma ukoreshe amahitamwo ya "*Gushoboza server ya RPC*" mu guca ku gasandugu kahuye. Niba dosiye `Bitcoin.conf` itahari, ushobora kuyihingura uhereye kuri iyi Interface ukanda kuri "*Gufungura dosiye y'imiterere*".
 

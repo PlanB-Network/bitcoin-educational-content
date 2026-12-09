@@ -522,15 +522,16 @@ Orion'u hızlı ve gizli tutmak için:
 
 
 
-| Critère | Orion | Safari | Chrome | Firefox | Brave |
+
+| Kriter | Orion | Safari | Chrome | Firefox | Brave |
 |---------|-------|--------|---------|----------|--------|
-| **Télémétrie** | Aucune | Minimale | Extensive | Modérée | Minimale |
-| **Bloqueur natif** | 99,9% efficace | Basique | Absent | Partiel | Complet |
-| **Extensions** | Chrome + Firefox | Limitées | Chrome uniquement | Firefox uniquement | Chrome uniquement |
-| **Performance Mac** | Excellente | Excellente | Bonne | Moyenne | Bonne |
-| **Consommation RAM** | Très faible | Faible | Élevée | Moyenne | Moyenne |
-| **Open Source** | Partiel | Partiel (WebKit) | Partiel | Complet | Complet |
-| **Plateformes** | Mac/iOS | Mac/iOS | Toutes | Toutes | Toutes |
+| **Telemetri** | Yok | Minimal | Kapsamlı | Orta | Minimal |
+| **Yerel Engelleme** | %99,9 etkili | Temel | Yok | Kısmi | Tam |
+| **Uzantılar** | Chrome + Firefox | Sınırlı | Sadece Chrome | Sadece Firefox | Sadece Chrome |
+| **Mac Performansı** | Mükemmel | Mükemmel | İyi | Orta | İyi |
+| **RAM Tüketimi** | Çok düşük | Düşük | Yüksek | Orta | Orta |
+| **Açık Kaynak** | Kısmi | Kısmi (WebKit) | Kısmi | Tam | Tam |
+| **Platformlar** | Mac/iOS | Mac/iOS | Tümü | Tümü | Tümü |
 
 **Safari'ye karşı**: Orion, WebKit performansını korurken gelişmiş engelleyici ve uzantı desteği ile üstün koruma sunar.
 
@@ -642,8 +643,8 @@ Unutmayın: gizliliğinizi korumak sadece tarayıcınıza bağlı değildir. Opt
 
 
 - **Resmi web sitesi**: [kagi.com/orion](https://kagi.com/orion/)
-- **Tam SSS**: [browser.kagi.com/faq](https://browser.kagi.com/faq)
-- **Topluluk forumu**: [community.kagi.com](https://community.kagi.com)
+- **Tam SSS**: [browser.kagi.com/faq](https://help.kagi.com/orion/faq/faq.html)
+- **Topluluk forumu**: [community.kagi.com](https://help.kagi.com/orion/support-and-community/)
 - **Hata izleme**: [orionfeedback.org](https://orionfeedback.org)
 - **GitHub Orion**: [github.com/OrionBrowser](https://github.com/OrionBrowser) - Açık kaynaklı bileşenler
 - **Blog Kagi**: [blog.kagi.com](https://blog.kagi.com) - Haberler ve güncellemeler

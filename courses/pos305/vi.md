@@ -24,6 +24,10 @@ Niềm tin rất mong manh, đặc biệt khi liên quan đến tiền bạc. Kh
 
 <chapterId>785ed2bc-94ae-4962-a26a-edf5742a3c72</chapterId>
 
+⚠️ **Cảnh báo bảo mật nghiêm trọng (7 tháng 8 năm 2026):** một lỗ hổng nghiêm trọng ảnh hưởng đến BTCPay Server đang bị khai thác tích cực và có thể dẫn đến mất tiền. Hãy cập nhật ngay lập tức phiên bản của bạn lên **version 2.4.2** thông qua `Admin Dashboard > Server > Maintenance > Update`, sau đó kiểm tra xem chân trang có hiển thị `2.4.2` hay không. Nếu bạn không thể cập nhật ngay, hãy tắt BTCPay Server của bạn. Sau khi cập nhật, bạn cũng phải làm mới hoàn toàn các macaroons và tệp `macaroons.db` của mình, làm mới hoàn toàn chuỗi xác thực của bất kỳ backend Lightning nào khác, và nếu bạn đã tạo ví nóng on-chain bên trong BTCPay Server, hãy chuyển số tiền đó đi và tạo lại ví. Các nhà tích hợp cũng nên cập nhật NBXplorer lên version 2.6.10. Nguồn: [Ghi chú phát hành BTCPay Server 2.4.2](https://github.com/btcpayserver/btcpayserver/releases/tag/v2.4.2).
+
+https://planb.academy/tutorials/business/point-of-sale/btcpay-server-update-7033a305-8404-4cba-8324-4c7eb679016b
+
 
 Chào mừng bạn đến với khóa học POS 305 về Máy chủ BTCPay!
 
@@ -74,7 +78,7 @@ Sau những lời Nicolas nói, đã đến lúc bắt đầu xây dựng. Rất
 Nguồn mở có nghĩa là gì và một dự án như vậy bao gồm những gì?
 
 
-FOSS là viết tắt của Free & Open-Source Software (Phần mềm Tự do & Nguồn mở). Thuật ngữ "Free & Open-Source" (FOSS) đề cập đến các điều khoản cho phép bất kỳ ai sao chép, chỉnh sửa và thậm chí phân phối các phiên bản (kể cả vì mục đích lợi nhuận) của phần mềm. Thuật ngữ "Free & Open-Source" (FOSS) đề cập đến việc chia sẻ mã nguồn một cách công khai, khuyến khích cộng đồng đóng góp và cải thiện nó.
+[FOSS](https://planb.academy/resources/glossary/foss) là viết tắt của Free & Open-Source Software (Phần mềm Tự do & Nguồn mở). Thuật ngữ "Free & Open-Source" (FOSS) đề cập đến các điều khoản cho phép bất kỳ ai sao chép, chỉnh sửa và thậm chí phân phối các phiên bản (kể cả vì mục đích lợi nhuận) của phần mềm. Thuật ngữ "Free & Open-Source" (FOSS) đề cập đến việc chia sẻ mã nguồn một cách công khai, khuyến khích cộng đồng đóng góp và cải thiện nó.
 
 Điều này thu hút những người dùng giàu kinh nghiệm, những người nhiệt tình đóng góp cho phần mềm mà họ đã sử dụng và nhận được giá trị từ đó, cuối cùng chứng minh được sự thành công hơn trong việc áp dụng so với phần mềm độc quyền. Điều này phù hợp với tinh thần của Bitcoin: "Thông tin khao khát được tự do". Nó tập hợp những người đam mê, tạo thành một cộng đồng và đơn giản là thú vị hơn. Giống như Bitcoin, FOSS là điều tất yếu.
 
@@ -122,12 +126,12 @@ Quỹ BTCPay Server, nơi đã cho phép Alekos và Bas viết khóa học này,
 Đây là bài tập trên lớp, vì vậy nếu bạn tự học, bạn không thể thực hiện được, nhưng bạn vẫn có thể làm bài tập này. Để hoàn thành bài tập này, cần tối thiểu 9 đến 11 người.
 
 
-Bài tập bắt đầu sau khi xem phần giới thiệu “Cách thức hoạt động của Bitcoin và Blockchain” của BBC.
+Bài tập bắt đầu sau khi xem phần giới thiệu “Cách thức hoạt động của Bitcoin và [Blockchain](https://planb.academy/resources/glossary/blockchain)” của BBC.
 
 
 :::video id=c20b6df7-0c3a-4785-94b9-42ef59093acc:::
 
-Bài tập này yêu cầu tối thiểu chín người tham gia. Bài tập này nhằm mục đích cung cấp hiểu biết thực tế về cách thức hoạt động của Bitcoin. Bằng cách đóng vai trò trong mạng lưới, bạn sẽ có được cách học tập tương tác và vui nhộn. Bài tập này không liên quan đến Lightning Network.
+Bài tập này yêu cầu tối thiểu chín người tham gia. Bài tập này nhằm mục đích cung cấp hiểu biết thực tế về cách thức hoạt động của Bitcoin. Bằng cách đóng vai trò trong mạng lưới, bạn sẽ có được cách học tập tương tác và vui nhộn. Bài tập này không liên quan đến [Lightning Network](https://planb.academy/resources/glossary/lightning-network).
 
 
 ### Ví dụ: Cần 9/11 người
@@ -139,7 +143,7 @@ Các vai trò là:
 
 - 1 Khách hàng
 - 1 Thương gia
-- 7 đến 9 nút Bitcoin
+- 7 đến 9 [nút](https://planb.academy/resources/glossary/node) Bitcoin
 
 
 **Thiết lập như sau:**
@@ -191,8 +195,8 @@ Khách hàng mua sản phẩm tại cửa hàng bằng Bitcoin.
   - Giao dịch được ký đúng cách (“đã được mở khóa” bởi khách hàng)
   - Nếu không, giao dịch sẽ không được truyền qua mạng và nếu có, giao dịch sẽ được truyền và giữ ở trạng thái chờ.
   - Người bán có thể kiểm tra xem giao dịch có đang chờ xử lý hay không.
-- Một máy tính được chọn "ngẫu nhiên" để đề xuất hoàn tất giao dịch được đề xuất bằng cách phát "một khối" chứa giao dịch đó; nếu giao dịch thành công, máy tính đó sẽ nhận được phần thưởng BTC.
-  - TÙY CHỌN/NÂNG CAO - thay vì chọn ngẫu nhiên một Máy tính, hãy mô phỏng Mining bằng cách để Máy tính tung xúc xắc cho đến khi có một số kết quả được xác định trước xảy ra (ví dụ: máy đầu tiên tung được hai mặt sáu sẽ được chọn)
+- Một máy tính được chọn "ngẫu nhiên" để đề xuất hoàn tất giao dịch được đề xuất bằng cách phát "một [khối](https://planb.academy/resources/glossary/block)" chứa giao dịch đó; nếu giao dịch thành công, máy tính đó sẽ nhận được phần thưởng BTC.
+  - TÙY CHỌN/NÂNG CAO - thay vì chọn ngẫu nhiên một Máy tính, hãy mô phỏng Mining bằng cách để Máy tính tung xúc xắc cho đến khi có một số kết quả được xác định trước xảy ra ([ví](https://planb.academy/resources/glossary/wallet) dụ: máy đầu tiên tung được hai mặt sáu sẽ được chọn)
   - Nó cũng có thể đưa ra kết quả nếu hai Máy tính chiến thắng gần như cùng một lúc, dẫn đến việc tách chuỗi.
   - Máy tính kiểm tra tính hợp lệ, cập nhật/thêm hồ sơ vào sổ cái nếu đáp ứng các quy tắc và phát khối giao dịch tới các đối tác.
   - Máy tính được chọn ngẫu nhiên sẽ nhận được phần thưởng khi đề xuất được một khối hợp lệ.
@@ -204,7 +208,7 @@ Khách hàng mua sản phẩm tại cửa hàng bằng Bitcoin.
   - Không cần sự tin tưởng giữa mọi người (ngoại trừ Người bán gửi hàng), giống như mua bằng tiền mặt theo nhiều cách.
   - Số tiền này do cá nhân trực tiếp sở hữu.
   - Bitcoin Ledger được biểu thị bằng đô la để đơn giản, nhưng thực tế, nó là BTC.
-  - Chúng tôi mô phỏng một giao dịch duy nhất đang được phát sóng, nhưng trên thực tế, có nhiều giao dịch đang chờ xử lý trong mạng, và các khối chứa hàng nghìn giao dịch cùng một lúc. Các nút cũng xác minh rằng không có giao dịch chi tiêu gấp đôi nào đang chờ xử lý (trong trường hợp này, tôi sẽ loại bỏ tất cả trừ một giao dịch).
+  - Chúng tôi mô phỏng một giao dịch duy nhất đang được phát sóng, nhưng trên thực tế, có nhiều giao dịch đang chờ xử lý trong mạng, và các khối chứa hàng nghìn giao dịch cùng một lúc. Các nút cũng xác minh rằng không có giao dịch [chi tiêu gấp đôi](https://planb.academy/resources/glossary/double-spending-attack) nào đang chờ xử lý (trong trường hợp này, tôi sẽ loại bỏ tất cả trừ một giao dịch).
 - Các tình huống gian lận:
   - Nếu khách hàng không có 25 BTC thì sao?
     - Họ sẽ không thể tạo giao dịch vì "mở khóa" và "Ownership" là một và máy tính kiểm tra xem giao dịch đã được ký đúng chưa; nếu không, chúng sẽ từ chối giao dịch.
@@ -233,7 +237,7 @@ Thảo luận về một số cách đơn giản hóa quá mức trong bài tậ
 
 
 - Nút
-- Mempool
+- [Mempool](https://planb.academy/resources/glossary/mempool)
 - Mục tiêu khó khăn
 - Khối
 
@@ -241,7 +245,7 @@ Thảo luận về một số cách đơn giản hóa quá mức trong bài tậ
 **Thảo luận ý nghĩa của một số thuật ngữ bổ sung theo nhóm:**
 
 
-Blockchain, Giao dịch, Chi tiêu gấp đôi, Bài toán của các vị tướng Byzantine, Mining, Proof of Work (PoW), Hàm Hash, Block reward, Blockchain, Chuỗi dài nhất, Tấn công 51%, Đầu ra, Khóa đầu ra, Thay đổi, Satoshi, Khóa công khai/riêng tư, Address, Mật mã khóa công khai, Chữ ký số, Wallet
+Blockchain, Giao dịch, Chi tiêu gấp đôi, Bài toán của các vị tướng Byzantine, Mining, Proof of Work (PoW), Hàm Hash, Block reward, Blockchain, Chuỗi dài nhất, Tấn công 51%, Đầu ra, Khóa đầu ra, Thay đổi, [Satoshi](https://planb.academy/resources/glossary/satoshi-sat), [Khóa công khai](https://planb.academy/resources/glossary/public-key)/riêng tư, Address, Mật mã khóa công khai, [Chữ ký số](https://planb.academy/resources/glossary/digital-signature), Wallet
 
 
 # Giới thiệu Máy chủ BTCPay
@@ -259,10 +263,10 @@ Blockchain, Giao dịch, Chi tiêu gấp đôi, Bài toán của các vị tư�
 ### Làm việc với Máy chủ BTCPay
 
 
-Mục tiêu của khối khóa học này là giúp bạn hiểu tổng quan về phần mềm BTCPay Server. Trong môi trường chia sẻ, bạn nên theo dõi phần trình bày của giảng viên và tham khảo Sách hướng dẫn về BTCPay Server để học cùng giảng viên. Bạn sẽ học cách tạo Wallet thông qua nhiều phương pháp. Ví dụ bao gồm thiết lập Hot, Wallet và ví phần cứng được kết nối thông qua BTCPay Server Vault. Các mục tiêu này được thực hiện trong môi trường Demo, được giảng viên trình bày và cấp quyền truy cập.
+Mục tiêu của khối khóa học này là giúp bạn hiểu tổng quan về phần mềm BTCPay Server. Trong môi trường chia sẻ, bạn nên theo dõi phần trình bày của giảng viên và tham khảo Sách hướng dẫn về BTCPay Server để học cùng giảng viên. Bạn sẽ học cách tạo Wallet thông qua nhiều phương pháp. Ví dụ bao gồm thiết lập Hot, Wallet và [ví phần cứng](https://planb.academy/resources/glossary/hardware-wallet) được kết nối thông qua BTCPay Server Vault. Các mục tiêu này được thực hiện trong môi trường Demo, được giảng viên trình bày và cấp quyền truy cập.
 
 
-Nếu bạn tự học khóa học này, bạn có thể tìm thấy danh sách các máy chủ lưu trữ của bên thứ ba cho mục đích Demo tại https://directory.btcpayserver.org/filter/hosts. Chúng tôi khuyến cáo không nên sử dụng các tùy chọn của bên thứ ba này làm môi trường sản xuất; tuy nhiên, chúng phục vụ đúng mục đích giới thiệu việc sử dụng Bitcoin và BTCPay Server.
+Nếu bạn tự học khóa học này, bạn có thể tìm thấy danh sách các máy chủ lưu trữ của bên thứ ba cho mục đích Demo tại https://docs.btcpayserver.org/Deployment/ThirdPartyHosting/. Chúng tôi khuyến cáo không nên sử dụng các tùy chọn của bên thứ ba này làm môi trường sản xuất; tuy nhiên, chúng phục vụ đúng mục đích giới thiệu việc sử dụng Bitcoin và BTCPay Server.
 
 
 Là một học viên chuyên nghiệp của BTCPay Server, bạn có thể đã có kinh nghiệm thiết lập node Bitcoin. Khóa học này được thiết kế riêng cho nền tảng phần mềm BTCPay Server.
@@ -572,7 +576,7 @@ Trong phần này, bạn đã học:
 ### Quá trình tạo khóa Bitcoin bao gồm những gì?
 
 
-Ví Bitcoin, khi được tạo, sẽ tạo ra một cái gọi là "seed". Trong mục tiêu cuối cùng, bạn đã tạo ra một "seed". Chuỗi từ được tạo trước đó cũng được gọi là cụm từ Mnemonic. seed được sử dụng để tạo ra các Khóa Bitcoin riêng lẻ và được sử dụng để gửi hoặc nhận Bitcoin. Không bao giờ được chia sẻ cụm từ seed với bên thứ ba hoặc các đối tác không đáng tin cậy.
+Ví Bitcoin, khi được tạo, sẽ tạo ra một cái gọi là "[seed](https://planb.academy/resources/glossary/seed)". Trong mục tiêu cuối cùng, bạn đã tạo ra một "seed". Chuỗi từ được tạo trước đó cũng được gọi là cụm từ Mnemonic. seed được sử dụng để tạo ra các Khóa Bitcoin riêng lẻ và được sử dụng để gửi hoặc nhận Bitcoin. Không bao giờ được chia sẻ cụm từ seed với bên thứ ba hoặc các đối tác không đáng tin cậy.
 
 
 Việc tạo ra seed được thực hiện theo tiêu chuẩn công nghiệp được gọi là khuôn khổ "Xác định phân cấp" (HD).
@@ -595,11 +599,11 @@ Address được lấy từ Khóa công khai thông qua "thuật toán băm". Tu
 
 
 
-- Các địa chỉ bắt đầu bằng `bc1...` đang dần được chuyển sang các địa chỉ rất phổ biến. Chúng được gọi là Địa chỉ SegWit (gốc). Chúng cung cấp cấu trúc phí tốt hơn so với các địa chỉ đã đề cập khác. Địa chỉ SegWit gốc sử dụng mã hóa Bech32 và chỉ cho phép chữ thường.
+- Các địa chỉ bắt đầu bằng `bc1...` đang dần được chuyển sang các địa chỉ rất phổ biến. Chúng được gọi là Địa chỉ [SegWit](https://planb.academy/resources/glossary/segwit) (gốc). Chúng cung cấp cấu trúc phí tốt hơn so với các địa chỉ đã đề cập khác. Địa chỉ SegWit gốc sử dụng mã hóa Bech32 và chỉ cho phép chữ thường.
 
 
 
-- Địa chỉ bắt đầu bằng `3...` vẫn thường được các sàn giao dịch sử dụng làm địa chỉ gửi tiền. Những địa chỉ này được đề cập trong chương "Tạo kho lưu trữ mới", bao gồm các địa chỉ SegWit dạng đóng gói hoặc lồng nhau. Tuy nhiên, chúng cũng có thể hoạt động như "Multisig Address". Khi được sử dụng như SegWit Address, phí giao dịch sẽ được tiết kiệm, nhưng vẫn ít hơn so với SegWit gốc. Địa chỉ P2SH sử dụng mã hóa Base58. Điều này khiến nó phân biệt chữ hoa chữ thường, giống như Address cũ.
+- Địa chỉ bắt đầu bằng `3...` vẫn thường được các sàn giao dịch sử dụng làm địa chỉ gửi tiền. Những địa chỉ này được đề cập trong chương "Tạo kho lưu trữ mới", bao gồm các địa chỉ SegWit dạng đóng gói hoặc lồng nhau. Tuy nhiên, chúng cũng có thể hoạt động như "Multisig Address". Khi được sử dụng như SegWit Address, [phí giao dịch](https://planb.academy/resources/glossary/transaction-fees) sẽ được tiết kiệm, nhưng vẫn ít hơn so với SegWit gốc. Địa chỉ P2SH sử dụng mã hóa Base58. Điều này khiến nó phân biệt chữ hoa chữ thường, giống như Address cũ.
 
 
 
@@ -617,7 +621,7 @@ Khóa công khai ngày nay ít được sử dụng hơn trong thực tế. Theo
 
 
 
-- Tuy nhiên, ví HD sử dụng một cấu trúc khác. `xpub...`, `ypub...` hoặc `zpub...` được gọi là khóa công khai mở rộng, hay xpub. Các khóa này được sử dụng để tạo ra nhiều khóa công khai khác nhau như một phần của HD Wallet. Vì xpub lưu trữ toàn bộ lịch sử giao dịch của bạn, tức là các giao dịch trong quá khứ và tương lai, nên đừng bao giờ chia sẻ chúng với các bên không đáng tin cậy.
+- Tuy nhiên, ví HD sử dụng một cấu trúc khác. `xpub...`, `ypub...` hoặc `zpub...` được gọi là khóa công khai mở rộng, hay [xpub](https://planb.academy/resources/glossary/xpub). Các khóa này được sử dụng để tạo ra nhiều khóa công khai khác nhau như một phần của HD Wallet. Vì xpub lưu trữ toàn bộ lịch sử giao dịch của bạn, tức là các giao dịch trong quá khứ và tương lai, nên đừng bao giờ chia sẻ chúng với các bên không đáng tin cậy.
 
 
 ### Tóm tắt kỹ năng
@@ -669,7 +673,7 @@ Ví Hot là cách thuận tiện nhất để tương tác với Bitcoin thông 
 Người dùng thường chuyển Bitcoin của mình sang Cold vì nó có thể cô lập khóa riêng tư khỏi internet, do đó bảo vệ họ khỏi các mối đe dọa trực tuyến tiềm ẩn. Việc ngắt kết nối internet giúp giảm thiểu nguy cơ phần mềm độc hại, phần mềm gián điệp và việc hoán đổi SIM. Bộ nhớ Cold được cho là vượt trội hơn Hot về mặt bảo mật và quyền tự chủ, miễn là thực hiện các biện pháp phòng ngừa đầy đủ để tránh mất khóa riêng tư Bitcoin. Bộ nhớ Cold phù hợp nhất cho số lượng lớn Bitcoin, vốn không được sử dụng thường xuyên do thiết lập Wallet khá phức tạp.
 
 
-Có nhiều phương pháp lưu trữ khóa Bitcoin trong bộ nhớ Cold, từ ví giấy đến ví não, ví phần cứng, hoặc ngay từ đầu là tệp Wallet. Hầu hết các ví đều sử dụng cụm từ BIP đến generate. Tuy nhiên, trong phần mềm Bitcoin core, vẫn chưa có sự đồng thuận về việc sử dụng nó. Phần mềm Bitcoin core vẫn sẽ lưu trữ tệp Wallet.dat, tệp này cần được lưu trữ ở một vị trí ngoại tuyến an toàn.
+Có nhiều phương pháp lưu trữ khóa Bitcoin trong bộ nhớ Cold, từ ví giấy đến ví não, ví phần cứng, hoặc ngay từ đầu là tệp Wallet. Hầu hết các ví đều sử dụng cụm từ [BIP](https://planb.academy/resources/glossary/bip) đến generate. Tuy nhiên, trong phần mềm Bitcoin core, vẫn chưa có sự đồng thuận về việc sử dụng nó. Phần mềm Bitcoin core vẫn sẽ lưu trữ tệp Wallet.dat, tệp này cần được lưu trữ ở một vị trí ngoại tuyến an toàn.
 
 
 ### Tóm tắt kỹ năng
@@ -716,24 +720,25 @@ Máy chủ BTCPay bao gồm các tính năng Wallet tiêu chuẩn sau:
 - Quét lại
 - Kéo thanh toán
 - Thanh toán
-- PSBT
+- [PSBT](https://planb.academy/resources/glossary/psbt)
 - Cài đặt chung
 
 
 ### Giao dịch
 
 
-Quản trị viên có thể xem các giao dịch đến và đi của On-Chain và Wallet được kết nối với cửa hàng cụ thể này trong chế độ xem giao dịch. Mỗi giao dịch có sự phân biệt giữa số tiền đã nhận và đã gửi. Giao dịch đã nhận sẽ là Green, và giao dịch đã gửi sẽ có màu đỏ. Trong chế độ xem giao dịch của Máy chủ BTCPay, quản trị viên cũng sẽ thấy một bộ nhãn tiêu chuẩn.
+Quản trị viên có thể xem các giao dịch đến và đi của On-Chain và Wallet được kết nối với cửa hàng cụ thể này trong chế độ xem giao dịch. Mỗi giao dịch có sự phân biệt giữa số tiền đã nhận và đã gửi. Giao dịch đã nhận sẽ là Green, và giao dịch đã gửi sẽ có màu đỏ. Trong chế độ xem giao dịch của Máy chủ BTCPay, quản trị viên cũng sẽ thấy một bộ [nhãn](https://planb.academy/resources/glossary/label) tiêu chuẩn.
 
 
-| Transaction Type | Description                                          |
-| ---------------- | ---------------------------------------------------- |
-| App              | Payment was received through an app-created invoice  |
-| invoice          | Payment was received through an invoice              |
-| payjoin          | Not paid, invoice timer still has not expired        |
-| payjoin-exposed  | UTXO was exposed through an invoice payjoin proposal |
-| payment-request  | Payment was received through a payment request       |
-| payout           | Payment was sent through a payout or refund          |
+
+| Loại giao dịch | Mô tả                                             |
+| -------------- | ------------------------------------------------- |
+| Ứng dụng        | Thanh toán được nhận thông qua hóa đơn do ứng dụng tạo |
+| Hóa đơn         | Thanh toán được nhận thông qua hóa đơn            |
+| [Payjoin](https://planb.academy/resources/glossary/payjoin)         | Chưa thanh toán, bộ đếm thời gian hóa đơn vẫn chưa hết hạn |
+| Payjoin-bị lộ   | [UTXO](https://planb.academy/resources/glossary/utxo) bị lộ thông qua đề xuất payjoin trong hóa đơn |
+| Yêu cầu thanh toán | Thanh toán được nhận thông qua yêu cầu thanh toán |
+| Thanh toán      | Thanh toán được gửi thông qua thanh toán hoặc hoàn tiền |
 
 ### Cách gửi
 
@@ -1128,7 +1133,7 @@ Trong tùy chọn Lightning Wallet ở thanh menu bên trái, người quản tr
 #### Thông tin nút nội bộ
 
 
-Quản trị viên máy chủ có thể nhấp vào thông tin nút nội bộ để xem trạng thái máy chủ (Trực tuyến/Ngoại tuyến) và chuỗi kết nối cho Clearnet hoặc Tor.
+Quản trị viên máy chủ có thể nhấp vào thông tin nút nội bộ để xem trạng thái máy chủ (Trực tuyến/Ngoại tuyến) và chuỗi kết nối cho Clearnet hoặc [Tor](https://planb.academy/resources/glossary/tor).
 
 
 ![image](assets/en/033.webp)
@@ -1803,28 +1808,30 @@ Mỗi loại đều có các tham số riêng để điền. Chủ cửa hàng c
 Máy chủ BTCPay cũng cho phép bạn xây dựng Biểu mẫu bằng mã, đặc biệt là JSON. Thay vì nhìn vào trình soạn thảo, chủ cửa hàng có thể nhấp vào nút MÃ (CODE) ngay bên cạnh trình soạn thảo và truy cập vào mã của Biểu mẫu. Trong định nghĩa trường, chỉ có thể thiết lập các trường sau; giá trị của các trường được lưu trữ trong siêu dữ liệu của Invoice:
 
 
-| Field                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+
+| Trường | Mô tả |
 | --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| .fields.constant      | If true, the .value must be set in the form definition, and the user will not be able to change the field's value. ( example: the form definition's version)                                                                                                                                                                                                                                                                                                       |
-| .fields.type          | The HTML input type text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel                                                                                                                                                                                                                                                                                                |
-| .fields.options       | If .fields.type is select, the list of selectable values                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.options.text  | The text displayed for this option                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| .fields.options.value | The value of the field if this option is selected                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| .fields.type=fieldset | Create a HTML fieldset around the children .fields.fields (see below)                                                                                                                                                                                                                                                                                                                                                                                              |
-| .fields.name          | The JSON property name of the field as it will appear in the invoice's metadata                                                                                                                                                                                                                                                                                                                                                                                    |
-| .fields.value         | The default value of the field                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| .fields.required      | if true, the field will be required                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| .fields.label         | The label of the field                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| .fields.helpText      | Additional text to provide an explanation for the field.                                                                                                                                                                                                                                                                                                                                                                                                           |
-| .fields.fields        | You can organize your fields in a hierarchy, allowing child fields to be nested within the invoice’s metadata. This structure can help you better organize and manage the collected information, making it easier to access and interpret. For example, if you have a form that collects customer information, you can group the fields under a parent field called customer. Within this parent field, you might have child fields like name, Email, and address. |
+| .fields.constant | Nếu true, .value phải được đặt trong định nghĩa biểu mẫu và người dùng sẽ không thể thay đổi giá trị của trường. (ví dụ: phiên bản của định nghĩa biểu mẫu) |
+| .fields.type | Loại đầu vào HTML: text, radio, checkbox, password, hidden, button, color, date, datetime-local, month, week, time, email, number, range, search, url, select, tel |
+| .fields.options | Nếu .fields.type là select, danh sách các giá trị có thể chọn |
+| .fields.options.text | Văn bản hiển thị cho tùy chọn này |
+| .fields.options.value | Giá trị của trường nếu tùy chọn này được chọn |
+| .fields.type=fieldset | Tạo một fieldset HTML xung quanh các trường con .fields.fields (xem bên dưới) |
+| .fields.name | Tên thuộc tính JSON của trường khi nó xuất hiện trong siêu dữ liệu của hóa đơn |
+| .fields.value | Giá trị mặc định của trường |
+| .fields.required | nếu true, trường sẽ là bắt buộc |
+| .fields.label | Nhãn của trường |
+| .fields.helpText | Văn bản bổ sung để cung cấp giải thích cho trường. |
+| .fields.fields | Bạn có thể tổ chức các trường của mình theo một hệ thống phân cấp, cho phép các trường con được lồng bên trong siêu dữ liệu của hóa đơn. Cấu trúc này có thể giúp bạn tổ chức và quản lý thông tin thu thập được tốt hơn, giúp việc truy cập và diễn giải trở nên dễ dàng hơn. Ví dụ: nếu bạn có một biểu mẫu thu thập thông tin khách hàng, bạn có thể nhóm các trường dưới một trường cha có tên là customer. Trong trường cha này, bạn có thể có các trường con như name, Email và address. |
 
 Tên trường đại diện cho tên thuộc tính JSON lưu trữ giá trị do người dùng cung cấp trong siêu dữ liệu của Invoice. Một số tên phổ biến có thể được diễn giải và sửa đổi để điều chỉnh cài đặt của Invoice.
 
 
-| Field name       | Description            |
+
+| Tên trường       | Mô tả                 |
 | ---------------- | ---------------------- |
-| invoice_amount   | The invoice's amount   |
-| invoice_currency | The invoice's currency |
+| invoice_amount   | Số tiền hóa đơn       |
+| invoice_currency | Tiền tệ của hóa đơn   |
 
 Bạn có thể tự động điền trước các trường của Invoice bằng cách thêm chuỗi truy vấn vào URL của biểu mẫu, chẳng hạn như "?your_field=value".
 
@@ -2274,7 +2281,8 @@ docker logs --tail 100 generated_btcpayserver_1
 ```
 
 
-| Logs for     | Container Name                    |
+
+| Nhật ký cho  | Tên vùng chứa                      |
 | ------------ | --------------------------------- |
 | BTCPayServer | generated_btcpayserver_1          |
 | NBXplorer    | generated_nbxplorer_1             |
@@ -2370,10 +2378,10 @@ bitcoin-lightning-cli.sh getlog
 #### Nhật ký nút Bitcoin
 
 
-Ngoài việc [xem nhật ký](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) của vùng chứa bitcoind, bạn cũng có thể sử dụng bất kỳ [lệnh bitcoin-cli](https://developer.Bitcoin.org/reference/RPC/index.html)
+Ngoài việc [xem nhật ký](https://docs.btcpayserver.org/Troubleshooting/#2-looking-through-the-logs) của vùng chứa bitcoind, bạn cũng có thể sử dụng bất kỳ [lệnh bitcoin-cli](https://developer.bitcoin.org/reference/rpc/index.html)
 
 
-[(mở cửa sổ mới)](https://developer.Bitcoin.org/reference/RPC/index.html) để lấy thông tin từ nút Bitcoin của bạn. BTCPay bao gồm một tập lệnh cho phép bạn dễ dàng giao tiếp với nút Bitcoin của mình.
+[(mở cửa sổ mới)](https://developer.bitcoin.org/reference/rpc/index.html) để lấy thông tin từ nút Bitcoin của bạn. BTCPay bao gồm một tập lệnh cho phép bạn dễ dàng giao tiếp với nút Bitcoin của mình.
 
 
 Bên trong thư mục btcpayserver-docker, hãy lấy thông tin Blockchain bằng nút của bạn:
@@ -2465,21 +2473,22 @@ Trừ khi bạn sử dụng [Wallet](https://docs.btcpayserver.org/Wallet/) tíc
 Bảng dưới đây liệt kê và mô tả các trạng thái Invoice tiêu chuẩn trong BTCPay, cùng với các hành động phổ biến được đề xuất. Các hành động chỉ mang tính chất khuyến nghị. Người dùng tự xác định phương án hành động phù hợp nhất với trường hợp sử dụng và doanh nghiệp của mình.
 
 
-| Invoice Status             | Description                                                                                                                             | Action                                                                                                                      |
+
+| Trạng thái hóa đơn | Mô tả | Hành động |
 | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
-| New                        | Not paid, invoice timer still has not expired                                                                                           | None                                                                                                                        |
-| New (paidPartial)          | Paid, not in full, invoice timer still has not expired                                                                                  | None                                                                                                                        |
-| Expired                    | Not paid, invoice timer expired                                                                                                         | None                                                                                                                        |
-| Expired (paidPartial) \*\* | Paid, not in full amount, and expired                                                                                                   | Contact buyer to arrange a refund or ask for them to pay their due. Optionally mark the invoice as settled or invalid           |
-| Expired (paidLate)         | Paid, in full amount, after the invoice timer has expired                                                                               | Contact buyer to arrange a refund or process order if late confirmations are acceptable.                                    |
-| Settled (paidOver)         | Paid more than the invoice amount, settled, received sufficient amount of confirmations                                                 | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing                 | Paid in full, but has not received sufficient amount of confirmations specified in the store settings                                   | Contact buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you                         |
-| Processing (paidOver)      | Paid more than the invoice amount, not received sufficient amount of confirmations                                                      | Wait to be settled, then contact the  buyer to arrange a refund for the extra amount, or optionally wait for buyer to contact you |
-| Settled                    | Paid, in full, received sufficient amount of confirmations in store                                                                     | Fulfil the order                                                                                                            |
-| Settled (marked)           | Status was manually changed to settled from a processing or invalid status                                                             | Store admin has marked the payment as settled                                                                               |
-| Invalid\*                  | Paid, but failed to receive sufficient amount of confirmations within the time specified in store settings                              | Check the transaction on a blockchain explorer, if it received sufficient confirmations, mark as settled                    |
-| Invalid (marked)           | Status was manually changed to invalid from a settled or expired status                                                                 | Store admin has marked the payment as invalid                                                                               |
-| Invalid (paidOver)         | Paid more than the invoice amount, but failed to receive sufficient amount of confirmations within the time specified in store settings | Check the transaction on a blockchain explorer, if it received sufficient confirmations, mark as settled                    |
+| New | Chưa thanh toán, bộ đếm thời gian hóa đơn chưa hết hạn | Không |
+| New (paidPartial) | Đã thanh toán một phần, bộ đếm thời gian hóa đơn chưa hết hạn | Không |
+| Expired | Chưa thanh toán, bộ đếm thời gian hóa đơn đã hết hạn | Không |
+| Expired (paidPartial) ** | Đã thanh toán một phần và đã hết hạn | Liên hệ người mua để hoàn tiền hoặc yêu cầu trả nốt. Có thể đánh dấu hóa đơn là settled hoặc invalid |
+| Expired (paidLate) | Đã thanh toán đủ sau khi bộ đếm thời gian hóa đơn đã hết hạn | Liên hệ người mua để hoàn tiền hoặc xử lý đơn hàng nếu chấp nhận xác nhận muộn. |
+| Settled (paidOver) | Thanh toán nhiều hơn số tiền hóa đơn, đã tất toán, nhận đủ xác nhận | Liên hệ người mua để hoàn lại số tiền thừa, hoặc tùy chọn đợi người mua liên hệ |
+| Processing | Đã thanh toán đủ, nhưng chưa nhận đủ số lượng xác nhận trong cài đặt cửa hàng | Liên hệ người mua để hoàn lại số tiền thừa, hoặc tùy chọn đợi người mua liên hệ |
+| Processing (paidOver) | Thanh toán nhiều hơn số tiền hóa đơn, chưa nhận đủ số lượng xác nhận | Đợi đến khi tất toán, sau đó liên hệ người mua để hoàn tiền thừa, hoặc đợi người mua liên hệ |
+| Settled | Đã thanh toán đủ, đã nhận đủ số lượng xác nhận trong cửa hàng | Hoàn tất đơn hàng |
+| Settled (marked) | Trạng thái được thay đổi thủ công thành settled từ trạng thái processing hoặc invalid | Quản trị viên cửa hàng đã đánh dấu thanh toán là settled |
+| Invalid* | Đã thanh toán, nhưng không nhận đủ xác nhận trong thời gian quy định | Kiểm tra giao dịch trên blockchain explorer; nếu đủ xác nhận, đánh dấu là settled |
+| Invalid (marked) | Trạng thái được thay đổi thủ công thành invalid từ trạng thái settled hoặc expired | Quản trị viên cửa hàng đã đánh dấu thanh toán là invalid |
+| Invalid (paidOver) | Thanh toán nhiều hơn hóa đơn, nhưng không nhận đủ xác nhận trong thời gian quy định | Kiểm tra giao dịch trên blockchain explorer; nếu đủ xác nhận, đánh dấu là settled |
 
 #### Chi tiết Invoice
 

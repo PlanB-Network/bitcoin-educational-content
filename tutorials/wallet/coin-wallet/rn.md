@@ -20,12 +20,12 @@ Inyungu nyamukuru:
 
 
 - Ubwubatsi butajanye n'ububiko
-- Mu buryo bushitse [kode y'inkomoko yuguruye](https://github.com/Ikibanza c'Igiceri/Ikibanza c'Igiceri/blob/umukuru/URUHUSHA)
+- Mu buryo bushitse [kode y'inkomoko yuguruye](https://github.com/CoinSpace/CoinSpace/blob/master/LICENSE)
 - Igishushanyo coroshe kandi gisukuye
 - Yibanze ku ntumbero nyamukuru - kubika neza amafaranga y'ibanga, ata bintu bidakenewe
 - Gushigikira imbuga zitandukanye: telefone ngendanwa (iOS na Android), mudasobwa, urubuga
 - RBF (Gusubiriza-N'amafaranga) gufasha - kwihutisha amafaranga afashe igihe cose
-- Ivyuma 2FA bifise [Urufunguzo rwa Yubi](bikorana-na-urufunguzo rwa Yubi/urutonde/igiceri-wallet/) / Urufunguzo rwa FIDO2
+- Ivyuma 2FA bifise [Urufunguzo rwa Yubi](https://www.yubico.com/works-with-yubikey/catalog/coin-wallet/) / Urufunguzo rwa FIDO2
 - Infashanyo ya Tor yubatswemwo – inzira y'uruja n'uruza rwose biciye ku rubuga rwa Tor kugira ngo ubone ubuzima bwite
 
 
@@ -36,31 +36,27 @@ Coin Wallet iraboneka ku mbuga zose zikomeye.
 
 
 
-- [Iduka ry'amaporogarama ya iOS](iporogarama.
+- [Iduka ry'amaporogarama ya iOS](https://apps.apple.com/app/coin-wallet-bitcoin-crypto/id980719434).
 
 
 
-- [Urukino rwa Google](urukino.google.com/ububiko/porogaramu/ibisobanuro?id=com.ikibanza c'amafaranga.porogaramu)
+- [Urukino rwa Google](https://play.google.com/store/apps/details?id=com.coinspace.app)
 
 
 
-- [Android (Iduka ry'Inyenyeri)](ububiko bw'Inyenyeri.samsung.com/Ibisobanuro/Iduka ry'Inyenyeri.
+- [Android (Ikibanza c'Ibikoresho vya Huawei)](https://appgallery.huawei.com/app/C112183767)
 
 
 
-- [Android (Ikibanza c'Ibikoresho vya Huawei)](Ikibanza c'Ibikoresho vya Huawei)
+- [Android (Ugushika Hasi)](https://coin-wallet.en.uptodown.com/android)
 
 
 
-- [Android (Ugushika Hasi)](Igiceri-wallet.ru.Gushika Hasi.com/Android)
+- [APK ya android](https://coin.space/api/v3/download/android-apk/any)
 
 
 
-- [APK ya android](ibiceri.ikibanza/api/v3/gukuraho/apk-ya android/ikintu cose)
-
-
-
-- [Ihuza ryose ry'isohoka](https://github.com/Ikibanza c'Igiceri/Ikibanza c'Igiceri/ibisohoka)
+- [Ihuza ryose ry'isohoka](https://github.com/CoinSpace/CoinSpace/releases)
 
 
 Ishobora kandi gukoreshwa kuri mudasobwa (Windows, Linux, macOS), nk’urubuga rwo ku rubuga no kuri Tor.
@@ -72,7 +68,7 @@ Ishobora kandi gukoreshwa kuri mudasobwa (Windows, Linux, macOS), nk’urubuga r
 ## 2️⃣ Gukora Wallet no gushinga PIN
 
 
-wallet iremwa hakoreshejwe passphrase – urutonde rw’amajambo 12 atandukanijwe n’ibibanza, ruvuye mu [urutonde rw’amajambo 2048]
+wallet iremwa hakoreshejwe passphrase – urutonde rw’amajambo 12 atandukanijwe n’ibibanza, ruvuye mu [urutonde rw’amajambo 2048](https://github.com/paulmillr/scure-bip39/blob/main/src/wordlists/english.ts)
 
 Coin Wallet ifasha amajambo y’ibanga y’amajambo 12, 15, 18, 21 canke 24 yashizwe mu bindi bikoresho.
 
@@ -211,11 +207,12 @@ Kugira ngo wohereze Bitcoin:
 4. Hitamwo umuvuduko wo gucuruza:
 
 
-| Speed   | Approx. confirmation time | Fee level     |
+
+| Umwimerere   | Umwanya w'ubwigire bugenguye | Ikinini cy'intambiko     |
 |---------|---------------------------|---------------|
-| **Slow**    | ~120 minutes              | Lowest
-| **Default** | ~60 minutes               | Medium
-| **Fast**    | ~20 minutes               | Higher
+| **Gake**    | ~120 iminsi              | Kinini
+| **Igishushanyo** | ~60 iminsi               | Rimwe
+| **Hagati**    | ~20 iminsi               | Kirimpa
 
 5. Wemeze ukoresheje PIN yawe y'imirongo 4 → amafaranga yawe aratangazwa
 
@@ -251,12 +248,13 @@ Ibindi ku vyerekeye Replace-by-fee (RBF): Ibiganiro/gusubirira-n'amahera/
 (99 % vy’abakoresha ntibagira ico bakora — amajambo 12 passphrase arahagije)
 
 
-| Situation                                      | Why you need the private key                     |
+
+| Icyo mvugo                                      | Impamvu yo gukenera umwibutsi w'icyingenzi                     |
 |------------------------------------------------|--------------------------------------------------|
-| Sweeping an old paper wallet                   | To move funds to your current wallet             |
-| Importing into a hardware signer (e.g. Coldcard) | For offline signing                              |
-| Emergency recovery (lost seed but app still open) | To rescue coins before the app is gone           |
-| Using tools that don’t accept seed phrases     | Some watch-only or signing utilities             |
+| Gusukura amapurusi agakomeye                   | Gutwika amafaranga mu masaka yatwacu             |
+| Kwinjiza mu mushinzani w'imashini (urugero: Coldcard) | Kugira ngo dushinze nta murengerazuba                              |
+| Kurungika mu bigira ngo gutunga (amazi yaguhishuwe naho porogaramu iracyari) | Gukiza amafaranga mbere y'uko porogaramu ihishe           |
+| Gukoresha ibikoresho bitabyemera amagambo ya zimwe     | Ikindi kivuguzi cyonka gushinzwa             |
 
 ### Uko worungika hanze imfunguruzo z'ibanga muri Coin Wallet
 
@@ -287,7 +285,7 @@ Aderesi zitari ubusa ni zo zonyene ziboneka.
 Ntukigere ubika urufunguzo rw’ibanga mu buryo bwa digitale mu nyandiko rusangi. Amaze gukubura, arashobora gukurwaho ata nkomanzi.
 
 
-Kugira ngo ubone ubuyobozi bushitse ku mfunguruzo z’ibanga n’inzira z’ugukomokako: [Uko wokorana n’imfunguruzo z’ibanga: Inyobora y’iherezo](https://coin.space/ingene-wokorana-n’imfunguruzo-z’ibanga-uburongozi-bw’iherezo/)
+Kugira ngo ubone ubuyobozi bushitse ku mfunguruzo z’ibanga n’inzira z’ugukomokako: [Uko wokorana n’imfunguruzo z’ibanga: Inyobora y’iherezo](https://coin.space/how-to-work-with-private-keys-the-ultimate-guide/)
 
 
 
@@ -313,14 +311,16 @@ Coin Wallet ikurikiza cane ingingo ngenderwako za Bitcoin zikoreshwa hafi n’am
 Kuva ku rufunguzo rumwe rwa mbere, wallet irashobora generate amamiliyaridi y’amaderesi mu buryo butomoye. Ni co gituma ayo majambo 12 nyene yinjijwe muri Electrum, Sparrow, Trezor, Ledger, BlueWallet, n’ayandi azokwerekana neza na neza aderesi n’imibare imwe.
 
 
-**Inzira z'inkomoko zakoreshejwe muri Coin Wallet ku Bitcoin**
 
 
-| Address type              | Standard | Derivation path       | Starts with | Comment                              |
+
+**Inzira z'inzira zikoreshwa muri Coin Wallet kuri Bitcoin**
+
+| Ubwoko bwa mujyi              | Icyerekezo | Inzira y'inzira       | Bisubirwo | Ibigaragambwe                              |
 |---------------------------|----------|-----------------------|-------------|--------------------------------------|
-| Native SegWit (Bech32)    | BIP84    | `m/84'/0'/0'`         | bc1q…       | Modern format, lowest fees           |
-| Nested SegWit (P2SH)      | BIP49    | `m/49'/0'/0'`         | 3…          | Compatibility wrapper for old services |
-| Legacy (P2PKH)            | BIP44    | `m/44'/0'/0'`         | 1…          | Oldest format, highest fees          |
+| SegWit Nyamukuru (Bech32)    | BIP84    | `m/84'/0'/0'`         | bc1q…       | Imiterere y'imbere, imfashabigambo ya hakoze           |
+| SegWit Ifuzwa (P2SH)      | BIP49    | `m/49'/0'/0'`         | 3…          | Ikiniga cy'ubwiyunge kwa serivisi zungurutse |
+| Impilo (P2PKH)            | BIP44    | `m/44'/0'/0'`         | 1…          | Imiterere y'icya kera, imfashabigambo y'ijuru          |
 
 Imbere muri buri nzira:
 
@@ -341,7 +341,7 @@ Tor ihisha aderesi yawe nyayo ya IP ku bihimba vya Bitcoin, ku bindi bice, n’a
 
 Ivyo vyose bigenda (amafaranga, amafaranga, amahinduka) bica ku rubuga rwa Tor - nta n’amahuza ataco akora, nta IP ivuza.
 
-Ivyo bishirwa mu ngiro mu buryo butaziguye muri kode y’inkomoko y’iporogarama (raba [.env]
+Ivyo bishirwa mu ngiro mu buryo butaziguye muri kode y’inkomoko y’iporogarama (raba [.env](https://github.com/CoinSpace/CoinSpace/blob/master/web/.env#L31)
 
 
 Coin Wallet ifise aderesi .onion yihishije kandi, kuva v6.6.3 (Ukuboza 2024), **infashanyo ya Tor yubatswemwo ataco ihinduye muri porogarama ya telefone ngendanwa**.
@@ -353,8 +353,8 @@ Coin Wallet ifise aderesi .onion yihishije kandi, kuva v6.6.3 (Ukuboza 2024), **
 1. **Shiraho Orbot** - porogaramu yemewe y'umugambi wa Tor (ku buntu)
 
 
-   - Android → [Ikiganiro ca Google](ibisobanuro? ID=ishirahamwe.torproject.android) / [F-Droid]
-   - iPhone / iPad → [Iduka rya porogaramu](iporogaramu.
+   - Android → [Ikiganiro ca Google](https://play.google.com/store/apps/details?id=org.torproject.android) / [F-Droid](https://orbot.app/en/)
+   - iPhone / iPad → [Iduka rya porogaramu](https://apps.apple.com/us/app/orbot/id1609461599).
 
 
 2. **Gufungura Orbot → ushireko Tangira**
@@ -398,10 +398,10 @@ Coin Wallet ishira imbere ukworohereza n’umutekano - yama ifise, izokwama ifis
 ## 📖 Ibikoresho
 
 
-https://igiceri.ikibanza/
+https://coin.space/
 
 
-https://gushigikira.igiceri.ikibanza/hc/ru-du
+https://support.coin.space/hc/en-us
 
 
 113
@@ -410,7 +410,7 @@ https://gushigikira.igiceri.ikibanza/hc/ru-du
 https://amabuye y'agaciro.org/
 
 
-https://github.com/IkibanzaC'Ibiceri/IkibanzaC'Ibiceri/
+https://github.com/CoinSpace/CoinSpace/
 
 
 www.yubico.com/ikorana-na-yubikey/urutonde/igiceri-wallet/

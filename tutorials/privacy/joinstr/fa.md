@@ -293,7 +293,6 @@ wallet شما اکنون ایجاد شده و آماده دریافت بیت‌�
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ wallet شما اکنون ایجاد شده و آماده دریافت بیت‌�
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| جنبه | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **شرکت‌کنندگان در هر استخر** | 50-100 | 5-10 | متغیر (P2P) | **2-5** |
+| **هماهنگ کننده** | متمرکز (بسته 2024) | متمرکز (فعال) | P2P maker/taker | **هیچ کدام (Nostr)** |
+| **مقاومت در برابر سانسور** | ضعیف | متوسط | بسیار زیاد | **بسیار زیاد** |
+| **هزینه‌های هماهنگی** | درصد | هزینه ورودی | پرداخت شده به سازندگان | **هیچ کدام** |
+| **تبعیض UTXO** | بله (لیست سیاه) | خیر | خیر | **خیر** |
 
 💡 **راه‌حل‌های فعال دیگر CoinJoin** :
 
@@ -649,7 +649,7 @@ Joinstr یک راه‌حل حریم خصوصی Bitcoin به‌طور واقعی 
 
 
 
-- [وب‌سایت رسمی Joinstr](https://joinstr.xyz)
+- [وب‌سایت رسمی Joinstr](https://docs.joinstr.xyz/)
 - [مستندات کاربر](https://docs.joinstr.xyz/users/using-joinstr)
 - [مستندات فنی](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [کد منبع GitLab](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ Joinstr یک راه‌حل حریم خصوصی Bitcoin به‌طور واقعی 
 
 
 
-- [نشانک Faucet](https://signetfaucet.com) - بیت‌کوین‌های آزمایشی رایگان
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - جایگزین Faucet
 - [Mempool.space](https://mempool.space) - Block explorer با تحلیل حریم خصوصی

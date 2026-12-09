@@ -148,7 +148,7 @@ Pour que l'argent maintienne son pouvoir d'achat au fil du temps, il doit être 
 
 **Rare :** Lorsque l'argent offre de la rareté, nous entendons une offre disponible limitée. C'est important pour une réserve de valeur car s'il y a trop d'une monnaie particulière, elle peut diminuer en valeur. Une monnaie rare est plus susceptible de conserver sa valeur au fil du temps, ce qui en fait un stockage fiable de richesse. Pensez-y comme à un article en édition limitée - s'il n'y en a que quelques-uns, ils sont plus précieux et recherchés que s'il y avait une offre illimitée. De même, une monnaie rare est plus susceptible de conserver sa valeur et de maintenir son pouvoir d'achat, ce qui en fait une meilleure option pour stocker de la richesse.
 
-**Immutable :** Pour que l'argent offre de l'immutabilité, il doit être impénétrable à la réversion ou à l'altération une fois qu'une transaction a été effectuée. C'est une caractéristique cruciale d'une réserve de valeur fiable car elle garantit que la valeur de l'argent n'est pas sujette à des changements arbitraires ou des manipulations. Par exemple, si vous achetez quelque chose en espèces, vous ne pouvez pas changer d'avis plus tard et annuler la transaction. De même, avec des cryptomonnaies comme Bitcoin, une fois qu'une transaction a été enregistrée sur la blockchain, elle ne peut pas être modifiée ou inversée. Cette immutabilité offre un sentiment de sécurité et de fiabilité pour les acheteurs et les vendeurs dans les transactions financières.
+**Immutable :** Pour que l'argent offre de l'immutabilité, il doit être impénétrable à la réversion ou à l'altération une fois qu'une transaction a été effectuée. C'est une caractéristique cruciale d'une réserve de valeur fiable car elle garantit que la valeur de l'argent n'est pas sujette à des changements arbitraires ou des manipulations. Par exemple, si vous achetez quelque chose en espèces, vous ne pouvez pas changer d'avis plus tard et annuler la transaction. De même, avec des [cryptomonnaies](https://planb.academy/resources/glossary/cryptocurrency) comme Bitcoin, une fois qu'une transaction a été enregistrée sur la [blockchain](https://planb.academy/resources/glossary/blockchain), elle ne peut pas être modifiée ou inversée. Cette immutabilité offre un sentiment de sécurité et de fiabilité pour les acheteurs et les vendeurs dans les transactions financières.
 
 #### Moyen d'Échange
 
@@ -164,13 +164,13 @@ Pour que l'argent soit un intermédiaire efficace pour acheter et vendre des bie
 
 Pour que l'argent soit utilisé comme mesure commune de la valeur des biens et services, il doit être :
 
-**Fongible :** Lorsqu'on dit que l'argent est fongible, chaque unité de monnaie est interchangeable avec toute autre unité. En termes plus simples, cela signifie que l'argent est uniforme et identique, peu importe d'où il vient ou qui en est le propriétaire. Par exemple, si vous devez 10\$ à quelqu'un et que vous lui donnez un billet de 10\$, peu importe si le billet vient de votre portefeuille ou du portefeuille de quelqu'un d'autre. Tant que c'est un véritable billet de 10\$, il est considéré comme ayant une valeur égale. Le concept de fongibilité est important car il permet à l'argent de fonctionner efficacement comme une unité de mesure commune, rendant les transactions plus simples et plus efficaces.
+**[Fongible](https://planb.academy/resources/glossary/fungibility) :** Lorsqu'on dit que l'argent est fongible, chaque unité de monnaie est interchangeable avec toute autre unité. En termes plus simples, cela signifie que l'argent est uniforme et identique, peu importe d'où il vient ou qui en est le propriétaire. Par exemple, si vous devez 10\$ à quelqu'un et que vous lui donnez un billet de 10\$, peu importe si le billet vient de votre portefeuille ou du portefeuille de quelqu'un d'autre. Tant que c'est un véritable billet de 10\$, il est considéré comme ayant une valeur égale. Le concept de fongibilité est important car il permet à l'argent de fonctionner efficacement comme une unité de mesure commune, rendant les transactions plus simples et plus efficaces.
 
 Conclusion
 
 L'argent est une partie cruciale et fascinante de notre vie quotidienne. Il sert d'intermédiaire, nous permettant d'échanger des biens et services les uns avec les autres. Cependant, tout l'argent n'est pas créé égal. Certaines formes d'argent sont supérieures comme réserve de valeur, comme les pièces d'or, tandis que d'autres peuvent être plus efficaces comme moyen d'échange, le dollar américain. Cependant, lorsque ces fonctions sont remplies dans leur intégralité, cela nous permet de réaliser des transactions en toute confiance et avec facilité, ce qui non seulement nous aide en tant qu'individus, mais favorise également une plus grande croissance économique et prospérité pour notre économie.
 
-Dans les modules à venir, nous explorerons deux formes populaires d'argent : Bitcoin et les stablecoins. En les examinant à travers le contenu discuté dans cette section, nous explorerons comment ils remplissent les différentes fonctions de la monnaie et comment ils peuvent grandement bénéficier à la société.
+Dans les modules à venir, nous explorerons deux formes populaires d'argent : Bitcoin et les [stablecoins](https://planb.academy/resources/glossary/stablecoin). En les examinant à travers le contenu discuté dans cette section, nous explorerons comment ils remplissent les différentes fonctions de la monnaie et comment ils peuvent grandement bénéficier à la société.
 
 De l'échange de biens à l'invention des pièces et des billets de banque, l'argent a subi une série de transformations pour s'adapter aux besoins en constante évolution de la société. Alors que nous passons au prochain chapitre, changeons de cap, dirigeant notre attention vers l'évolution de l'argent.
 
@@ -197,8 +197,8 @@ Avec cela à l'esprit, examinons les formes principales d'échange qui sont soit
 2. **La monnaie-marchandise :** L'échange d'une marchandise convenue qui est considérée comme ayant de la valeur, telle que le sel ou les coquillages.
 3. **La monnaie frappée :** L'utilisation de métaux précieux, tels que l'or ou l'argent, sous forme de pièces comme moyen d'échange.
 4. **La monnaie-papier adossée à un métal :** Papier-monnaie soutenu par une marchandise physique, telle que l'or ou l'argent.
-5. **La monnaie fiduciaire :** Monnaie qui n'est pas soutenue par une marchandise physique mais qui a de la valeur parce qu'un gouvernement la déclare comme monnaie légale.
-6. **Les cryptomonnaies :** Jetons numériques ou virtuels qui utilisent la cryptographie pour sécuriser les transactions et contrôler la création de nouvelles unités.
+5. **La [monnaie fiduciaire](https://planb.academy/resources/glossary/fiat) :** Monnaie qui n'est pas soutenue par une marchandise physique mais qui a de la valeur parce qu'un gouvernement la déclare comme monnaie légale.
+6. **Les cryptomonnaies :** Jetons numériques ou virtuels qui utilisent la [cryptographie](https://planb.academy/resources/glossary/cryptography) pour sécuriser les transactions et contrôler la création de nouvelles unités.
 
 Avec ces éléments en tête, examinons chacun d'eux pour acquérir une compréhension plus holistique de comment nous sommes arrivés là où nous sommes aujourd'hui.
 
@@ -236,7 +236,7 @@ Tout en étant techniquement encore de l'argent-marchandise, alors que les humai
 
 De plus, des métaux tels que l'or étaient parmi les éléments les plus inertes du tableau périodique, ce qui les rendait extrêmement durables et résistants à la corrosion. 
 
-Avec l'avancement de la technologie, l'or et l'argent ont subi un processus de transformation, étant fondus, façonnés et estampillés en pièces, facilitant ainsi les échanges. La valeur standardisée et les marquages sur ces pièces ont notablement diminué les coûts associés à la vérification du poids et de la pureté des métaux précieux. Mais, comme c'est souvent le cas avec les bonnes choses, quelqu'un trouve toujours un moyen d'en tirer avantage. Le rognage des pièces est devenu monnaie courante, avec des individus et des gouvernements coupant des portions des pièces pour réduire leur poids en métal précieux tout en tentant de conserver leur valeur nominale originale. Cela a conduit à la première forme de dévaluation monétaire, entraînant de l'inflation.
+Avec l'avancement de la technologie, l'or et l'argent ont subi un processus de transformation, étant fondus, façonnés et estampillés en pièces, facilitant ainsi les échanges. La valeur standardisée et les marquages sur ces pièces ont notablement diminué les coûts associés à la vérification du poids et de la pureté des métaux précieux. Mais, comme c'est souvent le cas avec les bonnes choses, quelqu'un trouve toujours un moyen d'en tirer avantage. Le rognage des pièces est devenu monnaie courante, avec des individus et des gouvernements coupant des portions des pièces pour réduire leur poids en métal précieux tout en tentant de conserver leur valeur nominale originale. Cela a conduit à la première forme de dévaluation monétaire, entraînant de l'[inflation](https://planb.academy/resources/glossary/inflation).
 
 Pour aggraver les choses, à mesure que le monde devenait plus global, l'or et l'argent devenaient de plus en plus encombrants à transporter et à transiger, surtout pour les marins.
 
@@ -250,7 +250,7 @@ Pensez-y : fini de transporter de lourds sacs d'or ou de s'inquiéter du vol. Au
 
 Mais comme pour toute nouvelle technologie, des problèmes ont commencé à émerger.
 
-Premièrement, les entrepôts d'or, reconnaissant que leurs clients revenaient rarement retirer l'or que les reçus prétendaient détenir, ont commencé à émettre des reçus en papier sans réserve d'or, menant à la création secrète du premier système bancaire de réserve fractionnaire (les émetteurs ne détiennent qu'une fraction des dépôts des clients comme réserves et prêtent le reste). Et même lorsque les pays ont essayé de soutenir leurs monnaies avec de l'or, ils ont souvent abusé du système, conduisant à des turbulences économiques.
+Premièrement, les entrepôts d'or, reconnaissant que leurs clients revenaient rarement retirer l'or que les reçus prétendaient détenir, ont commencé à émettre des reçus en papier sans réserve d'or, menant à la création secrète du premier système bancaire de [réserve fractionnaire](https://planb.academy/resources/glossary/fractional-reserves) (les émetteurs ne détiennent qu'une fraction des dépôts des clients comme réserves et prêtent le reste). Et même lorsque les pays ont essayé de soutenir leurs monnaies avec de l'or, ils ont souvent abusé du système, conduisant à des turbulences économiques.
 
 Deuxièmement, la monnaie papier adossée aux métaux n'était pas à l'abri de la contrefaçon. Même avec des caractéristiques de sécurité, les contrefacteurs pouvaient encore créer de faux billets difficiles à détecter.
 
@@ -491,9 +491,9 @@ Bienvenue dans le Module Deux, où nous explorerons le monde fascinant de Bitcoi
 
 ### Qu'est-ce que ce truc appelé Bitcoin
 
-Bitcoin est une monnaie digitale décentralisée sans confiance et sans permission. Cela peut sembler déroutant, alors permettez-nous d'expliquer. Puisqu'aucun gouvernement ou institution ne contrôle Bitcoin, vous n'avez pas à faire confiance à des tiers ni à demander la permission pour l'utiliser. Au lieu de cela, il est maintenu par un réseau d'utilisateurs dans le monde entier qui valident et traitent les transactions sur quelque chose appelé la blockchain.
+Bitcoin est une monnaie digitale décentralisée sans confiance et sans permission. Cela peut sembler déroutant, alors permettez-nous d'expliquer. Puisqu'aucun gouvernement ou institution ne contrôle Bitcoin, vous n'avez pas à faire confiance à des tiers ni à demander la permission pour l'utiliser. Au lieu de cela, il est maintenu par un réseau d'utilisateurs dans le monde entier qui valident et traitent les [transactions](https://planb.academy/resources/glossary/transaction-tx) sur quelque chose appelé la blockchain.
 
-Pensez à la blockchain comme à un grand registre ou une feuille de calcul numérique qui conserve un enregistrement de chaque transaction effectuée via Bitcoin. Comme toute personne dans le monde avec une connexion internet peut surveiller, valider ou traiter des transactions, cela garantit que la monnaie est sécurisée et ne peut pas être contrefaite.
+Pensez à la blockchain comme à un grand [registre](https://planb.academy/resources/glossary/ledger) ou une feuille de calcul numérique qui conserve un enregistrement de chaque transaction effectuée via Bitcoin. Comme toute personne dans le monde avec une connexion internet peut surveiller, valider ou traiter des transactions, cela garantit que la monnaie est sécurisée et ne peut pas être contrefaite.
 
 Bitcoin est également unique en ce qu'il a une offre limitée. Seulement 21 millions de bitcoins seront jamais créés, ce qui lui confère une rareté, comme l'or et les autres métaux précieux. Cette rareté fait partie de ce qui donne sa valeur au bitcoin.
 
@@ -507,26 +507,26 @@ Avant la création de Bitcoin, une poignée de visionnaires a jeté les bases de
 
 #### Les Cypherpunks
 
-Les Cypherpunks sont un groupe de rebelles passionnés de technologie qui se sont réunis dans les années 80 pour lutter pour la liberté individuelle et les libertés civiles en utilisant un outil puissant : la cryptographie. Ils croyaient que la capacité à chiffrer les informations donnerait aux gens le pouvoir de reprendre le contrôle des autorités centralisées. Imaginez pouvoir garder votre communication en ligne privée et sécurisée loin des regards indiscrets - c'est pour cela qu'ils se battaient !
+Les [Cypherpunks](https://planb.academy/resources/glossary/cypherpunks) sont un groupe de rebelles passionnés de technologie qui se sont réunis dans les années 80 pour lutter pour la liberté individuelle et les libertés civiles en utilisant un outil puissant : la cryptographie. Ils croyaient que la capacité à chiffrer les informations donnerait aux gens le pouvoir de reprendre le contrôle des autorités centralisées. Imaginez pouvoir garder votre communication en ligne privée et sécurisée loin des regards indiscrets - c'est pour cela qu'ils se battaient !
 
 L'un des résultats les plus notables des Cypherpunks a été la liste de diffusion des Cypherpunks, établie en 1992. À travers la liste, les individus pouvaient partager des idées et discuter des technologies cryptographiques, des concepts de monnaie digitale et des initiatives axées sur la vie privée. Cela a conduit à la formation d'une communauté d'individus partageant les mêmes idées, y compris des développeurs, des activistes et des chercheurs.
 
-Aujourd'hui, les idées visionnaires des Cypherpunks continuent de façonner l'évolution de notre paysage numérique, donnant aux individus un plus grand contrôle sur leurs données et communications. L'un de leurs héritages les plus significatifs est Bitcoin, car il s'inspire fortement de Hashcash— une technologie développée par le Cypherpunk Adam Back en 1997 pour combattre le spam par courriel.
+Aujourd'hui, les idées visionnaires des Cypherpunks continuent de façonner l'évolution de notre paysage numérique, donnant aux individus un plus grand contrôle sur leurs données et communications. L'un de leurs héritages les plus significatifs est Bitcoin, car il s'inspire fortement de [Hashcash](https://planb.academy/resources/glossary/hashcash)— une technologie développée par le Cypherpunk Adam Back en 1997 pour combattre le spam par courriel.
 
 Parmi les autres Cypherpunks notables figurent :
 
 - **Timothy May :** Membre fondateur de la liste de diffusion des Cypherpunks et a écrit abondamment sur la cryptographie et la vie privée tout au long des années 90 et au début des années 2000. Ses écrits ont jeté les bases des discussions sur la vie privée numérique et les systèmes de paiement électronique.
 - **Eric Hughes :** Un autre membre fondateur des Cypherpunks et co-auteur de "A Cypherpunk's Manifesto", qui soulignait l'importance de la vie privée et de l'anonymat à l'ère numérique.
-- **Whitfield Diffie et Martin Hellman :** Ont développé le concept de cryptographie à clé publique, révolutionnant la communication sécurisée sur internet.
+- **Whitfield Diffie et Martin Hellman :** Ont développé le concept de cryptographie à [clé publique](https://planb.academy/resources/glossary/public-key), révolutionnant la communication sécurisée sur internet.
 - **Julian Assange :** Fondateur de WikiLeaks, qui publie des informations classifiées et sensibles pour promouvoir la transparence et la responsabilité.
-- **Bram Cohen :** Créateur de BitTorrent, un protocole de partage de fichiers en pair-à-pair qui a décentralisé la distribution de contenu et permis des téléchargements plus rapides.
+- **Bram Cohen :** Créateur de BitTorrent, un protocole de partage de fichiers en [pair-à-pair](https://planb.academy/resources/glossary/peertopeer-p2p) qui a décentralisé la distribution de contenu et permis des téléchargements plus rapides.
 - **John Gilmore :** Un entrepreneur et libertarien qui a co-fondé la Electronic Frontier Foundation (EFF) et plaidé pour les droits numériques et la confidentialité en ligne.
 
 ...et la liste continue.
 
 #### David Chaum (Le Père de la Monnaie Numérique)
 
-Au début des années 1980, David Chaum a révolutionné le monde des monnaies numériques avec son travail novateur sur les "signatures aveugles". Cela a permis de signer cryptographiquement un message sans en connaître le contenu, assurant la confidentialité et la sécurité dans les transactions numériques. En 1982, David Chaum a conceptualisé Ecash, un système de monnaie électronique anonyme utilisant la cryptographie, qui a été plus tard mis en œuvre par sa société Digicash.
+Au début des années 1980, David Chaum a révolutionné le monde des monnaies numériques avec son travail novateur sur les "[signatures aveugles](https://planb.academy/resources/glossary/blind-signature)". Cela a permis de signer cryptographiquement un message sans en connaître le contenu, assurant la confidentialité et la sécurité dans les transactions numériques. En 1982, David Chaum a conceptualisé [Ecash](https://planb.academy/resources/glossary/ecash-david-chaum), un système de monnaie électronique anonyme utilisant la cryptographie, qui a été plus tard mis en œuvre par sa société Digicash.
 
 Bien que Digicash ait été utilisé comme système de micropaiement dans une banque américaine de 1995 à 1998, Chaum a finalement déposé le bilan. Cela dit, ses idées innovantes ont inspiré d'autres à explorer les monnaies numériques, ouvrant la voie au développement de cryptomonnaies modernes, telles que Bitcoin.
 
@@ -540,7 +540,7 @@ Malgré son échec final, E-gold a été une étape cruciale dans l'évolution d
 
 Étant donné l'ascension météorique de Bitcoin, beaucoup de gens croient à tort qu'il s'agissait de la première monnaie numérique à exister. Cependant, comme cela devrait maintenant être évident, cette supposition est loin de la vérité. L'émergence de Bitcoin est le résultat de décennies de recherche et d'expérimentation par des pionniers dans le domaine de la cryptographie. Sans les contributions des individus mentionnés ci-dessus et de nombreux autres, Bitcoin n'aurait peut-être jamais été créé. Bien que ces premières monnaies numériques aient finalement échoué, Bitcoin a appris de leurs erreurs, devenant finalement la monnaie numérique que nous connaissons aujourd'hui.
 
-Cela dit, sans une personne... ou un groupe (nous ne savons pas avec certitude), Bitcoin n'existerait pas. Et c'est Satoshi Nakamoto. Le créateur énigmatique.
+Cela dit, sans une personne... ou un groupe (nous ne savons pas avec certitude), Bitcoin n'existerait pas. Et c'est [Satoshi Nakamoto](https://planb.academy/resources/glossary/nakamoto-satoshi). Le créateur énigmatique.
 
 #### Satoshi Nakamoto
 
@@ -556,7 +556,7 @@ La disparition mystérieuse de Satoshi Nakamoto a conduit à diverses théories 
 
 Bien que nous ne puissions pas savoir qui est Satoshi, nous avons une image plus claire de ses intentions derrière Bitcoin. Il a créé Bitcoin en réponse à la crise financière mondiale de 2008 et à la méfiance résultante envers les systèmes bancaires traditionnels et les monnaies contrôlées par le gouvernement.
 
-Dans ses communications en ligne, il a exprimé son cynisme envers la nature centralisée de l'argent et des banques, soulignant les dangers de faire confiance aux banques centrales pour ne pas dévaluer leur monnaie. Pour preuve, inscrit dans le premier bloc Bitcoin, se trouve :
+Dans ses communications en ligne, il a exprimé son cynisme envers la nature centralisée de l'argent et des banques, soulignant les dangers de faire confiance aux banques centrales pour ne pas dévaluer leur monnaie. Pour preuve, inscrit dans le premier [bloc](https://planb.academy/resources/glossary/block) Bitcoin, se trouve :
 
 >The Times 03/Jan/2009 Chancellor on brink of second bailout for banks.
 
@@ -573,7 +573,7 @@ Pour résumer, Bitcoin a révolutionné notre manière de penser l'argent et la 
 
 - **De Pair-à-Pair :** Bitcoin permet aux individus d'envoyer et de recevoir des paiements directement sans avoir besoin d'intermédiaires, tels que les banques ou les processeurs de paiement.
 - **Décentralisé :** Bitcoin fonctionne sur un réseau décentralisé, ce qui signifie qu'il n'y a pas d'autorité centrale ou de contrôle sur la monnaie.
-- **Sécurisé :** Les transactions Bitcoin sont sécurisées en utilisant la cryptographie, rendant la contrefaçon ou la double dépense des pièces difficile.
+- **Sécurisé :** Les transactions Bitcoin sont sécurisées en utilisant la cryptographie, rendant la contrefaçon ou la [double dépense](https://planb.academy/resources/glossary/double-spending-attack) des pièces difficile.
 - **Limité en quantité et divisible :** L'offre de bitcoin est finie, avec seulement 21 millions de pièces existantes, tout en étant en même temps divisible jusqu'à huit décimales, permettant des transactions pour une fraction de centime. Cette rareté est conçue pour donner de la valeur à la monnaie et prévenir l'inflation.
 - **Pseudo-anonyme :** Bien que les transactions Bitcoin ne soient pas complètement anonymes, elles offrent un niveau de confidentialité et de pseudonymat que les méthodes de paiement traditionnelles n'offrent pas.
 
@@ -603,7 +603,7 @@ Comparé aux systèmes bancaires traditionnels, bien que Bitcoin fonctionne diff
 
 Alors que les banques effectuent ces rôles en interne, leur donnant un contrôle complet sur le processus, Bitcoin nécessite une collaboration de la communauté pour exécuter ces rôles. En d'autres termes, pour que Bitcoin réplique ces processus dans un système décentralisé, Bitcoin doit externaliser chacune de ces tâches pour s'assurer qu'aucun individu ou entité centralisée n'ait un contrôle disproportionné sur le système.
 
-Pour réaliser cet exploit révolutionnaire, Bitcoin a divisé ces tâches en trois rôles clés : les nœuds, les mineurs et les développeurs. Là où les nœuds vérifient les transactions, établissent et font respecter les règles, les mineurs ordonnent et confirment les transactions, et les développeurs maintiennent le réseau à jour et proposent des mises à niveau. En distribuant ces tâches parmi ces acteurs clés, Bitcoin a créé un système qui est sécurisé, transparent et responsable devant tous les utilisateurs.
+Pour réaliser cet exploit révolutionnaire, Bitcoin a divisé ces tâches en trois rôles clés : les [nœuds](https://planb.academy/resources/glossary/node), les [mineurs](https://planb.academy/resources/glossary/miner) et les développeurs. Là où les nœuds vérifient les transactions, établissent et font respecter les règles, les mineurs ordonnent et confirment les transactions, et les développeurs maintiennent le réseau à jour et proposent des mises à niveau. En distribuant ces tâches parmi ces acteurs clés, Bitcoin a créé un système qui est sécurisé, transparent et responsable devant tous les utilisateurs.
 
 Examinons donc chacun de ces rôles…
 
@@ -611,7 +611,7 @@ Examinons donc chacun de ces rôles…
 
 #### Nœuds
 
-Les nœuds sont essentiels à l'intégrité et à la sécurité du réseau Bitcoin. Ils servent de gardiens du système, s'assurant que les transactions sont traitées avec précision et conformément aux règles. Chaque nœud télécharge et vérifie localement une copie complète de la blockchain, qui est essentiellement un grand livre numérique enregistrant chaque transaction jamais effectuée sur le réseau Bitcoin. Par consensus, les nœuds s'accordent sur la validité de chaque transaction et garantissent que les règles sont suivies. Cela signifie que les nœuds rejetteront la transaction si quelqu'un essaie de tricher avec le système, par exemple en envoyant plus de bitcoin qu'il n'en possède réellement ou en tentant de dépenser le même bitcoin deux fois.
+Les nœuds sont essentiels à l'intégrité et à la sécurité du réseau Bitcoin. Ils servent de gardiens du système, s'assurant que les transactions sont traitées avec précision et conformément aux règles. Chaque nœud télécharge et vérifie localement une copie complète de la blockchain, qui est essentiellement un grand livre numérique enregistrant chaque transaction jamais effectuée sur le réseau Bitcoin. Par [consensus](https://planb.academy/resources/glossary/consensus), les nœuds s'accordent sur la validité de chaque transaction et garantissent que les règles sont suivies. Cela signifie que les nœuds rejetteront la transaction si quelqu'un essaie de tricher avec le système, par exemple en envoyant plus de bitcoin qu'il n'en possède réellement ou en tentant de dépenser le même bitcoin deux fois.
 
 Pour approfondir cette idée de consensus, lorsque les développeurs proposent des changements ou des mises à niveau à Bitcoin, les nœuds jouent un rôle dans l'adoption ou le rejet de ces changements. Ils le font en mettant à jour leur logiciel vers la nouvelle version ou en continuant à exécuter l'ancienne version. Ce processus implique souvent des discussions et des débats au sein de la communauté Bitcoin pour atteindre un consensus. Cela dit, le consensus de Bitcoin n'est pas aussi simple qu'une machine à voter. La majorité ne règne pas nécessairement. Si certains individus sont en désaccord avec le changement, ils peuvent lancer un nouveau jeton dérivé de Bitcoin. Maintenant, l'original Bitcoin existe sans le changement et un nouveau avec le changement. Par l'achat et la vente, il appartient à la communauté de mettre en évidence quelle version ils considèrent comme plus précieuse. Ce mécanisme de consensus garantit que tout changement apporté au protocole Bitcoin est convenu par toute la communauté, rendant difficile pour tout individu ou groupe de manipuler le système à son propre avantage.
 
@@ -619,7 +619,7 @@ Il est également important de noter qu'un nœud est simplement un logiciel que 
 
 #### Mineurs
 
-Les mineurs de Bitcoin, d'autre part, jouent un rôle crucial dans la tenue des registres, car ils sont responsables de l'ordonnancement et de la confirmation des transactions. Pour ce faire, les mineurs utilisent des ordinateurs spécialisés pour effectuer une fonction appelée hachage. Sans entrer dans les détails techniques du hachage, considérez-le comme les mineurs se faisant concurrence pour ajouter de nouvelles transactions à la blockchain, le grand livre public des transactions. En échange de leur travail, les mineurs sont récompensés par des bitcoins nouvellement créés et les frais de transaction pour toutes les transactions traitées. Le processus de minage est conçu pour être difficile, compétitif et aléatoire, avec seulement un nombre limité de nouveaux bitcoins émis chaque année, garantissant que l'offre de bitcoin est limitée et que leur valeur est maintenue. Sans les mineurs, les transactions ne seraient pas traitées.
+Les mineurs de Bitcoin, d'autre part, jouent un rôle crucial dans la tenue des registres, car ils sont responsables de l'ordonnancement et de la confirmation des transactions. Pour ce faire, les mineurs utilisent des ordinateurs spécialisés pour effectuer une fonction appelée [hachage](https://planb.academy/resources/glossary/hash-function). Sans entrer dans les détails techniques du hachage, considérez-le comme les mineurs se faisant concurrence pour ajouter de nouvelles transactions à la blockchain, le grand livre public des transactions. En échange de leur travail, les mineurs sont récompensés par des bitcoins nouvellement créés et les [frais de transaction](https://planb.academy/resources/glossary/transaction-fees) pour toutes les transactions traitées. Le processus de [minage](https://planb.academy/resources/glossary/mining) est conçu pour être difficile, compétitif et aléatoire, avec seulement un nombre limité de nouveaux bitcoins émis chaque année, garantissant que l'offre de bitcoin est limitée et que leur valeur est maintenue. Sans les mineurs, les transactions ne seraient pas traitées.
 
 Étant donné que les mineurs doivent concurrencer les uns les autres pour traiter les transactions et sont récompensés pour cela, cette compétition minimise la chance qu'un seul mineur ou entité puisse contrôler le réseau, et incite les mineurs à agir honnêtement et à suivre les règles. Si un mineur essaie de tricher ou de briser les règles, il risque de perdre sa récompense, il y a donc une forte incitation à jouer selon les règles.
 
@@ -639,9 +639,9 @@ Pour comprendre comment tous ces acteurs travaillent ensemble, imaginons une sim
 
 #### Initiation de la Transaction
 
-Chaque transaction Bitcoin commence par son initiation, lorsque l'expéditeur, dans ce cas Alice, crée une transaction spécifiant le destinataire, Bob, et le montant, 0.00100000 bitcoin. Le nœud associé au portefeuille d'Alice diffuse alors la transaction sur le réseau, où les nœuds confirment sa validité, et elle est envoyée aux mineurs pour confirmation.
+Chaque transaction Bitcoin commence par son initiation, lorsque l'expéditeur, dans ce cas Alice, crée une transaction spécifiant le destinataire, Bob, et le montant, 0.00100000 bitcoin. Le nœud associé au [portefeuille](https://planb.academy/resources/glossary/wallet) d'Alice diffuse alors la transaction sur le réseau, où les nœuds confirment sa validité, et elle est envoyée aux mineurs pour confirmation.
 
-À ce stade, la transaction entre dans ce que l'on appelle le mempool, essentiellement une salle d'attente pour les transactions prêtes à être ajoutées à la blockchain. Pensez-y comme une liste de transactions en attente, un peu comme celles que vous voyez sur votre relevé de carte de crédit, qui ont été initiées mais attendent d'être traitées. Une fois la transaction initiée et se trouvant dans le mempool, elle est maintenant entre les mains des mineurs.
+À ce stade, la transaction entre dans ce que l'on appelle le [mempool](https://planb.academy/resources/glossary/mempool), essentiellement une salle d'attente pour les transactions prêtes à être ajoutées à la blockchain. Pensez-y comme une liste de transactions en attente, un peu comme celles que vous voyez sur votre relevé de carte de crédit, qui ont été initiées mais attendent d'être traitées. Une fois la transaction initiée et se trouvant dans le mempool, elle est maintenant entre les mains des mineurs.
 
 #### Confirmation de la Transaction
 
@@ -703,7 +703,7 @@ Alors que les monnaies fiduciaires sont sujettes à l'inflation et ont historiqu
 Bien que le bitcoin ne soit pas encore accepté globalement comme les monnaies fiduciaires, sa nature de pair-à-pair, ses temps de transaction rapides et ses faibles frais en font un moyen d'échange de plus en plus attrayant, particulièrement pour les transactions transfrontalières. Ceci est rendu possible par le fait qu'il est :
 
 - **Portable :** Le bitcoin, étant numérique, permet des transferts sans frontières et sans intermédiaires entre individus, le rendant un moyen d'échange pratique et accessible. Bien que certaines monnaies fiduciaires offrent également des solutions numériques, celles dans les pays en développement ou en guerre peuvent avoir du mal à accéder aux services bancaires qui répondent à ce besoin. La nature décentralisée du bitcoin le rend accessible à toute personne disposant d'une connexion internet, offrant une alternative viable aux systèmes bancaires traditionnels dans les zones avec un accès limité aux services financiers.
-- **Divisible :** L'extrême divisibilité du bitcoin est l'un de ses principaux avantages en tant que monnaie. Chaque bitcoin étant divisible jusqu'à huit décimales, la plus petite unité, un Satoshi, vaut seulement une fraction de centime. Selon la méthode de transaction, c'est-à-dire via la couche une (Bitcoin) ou la deux (Lightning), cela rend le bitcoin hautement adaptable à des transactions de toute taille, des petits achats aux grands investissements.
+- **Divisible :** L'extrême divisibilité du bitcoin est l'un de ses principaux avantages en tant que monnaie. Chaque bitcoin étant divisible jusqu'à huit décimales, la plus petite unité, un [Satoshi](https://planb.academy/resources/glossary/satoshi-sat), vaut seulement une fraction de centime. Selon la méthode de transaction, c'est-à-dire via la couche une (Bitcoin) ou la deux ([Lightning](https://planb.academy/resources/glossary/lightning-network)), cela rend le bitcoin hautement adaptable à des transactions de toute taille, des petits achats aux grands investissements.
 - **Accepté :** Bien que l'acceptation du bitcoin ne soit pas encore universelle, son adoption croissante par les commerçants, les institutions et les individus à travers le monde suggère qu'il devient de plus en plus accepté comme une forme de paiement légitime.
 
 ### Unité de Compte
@@ -780,7 +780,7 @@ Dans cette section, nous explorerons les différentes couches de transaction, qu
 
 La blockchain de Bitcoin est composée de blocs, comme son nom l'indique. Ces blocs ont une taille maximale théorique de 4 mégaoctets. _Cela dit, la taille moyenne des blocs au moment de la rédaction est d'environ 1,5 Mo._ En raison de cette limite, il y a une restriction sur le nombre de transactions que Bitcoin peut traiter par seconde, qui est entre sept à dix transactions par seconde (tps).
 
-Par conséquent, vous pourriez vous demander : Comment la blockchain de Bitcoin peut-elle éventuellement concurrencer des réseaux tels que Visa ou Mastercard qui traitent [1 700 tps](https://towardsdatascience.com/the-blockchain-scalability-problem-the-race-for-visa-like-transaction-speed-5cce48f9d44) ?
+Par conséquent, vous pourriez vous demander : Comment la blockchain de Bitcoin peut-elle éventuellement concurrencer des réseaux tels que Visa ou Mastercard qui traitent [1 700 tps](https://web.archive.org/web/20221120063743/https://towardsdatascience.com/the-blockchain-scalability-problem-the-race-for-visa-like-transaction-speed-5cce48f9d44) ?
 
 La réponse est simple. Elle ne les concurrence pas.
 
@@ -825,11 +825,11 @@ Un exemple courant de portefeuille de garde est un compte sur une plateforme d'�
 
 Il existe également d'innombrables autres solutions de portefeuilles de garde disponibles pour les appareils mobiles qui vous donnent un accès facile à votre bitcoin. Ces portefeuilles sont généralement faciles à utiliser et offrent un moyen simple de gérer votre bitcoin, mais ils détiennent toujours les clés de votre bitcoin.
 
-**Portefeuilles Non-Custodiaux (a.k.a. auto-garde)**
+**Portefeuilles Non-Custodiaux (a.k.a. [auto-garde](https://planb.academy/resources/glossary/selfcustody))**
 
-Les portefeuilles non-custodiaux sont un type de portefeuille Bitcoin où vous êtes le seul gardien de vos fonds, ce qui signifie que vous avez un contrôle total sur vos clés privées. Les clés privées sont comme un mot de passe pour votre portefeuille et sont utilisées pour signer et autoriser les transactions. Sans elles, vous ne pouvez pas accéder ou transférer votre bitcoin.
+Les portefeuilles non-custodiaux sont un type de portefeuille Bitcoin où vous êtes le seul gardien de vos fonds, ce qui signifie que vous avez un contrôle total sur vos [clés privées](https://planb.academy/resources/glossary/private-key). Les clés privées sont comme un mot de passe pour votre portefeuille et sont utilisées pour signer et autoriser les transactions. Sans elles, vous ne pouvez pas accéder ou transférer votre bitcoin.
 
-Les portefeuilles non-custodiaux offrent un niveau de sécurité et de confidentialité supérieur aux portefeuilles de garde puisque vous êtes le seul responsable de la sécurité de vos fonds. Des exemples de portefeuilles non-custodiaux incluent des portefeuilles matériels comme [Coldcard](https://store.coinkite.com/store/coldcard) et [Trezor](https://trezor.io/), qui sont des dispositifs physiques qui stockent vos clés privées hors ligne et fournissent une couche supplémentaire de sécurité. D'autres portefeuilles non-custodiaux populaires sont des portefeuilles logiciels comme [Sparrow](https://sparrowwallet.com/), [Electrum](https://electrum.org/#home), et [Blockstream Green](https://blockstream.com/green/), qui peuvent être téléchargés et installés sur votre ordinateur ou appareil mobile.
+Les portefeuilles non-custodiaux offrent un niveau de sécurité et de confidentialité supérieur aux portefeuilles de garde puisque vous êtes le seul responsable de la sécurité de vos fonds. Des exemples de portefeuilles non-custodiaux incluent des [portefeuilles matériels](https://planb.academy/resources/glossary/hardware-wallet) comme [Coldcard](https://store.coinkite.com/store/coldcard) et [Trezor](https://trezor.io/), qui sont des dispositifs physiques qui stockent vos clés privées hors ligne et fournissent une couche supplémentaire de sécurité. D'autres portefeuilles non-custodiaux populaires sont des portefeuilles logiciels comme [Sparrow](https://sparrowwallet.com/), [Electrum](https://electrum.org/#home), et [Blockstream Green](https://blockstream.com/green/), qui peuvent être téléchargés et installés sur votre ordinateur ou appareil mobile.
 
 *Bien que nous ne puissions recommander un portefeuille spécifique, nous vous conseillons vivement de prendre le contrôle de votre bitcoin par l'auto-garde ou la garde collaborative, ce qui implique de sélectionner un portefeuille qui répond à vos besoins et préférences. Il est essentiel de mener une recherche approfondie avant de décider d'un portefeuille pour s'assurer qu'il correspond à vos exigences de sécurité et d'utilisabilité.*
 
@@ -839,7 +839,7 @@ Bien que les portefeuilles de garde puissent sembler pratiques, ils comportent d
 
 Une fois que vous avez choisi un portefeuille, le plaisir et les jeux ne sont pas encore terminés. Il est maintenant temps de minimiser le risque de perte. Pour protéger vos bitcoins, envisagez ces étapes après avoir choisi votre portefeuille :
 
-1. Tout d'abord, sauvegardez votre portefeuille lors de la prise en auto-garde. Les portefeuilles matériels sont accompagnés d'une phrase de récupération (seed phrase), un ensemble de mots qui peut être utilisé pour récupérer vos clés privées en cas de perte ou de dommage de votre appareil. Créez une copie physique, comme une plaque en métal, de cette [seed phrase](https://coincodex.com/article/23147/best-metal-crypto-wallets-for-seed-phrase-storage/) et stockez-la dans un endroit sûr. Il est important de garder cette phrase de récuparation sécurisée. NE la partagez JAMAIS avec qui que ce soit.
+1. Tout d'abord, sauvegardez votre portefeuille lors de la prise en auto-garde. Les portefeuilles matériels sont accompagnés d'une [phrase de récupération](https://planb.academy/resources/glossary/recovery-phrase) (seed phrase), un ensemble de mots qui peut être utilisé pour récupérer vos clés privées en cas de perte ou de dommage de votre appareil. Créez une copie physique, comme une plaque en métal, de cette [seed phrase](https://coincodex.com/article/23147/best-metal-crypto-wallets-for-seed-phrase-storage/) et stockez-la dans un endroit sûr. Il est important de garder cette phrase de récuparation sécurisée. NE la partagez JAMAIS avec qui que ce soit.
 2. Lors de la sauvegarde d'une quantité substantielle de bitcoins qui dépasse le seuil que vous ne voudriez pas perdre, il est important d'explorer les options de planification successorale pour anticiper l'éventualité de votre décès. Cela garantit que votre famille et vos proches peuvent accéder et gérer vos bitcoins efficacement.
 3. Soyez vigilant contre les tentatives de phishing et autres escroqueries. Les escrocs essaient souvent de vous tromper en leur donnant accès à vos bitcoins en se faisant passer pour une entreprise ou une personne de confiance. Aucune entreprise réputée ne vous demandera jamais vos clés privées, donc ne partagez jamais vos clés privées avec qui que ce soit, et vérifiez toujours l'authenticité de tout site Web ou individu avant d'envoyer des bitcoins.
 
@@ -1106,14 +1106,14 @@ Vous vous demandez probablement : quel est le problème ici ?
 
 Envoyer de l'argent à l'étranger via un service de transfert d'argent tel que Western Union n'est pas gratuit. Cela coûte de l'argent, et pas qu'un peu, une somme significative.
 
-Envoyer 100 $ US à Tonga entraîne un coût de [12,61 $](https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) plus une perte supplémentaire de 8,60 $ due au taux de change défavorable. Cela signifie que plus de 21% du montant total envoyé va à Western Union, une multinationale. En conséquence, une somme considérable qui aurait pu être entre les mains de familles tongiennes méritantes finit dans les poches du prestataire de services de transfert d'argent.
+Envoyer 100 $ US à Tonga entraîne un coût de [12,61 $](https://web.archive.org/web/20230322172617/https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) plus une perte supplémentaire de 8,60 $ due au taux de change défavorable. Cela signifie que plus de 21% du montant total envoyé va à Western Union, une multinationale. En conséquence, une somme considérable qui aurait pu être entre les mains de familles tongiennes méritantes finit dans les poches du prestataire de services de transfert d'argent.
 Pouvez-vous imaginer les avantages d'avoir un extra de 21% ajouté à votre revenu ?
 
 De plus, considérant que le PIB de Tonga était de [469](https://tradingeconomics.com/tonga/gdp) millions de dollars en 2021, et que 45,5% de celui-ci provient des envois de fonds, les frais exorbitants facturés pour envoyer de l'argent à la maison signifient que Tonga manque un supplément de 45,2 millions de dollars. Ce montant se traduirait par une augmentation de 9,6% du PIB s'il n'y avait pas ces frais.
 
 Et si vous pensiez que Tonga était seul dans cette situation, détrompez-vous.
 
-Voici un échantillon de combien Western Union [facture](https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) pour envoyer 100 dollars US vers quelques autres nations importantes :
+Voici un échantillon de combien Western Union [facture](https://web.archive.org/web/20230322172617/https://www.westernunion.com/content/dam/wu/EU/EN/feeTableRetailEN-ES.PDF) pour envoyer 100 dollars US vers quelques autres nations importantes :
 
 - **Chine :** frais de 21,21 $ + perte de taux de change de 2,60 $ (perte de 23,81%)
 - **Canada, USA, Mexique :** frais de 16,86 $ + perte de taux de change de 1,20 $ (perte de 18,06%)
@@ -1338,9 +1338,9 @@ Mais Bitcoin concurrence également avec les méthodes de transaction de couche 
 
 Malgré les nombreuses études réfutant les fausses affirmations, Bitcoin est encore souvent critiqué comme étant principalement utilisé pour des activités illicites. Encore une fois, cela ne pourrait pas être plus éloigné de la vérité.
 
-Une [étude](https://cryptoforinnovation.org/resources/Analysis_of_Bitcoin_in_Illicit_Finance.pdf) menée par l'ancien directeur adjoint de la CIA a trouvé que "les généralisations larges sur l'utilisation de Bitcoin dans le financement illicite sont considérablement exagérées". En fait, depuis 2016, moins de 1% du volume total des transactions de Bitcoin a été utilisé pour des activités illicites. En comparaison, "certains estiment l'économie souterraine à 11% à 12% du [produit intérieur brut](https://www.investopedia.com/articles/markets/032916/how-big-underground-economy-america.asp) des États-Unis", dont la majorité est facilitée en utilisant le dollar américain.
+Une [étude](https://web.archive.org/web/20210413122400/https://cryptoforinnovation.org/resources/Analysis_of_Bitcoin_in_Illicit_Finance.pdf) menée par l'ancien directeur adjoint de la CIA a trouvé que "les généralisations larges sur l'utilisation de Bitcoin dans le financement illicite sont considérablement exagérées". En fait, depuis 2016, moins de 1% du volume total des transactions de Bitcoin a été utilisé pour des activités illicites. En comparaison, "certains estiment l'économie souterraine à 11% à 12% du [produit intérieur brut](https://www.investopedia.com/articles/markets/032916/how-big-underground-economy-america.asp) des États-Unis", dont la majorité est facilitée en utilisant le dollar américain.
 
-Et selon un rapport de Chainalysis en 2020, les activités illicites ne représentent qu'environ [0.34%](https://www.europol.europa.eu/cms/sites/default/files/documents/Europol Spotlight - Cryptocurrencies - Tracing the evolution of criminal finances.pdf) de toutes les transactions Bitcoin.
+Et selon un rapport de Chainalysis en 2020, les activités illicites ne représentent qu'environ [0.34%](https://www.europol.europa.eu/cms/sites/default/files/documents/Europol%20Spotlight%20-%20Cryptocurrencies%20-%20Tracing%20the%20evolution%20of%20criminal%20finances.pdf Spotlight - Cryptocurrencies - Tracing the evolution of criminal finances.pdf) de toutes les transactions Bitcoin.
 
 Cependant, même avec ces preuves, des déclarations trompeuses continuent d'être faites par ceux au pouvoir, comme la secrétaire au Trésor des États-Unis, Janet Yellen [affirmant](https://home.treasury.gov/news/press-releases/jy0023), "Les cryptomonnaies ont été utilisées pour blanchir les profits des trafiquants de drogue en ligne ; elles ont été un outil pour financer le terrorisme".
 
@@ -1535,7 +1535,7 @@ En fin de compte, l'avenir de la finance décentralisée repose sur ceux qui son
 
 <chapterId>0b6f7ce6-69be-5735-b34c-b1822ff23356</chapterId>
 
-Dans le monde globalisé d'aujourd'hui, l'accès aux services financiers est un composant critique de la participation économique et de l'indépendance. Malgré cela, bien trop d'individus sont encore exclus du système bancaire traditionnel, les femmes portant souvent le poids de cette exclusion. Il est choquant de constater qu'[un quart](https://www.worldbank.org/en/publication/globalfindex) de la population mondiale reste non bancarisée, dans des pays comme l'Arabie Saoudite, [36,5%](https://content.11fs.com/article/financial-exclusion-and-the-gender-gap-in-the-middle-east#:~:text=In%20the%20last%20few%20years,63.5%25%20%2D%20a%20huge%20shift.) des femmes n'ont pas accès aux services bancaires de base, les empêchant de participer pleinement à l'économie et à la société de leur pays.
+Dans le monde globalisé d'aujourd'hui, l'accès aux services financiers est un composant critique de la participation économique et de l'indépendance. Malgré cela, bien trop d'individus sont encore exclus du système bancaire traditionnel, les femmes portant souvent le poids de cette exclusion. Il est choquant de constater qu'[un quart](https://www.worldbank.org/en/publication/globalfindex) de la population mondiale reste non bancarisée, dans des pays comme l'Arabie Saoudite, [36,5%](https://www.11fs.com/article/financial-exclusion-and-the-gender-gap-in-the-middle-east#:~:text=In%20the%20last%20few%20years,63.5%25%20%2D%20a%20huge%20shift.) des femmes n'ont pas accès aux services bancaires de base, les empêchant de participer pleinement à l'économie et à la société de leur pays.
 
 Voici juste quelques exemples des conditions que les femmes dans le monde endurent encore aujourd'hui :
 

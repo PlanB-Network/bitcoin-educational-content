@@ -48,7 +48,7 @@ Tento výrazný růst samozřejmě úzce souvisí s:
 
 
 
-- [rostoucí zájem lidí na celém světě o používání Bitcoin](https://profedustream.substack.com/p/21-raisons-dutiliser-Bitcoin), aby se osvobodili od bankovního systému a/nebo používali méně volatilní nebo méně znehodnocenou měnu, jako je tomu v případě obyvatel Libanonu, Sýrie, Egypta, Argentiny a dalších zemí;
+- [rostoucí zájem lidí na celém světě o používání Bitcoin](https://profedustream.substack.com/p/21-raisons-dutiliser-bitcoin), aby se osvobodili od bankovního systému a/nebo používali méně volatilní nebo méně znehodnocenou měnu, jako je tomu v případě obyvatel Libanonu, Sýrie, Egypta, Argentiny a dalších zemí;
 - jejího zhodnocování v čase, čímž se etabluje jako uchovatel hodnoty a dlouhodobá investice, k čemuž přispívá její pevná měnová politika;
 - postupný růst spekulativního trhu s kryptoměnami, zejména v letech 2017-2018 a 2020-2021;
 - Rostoucí přítomnost Bitcoin v hlavních médiích.
@@ -193,7 +193,7 @@ Společenství Bitcoin často sledují širší cíle, zejména v oblasti vzděl
 4. Vyvracení zavádějících nebo nepodložených tvrzení některých veřejných činitelů a médií;
 
 
-5. Základní rozdíly mezi Bitcoin a ostatními kryptoměnami;
+5. Základní rozdíly mezi Bitcoin a ostatními [kryptoměnami](https://planb.academy/resources/glossary/cryptocurrency);
 
 
 Budováním prvních "citadel" zítřka slouží **komunity Bitcoin po celém světě jako hráz proti dezinformacím a cenzuře a zároveň poskytují živnou půdu pro učení se základům Bitcoin**. Nabízejí nováčkům, dokonce i skeptikům, zdroje a kontakty potřebné k prozkoumání skutečného potenciálu Bitcoin.
@@ -302,7 +302,7 @@ Bitcoin je decentralizovaný, takže si s ním přirozeně každý může dělat
 V tomto smyslu může pomoci jednoduché "pravidlo": pokud v okruhu 30-45 minut od vašeho bydliště není žádná aktivní komunita Bitcoin, možná by stálo za to založit novou. Přesto si vždy můžete dělat, co chcete.
 
 
-A samozřejmě, pokud se starší komunita "vyvinula" směrem, který již není v souladu s vašimi hodnotami, a vy nemáte čas nebo motivaci ji "oranžově obohatit", pak je vždy možné vytvořit si vlastní Fork.
+A samozřejmě, pokud se starší komunita "vyvinula" směrem, který již není v souladu s vašimi hodnotami, a vy nemáte čas nebo motivaci ji "oranžově obohatit", pak je vždy možné vytvořit si vlastní [Fork](https://planb.academy/resources/glossary/fork).
 
 
 
@@ -701,7 +701,7 @@ Pokud chcete navrhnout futuristické logo pro setkání "Bitcoin London", může
 
 
 
-- [ ] *Prompt: Vytvořte logo Bitcoin s Londýnským mostem a Big Benem v pozadí. Futuristické* - [Odkaz](https://copilot.microsoft.com/images/create/un-logo-Bitcoin-futuriste-avec-en-arric3a8re-plan-le-/1-6612ba1758df4384bc33c4bca00ab45b?FORM=SYDBIC)
+- [ ] *Prompt: Vytvořte logo Bitcoin s Londýnským mostem a Big Benem v pozadí. Futuristické*
 
 
 
@@ -714,7 +714,7 @@ Pokud první čtyři výsledky nejsou dostatečně realistické, upřesněte sv�
 
 
 
-- [ ] *Prompt: Udělejte čtvrtý mnohem realističtější* - [Odkaz](https://copilot.microsoft.com/images/create/un-logo-Bitcoin-futuriste-avec-en-arric3a8re-plan-le-/1-6612ba64b72d4cea9830ab7eb844f785?FORM=SYDBIC)
+- [ ] *Prompt: Udělejte čtvrtý mnohem realističtější*
 
 
 
@@ -732,7 +732,7 @@ Pro čistší vzhled, například pro nálepku:
 
 
 
-- [ ] *Prompt: Vytvořte logo "London Bitcoin Meetup" v britském a čistém stylu* - [Odkaz](https://copilot.microsoft.com/images/create/logo-for-27londres-Bitcoin-meetup27-with-a-british-a/1-6612bb9451924859a6c34b350b3a6ebc?FORM=SYDBIC)
+- [ ] *Prompt: Vytvořte logo "London Bitcoin Meetup" v britském a čistém stylu*
 
 
 
@@ -1391,8 +1391,8 @@ Patří mezi ně:
 
 
 
-- [Btcmap.org](https://btcmap.org/)**, webové stránky se dvěma denně aktualizovanými mapami: **[světová mapa podniků přijímajících Bitcoin](https://btcmap.org/map)** a **[mapa světových komunit](https://btcmap.org/communities/map)**. Mnoho uživatelů bitcoinů tyto mapy pravidelně kontroluje, ať už cestují nebo se věnují každodennímu životu, aby se seznámili s novými lidmi nebo našli místa, kde mohou utratit své Sats. Btcmap je celosvětovou referencí a uvedení vaší komunity na ní je pro její zviditelnění nezbytné**
-- [BitcoinerEvents](https://www.bitcoinerevents.com/), webové stránky vytvořené bitcoinery pro bitcoinery. ** Umožňuje zveřejňovat nadcházející události vaší komunity**. Ve Francii však stále není příliš rozšířená.
+- [Btcmap.org](https://btcmap.org/)**, webové stránky se dvěma denně aktualizovanými mapami: **[světová mapa podniků přijímajících Bitcoin](https://btcmap.org/map)** a **[mapa světových komunit](https://btcmap.org/communities/map)**. Mnoho uživatelů bitcoinů tyto mapy pravidelně kontroluje, ať už cestují nebo se věnují každodennímu životu, aby se seznámili s novými lidmi nebo našli místa, kde mohou utratit své [Sats](https://planb.academy/resources/glossary/satoshi-sat). Btcmap je celosvětovou referencí a uvedení vaší komunity na ní je pro její zviditelnění nezbytné**
+- BitcoinerEvents, webové stránky vytvořené bitcoinery pro bitcoinery. ** Umožňuje zveřejňovat nadcházející události vaší komunity**. Ve Francii však stále není příliš rozšířená. **Poznámka (říjen 2026):** tento web je mimo provoz. [BitcoinOnly Events](https://bitcoinonly.events/) je obdobný kalendář, který stále funguje.
 - v závislosti na vaší zemi mohou existovat další místní iniciativy. Například ve Francii existuje stránka [Bitcoin.fr](https://Bitcoin.fr/events/categories/evenements/), která každý měsíc **seznamuje desítky akcí Bitcoin**. Pokud jste je tedy ještě nesledovali na Twitteru nebo je nekontaktovali a nesdíleli s nimi informace o vaší komunitě a akcích, je nejvyšší čas! **Abyste pomohli udržovat francouzský kalendář akcí aktuální, bylo by skvělé, kdyby si všechny francouzské komunity Bitcoin zvykly:**
     - zmínka @bitcoinpointfr na Twitteru pro každou novou událost komunity
     - připínání nových oznámení o událostech ve skupině Telegram.
@@ -1412,7 +1412,7 @@ Podobně **[Orangepillapp](https://www.orangepillapp.com/)** je placená mobiln�
 
 Poslední dvě jmenované platformy sice mohou pomoci zvýšit viditelnost, ale při zakládání komunity se nedoporučují, a to jednoduše proto, že nejsou zdarma.
 
-**Začínáme s výpisem na [btcmap.org](https://btcmap.org/), [BitcoinerEvents](https://www.bitcoinerevents.com/) a pro francouzské komunity na [Bitcoin.fr](https://Bitcoin.fr) je více než dostačující**.
+**Začínáme s výpisem na [btcmap.org](https://btcmap.org/), [BitcoinOnly Events](https://bitcoinonly.events/) a pro francouzské komunity na [Bitcoin.fr](https://Bitcoin.fr) je více než dostačující**.
 
 
 Gratulujeme! Vaše **komunita je vytvořena**, vaše **vizuály jsou připraveny**, vaše **cíle jsou stanoveny**, vaše **komunikační kanály jsou zavedeny**, vaše **sociální sítě jsou spuštěny** a vaše **strategie zviditelnění je rozhodnuta**.
@@ -1500,7 +1500,7 @@ Pokud se chcete připravit na klidnější chvíle, můžete si naplánovat něk
 - přináší **Nerdminer**, Bitaxe, FPGA nebo dokonce ASIC;
 - má leták **Bitcoin**;
 - vymýšlení vizuálu nebo loga Bitcoin pro vaši komunitu;
-- hraní **[karetní hry Bitcoin](https://www.Maximalist.ovh/accueil/20-game-le-Coin-de-table.html)**;
+- hraní **[karetní hry Bitcoin](https://bitcoinbazar.fr/products/jeu-de-societe-le-coin-de-table)**;
 - zobrazuje **[btcmap.org](https://btcmap.org/)** mapu komunit a obchodníků;
 - odesílání nebo přijímání Bitcoin pomocí **Lightning**.
 
@@ -1820,7 +1820,7 @@ Kromě velké vzdělávací hodnoty umožňuje tento přístup sdílet mezi skup
 Níže je uveden postup setkání ve Francii v letech 2023-2024. Ke každému tématu je k dispozici prezentace s otevřeným zdrojovým kódem a video, které vám mohou poskytnout nápady na témata, jimiž byste se mohli zabývat na svých vlastních akcích.
 
 
-Další upravitelné materiály naleznete také v [Bitcoin Teaching Toolbox](https://planb.academy/fr/resources/bet)!
+Další zdroje jsou také k dispozici v sekci ["Educator Content"](https://planb.academy/educator-content) na Plan ₿ Academy, což je společný prostor, kde vzdělávatelé Bitcoinu z celého světa sdílejí a poskytují své vzdělávací materiály (prezentace, letáky, průvodce, plakáty...) ve formátech připravených k použití nebo upravitelných. Cíl: sdružit úsilí, aby se nemuselo začínat od nuly pokaždé!
 
 
 
@@ -1871,7 +1871,7 @@ V závislosti na vašich možnostech a míře zapojení ve vaší komunitě mů�
 
 - Večer v restauraci na **Den pizzy** 22. května
 - Večer nebo víkend na oslavu dalšího **Halving**
-- Rodinný **herní večer** o Bitcoin a jeho fungování s využitím her jako [Le Coin de Table](https://www.Maximalist.ovh/) nebo [SHAmory](https://shamory.com/)
+- Rodinný **herní večer** o Bitcoin a jeho fungování s využitím her jako [Le Coin de Table](https://bitcoinbazar.fr/products/jeu-de-societe-le-coin-de-table) nebo [SHAmory](https://shamory.com/)
 - Workshop **Mining** představující různé typy hardwaru (CPU, GPU, FPGA, ASIC, Nerdminer, Bitaxe)
 - **odpoledne nebo večer pro začátečníky** s tematickými workshopy
 - **společné setkání se sousedními komunitami**
@@ -1936,7 +1936,7 @@ Na soukromých místech, jako jsou koncerty, bary nebo stadiony, si před přid�
 Dalším projektem, který můžete snadno vytvořit, je **vytvoření knihovny na setkáních**.
 
 
-Můžete vyzvat účastníky, kteří se chtějí podělit o svou četbu, aby přinesli knihu související s Bitcoin. Pokud by si ji chtěl půjčit někdo jiný z účastníků setkání, bylo by možné s majitelem v Exchange domluvit výpůjčku za zálohu, například 21 000 satošů prostřednictvím Blesku.
+Můžete vyzvat účastníky, kteří se chtějí podělit o svou četbu, aby přinesli knihu související s Bitcoin. Pokud by si ji chtěl půjčit někdo jiný z účastníků setkání, bylo by možné s majitelem v Exchange domluvit výpůjčku za zálohu, například 21 000 satošů prostřednictvím [Blesku](https://planb.academy/resources/glossary/lightning-network).
 
 
 Pro majitele je tato záloha pomocníkem při krytí případné ztráty nebo krádeže. Pro vypůjčitele je to pobídka, aby se vrátil na budoucí setkání a vyzvedl si zálohu.
@@ -2006,7 +2006,7 @@ Můžete také navrhnout leták specifický pro vaši komunitu nebo setkání, k
 Několik letáků je již **k dispozici jako otevřený zdrojový kód v [Bitcoin Teaching Toolbox](https://planb.academy/fr/resources/bet)** na webu planB.network a časem budou přidány další.
 
 
-Jedním z příkladů je [kompletní leták](https://profedustream.substack.com/p/21-raisons-dutiliser-Bitcoin) s 21 důvody, proč používat Bitcoin. Jeho návrh je také [k dispozici v otevřeném zdrojovém kódu](https://www.canva.com/design/DAFtAR1NauQ/ZDwl2CchIJ9Gpb36N6-7iw/edit?utm_content=DAFtAR1NauQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton), který můžete upravit, přizpůsobit a sdílet. Jen nezapomeňte uvést své zdroje.
+Jedním z příkladů je [kompletní leták](https://profedustream.substack.com/p/21-raisons-dutiliser-bitcoin) s 21 důvody, proč používat Bitcoin. Jeho návrh je také [k dispozici v otevřeném zdrojovém kódu](https://www.canva.com/design/DAFtAR1NauQ/ZDwl2CchIJ9Gpb36N6-7iw/edit?utm_content=DAFtAR1NauQ&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton), který můžete upravit, přizpůsobit a sdílet. Jen nezapomeňte uvést své zdroje.
 
 
 
@@ -2050,7 +2050,7 @@ Opuštění bílé knihy Bitcoin je sice symbolické, ale pro nováčky je čast
 - bílá kniha Bitcoin přeložená do francouzštiny.
 
 
-Zde je [brožura, kterou sdílejí francouzští bitcoináři](https://profedustream.substack.com/p/Bitcoin-la-naissance-dune-nouvelle), která byla umístěna v desítkách knihobudek po celé zemi. Její design je také [k dispozici jako open-source](https://www.canva.com/design/DAFs18FSoVM/Sy0QsfUkycTgXveeGgutBg/edit?utm_content=DAFs18FSoVM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton).
+Zde je [brožura, kterou sdílejí francouzští bitcoináři](https://profedustream.substack.com/p/bitcoin-la-naissance-dune-nouvelle), která byla umístěna v desítkách knihobudek po celé zemi. Její design je také [k dispozici jako open-source](https://www.canva.com/design/DAFs18FSoVM/Sy0QsfUkycTgXveeGgutBg/edit?utm_content=DAFs18FSoVM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton).
 
 
 
@@ -2599,7 +2599,7 @@ S tímto nárůstem návštěvnosti:
     - pokud zjistíte, že počet účastníků je ohromující, můžete pro příští setkání buď **vyžadovat registraci účastníků** (prostřednictvím aplikace Meetup nebo jednoduchého formuláře), nebo **pořádat každý měsíc více setkání** (například setkání pro začátečníky, středně pokročilé a pokročilé).
     - Zároveň očekávejte, že do ekosystému vstoupí mnoho nových uživatelů, jejichž hlavním cílem je vydělat peníze. Chcete-li **udržet konverzaci zaměřenou na Bitcoin** na těchto rychle se rozvíjejících setkáních, je dobré:
 
-a) Zařaďte během těchto akcí prezentaci** na téma **Bitcoin, protože to přirozeně nasměruje většinu konverzace k tomuto tématu (a odvede pozornost od nejnovějšího údajně "revolučního" projektu shitcoin);
+a) Zařaďte během těchto akcí prezentaci** na téma **Bitcoin, protože to přirozeně nasměruje většinu konverzace k tomuto tématu (a odvede pozornost od nejnovějšího údajně "revolučního" projektu [shitcoin](https://planb.academy/resources/glossary/shitcoin));
 
 b) **Vyhněte se setkávání pouze s ostatními bitcoinery**. Místo toho se snažte **přiblížit k nováčkům**, i kdyby to mělo znamenat, že se budete zdržovat v zadní části místnosti, abyste je pozdravili. Odtud si můžete promluvit o tom, proč přišli, co hledají, o cílech (nebo dokonce základních principech) vaší komunity atd.
 
@@ -2619,7 +2619,7 @@ Naštěstí jsou tyto situace vzácné a často spíše absurdní než hrozivé,
 Pro klid duše: pokud vy osobně neporušujete zákon nebo přímo neumožňujete nelegální transakce, nejste právně odpovědní za jednání ostatních na vaší akci (alespoň podle francouzského práva).
 
 
-V ideálním světě byste měli **prostor dostatečně velký na to, abyste mohli hostit několik desítek lidí**, jak se vaše komunita rozrůstá, a také byste budovali **silné vztahy mezi bitcoinery** a budoucími bitcoinery během medvědího trhu, takže až přijde býčí období, budete mít co nejvíce lidí připravených k oranžové pilulce pro ostatní.
+V ideálním světě byste měli **prostor dostatečně velký na to, abyste mohli hostit několik desítek lidí**, jak se vaše komunita rozrůstá, a také byste budovali **silné vztahy mezi bitcoinery** a budoucími bitcoinery během [medvědího trhu](https://planb.academy/resources/glossary/bear-market), takže až přijde [býčí období](https://planb.academy/resources/glossary/bull-market), budete mít co nejvíce lidí připravených k oranžové pilulce pro ostatní.
 
 
 

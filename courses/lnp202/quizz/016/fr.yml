@@ -6,4 +6,4 @@ wrong_answers:
   - Nombre de blocs
 explanation: |
   Les liquidités entrantes représentent les sats que le nœud peut recevoir via Lightning.
-reviewed: false
+reviewed: true 

@@ -143,7 +143,7 @@ _คุณอาจต้องการทำขั้นตอนเพิ่�
 
 
 
-หากขั้นตอนง่ายๆ เหล่านั้นดูเหมือนจะเป็นขั้นตอนที่เกินไป คุณอาจพิจารณาซื้อ Pixel ที่มีซอฟต์แวร์ GrapheneOS [ติดตั้งล่วงหน้า](https://ronindojo.io/en/roninmobile) เพียงแค่ระวังว่าคุณกำลังใส่ความไว้วางใจเล็กน้อยในผู้ให้บริการ
+หากขั้นตอนง่ายๆ เหล่านั้นดูเหมือนจะเป็นขั้นตอนที่เกินไป คุณอาจพิจารณาซื้อ Pixel ที่มีซอฟต์แวร์ GrapheneOS ติดตั้งล่วงหน้า (มีบริษัทที่ขายพวกเขา) เพียงแค่ระวังว่าคุณกำลังใส่ความไว้วางใจเล็กน้อยในผู้ให้บริการ
 
 
 ### แอปที่ติดตั้งล่วงหน้า
@@ -162,7 +162,7 @@ _คุณอาจต้องการทำขั้นตอนเพิ่�
 
 
 
-- แอป [Auditor](https://play.google.com/store/apps/details?id=app.attestation.auditor) ใช้คุณสมบัติด้านความปลอดภัยที่ใช้ฮาร์ดแวร์ในการตรวจสอบยืนยันตัวตนของอุปกรณ์พร้อมกับความถูกต้องและความสมบูรณ์ของระบบปฏิบัติการ มันจะตรวจสอบว่าอุปกรณ์กำลังใช้งานระบบปฏิบัติการดั้งเดิมพร้อมกับบูตโหลดเดอร์ที่ถูกล็อกและไม่มีการดัดแปลงระบบปฏิบัติการเกิดขึ้น
+- แอป [Auditor](https://play.google.com/store/apps/details?id=app.attestation.auditor.play) ใช้คุณสมบัติด้านความปลอดภัยที่ใช้ฮาร์ดแวร์ในการตรวจสอบยืนยันตัวตนของอุปกรณ์พร้อมกับความถูกต้องและความสมบูรณ์ของระบบปฏิบัติการ มันจะตรวจสอบว่าอุปกรณ์กำลังใช้งานระบบปฏิบัติการดั้งเดิมพร้อมกับบูตโหลดเดอร์ที่ถูกล็อกและไม่มีการดัดแปลงระบบปฏิบัติการเกิดขึ้น
 - [Vanadium](https://github.com/GrapheneOS/Vanadium) เป็นเว็บเบราว์เซอร์ Chromium ที่ถูกปรับปรุงให้มีความเป็นส่วนตัวและความปลอดภัยสูงขึ้น
 
 
@@ -333,10 +333,10 @@ https://planb.academy/tutorials/computer-security/communication/mullvad-968ec5f5
 
 
 
-- [Signal](https://signal.org/) เป็นหนึ่งในแอปส่งข้อความที่เข้ารหัสแบบ end-to-end (E2EE) ที่ได้รับความนิยมมากที่สุด มีประวัติการใช้งานที่แข็งแกร่งและมีฟีเจอร์ที่หลากหลาย Signal ต้องการหมายเลขโทรศัพท์สำหรับการสมัครใช้งาน ดังนั้นหากคุณวางแผนที่จะสนทนากับคนที่คุณไม่ต้องการให้รู้หมายเลขโทรศัพท์ของคุณ อาจพิจารณาทางเลือกอื่น Signal ต้องดาวน์โหลดผ่านทาง Aurora Store.
+- [Signal](https://signal.org/) เป็นหนึ่งในแอปส่งข้อความที่เข้ารหัสแบบ end-to-end (E2EE) ที่ได้รับความนิยมมากที่สุด มีประวัติการใช้งานที่แข็งแกร่งและมีฟีเจอร์ที่หลากหลาย Signal ต้องการหมายเลขโทรศัพท์สำหรับการสมัครใช้งาน ดังนั้นหากคุณวางแผนที่จะสนทนากับคนที่คุณไม่ต้องการให้รู้หมายเลขโทรศัพท์ของคุณ อาจพิจารณาทางเลือกอื่น **_[หรือซ่อนหมายเลขของคุณในการตั้งค่าโปรไฟล์](https://support.signal.org/hc/en-us/articles/6712070553754-Phone-Number-Privacy-and-Usernames)_** Signal ต้องดาวน์โหลดผ่านทาง Aurora Store.
 - [Simplex](https://f-droid.org/en/packages/chat.simplex.app/) เป็นแอปส่งข้อความ E2EE ที่ค่อนข้างใหม่ ไม่มีรหัสผู้ใช้ ไม่ต้องใช้หมายเลขโทรศัพท์หรือข้อมูลส่วนตัว ผู้คนสามารถค้นหาคุณได้โดยการสแกน QR โค้ดส่วนตัวของคุณหรือโดยการเยี่ยมชมลิงก์เฉพาะของคุณ Simplex ยังอนุญาตให้ผู้ใช้ขั้นสูงสามารถรันเซิร์ฟเวอร์ของตนเองเพื่อลดการพึ่งพาหน่วยงานกลาง Simplex ไม่มีไคลเอนต์เดสก์ท็อป ดังนั้นอาจไม่เหมาะหากการใช้งานหลายอุปกรณ์เป็นสิ่งสำคัญในรายการของคุณ Simplex สำหรับ Android สามารถใช้งานได้ผ่าน F-Droid.
 - [Threema](https://threema.ch/en/faq/libre_installation) มอบประสบการณ์ที่คล้ายคลึงกับ Simplex แต่มีมานานกว่าและด้วยเหตุนี้จึงรู้สึกว่ามีความสมบูรณ์มากกว่า Threema ไม่ได้ฟรี ใบอนุญาตตลอดชีพมีราคา $4.99 และสามารถซื้อได้พร้อมกับ Bitcoin Threema มีเว็บไคลเอนต์และแอปพลิเคชันเดสก์ท็อปเนทีฟ แอปพลิเคชัน Android สามารถใช้งานได้ผ่าน F-Droid
-- [Telegram FOSS](https://f-droid.org/en/packages/org.telegram.messenger/) เป็น FOSS fork ที่ไม่เป็นทางการของแอป Telegram อย่างเป็นทางการสำหรับ Android Telegram มีการเข้ารหัสแบบ E2EE 'secret chats' แต่ตัวเลือกเริ่มต้นไม่ใช่แบบส่วนตัว Telegram FOSS สามารถดาวน์โหลดได้จาก F-Droid.
+- [Mercurygram](https://f-droid.org/en/packages/it.belloworld.mercurygram/) เป็น FOSS fork ที่ไม่เป็นทางการของแอป Telegram อย่างเป็นทางการสำหรับ Android Telegram มีการเข้ารหัสแบบ E2EE 'secret chats' แต่ตัวเลือกเริ่มต้นไม่ใช่แบบส่วนตัว Mercurygram สามารถดาวน์โหลดได้จาก F-Droid.
 
 
 ![image](assets/fr/9.webp)
@@ -359,14 +359,13 @@ https://planb.academy/tutorials/computer-security/communication/threema-24382d25
 
 
 - [Spotube](https://f-droid.org/packages/oss.krtirtho.spotube/) เป็นไคลเอนต์ Spotify ข้ามแพลตฟอร์มที่ไม่ต้องการบัญชี Premium Spotube มีให้บริการผ่าน F-Droid
-- [ViMusic](https://f-droid.org/en/packages/it.vfsfitvnm.vimusic/) เป็นแอปพลิเคชันที่ยอดเยี่ยมสำหรับการสตรีมเพลงใด ๆ จาก YouTube music ได้ฟรี ViMusic มีให้บริการจาก F-Droid.
 - [Newpipe](https://f-droid.org/packages/org.schabi.newpipe/) มอบประสบการณ์ YouTube โดยไม่มีโฆษณาที่น่ารำคาญและการอนุญาตที่น่าสงสัย ด้วย NewPipe คุณสามารถสมัครรับข้อมูลช่อง ฟังในพื้นหลัง และแม้กระทั่งดาวน์โหลดเพื่อดูแบบออฟไลน์ NewPipe สามารถเข้าถึงได้ผ่าน F-Droid.
 - [AntennaPod](https://f-droid.org/packages/de.danoeh.antennapod/) เป็นเครื่องเล่นพอดแคสต์ที่ให้คุณสมัครและจัดการรายการโปรดทั้งหมดของคุณ AntennaPod มีให้บริการผ่านทาง F-Droid.
 
 
 ![image](assets/fr/11.webp)
 
-ซ้าย: Spotube, ขวา: ViMusic
+Spotube
 
 
 ### แผนที่
@@ -404,7 +403,7 @@ https://planb.academy/tutorials/computer-security/communication/threema-24382d25
 
 
 
-- [Syncthing](https://f-droid.org/packages/com.nutomic.syncthingandroid/) เป็นโปรแกรมซิงโครไนซ์ไฟล์ มันซิงโครไนซ์ไฟล์ระหว่างสองอุปกรณ์หรือมากกว่าในเวลาจริง ป้องกันอย่างปลอดภัยจากสายตาที่สอดรู้สอดเห็น ข้อมูลของคุณคือข้อมูลของคุณเพียงผู้เดียวและคุณสมควรที่จะเลือกว่าจะเก็บไว้ที่ไหน จะแชร์กับบุคคลที่สามหรือไม่ และจะส่งผ่านอินเทอร์เน็ตอย่างไร Syncthing มีให้ใช้งานผ่าน F-Droid
+- [Syncthing Fork](https://f-droid.org/en/packages/com.github.catfriend1.syncthingfork/) เป็น fork ของโปรแกรมซิงโครไนซ์ไฟล์ มันซิงโครไนซ์ไฟล์ระหว่างสองอุปกรณ์หรือมากกว่าในเวลาจริง ป้องกันอย่างปลอดภัยจากสายตาที่สอดรู้สอดเห็น ข้อมูลของคุณคือข้อมูลของคุณเพียงผู้เดียวและคุณสมควรที่จะเลือกว่าจะเก็บไว้ที่ไหน จะแชร์กับบุคคลที่สามหรือไม่ และจะส่งผ่านอินเทอร์เน็ตอย่างไร Syncthing Fork มีให้ใช้งานผ่าน F-Droid
 - [KDE Connect](https://f-droid.org/packages/org.kde.kdeconnect_tp/) เชื่อมต่ออุปกรณ์ทั้งหมดของคุณเพื่อให้สามารถสื่อสารกันได้ง่ายเมื่อเชื่อมต่อกับเครือข่ายภายในบ้านของคุณ ส่งไฟล์ รูปภาพ ข้อมูลคลิปบอร์ดได้อย่างง่ายดายระหว่างอุปกรณ์ทั้งหมดของคุณ (แม้กระทั่งบน iOS!) KDE Connect สามารถดาวน์โหลดได้จาก F-Droid.
 - [Notesnook](https://f-droid.org/en/packages/com.streetwriters.notesnook/) เป็นแอปพลิเคชันจดบันทึกแบบ E2EE สำหรับการซิงค์ความคิดและรายการสิ่งที่ต้องทำของคุณในทุกอุปกรณ์ แผนฟรีของพวกเขาควรครอบคลุมการใช้งานส่วนบุคคลส่วนใหญ่ Notesnook มีให้บริการบน F-Droid
 - [Standard Notes](https://f-droid.org/en/packages/com.standardnotes/) มีความคล้ายคลึงกับ Notesnook มาก แต่ต้องการแผนการชำระเงินเพื่อให้ตรงกับชุดคุณสมบัติ Standard Notes สามารถใช้งานได้ผ่าน F-Droid.
@@ -421,7 +420,7 @@ https://planb.academy/tutorials/computer-security/communication/threema-24382d25
 
 
 
-- [Geometric Weather](https://f-droid.org/en/packages/wangdaye.com.geometricweather/) เป็นแอปพยากรณ์อากาศแบบโอเพนซอร์สที่ออกแบบมาอย่างสวยงาม สามารถใช้งานได้ผ่าน F-Droid นอกจากนี้ยังรองรับวิดเจ็ตหลายขนาดเพื่อให้คุณสามารถดูสภาพอากาศในสถานที่ที่คุณเลือกได้โดยตรงจากหน้าจอหลักของคุณ
+- [Breezy Weather](https://f-droid.org/en/packages/org.breezyweather/) เป็นแอปพยากรณ์อากาศแบบโอเพนซอร์สที่มีฟีเจอร์มากมายพร้อมอินเทอร์เฟซ Material 3 Expressive; มีการแสดงข้อมูลที่คิดมาอย่างดี พยากรณ์อากาศ สภาพอากาศปัจจุบัน คุณภาพอากาศ เกสรดอกไม้ การเตือนภัยสภาพอากาศจากแหล่งข้อมูลมากกว่า 50 แหล่ง
 - [Translate You](https://f-droid.org/packages/com.bnyro.translate/) เป็นแอปแปลภาษาที่เปิดเผยซอร์สโค้ดและรักษาความเป็นส่วนตัว ซึ่งรองรับมากกว่า 200 ภาษา Translate You สามารถใช้งานได้ผ่าน F-Droid.
 - [Proton Calendar](https://proton.me/calendar/download) เป็น E2EE ที่ใช้งานง่ายและทำงานร่วมกับบัญชีอีเมล Proton ของคุณได้อย่างราบรื่น Proton Calendar สามารถดาวน์โหลดได้ในรูปแบบ APK หรือผ่านทางร้านค้า Aurora
 - [PassAndroid](https://f-droid.org/en/packages/org.ligi.passandroid/) เป็นแอปสำหรับแสดงและจัดเก็บบัตรผ่านขึ้นเครื่อง, คูปอง, ตั๋วภาพยนตร์ และบัตรสมาชิกต่างๆ เพียงดาวน์โหลดไฟล์ `pkpass` หรือ `espass` ที่เกี่ยวข้องและเปิดด้วยแอป PassAndroid สามารถใช้งานได้ผ่าน F-Droid.
@@ -429,18 +428,18 @@ https://planb.academy/tutorials/computer-security/communication/threema-24382d25
 
 ![image](assets/fr/19.webp)
 
-ซ้าย: Geometric Weather, ขวา: Proton Calendar
+ซ้าย: Breezy Weather, ขวา: Proton Calendar
 
 
 ### ความปลอดภัย/ความเป็นส่วนตัว
 
 
 
-- [Bitwarden](https://mobileapp.bitwarden.com/fdroid/) นำเสนอทางออกสำหรับการจัดการรหัสผ่านที่ฟรีและ E2EE ข้ามแพลตฟอร์มสำหรับอุปกรณ์ทั้งหมดของคุณ บริการที่ต้องชำระเงินของพวกเขาช่วยให้คุณสามารถรวมรหัส 2FA เข้ากับแอปได้ ฝั่งเซิร์ฟเวอร์ของ Bitwarden สามารถโฮสต์เองได้และแอป Android สามารถใช้งานได้ผ่าน F-Droid
+- [Bitwarden](https://mobileapp.bitwarden.com/fdroid/repo) นำเสนอทางออกสำหรับการจัดการรหัสผ่านที่ฟรีและ E2EE ข้ามแพลตฟอร์มสำหรับอุปกรณ์ทั้งหมดของคุณ บริการที่ต้องชำระเงินของพวกเขาช่วยให้คุณสามารถรวมรหัส 2FA เข้ากับแอปได้ ฝั่งเซิร์ฟเวอร์ของ Bitwarden สามารถโฮสต์เองได้และแอป Android สามารถใช้งานได้ผ่าน F-Droid
 - [Proton Pass](https://proton.me/pass/download) ให้บริการฟรีที่คล้ายกับ Bitwarden แต่ลูกค้า [Proton Unlimited](https://proton.me/pricing) สามารถเข้าถึงฟีเจอร์ขั้นสูงเพิ่มเติมได้ Proton Pass สามารถใช้งานได้ผ่าน APK หรือ Aurora.
 - [FreeOTP](https://f-droid.org/packages/org.fedorahosted.freeotp/) เป็นแอปพลิเคชันการยืนยันตัวตนสองปัจจัยสำหรับระบบที่ใช้โปรโตคอลรหัสผ่านครั้งเดียว สามารถเพิ่มโทเค็นได้อย่างง่ายดายโดยการสแกน QR โค้ด FreeOTP มีให้บริการผ่าน F-Droid.
 - [Aegis](https://f-droid.org/en/packages/com.beemdevelopment.aegis/) เป็นแอปฟรี ปลอดภัย และโอเพ่นซอร์สสำหรับ Android เพื่อจัดการโทเค็นการยืนยันแบบ 2 ขั้นตอนสำหรับบริการออนไลน์ของคุณ Aegis สามารถใช้งานได้ผ่านทาง F-Droid.
-- [Cryptomator](https://f-droid.org/en/packages/org.cryptomator.lite/) เป็นบริการที่ต้องชำระเงินและรองรับหลายแพลตฟอร์ม ซึ่งเข้ารหัสข้อมูลของคุณในเครื่องเพื่อให้คุณสามารถอัปโหลดไปยังบริการคลาวด์ที่คุณชื่นชอบได้อย่างปลอดภัย Cryptomator สามารถดาวน์โหลดได้ผ่านทาง F-Droid
+- [Cryptomator](https://f-droid.org/en/packages/org.cryptomator.lite/) เป็นบริการฟรีรองรับหลายแพลตฟอร์ม (_ต้องชำระเงินเฉพาะผ่าน Google Play บน Android เท่านั้น_) ซึ่งเข้ารหัสข้อมูลของคุณในเครื่องเพื่อให้คุณสามารถอัปโหลดไปยังบริการคลาวด์ที่คุณชื่นชอบได้อย่างปลอดภัย Cryptomator สามารถดาวน์โหลดได้ผ่านทาง F-Droid
 
 
 ![image](assets/fr/21.webp)
@@ -603,7 +602,6 @@ GrapheneOS เป็นโพรงกระต่ายที่ใคร ๆ �
 - [คู่มือการใช้งาน GrapheneOS อย่างเป็นทางการ](https://grapheneos.org/usage) - เว็บไซต์ทางการ
 - [GrapheneOS Forum](https://discuss.grapheneos.org/) - เว็บไซต์ทางการ
 - [GrapheneOS Settings Masterclass](https://www.youtube.com/watch?app=desktop&v=GLJyD9MJgIQ) - วิดีโอโดย 'The Privacy Wayfinder'
-- [GrapheneOS General Podcast](https://www.youtube.com/watch?app=desktop&v=UCPX0mFFRNA) - พอดแคสต์โดย 'Watchman Privacy'
 
 
 *บทแนะนำนี้เป็นการดัดแปลงเนื้อหาต้นฉบับที่เผยแพร่โดย [BitcoinQnA บน Bitcoiner.Guide ภายใต้ใบอนุญาต MIT](https://github.com/BitcoinQnA/Bitcoiner.Guide/blob/main/grapheneos.md) ซึ่งเครดิตทั้งหมดเป็นของผู้เขียนต้นฉบับ*

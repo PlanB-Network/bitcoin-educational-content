@@ -280,7 +280,6 @@ Gunakan penanda publik seperti :
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -528,13 +527,14 @@ Joinstr saat ini menghasilkan rata-rata **2 hingga 5 peserta**. Angka-angka ini 
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| Aspek | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **Peserta per pool** | 50-100 | 5-10 | Variabel (P2P) | **2-5** |
+| **Koordinator** | Tersentralisasi (ditutup 2024) | Tersentralisasi (aktif) | P2P maker/taker | **Tidak ada (Nostr)** |
+| **Ketahanan sensor** | Lemah | Sedang | Sangat tinggi | **Sangat tinggi** |
+| **Biaya koordinasi** | Persentase | Biaya masuk | Dibayar kepada pembuat | **Tidak ada** |
+| **Diskriminasi UTXO** | Ya (daftar hitam) | Tidak | Tidak | **Tidak** |
 
 💡 **Solusi CoinJoin aktif lainnya**:
 
@@ -630,7 +630,7 @@ Dengan latar belakang pengawasan keuangan yang terus meningkat, alat terdesentra
 
 
 
-- [Situs web resmi Joinstr](https://joinstr.xyz)
+- [Situs web resmi Joinstr](https://docs.joinstr.xyz/)
 - [Dokumentasi pengguna](https://docs.joinstr.xyz/users/using-joinstr)
 - [Dokumentasi teknis](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [Kode sumber GitLab](https://gitlab.com/invincible-privacy/joinstr)
@@ -662,6 +662,5 @@ Dengan latar belakang pengawasan keuangan yang terus meningkat, alat terdesentra
 
 
 
-- [Bookmark Faucet](https://signetfaucet.com) - Uji coba Bitcoin gratis
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - alternatif Faucet
 - [Mempool.space](https://mempool.space) - Block explorer dengan analisis privasi

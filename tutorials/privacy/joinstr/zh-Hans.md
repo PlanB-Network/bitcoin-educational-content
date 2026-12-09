@@ -293,7 +293,6 @@ openssl rand -base64 32
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ Joinstr 目前平均产生 2 到 5 个参与者**。这些数字低于传统的�
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| 方面 | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **每个池的参与者** | 50-100 | 5-10 | 可变 (P2P) | **2-5** |
+| **协调员** | 中央集中（2024年关闭） | 中央集中（活跃） | P2P maker/taker | **无 (Nostr)** |
+| **抗审查性** | 弱 | 中 | 很高 | **很高** |
+| **协调费用** | 百分比 | 入场费 | 支付给制造者 | **无** |
+| **UTXO歧视** | 是（黑名单） | 否 | 否 | **否** |
 
 💡 **其他活性 CoinJoin 溶液** ：
 
@@ -649,7 +649,7 @@ Joinstr 代表了真正去中心化的 Bitcoin 隐私解决方案。通过使用
 
 
 
-- [Joinstr官方网站](https://joinstr.xyz)
+- [Joinstr官方网站](https://docs.joinstr.xyz/)
 - [用户文档](https://docs.joinstr.xyz/users/using-joinstr)
 - [技术文件](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [GitLab源代码](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ Joinstr 代表了真正去中心化的 Bitcoin 隐私解决方案。通过使用
 
 
 
-- [Bookmark Faucet](https://signetfaucet.com) - 免费测试比特币
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - Faucet 替代品
 - [Mempool.space](https://mempool.space) - 含隐私分析的 Block explorer

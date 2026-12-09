@@ -293,7 +293,6 @@ Utilizzate un segnalibro pubblico come :
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ Joinstr genera attualmente pool di **2-5 partecipanti** in media. Queste cifre s
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| Aspetto | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **Partecipanti per pool** | 50-100 | 5-10 | Variabile (P2P) | **2-5** |
+| **Coordinatore** | Centralizzato (chiuso 2024) | Centralizzato (attivo) | P2P maker/taker | **Nessuno (Nostr)** |
+| **Resistenza alla censura** | Debole | Media | Molto alta | **Molto alta** |
+| **Commissioni di coordinamento** | Percentuale | Commissione di ingresso | Pagato ai creatori | **Nessuno** |
+| **Discriminazione UTXO** | Sì (liste nere) | No | No | **No** |
 
 💡 **Altre soluzioni attive CoinJoin** :
 
@@ -649,7 +649,7 @@ In un contesto di crescente controllo finanziario, gli strumenti decentralizzati
 
 
 
-- [Sito ufficiale di Joinstr](https://joinstr.xyz)
+- [Sito ufficiale di Joinstr](https://docs.joinstr.xyz/)
 - [Documentazione per l'utente](https://docs.joinstr.xyz/users/using-joinstr)
 - [Documentazione tecnica](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [Codice sorgente GitLab](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ In un contesto di crescente controllo finanziario, gli strumenti decentralizzati
 
 
 
-- [Bookmark Faucet](https://signetfaucet.com) - Bitcoin di prova gratuiti
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - Alternativa Faucet
 - [Mempool.space](https://mempool.space) - Block explorer con analisi della privacy

@@ -293,7 +293,6 @@ Koristite javnu oznaku kao :
 
 
 
-- [signetfaucet.com](https://signetfaucet.com)
 - [alt.signetfaucet.com](https://alt.signetfaucet.com)
 - [bookmark257.bublina.eu.org](https://signet257.bublina.eu.org)
 
@@ -542,13 +541,14 @@ Joinstr trenutno generiše grupe od **2 do 5 učesnika** u proseku. Ove brojke s
 
 
 
-| Aspect | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
+
+| Aspekt | Wasabi | Whirlpool/Ashigaru | JoinMarket | **Joinstr** |
 |--------|--------|--------------------|------------|-------------|
-| **Participants par pool** | 50-100 | 5-10 | Variable (P2P) | **2-5** |
-| **Coordinateur** | Centralisé (fermé 2024) | Centralisé (actif) | P2P maker/taker | **Aucun (Nostr)** |
-| **Résistance à la censure** | Faible | Moyenne | Très élevée | **Très élevée** |
-| **Frais de coordination** | Pourcentage | Frais d'entrée | Payés aux makers | **Aucun** |
-| **Discrimination UTXO** | Oui (blacklists) | Non | Non | **Non** |
+| **Učesnici po basu** | 50-100 | 5-10 | Promenljiv (P2P) | **2-5** |
+| **Koordinator** | Centralizovan (zatvoren 2024) | Centralizovan (aktivan) | P2P maker/taker | **Nije (Nostr)** |
+| **Otpornost na cenzuru** | Slaba | Srednja | Veoma visoka | **Veoma visoka** |
+| **Naknade za koordinaciju** | Procenat | Ulazna naknada | Plaćeno tvorcima | **Nije** |
+| **UTXO diskriminacija** | Da (crne liste) | Ne | Ne | **Ne** |
 
 💡 **Ostala aktivna CoinJoin rešenja** :
 
@@ -649,7 +649,7 @@ U pozadini sve većeg finansijskog nadzora, decentralizovani alati za zaštitu p
 
 
 
-- [Joinstr official website](https://joinstr.xyz)
+- [Joinstr official website](https://docs.joinstr.xyz/)
 - [Korisnička dokumentacija](https://docs.joinstr.xyz/users/using-joinstr)
 - [Tehnička dokumentacija](https://docs.joinstr.xyz/overview/how-does-it-work)
 - [GitLab izvorni kod](https://gitlab.com/invincible-privacy/joinstr)
@@ -681,6 +681,5 @@ U pozadini sve većeg finansijskog nadzora, decentralizovani alati za zaštitu p
 
 
 
-- [Bookmark Faucet](https://signetfaucet.com) - Besplatni testni Bitcoini
 - [Alt Signet Faucet](https://alt.signetfaucet.com) - Faucet alternativa
 - [Mempool.space](https://mempool.space) - Block explorer sa analizom privatnosti

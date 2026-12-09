@@ -522,15 +522,16 @@ Hệ thống dẫn đường riêng của Orion (⌘⇧N) cung cấp:
 
 
 
-| Critère | Orion | Safari | Chrome | Firefox | Brave |
+
+| Tiêu chí | Orion | Safari | Chrome | Firefox | Brave |
 |---------|-------|--------|---------|----------|--------|
-| **Télémétrie** | Aucune | Minimale | Extensive | Modérée | Minimale |
-| **Bloqueur natif** | 99,9% efficace | Basique | Absent | Partiel | Complet |
-| **Extensions** | Chrome + Firefox | Limitées | Chrome uniquement | Firefox uniquement | Chrome uniquement |
-| **Performance Mac** | Excellente | Excellente | Bonne | Moyenne | Bonne |
-| **Consommation RAM** | Très faible | Faible | Élevée | Moyenne | Moyenne |
-| **Open Source** | Partiel | Partiel (WebKit) | Partiel | Complet | Complet |
-| **Plateformes** | Mac/iOS | Mac/iOS | Toutes | Toutes | Toutes |
+| **Đo tầm xa** | Không có | Tối thiểu | Rộng rãi | Vừa phải | Tối thiểu |
+| **Trình chặn gốc** | 99,9% hiệu quả | Cơ bản | Không có | Một phần | Hoàn chỉnh |
+| **Tiện ích mở rộng** | Chrome + Firefox | Hạn chế | Chỉ Chrome | Chỉ Firefox | Chỉ Chrome |
+| **Hiệu suất Mac** | Xuất sắc | Xuất sắc | Tốt | Trung bình | Tốt |
+| **Tiêu thụ RAM** | Rất thấp | Thấp | Cao | Trung bình | Trung bình |
+| **Mã nguồn mở** | Một phần | Một phần (WebKit) | Một phần | Hoàn chỉnh | Hoàn chỉnh |
+| **Nền tảng** | Mac/iOS | Mac/iOS | Tất cả | Tất cả | Tất cả |
 
 **So với Safari**: Orion cung cấp khả năng bảo vệ vượt trội với trình chặn tiên tiến và hỗ trợ tiện ích mở rộng, đồng thời vẫn duy trì hiệu suất WebKit.
 
@@ -642,8 +643,8 @@ Hãy nhớ: bảo vệ quyền riêng tư của bạn không chỉ phụ thuộc
 
 
 - **Trang web chính thức**: [kagi.com/orion](https://kagi.com/orion/)
-- **Câu hỏi thường gặp đầy đủ**: [browser.kagi.com/faq](https://browser.kagi.com/faq)
-- **Diễn đàn cộng đồng**: [community.kagi.com](https://community.kagi.com)
+- **Câu hỏi thường gặp đầy đủ**: [browser.kagi.com/faq](https://help.kagi.com/orion/faq/faq.html)
+- **Diễn đàn cộng đồng**: [community.kagi.com](https://help.kagi.com/orion/support-and-community/)
 - **Theo dõi lỗi**: [orionfeedback.org](https://orionfeedback.org)
 - **GitHub Orion**: [github.com/OrionBrowser](https://github.com/OrionBrowser) - Các thành phần nguồn mở
 - **Blog Kagi**: [blog.kagi.com](https://blog.kagi.com) - Tin tức và cập nhật

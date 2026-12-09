@@ -151,7 +151,7 @@ https://planb.academy/tutorials/wallet/backup/backup-mnemonic-22c0ddfa-fb9f-4e3a
 
 ![Image](assets/fr/20.webp)
 
-Model One 的配置工作现已完成。如果您愿意，可以更改 Hardware Wallet 的名称和主页。
+Model One 的配置工作现已完成。如果您愿意，可以更改硬件钱包的名称和主页。
 
 ![Image](assets/fr/21.webp)
 

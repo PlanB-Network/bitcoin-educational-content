@@ -307,7 +307,7 @@ https://planb.academy/tutorials/wallet/backup/recovery-test-5a75db51-a6a1-4338-a
 
 ![Image](assets/fr/53.webp)
 
-检查 Hardware Wallet 屏幕上的交易参数，包括收件人的接收 Address、发送金额和费用。在 Trezor 上验证交易后，同时点击两个按钮进行签名。
+检查硬件钱包屏幕上的交易参数，包括收件人的接收 Address、发送金额和费用。在 Trezor 上验证交易后，同时点击两个按钮进行签名。
 
 ![Image](assets/fr/54.webp)
 

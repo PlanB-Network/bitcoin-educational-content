@@ -1,9 +1,9 @@
 id: fd4308b0-7afd-450f-90e9-d37ad90ae770
 
-last_update_date: 2025-05-03
+last_update_date: 2026-03-14
 
 project_id: 6d28bc14-1bc1-4bfb-a30b-f4f5173fff75
-professor_id: 81a82a0f-3003-4459-9d6a-67f860efb20e
+professor_id: 56a6dc42-af0b-45f1-a720-b5e8a7de1e81
 level: beginner
 category: centralized
 tags:
@@ -18,7 +18,7 @@ license: CC-BY-SA-V4
 original_language: fr
 proofreading:
   - language: fr
-    last_contribution_date: '2025-12-04'
+    last_contribution_date: '2026-03-14'
     urgency: 1
     contributor_names:
       - heyolaniran
@@ -40,10 +40,9 @@ proofreading:
     contributor_names:
     reward: 0.94
   - language: es
-    last_contribution_date: '2025-12-04'
+    last_contribution_date:
     urgency: 1
     contributor_names:
-      - Salgraphics
     reward: 0.47
   - language: et
     last_contribution_date:

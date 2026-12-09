@@ -399,7 +399,7 @@ Vandaag de dag is het mogelijk om een gebruikerservaring te hebben die heel dich
 
 
 
-De eerste oplossing is simpelweg om Lightning niet natively te gebruiken, maar om een Bitcoin of [Liquid](https://planb.academy/resources/glossary/liquid-network) wallet te gebruiken die [atomic swaps](https://planb.academy/resources/glossary/atomic-swap) integreert. Bijvoorbeeld Aqua of Bull Bitcoin Wallet toepassingen gebruiken deze methode, door je in staat te stellen [Lightning-facturen](https://planb.academy/resources/glossary/invoice-lightning) te betalen zonder zelf een Lightning-node te bedienen, terwijl je in self-custody blijft.
+De eerste oplossing is simpelweg om Lightning niet natively te gebruiken, maar om een Bitcoin of [Liquid](https://planb.academy/resources/glossary/liquid-network) wallet te gebruiken die [atomic swaps](https://planb.academy/resources/glossary/atomic-swap) integreert. Bijvoorbeeld Aqua of BULL Wallet toepassingen gebruiken deze methode, door je in staat te stellen [Lightning-facturen](https://planb.academy/resources/glossary/invoice-lightning) te betalen zonder zelf een Lightning-node te bedienen, terwijl je in self-custody blijft.
 
 
 
@@ -415,7 +415,9 @@ Het grote voordeel van deze aanpak, vergeleken met een conventionele Lightning w
 
 
 
-De meeste portefeuilles die dit type functionaliteit bieden, vertrouwen op [Boltz](https://boltz.exchange/) voor het technische gedeelte van de ruil.
+De meeste portefeuilles die dit type functionaliteit bieden, vertrouwen op Boltz voor het technische gedeelte van de ruil.
+
+> **Opmerking (oktober 2026):** Boltz heeft op 3 augustus 2026 alle swaps opgeschort en de website is offline. Wallets die op Boltz vertrouwen, bieden deze functie mogelijk niet meer aan.
 
 
 

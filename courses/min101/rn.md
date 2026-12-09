@@ -129,7 +129,7 @@ Ibaze Bitcoin nk’agatabo kanini ka bose, gasangiwe n’abantu bose, aho twandi
 
 
 
-Muri Bitcoin, iyo utanga [amahera](https://planb.academy/resources/glossary/transaction-fees), urema igikorwa co gucuruza. Ivyo bicuruzwa ntibica vyongerwa ku kazu k’inyandiko. Ibanza yoherezwa ku rubuga, hanyuma igategerezwa gushirwa mu gice gikurikira c’ibikorwa. Iryo pake ryitwa [block](https://planb.academy/resources/glossary/block).
+Muri Bitcoin, iyo utanga [amahera](https://planb.academy/resources/glossary/transaction-tx), urema igikorwa co gucuruza. Ivyo bicuruzwa ntibica vyongerwa ku kazu k’inyandiko. Ibanza yoherezwa ku rubuga, hanyuma igategerezwa gushirwa mu gice gikurikira c’ibikorwa. Iryo pake ryitwa [block](https://planb.academy/resources/glossary/block).
 
 
 
@@ -666,7 +666,7 @@ Muri Bitcoin, "*benshi*" si umubare munini w'abaje mu nama, ahubwo ni **uruzitir
 
 
 
-[Ivyabona vya Yehova, S. (2008). *Bitcoin: Uburyo bwo gukoresha amahera mu buhinga bwa none.*]
+[Ivyabona vya Yehova, S. (2008). *Bitcoin: Uburyo bwo gukoresha amahera mu buhinga bwa none.*](https://bitcoin.org/bitcoin.pdf)
 
 
 
@@ -923,6 +923,8 @@ Ivyo biharuro bikorwa mu karere n’urudodo rumwe rumwe, bishingiye ku bimenyets
 Hariho ikintu gihambaye co kumenya ku bijanye n'iyi mpinduka: **irafise aho igarukira**. Bitcoin iragabanya uguhinduka kw’ingorane ku kiringo kugira ngo ntihagire amahinduka atunguranye cane yoshobora kuyibuza. Nkako, igihe nyaco gifatwa mu mutwe kirategekwa kuguma mu rugero rungana n’igice ca 4 (nibura ica kane c’intumbero ya kera, n’agaciro gatoyi incuro zine z’intumbero ya kera). Ivyo bibuza gusubiramwo cane iyo ibimenyetso vy'igihe bitari vyiza cane canke bikoreshwa nabi.
 
 
+
+Tumenye kandi ko mu by'ukuri, ukunganya ingorane za Bitcoin kutari mu buryo butunganye neza. Nk'uko twabibonye, bitegekanijwe ko ingorane zisubirwamwo buri mibumbe (blocs) 2016, mu kugereranya igihe nyakuri cakoreshejwe n'igihe gitegekanijwe c'imisi 14 (2016 × iminota 10). Ariko rero, ikodi (code) ya mbere ya Satoshi irimwo ikosa bita "*off-by-one*": aho gupima igihe hagati y'imibumbe ya nyuma ya buri kiringo (ni kuvuga ibihe 2016), ipima igihe hagati y'umubumbe wa mbere n'uwa nyuma, ni kuvuga ibihe 2015 gusa. Mu buryo bufatika, ingorane ziharurwa nk'aho ikiringo cari kigizwe n'imibumbe 2015 gusa aho kuba 2016. Ivyo bituma ingorane zihasirwa cane mu buryo bwiyongereye gatoyi, bigatuma imibumbe yubakwa (miner) mu kigereranyo buhoro cane ugereranije n'iminota 10 yategekanijwe (nk'ibice 0,05% buhoro). Iryo kosa rirazwi cane ariko ntabwo ryigeze rikosorwa, kuko kurihindura vyasaba "hard fork" kandi ingaruka zaryo ziracyari ntonyi mu ngiro, uretse igitero c'icigwa bita "*time warp*".
 
 ### Uguserukira intumbero
 
@@ -1611,7 +1613,7 @@ Muri ico gihe niho ingorane za mining zatangura guturika. Hagati y’umwaka wa 2
 
 
 
-*Isoko: [CoinWarz.com] (Igishushanyo c'Igihugu c'Igihugu c'Igihugu c'Igihugu c'Igihugu)*
+*Isoko: [CoinWarz.com](https://www.coinwarz.com/mining/bitcoin/hashrate-chart) (Igishushanyo c'Igihugu c'Igihugu c'Igihugu c'Igihugu c'Igihugu)*
 
 
 
@@ -1819,7 +1821,7 @@ Mu gihe c’ukwandika (mu ntango za 2026), Bitcoin hashrate yo kw’isi yose iri
 
 
 
-Aha niho hari urutonde, gushika ubu, rw'ibidengeri nyamukuru vya mining n'umugabane wavyo wa hashrate. Ivyo bishobora guhinduka igihe uzoba uriko urasoma iri shure. Ku makuru agezweho, usabwe gusura [mempool.ikibanza](https://mempool.ikibanza/ibishushanyo/mining/ibidengeri).
+Aha niho hari urutonde, gushika ubu, rw'ibidengeri nyamukuru vya mining n'umugabane wavyo wa hashrate. Ivyo bishobora guhinduka igihe uzoba uriko urasoma iri shure. Ku makuru agezweho, usabwe gusura [mempool.ikibanza](https://mempool.space/graphs/mining/pools).
 
 
 
@@ -1853,7 +1855,7 @@ Aha niho hari urutonde, gushika ubu, rw'ibidengeri nyamukuru vya mining n'umugab
 |         22 | Unknown        |             2 |            0.05% |
 |         23 | Public Pool    |             1 |            0.02% |
 
-*Isoko [mempool.ikibanza](https://mempool.ikibanza/ibishushanyo/mining/ibidengeri), amakuru y'ukwezi kumwe, kuva ku wa 16 Kigarama 2025 gushika ku wa 16 Mukakaro 2025.*
+*Isoko [mempool.ikibanza](https://mempool.space/graphs/mining/pools), amakuru y'ukwezi kumwe, kuva ku wa 16 Kigarama 2025 gushika ku wa 16 Mukakaro 2025.*
 
 
 

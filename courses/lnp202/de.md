@@ -399,7 +399,7 @@ Heutzutage ist es möglich, eine Benutzererfahrung zu haben, die der eines walle
 
 
 
-Die erste Lösung besteht einfach darin, Lightning nicht nativ zu nutzen, sondern einen Bitcoin oder [Liquid](https://planb.academy/resources/glossary/liquid-network) wallet zu verwenden, der [Atomic Swaps](https://planb.academy/resources/glossary/atomic-swap) einbindet. Beispielsweise nutzen Aqua- oder Bull Bitcoin Wallet-Anwendungen diese Methode, indem sie es Ihnen ermöglichen, [Lightning-Rechnungen](https://planb.academy/resources/glossary/invoice-lightning) zu bezahlen, ohne selbst einen Lightning-Knoten zu betreiben, und dabei in Eigenverantwortung zu bleiben.
+Die erste Lösung besteht einfach darin, Lightning nicht nativ zu nutzen, sondern einen Bitcoin oder [Liquid](https://planb.academy/resources/glossary/liquid-network) wallet zu verwenden, der [Atomic Swaps](https://planb.academy/resources/glossary/atomic-swap) einbindet. Beispielsweise nutzen Aqua- oder BULL Wallet-Anwendungen diese Methode, indem sie es Ihnen ermöglichen, [Lightning-Rechnungen](https://planb.academy/resources/glossary/invoice-lightning) zu bezahlen, ohne selbst einen Lightning-Knoten zu betreiben, und dabei in Eigenverantwortung zu bleiben.
 
 
 
@@ -415,7 +415,9 @@ Der große Vorteil dieses Ansatzes im Vergleich zu einem konventionellen Lightni
 
 
 
-Die meisten Portfolios, die diese Art von Funktionalität anbieten, stützen sich auf [Boltz](https://boltz.exchange/) für den technischen Teil des Swaps.
+Die meisten Portfolios, die diese Art von Funktionalität anbieten, stützen sich auf Boltz für den technischen Teil des Swaps.
+
+> **Hinweis (Oktober 2026):** Boltz hat am 3. August 2026 alle Swaps ausgesetzt, und die Website ist offline. Wallets, die auf Boltz angewiesen sind, bieten diese Funktion möglicherweise nicht mehr an.
 
 
 

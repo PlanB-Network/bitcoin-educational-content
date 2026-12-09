@@ -194,7 +194,7 @@ shasum -a 256 BlockstreamGreen_MacOS_x86_64.zip
 
 ![image](assets/22.webp)
 
-来源：https://help.blockstream.com/hc/en-us/articles/7559912660761-How-do-I-use-Blockstream-Jade-with-Sparrow-
+来源：https://help.blockstream.com/blockstream-jade/use-jade-with-third-party-apps/use-jade-with-sparrow
 
 ### Blockstream Green 应用程序
 如果您更倾向于使用移动设备，可以将其与 Blockstream Green 一起使用

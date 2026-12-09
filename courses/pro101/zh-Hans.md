@@ -12,6 +12,9 @@ objectives:
 在比特币上构建需要什么?这门20小时的课程带您深入比特币和闪电网络的表面之下,探索驱动世界上最具韧性的金融基础设施的协议。无论您是想为开源项目做贡献,还是构建下一代比特币应用程序,您都将获得在这个生态系统中自信工作所需的技术深度。
 
 本课程在萨尔瓦多举办的CUBO+ 2023训练营期间录制,汇集了塑造这项技术的领先比特币开发者和教育工作者的观点。最棒的部分?它完全免费,由Fulgure Ventures、Bitcoin Office和DecouvreBitcoin共同支持。如果您一直好奇比特币在协议层面究竟是如何工作的,这就是您了解的机会。
+
+注意：本课程的视频仅提供英文版本。
+
 +++
 # 简介和预备课程
 
@@ -530,7 +533,7 @@ sudo systemctl status bitcoind
 
 
 ```sh
-wget https://bitcoin.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
+wget https://bitcoincore.org/bin/bitcoin-core-22.0/bitcoin-22.0-x86_64-linux-gnu.tar.gz
 sha256sum bitcoin-22.0-x86_64-linux-gnu.tar.gz
 # Compare the output hash with the official hash
 ```
@@ -641,8 +644,10 @@ C-Lightning 的模块化设计意味着您可以根据需要添加或删除功�
 
 
 ```sh
-wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.tar.gz
-sha256sum clightning-v22.11.1.tar.gz
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/clightning-v22.11.1.zip
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS
+wget https://github.com/ElementsProject/lightning/releases/download/v22.11.1/SHA256SUMS.asc
+sha256sum clightning-v22.11.1.zip
 # Verify the hash against the provided hash
 ```
 
@@ -654,7 +659,7 @@ sha256sum clightning-v22.11.1.tar.gz
 
 ```sh
 gpg --recv-keys <developer-key-id>
-gpg --verify clightning-v22.11.1.tar.gz.asc clightning-v22.11.1.tar.gz
+gpg --verify SHA256SUMS.asc SHA256SUMS
 ```
 
 
@@ -666,8 +671,8 @@ gpg --verify clightning-v22.11.1.tar.gz.asc clightning-v22.11.1.tar.gz
 ```sh
 sudo apt-get update
 sudo apt-get install -y autoconf automake build-essential git libtool libgmp-dev \
-libsqlite3-dev python3 python3-mako net-tools zlib1g-dev
-tar -xzf clightning-v22.11.1.tar.gz
+libsqlite3-dev python3 python3-mako net-tools zlib1g-dev unzip
+unzip clightning-v22.11.1.zip
 cd clightning-v22.11.1
 ./configure
 make
@@ -1434,7 +1439,6 @@ Bitcoin 的共识机制使其具有固有的政治性，需要获得广泛同意
 
 <chapterId>a4eacfc3-7b37-5fa3-abd1-b1fc48b645f0</chapterId>
 
-<professorId>e320ccda-be59-492b-a81b-243d9acb592f</professorId>
 
 
 :::video id=161d074d-4a81-48da-b2c9-9bde041a0da5:::
@@ -1442,7 +1446,7 @@ Bitcoin 的共识机制使其具有固有的政治性，需要获得广泛同意
 #### 导言
 
 
-Ajelex 重点关注 Bitcoin Mining 的业务方面，研究在竞争激烈的市场中保持盈利能力的策略。讨论包括对运营成本、效率措施和推动 Mining 行业发展的经济因素的分析。
+演讲者 重点关注 Bitcoin Mining 的业务方面，研究在竞争激烈的市场中保持盈利能力的策略。讨论包括对运营成本、效率措施和推动 Mining 行业发展的经济因素的分析。
 
 
 ### 1.Mining 的复杂性和盈利因素

@@ -380,7 +380,7 @@ Dana Wallet 是一款宝贵的教育工具，可让您在无风险的环境中�
 
 
 - Dana Wallet GitHub 代码库：https://github.com/cygnet3/danawallet
-- F-Cold 押金： https://fdroid.silentpayments.dev
+- F-Cold 押金： https://fdroid.danawallet.app/fdroid/repo/
 - 静默支付社区网站：https://silentpayments.xyz
 - BIP-352 的详情: https://bips.dev/352
 

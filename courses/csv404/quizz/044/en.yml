@@ -1,12 +1,9 @@
-question: "What does the receiving node do before updating its asset balance after a transfer?"
-answer: "It waits for on-chain confirmation and validates the associated proof data"
+question: "What is the API endpoint used to finalize a minting batch?"
+answer: "/v1/taproot-assets/assets/mint/finalize"
 wrong_answers:
-  - "It asks the sender to sign a receipt for the transfer"
-  - "It mints new units matching the amount received"
-  - "It queries a price oracle to value the incoming asset"
+  - "/v1/taproot-assets/assets/mint/commitment"
+  - "/v1/taproot-assets/assets/mint/finalized"
+  - "/v1/taproot-assets/mint/broadcast/status"
 explanation: >-
-  The receiving node monitors the blockchain for confirmation of the
-  transaction and validates the associated proof data before updating its
-  internal asset records. This ensures transfers are irreversibly committed
-  before appearing in balances.
+  The finalize endpoint is /v1/taproot-assets/assets/mint/finalize, called as a POST request with an empty JSON body. This endpoint triggers the on-chain commitment of all assets in the current batch. The other paths listed do not exist in the TAPD REST API specification.
 reviewed: false

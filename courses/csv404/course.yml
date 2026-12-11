@@ -155,11 +155,19 @@ tags:
   - technical-analysis
 
 videos:
+  - id: c8788ec8-780c-46ab-ac5c-9eb0dcd20590
+    youtube:
+      - en: XFqOxxOcRHs
+    peertube: []
   - id: f45eeea0-6583-498b-af6a-c148cbe0ed00
     youtube:
       - en: -yiTtO_p3Cw
     peertube:
       - en: fhfFF7SZJSdYqL4SdWYA8N
+  - id: 92add1f7-d1c7-4846-99e1-31d0b43fcc6e
+    youtube:
+      - en: a6Lxz1ycddg
+    peertube: []
   - id: aa81d3c5-27a6-46a2-9f7d-5097c2aa63ec
     youtube:
       - en: xtklaJHfKIY

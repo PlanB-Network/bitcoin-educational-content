@@ -80,7 +80,7 @@ Vérifier les services en cours d'exécution garantit la compatibilité : géné
 
 #### Configuration du dépôt et compilation
 Pour installer LitD depuis les sources :
-1. Clone `lightning-terminal` from GitHub.
+1. Clonez `lightning-terminal` depuis GitHub.
 2. Passez sur la dernière version stable (par exemple `v0.12.2-alpha`).
 3. Exécutez `make install` pour compiler le code Go, construire les ressources de l'interface et installer le binaire.  
 Exécuter `litd` confirme que l'installation est accessible sur l'ensemble du système.
@@ -99,21 +99,21 @@ Ces paramètres lient de façon sécurisée LitD à votre instance LND préexist
 
 ### Exécuter LitD avec systemd
 Créer `/etc/systemd/system/litd.service` transforme LitD en service géré en arrière-plan.  
-Key entries:
+Paramètres essentiels :
 - Démarrer uniquement **après LND** (`After=lnd.service`).
-- `Restart=always` for resilience.
+- `Restart=always` pour assurer la résilience.
 - Permissions utilisateur appropriées pour l'accès aux fichiers.
 
 Activer le service garantit que LitD démarre automatiquement au redémarrage et reste actif comme n'importe quel autre composant système essentiel.
 
 ### Accéder à l'interface Terminal
-Once active, browse to:
+Une fois le service actif, rendez-vous à l'adresse :
 ```
 https://<server-ip>:8443
 ```
 Attendez-vous à des avertissements du navigateur sur testnet, sauf si des certificats SSL appropriés sont configurés. Le mot de passe de l'interface défini dans `lit.conf` donne accès.
 
-Terminal supports:
+Terminal prend en charge :
 1. **Accès local via le navigateur** (interface LitD directe)
 2. **Accès à distance** via terminal.lightning.engineering avec **Lightning Node Connect (LNC)**.
 
@@ -121,12 +121,12 @@ LNC agit comme une surcouche de communication chiffrée, médiée par une boîte
 
 #### Contrôle des sessions en ligne de commande
 `litcli` permet une administration avancée des sessions :
-- Create sessions (`litcli sessions add`)
+- Créer des sessions (`litcli sessions add`)
 - Spécifier les types (admin, readonly, etc.)
 - Étiqueter les sessions pour le suivi
 - Produire des chaînes d'appairage pour l'automatisation ou les configurations à distance
 
-This is essential for multi‑admin environments or tooling that integrates with Terminal’s APIs.
+C'est indispensable dans les environnements à plusieurs administrateurs ou pour les outils qui s'intègrent aux API de Terminal.
 
 #### Points clés à retenir
 - Le mode distant de LitD vous permet d'améliorer un noeud LND existant avec Loop, Pool, Faraday, et plus encore, **sans modifier votre installation LND**.
@@ -185,7 +185,7 @@ En exploitant à la fois les Health Checks pour évaluer les performances et les
 
 ### Performance financière et analyse du noeud
 
-Terminal Web serves as the primary command center for Lightning Network node operators, consolidating complex routing data into a streamlined financial interface. The dashboard’s homepage is anchored by four key performance indicators (KPIs) that provide an instant health check of the node's operations: **Return on Investment (ROI)**, **Net Profit**, **Earned Satoshis**, and **Spent Satoshis**.
+Terminal Web sert de centre de commande principal aux opérateurs de noeuds Lightning network : il rassemble des données de routage complexes dans une interface financière épurée. La page d'accueil du tableau de bord s'articule autour de quatre indicateurs clés de performance (KPI) qui donnent un aperçu immédiat de la santé des opérations du noeud : **Return on Investment (ROI)**, **Net Profit**, **Earned Satoshis** et **Spent Satoshis**.
 
 Ces métriques sont calculées dynamiquement pour offrir une vue transparente de la rentabilité. « Spent Satoshis » regroupe tous les coûts opérationnels, tels que les frais de transaction On-chain pour l'ouverture et la fermeture des canaux, ainsi que les coûts liés au rééquilibrage des liquidités. À l'inverse, « Earned Satoshis » suit les revenus générés par le transfert de paiements pour d'autres participants du réseau. La plateforme synthétise automatiquement ces chiffres en une valeur de Net Profit, tandis que la métrique ROI replace ce profit dans le contexte du capital total immobilisé dans les canaux.
 
@@ -241,14 +241,14 @@ Pour mieux protéger les données de l'opérateur, LitD utilise un **Privacy Map
 
 La mise en oeuvre d'Auto-Fees nécessite des configurations spécifiques du noeud pour fonctionner correctement. Le prérequis le plus critique est l'activation du middleware RPC dans le fichier `lnd.conf`. Sans définir `rpcmiddleware.enable=true`, Terminal ne peut pas intercepter ni modifier les politiques de frais.
 
-**Recommended Baseline:**
+**Valeur de départ recommandée :**
 Lightning Labs recommande de définir un taux de frais par défaut élevé dans `lnd.conf`, avec une valeur suggérée de `bitcoin.feerate=2500` (**2 500 ppm**, soit 2 500 millionièmes du montant transféré). Commencer haut donne à l'algorithme la « marge de manoeuvre » nécessaire : les frais peuvent ensuite être abaissés progressivement, sans risque de voir un canal se vider sans compensation adéquate.
 
-**Enabling the Feature:**
+**Activation de la fonctionnalité :**
 Une fois la configuration en place, l'activation se fait via l'interface de Terminal :
 1.  Accédez à l'onglet **Loop**.
-2.  Select **Autopilot**.
-3.  Click **Enable**.
+2.  Sélectionnez **Autopilot**.
+3.  Cliquez sur **Enable**.
 
 L'interface offre un contrôle granulaire, permettant aux opérateurs d'activer ou de désactiver Auto-Fees pour chaque canal individuellement. Cela permet un style de gestion hybride, où les canaux stables à fort volume sont gérés automatiquement, tandis que les canaux privés expérimentaux ou stratégiques restent sous contrôle manuel.
 
@@ -264,7 +264,7 @@ L'interface offre un contrôle granulaire, permettant aux opérateurs d'activer 
 
 Lightning Terminal est passé d'un simple utilitaire pour un seul noeud à une plateforme complète de gestion d'infrastructure. L'**interface multi-noeuds** permet aux opérateurs de superviser plusieurs noeuds Lightning Network distincts, qu'il s'agisse de sauvegardes redondantes, de noeuds de routage séparés ou de noeuds fonctionnant sur des réseaux différents (par exemple Mainnet et Testnet), depuis un tableau de bord unique et unifié.
 
-This architecture eliminates the friction of logging in and out of different browser sessions or managing multiple disparate URLs. The integration is designed to be lightweight yet robust; adding a new node does not dilute the functionality available. Whether an operator manages two nodes or a dozen, the full suite of Terminal tools (Loop for liquidity, Pool for leasing, and health monitoring), remains fully accessible for every specific instance connected to the workspace.
+Cette architecture supprime la contrainte de devoir se connecter et se déconnecter de différentes sessions de navigateur ou de gérer plusieurs URL distinctes. L'intégration est conçue pour être légère mais robuste : l'ajout d'un nouveau noeud ne réduit en rien les fonctionnalités disponibles. Qu'un opérateur gère deux noeuds ou une douzaine, l'ensemble des outils de Terminal (Loop pour la liquidité, Pool pour la location de liquidités et la surveillance de la santé du noeud) reste entièrement accessible pour chaque instance connectée à l'espace de travail.
 
 ### Générer les identifiants de connexion
 
@@ -284,7 +284,7 @@ La connexion du premier noeud établit l'espace de travail de base. L'opérateur
 
 L'ajout de noeuds supplémentaires suit un schéma identique via l'option « Add Node » dans l'en-tête de l'interface. Terminal traite chaque connexion indépendamment, en maintenant des jetons d'authentification et des états de session distincts pour chaque noeud.
 
-**Operational Context Switching:**
+**Changement de contexte opérationnel :**
 Une fois plusieurs noeuds intégrés, la liste déroulante du **sélecteur de noeud** devient l'outil de navigation principal. Le passage d'un noeud à l'autre est instantané. Lorsqu'un nouveau noeud est sélectionné, tout le contexte du tableau de bord change.
 * **Mise à jour des métriques :** le ROI, le bénéfice net et l'historique de routage reflètent immédiatement les données du noeud sélectionné.
 * **Gestion des canaux :** la liste des canaux se rafraîchit pour n'afficher que les pairs associés au noeud actif.
@@ -303,13 +303,13 @@ Dans le Lightning network, chaque canal de paiment est ancré par une transactio
 
 Lightning Terminal résout ce problème avec les **ouvertures par lots** (Batch Opens). Cette fonctionnalité permet aux opérateurs de noeuds de regrouper plusieurs ouvertures de canaux en une seule transaction on-chain.
 
-The technical advantage is substantial. Instead of broadcasting five separate transactions to open five channels (paying overhead bytes for inputs and signatures five times), a batch open consumes a single UTXO (or set of UTXOs) and creates multiple outputs (one for each channel) within the same transaction envelope. This consolidation drastically reduces the cost per channel, making it a critical strategy for liquidity management during periods of high on-chain fee pressure. It also optimizes the node's UTXO set, preventing the fragmentation of wallet funds into "dust" outputs.
+L'avantage technique est considérable. Au lieu de diffuser cinq transactions distinctes pour ouvrir cinq canaux (et de payer cinq fois les octets fixes des inputs et des signatures), une ouverture par lots consomme un seul UTXO (ou un ensemble d'UTXO) et crée plusieurs outputs (un par canal) au sein d'une même transaction. Cette consolidation réduit fortement le coût par canal, ce qui en fait une stratégie essentielle de gestion des liquidités lorsque les frais on-chain sont élevés. Elle optimise aussi l'ensemble des UTXO du noeud, en évitant la fragmentation des fonds du portefeuille en outputs de « poussière » (dust).
 
 ### Configuration du flux de travail par lots
 
 Le processus commence dans le tableau de bord de Terminal via l'interface **Open Channel**. Pour initier un lot, l'opérateur a besoin des clés publiques d'identité des pairs cibles.
 
-The workflow is iterative:
+Le flux de travail est itératif :
 1.  **Identification du pair :** Saisissez la clé publique du premier pair. Terminal vérifie l'existence du noeud sur le réseau.
 2.  **Allocation de capacité :** Définissez la taille du canal en satoshis. Cela détermine les liquidités verrouillées dans cette connexion spécifique.
 3.  **Paramétrage :** Configurez les frais de routage initiaux (Base Fee et Fee Rate) et les paramètres de visibilité (public ou privé).
@@ -323,9 +323,9 @@ La véritable utilité de la fonctionnalité de lot réside dans la fonction **�
 
 Une fois le lot entièrement assemblé, l'opérateur définit les **frais de minage**. Ces frais rémunèrent les mineurs Bitcoin pour confirmer la transaction groupée. Comme ces frais uniques sont amortis sur l'ensemble des nouveaux canaux, le coût effectif par canal diminue considérablement.
 
-**Verification:**
+**Vérification :**
 Après la diffusion de la transaction, les canaux passent à l'état « en attente » jusqu'à leur confirmation. La vérification peut être effectuée via n'importe quel explorateur de bloc. Une transaction de lot correctement exécutée présentera une structure distincte :
-* **Inputs:** One or more UTXOs from the node's wallet.
+* **Inputs :** Un ou plusieurs UTXO provenant du portefeuille du noeud.
 * **Outputs :** Plusieurs outputs de valeurs égales ou différentes (représentant les canaux financés).
 * **Output de change :** Un unique output renvoyant les fonds restants vers le portefeuille interne du noeud.
 
@@ -344,7 +344,7 @@ La fonctionnalité Loop de Terminal est un outil spécialisé dans la gestion de
 
 En exécutant un Loop Out, l'opérateur envoie des fonds via Lightning au serveur Loop, qui renvoie ensuite un montant équivalent de bitcoins vers le portefeuille on-chain de l'opérateur. Cela « vide » efficacement le côté local du canal, créant de l'espace pour recevoir de nouveaux paiements. Terminal simplifie cette opération grâce à une interface à curseur visuel ; les opérateurs font glisser le curseur jusqu'au solde cible souhaité (par exemple 50 %), et le système calcule le montant du swap requis.
 
-**Cost Considerations:**
+**Coûts à prendre en compte :**
 Les opérateurs doivent tenir compte de trois composantes de frais distinctes :
 1.  **Frais de service :** Payés au fournisseur Loop.
 2.  **Frais de routage :** Payés au réseau pour router le paiement vers le serveur Loop.
@@ -354,7 +354,7 @@ Les opérateurs doivent tenir compte de trois composantes de frais distinctes :
 
 **Loop In** remplit la fonction inverse. Il est utilisé lorsqu'un canal a été épuisé de ses fonds locaux (solde distant élevé), laissant le noeud incapable de router des paiements sortants. Pour y remédier, l'opérateur injecte des bitcoins on-chain dans le canal, les convertissant en liquidités Lightning off-chain.
 
-**Prerequisites and Timing:**
+**Prérequis et délais :**
 Contrairement à Loop Out, une opération Loop In exige que l'opérateur dispose de réserves suffisantes de bitcoins *on-chain*. L'interface de Terminal valide les soldes du portefeuille en temps réel avant d'autoriser le swap.
 
 Une variable critique dans les opérations Loop In est la **cible de confirmation**. Comme l'opération repose sur une transaction on-chain initiale, l'opérateur peut choisir entre rapidité et coût.
@@ -418,7 +418,7 @@ Ce regroupement visuel révèle la philosophie de routage du pair. Par exemple, 
 
 Pour les partenaires existants, Peer Insights donne accès à un historique détaillé de la relation. Alors que les explorateurs de réseau généralistes ne peuvent qu'estimer le volume de routage, Terminal exploite les données locales de votre noeud pour afficher des métriques d'interaction exactes.
 
-Key metrics include:
+Les principales métriques sont :
 * **Forwarding Events :** le nombre total de paiements routés via ce pair précis.
 * **Volume Routed :** le montant cumulé de satoshis déplacés.
 * **Fees Earned :** le revenu direct généré par cette relation.
@@ -500,10 +500,10 @@ Le flux va au-delà des simples chaînes de connexion et passe à la configurati
 2.  **Définition des paramètres :** l'interface demande des contraintes essentielles. L'opérateur définit l'**allocation de solde** (la limite de dépenses en satoshis) et la **date d'expiration**.
 3.  **Génération :** le système génère une chaîne de connexion propriétaire (phrase d'appairage) ou un Qr code.
 
-**Connectivity:**
+**Connectivité :**
 Ces comptes se connectent via **Lightning Node Connect (LNC)**. Ce protocole établit une connexion chiffrée de bout en bout entre l'utilisateur (ou l'application) et le noeud, sans que l'opérateur ait besoin d'ouvrir des ports sur son routeur ni d'exposer son adresse IP.
 
-**Practical Use Cases:**
+**Cas d'usage pratiques :**
 Cette fonctionnalité est idéale pour accueillir des pairs de confiance ou pour des environnements de test. Par exemple, un opérateur de noeud peut créer un compte pour qu'un ami expérimente les paiements Lightning. L'ami télécharge un portefeuille compatible, scanne le Qr code et accède immédiatement au Lightning network en utilisant les liquidités de l'opérateur, mais il est strictement limité aux fonds alloués dans le compte virtuel. De même, les développeurs peuvent créer des comptes distincts pour différents microservices, ce qui garantit qu'un bug dans un service ne pourra pas vider le portefeuille d'un autre.
 
 ## RUN LITD : construire un noeud de zéro
@@ -535,10 +535,10 @@ Le flux d'installation se divise en trois étapes successives :
 
 Contrairement à une installation LND autonome, LITD utilise un fichier de configuration unifié situé dans le répertoire `.lit`. Cela introduit une exigence de syntaxe spécifique : les paramètres LND standard doivent être préfixés par `lnd.`. Par exemple, un réglage qui s'écrit `alias=MyNode` dans LND devient `lnd.alias=MyNode` dans `lit.conf`. Cette séparation permet au daemon d'acheminer les configurations vers le bon sous-serveur interne (par exemple des réglages spécifiques à Loop ou Faraday).
 
-**Wallet Initialization:**
+**Initialisation du portefeuille :**
 Une fois le logiciel installé, l'opérateur doit démarrer LITD manuellement pour générer la graine du portefeuille. Les scripts d'installation incluent un mécanisme sécurisé de gestion des mots de passe qui active le **déverrouillage automatique**. Cela permet à LITD de déchiffrer automatiquement le portefeuille au redémarrage du système, garantissant que le noeud revient en ligne immédiatement après une coupure de courant ou une maintenance, sans intervention manuelle.
 
-**Systemd Integration:**
+**Intégration systemd :**
 Le dernier script d'installation encapsule Bitcoin core et LITD dans des fichiers de service `systemd`. Cela les transforme en services d'arrière-plan qui démarrent au boot (`systemctl enable litd`). La vérification consiste à examiner les journaux d'état du service pour s'assurer que le noeud se synchronise correctement avec la Blockchain et que tous les sous-serveurs intégrés (Loop, Pool) sont actifs et communiquent.
 
 # Section finale

@@ -1,11 +1,9 @@
-question: "What role does the asset ID play in transfer operations?"
-answer: "It is the primary reference identifying which asset is transferred"
+question: "What prerequisite must be met before a TAPD node can mint a Taproot asset?"
+answer: "The TAPD node must be connected to an LND node with confirmed on-chain funds available"
 wrong_answers:
-  - "It is the private key that authorizes spending the asset"
-  - "It is the address where the receiver gets the asset"
-  - "It is the transaction ID of the transfer on the blockchain"
+  - "The TAPD node must have at least one active Lightning channel with sufficient outbound liquidity"
+  - "The TAPD node must be synchronized with at least three universe federation servers"
+  - "The TAPD node must have registered its public key with the Taproot Assets genesis registry"
 explanation: >-
-  Each asset carries unique identifying information, including an asset ID
-  that serves as the primary reference for all transfer operations. Bob uses
-  it to state which asset he wishes to receive when creating his address.
+  Before minting, the TAPD node must be running and properly connected to an LND node that has confirmed on-chain funds. The minting transaction consumes a Bitcoin UTXO to anchor the new asset data into the blockchain. Lightning channels or universe federation connections are not prerequisites for the minting operation itself.
 reviewed: false

@@ -49,6 +49,49 @@ Ce cours met l'accent sur la mise en œuvre pratique, avec des exemples de code 
 
 # Le Taproot Asset Protocol 
 <partId>d7f9e2c4-3a5b-4f8e-9c1d-2b6a8e5f3d17</partId>
+## Le Lightning Network multi-actifs
+<chapterId>84aeb178-895e-4212-aba3-4c7a015d31e2</chapterId>
+
+:::video id=c8788ec8-780c-46ab-ac5c-9eb0dcd20590:::
+
+### Une histoire de paiements entre actifs
+
+Avant d'entrer dans les mécanismes du protocole, découvrons ensemble ce que le Taproot Assets Protocol rend possible à travers un scénario concret.
+
+Imaginez un [Lightning Network](https://planb.academy/resources/glossary/lightning-network) composé de milliers de noeuds reliés par des canaux remplis de satoshis. Imaginez maintenant les bords de ce réseau : des canaux qui contiennent non seulement des bitcoins, mais aussi divers actifs, des stablecoins en dollars américains aux jetons libellés en euros. Les actifs peuvent partir d'un côté du réseau, traverser toute la liquidité en satoshis du centre, puis ressortir vers un noeud situé à l'autre extrémité. Les canaux intermédiaires transportent des paiements Lightning ordinaires ; seules les extrémités manipulent des Taproot Assets.
+
+Prenons un exemple concret. Alice vit aux États-Unis et détient un **stablecoin en USD** sur le Lightning Network grâce à Taproot Assets. Elle se rend à Berlin pour une conférence et y retrouve son ami Roberto, venu du Mexique, qui détient un **stablecoin adossé au peso**. Après un déjeuner ensemble, Alice règle l'addition avec son stablecoin en USD, mais le restaurant, situé à Berlin, choisit de recevoir le paiement en **stablecoin adossé à l'euro**. Roberto rembourse ensuite sa part à Alice en pesos, tandis qu'Alice choisit de recevoir ce remboursement en satoshis.
+
+Toutes ces transactions entre actifs différents sont routées de manière transparente à travers les canaux en satoshis situés au centre du Lightning Network. Si cette histoire précise est une fiction, toute la technologie qui la rend possible est bien réelle et fonctionne aujourd'hui sur le mainnet.
+
+### Comment TAP rend cela possible
+
+Le **Taproot Assets Protocol (TAP)** est facultatif (opt-in), repose sur la validation côté client, ne nécessite aucune modification du consensus de Bitcoin et est disponible sur le mainnet. Les actifs sont intégrés dans des transactions [Taproot](https://planb.academy/resources/glossary/taproot), si bien que même l'émission d'un actif n'exige pas de frais élevés.
+
+Lorsqu'Alice veut émettre un actif fongible (appelons-le « beefbucks »), elle en précise l'offre totale, définit le type d'actif comme fongible et ajoute les métadonnées qu'elle souhaite inclure. Le **Taproot Assets Daemon (TAPD)** construit alors un ensemble d'arbres de Merkle spécialisés, appelés **Merkle Sum Sparse Merkle Trees**, pour stocker toutes ces données. Nous explorerons ces structures de données en détail dans le chapitre suivant.
+
+Pour inscrire ces données dans la [blockchain](https://planb.academy/resources/glossary/blockchain) Bitcoin, TAPD agrège l'ensemble des arbres de Merkle en un hash racine, ajoute ce hash racine à l'arbre de scripts Bitcoin, puis intègre le tout dans une adresse Bitcoin grâce au **TAPTweak**. Pour quiconque observe la blockchain, la transaction d'émission ressemble à une simple transaction Taproot. Personne ne peut savoir que des données d'actifs y ont été intégrées sans détenir les preuves cryptographiques. C'est ce que l'on appelle la **validation côté client**.
+
+### Transferts on-chain
+
+Lorsqu'Alice veut envoyer 100 de ses 1 000 beefbucks à Bob, leurs noeuds TAPD prennent l'arbre de Merkle actuel (dans lequel Alice détient 1 000 beefbucks) et construisent deux nouveaux arbres de Merkle : l'un dans lequel Alice détient 900 beefbucks, l'autre dans lequel Bob en détient 100. Alice utilise son [UTXO](https://planb.academy/resources/glossary/utxo) porteur d'actifs comme input d'une transaction comportant au moins deux outputs : un pour son arbre mis à jour et un pour le nouvel arbre de Bob.
+
+Le protocole prend aussi en charge les **transactions internes**, dans lesquelles les actifs se déplacent entre les feuilles d'un même ensemble d'arbres de Merkle. Une transaction on-chain reste nécessaire pour inscrire le nouvel état, mais cela ouvre la voie à des cas d'usage intéressants.
+
+### Des canaux Lightning avec des actifs
+
+Si Alice détient un UTXO contenant des actifs et souhaite ouvrir un canal Lightning avec Bob, elle peut utiliser cet UTXO porteur d'actifs comme input de financement du canal. Le canal obtenu contient à la fois des satoshis et des Taproot Assets. Une fois le canal ouvert, Alice et Bob peuvent s'envoyer des actifs dans les deux sens, en mettant à jour le solde d'actifs du canal. On-chain, cela ressemble à l'ouverture de n'importe quel autre canal Taproot.
+
+### Le noeud de périphérie
+
+La dernière pièce du puzzle Lightning multi-actifs est le **noeud de périphérie** (edge node). Un noeud de périphérie opère à la frontière entre les canaux d'actifs et les canaux en satoshis.
+
+Supposons qu'Alice gère un service de portefeuille doté d'un noeud de périphérie. Ses clients (Bob, Carol, Diego) ont tous des canaux en stablecoin USD avec ce noeud. Le noeud de périphérie dispose aussi de canaux classiques en satoshis qui le relient au reste du Lightning Network. De l'autre côté du réseau, Elena et Frank sont connectés à un autre noeud de périphérie qui prend en charge un stablecoin en euros.
+
+Lorsque Bob veut payer Elena, le noeud de périphérie d'Alice calcule combien d'unités de stablecoin Bob doit envoyer, puis transmet le paiement sous la forme d'un paiement Lightning classique en satoshis. Ce paiement est routé à travers le réseau jusqu'au noeud de périphérie d'Elena, qui convertit les satoshis en stablecoins en euros et met à jour le solde de son canal avec Elena.
+
+Autrement dit, Bob a envoyé des stablecoins en USD et Elena a reçu des stablecoins en euros, la liquidité en satoshis du Lightning Network comblant l'écart de manière transparente. Après la coordination initiale entre les noeuds Taproot Assets, le paiement est routé comme n'importe quel autre paiement Lightning, avec la même liquidité, la même rapidité et les mêmes garanties de sécurité.
+
 ## Taproot Assets : un nouveau protocole pour Bitcoin et Lightning multi-actifs
 <chapterId>b3c8d5f2-7e4a-4b9c-a6f1-5d9e2c3b8f16</chapterId>
 
@@ -83,6 +126,67 @@ Au-delà des simples transferts d'actifs, l'intégration au Lightning network pr
 Les services d'univers jouent un rôle de soutien essentiel en fournissant des informations sur les actifs et en conservant les preuves pour les détenteurs d'actifs. Ces services fonctionnent de manière similaire aux explorateurs de blocs Bitcoin, mais se spécialisent dans l'affichage des données de transactions Taproot Asset, qui sont stockées off-chain auprès des clients Taproot Asset plutôt que directement sur la blockchain Bitcoin. En conservant les historiques détaillés des transactions off-chain tout en maintenant des engagements cryptographiques on-chain, le protocole obtient des gains de scalabilité sans sacrifier la sécurité.
 
 
+## Merkle Sum Sparse Merkle Trees
+<chapterId>6b4ab386-9c4c-4a6c-a260-2cd589e1c9de</chapterId>
+
+:::video id=92add1f7-d1c7-4846-99e1-31d0b43fcc6e:::
+
+### Pourquoi cette structure de données ?
+
+Dans les chapitres précédents, nous avons indiqué que TAPD stocke les données d'actifs dans des **Merkle Sum Sparse Merkle Trees**. Découvrons maintenant ensemble ce qu'est réellement cette structure de données, pourquoi elle a été conçue ainsi et comment elle est intégrée dans une transaction Bitcoin. Ce chapitre est plus conceptuel que pratique, mais comprendre ces fondations rendra chacune des opérations suivantes bien plus intuitive.
+
+Lorsque nous émettons un actif (disons « beefbucks »), nous devons pouvoir prouver trois choses :
+
+1. **La propriété** : nous détenons bien l'actif.
+2. **L'absence d'inflation** : nous n'avons pas créé plus d'unités que celles déclarées.
+3. **Le transfert** : lorsque nous envoyons des actifs à Bob, nous pouvons prouver que nous ne possédons plus ce que nous avons envoyé.
+
+Le Merkle Sum Sparse Merkle Tree résout ces trois problèmes au sein d'une seule structure élégante. Décomposons-la en ses deux composantes.
+
+### La partie « Sparse » : prouver l'inclusion et l'exclusion
+
+Imaginez un immense [arbre de Merkle](https://planb.academy/resources/glossary/merkle-tree) comportant un très grand nombre de positions de feuilles possibles. Lorsque TAPD crée un actif, il génère un **Asset ID**. La représentation binaire de cet identifiant sert de carte : chaque bit (un ou zéro) indique s'il faut aller à droite ou à gauche en descendant de la racine vers une feuille. Autrement dit, l'Asset ID définit de manière déterministe l'emplacement exact des données de l'actif dans l'arbre.
+
+Cette conception a une conséquence puissante. Pour prouver qu'un actif existe dans l'arbre, on fournit la preuve d'inclusion de Merkle qui suit le chemin défini par l'Asset ID. Pour prouver qu'un actif n'existe *pas*, on montre que la position de feuille attendue est vide. La nature « clairsemée » (sparse) de l'arbre, dont la plupart des feuilles sont vides avec des hashs nuls, rend ces preuves d'absence efficaces.
+
+Cela résout les problèmes un et trois : nous pouvons prouver que nous possédons un actif (preuve d'inclusion) et prouver que nous ne le possédons plus après un transfert (preuve d'exclusion à la position d'origine).
+
+![Navigation binaire dans un Sparse Merkle Tree : depuis le hash racine, chaque bit 0 ou 1 oriente vers la gauche ou vers la droite](assets/en/002.webp)
+
+### La partie « Sum » : empêcher l'inflation
+
+La composante « sum » ajoute une valeur numérique à chaque feuille. Si nous émettons 100 beefbucks, la feuille qui contient les données de notre actif porte la valeur 100. Chaque noeud interne de l'arbre porte la somme de toutes les valeurs de son sous-arbre. Ainsi, le hash racine de l'arbre encode la quantité totale de tous les actifs qu'il contient.
+
+Lorsque nous envoyons 50 beefbucks à Bob, notre arbre est mis à jour : notre feuille passe de 100 à 50, et les sommes se propagent jusqu'à la racine. Si nous tentions de mentir sur notre solde (en prétendant détenir encore 100 tout en envoyant 50 à Bob), les preuves de Merkle seraient incohérentes. Autrement dit, nous ne pouvons pas gonfler l'offre sans invalider nos propres preuves, ce qui reviendrait en pratique à brûler nos actifs.
+
+### Des couches d'arbres : une forêt de Merkle
+
+La structure de données complète n'est pas un arbre unique, mais une série de couches :
+
+1. **Le niveau actif** : la couche inférieure, où les données de chaque actif (nom, métadonnées, soldes) sont stockées dans les feuilles.
+2. **Le niveau groupe** : au-dessus du niveau actif, cette couche regroupe les actifs fongibles. Tous les beefbucks émis lors de différentes séries appartiennent au même groupe, ce qui les rend interchangeables. C'est cette couche qui permet des fonctionnalités comme l'émission en plusieurs tranches.
+3. **L'arbre Taproot de Bitcoin** : l'arbre de scripts Bitcoin standard, dans lequel toute la forêt de Merkle est inscrite.
+
+Cette structure en couches permet aussi d'exiger des signatures par [clé privée](https://planb.academy/resources/glossary/private-key) à différents niveaux, ce qui apporte à la fois sécurité et souplesse selon les cas d'usage. Par exemple, une signature de la clé de groupe peut autoriser de nouvelles séries d'émission, tandis que les clés propres à chaque actif contrôlent les transferts.
+
+![Les trois couches de la forêt de Merkle : l'arbre Taproot en blanc, le niveau groupe en orange et le niveau actif en bleu](assets/en/003.webp)
+
+![Arbre d'actifs à deux niveaux : le hash racine TAP et ses feuilles TAP en haut, le hash racine de l'actif et ses feuilles en bas](assets/en/001.webp)
+
+### De la forêt de Merkle à la transaction Bitcoin
+
+Comment toutes ces données se retrouvent-elles concrètement sur la blockchain Bitcoin ? Le processus tient en un mot : **TAPTweak**.
+
+TAPD agrège toute la forêt de Merkle jusqu'à un unique hash racine. Ce hash racine est ensuite intégré dans une adresse Bitcoin grâce au mécanisme de taptweak évoqué plus haut :
+
+$$Q = P + H(P \| c) \cdot G$$
+
+Le résultat est un output Taproot d'apparence parfaitement standard. Pour quiconque examine la blockchain, il s'agit d'une transaction ordinaire. Seules les parties qui détiennent les preuves d'actifs (les chemins à travers la forêt de Merkle) peuvent vérifier que des actifs y sont intégrés.
+
+On peut se représenter les Taproot Assets comme vivant à l'intérieur d'un UTXO Bitcoin. Lors d'une émission, TAPD communique avec LND (qui communique lui-même avec Bitcoin Core) pour créer une transaction dont l'output contient toute la forêt de Merkle intégrée. Les inputs sont des UTXO bitcoin classiques qui financent la transaction, et l'output est une adresse Taproot qui renferme discrètement l'ensemble de votre arbre d'actifs.
+
+![Transaction Bitcoin : des inputs alimentent un UTXO Taproot dont l'output contient la structure d'arbre de Merkle intégrée](assets/en/004.webp)
+
 ## Démonstration de Taproot Assets
 <chapterId>e6f3a8d1-9c2b-4e7f-b5a8-3d1c6f9e8b27</chapterId>
 
@@ -111,6 +215,8 @@ Une fois correctement configuré et démarré, le daemon Taproot Asset commencer
 Le processus de création de nouveaux actifs avec Taproot Asset commence par l'opération de frappe (minting) de l'actif, qui représente l'une des capacités les plus fondamentales du système. Grâce à l'outil en ligne de commande taro-cli, vous pouvez frapper des actifs en spécifiant plusieurs paramètres clés qui définissent les caractéristiques et les propriétés de votre nouvel actif numérique. La commande de frappe exige que vous indiquiez le type d'actif (généralement "normal" pour les actifs standards), que vous fournissiez un nom unique pour votre actif et que vous définissiez l'offre totale ou la quantité de l'actif que vous souhaitez créer.
 
 Lors de la frappe d'actifs, vous pouvez choisir d'utiliser l'option "skip batch", qui indique à Taproot Asset de traiter immédiatement l'opération de frappe plutôt que d'attendre pour regrouper plusieurs demandes de création d'actifs. Après avoir frappé des actifs avec succès, vous pouvez vérifier la réussite de l'opération et passer en revue vos avoirs en actifs à l'aide de la commande `assets list`, qui fournit un aperçu complet de tous les actifs associés à votre instance Taproot Asset, y compris des détails tels que les noms des actifs, les quantités et d'autres métadonnées pertinentes.
+
+![Terminal : données JSON d'un univers listant trois actifs, DemoBux, tapsouvenir et BitcoinIsForever, avec leurs hashs racines](assets/en/005.webp)
 
 Taproot Asset prend en charge plusieurs types d'opérations de transfert d'actifs, l'opération de « split » (division) étant l'une des plus courantes et des plus utiles pour les transactions du quotidien. Une opération de split vous permet d'envoyer une partie de vos actifs à un tiers tout en conservant le reste dans votre propre portefeuille. Pour envoyer des actifs à un tiers, vous devez d'abord obtenir une adresse Taproot Asset auprès du destinataire. Contrairement aux adresses Bitcoin traditionnelles, les adresses Taproot Asset sont générées spécifiquement pour des actifs et des montants donnés, ce qui les rend uniques à chaque transaction.
 
@@ -173,9 +279,13 @@ L'installation de TAPD depuis les sources nécessite un environnement de dévelo
 
 Le processus d'installation commence par l'obtention du code source de TAPD et la préparation de l'environnement de compilation. Placez-vous dans le répertoire personnel de votre utilisateur et clonez le dépôt TAPD depuis le GitHub officiel de Lightning Labs. Après le clonage, il est essentiel de basculer sur la version précise que vous souhaitez installer plutôt que d'utiliser la branche de développement, qui peut contenir des fonctionnalités instables ou expérimentales. Pour cette installation, nous utiliserons la version 0.3.0, la première version à prendre en charge le Mainnet (il s'agit toujours d'une version alpha).
 
+![Terminal : vérification de la version de Go et git clone du dépôt taproot-assets](assets/en/006.webp)
+
 Le processus de compilation utilise le système de build intégré de Go via le Makefile fourni. La commande `make install` gère automatiquement toutes les étapes de compilation, la résolution des dépendances et l'installation des binaires. Pendant la compilation, le système de build crée deux binaires principaux : `tapd` (le daemon principal) et `tapcli` (l'interface en ligne de commande). Ces binaires sont installés dans votre répertoire de binaires Go, généralement situé à `$HOME/go/bin/`.
 
 Une configuration correcte est cruciale pour le fonctionnement de TAPD, car le daemon doit communiquer à la fois avec Bitcoin core et LND tout en fournissant ses propres points d'accès API. Bien que TAPD puisse être lancé directement depuis la ligne de commande avec tous les paramètres spécifiés sous forme d'options, la création d'un fichier de configuration dédié offre une approche plus facile à maintenir et moins sujette aux erreurs. Le fichier de configuration doit être placé dans le répertoire de données de TAPD, qui doit être créé avant le premier démarrage. Les paramètres de configuration essentiels comprennent la spécification du réseau (Testnet pour le développement, Mainnet pour la production), les niveaux de journalisation de débogage, les détails de connexion à LND et la définition des points d'accès API.
+
+![Terminal : fichier de configuration tapd.conf complet, avec les réglages de réseau, de débogage et de connexion à LND](assets/en/016.webp)
 
 La configuration de la sécurité consiste à indiquer les chemins corrects vers le certificat TLS de LND et les fichiers macaroon. Ces fichiers fournissent les identifiants cryptographiques nécessaires à une communication sécurisée entre TAPD et LND. Les chemins doivent être exacts et accessibles au compte utilisateur qui exécute TAPD, car des chemins incorrects empêcheront le démarrage du daemon.
 
@@ -186,6 +296,10 @@ Intégrer TAPD en tant que service système garantit un fonctionnement fiable, u
 La configuration systemd doit inclure des politiques de redémarrage appropriées pour gérer les défaillances temporaires et garantir la disponibilité du service. Définir un délai de démarrage raisonnable après l'initialisation de LND aide à éviter les conditions de concurrence lors du démarrage du système ou du redémarrage du service. Une fois le service systemd configuré et activé, les commandes systemd standard permettent une gestion complète du cycle de vie du service. Une bonne intégration du service permet également un démarrage automatique au lancement du système, ce qui garantit que votre installation de TAPD reste opérationnelle même après des redémarrages du système ou des coupures de courant.
 
 Une fois l'installation et la configuration terminées, une vérification approfondie permet de s'assurer que tous les composants fonctionnent correctement. La première étape de vérification consiste à confirmer que tous les services requis s'exécutent correctement : votre système doit afficher Bitcoin core, LND et TAPD tous dans un état actif, sans aucune condition d'erreur. Au-delà du simple état des services, la vérification doit inclure un test de la réactivité de l'API de TAPD et de sa connectivité réseau. Le CLI de TAPD fournit des outils pour tester les fonctionnalités de base et peut confirmer que le daemon est correctement connecté au Réseau bitcoin et au Lightning network.
+
+![Terminal : journaux de démarrage de tapd, avec la génération du certificat TLS, ChainPlanter et FederationEnvoy](assets/en/007.webp)
+
+![Terminal : sortie de lsof montrant bitcoind, lnd et tapd à l'écoute sur leurs ports respectifs](assets/en/008.webp)
 
 D'autres approches peuvent mieux convenir à certains cas d'usage spécifiques. Les installations par binaires éliminent le besoin d'outils de développement et réduisent considérablement le temps d'installation. Lightning Terminal (LitD) propose une approche intégrée qui regroupe tous les services de Lightning Labs en un seul paquet, simplifiant le déploiement et la gestion tout en offrant une interface unifiée pour toutes les opérations du Lightning network.
 
@@ -201,11 +315,15 @@ La série de démonstrations TAP Root Assets Daemon (TAPD) offre aux développeu
 
 Polar est un environnement de développement complet qui fonctionne sous Mac, Windows et Linux. L'application repose sur Docker : celui-ci doit donc être installé et correctement configuré sur la machine de développement. Elle fonctionne en créant des simulations locales d'environnements Bitcoin et Lightning network, avec les mêmes composants logiciels que ceux utilisés sur le Testnet ou le Mainnet. Cette approche garantit que le travail de développement se transpose directement aux environnements de production, tout en offrant la sécurité et la commodité des tests en local.
 
+![Page d'accueil de l'application Polar avec le bouton Create a Lightning Network](assets/en/009.webp)
+
 La création d'un environnement de développement TAPD fonctionnel commence par la mise en place d'une topologie Lightning network de base. Une configuration typique nécessite au moins deux noeuds Lightning Network Daemon (LND), car TAPD exige LND comme implémentation Lightning sous-jacente. La topologie du réseau nécessite également au moins un noeud Bitcoin core en backend, qui sert de fondation à toutes les opérations sur la Blockchain. Ce backend fournit l'infrastructure indispensable pour intégrer les données des actifs Taproot dans la Blockchain Bitcoin, en préservant les propriétés de sécurité et d'immutabilité qui rendent les actifs Taproot viables.
 
 ### Configuration des noeuds et de l'accès à l'API
 
 Une fois l'infrastructure Lightning network de base en place, les noeuds TAPD peuvent être intégrés à la topologie grâce à l'interface intuitive de glisser-déposer de Polar. Chaque noeud LND nécessite un noeud TAPD correspondant pour gérer les opérations sur les actifs Taproot. Cette association crée un environnement complet où les fonctionnalités du Lightning network coexistent avec celles des actifs Taproot, ce qui permet de tester de façon exhaustive les opérations liées aux actifs au sein des canaux Lightning. Le premier démarrage du réseau peut prendre plusieurs minutes, le temps que Docker télécharge les images de conteneurs nécessaires à tous les composants du réseau.
+
+![Polar : le réseau Tapd Demo complet en fonctionnement, avec les noeuds alice-tap, bob-tap, alice, bob et backend1 connectés](assets/en/010.webp)
 
 La configuration correcte de l'environnement commence par l'activation du minage automatique, qui évite de générer manuellement des blocs pendant le développement et les tests. Cette fonctionnalité est particulièrement utile lors de la création d'actifs, qui nécessite des confirmations sur la blockchain pour aboutir. Le financement des noeuds est une autre étape de configuration essentielle, car la création d'actifs requiert des transactions Bitcoin on-chain. Polar simplifie ce processus grâce à des mécanismes de financement intégrés, qui génèrent automatiquement les soldes Bitcoin nécessaires au développement.
 
@@ -215,9 +333,13 @@ Chaque noeud de l'environnement Polar fournit des informations de connexion comp
 
 TAPD offre un accès complet à son API via des interfaces REST et gRPC, ce qui permet aux développeurs d'intégrer les fonctionnalités des actifs Taproot dans leurs applications avec les langages de programmation et les frameworks de leur choix. L'exploration commence généralement par des opérations simples de listage d'actifs, qui interrogent les noeuds sur les actifs qu'ils détiennent. Les noeuds nouvellement créés renvoient naturellement des listes d'actifs vides, ce qui offre un point de départ propre pour l'expérimentation.
 
+![Polar : le noeud alice-tap sous Taproot Assets v0.3.0-alpha, sans aucun actif sur un noeud neuf](assets/en/011.webp)
+
 La création d'actifs est l'une des opérations les plus fondamentales de TAPD : elle permet de créer de nouveaux actifs Taproot avec des quantités et des caractéristiques déterminées. Le processus se déroule en deux phases distinctes : la création du lot et la finalisation du lot. Lors de la création du lot, le système prépare toutes les structures de données et les engagements cryptographiques nécessaires à la création des actifs, mais n'inscrit pas encore ces informations dans la Blockchain. La phase de finalisation du lot achève le processus en intégrant les données d'actifs préparées dans des transactions de la Blockchain Bitcoin.
 
 Une fois la création des actifs réussie et confirmée sur la Blockchain, les développeurs peuvent vérifier leurs opérations en interrogeant les listes d'actifs des noeuds et en examinant les informations détaillées sur les actifs. Cette vérification confirme que les actifs ont été correctement créés et qu'ils sont disponibles pour des opérations ultérieures, comme des transferts ou des destructions. Les informations détaillées sur chaque actif comprennent toutes les métadonnées pertinentes, les informations de propriété et l'historique des transactions associé. Ce processus de vérification illustre également l'intégration entre les opérations TAPD et la Blockchain Bitcoin sous-jacente, en montrant comment les données des actifs Taproot sont intégrées aux transactions Bitcoin tout en préservant les propriétés de sécurité de la couche de base.
+
+![Polar : panneau TAP Asset Info affichant Alice Coin avec un solde de 100000 et le type NORMAL](assets/en/012.webp)
 
 Un développement efficace avec TAPD et Polar suit un flux de travail structuré, qui commence par la mise en place du réseau et progresse vers des opérations de plus en plus complexes. Les ressources de dépannage et de support jouent un rôle crucial dans le processus de développement : le dépôt du projet Polar est la principale ressource pour résoudre les problèmes courants et les difficultés de configuration. La communauté de Lightning Labs, accessible par différents canaux dont Slack, offre un soutien supplémentaire et des occasions de collaboration aux développeurs qui travaillent avec TAPD et les technologies associées.
 
@@ -238,6 +360,8 @@ Le processus d'installation commence par le clonage du dépôt Lightning Termina
 
 Une configuration correcte est essentielle au fonctionnement de LitD. Elle commence par la création d'un répertoire de configuration dédié `.lit` dans le répertoire personnel de l'utilisateur. Dans ce répertoire, le fichier `lit.conf` contient tous les paramètres de configuration nécessaires aux services intégrés. Les principaux éléments de configuration comprennent le choix du réseau (Testnet ou Mainnet), la configuration du noeud Bitcoin en backend, les paramètres d'authentification et les paramètres propres à chaque service. Le paramètre du mode intégré est particulièrement important, car il indique à LitD de gérer tous les services en interne plutôt que de se connecter à des instances externes.
 
+![Terminal : fichier de configuration lit.conf ouvert dans vim, avec lnd-mode integrated et les réglages du backend bitcoin](assets/en/013.webp)
+
 The Bitcoin backend configuration represents one of the most critical aspects of the setup. When using BitcoinD as the backend, the configuration must specify the RPC connection details, including the host address, port, username, and password. Alternative backend configurations are possible, such as using Neutrino for a lighter-weight setup, which eliminates the need for a full Bitcoin node by using compact block filters but comes with trade-offs in terms of privacy and verification guarantees.
 
 Les considérations de sécurité sont primordiales lors de la configuration de LitD, en particulier pour la gestion du portefeuille. La configuration prévoit le déverrouillage automatique du portefeuille, ce qui implique de créer un fichier de mot de passe sécurisé et d'activer la fonction de déverrouillage automatique. Le premier démarrage de LitD nécessite la création du portefeuille avec la commande `lncli create`, au cours de laquelle vous recevrez une [phrase de récupération](https://planb.academy/resources/glossary/seed) qui sert de sauvegarde ultime du portefeuille. Cette phrase permet de restaurer le portefeuille et tous les fonds associés, il est donc essentiel de la conserver en lieu sûr.
@@ -245,6 +369,8 @@ Les considérations de sécurité sont primordiales lors de la configuration de 
 ### Intégration des services et vérification
 
 Une fois LitD en marche avec un portefeuille créé, il devient essentiel de vérifier son bon fonctionnement. La commande `litcli status` fournit un aperçu de tous les services en cours d'exécution et de leur état actuel, ce qui offre un contrôle rapide de la santé de l'ensemble du système. Le test individuel de chaque service consiste à utiliser les outils CLI respectifs pour effectuer des opérations de base : pour LND, vérifier les informations du noeud et l'état de synchronisation ; pour TAPD, interroger les actifs existants et vérifier la connectivité avec les serveurs d'univers.
+
+![Terminal : sortie de litcli status où les cinq services sont à l'état SERVER_ACTIVE](assets/en/014.webp)
 
 For production deployments, proper system integration through SystemD ensures reliable service management and automatic startup. Creating a SystemD service file for LitD involves defining the service dependencies, startup commands, and restart policies. The service should be configured to start after BitcoinD to ensure the Bitcoin backend is available when LitD initializes. Once the service file is created and enabled, SystemD manages the LitD process lifecycle, including automatic startup on system boot and restart on failure.
 
@@ -268,6 +394,8 @@ Pour ajouter des univers, il faut préciser l'emplacement de l'univers cible ave
 
 Une synchronisation périodique via `tapcli universe sync` garantit que votre univers local contient les données d'actifs les plus récentes des univers connectés, ce qui est particulièrement important dans les scénarios d'échanges actifs. La commande `tapcli universe roots` révèle tous les actifs que votre univers a découverts grâce aux connexions de la fédération, offrant une vue d'ensemble de l'écosystème des actifs Taproot accessibles. La gestion de la fédération reste flexible, avec la possibilité de supprimer des univers à l'aide de `tapcli universe federation delete`.
 
+![Terminal : tapcli universe federation list avec deux serveurs, puis une commande universe sync](assets/en/015.webp)
+
 ### Gestion des univers via l'API
 
 Travailler avec les univers via l'API nécessite une configuration adéquate de l'interface REST du noeud TAPD et de bonnes pratiques de sécurité. L'API REST permet un accès programmatique à toutes les fonctions de gestion des univers, pour des applications personnalisées et des flux de travail automatisés. La configuration consiste à définir le paramètre `restlisten` pour indiquer quelles interfaces réseau acceptent les connexions à l'API.
@@ -277,6 +405,8 @@ Les considérations de sécurité sont primordiales et exigent une mise en oeuvr
 Les scripts Python de gestion des univers importent généralement le module requests et configurent les paramètres de connexion, notamment l'adresse de l'hôte REST, les Macaroons d'authentification et les certificats TLS. L'ajout d'univers passe par des requêtes POST vers le point d'accès `universe/federation`, avec des données de localisation de l'univers cible correctement formatées.
 
 L'API fournit des statistiques détaillées via des points d'accès comme `universe/stats`, qui renvoient des données complètes sur la connaissance des actifs et l'état de la fédération. Ces métriques aident à surveiller l'intégration de votre noeud au réseau, à identifier les problèmes de synchronisation, à constater la croissance de la diversité des actifs et à obtenir des indications sur les schémas d'activité qui influencent les décisions de trading.
+
+![Terminal : sortie de universe-stats, avec 303 actifs au total, 26 groupes et 4737 preuves](assets/en/017.webp)
 
 ### Applications pratiques et bonnes pratiques
 
@@ -294,88 +424,148 @@ La combinaison de l'accès par CLI et par API offre une flexibilité opérationn
 
 :::video id=3bc078b4-183d-4970-b63e-66862a452566:::
 
-### Transférer des actifs Taproot via l'interface en ligne de commande
+### Comprendre l'opération d'émission
 
-Ce guide montre comment transférer des actifs Taproot entre des noeuds à l'aide de la CLI, en s'appuyant sur nos précédentes opérations de mint. Nous utiliserons une configuration à deux noeuds (Alice et Bob) pour illustrer le flux de transfert complet au sein de l'écosystème du Taproot Assets Protocol Daemon (TAPD).
+Maintenant que notre environnement est correctement configuré, nous pouvons aborder les opérations fondamentales du [Taproot](https://planb.academy/resources/glossary/taproot) Assets Protocol. La première d'entre elles est l'**émission** (minting), c'est-à-dire la création de nouveaux actifs sur la [blockchain](https://planb.academy/resources/glossary/blockchain) Bitcoin. Découvrons ensemble comment ce processus fonctionne en ligne de commande.
 
-Contrairement aux systèmes centralisés traditionnels qui mettent à jour des bases de données, les transferts d'actifs Taproot s'appuient sur l'infrastructure de la Blockchain de Bitcoin tout en conservant des avantages en matière d'efficacité et de confidentialité. Cela garantit des transferts vérifiables et cryptographiquement sécurisés, tout en préservant la nature décentralisée de Bitcoin.
+Émettre un actif Taproot consiste à intégrer des données d'actif dans une transaction Taproot Bitcoin. Lors de l'émission, nous définissons les propriétés fondamentales de notre nouvel actif : son nom, son offre totale et la possibilité, ou non, de créer des unités supplémentaires à l'avenir. Le résultat est un actif numérique unique dont l'existence est ancrée dans la sécurité de la [preuve de travail](https://planb.academy/resources/glossary/proof-of-work) de Bitcoin. Autrement dit, l'émission est le moment de genèse d'un actif, le point à partir duquel il commence à exister au sein du protocole.
 
-### Configuration des noeuds et fédération d'univers
+Avant de pouvoir émettre, notre noeud TAPD doit être en fonctionnement et correctement connecté à un noeud LND disposant de fonds on-chain confirmés. La transaction d'émission consommera un [UTXO](https://planb.academy/resources/glossary/utxo) Bitcoin pour ancrer les données du nouvel actif dans la blockchain.
 
-Notre démonstration utilise deux noeuds distincts : Alice (le noeud principal sous Ubuntu) et Bob (une ancienne configuration testnet). Les deux disposent de toutes les fonctionnalités de TAPD et participent à une fédération d'univers, une condition indispensable à la réussite des transferts.
+### Le système de lots
 
-Le système Universe permet aux noeuds de partager les métadonnées des actifs et de maintenir des informations synchronisées sur les actifs disponibles. Sans cette compréhension partagée, les noeuds récepteurs ne disposeraient pas des informations nécessaires pour demander et valider correctement les transferts entrants. Cette approche de fédération élimine la coordination manuelle des métadonnées des actifs entre les parties. Au lieu qu'Alice communique séparément les détails de l'actif à Bob, le système Universe garantit que le noeud de Bob reste automatiquement informé des actifs disponibles, ce qui simplifie considérablement le processus de transfert tout en maintenant les standards de sécurité.
+Un concept important à comprendre avant d'émettre est le **système de lots** (batch). Par défaut, `tapcli` ne diffuse pas immédiatement une transaction d'émission lorsque vous lancez une commande de mint. Il place plutôt votre demande dans un **lot**, une file d'attente de créations d'actifs en attente qui seront toutes finalisées ensemble dans une seule transaction on-chain.
 
-### Flux de travail de transfert d'actifs
+Cette conception a un intérêt pratique. Comme chaque émission nécessite une transaction Bitcoin on-chain (et donc des frais de minage), le regroupement par lots permet de créer plusieurs actifs distincts en ne payant qu'une seule fois les frais de transaction.
 
-Avant d'initier les transferts, nous vérifions les avoirs actuels d'Alice : 200 jetons de démonstration CLI et une quantité réduite de jetons de démonstration API (après en avoir précédemment transféré 10 à une autre partie). Cet historique de transferts existant démontre un suivi précis des soldes à travers plusieurs transactions.
+Le processus d'émission se déroule donc en deux phases :
 
-Le processus de vérification examine à la fois la quantité et les informations spécifiques du lot pour chaque type d'actif. Chaque actif porte des informations d'identification uniques, notamment un identifiant d'actif (asset ID) qui sert de référence principale pour toutes les opérations de transfert, fonctionnant comme un identifiant unique dans les bases de données traditionnelles, mais au sein du cadre cryptographique du protocole Taproot.
+1. **Création du lot** : vous ajoutez une ou plusieurs définitions d'actifs au lot en attente.
+2. **Finalisation du lot** : vous demandez à TAPD de construire et de diffuser la transaction Bitcoin qui ancre on-chain tous les actifs en file d'attente.
 
-Le transfert commence par la génération, par Bob, d'une adresse spécialisée contenant toutes les informations dont Alice a besoin. Bob utilise la commande : `tapcli address new --asset_id [ASSET_ID] --amt [AMOUNT]`. L'identifiant de l'actif précise quel actif Bob souhaite recevoir, tandis que le montant indique la quantité désirée. Dans notre démonstration, Bob demande 10 jetons de démonstration API.
+Si vous préférez ignorer le système de lots et émettre un actif immédiatement, vous pouvez ajouter l'option `--skip_batch`.
 
-Lors de l'exécution, le noeud de Bob produit une adresse TAPD encodée : une longue chaîne contenant les informations de destination, les preuves cryptographiques et les données de validation nécessaires à un transfert sécurisé. La transmission de cette adresse de Bob à Alice se fait en dehors du protocole TAPD, généralement au niveau de la couche applicative. Cette conception préserve la flexibilité de la communication tout en garantissant des opérations cryptographiques standardisées et sécurisées.
+### Émettre votre premier actif
 
-Avec l'adresse encodée de Bob, Alice exécute : `tapcli assets send --addr [ENCODED_ADDRESS]`. Cette commande demande au noeud d'Alice de construire et de diffuser la transaction on-chain transférant les actifs spécifiés à Bob. Malgré des opérations complexes en coulisses (construction de la transaction Bitcoin, génération des preuves cryptographiques et coordination du réseau), l'interface CLI présente une structure de commande simple.
+Pour créer un nouvel actif, nous utilisons la commande `tapcli assets mint` :
 
-Après une exécution réussie, le noeud d'Alice fournit des informations complètes sur le transfert, y compris les preuves cryptographiques transmises au noeud de Bob. Ces preuves constituent des éléments vérifiables permettant à Bob de confirmer de manière indépendante la légitimité du transfert d'actifs. Le système génère un identifiant de transaction on-chain vérifiable via les explorateurs de blocs Bitcoin standard.
+```bash
+tapcli assets mint --type normal --name "MyToken" --supply 200 --skip_batch
+```
 
-Cette génération de preuves représente une fonctionnalité de sécurité essentielle. Plutôt que d'exiger une confiance entre les parties, le système génère des preuves mathématiques vérifiables indépendamment par n'importe quel participant, préservant ainsi la nature sans confiance de Bitcoin tout en permettant des transferts d'actifs sophistiqués.
+Examinons chaque paramètre :
 
-### Vérification du transfert et considérations techniques
+- `--type normal` : désigne un actif **fongible** (par opposition à un objet de collection).
+- `--name "MyToken"` : le nom lisible de notre actif.
+- `--supply 200` : le nombre d'unités à créer.
+- `--skip_batch` : finalise et diffuse immédiatement.
 
-La commande `tapcli assets transfers` fournit des données complètes sur tous les transferts du noeud, y compris le statut, les données de preuve et les détails des transactions : un outil précieux pour le dépannage ou la surveillance de l'activité du noeud.
+![Terminal : tapcli assets list renvoie une liste vide, puis tapcli assets mint crée CLIdemobux avec l'état BATCH_STATE_PENDING](assets/en/018.webp)
 
-La vérification du transfert demande de la patience, car le système attend la confirmation on-chain avant de mettre à jour les soldes. Cela garantit un enregistrement correct sur la blockchain Bitcoin avec une sécurité suffisante grâce au consensus de [preuve de travail](https://planb.academy/resources/glossary/proof-of-work). Le processus nécessite généralement un ou plusieurs blocs après l'inclusion de la transaction. Pendant cette période, les transferts restent à l'état en attente, la confirmation finale intervenant après l'ajout des blocs requis.
+Pour regrouper plusieurs actifs dans un lot, omettez `--skip_batch` et finalisez plus tard avec :
 
-Après une confirmation réussie, les deux noeuds mettent automatiquement à jour leurs soldes. Les jetons de démonstration API d'Alice passent de 100 à 90, tandis que Bob reçoit 10 nouveaux jetons. Cette réconciliation automatique s'effectue sans intervention manuelle, démontrant la capacité du système à maintenir un état exact à travers des noeuds distribués.
+```bash
+tapcli assets mint finalize
+```
 
-La réussite des transferts dépend fortement de la bonne configuration et de la synchronisation de la fédération Universe. Les noeuds doivent maintenir à jour les informations sur les actifs afin de faciliter le bon déroulement des opérations. Le système Universe fonctionne en continu en arrière-plan, mettant à jour les informations sur les actifs et maintenant la synchronisation avec les noeuds fédérés. Ce processus continu nécessite une intervention minimale de l'utilisateur, mais constitue un élément essentiel de l'architecture globale.
+![Terminal : tapcli assets mint finalize avec l'état BATCH_STATE_BROADCAST et le batch_txid](assets/en/019.webp)
 
-Les utilisateurs doivent s'attendre à de brefs délais entre l'exécution du transfert et la mise à jour des soldes, le temps que le système attende les confirmations de la blockchain. Cette fonctionnalité de sécurité fondamentale empêche divers vecteurs d'attaque tout en maintenant la compatibilité avec le modèle de sécurité de Bitcoin. Assurez-vous que vos noeuds maintiennent une bonne connectivité avec les fédérations Universe concernées pour garantir un fonctionnement fluide.
+### Une offre extensible grâce aux actifs groupés
 
-Le système de transfert illustre l'ingénierie sophistiquée qui sous-tend le Taproot Assets Protocol, en combinant la sécurité de Bitcoin avec une gestion efficace des actifs. En abstrayant des opérations cryptographiques complexes derrière de simples commandes CLI, le système rend des fonctionnalités avancées accessibles tout en préservant les principes fondamentaux de sécurité et de décentralisation.
+Par défaut, une fois un actif émis, son offre est figée pour toujours. Le protocole prévoit toutefois un mécanisme pour les actifs qui ont besoin d'une offre extensible (par exemple un stablecoin).
+
+On utilise pour cela l'option `--new_grouped_asset` (anciennement `--enable_emission`). Lorsqu'elle est incluse lors de l'émission initiale, TAPD crée un **groupe d'actifs** doté d'une clé de groupe. Les émissions suivantes peuvent faire référence à cette clé de groupe pour ajouter de nouvelles unités :
+
+```bash
+tapcli assets mint --type normal --name "ExpandableToken" --supply 1000 --new_grouped_asset --skip_batch
+```
+
+Les actifs émis au sein d'un même groupe partagent un identifiant de groupe commun, ce qui les rend fongibles entre eux même s'ils ont été créés lors d'émissions distinctes.
+
+![Terminal : commande de mint avec l'option group_key pour ajouter des unités à un groupe d'actifs existant](assets/en/020.webp)
+
+### Vérification et genesis outpoint
+
+Après la confirmation on-chain, vérifiez vos nouveaux actifs :
+
+```bash
+tapcli assets list
+```
+
+Chaque actif est identifié par un **asset ID** unique, dérivé du hash [SHA256](https://planb.academy/resources/glossary/sha256) du genesis outpoint, du tag de l'actif et de ses métadonnées. Le **genesis outpoint** est l'output de transaction Bitcoin qui a ancré la création de l'actif : c'est l'empreinte unique qui permet à n'importe quel noeud de remonter jusqu'au moment exact de sa naissance.
 
 ## Créer des actifs depuis l'API
 <chapterId>a9d7e5f8-3c6b-4e9a-8f2d-6b1c3a9e5d87</chapterId>
 
 :::video id=89819d63-3011-4ac6-a1f7-66babd2134b8:::
 
-### Introduction aux transferts d'actifs via l'API
+### Pourquoi émettre via l'API ?
 
-The Taproot Assets Daemon (TAPD) provides multiple interfaces for interacting with taproot assets, including command-line tools and programmatic APIs. While the CLI offers direct control for manual operations, the REST API enables developers to integrate asset management capabilities into applications and automated systems. This chapter demonstrates how to transfer taproot assets between nodes using TAPD's REST API through Python scripts, building upon the foundational concepts of minting and CLI-based transfers covered in previous sections.
+Comme nous l'avons vu dans la section précédente, la CLI offre un moyen direct et intuitif d'émettre des actifs. Pour les environnements de production ou les applications qui doivent créer des actifs de manière programmatique, l'API REST offre cependant une approche plus souple. Découvrons ensemble comment réaliser la même opération d'émission via l'API de TAPD.
 
-L'approche par API REST offre plusieurs avantages pour les environnements de production et le développement d'applications. Elle permet une intégration fluide avec les services web existants, rend possible l'automatisation des flux de gestion d'actifs et fournit une interface standardisée pouvant être utilisée par différents langages de programmation et plateformes. Comprendre à la fois l'implémentation technique et les mécanismes sous-jacents du transfert d'actifs est essentiel pour les développeurs qui créent des applications sur le taproot assets protocol.
+La documentation complète de l'API est disponible sur `lightning.engineering/api-docs/api/taproot-assets`. Elle couvre les implémentations gRPC et REST, avec des exemples en Python et en JavaScript.
 
-### Prérequis et configuration
+### Prérequis et authentification
 
-La documentation complète de l'API de TAPD est disponible à l'adresse lightning.engineering/api-docs/api/taproot-assets et constitue la référence de choix pour tous les points de terminaison et fonctionnalités disponibles. Cette documentation fournit des informations détaillées pour les implémentations gRPC et REST, avec des exemples pratiques en JavaScript et en Python pour chaque appel d'API. La structure de la documentation reflète les fonctionnalités disponibles via la CLI, ce qui facilite la transition des développeurs entre les différentes méthodes d'interaction.
+Avant d'effectuer des appels à l'API, deux éléments de sécurité doivent être en place :
 
-Avant d'initier des transferts d'actifs via l'API, plusieurs prérequis doivent être remplis afin d'assurer une communication réussie entre les noeuds. Les noeuds qui effectuent le transfert doivent disposer d'une connectivité réseau adéquate, avec des configurations de pare-feu appropriées pour autoriser les communications de l'API REST sur les ports désignés. Chaque instance TAPD doit être configurée pour accepter les connexions entrantes sur son port d'API REST, ce qui nécessite des modifications spécifiques du fichier de configuration.
+1. **Le certificat TLS** : il garantit le chiffrement des communications entre votre application et le noeud TAPD.
+2. **Le macaroon admin** : il assure l'authentification et l'autorisation de chaque requête à l'API.
 
-L'authentification et l'autorisation sont gérées par des fichiers macaroon et des certificats TLS, qui doivent être correctement distribués aux applications clientes. Le macaroon admin donne un accès complet aux fonctionnalités du noeud et doit être stocké et transmis de manière sécurisée. Les certificats TLS garantissent une communication chiffrée entre les clients et les noeuds TAPD, préservant la sécurité des opérations sensibles sur les actifs.
+```python
+import requests
 
-Un prérequis essentiel pour les transferts d'actifs est de s'assurer que le noeud récepteur dispose d'informations complètes sur les actifs transférés. Lorsqu'Alice crée des actifs sur son noeud TAPD, son noeud possède automatiquement toutes les informations nécessaires sur ces actifs, y compris les données de la transaction de genèse et les informations de preuve. Cependant, le noeud de Bob doit acquérir ces informations par la synchronisation Universe avant de pouvoir participer aux transferts d'actifs.
+macaroon = open("/path/to/admin.macaroon", "rb").read().hex()
+cert_path = "/path/to/tls.cert"
+headers = {"Grpc-Metadata-macaroon": macaroon}
+base_url = "https://your-node-ip:8089"
+```
 
-La fédération d'univers permet aux noeuds de partager automatiquement les informations sur les actifs, garantissant que les noeuds participants conservent des vues synchronisées des actifs disponibles. Dans la configuration de démonstration, les univers d'Alice et de Bob sont configurés dans la fédération l'un de l'autre, ce qui permet un partage automatique des informations. D'autres configurations pourraient consister à connecter les deux noeuds à un serveur d'univers public partagé, mais l'exigence fondamentale demeure : les noeuds récepteurs doivent disposer de toutes les informations sur l'actif avant que les transferts puissent avoir lieu.
+### Émission en deux phases via l'API
 
-### Opérations de l'API et flux de travail des transferts
+**Phase 1 : ajouter un actif au lot.**
 
-Les scripts Python présentent une approche simple pour se connecter à des noeuds TAPD distants à l'aide d'appels à l'API REST. La configuration de la connexion nécessite de spécifier l'adresse IP du noeud cible et le port de l'API REST, ainsi que des identifiants d'authentification appropriés. La configuration de démonstration consiste à exécuter les scripts Python en local tout en se connectant à des serveurs Ubuntu distants hébergeant les noeuds TAPD, ce qui illustre un modèle de déploiement courant pour les systèmes distribués de gestion d'actifs.
+```python
+mint_payload = {
+    "asset": {
+        "asset_type": "NORMAL",
+        "name": "APIToken",
+        "amount": 500
+    }
+}
 
-La fonctionnalité de listage des actifs offre une base pour comprendre les modèles d'interaction avec l'API et sert d'outil de diagnostic pour vérifier l'état du noeud. Le point d'accès des actifs (`/taproot-assets/assets`) accepte les requêtes GET et renvoie des informations complètes sur tous les actifs détenus par le noeud qui interroge. Ce point d'accès ne requiert aucun paramètre supplémentaire en dehors de l'authentification, ce qui le rend idéal pour une première exploration de l'API et pour la vérification de l'état du système.
+response = requests.post(
+    f"{base_url}/v1/taproot-assets/assets/mint",
+    headers=headers,
+    json=mint_payload,
+    verify=cert_path
+)
+```
 
-La génération d'adresse représente une étape cruciale du processus de transfert d'actifs : le noeud récepteur crée une adresse spécialisée contenant toutes les informations dont l'expéditeur a besoin pour construire une transaction de transfert valide. Le point d'accès des adresses (`/addresses`) accepte les requêtes POST avec des paramètres obligatoires, notamment l'identifiant de l'actif et le montant souhaité à recevoir. L'adresse générée contient des informations encodées qui permettent au noeud expéditeur de construire les transactions on-chain appropriées pour les transferts d'actifs.
+**Phase 2 : finaliser le lot.**
 
-L'exécution du transfert d'actifs implique que le noeud expéditeur construise et diffuse une transaction Bitcoin on-chain qui déplace les taproot assets spécifiés vers l'adresse de réception. Ce processus est lancé via le point d'accès d'envoi (`/send`), qui accepte comme paramètre principal l'adresse générée précédemment. Le noeud expéditeur valide l'adresse, construit la transaction appropriée et gère automatiquement la diffusion on-chain.
+```python
+finalize_response = requests.post(
+    f"{base_url}/v1/taproot-assets/assets/mint/finalize",
+    headers=headers,
+    json={},
+    verify=cert_path
+)
+```
 
-### Bonnes pratiques pour le MINT via l'API
+### Vérification
 
-Les transferts d'actifs nécessitent une confirmation on-chain avant que les noeuds récepteurs ne mettent à jour leurs informations de solde. Ce processus de confirmation garantit que les transferts sont inscrits de manière irréversible dans la blockchain avant d'être reflétés dans les soldes des noeuds. Le noeud récepteur surveille la blockchain pour détecter la confirmation de la transaction et valide les données de preuve associées avant de mettre à jour ses registres internes d'actifs. Le processus de confirmation peut prendre plusieurs minutes selon les conditions du réseau bitcoin et le nombre de confirmations requises.
+Après la confirmation on-chain, vérifiez le résultat avec une requête GET :
 
-Après un nombre suffisant de confirmations on-chain, le noeud récepteur met à jour ses soldes d'actifs pour refléter le transfert effectué. La fonctionnalité de listage des actifs peut ensuite être utilisée pour vérifier que le transfert s'est déroulé avec succès et que le noeud récepteur détient désormais les quantités d'actifs attendues. Cette étape de vérification est essentielle pour confirmer le bon fonctionnement du transfert de bout en bout et diagnostiquer d'éventuels problèmes dans le processus de transfert.
+```python
+assets = requests.get(
+    f"{base_url}/v1/taproot-assets/assets",
+    headers=headers,
+    verify=cert_path
+)
+```
 
-Lors de la mise en oeuvre de transferts d'actifs basés sur l'API dans des applications de production, la gestion des erreurs doit tenir compte des pannes réseau, des problèmes d'authentification et des retards liés à la blockchain. Les considérations de sécurité comprennent une gestion appropriée des macaroons et des certificats, des canaux de communication sécurisés et des contrôles d'accès adaptés pour les points d'accès de l'API. Les déploiements en production doivent mettre en place une surveillance et une journalisation afin de suivre les opérations de transfert et de diagnostiquer les problèmes. L'approche basée sur l'API permet des flux de travail sophistiqués de gestion d'actifs, notamment des transferts automatisés, des opérations par lots et l'intégration avec les systèmes financiers existants.
+Autrement dit, si la CLI est idéale pour l'exploration manuelle et les opérations ponctuelles, c'est avec l'API que Taproot Assets devient une brique de systèmes plus vastes. Le modèle de sécurité reste identique : chaque requête exige une authentification TLS et macaroon correcte.
 
 ## Envoyer depuis la CLI
 <chapterId>d2c8f6b3-7e5a-4b9d-8c3f-9a6e2d5b1c98</chapterId>
@@ -417,6 +607,8 @@ La commande `tapcli assets transfers` fournit des données complètes sur tous l
 La vérification du transfert demande de la patience, car le système attend la Confirmation on-chain avant de mettre à jour les soldes. Cela garantit un enregistrement correct sur la Blockchain Bitcoin, avec une sécurité suffisante grâce au Consensus de preuve de travail. Le processus nécessite généralement un ou plusieurs blocs après l'inclusion de la transaction. Pendant cette période, les transferts restent en attente, et la confirmation finale intervient une fois les blocs requis ajoutés.
 
 Après une Confirmation réussie, les deux noeuds mettent automatiquement à jour leurs soldes. Les jetons de démonstration API d'Alice passent de 100 à 90, tandis que Bob reçoit 10 nouveaux jetons. Cette réconciliation automatique s'effectue sans intervention manuelle et démontre la capacité du système à maintenir un état exact à travers des noeuds distribués.
+
+![Terminal : tapcli assets list avec un solde de 100 CLIdemobux et de 90 APIdemobux après les transferts](assets/en/021.webp)
 
 La réussite des transferts dépend fortement de la configuration et de la synchronisation correctes de la fédération d'univers. Les noeuds doivent maintenir à jour les informations sur les actifs pour assurer le bon déroulement des opérations. Le système d'univers fonctionne en continu en arrière-plan : il met à jour les informations sur les actifs et maintient la synchronisation avec les noeuds fédérés. Ce processus permanent demande une intervention minimale de l'utilisateur, mais constitue un élément essentiel de l'architecture globale.
 
@@ -627,7 +819,58 @@ Le processus d'installation de LITD commence par l'installation des dépendances
 
 Une fois l'installation réussie, LITD nécessite une configuration initiale et la création d'un portefeuille avant de pouvoir fonctionner normalement. Ce processus consiste à démarrer LITD manuellement, à créer un portefeuille, puis à configurer le démarrage automatique via des services systemd.
 
-Le premier démarrage de LITD nécessite une intervention manuelle pour créer et déverrouiller le portefeuille. Les utilisateurs lancent LITD dans une première session de terminal, qui se met en pause en attendant la création du portefeuille. Dans une seconde session de terminal, ils exécutent les commandes de création du portefeuille, qui établissent le portefeuille Lightning network et génèrent la phrase de récupération (graine) destinée à la sauvegarde. Le processus de création du portefeuille
+Le premier démarrage de LITD nécessite une intervention manuelle pour créer et déverrouiller le portefeuille. Les utilisateurs lancent LITD dans une première session de terminal, qui se met en pause en attendant la création du portefeuille. Dans une seconde session de terminal, ils exécutent les commandes de création du portefeuille, qui établissent le portefeuille Lightning network et génèrent la phrase de récupération (graine) destinée à la sauvegarde. Le processus de création du portefeuille demande un mot de passe, puis affiche la phrase de récupération de 24 mots, qu'il faut noter et conserver en lieu sûr.
+
+La séquence complète est la suivante :
+
+1. Démarrez LitD manuellement dans un premier terminal :
+
+```bash
+litd
+```
+
+2. Dans un second terminal, créez le portefeuille :
+
+```bash
+lncli create
+```
+
+3. Définissez un mot de passe pour le portefeuille et notez la **phrase de récupération de 24 mots** en lieu sûr.
+
+4. Configurez le déverrouillage automatique pour la production :
+
+```bash
+echo "YourWalletPassword" > ~/.lit/wallet-password
+chmod 600 ~/.lit/wallet-password
+```
+
+Ajoutez à `lit.conf` :
+
+```ini
+lnd.wallet-unlock-password-file=/home/youruser/.lit/wallet-password
+```
+
+5. Arrêtez le processus lancé manuellement, puis activez et démarrez le service systemd :
+
+```bash
+sudo systemctl enable litd
+sudo systemctl start litd
+```
+
+### Vérification
+
+Vérifiez que tout fonctionne :
+
+```bash
+litcli status          # All services running
+lncli getinfo          # LND synced to chain
+tapcli assets list     # TAPD responding (empty list expected)
+tapcli universe federation list  # Universe connectivity
+sudo systemctl status litd       # Systemd health
+```
+
+Si ces cinq vérifications réussissent, votre noeud est pleinement opérationnel.
+
 
 ## Exploiter un Oracle de prix pour Taproot Assets
 <chapterId>b3f7d9a5-8c2e-4b6d-9a7f-5e1c3d8b6a76</chapterId>
@@ -659,9 +902,13 @@ Le processus de compilation suit les pratiques standard du développement en Go,
 
 L'intégration d'un Oracle de prix à un Daemon Lightning network ne nécessite que des modifications minimales de la configuration, réalisées au moyen d'une seule ligne de configuration indiquant l'emplacement réseau de l'Oracle. Pour les noeuds qui exécutent leur propre Oracle de prix local, la configuration fait simplement référence à localhost avec le numéro de port approprié. Les noeuds qui accèdent à un Oracle de prix distant indiquent à la place l'adresse IP ou le nom d'hôte du serveur de l'Oracle. Cette flexibilité permet aussi bien des services d'Oracle centralisés desservant plusieurs noeuds que des architectures distribuées où chaque noeud gère sa propre instance d'Oracle.
 
+![Terminal : lit.conf avec les réglages expérimentaux RFQ de Taproot Assets et l'adresse de l'Oracle de prix](assets/en/023.webp)
+
 L'environnement de démonstration se compose de deux noeuds Signet configurés pour illustrer le flux de travail RFQ complet. Le noeud principal fait office de noeud de périphérie : il exécute à la fois le Daemon Lightning network et le service d'Oracle de prix, entretient des canaux avec divers actifs et sert de point de conversion entre différents types d'actifs. Le noeud secondaire fonctionne comme un client : il détient des soldes d'actifs et initie des transactions nécessitant la consultation de l'Oracle de prix.
 
 Invoice creation demonstrates the sophisticated asset handling capabilities of the modern Lightning Network implementation. When creating an invoice for asset payments, the system allows specification of group keys rather than specific asset IDs, providing flexibility for fungible asset families like stable coins. The invoice creation command includes the asset amount requested, the group key for acceptable assets, and the RFQ public key identifying the edge node that will facilitate the conversion.
+
+![Terminal : commande litcli addinvoice créant une facture en actif avec les paramètres group_key et rfq_peer_pubkey](assets/en/024.webp)
 
 L'exécution du paiement implique la consultation automatique de l'Oracle de prix afin de déterminer le taux de conversion approprié. Lorsque le noeud payeur traite la facture d'actifs, il contacte l'Oracle de prix du noeud de périphérie indiqué pour demander une cotation de la conversion. L'Oracle répond par des calculs précis fondés sur les conditions actuelles du marché, les caractéristiques des actifs et les montants spécifiques en jeu dans la transaction. Cette automatisation supprime le calcul manuel tout en garantissant une tarification équitable, fondée sur le marché, pour toutes les parties.
 
@@ -671,7 +918,11 @@ La vérification de l'exactitude de l'Oracle de prix consiste à comparer les r�
 
 Le processus de vérification examine plusieurs indicateurs clés : le prix du Bitcoin communiqué par l'Oracle pendant la transaction, le nombre d'unités d'actifs transférées, la valeur équivalente en Bitcoin calculée par l'Oracle, et les variations finales des soldes de canaux sur les deux noeuds. Lorsque ces valeurs concordent avec les attentes mathématiques fondées sur la tarification de l'Oracle, cela confirme que le système fonctionne correctement et fournit des conversions équitables et exactes.
 
+![Éditeur : données de solde du canal avec chan_id, soldes local et distant, et informations sur le groupe d'actifs après un paiement RFQ](assets/en/025.webp)
+
 Les fichiers de journalisation générés par l'oracle de prix fournissent des données de vérification supplémentaires, en indiquant le prix exact du Bitcoin utilisé pour les calculs ainsi que l'horodatage de la requête de prix. Ces informations permettent de reconstituer précisément le processus de décision de l'oracle et de valider que les informations de prix étaient à jour et exactes au moment de la transaction.
+
+![Terminal : journaux de l'Oracle de prix avec un cours du bitcoin à 107570 dollars et une réponse QueryAssetRates](assets/en/022.webp)
 
 Parmi les points clés pour les déploiements en production figurent la mise en place de flux de prix robustes issus de plusieurs sources, la configuration soignée des politiques de prise en charge des actifs et la conservation de journaux complets à des fins d'audit et de débogage. La configuration de l'affichage décimal et des facteurs d'échelle exige une réflexion attentive, en fonction des actifs pris en charge et des exigences de précision des cas d'usage visés.
 

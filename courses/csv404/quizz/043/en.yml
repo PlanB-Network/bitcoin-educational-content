@@ -1,12 +1,9 @@
-question: "Which issues should error handling cover in a production application doing API transfers?"
-answer: "Network failures, authentication issues and blockchain-related delays"
+question: "In the two-phase minting process via the API, what does Phase 1 accomplish?"
+answer: "It adds an asset definition to the current minting batch"
 wrong_answers:
-  - "Seed phrase loss, channel closures and miner censorship"
-  - "Asset inflation, double minting and expired invoices"
-  - "Price changes, exchange rates and oracle downtime"
+  - "It broadcasts the minting transaction to the Bitcoin network"
+  - "It generates the TLS certificate for secure minting"
+  - "It finalizes the batch and commits it to the blockchain"
 explanation: >-
-  The chapter lists network failures, authentication issues and blockchain-
-  related delays for error handling. Production deployments should also manage
-  macaroons and certificates carefully and add monitoring and logging of
-  transfers.
+  Phase 1 sends a POST request to the /v1/taproot-assets/assets/mint endpoint with the asset definition (type, name, amount), which adds the asset to the pending batch. The batch is not yet committed to the blockchain at this stage. Phase 2, the finalize step, is what actually triggers the on-chain transaction.
 reviewed: false

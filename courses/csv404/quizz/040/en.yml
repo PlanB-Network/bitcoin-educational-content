@@ -1,11 +1,9 @@
-question: "In which languages does the TAPD API documentation give examples for each call?"
-answer: "JavaScript and Python"
+question: "What are the two security elements required before making API calls to TAPD?"
+answer: "The TLS certificate together with the admin macaroon file"
 wrong_answers:
-  - "Rust and Go"
-  - "Java and C++"
-  - "Ruby and PHP"
+  - "An API key paired with an OAuth access token"
+  - "A username-password pair and a session cookie"
+  - "An SSH keypair combined with a signed bearer token"
 explanation: >-
-  The documentation at lightning.engineering covers both gRPC and REST and
-  gives practical examples in JavaScript and Python for each API call. Its
-  structure mirrors the CLI functionality, which eases moving between the two.
+  TAPD's API security model requires two elements: the TLS certificate, which ensures encrypted communication between your application and the TAPD node, and the admin macaroon, which provides authentication and authorization for every API request. These are the same credentials used by the CLI but must be explicitly loaded and passed in API calls.
 reviewed: false

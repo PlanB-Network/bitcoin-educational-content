@@ -1,11 +1,9 @@
-question: "How does Bob's encoded TAPD address reach Alice?"
-answer: "Outside the TAPD protocol, typically at the application layer"
+question: "What does the '--type normal' parameter specify when minting a Taproot asset?"
+answer: "It creates a fungible asset, interchangeable unit for unit, as opposed to a collectible"
 wrong_answers:
-  - "Through the Universe server, which forwards it automatically"
-  - "Inside a Lightning invoice sent by Bob's LND node"
-  - "Through an OP_RETURN output published on the blockchain"
+  - "It creates a non-expandable asset with a permanently fixed total supply cap and locked metadata"
+  - "It mints the asset onto mainnet rather than testnet or signet by default configuration"
+  - "It creates the asset without encryption, so its metadata stays publicly visible on-chain"
 explanation: >-
-  The transmission of the address from Bob to Alice happens outside the TAPD
-  protocol, usually at the application layer. This keeps communication
-  flexible while the cryptographic operations stay standardized.
+  The '--type normal' parameter specifies that the asset being minted is fungible. In the Taproot Assets Protocol, 'normal' type assets are fungible, meaning each unit is interchangeable with any other unit of the same asset. The alternative type is 'collectible', which represents unique, non-fungible assets. The type parameter is about fungibility, not about supply expandability or network selection.
 reviewed: false

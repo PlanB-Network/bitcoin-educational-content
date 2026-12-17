@@ -1,7 +1,7 @@
 question: Ikibazo nyamukuru kiri mu guhanahana amakuru na node yawe ukoresheje Tor ni ikihe?
 answer: Slowness
 wrong_answers:
-  -Kubura encryption
+  - Kubura encryption
   - Ubutumwa budaciye mu mategeko(spam)
   - Ivyo kudashobora gukoresha RPC.
 explanation: |

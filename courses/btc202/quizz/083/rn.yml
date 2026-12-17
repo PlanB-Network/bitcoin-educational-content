@@ -1,7 +1,7 @@
 question: Ni igiki gihatira Bitcoin core kwifatanya gusa biciye ku rubuga rwa Tor?
 answer: onlynet=onion
 wrong_answers:
- - listenonion=1
+  - listenonion=1
   - toronly=1
   - net=tor
 explanation: |

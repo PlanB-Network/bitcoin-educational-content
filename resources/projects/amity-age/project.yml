@@ -1,16 +1,15 @@
 id: d3d09b8a-dfbe-4475-921c-589c03953316
-name: AmityAge
+name: Bitcoin Roatán (formerly AmityAge)
 category: communities
-address_city_country: Roatan, Honduras
-address_line_2: Calle Principal, Pristine Bay
+address_city_country: "Próspera, Roatán, Honduras"
+address_line_2:
 address_line_3:
 language:
   - en
   -   - es
 links:
-  website: https://www.amityage.com/
-  twitter: https://twitter.com/AmityAge
-  instagram: https://www.instagram.com/amityage/
+  website: https://bitcoinroatan.info/
+  twitter: https://x.com/BitcoinRoatan
 
 original_language: en
 proofreading:

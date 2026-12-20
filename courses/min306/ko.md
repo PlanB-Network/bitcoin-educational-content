@@ -289,11 +289,6 @@ Bitaxe 합법 리셀러 목록은 신뢰할 수 있는 공급업체를 식별하
 
 
 
-# 소프트웨어 및 운영
-
-<partId>04b302a9-42ba-5ad4-834c-6979950c2948</partId>
-
-
 ## AxeOS란 무엇인가요?
 
 <chapterId>a0cdf10d-e007-58e2-a17b-b588fd393b5e</chapterId>

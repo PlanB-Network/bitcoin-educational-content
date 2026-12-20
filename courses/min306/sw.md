@@ -289,11 +289,6 @@ Msisitizo wa viungo visivyo vya ushirika unaonyesha kujitolea kwa jumuiya kutoa 
 
 
 
-# Programu na Uendeshaji
-
-<partId>04b302a9-42ba-5ad4-834c-6979950c2948</partId>
-
-
 ## AxeOS ni nini?
 
 <chapterId>a0cdf10d-e007-58e2-a17b-b588fd393b5e</chapterId>

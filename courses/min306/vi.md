@@ -200,10 +200,6 @@ Danh sách hợp pháp của Bitaxe giải quyết một nhu cầu quan trọng 
 
 Việc nhấn mạnh vào các liên kết không liên kết thể hiện cam kết của cộng đồng trong việc cung cấp các đề xuất nhà cung cấp khách quan. Người dùng có thể tin tưởng rằng các đề xuất này dựa trên tính hợp pháp của nhà cung cấp và đóng góp của cộng đồng hơn là các ưu đãi tài chính, đảm bảo rằng các quyết định mua hàng hỗ trợ cả nhu cầu cá nhân và tính bền vững của cộng đồng.
 
-# Phần mềm và Hoạt động
-
-<partId>04b302a9-42ba-5ad4-834c-6979950c2948</partId>
-
 ## AxeOS là gì?
 
 <chapterId>a0cdf10d-e007-58e2-a17b-b588fd393b5e</chapterId>

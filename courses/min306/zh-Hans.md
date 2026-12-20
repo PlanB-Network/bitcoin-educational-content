@@ -289,11 +289,6 @@ Bitaxe 合法列表解决了开源硬件社区的一个关键需求：识别值�
 
 
 
-# 软件和操作
-
-<partId>04b302a9-42ba-5ad4-834c-6979950c2948</partId>
-
-
 ## 什么是 AxeOS？
 
 <chapterId>a0cdf10d-e007-58e2-a17b-b588fd393b5e</chapterId>

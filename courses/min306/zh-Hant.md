@@ -289,11 +289,6 @@ Bitaxe 的合法清單可滿足開放原始碼硬體社群的一個重要需求�
 
 
 
-# 軟體與作業
-
-<partId>04b302a9-42ba-5ad4-834c-6979950c2948</partId>
-
-
 ## 什麼是 AxeOS？
 
 <chapterId>a0cdf10d-e007-58e2-a17b-b588fd393b5e</chapterId>

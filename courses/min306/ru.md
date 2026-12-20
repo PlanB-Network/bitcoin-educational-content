@@ -289,11 +289,6 @@ Bitaxe Ultra представляет собой эволюцию платфор
 
 
 
-# Программное обеспечение и операции
-
-<partId>04b302a9-42ba-5ad4-834c-6979950c2948</partId>
-
-
 ## Что такое AxeOS?
 
 <chapterId>a0cdf10d-e007-58e2-a17b-b588fd393b5e</chapterId>

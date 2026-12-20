@@ -289,11 +289,6 @@ De nadruk op niet-aangesloten links toont de toewijding van de community om onbe
 
 
 
-# Software en bedrijfsvoering
-
-<partId>04b302a9-42ba-5ad4-834c-6979950c2948</partId>
-
-
 ## Wat is AxeOS?
 
 <chapterId>a0cdf10d-e007-58e2-a17b-b588fd393b5e</chapterId>

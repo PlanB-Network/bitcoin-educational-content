@@ -26,7 +26,7 @@ This Biz School edition is the open-source version of the 2024 edition. Accordin
 +++
 
 # School Introduction
-<partId>2969d110-ea5f-406b-99f4-2327c20c3ddc</partId>
+<partId>c55ddbee-3db2-48dd-9bc1-00917e881780</partId>
 
 
 ## School Introduction

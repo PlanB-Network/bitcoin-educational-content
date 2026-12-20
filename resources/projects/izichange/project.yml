@@ -7,8 +7,10 @@ original_language: en
 proofreading:
   - language: en
     last_contribution_date: "2026-12-19"
+    urgency: 1
     contributor_names:
       - asbahi77
+    reward: 0
 tags:
   - adoption
   - business

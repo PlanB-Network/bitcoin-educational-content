@@ -1,0 +1,27 @@
+id: b98b0b5e-060b-462e-9d08-dbcac72c83f9
+name: The Daily Cron
+category: news
+
+links:
+  website: https://thedailycron.com
+  twitter: https://x.com/dailycronmedia
+  github: https://github.com/dailycronmedia
+
+tags:
+  - market-trends
+  - regulation
+  - easy-explain
+
+original_language: fr
+proofreading:
+  - language: fr
+    last_contribution_date: 2026-12-22
+    urgency: 1
+    contributor_names:
+      - dailycronmedia
+    reward: 0
+
+contributor_names:
+  - dailycronmedia
+
+license: CC-BY-SA-V4

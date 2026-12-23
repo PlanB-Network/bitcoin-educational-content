@@ -1,0 +1,27 @@
+id: 1bba3804-10f6-476f-8202-9511c2d31b96
+name: Awesome Bitcoin Events
+category: communities
+
+links:
+  website: https://awesomebitcoinevents.com/
+  github: https://github.com/itstomekk/awesome-bitcoin-events
+  nostr: npub14rx6grg392krxs7etal2xwatckgdzg70wrf73tpshgt2yxduq3cqls9c3f
+
+tags:
+  - adoption
+  - education
+  - user-friendly
+
+original_language: en
+proofreading:
+  - language: en
+    last_contribution_date: 2026-12-23
+    urgency: 1
+    contributor_names:
+      - itstomekk
+    reward: 0
+
+contributor_names:
+  - itstomekk
+
+license: CC-BY-SA-V4

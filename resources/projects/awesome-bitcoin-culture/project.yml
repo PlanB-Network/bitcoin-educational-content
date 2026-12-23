@@ -1,0 +1,27 @@
+id: a82863ee-113a-4d50-a64e-e1455fcc085c
+name: Awesome Bitcoin Culture
+category: communities
+
+links:
+  website: https://awesomebitcoinculture.com/
+  github: https://github.com/itstomekk/awesome-bitcoin-culture
+  nostr: npub1vj4fdx2299g6mq7keqlpnwu52lvpwsslfna8efee66hguv9qcl0qe5ufj0
+
+tags:
+  - culture
+  - education
+  - adoption
+
+original_language: en
+proofreading:
+  - language: en
+    last_contribution_date: 2026-12-23
+    urgency: 1
+    contributor_names:
+      - itstomekk
+    reward: 0
+
+contributor_names:
+  - itstomekk
+
+license: CC-BY-SA-V4

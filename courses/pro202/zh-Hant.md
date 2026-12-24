@@ -93,7 +93,7 @@ objectives:
 ### Bitcoin 程式設計基礎：核心數學結構
 
 
-本課程將 Bitcoin 密碼系統背後的基本數學知識濃縮在高度實用的工作流程中。本課程會先解釋概念，以範例進行示範，然後在 Jupyter Notebook 中實作。課程的指導思想很簡單：只有編寫了密碼，才能真正理解密碼的基本原理。在為期兩天的課程中，學生會學習 generate 測試網路位址、建立並廣播[交易](https://planb.academy/resources/glossary/transaction-tx)，最後在沒有區塊探索器的情況下與網路互動。所有這些都需要在有限域和橢圓曲線方面打下堅實的基礎。
+本課程將 Bitcoin 密碼系統背後的基本數學知識濃縮在高度實用的工作流程中。本課程會先解釋概念，以範例進行示範，然後在 Jupyter Notebook 中實作。課程的指導思想很簡單：只有編寫了密碼，才能真正理解密碼的基本原理。在為期兩天的課程中，學生會學習 generate 測試網路位址、建立並廣播[交易](https://planb.academy/resources/glossary/transaction-tx)，最後在沒有區塊瀏覽器的情況下與網路互動。所有這些都需要在有限域和橢圓曲線方面打下堅實的基礎。
 
 
 ### 有限域：密碼學的算術引擎
@@ -170,7 +170,7 @@ Bitcoin 使用 secp256k1，定義為有限域上的 y² = x³ + 7。橢圓曲線
 Bitcoin 使用曲線 secp256k1，定義為 y² = x³ + 7 在素數域上，其中 p = 2²⁵⁶ - 2³² - 977。產生點 G 有固定的座標，使用確定的 NUMS (「我袖中無物」) 程序選擇。群階 n 是接近 2²⁵⁶ 的大素數，確保每個非零點都會產生相同的群。2²⁵⁶ (~10⁷⁷) 的大小是一個天文數字，使得強制[私密金鑰](https://planb.academy/resources/glossary/private-key)在物理上是不可能的。即使有上萬億台超級電腦運行上萬億年，也無法有效地縮小金鑰空間。
 
 
-### 公用鑰匙、私人鑰匙和 SEC 序列化
+### 公開金鑰、私密金鑰和 SEC 序列化
 
 
 私密金鑰是隨機標量 s；[公開金鑰](https://planb.academy/resources/glossary/public-key)是 P = sG。由於求解離散對數問題並不可行，所以 P 可以在不透露 s 的情況下共用。公開金鑰必須使用 SEC 格式進行序列化傳輸。未壓縮的 SEC 格式使用 65 個位元組：前綴 0x04 + x 坐標 + y 坐標。壓縮格式只使用 33 個位元組：前綴 0x02 或 0x03（取決於 y 的奇偶校驗）+ x 坐標。Bitcoin 原本使用未壓縮的金鑰，但為了提高效率，現在改用壓縮金鑰。
@@ -246,15 +246,15 @@ Bitcoin 交易包括：
 - 鎖定時間 (4 位元組)
 
 
-輸入透過交易切細值和輸出索引參考先前的 [UTXO](https://planb.academy/resources/glossary/utxo)，並包括解鎖[指令碼](https://planb.academy/resources/glossary/script) (scriptSig) 和用於時間鎖定或 RBF 的序列號。輸出指定金額 (8 位元組) 和鎖定腳本 (scriptPubKey)，定義支出條件。Bitcoin 位址是這些腳本的代表。
+輸入透過交易切細值和輸出索引參考先前的 [UTXO](https://planb.academy/resources/glossary/utxo)，並包括解鎖[腳本](https://planb.academy/resources/glossary/script) (scriptSig) 和用於時間鎖定或 RBF 的序列號。輸出指定金額 (8 位元組) 和鎖定腳本 (scriptPubKey)，定義支出條件。Bitcoin 位址是這些腳本的代表。
 
 
-#### UTXO 機型
+#### UTXO 模型
 
-Bitcoin 追蹤的是未動用的產出，而不是帳戶餘額。UTXOs 必須完全花費 - 部分花費是不可能的。要從 100 BTC UTXO 中花費 1 BTC，交易必須包含變更輸出。若忘記變更輸出，剩餘部分就會變成礦工費。
+Bitcoin 追蹤的是未動用的產出，而不是帳戶餘額。UTXOs 必須完全花費 - 部分花費是不可能的。要從 100 BTC UTXO 中花費 1 BTC，交易必須包含找零輸出。若忘記找零輸出，剩餘部分就會變成礦工費。
 
 
-#### 事務序列化與解析
+#### 交易序列化與解析
 
 
 交易使用精簡的二進位格式。在版本欄位之後，一個 varint 編碼輸入的數量。輸入包括
@@ -269,14 +269,14 @@ Bitcoin 追蹤的是未動用的產出，而不是帳戶餘額。UTXOs 必須完
 輸出包括 8 位元組的金額和 scriptPubKey (varstr)。鎖定時間控制交易何時生效。序列化對大多數的整數使用 little-endian 排序。解析器依序消耗位元組，並將輸入、輸出及腳本委託給專門的類別。
 
 
-### 費用、變更和可塑性
+### 費用、找零和可塑性
 
 
 費用是隱含的：
 
 費用 = sum(輸入值) - sum(輸出值)。
 
-任何未指定的值都會變成費用，因此正確的變更輸出結構是非常重要的。在 [SegWit](https://planb.academy/resources/glossary/segwit) 之前，簽章允許延展性，將 S 修改為 N-S，會產生一個具有不同 ID 的新有效交易。Bitcoin 現在強制執行低 S 規則，而 SegWit 則將簽章與 txid 計算隔離，使 ID 變得穩定，並支援 [Lightning](https://planb.academy/resources/glossary/lightning-network) 等第二層協議。
+任何未指定的值都會變成費用，因此正確的找零輸出結構是非常重要的。在 [SegWit](https://planb.academy/resources/glossary/segwit) 之前，簽章允許延展性，將 S 修改為 N-S，會產生一個具有不同 ID 的新有效交易。Bitcoin 現在強制執行低 S 規則，而 SegWit 則將簽章與 txid 計算隔離，使 ID 變得穩定，並支援 [Lightning](https://planb.academy/resources/glossary/lightning-network) 等第二層協議。
 
 
 ## Bitcoin 腳本與交易驗證
@@ -307,7 +307,7 @@ Bitcoin Script 是一種小型、以堆疊為基礎的智慧契約語言，它�
 Pay-to-Public-Key-Hash (P2PKH) 透過鎖定到 20 位元組公開金鑰的雜湊值，改善了這一點。scriptPubKey 是 `OP_DUP OP_HASH160 <pubkey_hash> OP_EQUALVERIFY OP_CHECKSIG`，scriptSig 提供 `<signature> <pubkey>`。執行時會檢查所提供的公開金鑰是否已切細到已承諾的值，然後驗證簽章。這會隱藏公開金鑰直到花費時間，減少大小，並符合熟悉的 "1..." 地址格式。mainnet 位址格式。
 
 
-### 交易驗證與簽章切分
+### 交易驗證與簽章雜湊
 
 
 驗證交易的節點必須確保：
@@ -322,7 +322,7 @@ Pay-to-Public-Key-Hash (P2PKH) 透過鎖定到 20 位元組公開金鑰的雜湊
 簽名驗證需要建構已簽名的確切訊息，稱為 scriptSig。對於傳統 ECDSA，驗證會清空所有 scriptSig，將目前輸入的 scriptSig 替換成對應的 scriptPubKey，附加一個 4 位元組的散列類型 (通常是 `SIGHASH_ALL`)，然後將結果進行雙散列。這個 256 位元的值就是 `OP_CHECKSIG` 所使用的。其他的散列類型 (例如 `SINGLE`、`NONE`、有或沒有 `ANYONECANPAY`)，會改變交易的哪些部分會被承認，因此可以用於協同集資或部分指定交易等特殊用例，但實際上很少使用。
 
 
-#### 四元雜湊和 SegWit
+#### 二次方雜湊和 SegWit
 
 由於傳統交易中的每個輸入都需要在包含所有輸入的結構上進行自己的 sighash 運算，因此驗證時間可能會隨著輸入的數量呈二次方成長。大型多輸入交易曾經造成明顯的驗證延遲。SegWit 重新設計了 sighash 計算，以快取共用部分，並將複雜度降低為線性時間，從而改善了可擴展性，並使拒絕服務攻擊更加困難。
 
@@ -365,17 +365,17 @@ Bare multisig 使用 `OP_CHECKMULTISIG` 來要求 m-of-n 簽名。由於早期�
 
 #### P2SH 架構
 
-P2SH 將複雜的腳本隱藏在 20 位元組的 HASH160 之後。scriptPubKey 是固定的：`OP_HASH160 <20 byte hash> OP_EQUAL`。底層的贖回指令碼 (包含多重身分、時間鎖或其他條件) 只有在支出時才會顯示和執行。寄件者只看到雜湊值，而收件者則私下管理兌換腳本。這種設計減少了 on-chain 的大小，提高了隱私性，並且在不加重寄件者負擔的情況下實現了複雜的合約。
+P2SH 將複雜的腳本隱藏在 20 位元組的 HASH160 之後。scriptPubKey 是固定的：`OP_HASH160 <20 byte hash> OP_EQUAL`。底層的贖回腳本 (包含多重身分、時間鎖或其他條件) 只有在支出時才會顯示和執行。寄件者只看到雜湊值，而收件者則私下管理兌換腳本。這種設計減少了 on-chain 的大小，提高了隱私性，並且在不加重寄件者負擔的情況下實現了複雜的合約。
 
 
 ### P2SH 支出與實施
 
 
-要使用 P2SH 輸出，ScriptSig 必須包含必要的解鎖資料 * 以及贖回指令碼本身。驗證分兩步進行：
+要使用 P2SH 輸出，ScriptSig 必須包含必要的解鎖資料 * 以及贖回腳本本身。驗證分兩步進行：
 
 1) HASH160(redeem_script) 必須與 scriptPubKey 切細值相符。
 
-2) 驗證完成後，使用提供的資料執行贖回指令碼。
+2) 驗證完成後，使用提供的資料執行贖回腳本。
 
 
 為 P2SH 輸入產生簽章時，sighash 程序會使用 redeem script 來取代 scriptPubKey。每個簽章者都必須具備完整的 redeem script 才能產生 generate 的有效簽章。P2SH 位址在 mainnet 上使用版本位元組 0x05（"3... 「位址），在 testnet 上使用 0xC4（」2... "位址）。
@@ -429,7 +429,7 @@ Bitcoin [區塊](https://planb.academy/resources/glossary/block)使用 [proof of
 版本號透過 [BIP9](https://planb.academy/resources/glossary/bip) 演變成位元信號系統，允許礦工協調 [soft-fork](https://planb.academy/resources/glossary/soft-fork) 的準備狀態。時間戳是 32 位元的 Unix 時間值，需要在 2106 年左右更新。
 
 
-#### 位元領域與目標
+#### Bits 欄位與目標
 
 位元欄位以精簡的形式編碼目標：目標 = 系數 × 256^(指數-3)。有效的區塊雜湊必須低於此目標值。由於雜湊會被詮釋為 little-endian 整數，因此當以十六進位顯示時，有效的雜湊通常會出現許多尾零。
 
@@ -443,10 +443,10 @@ Difficulty 定義為 lowest_target / current_target，表示 mining 目前的難
 每個 2016 區塊，Bitcoin 都會調整難度，以 ~10 分鐘的區塊間隔為目標。該調整將前一個 2016 區塊的實際時間與預期的兩週時間進行比較。限制將調整限制在 4 倍之內。當雜湊率急劇下降、難度下調以補償時，重大的真實事件 - 例如中國的 mining 禁運 - 展示了此機制的彈性。
 
 
-### 整體補貼與總計 Supply
+### 區塊補貼與總計 Supply
 
 
-高度 h 的補貼計算為：補貼 = 5_000_000_000 >> (h // 210_000)。這會產生減半時間表，收斂到總供應量 ~2100 萬 BTC。總和的幾何數列 (50 + 25 + 12.5 + ...) × 210,000 說明了上限。礦工可以要求少於允許的補貼，但絕不能超過，否則該區塊將變為無效。隨著補貼在連續的半價中縮減，交易費成為礦工收入和長期網路安全越來越重要的組成部分。
+高度 h 的補貼計算為：補貼 = 5_000_000_000 >> (h // 210_000)。這會產生減半時間表，收斂到總供應量 ~2100 萬 BTC。總和的幾何數列 (50 + 25 + 12.5 + ...) × 210,000 說明了上限。礦工可以要求少於允許的補貼，但絕不能超過，否則該區塊將變為無效。隨著補貼在連續的減半中縮減，交易費成為礦工收入和長期網路安全越來越重要的組成部分。
 
 
 ## 網路通訊與 Merkle Trees
@@ -510,7 +510,7 @@ Taproot 擴展了這個概念，將支出條件提交到 Merklized script tree (
 ![lecture](https://www.youtube.com/watch?v=itce1zdUqjQ)
 
 
-本課程將先進的 P2P 網路與 Segregated Witness 統一，展示現代 Bitcoin 軟體如何直接與節點互動，同時使用 SegWit 感知的交易結構。開發人員可學習擷取區塊、掃描相關的交易，以及僅使用原始網路通訊來建構交易 - 不需要區塊探索器。
+本課程將先進的 P2P 網路與 Segregated Witness 統一，展示現代 Bitcoin 軟體如何直接與節點互動，同時使用 SegWit 感知的交易結構。開發人員可學習擷取區塊、掃描相關的交易，以及僅使用原始網路通訊來建構交易 - 不需要區塊瀏覽器。
 
 
 ### 基於區塊的交易擷取與隱私權
@@ -587,7 +587,7 @@ SegWit 節點驗證 SHA256(witnessScript) 與 scriptPubKey 切細值相符，然
 #### P2SH-P2WSH (最大相容性)
 
 
-複雜的 SegWit 指令碼也可以用 P2SH 包裝：
+複雜的 SegWit 腳本也可以用 P2SH 包裝：
 
 
 - scriptSig: redeemScript (OP_0 + 32 位元組雜湊值)
@@ -604,7 +604,7 @@ SegWit 節點驗證 SHA256(witnessScript) 與 scriptPubKey 切細值相符，然
 
 
 - 穩定的交易 ID
-- 透過折扣證人資料降低費用
+- 透過折扣見證資料降低費用
 - 透過區塊權重提高區塊吞吐量
 - 舊節點相容性
 - Taproot 和未來擴充的簡易升級路徑

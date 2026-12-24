@@ -242,7 +242,7 @@ eCash 模式是一種數位貨幣概念，可讓客戶進行相對保密的付�
 
 「除了法律授權的情況外，任何人如果製造、流通或試圖流通或使用金、銀或其他金屬或合金鑄成的貨幣，無論其是否類似於美國或外國的硬幣，或者是否為原創設計，均應根據本法處以罰款或監禁五年以下，或兩者並罰。」
 
-為了執行這些限制，亞伯拉罕-林肯於 1865 年成立了一個政府機構：特勤局。特勤局最初的任務是打擊一般的偽造和金融詐騙。通過委託美國鑄幣局壟斷貨幣生產，間接地加強了聯邦國家的鑄幣權。
+為了執行這些限制，聯邦政府於 1865 年成立了一個機構：特勤局。特勤局最初的任務是打擊一般的偽造和金融詐騙。通過委託美國鑄幣局壟斷貨幣生產，間接地強化了聯邦政府的鑄幣稅收益。
 
 之後，情況變得變得愈發受限。在 1907 年的銀行危機之後，1913 年成立了中央銀行，稱為美國聯邦儲備局。之後，作為羅斯福新政的一部分，經典的金本位於 1933 年被拋棄，[行政命令 6102](https://fr.wikipedia.org/wiki/Executive_Order_6102)禁止位於美國的個人和公司持有黃金。1971 年，當理查德-尼克松宣佈結束美元在國際間兌換黃金時，貨幣體系中完全放棄對黃金的參照。
 
@@ -278,7 +278,7 @@ e-gold 系統取得了巨大成功：在 2006 年的高峰期，它 [保證](htt
 
 2009 年的 Liberty Reserve 標誌 (來源：[Wikimedia](https://commons.wikimedia.org/wiki/File:LR_Logo-1-.jpg))
 
-該系統與 e-gold 非常相似，只是資金（主要是美元）存放在離岸銀行帳戶，而不是私人金庫。Liberty Reserve 在2007年4月因 e-gold 關閉和 Douglas Jackson 及其合夥人被起訴而獲得了巨大的利益。2013 年 5 月，[根據美國司法部的資料](https://www.justice.gov/sites/default/files/usao-sdny/legacy/2015/03/25/Liberty%20Reserve%2C%20et%20al.%20Indictment%20-%20Redacted_0.pdf)，該平台在全球擁有超過 100 萬名使用者，其中包括超過 20 萬名美國使用者，每年處理 1200 萬筆金融交易，總交易量超過 14 億美元。主要用於犯罪活動，但 [不僅限於](https://web.archive.org/web/20150422023243/https://www.theatlantic.com/magazine/archive/2015/05/bank-of-the-underworld/389555/) 這些：Liberty Reserve 也被外匯交易商使用或用於海外轉帳。
+該系統與 e-gold 非常相似，只是資金（主要是美元）存放在離岸銀行帳戶，而不是私人金庫。Liberty Reserve 在2007年4月因 Douglas Jackson 及其合夥人被起訴、e-gold 隨之衰落而獲得了巨大的利益。2013 年 5 月，[根據美國司法部的資料](https://www.justice.gov/sites/default/files/usao-sdny/legacy/2015/03/25/Liberty%20Reserve%2C%20et%20al.%20Indictment%20-%20Redacted_0.pdf)，該平台在全球擁有超過 100 萬名使用者，其中包括超過 20 萬名美國使用者，每年處理 1200 萬筆金融交易，總交易量超過 14 億美元。主要用於犯罪活動，但 [不僅限於](https://web.archive.org/web/20150422023243/https://www.theatlantic.com/magazine/archive/2015/05/bank-of-the-underworld/389555/) 這些：Liberty Reserve 也被外匯交易商使用或用於海外轉帳。
 
 然而，該系統最終遭遇了與 e-gold 相同的命運。2009 年，哥斯達黎加 *Superintendencia General de Entidades Financieras* 對 Liberty Reserve 開始關注，要求該公司取得執照（該公司未能取得執照）。之後，在 2011 年 11 月，美國 FinCEN 發出一份 [通知](https://www.justice.gov/sites/default/files/usao-sdny/legacy/2015/03/25/Liberty%20Reserve%2C%20et%20al.%20Indictment%20-%20Redacted_0.pdf#page=12)，指出該系統「被不法分子利用來進行匿名交易，以在全球範圍內移動資金」。最後，Liberty Reserve 在一次國際行動結束時被關閉：2013 年 5 月 24 日，Arthur Budovsky 及其主要同伙在不同司法管轄區（西班牙、美國、哥斯達黎加）被起訴和逮捕，主網站也被司法部查封。2016 年，在被引渡到美國後，Arthur Budovsky 因洗錢罪被判入獄 20 年。
 
@@ -353,7 +353,7 @@ Bitcoin 代表了數位貨幣的去中心化模式。藉此避免了對於需要
 
 經認證的時間戳範例 (來源：[Wikimedia](https://en.m.wikipedia.org/wiki/File:Trusted_timestamping.svg))
 
-Haber 和 Stornetta 從 1992 年開始在《紐約時報》的分類廣告中刊登加密指紋（從有用數據的哈希運算中得出），實現了他們的想法。之後，他們在 1994 年創立了自己的公司 Surety Technologies，目的是全心投入這項活動。他們因創造了第一個時間戳鏈而因此 [文明](https://www.vice.com/en/article/j5nzx4/what-was-the-first-Blockchain) ，在計算要刊登在報紙上的新指紋時，會將之前的指紋考慮在內，這也是 Bitcoin [區塊鏈](https://planb.academy/resources/glossary/blockchain)的前身。
+Haber 和 Stornetta 在 1994 年創立了自己的公司 Surety Technologies，全心投入實現他們的想法，並從 1995 年起在《紐約時報》的分類廣告中刊登加密指紋（由有用資料經雜湊運算得出）。他們因創造了第一條時間戳鏈而[聞名](https://www.vice.com/en/article/j5nzx4/what-was-the-first-Blockchain) ，在計算要刊登在報紙上的新指紋時，會將之前的指紋考慮在內，這也是 Bitcoin [區塊鏈](https://planb.academy/resources/glossary/blockchain)的前身。
 
 中本聰在 [Bitcoin 白皮書](https://github.com/PlanB-Network/bitcoin-educational-content/blob/dev/courses/his201/assets/bitcoin-20090324.pdf) 中引用了 Haber 和 Stornetta 的三篇論文：之前提到的 1991 年的論文、1993 年的一篇 [論文](https://www.math.columbia.edu/~bayer/papers/Timestamp_BHS93.pdf)，這篇論文改進了之前論文中提出的協定，特別是通過使用 [Merkle 樹](https://planb.academy/resources/glossary/merkle-tree)，以及 1997 年的一篇 [論文](https://cdn.nakamotoinstitute.org/docs/secure-names-bit-strings.pdf)，這篇論文提出了一種使用單向函數普遍命名檔案的方法。此外，Henri Massias、Xavier Serret-Avila 和 Jean-Jacques Quisquater 這三人在比利時天主教魯汶大學 (Catholic University of Louvain) 的密碼學研究小組工作，他們在 1999 年寫了一篇 [論文](https://cdn.nakamotoinstitute.org/docs/secure-timestamping-service.pdf)，描述了一個新的時間戳系統。
 
@@ -363,7 +363,7 @@ Haber 和 Stornetta 從 1992 年開始在《紐約時報》的分類廣告中刊
 
 工作量證明的概念首次由在 IBM Almaden 研究中心工作的計算科學家 Cynthia Dwork 和 Moni Naor 提出。在一篇題為「透過處理或對抗垃圾郵件來定價」(Pricing via Processing or Combatting Junk Mail) 的 [研究論文](https://www.wisdom.weizmann.ac.il/~naor/PAPERS/pvp.pdf)中，他們提出了一種在電子郵件收件匣中對抗垃圾郵件的方法。這個模型包括強制使用者為每封寄出的電子郵件解決一個加密謎題，以限制大量寄送電子郵件的能力，同時讓偶爾寄送電子郵件的人不會受到妨礙。然而，他們從未實現他們的想法。
 
-隨著 1990 年代網際網路的普及，垃圾郵件問題變得越來越緊迫，包括在密碼龐克的郵件論壇中。這就是為什麼 Dwork 和 Naor 的概念在 1997 年由年輕的英國密碼龐克 Adam Back 以 [Hashcash](https://planb.academy/resources/glossary/hashcash) [實作](https://cypherpunks.venona.com/date/1997/03/msg00774.html)，一個使用 Hash 函數產生簡單工作量證明的演算法。更明確地說，它涉及到尋找所考慮的 Hash 函數的部分碰撞，也就是取得兩條足跡以相同資料位元開始的訊息 (註：從 2002 年發佈的 1.0 版本開始，它涉及到發現零列印的部分碰撞，也就是尋找足跡以確定的二進位零數開始的預影像)。由於 Hash 功能是單向的，因此這樣的成就只能透過逐一測試不同的可能性來實現，而這需要消耗能量。
+隨著 1990 年代網際網路的普及，垃圾郵件問題變得越來越緊迫，包括在密碼龐克的郵件論壇中。這就是為什麼 Dwork 和 Naor 的概念在 1997 年由年輕的英國密碼龐克 Adam Back 以 [Hashcash](https://planb.academy/resources/glossary/hashcash) [實作](https://cypherpunks.venona.com/date/1997/03/msg00774.html)，一個使用 Hash 函數產生簡單工作量證明的演算法。更明確地說，它涉及到尋找所考慮的 Hash 函數的部分碰撞，也就是取得兩則雜湊值開頭位元相同的訊息 (註：從 2002 年發佈的 1.0 版本開始，它涉及到尋找與全零雜湊值的部分碰撞，也就是找到一個原像，其雜湊值以指定數量的二進位零開頭)。由於 Hash 函數是單向的，因此這樣的成就只能透過逐一測試不同的可能性來實現，而這需要消耗能量。
 
 ![Adam Back in 2001](assets/zh-Hant/015.webp)
 
@@ -454,7 +454,7 @@ Ripple 的概念基於貨幣基本上是由 IOU（即信用）構成的想法。
 
 因此，到 2000 年代末，Bitcoin 的所有組成元素都是已知的，並且已有多次將其結合的嘗試。然而，所建議的組合不具說服力。密碼龐克特別是逐漸失去對此問題的興趣，認為設計一個真正去中心化的數字貨幣是不可能的。中本聰證明了他們錯了。
 
-Bitcoin 確實是所有這些概念的巧妙結合。它以數位簽章為基礎，源自 Diffie 和 Hellmann 於 1976 年提出的非對稱加密技術。它是 David Chaum 在 90 年代實現的 eCash 模型中的 「電子現金」。憑藉其創新的共識演算法，它解決了由 Lamport、Shostak 和 Pease 於 1982 年提出的拜占庭將軍問題 (Byzantine Generals' Problem)。透過在網路中管理區塊鏈，成為了「分散式時間戳記伺服器」，重新審視了 Haber 和 Stornetta 在 1991 年提出的概念。對於交易[區塊](https://planb.academy/resources/glossary/block)的選擇和單位的生產，它使用工作量證明，使用類似於 Adam Back 在 1997 年提出的 Hashcash 流程。在其設計上，它讓人聯想到 b-money、bit gold、RPOW 和 Ripple 等專案，中本聰以某種方式對其致敬。
+Bitcoin 確實是所有這些概念的巧妙結合。它以數位簽章為基礎，源自 Diffie 和 Hellman 於 1976 年提出的非對稱加密技術。它是 David Chaum 在 90 年代實現的 eCash 模型中的 「電子現金」。憑藉其創新的共識演算法，它解決了由 Lamport、Shostak 和 Pease 於 1982 年提出的拜占庭將軍問題 (Byzantine Generals' Problem)。透過在網路中管理區塊鏈，成為了「分散式時間戳記伺服器」，重新審視了 Haber 和 Stornetta 在 1991 年提出的概念。對於交易[區塊](https://planb.academy/resources/glossary/block)的選擇和單位的生產，它使用工作量證明，使用類似於 Adam Back 在 1997 年提出的 Hashcash 流程。在其設計上，它讓人聯想到 b-money、bit gold、RPOW 和 Ripple 等專案，中本聰以某種方式對其致敬。
 
 Bitcoin 因此成為了網路貨幣的代表，一種完全存在於網際網路上、不受國家支配的貨幣。在本課程的其餘部分，我們將回顧它是如何誕生的，以及它早期的重大事件。這個故事是獨一無二的，如果你已經看到了這裡，那麼這個故事你一定會感興趣！
 
@@ -562,7 +562,7 @@ return nSubsidy + nFees;
 }
 ```
 
-在第一個 100,000 個區塊期間會產生 100 個 Bitcoin ，在第二個期間會產生 50 個，如此類推， Bitcoin 的總數量會趨向 2,000 萬。每個 Bitcoin (COIN) 可分割成 100 美分 (CENT)，而 100 美分 (CENT) 又可分割成 10,000 個基本單位，這表示一個 Bitcoin 可分割成 1 百萬個較小的單位，而不是像 1 月份發行的 0.1 版中的 1 億個單位。
+在第一個 100,000 個區塊期間，每個區塊會產生 100 個比特幣，在第二個期間每個區塊會產生 50 個，如此類推， Bitcoin 的總數量會趨向 2,000 萬。每個 Bitcoin (COIN) 可分割成 100 分 (CENT)，而每分 (CENT) 又可分割成 10,000 個基本單位，這表示一個 Bitcoin 可分割成 1 百萬個較小的單位，而不是像 1 月份發行的 0.1 版中的 1 億個單位。
 
 之後，Hal Finney 和 Ray Dillinger 對程式碼進行了徹底的檢閱。他們各自專注於系統的特定部分：Ray Dillinger 對共識部分感興趣，而 Hal Finney 則研究腳本系統。12 月 10 日，中本聰在[建立](https://web.archive.org/web/20131016004654/http://sourceforge.net/p/Bitcoin/mailman/Bitcoin-list/?viewmonth=200812) 了 Bitcoin-list 郵件論壇，寄存在 SourceForge 上。這個論壇並不是很成功，儘管多年來也有一些感興趣的人寄出電子郵件。儘管如此，這一切都顯示原型推出的一切準備就緒，這件事將在一個月後，也就是 2009 年初發生。
 
@@ -677,7 +677,7 @@ John Gilmore 於 2007 年 (來源：[Flickr](https://www.flickr.com/photos/35034
 
 ### 點對點與對中央銀行的不信任
 
-如前所述，中本聰的交流最初僅限於密碼學郵件論壇，而後來才擴展到其他領域。2009年2月，他參加了P2P Foundation的論壇和郵件論壇，該組織成立於2007年，研究P2P基礎設施對社會的影響。他與其成員進行互動，一直試圖推廣自己的模型。
+如前所述，中本聰的交流最初僅限於密碼學郵件論壇，而後來才擴展到其他領域。2009年2月，他參加了P2P Foundation的論壇和郵件論壇，該組織成立於2005年，研究P2P基礎設施對社會的影響。他與其成員進行互動，一直試圖推廣自己的模型。
 
 2 月 11 日，中本聰在論壇 (p2pfoundation.ning.com) 上發表了一篇介紹 Bitcoin 的 [介紹訊息](https://p2pfoundation.ning.com/forum/topics/Bitcoin-open-source)，並透過電子郵件傳送了一份 [複本](https://diyhpl.us/~bryan/irc/Bitcoin-Satoshi/p2presearch-again/p2pfoundation.net/backups/p2p_research-archives/2009-February/001347.html) 到列表 (P2P-research)。在這篇文章中，他寫道：
 
@@ -996,7 +996,7 @@ Gavin 也參與了軟體開發，[實作](https://sourceforge.net/p/Bitcoin/code
 
 2010 年春季發生了許多奠基性的事件。首先，在 4 月底，開發人員 Laszlo Hanyecz 開發了 GPU 挖礦，這是中本聰在短期內反對的最佳化（儘管他承認長期而言這是不可避免的）。這項發展與中本聰停止生產區塊不謀而合，可能是估計網路的 Hash 率已經足夠。之後，5 月 22 日，Laszlo Hanyecz 和 Jeremy Sturdivant 進行的著名披薩交易，這是第一次用 Bitcoin 購買實物。最後，在 6 月，Gavin Andresen 來到，他創造了 Bitcoin Faucet，並迅速參與軟體開發。所有這些事件顯示出 Bitcoin 鼓舞人心的進展。
 
-然而，到了六月底，網絡上的活動仍然相當平淡。新使用者寥寥無幾，但貨幣現象的火焰沒有熄滅。6 月 30 日，在 Bitcoin-list 郵件論壇上，密碼龐克的 James A. Donald（他似乎沒有跟進最新的進展，也不知道論壇的存在）[宣布](https://web.archive.org/web/20131016002646/http://sourceforge.net/p/Bitcoin/mailman/Bitcoin-list/?viewmonth=201006) 「Bitcoin （已經）死了」。儘管他錯了，但他的評論揭示了一個明顯的溝通缺失：知道這個項目的人太少了，在這方面需要更多的努力。Bitcoin 需要「用戶生態才有用」，而這個關鍵的群體尚未形成。兩週後的一個事件將推動這方面的前進，我們將在下一章介紹。(*原創："問題是 Bitcoin 要有用，就需要使用者的生態。）
+然而，到了六月底，網絡上的活動仍然相當平淡。新使用者寥寥無幾，貨幣現象的火焰勉強還沒有熄滅。6 月 30 日，在 Bitcoin-list 郵件論壇上，密碼龐克的 James A. Donald（他似乎沒有跟進最新的進展，也不知道論壇的存在）[宣布](https://web.archive.org/web/20131016002646/http://sourceforge.net/p/Bitcoin/mailman/Bitcoin-list/?viewmonth=201006) 「Bitcoin （已經）死了」。儘管他錯了，但他的評論揭示了一個明顯的溝通缺失：知道這個項目的人太少了，在這方面需要更多的努力。Bitcoin 需要「用戶生態才有用」，而這個關鍵的群體尚未形成。兩週後的一個事件將推動這方面的前進，我們將在下一章介紹。(*原創："問題是 Bitcoin 要有用，就需要使用者的生態。）
 
 ## Slashdot 效應
 
@@ -1099,7 +1099,7 @@ Jeff Garzik 於 2013 年（資料來源：Jeff Garzik[Benson Samuel](https://web
 
 中本聰的首要目標是讓軟體和通訊協定更安全，以因應最近使用量的增加。他們與 Gavin Andresen 一起考慮可能發生的各種攻擊 (包括拒絕服務攻擊)，並努力修正發現的漏洞。就這樣，在 7 月 17 日加入了檢查點系統 ([v0.3.2](https://bitcointalk.org/index.php?topic=437.msg3807#msg3807))，防止鏈在某個日期之前被重寫，並在 7 月 25 日整合了工作的概念 ([v0.3.3](https://bitcointalk.org/index.php?topic=570.msg5707#msg5707))，以完善節點選擇正確鏈的機制。
 
-Gavin 和中本聰也修復了幾個錯誤。其中主要的錯誤是「*1 RETURN bug*」，這是腳本系統中的一個漏洞，它使得透過一個特定的腳本可以從任何地址花費比特幣。這個漏洞由 ArtForz 在 7 月 28 日報告，他沒有選擇利用這個缺陷並悄悄致富，而是選擇與中本聰和 Gavin 分享他的發現。中本聰急忙將修復程序包含在軟體 ([v0.3.6](https://bitcointalk.org/index.php?topic=626.msg6451#msg6451)) 中，並建議所有用戶進行升級。比特幣因此避免了最壞的情況。此漏洞稍後將以識別符 [CVE-2010-5141](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2010-5141) 註冊到 MITRE 公司。
+Gavin 和中本聰也修復了幾個錯誤。其中主要的錯誤是「*1 RETURN bug*」，這是腳本系統中的一個漏洞，它使得透過一個特定的腳本可以從任何地址花費比特幣。這個漏洞由 ArtForz 在 7 月 28 日報告，他沒有選擇利用這個缺陷並悄悄致富，而是選擇與中本聰和 Gavin 分享他的發現。中本聰急忙將修復程序包含在軟體 ([v0.3.5](https://bitcointalk.org/index.php?topic=626.msg6451#msg6451)，隨後很快推出 v0.3.6) 中，並建議所有用戶進行升級。比特幣因此避免了最壞的情況。此漏洞稍後將以識別符 [CVE-2010-5141](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2010-5141) 註冊到 MITRE 公司。
 
 第二個目標是改善系統的效能。在內部腳本系統中加入`OP_NOP`操作代碼就屬於這一類，由中本聰在 7 月 29 日（v0.3.6）低調進行，唯一的[評論](https://sourceforge.net/p/Bitcoin/code/119/) 是 「擴充」 一詞。這些操作代碼是無聲指令，如果出現在腳本中則沒有任何效果，但也不會使交易失效。因此，我們可以修改這些指令的行為，而不會使腳本與舊版本的通訊協定不相容，這就是中本聰的註解。這些操作代碼在 2015 年和 2016 年會允許所謂的「軟分叉」，方法是將指令 `OP_NOP2` 和 `OP_NOP3` 分別轉換為「OP_CHECKLOCKTIMEVERIFY」和「OP_CHECKSEQUENCEVERIFY」。
 
@@ -1109,9 +1109,9 @@ Gavin 和中本聰也修復了幾個錯誤。其中主要的錯誤是「*1 RETUR
 
 ### 值溢出事件
 
-2010 年 8 月 15 日下午 5 點左右 (UTC)，一個包含創造了超過 1840 *億*  Bitcoin 的交易的區塊被添加到了高度 74,638 的鏈上。這個超高的發行量利用了數量表示中的記憶體溢出漏洞：攻擊者創建了兩個交易輸出，每個都是 92,233,720,368.54277039 BTC，這個數量接近有符號的 64 位元整數（協定中使用的格式）所能表示的最大單位。
+2010 年 8 月 15 日下午 5 點左右 (UTC)，一個包含創造了超過 1,840 *億* 個比特幣 的交易的區塊被添加到了高度 74,638 的鏈上。這個超高的發行量利用了數量表示中的整數溢位漏洞：攻擊者創建了兩個交易輸出，每個都是 92,233,720,368.54277039 BTC，這個數量接近有符號的 64 位元整數（協定中使用的格式）所能表示的最大單位數。
 
-一小時之後，Jeff Garzik 發現了這個問題，他在論壇上 [警告](https://bitcointalk.org/index.php?topic=822.msg9474#msg9474) 社群有一個「奇怪的區塊」。中本聰的回應是在晚上 9 點左右：他在論壇上 [發表](https://bitcointalk.org/index.php?topic=823.msg9530#msg9530) 了初步的程式碼修改，並 [建議](https://bitcointalk.org/index.php?topic=823.msg9531#msg9531) 大家「停止產生」。在做了一些修改並上傳到 Sourceforge 之後，他終於在晚上 11:48 [發表](https://bitcointalk.org/index.php?topic=827.msg9590#msg9590) 了 Windows、Linux 和 Mac OS X 的修補程式。
+一小時之後，Jeff Garzik 發現了這個問題，他在論壇上 [警告](https://bitcointalk.org/index.php?topic=822.msg9474#msg9474) 社群有個區塊的輸出金額「很奇怪」。中本聰的回應是在晚上 9 點左右：他在論壇上 [發表](https://bitcointalk.org/index.php?topic=823.msg9530#msg9530) 了初步的程式碼修改，並 [建議](https://bitcointalk.org/index.php?topic=823.msg9531#msg9531) 大家「停止產生」。在做了一些修改並上傳到 Sourceforge 之後，他終於在晚上 11:48 [發表](https://bitcointalk.org/index.php?topic=827.msg9590#msg9590) 了 Windows、Linux 和 Mac OS X 的修補程式。
 
 這個修補程式允許礦工將有罪交易剔除為無效，並建立一個不包含該交易的替代分支。這個分支的 [第一個區塊](https://Mempool.space/block/000000000069e1affe7161ab4bcbeacebb4ddf155b50e807f42de971b688a09b) 在 11:53 PM 被發現。
 
@@ -1304,7 +1304,7 @@ Bitcoin 的崛起意味著事物開始被衡量，無論是價格、鏈上的活
 
 - Bitcoin Watch ([bitcoinwatch.com](https://web.archive.org/web/20100816161306/http://www.bitcoinwatch.com/)) 是 Jeff Garzik (jgarzik) [開發](https://bitcointalk.org/index.php?topic=734.msg7954#msg7954) 的統計數據匯總工具；
 - Bitcoin Charts ([bitcoincharts.com](https://web.archive.org/web/20101119023257/http://bitcoincharts.com/markets/)), 價格追蹤和圖表展示介面 [推出](https://bitcointalk.org/index.php?topic=1659.0) 由 Nils Schneider (tcatm) 於 11 月 4 日推出；
-- Bitcoin Block explorer（[blockexplorer.com](https://web.archive.org/web/20101128030227/http://blockexplorer.com/)），是由 Theymos 於 11 月 10 日 [建立](https://bitcointalk.org/index.php?topic=1727.msg21124#msg21124) 的 Block explorer，任何人都可以透過網路瀏覽器存取 Bitcoin 區塊的內容和交易；
+- Bitcoin Block explorer（[blockexplorer.com](https://web.archive.org/web/20101128030227/http://blockexplorer.com/)），是由 Theymos 於 11 月 10 日 [建立](https://bitcointalk.org/index.php?topic=1727.msg21124#msg21124) 的區塊瀏覽器，任何人都可以透過網路瀏覽器存取 Bitcoin 區塊的內容和交易；
 - Bitcoin 網路圖表 ([Bitcoin.sipa.be](https://web.archive.org/web/20110310155417/http://Bitcoin.sipa.be/))，一個顯示 Bitcoin Hash 率演變圖表的網站 [推出](https://bitcointalk.org/index.php?topic=3024.msg42173#msg42173)，由 Pieter Wuille (sipa) 於 2011 年 1 月 28 日推出；
 - Bitcoin Monitor ([bitcoinmonitor.com](https://web.archive.org/web/20110605105433/http://www.bitcoinmonitor.com/)) 是交易、區塊和交易運作可視化工具，由 Jan Vornberger (jav) 於 2011 年 2 月 6 日 [上線](https://bitcointalk.org/index.php?topic=3218.msg45150#msg45150)。
 

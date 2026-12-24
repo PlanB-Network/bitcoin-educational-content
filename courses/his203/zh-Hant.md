@@ -47,7 +47,7 @@ objectives:
 
 
 
-我們在此講述的故事主要集中在 2011 年春天 Satoshi Nakamoto 離開，到 2012 年 9 月 Bitcoin 基金會成立這段期間。Bitcoin 的這段歷史與被稱為 「狂野的金融西部 」的時代相對應，這個時代的特點是，由於加密貨幣這一創新的空前性，監管缺失。在這個時期，Bitcoin 已經被證明是可行的，並受到越來越多媒體的報導。在此期間，Bitcoin 的使用範圍擴及原本對加密貨幣不感興趣的人。非法使用案例成倍增加，使這個「罪惡階段」（借用法國社會學家 Maël Rolland [使用](https://theses.fr/2024EHES0127)的術語）具有獨特的特徵。
+我們在此講述的故事主要集中在 2011 年春天中本聰離開，到 2012 年 9 月 Bitcoin 基金會成立這段期間。Bitcoin 的這段歷史與被稱為 「狂野的金融西部 」的時代相對應，這個時代的特點是，由於加密貨幣這一創新的空前性，監管缺失。在這個時期，Bitcoin 已經被證明是可行的，並受到越來越多媒體的報導。在此期間，Bitcoin 的使用範圍擴及原本對加密貨幣不感興趣的人。非法使用案例成倍增加，使這個「罪惡階段」（借用法國社會學家 Maël Rolland [使用](https://theses.fr/2024EHES0127)的術語）具有獨特的特徵。
 
 
 
@@ -91,7 +91,7 @@ Bitcoin 吸引了各式各樣的非典型檔案和非主流人士。在 Naomi O'
 
 
 
-這段時期的最後一個顯著特徵可能是 Bitcoin 的主要推動者的年齡：他們大多數的確很年輕，甚至非常年輕。他們中的許多人都是*千禧一代*，也就是Y世代的成員：出生于1981年到1996年之間，2011年Satoshi永久消失時，他們的年齡介於16歲到31歲之間。相對的年輕讓他們特別有熱情，因此他們是 Bitcoin 得以起飛的燃料。然而，他們也特別不成熟和魯莽，尤其是在監管反應方面。儘管他們受到上一代成員的監督（他們通常比較謹慎），但他們還是犯了相當多的錯誤，導致其中一些人受到當局的打壓或身陷囹圄。
+這段時期的最後一個顯著特徵可能是 Bitcoin 的主要推動者的年齡：他們大多數的確很年輕，甚至非常年輕。他們中的許多人都是*千禧一代*，也就是Y世代的成員：出生于1981年到1996年之間，2011年中本聰永久消失時，他們的年齡介於14歲到30歲之間。相對的年輕讓他們特別有熱情，因此他們是 Bitcoin 得以起飛的燃料。然而，他們也特別不成熟和魯莽，尤其是在監管反應方面。儘管他們受到上一代成員的監督（他們通常比較謹慎），但他們還是犯了相當多的錯誤，導致其中一些人受到當局的打壓或身陷囹圄。
 
 
 
@@ -99,7 +99,7 @@ Bitcoin 吸引了各式各樣的非典型檔案和非主流人士。在 Naomi O'
 
 
 
-本課程分為四個部分，分別著重於 Bitcoin 在 2011 年大泡沫期間的經濟建構 (4 章)、其技術發展 (3 章) 以及因其自由和不可監控性質而產生的過度現象 (4 章)。本書共分 11 章，詳列如下（括號內為相關時期）：
+本課程分為三個部分，分別著重於 Bitcoin 在 2011 年大泡沫期間的經濟建構 (4 章)、其技術發展 (3 章) 以及因其自由和不可審查性質而產生的過度現象 (4 章)。本書共分 11 章，詳列如下（括號內為相關時期）：
 
 
 
@@ -110,12 +110,12 @@ Bitcoin 吸引了各式各樣的非典型檔案和非主流人士。在 Naomi O'
 - Bitcoin 和政治活動（2011 年 3 月至 11 月）
 - 第一次熊市（2011 年 6 月至 2012 年 4 月）
 - 加強使用 Bitcoin（2011 年 3 月至 2011 年 11 月）
-- mining 泳池的興起（2011 年 2 月至 2012 年 9 月）
+- mining 礦池的興起（2011 年 2 月至 2012 年 9 月）
 - 付費腳本之戰 Hash（2011 年 8 月至 2012 年 4 月）
 - 另類加密貨幣的出現（2011 年 4 月至 2012 年 8 月）
 - 合法與非法貿易（2012 年 1 月至 9 月）
 - 色情的貨幣：賭博與性工作（2011 年 8 月至 2012 年 8 月）
-- 犯罪的貨幣：盜版和詐騙（2012 年 3 月至 9 月）
+- 犯罪的貨幣：駭客攻擊和詐騙（2012 年 3 月至 9 月）
 
 
 
@@ -191,11 +191,11 @@ https://planb.academy/courses/a51c7ceb-e079-4ac3-bf69-6700b985a082
 
 
 
-在 Bitcoin 的歷史中，[加密貨幣](https://planb.academy/resources/glossary/cryptocurrency)與權威的關係問題出現得相當快。2010 年 12 月，在 PC World 發表一篇鼓勵維基解密使用 Bitcoin 的文章後，Satoshi Nakamoto 退出了公眾的視線。似乎是為了印證他的直覺，這篇文章引起了 Bitcoin 的大量關注，其價格在短短幾個月內從 0.20 美元飆升至 32 美元。Satoshi 繼續與他最親密的合作夥伴私下溝通，最終在 2011 年春天消失。相當具有象徵意義的是，接手該專案的開發人員 Gavin Andresen 發來的最後一則訊息，告知 Bitcoin 的創造者，In-Q-Tel（一個由 CIA 管理的投資基金）已經與他聯繫。潘多拉的盒子真的打開了。
+在 Bitcoin 的歷史中，[加密貨幣](https://planb.academy/resources/glossary/cryptocurrency)與權威的關係問題出現得相當快。2010 年 12 月，在 PC World 發表一篇鼓勵維基解密使用 Bitcoin 的文章後，中本聰退出了公眾的視線。似乎是為了印證他的直覺，這篇文章引起了 Bitcoin 的大量關注，其價格在短短幾個月內從 0.20 美元飆升至 32 美元。Satoshi 繼續與他最親密的合作夥伴私下溝通，最終在 2011 年春天消失。相當具有象徵意義的是，接手該專案的開發人員 Gavin Andresen 發來的最後一則訊息，告知 Bitcoin 的創造者，In-Q-Tel（一個由 CIA 管理的投資基金）已經與他聯繫。潘多拉的盒子真的打開了。
 
 
 
-Satoshi Nakamoto 在此時退出是正確的，因為在接下來的幾年中，Bitcoin 的非法使用越來越多。從邏輯上來說，不法之徒有興趣利用 Bitcoin 抵抗審查的特性來逃避國家控制。最流行的使用案例可能是透過創新市場進行的線上毒品販賣：絲綢之路。
+中本聰在此時退出是正確的，因為在接下來的幾年中，Bitcoin 的非法使用越來越多。從邏輯上來說，不法之徒有興趣利用 Bitcoin 抵抗審查的特性來逃避國家控制。最流行的使用案例可能是透過創新市場進行的線上毒品販賣：絲綢之路。
 
 
 
@@ -203,7 +203,7 @@ Satoshi Nakamoto 在此時退出是正確的，因為在接下來的幾年中，
 
 
 
-### Ross Ulbricht、自由主義與農業主義
+### Ross Ulbricht、自由主義與 Agorism
 
 
 
@@ -223,11 +223,11 @@ Ross William Ulbricht 生於 1984 年，在德州奧斯汀長大，在那裡，�
 
 
 
-他也熱衷於農業主義（agorism），這是 Samuel Edward Konkin III 在 1970 年代提出的一種政治哲學理論，在某種程度上是自由主義理論的直接應用。agorism（一詞源自古希臘文 άγορά，*agora*，意為「市場」）的核心在於推廣地下經濟（Konkin 稱之為「反經濟」），作為降低國家影響力的和平手段。其理念是言行一致，將基於不侵犯原則的自由主義理論與基於追求利潤的黑市實踐相結合。
+他也熱衷於 Agorism，這是 Samuel Edward Konkin III 在 1970 年代提出的一種政治哲學理論，在某種程度上是自由主義理論的直接應用。agorism（一詞源自古希臘文 άγορά，*agora*，意為「市場」）的核心在於推廣地下經濟（Konkin 稱之為「反經濟」），作為降低國家影響力的和平手段。其理念是言行一致，將基於不侵犯原則的自由主義理論與基於追求利潤的黑市實踐相結合。
 
 
 
-Ross 發現激進主義哲學是一個啟示。自由主義思想令他著迷，但也產生了一種無力感，因為這些思想顯示了國家的無所不在。農業主義是一種拯救。他在 2012 年 3 月 20 日發表的 [長訊息](https://antilop.cc/sr/users/dpr/threads/20120320-1103-chat.html) 中解釋：
+Ross 發現 Agorism 哲學是一個啟示。自由主義思想令他著迷，但也產生了一種無力感，因為這些思想顯示了國家的無所不在。Agorism 是一種拯救。他在 2012 年 3 月 20 日發表的 [長訊息](https://antilop.cc/sr/users/dpr/threads/20120320-1103-chat.html) 中解釋：
 
 
 
@@ -402,7 +402,7 @@ Gawker 的文章也引起了當局的注意。6 月 5 日，也就是文章發�
 
 > "其次，沒有人能控制用比特幣購買的東西，就像我當地的銀行無法控制我從他們的ATM機上提取的現金一樣。我不知道舒默參議員和曼欽參議員是否想用政府發行的智能卡取代所有現金，畢竟，這將使犯罪分子更難匿名購買非法商品，如果我們都是守法公民，那麼我們就不應該擔心政府會知道我們所有的購物......對嗎？"
 
-### 藥品亞馬遜的成功
+### 毒品亞馬遜的成功
 
 
 
@@ -482,7 +482,7 @@ Mark Karpelès 1985 年出生在法國。他是獨子，由單親母親撫養長
 
 
 
-### 收購 Mt.
+### 收購 Mt. Gox
 
 
 
@@ -523,7 +523,7 @@ Mark Karpelès 1985 年出生在法國。他是獨子，由單親母親撫養長
 2011 年 3 月 1 日，就在轉移即將正式進行時，由於惡意存取網站的 wallet.dat 檔案，80,000 個比特幣 [蒸發](https://mempool.space/tx/e67a0550848b7932d7796aeea16ab0e48a5cfe81c4e8cca2c5b03e0416850114) 到無形的空氣中。3 日，Jed McCaleb 注意到了提現，並在 IRC 上 [告知](https://web.archive.org/web/20200427200314/https://courts.ms.gov/appellatecourts/docket/sendPDF.php?f=dc00001_live.SCT.17.M.1681.102741.5.pdf&c=87490&a=N&s=2) Mark 「發生了不好的事情」。這是一個重大的損失（一個比特幣當時賣 0.92 美元），在接下來的幾個月中，隨著價格前所未有的上升，損失會越來越大。
 
 
-Jed 在 4 月 18 日發送給 Mark 的電子郵件中 [提到](https://web.archive.org/web/20170602025506/http://www.thedailybeast.com/behind-the-biggest-bitcoin-heist-in-history-inside-the-implosion-of-mt-gox)這個問題，他在郵件中寫道：
+Jed 在 4 月 28 日發送給 Mark 的電子郵件中 [提到](https://web.archive.org/web/20170602025506/http://www.thedailybeast.com/behind-the-biggest-bitcoin-heist-in-history-inside-the-implosion-of-mt-gox)這個問題，他在郵件中寫道：
 
 
 > "如果價格漲到 100 美元什麼的，我不知道欠 8 萬 BTC 會是多大的問題。那時欠的錢可真不少，但 mtgox 應該已經賺了一大筆 BTC（Bitcoin）到那裡了。此外，BTC (Bitcoin) 的餘額可能永遠不會低於 80K。所以也許你真的不需要擔心"。
@@ -624,7 +624,7 @@ Mt. Gox 的成功啟發了美國和其他地方的模仿者。隨著價格和需
 
 
 
-### 六月祕訣
+### 六月駭客事件
 
 
 
@@ -640,7 +640,7 @@ Mt. Gox 的成功啟發了美國和其他地方的模仿者。隨著價格和需
 
 
 
-然而，6 月 19 日星期日，現實讓 Mark 趕上了。下午 5 點左右，黑客進入了 Jed McCaleb 的個人賬戶，裡面有很多錢。由於每日提款限額為 1,000 美元，為了盡可能多地提取比特幣，他試圖將價格壓得越低越好，並開始從帳戶中出售比特幣。這個操作激起了一場閃崩：白天一直徘徊在 17.5 美元左右的價格，在下午 5 點 51 分時逐漸跌至 0.01 美元。 該名盜版者成功竊取了 2,000 BTC，以現在的價格計算為 35,000 美元。
+然而，6 月 19 日星期日，Mark 終於得面對現實。下午 5 點左右，駭客進入了 Jed McCaleb 的個人賬戶，裡面有很多錢。由於每日提款限額為 1,000 美元，為了盡可能多地提取比特幣，他試圖將價格壓得越低越好，並開始從帳戶中出售比特幣。這個操作激起了一場閃崩：白天一直徘徊在 17.5 美元左右的價格，在下午 5 點 51 分時逐漸跌至 0.01 美元。 該名駭客成功竊取了 2,000 BTC，以當時的價格計算為 35,000 美元。
 
 
 
@@ -656,7 +656,7 @@ Mt. Gox 的成功啟發了美國和其他地方的模仿者。隨著價格和需
 
 
 
-然而，有些客戶還是成功提取了資金。某位 Kevin Day（化名 Toasty）就是如此，他[成功](https://bitcointalk.org/index.php?topic=20207.msg252680#msg252680) 以 0.0101 美元的單價購買了 259,685 枚比特幣，總金額為 2,623 美元，並從平台上提取了其中的 643 枚。因為這個特殊的購買訂單，他被 Mark Karpelès [懷疑](https://bitcointalk.org/index.php?topic=20250.msg253411#msg253411) 與盜版者串通行事。為了證明自己的誠意，他在黑客入侵後的第二天[出現](https://www.youtube.com/watch?v=skBbFDcVuY4) 在 *Bitcoin Show* 上，最後將比特幣[存放](https://bitcointalk.org/index.php?topic=20775.msg259984#msg259984) 在 ClearCoin 的託管帳戶中，ClearCoin 是由 Gavin Andresen 經營的託管服務。這筆資金會在一個月後從帳戶中[釋放](https://mempool.space/tx/b95fb3675d580fea982c02adbffae4224606470ce3f5e6685c3977da337d52f1)，但 Mt. Gox 是否成功則沒有任何消息。
+然而，有些客戶還是成功提取了資金。某位 Kevin Day（化名 Toasty）就是如此，他[成功](https://bitcointalk.org/index.php?topic=20207.msg252680#msg252680) 以 0.0101 美元的單價購買了 259,685 枚比特幣，總金額為 2,623 美元，並從平台上提取了其中的 643 枚。因為這個特殊的購買訂單，他被 Mark Karpelès [懷疑](https://bitcointalk.org/index.php?topic=20250.msg253411#msg253411) 與駭客串通行事。為了證明自己的誠意，他在駭客入侵後的第二天[出現](https://www.youtube.com/watch?v=skBbFDcVuY4) 在 *Bitcoin Show* 上，最後將比特幣[存放](https://bitcointalk.org/index.php?topic=20775.msg259984#msg259984) 在 ClearCoin 的託管帳戶中，ClearCoin 是由 Gavin Andresen 經營的託管服務。這筆資金會在一個月後從帳戶中[釋放](https://mempool.space/tx/b95fb3675d580fea982c02adbffae4224606470ce3f5e6685c3977da337d52f1)，但 Mt. Gox 是否成功則沒有任何消息。
 
 
 
@@ -664,7 +664,7 @@ Mt. Gox 的成功啟發了美國和其他地方的模仿者。隨著價格和需
 
 
 
-### 盜版的後果
+### 駭客攻擊的後果
 
 
 
@@ -794,7 +794,7 @@ Bitcoin 特別受益於美國的自由主義運動，它同時提倡經濟自由
 
 
 
-有些激進份子很快就被 Bitcoin 所征服，例如 [Stefan Molyneux](https://odysee.com/@freedomain:b/stefan-molyneux-in-2011-bitcoins-digital:e) 或 [Adam Kokesh](https://web.archive.org/web/20120517174507/https://bitcoinmagazine.net/adam-kokesh-on-bitcoin-and-free-market-money)，他們在 2011 年夏天開始對 Bitcoin 感興趣。然而，並非所有的自由主義者都是如此。他們當中有許多人深深依附於奧地利傳統，對他們來說，只有貴金屬才能構成健康經濟的基礎，這導致他們一開始就拒絕 Bitcoin。正如我們在第一課的 [chapter 6](https://planb.academy/courses/a51c7ceb-e079-4ac3-bf69-6700b985a082/6b3418a7-125e-4ea1-a03a-f36090fac8a4) 中所看到的，Bitcoin 與路德維希‧馮‧米塞斯 (Ludwig von Mises) 的迴歸定理相矛盾，因為它沒有內在價值，也沒有任何具體的東西來支持。他們認為，隨著時間的推移，它不可能成為一種貨幣，而且努力使用它也沒有任何意義。正如 Satoshi Nakamoto [寫道](https://mmalmi.github.io/satoshi/#email-1)：「他們習慣於反對火幣，任何黃金以外的東西都不夠好。他們承認某些東西是易燃的，但辯稱它永遠不會燃燒，因為永遠不會有火花"。
+有些激進份子很快就被 Bitcoin 所征服，例如 [Stefan Molyneux](https://odysee.com/@freedomain:b/stefan-molyneux-in-2011-bitcoins-digital:e) 或 [Adam Kokesh](https://web.archive.org/web/20120517174507/https://bitcoinmagazine.net/adam-kokesh-on-bitcoin-and-free-market-money)，他們在 2011 年夏天開始對 Bitcoin 感興趣。然而，並非所有的自由主義者都是如此。他們當中有許多人深深依附於奧地利傳統，對他們來說，只有貴金屬才能構成健康經濟的基礎，這導致他們一開始就拒絕 Bitcoin。正如我們在第一課的 [chapter 6](https://planb.academy/courses/a51c7ceb-e079-4ac3-bf69-6700b985a082/6b3418a7-125e-4ea1-a03a-f36090fac8a4) 中所看到的，Bitcoin 與路德維希‧馮‧米塞斯 (Ludwig von Mises) 的迴歸定理相矛盾，因為它沒有內在價值，也沒有任何具體的東西來支持。他們認為，隨著時間的推移，它不可能成為一種貨幣，而且努力使用它也沒有任何意義。正如中本聰 [寫道](https://mmalmi.github.io/satoshi/#email-1)：「他們習慣於反對火幣，任何黃金以外的東西都不夠好。他們承認某些東西是易燃的，但辯稱它永遠不會燃燒，因為永遠不會有火花"。
 
 
 
@@ -844,7 +844,7 @@ Roger Ver 是 Free Talk Live 最忠實的聽眾之一，在節目中提到 Bitco
 
 
 
-Roger Ver 是個行動派。2000 年，他以自由黨候選人的身份競選加州眾議院議員。然而，他的敢言並未得到當局的允許，2002 年，他因銷售無照煙花而被捕，並被監禁了 5 個月。這段慘痛的經歷促使他移居日本，成為永久居民。2011 年，他住在東京。
+Roger Ver 是個行動派。2000 年，他以自由黨候選人的身份競選加州眾議院議員。然而，他的敢言並未得到當局的允許，2002 年，他承認在 eBay 上無照販售爆裂物，被判處 10 個月的聯邦監獄刑期。這段慘痛的經歷促使他移居日本，成為永久居民。2011 年，他住在東京。
 
 
 
@@ -908,7 +908,7 @@ Roger Ver 是個行動派。2000 年，他以自由黨候選人的身份競選�
 
 > "那天是我一生中最重要的日子之一。就像發現了一些偉大的真理，就像看到了未來。我放棄了所有的工作，跳進了兔子洞"。
 
-他的動機主要是意識形態：他被這個系統不可阻擋的性質所誘惑，也被不可能創造比計劃更多的錢所吸引。他 [認為](https://silverunderground.com/2011/06/bitcoin-the-separation-of-money-and-state/)Bitcoin 是「貨幣與國家分離」的體現。他也被 Samuel Konkin 所提倡的農業主義實踐所說服，並且 [相信](https://bitcointalk.org/index.php?topic=34657.msg431717#msg431717) 「Bitcoin 對於農業主義就像腮對於魚一樣」，也就是一個重要的齒輪。
+他的動機主要是意識形態：他被這個系統不可阻擋的性質所誘惑，也被不可能創造比計劃更多的錢所吸引。他 [認為](https://silverunderground.com/2011/06/bitcoin-the-separation-of-money-and-state/)Bitcoin 是「貨幣與國家分離」的體現。他也被 Samuel Konkin 所提倡的 Agorism 實踐所說服，並且 [相信](https://bitcointalk.org/index.php?topic=34657.msg431717#msg431717) 「Bitcoin 對於 Agorism 就像腮對於魚一樣」，也就是一個重要的齒輪。
 
 
 
@@ -1023,7 +1023,7 @@ Bitcoin 在春天自然而然地吸引了運動的注意，它被視為當地行
 
 
 
-2011 年 6 月，Mt. Gox 遭到黑客入侵，平台下線一周，投機熱潮戛然而止。之後，七月底 MyBitcoin 的關閉事件終於觸發了泡沫的破滅，並導致了比特幣第一次真正的熊市。在接下來的日子裡，比特幣價格飆升至 6 美元，最後在 11 月跌至 2 美元。
+2011 年 6 月，Mt. Gox 遭到黑客入侵，平台下線一周，投機熱潮戛然而止。之後，七月底 MyBitcoin 的關閉事件終於觸發了泡沫的破滅，並導致了比特幣第一次真正的熊市。在接下來的日子裡，比特幣價格暴跌至 6 美元，最後在 11 月跌至 2 美元。
 
 
 
@@ -1391,7 +1391,7 @@ Paymium SAS 是由 Gonzague Grandval、Pierre Noizat（又名論壇上的 Boussa
 
 
 
-Satoshi Nakamoto 基本上反對重寫協定，以免影響 mining 的運作。在 2010 年 6 月張貼在論壇上的 [訊息](https://bitcointalk.org/index.php?topic=195.msg1611#msg1611) 中，他寫道：
+中本聰基本上反對重寫協定，以免影響 mining 的運作。在 2010 年 6 月張貼在論壇上的 [訊息](https://bitcointalk.org/index.php?topic=195.msg1611#msg1611) 中，他寫道：
 
 
 > "我不相信 Bitcoin 的第二個相容實作會是個好主意。Bitcoin 的設計很大程度上取決於所有節點都能同步得到完全相同的結果，因此第二個實作會對網路造成威脅。MIT 授權與所有其他授權和商業用途相容，因此從授權的角度來看，沒有必要重寫它。
@@ -1600,7 +1600,7 @@ Stefan Thomas (justmoon) 是影片 "*What is Bitcoin？*" 的德國製作人，�
 
 
 
-BitcoinJS 函式庫也被 Benjamin Reeves [使用](https://web.archive.org/web/20180611012256/https://github.com/zootreeves/blockchain.info)，他是一位住在約克市的英國年輕開發人員，在論壇上以 Piuk 著稱。他是個隱居者，也是個工作狂。八月，他 [開發](https://bitcointalk.org/index.php?topic=40264.msg500726#msg500726) 了一個區塊探索器，「包含可追蹤可能的雙重花費的無主區塊」，並「估算 BTC 的實際交易量 (不只是發送的 BTC)」，他將這個區塊探索器放在他的個人網站上。它與 Theymos 的 Bitcoin Block Explorer (BBE) 以及 [ABE](https://bitcointalk.org/index.php?topic=22785.msg286515#msg286515)競爭，[ABE](https://bitcointalk.org/index.php?topic=22785.msg286515#msg286515) 是開放原始碼的替代方案，打算由使用者託管。十月，該網站 [取得](https://bitcointalk.org/index.php?topic=40264.msg576916#msg576916) 自己的網域名稱：Blockchain.info。它很快成為社群成員的首選瀏覽器。
+BitcoinJS 函式庫也被 Benjamin Reeves [使用](https://web.archive.org/web/20180611012256/https://github.com/zootreeves/blockchain.info)，他是一位住在約克市的英國年輕開發人員，在論壇上以 Piuk 著稱。他是個隱居者，也是個工作狂。八月，他 [開發](https://bitcointalk.org/index.php?topic=40264.msg500726#msg500726) 了一個區塊瀏覽器，「包含可追蹤可能的雙重花費的無主區塊」，並「估算 BTC 的實際交易量 (不只是發送的 BTC)」，他將這個區塊瀏覽器放在他的個人網站上。它與 Theymos 的 Bitcoin Block Explorer (BBE) 以及 [ABE](https://bitcointalk.org/index.php?topic=22785.msg286515#msg286515)競爭，[ABE](https://bitcointalk.org/index.php?topic=22785.msg286515#msg286515) 是開放原始碼的替代方案，打算由使用者託管。十月，該網站 [取得](https://bitcointalk.org/index.php?topic=40264.msg576916#msg576916) 自己的網域名稱：Blockchain.info。它很快成為社群成員的首選瀏覽器。
 
 
 
@@ -1688,7 +1688,7 @@ Cold 儲存可透過將私鑰儲存於 USB 隨身碟等數位備份媒體來實�
 
 
 
-第一台 *Bitcoin ATM* 由企業家 Todd Bethell [設計](https://bitcointalk.org/index.php?topic=5122.msg461848#msg461848)，包含將資金傳送至特別印制的 Bitbills 卡的功能。它於 2013 年 8 月 17 日在加州聖地牙哥首次公開 [測試](https://web.archive.org/web/20110827115138/http://bitcoinatm.com/)。9 月發布了介紹視訊：
+第一台 *Bitcoin ATM* 由企業家 Todd Bethell [設計](https://bitcointalk.org/index.php?topic=5122.msg461848#msg461848)，包含將資金傳送至特別印制的 Bitbills 卡的功能。它於 2011 年 8 月 13 日在加州聖地牙哥首次公開 [測試](https://web.archive.org/web/20110827115138/http://bitcoinatm.com/)。9 月發布了介紹視訊：
 
 
 
@@ -1765,7 +1765,7 @@ Casascius比特幣在發行的兩年內將取得巨大成功。根據 [Uberbills
 
 
 
-第三個是特殊的一種，因為它是 Ben Reeves 的 Blockchain.info wallet 內建的混音器。這項服務是在 2012 年 7 月 [實施](https://bitcointalk.org/index.php?topic=40264.msg1015499#msg1015499)，稱為「匿名發送」功能。收取的佣金為 1.5%。
+第三個是特殊的一種，因為它是 Ben Reeves 的 Blockchain.info wallet 內建的混幣器。這項服務是在 2012 年 7 月 [實施](https://bitcointalk.org/index.php?topic=40264.msg1015499#msg1015499)，稱為「匿名發送」功能。收取的佣金為 1.5%。
 
 
 
@@ -1793,7 +1793,7 @@ Casascius比特幣在發行的兩年內將取得巨大成功。根據 [Uberbills
 
 
 
-然而，wallet 並非唯一有顯著進步的領域；mining 泳池也是如此。事實上，隨著 mining 難度的增加，這些情況蔓延至整個 2011 年，最終導致這種 mining 方法的普及。在下一章中，我們將集中討論 Bitcoin 歷史的這個核心層面。
+然而，wallet 並非唯一有顯著進步的領域；mining 礦池也是如此。事實上，隨著 mining 難度的增加，這些情況蔓延至整個 2011 年，最終導致這種 mining 方法的普及。在下一章中，我們將集中討論 Bitcoin 歷史的這個核心層面。
 
 
 
@@ -1820,7 +1820,7 @@ Casascius比特幣在發行的兩年內將取得巨大成功。根據 [Uberbills
 
 
 
-隨著 GPU mining 的廣泛使用，以及 2010 至 2011 年間創紀錄的匯率成長，網路的哈希率呈指數級成長。它在不到一年的時間內增加了 1,000 倍。從 2010 年 9 月的每秒 10 gigahashes (GH/s)，到 12 月的 100 GH/s，再到 2011 年 5 月的 1 TH/s，並在 6 月超過 10 TH/s。在 2011 年泡沫破滅後，它達到 15.8 TH/s 的峰值，之後急速下降。在 12 月跌至 7 GH/s 的谷底後，於 2012 年上半年穩定在 10 到 15 GH/s 之間。
+隨著 GPU mining 的廣泛使用，以及 2010 至 2011 年間創紀錄的匯率成長，網路的哈希率呈指數級成長。它在不到一年的時間內增加了 1,000 倍。從 2010 年 9 月的每秒 10 gigahashes (GH/s)，到 12 月的 100 GH/s，再到 2011 年 5 月的 1 TH/s，並在 6 月超過 10 TH/s。在 2011 年泡沫破滅後，它達到 15.8 TH/s 的峰值，之後急速下降。在 12 月跌至 7 TH/s 的谷底後，於 2012 年上半年穩定在 10 到 15 GH/s 之間。
 
 
 
@@ -1840,7 +1840,7 @@ Casascius比特幣在發行的兩年內將取得巨大成功。根據 [Uberbills
 
 
 
-### Mining 人才庫及其報酬方式
+### Mining 礦池及其報酬方式
 
 
 
@@ -1892,7 +1892,7 @@ BitPenny 是 2011 年出現的第一個競爭池，它的特點是採用獨特�
 
 
 
-### Eligius, Luke-Jr 的游泳池
+### Eligius, Luke-Jr 的礦池
 
 
 
@@ -1920,11 +1920,11 @@ Luke 最初採用比例付款模式。然而，由於擔心跳池問題，他在
 
 
 
-Eligius 還創造了 "coinbase signing 「的做法，即在挖出區塊的獎勵交易輸入欄中寫上算力池（在此為 」Eligius"）的名稱。這種做法使池的運作更加透明，在轉換到 MPPS 模式的當天，即 6 月 13-14 日晚上，隨著區塊 [130 635](https://mempool.space/block/0000000000000a067d94ff753eec72830f1205ad3a4c216a08a80c832e551a52)，這種做法正式啟用。這是繼 2009 年 1 月 Satoshi Nakamoto 在創始區塊中加入《*時報》的標誌性引文之後，第二個以這種方式創建的區塊。
+Eligius 還創造了 「coinbase signing」的做法，即在挖出區塊的獎勵交易輸入欄中寫上算力池（在此為 `Eligius`）的名稱。這種做法使池的運作更加透明，在轉換到 MPPS 模式的當天，即 6 月 13-14 日晚上，隨著區塊 [130,635](https://mempool.space/block/0000000000000a067d94ff753eec72830f1205ad3a4c216a08a80c832e551a52)，這種做法正式啟用。這是繼 2009 年 1 月中本聰在創始區塊中加入《*時報》的標誌性引文之後，第二個以這種方式創建的區塊。
 
 
 
-截至 8 月 5 日，Luke-Jr 利用此特定欄位在泳池旁的 generated 區塊中 [新增](https://ourbigbook.com/cirosantilli/cool-data-embedded-in-the-bitcoin-blockchain/prayer-wars) 宗教性質的訊息。為了與操作者的傳統天主教信仰保持一致，這些信息包括拉丁文祈禱詞：Divine Praises、the *Je vous salue Marie*、the *Salve Regina*、the *Notre Père*、the Prayer of the Heart 等等。但也有英文文本：悔罪書、信、望、慈、懺悔書、向守護天使祈禱書、耶穌聖心玫瑰經中的默想、福音書中的經文、聖人紀念（如 8 月 28 日的希波的奧古斯丁紀念）。
+截至 8 月 5 日，Luke-Jr 利用此特定欄位在礦池旁的 generated 區塊中 [新增](https://ourbigbook.com/cirosantilli/cool-data-embedded-in-the-bitcoin-blockchain/prayer-wars) 宗教性質的訊息。為了與操作者的傳統天主教信仰保持一致，這些信息包括拉丁文祈禱詞：Divine Praises、the *Je vous salue Marie*、the *Salve Regina*、the *Notre Père*、the Prayer of the Heart 等等。但也有英文文本：悔罪書、信、望、慈、懺悔書、向守護天使祈禱書、耶穌聖心玫瑰經中的默想、福音書中的經文、聖人紀念（如 8 月 28 日的希波的奧古斯丁紀念）。
 
 
 
@@ -1940,7 +1940,7 @@ Eligius 還創造了 "coinbase signing 「的做法，即在挖出區塊的獎�
 
 
 
-不過，Luke 考慮到這一點，讓未成年人可以選擇 [請求](https://web.archive.org/web/20111001015612/http://eligius.st/wiki/index.php/FAQ#What_messages_are_included_in_payout_coinbases.3F) 加入自己的訊息，但必須經過他的同意。幾個幽默的條目被加入，包括一個 [rickroll](https://mempool.space/block/00000000000005b71bc4c0cf24a6f00e04980c627e9409266983bd37acbe14d3)。Luke 在九月初放棄了這種做法。
+不過，Luke 考慮到這一點，讓礦工可以選擇 [請求](https://web.archive.org/web/20111001015612/http://eligius.st/wiki/index.php/FAQ#What_messages_are_included_in_payout_coinbases.3F) 加入自己的訊息，但必須經過他的同意。幾個幽默的條目被加入，包括一個 [rickroll](https://mempool.space/block/00000000000005b71bc4c0cf24a6f00e04980c627e9409266983bd37acbe14d3)。Luke 在九月初放棄了這種做法。
 
 
 
@@ -1952,7 +1952,7 @@ Eligius 還創造了 "coinbase signing 「的做法，即在挖出區塊的獎�
 
 
 
-公共區塊池（例如 Deepbit，它每天都會 [公佈](https://web.archive.org/web/20110602135526/http://deepbit.net/stats) 其找到的區塊）的透明活動使得估計其雜湊率佔網絡總功率的比例成為可能。這使得 generate 扇形圖能夠說明池的分佈情況，例如 [Bitcoin Watch](https://web.archive.org/web/20110401115146/http://www.bitcoinwatch.com/) (當時由 Nils Schneider [管理](https://bitcointalk.org/index.php?topic=5016.msg73505#msg73505)) 或區塊探索器 [Blockchain.info](https://web.archive.org/web/20111018232813/http://blockchain.info/pools)。這可確保計算能力不會集中在單一池中。
+公共區塊池（例如 Deepbit，它每天都會 [公佈](https://web.archive.org/web/20110602135526/http://deepbit.net/stats) 其找到的區塊）的透明活動使得估計其雜湊率佔網絡總功率的比例成為可能。這使得 generate 扇形圖能夠說明池的分佈情況，例如 [Bitcoin Watch](https://web.archive.org/web/20110401115146/http://www.bitcoinwatch.com/) (當時由 Nils Schneider [管理](https://bitcointalk.org/index.php?topic=5016.msg73505#msg73505)) 或區塊瀏覽器 [Blockchain.info](https://web.archive.org/web/20111018232813/http://blockchain.info/pools)。這可確保計算能力不會集中在單一池中。
 
 
 
@@ -1980,7 +1980,7 @@ Deepbit 的主導地位在夏季達到頂峰，8 月 5 日測得的計算力佔�
 
 
 
-### P2Pool，分散式資料庫
+### P2Pool，分散式礦池
 
 
 
@@ -2020,7 +2020,7 @@ Deepbit 的主導地位在夏季達到頂峰，8 月 5 日測得的計算力佔�
 
 
 
-### 層級 mining 通訊協定
+### Stratum mining 通訊協定
 
 
 
@@ -2067,7 +2067,7 @@ Slush 提出的標準是 Stratum mining 通訊協定 (或 StratumMP)。其名稱
 
 
 
-Satoshi Nakamoto 很早以前就 [計劃](https://www.metzdowd.com/pipermail/cryptography/2008-November/014815.html)了這個最後的演進，由於可編程邏輯電路 (FPGA)，使得 Bitcoin 的哈希函數的硬體幾乎可以達到最佳化，才逐漸發展起來。2011 年 5 月，第一個開放 FPGA 演算法 [發表](https://bitcointalk.org/index.php?topic=9047.msg130885#msg130885)，ASIC 將 FPGA 優化應用在晶片本身。2012 年 6 月，美國公司 Butterfly Labs [進行](https://web.archive.org/web/20120619090952/http://news.yahoo.com/butterfly-labs-announces-next-generation-asic-lineup-054626776.html) 第一個 ASIC 預售。最後，第一款可運作的 ASIC，即 Avalon ASIC，於 2013 年 1 月 [分發](https://bitcointalk.org/index.php?topic=137534.msg1465887#msg1465887) 給一般大眾。
+中本聰很早以前就 [計劃](https://www.metzdowd.com/pipermail/cryptography/2008-November/014815.html)了這個最後的演進，由於可編程邏輯電路 (FPGA)，使得 Bitcoin 的哈希函數的硬體幾乎可以達到最佳化，才逐漸發展起來。2011 年 5 月，第一個開放 FPGA 演算法 [發表](https://bitcointalk.org/index.php?topic=9047.msg130885#msg130885)，ASIC 將 FPGA 優化應用在晶片本身。2012 年 6 月，美國公司 Butterfly Labs [進行](https://web.archive.org/web/20120619090952/http://news.yahoo.com/butterfly-labs-announces-next-generation-asic-lineup-054626776.html) 第一個 ASIC 預售。最後，第一款可運作的 ASIC，即 Avalon ASIC，於 2013 年 1 月 [分發](https://bitcointalk.org/index.php?topic=137534.msg1465887#msg1465887) 給一般大眾。
 
 
 
@@ -2082,7 +2082,7 @@ Satoshi Nakamoto 很早以前就 [計劃](https://www.metzdowd.com/pipermail/cry
 
 
 
-Satoshi Nakamoto 離開後，軟體開發工作由社群接手，並在 Gavin Andresen 的監督下進行協調。尤其是，Bitcoin 的可編程性必須改善，因為網路中繼規則的引入暫時限制了這一功能。
+中本聰離開後，軟體開發工作由社群接手，並在 Gavin Andresen 的監督下進行協調。尤其是，Bitcoin 的可編程性必須改善，因為網路中繼規則的引入暫時限制了這一功能。
 
 
 
@@ -2126,7 +2126,7 @@ Gavin 仍是專案的領導人，但他也得到許多人的協助。截至 2011
 
 
 
-2012 年 1 月 9 日，在論壇上以 Enmaku 著稱的 David Perry [發表](https://web.archive.org/web/20120830214308/http://codinginmysleep.com/bitcoin-development-history-visually/) 了一份使用 Gource 工具製作的軟體開發進度可視化報告。它顯示了開發人員對軟體的貢獻：從 Satoshi Nakamoto 和 Martti Malmi 的行動開始，到 Gavin Andresen 從 2010 年 7 月開始扮演越來越重要的角色，再到 2011 年 4 月開始，程式碼的複雜化引發了爆炸性的發展。
+2012 年 1 月 9 日，在論壇上以 Enmaku 著稱的 David Perry [發表](https://web.archive.org/web/20120830214308/http://codinginmysleep.com/bitcoin-development-history-visually/) 了一份使用 Gource 工具製作的軟體開發進度可視化報告。它顯示了開發人員對軟體的貢獻：從中本聰和 Martti Malmi 的行動開始，到 Gavin Andresen 從 2010 年 7 月開始扮演越來越重要的角色，再到 2011 年 4 月開始，程式碼的複雜化引發了爆炸性的發展。
 
 
 
@@ -2142,7 +2142,7 @@ Gavin 仍是專案的領導人，但他也得到許多人的協助。截至 2011
 
 
 
-Bitcoin 以內部程式系統為特色。正如我們[討論](https://planb.academy/fr/courses/a51c7ceb-e079-4ac3-bf69-6700b985a082/cartes-graphiques-pizzas-et-bitcoins-gratuits-9cd228a4-58d3-46a3-9935-06098bafc954)的 Bitcoin 創建課程中所說，Satoshi Nakamoto 從一開始就實現了這個系統，並認為他的模型 「在其餘下的生命中都是一成不變的」。他在 2010 年 6 月[寫道](https://bitcointalk.org/index.php?topic=0195.msg1611#msg1611)：
+Bitcoin 以內部程式系統為特色。正如我們[討論](https://planb.academy/fr/courses/a51c7ceb-e079-4ac3-bf69-6700b985a082/cartes-graphiques-pizzas-et-bitcoins-gratuits-9cd228a4-58d3-46a3-9935-06098bafc954)的 Bitcoin 創建課程中所說，中本聰從一開始就實現了這個系統，並認為他的模型 「在其餘下的生命中都是一成不變的」。他在 2010 年 6 月[寫道](https://bitcointalk.org/index.php?topic=0195.msg1611#msg1611)：
 
 
 > 該設計支援我多年前設計的各種可能的交易類型。  託管交易、保證合約、第三方仲裁、多方簽章等。  如果 Bitcoin 大行其道，這些都是我們未來想要探索的東西，但這些都必須在一開始就設計好，以確保日後能實現。
@@ -2155,7 +2155,7 @@ Bitcoin 以內部程式系統為特色。正如我們[討論](https://planb.acad
 
 
 
-Multisignature 是一種需要多人簽名的支出方式。它是部署涉及多人的合約的基石。此技術對於確保資金安全非常有用，隨著盜版的增加，這是目前非常重要的問題。它也可以用於託管合約，使經濟交換對賣方更安全。這類合約確實受到使用者的需求，Gavin Andresen 的託管服務 [ClearCoin](https://clearcoin.blogspot.com/2011/06/ill-be-closing-clearcoin-to-new.html) 在 2010 年 12 月到 2011 年夏天之間的存在就是明證。
+Multisignature 是一種需要多人簽名的支出方式。它是部署涉及多人的合約的基石。此技術對於確保資金安全非常有用，隨著駭客攻擊的增加，這在當時是非常重要的問題。它也可以用於託管合約，使經濟交換對賣方更安全。這類合約確實受到使用者的需求，Gavin Andresen 的託管服務 [ClearCoin](https://clearcoin.blogspot.com/2011/06/ill-be-closing-clearcoin-to-new.html) 在 2010 年 12 月到 2011 年夏天之間的存在就是明證。
 
 
 
@@ -2183,7 +2183,7 @@ Gavin 希望所涉及的公開金鑰可以用作位址 (就像 P2PKH 的情況�
 
 
 
-OP_EVAL` 操作符用於執行腳本中的腳本。它會在鎖定指令碼結束時執行，以評估所提供指令碼的有效性，其雜湊值會與給定的指紋進行比較。這允許執行任何腳本。
+OP_EVAL` 操作符用於執行腳本中的腳本。它會在鎖定腳本結束時執行，以評估所提供腳本的有效性，其雜湊值會與給定的指紋進行比較。這允許執行任何腳本。
 
 
 
@@ -2374,7 +2374,7 @@ Tycho 回應時 [寫道](https://bitcointalk.org/index.php?topic=61125.msg714209
 
 
 
-Gavin 繼續支持水池採用 P2SH。儘管如此，他在 1 月 30 日被迫承認不會立即啟用。他 [推遲](https://bitcointalk.org/index.php?topic=61922.msg722508#msg722508) 通知時間至二月最後一周，而最終轉換時間則為 3 月 15 日。
+Gavin 繼續支持礦池採用 P2SH。儘管如此，他在 1 月 30 日被迫承認不會立即啟用。他 [推遲](https://bitcointalk.org/index.php?topic=61922.msg722508#msg722508) 表態期至二月最後一周，而最終轉換時間則為 3 月 15 日。
 
 
 
@@ -2392,7 +2392,7 @@ Gavin 繼續支持水池採用 P2SH。儘管如此，他在 1 月 30 日被迫�
 
 
 
-到了二月底，情況似乎還是停滯不前。報名參加 P2SH 的未成年人仍佔少數，[接近](https://web.archive.org/web/20120307015754/http://blockchain.info/P2SH) 40%。Gavin Andresen 被迫 [延遲](https://gnusha.org/pi/bitcoindev/CABsx9T3748C0LiZETf=dRN5z0-izN=wh6vhuUSB+crXCXcuyAQ@mail.gmail.com/) 評估和啟用日期，再次延遲兩個星期，以便在 4 月 1 日進行轉換。這一次似乎是對的：根據 Gavin 所說，Tycho 打算在整合並測試這些變更之後，再支援升級。
+到了二月底，情況似乎還是停滯不前。表態支援 P2SH 的礦工仍佔少數，[接近](https://web.archive.org/web/20120307015754/http://blockchain.info/P2SH) 40%。Gavin Andresen 被迫 [延遲](https://gnusha.org/pi/bitcoindev/CABsx9T3748C0LiZETf=dRN5z0-izN=wh6vhuUSB+crXCXcuyAQ@mail.gmail.com/) 評估和啟用日期，再次延遲兩個星期，以便在 4 月 1 日進行轉換。這一次似乎是對的：根據 Gavin 所說，Tycho 打算在整合並測試這些變更之後，再支援升級。
 
 
 
@@ -2400,7 +2400,7 @@ Gavin 繼續支持水池採用 P2SH。儘管如此，他在 1 月 30 日被迫�
 
 
 
-問題出在區塊鏈上的「重複交易」：在不同區塊中包含具有相同標識符的獎勵交易。2010 年 11 月挖出的四個區塊中就包含了這樣的交易：識別符為 `d5d27987d2a3dfc724e359870c6644b40e497bdc0589a033220fe15429d88599` 的交易同時包含在 [91 812](https://mempool.space/block/00000000000af0aed4792b1acee3d966af36cf5def14935db8de83d6f9306f2f) 和 [91 842](https://mempool) 兩個區塊中。space/block/000000000a4d0a398161ffc163c503763b1f4360639393e0e4c8e300e0caec)；而識別交易 `e3bf3d07d4b0375638d5f1db5255fe07ba2c4cb067cd81b84ee974b6585fb468` 是區塊 [91 722](https://mempool.space/block/00000000000271a2dc26e7667f8419f2e15416dc6955e5a6c6cdf3f2574dd08e) 和區塊 [91 880](https://mempool.space/block/00000000000743f190a18c5577a3c2d2a1f610ae9601ac046a38084ccb7cd721) 的一部分。這個問題已被注意到，但已由礦工自行解決。一般來說，似乎沒有任何迫切需要解決這個問題，因為它不被認為會從根本上破壞 Bitcoin 的運作。
+問題出在區塊鏈上的「重複交易」：在不同區塊中包含具有相同標識符的獎勵交易。2010 年 11 月挖出的四個區塊中就包含了這樣的交易：識別符為 `d5d27987d2a3dfc724e359870c6644b40e497bdc0589a033220fe15429d88599` 的交易同時包含在 [91,812](https://mempool.space/block/00000000000af0aed4792b1acee3d966af36cf5def14935db8de83d6f9306f2f) 和 [91,842](https://mempool.space/block/00000000000a4d0a398161ffc163c503763b1f4360639393e0e4c8e300e0caec) 兩個區塊中；而識別碼為 `e3bf3d07d4b0375638d5f1db5255fe07ba2c4cb067cd81b84ee974b6585fb468` 的交易則同時是區塊 [91,722](https://mempool.space/block/00000000000271a2dc26e7667f8419f2e15416dc6955e5a6c6cdf3f2574dd08e) 和區塊 [91,880](https://mempool.space/block/00000000000743f190a18c5577a3c2d2a1f610ae9601ac046a38084ccb7cd721) 的一部分。這個問題已被注意到，但已由礦工自行解決。一般來說，似乎沒有任何迫切需要解決這個問題，因為它不被認為會從根本上破壞 Bitcoin 的運作。
 
 
 
@@ -2456,11 +2456,11 @@ Hash 付費腳本之爭是 Bitcoin 歷史上第一次重大的不和。它是 Bi
 
 
 
-Bitcoin 在 2011 年至 2012 年間的建構期間，正值第一波另類加密貨幣的創造，這波創造從 2011 年 4 月推出的 Namecoin 開始，並持續了整整一年。事實上，Satoshi Nakamoto 的發現為各式各樣的創新（包括好的、壞的）鋪路，這些創新都體現在平行專案中，並迅速以 *altcoins* 為名。正如 PPCoin 設計師 Sunny King [寫道](https://web.archive.org/web/20130722051950/https://github.com/ppcoin/ppcoin/wiki/History-of-cryptocurrency) 在 2013 年 3 月：
+Bitcoin 在 2011 年至 2012 年間的建構期間，正值第一波另類加密貨幣的創造，這波創造從 2011 年 4 月推出的 Namecoin 開始，並持續了整整一年。事實上，中本聰的發現為各式各樣的創新（包括好的、壞的）鋪路，這些創新都體現在平行專案中，並迅速以 *altcoins* 為名。正如 PPCoin 設計師 Sunny King [寫道](https://web.archive.org/web/20130722051950/https://github.com/ppcoin/ppcoin/wiki/History-of-cryptocurrency) 在 2013 年 3 月：
 
 
 
-> 網際網路時代終於帶來了一個被稱為*加密貨幣*的新現象。Satoshi Nakamoto 在 2009 年向全世界推出了他的開創性作品 *Bitcoin*，標誌著人類文明金融史上一個新時代的來臨。Bitcoin 的主要突破是引入了*去中心化*公共帳簿。因此，*加密貨幣*一詞是指具有高度*去中心化*（在網際網路術語中也稱為*點對點*）的新類虛擬貨幣，因此更能抵抗關閉嘗試。
+> 網際網路時代終於帶來了一個被稱為*加密貨幣*的新現象。中本聰在 2009 年向全世界推出了他的開創性作品 *Bitcoin*，標誌著人類文明金融史上一個新時代的來臨。Bitcoin 的主要突破是引入了*去中心化*公共帳簿。因此，*加密貨幣*一詞是指具有高度*去中心化*（在網際網路術語中也稱為*點對點*）的新類虛擬貨幣，因此更能抵抗關閉嘗試。
 
 這種興奮有益於實驗。透過 Namecoin 實現了域名的去中心化管理。出現了幾種替代模式：結合 mining 與 Namecoin，GPU 抗性與 Tenebrix 和 Litecoin，以及 proof-of-stake 與 PPCoin。但這種開放式的發展也讓惡意個人得以克隆 Bitcoin，並透過其新帳戶單位的前 mining 來獲利，這也不免造成 Bitcoin 社群的反彈。在本章中，我們將說明另類加密貨幣出現的各個面向。
 
@@ -2492,7 +2492,7 @@ Bitcoin 在 2011 年至 2012 年間的建構期間，正值第一波另類加密
 
 
 
-該主題吸引了論壇上許多人的注意，包括 Gavin Andresen 和 Hal Finney，以至於 Satoshi Nakamoto 本人也多次介入該主題。他特別熱衷於使用第三方區塊鏈的想法。12 月 10 日，他 [寫道](https://bitcointalk.org/index.php?topic=1790.msg28917#msg28917) 這樣說：
+該主題吸引了論壇上許多人的注意，包括 Gavin Andresen 和 Hal Finney，以至於中本聰本人也多次介入該主題。他特別熱衷於使用第三方區塊鏈的想法。12 月 10 日，他 [寫道](https://bitcointalk.org/index.php?topic=1790.msg28917#msg28917) 這樣說：
 
 
 
@@ -2622,11 +2622,11 @@ Charlie 在 2011 年 6 月透過 [閱讀](https://twitter.com/satoshilite/status
 
 
 
-Litecoin 整合了 Scrypt proof-of-work 演算法，Tenebrix 也是如此。區塊時間為 2 分 30 秒，比 Bitcoin 少四倍，這意味著發行上限為 8,400 萬單位（而非 2,100 萬單位），且每 3.5 天（而非 2 周）調整一次難度。Halving 每 840,000 區塊發生一次，也就是大約每 4 年一次。
+Litecoin 整合了 Scrypt proof-of-work 演算法，Tenebrix 也是如此。區塊時間為 2 分 30 秒，是 Bitcoin 的四分之一，這意味著發行上限為 8,400 萬單位（而非 2,100 萬單位），且每 3.5 天（而非 2 周）調整一次難度。Halving 每 840,000 區塊發生一次，也就是大約每 4 年一次。
 
 
 
-10 月 13 日凌晨 3 點左右，該鏈 [開始](https://litecoinspace.org/block/dec173dda2735ff11376b68bdfda804cede230c1fa6f1a11765cddfd8edf4398)。然而，發佈過程並不如計劃般順利：不到 24 小時（而非 12.5 天）就挖出了 10,000 多個區塊，相當於 500,000 個萊特幣，佔計劃總量的 0.6%。問題在於 mining 難度太低，而調整演算法又有限制：難度只能乘以（或除以）4。除此之外，創世區塊的時間戳記是 10 月 9 日，因此第一次調整實際上是向下調整。Tenebrix 也有同樣的缺陷（在 2 天內挖出了 6,048 個區塊，而不是 21 個），但解決得更快，影響也沒有 Litecoin 那麼大。Charlie 只是使用了相同的參數。
+10 月 13 日凌晨 3 點左右，該鏈 [開始](https://litecoinspace.org/block/dec173dda2735ff11376b68bdfda804cede230c1fa6f1a11765cddfd8edf4398)。然而，發佈過程並不如計劃般順利：不到 24 小時（而非約 17 天）就挖出了 10,000 多個區塊，相當於 500,000 個萊特幣，佔計劃總量的 0.6%。問題在於 mining 難度太低，而調整演算法又有限制：難度只能乘以（或除以）4。除此之外，創世區塊的時間戳記是 10 月 9 日，因此第一次調整實際上是向下調整。Tenebrix 也有同樣的缺陷（在 2 天內挖出了 6,048 個區塊，而不是 21 個），但解決得更快，影響也沒有 Litecoin 那麼大。Charlie 只是使用了相同的參數。
 
 
 
@@ -2667,7 +2667,7 @@ Gavin Andresen [approved](https://bitcointalk.org/index.php?topic=1647.msg20650#
 
 
 
-### PPCoin，或是利害關係證明的誘惑
+### PPCoin，或是權益證明的誘惑
 
 
 
@@ -2926,7 +2926,7 @@ LocalBitcoins 吸引了社群的注意，Jeremias 參加了數個會議，包括
 
 
 
-早在 2010 年 2 月就有人 [建議](https://bitcointalk.org/index.php?topic=55.msg377#msg377)使用此類方案，並由 Satoshi Nakamoto 本身 [核准](https://bitcointalk.org/index.php?topic=55.msg481#msg481)。2011 年 1 月，Nils Schneider [草擬](https://en.bitcoin.it/w/index.php?title=BIP_0020&oldid=1649) 了標準方案，並由 Luke-Jr [完成](https://en.bitcoin.it/w/index.php?title=BIP_0020&oldid=1820)，使 BIP 20.
+早在 2010 年 2 月就有人 [建議](https://bitcointalk.org/index.php?topic=55.msg377#msg377)使用此類方案，並由中本聰本身 [核准](https://bitcointalk.org/index.php?topic=55.msg481#msg481)。2011 年 1 月，Nils Schneider [草擬](https://en.bitcoin.it/w/index.php?title=BIP_0020&oldid=1649) 了標準方案，並由 Luke-Jr [完成](https://en.bitcoin.it/w/index.php?title=BIP_0020&oldid=1820)，使 BIP 20.
 
 
 
@@ -2994,7 +2994,7 @@ BitPay 的成功[被](https://www.forbes.com/sites/jonmatonis/2013/01/07/largest
 
 
 
-### 2012 年豬節
+### 2012 年 PorcFest
 
 
 
@@ -3054,7 +3054,7 @@ BitInstant [出席](https://web.archive.org/web/20120701024814/http://blog.bitin
 
 
 
-## 色情的貨幣：賭博與性工作
+## 惡習的貨幣：賭博與性工作
 
 
 <chapterId>4355fe11-f6d7-5b8b-bbf0-838af9de25b2</chapterId>
@@ -3145,7 +3145,7 @@ Fireduck 本名 Joseph Gleason，美國開發人員 [30歲](http://fireduck.com/
 
 
 
-該遊戲採用骰子遊戲的形式。每次交易都會進行抽籤，結果介於 0 和 65,536 之間。這個「幸運數字」是透過選擇密碼資訊摘要（以 HMAC-SHA-512 計算）的前兩個位元組以及輸入交易的識別碼 [取得](https://web.archive.org/web/20120507154620/http://satoshidice.com/secrets.php)。如果這個數字嚴格小於與地址相連的目標（對於賭金翻倍的地址為 32,768），則該捲是勝利的捲，玩家會收到預期的報酬。如果較高，則該人會收到一小部分金額，以確認系統已奏效。因此，每次投注都會有 generated 兩筆交易加入區塊鏈。
+該遊戲採用骰子遊戲的形式。每次交易都會進行抽籤，結果介於 0 和 65,535 之間。這個「幸運數字」是透過選擇密碼資訊摘要（以 HMAC-SHA-512 計算）的前兩個位元組以及輸入交易的識別碼 [取得](https://web.archive.org/web/20120507154620/http://satoshidice.com/secrets.php)。如果這個數字嚴格小於與地址相連的目標（對於賭金翻倍的地址為 32,768），則該捲是勝利的捲，玩家會收到預期的報酬。如果較高，則該人會收到一小部分金額，以確認系統已奏效。因此，每次投注都會有 generated 兩筆交易加入區塊鏈。
 
 
 
@@ -3199,7 +3199,7 @@ SatoshiDICE 的成功也吸引了競爭對手。有幾家線上賭場複製並�
 
 
 
-這促使 Erik Voorhees 更進一步。從 8 月 24 日開始，他在 Mircea Popescu 的線上證券交易所 MPEx [進行](https://web.archive.org/web/20121024050433/https://bitcointalk.org/index.php?topic=101902.0) 非正式的首次公開募股。他發行了 1 億股股票 (股票交易縮寫為 S.DICE)，並出售了其中 10 股，募集到 34,500 個比特幣，或出售時的 371,910 美元。這些股份有權從網站的收入中分紅。這些股份也會在 GLBSE 上 [代表](https://bitcointalk.org/index.php?topic=102181.msg1119046#msg1119046)。感謝投資者的支持，該網站於十月進行了[翻新](https://bitcointalk.org/index.php?topic=77870.msg1250779#msg1250779)，並於十一月[推出](https://bitcointalk.org/index.php?topic=124093.msg1333063#msg1333063) Android 和 PC 應用程式。2013 年 2 月，Erik 又以 6,100 比特幣出售了 300 萬股，出售時約合 337,827 美元。
+這促使 Erik Voorhees 更進一步。從 8 月 24 日開始，他在 Mircea Popescu 的線上證券交易所 MPEx [進行](https://web.archive.org/web/20121024050433/https://bitcointalk.org/index.php?topic=101902.0) 非正式的首次公開募股。他發行了 1 億股股票 (股票交易縮寫為 S.DICE)，並出售了其中 1,000 萬股，募集到 34,500 個比特幣，或出售時的 371,910 美元。這些股份有權從網站的收入中分紅。這些股份也會在 GLBSE 上 [代表](https://bitcointalk.org/index.php?topic=102181.msg1119046#msg1119046)。感謝投資者的支持，該網站於十月進行了[翻新](https://bitcointalk.org/index.php?topic=77870.msg1250779#msg1250779)，並於十一月[推出](https://bitcointalk.org/index.php?topic=124093.msg1333063#msg1333063) Android 和 PC 應用程式。2013 年 2 月，Erik 又分三次以 16,100 比特幣出售了 300 萬股，出售時約合 337,827 美元。
 
 
 
@@ -3251,7 +3251,7 @@ Bitcoin 成為了一種色情貨幣。除了販毒之外，它很快就因為支
 
 
 
-## 犯罪的貨幣：盜版和詐騙
+## 犯罪的貨幣：駭客攻擊和詐騙
 
 
 <chapterId>bd76cd10-1887-5f41-974a-2d419cf67b08</chapterId>
@@ -3290,7 +3290,7 @@ Bitcoin 特別適合網路犯罪，網路犯罪在網際網路上非常猖獗，
 
 
 
-該黑客還 [染指](https://bitcointalk.org/index.php?topic=66916.msg777575#msg777575) 了屬於 BitcoinCZ Mining、Slush 的 mining 池的 3,094 枚比特幣。這些比特幣當時價值超過 15,000 美元，被存放在 mining pool 的熱門 wallet 上，以支付給其成員。Slush 親自承擔損失。
+該駭客還 [染指](https://bitcointalk.org/index.php?topic=66916.msg777575#msg777575) 了屬於 BitcoinCZ Mining、Slush 的 mining 池的 3,094 枚比特幣。這些比特幣當時價值超過 15,000 美元，被存放在 mining pool 的熱錢包上，以支付給其成員。Slush 親自承擔損失。
 
 
 
@@ -3540,7 +3540,7 @@ Bitcoin 的災難性形象對一般民眾產生了厭惡性的影響，進而鼓
 
 > Bitcoin 很可能會繼續吸引網路罪犯，他們將其視為移動或竊取資金的一種手段，以及向非法團體捐款的一種手段。如果 Bitcoin 趨於穩定並越來越受歡迎，它將成為網路領域以外各種非法活動越來越有用的工具。
 
-Satoshi Nakamoto 在 2010 年 12 月所擔心的大黃蜂襲擊已經來臨，帶來了國家壓迫和隨之而來的一切。在接下來的幾年裡，生態系統中的許多參與者都會受到當局的追究。對外匯平台的監管在 2012 年還處於起步階段，而現在已開始紮根。金融監督將隨著客戶知識的普及和連鎖分析的出現而發展。
+中本聰在 2010 年 12 月所擔心的大黃蜂襲擊已經來臨，帶來了國家壓迫和隨之而來的一切。在接下來的幾年裡，生態系統中的許多參與者都會受到當局的追究。對交易平台的監管在 2012 年還處於起步階段，而現在已開始紮根。金融監督將隨著「認識您的客戶」（KYC）規定的普及和鏈上分析的出現而發展。
 
 
 

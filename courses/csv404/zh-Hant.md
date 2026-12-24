@@ -171,7 +171,7 @@ Installing TAPD from source requires a properly configured Go development enviro
 
 ### Step-by-Step Installation and Configuration
 
-The installation process begins with obtaining the TAPD source code and preparing the build environment. Navigate to your user's home directory and clone the TAPD repository from the official Lightning Labs GitHub. After cloning, it's essential to checkout the specific version you want to install rather than using the development branch, which may contain unstable or experimental features. For this installation, we'll use version 0.3.0, which represents a stable release with full mainnet compatibility.
+The installation process begins with obtaining the TAPD source code and preparing the build environment. Navigate to your user's home directory and clone the TAPD repository from the official Lightning Labs GitHub. After cloning, it's essential to checkout the specific version you want to install rather than using the development branch, which may contain unstable or experimental features. For this installation, we'll use version 0.3.0, the first release to support mainnet (still an alpha release).
 
 The compilation process uses Go's built-in build system through the provided Makefile. The `make install` command handles all compilation steps, dependency resolution, and binary installation automatically. During compilation, the build system creates two primary binaries: `tapd` (the main daemon) and `tapcli` (the command-line interface). These binaries are installed in your Go binary directory, typically located at `$HOME/go/bin/`.
 

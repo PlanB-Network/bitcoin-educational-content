@@ -54,7 +54,7 @@ Bitcoin 開發哲學是針對已瞭解 Proof-of-Work、區塊建構和交易生�
 歡迎來到 BTC 303 這門關於 Bitcoin 發展哲學的課程。
 
 
-Bitcoin 不僅是一種加密貨幣，它還體現了一種關於去中心化、隱私、不可信和彈性的哲學遠見。本課程專為已熟悉 Bitcoin 技術基礎的開發人員所設計，這些開發人員希望加深對 Bitcoin 設計與治理原則的瞭解。
+Bitcoin 不僅是一種加密貨幣，它還體現了一種關於去中心化、隱私、無需信任和彈性的哲學遠見。本課程專為已熟悉 Bitcoin 技術基礎的開發人員所設計，這些開發人員希望加深對 Bitcoin 設計與治理原則的瞭解。
 
 
 在本課程中，您將清楚了解十多年來引導 Bitcoin 演變的基本價值與策略。透過深入探討這些主題，您將發展所需的批判性觀點，以便有信心地評估未來發展並為其做出貢獻。
@@ -63,7 +63,7 @@ Bitcoin 不僅是一種加密貨幣，它還體現了一種關於去中心化、
 ### Bitcoin 的核心價值
 
 
-是什麼讓 Bitcoin 獨一無二？本節將揭示 Bitcoin 設計的核心價值。您將探討**去中心化**，這是確保沒有單一實體控制網路的基石；**無信任**，這是消除第三方依賴的關鍵；**隱私**，這是個人自由和系統完整性的必要條件；以及**無限 Supply**，這是塑造 Bitcoin 經濟特性的稀缺性編碼保證。掌握這些概念將可讓您完全掌握 Bitcoin 的優勢與弱點。
+是什麼讓 Bitcoin 獨一無二？本節將揭示 Bitcoin 設計的核心價值。您將探討**去中心化**，這是確保沒有單一實體控制網路的基石；**無需信任**，這是消除第三方依賴的關鍵；**隱私**，這是個人自由和系統完整性的必要條件；以及**有限供給**，這是塑造 Bitcoin 經濟特性的稀缺性，由程式碼保證。掌握這些概念將可讓您完全掌握 Bitcoin 的優勢與弱點。
 
 
 ### Bitcoin 治理
@@ -78,12 +78,12 @@ Bitcoin 不僅是一種加密貨幣，它還體現了一種關於去中心化、
 
 
 
-# Bitcoin 中央值
+# Bitcoin 核心價值
 
 <partId>2d6c683b-54c8-5465-b2ca-4e96a6828834</partId>
 
 
-## 權力下放
+## 去中心化
 
 <chapterId>9397c84b-0038-5d0e-88d5-11767ce8182d</chapterId>
 
@@ -152,7 +152,7 @@ David Chaum 於 1983 年提出數位現金的研究課題，在中央伺服器�
 這些選項對使用者都沒有好處。
 
 
-透過去中心化來抵抗審查是 Bitcoin 與其他貨幣系統的區別，但由於 *Double-spending 問題*，要完成這件事並不容易。這是確保沒有人可以花相同的錢幣兩次的問題，許多人認為這個問題不可能以分散的方式解決。Satoshi 中本在他的 [Bitcoin 白皮書](https://planb.academy/bitcoin.pdf) 中寫到如何解決 Double-spending 問題：
+透過去中心化來抵抗審查是 Bitcoin 與其他貨幣系統的區別，但由於 *Double-spending 問題*，要完成這件事並不容易。這是確保沒有人可以花相同的錢幣兩次的問題，許多人認為這個問題不可能以分散的方式解決。中本聰在他的 [Bitcoin 白皮書](https://planb.academy/bitcoin.pdf) 中寫到如何解決 Double-spending 問題：
 
 
 > 在本文中，我們提出一個解決 Double-spending 問題的方案，使用點對點分散式 Timestamp 伺服器來 generate 計算交易的時間順序證明。
@@ -187,7 +187,7 @@ David Chaum 於 1983 年提出數位現金的研究課題，在中央伺服器�
 在上面的段落中，我們主要討論的是 Miner 的去中心化，以及集中化的礦工如何允許審查。但去中心化還有另一個面向，也就是 *Full node 去中心化*。
 
 
-Full node 分散的重要性與不可信任有關。假設用戶停止運行自己的 Full node，原因包括運行成本過度增加。在這種情況下，他們必須以其他方式與 Bitcoin 網路互動，可能是使用網路[錢包](https://planb.academy/resources/glossary/wallet)或輕量級錢包，這就需要對這些服務的提供者有一定程度的信任。
+Full node 分散的重要性與無需信任有關。假設用戶停止運行自己的 Full node，原因包括運行成本過度增加。在這種情況下，他們必須以其他方式與 Bitcoin 網路互動，可能是使用網路[錢包](https://planb.academy/resources/glossary/wallet)或輕量級錢包，這就需要對這些服務的提供者有一定程度的信任。
 
 
 使用者從直接執行網路[共識規則](https://planb.academy/resources/glossary/consensus-rules)，轉變為相信其他人會執行。現在假設大多數使用者將[共識](https://planb.academy/resources/glossary/consensus)執行委託給可信賴的實體。在這種情況下，網路可能會迅速陷入集中化，而網路規則也可能會被串通好的惡意行動者所改變。
@@ -281,7 +281,7 @@ Bitcoin 透過分散化的方式運作，類似於自然界中許多物種的非
 無論您對 Bitcoin 有什麼看法，它的分散性使它難以控制。Bitcoin 已經存在，你對它無能為力。這是需要研究的東西，而不是辯論。
 
 
-### 關於權力下放的結論
+### 關於去中心化的結論
 
 
 我們區分了 Full node 去中心化和 Mining 去中心化。Mining 去中心化是達成抵制檢查的一種手段，而 Full node 去中心化則是讓網路 Hard 的共識規則在沒有使用者廣泛支持的情況下保持不變。
@@ -293,7 +293,7 @@ Bitcoin 的分散性允許開發人員、使用者和礦工保持中立。任何
 分散式系統可能會讓人頭大如斗，但有些心智模式可能會有所幫助，例如英語或魚群。
 
 
-## 不信任
+## 無需信任
 
 <chapterId>0506ba61-16a3-543c-95fa-3f3e2dd64121</chapterId>
 
@@ -306,7 +306,7 @@ Bitcoin 的分散性允許開發人員、使用者和礦工保持中立。任何
 
 接下來，我們會討論以 Trustless 的方式使用 Bitcoin 的意義，以及 Full node 能夠和無法提供您什麼樣的保證。
 
-在最後一節中，我們將探討 Bitcoin 與實際軟體或使用者之間的真實互動，以及需要在便利性與不可信任之間做出取捨，才能完成任何事情。
+在最後一節中，我們將探討 Bitcoin 與實際軟體或使用者之間的真實互動，以及需要在便利性與無需信任之間做出取捨，才能完成任何事情。
 
 
 人們常說「Bitcoin 很棒，因為它是 Trustless」這樣的話。
@@ -320,7 +320,7 @@ Trustless 是什麼意思？Pieter Wuille 在 [Stack Exchange](https://Bitcoin.s
 簡而言之，*Trustless* 一詞是指 Bitcoin 通訊協定的一項特性，根據這項特性，Bitcoin 通訊協定在邏輯上可以在沒有「任何受信任方」的情況下運作。這與您在運行軟體或硬體時不可避免地需要信任的情況不同。本章將進一步討論後者的信任問題。
 
 
-在集中式系統中，我們仰賴中央參與者的聲譽，以確保他們會負責安全或在發生問題時回退，同時也仰賴法律系統來制裁任何違法行為。在假名的分散式系統中，這些信任需求是有問題的 - 因為沒有追索的可能性，所以真的不可能有任何信任。在 [Bitcoin 白皮書](https://bitcoin.org/bitcoin.pdf) 的引言中，Satoshi Nakamoto 描述了這個問題：
+在集中式系統中，我們仰賴中央參與者的聲譽，以確保他們會負責安全或在發生問題時回退，同時也仰賴法律系統來制裁任何違法行為。在假名的分散式系統中，這些信任需求是有問題的 - 因為沒有追索的可能性，所以真的不可能有任何信任。在 [Bitcoin 白皮書](https://bitcoin.org/bitcoin.pdf) 的引言中，中本聰描述了這個問題：
 
 
 > 網際網路商務幾乎完全依賴金融機構作為可信賴的第三方來處理電子付款。
@@ -330,7 +330,7 @@ Trustless 是什麼意思？Pieter Wuille 在 [Stack Exchange](https://Bitcoin.s
 看來我們無法擁有一個以信任為基礎的分散式系統，這也是無信任在 Bitcoin 中很重要的原因。
 
 
-要以 Trustless 的方式使用 Bitcoin，您必須執行一個完全驗證的 Bitcoin 節點。只有這樣，您才能驗證您從他人處收到的區塊是否遵循共識規則；例如，是否遵守了發幣時間表，以及 Blockchain 上是否沒有出現雙重花費的情況。如果您沒有運行 Full node，您就將驗證 Bitcoin 區塊的工作外包給別人，並相信他們會告訴您真相，這表示您並非無信任地使用 Bitcoin。
+要以 Trustless 的方式使用 Bitcoin，您必須執行一個完全驗證的 Bitcoin 節點。只有這樣，您才能驗證您從他人處收到的區塊是否遵循共識規則；例如，是否遵守了發幣時間表，以及 Blockchain 上是否沒有出現雙重花費的情況。如果您沒有運行 Full node，您就將驗證 Bitcoin 區塊的工作外包給別人，並相信他們會告訴您真相，這表示您並非無需信任使用 Bitcoin。
 
 
 David Harding 撰寫了 [Bitcoin.org 網站上的一篇文章](https://bitcoin.org/en/bitcoin-core/features/validation) 解釋運行 Full node - 或無信賴地使用 Bitcoin - 實際上如何幫助您：
@@ -412,7 +412,7 @@ Bitcoin 無須信任即可運作，但您仍必須在某種程度上信任您的
 然後，他解釋了 Guix 如何讓我們只信任 357 位元組的最小二進位檔，只要您知道如何解讀指令，就可以驗證並完全理解這個二進位檔。這是相當了不起的：一個人先驗證 357 位元組的二進位檔做了它應該做的事，然後用它從原始碼建立完整的建立系統，最後就得到一個 Bitcoin Core 的二進位檔，它應該是其他人建立系統的一模一樣的複本。
 
 
-很多比特幣玩家都信奉的一句咒語，很好地概括了上述的大部分內容：
+很多 Bitcoiner 都信奉的一句咒語，很好地概括了上述的大部分內容：
 
 
 > 不要相信，要驗證。
@@ -522,7 +522,7 @@ Andrew Poelstra [在 Bitcoin Stack Exchange 帖子中解釋](https://Bitcoin.sta
 Blockchain 隱私權是指您在 Blockchain 上進行交易時所披露的資訊。它適用於所有交易，包括您發送和接收的交易。
 
 
-Satoshi 中本在他的 [Bitcoin 白皮書](https://bitcoin.org/bitcoin.pdf) 第 7 節中思考了 On-Chain 隱私權的問題：
+中本聰在他的 [Bitcoin 白皮書](https://bitcoin.org/bitcoin.pdf) 第 7 節中思考了 On-Chain 隱私權的問題：
 
 
 > 作為額外的防火牆，每個交易都應該使用新的金鑰對，以防止它們連結到共同的擁有者。多輸入交易仍無法避免某些連結，因為這些交易必然會揭露其輸入是由同一擁有者所擁有。風險在於如果鑰匙的擁有者被揭露，連結可能會揭露屬於同一擁有者的其他交易。
@@ -573,7 +573,7 @@ Bitcoin 的隱私權並非完美無瑕。它需要大量的工作才能私下交
 同樣地，保護資料免受如此廣泛的攻擊是 Hard，而且您很可能無法完全做到這一點。您必須在便利性與隱私權之間，選擇最適合您的權衡方式。
 
 
-### 抗菌性
+### 可互換性
 
 
 就貨幣而言，可替代性是指一種硬幣可與相同貨幣的任何其他硬幣互換。這個有趣的
@@ -611,7 +611,7 @@ Adam Back 和 Matt Corallo [在 2016 年米蘭的 Scaling Bitcoin 上發表了�
 
 - Full node：如果您不使用自己的 Full node，就會洩漏許多關於 Wallet 的資訊給網際網路上的伺服器。執行 Full node 是很好的第一步。
 - Lightning Network：Bitcoin 之上存在數個通訊協定，例如 Lightning Network 和 Blockstream 的 Liquid Sidechain。
-- CoinJoin：多人合併交易的方式，使得連鎖分析變得更困難。
+- CoinJoin：多人合併交易的方式，使得鏈上分析變得更困難。
 
 
 Chris Belcher 在 Breaking Bitcoin 會議的 [演講](https://btctranscripts.com/breaking-Bitcoin/2019/breaking-Bitcoin-privacy/)中，舉了一個有趣的實例來說明如何改善隱私權：
@@ -719,10 +719,10 @@ https://planb.academy/en/tutorials/exchange/peer-to-peer/bisq-fe244bfa-dcc4-4522
 Block reward 由[區塊補貼](https://planb.academy/resources/glossary/block-subsidy)加上[交易費用](https://planb.academy/resources/glossary/transaction-fees)組成。Block reward 需要支付 Bitcoin 的安全成本。我們可以肯定的說，在目前的區塊補貼、交易費用、Bitcoin 價格、[Mempool](https://planb.academy/resources/glossary/mempool) 規模、Hash 力量、去中心化程度等條件下，每個參與者遵守規則的誘因足以維持一個安全的貨幣系統。
 
 
-當整體補貼接近零時會發生什麼？為了簡單起見，我們假設它實際上等於零。這時候，系統的安全成本只能透過交易費用來支付。當這種情況發生時，未來會發生什麼，我們無從得知。不確定因素眾多，我們只能靠猜測。例如，Paul Sztorc 對這個主題的貢獻 [在他的 Truthcoin 部落格中](https://www.truthcoin.info/blog/security-budget/)，大部分都是猜測，但他至少有一個確實的觀點（請注意，Sztorc 所指的 M2，是指法定貨幣 Supply 的量度）：
+當區塊補貼接近零時會發生什麼？為了簡單起見，我們假設它實際上等於零。這時候，系統的安全成本只能透過交易費用來支付。當這種情況發生時，未來會發生什麼，我們無從得知。不確定因素眾多，我們只能靠猜測。例如，Paul Sztorc 對這個主題的貢獻 [在他的 Truthcoin 部落格中](https://www.truthcoin.info/blog/security-budget/)，大部分都是猜測，但他至少有一個確實的觀點（請注意，Sztorc 所指的 M2，是指法定貨幣 Supply 的量度）：
 
 
-> 雖然兩者混在同一個「安全預算」中，但整體補貼和 txn-fees 卻完全不同。它們彼此不同，就像 「VISA 在 2017 年的總利潤 」與 「M2 在 2017 年的總增幅 」一樣。
+> 雖然兩者混在同一個「安全預算」中，但區塊補貼和 txn-fees 卻完全不同。它們彼此不同，就像 「VISA 在 2017 年的總利潤 」與 「M2 在 2017 年的總增幅 」一樣。
 
 今天，是持有者（透過貨幣通膨）為安全付費。明天就輪到花費者以某種方式來承擔這個負擔了，如下圖所示。
 
@@ -824,7 +824,7 @@ Bitcoin Supply 是否會增長超過 2,100 萬，我們今天還無法確定，�
 
 
 
-今天的 Bitcoin 與 Genesis 區塊創建時的情況不同。這些年來進行了多次升級。2018 年，Eric Lombrozo [在 Breaking Bitcoin 會議上發言](https://btctranscripts.com/breaking-Bitcoin/2017/changing-consensus-rules-without-breaking-Bitcoin/) 談到 Bitcoin 不同的升級機制，指出這些機制隨著時間的推移而演變。他甚至解釋了 Satoshi Nakamoto 曾如何透過 Hard Fork 升級 Bitcoin：
+今天的 Bitcoin 與 Genesis 區塊創建時的情況不同。這些年來進行了多次升級。2018 年，Eric Lombrozo [在 Breaking Bitcoin 會議上發言](https://btctranscripts.com/breaking-Bitcoin/2017/changing-consensus-rules-without-breaking-Bitcoin/) 談到 Bitcoin 不同的升級機制，指出這些機制隨著時間的推移而演變。他甚至解釋了中本聰曾如何透過 Hard Fork 升級 Bitcoin：
 
 
 > 其實在 Bitcoin 中有一個 Hard-Fork 是 Satoshi 所做的，我們絕對不會這樣做--這是一個相當糟糕的方式。如果你看看這裡的 git commit description [[757f076](https://github.com/Bitcoin/Bitcoin/commit/757f0769d8360ea043f469f3a35f6ec204740446)], 他說了一些關於 reverted makefile.unix wx-config version 0.3.6 的事情。沒錯。就這麼多。它完全沒有顯示它有任何破壞性變更。他基本上是把它藏在裡面。他也 [張貼到 bitcointalk](https://bitcointalk.org/index.php?topic=626.msg6451#msg6451) 並說，請盡快升級到 0.3.6。我們修正了一個執行錯誤，在這個錯誤中，虛假交易有可能被顯示為已接受。在升級到 0.3.6 之前，請勿接受 Bitcoin 付款。如果您無法立即升級，那麼在升級之前最好關閉您的 Bitcoin 節點。然後除此之外，我不知道為什麼他也決定這麼做，他決定在相同的程式碼中加入一些優化。修正一個錯誤並加一些優化。
@@ -1086,7 +1086,7 @@ Wallet 竊取和拒絕服務攻擊：
 此類攻擊稱為 *[Sybil 攻擊](https://planb.academy/resources/glossary/sybil-attack)*，只要單一實體控制網路中的多個[節點](https://planb.academy/resources/glossary/node)，並利用這些節點顯現為多個實體，就會發生此類攻擊。
 
 
-引文中也提到，Sybil 攻擊對 Bitcoin 網路無效，因為沒有透過節點或其他可計數的實體進行投票，而是透過計算能力進行投票。儘管如此，這種扁平結構仍讓系統容易受到其他攻擊。Bitcoin wiki 頁面還介紹了其他可能的攻擊，例如資訊隱藏（通常稱為 *[eclipse攻擊](https://planb.academy/resources/glossary/eclipse-attack)*），以及 [Bitcoin Core](https://planb.academy/resources/glossary/bitcoin-core) 實作一些啟發式防禦攻擊的方法。
+引文中也提到，Sybil 攻擊對 Bitcoin 網路無效，因為沒有透過節點或其他可計數的實體進行投票，而是透過計算能力進行投票。儘管如此，這種扁平結構仍讓系統容易受到其他攻擊。Bitcoin wiki 頁面還介紹了其他可能的攻擊，例如資訊隱藏（通常稱為 *[eclipse攻擊](https://planb.academy/resources/glossary/eclipse-attack)*），以及 [Bitcoin Core](https://planb.academy/resources/glossary/bitcoin-core) 實作一些依經驗法則設計的防禦措施，來抵禦這類攻擊。
 
 
 以上是需要注意的真實威脅範例。
@@ -1268,7 +1268,7 @@ Lombrozo 也談到共識變更的過程，但這已經超過本章的範圍。�
 使用假名確實可以讓您更自由地發表意見，而不會因為說了蠢話或犯了大錯而危及個人聲譽。結果，他的假名得到了非常好的聲譽，在 2019 年 [他甚至得到了發展基金](https://twitter.com/spiralbtc/status/1204815615678177280)，這本身就證明了 Bitcoin 的無允許性質。
 
 
-可以說，Bitcoin 中最知名的假名是 Satoshi Nakamoto。目前還不清楚他為何選擇化名，但事後看來，基於多種原因，這可能是個不錯的決定：
+可以說，Bitcoin 中最知名的假名是中本聰。目前還不清楚他為何選擇化名，但事後看來，基於多種原因，這可能是個不錯的決定：
 
 
 - 由於許多人猜測中本擁有大量 Bitcoin，為了他的財務和人身安全，必須保持身份不明。
@@ -1276,10 +1276,10 @@ Lombrozo 也談到共識變更的過程，但這已經超過本章的範圍。�
 - 沒有權威人士可以仰賴，這使得 Bitcoin 更為任人唯才，也更能抵擋勒索。
 
 
-請注意，這些觀點不只對 Satoshi Nakamoto 適用，對任何在 Bitcoin 工作或持有大量貨幣的人來說，都在不同程度上適用。
+請注意，這些觀點不只對中本聰適用，對任何在 Bitcoin 工作或持有大量貨幣的人來說，都在不同程度上適用。
 
 
-### 選擇加密
+### 密碼學的選擇
 
 
 開放原始碼開發人員經常會使用其他人所開發的開放原始碼程式庫。這是任何健康生態系統中自然且令人讚嘆的一部分。但 Bitcoin 軟體處理的是真金白銀，有鑒於此，開發人員在選擇應該依賴哪些第三方函式庫時需要格外謹慎。
@@ -1312,7 +1312,7 @@ Lombrozo 也談到共識變更的過程，但這已經超過本章的範圍。�
 由於 Maxwell 上面提到的問題，Bitcoin Core 真的嘗試 Hard [盡量減少接觸第三方函式庫](https://github.com/Bitcoin/Bitcoin/blob/master/doc/dependencies.md)。當然，您不可能根除所有的外部依賴，否則您就得自己寫所有的東西，從字型渲染到系統呼叫的實作。
 
 
-### 回顧
+### 審查
 
 
 
@@ -1427,7 +1427,7 @@ Bitcoin Core 和其他大多數的 Bitcoin 軟體都是開放原始碼的，這�
 圍繞 Bitcoin 的開發流程是完全開放的，這會讓 Bitcoin 看起來像是一個有毒且低效的地方，但這也是讓 Bitcoin 能夠對抗惡意行為者的原因。
 
 
-## 縮放
+## 擴容
 
 <chapterId>bb3f3924-202c-5cdd-b2e9-e0c1cab0e48e</chapterId>
 
@@ -1437,7 +1437,7 @@ Bitcoin Core 和其他大多數的 Bitcoin 軟體都是開放原始碼的，這�
 
 
 
-在本章中，我們將探討 Bitcoin 如何擴充與不擴充。我們先看看過去人們是如何推理縮放的。接著，本章的大部分內容會說明各種縮放 Bitcoin 的方法，特別是垂直、水平、向內和分層縮放。每項說明之後，都會考慮該方法是否會影響 Bitcoin 的價值主張。
+在本章中，我們將探討 Bitcoin 如何擴充與不擴充。我們先看看過去人們是如何推理擴容的。接著，本章的大部分內容會說明各種擴容 Bitcoin 的方法，特別是垂直、水平、向內和分層擴容。每項說明之後，都會考慮該方法是否會影響 Bitcoin 的價值主張。
 
 
 在Bitcoin領域，不同的人對 「規模 」一詞有不同的定義。有些人將其視為 Blockchain 交易容量的增加，其他人則認為它等同於更有效率地使用 Blockchain，而其他人則將其視為在 Bitcoin 之上開發系統。
@@ -1458,14 +1458,14 @@ Bitcoin Core 和其他大多數的 Bitcoin 軟體都是開放原始碼的，這�
 我們很快就會深入探討不同的擴充方式，但讓我們先在擴充的背景下，簡單介紹一下 Bitcoin 的歷史。
 
 
-### 縮放歷史
+### 擴容歷史
 
 
 
-自 Bitcoin 的 Genesis 以來，縮放一直是討論的焦點。回應 Satoshi 在 Cryptography 郵件列表上公佈 Bitcoin [白皮書](https://planb.academy/resources/glossary/white-paper)的 [very first email](https://www.metzdowd.com/pipermail/cryptography/2008-November/014814.html)，第一句話的確是關於縮放的問題：
+自 Bitcoin 的 Genesis 以來，擴容一直是討論的焦點。回應 Satoshi 在 Cryptography 郵件列表上公佈 Bitcoin [白皮書](https://planb.academy/resources/glossary/white-paper)的 [very first email](https://www.metzdowd.com/pipermail/cryptography/2008-November/014814.html)，第一句話的確是關於擴容的問題：
 
 
-> Satoshi Nakamoto 寫道：
+> 中本聰寫道：
 >
 
 > "我一直在研究一個新的電子現金系統，它是完全點對點的，沒有可信賴的第三方。  論文請見 http://www.bitcoin.org/bitcoin.pdf"
@@ -1495,14 +1495,14 @@ Bitcoin Core 和其他大多數的 Bitcoin 軟體都是開放原始碼的，這�
 自此之後，這些方法都已實施。
 
 
-### 縮放方法
+### 擴容方法
 
 
 
 如上文所暗示，擴充 Bitcoin 不一定要增加區塊大小限制或其他限制。現在我們將介紹一些擴充規模的一般方法，其中有些方法不會受到上一節提到的吞吐量-分散權衡的影響。
 
 
-#### 垂直縮放
+#### 垂直擴容
 
 
 
@@ -1544,7 +1544,7 @@ Bitcoin Core 和其他大多數的 Bitcoin 軟體都是開放原始碼的，這�
 第二點對 Miner 的分散性有負面影響，因為通常擁有最佳網路連線性和頻寬的池也是最大的，導致礦工傾向於幾個大池。
 
 
-#### 水平縮放
+#### 水平擴容
 
 
 
@@ -1567,7 +1567,7 @@ Bitcoin Core 和其他大多數的 Bitcoin 軟體都是開放原始碼的，這�
 他的結論是，分片在技術上可能是可行的，但其代價是極大的複雜性。鑑於許多使用者已覺得 Bitcoin 太過複雜，而寧願使用集中式服務，因此要說服他們使用更複雜的東西就得靠 Hard。
 
 
-#### 向內縮放
+#### 向內擴容
 
 
 
@@ -1586,7 +1586,7 @@ Bitcoin Core 和其他大多數的 Bitcoin 軟體都是開放原始碼的，這�
 不同版本 Bitcoin Core 的初始區塊下載效能。Y 軸上是同步的區塊高度，X 軸上是同步到該高度所花的時間。
 
 
-不同的線代表 Bitcoin Core 的不同版本。最左邊的一行是最新的版本，即 0.22 版，於 2021 年 9 月發行，花了 396 分鐘才完全同步。最右邊的是 2013 年 11 月的 0.8 版，花了 3452 分鐘。所有這些 - 約 10 倍 - 的改進都是由於向內縮放所致。
+不同的線代表 Bitcoin Core 的不同版本。最左邊的一行是最新的版本，即 0.22 版，於 2021 年 9 月發行，花了 396 分鐘才完全同步。最右邊的是 2013 年 11 月的 0.8 版，花了 3452 分鐘。所有這些 - 約 10 倍 - 的改進都是由於向內擴容所致。
 
 
 這些改進可歸類為節省空間 (RAM、磁碟、頻寬等) 或節省計算能力。這兩種類別都有助於上圖中的改進。
@@ -1639,13 +1639,13 @@ Bitcoin Core 和其他大多數的 Bitcoin 軟體都是開放原始碼的，這�
 輸出整合：在費用低廉時，將您的硬幣融成一個大硬幣，以節省日後的費用。
 
 
-輸出整合如何有助於向內縮放可能並不顯著。畢竟，使用這種方法，Blockchain 資料的總量甚至略有增加。儘管如此，UTXO 集（即記錄誰擁有哪些硬幣的資料庫）會縮小，因為您花費的 UTXO 比您創造的多。這可減輕完整節點維護 UTXO 資料集的負擔。
+輸出整合如何有助於向內擴容可能並不顯著。畢竟，使用這種方法，Blockchain 資料的總量甚至略有增加。儘管如此，UTXO 集（即記錄誰擁有哪些硬幣的資料庫）會縮小，因為您花費的 UTXO 比您創造的多。這可減輕完整節點維護 UTXO 資料集的負擔。
 
 
 但不幸的是，這兩種 *UTXO 管理*技術可能會對您自己或收款人的隱私造成損害。在批次的情況下，每個收款人都會知道所有批次的輸出都是由您傳送給其他收款人的（可能除了變更）。在 UTXO 整合的情況下，您會發現您整合的輸出是屬於同一個 Wallet。因此，您可能必須在成本效益和隱私之間做出權衡。
 
 
-#### 分層縮放
+#### 分層擴容
 
 
 
@@ -1789,7 +1789,7 @@ Bitcoin wiki 上有 Bitcoin 經歷過的 [常見弱點與暴露清單](https://e
 
 
 
-2010 年 7 月 28 日，一位名叫 ArtForz 的化名者在 0.3.4 版本中發現了一個 Bug，可以讓任何人從其他人手中拿走硬幣。ArtForz *負責*地向 Satoshi Nakamoto 和另一位名叫 Gavin Andresen 的 Bitcoin 開發人員報告了此事。
+2010 年 7 月 28 日，一位名叫 ArtForz 的化名者在 0.3.4 版本中發現了一個 Bug，可以讓任何人從其他人手中拿走硬幣。ArtForz *負責*地向中本聰和另一位名叫 Gavin Andresen 的 Bitcoin 開發人員報告了此事。
 
 
 問題是 [script](https://planb.academy/resources/glossary/script) 運算符號 `OP_RETURN` 會直接退出程式的執行，所以如果 scriptPubKey 是 `<pubkey> OP_CHECKSIG`，而 scriptSig 是 `OP_1 OP_RETURN`，scriptPubKey 中的程式部分就不會執行。唯一會發生的事情是 `1` 被放到堆疊上，然後 `OP_RETURN` 會導致程式退出。程序執行後，堆疊頂端的任何非零值都表示支出條件已達成。由於堆疊頂端的元素 `1` 非零，所以支出是確定的。
@@ -2097,7 +2097,7 @@ OpenSSL 發佈了其軟體的新版本，並附上修補程式，如果從一開
 從中得到的一個重要啟示是，BIP 應該或多或少是 *原子 *，也就是說，BIP 應該完整到足以提供有用的東西或解決特定的問題，但又小到足以讓使用者廣泛支持。在 BIP 中加入的東西越多，被接受的機會就越小。
 
 
-##### 因無效 Mining 而分裂
+##### 因未驗證就挖礦而導致的分裂
 
 
 
@@ -2146,7 +2146,7 @@ Bitcoin 有錯誤。我們鼓勵發現 Bug 的人負責任地向 Bitcoin 開發�
 您可以在本題庫中選擇主題，撰寫 100-300 字的 [小論文](https://www.youtube.com/watch?v=N4YjXJVzoZY)，以測試您的理解深度。如果您希望得到作品的反饋意見，可以將作品發送到 mini-essay@planb.network，我們非常樂意為您審閱。
 
 
-#### 權力下放
+#### 去中心化
 
 
 
@@ -2157,12 +2157,12 @@ Bitcoin 有錯誤。我們鼓勵發現 Bug 的人負責任地向 Bitcoin 開發�
 
 
 
-#### 不信任
+#### 無需信任
 
 
 
 
-- 不信任通常是一個範圍，而不是二元對立的。Bitcoin 的哪些方面相當於 Trustless，哪些方面通常涉及較高程度的信任？它們可以減輕嗎？
+- 無需信任通常是一個範圍，而不是二元對立的。Bitcoin 的哪些方面相當於 Trustless，哪些方面通常涉及較高程度的信任？它們可以減輕嗎？
 - 您希望執行 Full node 以能完全驗證所有交易。您從 https://Bitcoin.org/en/download 下載 Bitcoin Core。您在哪裡放置信任，在哪裡完全 Trustless？
 - 您可以在可信賴的系統上建立 Trustless 系統嗎？
 
@@ -2221,7 +2221,7 @@ Bitcoin 有錯誤。我們鼓勵發現 Bug 的人負責任地向 Bitcoin 開發�
 
 
 
-#### 縮放
+#### 擴容
 
 
 

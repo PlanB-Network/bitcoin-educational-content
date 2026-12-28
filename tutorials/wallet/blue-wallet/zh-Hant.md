@@ -91,7 +91,7 @@ Blue Wallet 的 Bitcoin Wallet 代表 Bitcoin 生態系統中的標準 Wallet。
 
 
 
-- 使用 Bitcoin Blue Wallet Wallet 接收比特币非常直观。在螢幕底部，點擊 ** 接收** 按鈕。將 QR 代碼或您的 Bitcoin Address 分享給寄件者，他們就可以將 bitcoins 寄給您。
+- 使用 Bitcoin Blue Wallet Wallet 接收比特幣非常直觀。在螢幕底部，點擊 ** 接收** 按鈕。將 QR 代碼或您的 Bitcoin Address 分享給寄件者，他們就可以將 bitcoins 寄給您。
 
 
 

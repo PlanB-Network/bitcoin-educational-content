@@ -33,7 +33,7 @@ https://planb.academy/tutorials/wallet/mobile/wallet-of-satoshi-39149d86-e42b-4e
 按照指南操作之後，您就可以接受 Bitcoin 作為付款方式：只需開啟手機應用程式，點選「收款」按鈕，然後輸入使用者應付的 generate 和 Invoice 金額（通常以當地貨幣計算）。
 
 
-**Pro Tip**：在建立 Invoice 之前，先在 Invoice 中加入備註，可以輕鬆地將付款與特定事件聯繫起來（例如，以 900 Sats 賣出 1 公斤蘋果）。手動插入的備註對交易方不可见，因此僅限於內部使用。
+**Pro Tip**：在建立 Invoice 之前，先在 Invoice 中加入備註，可以輕鬆地將付款與特定事件聯繫起來（例如，以 900 Sats 賣出 1 公斤蘋果）。手動插入的備註對交易方不可見，因此僅限於內部使用。
 
 
 ### 進階組態

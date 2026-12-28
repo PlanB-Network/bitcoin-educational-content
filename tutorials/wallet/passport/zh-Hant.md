@@ -1,6 +1,6 @@
 ---
 name: Passport Core
-description: 在手动模式下配置和使用 Passport Hardware Wallet
+description: 在手動模式下配置和使用 Passport Hardware Wallet
 ---
 ![cover](assets/cover.webp)
 

@@ -21,7 +21,7 @@ Bitcoin 或穩定幣如何融入這一切？
 
 如果您的回答是肯定的，那您就來對地方了。
 
-歡迎來到 「選擇改變 」課程，在這裡我們會深入探討我們的貨幣體系的表面之下，並同時觀察一些可用來創造正面改變的工具。當我們的世界面臨自由受到威脅、侵犯人權的行為不斷升級時，本課程嘗試提供一盞指路明灯 - 一個可將控制權重新交回個人手中的替代系統。
+歡迎來到 「選擇改變 」課程，在這裡我們會深入探討我們的貨幣體系的表面之下，並同時觀察一些可用來創造正面改變的工具。當我們的世界面臨自由受到威脅、侵犯人權的行為不斷升級時，本課程嘗試提供一盞指路明燈 - 一個可將控制權重新交回個人手中的替代系統。
 
 如果您剛剛讀到的內容激起了您的興趣，我們希望您能加入我們的教育之旅。
 
@@ -320,7 +320,7 @@ Bitcoin 真正獨特之處在於它是一種數位不記名工具，意即不需
 
 在這段旅程中，我們探索了貨幣的迷人演變，追溯其從以物易物到目前數位時代的演變過程。我們見證了各種貨幣的興衰，從貝殼和珠子到貴金屬和法定貨幣。
 
-然而，正如我們所見，貨幣演進之路並非沒有挑戰。剪幣和操縱貨幣的興起、邁向中央集权以及摒棄普遍接受的 Exchange 媒介，這些只是我們一路上所面臨障礙的幾個例子。
+然而，正如我們所見，貨幣演進之路並非沒有挑戰。剪幣和操縱貨幣的興起、邁向中央集權以及摒棄普遍接受的 Exchange 媒介，這些只是我們一路上所面臨障礙的幾個例子。
 
 當我們邁向未來時，我們必須自問，**貨幣操縱將會如何繼續影響我們的金融福祉？**
 
@@ -580,7 +580,7 @@ Satoshi Nakamoto 的神秘消失引發了各種關於他去向的猜測。有些
 
 雖然我們可能不知道 Satoshi 是誰，但我們對 Bitcoin 背後的意圖有更清楚的了解。他創造 Bitcoin 是為了回應 2008 年全球金融危機，以及由此產生的對傳統銀行體系和政府控制貨幣的不信任。
 
-在他的線上通訊中，他對於貨幣與銀行的中央集权本質表示憤世嫉俗，強調相信中央銀行不會讓貨幣貶值的危險性。寫入第一個 Bitcoin [區塊](https://planb.academy/resources/glossary/block)的例子是：
+在他的線上通訊中，他對於貨幣與銀行的中央集權本質表示憤世嫉俗，強調相信中央銀行不會讓貨幣貶值的危險性。寫入第一個 Bitcoin [區塊](https://planb.academy/resources/glossary/block)的例子是：
 
 「泰晤士報」 2009年1月3日 「財政大臣瀕臨第二次救助銀行」。
 
@@ -613,7 +613,7 @@ Satoshi Nakamoto 的神秘消失引發了各種關於他去向的猜測。有些
 
 Bitcoin 通常被稱為神奇的網路貨幣......這是有充分理由的。想想看，有了 Bitcoin，您就可以向世界上任何地方的任何人傳送價值，而不需要銀行或政府等中間人。就像擁有自己的私人銀行一樣，只需點擊幾下按鈕，就能跨境轉移資金。
 
-鑑於 Bitcoin 有許多好處，從提供快速、安全、低成本的交易方式，到允許個人掌控自己的財務未來，而不需要中央集权，此外，它還要解決複雜的加密障礙，才能讓點對點數位貨幣成為現實，因此，很自然地，您會覺得它的功能似乎只有少數人必須瞭解。您甚至可能會對分散式數位貨幣的概念感到有點害怕。但事實上，一旦您瞭解 Bitcoin 的內部運作，它其實是非常簡單的。
+鑑於 Bitcoin 有許多好處，從提供快速、安全、低成本的交易方式，到允許個人掌控自己的財務未來，而不需要中央集權，此外，它還要解決複雜的加密障礙，才能讓點對點數位貨幣成為現實，因此，很自然地，您會覺得它的功能似乎只有少數人必須瞭解。您甚至可能會對分散式數位貨幣的概念感到有點害怕。但事實上，一旦您瞭解 Bitcoin 的內部運作，它其實是非常簡單的。
 
 在本節中，我們將進一步了解 Bitcoin 生態系統中的主要參與者，以及他們如何共同發揮這個神奇的網路貨幣功能。
 
@@ -1129,7 +1129,7 @@ XAUt 值得一提的是，代幣持有者可以追蹤公司的黃金持有量，
 
 <chapterId>a6806b45-b92e-5791-8f5f-804098a522b2</chapterId>
 
-Adanna 是一位生活在非洲鄉村的年輕女性，那裡的非洲金融共同体法郎 (CFA Franc) 在過去 70 年來失去了驚人的 [99.5%](https://bitcoinmagazine.com/culture/Bitcoin-a-currency-of-decolonization) 購買力，是唯一可用的貨幣，使得儲蓄成為不可能的事。
+Adanna 是一位生活在非洲鄉村的年輕女性，那裡的非洲金融共同體法郎 (CFA Franc) 在過去 70 年來失去了驚人的 [99.5%](https://bitcoinmagazine.com/culture/Bitcoin-a-currency-of-decolonization) 購買力，是唯一可用的貨幣，使得儲蓄成為不可能的事。
 
 Adanna 一直對於能夠控制自己的錢感到興趣，但直到最近，這仍是一個不可能實現的夢想。她所使用的貨幣由一些人監督，而這些人顯然沒有將人民的最佳利益放在心上，而且她所處的鄉村地區也限制了她使用銀行服務的機會。因此，Adanna 別無選擇，只能依賴實體現金，除了購買力下降之外，還容易遭竊和遺失。
 
@@ -1271,7 +1271,7 @@ Tether 的穩定幣產品提供了傳統法定貨幣無法比擬的可用性，�
 
 4.您認為穩定幣如何促進發展中國家的金融包容性和經濟發展？
 
-5.在你看来，稳定币发行商应该采取哪些措施来确保其稳定币的稳定性和可信度？對於穩定幣發行商來說，讓他們的儲備實踐透明化並定期提供報告有多重要？
+5.在你看來，穩定幣發行商應該採取哪些措施來確保其穩定幣的穩定性和可信度？對於穩定幣發行商來說，讓他們的儲備實踐透明化並定期提供報告有多重要？
 
 # 克服疑慮 - 揭露常見的錯誤觀念與實際使用案例
 
@@ -1415,7 +1415,7 @@ Bitcoin 選擇以分散性和安全性為優先，而非擴充性。儘管如此
 
 儘管有許多研究揭穿不實的說法，Bitcoin 仍然經常被批評為主要用於非法活動。這再一次與事實大相逕庭。
 
-中情局前副局长进行的一项[研究](https://web.archive.org/web/20210413122400/https://cryptoforinnovation.org/resources/Analysis_of_Bitcoin_in_Illicit_Finance.pdf)发现，「关于Bitcoin用于非法金融的笼统概括被大大夸大了」。事實上，自 2016 年以來，Bitcoin 總交易量中用於非法活動的不到 1%。相比之下，「有人認為地下經濟佔美國國內生產總值的11%至12%(https://www.investopedia.com/articles/markets/032916/how-big-underground-economy-america.asp)」，其中大部分是使用美元促成的。
+中情局前副局長進行的一項[研究](https://web.archive.org/web/20210413122400/https://cryptoforinnovation.org/resources/Analysis_of_Bitcoin_in_Illicit_Finance.pdf)發現，「關於Bitcoin用於非法金融的籠統概括被大大誇大了」。事實上，自 2016 年以來，Bitcoin 總交易量中用於非法活動的不到 1%。相比之下，「有人認為地下經濟佔美國國內生產總值的11%至12%(https://www.investopedia.com/articles/markets/032916/how-big-underground-economy-america.asp)」，其中大部分是使用美元促成的。
 
 而根據 Chainalysis 在 2020 年的一份報告，非法活動僅佔所有 Bitcoin 交易的 [0.34%](https://www.europol.europa.eu/cms/sites/default/files/documents/Europol%20Spotlight%20-%20Cryptocurrencies%20-%20Tracing%20the%20evolution%20of%20criminal%20finances.pdf Spotlight - Cryptocurrencies - Tracing the evolution of criminal finances.pdf)左右。
 
@@ -1623,7 +1623,7 @@ _**Figure:** Flare [Gas](https://arstechnica.com/science/2022/09/oil-industry-fl
 
 <chapterId>0b6f7ce6-69be-5735-b34c-b1822ff23356</chapterId>
 
-在當今全球化的世界中，獲得金融服務是經濟參與和獨立的重要組成部分。儘管如此，仍有太多的人被排除在傳統銀行體系之外，其中婦女往往首當其衝。令人震惊的是，尽管全球人口中不必要的 [四分之一](https://www.worldbank.org/en/publication/globalfindex)仍然没有银行服务，但在沙特阿拉伯等国家，[36.5%](https://www.11fs.com/article/financial-exclusion-and-the-gender-gap-in-the-middle-east#:~:text=In%20the%20last%20few%20years,63.5%25%20%2D%20a%20huge%20shift. )的妇女无法获得基本的银行服务，使她们无法充分参与国家的经济和社会。
+在當今全球化的世界中，獲得金融服務是經濟參與和獨立的重要組成部分。儘管如此，仍有太多的人被排除在傳統銀行體系之外，其中婦女往往首當其衝。令人震驚的是，儘管全球人口中不必要的 [四分之一](https://www.worldbank.org/en/publication/globalfindex)仍然沒有銀行服務，但在沙特阿拉伯等國家，[36.5%](https://www.11fs.com/article/financial-exclusion-and-the-gender-gap-in-the-middle-east#:~:text=In%20the%20last%20few%20years,63.5%25%20%2D%20a%20huge%20shift. )的婦女無法獲得基本的銀行服務，使她們無法充分參與國家的經濟和社會。
 
 以下僅舉幾個例子，說明世界各地的婦女至今仍在忍受的狀況：
 

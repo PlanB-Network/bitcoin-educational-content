@@ -390,7 +390,7 @@ chmod +x Heritage-GUI-vX.X.X.AppImage
 
 
 
-配置继承人 ：
+配置繼承人 ：
 
 
 

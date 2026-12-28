@@ -131,7 +131,7 @@ Tiankii SDK 可將 Bitcoin Lightning 整合到現有的應用程式中，而無�
 
 
 
-**For merchants (Merchant Dashboard)** ：必須連接現有的 wallet Lightning 才能使用銷售點終端機和接收付款。Tiankii支持多种解决方案：移动钱包（Blink，Strike），自托管解决方案（LNbits，LND/CLN节点），或网络钱包（Alby）。詳細的連接指南可在本教程的資源部分找到。
+**For merchants (Merchant Dashboard)** ：必須連接現有的 wallet Lightning 才能使用銷售點終端機和接收付款。Tiankii支持多種解決方案：移動錢包（Blink，Strike），自託管解決方案（LNbits，LND/CLN節點），或網絡錢包（Alby）。詳細的連接指南可在本教程的資源部分找到。
 
 
 

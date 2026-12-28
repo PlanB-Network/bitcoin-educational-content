@@ -3576,7 +3576,7 @@ console.log(Math.min(5, 9, 3)) // 3
 
 
 
-- `Math.pow(a,b)`給出`a`的幂`b`。
+- `Math.pow(a,b)`給出`a`的冪`b`。
 - `Math.sqrt(n)`給你`n`的平方根
 
 
@@ -5686,7 +5686,7 @@ console.log("File deleted")
 回呼 API 更適合伺服器和大型任務，因為它不會阻塞程式，但如果您連鎖進行許多操作，巢狀回呼可能會變得亂七八糟。這就是新增基於承諾的 async API 的原因。
 
 
-### Promise 异步 API
+### Promise 異步 API
 
 
 基於 Promise 的 API 是現代化的，與 `.then()` 和 `async/await` 搭配使用效果極佳。它可用於 `fs.promises`。
@@ -6024,7 +6024,7 @@ NodeJS 常常被用作後端的語言：您可以將腳本變成伺服器，也�
 在本章中，我們將介紹一些基本的網路功能，讓您可以做到這一點。
 
 
-### 撷取()
+### 擷取()
 
 
 如果您希望您的程式從網站或 API 下載資料，您需要提出 **HTTP 請求**。

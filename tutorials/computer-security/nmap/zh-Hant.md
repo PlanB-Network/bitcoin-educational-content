@@ -516,7 +516,7 @@ Nmap 現在已經安裝在 Windows 上。您可以按照本教程，以與 Linux
 
 
 
-在本教程的其他部分，假定 Nmap 总是以 "root 「身份运行（在 shell 中以 」root 「身份或通过 」sudo "命令），或者在 Windows 下以管理员终端运行，即使没有说明。否則，您可能會體驗到與教程中細微但明顯的差異。
+在本教程的其他部分，假定 Nmap 總是以 "root 「身份運行（在 shell 中以 」root 「身份或通過 」sudo "命令），或者在 Windows 下以管理員終端運行，即使沒有說明。否則，您可能會體驗到與教程中細微但明顯的差異。
 
 
 
@@ -1636,7 +1636,7 @@ nmap 192.168.0.0/24 --exclude 192.168.0.4 -p-
 
 
 
-正如我們在本教程前面幾節所看到的，在預設情況下，Nmap不會查看它掃描並認為開放的端口上暴露了什麼服務。因此，如果您在 TCP/22 端口上监听一个 web 服务，Nmap 将继续报告它是开放的，但是作为一个 `SSH` 服务。這是因為它使用您系統本地的 [資料庫](https://www.it-connect.fr/cours-tutoriels/administration-systemes/stockage/bdd/) 來尋找連接埠/通訊協定和服務名稱 (`/etc/services/`檔) 之間的關係。
+正如我們在本教程前面幾節所看到的，在預設情況下，Nmap不會查看它掃描並認為開放的端口上暴露了什麼服務。因此，如果您在 TCP/22 端口上監聽一個 web 服務，Nmap 將繼續報告它是開放的，但是作為一個 `SSH` 服務。這是因為它使用您系統本地的 [資料庫](https://www.it-connect.fr/cours-tutoriels/administration-systemes/stockage/bdd/) 來尋找連接埠/通訊協定和服務名稱 (`/etc/services/`檔) 之間的關係。
 
 
 
@@ -2423,7 +2423,7 @@ nmap --script "(http and vuln) and not intrusive and not dos" 10.10.10.152
 
 
 
-我們也可以選擇在分析期間執行單一特定測試，也就是與 NSE 指令碼相對應的測試。要做到這一點，我們需要在 `-script <name>` 參數中指定腳本的名稱。以 `ftp-anon.nse` 脚本为例：
+我們也可以選擇在分析期間執行單一特定測試，也就是與 NSE 指令碼相對應的測試。要做到這一點，我們需要在 `-script <name>` 參數中指定腳本的名稱。以 `ftp-anon.nse` 腳本為例：
 
 
 

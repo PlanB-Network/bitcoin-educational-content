@@ -14,4 +14,4 @@ f4184fc596403b9d638783cf57adfe4c75c605f6356fbc91338530e9831e9e16
 Hal Finney 也可能是繼 Satoshi 之後，第一位開採出一個區塊的人：78 號區塊。不僅如此，Hal Finney 還是 Bitcoin 的第一位推動者，當時該專案還不為人所知。
 
 
-除了 Bitcoin，他也因發明 RPoW (*Reusable Proofs of Work*) 而受到肯定，RPoW 是於 2004 年推出的電子貨幣系統。雖然 RPoW 並未取得預期的成功，但它仍是 Bitcoin 最有成就的先驅之一。身為一位堅定不移的 Cypherpunk，Hal Finney 在 PGP (*Pretty Good Privacy*) 的發展與改良上也扮演了關鍵的角色。Hal Finney 於 2014 年 8 月 28 日因肌萎缩性脊髓側索硬化症 (Lou Gehrig's disease) 過世。他由 Alcor 基金會進行低溫保存。他仍然是密碼學和 Bitcoin 歷史上的重要人物。
+除了 Bitcoin，他也因發明 RPoW (*Reusable Proofs of Work*) 而受到肯定，RPoW 是於 2004 年推出的電子貨幣系統。雖然 RPoW 並未取得預期的成功，但它仍是 Bitcoin 最有成就的先驅之一。身為一位堅定不移的 Cypherpunk，Hal Finney 在 PGP (*Pretty Good Privacy*) 的發展與改良上也扮演了關鍵的角色。Hal Finney 於 2014 年 8 月 28 日因肌萎縮性脊髓側索硬化症 (Lou Gehrig's disease) 過世。他由 Alcor 基金會進行低溫保存。他仍然是密碼學和 Bitcoin 歷史上的重要人物。

@@ -193,7 +193,7 @@ gpg –verify SHA256SUMS.asc SHA256SUMS
 ![image](assets/fr/12.webp)
 
 
-錯誤會再次出现，但這次您可以使用「開啟」按鈕。按一下。
+錯誤會再次出現，但這次您可以使用「開啟」按鈕。按一下。
 
 
 ![image](assets/fr/13.webp)

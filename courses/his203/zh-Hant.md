@@ -55,7 +55,7 @@ objectives:
 
 
 
-遠西部在美國人的想像中有著強烈的形象，並延伸至整個美國化的西部，這尤其要歸功於西部片 (Western)，一種在 20 世紀中葉非常流行的電影類型。它代表了一種獨立的理想，既有正面的特質（自由），也有負面的特質（危險）。它是 「美國夢 」的原始基礎：能在一片未知的土地上安家落户，努力奮鬥，從極少的資金中創造財富。Bitcoin 脫離當地的政治體制，與這個自由的空間相提並論是理所當然的：Bitcoin 允許一切，無論是最好的還是最壞的。這項比較特別啟發了 Erik Voorhees，他在 2013 年的一次訪談中 [認為](https://bitcoinmagazine.com/culture/erik-voorhees-new-frontier-1374794545) Bitcoin 是新的邊界，是既有文明與未開發土地之間的中介。他說：
+遠西部在美國人的想像中有著強烈的形象，並延伸至整個美國化的西部，這尤其要歸功於西部片 (Western)，一種在 20 世紀中葉非常流行的電影類型。它代表了一種獨立的理想，既有正面的特質（自由），也有負面的特質（危險）。它是 「美國夢 」的原始基礎：能在一片未知的土地上安家落戶，努力奮鬥，從極少的資金中創造財富。Bitcoin 脫離當地的政治體制，與這個自由的空間相提並論是理所當然的：Bitcoin 允許一切，無論是最好的還是最壞的。這項比較特別啟發了 Erik Voorhees，他在 2013 年的一次訪談中 [認為](https://bitcoinmagazine.com/culture/erik-voorhees-new-frontier-1374794545) Bitcoin 是新的邊界，是既有文明與未開發土地之間的中介。他說：
 
 
 
@@ -453,7 +453,7 @@ Gox 是第一個主要的兌換平台，由企業家 Jed McCaleb 於 2010 年 7 
 
 
 
-與絲綢之路一起，該平台是 Bitcoin 這段歷史的核心。它是比特幣價格第一次真正投機泡沫的主要場所，比特幣價格在 6 月達到 32 美元的峰值。它也遭受了一次大規模的黑客攻擊，並與當時生態系統中發生的幾起事件有關。在本章中，我們將談到Mt.Gox被收購的前因后果，它從春天開始如日中天的成功，同時出現的競爭對手，它遇到的問題，以及這對Bitcoin經濟造成的後果。不過，讓我們先介紹一下它的新主人 Mark Karpelès。
+與絲綢之路一起，該平台是 Bitcoin 這段歷史的核心。它是比特幣價格第一次真正投機泡沫的主要場所，比特幣價格在 6 月達到 32 美元的峰值。它也遭受了一次大規模的黑客攻擊，並與當時生態系統中發生的幾起事件有關。在本章中，我們將談到Mt.Gox被收購的前因後果，它從春天開始如日中天的成功，同時出現的競爭對手，它遇到的問題，以及這對Bitcoin經濟造成的後果。不過，讓我們先介紹一下它的新主人 Mark Karpelès。
 
 
 
@@ -476,7 +476,7 @@ Mark Karpelès 1985 年出生在法國。他是獨子，由單親母親撫養長
 2010 年秋天，他從一位位於秘魯的法國客戶 (William Waisse [別名](https://bitcointalk.org/index.php?topic=1719.msg21107#msg21107) Neofutur) 口中得知 Bitcoin，該客戶問他是否可以用比特幣支付發票。Mark 對這個可能性持開放態度，並很快對這個系統產生了熱情。與 Martti Malmi、Ross Ulbricht 或 Roger Ver 不同的是，這位年輕的法國人並非意識形態上的自由主義者，也不是利欲熏心的投機者。相反，他對 Bitcoin 的興趣植根於對技術的好奇。正如他在 2014 年[會說](https://web.archive.org/web/20140918220234/http://www.thedailybeast.com/articles/2014/09/17/mt-gox-s-karpeles-on-losing-a-half-billion-bucks-in-bitcoins.html)：
 
 
-> "我對比特幣感興趣的是技術方面。換句話說，就是以安全的方式維護全球資料庫。每個客戶都有一個安全的私人 wallet。擁有一個完全分散的系統。另外，比特币允许你拥有一个公开的数据库"。
+> "我對比特幣感興趣的是技術方面。換句話說，就是以安全的方式維護全球資料庫。每個客戶都有一個安全的私人 wallet。擁有一個完全分散的系統。另外，比特幣允許你擁有一個公開的數據庫"。
 
 他一發現 Bitcoin 就立即沉浸在它的運作中，並開始編寫程式來利用它。11 月，他 [開始](https://bitcointalk.org/index.php?topic=30.msg20699#msg20699) 使用 KalyHost 接受比特幣付款（Ross Ulbricht [將使用](https://cdn.arstechnica.net/wp-content/uploads/2015/01/Govt.motion.1.19.pdf) 此服務來託管 Silkroadmarket.org 網頁）。2010 年 12 月，他 [創建](https://bitcointalk.org/index.php?topic=2321.msg30872#msg30872) 了一個新的 wiki，Bitcoin.it，很快就成為 Bitcoin 的主 wiki。他也着手開發一個軟體實作，稱為 [QBitcoin](https://web.archive.org/web/20110326023018/http://bitcoinweekly.com/articles/interview-with-magicaltux-on-qbitcoin)，但沒有跟進。
 
@@ -672,7 +672,7 @@ Mt. Gox 的成功啟發了美國和其他地方的模仿者。隨著價格和需
 
 
 
-黑客玷污了 Bitcoin 的公眾形象。儘管像 Allinvain 這樣的個別黑客事件並不代表整個網路的其他部分，儘管 Mt. Gox 只是一個由加密貨幣驅動的交換服務，但一般人往往會將 Bitcoin 整體與這些事件等同起來。6月20日，Tim Worstall為《福布斯》[撰文](https://www.forbes.com/sites/timworstall/2011/06/20/so-thats-the-end-of-bitcoin-then/)，宣布「Bitcoin實驗結束」，成為媒體最早發表的「Bitcoin讣告」之一（從2014年起，Jordan Tuwiner的網站上會[列出](https://web.archive.org/web/20150106024100/http://bitcoinobituaries.com/)）。他斷言
+黑客玷污了 Bitcoin 的公眾形象。儘管像 Allinvain 這樣的個別黑客事件並不代表整個網路的其他部分，儘管 Mt. Gox 只是一個由加密貨幣驅動的交換服務，但一般人往往會將 Bitcoin 整體與這些事件等同起來。6月20日，Tim Worstall為《福布斯》[撰文](https://www.forbes.com/sites/timworstall/2011/06/20/so-thats-the-end-of-bitcoin-then/)，宣布「Bitcoin實驗結束」，成為媒體最早發表的「Bitcoin訃告」之一（從2014年起，Jordan Tuwiner的網站上會[列出](https://web.archive.org/web/20150106024100/http://bitcoinobituaries.com/)）。他斷言
 
 
 
@@ -782,7 +782,7 @@ Bitcoin 特別受益於美國的自由主義運動，它同時提倡經濟自由
 
 
 
-美國自由主義與 Bitcoin 的接近 [似乎](https://www.metzdowd.com/pipermail/cryptography/2008-November/014853.html) 相當自然。自由主義者認為國家干預是不可取的，包括在貨幣功能上；而加密貨幣則提供了國家貨幣的替代方案，因為它們具有不可檢查和不通胀的特性。這就是當時許多社群成員本身就是自由主義者的原因：他們將 Bitcoin 視為他們所譴責問題的解決方案。
+美國自由主義與 Bitcoin 的接近 [似乎](https://www.metzdowd.com/pipermail/cryptography/2008-November/014853.html) 相當自然。自由主義者認為國家干預是不可取的，包括在貨幣功能上；而加密貨幣則提供了國家貨幣的替代方案，因為它們具有不可檢查和不通脹的特性。這就是當時許多社群成員本身就是自由主義者的原因：他們將 Bitcoin 視為他們所譴責問題的解決方案。
 
 
 
@@ -980,7 +980,7 @@ Bitcoin 在春天自然而然地吸引了運動的注意，它被視為當地行
 
 
 
-2011年9月，*Occupy Wall Street*運動震撼了美國的政治生活。面對次贷危機造成的經濟衰退災難，加拿大的*Adbusters*基金會（在創辦人Kalle Lasn和編輯Micah White的推動下）[號召](https://web.archive.org/web/20110717094726/https://www.adbusters.org/blogs/adbusters-blog/occupywallstreet.html)以靜坐的方式「佔領」紐約金融的象徵中心華爾街。主要要求是減少大企業和金權對國家政治的影響，這種影響被視為危機的罪魁禍首。抗議的口號 [是](http://occupywallst.org/) 「我們的共通點是，我們是 99%的人，不再容忍 1%的人的貪婪與腐敗」。抗議活動於 9 月 17 日在離紐約金融區不遠的 Zuccotti 公園展開，聚集了一千多人。隨著幾週的過去，運動的勢頭越來越大，擴散到美國其他主要城市，如芝加哥和洛杉磯，以及世界各地。
+2011年9月，*Occupy Wall Street*運動震撼了美國的政治生活。面對次貸危機造成的經濟衰退災難，加拿大的*Adbusters*基金會（在創辦人Kalle Lasn和編輯Micah White的推動下）[號召](https://web.archive.org/web/20110717094726/https://www.adbusters.org/blogs/adbusters-blog/occupywallstreet.html)以靜坐的方式「佔領」紐約金融的象徵中心華爾街。主要要求是減少大企業和金權對國家政治的影響，這種影響被視為危機的罪魁禍首。抗議的口號 [是](http://occupywallst.org/) 「我們的共通點是，我們是 99%的人，不再容忍 1%的人的貪婪與腐敗」。抗議活動於 9 月 17 日在離紐約金融區不遠的 Zuccotti 公園展開，聚集了一千多人。隨著幾週的過去，運動的勢頭越來越大，擴散到美國其他主要城市，如芝加哥和洛杉磯，以及世界各地。
 
 
 
@@ -988,7 +988,7 @@ Bitcoin 在春天自然而然地吸引了運動的注意，它被視為當地行
 
 
 
-因此，運動中的多個組織決定接受比特幣，他們認為比特幣是一種匿名的數位貨幣，而且維基解密也接受了比特幣，這證明了比特幣的價值。纽约的抗议者大会[早在9月19日就收到了](https://web.archive.org/web/20111004195625/http://nycga.cc/donate/)捐款，总计686 BTC，即收到时超过3000美元。\#FeedtheProtest [接受](https://web.archive.org/web/20111004164350/http://feedtheprotest.com/node/223) 也從 27 日開始接受比特幣，以回應其帳戶的關閉。Bitcoin社區成員則對*Occupy Wall Street*感興趣(https://observer.com/2011/10/bitcoin-community-takes-an-interest-in-occupy-wall-street/)，因為他們也反對傳統的金融世界。因此，他們向該運動推廣使用 Bitcoin（即使是親自前往，例如 [Matt Cropp](https://web.archive.org/web/20110929140153/http://btcbusiness.net/?q=node/22)），也捐了不少款項。
+因此，運動中的多個組織決定接受比特幣，他們認為比特幣是一種匿名的數位貨幣，而且維基解密也接受了比特幣，這證明了比特幣的價值。紐約的抗議者大會[早在9月19日就收到了](https://web.archive.org/web/20111004195625/http://nycga.cc/donate/)捐款，總計686 BTC，即收到時超過3000美元。\#FeedtheProtest [接受](https://web.archive.org/web/20111004164350/http://feedtheprotest.com/node/223) 也從 27 日開始接受比特幣，以回應其帳戶的關閉。Bitcoin社區成員則對*Occupy Wall Street*感興趣(https://observer.com/2011/10/bitcoin-community-takes-an-interest-in-occupy-wall-street/)，因為他們也反對傳統的金融世界。因此，他們向該運動推廣使用 Bitcoin（即使是親自前往，例如 [Matt Cropp](https://web.archive.org/web/20110929140153/http://btcbusiness.net/?q=node/22)），也捐了不少款項。
 
 
 
@@ -1075,11 +1075,11 @@ Bitcoin 在春天自然而然地吸引了運動的注意，它被視為當地行
 
 
 
-然而，儘管價格下跌並受到批評，社群的心仍然活躍，並從哲學的角度來看待極端的價格波動。Bitcoin 最狂熱的支持者致力於參與其建構，並使其蓬勃發展。一些社群成員，例如 [Amir Taaki](https://www.wired.com/2011/11/mf-bitcoin/)，將這個現象比作「Gartner 的炒作週期」，描述新興技術的採用必須經過「誇大期望的高峰」，然後經過「幻灭的深淵」，最後達到「生產力的高原」，就像網路和網際網路泡沫的情況一樣。
+然而，儘管價格下跌並受到批評，社群的心仍然活躍，並從哲學的角度來看待極端的價格波動。Bitcoin 最狂熱的支持者致力於參與其建構，並使其蓬勃發展。一些社群成員，例如 [Amir Taaki](https://www.wired.com/2011/11/mf-bitcoin/)，將這個現象比作「Gartner 的炒作週期」，描述新興技術的採用必須經過「誇大期望的高峰」，然後經過「幻滅的深淵」，最後達到「生產力的高原」，就像網路和網際網路泡沫的情況一樣。
 
 
 
-漸漸地，價格回升，在12月底再次超過4美元，以至於網路媒體不得不承認Bitcoin並未死亡。12 月 21 日，Timothy Lee [寫道](https://arstechnica.com/tech-policy/2011/12/bitcoins-comeback-should-western-union-be-afraid/)，「過去一個月來，該貨幣表面上的穩定性激發了他重新看待它的想法」。他尤其反思了比特币的价值，他认为比特币与其说是一种 「替代货币」，不如说是一种 「元货币」，允许 「低成本、无监管地在国家间转移财富」，与西联汇款竞争。
+漸漸地，價格回升，在12月底再次超過4美元，以至於網路媒體不得不承認Bitcoin並未死亡。12 月 21 日，Timothy Lee [寫道](https://arstechnica.com/tech-policy/2011/12/bitcoins-comeback-should-western-union-be-afraid/)，「過去一個月來，該貨幣表面上的穩定性激發了他重新看待它的想法」。他尤其反思了比特幣的價值，他認為比特幣與其說是一種 「替代貨幣」，不如說是一種 「元貨幣」，允許 「低成本、無監管地在國家間轉移財富」，與西聯匯款競爭。
 
 
 
@@ -1340,7 +1340,7 @@ MPEx 是稍後出現的另一個專案，由 Mircea Popescu 這位極具爭議�
 
 
 
-個人保管比特幣是一個複雜的問題，要面對遺失和盜竊的兩難局面。要持有自己的比特币，既要保持对自己私钥的访问，又要防止他人访问--这两个条件永远不可能同时真正实现。因此，太容易的存取使得wallet太容易被盜，就像2011年6月Allinvain的25,000個BTC被黑客入侵所看到的那樣。反之，太難存取使得比特幣更容易遺失，就像 Stefan Thomas 的 7,000 個左右的 BTCs [遺失](https://bitcointalk.org/index.php?topic=5400.msg259238#msg259238)，就是因為過度複雜的加密所造成的。wallet 設計者正是要解決這些限制。
+個人保管比特幣是一個複雜的問題，要面對遺失和盜竊的兩難局面。要持有自己的比特幣，既要保持對自己私鑰的訪問，又要防止他人訪問--這兩個條件永遠不可能同時真正實現。因此，太容易的存取使得wallet太容易被盜，就像2011年6月Allinvain的25,000個BTC被黑客入侵所看到的那樣。反之，太難存取使得比特幣更容易遺失，就像 Stefan Thomas 的 7,000 個左右的 BTCs [遺失](https://bitcointalk.org/index.php?topic=5400.msg259238#msg259238)，就是因為過度複雜的加密所造成的。wallet 設計者正是要解決這些限制。
 
 
 在本章中，我們將研究在上述期間出現的 Bitcoin 不同使用方式。我們將先討論保管應用程式和替代軟體實作。接著，我們將更詳細地檢視輕量級 wallet 的情況，這導致了儲存私人密碼匙的確定性結構的發展。我們將介紹紙質 wallet 和私密金鑰的實體表示形式，這些都是保護加密貨幣免受黑客攻擊的方法。最後，我們將討論第一個比特幣混合服務的興起，它允許改善使用者隱私。
@@ -1716,7 +1716,7 @@ Casascius 對比特幣儲存特別感興趣，因此也對 wallet 感興趣。�
 
 
 
-8 月 19 日，Casascius 公開 [分享](https://bitcointalk.org/index.php?topic=38048.msg467209#msg467209) 他製造「比特幣真實實體代表」的計畫。9 月 6 日，他開始生產。9月6日，他[宣布](https://bitcointalk.org/index.php?topic=41892.msg509883#msg509883)出售 「Casascius比特币实物代表」，也就是通常所说的 「Casascius币」。私密金鑰被個人化的全息圖所覆蓋，因此若不損壞硬幣就無法取回。Bitcoin 公共地址的前八個字符在外部可見，並由製造商預先印在全息圖上。令人驚訝的是，第一批錢幣中有一個排印錯誤：Casascius 被拼成 Casacius。
+8 月 19 日，Casascius 公開 [分享](https://bitcointalk.org/index.php?topic=38048.msg467209#msg467209) 他製造「比特幣真實實體代表」的計畫。9 月 6 日，他開始生產。9月6日，他[宣布](https://bitcointalk.org/index.php?topic=41892.msg509883#msg509883)出售 「Casascius比特幣實物代表」，也就是通常所說的 「Casascius幣」。私密金鑰被個人化的全息圖所覆蓋，因此若不損壞硬幣就無法取回。Bitcoin 公共地址的前八個字符在外部可見，並由製造商預先印在全息圖上。令人驚訝的是，第一批錢幣中有一個排印錯誤：Casascius 被拼成 Casacius。
 
 
 
@@ -2558,7 +2558,7 @@ Groupcoin / Devcoin 就是這些機會主義的 *altcoins* 之一，它是由一
 
 
 
-由於這種激增，出現了幾個比特幣交換服務。6月，Doublec [推出](https://bitcointalk.org/index.php?topic=11530.msg162730#msg162730)了*Bitparking Namecoin Exchange*。Moonco.in在7月[推出](https://bitcointalk.org/index.php?topic=31768.msg399398#msg399398)了它的Namecoin-比特币兑换服务。一項名為 Solidcoin24 的服務專門用於 Solidcoin 和其他加密貨幣 (BTC, NMC) 之間的交換，已於八月底 [開通](https://bitcointalk.org/index.php?topic=40471.msg493032#msg493032)。最後，於八月開幕的俄羅斯交易所平台 BTC-e 迅速[專注](https://web.archive.org/web/20111017024937/https://bitcointalk.org/index.php?topic=40889.0)於另類加密貨幣交易，並在主要的加密貨幣發行時加以整合。
+由於這種激增，出現了幾個比特幣交換服務。6月，Doublec [推出](https://bitcointalk.org/index.php?topic=11530.msg162730#msg162730)了*Bitparking Namecoin Exchange*。Moonco.in在7月[推出](https://bitcointalk.org/index.php?topic=31768.msg399398#msg399398)了它的Namecoin-比特幣兌換服務。一項名為 Solidcoin24 的服務專門用於 Solidcoin 和其他加密貨幣 (BTC, NMC) 之間的交換，已於八月底 [開通](https://bitcointalk.org/index.php?topic=40471.msg493032#msg493032)。最後，於八月開幕的俄羅斯交易所平台 BTC-e 迅速[專注](https://web.archive.org/web/20111017024937/https://bitcointalk.org/index.php?topic=40889.0)於另類加密貨幣交易，並在主要的加密貨幣發行時加以整合。
 
 
 
@@ -2646,7 +2646,7 @@ Litecoin 整合了 Scrypt proof-of-work 演算法，Tenebrix 也是如此。區�
 
 
 
-> "如果比特币真的起飞了，我可以看到很多快速致富的模仿者出现在现场：Gitcoin, nitcoin, witcoin, titcoin, shitcoin....。其中一些肯定會用「為什麼使用比特幣，你每隔幾個月只能 generate 50 比特幣」這樣的承諾來吸引用戶？改用屎幣，每 2 分鐘就能得到 51 個屎幣'。當然，這些廉價的模仿者會像那些 1990 年代的「網際網路貨幣」（如 flooz 和 bez）一樣迅速消失，但很多人會在途中被燒死。
+> "如果比特幣真的起飛了，我可以看到很多快速致富的模仿者出現在現場：Gitcoin, nitcoin, witcoin, titcoin, shitcoin....。其中一些肯定會用「為什麼使用比特幣，你每隔幾個月只能 generate 50 比特幣」這樣的承諾來吸引用戶？改用屎幣，每 2 分鐘就能得到 51 個屎幣'。當然，這些廉價的模仿者會像那些 1990 年代的「網際網路貨幣」（如 flooz 和 bez）一樣迅速消失，但很多人會在途中被燒死。
 
 Gavin Andresen [approved](https://bitcointalk.org/index.php?topic=1647.msg20650#msg20650) 此文。他回答說，社群正處於「開放源碼貨幣的狂野西部時代」，他「預料人們會被騙局、模仿者、龐氏騙局和價格泡沫燒傷」。他補充說，他「認為除了警告人們要小心自己的錢之外，對於這些不誠實的行為「並沒有什麼可以做的」。
 
@@ -2660,7 +2660,7 @@ Gavin Andresen [approved](https://bitcointalk.org/index.php?topic=1647.msg20650#
 
 
 
-他非常反對這些模仿品，有時甚至是病態的反對。他[认为](https://web.archive.org/web/20120115215038/http://bitcoinmedia.com/luke-dashjr-throws-book-at-solidcoin)，并非所有的另类加密货币都是 「骗局」："我不認為所有的替代鏈都是騙局。尤其是 Namecoin 的設計目的是合法的」，但「這些系統或多或少都是預設的抽水式傳銷計劃」，直到他們開發出不同的 Bitcoin 用例為止。
+他非常反對這些模仿品，有時甚至是病態的反對。他[認為](https://web.archive.org/web/20120115215038/http://bitcoinmedia.com/luke-dashjr-throws-book-at-solidcoin)，並非所有的另類加密貨幣都是 「騙局」："我不認為所有的替代鏈都是騙局。尤其是 Namecoin 的設計目的是合法的」，但「這些系統或多或少都是預設的抽水式傳銷計劃」，直到他們開發出不同的 Bitcoin 用例為止。
 
 
 他把他的錢放在他的嘴上。2011 年 11 月，他 [編輯](https://en.bitcoin.it/w/index.php?title=Litecoin&oldid=18952) Bitcoin 維基上新加入的 Litecoin 頁面，寫道「Litecoin 是個騙局」。2012 年 1 月 6 日，他 [執行](https://bitcointalk.org/index.php?topic=56675.msg676981#msg676981) 使用他的 mining 池 Eligius 對 Coiledcoin 進行審查攻擊（結果是致命的），而他並未通知參與者。在他的[解釋信息](https://bitcointalk.org/index.php?topic=56830.msg678004#msg678004)中，他澄清說，沒有池中的成員受到傷害，Coiledcoin鏈是與Bitcoin鏈一起挖掘的。他為自己的行動辯護，寫道他致力於 「貢獻和保護 Bitcoin 生態系統」，並且 「建立在 Bitcoin 軟體的 forks 上的金字塔計劃最終抹黑和傷害了 Bitcoin 的聲譽」。最後，在 2012 年 1 月 9 日，他 [向 Linode (網站主機) 和 GitHub (程式碼主機) 提交](https://web.archive.org/web/20120115205346/http://solidcointalk.org/topic/510-bitcoin-developers-attempt-to-kill-open-source-project-sends-dmca-to-linode-and-github/) 一份針對 SolidCoin 的 DMCA 移除通知，指控 SolidCoin 非法使用他存在於 Bitcoin 軟體中的程式碼。
@@ -2718,7 +2718,7 @@ PPCoin 取得了相對的成功，在 2013 年 5 月的加密貨幣排名中位�
 
 
 
-用比特币交换商品和服务--一般称为 「交易」--既可以合法进行，也可以非法进行。在本報告期內，這兩個方面都在增加。一方面，由於被稱為 「毒品亞馬遜 」的市場 Silk Road 的蓬勃發展，非法貨物的販賣增加了，佔 Bitcoin 鏈上交易的很大比例。另一方面，為了突出更廣泛接受的商業企業，特別是通過支付處理器 BitPay 的成長，做出了相當大的努力。
+用比特幣交換商品和服務--一般稱為 「交易」--既可以合法進行，也可以非法進行。在本報告期內，這兩個方面都在增加。一方面，由於被稱為 「毒品亞馬遜 」的市場 Silk Road 的蓬勃發展，非法貨物的販賣增加了，佔 Bitcoin 鏈上交易的很大比例。另一方面，為了突出更廣泛接受的商業企業，特別是通過支付處理器 BitPay 的成長，做出了相當大的努力。
 
 
 
@@ -2812,7 +2812,7 @@ Ross 作為 DPR 的第一個決定就是禁止在絲路上銷售槍支，因為�
 
 
 
-Nicolas Christin 的研究對亞馬遜的藥物有正面的影響。2012 年 11 月初，Ross [談到](https://antilop.cc/sr/users/dpr/threads/20121102-0011-explosive_growth.html) 因此 「爆炸性增長」。他写道，丝绸之路正处于 「访问丝绸之路的用户数量的未知领域」。因此，Ross 有能力将他的收入大量再投资于他的项目：他雇佣了许多员工来推动平台的发展。此外，Bitcoin 兌換率逐漸上升，增加了持有者的購買力，並提升了絲綢之路的流量。
+Nicolas Christin 的研究對亞馬遜的藥物有正面的影響。2012 年 11 月初，Ross [談到](https://antilop.cc/sr/users/dpr/threads/20121102-0011-explosive_growth.html) 因此 「爆炸性增長」。他寫道，絲綢之路正處於 「訪問絲綢之路的用戶數量的未知領域」。因此，Ross 有能力將他的收入大量再投資於他的項目：他雇佣了許多員工來推動平台的發展。此外，Bitcoin 兌換率逐漸上升，增加了持有者的購買力，並提升了絲綢之路的流量。
 
 
 
@@ -2824,7 +2824,7 @@ Nicolas Christin 的研究對亞馬遜的藥物有正面的影響。2012 年 11 
 
 
 
-另一項在 2012 年持續成長的活動是比特幣與實體現金的交換。這種活動可以完全保密地買入或賣出比特幣，不會留下任何銀行轉帳的痕跡。進行這種交易有很多原因，但最主要的原因顯然與 Silk Road 上的活動有關。買家可以通過購買比特幣來獲取毒品；賣家可以通過出售比特幣來換取現金，從而支付給供應商並維持生計。这同样适用于任何形式的非法活动。
+另一項在 2012 年持續成長的活動是比特幣與實體現金的交換。這種活動可以完全保密地買入或賣出比特幣，不會留下任何銀行轉帳的痕跡。進行這種交易有很多原因，但最主要的原因顯然與 Silk Road 上的活動有關。買家可以通過購買比特幣來獲取毒品；賣家可以通過出售比特幣來換取現金，從而支付給供應商並維持生計。這同樣適用於任何形式的非法活動。
 
 
 
@@ -2942,11 +2942,11 @@ LocalBitcoins 吸引了社群的注意，Jeremias 參加了數個會議，包括
 
 
 
-BitPay 是第一家名副其实的比特币支付处理商。它是在 2011 年夏天由 Stephen Pair 和 Tony Gallippi 兩位年近 40 的美國朋友所構思出來的。這兩個人約二十年前在喬治亞理工學院相識，並於 1994 年畢業。
+BitPay 是第一家名副其實的比特幣支付處理商。它是在 2011 年夏天由 Stephen Pair 和 Tony Gallippi 兩位年近 40 的美國朋友所構思出來的。這兩個人約二十年前在喬治亞理工學院相識，並於 1994 年畢業。
 
 
 
-Stephen Pair，也就是論壇上的 [Steve](https://bitcointalk.org/index.php?action=profile;u=4399)，曾在 IBM 擔任軟體工程師和開發經理。他對密碼學充滿熱情，在 90 年代開始對 David Chaum 的 eCash 模型感興趣，之後又對林登幣 (Linden Dollars) 和瑞波币 (Ripple) 感興趣。他在 2011 年初開始熱衷於比特幣，並用他的顯示卡[mined](https://bitcointalk.org/index.php?topic=4209.msg60980#msg60980)了一些比特幣，之後才意識到購買比特幣更有利可圖。
+Stephen Pair，也就是論壇上的 [Steve](https://bitcointalk.org/index.php?action=profile;u=4399)，曾在 IBM 擔任軟體工程師和開發經理。他對密碼學充滿熱情，在 90 年代開始對 David Chaum 的 eCash 模型感興趣，之後又對林登幣 (Linden Dollars) 和瑞波幣 (Ripple) 感興趣。他在 2011 年初開始熱衷於比特幣，並用他的顯示卡[mined](https://bitcointalk.org/index.php?topic=4209.msg60980#msg60980)了一些比特幣，之後才意識到購買比特幣更有利可圖。
 
 
 
@@ -3219,7 +3219,7 @@ SatoshiDICE 的成功也吸引了競爭對手。有幾家線上賭場複製並�
 
 
 
-因此，在這段期間出現這種用途是合乎邏輯的，儘管它或多或少仍處於早期階段。2012年1月，Tony Gallippi[推出](https://web.archive.org/web/20120128135530/https://bitcointalk.org/index.php?topic=57260.0)了一项名为PimpCoin的服务，可以定制一张存款卡来接受比特币进行性工作。
+因此，在這段期間出現這種用途是合乎邏輯的，儘管它或多或少仍處於早期階段。2012年1月，Tony Gallippi[推出](https://web.archive.org/web/20120128135530/https://bitcointalk.org/index.php?topic=57260.0)了一項名為PimpCoin的服務，可以定製一張存款卡來接受比特幣進行性工作。
 
 
 
@@ -3266,7 +3266,7 @@ Bitcoin 特別適合網路犯罪，網路犯罪在網際網路上非常猖獗，
 
 
 
-在這篇專門討論金融狂野西部的最後一章中，我們將著重描述 2012 年上半年發生的重大事件。當然，我們要談的是 Bitcoinica 的三次黑客攻擊，這三次攻擊最終導致了 Bitcoinica 的倒台，並毀了它的用戶。我們會講述 Tony76 4 月 20 日在 Silk Road 上的詐騙故事。我們會分析第一個庞氏騙局 Bitcoin Savings & Trust 的成長與崩潰。我們還會分析發生在 2012 年夏天的 BTC-e 和 Bitfloor 黑客事件。
+在這篇專門討論金融狂野西部的最後一章中，我們將著重描述 2012 年上半年發生的重大事件。當然，我們要談的是 Bitcoinica 的三次黑客攻擊，這三次攻擊最終導致了 Bitcoinica 的倒台，並毀了它的用戶。我們會講述 Tony76 4 月 20 日在 Silk Road 上的詐騙故事。我們會分析第一個龐氏騙局 Bitcoin Savings & Trust 的成長與崩潰。我們還會分析發生在 2012 年夏天的 BTC-e 和 Bitfloor 黑客事件。
 
 
 
@@ -3366,7 +3366,7 @@ Bitcoin 特別適合網路犯罪，網路犯罪在網際網路上非常猖獗，
 
 
 
-然而，意想不到的事情又發生了。7 月 7 日，與 Bitcoinica 管理階層有[衝突](https://bitcointalk.org/index.php?topic=196150.msg2038900#msg2038900) 的 Amir Taaki [釋出](https://www.reddit.com/r/Bitcoin/comments/w6xen/bitcoinica_press_release/) 了平台的完整原始碼。這個原始碼包含一個 API 金鑰，而這個金鑰也剛好是進入 Bitcoinica 的 LastPass 保險箱的密碼，裡面有他的一些密碼，包括他的 Mt.7 月 13 日，一名黑客利用此漏洞，[设法](https://bitcointalk.org/index.php?topic=93074.msg1027282#msg1027282) 從 Mt. Gox 提取了 40,000 比特币和 40,000 LR-USD（上限），相当于近 350,000 美元！這使得該平台損失的總金額（以美元計）超過 650,000 美元。
+然而，意想不到的事情又發生了。7 月 7 日，與 Bitcoinica 管理階層有[衝突](https://bitcointalk.org/index.php?topic=196150.msg2038900#msg2038900) 的 Amir Taaki [釋出](https://www.reddit.com/r/Bitcoin/comments/w6xen/bitcoinica_press_release/) 了平台的完整原始碼。這個原始碼包含一個 API 金鑰，而這個金鑰也剛好是進入 Bitcoinica 的 LastPass 保險箱的密碼，裡面有他的一些密碼，包括他的 Mt.7 月 13 日，一名黑客利用此漏洞，[設法](https://bitcointalk.org/index.php?topic=93074.msg1027282#msg1027282) 從 Mt. Gox 提取了 40,000 比特幣和 40,000 LR-USD（上限），相當於近 350,000 美元！這使得該平台損失的總金額（以美元計）超過 650,000 美元。
 
 
 
@@ -3544,7 +3544,7 @@ Satoshi Nakamoto 在 2010 年 12 月所擔心的大黃蜂襲擊已經來臨，�
 
 
 
-為了彌補這些風險，我們需要進行溝通。Bitcoin社区需要改善其形象。比特币并非只被犯罪分子使用，比特币并非只被用于洗钱和恐怖主义融资。比特币的言论必须重新修改，以避免引起注意，并在普通民众眼中变得可以接受。為了避免全面禁止比特幣，必須透過遊說向政府當局求助。這一切促使 Bitcoin 基金會於 2012 年 9 月 27 日成立，這是 Bitcoin 歷史上的關鍵日子。
+為了彌補這些風險，我們需要進行溝通。Bitcoin社區需要改善其形象。比特幣並非只被犯罪分子使用，比特幣並非只被用於洗錢和恐怖主義融資。比特幣的言論必須重新修改，以避免引起注意，並在普通民眾眼中變得可以接受。為了避免全面禁止比特幣，必須透過遊說向政府當局求助。這一切促使 Bitcoin 基金會於 2012 年 9 月 27 日成立，這是 Bitcoin 歷史上的關鍵日子。
 
 
 

@@ -263,7 +263,7 @@ Umbrel 或 Start9 尚未有套件應用程式。安裝方式暫時仍以手動�
 
 
 
-要在 Signet 上獲得第一筆測試資金，請使用專用的 Silent Payments 龙头，可在 `silentpayments.de/faucet/signet`。複製您的地址 `tsp1...`，貼到龍頭上提供的欄位，然後驗證請求。等待區塊被挖出 (在 Signet 上約 10 分鐘)。
+要在 Signet 上獲得第一筆測試資金，請使用專用的 Silent Payments 龍頭，可在 `silentpayments.de/faucet/signet`。複製您的地址 `tsp1...`，貼到龍頭上提供的欄位，然後驗證請求。等待區塊被挖出 (在 Signet 上約 10 分鐘)。
 
 
 

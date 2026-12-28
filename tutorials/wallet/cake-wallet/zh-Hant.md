@@ -64,7 +64,7 @@ Cake Wallet 提供廣泛的平台支援。您可以選擇「Android」、「iOS 
 - BIP-39：`m/84'/0'/0`
 
 
-如果您想要增加額外的安全層級，您可以設定一個 `passphrase`。  passphrase 的主要目的是提供額外的保護，防止物理攻擊。即使攻擊者找到 seed 詞組，如果沒有正確的 passphrase，他們也無法存取您的 wallet。換句話說，seed 短語單獨代表一個 wallet，而 seed 短語加上 passphrase 則會產生一個完全不同的 wallet，與原本的 wallet 沒有任何關聯。此功能也可讓您使用受 passphrase 保護的「秘密錢包」，並提供您看似可信的推诿。在強制的情況下，您可以透露 seed 詞組，而將較大的資產安全地保存在受 passphrase 保護的 wallet 中。
+如果您想要增加額外的安全層級，您可以設定一個 `passphrase`。  passphrase 的主要目的是提供額外的保護，防止物理攻擊。即使攻擊者找到 seed 詞組，如果沒有正確的 passphrase，他們也無法存取您的 wallet。換句話說，seed 短語單獨代表一個 wallet，而 seed 短語加上 passphrase 則會產生一個完全不同的 wallet，與原本的 wallet 沒有任何關聯。此功能也可讓您使用受 passphrase 保護的「秘密錢包」，並提供您看似可信的推諉。在強制的情況下，您可以透露 seed 詞組，而將較大的資產安全地保存在受 passphrase 保護的 wallet 中。
 
 
 如果您已經在執行自己的節點，請切換 `新增自訂節點 ` 並提供您的 `節點 Address`，以驗證您自己基礎架構內的交易和區塊。完成後，點選 `Continue` 和 `Next` 創建您的 wallet。

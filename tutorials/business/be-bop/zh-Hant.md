@@ -261,7 +261,7 @@ be-BOP 可讓您直接在 Blockchain (On-Chain) 上接受 Bitcoin 付款，簡�
 | **BIP 標準**       | 使用的尋址類型                               | BIP84（以 `bc1` 開頭的 bech32 格式地址） |
 | **擴展公鑰** | 您的 Zpub（或根據所用錢包的 Xpub）        | `zpub...`（從您的比特幣錢包中提取） |
 | **Derivation Index**   | 地址生成的起始索引         | `1`                                              |
-| **Mempool URL**        | 用於跟踪交易的 mempool 服務的 URL | `https://mempool.space`                         |
+| **Mempool URL**        | 用於跟蹤交易的 mempool 服務的 URL | `https://mempool.space`                         |
 
 ![payment-nodeless](assets/fr/005.webp)
 
@@ -1822,7 +1822,7 @@ URL `/pos/session`用於**次要螢幕** (HDMI、平板電腦...)：
 |----------------------------------|---------------------------------------------------------|
 | POS 角色                         | 通過 ARM 分配                                         |
 | 主界面             | `/pos` 或 `/pos/touch`                                 |
-| 客户显示（屏幕 2）       | `/pos/session`                                         |
+| 客戶顯示（屏幕 2）       | `/pos/session`                                         |
 | 付款                         | 現金、卡、Lightning 等                         |
 | 產品添加                    | 別名或條形碼掃描                              |
 | 折扣 / 增值稅                    | 需強制性管理理由              |

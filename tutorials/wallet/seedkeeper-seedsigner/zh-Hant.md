@@ -414,7 +414,7 @@ https://planb.academy/tutorials/wallet/backup/seedsigner-passphrase-7a61f64d-aa0
 
 
 
-輸入您的 PIN 碼來解鎖 Seedkeeper，然後為這個秘密指定一個標籤。您可以將指紋留作標籤，以維持某種形式的可信推诿，或明確陳述 `Passphrase Wallet`，例如。
+輸入您的 PIN 碼來解鎖 Seedkeeper，然後為這個秘密指定一個標籤。您可以將指紋留作標籤，以維持某種形式的可信推諉，或明確陳述 `Passphrase Wallet`，例如。
 
 
 

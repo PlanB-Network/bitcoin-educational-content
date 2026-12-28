@@ -20,7 +20,7 @@ Lightning Network 的出現標誌著 Bitcoin 主流的開始，它提供了比 B
 
 
 
-Banxaas 來自塞內加爾方言 (Wolof)，意思是分支。在意識形態上，我們可以將 Banxaas 視為連結塞內加爾人使用 Bitcoin 的分支。一個您可以信賴的分支，保護您的儲蓄不受通貨膨脹和審查的影響。Banxaas](https://banxaas.com) 由一家塞內加爾新創公司（Yité Technologies）開發，借助 Lightning Network 的力量，在 Bitcoin 和非洲金融共同体法郎 (XOF) 之間提供即時 Exchange 服務，反之亦然。Banxaas 在西非次區域的 Exchange 平台上採用了不同尋常的方法。
+Banxaas 來自塞內加爾方言 (Wolof)，意思是分支。在意識形態上，我們可以將 Banxaas 視為連結塞內加爾人使用 Bitcoin 的分支。一個您可以信賴的分支，保護您的儲蓄不受通貨膨脹和審查的影響。Banxaas](https://banxaas.com) 由一家塞內加爾新創公司（Yité Technologies）開發，借助 Lightning Network 的力量，在 Bitcoin 和非洲金融共同體法郎 (XOF) 之間提供即時 Exchange 服務，反之亦然。Banxaas 在西非次區域的 Exchange 平台上採用了不同尋常的方法。
 
 
 

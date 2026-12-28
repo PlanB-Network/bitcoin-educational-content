@@ -255,7 +255,7 @@ yarn build
 
 
 
-在 `build/` 中產生的檔案可以使用 nginx、Apache 或任何 web 伺服器。默认情况下，Silentium 连接到公共的 `bitcoin.silentium.dev` 服务器。在參數中修改此設定以使用 testnet 或您自己的伺服器。
+在 `build/` 中產生的檔案可以使用 nginx、Apache 或任何 web 伺服器。默認情況下，Silentium 連接到公共的 `bitcoin.silentium.dev` 服務器。在參數中修改此設定以使用 testnet 或您自己的伺服器。
 
 
 

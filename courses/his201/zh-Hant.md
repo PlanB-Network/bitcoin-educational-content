@@ -98,7 +98,7 @@ Bitcoin 是在特定的背景下出現的：美國聯邦政府關閉私人貨幣
 
 在深入探討[中本聰](https://planb.academy/resources/glossary/nakamoto-satoshi)創造 Bitcoin 的實際故事之前，我們應該先討論一下之前的故事。我們將分三個階段討論這個主題：首先，我們將介紹通常稱為 *[eCash](https://planb.academy/resources/glossary/ecash-david-chaum)* 的 Chaumian 數位現金概念；然後，我們將談論基於中央系統的私人貨幣，例如 e-gold；最後，我們將說明在實現 Bitcoin 這個強大的分散式系統之前所想像的技術模型。
 
-eCash 源自 David Chaum 的作品，他是一位美國電腦科學家和[密碼學](https://planb.academy/resources/glossary/cryptography)家，出生于 1955 年，被認為是匿名通訊領域的先驅和[密碼龐克](https://planb.academy/resources/glossary/cypherpunks)（cypherpunk）的先驅。他在 1980 年代對密碼學的發展貢獻良多。他同時發展了他的數位現金模型（稱為「Chaumian」），並在 1990 年代透過他的公司 DigiCash 嘗試實現。
+eCash 源自 David Chaum 的作品，他是一位美國電腦科學家和[密碼學](https://planb.academy/resources/glossary/cryptography)家，出生於 1955 年，被認為是匿名通訊領域的先驅和[密碼龐克](https://planb.academy/resources/glossary/cypherpunks)（cypherpunk）的先驅。他在 1980 年代對密碼學的發展貢獻良多。他同時發展了他的數位現金模型（稱為「Chaumian」），並在 1990 年代透過他的公司 DigiCash 嘗試實現。
 
 David Chaum 的行動是在一場概念革命之後：Whitfield Diffie 和 Martin Hellman 在 1976 年揭開了非對稱[加密](https://planb.academy/resources/glossary/encryption-encrypt)法的面紗。數位貨幣的概念也源自於這一開創性的發現。除了隱藏訊息中包含的資訊之外，非對稱密碼學還允許建立簽名流程。因此，一個人可以用數學方法證明他們是某個數位帳戶單位的擁有者。
 
@@ -1495,7 +1495,7 @@ Amir Taaki 於 2012 年 12 月在布拉迪斯拉發（資料來源：[Mitch Altm
 
 軟體開發並不是中本聰缺席後唯一需要管理的事情。還有像網站、論壇與 wiki 這樣的對外溝通工具需要維護，它們是專案的「門面」，管理方式非常重要。
 
-正如我們所提到的，在他離開之後，中本聰將網站的控制權移交給 Martti Malmi，當時包括論壇 (Bitcoin.org/smf) 和 [wiki](https://web.archive.org/web/20110102000201/http://www.Bitcoin.org/wiki/doku.php) (Bitcoin.org/wiki)。然而，Martti 沒有太多時間投入這項工作。從 2010 年春天開始，他[有](https://mmalmi.github.io/satoshi/#email-191) 了一份實習工作，然後是一份全職工作，因此逐漸退居幕后。
+正如我們所提到的，在他離開之後，中本聰將網站的控制權移交給 Martti Malmi，當時包括論壇 (Bitcoin.org/smf) 和 [wiki](https://web.archive.org/web/20110102000201/http://www.Bitcoin.org/wiki/doku.php) (Bitcoin.org/wiki)。然而，Martti 沒有太多時間投入這項工作。從 2010 年春天開始，他[有](https://mmalmi.github.io/satoshi/#email-191) 了一份實習工作，然後是一份全職工作，因此逐漸退居幕後。
 
 由於缺乏時間，Martti 被迫逐步關閉他經營的交易所 BitcoinExchange。它在2010年12月的一次[伺服器變更](https://mmalmi.github.io/satoshi/#email-240)中下線。一月份，他[決定](https://bitcointalk.org/index.php?topic=2179.msg37575#msg37575)不再重開。八月初，他[出售](https://bitcointalk.org/index.php?topic=34357.msg427698#msg427698) 了該域名，價格為 250  Bitcoin ，相當於當時的 2365 美元。該鏈接隨後將重定向至 Mt.Gox
 

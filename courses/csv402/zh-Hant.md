@@ -358,7 +358,7 @@ bool <- Verify(seal, witness, message)
 
 - 每個封閉的 Seal 包含以下 Seal 的定義；
 - 我們在 Blockchain (Bitcoin 交易中) 註冊這些關閉 (及其 _commitments_) ；
-- 因此，任何修改先前 Seal 的嘗試都會與 Bitcoin 中蕴含的歷史相矛盾。
+- 因此，任何修改先前 Seal 的嘗試都會與 Bitcoin 中蘊含的歷史相矛盾。
 
 這正是 RGB 系統的功能：
 

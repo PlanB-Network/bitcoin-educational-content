@@ -726,7 +726,7 @@ We include it in index.pug.
 延伸佈局
 
 
-块内容
+塊內容
 
 h1 Lightning App
 

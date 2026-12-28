@@ -276,7 +276,7 @@ Alby 是一個瀏覽器擴充套件，具有 LN Wallet 功能和 LNDHUB 帳戶�
 #### Killswitch 🚨
 
 
-最近不僅在整個領域，在 LNbits 中也出現了許多危險的 bug，因此我們決定採取一些措施。現在，當可能導致資金損失的漏洞或 bug 再次出现時，您可以選擇接收警告和/或直接採取行動。
+最近不僅在整個領域，在 LNbits 中也出現了許多危險的 bug，因此我們決定採取一些措施。現在，當可能導致資金損失的漏洞或 bug 再次出現時，您可以選擇接收警告和/或直接採取行動。
 
 
 ![killswitchn](assets/lnbits-killswitch.webp)

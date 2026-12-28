@@ -265,7 +265,7 @@ Lightning 網絡的核心是基於雙向支付通道。通道可以打開（即�
 
 
 
-為了讓支付能夠在不需要信任的情況下通過中間節點，Lightning 使用稱為 *[HTLC](https://planb.academy/resources/glossary/htlc)*（*Hashed Time-Locked Contracts*）的[智能合約](https://planb.academy/resources/glossary/smart-contract)。簡單來說，HTLC 使資金轉移以揭露秘密為條件，並加入時間限制，以在交易失敗時保護寄件者。因此，每筆付款都必須出示預先影像 (其[雜湊值](https://planb.academy/resources/glossary/hash-function)對應於協定值的秘密)。如果最終收款人提供了這個預先影像，他或她就可以領回資金，這反过来又可以讓每個中介節點收回自己的資金。
+為了讓支付能夠在不需要信任的情況下通過中間節點，Lightning 使用稱為 *[HTLC](https://planb.academy/resources/glossary/htlc)*（*Hashed Time-Locked Contracts*）的[智能合約](https://planb.academy/resources/glossary/smart-contract)。簡單來說，HTLC 使資金轉移以揭露秘密為條件，並加入時間限制，以在交易失敗時保護寄件者。因此，每筆付款都必須出示預先影像 (其[雜湊值](https://planb.academy/resources/glossary/hash-function)對應於協定值的秘密)。如果最終收款人提供了這個預先影像，他或她就可以領回資金，這反過來又可以讓每個中介節點收回自己的資金。
 
 
 
@@ -403,7 +403,7 @@ Bitcoin 的兩個主要價值主張是貨幣主權（不再依賴中央機構發
 
 
 
-原理很簡單：您的資金停留在 Bitcoin 中的 on-chain 或 Liquid 上，您透過 wallet 存取資金，您在 wallet 中以傳統方式持有鑰匙。當您掃描 Lightning 發票時，您的 wallet 會向原子交換服務啟動一筆交易（on-chain 或 Liquid）。然后，该服务通过自己的节点，使用您提供的 on-chain 或通过 Liquid 提供的比特币管理闪电付款。因此，您不需要自己處理任何 Lightning 通道，但仍可以無縫結算 Lightning 發票。
+原理很簡單：您的資金停留在 Bitcoin 中的 on-chain 或 Liquid 上，您透過 wallet 存取資金，您在 wallet 中以傳統方式持有鑰匙。當您掃描 Lightning 發票時，您的 wallet 會向原子交換服務啟動一筆交易（on-chain 或 Liquid）。然後，該服務通過自己的節點，使用您提供的 on-chain 或通過 Liquid 提供的比特幣管理閃電付款。因此，您不需要自己處理任何 Lightning 通道，但仍可以無縫結算 Lightning 發票。
 
 
 

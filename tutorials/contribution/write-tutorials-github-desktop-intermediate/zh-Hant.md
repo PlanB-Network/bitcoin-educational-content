@@ -262,7 +262,7 @@ project_id`是指教學中涉及的工具背後的公司或組織的UUID，可�
 開啟您的檔案管理員，並導覽到「Bitcoin-educational-content」資料夾，它代表您的套件庫的本機複製。通常您可以在 `Documents\GitHub\Bitcoin-educational-content` 下找到它。
 
 
-在此目錄中，您需要找到適當的子資料夾，以放置您的教學。資料夾組織反映了 Plan ₿ Academy 網站的不同部分。在我們的範例中，由於我們想要新增關於 Sparrow Wallet 的教學，我們應該導航到下列路徑：Bitcoin-educational-content/tutorials/Wallet「，它对应于网站上的 」Wallet "部分：
+在此目錄中，您需要找到適當的子資料夾，以放置您的教學。資料夾組織反映了 Plan ₿ Academy 網站的不同部分。在我們的範例中，由於我們想要新增關於 Sparrow Wallet 的教學，我們應該導航到下列路徑：Bitcoin-educational-content/tutorials/Wallet「，它對應於網站上的 」Wallet "部分：
 
 
 ![TUTO](assets/fr/12.webp)

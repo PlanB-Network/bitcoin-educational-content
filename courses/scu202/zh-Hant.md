@@ -414,7 +414,7 @@ Linux 也被大量整合到嵌入式裝置中，例如路由器、連線電視�
 
 
 
-### 視窗：易用性與相容性
+### Windows：易用性與相容性
 
 
 
@@ -892,7 +892,7 @@ Debian 因此成為 GNU/Linux 世界的技術和意識形態支柱之一，在�
 
 
 
-1995 年，專門生產 Linux 軟體配件的 AAC 公司創辦人 Bob Young 收購了 Marc Ewing 的公司。兩個實體的合併誕生了 Red Hat Software。他們共同開發了一個獨創的商業模式：分發開放源碼軟體，同時為企業提供支援和認證服務。這個商業模式成為了一個基準，在 Bitcoin 生態系統的許多專案中都可以找到。
+1995 年，專門生產 Linux 軟體配件的 ACC 公司創辦人 Bob Young 收購了 Marc Ewing 的公司。兩個實體的合併誕生了 Red Hat Software。他們共同開發了一個獨創的商業模式：分發開放源碼軟體，同時為企業提供支援和認證服務。這個商業模式成為了一個基準，在 Bitcoin 生態系統的許多專案中都可以找到。
 
 
 
@@ -936,7 +936,7 @@ Ubuntu 直接衍生自 Debian，以其易於安裝和使用的特性普及 Linux
 
 
 
-#### 紅帽家族
+#### Red Hat 系列
 
 
 
@@ -1006,7 +1006,7 @@ Slackware 已經衍生出許多衍生發行版，其中一些在保留其精神�
 
 
 
-#### 紳士家族
+#### Gentoo 系列
 
 
 
@@ -1042,7 +1042,7 @@ Linux 發行版的選擇取決於您的特定需求、技術水準和預定用�
 
 
 
-#### 一般與無障礙配送
+#### 一般與易用的發行版
 
 
 
@@ -1132,7 +1132,7 @@ https://planb.academy/tutorials/computer-security/operating-system/elementary-os
 
 
 
-#### 中級與高效能配送
+#### 中級與高效能發行版
 
 
 
@@ -1208,7 +1208,7 @@ Arch Linux 是一個簡約、可持續更新的發行版，沒有 Interface 或�
 
 https://planb.academy/tutorials/computer-security/operating-system/arch-linux-7a3dc8a8-629b-4971-bb0d-4eab94f93973
 
-#### 專業配送
+#### 專業發行版
 
 - **Kali Linux**：
 
@@ -1510,7 +1510,7 @@ LXQt 是兩個獨立專案在 2013 年合併的結果：LXDE (最初使用 GTK+ 
 
 
 
-#### 肉桂
+#### Cinnamon
 
 
 
@@ -1646,7 +1646,7 @@ MATE 是 GNOME 2 的 Fork，在 GNOME 3 及其截然不同的 Interface (GNOME S
 
 
 
-- Linux Mint → 肉桂 (主要版本)，但也有 MATE 和 Xfce
+- Linux Mint → Cinnamon (主要版本)，但也有 MATE 和 Xfce
 
 
 
@@ -3375,7 +3375,7 @@ https://planb.academy/tutorials/computer-security/data/veracrypt-d5ed4c83-7c1c-4
 
 - 專門用於您專業活動的帳戶，您只需安裝您嚴格需要的軟體 (辦公室套件、協作工具、專業訊息...)。此會話不得用於免費網頁瀏覽或軟體測試；
 - 個人使用的帳戶，用於日常網頁瀏覽、社交網路、串流或安裝消費應用程式。這通常是最容易遭受瀏覽器攻擊或可疑下載的階段；
-- 為敏感活動預留的帳戶，例如諮詢銀行帳戶、管理您的 Bitcoin 投資組合，或任何其他需要高度安全性的用途。此帳戶應專門用於這些任務，所安裝的軟體應嚴格限制在必要的範圍內，並採用更嚴格的網路組態；
+- 為敏感活動預留的帳戶，例如諮詢銀行帳戶、管理您的 Bitcoin 錢包，或任何其他需要高度安全性的用途。此帳戶應專門用於這些任務，所安裝的軟體應嚴格限制在必要的範圍內，並採用更嚴格的網路組態；
 - 訪客或受高度限制的帳戶，例如專供家人偶爾使用。此帳戶顯然必須沒有管理員權限，且存取權限有限。
 
 
@@ -3445,7 +3445,7 @@ https://planb.academy/tutorials/computer-security/operating-system/virtualbox-64
 
 
 
-**視窗**
+**Windows**
 
 
 
@@ -3678,7 +3678,7 @@ macOS 會透過相同功能表中的「*自動更新*」選項自動下載安全
 
 
 
-#### 在視窗下
+#### 在 Windows 下
 
 
 
@@ -3795,7 +3795,7 @@ Apple menu → App Store → Update All
 
 
 
-#### 在視窗下
+#### 在 Windows 下
 
 
 
@@ -3881,7 +3881,7 @@ sudo apt autoremove
 
 
 
-#### 在視窗下
+#### 在 Windows 下
 
 
 
@@ -4123,7 +4123,7 @@ brew install gnupg
 
 
 
-要開始安裝，您需要幾份與您想要安裝的軟體相關的文件。在本範例中，我們將檢查 *Sparrow wallet*，這是一款 Bitcoin 投資組合管理器。任何其他軟體的安裝過程都類似：您只需找到正確的驗證檔案即可。
+要開始安裝，您需要幾份與您想要安裝的軟體相關的文件。在本範例中，我們將檢查 *Sparrow wallet*，這是一款 Bitcoin 錢包管理器。任何其他軟體的安裝過程都類似：您只需找到正確的驗證檔案即可。
 
 
 
@@ -4607,7 +4607,7 @@ sudo cryptsetup luksFormat /dev/sdb
 
 
 
-解鎖並打開音量：
+解鎖並打開磁碟區：
 
 
 
@@ -4806,7 +4806,7 @@ sudo apt install -y gnome-disk-utility
 
 
 
-- 視窗：
+- Windows：
 
 
 
@@ -4946,7 +4946,7 @@ exiftool name.webp
 
 
 
-將 `name.webp` 改為您檔案的真實名稱。同時確定您的位置是在包含此影像的目錄中。例如，如果我在 `/Downloads` 目錄下有一張 Satoshi Nakamoto 雕像的照片，我可以執行以下指令來顯示它的 metadata：
+將 `name.webp` 改為您檔案的真實名稱。同時確定您的位置是在包含此影像的目錄中。例如，如果我在 `/Downloads` 目錄下有一張中本聰雕像的照片，我可以執行以下指令來顯示它的 metadata：
 
 
 
@@ -5144,7 +5144,7 @@ mat2 ~/Downloads/*
 
 
 
-## 導航員簡史
+## 瀏覽器簡史
 
 
 <chapterId>ac6d2c23-5883-4564-b6a9-bc109b47f92c</chapterId>
@@ -5167,7 +5167,7 @@ mat2 ~/Downloads/*
 
 
 
-### 誕生與第一批航海家
+### 誕生與第一批瀏覽器
 
 
 
@@ -5215,7 +5215,7 @@ Netscape Navigator 憑藉其易用性、跨平台相容性和速度，迅速成�
 
 
 
-Netscape Navigator 在 1990 年代中期取得的流星般成功並沒有讓微軟迷失方向，微軟很快就意識到網路瀏覽器在未來電腦發展中的戰略重要性。1995 年 8 月，在 Windows 95 發表後的幾天，微軟推出了 Internet Explorer 的第一個版本，最初是以 Spyglass Mosaic 原始碼的商業授權為基礎 (與 NCSA 所開發的 Mosaic 是不同的商業版本)。
+Netscape Navigator 在 1990 年代中期取得的流星般成功並沒有讓微軟迷失方向，微軟很快就意識到網路瀏覽器在未來電腦發展中的戰略重要性。1995 年 8 月，在 Windows 95 發表的同一天，微軟推出了 Internet Explorer 的第一個版本，最初是以 Spyglass Mosaic 原始碼的商業授權為基礎 (與 NCSA 所開發的 Mosaic 是不同的商業版本)。
 
 
 
@@ -5289,7 +5289,7 @@ Firefox 也引進了幾項對網頁瀏覽影響深遠的創新技術：
 
 
 
-與此同時，Apple 正在為 macOS 開發自己的原生瀏覽器。2003 年 1 月，Safari 正式發行。它以 WebKit 為基礎，WebKit 是源自 KHTML 的開放原始碼渲染引擎，最初是由 KDE 專案為其 Konqueror 瀏覽器所開發。WebKit 因其輕巧、快速和易於攜帶而備受讚賞。Apple 引入了許多內部最佳化，特別是針對 JavaScript 處理，隨著互動式網頁應用程式的興起，JavaScript 處理已逐漸成為一個關鍵問題。
+與此同時，Apple 正在為 macOS 開發自己的原生瀏覽器。2003 年 1 月，Safari 發表測試版（1.0 版於 6 月推出）。它以 WebKit 為基礎，WebKit 是源自 KHTML 的開放原始碼渲染引擎，最初是由 KDE 專案為其 Konqueror 瀏覽器所開發。WebKit 因其輕巧、快速和易於攜帶而備受讚賞。Apple 引入了許多內部最佳化，特別是針對 JavaScript 處理，隨著互動式網頁應用程式的興起，JavaScript 處理已逐漸成為一個關鍵問題。
 
 
 
@@ -5381,7 +5381,7 @@ Chrome 已經深刻地重新定義了現代瀏覽器的效能、安全性和人�
 
 
 
-#### 三叉戟 (1997 - 2015)
+#### Trident (1997 - 2015)
 
 
 
@@ -5582,7 +5582,7 @@ https://planb.academy/tutorials/computer-security/communication/proton-mail-c3b0
 
 https://planb.academy/tutorials/computer-security/data/proton-drive-03cbe49f-6ddc-491f-8786-bc20d98ebb16
 
-#### 勇敢
+#### Brave
 
 
 
@@ -5636,7 +5636,7 @@ Brave 是 Chrome 的強大替代方案，結合了速度、增強的安全性、
 
 
 
-#### 維瓦爾第
+#### Vivaldi
 
 
 
@@ -5652,7 +5652,7 @@ Brave 是 Chrome 的強大替代方案，結合了速度、增強的安全性、
 
 
 
-#### 歌劇
+#### Opera
 
 
 
@@ -5815,7 +5815,7 @@ https://planb.academy/tutorials/computer-security/communication/zen-browser-f1af
 
 ### 基於 WebKit 的瀏覽器
 
-#### 野生動物園
+#### Safari
 
 仍在使用 WebKit 渲染引擎（而非 Blink 之類的 Fork）的主要瀏覽器是 Safari。[Safari](https://www.apple.com/safari/)是 Apple 專為 macOS 設計的瀏覽器。它提供了與 Apple 生態系統的絕佳整合、高效能，現在還包括更強大的防追蹤和指紋保護。
 
@@ -5829,7 +5829,7 @@ https://planb.academy/tutorials/computer-security/communication/zen-browser-f1af
 
 
 
-#### 獵戶座
+#### Orion
 
 
 
@@ -6600,7 +6600,7 @@ iOS 最初是基於 Mac 使用的作業系統 OS X：它使用源自 Darwin 的�
 ![Image](assets/fr/135.webp)
 
 
-#### 石墨烯OS
+#### GrapheneOS
 
 
 [GrapheneOS](https://grapheneos.org/)是一款增強型 AOSP ROM，旨在提供比標準 Android 更高的安全性。它由獨立團隊開發，並經過專家審核。Graphene 實現了先進的安全機制，包括
@@ -6999,7 +6999,7 @@ SMS 訊息儲存在營運商的中央伺服器上，加上認證系統的弱點 
 面對 SMS 的限制，出現了許多現代的應用程式，其中有些具有端對端加密功能。以下是現今主要應用程式的比較概觀，可協助您找出最符合您的安全性與機密性需求的應用程式。
 
 
-#### 訊號
+#### Signal
 
 
 Signal 是一款即時通訊應用程式，從一開始就以提供最高的機密性和安全性為設計目標。它基於 *Signal 通訊協定*，可確保每項訊息、語音或視訊通話以及檔案分享都有系統性的端對端加密。許多其他訊息服務都重複使用此通訊協定，例如 WhatsApp、Facebook Messenger、Skype 和 Google Messages (在其 RCS 實作中)。
@@ -7022,13 +7022,13 @@ https://planb.academy/tutorials/computer-security/communication/signal-8dfb5572-
 #### WhatsApp
 
 
-WhatsApp 隸屬於 Meta (前身為 Facebook)，其端對端加密也使用*信號協定*。因此，理論上，您的 WhatsApp 對話可以有效地防止被攔截。不過，就真正的保密性而言，這不一定是最好的：應用程式會收集大量的元資料 (號碼、交換頻率、大致位置、聯絡人...)，Meta 可以將這些資料用於廣告或分析用途的商業開發。
+WhatsApp 隸屬於 Meta (前身為 Facebook)，其端對端加密也使用*Signal 協定*。因此，理論上，您的 WhatsApp 對話可以有效地防止被攔截。不過，就真正的保密性而言，這不一定是最好的：應用程式會收集大量的元資料 (號碼、交換頻率、大致位置、聯絡人...)，Meta 可以將這些資料用於廣告或分析用途的商業開發。
 
 
 此外，WathsApp 應用的加密技術無法驗證，因為其原始碼是專屬的。這就是為什麼我不建議您在重視通訊保密性和安全性的情況下使用 WhatsApp。
 
 
-#### 電報
+#### Telegram
 
 
 Telegram 是非常受歡迎的訊息服務，這要歸功於它的人性化設計和功能 (公共頻道、機器人、大型群組...)。然而，其預設的安全性卻非常有限：只有「秘密交換」才享有端對端加密。所有其他對話 (大多數使用者的日常交談) 都未加密地儲存在 Telegram 的伺服器上。
@@ -7088,10 +7088,10 @@ SimpleX Chat 於 2021 年推出，完全消除使用者 ID 的概念：沒有電
 
 https://planb.academy/tutorials/computer-security/communication/simplex-chat-7a1efa11-4d0a-49c4-92aa-e18bf22c22b9
 
-#### 會議
+#### Session
 
 
-Session 由 Oxen Privacy Tech Foundation 於 2020 年推出，是一款訊息應用程式，設計目的是在面對監控時提供增強的隱私與彈性。Session 在註冊時不需要任何個人資訊：沒有電話號碼、沒有電子郵件，只有一對本地產生的密碼鑰匙。這可實現匿名驗證。
+Session 由 Oxen Privacy Tech Foundation 於 2020 年推出，是一款訊息應用程式，設計目的是在面對監控時提供增強的隱私與彈性。Session 在註冊時不需要任何個人資訊：沒有電話號碼、沒有電子郵件，只有一對本地產生的加密金鑰。這可實現匿名驗證。
 
 
 ![Image](assets/fr/152.webp)
@@ -7125,7 +7125,7 @@ Keet 可在 Android、iOS、Windows、macOS 和 Linux 上使用，並可使用 M
 
 https://planb.academy/tutorials/computer-security/communication/keet-efdb759d-5e94-4bbf-b28c-5fa8669c809b
 
-#### 奧爾維德
+#### Olvid
 
 
 Olvid 於 2019 年推出，是法國的加密訊息服務。它的強項：無需任何個人資料即可註冊。識別是基於使用者之間直接的 Exchange 密鑰。
@@ -7157,7 +7157,7 @@ Olvid 提供兩個版本：
 本應用程式已通過 ANSSI (*Agence Nationale de la Sécurité des Systèmes d'Information*) 認證。
 
 
-Olvid 與 Android、iOS、Windows、macOS 及 Linux 相容。其人體工學設計保持簡單易用。此應用程式也具備密碼鑰匙和聯絡人的加密備份系統，因此您可以在新裝置上還原帳號。
+Olvid 與 Android、iOS、Windows、macOS 及 Linux 相容。其人體工學設計保持簡單易用。此應用程式也具備金鑰和聯絡人的加密備份系統，因此您可以在新裝置上還原帳號。
 
 
 https://planb.academy/tutorials/computer-security/communication/olvid-05038dc1-62c0-4a47-be4e-3d23c6155bfd
@@ -7218,7 +7218,7 @@ WhatsApp, WeChat, Facebook Messenger, Instagram Direct Message, Snapchat 和 LIN
 我不會在這裡重複介紹瀏覽器和即時通訊工具的替代方案，因為我們已經在之前的章節中詳細介紹過了。
 
 
-### 客戶電子郵件
+### 電子郵件用戶端
 
 
 電子郵件仍然是重要的通訊工具，但最流行的應用程式，例如 Gmail 或 Outlook，卻會造成許多隱私權問題。這些服務通常會分析您的郵件、儲存元資料並參與建立廣告檔案。
@@ -7604,7 +7604,7 @@ Ente Auth 提供許多附加功能：依標籤組織、每項服務的自訂圖�
 - [Authy](https://www.authy.com/)
 
 
-Authy 提供跨多個裝置的 2FA 同步功能，非常方便，但此應用程式並非開放原始碼，而且註冊時需要電話號碼。不過，對於初學者而言，它比 Google Authenticator 更完整，特別是它的雲端備份功能。
+Authy 提供跨多個裝置的 2FA 同步功能，非常方便，但此應用程式並非開放原始碼，而且註冊時需要電話號碼，因此我們不再推薦它：請優先選擇上文介紹的 Aegis 或 Ente Auth。
 
 
 https://planb.academy/tutorials/computer-security/authentication/authy-a76ab26b-71b0-473c-aa7c-c49153705eb7

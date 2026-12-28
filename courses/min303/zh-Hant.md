@@ -54,7 +54,7 @@ Bitcoin mining's history traces back to 1992 when IBM researchers published a se
 
 The Genesis block, mined January 3rd, 2009, contains fascinating details revealing Satoshi's intentions. Embedded in the block header is The Times headline: "Chancellor on brink of second bailout for banks," directly referencing the 2008 financial crisis that motivated Bitcoin's creation. The 50 bitcoins from this Genesis block cannot be spent—they remain hardcoded and permanently inaccessible, even to Satoshi.
 
-Recent analysis reveals the Genesis block's hash is approximately 20 times lower than necessary to meet difficulty requirements, suggesting Satoshi spent five to six days mining this specific block. The next block wasn't found until six days later on January 9th, when Bitcoin mining became accessible to others.
+Recent analysis reveals the Genesis block's hash is approximately 2,500 times lower than necessary to meet difficulty requirements, suggesting Satoshi spent five to six days mining this specific block. The next block wasn't found until six days later on January 9th, when Bitcoin mining became accessible to others.
 
 ### The Patoshi Pattern and Early Mining Behavior
 
@@ -70,7 +70,7 @@ A mysterious 24-hour period in May 2010 saw no blocks found, followed by immedia
 
 Despite Satoshi's December 2009 plea for a "gentleman's agreement" to avoid GPU mining, technological progress proved unstoppable. In May 2010, Laszlo Hanyecz published the first open-source GPU mining implementation, fundamentally changing Bitcoin's landscape. However, this initial software was inefficient, allowing CPU mining viability until mid-2011.
 
-Laszlo's contribution extends beyond GPU mining to Bitcoin Pizza Day. On May 22nd, 2010, he offered 10,000 bitcoins for pizza delivery, completing the first real-world Bitcoin transaction. He continued this practice, consuming approximately eight pizzas and spending over 100,000 bitcoins total.
+Laszlo's contribution extends beyond GPU mining to Bitcoin Pizza Day. On May 18th, 2010, he offered 10,000 bitcoins for pizza delivery, completing the first real-world Bitcoin transaction on May 22nd. He continued this practice, consuming approximately eight pizzas and spending over 100,000 bitcoins total.
 
 The Slashdot effect of July 11th, 2010, marked Bitcoin's first major publicity surge. A post about Bitcoin version 0.3.0 generated massive interest and Bitcoin's only maximum difficulty adjustment—a 300% increase—as hundreds of new miners joined. Hash rate spiked dramatically, with average block times dropping to 2.5 minutes before difficulty adjustment restored the ten-minute target.
 
@@ -78,7 +78,7 @@ The Slashdot effect of July 11th, 2010, marked Bitcoin's first major publicity s
 
 Among early personalities, ArtForz remains mysterious as the self-proclaimed "GPU king." Unlike Laszlo's open-source approach, ArtForz developed proprietary GPU mining software, using it to control an estimated 20-30% of network hash rate from mid to late 2010. His "ArtFarm" featured 24 GPUs in Bitcoin's first purpose-built mining facility.
 
-The introduction of Application-Specific Integrated Circuits (ASICs) in 2013 revolutionized mining entirely. The first ASIC, an Avalon miner delivered to Jeff Garzik in February 2013, marked the modern mining era's beginning. These provided modest hash rate improvements over GPUs but consumed dramatically less electricity, fundamentally changing mining economics.
+The introduction of Application-Specific Integrated Circuits (ASICs) in 2013 revolutionized mining entirely. The first ASIC, an Avalon miner delivered to Jeff Garzik in January 2013, marked the modern mining era's beginning. These provided modest hash rate improvements over GPUs but consumed dramatically less electricity, fundamentally changing mining economics.
 
 The ASIC arms race intensified rapidly with companies like Butterfly Labs, KnCMiner, and Bitmain entering the market. Many manufacturers faced production delays, customs issues, and rapid obsolescence. Bitmain emerged dominant, controlling 75-80% of ASIC sales by 2017 with their commodity Antminer S9.
 

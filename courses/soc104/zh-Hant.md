@@ -170,7 +170,7 @@ fiat money 體系使最富有的個人與最強大的金融實體受益，尤其
 
 ### 控制者與非控制者
 
-作為本引言的結尾，讓我們轉向一部 1960 年代的科幻小說。在 *The Moon is a Harsh Mistress*（1966）中，Robert Heinlein 精準綜合了真正的政治分歧線：
+作為本引言的結尾，讓我們看看科幻作家 Robert Heinlein，他著有描寫自由意志主義起義的小說 *The Moon Is a Harsh Mistress*（1966）。在 *Time Enough for Love*（1973）中，他透過角色 Lazarus Long 的筆記，精準總結了真正的政治分歧線：
 
 ![月亮是嚴厲的女主人](./assets/en/007.webp)
 
@@ -349,7 +349,7 @@ Nolan diagram 的核心想法是，政治哲學之間的主要差異，是政府
 ![Paleo-libertarianism：文化保守主義結合自由至上主義原則](./assets/en/026.webp)
 
 - **Murray Rothbard**，經濟學家與哲學家，他發展了自由至上主義理論，同時承認傳統價值的重要性，但從未主張由國家強加這些價值。
-- **Ron Paul**，來自 Texas 的國會議員，任職數十年，曾競選共和黨總統提名。他個人價值上保守，卻始終捍衛尊重個人自由的有限政府願景。例如，Ron Paul 一直建議不要使用毒品，但同時反對禁毒。他個人反對墮胎，卻始終主張選擇應留給聯邦各州，而非由上層強加。
+- **Ron Paul**，來自 Texas 的國會議員，任職數十年，曾競選共和黨總統提名。他個人價值上保守，卻始終捍衛尊重個人自由的有限政府願景。例如，Ron Paul 一直建議不要使用毒品，但同時反對禁毒。他個人反對墮胎，卻始終主張選擇應留給各州，而非由上層強加。
 
 ![保守主義與自由至上主義立場](./assets/en/027.webp)
 
@@ -404,7 +404,7 @@ libertarianism 的一條根本軸線，是**自發秩序的概念，尤其歸功
 
 - **Cato Institute**（1977），位於 Washington 的智庫，從事公共政策提案。
 - **Mises Institute**（1982），位於 Auburn, Alabama，聚焦於教育而非政治遊說，作為一種線上大學運作，舉辦會議並重新出版作品。
-- **Libertarian Party**（1971），儘管選舉平均得票約 2%，卻構成美國第三大政黨。這 2% 可以左右一場選舉，使該黨擁有遠超其選票比例的影響力。
+- **Libertarian Party**（1971），儘管總統選舉得票率通常只有 0.3% 到 1%（2016 年 Gary Johnson 參選時為 3.28%），卻構成美國第三大政黨。即使票數這麼少，也可能左右一場勢均力敵的選舉，使該黨擁有遠超其選票比例的影響力。
 
 ### 自由至上主義者與保守主義者：複雜的聯盟
 
@@ -737,7 +737,7 @@ Green New Deal 代表民主社會主義近期的一種演變，將環境關切�
 > Murray Rothbard，*For a New Liberty*，1973
 
 > 如果你沒有權利搶劫你的鄰居，你也不應該派政府替你去搶。
-> Ron Paul，2008
+> 常被認為出自 Ron Paul（未找到出處）
 
 ![自由至上主義思想引文](./assets/en/070.webp)
 
@@ -832,7 +832,7 @@ Keynes 在這裡的意思是，市場存在失靈（生產過剩危機、短缺�
 
 ![極權主義的共同矩陣：超越左右對立](./assets/en/081.webp)
 
-Mussolini 於 1920 年宣稱：「一切都在國家之內，沒有任何東西在國家之外，沒有任何東西反對國家。」這精確揭示了「totalitarian」的意思：總體性。一切都被吸收入國家，意味著**公共空間與私人空間之間不再有任何分離**。國家完全吸收社會，此時社會失去所有形式的自主。如果你想開一個桌球俱樂部，你需要黨的授權。而這延伸到絕對一切，包括家庭的親密生活。
+Mussolini 於 1925 年宣稱：「一切都在國家之內，沒有任何東西在國家之外，沒有任何東西反對國家。」這精確揭示了「totalitarian」的意思：總體性。一切都被吸收入國家，意味著**公共空間與私人空間之間不再有任何分離**。國家完全吸收社會，此時社會失去所有形式的自主。如果你想開一個桌球俱樂部，你需要黨的授權。而這延伸到絕對一切，包括家庭的親密生活。
 
 - **自由：** 被壓制。極權政權對個人與經濟生活施加强力政府控制。當國家控制社會中的一切並掌握無限權力，透過政治警察消除所有反對形式時，極權主義就存在。
 - **哲學：** 極權社會以使用意識形態、「天堂」承諾（共產主義的歷史終結，或 Nazism 的種族純潔）為特徵。政黨將群眾團結起來，對抗一個同時是外部與內部的敵人（對共產主義而言是資本主義 bourgeois，對 Nazism 而言是猶太人）。
@@ -862,7 +862,7 @@ Nazism 與 communism 之間的差異表面多於實質。儘管歷史上敵對�
 ![極權思想：拒絕個人自由而支持中心化權威](./assets/en/084.webp)
 
 > 人民不需要自由，因為自由是資產階級專政的一種形式。
-> Vladimir Lenin，*What Is to Be Done?*，1902
+> 常被認為出自 Vladimir Lenin
 
 > 德國人民將不是由推理所引導，而是由一位體現人民意志的領袖所引導。
 > Adolf Hitler，*Mein Kampf*，1925
@@ -1418,7 +1418,7 @@ Popper 非常中肯地強調，**開放社會仍然內在脆弱。** 這個偏�
 
 ### Bitcoin 是一個政治計畫嗎？
 
-Bitcoin 是由 Satoshi Nakamoto 於 2008 年創建的去中心化[加密貨幣](https://planb.academy/resources/glossary/cryptocurrency)，它使[點對點 (P2P)](https://planb.academy/resources/glossary/peertopeer-p2p)金融交易無須信任任何中介即可進行。
+Bitcoin 是由中本聰於 2008 年創建的去中心化[加密貨幣](https://planb.academy/resources/glossary/cryptocurrency)，它使[點對點 (P2P)](https://planb.academy/resources/glossary/peertopeer-p2p)金融交易無須信任任何中介即可進行。
 
 它由[開源](https://planb.academy/resources/glossary/foss)軟體協定治理。沒有 CEO、沒有總部、沒有行銷計畫、沒有指定權威。**Bitcoin 背後沒有公司，也沒有任何政治實體或政府控制它。**
 
@@ -1428,17 +1428,17 @@ Bitcoin 是由 Satoshi Nakamoto 於 2008 年創建的去中心化[加密貨幣](
 
 這種去中心化性質可能造成一種印象：Bitcoin 只是技術創新，中立且非政治，可與二十世紀的 Internet 或十四世紀的印刷術相比。然而我們已知道，Internet 與印刷術雖然是技術創新，**卻有深遠的社會、經濟與政治後果**。
 
-Bitcoin 也是如此，而 Satoshi Nakamoto 留下了訊息，使他的意圖清楚可見。
+Bitcoin 也是如此，而中本聰留下了訊息，使他的意圖清楚可見。
 
 #### fiat 系統的缺陷
 
 > 傳統貨幣的根本問題，是必須把信任放在它們身上，才能讓它們運作。你必須信任中央銀行不會讓貨幣貶值，但 fiat currencies 的歷史充滿對這種信任的違背。
 
-這段 Satoshi Nakamoto 的引文對理解 Bitcoin 背後的哲學至關重要。Fiat currencies 是不由商品、不由真實且實體的東西支持的貨幣。它們是完全建立在強加它們的機構權威之上，因此建立在信任之上的紙幣。**當一個機構掌握對貨幣的完全控制時，濫用誘惑過於強烈。** 歷史已反覆證明這一點。
+這段話出自中本聰在 P2P Foundation 論壇上宣布 Bitcoin 的貼文（2009 年 2 月 11 日），對理解 Bitcoin 背後的哲學至關重要。Fiat currencies 是不由商品、不由真實且實體的東西支持的貨幣。它們是完全建立在強加它們的機構權威之上，因此建立在信任之上的紙幣。**當一個機構掌握對貨幣的完全控制時，濫用誘惑過於強烈。** 歷史已反覆證明這一點。
 
 #### Genesis block 訊息
 
-**Bitcoin 直接誕生於對 2008 年金融危機**以及隨後貨幣干預主義的反應。在有史以來第一個被挖出的區塊中，Satoshi Nakamoto 插入了一則來自 London Times 的象徵性標題：
+**Bitcoin 直接誕生於對 2008 年金融危機**以及隨後貨幣干預主義的反應。在有史以來第一個被挖出的區塊中，中本聰插入了一則來自 London Times 的象徵性標題：
 
 > The Times 03/Jan/2009 Chancellor on the brink of a second bank bailout.
 
@@ -1500,7 +1500,7 @@ Bitcoin 實現三件事。首先，它使有效財產成為可能，而這是個
 
 即便沒有明確聲稱屬於任何政治陣營，**Bitcoin 內含一場寧靜革命的種子**，一場首先是道德、其次才是政治的革命。
 
-但 Bitcoin 並非憑空出現。它建立在數學、物理、電腦科學與哲學的進展之上。Satoshi Nakamoto 雖然傑出，卻建立在當時已在空氣中的想法之上。其中最重要的，是 [cypherpunk](https://planb.academy/resources/glossary/cypherpunks) 運動的理念。
+但 Bitcoin 並非憑空出現。它建立在數學、物理、電腦科學與哲學的進展之上。中本聰雖然傑出，卻建立在當時已在空氣中的想法之上。其中最重要的，是 [cypherpunk](https://planb.academy/resources/glossary/cypherpunks) 運動的理念。
 
 
 ## Cypherpunks 是誰？
@@ -1526,14 +1526,14 @@ Cypherpunks 是在數位時代捍衛人類自由的運動先驅。沒有他們�
 
 ![cypherpunk 願景：匿名、自由與密碼學抵抗](./assets/en/128.webp)
 
-1992 年，Tim May 與 Eric Hughes 啟動第一個 Cypherpunk 郵件列表。這個平台迅速成為運動的神經中樞，聚集開發者、密碼學家與數位自由倡議者。也正是在同一個列表上，Satoshi Nakamoto 於 2008 年首次分享 Bitcoin [白皮書](https://planb.academy/resources/glossary/white-paper)。
+1992 年，Tim May 與 Eric Hughes 啟動第一個 Cypherpunk 郵件列表。這個平台迅速成為運動的神經中樞，聚集開發者、密碼學家與數位自由倡議者。而中本聰是在另一個相關的列表，也就是 Cryptography 郵件列表上，於 2008 年首次分享 Bitcoin [白皮書](https://planb.academy/resources/glossary/white-paper)。
 
 1993 年 3 月，Eric Hughes 發表 *A Cypherpunk's Manifesto*，一篇相對短但奠基性的文本：
 
 > 隱私對電子時代的開放社會至關重要。我們不能期待政府、公司或其他大型組織來保障我們的隱私。
 >
 
-> Eric Hughes，A Cypherpunk's Manifesto，1993 年 3 月 23 日。
+> Eric Hughes，A Cypherpunk's Manifesto，1993 年 3 月 9 日。
 
 ![cypherpunk 創辦者與 1993 年宣言](./assets/en/129.webp)
 
@@ -1541,7 +1541,7 @@ Cypherpunks 是在數位時代捍衛人類自由的運動先驅。沒有他們�
 
 #### 哲學：[密碼學](https://planb.academy/resources/glossary/cryptography)勝過制度
 
-cypherpunks 信任去中心化密碼系統，而不是銀行或政府等中心化制度。這是一項直接重現在 Satoshi Nakamoto 對 Bitcoin 設計中的原則。
+cypherpunks 信任去中心化密碼系統，而不是銀行或政府等中心化制度。這是一項直接重現在中本聰對 Bitcoin 設計中的原則。
 
 政治上，他們試圖建立去中心化網路，在其中決策由集體作出，沒有任何單一實體能強加其意志。**所有中心化都被視為建立在強制而非同意之上。** 這呼應自由至上主義哲學，即同意是正義的根本規範。如果某事是由中心化權威透過武力強加，就不可能是正義的。
 
@@ -1553,7 +1553,7 @@ cypherpunks 不滿足於希望。他們積極介入，創造自由與自主的�
 
 > Cypherpunks write code.
 
-對 Eric Hughes 而言，自由之路經由主動建構匿名系統，使任意的政治分裂變得無關。**Code 成為把自由的抽象理念轉化為現實的根本工具。** 這就是為什麼 Satoshi Nakamoto 會說，他甚至在撰寫 white paper 之前，就已經寫完整個 Bitcoin code。
+對 Eric Hughes 而言，自由之路經由主動建構匿名系統，使任意的政治分裂變得無關。**Code 成為把自由的抽象理念轉化為現實的根本工具。** 這就是為什麼中本聰會說，他甚至在撰寫 white paper 之前，就已經寫完整個 Bitcoin code。
 
 ### 遺產：Bitcoin 作為 cypherpunk 成就
 

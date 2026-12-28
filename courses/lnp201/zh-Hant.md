@@ -88,7 +88,7 @@ Lightning Network 是建構在 Bitcoin 通訊協定之上的[付款通道](https
 
 ![LNP201](assets/en/001.webp)
 
-在我們的範例中，Alice 在信道的一端有 100,000 [衛星](https://planb.academy/resources/glossary/satoshi-sat)，Bob 有 30,000 衛星，總共 130,000 衛星，這就是 **[信道容量](https://planb.academy/resources/glossary/lightning-channel-capacity)**。
+在我們的範例中，Alice 在信道的一端有 100,000 [聰](https://planb.academy/resources/glossary/satoshi-sat)，Bob 有 30,000 聰，總共 130,000 聰，這就是 **[信道容量](https://planb.academy/resources/glossary/lightning-channel-capacity)**。
 
 **But what is a Satoshi? **
 
@@ -96,15 +96,15 @@ Lightning Network 是建構在 Bitcoin 通訊協定之上的[付款通道](https
 
 ### 渠道中的資金分配
 
-讓我們回到付款通道。這裡的關鍵概念是「通道的**面**」。每個參與者都有自己通道一邊的資金：Alice 100,000 薩托希，Bob 30,000。正如我們所見，這些資金的總和代表了通道的總容量，這個數字是在通道打開時設定的。
+讓我們回到付款通道。這裡的關鍵概念是「通道的**面**」。每個參與者都有自己通道一邊的資金：Alice 100,000 聰，Bob 30,000。正如我們所見，這些資金的總和代表了通道的總容量，這個數字是在通道打開時設定的。
 
 ![LNP201](assets/en/002.webp)
 
-讓我們以閃電交易為例。如果 Alice 想發送 40,000 薩托希給 Bob，這是可能的，因為她有足夠的資金（100,000 薩托希）。交易完成後，Alice 擁有 60,000 順位，Bob 則擁有 70,000 順位。
+讓我們以閃電交易為例。如果 Alice 想發送 40,000 聰給 Bob，這是可能的，因為她有足夠的資金（100,000 聰）。交易完成後，Alice 擁有 60,000 順位，Bob 則擁有 70,000 順位。
 
 ![LNP201](assets/en/003.webp)
 
-通道容量**為 130,000 衛星，保持不變**。改變的是資金的分配。這個系統不允許傳送超過一個人所擁有的資金。舉例來說，如果 Bob 想要傳送 80,000 薩托希給 Alice，他就不能傳送，因為他只有 70,000 薩托希。
+通道容量**為 130,000 聰，保持不變**。改變的是資金的分配。這個系統不允許傳送超過一個人所擁有的資金。舉例來說，如果 Bob 想要傳送 80,000 聰給 Alice，他就不能傳送，因為他只有 70,000 聰。
 
 另一種瞭解資金分配的方式是想像一個**游標**，它指示資金在通道中的位置。一開始，Alice 擁有 100,000 個 satoshi，Bob 擁有 30,000 個 satoshi，游標較偏向 Bob 的一側，因為 Alice 的資金多。在 40,000 個 satoshi 的交易後，游標會稍微移向 Alice 的一側，她現在擁有 60,000 個 satoshi。
 
@@ -116,7 +116,7 @@ Lightning Network 是建構在 Bitcoin 通訊協定之上的[付款通道](https
 
 首先要記住的一點是，**通道的容量**是固定的。它有點像管道的直徑：它決定了一次可以透過通道傳送的最大資金量。
 
-讓我們舉個例子：如果 Alice 身邊有 130,000 薩托希，她在單筆交易中最多只能寄 130,000 薩托希給 Bob。但是，Bob 可以將這些資金部分或全部寄回給 Alice。
+讓我們舉個例子：如果 Alice 身邊有 130,000 聰，她在單筆交易中最多只能寄 130,000 聰給 Bob。但是，Bob 可以將這些資金部分或全部寄回給 Alice。
 
 需要瞭解的是，通道的固定容量限制了單筆交易的最大金額，但不限制可能的交易總數，也不限制通道內交換資金的總量。
 
@@ -150,7 +150,7 @@ Bitcoin Address 是一串從**[公鑰](https://planb.academy/resources/glossary/
 
 ### Bitcoin 交易：發送資金和腳本
 
-在 Bitcoin 上，交易涉及從一個 Address 向另一個 Address 發送資金。讓我們以 Alice 傳送 0.002 Bitcoin 給 Bob 為例。Alice 使用與她的 Address 相關聯的私密金鑰來簽署交易，從而證明她確實能夠使用這些資金。但這筆交易背後到底發生了什麼？Bitcoin Address 上的資金是由**[指令碼](https://planb.academy/resources/glossary/script)**鎖定的，這是一種迷你程式，強制某些條件才能使用資金。
+在 Bitcoin 上，交易涉及從一個 Address 向另一個 Address 發送資金。讓我們以 Alice 傳送 0.002 Bitcoin 給 Bob 為例。Alice 使用與她的 Address 相關聯的私密金鑰來簽署交易，從而證明她確實能夠使用這些資金。但這筆交易背後到底發生了什麼？Bitcoin Address 上的資金是由**[腳本](https://planb.academy/resources/glossary/script)**鎖定的，這是一種迷你程式，強制某些條件才能使用資金。
 
 最常見的腳本需要使用與 Address 相關的私密金鑰[簽名](https://planb.academy/resources/glossary/digital-signature)。當 Alice 用她的私人密碼匙簽署交易時，她就**解鎖了封鎖資金的腳本**，然後資金就可以被轉移。轉移資金涉及為這些資金加入新的腳本，規定這次要花掉這些資金，需要**Bob 的**私鑰簽名。
 
@@ -212,7 +212,7 @@ UTXO 不能分割。每次使用它們來花費它們所代表的比特幣金額
 
 ![LNP201](assets/en/009.webp)
 
-### 資訊層級 Exchange
+### 資訊交換的層級
 
 關鍵是要清楚區分 Lightning Network 上 Exchange 的不同等級：
 
@@ -238,7 +238,7 @@ UTXO 不能分割。每次使用它們來花費它們所代表的比特幣金額
 ![LNP201](assets/en/012.webp)
 
 
-- 存款交易**：Alice 準備一筆 Bitcoin 交易，將資金存入此多重簽章 Address。例如，她可能會決定寄送 **130,000 薩托希** 到這個多重簽章 Address。此交易已在 Blockchain 上**建構，但尚未發佈。
+- 存款交易**：Alice 準備一筆 Bitcoin 交易，將資金存入此多重簽章 Address。例如，她可能會決定寄送 **130,000 聰** 到這個多重簽章 Address。此交易已在 Blockchain 上**建構，但尚未發佈。
 
 ![LNP201](assets/en/013.webp)
 
@@ -297,7 +297,7 @@ UTXO 不能分割。每次使用它們來花費它們所代表的比特幣金額
 讓我們以 Alice 傳送 30,000 Satoshis 給 Bob 為例：
 
 
-- 最初：Alice 有 130,000 薩托希。
+- 最初：Alice 有 130,000 聰。
 - 交易後：Alice 有 100,000 順位，Bob 有 30,000 順位。
 
 為了驗證這項轉移，Alice 和 Bob 建立一個新的**未公開 Bitcoin 交易**，從多重簽章 Address 傳送**100,000 Satoshis 給 Alice**和**30,000 Satoshis 給 Bob**。雙方獨立建構此交易，但使用相同的資料（金額和地址）。建構完成後，雙方各自簽署交易，並與對方交換簽章。這允許任何一方在必要時隨時公布交易，以恢復他們在主 Bitcoin Blockchain 上的通道份額。
@@ -317,8 +317,8 @@ UTXO 不能分割。每次使用它們來花費它們所代表的比特幣金額
 讓我們再舉一個例子：在第一筆交易後，Alice 傳送了 30,000 Satoshis 給 Bob，Bob 決定傳送 **10,000 Satoshis 回給 Alice**。這會產生一個新的通道狀態。新的 **Commitment Transaction** 將代表這個更新的分佈：
 
 
-- 愛麗絲**現在有** 110,000 薩托希。
-- 鮑勃**有 20,000 薩托希**。
+- 愛麗絲**現在有** 110,000 聰。
+- 鮑勃**有 20,000 聰**。
 
 ![LNP201](assets/en/021.webp)
 
@@ -348,10 +348,10 @@ UTXO 不能分割。每次使用它們來花費它們所代表的比特幣金額
 讓我們舉一個簡單的例子：
 
 
-- 初始狀態：Alice 有 **100,000 薩托希**，Bob 有 **30,000 薩托希**。
-- 在 Alice 傳送 **40,000 薩托希**給 Bob 的交易後，新的 Commitment Transaction 會以下列方式分配資金：
-- 愛麗絲 **60,000 薩托希**
-- 鮑勃 **70,000 薩托希**
+- 初始狀態：Alice 有 **100,000 聰**，Bob 有 **30,000 聰**。
+- 在 Alice 傳送 **40,000 聰**給 Bob 的交易後，新的 Commitment Transaction 會以下列方式分配資金：
+- 愛麗絲 **60,000 聰**
+- 鮑勃 **70,000 聰**
 
 ![LNP201](assets/en/022.webp)
 
@@ -359,7 +359,7 @@ UTXO 不能分割。每次使用它們來花費它們所代表的比特幣金額
 
 ### 缺點：透過發佈舊交易作弊
 
-如果其中一方決定**騙取**，發布舊的 Commitment Transaction，就會出現潛在的問題。舉例來說，Alice 可以發佈一個舊的 Commitment Transaction，在這個 Commitment Transaction 中，她有**100,000 繫幣**，儘管現實中她只有**60,000 繫幣**。這樣她就可以從 Bob 手中竊取 **40,000 薩托希**。
+如果其中一方決定**騙取**，發布舊的 Commitment Transaction，就會出現潛在的問題。舉例來說，Alice 可以發佈一個舊的 Commitment Transaction，在這個 Commitment Transaction 中，她有**100,000 繫幣**，儘管現實中她只有**60,000 繫幣**。這樣她就可以從 Bob 手中竊取 **40,000 聰**。
 
 ![LNP201](assets/en/023.webp)
 
@@ -392,7 +392,7 @@ UTXO 不能分割。每次使用它們來花費它們所代表的比特幣金額
 讓我們舉個例子來了解這個過程：
 
 
-- 初始狀態：Alice 有 **100,000 薩托希**，Bob 有 **30,000 薩托希**。
+- 初始狀態：Alice 有 **100,000 聰**，Bob 有 **30,000 聰**。
 
 ![LNP201](assets/en/026.webp)
 
@@ -401,12 +401,12 @@ UTXO 不能分割。每次使用它們來花費它們所代表的比特幣金額
    - 他傳送 Invoice 給她，並附上他之前 Commitment Transaction 的撤銷金鑰的秘密。
    - 作為回應，Alice 提供她對 Bob 的新 Commitment Transaction 的簽章，以及她對之前交易的撤銷金鑰的秘密。
    - 最後，Bob 為 Alice 的新 Commitment Transaction 傳送他的簽章。
-   - 這些交易所允許 Alice 透過他們的通道在 Lightning 上向 Bob 傳送 **40,000 薩托希**，而新的 Commitment 交易現在反映了這種新的資金分配方式。
+   - 這些交易所允許 Alice 透過他們的通道在 Lightning 上向 Bob 傳送 **40,000 聰**，而新的 Commitment 交易現在反映了這種新的資金分配方式。
 
 ![LNP201](assets/en/027.webp)
 
 
-- 如果 Alice 嘗試公開她仍擁有 **100,000 薩托希**的舊 Commitment Transaction，Bob 在取得撤銷金鑰後，可以立即使用此金鑰收回資金，而 Alice 則會被時間鎖阻擋。
+- 如果 Alice 嘗試公開她仍擁有 **100,000 聰**的舊 Commitment Transaction，Bob 在取得撤銷金鑰後，可以立即使用此金鑰收回資金，而 Alice 則會被時間鎖阻擋。
 
 ![LNP201](assets/en/028.webp)
 
@@ -436,17 +436,17 @@ Lightning Network 上的**Commitment 交易**包含安全機制，可降低作�
 
 ### 通道封閉的三種類型
 
-關閉此通道的方法主要有三種，可稱為**良民、蠻民、逃兵** (靈感來自 Andreas Antonopoulos 在 _Mastering Lightning Network_ 一書)：
+關閉此通道的方法主要有三種，可稱為**好的、壞的、醜陋的** (靈感來自 Andreas Antonopoulos 在 _Mastering Lightning Network_ 一書)：
 
 
-- 好的：**合作關閉**，Alice 和 Bob 同意關閉通道。
-- 壞**：強制關閉**，其中一方決定誠實地關閉通道，但未經對方同意。
-- 醜陋：結案有作弊，其中一方企圖透過發布舊的 Commitment Transaction（任何但非最後一份，它反映了實際且公平的資金分配）來竊取資金。
+- **好的**：**合作關閉**，Alice 和 Bob 同意關閉通道。
+- **壞的**：**強制關閉**，其中一方決定誠實地關閉通道，但未經對方同意。
+- **醜陋的**：**作弊關閉**，其中一方企圖透過發布舊的 Commitment Transaction（任何但非最後一份，它反映了實際且公平的資金分配）來竊取資金。
 
 讓我們舉個例子：
 
 
-- Alice 擁有 **100,000 薩托希**，Bob 擁有 **30,000 薩托希**。
+- Alice 擁有 **100,000 聰**，Bob 擁有 **30,000 聰**。
 - 此分佈反映在 **2 個 Commitment 交易**（每個使用者一個）中，這些交易並未公佈，但在通道關閉時可能會公佈。
 
 ![LNP201](assets/en/030.webp)
@@ -483,13 +483,13 @@ Lightning Network 上的**Commitment 交易**包含安全機制，可降低作�
 
 ![LNP201](assets/en/034.webp)
 
-另外，Commitment Transaction的費用在結算時可能不適合，因為這些費用是在建立交易時設定的，有時是在幾個月前。一般而言，Lightning 客戶會高估費用以避免日後的問題，但這可能會導致過高的費用，反之也可能過低。
+另外，Commitment Transaction的費用在結算時可能不適合，因為這些費用是在建立交易時設定的，有時是在幾個月前。一般而言，Lightning 客戶會高估費用以避免日後的問題，但這可能會導致過高的費用，或者相反，導致費用過低。
 
 總而言之，**強制關閉**是對等端不再回應時的最後選擇。它比合作關閉更慢、更不經濟。因此，應該儘量避免。
 
-### 騙子：作弊
+### 醜陋的：作弊
 
-最後，當其中一方嘗試公布舊的 Commitment Transaction，通常是他們持有的資金比他們應該持有的還要多時，就會發生**作弊**的關閉。例如，Alice 可能會公佈一筆舊的交易，其中她擁有**120,000 薩托希**，但實際上她現在只擁有**100,000**。
+最後，當其中一方嘗試公布舊的 Commitment Transaction，通常是自己當時擁有的資金比現在應得的還多的那一筆，就會發生**作弊**的關閉。例如，Alice 可能會公佈一筆舊的交易，其中她擁有**120,000 聰**，但實際上她現在只擁有**100,000**。
 
 ![LNP201](assets/en/035.webp)
 
@@ -531,8 +531,8 @@ Lightning Network 上的**Commitment 交易**包含安全機制，可降低作�
 例如，想像一下：
 
 
-- **Alice** (橘色) 與 **Suzie** (灰色) 有一個通道，她這邊有 **100,000 聰明**，而 Suzie 這邊有 **30,000 聰明**。
-- **Suzie** 與 **Bob** 有一個頻道，其中她擁有 **250,000 薩托希**，而 Bob 沒有任何薩托希。
+- **Alice** (橘色) 與 **Suzie** (灰色) 有一個通道，她這邊有 **100,000 聰**，而 Suzie 這邊有 **30,000 聰**。
+- **Suzie** 與 **Bob** 有一個頻道，其中她擁有 **250,000 聰**，而 Bob 沒有任何聰。
 
 ![LNP201](assets/en/037.webp)
 
@@ -542,7 +542,7 @@ Lightning Network 上的**Commitment 交易**包含安全機制，可降低作�
 
 
 - **Alice** 在他們的共同頻道中向 **Suzie** 傳送 50,000 Satoshis。
-- **Suzie** 複製此轉移，在他們的頻道中傳送 50,000 薩托希給 **Bob**。
+- **Suzie** 複製此轉移，在他們的頻道中傳送 50,000 聰給 **Bob**。
 
 ![LNP201](assets/en/038.webp)
 
@@ -550,29 +550,29 @@ Lightning Network 上的**Commitment 交易**包含安全機制，可降低作�
 
 因此，這種轉移受到轉移方向上**可用流動性**的限制。
 
-### 航線和流動性限制的計算
+### 路徑和流動性限制的計算
 
 讓我們以另一個網路的理論範例與：
 
 
-- 130,000 薩托希**在愛麗絲這邊（橘色）與蘇西（灰色）的頻道中。**
-- 90,000梭子在**Suzie**一方，200,000梭子在**Carol**一方（粉紅色）。
-- 150,000 薩托希**在Carol一方**，100,000 薩托希**在Bob一方**。
+- 130,000 聰**在愛麗絲這邊（橘色）與蘇西（灰色）的頻道中。**
+- 90,000聰在**Suzie**一方，200,000聰在**Carol**一方（粉紅色）。
+- 150,000 聰**在Carol一方**，100,000 聰**在Bob一方**。
 
 ![LNP201](assets/en/039.webp)
 
-在此配置中，Alice 能發送給 Bob 的最大金額為 **90,000薩托希**，因為她受限於從 **Suzie 到 Carol** 的通道中可用的最小流動資金。在相反方向（從鮑勃到愛麗斯），則無法付款，因為在**蘇西與**愛麗斯**的通道中，**蘇西的**端不含任何梭子。因此，在這個方向上沒有可用於轉帳的**路徑。
+在此配置中，Alice 能發送給 Bob 的最大金額為 **90,000聰**，因為她受限於從 **Suzie 到 Carol** 的通道中可用的最小流動資金。在相反方向（從鮑勃到愛麗斯），則無法付款，因為在**蘇西與**愛麗斯**的通道中，**蘇西的**端不含任何聰。因此，在這個方向上沒有可用於轉帳的**路徑。
 
-Alice 透過通道傳送 **40,000 薩托希**給 Bob：
+Alice 透過通道傳送 **40,000 聰**給 Bob：
 
 
-- Alice 轉了 40,000 薩托希到她和 Suzie 的頻道。
+- Alice 轉了 40,000 聰到她和 Suzie 的頻道。
 - Suzie 在他們共用的頻道中轉帳 40,000 Satoshis 給 Carol。
 - Carol 最後轉了 40,000 Satoshis 給 Bob。
 
 ![LNP201](assets/en/040.webp)
 
-每個通道中發送的**衛星**會留在通道中，因此 Carol 發送給 Bob 的衛星與 Alice 發送給 Suzie 的衛星並不相同。轉移只會透過調整每個通道內的流動性來進行。此外，通道的總容量維持不變。
+每個通道中發送的**聰**會留在通道中，因此 Carol 發送給 Bob 的聰與 Alice 發送給 Suzie 的聰並不相同。轉移只會透過調整每個通道內的流動性來進行。此外，通道的總容量維持不變。
 
 ![LNP201](assets/en/041.webp)
 
@@ -586,7 +586,7 @@ Alice 透過通道傳送 **40,000 薩托希**給 Bob：
 
 
 - 「**基本費用**」：每個頻道的固定金額，預設通常是**1 sat**，但可自訂。
-- 「**變量費用**」：傳輸數量的百分比，以**百萬分之一 (ppm) **計算。預設為 **1 ppm**（每百萬 Satoshis 轉移 1 sat），但也可以調整。
+- 「**變量費用**」：傳輸數量的百分比，以**百萬分之一 (ppm) **計算。LND 預設為 **1 ppm**（每轉移一百萬 satoshis 收取 1 sat），Core Lightning 預設為 10 ppm，但也可以調整。
 
 費用也因轉帳方向不同而異。例如，從 Alice 轉帳至 Suzie，則採用 Alice 的費用。相反，從 Suzie 轉帳至 Alice，則採用 Suzie 的費用。
 
@@ -607,7 +607,7 @@ Alice 透過通道傳送 **40,000 薩托希**給 Bob：
 
 ![LNP201](assets/en/043.webp)
 
-同樣是支付**40,000 薩托希**給鮑勃，愛麗絲必須多寄一點，因為每個中介節點都會扣除其費用：
+同樣是支付**40,000 聰**給鮑勃，愛麗絲必須多寄一點，因為每個中介節點都會扣除其費用：
 
 
 - **Carol** 在與 Bob 的頻道上扣除 1.04 Satoshis：
@@ -623,7 +623,7 @@ $$ f_{\text{Suzie-Carol}} = \text{base fee} + \left(\frac{\text{ppm} \times \tex
 
 $$ f_{\text{Suzie-Carol}} = 0 + \frac{200 \times 40001.04}{10^6} = 0 + 8.0002 \approx 8 \text{ Sats} $$
 
-因此，在這條路徑上支付的費用總額為 **9.04 薩托希**。因此，愛麗絲必須寄出 **40,009.04 繫幣**，鮑勃才能收到準確的 **40,000 繫幣**。
+因此，在這條路徑上支付的費用總額為 **9.04 聰**。因此，愛麗絲必須寄出 **40,009.04 繫幣**，鮑勃才能收到準確的 **40,000 繫幣**。
 
 ![LNP201](assets/en/044.webp)
 
@@ -668,7 +668,7 @@ Alice 想要傳送 40,000 Sats 給 Bob，但她與 Bob 沒有直接通道，也�
 
 ![LNP201](assets/en/046.webp)
 
-如果 Alice 天真地寄 40,000 薩托希給 Suzie，希望 Suzie 將這筆錢轉給 Bob，Suzie 可以將這筆資金據為己有，不傳送任何東西給 Bob。
+如果 Alice 天真地寄 40,000 聰給 Suzie，希望 Suzie 將這筆錢轉給 Bob，Suzie 可以將這筆資金據為己有，不傳送任何東西給 Bob。
 
 ![LNP201](assets/en/047.webp)
 
@@ -700,7 +700,7 @@ $$
 
 ![LNP201](assets/en/050.webp)
 
-**寄出有條件的付款**：Alice 寄出 40,000 薩托希的 HTLC 給 Suzie。Suzie 收到這些資金的條件是，她提供 Alice 一個滿足以下等式的秘密 _s'_：
+**寄出有條件的付款**：Alice 寄出 40,000 聰的 HTLC 給 Suzie。Suzie 收到這些資金的條件是，她提供 Alice 一個滿足以下等式的秘密 _s'_：
 
 $$
 h(s') = r
@@ -708,7 +708,7 @@ $$
 
 ![LNP201](assets/en/051.webp)
 
-** 將 HTLC 轉移給最終接收者**：Suzie 若要從 Alice 處取得 40,000 薩托希，必須將類似的 40,000 薩托希的 HTLC 轉移給 Bob，而 Bob 也有相同的條件，就是他必須提供 Suzie 一個滿足等式的秘密 _s'_：
+** 將 HTLC 轉移給最終接收者**：Suzie 若要從 Alice 處取得 40,000 聰，必須將類似的 40,000 聰的 HTLC 轉移給 Bob，而 Bob 也有相同的條件，就是他必須提供 Suzie 一個滿足等式的秘密 _s'_：
 
 $$
 h(s') = r
@@ -716,7 +716,7 @@ $$
 
 ![LNP201](assets/en/052.webp)
 
-** 由秘密 _s_** 驗證：Bob 提供 _s_ 給 Suzie，以獲得 HTLC 承諾的 40,000 薩托希。有了這個秘密，Suzie 就可以解鎖 Alice 的 HTLC，並從 Alice 取得 40,000 薩托希。然後付款就會正確地傳送至 Bob。
+** 由秘密 _s_** 驗證：Bob 提供 _s_ 給 Suzie，以獲得 HTLC 承諾的 40,000 聰。有了這個秘密，Suzie 就可以解鎖 Alice 的 HTLC，並從 Alice 取得 40,000 聰。然後付款就會正確地傳送至 Bob。
 
 ![LNP201](assets/en/053.webp)
 
@@ -758,7 +758,7 @@ Alice 剛收到 Bob 的 Invoice，其中特別包含 _r_，也就是秘密的 Ha
 - 如果 Suzie 能提供秘密 _s_，她就能立即解鎖此輸出，並將其傳輸到她所控制的 Address 上。
 - 如果 Suzie 不擁有秘密 _s_，她就無法解鎖此輸出，而 Alice 將可在時間鎖後解鎖，將輸出傳送至她所控制的 Address。因此，如果 Suzie 取得 _s_，時間鎖會賦予她一段反應時間。
 
-這些條件只適用於通道關閉 (即 Commitment Transaction 發佈 On-Chain)，而 HTLC 仍在 Lightning 上活動的情況，也就是說 Alice 和 Bob 之間的付款尚未完成，而且 HTLC 尚未過期。由於這些條件，Suzie 可以藉由提供 _s_ 來收回 HTLC 欠她的 40,000 薩托希。否則，Alice 會在時間鎖到期後才取回資金，因為如果 Suzie 不知道 _s_，就表示她沒有轉帳 40,000 Satoshis 給 Bob，因此 Alice 的資金並不欠她。
+這些條件只適用於通道關閉 (即 Commitment Transaction 發佈 On-Chain)，而 HTLC 仍在 Lightning 上活動的情況，也就是說 Alice 和 Bob 之間的付款尚未完成，而且 HTLC 尚未過期。由於這些條件，Suzie 可以藉由提供 _s_ 來收回 HTLC 欠她的 40,000 聰。否則，Alice 會在時間鎖到期後才取回資金，因為如果 Suzie 不知道 _s_，就表示她沒有轉帳 40,000 Satoshis 給 Bob，因此 Alice 的資金並不欠她。
 
 此外，如果通道在數個 HTLC 待處理時關閉，則會有與正在進行的 HTLC 數量相同的額外輸出。
 
@@ -967,7 +967,7 @@ Invoice 的有效負載包括處理付款所需的幾項資訊：
 
 然後，發票會以 **[bech32](https://planb.academy/resources/glossary/bech32-and-bech32m)** 編碼，格式與 Bitcoin [SegWit](https://planb.academy/resources/glossary/segwit) 位址相同（格式以 `bc1` 開頭）。
 
-### LNURL 退出
+### LNURL 提款
 
 在傳統的交易中，例如商店購物，Invoice 是為要支付的總金額所產生的。一旦出示 Invoice（以 QR 碼或字符串的形式），客戶就可以掃瞄它，並完成交易。接下來的付款過程就是我們在上一節所研究的傳統流程。然而，這個流程有時對使用者體驗而言可能非常麻煩，因為它需要接收者透過 Invoice 將資訊傳送給寄送者。
 
@@ -1054,13 +1054,13 @@ Lightning 上有三種主要的用戶類型，每種類型都有特定的流動�
 - 以策略性節點開啟資金充裕的通路。
 - 根據網路的需求，定期調整渠道中的資金分配。
 
-### 圈出服務
+### Loop Out 服務
 
 由 Lightning Labs 提供的 [Loop Out](https://lightning.engineering/loop/)服務，可以將流動資金移到通道的對面，同時回收 Bitcoin Blockchain 上的資金。例如，Alice 透過 Lightning 將 100 萬 Satoshis 傳送至一個循環節點，該節點再將這些資金以 On-Chain 比特幣歸還給她。這就平衡了她的通道，每邊都有 100 萬 Satoshis，優化了她接收付款的能力。
 
 ![LNP201](assets/en/075.webp)
 
-因此，這項服務能夠在回收個人比特幣 On-Chain 的同時，讓流動資金流入，這有助於限制使用 Lightning 接受付款所需的固定現金。
+因此，這項服務能夠在回收個人比特幣 On-Chain 的同時，讓流動資金流入，這有助於限制使用 Lightning 接受付款所需占用的資金。
 
 **您應該從本章中獲得什麼？**
 

@@ -14,7 +14,7 @@ objectives:
 # 邁向第一枚比特幣之旅
 
 
-Bitcoin 生態系統正在經歷前所未有的壯觀發展。由 Satoshi Nakamoto 的發明所帶動的技術、經濟和社會變革正在與日俱增，並逐漸打開通往新世界的大門，您現在可以充分利用這一優勢。
+Bitcoin 生態系統正在經歷前所未有的壯觀發展。由中本聰的發明所帶動的技術、經濟和社會變革正在與日俱增，並逐漸打開通往新世界的大門，您現在可以充分利用這一優勢。
 
 
 潛入 Bitcoin 兔子洞是一次令人興奮的智力冒險，它會激發您的批判性思考，並挑戰您的許多信念。這個探索不僅能讓您深入瞭解 Bitcoin 的運作原理，還能讓您有真正的機會奪回您的個人自由、保護您的隱私，並實現真正的財務主權。
@@ -73,14 +73,14 @@ https://planb.academy/courses/2b7dc507-81e3-4b70-88e6-41ed44239966
 ![image](assets/zh-Hant/002.webp)
 
 
-第三部分「設定您的計畫」，著重於您個人對 Bitcoin 的做法。我們會從四個主要類別開始幫助您定義您的使用者設定檔：
+第三部分「設定您的計畫」，著重於您個人對 Bitcoin 的做法。我們會從四個主要類別開始幫助您定義您的使用者類型：
 
 
 
-- **hodler**，專注於長期持有 Bitcoin ；
-- 堆疊者*，他會有規律、有條理地購買；
-- 使用者，每天優先使用 Bitcoin；
-- 最後，*妄想狂*想要最高的安全性，以有效保護他的資產和隱私。
+- **Hodler**，專注於長期持有 Bitcoin ；
+- **Stacker**，他會有規律、有條理地購買；
+- **活躍使用者**，每天優先使用 Bitcoin；
+- 最後，**偏執型使用者**，想要最高的安全性，以有效保護他的資產和隱私。
 
 
 我們將指導您實施符合您個人特徵的策略，並協助您實現個人目標。
@@ -187,7 +187,7 @@ https://planb.academy/courses/a51c7ceb-e079-4ac3-bf69-6700b985a082
 最好的保護方法就是經常問這個簡單的問題：承諾的回報究竟從何而來？如果答案不清楚，請立即離開。
 
 
-#### 抽水與傾倒
+#### 拉高出貨（Pump & Dump）
 
 
 這類騙局涉及透過協調的行銷活動（通常由一群投資者主導），人為地抬高某項資產（通常是低流動性的加密代幣）的價格。典型的 Pump & Dump 計劃遵循這種模式：
@@ -638,7 +638,7 @@ Bitcoin 對每個人都開放，但這並不表示您應該在毫無準備的情
 
 然後問自己我的時間範圍是多久？
 
-您是否希望快速進出市場（交易）？還是您更傾向於長期持有 Bitcoin 數年（囤貨者）？如果您是倉儲者，您可能不太關心每日的價格波動，而更注重長期的安全性和自我保管。如果您是交易者，您會更容易受到短期市場噪音、較高風險，以及快速決策所帶來的壓力的影響。沒有放諸四海皆準的答案，但了解您自己的方法將有助於引導您的決策。
+您是否希望快速進出市場（交易）？還是您更傾向於長期持有 Bitcoin 數年（Hodler）？如果您是 Hodler ，您可能不太關心每日的價格波動，而更注重長期的安全性和自我保管。如果您是交易者，您會更容易受到短期市場噪音、較高風險，以及快速決策所帶來的壓力的影響。沒有放諸四海皆準的答案，但了解您自己的方法將有助於引導您的決策。
 
 
 最重要的是，不要基於情緒或恐懼做出投資決定。事先設定策略，寫下來並堅持執行。
@@ -675,7 +675,7 @@ Bitcoin 最強大（但往往被低估）的功能之一是**自我託管**。�
 
 這就是為什麼 Bitcoin 的金科玉律是：
 
-「***不是您的鑰匙，也不是您的硬幣***」。如果您不能親自控制您的私人金鑰，您就不能真正擁有您的 Bitcoin。雖然交易所很方便（特別是在剛開始交易時），但它們會替您保管您的金鑰。這意味著如果平台被黑客入侵、凍結您的帳戶或破產，您的資金就會有風險。
+「***不是你的私鑰，就不是你的幣***」。如果您不能親自控制您的私人金鑰，您就不能真正擁有您的 Bitcoin。雖然交易所很方便（特別是在剛開始交易時），但它們會替您保管您的金鑰。這意味著如果平台被黑客入侵、凍結您的帳戶或破產，您的資金就會有風險。
 
 
 ![image](assets/zh-Hant/026.webp)
@@ -764,10 +764,10 @@ Bitcoin 並不是一個快速致富的計劃。
 
 
 
-- 保持 (HODL) :**
+- **持有（HODL）：**
 
 
-"HODL 「最初是 」hold "的錯字，後來迅速成為 Bitcoin 文化的一部分。如今，它已成為一種榮譽徽章。
+「HODL」最初是「hold」的錯字，後來迅速成為 Bitcoin 文化的一部分。如今，它已成為一種榮譽徽章。
 
 Hodlers 從長計議，有時甚至長達十年以上。他們安全地儲存 Bitcoin 並靜心等待，因為他們對 Bitcoin 的長期潛力深信不疑。他們不會被每日的價格波動或熊市所嚇倒。他們的心態很簡單：累積、保值，然後靜觀其變。
 
@@ -821,7 +821,7 @@ Robert T. Kiyosaki 所著的《富爸爸，窮爸爸》（*Rich Dad, Poor Dad*�
 <partId>a42355a3-9dd8-57ed-b590-32a333fe09ea</partId>
 
 
-## 5 分鐘內完成 Bitcoin
+## 5 分鐘認識 Bitcoin
 
 
 <chapterId>ae122ad9-9b4d-5229-9038-e1b99d5cfc83</chapterId>
@@ -844,7 +844,7 @@ Robert T. Kiyosaki 所著的《富爸爸，窮爸爸》（*Rich Dad, Poor Dad*�
 Bitcoin 並非一夜之間誕生。它是[密碼學](https://planb.academy/resources/glossary/cryptography)、電腦科學和貨幣理論數十年研究和實驗的成果。在 Bitcoin 於 2009 年推出之前，已有數個計畫（如 eCash、b-money、Bit Gold 和 RPOW）試圖創造數位貨幣。所有計畫都面臨相同的核心問題：如何在分散式系統中防止雙重花費，而不依賴中央機構。
 
 
-這項挑戰直到 2008 年底仍未解決，當時有人以 Satoshi Nakamoto 的名義發表了 Bitcoin [白皮書](https://planb.academy/resources/glossary/white-paper)。幾個月後，Bitcoin 的第一版[開放原始碼](https://planb.academy/resources/glossary/foss)軟體正式上線，推出了一個可以獨立於銀行或政府運作的系統。
+這項挑戰直到 2008 年底仍未解決，當時有人以中本聰的名義發表了 Bitcoin [白皮書](https://planb.academy/resources/glossary/white-paper)。幾個月後，Bitcoin 的第一版[開放原始碼](https://planb.academy/resources/glossary/foss)軟體正式上線，推出了一個可以獨立於銀行或政府運作的系統。
 
 
 該專案深受 [Cypherpunk](https://planb.academy/resources/glossary/cypherpunks) 精神的影響；這個由開發者和思想家組成的社群相信使用加密技術來保護個人線上自由。對他們來說，隱私和分散化不是技術上的偏好，而是意識形態上的必要。Bitcoin 是這些理想最成功的體現：一個任何人都可以使用、任何人都無法控制、所有人都可以驗證的[點對點](https://planb.academy/resources/glossary/peertopeer-p2p)貨幣網路。
@@ -873,7 +873,7 @@ Cypherpunk 運動的根源可追溯至 1990 年代早期，當時一群密碼學
 Bitcoin 並非憑空出現。它是在一個非常特殊的時刻創造出來的 - 就在 2008 年全球金融危機之後。美國房市崩盤和次貸危機導致各大銀行倒閉，動搖了人們對整個金融體系的信任。
 
 
-正是在這種充滿恐懼和不確定性的環境中，Bitcoin 誕生了。被稱為 Satoshi Nakamoto 的創造者在 Bitcoin Blockchain 的第一個區塊（即 [Genesis 區塊](https://planb.academy/resources/glossary/genesis-block)）中包含了一個非常象徵性的信息。該訊息是：
+正是在這種充滿恐懼和不確定性的環境中，Bitcoin 誕生了。被稱為中本聰的創造者在 Bitcoin Blockchain 的第一個區塊（即 [Genesis 區塊](https://planb.academy/resources/glossary/genesis-block)）中包含了一個非常象徵性的信息。該訊息是：
 
 
 > **"The Times 03/Jan/2009 Chancellor on brink of second bailout for banks "** 《泰晤士報》2009 年 1 月 3 日
@@ -933,7 +933,7 @@ Mining 是電腦（或大型 Mining 場）貢獻**計算力**以保護 Bitcoin �
 作為獎勵，Miner 會收到新創建的比特幣（稱為區塊補助）以及該區塊中包含的所有交易的交易費。
 
 
-#### Halving：減少整體資助
+#### Halving：減少區塊補貼
 
 
 為了確保 Bitcoin 的稀缺性，區塊補貼被設定為每 210,000 個區塊減半一次，大約每四年一次。這個事件被稱為 "Halving"。Bitcoin 推出時，礦工每個區塊賺取 50 BTC。在 2025 年，該獎勵已降至 3.125 BTC，並會隨著時間持續減少。
@@ -1057,7 +1057,7 @@ https://planb.academy/courses/2b7dc507-81e3-4b70-88e6-41ed44239966
 ### 通用貨幣
 
 
-巴拉克‧奧巴馬曾將 Bitcoin 稱為「您口袋裡的瑞士銀行」，這是有充分理由的。Bitcoin 為每個人提供相同的機會，不論他們是誰。無論您是青少年、總統、香港的抗議者，或是法國的「黃背心」，每個人都可以平等地使用相同的協議和工具：
+歐巴馬在 2016 年談到無法破解的加密技術時曾警告，這就像「每個人口袋裡都帶著一個瑞士銀行帳戶」，而 Bitcoin 讓這個畫面成真。Bitcoin 為每個人提供相同的機會，不論他們是誰。無論您是青少年、總統、香港的抗議者，或是法國的「黃背心」，每個人都可以平等地使用相同的協議和工具：
 
 
 
@@ -1210,7 +1210,7 @@ Bitcoin 提供完全不同的模式；開放、中立、無腐敗。其規則以
 
 這就是核心原則的來源：
 
-**「不是你的鑰匙，也不是你的GW -201」 **
+**「不是你的私鑰，就不是你的比特幣。」**
 
 如果您不能控制比特幣的私人密碼匙，那麼您就不能真正擁有它們。它們掌握在第三方手中，就像銀行中的法幣一樣。但如果您持有您的私人密碼匙，您就可以完全控制您的資金。任何機構、政府、權力機關都不能凍結、扣押或限制您的使用權。
 
@@ -1225,7 +1225,7 @@ Bitcoin 重塑了個人與金融機構之間的權力平衡。它讓任何人都
 擁抱 Bitcoin 就是選擇健全的貨幣。這是拒絕繼續成為當前金融體系通貨膨脹、債務驅動機器中的另一個齒輪。這是個人主權的行為，也是對貨幣腐敗和財富侵蝕的和平抵抗。
 
 
-Bitcoiners 來自各行各業，但他們有一個共同的願景：一個貨幣主權掌握在個人而非機構手中的世界。其中包括
+Bitcoiners（認同並使用比特幣的人）來自各行各業，但他們有一個共同的願景：一個貨幣主權掌握在個人而非機構手中的世界。其中包括
 
 
 - **Cypherpunks**，擁護隱私權並反對監控；
@@ -1243,7 +1243,7 @@ Bitcoin 的設計超越政治和意識形態的分歧。它不分左派或右派
 
 對 Cypherpunk 來說，Bitcoin 不只是數位資產。在這個世界上，現金的消失經常以「安全」為藉口，而隱私權卻不斷受到侵蝕。
 
-Bitcoin 可實現抗檢查、點對點的數位交易；無需中介或看門人。正如 Satoshi Nakamoto 所預想的，它提供了等同於現金的數位方式：一種無需許可、自由運用 Exchange 價值的方式。
+Bitcoin 可實現抗檢查、點對點的數位交易；無需中介或看門人。正如中本聰所預想的，它提供了等同於現金的數位方式：一種無需許可、自由運用 Exchange 價值的方式。
 
 
 ![image](assets/zh-Hant/052.webp)
@@ -1257,7 +1257,7 @@ Bitcoin 不是一個組織或政黨，但無可否認，它帶有強大的哲學
 ![image](assets/zh-Hant/053.webp)
 
 
-現在我們已經探討了 Satoshi Nakamoto 發明的深遠意義，下一章將帶我們進入圍繞此通訊協定而成長的非凡產業；一個重塑金融、科技和社會的完整生態系統。
+現在我們已經探討了中本聰發明的深遠意義，下一章將帶我們進入圍繞此通訊協定而成長的非凡產業；一個重塑金融、科技和社會的完整生態系統。
 
 
 ## 瞭解 Bitcoin 產業
@@ -1269,7 +1269,7 @@ Bitcoin 不是一個組織或政黨，但無可否認，它帶有強大的哲學
 
 
 
-自 2009 年由假名創造者 Satoshi Nakamoto 推出以來，Bitcoin 已經引發了一個全新產業的崛起；現在估值已高達數千億美元。儘管歷史相對較短，這個生態系統卻經歷了爆炸性的成長，在過去十年中以指數級的速度發展。每天都有新的參與者（從機構投資者、靈活的創業公司到科技巨頭）投入大量資金和資源，在這個快速擴張的產業中爭取自己的地位。
+自 2009 年由假名創造者中本聰推出以來，Bitcoin 已經引發了一個全新產業的崛起；現在估值已高達數千億美元。儘管歷史相對較短，這個生態系統卻經歷了爆炸性的成長，在過去十年中以指數級的速度發展。每天都有新的參與者（從機構投資者、靈活的創業公司到科技巨頭）投入大量資金和資源，在這個快速擴張的產業中爭取自己的地位。
 
 
 今天，Bitcoin 已經到了一個關鍵的臨界點；一個不歸點。政府、中央銀行、金融科技公司和傳統金融機構再也不能忽視它。無論是透過監管、謹慎採用或公開對抗，他們現在都意識到 Bitcoin 對全球經濟不可避免的影響。
@@ -1344,7 +1344,7 @@ Bitcoin 是一項徹底的創新，是從零到一的飛躍。它完全打破了
 
 在將您的時間或資源投入任何 Altcoin 之前，請先自行研究，因為這並不是我們要涵蓋的內容。
 
-**We're here to cover GW -234 and GW -234 only. **
+**我們只談 Bitcoin，不談其他。**
 
 
 ### 主要機構採用
@@ -1517,7 +1517,7 @@ https://planb.academy/tutorials/exchange/centralized/paymium-92603f76-b985-49ce-
 ### 錢包、Mining 與發展：生態系統的支柱
 
 
-#### Bitcoin 皮夾
+#### Bitcoin 錢包
 
 
 Bitcoin Ownership 的核心是 Wallet - 一種專門的工具，可安全地儲存存取和管理比特幣所需的私人密碼匙。Wallet 可以有多種形式：專用硬體裝置、手機或桌面應用程式，甚至是一張寫有金鑰的紙片。這些錢包為您的數位財富與現實世界架起橋樑，讓 Bitcoin 可以在日常生活中使用。
@@ -1536,7 +1536,7 @@ Bitcoin Wallet 產業分為幾個類別，每個類別都迎合不同的需求�
 
 
 
-- **Hardware Wallet 製造商**：這些公司開發設計用於安全金鑰儲存的實體裝置。有些是開放原始碼，有些則提供具有不同功能和安全層級的專屬解決方案。著名的公司包括 Ledger、Trezor、Coinkite、Foundation 和 Shiftcrypto。
+- **Hardware Wallet 製造商**：這些公司開發設計用於安全金鑰儲存的實體裝置。有些是開放原始碼，有些則提供具有不同功能和安全層級的專屬解決方案。著名的公司包括 Ledger、Trezor、Foundation 和 Shiftcrypto。
 - **Software Wallet 開發人員**：從公司到獨立開發者，他們都在開發行動和桌上型應用程式。他們提供的產品在使用者體驗、安全性和功能方面各有不同。例如 Sparrow、Wizard Sardine、Galoy、Synonym 和 Blockstream。
 - DIY (*Do It Yourself*) 錢包：這些開放原始碼解決方案專為想要完全控制並盡量減少對第三方依賴的進階使用者所設計。建立您自己的 Wallet 可減少信任依賴，並可增加您的安全姿勢。著名的 DIY 選項包括 **Seedsigner** 和 **Specter DIY**。
 
@@ -1627,7 +1627,7 @@ Bitcoin 是一個開放式系統，從一開始就設計為簡約、穩健和安
 - **Lightning Network**：
 
 
-Lightning Network 由 Thaddeus Dryja 和 Joseph Poon 於 2016 年創造，是第二個 Layer 解決方案，旨在實現即時且低成本的支付。兩位使用者可以開啟私人頻道進行交易，只有在頻道開啟或關閉時，Blockchain 才會更新餘額。[通道](https://planb.academy/resources/glossary/payment-channel)內的交易發生在 off-chain，這表示它們不需要在 Bitcoin Blockchain 上個別記錄。此結構可實現即時交易，且費用最低，非常適合需要快速確認的低額交易。
+Lightning Network 由 Thaddeus Dryja 和 Joseph Poon 於 2015 年創造，是第二個 Layer 解決方案，旨在實現即時且低成本的支付。兩位使用者可以開啟私人頻道進行交易，只有在頻道開啟或關閉時，Blockchain 才會更新餘額。[通道](https://planb.academy/resources/glossary/payment-channel)內的交易發生在 off-chain，這表示它們不需要在 Bitcoin Blockchain 上個別記錄。此結構可實現即時交易，且費用最低，非常適合需要快速確認的低額交易。
 
 
 ![image](assets/zh-Hant/061.webp)
@@ -1692,7 +1692,7 @@ RGB 只是建立在 Bitcoin 之上的眾多通訊協定之一。雖然有些協�
 ### 接受 Bitcoin 的商家工具
 
 
-如今，有許多工具可供想要接受 Bitcoin 作為付款方式的商家使用。對於尋求簡單設定的小型企業而言，使用 Hot Wallet（甚至是 Lightning Wallet）通常就足以直接開始接受付款。需要適當會計和報告的大型企業通常會選擇更先進的付款處理系統。幸運的是，根據您的需求，有多種選項可供選擇。
+如今，有許多工具可供想要接受 Bitcoin 作為付款方式的商家使用。對於尋求簡單設定的小型企業而言，使用熱錢包（甚至是 Lightning Wallet）通常就足以直接開始接受付款。需要適當會計和報告的大型企業通常會選擇更先進的付款處理系統。幸運的是，根據您的需求，有多種選項可供選擇。
 
 
 如果您偏好不需動手的解決方案，並希望將法定貨幣直接存入您的銀行帳戶，則 OpenNode 等託管服務可提供簡化的體驗：
@@ -1705,7 +1705,7 @@ https://planb.academy/tutorials/business/point-of-sale/open-node-e69a0c1c-47f7-4
 
 https://planb.academy/tutorials/business/point-of-sale/btcpay-server-928eb01e-824b-4b57-a3e8-8727633beddc
 
-瑞士 Bitcoin Pay 介於兩者之間，是一款易於使用但功能強大的解決方案，在易用性、功能性和安全性之間取得了良好的平衡。它對小型零售商和大型企業都非常適用：
+sattle.me（原 Swiss Bitcoin Pay）介於兩者之間，是一款易於使用但功能強大的解決方案，在易用性、功能性和安全性之間取得了良好的平衡。它對小型零售商和大型企業都非常適用：
 
 
 https://planb.academy/tutorials/business/point-of-sale/swiss-bitcoin-pay-2-a78b057e-ed11-47ac-860c-71019fcb451a
@@ -1759,7 +1759,7 @@ Bitcoin 現在已經勢不可擋。
 如果我沒記錯的話，這個 Bitcoin 高速公路的隱喻是由 Andreas Antonopoulos 首次提出的。他的願景到今天仍然成立，而且每前進一步，我們就更接近實現它。[@aantonop](https://x.com/aantonop)
 
 
-接下來的課程：我們將從實際出發，幫助您根據個人情況和目標來定義您的 bitcoiner 檔案。
+接下來的課程：我們將從實際出發，根據您的個人情況和目標，幫助您找出自己適合成為哪種 Bitcoiner。
 
 
 # 設定您的計劃
@@ -1768,7 +1768,7 @@ Bitcoin 現在已經勢不可擋。
 <partId>3801faf6-7915-56fa-baf5-ee63ad03b7cf</partId>
 
 
-## 選擇您的個人資料
+## 選擇您的類型
 
 
 <chapterId>c5d87903-a5f2-5eec-887a-f662734ce49b</chapterId>
@@ -1788,7 +1788,7 @@ Bitcoin 與傳統資產不同。它需要深思熟慮的方法，以及對使用
 ![image](assets/zh-Hant/065.webp)
 
 
-### 為何要定義使用者個人資料？
+### 為何要確認自己的使用者類型？
 
 
 購買和管理 BTC 沒有放諸四海皆準的方法。每個使用者都有其獨特的背景，由其財務狀況、技術知識以及對 Bitcoin 的期望所決定。這就是為什麼選擇一個符合您個人情況的策略非常重要。了解您自己的方法可以幫助您做出更好的決策，並避免因錯誤判斷自己的需求而導致的常見錯誤。
@@ -1811,10 +1811,10 @@ Bitcoin 與傳統資產不同。它需要深思熟慮的方法，以及對使用
 ![image](assets/zh-Hant/066.webp)
 
 
-這就是我們接下來要探討的：獲取和保護比特幣的不同方式，讓您可以根據您的個人資料和目標做出明智的決定。
+這就是我們接下來要探討的：獲取和保護比特幣的不同方式，讓您可以根據您的使用者類型和目標做出明智的決定。
 
 
-### 定義個人資料的主要標準
+### 判斷使用者類型的主要標準
 
 
 選擇正確的策略來獲取和保護您的比特幣，首先要對您的個人情況進行誠實的評估。有幾個因素會影響這些決定，包括您可能面臨的風險、您的生活方式，以及您計劃如何使用您的比特幣。
@@ -1911,7 +1911,7 @@ Bitcoin 與傳統資產不同。它需要深思熟慮的方法，以及對使用
 #### Hot Wallet
 
 
-Hot 錢包是連接至網際網路的應用程式或軟體。它們會將您的私密金鑰儲存在安裝它們的同一台裝置上。這些錢包非常適合日常使用或儲存少量 Bitcoin。
+熱錢包是連接至網際網路的應用程式或軟體。它們會將您的私密金鑰儲存在安裝它們的同一台裝置上。這些錢包非常適合日常使用或儲存少量 Bitcoin。
 
 
 範例：藍色 Wallet、Green Wallet、麻雀 Wallet
@@ -1942,7 +1942,7 @@ Hot 錢包是連接至網際網路的應用程式或軟體。它們會將您的�
 #### 硬體錢包
 
 
-硬體錢包是完全離線儲存私人金鑰的實體裝置。它們比 Hot 錢包更安全，因為它們降低了線上攻擊的風險。
+硬體錢包是完全離線儲存私人金鑰的實體裝置。它們比熱錢包更安全，因為它們降低了線上攻擊的風險。
 
 
 範例：Ledger、Trezor、Coldcard、Jade、BitBox
@@ -2025,7 +2025,7 @@ Multisig（多重簽名）錢包需要一個以上的鑰匙來批准交易。就
 - 在隱私權和財務主權方面，您無法獲得 Bitcoin 的所有好處。
 
 
-**經驗法则：不是你的鑰匙，也不是你的硬幣。**
+**經驗法則：不是你的私鑰，就不是你的幣。**
 
 
 即使是初學者，我們也不推薦託管服務。花時間學習如何正確保護您的 Bitcoin 要比冒著因為別人失敗而失去一切的風險好得多。但如果您在這裡閱讀關於錢包和金鑰管理的文章，您可能已經了解為什麼這個原則很重要。
@@ -2042,7 +2042,7 @@ Wallet 和安全方法的選擇取決於您的儲存量、專業水準，以及�
 - 使用 Hardware Wallet 保護您大部分的比特幣，這些比特幣是用來長期儲存的。
 
 
-如果您的 Hot Wallet 累積了太多的 bitcoins，您可以轉移一些到您的 Cold 儲存空間。另一方面，如果您需要更多的 bitcoins 用於日常消費，您可以從您的 Cold Wallet 提取。
+如果您的熱錢包累積了太多的 bitcoins，您可以轉移一些到您的 Cold 儲存空間。另一方面，如果您需要更多的 bitcoins 用於日常消費，您可以從您的冷錢包提取。
 
 
 ![image](assets/zh-Hant/072.webp)
@@ -2087,7 +2087,7 @@ https://planb.academy/tutorials/wallet/backup/backup-mnemonic-22c0ddfa-fb9f-4e3a
 - 主要隱私權問題。
 
 
-KYC 交易所最大的弊端是隱私風險，這也會影響您的個人安全。KYC 允許交易所將您的真實身份與您的 Bitcoin 提款地址聯繫起來。這些資訊成為 Blockchain 分析的理想起點。一旦 Address 被識別，就有可能追蹤所有相關交易，這會損害您的 On-Chain 隱私。如果沒有額外的保護措施，您所有的 Bitcoin 活動都可以追溯到您本人。
+KYC 交易所最大的弊端是隱私風險，這也會影響您的個人安全。KYC 允許交易所將您的真實身份與您的 Bitcoin 提款地址聯繫起來。這些資訊成為鏈上分析的理想起點。一旦 Address 被識別，就有可能追蹤所有相關交易，這會損害您的 On-Chain 隱私。如果沒有額外的保護措施，您所有的 Bitcoin 活動都可以追溯到您本人。
 
 
 另一個很大的風險是，政府在進入受監管平台的資料庫後，可以輕易識別出購買 BTC 的個人。雖然這在今天看起來似乎無害，但如果實施經濟或政治限制，這可能會成為一個問題。此外，受監管的平台必須報告任何可疑的交易，這就增加了公共機關進行有針對性監控的機會。
@@ -2107,7 +2107,7 @@ KYC 交易所最大的弊端是隱私風險，這也會影響您的個人安全�
 
 
 - 私人之間的點對點 (P2P)：直接以現金向您信任的人（朋友、家人、當地網路、聚會......）購買，可避免任何官方交易記錄，並使您遠離銀行系統。雖然這可能是取得或出售 Bitcoin 的最佳方式，但由於這是面對面的 Exchange，因此有遭受人身攻擊的風險。
-- P2P 平台：Bisq、RoboSats 和 Peach 等平台使用託管系統確保交易安全，無需身份驗證即可促進私人之間的交換。如果對方不合作，這些平台仍有被盜的風險，但託管服務可將風險降至最低。
+- P2P 平台：Bisq 2 和 RoboSats 等平台無需身份驗證即可促進私人之間的交換，並依靠賣家信譽或保證金來確保交易安全。如果對方不合作，這些平台仍有被盜的風險，但這些機制可以降低風險。
 - Bitcoin 自動櫃員機 (ATM)：有些自動櫃員機（自助服務站）允許您使用現金購買 Bitcoin，但費用往往較高，有些自動櫃員機（自助服務站）還要求對較大額的交易進行身份驗證。
 - 免 KYC 的 Exchange 平台：有些平台（特別是瑞士的平台）可讓您購買少量 Bitcoin 而無需身份驗證。
 - **Mining**：個人可以開採 Bitcoin。可以使用較舊或較小型的機器，提供了一種不需 KYC 即可取得 Bitcoin 的非傳統方式。加入 Mining pool，即使只有基本設備，也能賺取定期報酬。如需更多資訊，[請查看我們的 Mining 教學](https://planb.academy/tutorials/mining)。
@@ -2136,13 +2136,13 @@ KYC 交易所最大的弊端是隱私風險，這也會影響您的個人安全�
 ### Bitcoin 使用者的四種類型
 
 
-根據我們討論過的標準，我們可以找出幾種典型的 Bitcoin 使用者型態。這些型態很有彈性，而且可以演變，但有助於釐清適合每種類型的策略，並指導您選擇正確的工具。
+根據我們討論過的標準，我們可以找出幾種典型的 Bitcoin 使用者類型。這些類型很有彈性，而且可以演變，但有助於釐清適合每種類型的策略，並指導您選擇正確的工具。
 
 
-#### 1.霍德勒
+#### 1. Hodler
 
 
-Hodler 是以長期眼光購買 Bitcoin 的投資者，數年內都不打算碰它。與長期定期購買的 Stacker 不同，Hodler 通常會不定期地購買較大量的 Bitcoin，然後直接持有。
+Hodler（源自「hold」的錯字，後來成為比特幣社群的迷因）是以長期眼光購買 Bitcoin 的投資者，數年內都不打算碰它。與長期定期購買的 Stacker 不同，Hodler 通常會不定期地購買較大量的 Bitcoin，然後直接持有。
 
 
 
@@ -2159,10 +2159,10 @@ Hodler 是以長期眼光購買 Bitcoin 的投資者，數年內都不打算碰�
 Hodler 將 Bitcoin 視為一種價值儲存，類似於實體黃金的投資者。他們面臨的主要挑戰是安全地儲存 Bitcoin，並確保能傳給繼承人。
 
 
-#### 2.堆疊機
+#### 2. Stacker
 
 
-Stacker 是指採取更循序漸進、更一致方法的人。他們定期買入 Bitcoin，通常採用美元成本平均法 (DCA) 策略。他們的目標是在一段時間內分散買入價格，減少 Bitcoin 波動的影響。
+Stacker（源自社群用語「stacking sats」，意思是一點一點累積聰）是指採取更循序漸進、更一致方法的人。他們定期買入 Bitcoin，通常採用美元成本平均法 (DCA) 策略。他們的目標是在一段時間內分散買入價格，減少 Bitcoin 波動的影響。
 
 
 首選策略 ：
@@ -2187,7 +2187,7 @@ Stacker 不注重短期投機或頻繁使用他們的 Bitcoin。他們將 Bitcoi
 
 
 
-- 在行動或桌上型電腦上使用 Hot Wallet 進行日常交易；
+- 在行動或桌上型電腦上使用熱錢包進行日常交易；
 - 利用 Lightning Network 進行快速且便宜的付款；
 - 維持混合方式，使用行動 Wallet 用於消費，使用 Hardware Wallet 用於儲蓄；
 - 隱私權敏感度依特定需求而異。
@@ -2212,25 +2212,25 @@ Stacker 不注重短期投機或頻繁使用他們的 Bitcoin。他們將 Bitcoi
 - 避免可能危害隱私權的集中式服務。
 
 
-這種型態特別適合生活在敵對 Bitcoin 的環境中的人，因為擁有或使用 BTC 可能會受到制裁。這是一種較為複雜的方式，需要一定程度的技術專業知識和嚴格的紀律，以避免任何資金存取的損失。
+這種類型特別適合生活在敵對 Bitcoin 的環境中的人，因為擁有或使用 BTC 可能會受到制裁。這是一種較為複雜的方式，需要一定程度的技術專業知識和嚴格的紀律，以避免任何資金存取的損失。
 
 
 ![image](assets/zh-Hant/074.webp)
 
 
-### 哪一種設定檔適合您？
+### 哪一種類型適合您？
 
 
-請記住，這些特徵並非互相排斥。您可能會認同多於一種，而且您的方法可能會隨著時間演變。舉例來說，您可能一開始是堆疊使用者，然後逐漸轉變為更活躍的使用者，甚至採取偏執的安全思維。您可能是長期的堆疊者，但仍在日常生活中使用 Bitcoin。
+請記住，這些特徵並非互相排斥。您可能會認同多於一種，而且您的方法可能會隨著時間演變。舉例來說，您可能一開始是堆疊使用者，然後逐漸轉變為更活躍的使用者，甚至採取偏執的安全思維。您可能是長期的 Stacker，但仍在日常生活中使用 Bitcoin。
 
 
 **最重要的是讓您的策略符合您的現況與長期願景。**
 
 
-在接下來的章節中，我們將詳細探討每種類型，以便您找出最適合您的類型，並應用最符合您目標的方法。我們也將介紹符合每種型態的工具，為您建立自己的獲取與安全計畫打好基礎。
+在接下來的章節中，我們將詳細探討每種類型，以便您找出最適合您的類型，並應用最符合您目標的方法。我們也將介紹符合每種類型的工具，為您建立自己的獲取與安全計畫打好基礎。
 
 
-## 霍德勒長期投資
+## Hodler：長期投資
 
 
 <chapterId>baf1adc2-3828-5265-8ee5-130be547585c</chapterId>
@@ -2238,7 +2238,7 @@ Stacker 不注重短期投機或頻繁使用他們的 Bitcoin。他們將 Bitcoi
 :::video id=3f4e5d6c-7b8a-9c0d-1e2f-3a4b5c6d7e8f:::
 
 
-在 Bitcoin 社群中，「hodler」一詞是指採取長期投資方式的人。這個詞源於多年前 Bitcoin Talk 論壇上一個著名的「hold」錯誤，自此成為 Commitment 的象徵：無論如何堅持您的 Bitcoin，不為短期市場波動而緊張。
+在 Bitcoin 社群中，「hodler」一詞是指採取長期投資方式的人。這個詞源於多年前 BitcoinTalk 論壇上一個著名的「hold」錯字，自此成為堅定承諾的象徵：無論如何堅持您的 Bitcoin，不為短期市場波動而緊張。
 
 
 ![image](assets/zh-Hant/075.webp)
@@ -2296,7 +2296,7 @@ https://planb.academy/tutorials/wallet/backup/backup-mnemonic-22c0ddfa-fb9f-4e3a
 為了讓您更安心，您可以增加保護層，例如：
 
 
-- 具有時間鎖的多重簽章 Wallet：
+- 多重簽章錢包，例如使用 Sparrow：
 
 
 https://planb.academy/tutorials/wallet/desktop/liana-306ef457-700c-4fdd-b07a-8fb7a8a29f04
@@ -2380,17 +2380,17 @@ hodler 的策略簡單但強大：購買、安全、忘記。真正的挑戰不�
 ![image](assets/zh-Hant/078.webp)
 
 
-### 評估您的霍德勒檔案
+### 您適合當 Hodler 嗎？
 
 
 如果您能從這些個性特徵中認出自己，您可能是天生的 Hodler：
 
 
 
-- 耐心：有耐心的人會表現出非凡的耐心。他們願意持有 Bitcoin 數年（有時甚至數十年），而不會被每日的價格波動嚇到。他們了解 Bitcoin 的移動週期，當價格崩盤時也不會恐慌。修正只是遊戲的一部分。對於囤貨者來說，價值並非以月來衡量，而是以長期來衡量；
+- 耐心：有耐心的人會表現出非凡的耐心。他們願意持有 Bitcoin 數年（有時甚至數十年），而不會被每日的價格波動嚇到。他們了解 Bitcoin 的移動週期，當價格崩盤時也不會恐慌。修正只是遊戲的一部分。對於 Hodler 來說，價值並非以月來衡量，而是以長期來衡量；
 - **長期願景**：hodler 的想法遠遠超越短期利潤。他們相信 Bitcoin 的結構性成長，並逐步在全球採用。儘管會出現波動，但他們看到了上升的軌跡；一個先擴張後鞏固的軌跡。對他們來說，Bitcoin 是一種長期資產，是對沖通貨膨脹的工具，也是更大的貨幣革命的關鍵部分；
-- **自律**：心靈自律是霍德人心態的核心。自相矛盾的是，他們最大的挑戰就是不採取行動。他們在價格暴漲時會忍住賣出的衝動，在價格暴跌時也不會屈服於恐懼。他們瞭解 Bitcoin 經歷過許多殘酷的熊市，而那些在痛苦中堅持的人往往獲益最大；
-- **情緒適應力**：Bitcoin 的價格可能在幾週內下跌 50%，甚至更多；然而，囤貨者仍能保持冷靜。他們已經內化成這樣的想法：波動不會損害 Bitcoin 的基本面。這種情感上的堅韌讓他們在不確定時保持平和的頭腦，並在其他人恐慌時維持理性的觀點；
+- **自律**：心靈自律是 Hodler 心態的核心。自相矛盾的是，他們最大的挑戰就是不採取行動。他們在價格暴漲時會忍住賣出的衝動，在價格暴跌時也不會屈服於恐懼。他們瞭解 Bitcoin 經歷過許多殘酷的熊市，而那些在痛苦中堅持的人往往獲益最大；
+- **情緒適應力**：Bitcoin 的價格可能在幾週內下跌 50%，甚至更多；然而，Hodler 仍能保持冷靜。他們已經內化成這樣的想法：波動不會損害 Bitcoin 的基本面。這種情感上的堅韌讓他們在不確定時保持平和的頭腦，並在其他人恐慌時維持理性的觀點；
 - 相信技術：Hodlers 不僅將 Bitcoin 視為投機資產。他們相信其技術及其顛覆性的潛力。對許多人而言，這不僅關乎金錢，更關乎自由。Bitcoin 被視為一種有彈性、非政治性的貨幣，也是傳統銀行業的真正替代方案，能賦予個人更大的金融主權。
 
 
@@ -2399,10 +2399,10 @@ hodler 的策略簡單但強大：購買、安全、忘記。真正的挑戰不�
 
 Hodling 簡單、有效且容易上手，即使是初學者也能輕鬆上手。
 
-在下一章中，我們將探討類似但更活躍的輪廓：堆疊器。
+在下一章中，我們將探討類似但更活躍的使用者類型：Stacker。
 
 
-## 堆疊器：累積 Satoshis
+## Stacker：累積 Satoshis
 
 
 <chapterId>0daf450d-1b91-5d99-9c31-b52ab52a5e21</chapterId>
@@ -2410,10 +2410,10 @@ Hodling 簡單、有效且容易上手，即使是初學者也能輕鬆上手。
 :::video id=4e5f6a7b-8c9d-0e1f-2a3b-4c5d6e7f8a9b:::
 
 
-在 Bitcoin 生態系統中，堆疊者是指以持續、長期的方式累積 Satoshis（或稱「Sats」）（Bitcoin 的最小單位）的人。與其一次性投資一大筆錢，堆疊者會定期購買少量的 Bitcoin，不論市場狀況如何。
+在 Bitcoin 生態系統中，Stacker 是指以持續、長期的方式累積 Satoshis（或稱「Sats」）（Bitcoin 的最小單位）的人。與其一次性投資一大筆錢，Stacker 會定期購買少量的 Bitcoin，不論市場狀況如何。
 
 
-這個想法很簡單：比特幣只有約 2100 萬個，而每個零頭都很重要。堆疊者的任務就是穩定地累積盡可能多的 Sats。
+這個想法很簡單：比特幣只有約 2100 萬個，而每個零頭都很重要。Stacker 的任務就是穩定地累積盡可能多的 Sats。
 
 
 ![image](assets/zh-Hant/080.webp)
@@ -2431,14 +2431,14 @@ Hodling 簡單、有效且容易上手，即使是初學者也能輕鬆上手。
 
 - 減少波動：定期購買有助於平滑價格波動，因為您會在價格低時買入更多 Sats，而在價格高時買入更少；平均您的成本基礎，並減少情緒壓力。
 - **無障礙**：您不需要大量的初始資本。您可以從每月 10 歐元開始，然後隨時間增加您的 DCA 金額。
-- **紀律和自動化**：堆疊者避免情緒化的決策。自動循環購買可確保一致性，並降低衝動性行動的風險。
+- **紀律和自動化**：Stacker 避免情緒化的決策。自動循環購買可確保一致性，並降低衝動性行動的風險。
 - **長期策略**：漸進式投資可增加從牛市中獲益的機會，同時在股市低迷時降低風險。
 
 
 這種方法特別**適合初學者**；它消除了把握市場時機的壓力，讓您可以穩健地進行不需動手的累積。
 
 
-### 堆高機的投資計劃
+### Stacker 的投資計劃
 
 
 目標是建立一個可持續、自動化且安全的策略，長期累積 Bitcoin。以下是實施堆疊式投資計劃的關鍵步驟：
@@ -2447,11 +2447,11 @@ Hodling 簡單、有效且容易上手，即使是初學者也能輕鬆上手。
 #### 1.選擇正確的 Wallet 類型
 
 
-堆高機需要 Wallet 設定，以平衡易用性與長期安全性。
+Stacker 需要能兼顧易用性與長期安全性的錢包設定。
 
 
 
-- **Hot Wallet**：手機或桌上型電腦錢包是初學者的理想選擇，可讓您輕鬆接收 Sats 並進行付款。然而，它們最適合小額交易。On-Chain 錢包比 Lightning 錢包更適合堆疊使用，因為 UTXO 的管理更好。推薦軟體錢包：Green Wallet、Blue Wallet、Sparrow Wallet、Bitkit、Nunchuk、Aqua、Proton
+- **熱錢包**：手機或桌上型電腦錢包是初學者的理想選擇，可讓您輕鬆接收 Sats 並進行付款。然而，它們最適合小額交易。On-Chain 錢包比 Lightning 錢包更適合堆疊使用，因為 UTXO 的管理更好。推薦的軟體錢包：電腦上用 Sparrow Wallet 或 Electrum，手機上用 Phoenix 或 Wallet of Satoshi（託管式，也可以使用自我保管模式）。不論選哪一種，都要備份助記詞並測試備份，也可以考慮加上密碼短語（passphrase）。
 
 
 https://planb.academy/tutorials/wallet/mobile/aqua-8e6d7dd3-8c03-45cc-90dd-fe3899a7d125
@@ -2472,7 +2472,7 @@ https://planb.academy/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7
 
 
 
-- **Hardware Wallet**：當您持有的 Bitcoin 越多時，使用 Cold Wallet 保護您的資金，對於降低盜竊風險是非常重要的。嚴謹的堆疊者會定期將資金從 Hot Wallet 移至 Hardware Wallet。例如Bitbox02, Trezor, Ledger, Coldcard, Jade...
+- **Hardware Wallet**：當您持有的 Bitcoin 越多時，使用冷錢包保護您的資金，對於降低盜竊風險是非常重要的。嚴謹的 Stacker 會定期將資金從熱錢包移至 Hardware Wallet。例如：BitBox02、Trezor、Ledger、Passport。
 
 
 https://planb.academy/tutorials/wallet/hardware/coldcard-q-73e86d1a-6fe6-4d8b-bb15-8690298020e3
@@ -2487,7 +2487,7 @@ https://planb.academy/tutorials/wallet/hardware/passport-74e53858-3fa2-43f9-b866
 
 https://planb.academy/tutorials/wallet/hardware/bitbox02-6af8940f-e19b-4008-8c83-81017032608c
 
-最有效的方法是兩者並用：Hot Wallet 用於日常堆疊，Hardware Wallet 用於長期 Cold 儲存。Hot Wallet 使用起來簡單方便。它可以讓您快速擁有您的比特幣，而不是把它們留在平台上，讓它們暴露在風險中。但是，與 Hardware Wallet 相比，Hot Wallet 的安全性要低得多。因此，堆疊者必須定期將資金轉移到他的 Cold Wallet 上，以確保長期儲蓄的安全，並避免在 Hot Wallet 上保留太多資金。堆高機在轉移到 Cold 儲存庫時，會定期將 UTXO 合併；合併小量的投入，以優化未來的交易費用。
+最有效的方法是兩者並用：熱錢包用於日常堆疊，Hardware Wallet 用於長期冷儲存。熱錢包使用起來簡單方便。它可以讓您快速擁有您的比特幣，而不是把它們留在平台上，讓它們暴露在風險中。但是，與 Hardware Wallet 相比，熱錢包的安全性要低得多。因此，Stacker 必須定期將資金轉移到他的冷錢包上，以確保長期儲蓄的安全，並避免在熱錢包上保留太多資金。Stacker 在轉移到冷儲存時，會定期將 UTXO 合併；合併小額的輸入，以優化未來的交易費用。
 
 
 ![image](assets/zh-Hant/081.webp)
@@ -2532,7 +2532,7 @@ https://planb.academy/tutorials/exchange/centralized/kraken-1ef03e25-9b42-49bd-a
 
 https://planb.academy/tutorials/exchange/centralized/paymium-92603f76-b985-49ce-81e5-f4fa0df776e5
 
-堆疊者也可能想要加強隱私權，即使這不是他們的主要目標。在這種情況下，他們應該考慮在受監管的平台之外，使用 P2P 購買方法。與自動化的 DCA 購買不同，這些方法需要您手動管理購買策略，因此紀律是保持正軌的關鍵。
+Stacker 也可能想要加強隱私權，即使這不是他們的主要目標。在這種情況下，他們應該考慮在受監管的平台之外，使用 P2P 購買方法。與自動化的 DCA 購買不同，這些方法需要您手動管理購買策略，因此紀律是保持正軌的關鍵。例如 Bisq 2（也有手機版 Bisq Easy）和 RoboSats，並用自己的錢包來接收 Sats，像是搭配在 Lightning 上運作的 RoboSats 使用 Phoenix，或是使用 Electrum。
 
 
 https://planb.academy/tutorials/exchange/peer-to-peer/bisq-v2-c1c6a702-6c16-4101-8b90-62c424017b80
@@ -2554,7 +2554,7 @@ https://planb.academy/tutorials/exchange/peer-to-peer/robosats-b60e4f7c-533a-429
 #### 4.等待數個週期
 
 
-堆疊者以年為單位思考，而非以月為單位。與堆高機者一樣，他們必須在市場崩盤時避免恐慌，或在牛市運行時避免興奮。
+Stacker 以年為單位思考，而非以月為單位。與 Hodler 一樣，他們必須在市場崩盤時避免恐慌，或在牛市運行時避免興奮。
 
 
 關鍵習慣：
@@ -2575,18 +2575,18 @@ https://planb.academy/tutorials/exchange/peer-to-peer/robosats-b60e4f7c-533a-429
 
 https://planb.academy/tutorials/wallet/mobile/blockstream-app-watch-only-66c3bc5a-5fa1-40ef-9998-6d6f7f2810fb
 
-### 評估您的堆高機配置文件
+### 您適合當 Stacker 嗎？
 
 
-成功的堆高機擁有這些特質：
+成功的 Stacker 擁有這些特質：
 
 
 
-- 組織：遵守預算，堅持計劃。堆疊者必須確保他們的累積計劃在幾年內都是可行的。
+- 組織：遵守預算，堅持計劃。Stacker 必須確保他們的累積計劃在幾年內都是可行的。
 - 紀律：遵循您的時間表，不對市場噪音做出反應。規律優先於衝動的調整。不過，仍有可能做出合理的調整。
 - 耐心：堆疊的回報不是立竿見影的。這項策略需要長時間的發展，有時甚至需要數年的時間，才能產生實質的成果。那些能夠保持耐心，不為短期波動所動搖的人，才是成功者。
-- 金融知識：對 DCA、風險管理和 Bitcoin 市場基本面的紮實了解有助於您自信地進行投資。知情的堆疊者更有能力抵抗疑慮，避免在高波動期間做出衝動的決定。
-- 長遠的願景：堆疊者深信 Bitcoin 的技術潛力。他們的重點不在於短期的價格波動，而在於多年來穩健的持股成長。
+- 金融知識：對 DCA、風險管理和 Bitcoin 市場基本面的紮實了解有助於您自信地進行投資。知情的 Stacker 更有能力抵抗疑慮，避免在高波動期間做出衝動的決定。
+- 長遠的願景：Stacker 深信 Bitcoin 的技術潛力。他們的重點不在於短期的價格波動，而在於多年來穩健的持股成長。
 
 
 ![image](assets/zh-Hant/084.webp)
@@ -2595,7 +2595,7 @@ https://planb.academy/tutorials/wallet/mobile/blockstream-app-watch-only-66c3bc5
 簡而言之，堆疊對於想要長期建立 Bitcoin 持倉、降低波動風險、維持完全主權的人來說是理想的選擇；而無需緊貼圖表。
 
 
-接下來：我們將探討一種截然不同的比特币使用者特徵；活躍使用者。
+接下來：我們將探討一種截然不同的比特幣使用者類型：活躍使用者。
 
 
 ## 活躍的 Bitcoin 使用者：將 Bitcoin 融入日常生活中
@@ -2606,7 +2606,7 @@ https://planb.academy/tutorials/wallet/mobile/blockstream-app-watch-only-66c3bc5
 :::video id=5f6a7b8c-9d0e-1f2a-3b4c-5d6e7f8a9b0c:::
 
 
-成為 Bitcoin 的活躍使用者意味著超越長期投資策略。有別於以儲蓄為主而不花費的倉儲者或堆疊者，活躍使用者將 Bitcoin 視為 **Exchange** 的真正媒介。他們使用 Bitcoin 支付商品和服務，並積極參與反經濟活動。
+成為 Bitcoin 的活躍使用者意味著超越長期投資策略。有別於以儲蓄為主而不花費的 Hodler 或 Stacker，活躍使用者將 Bitcoin 視為 **Exchange** 的真正媒介。他們使用 Bitcoin 支付商品和服務，並積極參與反經濟活動。
 
 
 ![image](assets/zh-Hant/085.webp)
@@ -2665,7 +2665,7 @@ Bitcoin 提供多項強大的功能，例如透過 Lightning Network 進行快�
 
 
 
-- A Cold Wallet (Hardware Wallet) 以確保長期儲蓄。
+- 冷錢包 (Hardware Wallet)，用來保護長期儲蓄，例如 Trezor、Ledger、Passport（搭配 Envoy 應用程式）或 BitBox02，並參考各裝置的密碼短語和備份教學。
 
 
 https://planb.academy/tutorials/wallet/hardware/coldcard-q-73e86d1a-6fe6-4d8b-bb15-8690298020e3
@@ -2689,7 +2689,7 @@ https://planb.academy/tutorials/wallet/hardware/seedsigner-2b274bff-6fc8-407a-92
 https://planb.academy/tutorials/wallet/hardware/tapsigner-ab2bcdf9-9509-4908-9a4a-2f2be1e7d5d2
 
 
-- 一個或多個行動 Hot 錢包，用於日常交易。一般而言，活躍使用者會同時擁有一個 On-Chain Hot Wallet 和一個 Lightning Wallet。
+- 一個或多個熱錢包，用於日常交易。一般而言，活躍使用者會同時擁有一個 On-Chain 熱錢包和一個 Lightning 錢包：手機上用 Phoenix 或 Wallet of Satoshi（託管式、自我保管或作為收款機），電腦上用 Sparrow 或 Electrum。下面的教學也會介紹如何用 Sparrow 進行注重隱私的付款和標記 UTXO、備份並測試助記詞、使用密碼短語，以及規劃比特幣的繼承。
 
 
 https://planb.academy/tutorials/wallet/mobile/aqua-8e6d7dd3-8c03-45cc-90dd-fe3899a7d125
@@ -2755,7 +2755,7 @@ https://planb.academy/tutorials/node/lightning-network/alby-hub-62e6356c-6a6d-41
 
 
 
-- 透過 Bitfinex 或 Bull Bitcoin 等受監管平台**進行傳統購買**（最適合為您的 Cold Wallet 充值）；
+- **透過受監管平台進行傳統購買**，例如 Bitfinex 和 Kraken（兩者也提供企業服務）、Bull Bitcoin 或 Relai（最適合為您的冷錢包充值，例如 BitBox02 或 Trezor）；
 
 
 https://planb.academy/tutorials/exchange/centralized/bitfinex-dc306d39-bd96-4ab9-a278-a322316716db
@@ -2775,7 +2775,7 @@ https://planb.academy/tutorials/exchange/centralized/relai-v2-30a9671d-e407-459d
 https://planb.academy/tutorials/exchange/centralized/stackinsat-5af6a380-f3c6-4246-9f81-9957a16ab066
 
 
-- 透過 Peach、Robosats 或 Bitcoin ATM 等點對點服務進行**非 KYC 收購**；讓您可以在不透露個人資訊的情況下新增 Wallet。
+- 透過 Bisq 2、RoboSats 等點對點服務或 Bitcoin ATM 進行**非 KYC 收購**；讓您可以在不透露個人資訊的情況下為錢包增加比特幣。
 
 
 https://planb.academy/tutorials/exchange/peer-to-peer/bisq-v2-c1c6a702-6c16-4101-8b90-62c424017b80
@@ -2789,7 +2789,7 @@ https://planb.academy/tutorials/exchange/peer-to-peer/peach-c6143241-d900-4047-9
 https://planb.academy/tutorials/exchange/peer-to-peer/robosats-b60e4f7c-533a-4295-9f6d-5368152e8c06
 
 
-- 在 Bitcoin **賺錢**，成為活躍用戶不只是花 BTC，還要賺錢。如果您經營企業，請考慮接受 Bitcoin 作為付款方式。如果您是一名員工，看看您的雇主是否提供以 BTC 領取全部或部分薪水的選項。
+- **賺取比特幣**：成為活躍用戶不只是花 BTC，還要賺錢。如果您經營企業，請考慮接受 Bitcoin 作為付款方式。如果您是一名員工，看看您的雇主是否提供以 BTC 領取全部或部分薪水的選項。
 
 
 https://planb.academy/tutorials/business/point-of-sale/swiss-bitcoin-pay-2-a78b057e-ed11-47ac-860c-71019fcb451a
@@ -2830,7 +2830,7 @@ Bitcoin 通訊協定以及 Layer-2 系統（如 Lightning Network）和與這些
 - 根據技術進步和市場變化調整您的策略。
 
 
-### 評估您的活躍使用者資料
+### 您適合當活躍使用者嗎？
 
 
 您是 Bitcoin 的活躍使用者嗎？以下是界定此類型的主要特徵：
@@ -2849,7 +2849,7 @@ Bitcoin 通訊協定以及 Layer-2 系統（如 Lightning Network）和與這些
 總之，活躍使用者在推動 Bitcoin 的生態系統向前發展中扮演著直接的角色。透過將 Bitcoin 融入他們的日常習慣，他們不僅能支持 Bitcoin 的採用，還能增長自己的專業知識。
 
 
-在下一章中，我們將探討最後也可能是最有趣的 Bitcoin 使用者特徵：偏執型使用者。
+在下一章中，我們將探討最後也可能是最有趣的 Bitcoin 使用者類型：偏執型使用者。
 
 
 ## 偏執狂 Bitcoiner：隱私至上
@@ -2904,7 +2904,7 @@ Bitcoin 通訊協定以及 Layer-2 系統（如 Lightning Network）和與這些
 
 
 
-- A Cold Wallet (air-gapped 和/或 DIY) 長期持有的錢包儲存於高度安全的 air-gapped 或 DIY 錢包中。這些通常是開源裝置或具有可驗證程式碼的裝置，例如 Jade、Coldcard、SeedSigner、Portal 或 Passport...只要有可能，他們就會匿名取得這些裝置；或是在實體商店支付現金或使用 Bitcoin，或是在線上訂購，並選擇謹慎的運送方式和 BTC 付款。例如，在法國，[Bitcoin Bazar](https://bitcoinbazar.fr/) 就是這樣的一家商店。您可以搜尋您所在區域的類似供應商。
+- **冷錢包（air-gapped 和/或 DIY）**：長期持有的比特幣存放在高度安全的 air-gapped 或 DIY 錢包中。這些通常是開源裝置或具有可驗證程式碼的裝置，例如執行 Electrum 的離線電腦、BitBox02、Passport（透過 microSD 卡或 QR code 進行 air-gapped 操作）或 Trezor...只要有可能，他們就會匿名取得這些裝置；或是在實體商店支付現金或使用 Bitcoin，或是在線上訂購，並選擇謹慎的運送方式和 BTC 付款。例如，在法國，[Bitcoin Bazar](https://bitcoinbazar.fr/) 就是這樣的一家商店。您可以搜尋您所在區域的類似供應商。
 
 
 https://planb.academy/tutorials/wallet/hardware/jade-plus-sparrow-938abf16-e10a-4618-860d-cd771373a262
@@ -2916,7 +2916,7 @@ https://planb.academy/tutorials/wallet/hardware/passport-74e53858-3fa2-43f9-b866
 https://planb.academy/tutorials/wallet/hardware/portal-bd6e83f0-0100-4689-aeb3-513cca944ace
 
 
-- 用於日常交易的 Hot Wallet，對於定期消費，偏執的用戶選擇注重隱私的錢包，如 Ashigaru、Wasabi Wallet 或 Sparrow Wallet。這些錢包支援進階功能，例如：迷你 [CoinJoin](https://planb.academy/resources/glossary/coinjoin) 支出交易、payjoins、潛在 CoinJoin 工具、硬幣控制、UTXO 標籤或透過您自己的 Bitcoin 節點連接的能力。
+- **用於日常交易的熱錢包**：對於日常消費，偏執型使用者會選擇 Sparrow Wallet 或 Electrum 這類錢包。這些錢包支援進階功能，例如硬幣控制、UTXO 標籤，或透過您自己的 Bitcoin 節點連線；Sparrow 還提供 PayJoin 和 Stonewall 付款交易。
 
 
 https://planb.academy/tutorials/wallet/desktop/sparrow-c674e2ac-d46f-4c82-92a7-7d1b0e262f5d
@@ -3077,12 +3077,12 @@ https://planb.academy/tutorials/mining/hardware/bitaxe-d317e1a7-d775-401d-85df-5
 
 - 避免 Address 重複使用，可以手動或使用 Silent Payments 或 **BIP 等先進工具47**；
 - 標示您的 **UTXO**；
-- 花費時間練習角落控制**；**
+- 花費時間練習硬幣控制**；**
 - 避免 **UTXOs 合併**；
 - 使用可保護隱私的交易結構：coinjoins、payjoins、ricochets 和 mini-payment coinjoins...
 
 
-他們也熟悉 Blockchain 監控的基本原理，知道公司如何追蹤活動。透過瞭解連鎖分析公司所使用的啟發式方法和模式，他們可以採取積極的措施，避免掉入已知的陷阱。
+他們也熟悉 Blockchain 監控的基本原理，知道公司如何追蹤活動。透過瞭解鏈上分析公司所使用的經驗法則和模式，他們可以採取積極的措施，避免掉入已知的陷阱。
 
 
 對於想要深入瞭解 On-Chain 隱私權與監控抗性的人，我們提供 Bitcoin 隱私權實務的第二年進階訓練：
@@ -3104,7 +3104,7 @@ Bitcoin 通訊協定、Lightning Network 及相關工具不斷演進。偏執的
 - 追蹤法規發展，即時調整策略
 
 
-### 評估您的偏執性格
+### 您屬於偏執型使用者嗎？
 
 
 採用偏執型策略不是隨便的決定。  它需要嚴格的紀律、持續的勤勉，以及投入大量的時間來掌握工具和隱私權最佳實務。
@@ -3308,7 +3308,7 @@ Pamela Morgan 在她的*[Cryptoasset Inheritance Planning](https://www.amazon.co
 
 
 - Exchange 平台：與您 Bitcoin 購物連結的 BTC 或法幣帳戶。
-- Hot 錢包（手機或桌上型電腦）**：安裝在手機上的應用程式，用於日常交易；
+- 熱錢包（手機或桌上型電腦）**：安裝在手機上的應用程式，用於日常交易；
 - **硬體錢包**：可離線儲存私人密碼匙的實體裝置；
 - 其他解決方案：Multisig、紙錢包、特別儲存的私人金鑰等。
 
@@ -3318,9 +3318,9 @@ Pamela Morgan 在她的*[Cryptoasset Inheritance Planning](https://www.amazon.co
 
 | General | Storage type | Assets held | Localization | Mnemonic backup | Password (PIN, passphrase...) | Notes |
 | --------------------- | ---------------- | -------------- | --------------------------------- | ------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
-| Bitfinex | BTC & Euros | Accessible online | None (custodial platform) | | Bitwarden & 2FA password manager with Authy app on my phone | I bought my BTC here. Funds must be withdrawn after purchase |
-| Physical wallet | Jade Plus | BTC | Personal safe at home | Copy at my Uncle Bob's and in a bank safe at BNP Paribas | passphrase stored at my mother's. PIN code stored on Bitwarden password manager. PIN code stored on Bitwarden password manager. | I use 2 separate wallets: a normal one with only the mnemonic phrase and one with a passphrase. |
-| Green Wallet | BTC | On my Iphone 15 | Copy of the seed in my safe at home | PIN code stored on the Bitwarden password manager. | The application is in hidden mode. | The application is in hidden mode |
+| Bitfinex | BTC & Euros | Accessible online | None (custodial platform) | | Bitwarden & 2FA password manager with Ente Auth app on my phone | I bought my BTC here. Funds must be withdrawn after purchase |
+| Physical wallet | BitBox02 | BTC | Personal safe at home | Copy at my Uncle Bob's and in a bank safe at BNP Paribas | passphrase stored at my mother's. PIN code stored on Bitwarden password manager. | I use 2 separate wallets: a normal one with only the mnemonic phrase and one with a passphrase. |
+| Phoenix | BTC | On my iPhone 15 | Copy of the seed in my safe at home | PIN code stored on the Bitwarden password manager. | The application is in hidden mode. | The application is in hidden mode |
 
 在這個階段，您可能會有立即調整您的資金分配、改善您的安全性，甚至買進或賣出更多比特幣的衝動。先不要採取行動！這裡的目標不是採取行動，而是建立您目前狀況的快照。您總是可以在之後改善您的計劃，但現在，請專注於盡可能徹底地完成清單。
 
@@ -3387,10 +3387,10 @@ Pamela Morgan 在她的*[Cryptoasset Inheritance Planning](https://www.amazon.co
 
 
 
-- 我用我的手機 (Samsung Galaxy S8) 來存取我的 Samourai Wallet。這台 Wallet 的復原短語儲存了兩份：一份存放在銀行金庫，另一份則存放在 Bob 叔叔那裡。解鎖我的手機和 Wallet 所需的 PIN 碼都存放在我家和我奶奶那裡。
+- 我用我的手機 (iPhone 15) 來存取我的 Phoenix 錢包。這台 Wallet 的復原短語儲存了兩份：一份存放在銀行金庫，另一份則存放在 Bob 叔叔那裡。解鎖我的手機和錢包所需的 PIN 碼存放在我家和我奶奶那裡。
 - 我透過 Dell 2018 筆記型電腦存取線上 Exchange 平台 Bitfinex。可能還有比特幣或美元。要找回這些資金，您需要直接聯繫 Bitfinex 或嘗試訪問我的帳戶。(**小心，這可能是非法的-請檢查您當地的法律**).
-- 我使用密碼管理器保護我線上帳戶的存取權。這個密碼管理器的備份存放在銀行保險庫裡。我的 Bitfinex 帳戶也受到雙因素認證的保護，可透過我的手機（Samsung Galaxy S8、Authy 應用程式）或我存放在家中的備份密碼存取。
-- 我擁有一台 Trezor Model One Hardware Wallet，透過個人電腦使用 Sparrow Wallet 軟體存取。這台 Wallet 的復原碼分為兩份：一份存放在銀行金庫，另一份存放在 Bob 叔叔處。這台 Wallet 的 PIN 碼儲存在我家和我母親那裡。裝置本身可能存放在我辦公室的保險箱內。我在 Trezor Model One 上使用 BIP39 passphrase。這個 passphrase 對於存取裝置上的資金非常重要。這個 passphrase 的備份存放在兩個地方：我的家和我母親家。
+- 我使用密碼管理器保護我線上帳戶的存取權。這個密碼管理器的備份存放在銀行保險庫裡。我的 Bitfinex 帳戶也受到雙因素認證的保護，可透過我的手機（iPhone 15、Ente Auth 應用程式）或我存放在家中的備份密碼存取。
+- 我擁有一台 BitBox02 硬體錢包，透過個人電腦使用 Sparrow Wallet 軟體存取。這台 Wallet 的復原短語備份了兩份：一份存放在銀行金庫，另一份存放在 Bob 叔叔處。這台 Wallet 的 PIN 碼儲存在我家和我母親那裡。裝置本身可能存放在我辦公室的保險箱內。我在 BitBox02 上使用 BIP39 passphrase。這個 passphrase 對於存取裝置上的資金非常重要。這個 passphrase 的備份存放在兩個地方：我的家和我母親家。
 
 
 在處理這些資金之前，請採取所有必要的預防措施。切勿向一個人透露全部的追討金額，只有在絕對必要的情況下才可分享這些詳細資訊。
@@ -3470,7 +3470,7 @@ https://planb.academy/tutorials/wallet/desktop/liana-306ef457-700c-4fdd-b07a-8fb
 
 
 
-## 你現在是前 0.1%最有準備的比特幣玩家了
+## 你現在是前 0.1%最有準備的 Bitcoiner 了
 
 
 <chapterId>5f4cfab9-9af1-584b-a1fe-a0769a991f19</chapterId>
@@ -3589,7 +3589,7 @@ Bitcoin 不只是一個財務工具，更是一個運動。根據您的技能和
 
 - 教育並提高意識：幫助您的親人瞭解 Bitcoin、分享您的知識並參與當地的討論；
 - 開發工具和應用程式：如果您擁有技術技能，為開放原始碼工具做出貢獻是為 Bitcoin 帶來價值的好方法；
-- 加入當地社區：參加活動、聚會和論壇，認識其他比特幣玩家，並聽取 **Exchange** 對最新發展的意見。
+- 加入當地社區：參加活動、聚會和論壇，認識其他 Bitcoiner，並聽取 **Exchange** 對最新發展的意見。
 
 
 如果您想協助教育他人，Plan ₿ Academy 一直在尋找貢獻者！我們所有的教育內容都是開放原始碼，並託管在 GitHub 上。我們歡迎貢獻者協助校對、將內容翻譯成各種語言；在 Exchange 為數不多的 Sats！無論是現在或是之後的 Bitcoin 旅途中，我們都歡迎您加入 Plan ₿ Academy 的 [我們的撰稿人 Telegram 群組](https://t.me/PlanBNetwork_ContentBuilder)。

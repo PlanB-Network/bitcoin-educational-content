@@ -17,7 +17,7 @@ objectives:
 
 
 
-您可能很熟悉 「不是您的鑰匙，就不是您的錢幣 」這句格言，它鼓勵您自我保管您的比特幣。持有自己的鑰匙確實是必不可少的第一步，但這還不夠。要實現真正的貨幣主權，您還需要安裝和使用自己的 Bitcoin 節點。本課程將引導您完成 Bitcoin 之旅中最基本的一步！
+您可能很熟悉「不是你的私鑰，就不是你的幣」這句格言，它鼓勵您自我保管您的比特幣。持有自己的鑰匙確實是必不可少的第一步，但這還不夠。要實現真正的貨幣主權，您還需要安裝和使用自己的 Bitcoin 節點。本課程將引導您完成 Bitcoin 之旅中最基本的一步！
 
 
 
@@ -25,7 +25,7 @@ BTC 202 是一門易於學習的課程，旨在教您如何運行自己的比特
 
 
 
-運行 Bitcoin 節點不僅是專家的選項，更是必需品。它是每個使用者都需要瞭解並執行的復原工具。本課程是您成為主權比特幣玩家的起點！
+運行 Bitcoin 節點不僅是專家的選項，更是必需品。它是每個使用者都需要瞭解並執行的復原工具。本課程是您成為主權 Bitcoiner 的起點！
 
 
 
@@ -133,7 +133,7 @@ BTC 202 是一門易於學習的課程，旨在教您如何運行自己的比特
 
 
 
-正如其創造者 [Satoshi Nakamoto](https://planb.academy/resources/glossary/nakamoto-satoshi) 所描述的，Bitcoin 以[點對點](https://planb.academy/resources/glossary/peertopeer-p2p)電子現金系統自居。這個簡單的句子，也就是[白皮書](https://planb.academy/resources/glossary/white-paper)的標題，包含了許多關於 Bitcoin 本質的線索：
+正如其創造者 [中本聰](https://planb.academy/resources/glossary/nakamoto-satoshi) 所描述的，Bitcoin 以[點對點](https://planb.academy/resources/glossary/peertopeer-p2p)電子現金系統自居。這個簡單的句子，也就是[白皮書](https://planb.academy/resources/glossary/white-paper)的標題，包含了許多關於 Bitcoin 本質的線索：
 
 
 
@@ -231,7 +231,7 @@ Nakamoto, S. (2008)。 *Bitcoin：點對點電子現金系統*。https://bitcoin
 
 - 已花費的 bitcoins 必須存在於其 UTXO 集 (未花費[輸出](https://planb.academy/resources/glossary/output)的資料庫)；
 - [簽章](https://planb.academy/resources/glossary/digital-signature)必須有效，且必須符合所有支出條件 (有效的[腳本](https://planb.academy/resources/glossary/script))；
-- 輸出總量不得超過[投入](https://planb.academy/resources/glossary/input)總量，這表示[成本](https://planb.academy/resources/glossary/transaction-fees)不能為負。
+- 輸出總量不得超過[輸入](https://planb.academy/resources/glossary/input)總量，這表示[成本](https://planb.academy/resources/glossary/transaction-fees)不能為負。
 
 
 
@@ -255,7 +255,7 @@ Nakamoto, S. (2008)。 *Bitcoin：點對點電子現金系統*。https://bitcoin
 
 
 
-## 弓箭和 Wallet 有什麼不同？
+## 節點和 Wallet 有什麼不同？
 
 
 <chapterId>de5af634-a628-4b90-b869-468c208e178b</chapterId>
@@ -281,7 +281,7 @@ Nakamoto, S. (2008)。 *Bitcoin：點對點電子現金系統*。https://bitcoin
 
 
 
-在某些情況下，這兩種功能會共存於同一軟體中，例如 Bitcoin core，它同時兼具 Full node 和 Wallet 的功能。不過，許多流行的 Wallet 程式 (Sparrow、BlueWallet 等) 都需要連線到外部節點 (無論是您自己的節點或第三方的節點)，才能廣播交易並決定 Wallet 的餘額。
+在某些情況下，這兩種功能會共存於同一軟體中，例如 Bitcoin core，它同時兼具 Full node 和 Wallet 的功能。不過，許多流行的 Wallet 程式 (Sparrow、Electrum 等) 都需要連線到外部節點 (無論是您自己的節點或第三方的節點)，才能廣播交易並決定 Wallet 的餘額。
 
 
 
@@ -300,7 +300,7 @@ Nakamoto, S. (2008)。 *Bitcoin：點對點電子現金系統*。https://bitcoin
 
 
 
-最初，Bitcoin 由 Satoshi Nakamoto 於 2009 年推出時，期望每位使用者都能整體參與該網路。因此，最初的 Bitcoin 軟體同時結合了幾種功能：它既是 Wallet，一個節點，也是 Miner，能夠產生新區塊。當時，Mining 的難度非常低。您只需在電腦上執行 Bitcoin 軟體，就能找到區塊並獲得比特幣作為獎勵。
+最初，Bitcoin 由中本聰於 2009 年推出時，期望每位使用者都能整體參與該網路。因此，最初的 Bitcoin 軟體同時結合了幾種功能：它既是 Wallet，一個節點，也是 Miner，能夠產生新區塊。當時，Mining 的難度非常低。您只需在電腦上執行 Bitcoin 軟體，就能找到區塊並獲得比特幣作為獎勵。
 
 
 
@@ -371,7 +371,7 @@ Bitcoin 協定不是軟體：它是一組網路使用者之間共享的默認規
 
 
 
-Bitcoin core 是 Bitcoin 協定的參考軟體。它源自 Satoshi Nakamoto 在 2008-2009 年所寫的原始程式碼，是其直接延續。最初被稱為 "*Bitcoin*「，後來又被稱為 」*Bitcoin QT*「（由於通過 Qt 函式庫增加了圖形化的 Interface），2014 年更名為 」*Bitcoin core*"，以明確區分軟體與網路。自版本 0.5 起，它以兩個元件發行：`Bitcoin-qt`（圖形化 Interface）和`bitcoind`（命令列 Interface）。
+Bitcoin core 是 Bitcoin 協定的參考軟體。它源自中本聰在 2008-2009 年所寫的原始程式碼，是其直接延續。最初被稱為 "*Bitcoin*「，後來又被稱為 」*Bitcoin QT*「（由於通過 Qt 函式庫增加了圖形化的 Interface），2014 年更名為 」*Bitcoin core*"，以明確區分軟體與網路。自版本 0.5 起，它以兩個元件發行：`Bitcoin-qt`（圖形化 Interface）和`bitcoind`（命令列 Interface）。
 
 
 
@@ -417,7 +417,7 @@ Bitcoin Core 是一款以 C++ 撰寫的軟體。它同時也是一個由開發�
 
 - 貢獻者**以_pull request_ (PR) 的形式提交提案。原則上，任何人都可以提出變更，但必須經過測試、記錄並通過同儕審查程序。
 - 維護者**有權批准和合併 PR。他們保證專案的連貫性和穩定性。在 2025 年 7 月，共有五位維護員：Hennadii Stepanov、Michael Ford、Andrew Chow、Gloria Zhao 和 Ryan Ofsky。
-- 自 2023 年 2 月起就沒有**首席維護員。這個角色最初在 Bitcoin 推出時由 Satoshi Nakamoto 擔任，然後在 2011 年初 Nakamoto 離任後由 Gavin Andresen 擔任，最後在 2014 年至 2023 年間由 Wladimir J. Van Der Laan 擔任。
+- 自 2023 年 2 月起就沒有**首席維護員。這個角色最初在 Bitcoin 推出時由中本聰擔任，然後在 2011 年初 Nakamoto 離任後由 Gavin Andresen 擔任，最後在 2014 年至 2023 年間由 Wladimir J. Van Der Laan 擔任。
 
 
 
@@ -504,7 +504,7 @@ Bitcoin core 的開發遵循任人唯才的邏輯：鼓勵新的貢獻者在自�
 
 
 
-事實上，正如前一章所指出的，錢包與 Bitcoin 網路之間的溝通並不是靠魔法；它們必須連接到一個節點，才能查詢餘額或廣播交易。如果您從未建立過自己的節點，這就意味著您的 Wallet 依賴於第三方（通常是軟件背後的公司）的基礎設施。這個第三方，特別是如果它是一家公司，可能會觀察、利用、甚至洩露這些資料：無論是出於商業原因、法律約束，還是盜版的結果。
+事實上，正如前一章所指出的，錢包與 Bitcoin 網路之間的溝通並不是靠魔法；它們必須連接到一個節點，才能查詢餘額或廣播交易。如果您從未建立過自己的節點，這就意味著您的 Wallet 依賴於第三方（通常是軟件背後的公司）的基礎設施。這個第三方，特別是如果它是一家公司，可能會觀察、利用、甚至洩露這些資料：無論是出於商業原因、法律約束，還是駭客攻擊的結果。
 
 
 
@@ -518,7 +518,7 @@ Bitcoin core 的開發遵循任人唯才的邏輯：鼓勵新的貢獻者在自�
 
 https://planb.academy/courses/65c138b0-4161-4958-bbe3-c12916bc959c
 
-### 不可申報的交易
+### 不可審查的交易
 
 
 
@@ -542,7 +542,7 @@ https://planb.academy/courses/65c138b0-4161-4958-bbe3-c12916bc959c
 
 
 
-執行 Full node 表示您可以針對每筆交易和每個區塊，自行檢查所有通訊協定規則。因此，您的 Wallet 所顯示的餘額不是從遠端伺服器接收的資料，而是從完整的 Blockchain 副本本地計算出來的結果，並經過一個區塊一個區塊的驗證。這種方法充分體現了比特幣玩家的格言：
+執行 Full node 表示您可以針對每筆交易和每個區塊，自行檢查所有通訊協定規則。因此，您的 Wallet 所顯示的餘額不是從遠端伺服器接收的資料，而是從完整的 Blockchain 副本本地計算出來的結果，並經過一個區塊一個區塊的驗證。這種方法充分體現了 Bitcoiner 的格言：
 
 
 
@@ -612,7 +612,7 @@ Bitcoin 之類的分散式系統的特點在於在所有參與其運作的人之
 
 
 
-例如，根據共識規則，無費用的交易是完全有效的，但根據 Bitcoin core 中繼政策，它將被默認拒絕，因為 `minRelayTxFee` 參數被設置為 `0.00001`（以 BTC/kB 為單位）。但是，在您自己的節點上，可以降低此門檻以中繼費用較低的交易，或者反過來，增加限制，例如，增加到 2 Sats/vB，以避免中繼費用低的交易。
+例如，根據共識規則，無費用的交易是完全有效的，但根據 Bitcoin core 中繼政策，它將被默認拒絕，因為 `-minrelaytxfee` 選項的預設值為 `0.000001`（以 BTC/kvB 為單位，即 0.1 sat/vB，自 Bitcoin Core 29.1 起適用；先前為 `0.00001`）。但是，在您自己的節點上，可以降低此門檻以中繼費用較低的交易，或者反過來，增加限制，例如，增加到 2 Sats/vB，以避免中繼費用低的交易。
 
 
 
@@ -624,7 +624,7 @@ Bitcoin 之類的分散式系統的特點在於在所有參與其運作的人之
 
 
 
-#### 針對接力規則
+#### 針對中繼規則
 
 
 
@@ -632,7 +632,7 @@ Bitcoin 之類的分散式系統的特點在於在所有參與其運作的人之
 
 
 
-舉例來說，如果您認為 Bitcoin 應該接受費用低於 1 sat/vB 的交易，您可以調整節點上的這項規則，讓它廣播這些交易，從而促進它們在網路上的傳播，直到 Miner 最終將其納入有效區塊。基本上，這就是交易傳播的權力問題：每個節點都有決策權，因為同意轉播某種類型的交易，就等於促進 Bitcoin 網路接受這種交易。因此，如果您操作數個節點，您對中繼政策的影響力就會更大，因為每個節點都有自己的連線和對網路有影響的區域。
+舉例來說，如果您認為 Bitcoin 應該接受費用低於 0.1 sat/vB 的交易，您可以調整節點上的這項規則，讓它廣播這些交易，從而促進它們在網路上的傳播，直到 Miner 最終將其納入有效區塊。基本上，這就是交易傳播的權力問題：每個節點都有決策權，因為同意轉播某種類型的交易，就等於促進 Bitcoin 網路接受這種交易。因此，如果您操作數個節點，您對中繼政策的影響力就會更大，因為每個節點都有自己的連線和對網路有影響的區域。
 
 
 
@@ -710,7 +710,7 @@ Bitcoin 之類的分散式系統的特點在於在所有參與其運作的人之
 
 
 
-Full node 只是一個 Bitcoin 節點，它從 Genesis 區塊下載整個 Blockchain，獨立驗證每個區塊，並在本地儲存所有該 Blockchain 的歷史。這是 Satoshi Nakamoto 所想像的 Bitcoin 節點的「正常」形式。
+Full node 只是一個 Bitcoin 節點，它從 Genesis 區塊下載整個 Blockchain，獨立驗證每個區塊，並在本地儲存所有該 Blockchain 的歷史。這是中本聰所想像的 Bitcoin 節點的「正常」形式。
 
 
 
@@ -742,7 +742,7 @@ pruned 節點會以 Full node 的方式驗證所有東西，從 Genesis 區塊�
 
 
 
-此方案的技術意義相當直接：pruned 節點完全有能力廣播您的交易、參與中繼、驗證區塊和交易，以及追蹤鏈。另一方面，它無法為其他應用程式 (如完整探索者、索引器、錢包) 充當超出其限制的歷史資料來源。因此，需要存檔（或全局索引）的功能將無法使用。
+此方案的技術意義相當直接：pruned 節點完全有能力廣播您的交易、參與中繼、驗證區塊和交易，以及追蹤鏈。另一方面，它無法為其他應用程式 (如完整的區塊瀏覽器、索引器、錢包) 充當超出其限制的歷史資料來源。因此，需要存檔（或全局索引）的功能將無法使用。
 
 
 
@@ -758,7 +758,7 @@ pruned 節點會以 Full node 的方式驗證所有東西，從 Genesis 區塊�
 
 
 
-[SPV](https://planb.academy/resources/glossary/spv-node-light-node) (* 簡化支付驗證*) 節點，或稱輕量級節點，只保留區塊標頭，而不保留交易細節，並依賴其他完整節點來取得交易在其擁有標頭的區塊中的證明 (透過樹的 [Merkle](https://planb.academy/resources/glossary/merkle-tree) 證明)。簡化支付驗證的概念並不新穎，Satoshi Nakamoto 本人已在白皮書第 8 部分中提出。
+[SPV](https://planb.academy/resources/glossary/spv-node-light-node) (* 簡化支付驗證*) 節點，或稱輕量級節點，只保留區塊標頭，而不保留交易細節，並依賴其他完整節點來取得交易在其擁有標頭的區塊中的證明 (透過樹的 [Merkle](https://planb.academy/resources/glossary/merkle-tree) 證明)。簡化支付驗證的概念並不新穎，中本聰本人已在白皮書第 8 部分中提出。
 
 
 
@@ -812,7 +812,7 @@ Nakamoto, S. (2008)。 *Bitcoin：點對點電子現金系統*。https://bitcoin
 
 
 
-如果您想要完全獨立使用 Bitcoin，而不限制自己日後進階的使用，例如索引器、[Lightning](https://planb.academy/resources/glossary/lightning-network) 節點，甚至是 Block explorer，那麼 Full node 仍然是最佳的解決方案。這正是我們要在本課程中探討的！
+如果您想要完全獨立使用 Bitcoin，而不限制自己日後進階的使用，例如索引器、[Lightning](https://planb.academy/resources/glossary/lightning-network) 節點，甚至是區塊瀏覽器，那麼 Full node 仍然是最佳的解決方案。這正是我們要在本課程中探討的！
 
 
 
@@ -829,7 +829,7 @@ Nakamoto, S. (2008)。 *Bitcoin：點對點電子現金系統*。https://bitcoin
 
 
 - 直接安裝通訊協定實作，例如 Bitcoin core（推薦）或 Bitcoin Knots、
-- 或使用交鑰匙發行版（通常稱為「_node-in-a-box_」），它以相同的方式整合 Bitcoin 實作，但也包含 Interface 管理系統、應用程式儲存庫，以及隨時可用的工具（Lightning、瀏覽器、索引伺服器，甚至是 Bitcoin 外部的自我託管應用程式...）。
+- 或使用預先整合好的發行版（通常稱為「開箱即用節點」，即 _node-in-a-box_），它以相同的方式整合 Bitcoin 實作，但也包含 Interface 管理系統、應用程式儲存庫，以及隨時可用的工具（Lightning、區塊瀏覽器、索引伺服器，甚至是 Bitcoin 外部的自我託管應用程式...）。
 
 
 
@@ -845,7 +845,7 @@ Nakamoto, S. (2008)。 *Bitcoin：點對點電子現金系統*。https://bitcoin
 
 
 
-這是最主權、最靈活的方法：您可以清楚知道正在執行什麼、資料在哪裡，以及一切是如何運作的。另一方面，只要您想超越 Bitcoin 節點的簡單運作，它就會變得更複雜。如果您的目的只是要擁有一個節點，複雜度就會與盒中節點的複雜度相若，甚至更低，因為這只是安裝軟體的問題。
+這是最主權、最靈活的方法：您可以清楚知道正在執行什麼、資料在哪裡，以及一切是如何運作的。另一方面，只要您想超越 Bitcoin 節點的簡單運作，它就會變得更複雜。如果您的目的只是要擁有一個節點，複雜度就會與開箱即用節點的複雜度相若，甚至更低，因為這只是安裝軟體的問題。
 
 
 
@@ -883,7 +883,7 @@ https://planb.academy/tutorials/node/bitcoin/bitcoin-core-mac-windows-9684ab02-e
 
 
 - 技術**：與 Core 不同的選項，特別是在中繼管理方面，透過決定您的節點接受和廣播哪些交易。
-- 政策**：有些人基於非技術上的原因，喜歡使用 Knots 等替代用戶端，主要是為了支持 Core 的替代方案，從而減少 Core 的壟斷。如果 Core 遭到攻擊，擁有可靠、維護良好的替代用戶端，而且知道如何有效地使用它們，將是非常有用的。其他人使用 Knots 是為了抗議目的，因為他們對 Core 的開發人員失去信心，或不認同用戶端的大多數管理人員。
+- **政治因素**：有些人基於非技術上的原因，喜歡使用 Knots 等替代用戶端，主要是為了支持 Core 的替代方案，從而減少 Core 的壟斷。如果 Core 遭到攻擊，擁有可靠、維護良好的替代用戶端，而且知道如何有效地使用它們，將是非常有用的。其他人使用 Knots 是為了抗議目的，因為他們對 Core 的開發人員失去信心，或不認同用戶端的大多數管理人員。
 
 
 https://planb.academy/tutorials/node/bitcoin/bitcoin-knots-e04b2196-4df2-4246-86ef-c02269c29098
@@ -892,11 +892,11 @@ https://planb.academy/tutorials/node/bitcoin/bitcoin-knots-e04b2196-4df2-4246-86
 
 
 
-### 節點在方塊中的分佈
+### 開箱即用節點發行版
 
 
 
-這個_node-in-a-box_結合了 Bitcoin core（或 Knots）與預設的作業系統、Interface Web 以及自託管服務的 App Store（Lightning、explorers、Electrum 伺服器、Mempool、BTCPay 伺服器、Nextcloud 等）。只需輕輕一按，您就能安裝、更新並將這些不同的模組互相連結。
+開箱即用節點結合了 Bitcoin core（或 Knots）與預設的作業系統、Interface Web 以及自託管服務的 App Store（Lightning、explorers、Electrum 伺服器、Mempool、BTCPay 伺服器、Nextcloud 等）。只需輕輕一按，您就能安裝、更新並將這些不同的模組互相連結。
 
 
 
@@ -904,7 +904,7 @@ https://planb.academy/tutorials/node/bitcoin/bitcoin-knots-e04b2196-4df2-4246-86
 
 
 
-因此，只要一切運作正常，盒中節點是非常容易使用的，但如果發生錯誤，您就必須準備進行長時間的搜尋、等待協助，並且弄髒您的手。
+因此，只要一切運作正常，開箱即用節點是非常容易使用的，但如果發生錯誤，您就必須準備進行長時間的搜尋、等待協助，並且弄髒您的手。
 
 
 
@@ -913,12 +913,12 @@ https://planb.academy/tutorials/node/bitcoin/bitcoin-knots-e04b2196-4df2-4246-86
 
 
 
-- 預裝機：已安裝作業系統的完整電腦。這些隨用隨付的機器只需插入主電源並連上網際網路即可運作。如果您的預算允許，此選項的優點是設定非常簡單，通常提供優先支援，並有助於開發資金，因為這些公司的商業模式通常是以銷售硬體為基礎。
+- 預裝機：已安裝作業系統的完整電腦。這些市售的機器只需插入主電源並連上網際網路即可運作。如果您的預算允許，此選項的優點是設定非常簡單，通常提供優先支援，並有助於開發資金，因為這些公司的商業模式通常是以銷售硬體為基礎。
 - DIY: 在您自己的機器 (舊 PC、NUC、Raspberry Pi、家用伺服器...) 上安裝發行版作業系統。這是最經濟的解決方案，因為您可以回收舊機器或選擇符合您需求和預算的硬體。這也是最靈活的方案，配置起來也最令人滿意。我們將在課程的實務部分探討這種方法。
 
 
 
-以下是可用的主要節點一體式解決方案 (2025 年) 的概覽：
+以下是可用的主要開箱即用節點解決方案 (2025 年) 的概覽：
 
 
 
@@ -926,7 +926,7 @@ https://planb.academy/tutorials/node/bitcoin/bitcoin-knots-e04b2196-4df2-4246-86
 
 
 
-[如今，Umbrel 已成為節點整合解決方案 (https://umbrel.com/) 的領導者。它的成功主要歸功於其簡易的安裝方式（當時是在一個簡單的 Raspberry Pi 上推出的）、優雅直覺的 Interface，以及快速成長、現在已經極為廣泛的應用程式生態系統。
+[如今，Umbrel 已成為開箱即用節點解決方案的領導者](https://umbrel.com/)。它的成功主要歸功於其簡易的安裝方式（當時是在一個簡單的 Raspberry Pi 上推出的）、優雅直覺的 Interface，以及快速成長、現在已經極為廣泛的應用程式生態系統。
 
 
 
@@ -938,7 +938,7 @@ Umbrel 於 2020 年推出時只是一個簡單的 Bitcoin 節點，並隨附一�
 
 
 
-我不會在此詳細說明它的運作方式和具體功能，因為我們會在下一部分的第一章更深入地探討這些問題。事實上，為了這次 BTC 202 課程的目的，我選擇使用 UmbrelOS，我相信它是目前最適合初級和中級使用者的 node-in-a-box 解決方案。
+我不會在此詳細說明它的運作方式和具體功能，因為我們會在下一部分的第一章更深入地探討這些問題。事實上，為了這次 BTC 202 課程的目的，我選擇使用 UmbrelOS，我相信它是目前最適合初級和中級使用者的開箱即用節點解決方案。
 
 
 
@@ -970,7 +970,7 @@ https://planb.academy/tutorials/node/bitcoin/umbrel-8b0e3b5b-d3cf-4a1e-8bb8-1ad2
 
 https://planb.academy/tutorials/node/bitcoin/start9-8c8b6827-8423-4929-bcba-89057670ed6a
 
-### 我的節點
+### MyNode
 
 
 
@@ -992,7 +992,7 @@ https://planb.academy/tutorials/node/bitcoin/mynode-a481fef3-2fd3-4df3-91c0-112c
 
 
 
-[RaspiBlitz 是 100% 開放原始碼的專案](https://docs.raspiblitz.org/) (MIT 授權)，用來在 Raspberry Pi 上安裝 Bitcoin 節點和 Lightning 節點。只需下載映像檔、開機，然後根據精靈在您的 Raspberry Pi 上安裝一個可運作的節點（node-in-a-box）。第三方也提供預先組裝好的套件，通常在 300 到 400 美元之間，視硬體而定。RaspiBlitz 也提供一系列額外、易於安裝的應用程式。
+[RaspiBlitz 是 100% 開放原始碼的專案](https://docs.raspiblitz.org/) (MIT 授權)，用來在 Raspberry Pi 上安裝 Bitcoin 節點和 Lightning 節點。只需下載映像檔、開機，然後根據精靈在您的 Raspberry Pi 上安裝一個可運作的開箱即用節點。第三方也提供預先組裝好的套件，通常在 300 到 400 美元之間，視硬體而定。RaspiBlitz 也提供一系列額外、易於安裝的應用程式。
 
 
 
@@ -1010,7 +1010,7 @@ https://planb.academy/tutorials/node/bitcoin/raspiblitz-d8cdba2e-a682-46cf-9fdc-
 
 
 
-[RoninDojo是一個注重隱私的node-in-a-box](https://wiki.ronindojo.io/en/home)，可自動部署Samurai Dojo和Whirlpool，並提供專用的Interface和專為Samurai生態系統設計的外掛程式。
+[RoninDojo是一個注重隱私的開箱即用節點](https://wiki.ronindojo.io/en/home)，可自動部署Samurai Dojo和Whirlpool，並提供專用的Interface和專為Samurai生態系統設計的外掛程式。
 
 
 
@@ -1032,7 +1032,7 @@ https://planb.academy/tutorials/node/bitcoin/ronin-dojo-v2-0ddb3854-6f38-4466-b4
 
 
 
-另一個 [node-in-a-box 解決方案是 Nodl](https://www.nodl.eu/)。與之前的專案一樣，您可以購買預先設定好的硬體 (599 到 799 歐元之間，視機型而定)，或是以 DIY 模式自行安裝。
+另一個 [開箱即用節點解決方案是 Nodl](https://www.nodl.eu/)。與之前的專案一樣，您可以購買預先設定好的硬體 (599 到 799 歐元之間，視機型而定)，或是以 DIY 模式自行安裝。
 
 
 
@@ -1056,7 +1056,7 @@ https://planb.academy/tutorials/node/bitcoin/ronin-dojo-v2-0ddb3854-6f38-4466-b4
 
 
 
-既然我們已經探索了所有軟體的可能性，現在讓我們專注於您的節點所需的硬體。我將提供您一些選擇元件的具體建議，以及適合不同預算的配置。當然，這只是我個人的意見和回饋：除了這裡介紹的之外，當然還有其他相關的選擇。此外，我不會再重複 node-in-a-box 專案所提供的預先組裝機器，這些我們在前一章已經談過了。在此，我們將專注於 DIY 解決方案。
+既然我們已經探索了所有軟體的可能性，現在讓我們專注於您的節點所需的硬體。我將提供您一些選擇元件的具體建議，以及適合不同預算的配置。當然，這只是我個人的意見和回饋：除了這裡介紹的之外，當然還有其他相關的選擇。此外，我不會再重複開箱即用節點專案所提供的預先組裝機器，這些我們在前一章已經談過了。在此，我們將專注於 DIY 解決方案。
 
 
 
@@ -1064,7 +1064,7 @@ https://planb.academy/tutorials/node/bitcoin/ronin-dojo-v2-0ddb3854-6f38-4466-b4
 
 
 
-在過去的幾年裡，比特幣玩家越來越意識到一個常見的誤解，特別是隨著 2020 年代初 node-in-a-box 的普及：Bitcoin 節點必然應該運行在一台專門用於此目的的機器上。但事實並非如此。您不一定需要專用電腦來執行 Bitcoin 節點：Bitcoin core 完全可以在您的日常 PC 上運行。如果您有足夠的磁碟空間給 Blockchain 或啟用修剪功能，您就可以驗證鏈結、連接您的 Wallet，甚至在使用完畢後關閉程式。這種方式的優勢相當可：零初始投資，複雜性最低。
+在過去的幾年裡，Bitcoiner 越來越意識到一個常見的誤解，特別是隨著 2020 年代初開箱即用節點的普及：Bitcoin 節點必然應該運行在一台專門用於此目的的機器上。但事實並非如此。您不一定需要專用電腦來執行 Bitcoin 節點：Bitcoin core 完全可以在您的日常 PC 上運行。如果您有足夠的磁碟空間給 Blockchain 或啟用修剪功能，您就可以驗證鏈結、連接您的 Wallet，甚至在使用完畢後關閉程式。這種方式的優勢相當可觀：零初始投資，複雜性最低。
 
 
 
@@ -1176,7 +1176,7 @@ https://planb.academy/tutorials/node/bitcoin/ronin-dojo-v2-0ddb3854-6f38-4466-b4
 
 
 
-**Tip:** 如果 BIOS/UEFI 或製造商的工具允許，請設定負載限制 (例如 60% 或 80%)，以延長電池使用壽命。
+**Tip:** 如果 BIOS/UEFI 或製造商的工具允許，請設定充電上限 (例如 60% 或 80%)，以延長電池使用壽命。
 
 
 
@@ -1184,7 +1184,7 @@ https://planb.academy/tutorials/node/bitcoin/ronin-dojo-v2-0ddb3854-6f38-4466-b4
 
 
 
-2020 年代初期，隨著節點整合軟體的興起，Raspberry Pi 的熱潮也應運而生，成為運行 Bitcoin 節點的一種方式。這個想法似乎很吸引人：價格便宜、小巧、容易取得。
+2020 年代初期，隨著開箱即用節點軟體的興起，Raspberry Pi 的熱潮也應運而生，成為運行 Bitcoin 節點的一種方式。這個想法似乎很吸引人：價格便宜、小巧、容易取得。
 
 
 
@@ -1192,7 +1192,7 @@ https://planb.academy/tutorials/node/bitcoin/ronin-dojo-v2-0ddb3854-6f38-4466-b4
 
 
 
-實際上，如果您的目標只是執行 Bitcoin 節點而不需要額外的應用程式，Raspberry Pi 可能就足夠了。但只要您想使用 Umbrel、Start9 或更豐富的生態系統 (Block explorer、Address 索引器、Lightning 節點、自主控應用程式...)，這台機器很快就會達到極限。
+實際上，如果您的目標只是執行 Bitcoin 節點而不需要額外的應用程式，Raspberry Pi 可能就足夠了。但只要您想使用 Umbrel、Start9 或更豐富的生態系統 (區塊瀏覽器、Address 索引器、Lightning 節點、自主控應用程式...)，這台機器很快就會達到極限。
 
 
 
@@ -1254,7 +1254,7 @@ Raspberry Pi 有許多缺點：
 
 
 
-另一方面，如果您使用的是 Umbrel 或 Start9 之類的 node-in-a-box 系統，則對 RAM 的要求會高很多。Umbrel 開發人員建議至少使用 4 GB 記憶體。這也許只夠執行 Core，但很快就會受到限制。因此，他們建議使用 8 GB，我也認為這是圍繞 Bitcoin (Core、LND、索引器和一些應用程式) 的基本配置的最低值。根據我的經驗，如果使用 Umbrel 和一些額外的服務，8 GB 的空間還是有點緊。若要真正舒適並有一些餘量，我建議使用 16 GB RAM。
+另一方面，如果您使用的是 Umbrel 或 Start9 之類的開箱即用節點系統，則對 RAM 的要求會高很多。Umbrel 開發人員建議至少使用 4 GB 記憶體。這也許只夠執行 Core，但很快就會受到限制。因此，他們建議使用 8 GB，我也認為這是圍繞 Bitcoin (Core、LND、索引器和一些應用程式) 的基本配置的最低值。根據我的經驗，如果使用 Umbrel 和一些額外的服務，8 GB 的空間還是有點緊。若要真正舒適並有一些餘量，我建議使用 16 GB RAM。
 
 
 
@@ -1330,7 +1330,7 @@ Raspberry Pi 有許多缺點：
 
 
 
-有了更多的預算，可能性就變得更大。您可以選擇 DIY 配置，甚至可以選擇由節點盒專案直接提供的預先組裝機器。
+有了更多的預算，可能性就變得更大。您可以選擇 DIY 配置，甚至可以選擇由開箱即用節點專案直接提供的預先組裝機器。
 
 
 
@@ -1380,7 +1380,7 @@ Raspberry Pi 有許多缺點：
 
 
 
-- 如果您的機器沒有內建電池，最好投資一個逆變器以避免突然關機。
+- 如果您的機器沒有內建電池，最好投資一台不斷電系統（UPS），以避免突然關機。
 
 
 
@@ -1477,7 +1477,7 @@ Umbrel 可以保持非常簡約的風格，只專注於 Bitcoin，也可以演�
 
 
 
-- 簡單的 Bitcoin 節點**：這是 Umbrel 從一開始就依賴的創始用途。您可以執行 Bitcoin core（或 Knots）、直接將您的錢包連接到您的節點、曝露一個 Electrum 伺服器、託管您的 Mempool Block explorer 來檢視 Blockchain，以及估算費用...在本課程中，我們將著重於這些用途。
+- 簡單的 Bitcoin 節點**：這是 Umbrel 從一開始就依賴的創始用途。您可以執行 Bitcoin core（或 Knots）、直接將您的錢包連接到您的節點、曝露一個 Electrum 伺服器、託管您的 Mempool 區塊瀏覽器來檢視 Blockchain，以及估算費用...在本課程中，我們將著重於這些用途。
 
 
 
@@ -2118,7 +2118,7 @@ https://planb.academy/tutorials/computer-security/authentication/authy-a76ab26b-
 
 
 
-在 Bitcoin core 版本 0.8.0 之前，事務驗證基於全局事務索引，稱為 `txindex`。此索引參考所有 Blockchain 交易及其輸出。當節點收到一個新的交易時，它會參考這個索引來驗證消耗的輸出（在輸入中）是否真的存在，而且還沒有被花掉。因此，`txindex` 對當時的交易驗證是不可或缺的。
+在 Bitcoin core 版本 0.8.0 之前，交易驗證基於全局交易索引，稱為 `txindex`。此索引參考所有 Blockchain 交易及其輸出。當節點收到一個新的交易時，它會參考這個索引來驗證消耗的輸出（在輸入中）是否真的存在，而且還沒有被花掉。因此，`txindex` 對當時的交易驗證是不可或缺的。
 
 
 
@@ -2136,7 +2136,7 @@ https://planb.academy/tutorials/computer-security/authentication/authy-a76ab26b-
 
 
 
-- Bitcoin core 的作用不是成為完整的 Block explorer，也不是提供針對各種用途量身打造的 API。整合基於 Address 的索引意味著需要長期維護 Commitment，這超出了軟體的初始範圍。
+- Bitcoin core 的作用不是成為完整的區塊瀏覽器，也不是提供針對各種用途量身打造的 API。整合基於 Address 的索引意味著需要長期維護 Commitment，這超出了軟體的初始範圍。
 
 
 
@@ -2148,7 +2148,7 @@ https://planb.academy/tutorials/computer-security/authentication/authy-a76ab26b-
 
 
 
-- 每個軟體程式對於要建立索引的資料格式或類型 (Address、Hash script、專屬標籤等) 都有特定的要求。比起在 Bitcoin core 中固定一個通用的解決方案，讓這些程式建立自己的客製化索引更有彈性，也更合乎邏輯。
+- 每個軟體程式對於要建立索引的資料格式或類型 (地址、腳本雜湊、專屬標籤等) 都有特定的要求。比起在 Bitcoin core 中固定一個通用的解決方案，讓這些程式建立自己的客製化索引更有彈性，也更合乎邏輯。
 
 
 
@@ -2168,7 +2168,7 @@ Bitcoin core 確實有一個可選的交易索引器 (`txindex`)，這是其歷�
 
 
 
-另一方面，若要使用更進階的軟體，例如執行 Mempool.Loc，安裝 Address 索引器成為空間 Block explorer 不可或缺的部分。
+另一方面，若要使用更進階的軟體，例如在本機執行 mempool.space 區塊瀏覽器，就必須安裝地址索引器。
 
 
 
@@ -2343,7 +2343,7 @@ Interface Sparrow wallet 右下方的勾號現在會變成 Green（表示與 Bit
 
 
 
-### 連接至電器
+### 連接至 Electrs
 
 
 
@@ -2351,7 +2351,7 @@ Interface Sparrow wallet 右下方的勾號現在會變成 Green（表示與 Bit
 
 
 
-在 Sparrow 上，移至「*私人電子幣*」標籤。
+在 Sparrow 上，移至「*Private Electrum*」標籤。
 
 
 
@@ -2423,40 +2423,40 @@ Umbrel 提供廣泛的應用程式商店。如您所見，這裡有許多與 Bit
 
 
 
-在 Bitcoin 的日常使用中，如果有一種工具是真正不可或缺的，那就是 Block explorer。無論是線上存取還是本機安裝，它都能將 Blockchain 的原始資料轉換成結構化、清晰且易於閱讀的格式。它還具備搜尋引擎，可讓使用者快速找到特定區塊、交易或 Address。
+在 Bitcoin 的日常使用中，如果有一種工具是真正不可或缺的，那就是區塊瀏覽器。無論是線上存取還是本機安裝，它都能將 Blockchain 的原始資料轉換成結構化、清晰且易於閱讀的格式。它還具備搜尋引擎，可讓使用者快速找到特定區塊、交易或 Address。
 
 
 
-具體而言，探索器可讓您估算您的交易納入區塊所需的費用，然後追蹤其進度：根據費用市場的情況，找出它是否可能在不久的將來被納入，最後確認它確實已被納入區塊。它還提供了分析您過去的交易並查詢其歷史的可能性。簡而言之，它是比特幣玩家的瑞士軍刀。
+具體而言，區塊瀏覽器可讓您估算您的交易納入區塊所需的費用，然後追蹤其進度：根據費用市場的情況，找出它是否可能在不久的將來被納入，最後確認它確實已被納入區塊。它還提供了分析您過去的交易並查詢其歷史的可能性。簡而言之，它是 Bitcoiner 的瑞士刀（一個工具就能做很多事）。
 
 
 
-如前所述，探索器可以在網站上線託管，也可以在您的機器上本機執行。線上服務的一大缺點是可能會損害您的隱私。在沒有 VPN 或 Tor 的情況下，託管探索器的伺服器可以將您的 IP Address 與您正在檢視的交易連結起來，這可以為連鎖分析提供理想的切入點。
+如前所述，區塊瀏覽器可以在網站上線託管，也可以在您的機器上本機執行。線上服務的一大缺點是可能會損害您的隱私。在沒有 VPN 或 Tor 的情況下，託管區塊瀏覽器的伺服器可以將您的 IP Address 與您正在檢視的交易連結起來，這可以為鏈上分析提供理想的切入點。
 
 
 
 https://planb.academy/courses/65c138b0-4161-4958-bbe3-c12916bc959c
 
-更重要的是，您的網路服務供應商 (ISP) 可能知道您是透過 Block explorer 網站檢視特定交易。這也產生了信任問題：您必須仰賴線上服務提供您準確的交易資訊，而無法自行驗證其真實性。
+更重要的是，您的網路服務供應商 (ISP) 可能知道您是透過區塊瀏覽器網站檢視特定交易。這也產生了信任問題：您必須仰賴線上服務提供您準確的交易資訊，而無法自行驗證其真實性。
 
 
 
-這就是為什麼最好使用您自己的本機 Block explorer。這樣一來，與您的搜尋活動有關的資料就不會外洩，因為所有查詢都是直接在您控制的機器上處理，而不會經過網際網路。更重要的是，本機探索器依賴您自己的 Bitcoin 節點所提供的資料，這些資料都是您根據自己的規則自行驗證過的，值得您信任。
+這就是為什麼最好使用您自己的本機區塊瀏覽器。這樣一來，與您的搜尋活動有關的資料就不會外洩，因為所有查詢都是直接在您控制的機器上處理，而不會經過網際網路。更重要的是，本機區塊瀏覽器依賴您自己的 Bitcoin 節點所提供的資料，這些資料都是您根據自己的規則自行驗證過的，值得您信任。
 
 
 
-Umbrel 提供多種區塊探索器：
+Umbrel 提供多種區塊瀏覽器：
 
 
 
 
 - Mempool.Space
 - 比特饋送
-- BTC RPC 探索者
+- BTC RPC Explorer
 
 
 
-我特別喜歡 Mempool.Space，我已經安裝在我的節點上。請注意：要在 Umbrel 上使用大多數的區塊探索器，都需要 Address 索引器。因此，您需要 Bitcoin Node（或 Bitcoin Knots）應用程式，它擁有 100% 同步的 Blockchain，以及同樣 100% 同步的索引器，例如 Electrs 或 Fulcrum。
+我特別喜歡 Mempool.Space，我已經安裝在我的節點上。請注意：要在 Umbrel 上使用大多數的區塊瀏覽器，都需要 Address 索引器。因此，您需要 Bitcoin Node（或 Bitcoin Knots）應用程式，它擁有 100% 同步的 Blockchain，以及同樣 100% 同步的索引器，例如 Electrs 或 Fulcrum。
 
 
 
@@ -2506,7 +2506,7 @@ https://planb.academy/tutorials/node/lightning-network/thunderhub-16909a39-2484-
 
 
 
-最後，我向您推薦 *Lightning Network+* 應用程式，它可以讓您找到與之開通頻道的對等人，從而實現輸出和輸入現金交易。
+最後，我向您推薦 *Lightning Network+* 應用程式，它可以幫您找到願意互開通道的節點，讓您同時擁有付款和收款的流動性。
 
 
 
@@ -2520,7 +2520,7 @@ https://planb.academy/tutorials/node/lightning-network/thunderhub-16909a39-2484-
 
 https://planb.academy/courses/593e483e-1785-4e83-aa7e-32b99056844c
 
-### 尾尺
+### Tailscale
 
 
 
@@ -2568,7 +2568,7 @@ https://planb.academy/courses/593e483e-1785-4e83-aa7e-32b99056844c
 
 https://planb.academy/tutorials/computer-security/communication/tailscale-9acbd7de-04d9-40f6-ab80-35f0dfedb632
 
-### 諾斯特
+### Nostr
 
 
 
@@ -2776,14 +2776,14 @@ https://planb.academy/courses/4ba0e3de-e67f-4ea1-a514-f111206810d1
 
 
 
-## 瞭解 IBD 和同儕發現程序
+## 瞭解 IBD 和對等節點發現程序
 
 
 <chapterId>175ac9d1-ea23-45d9-9918-d3e7352435cd</chapterId>
 
 
 
-您的 Bitcoin 節點啟動時，事先並不知道任何交易歷史。起初，它只是一台執行軟體 (Bitcoin core 或類似的軟體) 的電腦。要成為完全同步運作的 Bitcoin 節點，它必須透過檢查自 Genesis 區塊（2009 年 1 月 3 日由 Satoshi Nakamoto 發佈的區塊 0）以來所發佈的所有區塊，在本機重建 Ledger 的狀態。這個步驟稱為 **IBD（_初始區塊下載_）**。
+您的 Bitcoin 節點啟動時，事先並不知道任何交易歷史。起初，它只是一台執行軟體 (Bitcoin core 或類似的軟體) 的電腦。要成為完全同步運作的 Bitcoin 節點，它必須透過檢查自 Genesis 區塊（2009 年 1 月 3 日由中本聰發佈的區塊 0）以來所發佈的所有區塊，在本機重建 Ledger 的狀態。這個步驟稱為 **IBD（_初始區塊下載_）**。
 
 
 
@@ -2833,7 +2833,7 @@ IBD 包括下載並個別驗證每個區塊和交易，應用共識規則，以�
 
 
 
-這個 _**headers-first**_ 步驟讓節點能夠識別工作量最多的分支 (不論其區塊數)，也就是 Bitcoin 節點同步的分支。一旦識別出這個分支，節點就會從數個連線平行下載區塊的內容，然後驗證每筆交易：格式、腳本的有效性 (`assumevalid=1`除外)、金額，以及是否有雙重花費。每次成功檢查後，`chainstate/` 資料庫中未花費的硬幣 (UTXO 集) 的當前狀態就會更新：已花費的輸出會被移除，而新的有效輸出則會被加入。
+這個 _**headers-first**_ 步驟讓節點能夠識別工作量最多的分支 (不論其區塊數)，也就是 Bitcoin 節點同步的分支。一旦識別出這個分支，節點就會從數個連線平行下載區塊的內容，然後驗證每筆交易：格式、腳本的有效性 (因 `assumevalid` 而略過的除外)、金額，以及是否有雙重花費。每次成功檢查後，`chainstate/` 資料庫中未花費的硬幣 (UTXO 集) 的當前狀態就會更新：已花費的輸出會被移除，而新的有效輸出則會被加入。
 
 
 
@@ -2845,7 +2845,7 @@ IBD 包括下載並個別驗證每個區塊和交易，應用共識規則，以�
 
 
 
-### 假設有效
+### AssumeValid
 
 
 
@@ -2857,7 +2857,7 @@ assumevalid」參數是基於過去的參考區塊，其 Hash 已整合到每個
 
 
 
-所有其他規則（區塊結構、Proof of Work、大小限制、交易金額、UTXOs 等）仍完全經過驗證。只有此參考區塊之前的腳本計算會被忽略。由於簽章驗證佔據了 CPU 負載的主要部分，因此 IBD 的效能增益非常顯著。在此參考區塊之後，驗證會回到正常狀態。
+所有其他規則（區塊結構、Proof of Work、大小限制、交易金額、UTXOs 等）仍完全經過驗證。只有此參考區塊之前的腳本驗證會被略過。由於簽章驗證佔據了 CPU 負載的主要部分，因此 IBD 的效能增益非常顯著。在此參考區塊之後，驗證會回到正常狀態。
 
 
 
@@ -2865,11 +2865,11 @@ assumevalid」參數是基於過去的參考區塊，其 Hash 已整合到每個
 
 
 
-### 假設UTXO
+### AssumeUTXO
 
 
 
-`assumeutxo` 是另一個現有的參數，但與 `assumevalid` 不同，它不是預設啟動的。此機制可讓軟體載入 UTXO 集的快照，以及其元資料，並在驗證標頭確實引導到工作最多的 Blockchain 之後，暫時將其視為參考狀態。
+`assumeutxo` 是另一個現有的機制，但與 `assumevalid` 不同，它不是預設啟動的，必須使用 RPC 指令 `loadtxoutset` 觸發。此機制可讓軟體載入 UTXO 集的快照（以 `dumptxoutset` 建立），以及其元資料，並在驗證標頭確實引導到工作最多的 Blockchain 之後，暫時將其視為參考狀態。
 
 
 
@@ -2938,7 +2938,7 @@ assumevalid」參數是基於過去的參考區塊，其 Hash 已整合到每個
 
 
 
-當您的節點完成初始同步後，它會在本機儲存幾個互補資料集，使它能夠驗證區塊和交易、服務網路對等機構，並在維持狀態的同時快速重新啟動。節點上有 3 個主要的磚塊是不可或缺的：
+當您的節點完成初始同步後，它會在本機儲存幾個互補資料集，使它能夠驗證區塊和交易、服務網路對等機構，並在維持狀態的同時快速重新啟動。節點上有 3 個主要的組成部分是不可或缺的：
 
 
 
@@ -2949,7 +2949,7 @@ assumevalid」參數是基於過去的參考區塊，其 Hash 已整合到每個
 
 
 
-此外，還有幾個輔助檔案（同行、費用估算、排除清單、錢包等），使整個畫面更加完整。讓我們來瞭解所有這些檔案的作用。
+此外，還有幾個輔助檔案（對等節點、費用估算、排除清單、錢包等），使整個畫面更加完整。讓我們來瞭解所有這些檔案的作用。
 
 
 
@@ -2965,11 +2965,11 @@ assumevalid」參數是基於過去的參考區塊，其 Hash 已整合到每個
 
 
 
-### 磚塊
+### 區塊
 
 
 
-因此，Blockchain 是區塊的集合。Full node 會將這些區塊儲存為順序的平面檔案，並維護平行索引以進行快速檢索。需要時 (重組、Wallet 重新掃描、同儕服務)，這些資料會原封不動地重新讀取。
+因此，Blockchain 是區塊的集合。Full node 會將這些區塊儲存為順序的平面檔案，並維護平行索引以進行快速檢索。需要時 (重組、Wallet 重新掃描、對等節點服務)，這些資料會原封不動地重新讀取。
 
 
 
@@ -2993,11 +2993,11 @@ assumevalid」參數是基於過去的參考區塊，其 Hash 已整合到每個
 
 
 
-#### Rev*.dat 檔案（取消資料）
+#### rev*.dat 檔案（復原資料）
 
 
 
-為了能夠在重組過程中回溯時間，Core 會在每個 `blk` 檔案的同時，在 `blocks/` 中儲存一個 `revNNNN.dat` 檔案。此檔案包含撤銷區塊對 UTXO 設定的影響所需的資訊： 區塊消耗的每個輸出，都會儲存相對應的 UTXO 先前的狀態（數量、腳本、高度...）。在區塊中止的情況下，節點可以快速重建之前的狀態，而無需重新掃描整個鏈。
+為了能夠在重組過程中回溯時間，Core 會在每個 `blk` 檔案的同時，在 `blocks/` 中儲存一個 `revNNNNN.dat` 檔案。此檔案包含撤銷區塊對 UTXO 集的影響所需的資訊： 區塊消耗的每個輸出，都會儲存相對應的 UTXO 先前的狀態（數量、腳本、高度...）。當區塊從鏈上斷開時，節點可以快速重建之前的狀態，而無需重新掃描整個鏈。
 
 
 
@@ -3009,7 +3009,7 @@ assumevalid」參數是基於過去的參考區塊，其 Hash 已整合到每個
 
 
 
-直接在平面檔案中搜尋區塊會太費時。因此，Core 在 `blocks/index/` 中維護一個 [LevelDB](https://planb.academy/resources/glossary/leveldb) 資料庫，其中列出每個已知區塊的元資料，例如 Hash、高度、驗證狀態、`blk` 檔案，以及區塊所在的偏移量。當對等人請求區塊，或內部元件需要存取特定區塊時，此索引可提供快速存取。如果沒有這個索引，就需要進行太多的作業。
+直接在平面檔案中搜尋區塊會太費時。因此，Core 在 `blocks/index/` 中維護一個 [LevelDB](https://planb.academy/resources/glossary/leveldb) 資料庫，其中列出每個已知區塊的元資料，例如 Hash、高度、驗證狀態、`blk` 檔案，以及區塊所在的偏移量。當對等節點請求區塊，或內部元件需要存取特定區塊時，此索引可提供快速存取。如果沒有這個索引，就需要進行太多的作業。
 
 
 
@@ -3031,7 +3031,7 @@ assumevalid」參數是基於過去的參考區塊，其 Hash 已整合到每個
 
 
 
-### UTXO 套件 (連鎖狀態)
+### UTXO 集合 (chainstate)
 
 
 
@@ -3043,7 +3043,7 @@ UTXO (* 未動用交易輸出*) 模型是 Bitcoin 的會計表示：每項未動
 
 
 
-所有這些零件在某個特定時刻 T 的總和構成 UTXO 集：一個現在可用的所有零件的大清單。節點會參考這個狀態，以決定交易是否花費合法的單位，而這些單位尚未用於之前的交易（以避免 Double-spending）。
+所有這些 UTXO 在某個特定時刻 T 的總和構成 UTXO 集：一個現在可用的所有 UTXO 的大清單。節點會參考這個狀態，以決定交易是否花費合法的單位，而這些單位尚未用於之前的交易（以避免 Double-spending）。
 
 
 
@@ -3067,7 +3067,7 @@ UTXO 集作為精簡的 LevelDB 資料庫儲存在 `chainstate/` 資料夾中。
 
 
 
-請注意，UTXO 套件經常是關於 Bitcoin 分散性的核心問題，因為其規模自然會快速增加。這一方面是因為 Bitcoin 的價格不斷上漲，鼓勵零件分散，另一方面則是因為系統的採用率越來越高：使用者越多，對 UTXO 的需求就越大。
+請注意，UTXO 集經常是關於 Bitcoin 去中心化程度的核心問題，因為其規模自然會快速增加。這一方面是因為 Bitcoin 的價格不斷上漲，鼓勵 UTXO 分散，另一方面則是因為系統的採用率越來越高：使用者越多，對 UTXO 的需求就越大。
 
 
 
@@ -3075,7 +3075,7 @@ UTXO 集作為精簡的 LevelDB 資料庫儲存在 `chainstate/` 資料夾中。
 
 
 
-UTXO 集的成長也源自於 Bitcoin 上簡單付款交易的結構。事實上，當您進行付款時，您會消耗一個 UTXO 作為輸入，並產生 2 個新的 UTXO 作為輸出 (一個用於付款，另一個用於 Exchange)。最後，一個稱為 [CIOH](https://planb.academy/resources/glossary/cioh) (*Common Input Ownership Heuristic*) 的連鎖分析啟發式，提供了避免 Coin 整合的進一步誘因。
+UTXO 集的成長也源自於 Bitcoin 上簡單付款交易的結構。事實上，當您進行付款時，您會消耗一個 UTXO 作為輸入，並產生 2 個新的 UTXO 作為輸出 (一個用於付款，另一個用於找零)。最後，一個稱為 [CIOH](https://planb.academy/resources/glossary/cioh) (*Common Input Ownership Heuristic*) 的鏈上分析經驗法則，提供了避免 Coin 整合的進一步誘因。
 
 
 
@@ -3141,12 +3141,12 @@ Mempool 的大小受到 `Bitcoin.conf` 檔案中的 `maxmempool` 參數限制 (�
 - `settings.json` 包含 `Bitcoin.conf` 的附加參數。
 - `debug.log` 是診斷文字日誌，在發生 bug 時可用來瞭解節點活動。
 - `bitcoind.pid` 在執行期間記錄程序識別碼，使其他應用程式或指令碼能夠輕鬆識別 Bitcoind（*Bitcoin Daemon*），並在需要時與其互動。它在節點啟動時建立，在停止時刪除；
-- `ip_asn.map` 是 IP → ASN 對應表 (獨立系統)，用於分桶和對等分散 (`-asmap`選項)。
+- `ip_asn.map` 是 IP → ASN 對應表 (自主管理系統)，用於分桶和對等節點多樣化 (`-asmap`選項)。
 - 當 `-listenonion` 選項啟用時，`onion_v3_private_key`會儲存 Tor v3 服務的私密金鑰，以便在重新開機之間保持穩定的洋蔥 Address。
 - 當使用 `-i2psam=` 時，`i2p_private_key` 會儲存 I2P 私密金鑰，以便在 I2P 上建立傳出和可能傳入的連線。
 - 當使用 cookie 驗證時，`.cookie` 包含短暫的 RPC 驗證 token（啟動時建立，關機時刪除）。例如，這可用於連接 Wallet 軟體。
 - `.lock` 是資料目錄鎖，可防止多個實體同時寫入相同的資料目錄。
-- `guisettings.ini.bak` 是使用 `-resetguisettings` 選項時自動儲存的 GUI 設定 (*Bitcoin Qt*)。
+- `guisettings.ini.bak` 是使用 `-resetguisettings` 選項時自動備份的 GUI 設定 (*Bitcoin Qt*)。
 
 
 
@@ -3210,7 +3210,7 @@ Mempool 的大小受到 `Bitcoin.conf` 檔案中的 `maxmempool` 參數限制 (�
 
 
 
-在收到新區塊時，您的節點會檢查 Proof of Work，更廣泛而言，檢查是否符合共識規則。如果一切正常，它會逐筆交易將變更套用到它的 UTXO 集：它會檢查每個條目是否以有效的腳本花費現有的 UTXO，刪除這些 UTXO，並加入新的 exits。如果一切有效，變更就會提交到 `chainstate/`。
+在收到新區塊時，您的節點會檢查 Proof of Work，更廣泛而言，檢查是否符合共識規則。如果一切正常，它會逐筆交易將變更套用到它的 UTXO 集：它會檢查每個條目是否以有效的腳本花費現有的 UTXO，刪除這些 UTXO，並加入新的輸出。如果一切有效，變更就會提交到 `chainstate/`。
 
 
 
@@ -3269,7 +3269,7 @@ Bitcoin.conf ` 檔案是 Bitcoin core 的主要 Interface 設定檔案。它允�
 
 
 
-若要依網路區分設定，您可以使用區段：`[main]`、`[test]` (testnet3)、`[testnet4]`、`[bookmark]`、`[regtest]`。或者，您可以在選項名稱前加上 `regtest.maxmempool=100`。
+若要依網路區分設定，您可以使用區段：`[main]`、`[test]` (testnet3)、`[testnet4]`、`[signet]`、`[regtest]`。或者，您可以在選項名稱前加上網路名稱：`regtest.maxmempool=100`。
 
 
 
@@ -3349,7 +3349,7 @@ Full node 透過接受傳入的連線，為網路增加更多的價值。listen=
 
 
 
-預設情況下，您的節點會透過 clearnet、Tor 和 I2P 進行通訊。這表示它在 clearnet 上連線的對等端可以看到您的公開 IP Address，而您的 ISP 很可能會偵測到您正在執行 Bitcoin 節點 (雖然 [P2P Transport V2](https://planb.academy/resources/glossary/p2p-transport-v2) 會讓 ISP 更難竊聽)。這不一定是個問題，但如果您想避免這些資訊外洩，您可以完全透過 Tor 網路連接您的節點。
+預設情況下，您的節點會透過 clearnet 進行通訊；只有在 Tor 或 I2P 路由器正在執行並已設定好的情況下，才會透過 Tor 或 I2P 通訊。這表示它在 clearnet 上連線的對等端可以看到您的公開 IP Address，而您的 ISP 很可能會偵測到您正在執行 Bitcoin 節點 (雖然 [P2P Transport V2](https://planb.academy/resources/glossary/p2p-transport-v2) 會讓 ISP 更難竊聽)。這不一定是個問題，但如果您想避免這些資訊外洩，您可以完全透過 Tor 網路連接您的節點。
 
 
 
@@ -3396,7 +3396,7 @@ Full node 透過接受傳入的連線，為網路增加更多的價值。listen=
 
 
 
-- `maxmempool=<n>`：將本機 Mempool 的最大大小限制為 `<n>`MB (預設值：`300`)。當達到限制時，您的節點會動態提高其有效費用臨界值，並優先處理獲利最少的交易 (根據費用比率，而非絕對值)，以維持在限制以下。您可以將此設定保留為預設值。如果您是 Mining 的單獨使用者，或如果您想要更精確地瞭解 Mempool 擁擠情況並改進費用估算，則提高它會很有用。相反地，減少它可以節省 RAM，其次也可以節省其他系統資源。
+- `maxmempool=<n>`：將本機 Mempool 的最大大小限制為 `<n>`MB (預設值：`300`)。當達到限制時，您的節點會動態提高其有效費用臨界值，並優先移除獲利最少的交易 (根據費用比率，而非絕對值)，以維持在限制以下。您可以將此設定保留為預設值。如果您是單獨挖礦，或如果您想要更精確地瞭解 Mempool 擁擠情況並改進費用估算，則提高它會很有用。相反地，減少它可以節省 RAM，其次也可以節省其他系統資源。
 
 
 
@@ -3426,7 +3426,7 @@ Full node 透過接受傳入的連線，為網路增加更多的價值。listen=
 
 
 
-- `minrelaytxfee=<n>`：最低費率 (以 BTC/kvB 為單位)，低於此費率的交易將不會被節點的 Mempool 接受，也不會轉送至對等節點 (預設值: `0.00001` = 1 sat/vB)。此值越高，您的節點過濾低費用交易的力度就越大。
+- `minrelaytxfee=<n>`：最低費率 (以 BTC/kvB 為單位)，低於此費率的交易將不會被節點的 Mempool 接受，也不會轉送至對等節點 (預設值：自 Bitcoin Core 29.1 起為 `0.000001` = 0.1 sat/vB，先前為 `0.00001` = 1 sat/vB)。此值越高，您的節點過濾低費用交易的力度就越大。
 
 
 
@@ -3486,7 +3486,7 @@ Full node 透過接受傳入的連線，為網路增加更多的價值。listen=
 
 
 
-- `whitebind=<[permissions@]addr>` / `whitelist=<[permissions@]CIDR>`：綁定 Interface 或 Address 範圍，並將細粒度權限指派給對應的對等者：relay`、`forcerelay`、`Mempool` (Mempool 內容要求)、`noban`、`download`、`addr`、`bloomfilter`。這對於授予受信任對等體 (例如閘道、區域網路和內部服務) 特權待遇很有用。
+- `whitebind=<[permissions@]addr>` / `whitelist=<[permissions@]CIDR>`：綁定 Interface 或 Address 範圍，並將細粒度權限指派給對應的對等節點：relay`、`forcerelay`、`Mempool` (Mempool 內容要求)、`noban`、`download`、`addr`、`bloomfilter`。這對於授予受信任對等體 (例如閘道、區域網路和內部服務) 特權待遇很有用。
 
 
 
@@ -3504,7 +3504,7 @@ Full node 透過接受傳入的連線，為網路增加更多的價值。listen=
 
 
 
-- `blockreconstructionextratxn=<n>`：重建緊湊區塊時保留在記憶體中的額外事務數 (預設：`100`)。提高緊湊同步期間重建的成功率，代價是少許記憶體。
+- `blockreconstructionextratxn=<n>`：重建緊湊區塊時保留在記憶體中的額外交易數 (預設：`100`)。提高緊湊同步期間重建的成功率，代價是少許記憶體。
 
 
 
@@ -3512,7 +3512,7 @@ Full node 透過接受傳入的連線，為網路增加更多的價值。listen=
 
 
 
-### 皮夾
+### 錢包
 
 
 
@@ -3528,7 +3528,7 @@ Full node 透過接受傳入的連線，為網路增加更多的價值。listen=
 
 
 
-- `changetype=<legacy|P2SH-SegWit|bech32|bech32m>`：強制 Exchange Address 格式 (單一付款上輸入的剩餘部分)。
+- `changetype=<legacy|P2SH-SegWit|bech32|bech32m>`：強制 找零地址的格式 (單一付款上輸入的剩餘部分)。
 
 
 
@@ -3594,13 +3594,13 @@ Full node 透過接受傳入的連線，為網路增加更多的價值。listen=
 
 
 
-- `spendzeroconfchange=1`：允許未確認的 UTXO Exchange 重複使用，作為新交易的項目（默認：`1`）。
+- `spendzeroconfchange=1`：允許未確認的找零 UTXO 重複使用，作為新交易的輸入（默認：`1`）。
 
 
 
 
 
-- consolidatefeerate=<amt>`：最大速率 (BTC/kvB)，超過此速率時，Wallet 會避免增加超過整合所需的投入。這允許在低價時擇機合併，並在成本高時降低成本。
+- `consolidatefeerate=<amt>`：最大速率 (BTC/kvB)，超過此速率時，Wallet 會避免加入超出所需的輸入來進行合併。這樣可以在手續費低時把小額 UTXO 合併成較大的 UTXO，並在手續費高時降低成本。
 
 
 
@@ -3644,7 +3644,7 @@ Full node 透過接受傳入的連線，為網路增加更多的價值。listen=
 
 
 
-- `blocksdir=<dir>`：將區塊檔案 (`blocks/blk*.dat`和`blocks/rev*.dat`) 的位置與 `datadir` 解耦。舉例來說，這對於將區塊存檔放置在不同的磁碟區，同時將狀態基礎 (`chainstate/`)保留在速度較快的媒體上很有用。
+- `blocksdir=<dir>`：將區塊檔案 (`blocks/blk*.dat`和`blocks/rev*.dat`) 的位置與 `datadir` 解耦。舉例來說，這對於將區塊存檔放置在不同的磁碟區，同時將狀態資料庫 (`chainstate/`) 保留在速度較快的媒體上很有用。
 
 
 
@@ -3692,7 +3692,7 @@ Full node 透過接受傳入的連線，為網路增加更多的價值。listen=
 
 
 
-- `coinstatsindex=1`：維護由 `gettxoutsetinfo` 呼叫操作的 UTXO 設定統計索引。對於稽核和度量非常有用，省去了重新計算的昂貴費用。預設為停用。
+- `coinstatsindex=1`：維護供 `gettxoutsetinfo` 呼叫使用的 UTXO 集統計索引。對於稽核和度量非常有用，省去了重新計算的昂貴費用。預設為停用。
 
 
 
@@ -3748,7 +3748,7 @@ Full node 透過接受傳入的連線，為網路增加更多的價值。listen=
 
 
 
-- `rpcport=<port>`：RPC 連接埠（預設：Mainnet `8332`、Testnet `18332`、bookmark `38332`、regtest `18443`）。
+- `rpcport=<port>`：RPC 連接埠（預設：Mainnet `8332`、Testnet `18332`、signet `38332`、regtest `18443`）。
 
 
 
@@ -3808,7 +3808,7 @@ Full node 透過接受傳入的連線，為網路增加更多的價值。listen=
 
 
 
-- `includeconf=<file>`：載入額外的設定檔案 (路徑相對於 `datadir/`)。允許角色分離：共同基礎 + 敏感的本地重載。
+- `includeconf=<file>`：載入額外的設定檔案 (路徑相對於 `datadir/`)。允許角色分離：共同基礎 + 敏感的本機覆寫設定。
 
 
 
@@ -3892,7 +3892,7 @@ Full node 透過接受傳入的連線，為網路增加更多的價值。listen=
 
 
 
-現在您可以進入課程的最後部分，在這裡您可以評估 BTC 202，然後考取您的畢業證書，以檢查您是否已掌握所有涵蓋的概念。
+現在您可以進入課程的最後部分，在這裡您可以評價 BTC 202，然後參加期末考試，以檢查您是否已掌握所有涵蓋的概念。
 
 
 

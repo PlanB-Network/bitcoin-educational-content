@@ -81,7 +81,7 @@ https://planb.academy/courses/2b7dc507-81e3-4b70-88e6-41ed44239966
 
 
 
-在第三部分，我們將探討為什麼鼓勵礦工誠實地參與 mining。我們將詳細介紹區塊獎勵的原理、其構成和計算方法、隨著時間的推移通過半價的演變，以及 coinbase 交易的具體作用。
+在第三部分，我們將探討為什麼鼓勵礦工誠實地參與 mining。我們將詳細介紹區塊獎勵的原理、其構成和計算方法、隨著時間的推移通過減半的演變，以及 coinbase 交易的具體作用。
 
 
 
@@ -270,7 +270,7 @@ Bitcoin 是[點對點](https://planb.academy/resources/glossary/peertopeer-p2p)�
 
 
 
-由於比特幣是一種無形的貨幣，它必須解決一個問題：在沒有中央機構的情況下防止[雙重消費](https://planb.academy/resources/glossary/double-spending-attack)。如果兩個交易嘗試花費相同的 UTXO，每個人都必須能夠收斂在一個單一的、連貫的狀態上。Satoshi Nakamoto 用這個著名的句子來總結這個問題：
+由於比特幣是一種無形的貨幣，它必須解決一個問題：在沒有中央機構的情況下防止[雙重消費](https://planb.academy/resources/glossary/double-spending-attack)。如果兩個交易嘗試花費相同的 UTXO，每個人都必須能夠收斂在一個單一的、連貫的狀態上。中本聰用這個著名的句子來總結這個問題：
 
 
 
@@ -577,7 +577,7 @@ SHA256d(block_header) <= target
 
 
 
-### 非密碼
+### Nonce
 
 
 
@@ -630,7 +630,7 @@ mining 流程非常簡單：
 
 
 
-在 Bitcoin [白皮書](https://planb.academy/resources/glossary/white-paper)中，Satoshi Nakamoto 提出了在 Bitcoin 中使用 proof-of-work 系統的兩個優點：
+在 Bitcoin [白皮書](https://planb.academy/resources/glossary/white-paper)中，中本聰提出了在 Bitcoin 中使用 proof-of-work 系統的兩個優點：
 
 
 
@@ -670,7 +670,7 @@ Proof-of-Work 也允許 Bitcoin 達成共識，而無需依賴「一個 ID = 一
 
 
 
-與未成年人的效用和權力相關的原則是一個非常複雜的主題，我不會在本課程中更詳細地討論。不過，在未來的 MIN 201 培訓課程中，我們會再深入討論這個主題。
+與礦工的作用和權力相關的原則是一個非常複雜的主題，我不會在本課程中更詳細地討論。不過，在未來的 MIN 201 培訓課程中，我們會再深入討論這個主題。
 
 
 
@@ -689,7 +689,7 @@ Proof-of-Work 也允許 Bitcoin 達成共識，而無需依賴「一個 ID = 一
 
 
 
-工作證明 (Proof-of-work) 並不是 Bitcoin 的發明。[Satoshi Nakamoto](https://planb.academy/resources/glossary/nakamoto-satoshi) 採用並結合了幾個較舊的想法，這些想法已經在不同的環境中被探討過。
+工作證明 (Proof-of-work) 並不是 Bitcoin 的發明。[中本聰](https://planb.academy/resources/glossary/nakamoto-satoshi) 採用並結合了幾個較舊的想法，這些想法已經在不同的環境中被探討過。
 
 
 
@@ -701,7 +701,7 @@ Proof-of-Work 也允許 Bitcoin 達成共識，而無需依賴「一個 ID = 一
 
 
 
-這就是 Adam Back 在 1997 年提出的 [Hashcash](https://planb.academy/resources/glossary/hashcash) 的目的，它被認為是 proof-of-work 原理的發明。Hashcash 的原理與 mining 非常相似：產生一個遵守條件的雜湊值 (在雜湊值的開頭有一定數量的零)。此證明隨附於訊息中，收件者可以很快地驗證。如果收到的電子郵件不包含此證明，就會立即被視為垃圾郵件，因此會被過濾。如此一來，垃圾郵件發送者就不得不花費大量的精力來發送數百萬封郵件，這就大大降低了（甚至完全抵消了）這種行銷或欺詐行為的盈利能力。
+這就是 Adam Back 在 1997 年提出的 [Hashcash](https://planb.academy/resources/glossary/hashcash) 的目的，它被認為是工作量證明原理的首次實際應用。Hashcash 的原理與 mining 非常相似：產生一個遵守條件的雜湊值 (在雜湊值的開頭有一定數量的零)。此證明隨附於訊息中，收件者可以很快地驗證。如果收到的電子郵件不包含此證明，就會立即被視為垃圾郵件，因此會被過濾。如此一來，垃圾郵件發送者就不得不花費大量的精力來發送數百萬封郵件，這就大大降低了（甚至完全抵消了）這種行銷或欺詐行為的盈利能力。
 
 
 
@@ -772,7 +772,7 @@ Bitcoin 的目標是平均每 10 分鐘發現一個區塊。很明顯，這個�
 
 
 
-雖然沒有證據顯示這一點，但 Satoshi Nakamoto 肯定選擇 10 分鐘作為效率與安全性之間的折衷。較短的時間間隔可以提供更頻繁的確認，但會造成更多短暫的網路分裂。要了解這一點，我們需要回到區塊的傳播方式。
+雖然沒有證據顯示這一點，但中本聰肯定選擇 10 分鐘作為效率與安全性之間的折衷。較短的時間間隔可以提供更頻繁的確認，但會造成更多短暫的網路分裂。要了解這一點，我們需要回到區塊的傳播方式。
 
 
 
@@ -978,8 +978,8 @@ Tn = 14 918 779 020
 
 
 
-- [整筆補貼](https://planb.academy/resources/glossary/block-subsidy)**；
-- 交易費用**。
+- **[區塊補貼](https://planb.academy/resources/glossary/block-subsidy)**；
+- **交易費用**。
 
 
 
@@ -991,7 +991,7 @@ Tn = 14 918 779 020
 
 
 
-### 整批補貼
+### 區塊補貼
 
 
 
@@ -1195,11 +1195,11 @@ subsidy(n) = 50 / 2^n
 
 
 
-### 過去的半價
+### 過去的減半
 
 
 
-以下是已發生的半價事件的摘要表，包括其區間高度、日期以及事件發生後適用的新區間補貼：
+以下是已發生的減半事件的摘要表，包括其區塊高度、日期以及事件發生後適用的新區塊補貼：
 
 
 
@@ -1241,7 +1241,7 @@ subsidy(n) = 50 / 2^n
 
 
 
-### 為什麼 BTC 永遠不會有 2100 萬台？
+### 為什麼 BTC 永遠不會有 2100 萬枚？
 
 
 
@@ -1377,7 +1377,7 @@ Coinbase 交易必須恰好包含一個輸入。為了簡單起見，我們有�
 
 
 
-在 Satoshi Nakamoto 所描述的基本 Bitcoin 協定中，此虛假輸入是對 coinbase 交易施加的唯一約束。
+在中本聰所描述的基本 Bitcoin 協定中，此虛假輸入是對 coinbase 交易施加的唯一約束。
 
 
 
@@ -1404,7 +1404,7 @@ Coinbase 交易必須恰好包含一個輸入。為了簡單起見，我們有�
 
 
 
-[BIP-34](https://planb.academy/resources/glossary/bip0034) 是 2013 年 3 月部署的 fork 軟體，從區塊 227,930 開始，引入了 Bitcoin 區塊的第 2 版。此新版本要求每個區塊在 coinbase 交易的 `scriptSig` 中包含所建立區塊的高度。
+[BIP-34](https://planb.academy/resources/glossary/bip0034) 是 2013 年 3 月部署的軟分叉，從區塊 227,931 開始，引入了 Bitcoin 區塊的第 2 版。此新版本要求每個區塊在 coinbase 交易的 `scriptSig` 中包含所建立區塊的高度。
 
 
 
@@ -1420,7 +1420,7 @@ Coinbase 交易必須恰好包含一個輸入。為了簡單起見，我們有�
 
 
 
-#### 特例
+#### Extra-nonce
 
 
 
@@ -1460,7 +1460,7 @@ Coinbase 交易必須恰好包含一個輸入。為了簡單起見，我們有�
 
 
 
-為了做到這一點，證人會被組合到另一個專用的 Merkle 樹中，然後其根會透過 `OP_RETURN` 輸出提交到 coinbase 交易中。
+為了做到這一點，見證會被組合到另一個專用的 Merkle 樹中，然後其根會透過 `OP_RETURN` 輸出提交到 coinbase 交易中。
 
 
 
@@ -1468,7 +1468,7 @@ Coinbase 交易必須恰好包含一個輸入。為了簡單起見，我們有�
 
 
 
-我不會在這課程中更詳細地討論這個機制，因為它超出了這篇文章的範圍，但請記住，自從引入 SegWit 以來，coinbase 交易作為一個工具，將總結所有 SegWit 見證的指紋錨定在區塊中。證言被放置在一棵獨立的 Merkle 樹中，這棵樹的根被寫入到 coinbase 交易的輸出中，而這個 coinbase 交易本身和所有其他交易一起被包含在主 Merkle 樹中，其根出現在區塊標頭中。就這樣，與主交易資料分開儲存的見證人，仍然會承諾在區塊標頭中。
+我不會在這課程中更詳細地討論這個機制，因為它超出了這篇文章的範圍，但請記住，自從引入 SegWit 以來，coinbase 交易作為一個工具，將總結所有 SegWit 見證的指紋錨定在區塊中。證言被放置在一棵獨立的 Merkle 樹中，這棵樹的根被寫入到 coinbase 交易的輸出中，而這個 coinbase 交易本身和所有其他交易一起被包含在主 Merkle 樹中，其根出現在區塊標頭中。就這樣，與主交易資料分開儲存的見證，仍然會承諾在區塊標頭中。
 
 
 
@@ -1480,7 +1480,7 @@ Coinbase 交易必須恰好包含一個輸入。為了簡單起見，我們有�
 
 
 
-由於「scriptSig」允許自由插入礦工選擇的任意資訊，因此有些人利用這個機會加入了更具個人性質的訊息，而非技術性的訊息。最著名的例子當然是 Satoshi Nakamoto，他的訊息現在已成為經典：
+由於「scriptSig」允許自由插入礦工選擇的任意資訊，因此有些人利用這個機會加入了更具個人性質的訊息，而非技術性的訊息。最著名的例子當然是中本聰，他的訊息現在已成為經典：
 
 
 
@@ -1579,7 +1579,7 @@ Coinbase 交易必須恰好包含一個輸入。為了簡單起見，我們有�
 
 
 
-在 2009 年和早期，mining 主要使用傳統電腦的 CPU 進行。Bitcoin 當時只是一個簡單的軟體，充當 wallet、節點和礦機。只要在個人電腦上啟動 Satoshi Nakamoto 的軟體，就足以參與 mining 程序，並在許多情況下找到區塊。
+在 2009 年和早期，mining 主要使用傳統電腦的 CPU 進行。Bitcoin 當時只是一個簡單的軟體，充當 wallet、節點和礦機。只要在個人電腦上啟動中本聰的軟體，就足以參與 mining 程序，並在許多情況下找到區塊。
 
 
 
@@ -1730,7 +1730,7 @@ Mining Bitcoin 涉及持續且不可避免的成本，其中最主要的是機�
 
 
 
-### mining 泳池是什麼？
+### mining 礦池是什麼？
 
 
 
@@ -1817,7 +1817,7 @@ mining 池改變了這個問題的本質：透過結合 hashrate，池會更頻�
 
 
 
-在撰寫本文時 (2026 年初)，全球 Bitcoin hashrate 的數量級為每秒 zetta-hash (= 1,000 EH/s = 每秒 1,000,000,000,000 哈希值)，幾乎所有發現的區塊都來自 mining 池。
+在撰寫本文時 (2026 年初)，全球 Bitcoin hashrate 的數量級為每秒 zetta-hash (= 1,000 EH/s = 每秒 1,000,000,000,000,000,000,000 次哈希)，幾乎所有發現的區塊都來自 mining 池。
 
 
 

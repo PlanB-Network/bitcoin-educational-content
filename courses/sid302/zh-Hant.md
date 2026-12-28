@@ -185,7 +185,7 @@ HTLC 會建立一個有條件的[付款通道](https://planb.academy/resources/g
 ### Taproot 和 MuSig2 升級
 
 
-傳統 HTLC ([SegWit](https://planb.academy/resources/glossary/segwit) v0) 功能良好，但存在隱私和效率方面的缺點。它們需要發布整個[腳本](https://planb.academy/resources/glossary/script)邏輯 on-chain，使得區塊鏈分析師很容易識別掉期交易，而且由於其數據量較大，因此成本較高。[Taproot](https://planb.academy/resources/glossary/taproot) (SegWit v1) 和 MuSig2 協定的推出徹底改變了這種架構。
+傳統 HTLC ([SegWit](https://planb.academy/resources/glossary/segwit) v0) 功能良好，但存在隱私和效率方面的缺點。它們需要發布整個[腳本](https://planb.academy/resources/glossary/script)邏輯 on-chain，使得鏈上分析師很容易識別掉期交易，而且由於其數據量較大，因此成本較高。[Taproot](https://planb.academy/resources/glossary/taproot) (SegWit v1) 和 MuSig2 協定的推出徹底改變了這種架構。
 
 
 Taproot 允許透過 MuSig2 進行**金鑰聚合**。MuSig2 可讓交換參與者將其密鑰合併為單一匯總的[公開密鑰](https://planb.academy/resources/glossary/public-key)，而不是揭示包含多個公開密鑰的複雜腳本。
@@ -320,12 +320,12 @@ Liquid 的核心商業案例是「代幣化」--將真實世界的價值（股�
 
 
 
-- 規模：** 發行超過 25,000 張期票，代表**15 億美元以上**的價值。
+- 規模：** 發行超過 25,000 張期票，代表**10 億美元以上**的價值。
 - 隱私權：** 使用 Liquid 的 Confidential Transactions，貸款金額只有出借人和借款人可以看到，在保護商業隱私的同時，也允許稽核人員驗證帳簿的完整性。
 - 影響：** 透過區塊鏈將非銀行貸款機構與全球資本市場連接起來，Mayfell 降低了成本，並擴大了墨西哥中小企業獲得信貸的機會，證明 Liquid 的價值主張遠遠超出了投機交易的範圍。
 
 
-### 與其他連鎖店的策略定位
+### 與其他鏈的策略定位
 
 
 Liquid 在眾多代幣化平台（Ethereum、Solana 等）的市場中競爭，但它擁有明顯的策略優勢：
@@ -429,7 +429,7 @@ SDK 以 Liquid 為「大本營」。它擅長三種特定操作：
 *注意：SDK 不支援直接的 Lightning-to-Lightning 或 Bitcoin-to-Bitcoin 交易。它絕對是以 Liquid 為中心的工具。
 
 
-### 付款架構：海底掉期
+### 付款架構：潛艇交換
 
 
 為了在沒有集中保管人的情況下實現 Liquid、Lightning 和 Bitcoin 之間的互操作性，Breez 依賴 **Submarine Swaps**。這些都是原子操作，交易不是在兩個網路都成功完成，就是在兩個網路都失敗，以確保資金不會在傳輸過程中遺失。
@@ -445,7 +445,7 @@ SDK 以 Liquid 為「大本營」。它擅長三種特定操作：
 接收 Lightning 是一個相反的過程。用戶生成發票，交換提供商將資金鎖定在 Lightning Network 上。SDK 透過 WebSockets 監控這個過程。一旦確認鎖定，SDK 會自動執行索償交易，將等額資金轉入用戶的 Liquid wallet。
 
 
-#### 交叉鏈 Bitcoin
+#### 跨鏈 Bitcoin
 
 對於 Liquid 到 Bitcoin 的傳輸，架構使用「雙交換」機制。鎖定交易同時在兩條鏈上發生。寄件者在 Bitcoin 上申領資金，而收件者在 Liquid 上申領資金。這樣就可以實現無信任橋接，而無需依賴 federated peg 出口或集中式交換。
 

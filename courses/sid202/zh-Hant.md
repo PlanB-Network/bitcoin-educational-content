@@ -242,7 +242,7 @@ Elements 節點產生的每個新 Address 預設都是保密的。我們可以�
 e2-cli getnewaddress
 ```
 
-請注意 Address 以 e1 開頭。這表示它是 Confidential Address。使用 getaddressinfo 指令詳細檢查 Address 會顯示 Address 的更多詳細資訊。
+請注意 Address 以 'el1' 開頭。這表示它是 Confidential Address。使用 getaddressinfo 指令詳細檢查 Address 會顯示 Address 的更多詳細資訊。
 
 ```
 e2-cli getaddressinfo <address>
@@ -252,7 +252,7 @@ e2-cli getaddressinfo <address>
 
 confidential_key 是公開的致盲金鑰，會加到機密 Address 本身。這就是機密 Address 如此冗長的原因。
 
-它也有一個相關的非機密 Address。如果您希望在 Elements 內使用一般的非機密交易，則資產應該傳送到此 Address，而不是 lq1 前綴的 Address。
+它也有一個相關的非機密 Address。如果您希望在 Elements 內使用一般的非機密交易，則資產應該傳送到此 Address，而不是 'el1' 前綴的 Address。
 
 現在我們可以讓 e2 傳送一些資金到它所產生的 Address。這將在稍後展示 e1，因為它不是交易方之一，所以無法檢視交易的詳細資訊。
 
@@ -282,7 +282,7 @@ e1-cli getrawtransaction <txid>
 
 這會傳回原始的交易詳細資訊。如果您查看 vout 部分，可以看到有三個實例。前兩個是收款金額和變更金額，第三個是交易費用。在這三個金額中，費用是唯一可以看到值的，因為費用本身永遠是 unblinded 內的 Elements。
 
-### 閃光鑰匙
+### 盲化金鑰
 
 前兩個 vout 部分顯示的是價值金額的「blinded 範圍」，以及作為實際交易金額和資產類型證明的 Commitment 資料。
 
@@ -810,7 +810,7 @@ e2-cli getblockcount
 
 2.使用聯邦區塊簽章器的公開金鑰，建立稱為「signblockscript」的多重簽章 Address。
 
-3.由此產生的 Redeem 指令碼會用來啟動新的 Blockchain。
+3.由此產生的 贖回腳本會用來啟動新的 Blockchain。
 
 4.區塊生產（進行中）
 
@@ -1011,7 +1011,7 @@ fedpegscript=5221<public key 1>21<public key 2>52ae
 
 注意：公開金鑰外的字元是表示公開金鑰和 `n of m` 要求的分隔符。例如，1-of-1 fedpegscript 的範本為 「5121<公開金鑰 1>51ae」。
 
-### 釘入
+### Peg-in
 
 在 Elements Sidechain 接受掛入之前，必須在 mainchain 上有足夠的確認。這是避免 Elements Sidechain 上 pegged asset 的 Supply 因 mainchain 重組而造成膨脹所必須的。
 
@@ -1169,15 +1169,15 @@ e2-cli getwalletinfo
 
 由於獨立的 Blockchain 不需要驗證任何 peg-in 或 peg-out 交易，因此我們需要停用這些檢查。有了這個設定，您就不需要執行 Bitcoin 用戶端軟體，也不需要儲存 Bitcoin Blockchain 的複本，因為 Elements 網路會獨立運作。
 
-#### 預設分割資產名稱
+#### `defaultpeggedassetname`
 
 這可讓您指定 Blockchain 初始化時建立的 default asset 名稱。
 
-#### 初始免費硬幣
+#### `initialfreecoins`
 
 要建立的 default asset 的數量 (相當於 Bitcoin 的 Satoshi 單位)。
 
-#### 初始發行代幣
+#### `initialreissuancetokens`
 
 為 default asset 製造的再發行代幣數量（等同於 Bitcoin 的 Satoshi 單位）。如果沒有這個，就無法創造更多的 default asset。如果您不想創建更多的 default asset，可以將此設定為零或省略。
 

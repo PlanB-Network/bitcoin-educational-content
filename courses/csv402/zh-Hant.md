@@ -96,7 +96,7 @@ RGB 是基於 Bitcoin [Blockchain](https://planb.academy/resources/glossary/bloc
 - 確認狀態變更的**有效性**（根據協議規則）；
 - 這些狀態變更的**協定順序**，使後續無法重寫或逆向驗證的作業（這在 Bitcoin 中也稱為「[雙重花費](https://planb.academy/resources/glossary/double-spending-attack)保護」）。
 
-Satoshi Nakamoto 以 Bitcoin 引入了第一個功能性、無權限的分散式共識機制實現，這要歸功於 Blockchain 資料結構和 [Proof-of-Work](https://planb.academy/resources/glossary/proof-of-work) (PoW) 演算法的結合使用。在這個系統中，區塊歷史的可信度取決於節點（[礦工](https://planb.academy/resources/glossary/miner)）對其投入的計算能力。因此，Bitcoin 是分佈式共識系統的主要歷史性案例，對所有人開放（*無權限*）。
+中本聰以 Bitcoin 引入了第一個功能性、無權限的分散式共識機制實現，這要歸功於 Blockchain 資料結構和 [Proof-of-Work](https://planb.academy/resources/glossary/proof-of-work) (PoW) 演算法的結合使用。在這個系統中，區塊歷史的可信度取決於節點（[礦工](https://planb.academy/resources/glossary/miner)）對其投入的計算能力。因此，Bitcoin 是分佈式共識系統的主要歷史性案例，對所有人開放（*無權限*）。
 
 在 Blockchain 和分散式運算的世界裡，我們可以區分出兩種基本範例：**傳統意義上的 Blockchain**，以及**狀態通道**，其中最佳的生產範例就是 [Lightning Network](https://planb.academy/resources/glossary/lightning-network)。Blockchain 被定義為一個按時間順序排列的事件登錄器，在一個開放、無權限的網絡中以共識方式複製。另一方面，狀態通道是對等通道，可讓兩個（或更多）參與者維持更新的狀態 off-chain，僅在開啟和關閉這些通道時使用 Blockchain。
 
@@ -123,7 +123,7 @@ Satoshi Nakamoto 以 Bitcoin 引入了第一個功能性、無權限的分散式
 Blockchain 高度分散，但擴充性不高。更重要的是，由於所有東西都在全球公開的登記冊中，因此保密性有限。我們可以嘗試使用零知識技術 (Confidential Transactions、mimblewimble 方案等) 來提高機密性，但公有鏈無法隱藏交易圖形。
 
 
-- **閃電/國家頻道**
+- **閃電/狀態通道**
 
 與 Blockchain 相比，狀態通道 (如 Lightning Network)更具擴充性，也更隱密，因為交易是在 off-chain 進行的。然而，公開宣佈某些 Elements (資金交易、網路拓樸) 的義務以及網路流量的監控會部分損害機密性。分散性也會受到影響：路由是現金密集型的，主要節點可能成為集中點。這正是我們在 Lightning 上開始看到的現象。
 
@@ -486,7 +486,7 @@ TxO2 「中的 」O2 "提醒我們，定義和結束都是基於交易輸出的�
 
 ![RGB-Bitcoin](assets/en/024.webp)
 
-在它想要關閉 Seal 的那一天（為了發出一個事件信號，或是為了 Anchor 一個特定的訊息），它會在一個新的交易中花費這個 UTXO（這個交易通常被稱為 "_[witness transaction](https://planb.academy/resources/glossary/witness-transaction)_"（與 _segwit_ 無關，只是我們給它的術語）。這個新的事務將包含對訊息的_commitment_。
+在它想要關閉 Seal 的那一天（為了發出一個事件信號，或是為了 Anchor 一個特定的訊息），它會在一個新的交易中花費這個 UTXO（這個交易通常被稱為 "_[witness transaction](https://planb.academy/resources/glossary/witness-transaction)_"（與 _segwit_ 無關，只是我們給它的術語）。這個新的交易將包含對訊息的_commitment_。
 
 ![RGB-Bitcoin](assets/en/025.webp)
 
@@ -530,7 +530,7 @@ Alice 通知 Bob 如果花掉這筆 UTXO，就會被視為發生了特定事件�
 ![RGB-Bitcoin](assets/en/031.webp)
 
 
-- 交易 2：花費這個 _outpoint_。這會關閉 Seal，並在同一個事務中，插入訊息上的 _commitment_。
+- 交易 2：花費這個 _outpoint_。這會關閉 Seal，並在同一個交易中，插入訊息上的 _commitment_。
 
 ![RGB-Bitcoin](assets/en/033.webp)
 
@@ -606,12 +606,12 @@ _witness transaction_ 花費了著名的 UTXO（或稱 _seal definition_），�
 
 *** 見證調整 :***
 
-另一個想法，某些通訊協定，例如 _inscriptions Ordinals_ 已經付諸實行，就是直接將資料放在事務的「見證」部分 (因此有「見證調整」的說法)。然而，這種方法 ：
+另一個想法，某些通訊協定，例如 _inscriptions Ordinals_ 已經付諸實行，就是直接將資料放在交易的「見證」部分 (因此有「見證調整」的說法)。然而，這種方法 ：
 
 
 - 讓參與立即可見（您可以從字面上將原始資料貼到見證器中）；
 - 可能會受到審查 (如果太大或任何其他任意特性，礦工或節點可能會拒絕中繼)；
-- 佔用磚塊空間，有違 RGB 自由輕盈的宗旨。
+- 佔用區塊空間，有違 RGB 自由輕盈的宗旨。
 
 此外，見證的設計在某些情況下是可剪枝的，這會讓穩健的證明變得更複雜。
 
@@ -716,7 +716,7 @@ Taproot 樹狀結構中的包含性和唯一性證明可歸結為單一的內部
 
 總而言之，「Tapret」提供了一種離散和確定的方式，將 Commitment 納入 Taproot 交易，同時尊重 RGB 的 Client-side Validation 和 Single-Use Seal 邏輯所必須的唯一性和明確性要求。
 
-#### 有效出口
+#### 有效輸出
 
 對於 RGB Commitment 交易，有效 Bitcoin Commitment 方案的主要要求如下：交易 (*Witness Transaction*) 必須可證明包含單一 Commitment。這項要求使得在同一個交易中，無法為用戶端已驗證的資料建構另一個歷史。這表示_單次使用封條_關閉的訊息是唯一的。
 
@@ -855,7 +855,7 @@ mpc::Commitment = SHA-256(SHA-256(mpc_tag) || SHA-256(mpc_tag) || depth || cofac
 
 ![RGB-Bitcoin](assets/en/044.webp)
 
-#### MPC 樹木建設
+#### MPC 樹的建構
 
 要建立此 MPC Tree，我們需要確保每個 Contract 對應到唯一的葉子位置。假設我們有 ：
 
@@ -878,7 +878,7 @@ pos(c_i) = c_i mod (w - cofactor)
 
 目的是避開太高的樹，同時將碰撞風險降到最低。請注意，碰撞現象遵循隨機分布邏輯，與 [Anniversary Paradox](https://en.wikipedia.org/wiki/Birthday_problem) 相關聯。
 
-#### 有人居住的樹葉
+#### 已使用的葉節點
 
 一旦為契約 `i = {0,1,...,C-1}`取得 `C` 個不同的位置 `pos(c_i)` 後，每張工作表就會填入一個 Hash 函數 (* 標記為 Hash*)：
 
@@ -894,7 +894,7 @@ tH_MPC_LEAF(c_i) = SHA-256(SHA-256(merkle_tag) || SHA-256(merkle_tag) || 0x10 ||
 - `c_i` 是 32 位元組的 Contract 識別碼 (源自 Genesis Hash)；
 - bundleId(c_i)` 是一個 32 位元組的 Hash，描述與 `c_i` 相對應的「狀態轉換」集 (集合成 *Transition Bundle*)。
 
-#### 無人居住的樹葉
+#### 未使用的葉節點
 
 其餘未指派給 Contract 的葉子 (即 `w - C` 葉子) 會填入「假」值 (_entropy leaf_) ：
 
@@ -908,11 +908,11 @@ tH_MPC_LEAF(j) = SHA-256(SHA-256(merkle_tag) || SHA-256(merkle_tag) || 0x11 || e
 - `merkle_tag = urn:ubideco:merkle:node#2024-01-31`，總是根據 RGB 的 Merkle 慣例來選擇；
 - `0x11` 表示_熵葉_ ；
 - `entropy` 是一個 64 位元組的隨機值，由建立樹的人選取；
-- `j` 是這片樹葉在樹中的位置 (32 位元 Little Endian)。
+- `j` 是這片葉節點在樹中的位置 (32 位元 Little Endian)。
 
 #### MPC 節點
 
-在產生 `w` 葉子 (無論是否有人居住) 之後，我們開始進行 merkelization。任何內部節點的散列方式如下：
+在產生 `w` 個葉節點 (無論是否已使用) 之後，我們開始進行 merkelization。任何內部節點的散列方式如下：
 
 ```txt
 tH_MPC_BRANCH(tH1 || tH2) = SHA-256(SHA-256(merkle_tag) || SHA-256(merkle_tag) || b || d || w || tH1 || tH2)
@@ -940,7 +940,7 @@ tH_MPC_BRANCH(tH1 || tH2) = SHA-256(SHA-256(merkle_tag) || SHA-256(merkle_tag) |
 
 ![RGB-Bitcoin](assets/en/053.webp)
 
-#### MPC 軸檢查
+#### MPC 樹驗證
 
 當驗證者想要確保 `c_i` Contract (和它的 `BundleId`) 包含在最後的 `mpc::Commitment` 中時，他只需要收到一個 Merkle 證明。這個證明指出追蹤葉子 (在這個例子中，是 `c_i` 的 _contract leaf_)回到根所需的節點。不需要公開整個 *MPC Tree*：這樣可以保護其他契約的機密性。
 
@@ -1078,7 +1078,7 @@ RGB 中的 Smart contract 可視為狀態機，由 ：
 從實際角度來看，Contract 的 **Business Logic** 採用規則和腳本的形式，定義在 RGB 所謂的 **Schema** 中。Schema 對 .NET 編碼：
 
 
-- 國家結構（哪些欄位是公用的？哪些欄位屬於哪些方？
+- 狀態結構（哪些欄位是公用的？哪些欄位屬於哪些方？
 - 有效性條件（在授權進行狀態更新之前必須檢查什麼？
 - 授權（誰可以啟動 *State Transition*？ 誰只能觀察？）
 
@@ -1090,7 +1090,7 @@ RGB 中的 Smart contract 可視為狀態機，由 ：
 
 正如我們在接下來的章節所看到的，任何狀態更新 (*Contract Operation*) 都必須對接 Bitcoin _commitment_ (透過 `Opret` 或 `Tapret`) 並遵守 *Business Logic* 腳本，才能被視為有效。
 
-### Contract 作業：國家的建立與演變
+### Contract 作業：狀態的建立與演變
 
 在 RGB 範圍內，***Contract Operation*** 是將 Contract 從 ** 舊狀態** 變更為 ** 新狀態** 的任何事件。這些作業遵循下列邏輯：
 
@@ -1154,7 +1154,7 @@ Alice 有一個 ***Stash RGB*** 本地端驗證的資料 (* 客戶端*)。這個
 
 ![RGB-Bitcoin](assets/en/059.webp)
 
-**建造新物業 (*新國家*) :**
+**新屬性的建構 (*新狀態*)：**
 
 鮑勃傳送給愛麗絲以 ***Invoice*** 形式編碼的資訊（我們會在後面的章節詳細說明 Invoice 的建構），要求她建立一個符合 Contract 規則的新狀態。這個狀態會包含一個新的 *Seal Definition* 指向鮑勃的其中一個 UTXO。如此一來，鮑勃就會得到這個新狀態所定義資產的 Ownership，例如一定數量的 RGB 代幣。
 
@@ -1342,7 +1342,7 @@ Genesis 是每個 RGB Contract 的起點。它由 Contract 發行者建立，並
 
 如果我們看上面的圖表，我們可以看到一個 Contract Operation 包含 Elements 指的是**新的狀態**，而其他則指的是更新後的**舊狀態**。
 
-**新國家**的 Elements 是 ：
+**新狀態**的 Elements 是 ：
 
 
 - 指派**，其中定義了**：
@@ -1351,7 +1351,7 @@ Genesis 是每個 RGB Contract 的起點。它由 Contract 發行者建立，並
 - **Global State**，可以修改或豐富；
 - **Valencies**, 可能在 State Transition 或 Genesis 中定義。
 
-**舊國家**是透過 .NET Framework 來引用的：
+**舊狀態**是透過 .NET Framework 來引用的：
 
 
 - 輸入**，指向先前狀態轉換的*Assignments*（Genesis 中並沒有）；
@@ -1385,8 +1385,8 @@ RGB Contract 由 Genesis `OpId`衍生的 `ContractId` 來識別（因為沒有�
 
 Looking at this line, I can see there's an unbalanced ** marker. The text appears to be incomplete, but based on the context, it seems like it should be bold text. Here's the corrected version:
 
-- **公擁有的國家、**
-- 私人**擁有的國家**。
+- **公開**的擁有狀態（Owned States），
+- **私有**的擁有狀態（Owned States）。
 
 ![RGB-Bitcoin](assets/en/066.webp)
 
@@ -1438,7 +1438,7 @@ Global State 常被形容為「沒有人擁有，大家都知道」。它包含�
 
 
 - ticker (代號的符號縮寫)：`ticker` ；
-- 標記的全名： `name` ；
+- 代幣的全名： `name` ；
 - 精度（小數點位數）：`precision` ；
 - 初始發售 (和/或最大代幣限制)：`issuedSupply` ；
 - 發行日期： `created` ；
@@ -1446,7 +1446,7 @@ Global State 常被形容為「沒有人擁有，大家都知道」。它包含�
 
 這些 Global State 可以放置在公共資源（網站、IPFS、Nostr、Torrent 等）上，並分發給社群。同時，經濟誘因（需要持有和傳輸這些代幣等）自然會促使 Contract 使用者自行維護和傳播這些資料。
 
-### 作業
+### 分配
 
 *Assignment* 是定義 .NET 的基本結構：
 
@@ -1478,7 +1478,7 @@ Seal Definition 的*隱藏*形式是這 4 個欄位串連的 SHA256 Hash（已�
 
 ![RGB-Bitcoin](assets/en/068.webp)
 
-#### 擁有國家
+#### 擁有狀態
 
 *Assignment* 的第二個元件是 Owned State。與 Global State 不同的是，它可以公共或私人形式存在：
 
@@ -1569,13 +1569,13 @@ Attachments        | |     Tagged Hash      | | <========== | | File Hash | | Me
 
 輸入從來沒有出現在 Genesis 中，因為之前沒有 Assignments。它們也不會出現在 State Extensions 中（因為 State Extensions 不會關閉封印，而是根據 Valencies 重新定義新的封印）。
 
-當我們有 Owned 屬於 `Fungible` 類型的狀態時，驗證邏輯 (透過 Schema 中提供的 AluVM 指令碼) 會檢查總和的一致性：進入的代幣 (*Inputs*) 總和必須等於輸出的代幣 (在新的 *Assignments* 中) 總和。
+當我們有 Owned 屬於 `Fungible` 類型的狀態時，驗證邏輯 (透過 Schema 中提供的 AluVM 腳本) 會檢查總和的一致性：進入的代幣 (*Inputs*) 總和必須等於輸出的代幣 (在新的 *Assignments* 中) 總和。
 
 ### 元資料
 
 **Metadata** 欄位最多可達 64 KiB，用來包含對驗證有用的臨時資料，但不會整合到 Contract 的永久狀態中。例如，複雜腳本的中間計算變數可以儲存在這裡。此空間不打算儲存在全局歷史中，這也是它不屬於 Owned State 或 Global State 範圍的原因。
 
-### 閥值
+### Valencies
 
 Valencies 是一種原始的 RGB 通訊協定機制。它們可以在 Genesis、State Transition 或 State Extensions 中找到。它們代表可由 State Extension (透過 **Redeems**) 啟動，然後由後續的轉換 (Transition) 終止的數值權利。每個 Valency 都由一個 `ValencyType` (16 位元) 來識別。其語義 (重新發行權、代幣交換、燒錄權等) 定義在 Schema 中。
 
@@ -1645,7 +1645,7 @@ BEiLYE-am9WhTW1-oK8cpvw4-FEMtzMrf-mKocuGZn-qWK6YF#ginger-parking-nirvana
 
 
 - 控制 State Transition 期間要處理的資料最大大小；
-- 與用來執行驗證指令碼的虛擬機器 (*AluVM*) 相容。
+- 與用來執行驗證腳本的虛擬機器 (*AluVM*) 相容。
 
 #### 驗證 != Ownership 典範
 
@@ -1798,7 +1798,7 @@ Contract Participant 是指參與 Contract 相關作業的行動者。在 RGB �
 
 - Contract 的簽發者，會產生 Genesis（Contract 的來源）；
 - Contract 方，即 Contract 狀態的權利持有者；
-- 如果 Contract 提供公眾可存取的 Valencies，則公眾方可建立國家擴展區。
+- 如果 Contract 提供公眾可存取的 Valencies，則公眾方可建立狀態擴展區。
 
 #### Contract Rights
 
@@ -1956,7 +1956,7 @@ Bitcoin UTXO (*Unspent Transaction Output*) 由交易的 Hash 和輸出索引 (*
 
 #### Valency
 
-Valency 是一種不需要國家儲存的公共權利，但可以透過 **State Extension** 贖回。因此，它是一種對所有人（或某些玩家）開放的可能性形式，在 Contract 的邏輯中宣告，以便在稍後的日期執行特定的延伸。
+Valency 是一種不需要狀態儲存的公共權利，但可以透過 **State Extension** 贖回。因此，它是一種對所有人（或某些玩家）開放的可能性形式，在 Contract 的邏輯中宣告，以便在稍後的日期執行特定的延伸。
 
 #### Witness Transaction
 
@@ -2087,7 +2087,7 @@ Schema 可選擇引用根 `SchemaId`，這有助於重複使用現有的基本�
 - 描述排放、轉移等規則的 Schema ；
 - 與此 Schema 相適應的 Genesis（含發行代幣的總數、初始擁有者的身份、重新發行的任何特殊 Valencies 等）。
 
-然後，它會將編譯好的 Schema (一個 `.RGB` 檔案) 提供給使用者，以便任何收到此標記的傳輸的人可以在本機檢查操作的一致性。如果沒有這個 Schema，使用者就無法解釋狀態資料或檢查它是否符合 Contract 規則。
+然後，它會將編譯好的 Schema (一個 `.RGB` 檔案) 提供給使用者，以便任何收到此代幣的傳輸的人可以在本機檢查操作的一致性。如果沒有這個 Schema，使用者就無法解釋狀態資料或檢查它是否符合 Contract 規則。
 
 因此，當新的 Wallet 想要支援資產時，只需整合相關的 Schema。此機制可為新的 RGB 資產類型增加相容性，而無需變更 Wallet 的軟體基礎：只需匯入 Schema 的二進位檔並瞭解其結構即可。
 
@@ -2101,7 +2101,7 @@ Schema 定義了 RGB 中的 Business Logic。它列出 Contract 的演化規則�
 
 
 - 可能的 `SchemaId`，表示使用另一個基本 Schema 作為範本；
-- **全球國家**和**自有國家**（有其嚴格的類型） ；
+- **全域狀態**和**自有狀態**（有其嚴格的類型） ；
 - **Valencies** （如有）；
 - 可以引用這些狀態和值的**操作** (Genesis、狀態轉換、狀態延伸)；
 - 用於描述和驗證資料的 **Strict Type System**；
@@ -2188,7 +2188,7 @@ nia_schema()`函數會回傳一個`SubSchema`，表示這個 Schema 可以部分
 `subset_of：None ` 屬性確認沒有繼承。`type_system` 欄位指的是 `types` 函式庫中已定義的嚴格類型系統。這一行表示 Contract 使用的所有資料都使用相關函式庫所提供的嚴格序列化實作。
 
 
-- (3) - 全球國家
+- (3) - 全域狀態
 
 在 `global_types` 區塊中，我們宣告四個 Elements。我們使用關鍵字，例如 `GS_NOMINAL` 或 `GS_ISSUED_SUPPLY`，以便稍後引用它們：
 
@@ -2268,7 +2268,7 @@ Interface 是為了使 Contract 可被使用者（人類閱讀）和組合（軟
 與 Schema 不同，Interface 提供 .NET 所需的讀取鍵，而 Schema 純粹是宣告性的，編譯成二進位檔案後很難原封不動地使用：
 
 
-- 列出並說明 Contract 所包含的全球國家和擁有國家；
+- 列出並說明 Contract 所包含的全域狀態和擁有狀態；
 - 存取每個欄位的名稱和值，以便顯示（例如：針對代用幣，找出其股票代號、最大金額等）；
 - 透過將資料與可理解的名稱相關聯（例如，透過明確指定「金額」而非二進制識別符來執行轉帳），以解釋和建構 Contract 作業 (Genesis、State Transition 或 State Extension)。
 
@@ -2305,7 +2305,7 @@ Interface 可在資產發行後修改或新增，而無需變更 Contract 本身
 實際上，當 Wallet 擷取 RGB Contract (透過 `.RGB` 或 `.rgba` 檔案) 時，也會匯入相關的 Interface，而 Interface 也會被編譯。在執行時，Wallet 可以，例如 ：
 
 
-- 瀏覽國家清單並讀取其名稱，在使用者 Interface 上顯示 Ticker、Initial Amount、Issue Date 等資訊，而不是無法讀取的數字識別碼；
+- 瀏覽狀態清單並讀取其名稱，在使用者 Interface 上顯示 Ticker、Initial Amount、Issue Date 等資訊，而不是無法讀取的數字識別碼；
 - 使用明確的參數名稱建立操作 (例如轉移)：不用寫成 `assignments { OS_ASSET => 1 }`，它可以在表單中提供使用者「Amount」欄位，並將此資訊轉換成 Contract 所期望的嚴格類型欄位。
 
 #### 與 Ethereum 及其他系統的差異
@@ -2356,7 +2356,7 @@ Interface 可在資產發行後修改或新增，而無需變更 Contract 本身
 - RGB23**，用於進階時間戳記，使用 *Opentimestamps* 的某些構想，但具有可追蹤功能；
 - **RGB24**，其目的是建立一個類似於 *Ethereum Name Service* 的去中心化域名系統 (DNS)；
 - **RGB26**, 旨在以更複雜的格式 (治理、投票等) 管理 DAOs (*分散式自治組織*)；
-- **RGB30**，與 RGB20 非常相似，但其特點是考慮到分散的初始發行和使用國家擴展。這將用於由多個實體管理再發行或受更精細條件限制的資產。
+- **RGB30**，與 RGB20 非常相似，但其特點是考慮到分散的初始發行和使用狀態擴展。這將用於由多個實體管理再發行或受更精細條件限制的資產。
 
 當然，視您諮詢本課程的日期而定，這些介面可能已經可以運作和存取。
 
@@ -2540,7 +2540,7 @@ type_system: types.type_system(),
 在 `global_state` 區段中，我們可以找到 `spec`（資產描述）、`data`、`created`、`issuedSupply`、`burnedSupply`、`replacedSupply` 等欄位。這些都是 Wallet 可以讀取並呈現的欄位。舉例來說
 
 
-- `spec` 將顯示標記設定；
+- `spec` 將顯示代幣設定；
 - `issuedSupply` 或 `burnedSupply` 會給我們已發行或已燒毀的代幣總數，等等。
 
 在 `assignments` 區段中，我們定義了各種角色或權限。例如：
@@ -2751,7 +2751,7 @@ alice$ rgb transfer tx.psbt <invoice> consignment.rgb
 這個新的 `Consignment.RGB` 檔案包含 ：
 
 
-- 到目前為止（自 Genesis 以來）驗證資產所需的完整「國家轉移」歷史；
+- 到目前為止（自 Genesis 以來）驗證資產所需的完整「狀態轉移」歷史；
 - 根據 Bob 發出的 Invoice 將資產從 Alice 轉移給 Bob 的新 State Transition；
 - 不完整的 Bitcoin 交易 (*Witness Transaction*) (`tx.PSBT`)，花費了 Alice 的 Single-Use Seal，修改為包含給 Bob 的加密 Commitment。
 
@@ -2884,7 +2884,7 @@ RGB 識別碼通常相當長，因為底層 (加密) 安全性可能需要 256 �
 
 RGB Invoice 以 URL 的形式顯示。這表示可以點選或掃描（如同 QR 代碼），Wallet 就可以直接解讀它來進行交易。這種簡單的互動方式不同於其他一些系統，在其他系統中，您必須複製和貼上各種資料到軟體中的不同欄位。
 
-可替代標記（例如 RGB20 標記）的 Invoice 可能如下所示：
+可替代代幣（例如 RGB20 代幣）的 Invoice 可能如下所示：
 
 ```txt
 rgb:2WBcas9-yjzEvGufY-9GEgnyMj7-beMNMWA8r-sPHtV1nPU-TMsGMQX/RGB20/100+utxob:egXsFnw-5Eud7WKYn-7DVQvcPbc-rR69YmgmG-veacwmUFo-uMFKFb
@@ -2966,7 +2966,7 @@ rgb:2WBcas9-yjzEvGufY-9GEgnyMj7-beMNMWA8r-sPHtV1nPU-TMsGMQX/RGB20/issue/100000+u
 
 主指令簡稱為「RGB」。它的設計讓人聯想到 `git`，有一組子指令用來操作契約、呼叫契約、發行資產等等。Bitcoin Wallet 目前尚未整合，但會在即將推出的版本 (0.11) 中整合。這個下一個版本將能讓使用者直接從 `RGB`建立和管理他們的錢包 (透過描述符)，包括 PSBT 的產生、與外部硬體 (例如 Hardware Wallet) 的相容性以進行簽章，以及與 Sparrow 等軟體的互通性。這將簡化整個資產發行與轉移的情境。
 
-#### 透過貨運安裝
+#### 透過 Cargo 安裝
 
 我們在 Rust 中安裝了 .NET 工具：
 
@@ -3060,7 +3060,7 @@ rgb schemata
 有兩種方法可以建立新資產：
 
 
-- 我們可以使用 Rust 中的腳本或程式碼，透過填入 Schema 欄位 (Global State、自有國家等) 來建立 Contract，並產生`.RGB`或`.rgba`檔；
+- 我們可以使用 Rust 中的腳本或程式碼，透過填入 Schema 欄位 (Global State、自有狀態等) 來建立 Contract，並產生`.RGB`或`.rgba`檔；
 - 或直接使用 `issue` 子指令，並使用 YAML (或 TOML) 檔描述 token 的屬性。
 
 您可以在 Rust 的 `examples` 資料夾中找到範例，這些範例說明您如何建立一個 `ContractBuilder `、填入 `Global State`（資產名稱、股票代號、Supply、日期等）、定義 Owned State（指派給哪個 UTXO），然後將所有這些編譯成 *Contract Consignment*，您就可以匯出、驗證並匯入 Stash。
@@ -3385,7 +3385,7 @@ Client-side Validation 使用嚴格的類型系統和確定序列化。
 - 儲存庫：[AluVM-spec](https://github.com/AluVM/AluVM-spec), [alure](https://github.com/AluVM/alure)
 - 箱子：[AluVM](https://crates.io/crates/AluVM), [aluasm](https://crates.io/crates/aluasm)
 
-基於註冊表的虛擬機器，用於執行驗證指令碼。
+基於註冊表的虛擬機器，用於執行驗證腳本。
 
 #### Bitcoin 協定 - BP
 

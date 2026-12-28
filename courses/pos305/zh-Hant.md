@@ -203,7 +203,7 @@ Blockchain、交易、雙重支出、拜占庭將軍問題、Mining、Proof of W
 
 ### 使用 BTCPay 伺服器
 
-本課程區塊的目標是對 BTCPay Server 軟體有一般的了解。在共享環境中，建議跟隨講師的示範，並隨著 BTCPay Server 課程手冊跟隨老師學習。您將學習如何透過多種方法建立 Wallet。範例包括 Hot Wallet 設定和透過 BTCPay Server Vault 連接的[硬體錢包](https://planb.academy/resources/glossary/hardware-wallet)。這些目標發生在演示環境中，由您的課程導師展示和提供訪問。
+本課程區塊的目標是對 BTCPay Server 軟體有一般的了解。在共享環境中，建議跟隨講師的示範，並隨著 BTCPay Server 課程手冊跟隨老師學習。您將學習如何透過多種方法建立 Wallet。範例包括熱錢包設定和透過 BTCPay Server Vault 連接的[硬體錢包](https://planb.academy/resources/glossary/hardware-wallet)。這些目標發生在演示環境中，由您的課程導師展示和提供訪問。
 
 如果您自己學習本課程，您可以在 https://docs.btcpayserver.org/Deployment/ThirdPartyHosting/ 找到用於 Demo 的第三方主機清單。我們強烈建議不要使用這些第三方選項作為生產環境，但它們可以達到介紹使用 Bitcoin 和 BTCPay 伺服器的目的。
 
@@ -314,7 +314,7 @@ BTCPay 伺服器的使用者可以選擇使用者介面的淺色或深色模式�
 
 為了限制密碼被盜的後果，您可以使用雙因素驗證 (2fa)，這是一種較新的安全方法。您可以透過「管理帳戶」和「雙因素驗證」標籤啟動雙因素驗證。使用使用者名稱和密碼登入後，您必須完成第二個步驟。
 
-BTCPay 伺服器允許兩種方式啟用 2FA，基於應用程式的 2FA（Authy、Google、Microsoft authenticators）或透過安全裝置（FIDO2 或 LNURL Auth）。
+BTCPay 伺服器允許兩種方式啟用 2FA，我們首先推薦安全裝置（FIDO2 或 LNURL Auth），其次是基於應用程式的 2FA（Ente Auth、Aegis 或其他驗證器應用程式）。
 
 ### 雙因素驗證 - 以應用程式為基礎
 
@@ -437,7 +437,7 @@ Address 通過 「散列演算法 」從公開金鑰獲得。但是，大多數�
 - 以 `3...` 開頭的位址通常仍被交易所用來存放位址。這些位址在「建立新儲存、包裝或嵌套的 SegWit 位址」章節中有提到。不過，它們也可以作為「Multisig Address」使用。當作為 SegWit Address 使用時，又可以節省一些[交易費用](https://planb.academy/resources/glossary/transaction-fees)，但比原生 SegWit 少一些。P2SH 位址使用 Base58 編碼。這使得它對大小寫敏感，就像傳統的 Address。
 - 以`2...`開頭的位址是 Testnet 位址。它們是用來接收 Testnet Bitcoin (tBTC)。您絕對不能混淆，將 Bitcoin 傳送至這些位址。為了開發目的，您可以 generate 一個 Testnet Wallet。網上有多個龍頭可以獲得 Testnet Bitcoin。切勿購買 Testnet Bitcoin。Testnet Bitcoin 已經被開採。這可能是開發人員改用 Regtest 的理由。這是開發人員的遊樂場環境，缺少某些網路元件。然而，Bitcoin 對於開發目的而言非常有用。
 
-### 公用鑰匙
+### 公開金鑰
 
 公開金鑰在現今的實務中使用較少。隨著時間的推移，Bitcoin 使用者已使用位址來取代公開金鑰。它們仍然存在，而且偶爾仍會被使用。一般而言，公開金鑰是比地址長得多的字串。就像地址一樣，它們以特定的識別碼開始。
 
@@ -464,19 +464,19 @@ Address 通過 「散列演算法 」從公開金鑰獲得。但是，大多數�
 
 生成 seed 短語後，在本書中生成的 12 - 24 個單詞列表需要適當的備份和安全性，因為這些單詞是恢復訪問 Wallet 的唯一方法。HD wallets 的結構以及它如何使用唯一的 seed 確定地產生位址，您所建立的所有位址都將使用代表您的 seed 或恢復短語的唯一 Mnemonic 字元清單進行備份。
 
-妥善保管您的復原短語。如果有人存取，特別是惡意存取，他們可以移動您的資金。保持 seed 的安全可靠，但也要記住這是相互的。有幾種方法可以儲存 Bitcoin 私密金鑰，每種方法都有其好處和缺點，可以是安全性、隱私性、便利性或實體方式。由於私人金鑰的重要性，Bitcoin 使用者傾向於「自我保管」並安全地保存這些金鑰，而不是使用像銀行這樣的「保管」服務。視使用者而定，他必須使用 Cold 儲存方案或 Hot Wallet。
+妥善保管您的復原短語。如果有人存取，特別是惡意存取，他們可以移動您的資金。保持 seed 的安全可靠，但也要記住這是相互的。有幾種方法可以儲存 Bitcoin 私密金鑰，每種方法都有其好處和缺點，可以是安全性、隱私性、便利性或實體方式。由於私人金鑰的重要性，Bitcoin 使用者傾向於「自我保管」並安全地保存這些金鑰，而不是使用像銀行這樣的「保管」服務。視使用者而定，他必須使用 Cold 儲存方案或熱錢包。
 
 ### Hot 和 Cold 儲存 Bitcoin 金鑰
 
-通常，Bitcoin 錢包以 Hot Wallet 或 Cold Wallet 計值。大多數的取捨在於便利性、易用性和安全風險。這些方法中的每一種也都可以在託管人解決方案中看到。但是，這裡的權衡大多數是基於安全性和隱私權，超出了本課程的範圍。
+通常，Bitcoin 錢包以熱錢包或冷錢包計值。大多數的取捨在於便利性、易用性和安全風險。這些方法中的每一種也都可以在託管人解決方案中看到。但是，這裡的權衡大多數是基於安全性和隱私權，超出了本課程的範圍。
 
 ### Hot Wallet
 
-Hot 電子錢包是透過行動、網路或桌上型軟體與 Bitcoin 進行互動的最便利方式。Wallet 永遠連線至網際網路，讓使用者可以傳送或接收 Bitcoin。然而，這也是它的弱點，Wallet由於始終在線，現在更容易受到黑客或惡意軟件在您的設備上的攻擊。在 BTCPay 伺服器中，Hot 錢包會將私密金鑰儲存在實例上。如果有人惡意存取您的 BTCPay Server 商店，就可能從這個 Address 竊取資金。當 BTCPay 伺服器在託管環境中執行時，您應該在安全配置文件中經常考慮這一點，最好不要在這種情況下使用 Hot-Wallet。當BTCPay伺服器安裝在您擁有的硬體上，並受到您的保護和信任時，風險會顯著降低，但永遠不會消失！
+Hot 電子錢包是透過行動、網路或桌上型軟體與 Bitcoin 進行互動的最便利方式。Wallet 永遠連線至網際網路，讓使用者可以傳送或接收 Bitcoin。然而，這也是它的弱點，Wallet由於始終在線，現在更容易受到黑客或惡意軟件在您的設備上的攻擊。在 BTCPay 伺服器中，熱錢包會將私密金鑰儲存在實例上。如果有人惡意存取您的 BTCPay Server 商店，就可能從這個 Address 竊取資金。當 BTCPay 伺服器在託管環境中執行時，您應該在安全配置文件中經常考慮這一點，最好不要在這種情況下使用熱錢包。當BTCPay伺服器安裝在您擁有的硬體上，並受到您的保護和信任時，風險會顯著降低，但永遠不會消失！
 
 ### Cold Wallet
 
-個人將 Bitcoin 移至 Cold Wallet 中，因為它可以將私人密碼匙與網際網路隔離。將網際網路連線從等式中移除可降低惡意軟體、間諜軟體和 SIM 卡交換的風險。只要採取足夠的預防措施避免遺失 Bitcoin 私密金鑰，Cold 儲存裝置的安全性與自主性相信會比 Hot 儲存裝置優勝。Cold 儲存裝置最適合大量的 Bitcoin，由於 Wallet 設定的複雜性，因此不打算經常使用。
+個人將 Bitcoin 移至冷錢包中，因為它可以將私人密碼匙與網際網路隔離。將網際網路連線從等式中移除可降低惡意軟體、間諜軟體和 SIM 卡交換的風險。只要採取足夠的預防措施避免遺失 Bitcoin 私密金鑰，Cold 儲存裝置的安全性與自主性相信會比 Hot 儲存裝置優勝。Cold 儲存裝置最適合大量的 Bitcoin，由於 Wallet 設定的複雜性，因此不打算經常使用。
 
 如何在 Cold 儲存中儲存 Bitcoin 金鑰有各種方法，從紙錢包到腦錢包、硬體錢包，或從一開始就是 Wallet 檔案。大多數的錢包使用 [BIP](https://planb.academy/resources/glossary/bip) 39 來 generate seed 詞組。然而，在 Bitcoin 核心軟體內部，尚未就使用它達成共識。Bitcoin 核心軟體仍會 generate 一個 Wallet.dat 檔案，您需要將其儲存於安全的離線位置。
 
@@ -485,16 +485,16 @@ Hot 電子錢包是透過行動、網路或桌上型軟體與 Bitcoin 進行互�
 在本節中，您將學習到
 
 
-- Hot 和 Cold 錢包在功能上的差異及其取捨。
+- 熱錢包和冷錢包在功能上的差異及其取捨。
 
 ### 知識評估 概念回顧
 
 
 - 什麼是 Wallet？
-- Hot 和 Cold 皮夾有什麼不同？
+- 熱錢包和冷錢包有什麼不同？
 - 說明何謂「產生 Wallet」？
 
-## 使用您的 Bitcoin 按鍵
+## 使用您的 Bitcoin 金鑰
 
 <chapterId>bff488de-5052-56e6-b696-97e896f762ae</chapterId>
 
@@ -565,9 +565,9 @@ PSBT（部分簽章的Bitcoin交易）是仍需完全簽章的Bitcoin交易的�
 
 如果您在使用BTCPay服務器之前已經創建了Wallet，您可以通過在適當的欄位中輸入您的私人密鑰來花費資金。在Wallet> Settings中設定適當的 "AccountKeyPath"；否則，您將無法花費。
 
-#### 使用 Hot Wallet 簽署
+#### 使用熱錢包簽署
 
-如果您在設定商店時建立了新的 Wallet，並將其啟用為 Hot Wallet，它會自動使用儲存在伺服器上的 seed 來簽章。
+如果您在設定商店時建立了新的 Wallet，並將其啟用為熱錢包，它會自動使用儲存在伺服器上的 seed 來簽章。
 
 ### RBF (Replace-by-fee)
 
@@ -625,7 +625,7 @@ BTCPay Server 中的 Wallet 設定可讓您清楚快速地瞭解 Wallet 的一�
 
 ![image](assets/en/020.webp)
 
-BTCPay Server 中的 Wallet 設定可讓您清楚快速地瞭解 Wallet 的一般設定。如果Wallet是使用BTCPay Server創建的，所有這些設置都是預先填寫的。BTCPay Server的Wallet設置從Wallet狀態開始。是只看Wallet還是Hot Wallet？根據Wallet的類型，動作可能會有所不同，包括重新掃描Wallet以檢查是否有遺失的交易、從歷史中刪除舊的交易、註冊Wallet的付款連結，或更換和刪除目前附加到商店的Wallet。在 BTCPay 伺服器的 Wallet 設定中，管理員可以為 Wallet 設定標籤，以便更好地管理 Wallet。在此，管理員還可以看到衍生方案、帳號金鑰 (xpub)、指紋和密鑰路徑。Wallet 設定中的付款只有 2 個主要設定。如果交易未能在 Invoice 過期後（設定的分鐘內）確認，則付款無效。當付款交易有 X 數量的確認時，視為 Invoice 已確認。管理員也可以在付款時設定切換顯示建議費用，或在區塊數設定手動確認目標。
+BTCPay Server 中的 Wallet 設定可讓您清楚快速地瞭解 Wallet 的一般設定。如果Wallet是使用BTCPay Server創建的，所有這些設置都是預先填寫的。BTCPay Server的Wallet設置從Wallet狀態開始。是只看Wallet還是熱錢包？根據Wallet的類型，動作可能會有所不同，包括重新掃描Wallet以檢查是否有遺失的交易、從歷史中刪除舊的交易、註冊Wallet的付款連結，或更換和刪除目前附加到商店的Wallet。在 BTCPay 伺服器的 Wallet 設定中，管理員可以為 Wallet 設定標籤，以便更好地管理 Wallet。在此，管理員還可以看到衍生方案、帳號金鑰 (xpub)、指紋和密鑰路徑。Wallet 設定中的付款只有 2 個主要設定。如果交易未能在 Invoice 過期後（設定的分鐘內）確認，則付款無效。當付款交易有 X 數量的確認時，視為 Invoice 已確認。管理員也可以在付款時設定切換顯示建議費用，或在區塊數設定手動確認目標。
 
 ![image](assets/en/021.webp)
 
@@ -639,9 +639,9 @@ BTCPay Server 中的 Wallet 設定可讓您清楚快速地瞭解 Wallet 的一�
 
 BTCPay 伺服器允許兩種 Wallet 設定方式。一種方式是匯入已存在的 Bitcoin Wallet。匯入的方式有：連接Hardware Wallet、匯入Wallet檔案、輸入擴展公開金鑰、掃瞄Wallet的QR碼，或最不理想的方式，手動輸入先前建立的Wallet復原seed。在 BTCPay 伺服器中，也可以建立新的 Wallet。在生成新的 Wallet 時，有兩種可能的方式配置 BTCPay Server。
 
-BTCPay Server中的Hot Wallet選項允許 "PayJoin 「或 」Liquid "等功能。但是，有一個缺點，為這個 Wallet 產生的恢復 seed 將儲存在伺服器上，任何擁有管理控制權的人都可以在伺服器上取得恢復 seed。由於您的私密金鑰來自於您的復原 seed，因此惡意的人可以取得您目前和未來的資金！
+BTCPay Server中的熱錢包選項允許 "PayJoin 「或 」Liquid "等功能。但是，有一個缺點，為這個 Wallet 產生的恢復 seed 將儲存在伺服器上，任何擁有管理控制權的人都可以在伺服器上取得恢復 seed。由於您的私密金鑰來自於您的復原 seed，因此惡意的人可以取得您目前和未來的資金！
 
-為了降低BTCPay伺服器的這種風險，管理員可以在伺服器設置 > 政策 > 「允許非管理員為他們的商店創建Hot錢包 」設置為 「否」，預設值為 「否」。為了加強 Hot 錢包的安全性，伺服器管理員應該對允許擁有 Hot 錢包的帳戶啟用 2FA 認證。在公共伺服器上儲存私人密碼匙是危險的，而且會帶來風險。有些風險與 Lightning Network 風險類似 (請參閱下一章的 Lightning Network 風險)。
+為了降低BTCPay伺服器的這種風險，管理員可以在伺服器設置 > 政策 > 「允許非管理員為他們的商店創建熱錢包」設置為 「否」，預設值為 「否」。為了加強熱錢包的安全性，伺服器管理員應該對允許擁有熱錢包的帳戶啟用 2FA 認證。在公共伺服器上儲存私人密碼匙是危險的，而且會帶來風險。有些風險與 Lightning Network 風險類似 (請參閱下一章的 Lightning Network 風險)。
 
 BTCPay伺服器在產生新的Wallet時提供的第二個選擇是通過創建一個Watch-only wallet。BTCPay伺服器會generate您的私人金鑰一次。在用戶確認寫下他們的seed短語後，BTCPay伺服器將從伺服器上清除私人密碼匙。因此，您的商店現在只連接了一個Watch Wallet。要使用您的Watch-only wallet收到的資金，請參閱 如何發送 一章，可以使用BTCPay伺服器Vault，PSBT (Partially Signed Bitcoin Transaction)，或者，最不推薦的，手動提供您的seed短語。
 
@@ -661,7 +661,7 @@ BTCPay伺服器在產生新的Wallet時提供的第二個選擇是通過創建�
 
 ![image](assets/en/024.webp)
 
-(2) 點選 「建立新的 Wallet 」後，精靈的下一個視窗將會提供 "Hot Wallet「 和 」Watch-only wallet" 兩個選項。如果您跟隨導師，您的環境是共用的 Demo，您只能建立 Watch-only wallet。請注意以下兩張圖的差異。當您在 Demo 環境中跟隨教師，請建立「Watch-only wallet」並繼續使用「New Wallet」精靈。
+(2) 點選 「建立新的 Wallet 」後，精靈的下一個視窗將會提供「Hot wallet（熱錢包）」和「Watch-only wallet」 兩個選項。如果您跟隨導師，您的環境是共用的 Demo，您只能建立 Watch-only wallet。請注意以下兩張圖的差異。當您在 Demo 環境中跟隨教師，請建立「Watch-only wallet」並繼續使用「New Wallet」精靈。
 
 ![image](assets/en/025.webp)
 
@@ -727,7 +727,7 @@ BTCPay伺服器在產生新的Wallet時提供的第二個選擇是通過創建�
 
 **！注意！**
 
-使用 Hot Wallet 時，除管理員外，切勿將您的 SSH 金鑰或伺服器管理帳戶交給其他人。任何可以存取這些帳號的人都可以存取 Hot Wallet 中的資金。
+使用熱錢包時，除管理員外，切勿將您的 SSH 金鑰或伺服器管理帳戶交給其他人。任何可以存取這些帳號的人都可以存取熱錢包中的資金。
 
 ### 技能摘要
 
@@ -735,7 +735,7 @@ BTCPay伺服器在產生新的Wallet時提供的第二個選擇是通過創建�
 
 
 - Bitcoin Wallet 的交易視圖及其各種分類。
-- 從 Bitcoin Wallet 傳送時，從硬體到 Hot 錢包都有各種選項。
+- 從 Bitcoin Wallet 傳送時，從硬體到熱錢包都有各種選項。
 - 使用大多數錢包時面臨的間隙限制問題，以及如何糾正這個問題。
 - 如何在 BTCPay 伺服器內 generate 新 Bitcoin Wallet，包括在 Hardware Wallet 儲存金鑰和備份復原短語。
 
@@ -875,8 +875,8 @@ BTCPay伺服器需要連接資訊；之前製作的（或託管解決方案）�
 - 管理流動資金
   - 入境流動資金
   - 出境流動資金
-- 管理同儕和通路
-  - 連接的同業
+- 管理對等節點和通路
+  - 連接的對等節點
   - 頻道費用
   - 頻道狀態
 - 頻繁備份通道狀態。
@@ -952,7 +952,7 @@ BTCPay Server是一個模組化的軟體套件。然而，每台BTCPay伺服器�
 - 目前活躍的集資
 - 店舖績效 / 最暢銷商品。
 
-### Wallet 平衡
+### Wallet 餘額
 
 Wallet Balance 磁磚提供 Wallet 資金和績效的快速概覽。它可以用 BTC 或法定貨幣以每週、每月或每年的圖表檢視。
 
@@ -964,7 +964,7 @@ Wallet Balance 磁磚提供 Wallet 資金和績效的快速概覽。它可以用
 
 ![image](assets/en/042.webp)
 
-### 閃電平衡
+### 閃電餘額
 
 只有啟動「閃電」時才會顯示。
 
@@ -988,7 +988,7 @@ Wallet Balance 磁磚提供 Wallet 資金和績效的快速概覽。它可以用
 
 ### 最近的發票
 
-最近發票磁磚顯示 BTCPay 伺服器產生的 6 張最新發票，包括狀態和 Invoice 金額。該磁磚也包含「檢視全部」按鈕，可輕鬆存取完整的 Invoice 概觀。
+最近發票磁磚顯示 BTCPay 伺服器產生的 5 張最新發票，包括狀態和 Invoice 金額。該磁磚也包含「檢視全部」按鈕，可輕鬆存取完整的 Invoice 概觀。
 
 ![image](assets/en/046.webp)
 
@@ -1108,7 +1108,7 @@ Invoice 計時器預設為 15 分鐘。該計時器是一種防止波動的保�
 
 ![image](assets/en/050.webp)
 
-當客戶與商店互動並產生Invoice時，Invoice會有一個過期時間。預設情況下，BTCPay伺服器將此設定為5分鐘，而管理員可以將此設定為任何他們認為合適的時間。結帳頁面可以通過檢查以下參數進一步自定義：
+當客戶與商店互動並產生Invoice時，Invoice會有一個過期時間。預設情況下，BTCPay伺服器將此設定為15 分鐘，而管理員可以將此設定為任何他們認為合適的時間。結帳頁面可以通過檢查以下參數進一步自定義：
 
 
 - 展示彩紙慶祝付款
@@ -1138,7 +1138,7 @@ Invoice 計時器預設為 15 分鐘。該計時器是一種防止波動的保�
 
 ![image](assets/en/055.webp)
 
-### 存取代幣
+### 存取權杖
 
 存取權限用於與特定電子商務整合或客製化整合配對。
 
@@ -1220,7 +1220,7 @@ Payout 處理器與 BTCPay 伺服器中的 Payouts 概念共同運作。支付�
 
 ![image](assets/en/064.webp)
 
-店主只有在 Hot-Wallet 連接到其商店時，才能設定 On-Chain 處理器。
+店主只有在熱錢包連接到其商店時，才能設定 On-Chain 處理器。
 
 ![image](assets/en/065.webp)
 
@@ -1228,7 +1228,7 @@ Payout 處理器與 BTCPay 伺服器中的 Payouts 概念共同運作。支付�
 
 **注意！**
 
-支付處理器On-Chain - 鏈上支付處理器只能在配置有Hot Wallet連接的商店上工作。如果沒有連接Hot Wallet，BTCPay伺服器不會持有Wallet的鑰匙，也就無法自動處理支付。
+支付處理器On-Chain - 鏈上支付處理器只能在配置有熱錢包連接的商店上工作。如果沒有連接熱錢包，BTCPay伺服器不會持有Wallet的鑰匙，也就無法自動處理支付。
 
 ### 電子郵件
 
@@ -1440,10 +1440,10 @@ BTCPay伺服器政策管理員可以對一些主題進行設置，如現有用�
 
 - 允許非管理員在其商店中使用內部 Lightning 節點。
   - 這將允許店主使用伺服器管理員的Lightning節點，因此也允許他的資金！請注意，這並不是給予 Lightning 存取權的解決方案。
-- 允許非管理員為其商店建立 Hot 錢包。
-  - 這將允許任何在您的BTCPay伺服器實例上擁有帳戶的人創建Hot-錢包，並將其恢復的seed存儲在管理員的伺服器上。這可能會使管理員對持有第三方的資金負責！
-- 允許非管理員為其商店匯入 Hot 錢包。
-  - 與之前建立 Hot 錢包的主題類似，此政策允許匯入 Hot Wallet，但會有在建立 Hot 錢包部分提到的相同危險。
+- 允許非管理員為其商店建立熱錢包。
+  - 這將允許任何在您的BTCPay伺服器實例上擁有帳戶的人創建熱錢包，並將其恢復的seed存儲在管理員的伺服器上。這可能會使管理員對持有第三方的資金負責！
+- 允許非管理員為其商店匯入熱錢包。
+  - 與之前建立熱錢包的主題類似，此政策允許匯入熱錢包，但會有在建立熱錢包部分提到的相同危險。
 
 ![image](assets/en/075.webp)
 
@@ -1498,9 +1498,9 @@ BTCPay Server可以添加插件並擴展其功能集。預設情況下，插件�
 
 ![image](assets/en/081.webp)
 
-#### 區塊探索者
+#### 區塊瀏覽器
 
-BTCPay 伺服器標準配備 Mempool.space 作為交易的 Block explorer。當BTCPay伺服器產生一個新的Invoice，並有一個交易綁定到它，店主可以點擊打開交易；BTCPay伺服器將標準地指向Mempool.空間作為Block explorer；伺服器管理員可以根據自己的喜好進行更改。
+BTCPay 伺服器標準配備 Mempool.space 作為交易的區塊瀏覽器。當BTCPay伺服器產生一個新的Invoice，並有一個交易綁定到它，店主可以點擊打開交易；BTCPay伺服器將標準地指向Mempool.space 作為區塊瀏覽器；伺服器管理員可以根據自己的喜好進行更改。
 
 ![image](assets/en/082.webp)
 
@@ -1540,11 +1540,11 @@ BTCPay 開放 LND 的 REST 服務供外部使用；您可[在此]((https://docs.
 
 #### LND seed 備份
 
-LND seed 備份對於您的 LND Wallet 在伺服器損壞時恢復資金非常有用。由於 Lightning 節點是 Hot-Wallet，您可以在此頁面找到 seed 的機密資訊。
+LND seed 備份對於您的 LND Wallet 在伺服器損壞時恢復資金非常有用。由於 Lightning 節點是熱錢包，您可以在此頁面找到 seed 的機密資訊。
 
 LND 記錄了恢復過程。文件請參閱 https://github.com/lightningnetwork/LND/blob/master/docs/recovery.md。
 
-#### 騎乘閃電
+#### Ride The Lightning
 
 Ride the Lightning 是以開源軟體形式建立的 Lightning 節點管理工具。BTCPay Server使用RTL作為其堆疊中的Lightning節點管理組件。BTCPay服務器管理員可以通過服務器設置 - 服務標籤或通過點擊Lightning Wallet訪問RTL。
 
@@ -1783,7 +1783,7 @@ BTCPay伺服器擁有本地檔案系統，可直接上載商店（產品）資�
 
 
 - 商店與伺服器設定的差異，尤其是與使用者、角色和電子郵件相關的設定
-- 為 Lightning 或 Bitcoin Hot Wallet 的使用和建立、新使用者註冊和電子郵件通知設定伺服器範圍的政策。
+- 為 Lightning 或 Bitcoin 熱錢包的使用和建立、新使用者註冊和電子郵件通知設定伺服器範圍的政策。
 - 如何新增自訂主題（而非提供簡單的明暗選項）以及建立自訂標誌
 - 透過提供的 GUI 執行簡單的伺服器維護工作
 - 排除問題，包括取得任何 Docker 容器或您的節點的詳細資料
@@ -1846,7 +1846,7 @@ BTCPay Server的核心是能夠作為Bitcoin Invoice管理系統。Invoice是追
 | Expired (paidPartial) ** | 已部分付款且已過期 | 聯繫買家安排退款或要求其支付欠款。可選地將發票標記為 settled 或 invalid |
 | Expired (paidLate) | 在發票計時器過期後全額支付 | 聯繫買家安排退款，或者如果接受延遲確認則處理訂單。 |
 | Settled (paidOver) | 支付金額超過發票金額，已結算，已收到足夠的確認數 | 聯繫買家安排退還多餘金額，或選擇等待買家聯繫您 |
-| Processing | 已全額支付，但尚未收到商店設置中指定的足夠確認數 | 聯繫買家安排退還多餘金額，或選擇等待買家聯繫您 |
+| Processing | 已全額支付，但尚未收到商店設置中指定的足夠確認數 | 等待發票結清後再出貨 |
 | Processing (paidOver) | 支付金額超過發票金額，尚未收到足夠的確認數 | 等待結算，然後聯繫買家安排退還多餘金額，或選擇等待買家聯繫您 |
 | Settled | 已全額支付，商店已收到足夠的確認數 | 履行訂單 |
 | Settled (marked) | 狀態已手動從處理中或無效狀態更改為已結算 | 商店管理員已將付款標記為 settled |
@@ -1864,7 +1864,7 @@ Invoice 資訊會根據 Invoice 狀態、Exchange 比率等自動建立。如果
 
 可透過搜尋按鈕旁邊的快速篩選器或進階篩選器來篩選發票，進階篩選器可透過按一下上方的 (Help) 連結來切換。使用者可依商店、訂單 ID、項目 ID、狀態或日期篩選發票。
 
-#### Invoice 出口
+#### Invoice 匯出
 
 BTCPay 伺服器發票可以 CSV 或 JSON 格式匯出。關於Invoice匯出和會計的更多資訊。
 
@@ -2005,7 +2005,7 @@ color: white;
 
 下一步是批准並發送所選的付款，因為我們要退款給客戶。檢查客戶的 Address，顯示金額以及我們是否要從退款中扣除費用。完成檢查後，就只剩下簽署交易了。
 
-客戶現在會在索賠頁面上獲得更新。他可以跟蹤交易，因為他會收到 Block explorer 和他的交易連結。交易一經確認，且狀態變更為已完成。
+客戶現在會在索賠頁面上獲得更新。他可以跟蹤交易，因為他會收到區塊瀏覽器和他的交易連結。交易一經確認，且狀態變更為已完成。
 
 #### 範例 2：薪資
 
@@ -2044,7 +2044,7 @@ color: white;
 
 對於寄件者，我們提供了一個簡單易用的方式，從 [BTCPay Internal Wallet](https://docs.btcpayserver.org/Wallet/)批量支付數筆款項。
 
-#### 綠地 API
+#### Greenfield API
 
 BTCPay伺服器提供了一個完整的API給發送者和接收者，該API在您的實例的`/docs`頁面中有記錄。(或在文件網站 https://docs.btcpayserver.org)
 
@@ -2201,7 +2201,7 @@ BTCPay 伺服器允許小規模的 PoS 特定結帳自訂。店主可以設定�
 
 ![image](assets/en/107.webp)
 
-#### 更新新建立的銷售點
+#### 更新新建立的集資活動
 
 應用程式命名後，下一個畫面就是更新應用程式的內容。
 
@@ -2510,7 +2510,7 @@ LunaNode 提供多種虛擬機 (VM) 計劃。這些在價格範圍和伺服器�
 
 說明在 VPS 上執行 BTCPay 伺服器實例與在託管實例上建立帳戶之間的一些差異。
 
-## 在電壓環境下安裝 BTCPay 伺服器
+## 在 Voltage 環境下安裝 BTCPay 伺服器
 
 <chapterId>11c7d284-b4d2-5542-872c-df9bd9c1491b</chapterId>
 
@@ -2530,7 +2530,7 @@ https://docs.btcpayserver.org。
 
 ![image](assets/en/119.webp)
 
-在這裡，您必須選擇想要哪一種 Lightning 節點。Voltage 為您的燈光設定提供了多種選項。這在使用 LunaNode 部署時有所不同。就本指南而言，使用 Lite 節點就足夠了。閱讀更多關於 Voltage.cloud 的差異。
+在這裡，您必須選擇想要哪一種 Lightning 節點。Voltage 為您的Lightning 設定提供了多種選項。這在使用 LunaNode 部署時有所不同。就本指南而言，使用 Lite 節點就足夠了。閱讀更多關於 Voltage.cloud 的差異。
 
 ![image](assets/en/120.webp)
 

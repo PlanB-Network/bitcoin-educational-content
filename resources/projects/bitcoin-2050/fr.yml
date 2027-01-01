@@ -1,0 +1,2 @@
+description: |
+  Bitcoin 2050 est un nœud Bitcoin complet écrit en Rust. Il télécharge la chaîne, vérifie chaque bloc et supprime les anciens, ce qui laisse moins de 10 Go sur le disque une fois synchronisé. Il contient un portefeuille, prépare des blocs pour les mineurs et peut se connecter par Tor. Il s'utilise en ligne de commande sous Linux, macOS et Windows, et existe aussi en image Docker. Son code est libre, sous licence AGPL-3.0 ou ultérieure.

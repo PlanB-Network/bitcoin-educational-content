@@ -1,0 +1,2 @@
+description: |
+  Bitcoin 2050 is a full Bitcoin node written in Rust. It downloads the chain, checks every block and deletes the old ones, which leaves less than 10 GB on the disk once synced. It includes a wallet, prepares blocks for miners and can connect through Tor. It runs from the command line on Linux, macOS and Windows, and also comes as a Docker image. The code is open source under the AGPL-3.0-or-later license.

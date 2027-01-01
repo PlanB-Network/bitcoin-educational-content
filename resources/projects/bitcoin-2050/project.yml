@@ -1,0 +1,20 @@
+id: 24411ce6-6333-475b-8579-005eef4b5ad7
+name: Bitcoin 2050
+
+links:
+  website: https://bitcoin2050.org/
+  github: https://github.com/bitcoin-2050/node
+
+category: infrastructure
+
+tags:
+  - node
+  - wallets
+  - onchain
+
+# Proofreading metadata
+original_language: en
+proofreading: []
+
+contributor_names:
+  - mounirrquiba
